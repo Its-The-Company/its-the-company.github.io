@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T22:52:14.044632+00:00",
+ "at": "2026-11-28T22:55:20.804258+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-5981 one can-start rule",
    "model": "",
    "started": "2026-11-28T19:51:34.249Z",
-   "seconds": 10839,
+   "seconds": 11026,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-4183 Maren fill steps",
    "model": "",
    "started": "2026-11-28T22:07:50.484Z",
-   "seconds": 2663,
+   "seconds": 2850,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[tools] T-6015 review fix",
    "model": "",
    "started": "2026-11-28T22:15:57.225Z",
-   "seconds": 2176,
+   "seconds": 2363,
    "finished": null
   }
  ],
@@ -146,31 +146,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 21.0,
-   "resets_at": "2026-11-28T18:30:00-05:00",
+   "pct": 22.0,
+   "resets_at": "2026-11-28T23:30:00.129132+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T17:38:27.324562-05:00",
-   "source": "live",
-   "left": 79.0,
+   "read_at": "2026-11-28T17:52:33.948594-05:00",
+   "source": "usage",
+   "left": 78.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 73.0,
-   "resets_at": "2026-11-29T02:00:00-05:00",
+   "resets_at": "2026-11-29T07:00:00.129150+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T17:38:27.324562-05:00",
-   "source": "live",
+   "read_at": "2026-11-28T17:52:33.948594-05:00",
+   "source": "usage",
    "left": 27.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 21.0,
-   "resets_at": "2026-11-29T06:59:59.960655+00:00",
+   "resets_at": "2026-11-29T07:00:00.129300+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-28T17:16:28.073143-05:00",
+   "read_at": "2026-11-28T17:52:33.948594-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T17:38:27.324562-05:00"
+  "read_at": "2026-11-28T17:52:33.948594-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -187,10 +187,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 55.09,
+  "week_pct": 55.04,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T22:52:00+00:00",
+  "read_at": "2026-11-28T22:55:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -201,18 +201,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-28T16:49:26-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-4181",
-    "w": "Idris",
-    "k": "build",
-    "t": "Widgets refresh on their own and by a tap",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-28T15:07:52-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -264,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T17:52:00-05:00",
+  "at": "2026-11-28T17:55:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -521,19 +509,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T22:51:57Z",
+  "at": "2026-11-28T22:55:20Z",
   "s": {
+   "T-4181": [
+    "mergeq",
+    "1st to merge",
+    1795906520804
+   ],
    "T-6015": [
     "merged",
     "on main 4:06 PM ET",
     1795899962000,
     ""
-   ],
-   "T-4181": [
-    "merged",
-    "on main 12:01 PM ET",
-    1795885298000,
-    "Idris"
    ],
    "T-4183": [
     "merged",
@@ -543,13 +530,13 @@
    ]
   },
   "nm": {
-   "T-6015": "Start tests on idle CPU, not the load figure",
    "T-4181": "Widgets refresh on their own and by a tap",
+   "T-6015": "Start tests on idle CPU, not the load figure",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-6015": "Odalys",
    "T-4181": "Idris",
+   "T-6015": "Odalys",
    "T-4183": "Idris",
    "T-5966": "Odalys",
    "T-5980": "Odalys",
@@ -563,11 +550,11 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T22:51:57Z",
+  "at": "2026-11-28T22:55:20Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -576,12 +563,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1230
+    "parked": 1234
    },
    "cur": [],
    "ld": [
@@ -591,12 +578,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T22:51:27Z",
-    "ld": 5.86,
+    "at": "2026-11-28T22:55:21Z",
+    "ld": 6.25,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.3,
+     24.3,
      228.3
     ],
     "ss": [
@@ -626,7 +613,7 @@
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-11-28T22:43:52+00:00",
+   "counted": "2026-11-28T22:54:11+00:00",
    "by": {
     "app": {
      "n": 7,
@@ -644,15 +631,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T22:52:14+00:00"
+   "at": "2026-11-28T22:55:20+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T22:51:57+00:00"
+   "at": "2026-11-28T22:55:20+00:00"
   }
  },
  "fw": {
-  "at": 1795906236,
+  "at": 1795906485,
   "s": [
    [
     "main",
@@ -1287,7 +1274,7 @@
   "x": [
    "held",
    "T-4191",
-   3960,
+   3964,
    9
   ]
  },
@@ -1309,15 +1296,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T16:49:26-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T15:07:52-05:00"
   },
   {
    "w": "Operator",
@@ -1349,12 +1327,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 3,
-  "total": 6,
-  "at": "5:52 PM",
+  "lanes": 2,
+  "total": 5,
+  "at": "5:55 PM",
   "why": "",
-  "at_iso": "2026-11-28T22:52:00+00:00",
+  "at_iso": "2026-11-28T22:55:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:55 PM ET</p></section>"
  }
 }

@@ -26,9 +26,23 @@ Left to finish the task:
    load went from 30/47 to 424/303 (1/5-min) by 11:23 AM. No Simulator boot, no shot.
    A fifth session at 11:32 AM on 11-28 waited 15 min for load under 25/30: 1/5-min went from 16/126 to 246/182 by 11:42 AM
    and 184/185 at 11:48 AM (fseventsd at 99%, another lane's iOS 27 Simulator busy). Not started; no boot, no shot.
+   A sixth session at 12:35 PM on 11-28 waited 15 min for 1/5-min load under 25/30: 5-min fell from 65 to 39 by 12:40 PM,
+   then 1/5-min jumped to 380/132 at 12:42 PM and was 208/247 at 12:51 PM (fseventsd at 95%, three Python jobs near 75-85%).
+   Not started; no boot, no shot (scratch T-0472-idris/load-wait.log). xcodegen generate ran; nothing else.
 2. Look at the circular corner mark in the new shot; Maren confirms the circular placement.
 3. Copy the accessory and lock PNGs into ops/site-checks/renderer-v1/widgetkit/ and commit them in the
    commit that finishes the task ("T-0472 Idris:", with Plain/Evidence/ws lines).
+   A seventh session at 12:54 PM on 11-28 waited 15 min for 1/5-min load under 30/30: 5-min fell from 159 to 37 by 1:04 PM
+   (closest 28.5/36.6), then 1/5-min jumped to 300/148 at 1:07 PM and was 79/121 at 1:10 PM. Not started; no boot, no shot
+   (scratch T-0472-idris/load-wait-7.log).
+   An eighth session at 1:14 PM on 11-28 waited for 1/5-min load under 30/30: 5-min fell from 93 to 29.7 by 1:25 PM
+   (18.9/29.7), and the script started once at 1:25:56 PM (17.3/29.0). During its 300 s settle wait the 1/5-min load rose
+   to 37/99, so xc.sh's gate refused the test run at 1:31 PM (exit 75, 35.5/97.5; 0 shots, 0 crash reports). No shot, so
+   no test result. Logs: scratch T-0472-idris/load-wait-8.log and run8.log.
+   A ninth session at 1:35 PM on 11-28 waited 15 min for 1/5-min load under 30/30: 5-min fell from 56.5 to 42.5 by 1:41 PM
+   (closest 28.4/56.5 at 1:35 PM, 30.7/46.9 at 1:38 PM), then 1/5-min rose to 77.9/65.8 at 1:46 PM and was 44.0/60.6 at 1:51 PM
+   (fseventsd at 98%, four Python jobs at 20-26%). Not started; no xcodegen, no boot, no shot
+   (scratch T-0472-idris/load-wait-9.log). Note: load-wait-8.log and run8.log are not in that scratch folder.
 {% endraw %}
 
 </div>

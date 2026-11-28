@@ -57,6 +57,24 @@ Left 1-4 built:
    Mutants: Tests/mutants-t0972.json, results beside it.
 Not done here: the same send through the real widget extension process (a UI test on a PYWIDGET_LANE_FORCED build);
 Maren's review of the words (lane.py MESSAGES[CODE_SEND], unchanged).
+
+## The send's rule for the device package and net.request (T-4657, 2026-11-28, Idris)
+
+From T-4598 M2 (pywidget/docs/reviews/420538d670-pernille.md). `lane.send_lane` now counts, besides a refused or
+app-only import:
+- **The device package itself** (`import pywidget.device`, `from pywidget import device`, `from pywidget.device import *`,
+  `__import__("pywidget.device")`): "app", the line naming `pywidget.device`, also when the location lane is asked for.
+  `pywidget/device/__init__.py` loads location and pedometer, so the package reaches pedometer, which the extension
+  answers NotAvailableHere. This holds while `__init__` loads both. `from pywidget.device import location` still counts
+  as that module alone, so a location script can still take the location lane.
+- **net.request**: only through the bridge. `pywidget.net` has no `request` (pywidget.http, denied, is its caller), so
+  `from pywidget.net import request` and `net.request(...)` fail in every lane with the script's own error, and the send
+  leaves them to the run (a test fails if pywidget.net ever grows a `request`). A literal `_wire.call("net", "request")`,
+  or one naming an app-only or denied module, gives "app" and its line, as a premade's does (`premade_hits`). A computed
+  name is left to the runtime move (T-4280: a refused call moves the widget).
+- Tests: test_lane.py SendLaneTests `test_the_device_package_itself_is_app_only`,
+  `test_net_request_by_the_bridge_is_app_only_and_by_name_is_left_to_the_run`; the parity test
+  `test_app_only_set_and_denied_set_are_the_extensions_refusals` now reads NetCall.appOnlyMethods too.
 {% endraw %}
 
 </div>

@@ -729,6 +729,30 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   decides whether the scan figure is enough or the editor's open time gets its own line. board_tick's note on it was
   refused by an unrelated record check ("T-2943: pointer says 7 notes, the record holds 8").
 - No app code changed on this branch (docs only), so no review record is due. MERGE POINT: yes.
+
+## Session 2026-11-28 15:0x-17:2x ET (Idris, lane a2, from main 8efabe9eda)
+
+- Once-first build: PyWidgetTests 2838/0/2 on the MacBook runner (J-20261128-1510-land-chk-a5ab71-1-240a04).
+- T-5017 daaa487672: kept the 24 h promise in code. TreeProvider passes a lane widget's last run + RefreshAsks.cap
+  (LaneRerunRule.capDate) to TreeTimelinePlanner.reloadPolicy as `laneDue`, which bounds `.after`/`.atEnd`, never under
+  the 15-min floor; `.never` left alone (board line), the Pro hour wins when earlier. extension.md rerun paragraph
+  rewritten (anchor `due` unchanged, fingerprint still 0da3b982f9ef). Whole target 2840/0/2, LaneWarmWindowTests 6/0.
+- T-4657 d911cc841f: send_lane counts the device package itself (three import forms and `__import__`) as app-only, and a
+  literal `_wire.call` naming net.request; `from pywidget.net import request` / `net.request()` are left to the run
+  (pywidget.net has no `request`; a test fails if it grows one). Rule in ops/plans/T-0972-handoff.md. Host 4618/0.
+- T-4837: done but not committed. Draft (C2 s1.7 with no default "app", privacy-label row "every sent script",
+  LauncherPremadeSlots redraw comment, GatePremade, lane_premade_diff, widgetkit_check.sh's WK_LANE_NAMES comment plus a
+  test_lane pin `test_widgetkit_checks_default_is_the_record`, mutant red): scratch T-4181-idris/t4837-draft.patch,
+  applies on d911cc841f. Whole target 2840/0/2 (J-20261128-1624-land-chk-a5ab71-6-447d7f) and LaneWarmWindowTests 6/0
+  (J-20261128-1639-...567c9c) were green with it; host_keep never got a heavy-run slot in an hour (other sessions held
+  both) and was stopped, so it is untested on the host. Next: apply, run host_keep, commit. Ines's ADR-007 s5 rewording
+  is hers, not in the draft.
+- No commit, needs a person or a device: T-4494 (item 3 needs the internal build on the Investors' iPhone; item 4 is
+  Ines's two readings); T-4632 (no Ines ruling in ADR-007 s3 or ops/decisions on how many slow runs move a widget);
+  T-4836 (the words need Maren's review; draft still on the parked ref c82bba0c94).
+- T-4633: not started, for time (a mirror generation check in ExtensionLane before the size move, and lift-only-on-new-
+  text in WidgetScriptSave.newText, with lane-moved cleared only after a lift that worked; its remove and judged-marker
+  halves landed with T-4630). Next session's first step.
 {% endraw %}
 
 </div>

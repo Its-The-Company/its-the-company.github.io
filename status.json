@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T16:51:22.809755+00:00",
+ "at": "2026-11-28T16:54:28.193061+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 13310,
+   "seconds": 13496,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5962 Fable limit removal",
    "model": "",
    "started": "2026-11-28T15:02:40.351Z",
-   "seconds": 6522,
+   "seconds": 6707,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 4534,
+   "seconds": 4719,
    "finished": null
   },
   {
@@ -107,7 +107,7 @@
    "task": "[build] T-5980 load gate fix",
    "model": "",
    "started": "2026-11-28T16:45:30.152Z",
-   "seconds": 352,
+   "seconds": 538,
    "finished": null
   }
  ],
@@ -198,8 +198,20 @@
   "week_pct": 49.81,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T16:51:00+00:00",
+  "read_at": "2026-11-28T16:54:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-5970",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Fix the review findings on the Activity export's project",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-11-28T11:53:23-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-4181",
@@ -248,7 +260,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T11:51:00-05:00",
+  "at": "2026-11-28T11:54:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -505,12 +517,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T16:50:51Z",
+  "at": "2026-11-28T16:54:18Z",
   "s": {
    "T-0472": [
     "mergeq",
     "1st to merge",
-    1795884591355
+    1795884558819
    ],
    "T-5966": [
     "merged",
@@ -549,7 +561,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T16:50:51Z",
+  "at": "2026-11-28T16:54:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,12 +574,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1538
+    "parked": 1542
    },
    "cur": [],
    "ld": [
@@ -577,21 +589,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T16:50:57Z",
-    "ld": 24.0,
+    "at": "2026-11-28T16:54:20Z",
+    "ld": 15.2,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     25.9,
+     24.9,
      228.3
     ],
     "ss": [
      151.8,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-11-28T16:48:37Z",
@@ -632,15 +642,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T16:51:22+00:00"
+   "at": "2026-11-28T16:54:28+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T16:51:22+00:00"
+   "at": "2026-11-28T16:54:28+00:00"
   }
  },
  "fw": {
-  "at": 1795884531,
+  "at": 1795884793,
   "s": [
    [
     "main",
@@ -834,15 +844,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-0472/Idris",
-    "building",
-    1795883484,
-    [],
     0,
     0
    ],
@@ -1099,7 +1100,7 @@
   "x": [
    "held",
    "T-4191",
-   3598,
+   3603,
    7
   ]
  },
@@ -1112,6 +1113,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-11-28T11:41:36-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-28T11:53:22-05:00"
   },
   {
    "w": "Operator",
@@ -1141,12 +1151,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 1,
-  "total": 5,
-  "at": "11:51 AM",
+  "lanes": 2,
+  "total": 6,
+  "at": "11:54 AM",
   "why": "",
-  "at_iso": "2026-11-28T16:51:00+00:00",
+  "at_iso": "2026-11-28T16:54:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:54 AM ET</p></section>"
  }
 }

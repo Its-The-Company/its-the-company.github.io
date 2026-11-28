@@ -39,6 +39,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Showcase premades: ops/plans/T-4672-showcase-premades.md (themes split, Pro words are proposals).
 - Standing lessons: run `date` before every stamp; grep my own proposals and git log before <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>; read a new rule against the ADR it touches; when two fixes interact, check the bound under both. Never write "ships as is" without a grep at HEAD (T-0791: an unbuilt BGAppRefresh went into the guide as shipped).
 - Never route round a refusal by copying the refused content another way (11-05 E1 route, owned 11-15).
+- T-1216 held 11-28, no card: "nearer launch" (#98, #108) follows the release date, now 2027-07-12.
 - A packet's premise is a claim (T-3585): count from the gate's own log. "Live" may be only a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> ref, "back to to do" may already be on HEAD: merge-base --is-ancestor both ways (T-3864, T-4096). Outbox ticks can be lost: board-grep a "ticked" ID.
 - feature grouping T-4228 — done 11-14; both switches off, mine to switch; 17, 18 open; code-written slots are not the author's words
 - T-4796 done 11-20 (d73d09ed5f): #324 A ruled: Pro = Python a widget button runs; lane's own runs free. 06-decisions item 9 left on T-4998. A done-when phrase must sit on one line (greppable).

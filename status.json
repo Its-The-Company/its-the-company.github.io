@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T22:13:32.864835+00:00",
+ "at": "2026-11-28T22:18:25.617597+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 32640,
+   "seconds": 32933,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5981 one can-start rule",
    "model": "",
    "started": "2026-11-28T19:51:34.249Z",
-   "seconds": 8518,
+   "seconds": 8811,
    "finished": null
   },
   {
@@ -99,20 +99,28 @@
    "task": "[build] T-4183 Maren fill steps",
    "model": "",
    "started": "2026-11-28T22:07:50.484Z",
-   "seconds": 342,
+   "seconds": 635,
    "finished": null
   },
+  {
+   "name": "odalys",
+   "task": "[tools] T-6015 review fix",
+   "model": "",
+   "started": "2026-11-28T22:15:57.225Z",
+   "seconds": 148,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x2, Maren",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6015 idle-CPU gate",
    "model": "",
    "started": "2026-11-28T22:11:03.272Z",
-   "seconds": 149,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys, Maren, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-28T22:15:35.737000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-6015 idle-CPU test gate",
@@ -136,14 +144,6 @@
    "started": "2026-11-28T21:37:43.103Z",
    "seconds": null,
    "finished": "2026-11-28T21:37:44.348Z"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-5984 merge red fix",
-   "model": "",
-   "started": "2026-11-28T19:51:59.667Z",
-   "seconds": null,
-   "finished": "2026-11-28T21:37:23.284000+00:00"
   }
  ],
  "queue": {
@@ -154,31 +154,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 18.0,
+   "pct": 19.0,
    "resets_at": "2026-11-28T18:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T17:13:07.580358-05:00",
+   "read_at": "2026-11-28T17:18:10.320464-05:00",
    "source": "live",
-   "left": 82.0,
+   "left": 81.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 72.0,
+   "pct": 73.0,
    "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T17:13:07.580358-05:00",
+   "read_at": "2026-11-28T17:18:10.320464-05:00",
    "source": "live",
-   "left": 28.0,
+   "left": 27.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 21.0,
-   "resets_at": "2026-11-29T07:00:00.456193+00:00",
+   "resets_at": "2026-11-29T06:59:59.960655+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-28T16:45:43.421545-05:00",
+   "read_at": "2026-11-28T17:16:28.073143-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T17:13:07.580358-05:00"
+  "read_at": "2026-11-28T17:18:10.320464-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -195,10 +195,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 54.34,
+  "week_pct": 55.09,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T22:15:00+00:00",
+  "read_at": "2026-11-28T22:18:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -256,7 +256,7 @@
   }
  ],
  "disk": {
-  "free_gb": 29,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -265,14 +265,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T17:08:00-05:00",
+   "at": "2026-11-28T17:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T17:15:00-05:00",
+  "at": "2026-11-28T17:18:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -283,7 +283,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 21.2 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 29.4 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -314,10 +314,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6015 idle-CPU gate",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-11-28T22:11:03.272Z",
+   "since": null,
    "next": []
   },
   {
@@ -364,10 +364,10 @@
     "task": "T-4183"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Odalys",
+    "k": "tools",
     "t": "Start tests on idle CPU, not the load figure",
-    "at": "2026-11-28T22:11:03.272Z",
+    "at": "2026-11-28T22:15:57.225Z",
     "o": "c",
     "task": "T-6015"
    }
@@ -536,8 +536,50 @@
    "ok"
   ]
  ],
+ "stg": {
+  "at": "2026-11-28T22:18:10Z",
+  "s": {
+   "T-6015": [
+    "merged",
+    "on main 4:06 PM ET",
+    1795899962000,
+    ""
+   ],
+   "T-4181": [
+    "merged",
+    "on main 12:01 PM ET",
+    1795885298000,
+    "Idris"
+   ],
+   "T-4183": [
+    "merged",
+    "on main 7:55 AM ET",
+    1795870548000,
+    "Maren"
+   ]
+  },
+  "nm": {
+   "T-6015": "Start tests on idle CPU, not the load figure",
+   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-4183": "The Gallery shows, previews and opens every premade"
+  },
+  "wk": {
+   "T-6015": "Odalys",
+   "T-4181": "Idris",
+   "T-4183": "Idris",
+   "T-5966": "Odalys",
+   "T-5980": "Odalys",
+   "T-5979": "Odalys",
+   "T-5962": "Odalys",
+   "T-5971": "Maren",
+   "T-5975": "Odalys",
+   "T-5953": "Maren",
+   "T-5958": "Maren",
+   "T-4858": "Idris"
+  }
+ },
  "ln": {
-  "at": "2026-11-28T22:13:32Z",
+  "at": "2026-11-28T22:18:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -555,7 +597,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1192
+    "parked": 1197
    },
    "cur": [],
    "ld": [
@@ -565,21 +607,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T22:11:46Z",
-    "ld": 18.05,
+    "at": "2026-11-28T22:17:39Z",
+    "ld": 31.57,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     28.6,
+     25.0,
      228.3
     ],
     "ss": [
      138.3,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-11-28T22:08:54Z",
@@ -620,15 +660,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T22:13:32+00:00"
+   "at": "2026-11-28T22:18:25+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T22:13:32+00:00"
+   "at": "2026-11-28T22:18:25+00:00"
   }
  },
  "fw": {
-  "at": 1795904002,
+  "at": 1795904262,
   "s": [
    [
     "main",
@@ -693,7 +733,29 @@
     "T-4183",
     "held",
     1795874856,
-    [],
+    [
+     [
+      "T-5708",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4648",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4895",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -703,6 +765,27 @@
     "held",
     1795881885,
     [
+     [
+      "T-2987",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-2988",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4688",
+      0,
+      0,
+      0,
+      0
+     ],
      [
       "T-4858",
       5,
@@ -737,16 +820,9 @@
       1795843364,
       0,
       0
-     ],
-     [
-      "T-5955",
-      5,
-      1795842042,
-      0,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -770,6 +846,20 @@
       1795871346,
       1,
       0
+     ],
+     [
+      "T-3554",
+      1,
+      1795871346,
+      0,
+      0
+     ],
+     [
+      "T-0543",
+      1,
+      1795871346,
+      0,
+      0
      ]
     ],
     0,
@@ -789,7 +879,36 @@
     "T-4193/Idris",
     "building",
     1795902566,
-    [],
+    [
+     [
+      "T-2943",
+      1,
+      1795902566,
+      0,
+      0
+     ],
+     [
+      "T-2691",
+      1,
+      1795902566,
+      0,
+      0
+     ],
+     [
+      "T-3081",
+      1,
+      1795902566,
+      0,
+      0
+     ],
+     [
+      "T-0556",
+      1,
+      1795902566,
+      0,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -812,6 +931,48 @@
       1795896472,
       1,
       0
+     ],
+     [
+      "T-4280",
+      1,
+      1795896472,
+      0,
+      0
+     ],
+     [
+      "T-1882",
+      1,
+      1795896472,
+      0,
+      0
+     ],
+     [
+      "T-0793",
+      1,
+      1795896472,
+      0,
+      0
+     ],
+     [
+      "T-2021",
+      1,
+      1795896472,
+      0,
+      0
+     ],
+     [
+      "T-4433",
+      1,
+      1795896472,
+      0,
+      0
+     ],
+     [
+      "T-4435",
+      1,
+      1795896472,
+      0,
+      0
      ]
     ],
     0,
@@ -829,6 +990,41 @@
       1795895960,
       1,
       0
+     ],
+     [
+      "T-0866",
+      1,
+      1795895960,
+      0,
+      0
+     ],
+     [
+      "T-0790",
+      1,
+      1795895960,
+      0,
+      0
+     ],
+     [
+      "T-0510",
+      1,
+      1795895960,
+      0,
+      0
+     ],
+     [
+      "T-5634",
+      1,
+      1795895960,
+      0,
+      0
+     ],
+     [
+      "T-4588",
+      1,
+      1795895960,
+      0,
+      0
      ]
     ],
     0,
@@ -841,7 +1037,66 @@
    0
   ],
   "pr": 1,
-  "q": null,
+  "q": [
+   [
+    "T-4182",
+    [
+     "T-3291",
+     "T-2232",
+     "T-5672"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4185",
+    [
+     "T-4638"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-4578",
+     "T-5640",
+     "T-4579"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4186",
+    [],
+    0,
+    "T-4182"
+   ],
+   [
+    "T-4187",
+    [],
+    0,
+    "T-4183"
+   ],
+   [
+    "T-4189",
+    [],
+    0,
+    "T-4181"
+   ],
+   [
+    "T-4192",
+    [],
+    0,
+    ""
+   ],
+   [
+    "T-4477",
+    [],
+    0,
+    "T-4476"
+   ]
+  ],
   "t": [
    "",
    0,
@@ -1048,7 +1303,7 @@
   "x": [
    "held",
    "T-4191",
-   3923,
+   3927,
    7
   ]
  },
@@ -1112,10 +1367,10 @@
   "main": 4,
   "lanes": 3,
   "total": 7,
-  "at": "5:15 PM",
+  "at": "5:18 PM",
   "why": "",
-  "at_iso": "2026-11-28T22:15:00+00:00",
+  "at_iso": "2026-11-28T22:18:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:15 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:18 PM ET</p></section>"
  }
 }

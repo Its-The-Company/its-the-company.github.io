@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T19:36:50.746479+00:00",
+ "at": "2026-11-28T19:39:50.698394+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,20 +83,20 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 23238,
+   "seconds": 23418,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-5966",
    "model": "",
    "started": "2026-11-28T19:29:00.784Z",
-   "seconds": 469,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-28T19:38:20.014000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-5966 own-step wait fix",
@@ -120,14 +120,6 @@
    "started": "2026-11-28T19:12:57.125Z",
    "seconds": null,
    "finished": "2026-11-28T19:26:27.489000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5984",
-   "model": "",
-   "started": "2026-11-28T19:01:04.837Z",
-   "seconds": null,
-   "finished": "2026-11-28T19:02:57.371000+00:00"
   }
  ],
  "queue": {
@@ -182,7 +174,7 @@
   "week_pct": 53.58,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T19:37:00+00:00",
+  "read_at": "2026-11-28T19:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -232,7 +224,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T14:37:00-05:00",
+  "at": "2026-11-28T14:40:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -258,10 +250,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-5966",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-11-28T19:29:00.784Z",
+   "since": null,
    "next": []
   },
   {
@@ -306,14 +298,6 @@
     "at": "2026-11-28T13:09:32.138Z",
     "o": "c",
     "task": "T-4188"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "A feature never waits on its own step",
-    "at": "2026-11-28T19:29:00.784Z",
-    "o": "c",
-    "task": "T-5966"
    }
   ],
   "src": "plan",
@@ -481,20 +465,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T19:36:35Z",
-  "s": {
-   "T-5966": [
-    "merged",
-    "on main 10:35 AM ET",
-    1795880128000,
-    ""
-   ]
-  },
-  "nm": {
-   "T-5966": "A feature never waits on its own step"
-  },
+  "at": "2026-11-28T19:39:50Z",
+  "s": {},
   "wk": {
-   "T-5966": "Odalys",
    "T-5980": "Odalys",
    "T-5979": "Odalys",
    "T-5962": "Odalys",
@@ -506,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T19:36:35Z",
+  "at": "2026-11-28T19:39:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -524,7 +497,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1035
+    "parked": 1038
    },
    "cur": [],
    "ld": [
@@ -534,8 +507,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T19:36:41Z",
-    "ld": 23.66,
+    "at": "2026-11-28T19:39:21Z",
+    "ld": 25.56,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -589,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T19:36:50+00:00"
+   "at": "2026-11-28T19:39:50+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T19:36:35+00:00"
+   "at": "2026-11-28T19:39:50+00:00"
   }
  },
  "fw": {
-  "at": 1795894508,
+  "at": 1795894634,
   "s": [
    [
     "main",
@@ -1068,7 +1041,7 @@
   "x": [
    "held",
    "T-4191",
-   3764,
+   3767,
    7
   ]
  },
@@ -1111,13 +1084,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 1,
-  "total": 3,
-  "at": "2:37 PM",
+  "total": 2,
+  "at": "2:40 PM",
   "why": "",
-  "at_iso": "2026-11-28T19:37:00+00:00",
+  "at_iso": "2026-11-28T19:40:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:40 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T16:38:44.630970+00:00",
+ "at": "2026-11-28T16:48:10.911850+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 12552,
+   "seconds": 13118,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5962 Fable limit removal",
    "model": "",
    "started": "2026-11-28T15:02:40.351Z",
-   "seconds": 5764,
+   "seconds": 6330,
    "finished": null
   },
   {
@@ -99,20 +99,36 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 3776,
+   "seconds": 4342,
    "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-5980 load gate fix",
+   "model": "",
+   "started": "2026-11-28T16:45:30.152Z",
+   "seconds": 160,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x3",
+ "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-5979 bound lands check",
+   "model": "",
+   "started": "2026-11-28T16:45:20.217Z",
+   "seconds": null,
+   "finished": "2026-11-28T16:47:49.294000+00:00"
   },
   {
    "name": "maren",
    "task": "[build] T-5971 Home flowchart mockups",
    "model": "",
    "started": "2026-11-28T16:10:15.229Z",
-   "seconds": 1709,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-28T16:42:24.901000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[plan] T-5975 slowdown sweep",
@@ -128,57 +144,41 @@
    "started": "2026-11-28T13:09:48.004Z",
    "seconds": null,
    "finished": "2026-11-28T16:13:55.276000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-4190",
-   "model": "",
-   "started": "2026-11-28T15:48:19.217Z",
-   "seconds": null,
-   "finished": "2026-11-28T15:49:15.826000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4190 F1 doc fix",
-   "model": "",
-   "started": "2026-11-28T15:39:20.518Z",
-   "seconds": null,
-   "finished": "2026-11-28T15:47:47.293000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 257,
+  "runnable_count": 263,
   "blocked_count": 0
  },
  "meter": {
   "five_hour": {
-   "pct": 18.0,
-   "resets_at": "2026-11-28T13:30:00-05:00",
+   "pct": 19.0,
+   "resets_at": "2026-11-28T18:30:00.163097+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T11:34:28.102626-05:00",
-   "source": "live",
-   "left": 82.0,
+   "read_at": "2026-11-28T11:41:01.740066-05:00",
+   "source": "usage",
+   "left": 81.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 65.0,
-   "resets_at": "2026-11-29T02:00:00-05:00",
+   "pct": 66.0,
+   "resets_at": "2026-11-29T07:00:00.163115+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T11:34:28.102626-05:00",
-   "source": "live",
-   "left": 35.0,
+   "read_at": "2026-11-28T11:41:01.740066-05:00",
+   "source": "usage",
+   "left": 34.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
-   "pct": 13.0,
-   "resets_at": "2026-11-29T06:59:59.965232+00:00",
+   "pct": 15.0,
+   "resets_at": "2026-11-29T07:00:00.163271+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-28T11:03:15.917070-05:00",
+   "read_at": "2026-11-28T11:41:01.740066-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T11:34:28.102626-05:00"
+  "read_at": "2026-11-28T11:41:01.740066-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -195,10 +195,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 48.3,
+  "week_pct": 49.81,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T16:38:00+00:00",
+  "read_at": "2026-11-28T16:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -244,7 +244,7 @@
   }
  ],
  "disk": {
-  "free_gb": 31,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -253,14 +253,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T11:33:00-05:00",
+   "at": "2026-11-28T11:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T11:38:00-05:00",
+  "at": "2026-11-28T11:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -271,7 +271,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 10.2 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 22.2 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -290,14 +290,6 @@
    "task": "[build] T-5962 Fable limit removal",
    "model": null,
    "since": "2026-11-28T15:02:40.351Z",
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[build] T-5971 Home flowchart mockups",
-   "model": null,
-   "since": "2026-11-28T16:10:15.229Z",
    "next": []
   },
   {
@@ -320,6 +312,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -352,12 +352,12 @@
     "task": "T-5966"
    },
    {
-    "w": "Maren",
+    "w": "Odalys",
     "k": "build",
-    "t": "Draw flowchart mockups for Home's task list",
-    "at": "2026-11-28T16:10:15.229Z",
+    "t": "Measure load without idle Simulator processes",
+    "at": "2026-11-28T16:45:30.152Z",
     "o": "c",
-    "task": "T-5971"
+    "task": "T-5980"
    }
   ],
   "src": "plan",
@@ -405,23 +405,23 @@
     "o": "c"
    },
    {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Bound the background lands check",
+    "s": "next",
+    "o": "c"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Measure load without idle Simulator processes",
+    "s": "next",
+    "o": "c"
+   },
+   {
     "w": "Idris",
     "k": "tools",
     "t": "Fix the MacBook test jobs that keep failing",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "tools",
-    "t": "Clear the Xcode failures that hold main",
     "s": "next",
     "o": "c"
    },
@@ -451,7 +451,7 @@
    }
   ],
   "count": {
-   "next": 257,
+   "next": 263,
    "wait": 0,
    "blocked": 0,
    "you": 0
@@ -517,14 +517,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T16:38:38Z",
+  "at": "2026-11-28T16:48:10Z",
   "s": {
-   "T-5971": [
-    "merged",
-    "on main 11:08 AM ET",
-    1795882111000,
-    ""
-   ],
    "T-5966": [
     "merged",
     "on main 10:35 AM ET",
@@ -551,14 +545,12 @@
    ]
   },
   "nm": {
-   "T-5971": "Draw flowchart mockups for Home's task list",
    "T-5966": "A feature never waits on its own step",
    "T-5962": "Drop the personal accounts' Fable half-week limit",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-0472": "Fix the stale clock size on Lock Screen widgets"
   },
   "wk": {
-   "T-5971": "Maren",
    "T-5966": "Odalys",
    "T-5962": "Odalys",
    "T-4181": "Idris",
@@ -570,7 +562,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T16:38:38Z",
+  "at": "2026-11-28T16:48:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -588,7 +580,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1526
+    "parked": 1536
    },
    "cur": [],
    "ld": [
@@ -598,19 +590,21 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T16:38:15Z",
-    "ld": 5.06,
+    "at": "2026-11-28T16:47:26Z",
+    "ld": 23.56,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     29.7,
+     26.1,
      228.3
     ],
     "ss": [
      151.8,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "pywidget-wk-check"
+    ]
    },
    "macbook": {
     "at": "2026-11-28T16:18:05Z",
@@ -633,7 +627,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-11-28T16:30:24+00:00",
+   "counted": "2026-11-28T16:40:38+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -651,15 +645,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T16:38:44+00:00"
+   "at": "2026-11-28T16:48:10+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T16:38:31+00:00"
+   "at": "2026-11-28T16:48:02+00:00"
   }
  },
  "fw": {
-  "at": 1795883896,
+  "at": 1795884401,
   "s": [
    [
     "main",
@@ -1118,7 +1112,7 @@
   "x": [
    "held",
    "T-4191",
-   3588,
+   3596,
    7
   ]
  },
@@ -1130,7 +1124,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-28T11:36:06-05:00"
+   "at": "2026-11-28T11:41:36-05:00"
   },
   {
    "w": "Operator",
@@ -1152,8 +1146,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-28T16:35:09Z",
-  "seconds": 57.0
+  "sent": "2026-11-28T16:39:33Z",
+  "seconds": 120.0
  },
  "inbox": [],
  "trimmed": [
@@ -1171,10 +1165,10 @@
   "main": 4,
   "lanes": 2,
   "total": 6,
-  "at": "11:38 AM",
+  "at": "11:48 AM",
   "why": "",
-  "at_iso": "2026-11-28T16:38:00+00:00",
+  "at_iso": "2026-11-28T16:48:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:48 AM ET</p></section>"
  }
 }

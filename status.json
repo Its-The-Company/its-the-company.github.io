@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T23:50:58.995091+00:00",
+ "at": "2026-11-28T23:54:05.141853+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4183 Maren fill steps",
    "model": "",
    "started": "2026-11-28T22:07:50.484Z",
-   "seconds": 6188,
+   "seconds": 6374,
    "finished": null
   }
  ],
@@ -174,20 +174,8 @@
   "week_pct": 55.8,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T23:51:00+00:00",
+  "read_at": "2026-11-28T23:54:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4193",
-    "w": "Idris",
-    "k": "build",
-    "t": "TestFlight builds and the App Store page are ready",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-28T16:49:26-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-4181",
@@ -220,7 +208,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -229,14 +217,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T18:47:00-05:00",
+   "at": "2026-11-28T18:54:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T18:51:00-05:00",
+  "at": "2026-11-28T18:54:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -477,12 +465,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T23:50:50Z",
+  "at": "2026-11-28T23:53:55Z",
   "s": {
-   "T-4648": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-4193": [
+    "mergeq",
+    "1st to merge",
+    1795910035567
    ],
    "T-4181": [
     "merged",
@@ -498,12 +486,12 @@
    ]
   },
   "nm": {
-   "T-4648": "Bring the premade inputs spec up to the measured limits",
+   "T-4193": "TestFlight builds and the App Store page are ready",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-4648": "Maren",
+   "T-4193": "Idris",
    "T-4181": "Idris",
    "T-4183": "Idris",
    "T-5966": "Odalys",
@@ -518,11 +506,11 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T23:50:50Z",
+  "at": "2026-11-28T23:53:55Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 1,
     "held": 1,
@@ -531,12 +519,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
-    "failed": 43,
-    "held": 43,
+    "failed": 46,
+    "held": 46,
     "retry": null,
-    "parked": 621
+    "parked": 624
    },
    "cur": [],
    "ld": [
@@ -546,12 +534,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T23:50:01Z",
-    "ld": 4.49,
+    "at": "2026-11-28T23:53:56Z",
+    "ld": 3.73,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.1,
+     24.1,
      228.3
     ],
     "ss": [
@@ -561,17 +549,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-28T23:42:27Z",
-    "ld": 3.48,
+    "at": "2026-11-28T23:53:17Z",
+    "ld": 0.99,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     328.2,
+     329.7,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -601,15 +587,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T23:50:58+00:00"
+   "at": "2026-11-28T23:54:05+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T23:50:50+00:00"
+   "at": "2026-11-28T23:54:05+00:00"
   }
  },
  "fw": {
-  "at": 1795909752,
+  "at": 1795909994,
   "s": [
    [
     "main",
@@ -1205,7 +1191,7 @@
   "x": [
    "held",
    "T-4191",
-   4019,
+   4023,
    9
   ]
  },
@@ -1218,15 +1204,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-11-28T08:06:52-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T16:49:26-05:00"
   },
   {
    "w": "Operator",
@@ -1290,12 +1267,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 2,
-  "total": 3,
-  "at": "6:51 PM",
+  "lanes": 1,
+  "total": 2,
+  "at": "6:54 PM",
   "why": "",
-  "at_iso": "2026-11-28T23:51:00+00:00",
+  "at_iso": "2026-11-28T23:54:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:54 PM ET</p></section>"
  }
 }

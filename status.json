@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T15:12:56.275137+00:00",
+ "at": "2026-11-28T15:15:58.888716+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 7404,
+   "seconds": 7586,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[review] T-5953",
    "model": "",
    "started": "2026-11-28T13:09:48.004Z",
-   "seconds": 7388,
+   "seconds": 7570,
    "finished": null
   },
   {
@@ -99,20 +99,20 @@
    "task": "[build] T-4190 review fixes",
    "model": "",
    "started": "2026-11-28T14:34:30.644Z",
-   "seconds": 2305,
+   "seconds": 2488,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2, Odalys",
+ "recent": [
   {
    "name": "odalys",
    "task": "[build] T-5962 Fable limit removal",
    "model": "",
    "started": "2026-11-28T15:02:40.351Z",
-   "seconds": 615,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Odalys x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-28T15:14:09.440000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[review] T-4190",
@@ -136,20 +136,12 @@
    "started": "2026-11-28T14:04:19.614Z",
    "seconds": null,
    "finished": "2026-11-28T14:07:28.680000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 fix run lock",
-   "model": "fable",
-   "started": "2026-11-28T13:09:22.193Z",
-   "seconds": null,
-   "finished": "2026-11-28T14:03:26.174000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 253,
+  "runnable_count": 254,
   "blocked_count": 0
  },
  "meter": {
@@ -198,7 +190,7 @@
   "week_pct": 47.54,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T15:12:00+00:00",
+  "read_at": "2026-11-28T15:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -232,7 +224,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -241,14 +233,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T10:07:00-05:00",
+   "at": "2026-11-28T10:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-11-28T10:12:00-05:00",
+  "at": "2026-11-28T10:16:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -338,14 +330,6 @@
     "at": "2026-11-28T14:34:30.644Z",
     "o": "c",
     "task": "T-4190"
-   },
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Drop the personal accounts' Fable half-week limit",
-    "at": "2026-11-28T15:02:40.351Z",
-    "o": "c",
-    "task": "T-5962"
    }
   ],
   "src": "plan",
@@ -439,7 +423,7 @@
    }
   ],
   "count": {
-   "next": 253,
+   "next": 254,
    "wait": 0,
    "blocked": 0,
    "you": 0
@@ -488,19 +472,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T15:12:48Z",
+  "at": "2026-11-28T15:15:39Z",
   "s": {
-   "T-5272": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-5962": [
-    "merged",
-    "on main 10:01 AM ET",
-    1795878104000,
-    ""
-   ],
    "T-5953": [
     "merged",
     "on main 11:04 PM ET",
@@ -509,18 +482,14 @@
    ]
   },
   "nm": {
-   "T-5272": "Test that Go to Line moves the caret",
-   "T-5962": "Drop the personal accounts' Fable half-week limit",
    "T-5953": "Draw Home's Efficiency numbers as graphs"
   },
   "wk": {
-   "T-5272": "Idris",
-   "T-5962": "Odalys",
    "T-5953": "Maren"
   }
  },
  "ln": {
-  "at": "2026-11-28T15:12:48Z",
+  "at": "2026-11-28T15:15:39Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -538,7 +507,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1440
+    "parked": 1443
    },
    "cur": [],
    "ld": [
@@ -548,12 +517,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T15:12:50Z",
-    "ld": 9.66,
+    "at": "2026-11-28T15:14:52Z",
+    "ld": 8.11,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.0,
+     28.5,
      228.3
     ],
     "ss": [
@@ -565,17 +534,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-28T15:03:54Z",
-    "ld": 3.26,
+    "at": "2026-11-28T15:14:16Z",
+    "ld": 1.26,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     337.2,
+     338.3,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
@@ -587,7 +554,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-11-28T15:01:56+00:00",
+   "counted": "2026-11-28T15:13:35+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -605,15 +572,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T15:12:56+00:00"
+   "at": "2026-11-28T15:15:58+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T15:12:48+00:00"
+   "at": "2026-11-28T15:15:53+00:00"
   }
  },
  "fw": {
-  "at": 1795878724,
+  "at": 1795878844,
   "s": [
    [
     "main",
@@ -1034,7 +1001,7 @@
   "x": [
    "held",
    "T-4191",
-   3501,
+   3503,
    6
   ]
  },
@@ -1045,8 +1012,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T10:09:25-05:00"
+   "t": "Inbox \u2013 Evan's 10:14 AM Message on GitHub",
+   "at": "2026-11-28T10:14:18-05:00"
   },
   {
    "w": "Operator",
@@ -1062,24 +1029,37 @@
   "sent": "2026-11-28T15:07:16Z",
   "seconds": 127.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7241307039",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Stop the freeze permanently. Let me..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "inbox_title",
   "task_title",
   "done_text",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 1,
-  "total": 5,
-  "at": "10:12 AM",
+  "total": 4,
+  "at": "10:16 AM",
   "why": "",
-  "at_iso": "2026-11-28T15:12:00+00:00",
+  "at_iso": "2026-11-28T15:16:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:12 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:16 AM ET</p></section>"
  }
 }

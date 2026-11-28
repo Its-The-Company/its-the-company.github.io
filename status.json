@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T23:11:54.606797+00:00",
+ "at": "2026-11-28T23:17:20.112854+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4183 Maren fill steps",
    "model": "",
    "started": "2026-11-28T22:07:50.484Z",
-   "seconds": 3844,
+   "seconds": 4169,
    "finished": null
   }
  ],
@@ -174,7 +174,7 @@
   "week_pct": 55.04,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T23:14:00+00:00",
+  "read_at": "2026-11-28T23:17:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -224,7 +224,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T18:14:00-05:00",
+  "at": "2026-11-28T18:17:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -235,7 +235,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 30.4 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -465,12 +465,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T23:11:54Z",
+  "at": "2026-11-28T23:17:03Z",
   "s": {
    "T-4181": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795906974606
+    1795906983229
    ],
    "T-4183": [
     "merged",
@@ -498,7 +498,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T23:11:54Z",
+  "at": "2026-11-28T23:17:03Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -510,13 +510,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 9,
+    "checking": 14,
     "inline": null,
     "conflicted": null,
-    "failed": 4,
-    "held": 4,
+    "failed": 9,
+    "held": 9,
     "retry": null,
-    "parked": 582
+    "parked": 587
    },
    "cur": [
     [
@@ -525,7 +525,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     14
     ]
    ],
    "ld": [
@@ -535,50 +535,55 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T23:11:00Z",
-    "ld": 1.45,
+    "at": "2026-11-28T23:16:52Z",
+    "ld": 31.69,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     27.3,
+     25.2,
      228.3
     ],
     "ss": [
      138.3,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPad Air 11-inch (M4)"
+    ]
    },
    "macbook": {
-    "at": "2026-11-28T23:04:22Z",
-    "ld": 0.19,
+    "at": "2026-11-28T23:16:33Z",
+    "ld": 8.0,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     330.9,
+     327.0,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
+    ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 9,
+   "n": 12,
    "limit": 20,
    "in_line": 1,
-   "parked": 8,
+   "parked": 11,
    "open": true,
    "mq": false,
-   "counted": "2026-11-28T23:04:22+00:00",
+   "counted": "2026-11-28T23:14:32+00:00",
    "by": {
     "app": {
-     "n": 7,
+     "n": 9,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 3,
+     "n": 4,
      "limit": 20,
      "open": true
     },
@@ -588,15 +593,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T23:11:54+00:00"
+   "at": "2026-11-28T23:17:20+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T23:11:54+00:00"
+   "at": "2026-11-28T23:17:12+00:00"
   }
  },
  "fw": {
-  "at": 1795907478,
+  "at": 1795907781,
   "s": [
    [
     "main",
@@ -1127,7 +1132,7 @@
   "x": [
    "held",
    "T-4191",
-   3981,
+   3986,
    10
   ]
  },
@@ -1145,6 +1150,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T16:49:26-05:00"
   }
@@ -1153,13 +1160,35 @@
   "sent": "2026-11-28T22:24:14Z",
   "seconds": 47.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7247305893",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "keep using as much of the main..."
+  },
+  {
+   "id": "c7247316456",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "fix it please"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1171,10 +1200,10 @@
   "main": 1,
   "lanes": 1,
   "total": 2,
-  "at": "6:14 PM",
+  "at": "6:17 PM",
   "why": "",
-  "at_iso": "2026-11-28T23:14:00+00:00",
+  "at_iso": "2026-11-28T23:17:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:14 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:17 PM ET</p></section>"
  }
 }

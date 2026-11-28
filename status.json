@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T17:54:39.655128+00:00",
+ "at": "2026-11-28T17:57:36.696527+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 17107,
+   "seconds": 17284,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 8331,
+   "seconds": 8508,
    "finished": null
   },
   {
@@ -99,20 +99,20 @@
    "task": "[build] T-5980 load gate fix",
    "model": "",
    "started": "2026-11-28T16:45:30.152Z",
-   "seconds": 4149,
+   "seconds": 4326,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris, Odalys x2",
+ "recent": [
   {
    "name": "odalys",
    "task": "[build] T-5979 bound lands check",
    "model": "",
    "started": "2026-11-28T16:45:20.217Z",
-   "seconds": 4159,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-28T17:55:21.926000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-5962 Fable limit removal",
@@ -136,14 +136,6 @@
    "started": "2026-11-28T16:13:09.974Z",
    "seconds": null,
    "finished": "2026-11-28T16:34:57.870000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-5953",
-   "model": "",
-   "started": "2026-11-28T13:09:48.004Z",
-   "seconds": null,
-   "finished": "2026-11-28T16:13:55.276000+00:00"
   }
  ],
  "queue": {
@@ -198,7 +190,7 @@
   "week_pct": 51.32,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T17:54:00+00:00",
+  "read_at": "2026-11-28T17:57:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -260,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T12:54:00-05:00",
+  "at": "2026-11-28T12:57:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -271,7 +263,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 28.4 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 11.5 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -342,14 +334,6 @@
     "at": "2026-11-28T15:35:48.596Z",
     "o": "c",
     "task": "T-5966"
-   },
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Bound the background lands check",
-    "at": "2026-11-28T16:45:20.217Z",
-    "o": "c",
-    "task": "T-5979"
    },
    {
     "w": "Odalys",
@@ -525,7 +509,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T17:54:21Z",
+  "at": "2026-11-28T17:57:36Z",
   "s": {
    "T-5672": [
     "mergetest",
@@ -537,12 +521,6 @@
     "on main 12:52 PM ET",
     1795888353000,
     "Idris"
-   ],
-   "T-5979": [
-    "merged",
-    "on main 11:43 AM ET",
-    1795884213000,
-    ""
    ],
    "T-4182": [
     "merged",
@@ -560,14 +538,12 @@
   "nm": {
    "T-5672": "Fix the review findings on Failing since",
    "T-0472": "Fix the stale clock size on Lock Screen widgets",
-   "T-5979": "Bound the background lands check",
    "T-4182": "A failing widget says so and can recover",
    "T-5966": "A feature never waits on its own step"
   },
   "wk": {
    "T-5672": "Idris",
    "T-0472": "Idris",
-   "T-5979": "Odalys",
    "T-4182": "Idris",
    "T-5966": "Odalys",
    "T-5962": "Odalys",
@@ -579,7 +555,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T17:54:21Z",
+  "at": "2026-11-28T17:57:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -597,7 +573,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1602
+    "parked": 1605
    },
    "cur": [],
    "ld": [
@@ -607,8 +583,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T17:54:22Z",
-    "ld": 20.47,
+    "at": "2026-11-28T17:57:37Z",
+    "ld": 11.33,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -622,12 +598,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-28T17:43:57Z",
-    "ld": 2.99,
+    "at": "2026-11-28T17:56:19Z",
+    "ld": 1.02,
     "c": 12,
     "sb": 0,
     "dk": [
-     336.2,
+     336.0,
      926.4
     ],
     "sn": []
@@ -660,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T17:54:39+00:00"
+   "at": "2026-11-28T17:57:36+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T17:54:33+00:00"
+   "at": "2026-11-28T17:57:24+00:00"
   }
  },
  "fw": {
-  "at": 1795888379,
+  "at": 1795888625,
   "s": [
    [
     "main",
@@ -916,6 +892,15 @@
     ],
     0,
     0
+   ],
+   [
+    "a",
+    "T-0472/Idris",
+    "building",
+    1795888426,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1149,7 +1134,7 @@
   "x": [
    "held",
    "T-4191",
-   3662,
+   3666,
    7
   ]
  },
@@ -1200,13 +1185,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 2,
-  "total": 6,
-  "at": "12:54 PM",
+  "total": 5,
+  "at": "12:57 PM",
   "why": "",
-  "at_iso": "2026-11-28T17:54:00+00:00",
+  "at_iso": "2026-11-28T17:57:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:57 PM ET</p></section>"
  }
 }

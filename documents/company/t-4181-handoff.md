@@ -689,6 +689,32 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Next: on a quiet Mac mini, apply the patch, run
   `WK_LANE=1 WK_TIMING_N=20 WK_ONLY=testYBudgetTurnTimingsInTheExtension scripts/widgetkit_check.sh <dir>`, then
   `python3 scripts/lane_turn_timings.py <dir>/lane-bench.jsonl`.
+
+## Session 2026-11-28 07:1x-08:5x ET (Idris, lane a, from main 03c9f169a8)
+
+- Once-first build: went to the MacBook runner and ran the whole unit target, PyWidgetTests 2835/0/2
+  (J-20261128-0711-land-chk-a5ab71-1-563478, at 03c9f169).
+- Rechecked at 7:15 AM, all still blocked, no commit: T-4280 (T-4494 item 3, the iPhone 17e and internal-build recording,
+  still in its "Left"); T-1882 (no runtime or app code writes fields.json; only comments in RefreshOutcomeRule and
+  RunLogRecorder name it); T-0793 (ADR-007 has no "T-5956" or "background oom_guard ruling" line; T-5956 and T-5957
+  still open); T-4433, T-4435 (only the iOS 26.0 and 27.0 runtimes here).
+- T-2021: not committed; the bench never ran. The draft still applies cleanly on 03c9f169a8; its 7 host tests pass, and
+  host_keep was green with it applied (2 interpreters, 4616 tests). It was taken out of the tree again; the patch in
+  scratch is unchanged.
+- Why it never ran (load log: scratch T-4181-idris/t2021/bench-0718/load-watch.txt, tries run.out, run-1.out,
+  run-2.out): four tries, every one ended with exit 75 at xc.sh's gate. 7:23 AM (load 33/110); 7:31 AM, started at 9.5/36.3,
+  then xc.sh saw 235.9/93.1; 8:17 AM, started at 10.3/36.9, saw 250.6/202.5; 8:28 AM, started at 6.1/36.1 with
+  WK_SETTLE_S=900 WK_KEEP=1, saw 290.7/110.8 about 80 s later.
+- New finding: the script's T-5951 settle wait is fooled by the load average lagging. `bootstatus -b` comes back before
+  load1 climbs, so settled() is true at once (no "waited" line in either try), and xc.sh's gate sees the spike about a
+  minute later. Starting with the device already booted (WK_KEEP=1) still met spikes from other runs: 8:39 AM at 113 and
+  8:40 AM at 142 with nothing of mine running. A fourth wait from 8:30 AM was killed from outside at 8:40 AM (exit 144, not
+  by me), and by 8:50 AM another session's widgetkit_check (T-5850, /tmp/t5850-wk-out) had the Simulator.
+- Next: run it when the Mac mini is idle for about 15 minutes (overnight or with other lanes paused). Boot
+  pywidget-wk-check first, wait for load1 and load5 both under 40 with it booted, then
+  `WK_KEEP=1 WK_LANE=1 WK_TIMING_N=20 WK_ONLY=testYBudgetTurnTimingsInTheExtension scripts/widgetkit_check.sh <dir>`
+  and `python3 scripts/lane_turn_timings.py <dir>/lane-bench.jsonl`. Possible fix for widgetkit_check.sh: wait a fixed
+  60-90 s after the boot before settled() first looks. turnNeedsSeconds stays 2.5 s.
 {% endraw %}
 
 </div>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T18:52:54.587628+00:00",
+ "at": "2026-11-28T18:56:07.415661+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 20602,
+   "seconds": 20795,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 11825,
+   "seconds": 12018,
    "finished": null
   }
  ],
@@ -133,7 +133,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 259,
+  "runnable_count": 258,
   "blocked_count": 1
  },
  "meter": {
@@ -182,7 +182,7 @@
   "week_pct": 52.07,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T18:53:00+00:00",
+  "read_at": "2026-11-28T18:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -193,6 +193,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-28T12:04:18-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-0472",
+    "w": "Idris",
+    "k": "build",
+    "t": "Fix the stale clock size on Lock Screen widgets",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-28T13:53:50-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -232,7 +244,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T13:53:00-05:00",
+  "at": "2026-11-28T13:56:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -361,13 +373,6 @@
     "o": "c"
    },
    {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Measure load without idle Simulator processes",
-    "s": "next",
-    "o": "c"
-   },
-   {
     "w": "Idris",
     "k": "tools",
     "t": "Fix the MacBook test jobs that keep failing",
@@ -387,9 +392,21 @@
     "t": "Clear the Xcode failures that hold main",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "Tests no longer wait just because an idle Simulator's background helpers make the Mac look busy;...",
+    "at": "2026-11-28T13:55:00-05:00"
+   },
    {
     "w": "Odalys",
     "t": "The check of main's tests that the Mac mini ran every 30 minutes never finished (76 of 76 runs...",
@@ -399,22 +416,21 @@
     "w": "Odalys",
     "t": "Fable is no longer switched off for the personal accounts once they are half through their week;...",
     "at": "2026-11-28T12:37:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "Three flowchart mockups that could replace Home's task list, each marking where work is slowed...",
-    "at": "2026-11-28T12:03:00-05:00"
    }
   ],
   "count": {
-   "next": 259,
+   "next": 258,
    "wait": 0,
    "blocked": 1,
    "you": 1
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
+    [
+     "T-5980",
+     "Measure load without idle..."
+    ],
     [
      "T-5979",
      "Bound the background lands check"
@@ -434,10 +450,6 @@
     [
      "T-5953",
      "Draw Home's Efficiency..."
-    ],
-    [
-     "T-5958",
-     "Remove the old task list's..."
     ]
    ]
   }
@@ -481,12 +493,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T18:52:54Z",
+  "at": "2026-11-28T18:55:53Z",
   "s": {
-   "T-5273": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-0472": [
+    "merged",
+    "on main 1:52 PM ET",
+    1795891931000,
+    "Idris"
    ],
    "T-4182": [
     "merged",
@@ -502,14 +515,15 @@
    ]
   },
   "nm": {
-   "T-5273": "Show the file changed note when the run's text differs",
+   "T-0472": "Fix the stale clock size on Lock Screen widgets",
    "T-4182": "A failing widget says so and can recover",
    "T-5966": "A feature never waits on its own step"
   },
   "wk": {
-   "T-5273": "Idris",
+   "T-0472": "Idris",
    "T-4182": "Idris",
    "T-5966": "Odalys",
+   "T-5980": "Odalys",
    "T-5979": "Odalys",
    "T-5962": "Odalys",
    "T-5971": "Maren",
@@ -520,7 +534,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T18:52:54Z",
+  "at": "2026-11-28T18:55:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -538,7 +552,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1660
+    "parked": 1663
    },
    "cur": [],
    "ld": [
@@ -548,8 +562,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T18:52:27Z",
-    "ld": 6.85,
+    "at": "2026-11-28T18:55:31Z",
+    "ld": 5.54,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -563,12 +577,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-28T18:48:58Z",
-    "ld": 0.52,
+    "at": "2026-11-28T18:54:30Z",
+    "ld": 0.88,
     "c": 12,
     "sb": 0,
     "dk": [
-     334.5,
+     334.4,
      926.4
     ],
     "sn": []
@@ -601,15 +615,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T18:52:54+00:00"
+   "at": "2026-11-28T18:56:07+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T18:52:54+00:00"
+   "at": "2026-11-28T18:56:07+00:00"
   }
  },
  "fw": {
-  "at": 1795891948,
+  "at": 1795892073,
   "s": [
    [
     "main",
@@ -845,7 +859,7 @@
       1,
       1795885458,
       0,
-      1
+      0
      ],
      [
       "T-5970",
@@ -855,6 +869,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-0472/Idris",
+    "building",
+    1795892030,
+    [],
     0,
     0
    ]
@@ -1110,7 +1133,7 @@
   "x": [
    "held",
    "T-4191",
-   3722,
+   3724,
    7
   ]
  },
@@ -1132,6 +1155,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T12:04:18-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-28T13:53:50-05:00"
   }
  ],
  "reply": {
@@ -1154,12 +1186,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 1,
-  "total": 3,
-  "at": "1:53 PM",
+  "lanes": 2,
+  "total": 4,
+  "at": "1:56 PM",
   "why": "",
-  "at_iso": "2026-11-28T18:53:00+00:00",
+  "at_iso": "2026-11-28T18:56:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:53 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:56 PM ET</p></section>"
  }
 }

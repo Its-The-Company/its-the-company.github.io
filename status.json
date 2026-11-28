@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T23:17:20.112854+00:00",
+ "at": "2026-11-28T23:20:22.440034+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4183 Maren fill steps",
    "model": "",
    "started": "2026-11-28T22:07:50.484Z",
-   "seconds": 4169,
+   "seconds": 4351,
    "finished": null
   }
  ],
@@ -174,7 +174,7 @@
   "week_pct": 55.04,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T23:17:00+00:00",
+  "read_at": "2026-11-28T23:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -224,7 +224,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T18:17:00-05:00",
+  "at": "2026-11-28T18:20:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -235,7 +235,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 30.4 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 27.1 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -465,12 +465,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T23:17:03Z",
+  "at": "2026-11-28T23:20:11Z",
   "s": {
    "T-4181": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1795906983229
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-4183": [
     "merged",
@@ -498,10 +498,10 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T23:17:03Z",
+  "at": "2026-11-28T23:20:11Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 1,
@@ -510,24 +510,15 @@
     "parked": 9
    },
    "m": {
-    "checking": 14,
+    "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 9,
-    "held": 9,
+    "failed": 12,
+    "held": 12,
     "retry": null,
-    "parked": 587
+    "parked": 591
    },
-   "cur": [
-    [
-     [
-      "T-4181"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     14
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -535,12 +526,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T23:16:52Z",
-    "ld": 31.69,
+    "at": "2026-11-28T23:20:13Z",
+    "ld": 23.97,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.2,
+     22.1,
      228.3
     ],
     "ss": [
@@ -593,15 +584,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T23:17:20+00:00"
+   "at": "2026-11-28T23:20:22+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T23:17:12+00:00"
+   "at": "2026-11-28T23:20:11+00:00"
   }
  },
  "fw": {
-  "at": 1795907781,
+  "at": 1795907901,
   "s": [
    [
     "main",
@@ -690,7 +681,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -805,7 +796,7 @@
     1795904742,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -927,8 +918,8 @@
    ]
   ],
   "t": [
-   "T-4181",
-   1795906509,
+   "",
+   0,
    [],
    null
   ],
@@ -1127,13 +1118,18 @@
     "T-4192",
     1795903769,
     0
+   ],
+   [
+    "T-4181",
+    1795907908,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   3986,
-   10
+   3988,
+   9
   ]
  },
  "operators": [
@@ -1180,6 +1176,16 @@
     "done": 0
    },
    "title": "fix it please"
+  },
+  {
+   "id": "c7247351365",
+   "state": "received",
+   "position": 3,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "also, did you get rid of the \u201cin..."
   }
  ],
  "trimmed": [
@@ -1200,10 +1206,10 @@
   "main": 1,
   "lanes": 1,
   "total": 2,
-  "at": "6:17 PM",
+  "at": "6:20 PM",
   "why": "",
-  "at_iso": "2026-11-28T23:17:00+00:00",
+  "at_iso": "2026-11-28T23:20:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:20 PM ET</p></section>"
  }
 }

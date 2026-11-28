@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T18:00:45.805863+00:00",
+ "at": "2026-11-28T18:03:45.634806+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 17473,
+   "seconds": 17653,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 8697,
+   "seconds": 8877,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-5980 load gate fix",
    "model": "",
    "started": "2026-11-28T16:45:30.152Z",
-   "seconds": 4515,
+   "seconds": 4695,
    "finished": null
   },
   {
@@ -107,7 +107,7 @@
    "task": "[build] T-5983 batch lands",
    "model": "",
    "started": "2026-11-28T17:59:27.493Z",
-   "seconds": 78,
+   "seconds": 258,
    "finished": null
   },
   {
@@ -115,7 +115,7 @@
    "task": "[build] T-5984 proposal apply timing",
    "model": "",
    "started": "2026-11-28T18:00:13.438Z",
-   "seconds": 32,
+   "seconds": 212,
    "finished": null
   }
  ],
@@ -162,19 +162,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 29.0,
+   "pct": 31.0,
    "resets_at": "2026-11-28T13:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T12:52:27.823821-05:00",
+   "read_at": "2026-11-28T13:02:34.864460-05:00",
    "source": "live",
-   "left": 71.0,
+   "left": 69.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 68.0,
    "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T12:52:27.823821-05:00",
+   "read_at": "2026-11-28T13:02:34.864460-05:00",
    "source": "live",
    "left": 32.0,
    "left_words": "of your weekly allowance left"
@@ -186,7 +186,7 @@
    "read_at": "2026-11-28T12:52:25.470630-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T12:52:27.823821-05:00"
+  "read_at": "2026-11-28T13:02:34.864460-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -206,7 +206,7 @@
   "week_pct": 51.32,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T18:00:00+00:00",
+  "read_at": "2026-11-28T18:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -268,7 +268,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T13:00:00-05:00",
+  "at": "2026-11-28T13:03:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -279,7 +279,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 11.5 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -541,13 +541,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T18:00:28Z",
+  "at": "2026-11-28T18:03:45Z",
   "s": {
-   "T-5672": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-0472": [
     "merged",
     "on main 12:52 PM ET",
@@ -568,13 +563,11 @@
    ]
   },
   "nm": {
-   "T-5672": "Fix the review findings on Failing since",
    "T-0472": "Fix the stale clock size on Lock Screen widgets",
    "T-4182": "A failing widget says so and can recover",
    "T-5966": "A feature never waits on its own step"
   },
   "wk": {
-   "T-5672": "Idris",
    "T-0472": "Idris",
    "T-4182": "Idris",
    "T-5966": "Odalys",
@@ -588,7 +581,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T18:00:28Z",
+  "at": "2026-11-28T18:03:45Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -606,7 +599,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1608
+    "parked": 1611
    },
    "cur": [],
    "ld": [
@@ -616,12 +609,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T17:59:40Z",
-    "ld": 7.79,
+    "at": "2026-11-28T18:03:23Z",
+    "ld": 4.79,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.1,
+     30.0,
      228.3
     ],
     "ss": [
@@ -631,12 +624,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-28T17:56:19Z",
-    "ld": 1.02,
+    "at": "2026-11-28T18:01:54Z",
+    "ld": 1.74,
     "c": 12,
     "sb": 0,
     "dk": [
-     336.0,
+     335.9,
      926.4
     ],
     "sn": []
@@ -669,15 +662,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T18:00:45+00:00"
+   "at": "2026-11-28T18:03:45+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T18:00:34+00:00"
+   "at": "2026-11-28T18:03:45+00:00"
   }
  },
  "fw": {
-  "at": 1795888747,
+  "at": 1795888996,
   "s": [
    [
     "main",
@@ -881,6 +874,13 @@
     1795885458,
     [
      [
+      "T-5672",
+      1,
+      1795885458,
+      1,
+      0
+     ],
+     [
       "T-3291",
       1,
       1795885458,
@@ -893,13 +893,6 @@
       1795885458,
       0,
       0
-     ],
-     [
-      "T-5672",
-      1,
-      1795885458,
-      0,
-      1
      ],
      [
       "T-5438",
@@ -924,7 +917,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1172,7 +1165,7 @@
   "x": [
    "held",
    "T-4191",
-   3668,
+   3673,
    7
   ]
  },
@@ -1227,10 +1220,10 @@
   "main": 5,
   "lanes": 2,
   "total": 7,
-  "at": "1:00 PM",
+  "at": "1:03 PM",
   "why": "",
-  "at_iso": "2026-11-28T18:00:00+00:00",
+  "at_iso": "2026-11-28T18:03:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:00 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:03 PM ET</p></section>"
  }
 }

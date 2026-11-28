@@ -21,9 +21,8 @@ scrollBy({left:e.deltaX*k,top:e.deltaY*k,behavior:'instant'})},{passive:false})}
 // piece in its own start order place with its "part of" tag; on (the default, T-4620's look): pieces under their umbrella.
 // T-4747 (friesevan #41 c6938733962): FS, each step a feature session builds ({step: feature}, data-ft's "b"): while
 // its feature is in flight it is listed under the feature in In flight (fsl) and hidden from Queued (fly).
-window.LKFT=(function(){var D=null,W={},FS={},OP={},GF=true;try{GF=localStorage.getItem('lk-gf')!=='0'}catch(e){}
-function data(){if(D)return D;D={};var a=document.getElementById('lk-all');try{D=JSON.parse(a&&a.getAttribute('data-ft')||'{}')}catch(e){}
-Object.keys(D).forEach(function(f){if(!W[f])W[f]=f;(D[f].s||[]).forEach(function(s){if(!W[s])W[s]=f});(D[f].b||[]).forEach(function(b){FS[b[0]]=f})});return D}
+// T-5958: the old list's element (#lk-all and its data-ft) left Home with T-5837, so its reader, data(), is gone and D stays empty
+window.LKFT=(function(){var D={},W={},FS={},OP={},GF=true;try{GF=localStorage.getItem('lk-gf')!=='0'}catch(e){}
 function live(i){var L=(window.CompanySite||{}).lk||{};return !!(L.has&&L.has(i))}
 function mk(p,t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;p.appendChild(e);return e}
 function body(d){return d.querySelector(':scope>.lk-ftb')}
@@ -45,7 +44,7 @@ function undo(c){if(!c)return;[].forEach.call(c.querySelectorAll('.lk-sbl'),func
 [].slice.call(body(d).children).forEach(function(x){c.insertBefore(x,d)});c.removeChild(d)})}
 function sess(c){if(c.id!=='lk-run')return;Object.keys(D).forEach(function(f){var r;if(!(D[f].b||[]).length)return;
 r=[].filter.call(c.querySelectorAll('.lk-card[data-id]'),function(x){return x.getAttribute('data-id')===f})[0];if(r)r.parentNode.insertBefore(fsl(f),r.nextSibling)})}
-function group(c){if(!c)return;undo(c);data();if(!GF){document.documentElement.classList.add('lk-flat');sess(c);return}document.documentElement.classList.remove('lk-flat');var g={},S=window.CompanySite,q=!!(S&&S.lk&&S.lk.q&&S.lk.q());
+function group(c){if(!c)return;undo(c);if(!GF){document.documentElement.classList.add('lk-flat');sess(c);return}document.documentElement.classList.remove('lk-flat');var g={},S=window.CompanySite,q=!!(S&&S.lk&&S.lk.q&&S.lk.q());
 // T-4732: a card sits by its first row on show; a row a filter hides (another category's step) never places it
 var kids=[].slice.call(c.children),at={};function fof(x){var f=W[(x.getAttribute('data-id')||'').replace(/\.\d+$/,'')];return f&&D[f]?f:null}
 kids.forEach(function(x){var f=fof(x);if(f&&(!at[f]||(at[f].hidden&&!x.hidden)))at[f]=x});Object.keys(at).forEach(function(f){g[f]=card(f);c.insertBefore(g[f],at[f])});
@@ -55,7 +54,7 @@ Object.keys(g).forEach(function(f){var b=body(g[f]),k=[].slice.call(b.children).
 if(k.every(function(x){return x._o!=null}))k.sort(function(x,y){return x._o-y._o}).forEach(function(x){b.appendChild(x)})});
 Object.keys(g).forEach(function(f){var d=g[f],n=body(d).querySelectorAll(':scope>[data-id]:not([hidden])').length;d.hidden=!n;d.open=!!OP[f]||(q&&n>0)});
 sess(c);[].forEach.call(document.querySelectorAll('details.lk-ft'),function(d){var m=d.querySelector('.lk-ftm'),f=d.getAttribute('data-ft');if(m&&D[f])m.textContent=words(f)})}
-return{group:group,undo:undo,fs:function(i){data();return FS[i]||null},on:function(v){if(v!=null){GF=!!v;try{localStorage.setItem('lk-gf',GF?'1':'0')}catch(e){}}return GF}}})();
+return{group:group,undo:undo,fs:function(i){return FS[i]||null},on:function(v){if(v!=null){GF=!!v;try{localStorage.setItem('lk-gf',GF?'1':'0')}catch(e){}}return GF}}})();
 // T-3187 (friesevan #41 c6701678631): (1) a star on each Running and Queued card; the stars are shared by both Investors, in
 // investors/favorites.json on GitHub ({"tasks": [...]}), written with the Investor's own token, one commit a tap, read fresh
 // first and once more if GitHub moved it (as personal.js writes billing.json); no token: the build's stars show, no buttons.

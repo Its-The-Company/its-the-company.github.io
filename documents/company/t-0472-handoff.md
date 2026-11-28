@@ -19,6 +19,11 @@ Left to finish the task:
    scratch folder (`python3 tools/scratch.py new T-0472 --worker Idris`; the script deletes wk-*.png
    where it writes). Twice on 11-28 (7:30-8:10 AM) the Simulator gate refused it with exit 75 (load 70-105
    on the Mac mini; it runs once load is under 40). No shot was taken, so it is no test result.
+   A third try at 10:21 AM on 11-28 started at load 15/39 (1/5-min); after the boot the load rose to 69/117 and stayed
+   over 40 through the script's 300 s settle wait, so xc.sh's gate refused it again (exit 75, 0 shots). Log:
+   scratch T-0472-idris/run.log. Don't retry it in a loop (T-5946); start it once, when 5-min load is well under 40.
+   A fourth session at 11:12 AM on 11-28 waited 10 min for 5-min load under 30 and never started the script:
+   load went from 30/47 to 424/303 (1/5-min) by 11:23 AM. No Simulator boot, no shot.
 2. Look at the circular corner mark in the new shot; Maren confirms the circular placement.
 3. Copy the accessory and lock PNGs into ops/site-checks/renderer-v1/widgetkit/ and commit them in the
    commit that finishes the task ("T-0472 Idris:", with Plain/Evidence/ws lines).

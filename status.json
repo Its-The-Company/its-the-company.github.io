@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T16:36:00.765046+00:00",
+ "at": "2026-11-28T16:38:44.630970+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 12388,
+   "seconds": 12552,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5962 Fable limit removal",
    "model": "",
    "started": "2026-11-28T15:02:40.351Z",
-   "seconds": 5600,
+   "seconds": 5764,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 3612,
+   "seconds": 3776,
    "finished": null
   },
   {
@@ -107,7 +107,7 @@
    "task": "[build] T-5971 Home flowchart mockups",
    "model": "",
    "started": "2026-11-28T16:10:15.229Z",
-   "seconds": 1545,
+   "seconds": 1709,
    "finished": null
   }
  ],
@@ -149,7 +149,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 258,
+  "runnable_count": 257,
   "blocked_count": 0
  },
  "meter": {
@@ -198,7 +198,7 @@
   "week_pct": 48.3,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T16:36:00+00:00",
+  "read_at": "2026-11-28T16:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -260,7 +260,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T11:36:00-05:00",
+  "at": "2026-11-28T11:38:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -405,13 +405,6 @@
     "o": "c"
    },
    {
-    "w": "Odalys",
-    "k": "plan",
-    "t": "Sweep two days of slowdowns for root causes",
-    "s": "next",
-    "o": "c"
-   },
-   {
     "w": "Idris",
     "k": "tools",
     "t": "Fix the MacBook test jobs that keep failing",
@@ -431,9 +424,21 @@
     "t": "Clear the Xcode failures that hold main",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "A ranked list of the past two days' biggest slowdowns, each with its cost, root cause, a...",
+    "at": "2026-11-28T11:36:00-05:00"
+   },
    {
     "w": "Maren",
     "t": "Home's Efficiency panel now draws the Mac mini's load over time and each of its other figures as...",
@@ -443,22 +448,21 @@
     "w": "Maren",
     "t": "Home no longer carries styles and script for the old task list, and the Blocked list stops...",
     "at": "2026-11-28T11:30:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A tester's widgets no longer pause ten seconds on each redraw when the App Store is slow to...",
-    "at": "2026-11-28T11:04:00-05:00"
    }
   ],
   "count": {
-   "next": 258,
+   "next": 257,
    "wait": 0,
    "blocked": 0,
    "you": 0
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-5975",
+     "Sweep two days of slowdowns..."
+    ],
     [
      "T-5953",
      "Draw Home's Efficiency..."
@@ -513,7 +517,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T16:35:49Z",
+  "at": "2026-11-28T16:38:38Z",
   "s": {
    "T-5971": [
     "merged",
@@ -559,13 +563,14 @@
    "T-5962": "Odalys",
    "T-4181": "Idris",
    "T-0472": "Idris",
+   "T-5975": "Odalys",
    "T-5953": "Maren",
    "T-5958": "Maren",
    "T-4858": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-28T16:35:49Z",
+  "at": "2026-11-28T16:38:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -583,7 +588,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1523
+    "parked": 1526
    },
    "cur": [],
    "ld": [
@@ -593,12 +598,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T16:35:24Z",
-    "ld": 8.57,
+    "at": "2026-11-28T16:38:15Z",
+    "ld": 5.06,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.8,
+     29.7,
      228.3
     ],
     "ss": [
@@ -646,15 +651,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T16:36:00+00:00"
+   "at": "2026-11-28T16:38:44+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T16:36:00+00:00"
+   "at": "2026-11-28T16:38:31+00:00"
   }
  },
  "fw": {
-  "at": 1795883653,
+  "at": 1795883896,
   "s": [
    [
     "main",
@@ -926,8 +931,8 @@
      "T-3291",
      "T-2232",
      "T-5672",
-     "T-5851",
-     "T-5855"
+     "T-5438",
+     "T-5273"
     ],
     0,
     ""
@@ -941,14 +946,6 @@
      "T-0510",
      "T-5634",
      "T-4588"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4185",
-    [
-     "T-4638"
     ],
     0,
     ""
@@ -978,6 +975,12 @@
      "T-5662",
      "T-5829"
     ],
+    0,
+    ""
+   ],
+   [
+    "T-4185",
+    [],
     0,
     ""
    ],
@@ -1115,7 +1118,7 @@
   "x": [
    "held",
    "T-4191",
-   3584,
+   3588,
    7
   ]
  },
@@ -1126,8 +1129,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 11:35 AM Message on GitHub",
-   "at": "2026-11-28T11:35:29-05:00"
+   "t": "Work session",
+   "at": "2026-11-28T11:36:06-05:00"
   },
   {
    "w": "Operator",
@@ -1144,33 +1147,21 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-11-28T10:33:18-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-11-28T16:20:26Z",
-  "seconds": 106.0
+  "sent": "2026-11-28T16:35:09Z",
+  "seconds": 57.0
  },
- "inbox": [
-  {
-   "id": "c7242355479",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "when can we expect smoothly animated..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "lane_task",
@@ -1180,10 +1171,10 @@
   "main": 4,
   "lanes": 2,
   "total": 6,
-  "at": "11:36 AM",
+  "at": "11:38 AM",
   "why": "",
-  "at_iso": "2026-11-28T16:36:00+00:00",
+  "at_iso": "2026-11-28T16:38:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:36 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:38 AM ET</p></section>"
  }
 }

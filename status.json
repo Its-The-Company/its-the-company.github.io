@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T19:48:58.066100+00:00",
+ "at": "2026-11-28T19:52:01.368166+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,11 +83,27 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 23965,
+   "seconds": 24149,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-5981 one can-start rule",
+   "model": "",
+   "started": "2026-11-28T19:51:34.249Z",
+   "seconds": 27,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-5984 merge red fix",
+   "model": "",
+   "started": "2026-11-28T19:51:59.667Z",
+   "seconds": 1,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Odalys x2",
  "recent": [
   {
    "name": "pernille",
@@ -125,7 +141,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 259,
+  "runnable_count": 258,
   "blocked_count": 1
  },
  "meter": {
@@ -174,7 +190,7 @@
   "week_pct": 53.58,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T19:48:00+00:00",
+  "read_at": "2026-11-28T19:52:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -195,7 +211,7 @@
   }
  ],
  "disk": {
-  "free_gb": 28,
+  "free_gb": 31,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -204,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T14:43:00-05:00",
+   "at": "2026-11-28T14:51:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T14:48:00-05:00",
+  "at": "2026-11-28T14:52:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -222,7 +238,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 17.6 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -233,6 +249,14 @@
    "task": "[build] T-4188 location test run",
    "model": null,
    "since": "2026-11-28T13:09:32.138Z",
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[build] T-5981 one can-start rule",
+   "model": null,
+   "since": "2026-11-28T19:51:34.249Z",
    "next": []
   },
   {
@@ -260,14 +284,6 @@
    "next": []
   },
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P3, host-only, from...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from T-2296 review M2...",
@@ -285,6 +301,22 @@
     "at": "2026-11-28T13:09:32.138Z",
     "o": "c",
     "task": "T-4188"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "One can-start rule for dispatcher and accounts",
+    "at": "2026-11-28T19:51:34.249Z",
+    "o": "c",
+    "task": "T-5981"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Apply settings proposals at a session's end",
+    "at": "2026-11-28T19:51:59.667Z",
+    "o": "c",
+    "task": "T-5984"
    }
   ],
   "src": "plan",
@@ -325,13 +357,6 @@
     "o": "i"
    },
    {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "A feature never waits on its own step",
-    "s": "next",
-    "o": "c"
-   },
-   {
     "w": "Idris",
     "k": "tools",
     "t": "Fix the MacBook test jobs that keep failing",
@@ -358,9 +383,21 @@
     "t": "Fix a MacBook test job that failed",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix the failed MacBook job for PyWidgetTests",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "A big feature was being held back until one of its own small steps was done, but only the...",
+    "at": "2026-11-28T14:50:00-05:00"
+   },
    {
     "w": "Odalys",
     "t": "Tests no longer wait just because an idle Simulator's background helpers make the Mac look busy;...",
@@ -370,22 +407,21 @@
     "w": "Odalys",
     "t": "The check of main's tests that the Mac mini ran every 30 minutes never finished (76 of 76 runs...",
     "at": "2026-11-28T12:58:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Fable is no longer switched off for the personal accounts once they are half through their week;...",
-    "at": "2026-11-28T12:37:00-05:00"
    }
   ],
   "count": {
-   "next": 259,
+   "next": 258,
    "wait": 0,
    "blocked": 1,
    "you": 1
   },
   "fin": {
-   "n": 8,
+   "n": 9,
    "rows": [
+    [
+     "T-5966",
+     "A feature never waits on its..."
+    ],
     [
      "T-5980",
      "Measure load without idle..."
@@ -405,10 +441,6 @@
     [
      "T-5975",
      "Sweep two days of slowdowns..."
-    ],
-    [
-     "T-5953",
-     "Draw Home's Efficiency..."
     ]
    ]
   }
@@ -452,19 +484,10 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T19:48:51Z",
-  "s": {
-   "T-5964": [
-    "mergeq",
-    "1st to merge",
-    1795895271743
-   ]
-  },
-  "nm": {
-   "T-5964": "Keep the Mac mini disk free for good"
-  },
+  "at": "2026-11-28T19:51:44Z",
+  "s": {},
   "wk": {
-   "T-5964": "Odalys",
+   "T-5966": "Odalys",
    "T-5980": "Odalys",
    "T-5979": "Odalys",
    "T-5962": "Odalys",
@@ -476,11 +499,11 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T19:48:51Z",
+  "at": "2026-11-28T19:51:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -489,12 +512,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1047
+    "parked": 1050
    },
    "cur": [],
    "ld": [
@@ -504,12 +527,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T19:48:27Z",
-    "ld": 12.11,
+    "at": "2026-11-28T19:51:44Z",
+    "ld": 6.96,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.3,
+     30.7,
      228.3
     ],
     "ss": [
@@ -557,15 +580,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T19:48:58+00:00"
+   "at": "2026-11-28T19:52:01+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T19:48:58+00:00"
+   "at": "2026-11-28T19:51:50+00:00"
   }
  },
  "fw": {
-  "at": 1795895282,
+  "at": 1795895407,
   "s": [
    [
     "main",
@@ -1023,12 +1046,17 @@
     "T-5968",
     1795894414,
     0
+   ],
+   [
+    "T-5964",
+    1795895400,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   3777,
+   3779,
    7
   ]
  },
@@ -1062,13 +1090,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 3,
   "lanes": 0,
-  "total": 1,
-  "at": "2:48 PM",
+  "total": 3,
+  "at": "2:52 PM",
   "why": "",
-  "at_iso": "2026-11-28T19:48:00+00:00",
+  "at_iso": "2026-11-28T19:52:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:52 PM ET</p></section>"
  }
 }

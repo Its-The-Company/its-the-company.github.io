@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T19:02:11.571673+00:00",
+ "at": "2026-11-28T19:05:10.347919+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 21159,
+   "seconds": 21338,
    "finished": null
   },
   {
@@ -91,27 +91,27 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 12382,
+   "seconds": 12561,
    "finished": null
   },
-  {
-   "name": "pernille",
-   "task": "[review] T-5984",
-   "model": "",
-   "started": "2026-11-28T19:01:04.837Z",
-   "seconds": 66,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys, Pernille",
- "recent": [
   {
    "name": "odalys",
    "task": "[build] T-5984 proposal apply timing",
    "model": "",
    "started": "2026-11-28T18:00:13.438Z",
+   "seconds": 3896,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x2",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-5984",
+   "model": "",
+   "started": "2026-11-28T19:01:04.837Z",
    "seconds": null,
-   "finished": "2026-11-28T19:00:49.624000+00:00"
+   "finished": "2026-11-28T19:02:57.371000+00:00"
   },
   {
    "name": "odalys",
@@ -146,20 +146,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 4.0,
-   "resets_at": "2026-11-28T23:30:00.415441+00:00",
+   "pct": 6.0,
+   "resets_at": "2026-11-28T18:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T13:59:17.042614-05:00",
-   "source": "usage",
-   "left": 96.0,
+   "read_at": "2026-11-28T14:04:08.367412-05:00",
+   "source": "live",
+   "left": 94.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 70.0,
-   "resets_at": "2026-11-29T07:00:00.415491+00:00",
+   "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T13:59:17.042614-05:00",
-   "source": "usage",
+   "read_at": "2026-11-28T14:04:08.367412-05:00",
+   "source": "live",
    "left": 30.0,
    "left_words": "of your weekly allowance left"
   },
@@ -170,7 +170,7 @@
    "read_at": "2026-11-28T13:59:17.042614-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T13:59:17.042614-05:00"
+  "read_at": "2026-11-28T14:04:08.367412-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -190,7 +190,7 @@
   "week_pct": 52.83,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T19:02:00+00:00",
+  "read_at": "2026-11-28T19:05:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -252,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T14:02:00-05:00",
+  "at": "2026-11-28T14:05:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -263,7 +263,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 14.1 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -286,10 +286,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-5984",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-11-28T19:01:04.837Z",
+   "since": null,
    "next": []
   },
   {
@@ -336,10 +336,10 @@
     "task": "T-5966"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Odalys",
+    "k": "build",
     "t": "Apply settings proposals at a session's end",
-    "at": "2026-11-28T19:01:04.837Z",
+    "at": "2026-11-28T18:00:13.438Z",
     "o": "c",
     "task": "T-5984"
    }
@@ -509,8 +509,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T19:02:05Z",
+  "at": "2026-11-28T19:04:56Z",
   "s": {
+   "T-5672": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-0472": [
     "merged",
     "on main 1:52 PM ET",
@@ -531,11 +536,13 @@
    ]
   },
   "nm": {
+   "T-5672": "Fix the review findings on Failing since",
    "T-0472": "Fix the stale clock size on Lock Screen widgets",
    "T-4182": "A failing widget says so and can recover",
    "T-5966": "A feature never waits on its own step"
   },
   "wk": {
+   "T-5672": "Idris",
    "T-0472": "Idris",
    "T-4182": "Idris",
    "T-5966": "Odalys",
@@ -550,7 +557,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T19:02:05Z",
+  "at": "2026-11-28T19:04:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -568,7 +575,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1669
+    "parked": 1672
    },
    "cur": [],
    "ld": [
@@ -578,8 +585,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T19:01:18Z",
-    "ld": 10.74,
+    "at": "2026-11-28T19:04:30Z",
+    "ld": 5.93,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -593,8 +600,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-28T18:54:30Z",
-    "ld": 0.88,
+    "at": "2026-11-28T19:02:42Z",
+    "ld": 0.3,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -631,15 +638,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T19:02:11+00:00"
+   "at": "2026-11-28T19:05:10+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T19:02:11+00:00"
+   "at": "2026-11-28T19:04:56+00:00"
   }
  },
  "fw": {
-  "at": 1795892459,
+  "at": 1795892705,
   "s": [
    [
     "main",
@@ -847,7 +854,7 @@
       1,
       1795885458,
       1,
-      1
+      0
      ],
      [
       "T-3291",
@@ -1145,7 +1152,7 @@
   "x": [
    "held",
    "T-4191",
-   3730,
+   3734,
    7
   ]
  },
@@ -1200,10 +1207,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "2:02 PM",
+  "at": "2:05 PM",
   "why": "",
-  "at_iso": "2026-11-28T19:02:00+00:00",
+  "at_iso": "2026-11-28T19:05:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:02 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:05 PM ET</p></section>"
  }
 }

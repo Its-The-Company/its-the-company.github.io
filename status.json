@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T20:55:26.673361+00:00",
+ "at": "2026-11-28T20:58:29.127366+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 27954,
+   "seconds": 28136,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-5981 one can-start rule",
    "model": "",
    "started": "2026-11-28T19:51:34.249Z",
-   "seconds": 3832,
+   "seconds": 4014,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-5984 merge red fix",
    "model": "",
    "started": "2026-11-28T19:51:59.667Z",
-   "seconds": 3807,
+   "seconds": 3989,
    "finished": null
   }
  ],
@@ -190,7 +190,7 @@
   "week_pct": 54.34,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T20:55:00+00:00",
+  "read_at": "2026-11-28T20:58:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -264,7 +264,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T15:55:00-05:00",
+  "at": "2026-11-28T15:58:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -275,7 +275,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 45.2 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 36.1 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -521,11 +521,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T20:55:06Z",
+  "at": "2026-11-28T20:58:20Z",
   "s": {
-   "T-4192": [
-    "testing",
-    "Mac Mini \u00b7 test",
+   "T-5017": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-4181": [
@@ -536,11 +536,11 @@
    ]
   },
   "nm": {
-   "T-4192": "Python in the app: smaller bundle, installable packages",
+   "T-5017": "Keep or drop the promised 24-hour widget rerun limit",
    "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
-   "T-4192": "Idris",
+   "T-5017": "Idris",
    "T-4181": "Idris",
    "T-5966": "Odalys",
    "T-5980": "Odalys",
@@ -554,7 +554,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T20:55:06Z",
+  "at": "2026-11-28T20:58:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -572,7 +572,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1113
+    "parked": 1117
    },
    "cur": [],
    "ld": [
@@ -582,12 +582,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T20:55:08Z",
-    "ld": 38.46,
+    "at": "2026-11-28T20:58:21Z",
+    "ld": 29.28,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.5,
+     28.6,
      228.3
     ],
     "ss": [
@@ -599,15 +599,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-28T20:54:28Z",
-    "ld": 0.91,
+    "at": "2026-11-28T20:57:38Z",
+    "ld": 2.08,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     333.0,
+     331.8,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -637,15 +639,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T20:55:26+00:00"
+   "at": "2026-11-28T20:58:29+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T20:55:26+00:00"
+   "at": "2026-11-28T20:58:20+00:00"
   }
  },
  "fw": {
-  "at": 1795899232,
+  "at": 1795899485,
   "s": [
    [
     "main",
@@ -957,7 +959,7 @@
       1,
       1795895960,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -1223,7 +1225,7 @@
   "x": [
    "held",
    "T-4191",
-   3843,
+   3847,
    7
   ]
  },
@@ -1287,10 +1289,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "3:55 PM",
+  "at": "3:58 PM",
   "why": "",
-  "at_iso": "2026-11-28T20:55:00+00:00",
+  "at_iso": "2026-11-28T20:58:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:58 PM ET</p></section>"
  }
 }

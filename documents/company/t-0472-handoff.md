@@ -24,6 +24,8 @@ Left to finish the task:
    scratch T-0472-idris/run.log. Don't retry it in a loop (T-5946); start it once, when 5-min load is well under 40.
    A fourth session at 11:12 AM on 11-28 waited 10 min for 5-min load under 30 and never started the script:
    load went from 30/47 to 424/303 (1/5-min) by 11:23 AM. No Simulator boot, no shot.
+   A fifth session at 11:32 AM on 11-28 waited 15 min for load under 25/30: 1/5-min went from 16/126 to 246/182 by 11:42 AM
+   and 184/185 at 11:48 AM (fseventsd at 99%, another lane's iOS 27 Simulator busy). Not started; no boot, no shot.
 2. Look at the circular corner mark in the new shot; Maren confirms the circular placement.
 3. Copy the accessory and lock PNGs into ops/site-checks/renderer-v1/widgetkit/ and commit them in the
    commit that finishes the task ("T-0472 Idris:", with Plain/Evidence/ws lines).

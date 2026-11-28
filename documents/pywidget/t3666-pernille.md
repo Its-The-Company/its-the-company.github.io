@@ -2,7 +2,7 @@
 layout: "default"
 title: "Review: T-3666 launcher set-up sheet over other sheets (T-3680)"
 section: "documents"
-description: "PASS with fixes. UIKit presentation from the top-most controller is the right fix, and the code is careful about transitions. It is still not proven on the exact tree: no test has run on 0eae5043f (see The rerun)\u2026"
+description: "PASS with fixes. UIKit presentation from the top-most controller is the right fix, and the code is careful about transitions. Not proven on the exact tree at review time; the T-3849 rerun on 0eae5043f passed (see The\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/pywidget/t3666-pernille.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Review</span><span>Day 19 · Mon Nov 9</span><span><code>pywidget/docs/reviews/t3666-pernille.md</code></span></div><h1>Review: T-3666 launcher set-up sheet over other sheets (T-3680)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -20,7 +20,7 @@ not in this commit, and I reviewed it in T-3692 (t3671-pernille.md).
 ## Verdict
 
 **PASS with fixes.** UIKit presentation from the top-most controller is the right fix, and the code is careful about
-transitions. It is still not proven on the exact tree: no test has run on 0eae5043f (see The rerun). Medium 2, Low 4,
+transitions. Not proven on the exact tree at review time; the T-3849 rerun on 0eae5043f passed (see The rerun). Medium 2, Low 4,
 High 0. M1 should land before a launcher premade reaches TestFlight. Its fix also deletes the Debug hook.
 
 ## The rerun
@@ -33,6 +33,16 @@ still Idris's 134751, which also carried T-3667's `handlesExternalEvents` line. 
 scenes, and this test sends no URL (the hook goes through scenePhase), so I expect no difference. I have not shown
 it. The 11-08 daily full suite (J-20261108-0247) is from before the commit. The scratch clone is still on the SSD:
 company-scratch/T-3680-pernille.
+
+**Rerun result (T-3849, run by Idris, 2026-11-28).** Green on the exact tree. Clean clone at
+0eae5043f21472cf7c0512572086a2146b031f0d (company-scratch/T-3849-idris/wt; nothing modified, the editor sources
+vendored with that tree's own `scripts/fetch_editor.sh --offline`, then xcodegen). Ran
+`-only-testing:PyWidgetUITests/LauncherTapUITests` on iPhone 17e with XC_LOCAL=here, started at 11:14 AM ET when the Mac
+mini's load was 20.7/39.2. One test, `testSetUpSheetShowsOverTheGalleryDetailSheet`, passed on its first try (164.2 s),
+0 failures, TEST SUCCEEDED, exit 0 (log ops/runs/xcodebuild-20261128-111406.log in lane a3, 16,688 lines, not
+committed). That settles the open point above: the test passes without T-3667's `handlesExternalEvents` line. It does
+not touch M1. The test still goes in through the Debug hook, not `onOpenURL`. One run, so it says nothing about
+flakiness.
 
 ## The DEBUG hook
 

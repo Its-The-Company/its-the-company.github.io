@@ -371,7 +371,7 @@ without the condition holds them in none. This stays until #192's release step, 
 | Widget picker and the app's widget pass (`WidgetChoices.premades`, `WidgetWriter.offeredPremades`) | Yes, after every shipping premade, in launcher-catalog.json's order, as free rows, with or without Pro | T-4212: a tester must be able to place one. The 2026-11-17 12:27 AM <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (#41 c6939492685) says every premade works for everyone, so a launcher is never locked. |
 | Gallery <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> (catalog.json, `GalleryEntry.shelf`) and its free shelf | No | The shelf is what a customer is shown and sold. An unreleased widget has no page there. |
 | Pro (pro-flags.json, `ProGates`) | No: never locked, never sold, and in no Pro tag | Nobody has priced them. The ruling's Pro tag goes on a premade that uses a Pro feature, and that choice belongs to #192 together with the move into pro-flags.json (review t4185 N10 to N12). |
-| Gallery pages (where a widget's own tap goes) | No page | A tap on a launcher's app box opens that app through PyWidget (tap-path.md). A tap anywhere else sends the premade's Gallery link. The Gallery finds no page for it and stays at its root. Open for Maren at #192 (s11c item 3): should that tap open Launcher Apps instead? |
+| Gallery pages (where a widget's own tap goes) | No page | A tap on a launcher's app box opens that app through PyWidget (tap-path.md). A tap anywhere else sends the premade's Gallery link. Decided (Maren, T-5908, s11c item 3): at the release step that tap opens Settings > Widgets > Launcher Apps, not the Gallery's root. Until the release step it still sends the Gallery link and the Gallery stays at its root. |
 
 </div>
 
@@ -391,13 +391,13 @@ decided or done in that step, and none of them is done before it. Pernille's rev
 ops/plans/app-features.md names it.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 11c. The launcher release step&#x27;s checklist (#192; T-5016, Idris, 2026-11-26), scrolls sideways" data-n="1" style="--tw:802px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 11c. The launcher release step&#x27;s checklist (#192; T-5016, Idris, 2026-11-26), scrolls sideways" data-n="1" style="--tw:872px" markdown="1">
 
 | # | What the release step does | Owner | Where it is carried |
 |---|---|---|---|
 | 1 | Decide each premade list again for the six launchers: the Gallery shelf and its free shelf (catalog.json), the Pro tag (pro-flags.json, `ProGates`), and a Gallery page (where a tap outside the app boxes goes). s11b's table is the starting point; each row's "No" is changed or kept on purpose, and the tests that add the six as an exception (s11b's last paragraph) are changed with it. | Idris (T-4185) | this table; the release step's own board line when #192 passes |
 | 2 | Delete `LauncherPremade` in the same commit that moves the six into pro-flags.json. Otherwise `order + LauncherPremade.names` lists each launcher twice in Edit Widget (review t4185 N11; only the launcher-build half of LauncherPickerTests would see 12 against 6). Keep the ids `launcher-<name>` (N10). | Idris (T-4185) | this table |
-| 3 | Answer where a tap outside a launcher's app boxes goes: the Gallery's root, as now (`GalleryView.show(_:)` finds no page and opens nothing; `GalleryPushTests.testAnUnknownPremadeNameLeavesTheGalleryAtItsRoot` pins it), or Launcher Apps in Settings. | Maren | her own board line, T-5908 ("Say where a tap outside a launcher's app boxes goes"); her answer and its reason go in this row |
+| 3 | Where a tap outside a launcher's app boxes goes. Answer: Settings > Widgets > Launcher Apps, not the Gallery's root (today `GalleryView.show(_:)` finds no page and opens nothing; `GalleryPushTests.testAnUnknownPremadeNameLeavesTheGalleryAtItsRoot` pins that, and is changed with the move). Reason: a tap on a widget opens the app at that widget's own content (Apple's convention), and a launcher's content is its list of apps. The Gallery has no page for a launcher, so its root is a shelf of other widgets and a dead end; Launcher Apps is where a person fixes or adds the box they missed. | Maren (answered, T-5908) | Idris moves the tap and its test in the release step |
 
 </div>
 

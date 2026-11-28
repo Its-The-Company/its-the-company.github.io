@@ -49,7 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons and dated logs: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-4692, T-5047, T-5607, T-5108, T-0053, T-0044: open threads in archive.md.
-- T-4181 11-28 06:1x: T-4775/T-5018 on main (Pernille PASS). T-2021 forced-<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> bench drafted, never ran (Mac mini load >40; a build setting can't go to the runner): scratch T-4181-idris/t2021/t2021-harness.patch, handoff note 9377a23234. Lesson: a note commit's subject must not name a step ID, or check counts it as that step.
+- T-4181: T-2021 bench never ran (load), patch in scratch T-4181-idris/t2021. <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> a3 11-28: T-3849 + T-5908 on personal/a3 for Pernille review; T-4638 needs a done-when decision (archive.md). Lesson: a note commit's subject must not name a step ID; a lane's board_tick goes to the outbox, so a retry queues it twice.
 {% endraw %}
 
 

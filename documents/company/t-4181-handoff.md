@@ -715,6 +715,20 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   `WK_KEEP=1 WK_LANE=1 WK_TIMING_N=20 WK_ONLY=testYBudgetTurnTimingsInTheExtension scripts/widgetkit_check.sh <dir>`
   and `python3 scripts/lane_turn_timings.py <dir>/lane-bench.jsonl`. Possible fix for widgetkit_check.sh: wait a fixed
   60-90 s after the boot before settled() first looks. turnNeedsSeconds stays 2.5 s.
+
+## Session 2026-11-28 10:3x-11:4x ET (Idris, lane a3, from main d175e4cdb9)
+
+- The 11-28 parked commits (T-4775, T-5018) were already on main (755e79e038, 0d9b4ea2aa): nothing restored.
+- T-3849 1b147c505a: LauncherTapUITests on a clean clone of 0eae5043f, iPhone 17e: 1 run, 0 failed, first try
+  (ops/runs/xcodebuild-20261128-111406.log); result in pywidget/docs/reviews/t3666-pernille.md. Her M1 still stands.
+- T-5908 529149238c (Maren): a tap outside a launcher's app boxes will open Settings > Widgets > Launcher Apps at
+  #192's release step; reason in editor.md s11c row 3. The move is its own line, T-5978 (queued in the outbox,
+  waiting on #192).
+- T-4638: no commit. Its work is on main since 11-25 (cc615cc3bb). The scan takes 37-62 ms, but tap-to-file takes
+  206-540 ms, and 300 ms even with a one-file library, so "under 100 ms" is not the scan's to meet. Ines or Pernille
+  decides whether the scan figure is enough or the editor's open time gets its own line. board_tick's note on it was
+  refused by an unrelated record check ("T-2943: pointer says 7 notes, the record holds 8").
+- No app code changed on this branch (docs only), so no review record is due. MERGE POINT: yes.
 {% endraw %}
 
 </div>

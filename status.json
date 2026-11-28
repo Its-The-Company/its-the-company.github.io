@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T18:49:54.002433+00:00",
+ "at": "2026-11-28T18:52:54.587628+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 20421,
+   "seconds": 20602,
    "finished": null
   },
   {
@@ -91,19 +91,11 @@
    "task": "[build] T-5966 own-step wait fix",
    "model": "",
    "started": "2026-11-28T15:35:48.596Z",
-   "seconds": 11645,
-   "finished": null
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-5980 load gate fix",
-   "model": "",
-   "started": "2026-11-28T16:45:30.152Z",
-   "seconds": 7463,
+   "seconds": 11825,
    "finished": null
   }
  ],
- "who": "Idris, Odalys x2",
+ "who": "Idris, Odalys",
  "recent": [
   {
    "name": "odalys",
@@ -111,7 +103,15 @@
    "model": "",
    "started": "2026-11-28T18:00:13.438Z",
    "seconds": null,
-   "finished": "2026-11-28T18:48:56.926000+00:00"
+   "finished": "2026-11-28T18:50:42.663000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-5980 load gate fix",
+   "model": "",
+   "started": "2026-11-28T16:45:30.152Z",
+   "seconds": null,
+   "finished": "2026-11-28T18:50:16.241000+00:00"
   },
   {
    "name": "odalys",
@@ -128,14 +128,6 @@
    "started": "2026-11-28T18:14:55.746Z",
    "seconds": null,
    "finished": "2026-11-28T18:15:22.603000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-5983 batch lands",
-   "model": "",
-   "started": "2026-11-28T17:59:27.493Z",
-   "seconds": null,
-   "finished": "2026-11-28T18:14:41.828000+00:00"
   }
  ],
  "queue": {
@@ -190,7 +182,7 @@
   "week_pct": 52.07,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T18:50:00+00:00",
+  "read_at": "2026-11-28T18:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -201,18 +193,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-28T12:04:18-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-0472",
-    "w": "Idris",
-    "k": "build",
-    "t": "Fix the stale clock size on Lock Screen widgets",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-28T13:35:05-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -236,7 +216,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 29,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -245,14 +225,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T13:41:00-05:00",
+   "at": "2026-11-28T13:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T13:50:00-05:00",
+  "at": "2026-11-28T13:53:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -334,14 +314,6 @@
     "at": "2026-11-28T15:35:48.596Z",
     "o": "c",
     "task": "T-5966"
-   },
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Measure load without idle Simulator processes",
-    "at": "2026-11-28T16:45:30.152Z",
-    "o": "c",
-    "task": "T-5980"
    }
   ],
   "src": "plan",
@@ -509,18 +481,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T18:49:34Z",
+  "at": "2026-11-28T18:52:54Z",
   "s": {
    "T-5273": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-0472": [
-    "merged",
-    "on main 1:32 PM ET",
-    1795890778000,
-    "Idris"
    ],
    "T-4182": [
     "merged",
@@ -537,13 +503,11 @@
   },
   "nm": {
    "T-5273": "Show the file changed note when the run's text differs",
-   "T-0472": "Fix the stale clock size on Lock Screen widgets",
    "T-4182": "A failing widget says so and can recover",
    "T-5966": "A feature never waits on its own step"
   },
   "wk": {
    "T-5273": "Idris",
-   "T-0472": "Idris",
    "T-4182": "Idris",
    "T-5966": "Odalys",
    "T-5979": "Odalys",
@@ -556,7 +520,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T18:49:34Z",
+  "at": "2026-11-28T18:52:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -574,7 +538,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1657
+    "parked": 1660
    },
    "cur": [],
    "ld": [
@@ -584,8 +548,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T18:49:37Z",
-    "ld": 8.44,
+    "at": "2026-11-28T18:52:27Z",
+    "ld": 6.85,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -637,15 +601,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T18:49:54+00:00"
+   "at": "2026-11-28T18:52:54+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-28T18:49:45+00:00"
+   "at": "2026-11-28T18:52:54+00:00"
   }
  },
  "fw": {
-  "at": 1795891701,
+  "at": 1795891948,
   "s": [
    [
     "main",
@@ -893,15 +857,6 @@
     ],
     0,
     0
-   ],
-   [
-    "a",
-    "T-0472/Idris",
-    "building",
-    1795890905,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1145,12 +1100,17 @@
     "T-0472",
     1795890781,
     0
+   ],
+   [
+    "T-0472",
+    1795891934,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   3718,
+   3722,
    7
   ]
  },
@@ -1172,15 +1132,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T12:04:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-11-28T13:35:05-05:00"
   }
  ],
  "reply": {
@@ -1202,13 +1153,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
-  "lanes": 2,
-  "total": 5,
-  "at": "1:50 PM",
+  "main": 2,
+  "lanes": 1,
+  "total": 3,
+  "at": "1:53 PM",
   "why": "",
-  "at_iso": "2026-11-28T18:50:00+00:00",
+  "at_iso": "2026-11-28T18:53:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:50 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:53 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T15:22:29.842271+00:00",
+ "at": "2026-11-28T15:26:08.388869+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 7977,
+   "seconds": 8196,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[review] T-5953",
    "model": "",
    "started": "2026-11-28T13:09:48.004Z",
-   "seconds": 7961,
+   "seconds": 8180,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-4190 review fixes",
    "model": "",
    "started": "2026-11-28T14:34:30.644Z",
-   "seconds": 2879,
+   "seconds": 3097,
    "finished": null
   }
  ],
@@ -141,7 +141,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 254,
+  "runnable_count": 255,
   "blocked_count": 0
  },
  "meter": {
@@ -190,7 +190,7 @@
   "week_pct": 47.54,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T15:23:00+00:00",
+  "read_at": "2026-11-28T15:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -252,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-11-28T10:23:00-05:00",
+  "at": "2026-11-28T10:26:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -263,7 +263,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 14.0 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -435,7 +435,7 @@
    }
   ],
   "count": {
-   "next": 254,
+   "next": 255,
    "wait": 0,
    "blocked": 0,
    "you": 0
@@ -484,7 +484,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T15:22:29Z",
+  "at": "2026-11-28T15:25:54Z",
   "s": {
    "T-4858": [
     "mergetest",
@@ -516,7 +516,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-28T15:22:29Z",
+  "at": "2026-11-28T15:25:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -534,7 +534,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1450
+    "parked": 1453
    },
    "cur": [],
    "ld": [
@@ -544,12 +544,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T15:22:53Z",
-    "ld": 14.21,
+    "at": "2026-11-28T15:25:32Z",
+    "ld": 17.99,
     "c": 8,
     "sb": 2,
     "dk": [
-     28.7,
+     30.9,
      228.3
     ],
     "ss": [
@@ -600,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T15:22:29+00:00"
+   "at": "2026-11-28T15:26:08+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T15:22:29+00:00"
+   "at": "2026-11-28T15:25:54+00:00"
   }
  },
  "fw": {
-  "at": 1795879212,
+  "at": 1795879510,
   "s": [
    [
     "main",
@@ -1038,7 +1038,7 @@
   "x": [
    "held",
    "T-4191",
-   3510,
+   3514,
    6
   ]
  },
@@ -1056,6 +1056,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T08:54:41-05:00"
   },
@@ -1063,8 +1065,10 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-11-28T10:18:31-05:00"
+   "at": "2026-11-28T10:18:30-05:00"
   }
  ],
  "reply": {
@@ -1086,10 +1090,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "10:23 AM",
+  "at": "10:26 AM",
   "why": "",
-  "at_iso": "2026-11-28T15:23:00+00:00",
+  "at_iso": "2026-11-28T15:26:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:23 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:26 AM ET</p></section>"
  }
 }

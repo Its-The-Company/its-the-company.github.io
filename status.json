@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-28T15:15:58.888716+00:00",
+ "at": "2026-11-28T15:19:03.787851+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4188 location test run",
    "model": "",
    "started": "2026-11-28T13:09:32.138Z",
-   "seconds": 7586,
+   "seconds": 7771,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[review] T-5953",
    "model": "",
    "started": "2026-11-28T13:09:48.004Z",
-   "seconds": 7570,
+   "seconds": 7755,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-4190 review fixes",
    "model": "",
    "started": "2026-11-28T14:34:30.644Z",
-   "seconds": 2488,
+   "seconds": 2673,
    "finished": null
   }
  ],
@@ -190,7 +190,7 @@
   "week_pct": 47.54,
   "usage_pct": 43.0,
   "work_pct": 99.0,
-  "read_at": "2026-11-28T15:16:00+00:00",
+  "read_at": "2026-11-28T15:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -201,6 +201,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-28T08:54:41-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-0472",
+    "w": "Idris",
+    "k": "build",
+    "t": "Fix the stale clock size on Lock Screen widgets",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-28T10:18:31-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -240,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-11-28T10:16:00-05:00",
+  "at": "2026-11-28T10:19:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -251,7 +263,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 10.6 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-28T08:06:40.676779-05:00"
  },
@@ -472,8 +484,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-28T15:15:39Z",
+  "at": "2026-11-28T15:18:55Z",
   "s": {
+   "T-0472": [
+    "merged",
+    "on main 6:49 AM ET",
+    1795866582000,
+    "Idris"
+   ],
    "T-5953": [
     "merged",
     "on main 11:04 PM ET",
@@ -482,14 +500,16 @@
    ]
   },
   "nm": {
+   "T-0472": "Fix the stale clock size on Lock Screen widgets",
    "T-5953": "Draw Home's Efficiency numbers as graphs"
   },
   "wk": {
+   "T-0472": "Idris",
    "T-5953": "Maren"
   }
  },
  "ln": {
-  "at": "2026-11-28T15:15:39Z",
+  "at": "2026-11-28T15:18:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -507,7 +527,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1443
+    "parked": 1446
    },
    "cur": [],
    "ld": [
@@ -517,12 +537,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-28T15:14:52Z",
-    "ld": 8.11,
+    "at": "2026-11-28T15:18:29Z",
+    "ld": 7.4,
     "c": 8,
     "sb": 1,
     "dk": [
-     28.5,
+     28.7,
      228.3
     ],
     "ss": [
@@ -572,15 +592,15 @@
      "open": true
     }
    },
-   "at": "2026-11-28T15:15:58+00:00"
+   "at": "2026-11-28T15:19:03+00:00"
   },
   "bl": {
    "n": 0,
-   "at": "2026-11-28T15:15:53+00:00"
+   "at": "2026-11-28T15:18:49+00:00"
   }
  },
  "fw": {
-  "at": 1795878844,
+  "at": 1795879092,
   "s": [
    [
     "main",
@@ -682,7 +702,7 @@
       1,
       1795876447,
       1,
-      1
+      0
      ],
      [
       "T-2987",
@@ -1001,7 +1021,7 @@
   "x": [
    "held",
    "T-4191",
-   3503,
+   3508,
    6
   ]
  },
@@ -1012,8 +1032,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:14 AM Message on GitHub",
-   "at": "2026-11-28T10:14:18-05:00"
+   "t": "Work session",
+   "at": "2026-11-28T10:16:09-05:00"
   },
   {
    "w": "Operator",
@@ -1023,30 +1043,27 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T08:54:41-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-28T10:18:30-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-11-28T15:07:16Z",
+  "sent": "2026-11-28T15:14:01Z",
   "seconds": 127.0
  },
- "inbox": [
-  {
-   "id": "c7241307039",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Stop the freeze permanently. Let me..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
-  "inbox_title",
   "task_title",
   "done_text",
   "lane_task",
@@ -1054,12 +1071,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 1,
-  "total": 4,
-  "at": "10:16 AM",
+  "lanes": 2,
+  "total": 5,
+  "at": "10:19 AM",
   "why": "",
-  "at_iso": "2026-11-28T15:16:00+00:00",
+  "at_iso": "2026-11-28T15:19:00+00:00",
   "started": "8:06 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:16 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:06 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:19 AM ET</p></section>"
  }
 }

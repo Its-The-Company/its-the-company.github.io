@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T21:58:15.116497+00:00",
+ "at": "2026-11-29T22:01:19.104694+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4189 OpenSSL check strict",
    "model": "",
    "started": "2026-11-29T20:55:45.707Z",
-   "seconds": 3749,
+   "seconds": 3933,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 844,
+   "seconds": 1028,
    "finished": null
   },
   {
@@ -108,7 +108,7 @@
    "task": "[build] T-4476 missing-project hold fixes",
    "model": "",
    "started": "2026-11-29T21:47:30.666Z",
-   "seconds": 644,
+   "seconds": 828,
    "finished": null
   },
   {
@@ -116,7 +116,7 @@
    "task": "[build] T-6221 nav title and shadows",
    "model": "",
    "started": "2026-11-29T21:48:49.447Z",
-   "seconds": 565,
+   "seconds": 749,
    "finished": null
   }
  ],
@@ -158,7 +158,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 258,
+  "runnable_count": 257,
   "blocked_count": 1
  },
  "meter": {
@@ -207,7 +207,7 @@
   "week_pct": 6.11,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T21:58:00+00:00",
+  "read_at": "2026-11-29T22:01:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -244,7 +244,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T16:58:00-05:00",
+  "at": "2026-11-29T17:01:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -255,7 +255,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (at its floor: load 10.3 a core is over 10)",
+  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-29T14:12:21.379806-05:00"
  },
@@ -285,14 +285,6 @@
    "next": []
   },
   {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183 (Pernille's review, 11-28 7:35...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
@@ -304,6 +296,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -419,6 +419,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "When PyWidget refuses or warns about a package file, its message now spells the app's name...",
+    "at": "2026-11-29T17:01:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "When a person taps a button on a widget whose button was changed since the widget was last...",
     "at": "2026-11-29T16:43:00-05:00"
@@ -427,22 +432,21 @@
     "w": "Idris",
     "t": "A script can now send or receive a web body larger than half a megabyte, up to 10 MB, because...",
     "at": "2026-11-29T15:55:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A widget whose values come from a data function now gets them when it runs, on the Home Screen...",
-    "at": "2026-11-29T15:36:00-05:00"
    }
   ],
   "count": {
-   "next": 258,
+   "next": 257,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 5,
+   "n": 6,
    "rows": [
+    [
+     "T-6042",
+     "Name the app PyWidget in the..."
+    ],
     [
      "T-6117",
      "Note a widget tap that..."
@@ -505,11 +509,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T21:58:15Z",
+  "at": "2026-11-29T22:01:19Z",
   "s": {
    "T-6221": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4189": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4478": [
@@ -527,13 +536,16 @@
   },
   "nm": {
    "T-6221": "Move the editor and Settings onto the theme",
+   "T-4189": "Scripts reach any https service through iOS",
    "T-4478": "A project shows a full-screen Page that answers taps",
    "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
    "T-6221": "Idris",
+   "T-4189": "Pernille",
    "T-4478": "Idris",
    "T-4476": "Idris",
+   "T-6042": "Maren",
    "T-6117": "Idris",
    "T-3821": "Idris",
    "T-5916": "Idris",
@@ -542,7 +554,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T21:58:15Z",
+  "at": "2026-11-29T22:01:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -557,10 +569,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1370,
-    "held": 1370,
+    "failed": 1373,
+    "held": 1373,
     "retry": null,
-    "parked": 1163
+    "parked": 1166
    },
    "cur": [],
    "ld": [
@@ -570,31 +582,34 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T21:58:15Z",
-    "ld": 7.78,
+    "at": "2026-11-29T22:00:55Z",
+    "ld": 9.57,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     62.7,
+     62.5,
      228.3
     ],
     "ss": [
      75.6,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-11-29T21:55:47Z",
-    "ld": 4.11,
+    "at": "2026-11-29T21:58:19Z",
+    "ld": 6.31,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     348.5,
+     346.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -625,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T21:58:15+00:00"
+   "at": "2026-11-29T22:01:19+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T21:58:15+00:00"
+   "at": "2026-11-29T22:01:19+00:00"
   }
  },
  "fw": {
-  "at": 1795989377,
+  "at": 1795989656,
   "s": [
    [
     "main",
@@ -739,20 +754,20 @@
    [
     "main",
     "T-4183",
-    "building",
-    1795986913,
+    "merging",
+    1795989454,
     [
      [
-      "T-6042",
-      1,
-      1795986913,
-      1,
+      "T-5708",
+      0,
+      0,
+      0,
       0
      ],
      [
-      "T-5708",
-      1,
-      1795986913,
+      "T-6042",
+      5,
+      1795989457,
       0,
       0
      ]
@@ -946,7 +961,7 @@
   ],
   "mh": [
    1,
-   1795988851,
+   1795989454,
    0
   ],
   "pr": 1,
@@ -1232,12 +1247,17 @@
     "T-4478",
     1795988613,
     0
+   ],
+   [
+    "T-4183",
+    1795989610,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   4881,
+   4886,
    6
   ]
  },
@@ -1273,10 +1293,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "4:58 PM",
+  "at": "5:01 PM",
   "why": "",
-  "at_iso": "2026-11-29T21:58:00+00:00",
+  "at_iso": "2026-11-29T22:01:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:01 PM ET</p></section>"
  }
 }

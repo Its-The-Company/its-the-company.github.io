@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T08:56:22.898631+00:00",
+ "at": "2026-11-29T08:59:20.253199+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,7 +11,18 @@
    "restarts": 29,
    "last_handoff": 1795931216
   },
-  "flow": [],
+  "flow": [
+   {
+    "t": "T-4193",
+    "name": "TestFlight builds and the App Store page are ready",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1795942740
+     }
+    ]
+   }
+  ],
   "done": [
    {
     "t": "T-5607",
@@ -62,7 +73,7 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "started": "2026-11-29T06:26:39.560Z",
-   "seconds": 8983,
+   "seconds": 9160,
    "finished": null
   },
   {
@@ -70,7 +81,7 @@
    "task": "[build] T-4476 T-5914 run manifests",
    "model": "opus",
    "started": "2026-11-29T07:51:03.744Z",
-   "seconds": 3919,
+   "seconds": 4096,
    "finished": null
   },
   {
@@ -78,7 +89,7 @@
    "task": "[build] T-4187 bridge fixes batch",
    "model": "opus",
    "started": "2026-11-29T07:30:37.733Z",
-   "seconds": 5145,
+   "seconds": 5322,
    "finished": null
   }
  ],
@@ -120,24 +131,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 260,
+  "runnable_count": 259,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": 31.0,
+   "pct": 32.0,
    "resets_at": "2026-11-29T04:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T03:46:46.241485-05:00",
+   "read_at": "2026-11-29T03:56:59.432507-05:00",
    "source": "live",
-   "left": 69.0,
+   "left": 68.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 3.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T03:46:46.241485-05:00",
+   "read_at": "2026-11-29T03:56:59.432507-05:00",
    "source": "live",
    "left": 97.0,
    "left_words": "of your weekly allowance left"
@@ -149,7 +160,7 @@
    "read_at": "2026-11-29T03:33:25.351367-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T03:46:46.241485-05:00"
+  "read_at": "2026-11-29T03:56:59.432507-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -169,7 +180,7 @@
   "week_pct": 1.25,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T08:56:00+00:00",
+  "read_at": "2026-11-29T08:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -203,7 +214,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -212,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T03:53:00-05:00",
+   "at": "2026-11-29T03:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T03:56:00-05:00",
+  "at": "2026-11-29T03:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -389,6 +400,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "if a widget's Python code hangs, the widget is no longer locked for good; after a few seconds...",
+    "at": "2026-11-29T03:59:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Found already finished in the weekly backlog audit of 29 November and ticked by the Operator:...",
     "at": "2026-11-29T03:26:00-05:00"
@@ -397,22 +413,21 @@
     "w": "Idris+operator",
     "t": "Found already finished in the weekly backlog audit of 29 November and ticked by the Operator:...",
     "at": "2026-11-29T03:26:00-05:00"
-   },
-   {
-    "w": "Odalys+operator",
-    "t": "Found already finished in the weekly backlog audit of 29 November and ticked by the Operator:...",
-    "at": "2026-11-29T03:26:00-05:00"
    }
   ],
   "count": {
-   "next": 260,
+   "next": 259,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
+    [
+     "T-5304",
+     "Bound the run lock hold when..."
+    ],
     [
      "T-5847",
      "Fix a MacBook test job that..."
@@ -432,10 +447,6 @@
     [
      "T-2057",
      "Fix four small faults in the..."
-    ],
-    [
-     "T-3098",
-     "Keep input prompts from..."
     ]
    ]
   }
@@ -479,19 +490,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T08:56:15Z",
+  "at": "2026-11-29T08:59:20Z",
   "s": {
-   "T-4193": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1795940055290
-   ],
    "T-1100": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1795941495290
+    "Xcode checks on the MacBook, 1st to merge",
+    1795941500253
    ],
-   "T-2487": [
+   "T-5914": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -504,16 +510,15 @@
    ]
   },
   "nm": {
-   "T-4193": "TestFlight builds and the App Store page are ready",
    "T-1100": "Dim the Toggle track in stripped color modes",
-   "T-2487": "Bridge test hooks and forged finished",
+   "T-5914": "Keep runs from writing project manifests",
    "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
-   "T-4193": "Idris",
    "T-1100": "Idris",
-   "T-2487": "Idris",
+   "T-5914": "Pernille",
    "T-4187": "Idris",
+   "T-5304": "Idris",
    "T-5847": "Operator",
    "T-5917": "Odalys",
    "T-6054": "Idris",
@@ -524,10 +529,10 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T08:56:15Z",
+  "at": "2026-11-29T08:59:20Z",
   "mq": {
    "n": {
-    "checking": 2,
+    "checking": 1,
     "inline": 0,
     "conflicted": 0,
     "failed": 1,
@@ -536,30 +541,22 @@
     "parked": 10
    },
    "m": {
-    "checking": 30,
+    "checking": 21,
     "inline": null,
     "conflicted": null,
-    "failed": 588,
-    "held": 588,
+    "failed": 591,
+    "held": 591,
     "retry": null,
-    "parked": 996
+    "parked": 999
    },
    "cur": [
-    [
-     [
-      "T-4193"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     42
-    ],
     [
      [
       "T-1100"
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     21
     ]
    ],
    "ld": [
@@ -569,8 +566,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T08:55:33Z",
-    "ld": 2.3,
+    "at": "2026-11-29T08:59:22Z",
+    "ld": 5.65,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -584,12 +581,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T08:49:08Z",
-    "ld": 57.16,
+    "at": "2026-11-29T08:56:46Z",
+    "ld": 49.26,
     "c": 12,
     "sb": 5,
     "dk": [
-     311.4,
+     310.4,
      926.4
     ],
     "sn": [
@@ -628,15 +625,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T08:56:22+00:00"
+   "at": "2026-11-29T08:59:20+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T08:56:08+00:00"
+   "at": "2026-11-29T08:59:11+00:00"
   }
  },
  "fw": {
-  "at": 1795942481,
+  "at": 1795942727,
   "s": [
    [
     "main",
@@ -917,7 +914,6 @@
      "T-2943",
      "T-3081",
      "T-0556",
-     "T-5304",
      "T-5305",
      "T-5952"
     ],
@@ -951,8 +947,8 @@
    ]
   ],
   "t": [
-   "T-1100",
-   1795941476,
+   "",
+   0,
    [],
    null
   ],
@@ -1006,13 +1002,18 @@
     "T-6126",
     1795940746,
     0
+   ],
+   [
+    "T-4193",
+    1795942738,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4564,
-   8
+   4568,
+   7
   ]
  },
  "operators": [
@@ -1057,10 +1058,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "3:56 AM",
+  "at": "3:59 AM",
   "why": "",
-  "at_iso": "2026-11-29T08:56:00+00:00",
+  "at_iso": "2026-11-29T08:59:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:56 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:59 AM ET</p></section>"
  }
 }

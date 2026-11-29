@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T06:56:29.224806+00:00",
+ "at": "2026-11-29T06:59:26.120348+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -62,15 +62,7 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "started": "2026-11-29T06:26:39.560Z",
-   "seconds": 1789,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4187 run and stop fix",
-   "model": "opus",
-   "started": "2026-11-29T06:26:48.417Z",
-   "seconds": 1780,
+   "seconds": 1966,
    "finished": null
   },
   {
@@ -78,7 +70,7 @@
    "task": "[build] T-6105 inbox delay cause",
    "model": "opus",
    "started": "2026-11-29T06:30:26.648Z",
-   "seconds": 1562,
+   "seconds": 1739,
    "finished": null
   },
   {
@@ -86,12 +78,28 @@
    "task": "[build] T-4478 review fixes",
    "model": "opus",
    "started": "2026-11-29T06:31:18.428Z",
-   "seconds": 1510,
+   "seconds": 1687,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4187",
+   "model": "opus",
+   "started": "2026-11-29T06:59:24.166Z",
+   "seconds": 1,
    "finished": null
   }
  ],
- "who": "Idris x3, Odalys",
+ "who": "Idris x2, Odalys, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4187 run and stop fix",
+   "model": "opus",
+   "started": "2026-11-29T06:26:48.417Z",
+   "seconds": null,
+   "finished": "2026-11-29T06:59:02.751000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[review] T-6068",
@@ -115,14 +123,6 @@
    "started": "2026-11-29T06:27:07.529Z",
    "seconds": null,
    "finished": "2026-11-29T06:48:42.295000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4478",
-   "model": "opus",
-   "started": "2026-11-29T06:26:29.958Z",
-   "seconds": null,
-   "finished": "2026-11-29T06:30:29.636000+00:00"
   }
  ],
  "queue": {
@@ -177,7 +177,7 @@
   "week_pct": 61.66,
   "usage_pct": 43.8,
   "work_pct": 99.2,
-  "read_at": "2026-11-29T06:56:00+00:00",
+  "read_at": "2026-11-29T06:59:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -207,14 +207,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T01:53:00-05:00",
+   "at": "2026-11-29T01:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T01:56:00-05:00",
+  "at": "2026-11-29T01:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -248,10 +248,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-4187",
+   "model": "opus",
+   "since": "2026-11-29T06:59:24.166Z",
    "next": []
   },
   {
@@ -291,15 +291,6 @@
     "task": "T-4476"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Scripts run, ask questions and stop cleanly",
-    "m": "opus",
-    "at": "2026-11-29T06:26:48.417Z",
-    "o": "c",
-    "task": "T-4187"
-   },
-   {
     "w": "Odalys",
     "k": "build",
     "t": "Fix why Evan's messages waited over an hour",
@@ -316,6 +307,15 @@
     "at": "2026-11-29T06:31:18.428Z",
     "o": "c",
     "task": "T-4478"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Scripts run, ask questions and stop cleanly",
+    "m": "opus",
+    "at": "2026-11-29T06:59:24.166Z",
+    "o": "c",
+    "task": "T-4187"
    }
   ],
   "src": "plan",
@@ -458,12 +458,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T06:56:10Z",
+  "at": "2026-11-29T06:59:11Z",
   "s": {
    "T-6054": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795935010059
+    1795935011063
    ],
    "T-4187": [
     "mergetest",
@@ -481,7 +481,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T06:56:10Z",
+  "at": "2026-11-29T06:59:11Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -493,13 +493,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 6,
+    "checking": 9,
     "inline": null,
     "conflicted": null,
-    "failed": 468,
-    "held": 468,
+    "failed": 471,
+    "held": 471,
     "retry": null,
-    "parked": 876
+    "parked": 879
    },
    "cur": [
     [
@@ -508,7 +508,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     6
+     9
     ]
    ],
    "ld": [
@@ -518,12 +518,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T06:55:36Z",
-    "ld": 8.32,
+    "at": "2026-11-29T06:58:46Z",
+    "ld": 7.36,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.4,
+     19.4,
      228.3
     ],
     "ss": [
@@ -577,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T06:56:29+00:00"
+   "at": "2026-11-29T06:59:26+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T06:56:23+00:00"
+   "at": "2026-11-29T06:59:26+00:00"
   }
  },
  "fw": {
-  "at": 1795935358,
+  "at": 1795935490,
   "s": [
    [
     "main",
@@ -618,7 +618,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -777,7 +777,7 @@
      ]
     ],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -900,7 +900,7 @@
   "x": [
    "held",
    "T-4191",
-   4445,
+   4447,
    7
   ]
  },
@@ -923,6 +923,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "task_title",
   "done_text",
@@ -934,10 +935,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "1:56 AM",
+  "at": "1:59 AM",
   "why": "",
-  "at_iso": "2026-11-29T06:56:00+00:00",
+  "at_iso": "2026-11-29T06:59:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:56 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:59 AM ET</p></section>"
  }
 }

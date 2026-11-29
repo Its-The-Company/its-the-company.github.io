@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T01:41:49.541929+00:00",
+ "at": "2026-11-29T01:44:46.474973+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 Foundations project moves",
    "model": "opus",
    "started": "2026-11-29T00:29:40.186Z",
-   "seconds": 4329,
+   "seconds": 4506,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-5795 Site status premade",
    "model": "opus",
    "started": "2026-11-29T00:32:30.698Z",
-   "seconds": 4158,
+   "seconds": 4335,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-4187 prompts and Stop",
    "model": "opus",
    "started": "2026-11-29T00:36:50.214Z",
-   "seconds": 3899,
+   "seconds": 4076,
    "finished": null,
    "effort": "high"
   },
@@ -110,7 +110,7 @@
    "task": "[build] T-5796 three test widgets",
    "model": "opus",
    "started": "2026-11-29T01:22:43.281Z",
-   "seconds": 1146,
+   "seconds": 1323,
    "finished": null,
    "effort": "high"
   }
@@ -158,20 +158,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 17.0,
-   "resets_at": "2026-11-29T04:30:00.246462+00:00",
+   "pct": 18.0,
+   "resets_at": "2026-11-28T23:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T20:37:11.025625-05:00",
-   "source": "usage",
-   "left": 83.0,
+   "read_at": "2026-11-28T20:44:21.338572-05:00",
+   "source": "live",
+   "left": 82.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 76.0,
-   "resets_at": "2026-11-29T07:00:00.246481+00:00",
+   "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T20:37:11.025625-05:00",
-   "source": "usage",
+   "read_at": "2026-11-28T20:44:21.338572-05:00",
+   "source": "live",
    "left": 24.0,
    "left_words": "of your weekly allowance left"
   },
@@ -182,7 +182,7 @@
    "read_at": "2026-11-28T20:37:11.025625-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T20:37:11.025625-05:00"
+  "read_at": "2026-11-28T20:44:21.338572-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -202,7 +202,7 @@
   "week_pct": 57.77,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T01:41:00+00:00",
+  "read_at": "2026-11-29T01:44:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -257,14 +257,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T20:40:00-05:00",
+   "at": "2026-11-28T20:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T20:41:00-05:00",
+  "at": "2026-11-28T20:44:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -275,7 +275,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 20.6 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 30.3 a core is over 10)",
   "n": 8,
   "at": "2026-11-28T19:26:57.138763-05:00"
  },
@@ -539,9 +539,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T01:41:42Z",
+  "at": "2026-11-29T01:43:56Z",
   "s": {
-   "T-5796": [
+   "T-2057": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -554,11 +554,11 @@
    ]
   },
   "nm": {
-   "T-5796": "Internal TestFlight builds carry the test widgets",
+   "T-2057": "Fix four small faults in the run bridge",
    "T-5970": "Fix the review findings on the Activity export's project"
   },
   "wk": {
-   "T-5796": "Idris",
+   "T-2057": "Idris",
    "T-5970": "Idris",
    "T-5017": "Idris",
    "T-4657": "Idris",
@@ -570,7 +570,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T01:41:42Z",
+  "at": "2026-11-29T01:43:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -585,10 +585,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 154,
-    "held": 154,
+    "failed": 156,
+    "held": 156,
     "retry": null,
-    "parked": 561
+    "parked": 563
    },
    "cur": [],
    "ld": [
@@ -598,10 +598,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T01:41:00Z",
-    "ld": 28.88,
+    "at": "2026-11-29T01:44:22Z",
+    "ld": 31.05,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
      23.3,
      228.3
@@ -610,19 +610,21 @@
      136.0,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-11-29T01:38:28Z",
-    "ld": 3.21,
+    "at": "2026-11-29T01:43:03Z",
+    "ld": 2.44,
     "c": 12,
     "sb": 1,
     "dk": [
-     325.8,
+     325.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -653,11 +655,11 @@
      "open": true
     }
    },
-   "at": "2026-11-29T01:41:49+00:00"
+   "at": "2026-11-29T01:44:46+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T01:41:49+00:00"
+   "at": "2026-11-29T01:43:56+00:00"
   }
  },
  "fw": {
@@ -1281,10 +1283,10 @@
   "main": 4,
   "lanes": 2,
   "total": 6,
-  "at": "8:41 PM",
+  "at": "8:44 PM",
   "why": "",
-  "at_iso": "2026-11-29T01:41:00+00:00",
+  "at_iso": "2026-11-29T01:44:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:41 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:44 PM ET</p></section>"
  }
 }

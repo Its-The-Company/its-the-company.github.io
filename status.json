@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T09:08:36.290379+00:00",
+ "at": "2026-11-29T09:11:44.587566+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "started": "2026-11-29T06:26:39.560Z",
-   "seconds": 9716,
+   "seconds": 9905,
    "finished": null
   },
   {
@@ -81,20 +81,28 @@
    "task": "[build] T-4187 bridge fixes batch",
    "model": "opus",
    "started": "2026-11-29T07:30:37.733Z",
-   "seconds": 5878,
+   "seconds": 6066,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[build] T-4476 T-5914 review fixes",
+   "model": "opus",
+   "started": "2026-11-29T09:09:50.144Z",
+   "seconds": 114,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-4476 T-5914",
    "model": "opus",
    "started": "2026-11-29T09:01:19.350Z",
-   "seconds": 436,
-   "finished": null
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T09:09:20.837000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-4476 T-5914 run manifests",
@@ -118,14 +126,6 @@
    "started": "2026-11-29T07:02:40.098Z",
    "seconds": null,
    "finished": "2026-11-29T07:05:39.345000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4187",
-   "model": "opus",
-   "started": "2026-11-29T06:59:24.166Z",
-   "seconds": null,
-   "finished": "2026-11-29T07:02:54.738000+00:00"
   }
  ],
  "queue": {
@@ -180,7 +180,7 @@
   "week_pct": 1.25,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T09:08:00+00:00",
+  "read_at": "2026-11-29T09:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -223,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T04:07:00-05:00",
+   "at": "2026-11-29T04:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T04:08:00-05:00",
+  "at": "2026-11-29T04:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -256,10 +256,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-4476 T-5914 review fixes",
+   "model": "opus",
+   "since": "2026-11-29T09:09:50.144Z",
    "next": []
   },
   {
@@ -316,11 +316,11 @@
     "task": "T-4187"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Projects get one file, one ID and guarded outside code",
     "m": "opus",
-    "at": "2026-11-29T09:01:19.350Z",
+    "at": "2026-11-29T09:09:50.144Z",
     "o": "c",
     "task": "T-4476"
    }
@@ -490,12 +490,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T09:08:36Z",
+  "at": "2026-11-29T09:11:44Z",
   "s": {
    "T-1100": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795942836290
+    1795942844587
    ],
    "T-4187": [
     "merged",
@@ -522,7 +522,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T09:08:36Z",
+  "at": "2026-11-29T09:11:44Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -534,13 +534,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 8,
+    "checking": 11,
     "inline": null,
     "conflicted": null,
-    "failed": 601,
-    "held": 601,
+    "failed": 604,
+    "held": 604,
     "retry": null,
-    "parked": 1008
+    "parked": 1011
    },
    "cur": [
     [
@@ -549,7 +549,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     8
+     11
     ]
    ],
    "ld": [
@@ -559,8 +559,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T09:08:13Z",
-    "ld": 10.21,
+    "at": "2026-11-29T09:11:46Z",
+    "ld": 8.06,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -574,16 +574,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T09:06:42Z",
-    "ld": 43.71,
+    "at": "2026-11-29T09:08:12Z",
+    "ld": 40.55,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     314.8,
+     313.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3"
     ]
    }
@@ -615,15 +616,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T09:08:36+00:00"
+   "at": "2026-11-29T09:11:44+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T09:08:36+00:00"
+   "at": "2026-11-29T09:11:44+00:00"
   }
  },
  "fw": {
-  "at": 1795943223,
+  "at": 1795943469,
   "s": [
    [
     "main",
@@ -834,13 +835,13 @@
    [
     "main",
     "T-4476/Pernille",
-    "review",
-    1795942865,
+    "building",
+    1795943375,
     [
      [
       "T-5914",
-      2,
-      1795942865,
+      1,
+      1795943375,
       1,
       0
      ]
@@ -860,7 +861,7 @@
   ],
   "mh": [
    1,
-   1795942865,
+   1795943375,
    0
   ],
   "pr": 1,
@@ -1017,7 +1018,7 @@
   "x": [
    "held",
    "T-4191",
-   4576,
+   4580,
    8
   ]
  },
@@ -1063,10 +1064,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "4:08 AM",
+  "at": "4:11 AM",
   "why": "",
-  "at_iso": "2026-11-29T09:08:00+00:00",
+  "at_iso": "2026-11-29T09:11:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:08 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:11 AM ET</p></section>"
  }
 }

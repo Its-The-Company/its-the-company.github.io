@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T07:36:40.372471+00:00",
+ "at": "2026-11-29T07:39:41.156158+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -62,15 +62,7 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "started": "2026-11-29T06:26:39.560Z",
-   "seconds": 4200,
-   "finished": null
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-6105 inbox delay cause",
-   "model": "opus",
-   "started": "2026-11-29T06:30:26.648Z",
-   "seconds": 3973,
+   "seconds": 4381,
    "finished": null
   },
   {
@@ -78,12 +70,20 @@
    "task": "[build] T-4187 bridge fixes batch",
    "model": "opus",
    "started": "2026-11-29T07:30:37.733Z",
-   "seconds": 362,
+   "seconds": 543,
    "finished": null
   }
  ],
- "who": "Idris x2, Odalys",
+ "who": "Idris x2",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-6105 inbox delay cause",
+   "model": "opus",
+   "started": "2026-11-29T06:30:26.648Z",
+   "seconds": null,
+   "finished": "2026-11-29T07:37:23.639000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4478",
@@ -107,14 +107,6 @@
    "started": "2026-11-29T06:31:18.428Z",
    "seconds": null,
    "finished": "2026-11-29T07:02:07.047000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4187 run and stop fix",
-   "model": "opus",
-   "started": "2026-11-29T06:26:48.417Z",
-   "seconds": null,
-   "finished": "2026-11-29T06:59:02.751000+00:00"
   }
  ],
  "queue": {
@@ -169,7 +161,7 @@
   "week_pct": 1.25,
   "usage_pct": 10.4,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T07:36:00+00:00",
+  "read_at": "2026-11-29T07:39:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -181,6 +173,7 @@
     "e": "high",
     "at": "2026-11-29T02:06:17-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -224,14 +217,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T02:35:00-05:00",
+   "at": "2026-11-29T02:37:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T02:36:00-05:00",
+  "at": "2026-11-29T02:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -253,14 +246,6 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "since": "2026-11-29T06:26:39.560Z",
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-6105 inbox delay cause",
-   "model": "opus",
-   "since": "2026-11-29T06:30:26.648Z",
    "next": []
   },
   {
@@ -294,6 +279,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P3, host-only, from...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -306,15 +299,6 @@
     "at": "2026-11-29T06:26:39.560Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Fix why Evan's messages waited over an hour",
-    "m": "opus",
-    "at": "2026-11-29T06:30:26.648Z",
-    "o": "c",
-    "task": "T-6105"
    },
    {
     "w": "Idris",
@@ -479,12 +463,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T07:36:25Z",
+  "at": "2026-11-29T07:39:41Z",
   "s": {
    "T-6054": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795937365631
+    1795937321156
    ],
    "T-4187": [
     "merged",
@@ -506,7 +490,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T07:36:25Z",
+  "at": "2026-11-29T07:39:41Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -518,13 +502,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 7,
+    "checking": 11,
     "inline": null,
     "conflicted": null,
-    "failed": 509,
-    "held": 509,
+    "failed": 512,
+    "held": 512,
     "retry": null,
-    "parked": 916
+    "parked": 919
    },
    "cur": [
     [
@@ -533,7 +517,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     7
+     11
     ]
    ],
    "ld": [
@@ -543,8 +527,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T07:36:26Z",
-    "ld": 3.13,
+    "at": "2026-11-29T07:39:42Z",
+    "ld": 3.19,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -602,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T07:36:40+00:00"
+   "at": "2026-11-29T07:39:41+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T07:36:34+00:00"
+   "at": "2026-11-29T07:39:41+00:00"
   }
  },
  "fw": {
-  "at": 1795937774,
+  "at": 1795937897,
   "s": [
    [
     "main",
@@ -834,6 +818,13 @@
       0
      ],
      [
+      "T-5526",
+      1,
+      1795937581,
+      1,
+      0
+     ],
+     [
       "T-2943",
       1,
       1795937581,
@@ -994,7 +985,7 @@
   "x": [
    "held",
    "T-4191",
-   4486,
+   4488,
    8
   ]
  },
@@ -1045,13 +1036,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 2,
-  "total": 5,
-  "at": "2:36 AM",
+  "total": 4,
+  "at": "2:39 AM",
   "why": "",
-  "at_iso": "2026-11-29T07:36:00+00:00",
+  "at_iso": "2026-11-29T07:39:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:36 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:39 AM ET</p></section>"
  }
 }

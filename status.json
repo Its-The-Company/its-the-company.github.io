@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T19:02:10.678114+00:00",
+ "at": "2026-11-29T19:05:17.783351+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -88,16 +88,24 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[review] T-6220 second read",
+   "model": "opus",
+   "started": "2026-11-29T19:04:47.075Z",
+   "seconds": 30,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
+ "recent": [
+  {
    "name": "idris",
    "task": "[build] T-6220 fix review findings",
    "model": "opus",
    "started": "2026-11-29T18:56:12.687Z",
-   "seconds": 357,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T19:04:35.069000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6220 Projects and Gallery",
@@ -121,20 +129,12 @@
    "started": "2026-11-29T18:19:45.480Z",
    "seconds": null,
    "finished": "2026-11-29T18:48:53.802000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4187 second read",
-   "model": "opus",
-   "started": "2026-11-29T18:27:08.756Z",
-   "seconds": null,
-   "finished": "2026-11-29T18:28:28.466000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 263,
+  "runnable_count": 261,
   "blocked_count": 1
  },
  "meter": {
@@ -183,7 +183,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T19:02:00+00:00",
+  "read_at": "2026-11-29T19:05:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -204,7 +204,7 @@
   }
  ],
  "disk": {
-  "free_gb": 31,
+  "free_gb": 33,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -213,14 +213,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T13:58:00-05:00",
+   "at": "2026-11-29T14:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T14:02:00-05:00",
+  "at": "2026-11-29T14:05:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -237,17 +237,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-6220 fix review findings",
+   "task": "[review] T-6220 second read",
    "model": "opus",
-   "since": "2026-11-29T18:56:12.687Z",
+   "since": "2026-11-29T19:04:47.075Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Idris, P2, from T-1282 F1 (not before TestFlight):...",
    "model": null,
    "since": null,
    "next": []
@@ -288,11 +288,11 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "Move Projects and the Gallery onto the theme",
     "m": "opus",
-    "at": "2026-11-29T18:56:12.687Z",
+    "at": "2026-11-29T19:04:47.075Z",
     "o": "c",
     "task": "T-6220"
    }
@@ -373,29 +373,37 @@
   "done": [
    {
     "w": "Idris",
-    "t": "The app now has one theme layer holding every colour, text size, spacing and corner from the...",
-    "at": "2026-11-29T13:36:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Guard refusals per day stayed within its limit of 16.49 refusals for a full day, so the...",
-    "at": "2026-11-29T13:14:00-05:00"
+    "t": "Tapping a widget on the Home Screen now opens the file that widget really runs, found by its...",
+    "at": "2026-11-29T14:02:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "Deleting a project that has gone missing no longer wipes the saved keys of a different folder...",
-    "at": "2026-11-29T12:58:00-05:00"
+    "t": "The warning that a widget file makes more than one widget no longer misfires on a one-line else...",
+    "at": "2026-11-29T14:02:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "The app now has one theme layer holding every colour, text size, spacing and corner from the...",
+    "at": "2026-11-29T13:36:00-05:00"
    }
   ],
   "count": {
-   "next": 263,
+   "next": 261,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 5,
+   "n": 7,
    "rows": [
+    [
+     "T-5913",
+     "Send widgets by their output key"
+    ],
+    [
+     "T-6228",
+     "Fix two gaps in the..."
+    ],
     [
      "T-6219",
      "Build one theme layer every..."
@@ -411,10 +419,6 @@
     [
      "T-6225",
      "Add the Swift reference..."
-    ],
-    [
-     "T-6218",
-     "Write the Swiss token sheet..."
     ]
    ]
   }
@@ -458,19 +462,10 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T19:02:04Z",
-  "s": {
-   "T-4476": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ]
-  },
-  "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code"
-  },
+  "at": "2026-11-29T19:04:57Z",
+  "s": {},
   "wk": {
-   "T-4476": "Idris",
+   "T-6228": "Idris",
    "T-6219": "Idris",
    "T-6175": "Idris",
    "T-5915": "Idris",
@@ -479,7 +474,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T19:02:04Z",
+  "at": "2026-11-29T19:04:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -494,10 +489,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1194,
-    "held": 1194,
+    "failed": 1197,
+    "held": 1197,
     "retry": null,
-    "parked": 987
+    "parked": 990
    },
    "cur": [],
    "ld": [
@@ -507,12 +502,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T19:01:41Z",
-    "ld": 1.61,
+    "at": "2026-11-29T19:04:58Z",
+    "ld": 1.5,
     "c": 8,
     "sb": 0,
     "dk": [
-     33.6,
+     33.5,
      228.3
     ],
     "ss": [
@@ -522,12 +517,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T18:51:17Z",
+    "at": "2026-11-29T19:02:30Z",
     "ld": 0.44,
     "c": 12,
     "sb": 0,
     "dk": [
-     355.5,
+     355.3,
      926.4
     ],
     "sn": []
@@ -560,15 +555,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T19:02:10+00:00"
+   "at": "2026-11-29T19:05:17+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T19:02:04+00:00"
+   "at": "2026-11-29T19:05:17+00:00"
   }
  },
  "fw": {
-  "at": 1795978919,
+  "at": 1795979044,
   "s": [
    [
     "main",
@@ -582,28 +577,14 @@
    [
     "main",
     "T-4476",
-    "merging",
-    1795978180,
+    "held",
+    1795978976,
     [
      [
-      "T-5913",
-      4,
-      1795978180,
-      1,
-      0
-     ],
-     [
       "T-6228",
-      4,
-      1795978180,
-      1,
-      0
-     ],
-     [
-      "T-5916",
-      4,
-      1795978180,
-      1,
+      5,
+      1795978951,
+      0,
       0
      ],
      [
@@ -640,10 +621,24 @@
       1795961666,
       0,
       0
+     ],
+     [
+      "T-5914",
+      5,
+      1795946385,
+      0,
+      0
+     ],
+     [
+      "T-5912",
+      5,
+      1795932637,
+      0,
+      0
      ]
     ],
-    2,
-    1
+    0,
+    0
    ],
    [
     "main",
@@ -863,7 +858,7 @@
   ],
   "mh": [
    1,
-   1795978211,
+   1795978976,
    0
   ],
   "pr": 1,
@@ -954,8 +949,8 @@
    ]
   ],
   "t": [
-   "T-4476",
-   1795978180,
+   "",
+   0,
    [],
    null
   ],
@@ -1104,12 +1099,17 @@
     "T-4187",
     1795978179,
     1259
+   ],
+   [
+    "T-4476",
+    1795978952,
+    32
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   5171,
+   5173,
    9
   ]
  },
@@ -1138,6 +1138,7 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1145,10 +1146,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "2:02 PM",
+  "at": "2:05 PM",
   "why": "",
-  "at_iso": "2026-11-29T19:02:00+00:00",
+  "at_iso": "2026-11-29T19:05:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:02 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:05 PM ET</p></section>"
  }
 }

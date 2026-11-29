@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T15:55:50.361421+00:00",
+ "at": "2026-11-29T15:58:51.126957+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 prompts and stop",
    "model": "opus",
    "started": "2026-11-29T15:54:32.109Z",
-   "seconds": 78,
+   "seconds": 259,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4476 review fixes Swift",
    "model": "opus",
    "started": "2026-11-29T15:54:44.160Z",
-   "seconds": 66,
+   "seconds": 246,
    "finished": null
   },
   {
@@ -108,7 +108,7 @@
    "task": "[build] T-4476 runtime half M1",
    "model": "opus",
    "started": "2026-11-29T15:54:51.259Z",
-   "seconds": 59,
+   "seconds": 239,
    "finished": null
   },
   {
@@ -116,7 +116,7 @@
    "task": "[tools] T-6178 why readings fail",
    "model": "opus",
    "started": "2026-11-29T15:55:14.608Z",
-   "seconds": 35,
+   "seconds": 216,
    "finished": null
   }
  ],
@@ -139,19 +139,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-11-29T14:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T10:18:07.956617-05:00",
+   "read_at": "2026-11-29T10:58:34.900779-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 12.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T10:18:07.956617-05:00",
+   "read_at": "2026-11-29T10:58:34.900779-05:00",
    "source": "live",
    "left": 88.0,
    "left_words": "of your weekly allowance left"
@@ -163,7 +163,7 @@
    "read_at": "2026-11-29T10:03:53.531467-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T10:18:07.956617-05:00"
+  "read_at": "2026-11-29T10:58:34.900779-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -183,7 +183,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T15:55:00+00:00",
+  "read_at": "2026-11-29T15:58:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -204,7 +204,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -213,14 +213,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T10:55:00-05:00",
+   "at": "2026-11-29T10:58:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T10:55:00-05:00",
+  "at": "2026-11-29T10:58:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -464,32 +464,30 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T15:55:43Z",
+  "at": "2026-11-29T15:58:51Z",
   "s": {
-   "T-4476": [
-    "merged",
-    "on main 9:14 AM ET",
-    1795961666000,
-    "Pernille"
-   ],
    "T-4187": [
-    "merged",
-    "on main 2:28 AM ET",
-    1795937286000,
-    "Idris"
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4476": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
+   "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
-   "T-4476": "Idris",
-   "T-4187": "Idris"
+   "T-4187": "Idris",
+   "T-4476": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T15:55:43Z",
+  "at": "2026-11-29T15:58:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -504,10 +502,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1008,
-    "held": 1008,
+    "failed": 1011,
+    "held": 1011,
     "retry": null,
-    "parked": 801
+    "parked": 804
    },
    "cur": [],
    "ld": [
@@ -517,10 +515,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T15:55:43Z",
-    "ld": 0.62,
+    "at": "2026-11-29T15:58:21Z",
+    "ld": 10.99,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
      22.5,
      228.3
@@ -529,11 +527,13 @@
      75.6,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-11-29T15:37:55Z",
-    "ld": 0.18,
+    "at": "2026-11-29T15:56:14Z",
+    "ld": 0.22,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -570,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T15:55:50+00:00"
+   "at": "2026-11-29T15:58:51+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T15:55:43+00:00"
+   "at": "2026-11-29T15:58:44+00:00"
   }
  },
  "fw": {
-  "at": 1795967636,
+  "at": 1795967884,
   "s": [
    [
     "main",
@@ -847,12 +847,21 @@
      ]
     ],
     0,
+    1
+   ],
+   [
+    "main",
+    "T-4476/Pernille",
+    "building",
+    1795967642,
+    [],
+    0,
     0
    ]
   ],
   "mh": [
    1,
-   1795967620,
+   1795967642,
    0
   ],
   "pr": 1,
@@ -1063,7 +1072,7 @@
   "x": [
    "held",
    "T-4191",
-   4983,
+   4987,
    7
   ]
  },
@@ -1097,10 +1106,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "10:55 AM",
+  "at": "10:58 AM",
   "why": "",
-  "at_iso": "2026-11-29T15:55:00+00:00",
+  "at_iso": "2026-11-29T15:58:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:55 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:58 AM ET</p></section>"
  }
 }

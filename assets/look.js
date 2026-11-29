@@ -470,9 +470,10 @@ if(r.a){m.appendChild(document.createTextNode(' '));a=mk(m,'span','lk-tag'+(r.sr
 if(!o.length)mk(box,'p','meta lk-opz','None running now.');n.textContent=o.length;sec.hidden=false}
 S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 
-// T-5837: Home's sessions block, redrawn from the live status's "fw" (tools/site/home_sessions.py body_html's rules)
+// T-5837: Home's sessions block, redrawn from the live status's "fw" (tools/site/home_sessions.py body_html's rules);
+// T-6073: on Home the block is the flowchart (home_flow.FLOW_JS redraws it), so this keeps only the hold figure and Team's count
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,box=document.getElementById('ss-body'),sec=document.getElementById('lk-ss');
-if(!S||!S.onStatus||!box||!sec)return;var NM={},LN={};try{NM=JSON.parse(sec.getAttribute('data-nm')||'{}')}catch(e){}
+if(!S||!S.onStatus)return;var NM={},LN={},own=!!(box&&sec&&sec.hasAttribute('data-nm'));try{NM=JSON.parse(sec.getAttribute('data-nm')||'{}')}catch(e){}
 var ST=['Up next','Building','In review','Waiting to merge','Merging','Merged'],SW={building:'Building',review:'In review',waiting:'Waiting to merge',merging:'Merging',held:'Held'},
 AC=[['main','Main account']].concat(['a','b'].map(function(l){return [l,(NM.a||{})[l]||'Account '+l.toUpperCase()]})),HW={wait:'{n} has waited {m} for the merge turn',turn:'{n} has held the merge turn for {m}',held:'{n} has been held for {m}'};
 function e(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#x27;')}
@@ -519,5 +520,129 @@ function hfig(){var x=document.getElementById('ss-holdfig');return x}
 function wk(st,isPub){var e=document.getElementById('lk-working'),o={},l;if(!e||!st||!st.tasks)return;
 try{l=S.lane?S.lane.main(st,isPub).concat(S.lane.rows(st)):(st.tasks.run||[])}catch(x){l=st.tasks.run||[]}
 l.forEach(function(r){if(r&&r.w&&!r.d)o[String(r.w).toLowerCase()]=1});e.textContent=Object.keys(o).length+' working'}
-function draw(st,isPub){wk(st,isPub);if(st&&st.stg&&st.stg.nm)LN=st.stg.nm;var fw=st&&st.fw;if(!fw||!fw.at||(S.lastFw&&S.lastFw>fw.at))return;S.lastFw=fw.at;box.innerHTML=body(fw);var f=hfig();if(f)f.textContent=fw.x?sp(fw.x[2]):'none'}
+function draw(st,isPub){wk(st,isPub);if(st&&st.stg&&st.stg.nm)LN=st.stg.nm;var fw=st&&st.fw;if(!fw||!fw.at||(S.lastFw&&S.lastFw>fw.at))return;S.lastFw=fw.at;if(own)box.innerHTML=body(fw);var f=hfig();if(f)f.textContent=fw.x?sp(fw.x[2]):'none'}
 S.ssBody=body;S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
+
+// T-6073: Home's task flowchart (option B3), redrawn from the live status's "fw" (tools/site/home_flow.py _Flow's rules)
+document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,sec=document.getElementById('lk-ss'),box=document.getElementById('ss-body');
+if(!S||!S.onStatus||!sec||!box||!sec.hasAttribute('data-hf'))return;var P={},LN={},last=0;try{P=JSON.parse(sec.getAttribute('data-hf')||'{}')}catch(x){return}
+var STG=[['next','Up Next'],['build','Building'],['review','In Review'],['turn','Merge Turn'],['checks','Checks'],['merging','Merging'],['merged','Merged'],['held','Held'],['wait','Waiting']],
+WD={},FROM=['next','build','review','turn','merging','merged'],STATE={building:'build',review:'review',waiting:'turn',merging:'merging',held:'held'},
+HOLDS=['build','review','turn','checks','merging'],WORKING=['build','review','turn','merging'],ACC=['main','a','b'],
+RANK={merging:0,turn:1,checks:1,review:2,build:3,held:4,next:5},
+SMALL={},KEEP={https:'HTTPS',http:'HTTP',url:'URL',urls:'URLs',ui:'UI',id:'ID',ids:'IDs',api:'API',json:'JSON',csv:'CSV',svg:'SVG',png:'PNG',pdf:'PDF',ios:'iOS'},
+STAR='<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M12 2.5l2.8 6.3 6.9.6-5.2 4.6 1.6 6.8L12 17.2l-6.1 3.6 1.6-6.8-5.2-4.6 6.9-.6z"/></svg>',ARROW='<div class="flow" aria-hidden="true"><svg viewBox="0 0 16 22" width="16" height="22"><path d="M8 1v18M2 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
+STG.forEach(function(x){WD[x[0]]=x[1]});'a an the and but or nor for so yet as at by in of off on per to up via vs with from into than if is'.split(' ').forEach(function(w){SMALL[w]=1});
+function has(a,x){return a.indexOf(x)>=0}
+function e(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#x27;')}
+function one(p,first){var core=p.replace(/^[^\w]+|[^\w']+$/g,'');if(!core)return p;var low=core.toLowerCase(),nw;
+if(KEEP[low])nw=KEEP[low];else if(/[\d.\/_`]/.test(core)||/[A-Z]/.test(core.slice(1)))nw=core;else if(!first&&SMALL[low])nw=low;else nw=core[0].toUpperCase()+core.slice(1);
+return p.replace(core,function(){return nw})}
+function ti(s){var w=String(s||'').split(' '),o=[];w.forEach(function(x,k){var f=k==0||k==w.length-1||(o.length>0&&/[:?!]$/.test(o[o.length-1]));
+o.push(x.split('-').map(function(p,j){return one(p,f||j>0)}).join('-'))});return o.join(' ')}
+function clk(s){return new Date(s*1e3).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(/[  ]/g,' ')+' ET'}
+function body(fw){var now=fw.at||P.at||0,N=P.n||{},F=P.f||{},W=P.w||{},A=P.a||{},LIM=P.lim||{},CATS=P.c||[],CAT={},K=P.k,JOB={},stars={},lcat={},
+sess=[],seen={},CK={},SESS={},Q={},IN={},LOOSE={},LK=[];
+(P.s||[]).forEach(function(t){stars[t]=1});CATS.forEach(function(c){CAT[c[0]]=c});
+((K||{}).jobs||[]).forEach(function(j){if(!(j[0] in JOB))JOB[j[0]]=j});
+(P.l||[]).forEach(function(x){lcat[x[0]]=x[4]});
+(fw.s||[]).forEach(function(r){var acct=r[0],key=r[1],st=r[2];if(seen[acct+' '+key]||!STATE[st])return;seen[acct+' '+key]=1;
+var i=key.indexOf('/'),fid=i<0?key:key.slice(0,i),wk=i<0?'':key.slice(i+1),f=F[fid];
+sess.push({acct:acct,fid:fid,worker:wk,st:STATE[st],since:r[3]||0,steps:r[4]||[],tests:r[6]||0,cat:f?f[3]:(lcat[fid]||'')})});
+sess.forEach(function(s){if(s.tests)CK[s.fid]=1;s.steps.forEach(function(t){if(t[4])CK[t[0]]=1});(SESS[s.fid]=SESS[s.fid]||[]).push(s)});
+(fw.q||[]).forEach(function(q,k){if(!(q[0] in Q))Q[q[0]]={n:k+1,steps:q[1],waits:q[3]}});
+(P.l||[]).forEach(function(x){if(x[5]&&F[x[5]])(IN[x[5]]=IN[x[5]]||[]).push(x);else if(!F[x[0]]){var k=x[3]+'|'+x[4];if(!LOOSE[k]){LOOSE[k]=[];LK.push([x[3],x[4],k])}LOOSE[k].push(x)}});
+function dur(t,at){if(!t)return '';var m=Math.max(0,Math.floor(((at||now)-t)/60));if(m<1)return 'under 1 min';if(m<60)return m+' min';
+if(m<1440)return Math.floor(m/60)+' h'+(m%60?' '+(m%60)+' min':'');var h=Math.floor(m%1440/60);return Math.floor(m/1440)+' d'+(h?' '+h+' h':'')}
+function name(t){return N[t]||(LN[t]?ti(LN[t]):'')||'Name Not Recorded'}
+function star(t){var on=!!stars[t];return '<span class="star'+(on?' on':'')+'" role="img" aria-label="'+(on?'Starred':'Not starred')+'">'+STAR+'</span>'}
+function pill(s,x){return '<span class="p '+s+(has(HOLDS,s)?' hw':'')+'">'+e(WD[s])+(x?' '+e(x):'')+'</span>'}
+function where(j){if(j[1]=='macbook')return 'MacBook Slot '+j[2];return j[1]=='mini'?'Mac mini':'Waiting for a Machine'}
+function chk(t,s){return CK[t]&&s!='merged'?'checks':s}
+function counts(ss){var by={};ss.forEach(function(s){by[s]=(by[s]||0)+1});return STG.filter(function(x){return by[x[0]]}).map(function(x){return '<span class="p c '+x[0]+'" title="'+e(x[1])+'">'+by[x[0]]+'</span>'}).join('')}
+function wrow(t){var w=W[t],a=w?'<span class="tm">'+pill('wait')+'<span class="w">After '+e(w)+'</span></span>':'';
+return '<li class="t" data-s="wait"><b class="id">'+e(t)+'</b><span class="tn">'+e(name(t))+star(t)+'</span>'+a+'</li>'}
+function trow(t,s,since,up){var j=JOB[t],x;if(CK[t]&&s!='merged'){s='checks';since=j?j[3]:null}
+if(s=='next'&&up)x='#'+up;else if(since&&s!='merged')x=dur(since);else if(since&&s=='merged')x=clk(since);else x='';
+return '<li class="t" data-s="'+s+'"><b class="id">'+e(t)+'</b><span class="tn">'+e(name(t))+star(t)+'</span><span class="tm">'+pill(s,x)+(j&&s=='checks'?'<span class="w">'+e(where(j))+'</span>':'')+'</span></li>'}
+function more(c,w,inner){return '<li class="mr"><details><summary>'+c+w+'</summary><ul>'+inner+'</ul></details></li>'}
+function ftasks(fid){var rows=[],sn={},waiting=[],merged=[];(SESS[fid]||[]).forEach(function(s){s.steps.forEach(function(t){if(!sn[t[0]]&&t[1]!=5){sn[t[0]]=1;rows.push([t[0],FROM[t[1]],t[2],null])}})});
+rows.forEach(function(r){if(r[1]=='next'&&W[r[0]])waiting.push(r[0])});rows=rows.filter(function(r){return !has(waiting,r[0])});
+((Q[fid]||{}).steps||[]).forEach(function(t){if(!sn[t]){sn[t]=1;if(W[t])waiting.push(t);else rows.push([t,'next',null,null])}});
+(IN[fid]||[]).forEach(function(x){if(sn[x[0]])return;sn[x[0]]=1;if(x[2]&&!W[x[0]])rows.push([x[0],'next',null,x[1]]);else waiting.push(x[0])});
+(SESS[fid]||[]).forEach(function(s){s.steps.forEach(function(t){if(t[1]==5&&!sn[t[0]]){sn[t[0]]=1;merged.push([t[0],'merged',t[2],null])}})});return [rows.concat(merged),waiting]}
+function fstate(fid){var ss=SESS[fid]||[],o=['merging','turn','review','build','held'];if(ss.length){var b=ss.slice().sort(function(a,c){return o.indexOf(a.st)-o.indexOf(c.st)})[0];return [b.st,b.since,ss.length]}
+if(Q[fid])return ['next',null,Q[fid].n];return [null,null,0]}
+function fhtml(fid){var f=F[fid],tw=ftasks(fid),fs=fstate(fid),st=fs[0],hd,bd;
+if(st=='next'){var q=Q[fid];hd=pill('next','#'+fs[2])+(q.waits?'<span class="w">After '+e((F[q.waits]||[q.waits])[0])+'</span>':'')}
+else if(st)hd=pill(st,dur(fs[1]))+(fs[2]>1?'<span class="w">'+fs[2]+' Sessions</span>':'');else hd='<span class="p idle">Idle</span>';
+if(CK[fid])hd+=pill('checks')+(JOB[fid]?'<span class="w">'+e(where(JOB[fid]))+'</span>':'');
+bd=tw[0].filter(function(t){return t[1]!='merged'}).map(function(t){return trow(t[0],t[1],t[2],t[3])}).join('');
+var done=tw[0].filter(function(t){return t[1]=='merged'});
+if(done.length)bd+=more('<span class="p c merged">'+done.length+' Merged</span>','',done.map(function(t){return trow(t[0],t[1],t[2])}).join(''));
+if(tw[1].length)bd+=more('<span class="p wait">'+tw[1].length+' Waiting</span>','',tw[1].map(wrow).join(''));
+if(!bd)bd='<li class="none">No Open Task</li>';
+return '<details class="ft"><summary><span class="sl"><b class="id">'+e(f[0])+'</b> '+e(f[1])+star(fid)+'</span><span class="sm">'+hd+'</span></summary><ul class="tl">'+bd+'</ul></details>'}
+function fstages(fid){var tw=ftasks(fid),st=fstate(fid)[0],o=tw[0].filter(function(t){return t[1]!='merged'}).map(function(t){return chk(t[0],t[1])});
+if(st=='held')o.push('held');else if(has(WORKING,st)&&!o.some(function(x){return has(HOLDS,x)}))o.push(chk(fid,st));
+tw[1].forEach(function(){o.push('wait')});return o}
+function working(fid){return (SESS[fid]||[]).some(function(s){return has(WORKING,s.st)})}
+function lrows(xs,singles){var rows=[],waiting=[];singles.forEach(function(s){rows.push(trow(s.fid,s.st,s.since))});
+xs.forEach(function(x){if(x[2]&&!W[x[0]])rows.push(trow(x[0],'next',null,x[1]));else waiting.push(x[0])});
+if(waiting.length)rows.push(more('<span class="p wait">'+waiting.length+' Waiting</span>','',waiting.map(wrow).join('')));return rows}
+function chtml(acct,key,own){var c=key===null?null:CAT[key],cn=c?c[1]:'No Category',fids=(c?c[3]:[]).filter(function(f){return F[f]}),shown;
+function mine(f,yes){return (SESS[f]||[]).some(function(s){return yes?s.acct==acct:s.acct!=acct})}
+if(own)shown=fids.filter(function(f){return (F[f][4]&&!mine(f,false))||mine(f,true)});else shown=fids.filter(function(f){return mine(f,true)});
+shown=shown.filter(function(f){return !working(f)});
+var singles=sess.filter(function(s){return s.acct==acct&&!F[s.fid]&&(s.cat||null)===key&&!has(WORKING,s.st)}),loose=own?(LOOSE[acct+'|'+(key||'')]||[]):[];
+if(acct=='main'&&own&&key===null){loose=[];LK.forEach(function(k){if(!k[1])loose=loose.concat(LOOSE[k[2]])})}
+shown.sort(function(a,b){return (RANK[fstate(a)[0]]==null?6:RANK[fstate(a)[0]])-(RANK[fstate(b)[0]]==null?6:RANK[fstate(b)[0]])||(+a.slice(2))-(+b.slice(2))});
+var st=[];shown.forEach(function(f){st=st.concat(fstages(f))});singles.forEach(function(s){st.push(chk(s.fid,s.st))});loose.forEach(function(x){st.push(x[2]&&!W[x[0]]?'next':'wait')});
+var bd=shown.map(fhtml).join(''),lr=lrows(loose,singles);if(lr.length)bd+='<ul class="tl loose">'+lr.join('')+'</ul>';if(!bd)bd='<p class="none">No Open Feature</p>';
+var tag=own||!c?'':'<span class="tag">'+e(A[c[2]]||c[2])+"'s</span>";
+return ['<details class="ct"><summary><span class="sl">'+e(cn)+tag+'</span><span class="sm">'+(counts(st)||'<span class="c idle">Idle</span>')+'</span></summary>'+bd+'</details>',st]}
+function batch(x){return x.steps.filter(function(t){return t[1]>=1&&t[1]<=4})}
+function whtml(s){var fid=s.fid,f=F[fid],who=s.worker?'<span class="tag">'+e(s.worker)+'</span>':'',
+hd=pill(s.st,dur(s.since))+(CK[fid]&&JOB[fid]?'<span class="w">'+e(where(JOB[fid]))+'</span>':'');
+if(!f)return '<li class="wk"><div class="wh"><span class="sl"><b class="id">'+e(fid)+'</b> '+e(name(fid))+star(fid)+who+'<small>One Task</small></span><span class="sm">'+hd+'</span></div></li>';
+var b=batch(s),rows=b.map(function(t){return trow(t[0],FROM[t[1]],t[2])}).join(''),tw=ftasks(fid),inb=b.map(function(t){return t[0]}),
+rest=tw[0].filter(function(t){return !has(inb,t[0])}),mo='';
+if(rest.length||tw[1].length){var cnt=counts(rest.map(function(t){return chk(t[0],t[1])}).concat(tw[1].map(function(){return 'wait'})));
+mo=more(cnt,'<span class="w">Not in This Batch</span>',rest.map(function(t){return trow(t[0],t[1],t[2],t[3])}).join('')+tw[1].map(wrow).join(''))}
+return '<li class="wk"><div class="wh"><span class="sl"><b class="id">'+e(f[0])+'</b> '+e(f[1])+star(fid)+who+'<small>'+b.length+' in This Batch</small></span><span class="sm">'+hd+'</span></div><ul class="tl">'+(rows||'<li class="none">No Task in Hand Yet</li>')+mo+'</ul></li>'}
+function workers(acct){var rk={merging:0,turn:1,review:2,build:3};return sess.filter(function(x){return x.acct==acct&&has(WORKING,x.st)}).sort(function(a,b){return rk[a.st]-rk[b.st]||(a.since||0)-(b.since||0)})}
+function dots(busy,lim){var n=Math.max(lim,busy),o='';for(var k=0;k<n;k++)o+='<i class="'+(k<busy?'on':'')+'"></i>';return '<span class="dots" role="img" aria-label="'+busy+' of '+lim+' workers busy">'+o+'</span>'}
+function ahtml(acct){var own=CATS.filter(function(c){return c[2]==acct}).map(function(c){return c[0]}),ws=workers(acct),lim=LIM[acct],isn=typeof lim=='number',
+free=isn?Math.max(0,lim-ws.length):0,wr=ws.map(whtml).join(''),st=[];for(var k=0;k<free;k++)wr+='<li class="wk free"><div class="wh"><span class="sl">Worker Free</span></div></li>';
+var parts=[(wr?'<ul class="wks">'+wr+'</ul>':'')+'<h4>Nobody Working</h4>'];
+ws.forEach(function(x){var b=batch(x),bs=b.map(function(t){return chk(t[0],FROM[t[1]])});st=st.concat(bs.length?bs:[chk(x.fid,x.st)]);
+if(F[x.fid]){var tw=ftasks(x.fid),inb=b.map(function(t){return t[0]});tw[0].forEach(function(t){if(t[1]!='merged'&&!has(inb,t[0]))st.push(chk(t[0],t[1]))});tw[1].forEach(function(){st.push('wait')})}});
+own.forEach(function(k){var h=chtml(acct,k,true);parts.push(h[0]);st=st.concat(h[1])});
+var order=CATS.map(function(c){return c[0]}),vis=[];sess.forEach(function(s){if(s.acct==acct&&CAT[s.cat]&&CAT[s.cat][2]!=acct&&!has(vis,s.cat))vis.push(s.cat)});
+vis.sort(function(a,b){return order.indexOf(a)-order.indexOf(b)}).forEach(function(k){var h=chtml(acct,k,false);parts.push(h[0]);st=st.concat(h[1])});
+if(acct=='main'&&(LK.some(function(k){return !k[1]})||sess.some(function(s){return !F[s.fid]&&!s.cat&&!has(WORKING,s.st)&&s.acct=='main'}))){var h=chtml(acct,null,true);parts.push(h[0]);st=st.concat(h[1])}
+var n=own.length,lead=isn?'<span class="wn">Workers '+ws.length+' of '+lim+'</span>'+dots(ws.length,lim):'<span class="wn">Workers '+ws.length+'</span>'+dots(ws.length,ws.length);
+return '<details class="ac" id="ac-'+acct+'"><summary><span class="sl"><b>'+e(A[acct]||acct)+'</b><small>'+n+' '+(n==1?'Category':'Categories')+'</small></span><span class="sm">'+lead+'<span class="cnt">'+counts(st)+'</span></span></summary><div class="cts">'+parts.join('')+'</div></details>'}
+function turn(){var t=fw.t,rows=[],sm;if(t==null)sm='<span class="p idle">Not Read</span>';else{var h=t[0],w=t[2]||[],lk=t[3];
+if(h){sm=pill('merging',dur(t[1]));if(h!='?')rows.push(trow(h,'merging',t[1]))}else if(lk){sm=pill('merging',dur(lk[1]));if(lk[0]!='?')rows.push(trow(lk[0],'merging',lk[1]))}else sm='<span class="p idle">Free</span>';
+w.forEach(function(x){if(x[0]!='?')rows.push(trow(x[0],'turn',x[1]))});if(w.length)sm+='<span class="p c turn" title="Waiting">'+w.length+'</span>'}
+return '<details class="st"><summary><span class="sl"><b>Merge Turn</b></span><span class="sm">'+sm+'</span></summary><ul class="tl">'+(rows.join('')||'<li class="none">Nobody Holds It or Waits</li>')+'</ul></details>'}
+function checks(){var c=K;if(!c)return '<details class="st"><summary><span class="sl"><b>Checks</b></span><span class="sm"><span class="p idle">Not Read</span></span></summary><p class="none">Machines Not Read for This Build</p></details>';
+var n=c.slots||0,by={},js=c.jobs||[],sl='',used=0;js.forEach(function(j){if(j[1]=='macbook'&&!(j[2] in by)){by[j[2]]=j;used++}});
+for(var k=0;k<n;k++)sl+=by[k]?'<div class="slot used"><b>Slot '+k+'</b><span class="id">'+e(by[k][0])+'</span><small>'+e(dur(by[k][3],c.at))+'</small></div>':'<div class="slot"><b>Slot '+k+'</b><small>Free</small></div>';
+var mini=js.filter(function(j){return j[1]=='mini'}),wt=js.filter(function(j){return j[1]=='waiting'}),
+mr=mini.length?mini.map(function(j){return trow(j[0],'checks')}).join(''):'<li class="none">Test Lock '+e(ti(c.lock||'Not Read'))+'</li>',
+sm='<span class="w">MacBook '+used+' of '+n+'</span><span class="w">Mac mini '+(mini.length?1:0)+' of 1</span>'+(wt.length?'<span class="p c checks" title="Waiting for a machine">'+wt.length+'</span>':'');
+return '<details class="st"><summary><span class="sl"><b>Checks</b></span><span class="sm">'+sm+'</span></summary><p class="asof">Machines Read '+e(clk(c.at))+'</p><h4>MacBook</h4><div class="slots">'+sl+'</div><h4>Mac mini</h4><ul class="tl">'+mr+'</ul>'
++(wt.length?'<h4>Waiting for a Machine</h4><ul class="tl">'+wt.map(function(j){return trow(j[0],'checks')}).join('')+'</ul>':'')+'</details>'}
+function merged(){var ms=(fw.m||[]).filter(function(m){return m[1]}),rows=ms.slice().reverse().map(function(m){return '<li class="t" data-s="merged"><b class="id">'+e(m[0])+'</b><span class="tn">'+e(name(m[0]))+star(m[0])+'</span><span class="tm"><span class="when">'+e(clk(m[1]))+'</span></span></li>'}).join('');
+return '<details class="st"><summary><span class="sl"><b>Merged Today</b></span><span class="sm"><span class="p c merged" title="Merged">'+ms.length+'</span></span></summary><ul class="tl">'+(rows||'<li class="none">None Yet</li>')+'</ul></details>'}
+var key=STG.map(function(x){return pill(x[0])}).join('')+'<span class="w key-h"><i class="dot"></i> Uses a Worker</span>';
+return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+ARROW+turn()+checks()+merged()}
+// keep what the reader opened: each open dropdown by its account and its own title line, put back after the redraw
+function dk(d){var k=[],x=d;while(x&&x!==box){if(x.matches('details,li.wk')){var s=x.querySelector(':scope>summary .sl,:scope>.wh .sl'),f=x.querySelector(':scope>summary>span:last-child');
+k.push((x.id||x.className)+':'+(s?s.textContent:(f?f.textContent:'')))}x=x.parentElement}return k.join('|')}
+function draw(st){if(st&&st.stg&&st.stg.nm)LN=st.stg.nm;var fw=st&&st.fw;if(!fw||!fw.at||fw.at<last)return;last=fw.at;
+var keep={};box.querySelectorAll('details[open]').forEach(function(d){keep[dk(d)]=1});
+box.innerHTML=body(fw);box.querySelectorAll('details').forEach(function(d){if(keep[dk(d)])d.open=true})}
+S.hfBody=body;S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});

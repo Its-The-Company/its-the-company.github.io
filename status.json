@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T19:36:08.827237+00:00",
+ "at": "2026-11-29T19:43:21.939882+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,15 +92,7 @@
    "task": "[build] T-4476 wire bound sources",
    "model": "",
    "started": "2026-11-29T19:15:48.508Z",
-   "seconds": 1220,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6220 fix app tests",
-   "model": "",
-   "started": "2026-11-29T19:15:25.145Z",
-   "seconds": 1243,
+   "seconds": 1653,
    "finished": null
   },
   {
@@ -108,12 +100,28 @@
    "task": "[build] T-4476 review findings fix",
    "model": "",
    "started": "2026-11-29T19:31:25.913Z",
-   "seconds": 282,
+   "seconds": 716,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille",
+ "who": "Idris, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-6220",
+   "model": "",
+   "started": "2026-11-29T19:39:14.506Z",
+   "seconds": null,
+   "finished": "2026-11-29T19:39:56.065000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-6220 fix app tests",
+   "model": "",
+   "started": "2026-11-29T19:15:25.145Z",
+   "seconds": null,
+   "finished": "2026-11-29T19:38:56.719000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-4476",
@@ -183,7 +191,7 @@
   "week_pct": 30.91,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T19:36:00+00:00",
+  "read_at": "2026-11-29T19:43:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -204,7 +212,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 32,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -213,14 +221,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T14:36:00-05:00",
+   "at": "2026-11-29T14:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T14:36:00-05:00",
+  "at": "2026-11-29T14:43:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -239,9 +247,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-6220 fix app tests",
+   "task": "[build] T-4476 wire bound sources",
    "model": null,
-   "since": "2026-11-29T19:15:25.145Z",
+   "since": "2026-11-29T19:15:48.508Z",
    "next": []
   },
   {
@@ -287,14 +295,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Move Projects and the Gallery onto the theme",
-    "at": "2026-11-29T19:15:25.145Z",
-    "o": "c",
-    "task": "T-6220"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -452,9 +452,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T19:35:54Z",
+  "at": "2026-11-29T19:43:07Z",
   "s": {
-   "T-6220": [
+   "T-5916": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -467,16 +467,16 @@
    ]
   },
   "nm": {
-   "T-6220": "Move Projects and the Gallery onto the theme",
+   "T-5916": "Bind widget values to data functions, with reference checks",
    "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
-   "T-6220": "Idris",
+   "T-5916": "Idris",
    "T-4476": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T19:35:54Z",
+  "at": "2026-11-29T19:43:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -491,10 +491,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1228,
-    "held": 1228,
+    "failed": 1235,
+    "held": 1235,
     "retry": null,
-    "parked": 1021
+    "parked": 1028
    },
    "cur": [],
    "ld": [
@@ -504,12 +504,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T19:35:34Z",
-    "ld": 5.22,
+    "at": "2026-11-29T19:43:09Z",
+    "ld": 3.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.9,
+     32.2,
      228.3
     ],
     "ss": [
@@ -519,16 +519,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T19:32:37Z",
-    "ld": 0.98,
+    "at": "2026-11-29T19:40:44Z",
+    "ld": 0.89,
     "c": 12,
     "sb": 1,
     "dk": [
-     353.1,
+     352.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -559,15 +559,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T19:36:08+00:00"
+   "at": "2026-11-29T19:43:21+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T19:35:54+00:00"
+   "at": "2026-11-29T19:43:07+00:00"
   }
  },
  "fw": {
-  "at": 1795980927,
+  "at": 1795981293,
   "s": [
    [
     "main",
@@ -962,8 +962,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-6220",
+   1795981212,
    [],
    null
   ],
@@ -1122,8 +1122,8 @@
   "x": [
    "held",
    "T-4191",
-   5205,
-   8
+   5211,
+   9
   ]
  },
  "operators": [
@@ -1153,13 +1153,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 0,
-  "total": 3,
-  "at": "2:36 PM",
+  "total": 2,
+  "at": "2:43 PM",
   "why": "",
-  "at_iso": "2026-11-29T19:36:00+00:00",
+  "at_iso": "2026-11-29T19:43:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:43 PM ET</p></section>"
  }
 }

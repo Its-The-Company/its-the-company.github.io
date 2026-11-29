@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T23:42:56.210413+00:00",
+ "at": "2026-11-29T23:45:58.387253+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 7125,
+   "seconds": 7307,
    "finished": null
   },
   {
@@ -100,20 +100,36 @@
    "task": "[build] T-4190 Pro themes and flags",
    "model": "",
    "started": "2026-11-29T22:50:54.401Z",
-   "seconds": 3121,
+   "seconds": 3303,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[build] T-4477 new-project sheet fixes",
+   "model": "",
+   "started": "2026-11-29T23:44:31.865Z",
+   "seconds": 86,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-4202 strip OpenSSL",
+   "model": "",
+   "started": "2026-11-29T23:45:15.246Z",
+   "seconds": 43,
+   "finished": null
+  }
+ ],
+ "who": "Idris x3, Pernille",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-4477",
    "model": "",
    "started": "2026-11-29T23:32:09.267Z",
-   "seconds": 646,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T23:44:00.513000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4476",
@@ -137,14 +153,6 @@
    "started": "2026-11-29T22:02:04.278Z",
    "seconds": null,
    "finished": "2026-11-29T23:31:49.472000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6222",
-   "model": "",
-   "started": "2026-11-29T23:24:51.799Z",
-   "seconds": null,
-   "finished": "2026-11-29T23:25:55.506000+00:00"
   }
  ],
  "queue": {
@@ -199,7 +207,7 @@
   "week_pct": 4.42,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T23:42:00+00:00",
+  "read_at": "2026-11-29T23:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,14 +262,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T18:40:00-05:00",
+   "at": "2026-11-29T18:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T18:42:00-05:00",
+  "at": "2026-11-29T18:45:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -288,9 +296,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-4477",
+   "task": "[build] T-4202 strip OpenSSL",
    "model": null,
-   "since": "2026-11-29T23:32:09.267Z",
+   "since": "2026-11-29T23:45:15.246Z",
    "next": []
   },
   {
@@ -345,12 +353,20 @@
     "task": "T-4190"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "People build a widget from blocks without code",
-    "at": "2026-11-29T23:32:09.267Z",
+    "at": "2026-11-29T23:44:31.865Z",
     "o": "c",
     "task": "T-4477"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Strip OpenSSL from the app with system https",
+    "at": "2026-11-29T23:45:15.246Z",
+    "o": "c",
+    "task": "T-4202"
    }
   ],
   "src": "plan",
@@ -518,7 +534,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T23:42:35Z",
+  "at": "2026-11-29T23:45:52Z",
   "s": {
    "T-6069": [
     "mergetest",
@@ -552,7 +568,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T23:42:35Z",
+  "at": "2026-11-29T23:45:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -567,10 +583,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1475,
-    "held": 1475,
+    "failed": 1478,
+    "held": 1478,
     "retry": null,
-    "parked": 1061
+    "parked": 1064
    },
    "cur": [],
    "ld": [
@@ -580,12 +596,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T23:42:36Z",
-    "ld": 1.65,
+    "at": "2026-11-29T23:45:05Z",
+    "ld": 1.45,
     "c": 8,
     "sb": 1,
     "dk": [
-     59.2,
+     59.5,
      228.3
     ],
     "ss": [
@@ -621,7 +637,7 @@
    "parked": 11,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T23:33:32+00:00",
+   "counted": "2026-11-29T23:45:00+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -639,15 +655,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T23:42:56+00:00"
+   "at": "2026-11-29T23:45:58+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T23:42:42+00:00"
+   "at": "2026-11-29T23:45:52+00:00"
   }
  },
  "fw": {
-  "at": 1795995717,
+  "at": 1795995841,
   "s": [
    [
     "main",
@@ -792,7 +808,7 @@
       1,
       1795992623,
       0,
-      1
+      0
      ],
      [
       "T-4688",
@@ -975,7 +991,7 @@
       2,
       1795995115,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -1317,7 +1333,7 @@
   "x": [
    "held",
    "T-5796",
-   4987,
+   4989,
    8
   ]
  },
@@ -1328,8 +1344,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 6:42 PM Message on GitHub",
-   "at": "2026-11-29T18:42:39-05:00"
+   "t": "Work session",
+   "at": "2026-11-29T18:43:54-05:00"
   },
   {
    "w": "Operator",
@@ -1351,28 +1367,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-29T23:27:18Z",
-  "seconds": 93.0
+  "sent": "2026-11-29T23:42:09Z",
+  "seconds": 103.0
  },
- "inbox": [
-  {
-   "id": "c7264660363",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "I attempted to create a widget for..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1381,13 +1385,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 2,
-  "total": 5,
-  "at": "6:42 PM",
+  "total": 6,
+  "at": "6:45 PM",
   "why": "",
-  "at_iso": "2026-11-29T23:42:00+00:00",
+  "at_iso": "2026-11-29T23:45:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:45 PM ET</p></section>"
  }
 }

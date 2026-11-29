@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T17:14:24.888488+00:00",
+ "at": "2026-11-29T17:17:04.749719+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 prompts and stop",
    "model": "opus",
    "started": "2026-11-29T15:54:32.109Z",
-   "seconds": 4792,
+   "seconds": 4952,
    "finished": null
   },
   {
@@ -100,11 +100,19 @@
    "task": "[build] T-4476 fix Pernille's second review",
    "model": "opus",
    "started": "2026-11-29T16:49:53.167Z",
-   "seconds": 1471,
+   "seconds": 1631,
+   "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] five Claude design skills",
+   "model": "opus",
+   "started": "2026-11-29T17:17:01.566Z",
+   "seconds": 3,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris x2, Wrenna",
  "recent": [
   {
    "name": "idris",
@@ -191,7 +199,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T17:14:00+00:00",
+  "read_at": "2026-11-29T17:18:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -221,14 +229,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T12:09:00-05:00",
+   "at": "2026-11-29T12:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T12:14:00-05:00",
+  "at": "2026-11-29T12:18:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -253,6 +261,14 @@
    "next": []
   },
   {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[research] five Claude design skills",
+   "model": "opus",
+   "since": "2026-11-29T17:17:01.566Z",
+   "next": []
+  },
+  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
@@ -272,14 +288,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, from T-4183 (Pernille's review, 11-28 7:35...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
    "model": null,
    "since": null,
    "next": []
@@ -312,6 +320,14 @@
     "at": "2026-11-29T16:49:53.167Z",
     "o": "c",
     "task": "T-4476"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Five Claude design skills",
+    "m": "opus",
+    "at": "2026-11-29T17:17:01.566Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -453,33 +469,8 @@
    "ok"
   ]
  ],
- "stg": {
-  "at": "2026-11-29T17:14:16Z",
-  "s": {
-   "T-4476": [
-    "merged",
-    "on main 9:14 AM ET",
-    1795961666000,
-    "Pernille"
-   ],
-   "T-4187": [
-    "merged",
-    "on main 2:28 AM ET",
-    1795937286000,
-    "Idris"
-   ]
-  },
-  "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
-  },
-  "wk": {
-   "T-4476": "Idris",
-   "T-4187": "Idris"
-  }
- },
  "ln": {
-  "at": "2026-11-29T17:14:16Z",
+  "at": "2026-11-29T17:17:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -494,10 +485,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1086,
-    "held": 1086,
+    "failed": 1089,
+    "held": 1089,
     "retry": null,
-    "parked": 879
+    "parked": 882
    },
    "cur": [],
    "ld": [
@@ -507,12 +498,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T17:13:30Z",
-    "ld": 18.13,
+    "at": "2026-11-29T17:16:45Z",
+    "ld": 12.19,
     "c": 8,
     "sb": 1,
     "dk": [
-     35.9,
+     35.5,
      228.3
     ],
     "ss": [
@@ -524,12 +515,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-29T17:11:19Z",
-    "ld": 0.79,
+    "at": "2026-11-29T17:15:48Z",
+    "ld": 1.81,
     "c": 12,
     "sb": 0,
     "dk": [
-     358.0,
+     357.8,
      926.4
     ],
     "sn": []
@@ -562,15 +553,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T17:14:24+00:00"
+   "at": "2026-11-29T17:17:04+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T17:14:16+00:00"
+   "at": "2026-11-29T17:17:04+00:00"
   }
  },
  "fw": {
-  "at": 1795972362,
+  "at": 1795972487,
   "s": [
    [
     "main",
@@ -599,7 +590,7 @@
       1,
       1795970981,
       1,
-      0
+      1
      ],
      [
       "T-5915",
@@ -858,15 +849,15 @@
    [
     "main",
     "T-4476/Pernille",
-    "review",
-    1795972194,
+    "merging",
+    1795972426,
     [
      [
       "T-5913",
-      2,
-      1795972194,
+      4,
+      1795972426,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -875,7 +866,7 @@
   ],
   "mh": [
    1,
-   1795972194,
+   1795972416,
    0
   ],
   "pr": 1,
@@ -966,8 +957,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4476",
+   1795972426,
    [],
    null
   ],
@@ -1086,8 +1077,8 @@
   "x": [
    "held",
    "T-4191",
-   5062,
-   7
+   5064,
+   8
   ]
  },
  "operators": [
@@ -1097,20 +1088,32 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-29T12:10:56-05:00"
+   "t": "Inbox \u2013 Jeremy's 12:15 PM Message on GitHub",
+   "at": "2026-11-29T12:15:52-05:00"
   }
  ],
  "reply": {
   "sent": "2026-11-29T17:09:57Z",
   "seconds": 58.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7259545276",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "also to keep pace while these..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1118,13 +1121,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 0,
-  "total": 2,
-  "at": "12:14 PM",
+  "total": 3,
+  "at": "12:18 PM",
   "why": "",
-  "at_iso": "2026-11-29T17:14:00+00:00",
+  "at_iso": "2026-11-29T17:18:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:14 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:18 PM ET</p></section>"
  }
 }

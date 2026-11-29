@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T22:59:42.064340+00:00",
+ "at": "2026-11-29T23:02:44.435999+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 4531,
+   "seconds": 4713,
    "finished": null
   },
   {
@@ -100,15 +100,7 @@
    "task": "[build] T-4477 new project choices",
    "model": "",
    "started": "2026-11-29T22:02:04.278Z",
-   "seconds": 3457,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4189 general web request",
-   "model": "",
-   "started": "2026-11-29T22:35:33.864Z",
-   "seconds": 1448,
+   "seconds": 3640,
    "finished": null
   },
   {
@@ -116,7 +108,7 @@
    "task": "[build] T-4476 keychain scope and Delete",
    "model": "",
    "started": "2026-11-29T22:49:24.997Z",
-   "seconds": 617,
+   "seconds": 799,
    "finished": null
   },
   {
@@ -124,7 +116,7 @@
    "task": "[build] T-6222 Swiss screens review",
    "model": "",
    "started": "2026-11-29T22:50:08.166Z",
-   "seconds": 573,
+   "seconds": 756,
    "finished": null
   },
   {
@@ -132,12 +124,28 @@
    "task": "[build] T-4190 Pro themes and flags",
    "model": "",
    "started": "2026-11-29T22:50:54.401Z",
-   "seconds": 527,
+   "seconds": 710,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4189",
+   "model": "",
+   "started": "2026-11-29T23:02:37.421Z",
+   "seconds": 7,
    "finished": null
   }
  ],
- "who": "Idris x5, Maren",
+ "who": "Idris x4, Maren, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4189 general web request",
+   "model": "",
+   "started": "2026-11-29T22:35:33.864Z",
+   "seconds": null,
+   "finished": "2026-11-29T23:02:25.365000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4476",
@@ -161,14 +169,6 @@
    "started": "2026-11-29T22:27:35.468Z",
    "seconds": null,
    "finished": "2026-11-29T22:29:58.229000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6221 nav title and shadows",
-   "model": "",
-   "started": "2026-11-29T21:48:49.447Z",
-   "seconds": null,
-   "finished": "2026-11-29T22:27:23.319000+00:00"
   }
  ],
  "queue": {
@@ -223,7 +223,7 @@
   "week_pct": 4.2,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T22:59:00+00:00",
+  "read_at": "2026-11-29T23:02:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -253,14 +253,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T17:58:00-05:00",
+   "at": "2026-11-29T18:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T17:59:00-05:00",
+  "at": "2026-11-29T18:02:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -294,10 +294,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "state": "running",
+   "task": "[review] T-4189",
    "model": null,
-   "since": null,
+   "since": "2026-11-29T23:02:37.421Z",
    "next": []
   },
   {
@@ -346,14 +346,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Scripts reach any https service through iOS",
-    "at": "2026-11-29T22:35:33.864Z",
-    "o": "c",
-    "task": "T-4189"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Projects get one file, one ID and guarded outside code",
     "at": "2026-11-29T22:49:24.997Z",
     "o": "c",
@@ -374,6 +366,14 @@
     "at": "2026-11-29T22:50:54.401Z",
     "o": "c",
     "task": "T-4190"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Scripts reach any https service through iOS",
+    "at": "2026-11-29T23:02:37.421Z",
+    "o": "c",
+    "task": "T-4189"
    }
   ],
   "src": "plan",
@@ -541,18 +541,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T22:59:21Z",
+  "at": "2026-11-29T23:02:36Z",
   "s": {
    "T-4190": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-4189": [
-    "merged",
-    "on main 5:34 PM ET",
-    1795991694000,
-    "Idris"
+   "T-6222": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4478": [
     "merged",
@@ -569,13 +568,13 @@
   },
   "nm": {
    "T-4190": "Settings and Pro: buy, restore, themes",
-   "T-4189": "Scripts reach any https service through iOS",
+   "T-6222": "Review the Swiss screens against Apple's guidelines",
    "T-4478": "A project shows a full-screen Page that answers taps",
    "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
    "T-4190": "Idris",
-   "T-4189": "Pernille",
+   "T-6222": "Maren",
    "T-4478": "Idris",
    "T-4476": "Idris",
    "T-6221": "Idris",
@@ -590,7 +589,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T22:59:21Z",
+  "at": "2026-11-29T23:02:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -605,10 +604,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1432,
-    "held": 1432,
+    "failed": 1435,
+    "held": 1435,
     "retry": null,
-    "parked": 1225
+    "parked": 1228
    },
    "cur": [],
    "ld": [
@@ -618,12 +617,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T22:59:21Z",
-    "ld": 4.68,
+    "at": "2026-11-29T23:02:16Z",
+    "ld": 3.33,
     "c": 8,
     "sb": 1,
     "dk": [
-     61.8,
+     61.0,
      228.3
     ],
     "ss": [
@@ -657,7 +656,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T22:46:02+00:00",
+   "counted": "2026-11-29T23:02:38+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -675,15 +674,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T22:59:42+00:00"
+   "at": "2026-11-29T23:02:44+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T22:59:30+00:00"
+   "at": "2026-11-29T23:02:36+00:00"
   }
  },
  "fw": {
-  "at": 1795993075,
+  "at": 1795993322,
   "s": [
    [
     "main",
@@ -1323,7 +1322,7 @@
   "x": [
    "held",
    "T-5796",
-   4943,
+   4947,
    6
   ]
  },
@@ -1360,10 +1359,10 @@
   "main": 6,
   "lanes": 0,
   "total": 6,
-  "at": "5:59 PM",
+  "at": "6:02 PM",
   "why": "",
-  "at_iso": "2026-11-29T22:59:00+00:00",
+  "at_iso": "2026-11-29T23:02:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:02 PM ET</p></section>"
  }
 }

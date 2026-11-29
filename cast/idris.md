@@ -35,7 +35,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 - T-4190 11-28 10:45 PM (scratch T-4190-idris/wt): 775436c168 T-5706 (locked line only where Pro gives Get, GalleryGet.opensWithPro; units 2845/0, host 4716/0); mutants-t5706.json all WAITED (load 86), rerun. Earlier 1dbb252bc4, a6f7a3c583 wait on Odalys re-review. T-4688 still waits on the T-4865 phone check; T-5654 next. T-2987/T-2988 wait on themes split. Lesson: SKTestSession buys go with the app running (T-5909).
-- T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt; UI run, mutant, commit, re-review open (archive.md).
+- T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt (archive.md).
+- T-4478 11-29: 3acfeb0740 in scratch (Pernille M1+L1-L3; units 2913/0). Open: 5 WAITED mutants (mutants-t4478.json), re-review, Maren on o.tapnorun.
 - T-4476 11-29 08:45: scratch T-4476-idris/wt: 2c058beaac T-6175 (Delete refused while a name-folder has no ID; units 2959/0, mutant killed); b0502de034 T-5913 partial (send by index key, project.json staged, mirror per key; identity 42/0 before byte check). units 2963/0 on b0502de034. Open: T-5913 mutants, Pernille review of 5911+5912+6175+5913, T-5913 premades.json tap, extension scope, Pernille's runtime half, ADR-010 R5/R6; T-M5 on iPhone. Lesson: no `timeout` on this Mac; restore a planted mutant by hand once its snapshot branch holds it.
 
 - T-5926 11-27: scratch T-5926-idris/wt 08e4f44cfd + 7c91d65c12 (comments). HabitsFocus 2/0 on 18 Pro (J-20261127-0145-land-chk-a5ab71-2-0418a0) and 17e (Mac mini log 021930). Open: review, land. Lesson: XC_LOCAL=1 can still go to the MacBook as a check; XC_LOCAL=here keeps the run on this Mac.
@@ -49,10 +50,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4187 11-29 04:45: scratch T-4187-idris/wt: 2e3bedb5e2 T-6116, 5d8ec089ae T-2487, 52464071ff T-2717 (each: BridgeTests class green, mutants red on runner). Open: Pernille reviews all three, land; T-2487 L3 nm check of a Release build. Lesson: load swings 10-110 in minutes; plant mutants by hand (XC_LOCAL=1) when xc_mutants.py WAITs.
 
 ## Lessons
-- Older lessons and dated logs: archive.md.
+- Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-4692, T-5047, T-5607, T-5108, T-0053, T-0044: open threads in archive.md.
-- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check. Lesson: background xc runs need a timeout past 600 s, or a planted mutant outlives its restore.
+- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check.
 {% endraw %}
 
 

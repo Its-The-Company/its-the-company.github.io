@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T10:50:07.251304+00:00",
+ "at": "2026-11-29T10:53:22.490444+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4476 T-5960 tap notice flake",
    "model": "opus",
    "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 2922,
+   "seconds": 3117,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4187 prompt end fixes",
    "model": "opus",
    "started": "2026-11-29T10:16:08.760Z",
-   "seconds": 2038,
+   "seconds": 2233,
    "finished": null
   },
   {
@@ -89,7 +89,7 @@
    "task": "[build] T-4476 T-5912 review fixes",
    "model": "opus",
    "started": "2026-11-29T10:27:28.105Z",
-   "seconds": 1359,
+   "seconds": 1554,
    "finished": null
   }
  ],
@@ -137,30 +137,30 @@
  "meter": {
   "five_hour": {
    "pct": 7.0,
-   "resets_at": "2026-11-29T09:30:00-05:00",
+   "resets_at": "2026-11-29T14:30:00.338229+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T05:48:01.791783-05:00",
-   "source": "live",
+   "read_at": "2026-11-29T05:52:22.396644-05:00",
+   "source": "usage",
    "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 5.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "pct": 6.0,
+   "resets_at": "2026-12-06T07:00:00.338247+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T05:48:01.791783-05:00",
-   "source": "live",
-   "left": 95.0,
+   "read_at": "2026-11-29T05:52:22.396644-05:00",
+   "source": "usage",
+   "left": 94.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 3.0,
-   "resets_at": "2026-12-06T06:59:59.742972+00:00",
+   "resets_at": "2026-12-06T07:00:00.338370+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-29T05:19:34.182660-05:00",
+   "read_at": "2026-11-29T05:52:22.396644-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T05:48:01.791783-05:00"
+  "read_at": "2026-11-29T05:52:22.396644-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -177,10 +177,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 1.25,
+  "week_pct": 1.4,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T10:50:00+00:00",
+  "read_at": "2026-11-29T10:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -235,14 +235,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T05:48:00-05:00",
+   "at": "2026-11-29T05:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T05:50:00-05:00",
+  "at": "2026-11-29T05:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -253,7 +253,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 95% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 14.3 a core is over 10)",
+  "why": "Double Spread: 94% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 14.1 a core is over 10)",
   "n": 3,
   "at": "2026-11-29T01:19:01.845472-05:00"
  },
@@ -502,7 +502,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T10:50:07Z",
+  "at": "2026-11-29T10:53:12Z",
   "s": {
    "T-6144": [
     "mergetest",
@@ -510,9 +510,9 @@
     null
    ],
    "T-4476": [
-    "testq",
-    "1st for a Simulator",
-    1795949227251
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4193": [
     "merged",
@@ -553,7 +553,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T10:50:07Z",
+  "at": "2026-11-29T10:53:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -568,10 +568,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 702,
-    "held": 702,
+    "failed": 705,
+    "held": 705,
     "retry": null,
-    "parked": 1109
+    "parked": 1113
    },
    "cur": [],
    "ld": [
@@ -581,8 +581,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T10:50:14Z",
-    "ld": 15.41,
+    "at": "2026-11-29T10:53:14Z",
+    "ld": 13.88,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -639,15 +639,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T10:50:07+00:00"
+   "at": "2026-11-29T10:53:22+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T10:50:07+00:00"
+   "at": "2026-11-29T10:53:12+00:00"
   }
  },
  "fw": {
-  "at": 1795949333,
+  "at": 1795949459,
   "s": [
    [
     "main",
@@ -909,6 +909,13 @@
     1795943847,
     [
      [
+      "T-5952",
+      1,
+      1795943847,
+      1,
+      0
+     ],
+     [
       "T-2943",
       1,
       1795943847,
@@ -937,13 +944,6 @@
       0
      ],
      [
-      "T-5952",
-      1,
-      1795943847,
-      0,
-      0
-     ],
-     [
       "T-6129",
       1,
       1795943847,
@@ -964,7 +964,7 @@
   ],
   "mh": [
    1,
-   1795948031,
+   1795949415,
    0
   ],
   "pr": 1,
@@ -1140,7 +1140,7 @@
   "x": [
    "held",
    "T-4191",
-   4678,
+   4680,
    7
   ]
  },
@@ -1195,10 +1195,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "5:50 AM",
+  "at": "5:53 AM",
   "why": "",
-  "at_iso": "2026-11-29T10:50:00+00:00",
+  "at_iso": "2026-11-29T10:53:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:50 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:53 AM ET</p></section>"
  }
 }

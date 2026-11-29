@@ -90,7 +90,7 @@ carries the same passage, and the brackets below follow it.
 4. **Next 24 hours** (`weather.py`, new, built in T-4707, s3.8; no tag): a temperature and rain chart for a saved place, MET Norway data (L16).
 5. **Sky** (`sun.py`, rework of Sunrise and sunset, built in T-4708, s3.2; no tag): the sun's arc, twilight, moon phase, daylight gained.
 6. **Overlap clocks** (`clocks.py`, rework of World clocks, built in T-4709, s3.3; no tag): working hours across zones and the shared hours.
-7. **Site status** (new; no tag): up or down and a 24-hour strip for sites the person names.
+7. **Site status** (`sites.py`, new, built in T-4710, s3.9; no tag): up or down, the response time and a 24-hour strip for up to four sites the person names.
 8. **Flashcards** (new; Pro): Show answer, Again and Got it buttons, Leitner boxes run in the widget.
 9. **GitHub repository** (kept, s3.6; no tag): adds a star-history line.
 10. **Shortcuts launcher** (kept, s3.7; no tag).
@@ -376,6 +376,10 @@ added for everyone.
   Sun's `use_current` reads the app's last fix at run time and stores nothing new.
 - GitHub sends only the repository's name to api.github.com, as the premade already does. No token field in this
   build (s3.6).
+- Site status sends one request to each address the person typed, and to no one else; that server sees the
+  request, its User-Agent (which names PyWidget) and this iPhone's IP address. The addresses and 24 hours of their
+  answers (up, slow or down, the time taken) stay in the premade's file; an address taken off the Page loses its
+  history at the next run (s3.9).
 - Nothing typed on a Page is logged or sent. If the Activity log records a save, it records "Settings saved" and the
   premade's name only.
 
@@ -700,6 +704,92 @@ saved place's coordinates and the phone's IP address go to MET Norway's servers 
 terms "Personal data"). (4) At real volume the terms ask for our own caching proxy: a server, the Investors' call (L16
 ceiling). (5) 12-hour times only, as the frames draw. (6) When T-0793's background refresh lands, each wake would run this premade with no one using the app: the terms' "must not retrieve new data as long as the application is not in use" then needs a fresh answer from the Investors before the premade is allowed in a background run; the floor and backoffs above hold either way.
 
+### 3.9 Site status (`sites.py`; T-4710, Pernille, 2026-11-28)
+
+The 1.0 showcase set's second fetched premade (plan s2 row 7, free, no tag). Frames: `widgets/showcase/09-site_status.jpg`
+(Maren, T-4703); the module draws that design with the person's addresses and their own history in place of its sample.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 3.9 Site status (sites.py; T-4710, Pernille, 2026-11-28), scrolls sideways" style="--tw:727px" markdown="1">
+
+| Field | Kind | Limits and checks |
+|---|---|---|
+| Sites | `list` → `sites`, `order: manual`, `max` 4 (Medium and Large show four), `unique: name` | footer `page.st.foot` |
+| · Address | `text` → `name`, required, `max` 200 | footer `page.st.addr`. Not checked on Save (see Open 1): the widget reads it, and a row it cannot read shows "Invalid" and is never asked |
+
+</div>
+
+
+**What counts as an address** (`address()`): what was typed, trimmed; `https://` in front when no scheme is given;
+`http` or `https` only; a host with a dot, or an IPv6 literal; no user name or password; no space or control
+character; at most 200 characters. The host is lowercased and sent as IDNA (`bücher.example` asks
+`xn--bcher-kva.example`); the fragment is dropped and the query kept. The same address typed twice is asked once. The
+name drawn is the host, its port and its path, cut at 160 UTF-8 bytes at a whole character (T-5939's rule).
+
+**What it draws.** Maren's frames: each address with its mark (`checkmark.circle.fill` in `status.success`,
+`xmark.octagon.fill` in `status.danger`), its time ("182 ms", "1.2 s" from a second on) or "Down", and the strip, one
+mark per hour for the last 24: up a short `line.strong` bar, down a full-height `status.danger` bar, no reading a
+short `bg.sunken` bar. Slow (frames gap 9) is the third height the frames named, a `line.strong` bar between the two;
+no new colour. An hour keeps its worst answer (down over slow over up). The header names the site when one is down
+("api.example.net is down"), counts them when more are ("2 down"), and otherwise reads "All 2 up", or "1 of 2 up"
+while an address is invalid or not asked yet. Large says "Down since 12:00 PM" and "Address not valid". The Lock
+Screen rectangular lists the down and invalid ones first. Timeline: an entry now and at each of the next two hours,
+so the strip moves on with no run (an hour with no check is drawn as no reading); a reload in 15 minutes; stale after
+2 hours, as the frames say.
+
+**Where it asks, and how often.** In PyWidget's run, never in the widget: the script uses `pywidget.http`, so the lane
+scan places it in the app lane (`urllib.parse` is its first hit). Each due address gets one GET per run with the
+User-Agent `PyWidget-iOS/1.0 (Site status) its-the-company.github.io`, `Range: bytes=0-0` (a server that honours it
+sends one byte; one that does not sends the page, up to `pywidget.http`'s 10 MiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>) and `Cache-Control: no-cache`.
+An address asked in the last 5 minutes is not asked again, so opening PyWidget twice in a minute asks each server
+once. The requests go out together, one thread each: a widget run has 5 seconds in all
+(`BridgeLimits.stopDeadlineSeconds`), and one server that never answers must not use up the others' time.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 3.9 Site status (sites.py; T-4710, Pernille, 2026-11-28), scrolls sideways" style="--tw:839px" markdown="1">
+
+| Answer | Recorded | Why |
+|---|---|---|
+| under 400 after `pywidget.http`'s redirects (at most five), or 416 | up, or slow from 1,000 ms | the server answered; 416 answers the Range header |
+| 400 and over | down | |
+| no answer within the wait, after 2 s or more | down ("no answer") | the wait is 4 s, less when the run has less time left (it keeps 1 s to save and draw); with under 1 s to give, nothing is asked |
+| a timeout under 2 s | nothing | the run's time cut it, not the server |
+| cannot reach the server, with the phone on a network | down ("unreachable") | |
+| the phone says it has no network (`http.status()`), or every address unreachable at once | nothing | the phone's network, not the sites |
+| a certificate or App Transport Security refusal | down ("not secure") | |
+| a redirect `pywidget.http` will not follow (https to http, more than five), or any other failure | down ("failed") | |
+| a request still running when the wait ends | nothing | the run moves on; the address waits its 5 minutes |
+
+</div>
+
+
+Every request that left the phone sets the address's `asked_at`, whatever was recorded, so the 5 minutes hold after it
+too. The history (`checks`, keyed by the address asked) keeps 24 hours; a member of any other shape is dropped when
+read, and an address taken off the Page loses its history at the next run.
+
+**Tests.** `tests/widgets/test_premade_sites.py`: up, down (and since when), slow, a redirect not followed, 416, a bad address never asked, an empty history (no reading, "Not yet"), the 5-minute floor, a timeout
+after a real wait and one cut short, the run's budget cutting the wait, a phone with no network, every address
+unreachable at once, a certificate refusal, a request that never returns, an hour keeping its worst, the 24-hour
+prune, a removed site, a missing `pywidget.http`, a malformed history, the design scene's words and strips, and the
+whole timeline at four 160-byte names under 75% of the tree limit (115 KB of 512 KB). Those requests are the host
+stub's; `SitesThroughTheRunner` runs the bundled `sites.py` through the real runner on the staged Runtime with the
+5-second budget, and the real `pywidget.http` asks a server the test starts on 127.0.0.1: two addresses, one 2 s slow,
+both recorded and the run over inside its budget, and a 301 followed to its 200. No test and no worker asked a real
+server. The Simulator check is `PremadePageUITests
+testSiteStatusSheetShowsTwoAddressesAndTheirStrips`, from a seeded file on the reserved example domains, with
+nothing asked.
+
+**Open (for Idris, Maren and Ines).** (1) The Address field is a plain `text` field: the keyboard is not the URL
+keyboard and autocorrect can change what is typed. A `format: web-address` (a Swift normaliser and check on Save, as
+`github-repo` has) would refuse a bad address on the Page instead of on the widget; for Idris. (2) The words
+"Invalid", "Not yet", "Address not valid", "1 of 2 up", "No sites" and the two footers are DRAFT for Maren, as is the
+slow bar's height and the 1,000 ms line. (3) A server slower than the wait (4 s at most) reads "down"; a status widget
+in a 5-second run cannot wait longer. (4) When T-0793's background refresh lands, each wake would ask these servers
+with no one using the app, on cellular data too; whether Site status takes part is a decision for then. (5) Not seen
+on a real iPhone: the threads, the 5-second run with four real servers and the Range header are host and Simulator
+checks only. (6) An https address that redirects to http reads "down" ("failed"), since `pywidget.http` will not
+follow it; whether the widget should say so in other words, or count it otherwise, is DRAFT for Maren.
+
 ## 4. The data shape (what Idris and Pernille build to)
 
 ### 4.1 The declaration each premade carries
@@ -749,7 +839,7 @@ Keys the Page owns; every other key is left as found. These are the keys each pr
 docstring), plus Countdown's `all_day` and the Habits `id` rule.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:585px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:585px" markdown="1">
 
 | Premade | Keys | Example |
 |---|---|---|
@@ -761,6 +851,7 @@ docstring), plus Countdown's `all_day` and the Habits `id` rule.
 | GitHub | `repo` | `{"repo": "python/cpython"}` |
 | Shortcuts | `shortcuts` | `{"shortcuts": [{"name": "Morning run", "symbol": "figure.walk"}]}` |
 | Next 24 hours | `place`, `units` | `{"place": {"name": "Home", "lat": 59.9139, "lon": 10.7522}, "units": "metric"}` |
+| Site status | `sites` | `{"sites": [{"name": "example.com"}, {"name": "https://example.org/status"}]}` |
 
 </div>
 
@@ -773,7 +864,7 @@ by the build (Idris, T-4468); each follows the voice rule (approved.md section 8
 mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can’t"); the table copies the Swift exactly.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
 
 | ID | String | Where |
 |---|---|---|
@@ -797,7 +888,7 @@ mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can�
 | `page.cd.edit` | Edit Event | sheet title |
 | `page.cd.past` | Choose a date that hasn’t passed. | refusal |
 | `page.cd.dup` | You already have an event called “{name}”. | refusal |
-| `page.cd.full` | Countdown keeps up to 20 events. Delete a past one to add another. | footer at the <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> |
+| `page.cd.full` | Countdown keeps up to 20 events. Delete a past one to add another. | footer at the cap |
 | `page.cd.short` | Shown on the Lock Screen line. Leave it empty to use the name. | Short Name footer |
 | `page.cd.soonest` | The soonest | first option of Show on Small |
 | `page.cd.ended` | Ended | detail of a past event |
@@ -809,6 +900,8 @@ mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can�
 | `page.gh.bad` | Enter it as owner/name, like python/cpython. | refusal |
 | `page.gh.foot` | Public repositories only. The widget asks GitHub for this repository’s numbers about every 15 minutes. | GitHub footer |
 | `page.wx.foot` | The widget asks MET Norway for this place’s forecast, when PyWidget is open. Its coordinates and this iPhone’s address are sent and logged there. | Next 24 hours footer (DRAFT, T-4707) |
+| `page.st.foot` | Up to four. PyWidget asks each one at most every 5 minutes, when PyWidget is open, and keeps 24 hours of answers on this iPhone. | Site status footer (DRAFT, T-4710) |
+| `page.st.addr` | A web address, like example.com. Without http:// or https:// in front, https:// is used. | under Address, in a site's sheet (DRAFT, T-4710) |
 | `page.sc.foot` | Type the name exactly as it is in Shortcuts. PyWidget can’t see your shortcuts to check it. | Shortcuts footer |
 | `page.try` | Try It | Shortcuts edit sheet's row; the launcher editor's own word |
 | `page.try.hint` | Runs the shortcut with this name, to check that it is right. | its VoiceOver hint |
@@ -861,7 +954,7 @@ For Pernille (Python, small):
 ## 8. Frames and QA
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
 
 | # | Frame | Shows |
 |---|---|---|
@@ -928,7 +1021,7 @@ other days are still set in the Page.
 taps; ADR-011 s7 item 2). Each drawn instance carries `args` of numbers only (ADR-011 s1):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
 
 | arg | value | why |
 |---|---|---|
@@ -956,7 +1049,7 @@ before a change is N4 (ADR-011 s8), not a wrong mark.
 table, under "When the text grows". Pernille's render test and Idris's step-6 screenshots measure them.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
 
 | Family | Buttons / cap | Layout with buttons | <span title="Whether we may and can build it: our rules and banned areas, and a first version Idris can finish by Day 22. A subject off the Investors&#x27; list is noted, not dropped.">Fit</span> (usable 375 pt phone) |
 |---|---|---|---|
@@ -993,7 +1086,7 @@ subheadline 15 / 21 / 49 pt at Large / xxxLarge / AX5; not measured: Idris check
 and screenshots at the largest text size measure):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Text size | Medium (116 pt tall, 289 wide) | Large (292 pt tall) | Small (116 pt tall) |
 |---|---|---|---|
@@ -1137,7 +1230,7 @@ different weeks in the widget and the Page.
 ### 9.3 The eleven without a button
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
 
 | Premade | Why not in 1.0 | What would change it |
 |---|---|---|
@@ -1162,7 +1255,7 @@ After ADR-011 steps 4, 5, 6a and 6 (the generic path: signing, the Python run, t
 here adds a Swift view; the habit button is an ordinary drawn `Button`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
 
 | Part | Who | Size | On the slot |
 |---|---|---|---|

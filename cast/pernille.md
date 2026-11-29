@@ -39,8 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-4181 review 11-26 (bd6dc016d5..a386912369) FAIL M: L3 treeInLink <span title="A test written in advance. If it fires, we drop the idea.">kills</span> the glyph tap in systemSmall, where a Link is no target. Lesson: a fix scoped "medium and up" in my finding must be checked per family.
-- T-4181 review 11-27 (48b783b922..425d683497) FAIL M: the firing's expiry cancel never reaches RefreshBatch.run (WidgetPasses.pass runs it in an unstructured Task). Lesson: trace a cancel through every `Task {}` hop before trusting an isCancelled check.
 - T-4181 re-review 11-27 (08ab0da964..57356ba4e4) nothing blocking. Lesson: grep every test a mutants file names; a renamed test leaves a stale entry.
 - T-5939 session 11-27 (7d3525179b, merge point; review Idris): host green does not mean the app draws. A premade's whole timeline (13-14 entries x 6 families) must fit 512 KB (TreeTooLarge); measure ui.dumps(document) for the worst day, and run a premade in-app via BridgeTests at "now".
 - T-5939 review fix 11-27 (folded: 1906af73ee): a character <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> is not a byte cap; a name is drawn ~141x per timeline, so cap bytes too (4 x name_max). zsh does not split $FILES: commit by path with --pathspec-from-file.
@@ -53,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4181 review 11-27 (51a9cd5095..c9a116234c, slice 12) nothing blocking. Lesson: a debt ended on a "locked" outcome is only as fresh as the gates read behind it.
 - T-4181 review 11-27 (2f02b9e496..f1ab573098, slice 13) nothing blocking. Lesson: a re-read moved to a new point is "one read at most" per pass only; count the worst case per trigger (a <span title="The rule that decides whether an idea gets two blind graders now, waits (park), or stops.">T1</span> can now ask StoreKit 3 times).
 - T-4181 review 11-28 (c4ec7c2a..4f1495ba, T-4633/T-4837) PASS, 4 L. Lesson: an unlocked check before a write, when the write is a margin input, can refuse twice and demote; follow a stale figure to its refusal path.
+- T-4710 session 11-28 (35a3ff1c10 in the T-5795 copy; Site status): a TEST_RUNNER_* Simulator run (a shot) can't go to the MacBook runner and waits on the Mac mini's load under 40; loop xc.sh on exit 75 every 3 min (took 23 tries). The host's test_bundled_clean catches an unused import in a premade: run it before the build.
+- T-5658 review fix 11-28 (fda984f01a; review Idris): a helper with no caller is a claim, not code; delete it until its line lands. Cleanup of a probe write goes in a finally, and the test makes the read raise.
 {% endraw %}
 
 

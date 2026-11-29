@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T05:13:00.726107+00:00",
+ "at": "2026-11-29T05:16:01.492952+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 one ID per project",
    "model": "opus",
    "started": "2026-11-29T03:40:36.049Z",
-   "seconds": 5544,
+   "seconds": 5725,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-4478 buttons and habits",
    "model": "opus",
    "started": "2026-11-29T04:17:58.858Z",
-   "seconds": 3301,
+   "seconds": 3482,
    "finished": null,
    "effort": "high"
   }
@@ -184,7 +184,7 @@
   "week_pct": 66.89,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T05:13:00+00:00",
+  "read_at": "2026-11-29T05:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -209,6 +209,18 @@
     "at": "2026-11-28T22:54:51-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-5935",
+    "w": "Ines",
+    "k": "decide",
+    "t": "Accept or rerun the stdlib size check cycles",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T00:15:20-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -258,7 +270,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T00:13:00-05:00",
+  "at": "2026-11-29T00:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -512,26 +524,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T05:12:53Z",
+  "at": "2026-11-29T05:16:01Z",
   "s": {
    "T-6076": [
-    "mergeq",
-    "1st to merge",
-    1795928993700
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1795929241492
    ],
    "T-6077": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-5935": [
+    "merged",
+    "on main 9:45 PM ET",
+    1795920313000,
+    "Ines"
    ]
   },
   "nm": {
    "T-6076": "Open and close the console, and zoom the code",
-   "T-6077": "Give each project its own console"
+   "T-6077": "Give each project its own console",
+   "T-5935": "Accept or rerun the stdlib size check cycles"
   },
   "wk": {
    "T-6076": "Idris",
    "T-6077": "Idris",
+   "T-5935": "Ines",
    "T-5983": "Odalys",
    "T-5706": "Idris",
    "T-4710": "Pernille",
@@ -547,11 +567,11 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T05:12:53Z",
+  "at": "2026-11-29T05:16:01Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 1,
+    "checking": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 1,
     "held": 1,
@@ -559,15 +579,24 @@
     "parked": 11
    },
    "m": {
-    "checking": null,
-    "inline": 3,
+    "checking": 2,
+    "inline": null,
     "conflicted": null,
-    "failed": 365,
-    "held": 365,
+    "failed": 368,
+    "held": 368,
     "retry": null,
-    "parked": 602
+    "parked": 605
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-6076"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -575,12 +604,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T05:12:32Z",
-    "ld": 4.59,
+    "at": "2026-11-29T05:16:03Z",
+    "ld": 3.59,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.4,
+     21.2,
      228.3
     ],
     "ss": [
@@ -590,18 +619,19 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T05:11:42Z",
-    "ld": 15.81,
+    "at": "2026-11-29T05:13:49Z",
+    "ld": 15.52,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     317.6,
+     316.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -632,15 +662,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T05:13:00+00:00"
+   "at": "2026-11-29T05:16:01+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T05:13:00+00:00"
+   "at": "2026-11-29T05:15:54+00:00"
   }
  },
  "fw": {
-  "at": 1795929102,
+  "at": 1795929223,
   "s": [
    [
     "main",
@@ -972,7 +1002,7 @@
   "x": [
    "held",
    "T-4191",
-   4341,
+   4343,
    10
   ]
  },
@@ -1011,6 +1041,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-11-29T00:15:20-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-11-28T23:31:23-05:00"
   }
  ],
@@ -1021,7 +1060,7 @@
  "inbox": [
   {
    "id": "c7250966139",
-   "state": "received",
+   "state": "waiting",
    "position": 1,
    "tasks": {
     "open": 0,
@@ -1056,12 +1095,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "12:13 AM",
+  "lanes": 4,
+  "total": 6,
+  "at": "12:16 AM",
   "why": "",
-  "at_iso": "2026-11-29T05:13:00+00:00",
+  "at_iso": "2026-11-29T05:16:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:13 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:16 AM ET</p></section>"
  }
 }

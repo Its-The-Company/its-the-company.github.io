@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T15:58:51.126957+00:00",
+ "at": "2026-11-29T16:01:55.248335+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 prompts and stop",
    "model": "opus",
    "started": "2026-11-29T15:54:32.109Z",
-   "seconds": 259,
+   "seconds": 443,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4476 review fixes Swift",
    "model": "opus",
    "started": "2026-11-29T15:54:44.160Z",
-   "seconds": 246,
+   "seconds": 431,
    "finished": null
   },
   {
@@ -108,20 +108,20 @@
    "task": "[build] T-4476 runtime half M1",
    "model": "opus",
    "started": "2026-11-29T15:54:51.259Z",
-   "seconds": 239,
+   "seconds": 423,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "odalys",
    "task": "[tools] T-6178 why readings fail",
    "model": "opus",
    "started": "2026-11-29T15:55:14.608Z",
-   "seconds": 216,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T15:59:33.844000+00:00"
+  },
   {
    "name": "odalys",
    "task": "Find why usage readings fail",
@@ -183,7 +183,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T15:58:00+00:00",
+  "read_at": "2026-11-29T16:01:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -220,7 +220,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T10:58:00-05:00",
+  "at": "2026-11-29T11:01:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -254,10 +254,10 @@
   },
   {
    "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-6178 why readings fail",
-   "model": "opus",
-   "since": "2026-11-29T15:55:14.608Z",
+   "state": "next",
+   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -313,15 +313,6 @@
     "at": "2026-11-29T15:54:51.259Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Find why account a took no work",
-    "m": "opus",
-    "at": "2026-11-29T15:55:14.608Z",
-    "o": "c",
-    "task": "T-6178"
    }
   ],
   "src": "plan",
@@ -464,7 +455,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T15:58:51Z",
+  "at": "2026-11-29T16:01:36Z",
   "s": {
    "T-4187": [
     "mergetest",
@@ -487,7 +478,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T15:58:51Z",
+  "at": "2026-11-29T16:01:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -502,10 +493,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1011,
-    "held": 1011,
+    "failed": 1014,
+    "held": 1014,
     "retry": null,
-    "parked": 804
+    "parked": 807
    },
    "cur": [],
    "ld": [
@@ -515,12 +506,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T15:58:21Z",
-    "ld": 10.99,
+    "at": "2026-11-29T16:00:53Z",
+    "ld": 10.17,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.5,
+     22.2,
      228.3
     ],
     "ss": [
@@ -570,15 +561,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T15:58:51+00:00"
+   "at": "2026-11-29T16:01:55+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T15:58:44+00:00"
+   "at": "2026-11-29T16:01:43+00:00"
   }
  },
  "fw": {
-  "at": 1795967884,
+  "at": 1795968005,
   "s": [
    [
     "main",
@@ -1072,7 +1063,7 @@
   "x": [
    "held",
    "T-4191",
-   4987,
+   4989,
    7
   ]
  },
@@ -1103,13 +1094,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 0,
-  "total": 4,
-  "at": "10:58 AM",
+  "total": 3,
+  "at": "11:01 AM",
   "why": "",
-  "at_iso": "2026-11-29T15:58:00+00:00",
+  "at_iso": "2026-11-29T16:01:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:01 AM ET</p></section>"
  }
 }

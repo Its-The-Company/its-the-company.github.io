@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T08:22:45.207789+00:00",
+ "at": "2026-11-29T08:25:47.783342+00:00",
  "session": {
   "active": true,
   "kind": "audit",
@@ -67,19 +67,17 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "general-purpose",
    "task": "[review] [audit] reader 1 of 1",
    "model": "opus",
    "started": "2026-11-29T08:06:44.042Z",
-   "seconds": 961,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "General-purpose",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T08:22:51.402Z"
+  },
   {
    "name": "general-purpose",
    "task": "[audit] reader 1 of 1",
@@ -141,19 +139,18 @@
   "week_pct": 1.25,
   "usage_pct": 10.4,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T08:22:00+00:00",
+  "read_at": "2026-11-29T08:25:00+00:00",
   "running": [
    {
-    "lane": "a2",
-    "task": "T-1100",
+    "lane": "a",
+    "task": "T-6112",
     "w": "Idris",
-    "k": "build",
-    "t": "Dim the Toggle track in stripped color modes",
+    "k": "fix",
+    "t": "Settle the four Lows of the stuck marker review",
     "m": "opus",
     "e": "high",
-    "at": "2026-11-29T02:06:17-05:00",
+    "at": "2026-11-29T03:25:10-05:00",
     "n": "Evan",
-    "d": 1,
     "src": "plan-a"
    }
   ]
@@ -192,7 +189,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T03:22:00-05:00",
+  "at": "2026-11-29T03:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -204,15 +201,6 @@
  "idle": null,
  "pool": null,
  "lanes": [
-  {
-   "name": "General-purpose",
-   "state": "running",
-   "task": "[review] [audit] reader 1 of 1",
-   "model": "opus",
-   "since": "2026-11-29T08:06:44.042Z",
-   "next": [],
-   "effort": "high"
-  },
   {
    "name": "Idris",
    "state": "next",
@@ -263,17 +251,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "General-purpose",
-    "k": "review",
-    "t": "[audit] reader 1 of 1",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T08:06:44.042Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -413,27 +391,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T08:22:30Z",
+  "at": "2026-11-29T08:25:47Z",
   "s": {
    "T-4193": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795940070378
+    1795940087783
+   ],
+   "T-1100": [
+    "mergeq",
+    "2nd to merge",
+    1795940627783
    ]
   },
   "nm": {
-   "T-4193": "TestFlight builds and the App Store page are ready"
+   "T-4193": "TestFlight builds and the App Store page are ready",
+   "T-1100": "Dim the Toggle track in stripped color modes"
   },
   "wk": {
-   "T-4193": "Idris"
+   "T-4193": "Idris",
+   "T-1100": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T08:22:30Z",
+  "at": "2026-11-29T08:25:47Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 1,
     "held": 1,
@@ -441,13 +426,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 8,
-    "inline": null,
+    "checking": 11,
+    "inline": 2,
     "conflicted": null,
-    "failed": 555,
-    "held": 555,
+    "failed": 558,
+    "held": 558,
     "retry": null,
-    "parked": 962
+    "parked": 965
    },
    "cur": [
     [
@@ -456,7 +441,7 @@
      ],
      "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     8
+     11
     ]
    ],
    "ld": [
@@ -466,12 +451,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T08:21:49Z",
-    "ld": 8.37,
+    "at": "2026-11-29T08:25:02Z",
+    "ld": 5.88,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.0,
+     19.8,
      228.3
     ],
     "ss": [
@@ -523,15 +508,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T08:22:45+00:00"
+   "at": "2026-11-29T08:25:47+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T08:22:30+00:00"
+   "at": "2026-11-29T08:25:47+00:00"
   }
  },
  "fw": {
-  "at": 1795940505,
+  "at": 1795940630,
   "s": [
    [
     "main",
@@ -740,15 +725,6 @@
     [],
     0,
     1
-   ],
-   [
-    "a",
-    "T-1100/Idris",
-    "building",
-    1795935977,
-    [],
-    0,
-    1
    ]
   ],
   "mh": [
@@ -901,7 +877,7 @@
   "x": [
    "held",
    "T-4191",
-   4531,
+   4533,
    8
   ]
  },
@@ -921,8 +897,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-29T02:06:16-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-29T03:25:10-05:00"
   }
  ],
  "reply": {
@@ -941,13 +917,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 1,
-  "total": 2,
-  "at": "3:22 AM",
+  "total": 1,
+  "at": "3:25 AM",
   "why": "",
-  "at_iso": "2026-11-29T08:22:00+00:00",
+  "at_iso": "2026-11-29T08:25:00+00:00",
   "started": "3:05 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 3:05 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:22 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 3:05 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:25 AM ET</p></section>"
  }
 }

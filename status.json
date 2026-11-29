@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T11:14:28.740888+00:00",
+ "at": "2026-11-29T11:18:05.925389+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4476 T-5960 tap notice flake",
    "model": "opus",
    "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 4383,
+   "seconds": 4600,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4476 T-5912 review fixes",
    "model": "opus",
    "started": "2026-11-29T10:27:28.105Z",
-   "seconds": 2820,
+   "seconds": 3037,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 259,
+  "runnable_count": 257,
   "blocked_count": 1
  },
  "meter": {
@@ -172,7 +172,7 @@
   "week_pct": 1.4,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T11:14:00+00:00",
+  "read_at": "2026-11-29T11:18:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T06:14:00-05:00",
+  "at": "2026-11-29T06:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -396,29 +396,37 @@
   "done": [
    {
     "w": "Idris",
+    "t": "If a background part of a script still had a question on screen when the script ended, it kept...",
+    "at": "2026-11-29T06:17:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "A safety test for the Restart button could freeze until the whole test run gave up when the code...",
+    "at": "2026-11-29T06:17:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "In tinted and clear Home Screen modes the switch's on track now draws fainter (0.3, was 0.5) so...",
     "at": "2026-11-29T05:32:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "If a background Python thread is still waiting for typed input when its script ends, it now gets...",
-    "at": "2026-11-29T05:15:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A script can no longer send a second \"finished\" for its own run, so the app always reads one...",
-    "at": "2026-11-29T05:15:00-05:00"
    }
   ],
   "count": {
-   "next": 259,
+   "next": 257,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 13,
+   "n": 15,
    "rows": [
+    [
+     "T-6143",
+     "Answer an open prompt when..."
+    ],
+    [
+     "T-6144",
+     "Bound a hanging bridge test,..."
+    ],
     [
      "T-1100",
      "Dim the Toggle track in..."
@@ -434,14 +442,6 @@
     [
      "T-2717",
      "Close two small Restart..."
-    ],
-    [
-     "T-5914",
-     "Keep runs from writing..."
-    ],
-    [
-     "T-5304",
-     "Bound the run lock hold when..."
     ]
    ]
   }
@@ -485,7 +485,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T11:14:28Z",
+  "at": "2026-11-29T11:18:05Z",
   "s": {
    "T-4187": [
     "mergetest",
@@ -506,6 +506,8 @@
   "wk": {
    "T-4187": "Idris",
    "T-4476": "Idris",
+   "T-6143": "Idris",
+   "T-6144": "Idris",
    "T-1100": "Idris",
    "T-6116": "Idris",
    "T-2487": "Idris",
@@ -515,13 +517,11 @@
    "T-5847": "Operator",
    "T-5917": "Odalys",
    "T-6054": "Idris",
-   "T-6105": "Odalys",
-   "T-2057": "Idris",
-   "T-3098": "Idris"
+   "T-6105": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-29T11:14:28Z",
+  "at": "2026-11-29T11:18:05Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -536,10 +536,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 727,
-    "held": 727,
+    "failed": 730,
+    "held": 730,
     "retry": null,
-    "parked": 1134
+    "parked": 1137
    },
    "cur": [],
    "ld": [
@@ -549,12 +549,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T11:13:45Z",
-    "ld": 5.15,
+    "at": "2026-11-29T11:18:06Z",
+    "ld": 3.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.4,
+     16.3,
      228.3
     ],
     "ss": [
@@ -607,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T11:14:28+00:00"
+   "at": "2026-11-29T11:18:05+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T11:14:28+00:00"
+   "at": "2026-11-29T11:18:05+00:00"
   }
  },
  "fw": {
-  "at": 1795950827,
+  "at": 1795951074,
   "s": [
    [
     "main",
@@ -637,7 +637,7 @@
       1,
       1795948031,
       1,
-      2
+      1
      ],
      [
       "T-5914",
@@ -651,7 +651,7 @@
       5,
       1795932637,
       0,
-      2
+      1
      ]
     ],
     0,
@@ -796,20 +796,20 @@
     "main",
     "T-4187",
     "merging",
-    1795950155,
+    1795950148,
     [
      [
       "T-6143",
-      4,
-      1795950155,
-      1,
+      5,
+      1795951020,
+      0,
       0
      ],
      [
       "T-6144",
-      4,
-      1795950155,
-      1,
+      5,
+      1795951020,
+      0,
       0
      ],
      [
@@ -849,7 +849,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -884,7 +884,7 @@
     1795950497,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -983,8 +983,8 @@
    ]
   ],
   "t": [
-   "T-4187",
-   1795950155,
+   "",
+   0,
    [],
    null
   ],
@@ -1068,13 +1068,18 @@
     "T-1100",
     1795948342,
     0
+   ],
+   [
+    "T-4187",
+    1795951022,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4703,
-   8
+   4707,
+   7
   ]
  },
  "operators": [
@@ -1085,7 +1090,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-29T01:19:22-05:00"
+   "at": "2026-11-29T06:17:18-05:00"
   },
   {
    "w": "Operator",
@@ -1107,8 +1112,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-29T05:43:07Z",
-  "seconds": 1770.0
+  "sent": "2026-11-29T11:16:24Z",
+  "seconds": 52.0
  },
  "inbox": [],
  "trimmed": [
@@ -1128,10 +1133,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "6:14 AM",
+  "at": "6:18 AM",
   "why": "",
-  "at_iso": "2026-11-29T11:14:00+00:00",
+  "at_iso": "2026-11-29T11:18:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:14 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:18 AM ET</p></section>"
  }
 }

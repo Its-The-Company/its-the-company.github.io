@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T02:48:15.786809+00:00",
+ "at": "2026-11-29T02:51:19.316455+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[tools] T-5983 two pieces a merge",
    "model": "opus",
    "started": "2026-11-29T01:48:22.554Z",
-   "seconds": 3593,
+   "seconds": 3776,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 review fix",
    "model": "opus",
    "started": "2026-11-29T02:40:52.563Z",
-   "seconds": 443,
+   "seconds": 626,
    "finished": null,
    "effort": "high"
   },
@@ -101,22 +101,29 @@
    "task": "[build] T-4476 review fixes",
    "model": "opus",
    "started": "2026-11-29T02:43:23.979Z",
-   "seconds": 291,
+   "seconds": 475,
    "finished": null,
    "effort": "high"
+  }
+ ],
+ "who": "Odalys, Idris x2",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-5795 teardown re-read",
+   "model": "opus",
+   "started": "2026-11-29T02:49:07.952Z",
+   "seconds": null,
+   "finished": "2026-11-29T02:49:31.549000+00:00"
   },
   {
    "name": "pernille",
    "task": "[build] T-5795 teardown fix",
    "model": "opus",
    "started": "2026-11-29T02:43:56.834Z",
-   "seconds": 258,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Odalys, Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T02:48:59.193000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-5796 re-read",
@@ -132,22 +139,6 @@
    "started": "2026-11-29T02:27:39.873Z",
    "seconds": null,
    "finished": "2026-11-29T02:45:50.736000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-5795 re-read",
-   "model": "opus",
-   "started": "2026-11-29T02:43:07.932Z",
-   "seconds": null,
-   "finished": "2026-11-29T02:43:42.467000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4476",
-   "model": "opus",
-   "started": "2026-11-29T02:38:27.779Z",
-   "seconds": null,
-   "finished": "2026-11-29T02:43:11.855000+00:00"
   }
  ],
  "queue": {
@@ -202,7 +193,7 @@
   "week_pct": 60.05,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T02:48:00+00:00",
+  "read_at": "2026-11-29T02:51:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -239,7 +230,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T21:48:00-05:00",
+  "at": "2026-11-28T21:51:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -275,12 +266,11 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-5795 teardown fix",
-   "model": "opus",
-   "since": "2026-11-29T02:43:56.834Z",
-   "next": [],
-   "effort": "high"
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Maren",
@@ -338,16 +328,6 @@
     "at": "2026-11-29T02:43:23.979Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T02:43:56.834Z",
-    "o": "c",
-    "task": "T-5795"
    }
   ],
   "src": "plan",
@@ -515,12 +495,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T02:48:01Z",
+  "at": "2026-11-29T02:51:19Z",
   "s": {
    "T-6045": [
     "mergeq",
     "1st to merge",
-    1795920301630
+    1795920259316
    ],
    "T-5658": [
     "mergetest",
@@ -547,7 +527,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T02:48:01Z",
+  "at": "2026-11-29T02:51:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -560,12 +540,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3,
+    "inline": 7,
     "conflicted": null,
-    "failed": 220,
-    "held": 220,
+    "failed": 223,
+    "held": 223,
     "retry": null,
-    "parked": 798
+    "parked": 802
    },
    "cur": [],
    "ld": [
@@ -575,12 +555,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T02:48:01Z",
-    "ld": 4.8,
+    "at": "2026-11-29T02:50:53Z",
+    "ld": 4.66,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.5,
+     18.7,
      228.3
     ],
     "ss": [
@@ -630,15 +610,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T02:48:15+00:00"
+   "at": "2026-11-29T02:51:19+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T02:48:01+00:00"
+   "at": "2026-11-29T02:51:13+00:00"
   }
  },
  "fw": {
-  "at": 1795920435,
+  "at": 1795920558,
   "s": [
    [
     "main",
@@ -690,13 +670,13 @@
    [
     "main",
     "T-5795",
-    "building",
-    1795920238,
+    "review",
+    1795920548,
     [
      [
       "T-4710",
-      1,
-      1795920238,
+      2,
+      1795920548,
       1,
       0
      ]
@@ -887,7 +867,7 @@
   ],
   "mh": [
    1,
-   1795920413,
+   1795920548,
    0
   ],
   "pr": 1,
@@ -1230,7 +1210,7 @@
   "x": [
    "held",
    "T-4191",
-   4197,
+   4199,
    7
   ]
  },
@@ -1264,13 +1244,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 0,
-  "total": 4,
-  "at": "9:48 PM",
+  "total": 3,
+  "at": "9:51 PM",
   "why": "",
-  "at_iso": "2026-11-29T02:48:00+00:00",
+  "at_iso": "2026-11-29T02:51:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:51 PM ET</p></section>"
  }
 }

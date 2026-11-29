@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T04:42:20.257492+00:00",
+ "at": "2026-11-29T04:45:26.113626+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -8,8 +8,8 @@
   "coord": {
    "active": true,
    "started": 1795341309,
-   "restarts": 27,
-   "last_handoff": 1795904784
+   "restarts": 28,
+   "last_handoff": 1795927471
   },
   "flow": [
    {
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 one ID per project",
    "model": "opus",
    "started": "2026-11-29T03:40:36.049Z",
-   "seconds": 3704,
+   "seconds": 3890,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-4478 buttons and habits",
    "model": "opus",
    "started": "2026-11-29T04:17:58.858Z",
-   "seconds": 1461,
+   "seconds": 1647,
    "finished": null,
    "effort": "high"
   }
@@ -135,7 +135,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 269,
+  "runnable_count": 268,
   "blocked_count": 1
  },
  "meter": {
@@ -184,7 +184,7 @@
   "week_pct": 66.13,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T04:42:00+00:00",
+  "read_at": "2026-11-29T04:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,23 +254,23 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 109
+   "free_gb": 105
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T23:40:00-05:00",
+   "at": "2026-11-28T23:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T23:42:00-05:00",
+  "at": "2026-11-28T23:45:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -434,6 +434,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "A feature's kept, unmerged piece now stays put when a tick starts no session, is picked up by...",
+    "at": "2026-11-28T23:43:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A Pro widget's Gallery card no longer promises \"Source opens with Pro.\" when buying Pro would...",
     "at": "2026-11-28T23:15:00-05:00"
@@ -442,22 +447,21 @@
     "w": "Pernille",
     "t": "The new Site status widget shows whether up to four websites you name are up or down, how fast...",
     "at": "2026-11-28T22:05:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Jeremy's account took no work for over three hours because its usage page leaves out the 5-hour...",
-    "at": "2026-11-28T21:44:00-05:00"
    }
   ],
   "count": {
-   "next": 269,
+   "next": 268,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-5983",
+     "Merge a feature's pieces two..."
+    ],
     [
      "T-5706",
      "The Gallery's locked caption..."
@@ -477,10 +481,6 @@
     [
      "T-5017",
      "Keep or drop the promised..."
-    ],
-    [
-     "T-4657",
-     "Catch device and net imports..."
     ]
    ]
   }
@@ -524,33 +524,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T04:42:20Z",
+  "at": "2026-11-29T04:45:26Z",
   "s": {
    "T-5086": [
     "mergeq",
     "1st to merge",
-    1795926320257
+    1795926326113
    ],
    "T-5796": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6077": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
    ]
   },
   "nm": {
    "T-5086": "Clear cibuildwheel's last offline build blockers",
-   "T-5796": "Internal TestFlight builds carry the test widgets",
-   "T-6077": "Give each project its own console"
+   "T-5796": "Internal TestFlight builds carry the test widgets"
   },
   "wk": {
    "T-5086": "Pernille",
    "T-5796": "Idris",
-   "T-6077": "Idris",
+   "T-5983": "Odalys",
    "T-5706": "Idris",
    "T-4710": "Pernille",
    "T-6025": "Odalys",
@@ -565,7 +559,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T04:42:20Z",
+  "at": "2026-11-29T04:45:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -578,12 +572,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 17,
+    "inline": 20,
     "conflicted": null,
-    "failed": 334,
-    "held": 334,
+    "failed": 338,
+    "held": 338,
     "retry": null,
-    "parked": 742
+    "parked": 745
    },
    "cur": [],
    "ld": [
@@ -593,12 +587,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T04:42:21Z",
-    "ld": 9.5,
+    "at": "2026-11-29T04:45:31Z",
+    "ld": 7.26,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.7,
+     20.5,
      228.3
     ],
     "ss": [
@@ -650,15 +644,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T04:42:20+00:00"
+   "at": "2026-11-29T04:45:26+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T04:42:12+00:00"
+   "at": "2026-11-29T04:45:26+00:00"
   }
  },
  "fw": {
-  "at": 1795927224,
+  "at": 1795927475,
   "s": [
    [
     "main",
@@ -731,6 +725,20 @@
     1795696491,
     [
      [
+      "T-5660",
+      5,
+      1795927444,
+      0,
+      0
+     ],
+     [
+      "T-5661",
+      5,
+      1795927444,
+      0,
+      0
+     ],
+     [
       "T-5658",
       5,
       1795920425,
@@ -739,7 +747,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -896,30 +904,6 @@
     0
    ],
    [
-    "main",
-    "T-5796/Pernille",
-    "merging",
-    1795925727,
-    [
-     [
-      "T-5660",
-      4,
-      1795925727,
-      1,
-      0
-     ],
-     [
-      "T-5661",
-      4,
-      1795925727,
-      1,
-      0
-     ]
-    ],
-    0,
-    1
-   ],
-   [
     "a",
     "T-6054/Idris",
     "building",
@@ -994,7 +978,7 @@
   ],
   "mh": [
    1,
-   1795926593,
+   1795927453,
    0
   ],
   "pr": 1,
@@ -1026,14 +1010,9 @@
    ]
   ],
   "t": [
-   "T-5796",
-   1795925727,
-   [
-    [
-     "T-5086",
-     1795926274
-    ]
-   ],
+   "T-5086",
+   1795927451,
+   [],
    null
   ],
   "m": [
@@ -1326,13 +1305,23 @@
     "T-6073",
     1795926702,
     0
+   ],
+   [
+    "T-5983",
+    1795927431,
+    0
+   ],
+   [
+    "T-5796",
+    1795927446,
+    949
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4310,
-   11
+   4314,
+   10
   ]
  },
  "operators": [
@@ -1342,8 +1331,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T23:28:58-05:00"
+   "t": "Inbox \u2013 Evan's 11:29 PM Message on GitHub",
+   "at": "2026-11-28T23:44:39-05:00"
   },
   {
    "w": "Operator",
@@ -1383,8 +1372,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-29T04:27:42Z",
-  "seconds": 75.0
+  "sent": "2026-11-29T04:31:53Z",
+  "seconds": 729.0
  },
  "inbox": [
   {
@@ -1398,19 +1387,9 @@
    "title": "Post on the main thread too when..."
   },
   {
-   "id": "c7250707528",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Pro premades should be able to be..."
-  },
-  {
    "id": "c7250727118",
    "state": "received",
-   "position": 3,
+   "position": 2,
    "tasks": {
     "open": 0,
     "done": 0
@@ -1436,10 +1415,10 @@
   "main": 2,
   "lanes": 4,
   "total": 6,
-  "at": "11:42 PM",
+  "at": "11:45 PM",
   "why": "",
-  "at_iso": "2026-11-29T04:42:00+00:00",
+  "at_iso": "2026-11-29T04:45:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:45 PM ET</p></section>"
  }
 }

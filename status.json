@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T20:59:51.681153+00:00",
+ "at": "2026-11-29T21:02:54.569721+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-6221 editor Settings Swiss",
    "model": "",
    "started": "2026-11-29T19:55:51.926Z",
-   "seconds": 3839,
+   "seconds": 4022,
    "finished": null
   },
   {
@@ -100,15 +100,7 @@
    "task": "[build] T-4478 settle Pages onto main",
    "model": "",
    "started": "2026-11-29T20:38:25.956Z",
-   "seconds": 1285,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 review Lows fix",
-   "model": "",
-   "started": "2026-11-29T20:42:27.250Z",
-   "seconds": 1044,
+   "seconds": 1468,
    "finished": null
   },
   {
@@ -116,7 +108,7 @@
    "task": "[build] T-4476 project move and IDs",
    "model": "",
    "started": "2026-11-29T20:44:31.657Z",
-   "seconds": 920,
+   "seconds": 1102,
    "finished": null
   },
   {
@@ -124,12 +116,28 @@
    "task": "[build] T-4189 OpenSSL check strict",
    "model": "",
    "started": "2026-11-29T20:55:45.707Z",
-   "seconds": 245,
+   "seconds": 428,
    "finished": null
   }
  ],
- "who": "Idris x5",
+ "who": "Idris x4",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-4183",
+   "model": "",
+   "started": "2026-11-29T21:00:06.626Z",
+   "seconds": null,
+   "finished": "2026-11-29T21:00:56.701000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4183 review Lows fix",
+   "model": "",
+   "started": "2026-11-29T20:42:27.250Z",
+   "seconds": null,
+   "finished": "2026-11-29T20:59:56.428000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4189",
@@ -145,22 +153,6 @@
    "started": "2026-11-29T20:40:28.376Z",
    "seconds": null,
    "finished": "2026-11-29T20:41:12.105000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4183",
-   "model": "",
-   "started": "2026-11-29T20:39:30.611Z",
-   "seconds": null,
-   "finished": "2026-11-29T20:41:11.573000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4189 web calls OpenSSL",
-   "model": "",
-   "started": "2026-11-29T20:10:47.490Z",
-   "seconds": null,
-   "finished": "2026-11-29T20:39:38.380000+00:00"
   }
  ],
  "queue": {
@@ -215,7 +207,7 @@
   "week_pct": 9.16,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T20:59:00+00:00",
+  "read_at": "2026-11-29T21:02:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -252,7 +244,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T15:59:00-05:00",
+  "at": "2026-11-29T16:02:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -334,14 +326,6 @@
     "at": "2026-11-29T20:38:25.956Z",
     "o": "c",
     "task": "T-4478"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "The Gallery shows, previews and opens every premade",
-    "at": "2026-11-29T20:42:27.250Z",
-    "o": "c",
-    "task": "T-4183"
    },
    {
     "w": "Idris",
@@ -517,25 +501,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T20:59:39Z",
+  "at": "2026-11-29T21:02:44Z",
   "s": {
-   "T-4183": [
+   "T-4478": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
    "T-4476": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 3:38 PM ET",
+    1795984736000,
+    "Pernille"
    ]
   },
   "nm": {
-   "T-4183": "The Gallery shows, previews and opens every premade",
+   "T-4478": "A project shows a full-screen Page that answers taps",
    "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
-   "T-4183": "Idris",
+   "T-4478": "Idris",
    "T-4476": "Idris",
    "T-3821": "Idris",
    "T-5916": "Idris",
@@ -544,7 +529,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T20:59:39Z",
+  "at": "2026-11-29T21:02:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -559,10 +544,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1312,
-    "held": 1312,
+    "failed": 1315,
+    "held": 1315,
     "retry": null,
-    "parked": 1105
+    "parked": 1108
    },
    "cur": [],
    "ld": [
@@ -572,12 +557,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T20:59:13Z",
-    "ld": 7.26,
+    "at": "2026-11-29T21:01:58Z",
+    "ld": 6.63,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.4,
+     27.3,
      228.3
     ],
     "ss": [
@@ -587,16 +572,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T20:57:07Z",
-    "ld": 2.4,
+    "at": "2026-11-29T21:01:40Z",
+    "ld": 9.45,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     350.8,
+     348.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -609,7 +595,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T20:42:11+00:00",
+   "counted": "2026-11-29T21:00:02+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -627,15 +613,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T20:59:51+00:00"
+   "at": "2026-11-29T21:02:54+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T20:59:39+00:00"
+   "at": "2026-11-29T21:02:54+00:00"
   }
  },
  "fw": {
-  "at": 1795985875,
+  "at": 1795986131,
   "s": [
    [
     "main",
@@ -741,20 +727,20 @@
    [
     "main",
     "T-4183",
-    "building",
-    1795985036,
+    "merging",
+    1795986077,
     [
      [
       "T-5708",
-      1,
-      1795985036,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6042",
-      1,
-      1795985036,
+      0,
+      0,
       0,
       0
      ]
@@ -955,7 +941,7 @@
   ],
   "mh": [
    1,
-   1795985731,
+   1795986065,
    0
   ],
   "pr": 1,
@@ -1049,8 +1035,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4183",
+   1795986077,
    [],
    null
   ],
@@ -1239,8 +1225,8 @@
   "x": [
    "held",
    "T-5796",
-   4823,
-   6
+   4827,
+   7
   ]
  },
  "operators": [
@@ -1272,13 +1258,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 0,
-  "total": 5,
-  "at": "3:59 PM",
+  "total": 4,
+  "at": "4:02 PM",
   "why": "",
-  "at_iso": "2026-11-29T20:59:00+00:00",
+  "at_iso": "2026-11-29T21:02:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:02 PM ET</p></section>"
  }
 }

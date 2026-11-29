@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T12:47:05.959401+00:00",
+ "at": "2026-11-29T12:50:10.818542+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 T-5960 tap notice flake",
    "model": "opus",
    "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 9940,
+   "seconds": 10125,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-4187 T-2629 T-0392",
    "model": "opus",
    "started": "2026-11-29T11:20:00.393Z",
-   "seconds": 5225,
+   "seconds": 5410,
    "finished": null
   },
   {
@@ -99,15 +99,7 @@
    "task": "[build] T-4478 T-6117 T-4556",
    "model": "opus",
    "started": "2026-11-29T11:33:43.955Z",
-   "seconds": 4402,
-   "finished": null
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] big storage sweep",
-   "model": "opus",
-   "started": "2026-11-29T12:15:51.445Z",
-   "seconds": 1874,
+   "seconds": 4586,
    "finished": null
   },
   {
@@ -115,12 +107,20 @@
    "task": "[build] T-6174 idle account alert",
    "model": "opus",
    "started": "2026-11-29T12:28:19.641Z",
-   "seconds": 1126,
+   "seconds": 1311,
    "finished": null
   }
  ],
- "who": "Pernille x2, Idris, Odalys x2",
+ "who": "Pernille x2, Idris, Odalys",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[ops] big storage sweep",
+   "model": "opus",
+   "started": "2026-11-29T12:15:51.445Z",
+   "seconds": null,
+   "finished": "2026-11-29T12:47:16.949000+00:00"
+  },
   {
    "name": "maren",
    "task": "[build] T-6073 Home from B3",
@@ -144,37 +144,29 @@
    "started": "2026-11-29T11:28:34.775Z",
    "seconds": null,
    "finished": "2026-11-29T12:34:03.430000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-6162 Jeremy's account idle",
-   "model": "opus",
-   "started": "2026-11-29T11:22:46.820Z",
-   "seconds": null,
-   "finished": "2026-11-29T12:24:02.173000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 260,
+  "runnable_count": 259,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": 31.0,
+   "pct": 32.0,
    "resets_at": "2026-11-29T09:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T07:46:39.529819-05:00",
+   "read_at": "2026-11-29T07:49:06.179621-05:00",
    "source": "live",
-   "left": 69.0,
+   "left": 68.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 9.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T07:46:39.529819-05:00",
+   "read_at": "2026-11-29T07:49:06.179621-05:00",
    "source": "live",
    "left": 91.0,
    "left_words": "of your weekly allowance left"
@@ -186,7 +178,7 @@
    "read_at": "2026-11-29T07:39:10.169971-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T07:46:39.529819-05:00"
+  "read_at": "2026-11-29T07:49:06.179621-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -206,7 +198,7 @@
   "week_pct": 12.64,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T12:47:00+00:00",
+  "read_at": "2026-11-29T12:50:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -243,7 +235,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-11-29T07:47:00-05:00",
+  "at": "2026-11-29T07:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -278,9 +270,9 @@
   {
    "name": "Odalys",
    "state": "running",
-   "task": "[ops] big storage sweep",
+   "task": "[build] T-6174 idle account alert",
    "model": "opus",
-   "since": "2026-11-29T12:15:51.445Z",
+   "since": "2026-11-29T12:28:19.641Z",
    "next": []
   },
   {
@@ -336,14 +328,6 @@
     "at": "2026-11-29T11:33:43.955Z",
     "o": "c",
     "task": "T-4478"
-   },
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Big storage sweep",
-    "m": "opus",
-    "at": "2026-11-29T12:15:51.445Z",
-    "o": "c"
    },
    {
     "w": "Odalys",
@@ -430,6 +414,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "Home's task list is now the flowchart Evan approved. On a phone each account is one closed line...",
+    "at": "2026-11-29T07:48:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "Jeremy's account stopped because the account itself stopped answering, not because of the...",
     "at": "2026-11-29T07:26:00-05:00"
@@ -438,22 +427,21 @@
     "w": "Idris",
     "t": "If a background part of a script still had a question on screen when the script ended, it kept...",
     "at": "2026-11-29T06:17:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A safety test for the Restart button could freeze until the whole test run gave up when the code...",
-    "at": "2026-11-29T06:17:00-05:00"
    }
   ],
   "count": {
-   "next": 260,
+   "next": 259,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-6073",
+     "Build Home's task flowchart..."
+    ],
     [
      "T-6162",
      "Find why Jeremy's account..."
@@ -473,10 +461,6 @@
     [
      "T-6116",
      "Wake a waiting input when..."
-    ],
-    [
-     "T-2487",
-     "Bridge test hooks and forged..."
     ]
    ]
   }
@@ -520,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T12:46:56Z",
+  "at": "2026-11-29T12:49:49Z",
   "s": {
    "T-2629": [
     "mergetest",
@@ -557,6 +541,7 @@
    "T-4476": "Idris",
    "T-4478": "Idris",
    "T-4187": "Idris",
+   "T-6073": "Maren",
    "T-6162": "Odalys",
    "T-6143": "Idris",
    "T-6144": "Idris",
@@ -567,12 +552,11 @@
    "T-5914": "Pernille",
    "T-5304": "Idris",
    "T-5847": "Operator",
-   "T-5917": "Odalys",
-   "T-6054": "Idris"
+   "T-5917": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-29T12:46:56Z",
+  "at": "2026-11-29T12:49:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -587,10 +571,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 819,
-    "held": 819,
+    "failed": 822,
+    "held": 822,
     "retry": null,
-    "parked": 1056
+    "parked": 1059
    },
    "cur": [],
    "ld": [
@@ -600,12 +584,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T12:46:39Z",
-    "ld": 4.65,
+    "at": "2026-11-29T12:49:51Z",
+    "ld": 3.57,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.7,
+     22.0,
      228.3
     ],
     "ss": [
@@ -653,15 +637,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T12:47:05+00:00"
+   "at": "2026-11-29T12:50:10+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T12:47:05+00:00"
+   "at": "2026-11-29T12:50:04+00:00"
   }
  },
  "fw": {
-  "at": 1795956395,
+  "at": 1795956516,
   "s": [
    [
     "main",
@@ -1115,12 +1099,17 @@
     "T-6162",
     1795955215,
     0
+   ],
+   [
+    "T-6073",
+    1795956498,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4796,
+   4798,
    8
   ]
  },
@@ -1154,13 +1143,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 0,
-  "total": 5,
-  "at": "7:47 AM",
+  "total": 4,
+  "at": "7:50 AM",
   "why": "",
-  "at_iso": "2026-11-29T12:47:00+00:00",
+  "at_iso": "2026-11-29T12:50:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:47 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:50 AM ET</p></section>"
  }
 }

@@ -50,17 +50,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - 2026-10-25 entries (privacy drafts, names, App Review matrix v1, store page, L15, CORRECTIONS pass 1, #54 docs, OPS-7 audit, T-0075): archive.md. Standing: grep counts before typing; `date` before every time.
 
-## 2026-11-09 T-3902 merge-compute options (242a2d726b, ticked; board uncommitted)
-## 2026-11-11 T-4120 queue-methods research (654eb92479, ticked)
-## 2026-11-12 T-3798 independent read (ced6f947bf, ticked); T-4205 filed (timed-out background start makes no prune)
-## 2026-11-12 T-3674 launcher app list, 12 apps (c9ec06a791, ticked); copy removal refused (old T-3859 record)
-## 2026-11-17 T-4693 names deep dive (22 names, RDAP 102 lookups; USPTO not run: tmsearch sits behind an AWS WAF challenge)
-## 2026-11-18 T-4839 widget label name (research/widget-label-name.md)
-- 2026-11-18 T-4839 widget label: Apple docs never describe a label under a placed widget; call it inference and ask for a Simulator test. support.apple.com is terms-barred; fetch developer pages as /tutorials/data/....json.
 ## 2026-11-20 T-5301 Altitude heights vs policy: chose (b), T-5315 for Idris (backup-excluded file, delete when access goes); draft note 28d3630209; T-5301 and T-4649 noted, open until T-5315 lands.
 - 2026-11-23 Report 60 (Day 33 evening) sent, d0a3c65983. report_check.py takes no --sent flag (exit 2); requests_close sweep closes the new copy issue itself.
 - 2026-11-24 T-5635 widget animations: timer-mask (tolerated, 2.5.1 "intended purposes") + documented transitions recommended; T-5829-31 added. board_tick add: no Base/By (pass --by), app Done when names a docs page, title 3-10 words.
 - 2026-11-28 T-6068 button-placement patterns (pywidget/docs/design/ui-review/patterns.md): 9 HIG pages fetched via fetch_cite --apple (day <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> 12, company-wide); HIG .md URLs give clean text; saved pages stay; tools/apple_saved_text.py was dropped (ece73f335d). Toolbars page now holds the old Navigation bars guidance.
+## 2026-11-29 T-5526 store-ask dates redone from the 2027-07-12 date of record (state.md line 6; board line said 07-17): SBP approval by ~2027-06-27, nominate by ~2027-06-21, lag 2-7 weeks. Dated line appended in CORRECTIONS T-0337 section + note in ops/board_notes/T-0337.md; no board_tick (T-5848).
 {% endraw %}
 
 

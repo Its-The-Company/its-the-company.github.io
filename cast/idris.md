@@ -37,9 +37,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4190 11-28 10:45 PM (scratch T-4190-idris/wt): 775436c168 T-5706 (locked line only where Pro gives Get, GalleryGet.opensWithPro; units 2845/0, host 4716/0); mutants-t5706.json all WAITED (load 86), rerun. Earlier 1dbb252bc4, a6f7a3c583 wait on Odalys re-review. T-4688 still waits on the T-4865 phone check; T-5654 next. T-2987/T-2988 wait on themes split. Lesson: SKTestSession buys go with the app running (T-5909).
 - T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt (archive.md).
 - T-4478 11-29: 3acfeb0740 in scratch (Pernille M1+L1-L3; units 2913/0). Open: 5 WAITED mutants (mutants-t4478.json), re-review, Maren on o.tapnorun.
-- T-4476 11-29 12:20: scratch T-4476-idris/wt: 227b25e2ff T-5913 Pernille M1+L1-L4 (units 2974/0, class 48/0, M1 mutant red by hand); earlier 2c058beaac T-6175 (mutants no verdict, rerun), b0502de034+dbb7dad9e6, cdd5db88d5 T-5915. Open: Pernille re-review of 5911/5912/6175/5913/5915; Maren on two DRAFT lines (keys taken, many widgets); T-5913 tap/Activity by key, non-view line, runtime half; T-5915 iPhone look. Lesson: a run snapshots the tree at queue time; edits after it aren't tested.
+- T-4476 11-29 12:20: scratch T-4476-idris/wt: 227b25e2ff T-5913 Pernille M1+L1-L4 (units 2974/0, M1 mutant red by hand), 31cb88c693 her third-read L4 (repeated id counts once, 'may not draw'; class 49/0); earlier 2c058beaac T-6175 (mutants no verdict, rerun), b0502de034+dbb7dad9e6, cdd5db88d5 T-5915. Open: Pernille re-review of 5911/5912/6175/5913/5915; Maren on two DRAFT lines (keys taken, many widgets); T-5913 tap/Activity by key, non-view line, runtime half; T-5915 iPhone look. Lesson: a run snapshots the tree at queue time; edits after it aren't tested.
 
-- T-5926 11-27: scratch T-5926-idris/wt 08e4f44cfd + 7c91d65c12 (comments). HabitsFocus 2/0 on 18 Pro (J-20261127-0145-land-chk-a5ab71-2-0418a0) and 17e (Mac mini log 021930). Open: review, land. Lesson: XC_LOCAL=1 can still go to the MacBook as a check; XC_LOCAL=here keeps the run on this Mac.
+- T-5926 11-27: scratch T-5926-idris/wt 08e4f44cfd + 7c91d65c12 (comments). HabitsFocus 2/0 on 18 Pro (J-20261127-0145-land-chk-a5ab71-2-0418a0) and 17e (Mac mini log 021930). Open: review, land. Lesson: XC_LOCAL=here keeps a run on this Mac.
 
 - T-5890 11-27: scratch T-5890-idris/wt 59dc270061 (L1 walk once per draw key, L2 flock+O_APPEND log, L3 lock only around register; Registrar keeps Result, which T-4778 can use). 12/0 J-...1702-...0070fd; mutants red J-...1708-...09c802. Open: Pernille review, land. Lesson: xc.sh needs -destination or it signs for a device; the docs page's checked: fingerprint spans the whole anchored type.
 
@@ -47,7 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
-- T-4187 11-29 04:45: scratch T-4187-idris/wt: 2e3bedb5e2 T-6116, 5d8ec089ae T-2487, 52464071ff T-2717 (each: BridgeTests class green, mutants red on runner). Open: Pernille reviews all three, land; T-2487 L3 nm check of a Release build. Lesson: load swings 10-110 in minutes; plant mutants by hand (XC_LOCAL=1) when xc_mutants.py WAITs.
+- T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: a Swift-side off-main call doesn't trip the isolation check; only the ObjC handoff does.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

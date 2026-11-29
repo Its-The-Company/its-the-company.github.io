@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5796 review fix 11-28 (05539340ab, T-5661 copy): lzma's default preset 6 alone adds ~16 MB to a peak; measure a "heaviest run" claim under the real finder in a fresh -I process, and make the widget judge its own peak, not leave it to a sentence.
 - T-5914 session 11-29 (c36fa91ebb in the T-4476 copy; file check): an audit hook's dir_fd is -1 when none was given, not None; test mutants with tools/mutants.py need --also for pywidget/docs/design/bridge-contract.md (the driver reads it). A guard's "why it is enough" must name what is on main today, not what a later step will add.
 - T-5914 review fix 11-29 (uncommitted in the T-4476 copy): a hook that follows links must not follow them for remove/rename, which act on the link; tools/mutants.py copies tools/ and tests/ only, so pass the runtime and pywidget/tests with --also. An audit hook sees no path for fd-based chmod/utime/chown, and subinterpreters raise no event: write those down as limits.
+- T-5960 session 11-29 (0edf7a9d64 on pernille/t5960-tap-inbox in the T-4476 copy): SwiftUI skips an onChange action that runs twice in a frame (task(id:) too); an event must not ride a watched value the action clears. A flaky UI test: loop it 150x on the runner and make the probe fail with one summary line (the runner keeps only the tail); OSLogStore(.currentProcessIdentifier) reads SwiftUI's own warnings.
 {% endraw %}
 
 

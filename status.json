@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T14:00:22.765752+00:00",
+ "at": "2026-11-29T14:03:27.358730+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-6174 idle account alert",
    "model": "opus",
    "started": "2026-11-29T12:28:19.641Z",
-   "seconds": 5523,
+   "seconds": 5707,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[review] T-4478 T-6117 T-4556",
    "model": "opus",
    "started": "2026-11-29T13:58:54.551Z",
-   "seconds": 88,
+   "seconds": 272,
    "finished": null
   }
  ],
@@ -182,7 +182,7 @@
   "week_pct": 41.21,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T14:00:00+00:00",
+  "read_at": "2026-11-29T14:03:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -219,7 +219,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-11-29T09:00:00-05:00",
+  "at": "2026-11-29T09:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -470,7 +470,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T14:00:07Z",
+  "at": "2026-11-29T14:03:01Z",
   "s": {
    "T-4478": [
     "merged",
@@ -499,7 +499,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T14:00:07Z",
+  "at": "2026-11-29T14:03:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -514,10 +514,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 892,
-    "held": 892,
+    "failed": 895,
+    "held": 895,
     "retry": null,
-    "parked": 1129
+    "parked": 1132
    },
    "cur": [],
    "ld": [
@@ -527,12 +527,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T14:00:11Z",
-    "ld": 1.68,
+    "at": "2026-11-29T14:02:16Z",
+    "ld": 5.31,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.7,
+     18.7,
      228.3
     ],
     "ss": [
@@ -562,7 +562,7 @@
    "parked": 14,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T13:45:07+00:00",
+   "counted": "2026-11-29T14:02:57+00:00",
    "by": {
     "app": {
      "n": 12,
@@ -580,15 +580,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T14:00:22+00:00"
+   "at": "2026-11-29T14:03:27+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T14:00:07+00:00"
+   "at": "2026-11-29T14:03:01+00:00"
   }
  },
  "fw": {
-  "at": 1795960706,
+  "at": 1795960840,
   "s": [
    [
     "main",
@@ -602,20 +602,20 @@
    [
     "main",
     "T-4476",
-    "review",
-    1795960380,
+    "held",
+    1795960710,
     [
      [
       "T-6175",
-      2,
-      1795960380,
+      1,
+      1795960710,
       1,
       0
      ],
      [
       "T-5913",
-      2,
-      1795960380,
+      1,
+      1795960710,
       1,
       0
      ],
@@ -635,7 +635,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -727,20 +727,20 @@
    [
     "main",
     "T-4478",
-    "building",
-    1795952001,
+    "review",
+    1795960735,
     [
      [
       "T-6117",
-      1,
-      1795952001,
+      2,
+      1795960735,
       1,
       0
      ],
      [
       "T-4556",
-      1,
-      1795952001,
+      2,
+      1795960735,
       1,
       0
      ],
@@ -848,24 +848,24 @@
    [
     "main",
     "T-4476/Pernille",
-    "building",
-    1795959667,
+    "merging",
+    1795960814,
     [
      [
       "T-5960",
+      4,
+      1795960814,
       1,
-      1795959667,
-      1,
-      1
+      0
      ]
     ],
     0,
-    0
+    1
    ]
   ],
   "mh": [
    1,
-   1795960380,
+   1795960797,
    0
   ],
   "pr": 1,
@@ -959,8 +959,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4476",
+   1795960814,
    [],
    null
   ],
@@ -1069,8 +1069,8 @@
   "x": [
    "held",
    "T-4191",
-   4868,
-   7
+   4870,
+   9
   ]
  },
  "operators": [
@@ -1106,10 +1106,10 @@
   "main": 2,
   "lanes": 0,
   "total": 2,
-  "at": "9:00 AM",
+  "at": "9:03 AM",
   "why": "",
-  "at_iso": "2026-11-29T14:00:00+00:00",
+  "at_iso": "2026-11-29T14:03:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:03 AM ET</p></section>"
  }
 }

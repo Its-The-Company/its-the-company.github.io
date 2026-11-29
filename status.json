@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T14:27:58.995797+00:00",
+ "at": "2026-11-29T14:31:00.575134+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -79,24 +79,24 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[build] T-6174 idle account alert",
-   "model": "opus",
-   "started": "2026-11-29T12:28:19.641Z",
-   "seconds": 7179,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-4478 review fixes",
    "model": "opus",
    "started": "2026-11-29T14:04:14.472Z",
-   "seconds": 1424,
+   "seconds": 1606,
    "finished": null
   }
  ],
- "who": "Odalys, Idris",
+ "who": "Idris",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-6174 idle account alert",
+   "model": "opus",
+   "started": "2026-11-29T12:28:19.641Z",
+   "seconds": null,
+   "finished": "2026-11-29T14:29:48.921000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4478 T-6117 T-4556",
@@ -120,14 +120,6 @@
    "started": "2026-11-29T13:41:06.551Z",
    "seconds": null,
    "finished": "2026-11-29T13:59:07.273000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4478 T-6117 T-4556",
-   "model": "opus",
-   "started": "2026-11-29T11:33:43.955Z",
-   "seconds": null,
-   "finished": "2026-11-29T13:58:40.061000+00:00"
   }
  ],
  "queue": {
@@ -138,19 +130,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 44.0,
-   "resets_at": "2026-11-29T09:30:00-05:00",
+   "pct": null,
+   "resets_at": null,
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T09:19:55.130946-05:00",
+   "read_at": "2026-11-29T09:29:57.576915-05:00",
    "source": "live",
-   "left": 56.0,
+   "last_reset": "2026-11-29T09:30:00-05:00",
+   "left": null,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 12.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T09:19:55.130946-05:00",
+   "read_at": "2026-11-29T09:29:57.576915-05:00",
    "source": "live",
    "left": 88.0,
    "left_words": "of your weekly allowance left"
@@ -162,7 +155,7 @@
    "read_at": "2026-11-29T09:17:56.813099-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T09:19:55.130946-05:00"
+  "read_at": "2026-11-29T09:29:57.576915-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -182,7 +175,7 @@
   "week_pct": 45.33,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T14:28:00+00:00",
+  "read_at": "2026-11-29T14:31:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -212,14 +205,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T09:25:00-05:00",
+   "at": "2026-11-29T09:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-11-29T09:28:00-05:00",
+  "at": "2026-11-29T09:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -236,14 +229,6 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-6174 idle account alert",
-   "model": "opus",
-   "since": "2026-11-29T12:28:19.641Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-4478 review fixes",
@@ -255,6 +240,14 @@
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -286,15 +279,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Tell the Investors fast when an account sits idle",
-    "m": "opus",
-    "at": "2026-11-29T12:28:19.641Z",
-    "o": "c",
-    "task": "T-6174"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -470,7 +454,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T14:27:45Z",
+  "at": "2026-11-29T14:31:00Z",
   "s": {
    "T-4556": [
     "mergetest",
@@ -506,7 +490,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T14:27:45Z",
+  "at": "2026-11-29T14:31:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -521,10 +505,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 920,
-    "held": 920,
+    "failed": 923,
+    "held": 923,
     "retry": null,
-    "parked": 1157
+    "parked": 1160
    },
    "cur": [],
    "ld": [
@@ -534,12 +518,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T14:27:21Z",
-    "ld": 3.56,
+    "at": "2026-11-29T14:30:36Z",
+    "ld": 2.23,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.2,
+     23.2,
      228.3
     ],
     "ss": [
@@ -587,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T14:27:58+00:00"
+   "at": "2026-11-29T14:31:00+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T14:27:51+00:00"
+   "at": "2026-11-29T14:31:00+00:00"
   }
  },
  "fw": {
-  "at": 1795962460,
+  "at": 1795962582,
   "s": [
    [
     "main",
@@ -1071,7 +1055,7 @@
   "x": [
    "held",
    "T-4191",
-   4897,
+   4899,
    8
   ]
  },
@@ -1105,13 +1089,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "9:28 AM",
+  "total": 1,
+  "at": "9:31 AM",
   "why": "",
-  "at_iso": "2026-11-29T14:28:00+00:00",
+  "at_iso": "2026-11-29T14:31:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:28 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:31 AM ET</p></section>"
  }
 }

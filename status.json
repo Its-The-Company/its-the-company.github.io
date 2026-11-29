@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T00:33:24.011762+00:00",
+ "at": "2026-11-29T00:36:25.860533+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,25 +83,7 @@
    "task": "[build] T-4476 Foundations project moves",
    "model": "opus",
    "started": "2026-11-29T00:29:40.186Z",
-   "seconds": 223,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4183",
-   "model": "opus",
-   "started": "2026-11-29T00:30:23.090Z",
-   "seconds": 180,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5981",
-   "model": "opus",
-   "started": "2026-11-29T00:31:29.828Z",
-   "seconds": 114,
+   "seconds": 405,
    "finished": null,
    "effort": "high"
   },
@@ -110,13 +92,38 @@
    "task": "[build] T-5795 Site status premade",
    "model": "opus",
    "started": "2026-11-29T00:32:30.698Z",
-   "seconds": 53,
+   "seconds": 235,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-5981 review fixes",
+   "model": "opus",
+   "started": "2026-11-29T00:35:26.676Z",
+   "seconds": 59,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Pernille x3",
+ "who": "Idris, Pernille, Odalys",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-4183",
+   "model": "opus",
+   "started": "2026-11-29T00:30:23.090Z",
+   "seconds": null,
+   "finished": "2026-11-29T00:35:59.090000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-5981",
+   "model": "opus",
+   "started": "2026-11-29T00:31:29.828Z",
+   "seconds": null,
+   "finished": "2026-11-29T00:33:34.454000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6015",
@@ -129,7 +136,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 263,
+  "runnable_count": 262,
   "blocked_count": 1
  },
  "meter": {
@@ -178,7 +185,7 @@
   "week_pct": 56.25,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T00:33:00+00:00",
+  "read_at": "2026-11-29T00:36:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -221,14 +228,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T19:32:00-05:00",
+   "at": "2026-11-28T19:35:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T19:33:00-05:00",
+  "at": "2026-11-28T19:36:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -256,9 +263,18 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-4183",
+   "task": "[build] T-5795 Site status premade",
    "model": "opus",
-   "since": "2026-11-29T00:30:23.090Z",
+   "since": "2026-11-29T00:32:30.698Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[build] T-5981 review fixes",
+   "model": "opus",
+   "since": "2026-11-29T00:35:26.676Z",
    "next": [],
    "effort": "high"
   },
@@ -274,14 +290,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P3, host-only, from...",
    "model": null,
    "since": null,
    "next": []
@@ -309,26 +317,6 @@
    },
    {
     "w": "Pernille",
-    "k": "review",
-    "t": "The Gallery shows, previews and opens every premade",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T00:30:23.090Z",
-    "o": "c",
-    "task": "T-4183"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "One can-start rule for dispatcher and accounts",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T00:31:29.828Z",
-    "o": "i",
-    "task": "T-5981"
-   },
-   {
-    "w": "Pernille",
     "k": "build",
     "t": "The 1.0 showcase premades are built and in the Gallery",
     "m": "opus",
@@ -336,6 +324,16 @@
     "at": "2026-11-29T00:32:30.698Z",
     "o": "c",
     "task": "T-5795"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "One can-start rule for dispatcher and accounts",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T00:35:26.676Z",
+    "o": "c",
+    "task": "T-5981"
    }
   ],
   "src": "plan",
@@ -414,6 +412,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "a test now starts on the Mac mini when at least 40% of its CPU is idle and waits when less is,...",
+    "at": "2026-11-28T19:36:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "An old settings proposal that kept waiting for nothing was found already in place on main in a...",
     "at": "2026-11-28T16:09:00-05:00"
    },
@@ -421,22 +424,22 @@
     "w": "Odalys",
     "t": "A big feature was being held back until one of its own small steps was done, but only the...",
     "at": "2026-11-28T14:50:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Tests no longer wait just because an idle Simulator's background helpers make the Mac look busy;...",
-    "at": "2026-11-28T13:55:00-05:00"
    }
   ],
   "count": {
-   "next": 263,
+   "next": 262,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-6015",
+     "Start tests on idle CPU, not..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -478,7 +481,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T00:33:07Z",
+  "at": "2026-11-29T00:36:10Z",
   "s": {
    "T-4633": [
     "mergetest",
@@ -490,27 +493,20 @@
     "on main 6:18 PM ET",
     1795907906000,
     "Pernille"
-   ],
-   "T-4183": [
-    "merged",
-    "on main 7:55 AM ET",
-    1795870548000,
-    "Maren"
    ]
   },
   "nm": {
    "T-4633": "Keep the moved reason in step with demotions",
-   "T-4181": "Widgets refresh on their own and by a tap",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
    "T-4633": "Idris",
    "T-4181": "Idris",
-   "T-4183": "Idris"
+   "T-6015": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-29T00:33:07Z",
+  "at": "2026-11-29T00:36:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -525,10 +521,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 85,
-    "held": 85,
+    "failed": 88,
+    "held": 88,
     "retry": null,
-    "parked": 663
+    "parked": 667
    },
    "cur": [],
    "ld": [
@@ -538,8 +534,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T00:33:10Z",
-    "ld": 2.11,
+    "at": "2026-11-29T00:36:00Z",
+    "ld": 2.57,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -593,15 +589,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T00:33:24+00:00"
+   "at": "2026-11-29T00:36:25+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T00:33:16+00:00"
+   "at": "2026-11-29T00:36:10+00:00"
   }
  },
  "fw": {
-  "at": 1795912290,
+  "at": 1795912539,
   "s": [
    [
     "main",
@@ -646,8 +642,8 @@
    [
     "main",
     "T-5795",
-    "held",
-    1795823449,
+    "building",
+    1795912338,
     [],
     0,
     0
@@ -884,7 +880,7 @@
   ],
   "mh": [
    1,
-   1795912214,
+   1795912338,
    0
   ],
   "pr": 1,
@@ -1175,8 +1171,8 @@
   "x": [
    "held",
    "T-4191",
-   4061,
-   7
+   4065,
+   6
   ]
  },
  "operators": [
@@ -1208,6 +1204,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1215,13 +1212,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 1,
-  "total": 5,
-  "at": "7:33 PM",
+  "total": 4,
+  "at": "7:36 PM",
   "why": "",
-  "at_iso": "2026-11-29T00:33:00+00:00",
+  "at_iso": "2026-11-29T00:36:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:33 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:36 PM ET</p></section>"
  }
 }

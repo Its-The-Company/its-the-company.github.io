@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T18:56:00.700998+00:00",
+ "at": "2026-11-29T18:59:04.238629+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -88,16 +88,24 @@
  },
  "workers": [
   {
+   "name": "idris",
+   "task": "[build] T-6220 fix review findings",
+   "model": "opus",
+   "started": "2026-11-29T18:56:12.687Z",
+   "seconds": 171,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
    "name": "pernille",
    "task": "[review] T-6220 Projects and Gallery",
    "model": "opus",
    "started": "2026-11-29T18:51:41.163Z",
-   "seconds": 259,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T18:56:01.167000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6220 Projects and Gallery on theme",
@@ -121,14 +129,6 @@
    "started": "2026-11-29T18:27:08.756Z",
    "seconds": null,
    "finished": "2026-11-29T18:28:28.466000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4187 Motion fix unit test",
-   "model": "opus",
-   "started": "2026-11-29T17:52:00.445Z",
-   "seconds": null,
-   "finished": "2026-11-29T18:26:48.370000+00:00"
   }
  ],
  "queue": {
@@ -139,19 +139,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 30.0,
+   "pct": 31.0,
    "resets_at": "2026-11-29T14:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T13:50:29.792307-05:00",
+   "read_at": "2026-11-29T13:57:31.002218-05:00",
    "source": "live",
-   "left": 70.0,
+   "left": 69.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 16.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T13:50:29.792307-05:00",
+   "read_at": "2026-11-29T13:57:31.002218-05:00",
    "source": "live",
    "left": 84.0,
    "left_words": "of your weekly allowance left"
@@ -163,7 +163,7 @@
    "read_at": "2026-11-29T10:03:53.531467-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T13:50:29.792307-05:00"
+  "read_at": "2026-11-29T13:57:31.002218-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -183,7 +183,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T18:56:00+00:00",
+  "read_at": "2026-11-29T18:59:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -213,14 +213,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T13:52:00-05:00",
+   "at": "2026-11-29T13:58:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T13:56:00-05:00",
+  "at": "2026-11-29T13:59:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -237,17 +237,17 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "running",
-   "task": "[review] T-6220 Projects and Gallery",
+   "task": "[build] T-6220 fix review findings",
    "model": "opus",
-   "since": "2026-11-29T18:51:41.163Z",
+   "since": "2026-11-29T18:56:12.687Z",
    "next": []
   },
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "next",
-   "task": "Idris, P2, from T-1282 F1 (not before TestFlight):...",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -288,11 +288,11 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Move Projects and the Gallery onto the theme",
     "m": "opus",
-    "at": "2026-11-29T18:51:41.163Z",
+    "at": "2026-11-29T18:56:12.687Z",
     "o": "c",
     "task": "T-6220"
    }
@@ -458,7 +458,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T18:55:48Z",
+  "at": "2026-11-29T18:59:04Z",
   "s": {
    "T-4476": [
     "mergetest",
@@ -479,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T18:55:48Z",
+  "at": "2026-11-29T18:59:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -494,10 +494,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1188,
-    "held": 1188,
+    "failed": 1191,
+    "held": 1191,
     "retry": null,
-    "parked": 981
+    "parked": 984
    },
    "cur": [],
    "ld": [
@@ -507,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T18:55:25Z",
-    "ld": 2.14,
+    "at": "2026-11-29T18:58:55Z",
+    "ld": 1.62,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.9,
+     31.3,
      228.3
     ],
     "ss": [
@@ -560,15 +560,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T18:56:00+00:00"
+   "at": "2026-11-29T18:59:04+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T18:55:48+00:00"
+   "at": "2026-11-29T18:58:58+00:00"
   }
  },
  "fw": {
-  "at": 1795978549,
+  "at": 1795978671,
   "s": [
    [
     "main",
@@ -1109,7 +1109,7 @@
   "x": [
    "held",
    "T-4191",
-   5165,
+   5167,
    9
   ]
  },
@@ -1145,10 +1145,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "1:56 PM",
+  "at": "1:59 PM",
   "why": "",
-  "at_iso": "2026-11-29T18:56:00+00:00",
+  "at_iso": "2026-11-29T18:59:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:59 PM ET</p></section>"
  }
 }

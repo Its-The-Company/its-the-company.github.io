@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T22:04:26.917090+00:00",
+ "at": "2026-11-29T22:07:15.270701+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4189 OpenSSL check strict",
    "model": "",
    "started": "2026-11-29T20:55:45.707Z",
-   "seconds": 4121,
+   "seconds": 4289,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 1215,
+   "seconds": 1384,
    "finished": null
   },
   {
@@ -108,7 +108,7 @@
    "task": "[build] T-4476 missing-project hold fixes",
    "model": "",
    "started": "2026-11-29T21:47:30.666Z",
-   "seconds": 1016,
+   "seconds": 1184,
    "finished": null
   },
   {
@@ -116,7 +116,7 @@
    "task": "[build] T-6221 nav title and shadows",
    "model": "",
    "started": "2026-11-29T21:48:49.447Z",
-   "seconds": 937,
+   "seconds": 1105,
    "finished": null
   },
   {
@@ -124,7 +124,7 @@
    "task": "[build] T-4477 new project choices",
    "model": "",
    "started": "2026-11-29T22:02:04.278Z",
-   "seconds": 142,
+   "seconds": 310,
    "finished": null
   }
  ],
@@ -171,19 +171,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
+   "pct": 16.0,
    "resets_at": "2026-11-29T19:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T16:55:00.198590-05:00",
+   "read_at": "2026-11-29T17:05:11.922830-05:00",
    "source": "live",
-   "left": 85.0,
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 19.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T16:55:00.198590-05:00",
+   "read_at": "2026-11-29T17:05:11.922830-05:00",
    "source": "live",
    "left": 81.0,
    "left_words": "of your weekly allowance left"
@@ -195,7 +195,7 @@
    "read_at": "2026-11-29T16:35:25.747993-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T16:55:00.198590-05:00"
+  "read_at": "2026-11-29T17:05:11.922830-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -215,7 +215,7 @@
   "week_pct": 6.11,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T22:04:00+00:00",
+  "read_at": "2026-11-29T22:07:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -245,14 +245,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T17:02:00-05:00",
+   "at": "2026-11-29T17:07:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T17:04:00-05:00",
+  "at": "2026-11-29T17:07:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -263,7 +263,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (at its floor: load 14.6 a core is over 10)",
   "n": 8,
   "at": "2026-11-29T14:12:21.379806-05:00"
  },
@@ -524,53 +524,8 @@
    "ok"
   ]
  ],
- "stg": {
-  "at": "2026-11-29T22:04:26Z",
-  "s": {
-   "T-6221": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4189": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-4478": [
-    "merged",
-    "on main 4:27 PM ET",
-    1795987668000,
-    "Idris"
-   ],
-   "T-4476": [
-    "merged",
-    "on main 3:38 PM ET",
-    1795984736000,
-    "Pernille"
-   ]
-  },
-  "nm": {
-   "T-6221": "Move the editor and Settings onto the theme",
-   "T-4189": "Scripts reach any https service through iOS",
-   "T-4478": "A project shows a full-screen Page that answers taps",
-   "T-4476": "Projects get one file, one ID and guarded outside code"
-  },
-  "wk": {
-   "T-6221": "Idris",
-   "T-4189": "Pernille",
-   "T-4478": "Idris",
-   "T-4476": "Idris",
-   "T-6042": "Maren",
-   "T-6117": "Idris",
-   "T-3821": "Idris",
-   "T-5916": "Idris",
-   "T-5881": "Maren",
-   "T-6220": "Idris"
-  }
- },
  "ln": {
-  "at": "2026-11-29T22:04:26Z",
+  "at": "2026-11-29T22:07:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -585,10 +540,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1377,
-    "held": 1377,
+    "failed": 1379,
+    "held": 1379,
     "retry": null,
-    "parked": 1170
+    "parked": 1172
    },
    "cur": [],
    "ld": [
@@ -598,12 +553,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T22:04:25Z",
-    "ld": 12.26,
+    "at": "2026-11-29T22:06:50Z",
+    "ld": 13.31,
     "c": 8,
     "sb": 1,
     "dk": [
-     62.1,
+     62.0,
      228.3
     ],
     "ss": [
@@ -656,15 +611,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T22:04:26+00:00"
+   "at": "2026-11-29T22:07:15+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T22:04:15+00:00"
+   "at": "2026-11-29T22:07:15+00:00"
   }
  },
  "fw": {
-  "at": 1795989800,
+  "at": 1795989928,
   "s": [
    [
     "main",
@@ -1282,7 +1237,7 @@
   "x": [
    "held",
    "T-5796",
-   4888,
+   4890,
    7
   ]
  },
@@ -1318,10 +1273,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "5:04 PM",
+  "at": "5:07 PM",
   "why": "",
-  "at_iso": "2026-11-29T22:04:00+00:00",
+  "at_iso": "2026-11-29T22:07:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:07 PM ET</p></section>"
  }
 }

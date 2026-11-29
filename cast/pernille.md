@@ -39,13 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-4181 re-review 11-27 (08ab0da964..57356ba4e4) nothing blocking. Lesson: grep every test a mutants file names; a renamed test leaves a stale entry.
-- T-5939 session 11-27 (7d3525179b, merge point; review Idris): host green does not mean the app draws. A premade's whole timeline (13-14 entries x 6 families) must fit 512 KB (TreeTooLarge); measure ui.dumps(document) for the worst day, and run a premade in-app via BridgeTests at "now".
-- T-5939 review fix 11-27 (folded: 1906af73ee): a character <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> is not a byte cap; a name is drawn ~141x per timeline, so cap bytes too (4 x name_max). zsh does not split $FILES: commit by path with --pathspec-from-file.
-- T-5939 third review fix 11-27 (folded: 3d088a4a43): a count I cite must come from a script that writes a record (pywidget/tools/grapheme_check.py, its json); a hand-run "measured" number was unverifiable and wrong. Probe Swift for a whole property set (GB9c consonants), never copy a subset from the spec.
-- T-5939 re-review fix 11-27 (folded: 6d43d9b791): same lesson for CharacterSet.whitespaces (U+200B missed). Run a fork's plan with the copy's own tools/feature_session.py; the main one reads main's tree.
-- T-4181 review 11-27 (139dc53544..76e8c0e877) nothing blocking. Lesson: a "handed out once" claim must hold for every reader, joiners of the same outcomes included.
-- T-5945 review 11-27 (050a4a9ee3, Odalys) FAIL H+M: a new "whose entry is this" field (copy) must say what an old entry without it means; treating it as "mine" lets the second copy adopt and wipe the first's record. A fallback key lookup (sole session) hijacks on restart.
 - T-5945 re-review 11-27 (050a4a9ee3..e3050c4734) nothing blocking; L: "who owns no-copy entries" still leans on the prompt's --copy rule. Lesson: when a fix reads ownership from a second record, probe that record's missing-field shape too.
 - T-4778 review 11-27 (cdf7793f9d, Idris) pass, 2 L. Lesson: a "rewrite when missing" on a file two processes share lets whichever wakes first win; check it against the doc's "newest" claim.
 - T-4181 review 11-27 (51a9cd5095..c9a116234c, slice 12) nothing blocking. Lesson: a debt ended on a "locked" outcome is only as fresh as the gates read behind it.
@@ -53,6 +46,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4181 review 11-28 (c4ec7c2a..4f1495ba, T-4633/T-4837) PASS, 4 L. Lesson: an unlocked check before a write, when the write is a margin input, can refuse twice and demote; follow a stale figure to its refusal path.
 - T-4710 session 11-28 (35a3ff1c10 in the T-5795 copy; Site status): a TEST_RUNNER_* Simulator run (a shot) can't go to the MacBook runner and waits on the Mac mini's load under 40; loop xc.sh on exit 75 every 3 min (took 23 tries). The host's test_bundled_clean catches an unused import in a premade: run it before the build.
 - T-5658 review fix 11-28 (fda984f01a; review Idris): a helper with no caller is a claim, not code; delete it until its line lands. Cleanup of a probe write goes in a finally, and the test makes the read raise.
+- T-5660/T-5661 session 11-28 (094b21a541, 3c0db253f8; partial, wait on device): a fake LaneFinder in sys.meta_path needs find_spec (3.9 falls back to find_module and breaks). To prove "the widget is refused nothing", run the column under the real <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.LaneFinder in a fresh -I process, spying on lane.import_message (a wrapper on find_spec adds a frame and refuses its own imports).
+- T-6068 session 11-28 (36ea9ef07f, 5e7077dbbd in the T-6068 copy; UI review, Gallery and Settings placed by use): a reviewed drawing goes behind a flag (gallery(look, review=True)) and a REVIEW map on the HTML path only, so the PNG record stays byte for byte; prove it by rendering the un-flagged pages against main. Moving text up under a header motif makes accent-on-accent (1.00:1): shorten the window. grep -v ^PASS eats a test's "PASS n FAIL m" line; log to a file.
+- T-6045 review 11-28 (3532783487, Idris) PASS, 4 L. Lesson: a generation read before a figure guards nothing when the writer swaps first and clears later; check under the lock the file the clear removes.
+- T-5796 review fix 11-28 (05539340ab, T-5661 copy): lzma's default preset 6 alone adds ~16 MB to a peak; measure a "heaviest run" claim under the real finder in a fresh -I process, and make the widget judge its own peak, not leave it to a sentence.
 {% endraw %}
 
 

@@ -48,7 +48,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-3402 (11-19): OpenSSL removal stays in 1.0 (T-3401 started); cut-off freeze 11-30 11:59 PM, else 1.0.1. A check whose answer can't flip back is ruled when the evidence lands, not on its date.
 - #340 (T-5504, 11-21): is a widget refresh button Pro? Rec A (not Pro); mine to write in (plan s1, s10.5; premade-inputs s0; 06-dec 9); T-4692, T-0678 wait. Lane rule: Builder/Pages step above T-4673.
 - Review lesson (T-5449, 11-21): a prompt that points to work.md brings in each step it names; check each one against the new mode (run_loop_failing's 'fix', the retired report session).
-- T-5644 (11-23 3:35 PM): b 56% vs Double Spread line 59%, posted #325 c7113296129. A slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
+- T-5644 (11-23): a slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
+- UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 {% endraw %}
 
 

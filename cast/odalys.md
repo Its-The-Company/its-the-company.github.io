@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5954 11-28: bash reads a suite file as it runs: editing tests/x_test.sh while tests/run.sh runs it shifts the read offset ("unexpected EOF", a group's output lost). Edit between runs only; stage diagnostics as a separate run. `moved: command not found` at the eval'd board_stale in supervisor_test is pre-existing noise, not a red.
 - T-5975 11-28 f3d50c10af: for a sweep, count from logs with awk/python first (dispatch 'start' vs tick 'session on' showed a 132-start loop). machine.jsonl sim_runnable explains load1>200 (Simulator daemons, not work); main_green lands exit 124 every run is the biggest load source. order --json in a copy shows 'done on a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>' for 60: copy artifact.
 - T-5964 11-28 d60b5cfb15: a disk pile no du finds is swap: read vm.swapusage and `top -o cmprs` first (fseventsd 30 GB, only a restart frees it). zsh `log` is a builtin: use /usr/bin/log. Rerunning a test in a scratch copy with mkdir log was refused by the guard; use tests/run.sh for the clean-copy run.
+- T-5983 11-28 ea0325cc4f: a lone feature piece waits on kept/<feature> for the next session (option A); the tick's take-in needs a clean worktree (resume leaves uncommitted work). personal_pool parts take 7-19 min each under load: run them in the background.
 {% endraw %}
 
 

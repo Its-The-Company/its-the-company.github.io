@@ -34,7 +34,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 
 
-- T-4190 11-28 b8 (scratch T-4190-idris/wt on 728c9a4f55): 1dbb252bc4 T-4857 + a6f7a3c583 (Odalys F1: 'iOS updates your widgets'; N2 spec row; units 2827/0, UI 28/0). Next: Odalys re-review of a6f7a3c583; T-5050, T-5706; Odalys review at the merge point; T-2987, T-2988 wait on the Investors' themes split. Detail in archive.md. Lesson: a SKTestSession purchase made before app.launch() is sometimes never seen by the app (T-5909, T-5955): buy with the app running and wait for the row. XC_SECOND_TRY=0 turns off xc.sh's retry for a 'three in a row' proof.
+- T-4190 11-28 10:45 PM (scratch T-4190-idris/wt): 775436c168 T-5706 (locked line only where Pro gives Get, GalleryGet.opensWithPro; units 2845/0, host 4716/0); mutants-t5706.json all WAITED (load 86), rerun. Earlier 1dbb252bc4, a6f7a3c583 wait on Odalys re-review. T-4688 still waits on the T-4865 phone check; T-5654 next. T-2987/T-2988 wait on themes split. Lesson: SKTestSession buys go with the app running (T-5909).
 - T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt; UI run, mutant, commit, re-review open (archive.md).
 - T-4476 11-28 21:45: scratch T-4476-idris/wt moved to main 581a6ebecf (old HEAD was a stale ancestor). T-4552/T-4557 code already on main (7090dad858); both owe only the iPhone check. 0e8b1c73af T-5911 partial: move M0-M9; 78ebfb2c09 Pernille review fixes M1,M2,L3-L5 (units 2856/0 J-...2151-...398b69, host 4622/0). Open: mutants for the 5 fixes, Pernille re-review, T-M5 on iPhone, Maren's sheet + wait words; then T-5912. Lesson: JSONDecoder reads dates as seconds since 2001 unless told; set both strategies.
 
@@ -46,11 +46,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
+- T-4187 11-28 22:30: scratch T-4187-idris/wt, uncommitted on 522ce7f36a: Pernille M1 fix (request_line returns None when g_run_id is 0) + test + contract + mutant row. Units 2847/0/2 J-...2143-...401008, UI 2/0, host 4618/0. Open: mutant (waited 4x on load/merge), commit, review.
+
 ## Lessons
 - Older lessons and dated logs: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-4692, T-5047, T-5607, T-5108, T-0053, T-0044: open threads in archive.md.
-- T-4181 11-28 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a2: c4ec7c2a7b T-4837, 3f0cc5efca T-4633 (2844/0/2); T-4494/T-4632/T-4836 wait on iPhone, Ines, Maren; 5 T-4633 mutants waited (load). Lesson: land_xc tests HEAD only when git can't list the tree (core.bare flip 11-28): check for 'uncommitted path(s)' and the test count.
+- T-6045 11-28 a2: f874feb418 (Pernille L1-L4; 2850/0/2 J-...2110-...20e7e2, 6 mutants red). Next: Pernille review, land. T-6054 (stuck marker) is mine, with Ines.
 {% endraw %}
 
 

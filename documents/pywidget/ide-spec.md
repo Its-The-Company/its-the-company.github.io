@@ -898,6 +898,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `deferred`, `lane_outcome=late`, `reason=gave_way` | as above | `o.waited` | no | `d.wait.turn`, `d.noran` |
    | `deferred`, `lane_outcome=closed` | as above | `o.waited` | no | `d.wait.stop`, `d.noran` |
    | `busy` | as above | `o.waited` | no | `d.wait.busy`, `d.noran` |
+   | `deferred` or `busy`, trigger `widget_action` (a Button tap in the widget, never queued: ADR-011 s7; T-4478 L3) | as above | `o.tapnorun` | no | `d.noran` |
    | `oom_guard`, `lane_outcome=oom_guard` | `clock`, `text.secondary` | `o.lowmem` | no | `d.mem.skip`, `d.noran` (frame 14) |
    | `oom_guard`, `lane_outcome=demoted`, `reason=refused` | as above | `o.moved` | no | `d.moved.mem`, `d.noran`, the 12.4.3 card (frame 18, AX5) |
    | any word with `lane_outcome=deadline` | the word's own | the word's own | the word's | `d.late.show` first (frame 17) |
@@ -975,7 +976,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    **12.12 Strings** (from `draw_activity.py --strings`; `[appname]` is `CFBundleDisplayName`, read at run time): *2026-11-17 (T-4671):* this table is sample 2 of the approved voice (s2.2); every string is cleared, approved 2026-11-16. The DRAFT column is the script's and is out of date.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 26: import shared, scrolls sideways" style="--tw:846px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 26: import shared, scrolls sideways" style="--tw:954px" markdown="1">
 
    | ID | String (DRAFT) | Where | C51 |
    |---|---|---|---|
@@ -1010,6 +1011,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `o.big` | Too big to draw | row reason, tree_too_large | DRAFT |
    | `o.expired` | Cut short by iOS | row reason, outcome expired (not a failure) | DRAFT |
    | `o.waited` | Waited for the next run | row reason, outcome deferred or busy (not a failure) | DRAFT |
+   | `o.tapnorun` | Didn't run | row reason, outcome deferred or busy with trigger widget_action (a tap is never queued; not a failure) | DRAFT (Maren, T-4478 L3) |
    | `o.lowmem` | Skipped: memory was low | row reason, outcome oom_guard (not a failure) | DRAFT |
    | `t.open` | When [appname] opened | trigger app_foreground (T1) | DRAFT |
    | `t.save` | After a save | trigger editor_save (T1 from the editor's save) | DRAFT |

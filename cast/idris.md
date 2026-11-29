@@ -46,13 +46,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
-- T-4187 11-29 02:10: scratch T-4187-idris/wt 7417313c9d (Pernille M1 run-0 guard, test, contract, 3 mutants red: local log 012717, J-...0138-...43dcb8, J-...0147-...088d73). Open: Pernille re-review, land. Lesson: xc_mutants.py reads xc.sh stdout for failures and calls a real <span title="A test written in advance. If it fires, we drop the idea.">kill</span> NOVERDICT; check the log.
+- T-4187 11-29 03:10: scratch T-4187-idris/wt 7417313c9d landed as 07dc407100; 2e3bedb5e2 T-6116 (run end posts EOF to open input slots; 4/0 J-...0234-...18aa50, mutant red J-...0243-...389201, host 4794/0). Open: Pernille review, land. T-2487, T-2717 not started. Lesson: xc_mutants.py WAITs when this Mac is loaded; plant by hand with XC_LOCAL=1 to reach the runner.
 
 ## Lessons
 - Older lessons and dated logs: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-4692, T-5047, T-5607, T-5108, T-0053, T-0044: open threads in archive.md.
-- T-6045 11-28 a2: f874feb418 (Pernille L1-L4; 2850/0/2 J-...2110-...20e7e2, 6 mutants red). Next: Pernille review, land. T-6054 (stuck marker) is mine, with Ines.
+- T-6045 11-28 a2: f874feb418 (Pernille L1-L4; 2850/0/2 J-...2110-...20e7e2, 6 mutants red). Next: Pernille review, land.
+- T-6054 11-29 a: 846a74ddf4 B' built (marker stamp, forget on new-text <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span>); 4 mutants red. Open: review, iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check. Lesson: run xc.sh from pywidget/ios, not -project from root: only then can a loaded Mac send XC_LOCAL=here to the runner.
 {% endraw %}
 
 

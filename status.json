@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-11-29T10:33:09.458889+00:00",
+ "at": "2026-11-29T10:47:17.077918+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-11-29T01:19:22-05:00",
+  "kind": "morning",
+  "started": "2026-11-29T05:31:45-05:00",
   "coord": {
    "active": true,
    "started": 1795341309,
@@ -67,65 +67,16 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [
-  {
-   "name": "pernille",
-   "task": "[build] T-4476 T-5960 tap notice flake",
-   "model": "opus",
-   "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 1904,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4187 prompt end fixes",
-   "model": "opus",
-   "started": "2026-11-29T10:16:08.760Z",
-   "seconds": 1020,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 T-5912 review fixes",
-   "model": "opus",
-   "started": "2026-11-29T10:27:28.105Z",
-   "seconds": 341,
-   "finished": null
-  }
- ],
- "who": "Pernille, Idris x2",
+ "workers": [],
+ "who": "",
  "recent": [
   {
    "name": "pernille",
-   "task": "[review] T-4476 Foundations session 1",
+   "task": "[report] morning",
    "model": "opus",
-   "started": "2026-11-29T10:22:11.910Z",
+   "started": "2026-11-29T10:32:25.288Z",
    "seconds": null,
-   "finished": "2026-11-29T10:26:44.024000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 Foundations mutants",
-   "model": "opus",
-   "started": "2026-11-29T06:26:39.560Z",
-   "seconds": null,
-   "finished": "2026-11-29T10:21:38.813000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4187 bridge batch",
-   "model": "opus",
-   "started": "2026-11-29T09:41:59.719Z",
-   "seconds": null,
-   "finished": "2026-11-29T09:46:39.413000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-4476 T-5914 re-read",
-   "model": "opus",
-   "started": "2026-11-29T09:43:12.480Z",
-   "seconds": null,
-   "finished": "2026-11-29T09:44:07.450000+00:00"
+   "finished": "2026-11-29T10:34:14.462000+00:00"
   }
  ],
  "queue": {
@@ -136,19 +87,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 5.0,
+   "pct": 6.0,
    "resets_at": "2026-11-29T09:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T05:32:45.193858-05:00",
+   "read_at": "2026-11-29T05:37:50.663460-05:00",
    "source": "live",
-   "left": 95.0,
+   "left": 94.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 5.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T05:32:45.193858-05:00",
+   "read_at": "2026-11-29T05:37:50.663460-05:00",
    "source": "live",
    "left": 95.0,
    "left_words": "of your weekly allowance left"
@@ -160,7 +111,7 @@
    "read_at": "2026-11-29T05:19:34.182660-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T05:32:45.193858-05:00"
+  "read_at": "2026-11-29T05:37:50.663460-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -180,8 +131,20 @@
   "week_pct": 1.25,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T10:33:00+00:00",
+  "read_at": "2026-11-29T10:47:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-1011",
+    "w": "Idris",
+    "k": "test",
+    "t": "Make the Toggle widget test actually check something",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T05:35:02-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-4193",
@@ -214,7 +177,7 @@
   }
  ],
  "disk": {
-  "free_gb": 14,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -223,14 +186,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T05:31:00-05:00",
+   "at": "2026-11-29T05:42:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T05:33:00-05:00",
+  "at": "2026-11-29T05:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -240,26 +203,22 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Double Spread: 95% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 3,
-  "at": "2026-11-29T01:19:01.845472-05:00"
- },
+ "pool": null,
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-4476 T-5960 tap notice flake",
-   "model": "opus",
-   "since": "2026-11-29T10:01:25.036Z",
+   "name": "Idris",
+   "state": "next",
+   "task": "Idris, P2, from T-1282 F1 (not before TestFlight):...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-4187 prompt end fixes",
-   "model": "opus",
-   "since": "2026-11-29T10:16:08.760Z",
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -296,36 +255,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "m": "opus",
-    "at": "2026-11-29T10:01:25.036Z",
-    "o": "c",
-    "task": "T-4476"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Scripts run, ask questions and stop cleanly",
-    "m": "opus",
-    "at": "2026-11-29T10:16:08.760Z",
-    "o": "c",
-    "task": "T-4187"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "m": "opus",
-    "at": "2026-11-29T10:27:28.105Z",
-    "o": "c",
-    "task": "T-4476"
-   }
-  ],
-  "src": "plan",
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -422,31 +352,11 @@
    "you": 0
   },
   "fin": {
-   "n": 13,
+   "n": 1,
    "rows": [
     [
      "T-1100",
      "Dim the Toggle track in..."
-    ],
-    [
-     "T-6116",
-     "Wake a waiting input when..."
-    ],
-    [
-     "T-2487",
-     "Bridge test hooks and forged..."
-    ],
-    [
-     "T-2717",
-     "Close two small Restart..."
-    ],
-    [
-     "T-5914",
-     "Keep runs from writing..."
-    ],
-    [
-     "T-5304",
-     "Bound the run lock hold when..."
     ]
    ]
   }
@@ -490,59 +400,39 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T10:32:57Z",
+  "at": "2026-11-29T10:47:04Z",
   "s": {
-   "T-6143": [
+   "T-6144": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
    "T-4476": [
-    "merged",
-    "on main 4:59 AM ET",
-    1795946385000,
-    "Pernille"
+    "testq",
+    "1st for a Simulator",
+    1795949224401
    ],
    "T-4193": [
     "merged",
     "on main 3:58 AM ET",
     1795942706000,
     "Odalys"
-   ],
-   "T-4187": [
-    "merged",
-    "on main 2:28 AM ET",
-    1795937286000,
-    "Idris"
    ]
   },
   "nm": {
-   "T-6143": "Answer an open prompt when its run ends",
+   "T-6144": "Bound a hanging bridge test, scope a contract row",
    "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4193": "TestFlight builds and the App Store page are ready",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
+   "T-4193": "TestFlight builds and the App Store page are ready"
   },
   "wk": {
-   "T-6143": "Idris",
+   "T-6144": "Idris",
    "T-4476": "Idris",
    "T-4193": "Idris",
-   "T-4187": "Idris",
-   "T-1100": "Idris",
-   "T-6116": "Idris",
-   "T-2487": "Idris",
-   "T-2717": "Idris",
-   "T-5914": "Pernille",
-   "T-5304": "Idris",
-   "T-5847": "Operator",
-   "T-5917": "Odalys",
-   "T-6054": "Idris",
-   "T-6105": "Odalys",
-   "T-2057": "Idris",
-   "T-3098": "Idris"
+   "T-1100": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T10:32:57Z",
+  "at": "2026-11-29T10:47:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -557,10 +447,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 685,
-    "held": 685,
+    "failed": 699,
+    "held": 699,
     "retry": null,
-    "parked": 1092
+    "parked": 1106
    },
    "cur": [],
    "ld": [
@@ -570,12 +460,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T10:32:59Z",
-    "ld": 4.85,
+    "at": "2026-11-29T10:46:42Z",
+    "ld": 12.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     14.1,
+     14.2,
      228.3
     ],
     "ss": [
@@ -585,17 +475,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T10:30:32Z",
-    "ld": 8.62,
+    "at": "2026-11-29T10:45:14Z",
+    "ld": 15.37,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     311.8,
+     312.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -608,7 +497,7 @@
    "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T10:26:09+00:00",
+   "counted": "2026-11-29T10:38:12+00:00",
    "by": {
     "app": {
      "n": 10,
@@ -626,15 +515,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T10:33:09+00:00"
+   "at": "2026-11-29T10:47:17+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T10:33:09+00:00"
+   "at": "2026-11-29T10:47:04+00:00"
   }
  },
  "fw": {
-  "at": 1795948318,
+  "at": 1795949078,
   "s": [
    [
     "main",
@@ -656,7 +545,7 @@
       1,
       1795948031,
       1,
-      0
+      1
      ],
      [
       "T-5914",
@@ -670,7 +559,7 @@
       5,
       1795932637,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -818,6 +707,13 @@
     1795947354,
     [
      [
+      "T-6143",
+      1,
+      1795947354,
+      1,
+      0
+     ],
+     [
       "T-6116",
       5,
       1795947305,
@@ -867,9 +763,18 @@
       1,
       1795946470,
       1,
-      1
+      0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-1011/Idris",
+    "building",
+    1795948502,
+    [],
     0,
     0
    ],
@@ -1101,24 +1006,35 @@
     "T-6112",
     1795947312,
     1481
+   ],
+   [
+    "T-1100",
+    1795948342,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4661,
+   4674,
    7
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-11-29T05:31:45-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-29T01:19:22-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-29T05:35:02-05:00"
   },
   {
    "w": "Operator",
@@ -1138,24 +1054,22 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
   "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
-  "lanes": 1,
-  "total": 4,
-  "at": "5:33 AM",
+  "main": 0,
+  "lanes": 2,
+  "total": 2,
+  "at": "5:47 AM",
   "why": "",
-  "at_iso": "2026-11-29T10:33:00+00:00",
-  "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:33 AM ET</p></section>"
+  "at_iso": "2026-11-29T10:47:00+00:00",
+  "started": "5:31 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:47 AM ET</p></section>"
  }
 }

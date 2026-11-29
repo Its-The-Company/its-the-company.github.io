@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T13:35:56.249310+00:00",
+ "at": "2026-11-29T13:39:01.644794+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -80,18 +80,10 @@
  "workers": [
   {
    "name": "pernille",
-   "task": "[build] T-4476 T-5960 tap notice flake",
-   "model": "opus",
-   "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 12871,
-   "finished": null
-  },
-  {
-   "name": "pernille",
    "task": "[build] T-4187 T-2629 T-0392",
    "model": "opus",
    "started": "2026-11-29T11:20:00.393Z",
-   "seconds": 8155,
+   "seconds": 8341,
    "finished": null
   },
   {
@@ -99,7 +91,7 @@
    "task": "[build] T-4478 T-6117 T-4556",
    "model": "opus",
    "started": "2026-11-29T11:33:43.955Z",
-   "seconds": 7332,
+   "seconds": 7517,
    "finished": null
   },
   {
@@ -107,7 +99,7 @@
    "task": "[build] T-6174 idle account alert",
    "model": "opus",
    "started": "2026-11-29T12:28:19.641Z",
-   "seconds": 4056,
+   "seconds": 4242,
    "finished": null
   },
   {
@@ -115,12 +107,20 @@
    "task": "[build] T-4476 T-5913 T-6175",
    "model": "opus",
    "started": "2026-11-29T12:58:34.673Z",
-   "seconds": 2241,
+   "seconds": 2426,
    "finished": null
   }
  ],
- "who": "Pernille x2, Idris x2, Odalys",
+ "who": "Pernille, Idris x2, Odalys",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-4476 T-5960 tap notice flake",
+   "model": "opus",
+   "started": "2026-11-29T10:01:25.036Z",
+   "seconds": null,
+   "finished": "2026-11-29T13:38:37.621000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[ops] big storage sweep",
@@ -144,14 +144,6 @@
    "started": "2026-11-29T12:34:17.563Z",
    "seconds": null,
    "finished": "2026-11-29T12:35:35.491000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 volume-nil fixes",
-   "model": "opus",
-   "started": "2026-11-29T11:28:34.775Z",
-   "seconds": null,
-   "finished": "2026-11-29T12:34:03.430000+00:00"
   }
  ],
  "queue": {
@@ -206,7 +198,7 @@
   "week_pct": 37.91,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T13:35:00+00:00",
+  "read_at": "2026-11-29T13:39:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -243,7 +235,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-11-29T08:35:00-05:00",
+  "at": "2026-11-29T08:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -262,9 +254,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[build] T-4476 T-5960 tap notice flake",
+   "task": "[build] T-4187 T-2629 T-0392",
    "model": "opus",
-   "since": "2026-11-29T10:01:25.036Z",
+   "since": "2026-11-29T11:20:00.393Z",
    "next": []
   },
   {
@@ -310,15 +302,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "m": "opus",
-    "at": "2026-11-29T10:01:25.036Z",
-    "o": "c",
-    "task": "T-4476"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -521,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T13:35:44Z",
+  "at": "2026-11-29T13:38:54Z",
   "s": {
    "T-6175": [
     "mergetest",
@@ -573,7 +556,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T13:35:44Z",
+  "at": "2026-11-29T13:38:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -588,10 +571,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 868,
-    "held": 868,
+    "failed": 871,
+    "held": 871,
     "retry": null,
-    "parked": 1105
+    "parked": 1108
    },
    "cur": [],
    "ld": [
@@ -601,12 +584,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T13:34:56Z",
-    "ld": 0.8,
+    "at": "2026-11-29T13:38:32Z",
+    "ld": 1.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.3,
+     23.5,
      228.3
     ],
     "ss": [
@@ -616,19 +599,19 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T13:33:06Z",
-    "ld": 22.46,
+    "at": "2026-11-29T13:37:16Z",
+    "ld": 21.77,
     "c": 12,
     "sb": 4,
     "dk": [
-     356.2,
+     355.8,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -659,15 +642,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T13:35:56+00:00"
+   "at": "2026-11-29T13:39:01+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T13:35:44+00:00"
+   "at": "2026-11-29T13:38:54+00:00"
   }
  },
  "fw": {
-  "at": 1795959345,
+  "at": 1795959471,
   "s": [
    [
     "main",
@@ -686,6 +669,13 @@
     [
      [
       "T-6175",
+      1,
+      1795957098,
+      1,
+      1
+     ],
+     [
+      "T-5913",
       1,
       1795957098,
       1,
@@ -1136,7 +1126,7 @@
   "x": [
    "held",
    "T-4191",
-   4845,
+   4847,
    7
   ]
  },
@@ -1170,13 +1160,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 0,
-  "total": 5,
-  "at": "8:35 AM",
+  "total": 4,
+  "at": "8:39 AM",
   "why": "",
-  "at_iso": "2026-11-29T13:35:00+00:00",
+  "at_iso": "2026-11-29T13:39:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:35 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:39 AM ET</p></section>"
  }
 }

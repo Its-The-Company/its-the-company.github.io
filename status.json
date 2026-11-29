@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T09:02:27.362193+00:00",
+ "at": "2026-11-29T09:05:34.498119+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4476 Foundations mutants",
    "model": "opus",
    "started": "2026-11-29T06:26:39.560Z",
-   "seconds": 9347,
+   "seconds": 9534,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4187 bridge fixes batch",
    "model": "opus",
    "started": "2026-11-29T07:30:37.733Z",
-   "seconds": 5509,
+   "seconds": 5696,
    "finished": null
   },
   {
@@ -89,7 +89,7 @@
    "task": "[review] T-4476 T-5914",
    "model": "opus",
    "started": "2026-11-29T09:01:19.350Z",
-   "seconds": 68,
+   "seconds": 255,
    "finished": null
   }
  ],
@@ -180,7 +180,7 @@
   "week_pct": 1.25,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T09:02:00+00:00",
+  "read_at": "2026-11-29T09:05:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -214,7 +214,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -223,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T03:59:00-05:00",
+   "at": "2026-11-29T04:04:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T04:02:00-05:00",
+  "at": "2026-11-29T04:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -490,12 +490,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T09:02:27Z",
+  "at": "2026-11-29T09:05:22Z",
   "s": {
    "T-1100": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1795942827362
+    1795942882959
    ],
    "T-4187": [
     "merged",
@@ -522,7 +522,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T09:02:27Z",
+  "at": "2026-11-29T09:05:22Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -534,13 +534,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 2,
+    "checking": 4,
     "inline": null,
     "conflicted": null,
-    "failed": 595,
-    "held": 595,
+    "failed": 598,
+    "held": 598,
     "retry": null,
-    "parked": 1002
+    "parked": 1005
    },
    "cur": [
     [
@@ -549,7 +549,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     4
     ]
    ],
    "ld": [
@@ -559,12 +559,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T09:02:07Z",
-    "ld": 5.96,
+    "at": "2026-11-29T09:05:12Z",
+    "ld": 8.98,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.6,
+     16.1,
      228.3
     ],
     "ss": [
@@ -593,13 +593,13 @@
  },
  "hc": {
   "wait": {
-   "n": 14,
+   "n": 13,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 1,
    "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T08:51:02+00:00",
+   "counted": "2026-11-29T09:02:43+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -607,7 +607,7 @@
      "open": true
     },
     "other": {
-     "n": 7,
+     "n": 6,
      "limit": 20,
      "open": true
     },
@@ -617,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T09:02:27+00:00"
+   "at": "2026-11-29T09:05:34+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T09:02:19+00:00"
+   "at": "2026-11-29T09:05:22+00:00"
   }
  },
  "fw": {
-  "at": 1795942848,
+  "at": 1795942968,
   "s": [
    [
     "main",
@@ -829,13 +829,13 @@
    [
     "main",
     "T-4476/Pernille",
-    "building",
-    1795938650,
+    "review",
+    1795942865,
     [
      [
       "T-5914",
-      1,
-      1795938650,
+      2,
+      1795942865,
       1,
       0
      ]
@@ -855,7 +855,7 @@
   ],
   "mh": [
    1,
-   1795938650,
+   1795942865,
    0
   ],
   "pr": 1,
@@ -1012,7 +1012,7 @@
   "x": [
    "held",
    "T-4191",
-   4570,
+   4572,
    8
   ]
  },
@@ -1058,10 +1058,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "4:02 AM",
+  "at": "4:05 AM",
   "why": "",
-  "at_iso": "2026-11-29T09:02:00+00:00",
+  "at_iso": "2026-11-29T09:05:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:05 AM ET</p></section>"
  }
 }

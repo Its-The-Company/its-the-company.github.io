@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T00:36:25.860533+00:00",
+ "at": "2026-11-29T00:39:32.261070+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 Foundations project moves",
    "model": "opus",
    "started": "2026-11-29T00:29:40.186Z",
-   "seconds": 405,
+   "seconds": 592,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-5795 Site status premade",
    "model": "opus",
    "started": "2026-11-29T00:32:30.698Z",
-   "seconds": 235,
+   "seconds": 421,
    "finished": null,
    "effort": "high"
   },
@@ -101,12 +101,30 @@
    "task": "[build] T-5981 review fixes",
    "model": "opus",
    "started": "2026-11-29T00:35:26.676Z",
-   "seconds": 59,
+   "seconds": 245,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4187 prompts and Stop",
+   "model": "opus",
+   "started": "2026-11-29T00:36:50.214Z",
+   "seconds": 162,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-4183 Maren review fixes",
+   "model": "opus",
+   "started": "2026-11-29T00:36:56.660Z",
+   "seconds": 155,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Pernille, Odalys",
+ "who": "Idris x2, Pernille, Odalys, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -141,19 +159,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-11-28T23:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T19:32:23.275143-05:00",
+   "read_at": "2026-11-28T19:37:27.002871-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 74.0,
    "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T19:32:23.275143-05:00",
+   "read_at": "2026-11-28T19:37:27.002871-05:00",
    "source": "live",
    "left": 26.0,
    "left_words": "of your weekly allowance left"
@@ -165,7 +183,7 @@
    "read_at": "2026-11-28T19:26:56.436347-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T19:32:23.275143-05:00"
+  "read_at": "2026-11-28T19:37:27.002871-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -185,7 +203,7 @@
   "week_pct": 56.25,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T00:36:00+00:00",
+  "read_at": "2026-11-29T00:39:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -235,7 +253,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T19:36:00-05:00",
+  "at": "2026-11-28T19:39:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -279,6 +297,15 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] T-4183 Maren review fixes",
+   "model": "opus",
+   "since": "2026-11-29T00:36:56.660Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
@@ -290,14 +317,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -334,6 +353,26 @@
     "at": "2026-11-29T00:35:26.676Z",
     "o": "c",
     "task": "T-5981"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Scripts run, ask questions and stop cleanly",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T00:36:50.214Z",
+    "o": "c",
+    "task": "T-4187"
+   },
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T00:36:56.660Z",
+    "o": "c",
+    "task": "T-4183"
    }
   ],
   "src": "plan",
@@ -481,7 +520,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T00:36:10Z",
+  "at": "2026-11-29T00:39:23Z",
   "s": {
    "T-4633": [
     "mergetest",
@@ -493,20 +532,28 @@
     "on main 6:18 PM ET",
     1795907906000,
     "Pernille"
+   ],
+   "T-4183": [
+    "merged",
+    "on main 7:55 AM ET",
+    1795870548000,
+    "Maren"
    ]
   },
   "nm": {
    "T-4633": "Keep the moved reason in step with demotions",
-   "T-4181": "Widgets refresh on their own and by a tap"
+   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4633": "Idris",
    "T-4181": "Idris",
+   "T-4183": "Idris",
    "T-6015": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-29T00:36:10Z",
+  "at": "2026-11-29T00:39:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -521,10 +568,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 88,
-    "held": 88,
+    "failed": 92,
+    "held": 92,
     "retry": null,
-    "parked": 667
+    "parked": 670
    },
    "cur": [],
    "ld": [
@@ -534,12 +581,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T00:36:00Z",
-    "ld": 2.57,
+    "at": "2026-11-29T00:39:00Z",
+    "ld": 2.82,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.8,
+     26.3,
      228.3
     ],
     "ss": [
@@ -589,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T00:36:25+00:00"
+   "at": "2026-11-29T00:39:32+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T00:36:10+00:00"
+   "at": "2026-11-29T00:39:23+00:00"
   }
  },
  "fw": {
-  "at": 1795912539,
+  "at": 1795912665,
   "s": [
    [
     "main",
@@ -797,17 +844,26 @@
    [
     "main",
     "T-4183/Maren",
-    "review",
-    1795912214,
+    "building",
+    1795912587,
     [
      [
       "T-4648",
-      2,
-      1795912214,
+      1,
+      1795912587,
       1,
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4187",
+    "building",
+    1795912586,
+    [],
     0,
     0
    ],
@@ -880,7 +936,7 @@
   ],
   "mh": [
    1,
-   1795912338,
+   1795912587,
    0
   ],
   "pr": 1,
@@ -943,16 +999,16 @@
     "T-4182"
    ],
    [
-    "T-4187",
-    [],
-    0,
-    "T-4183"
-   ],
-   [
     "T-4189",
     [],
     0,
     "T-4181"
+   ],
+   [
+    "T-4192",
+    [],
+    0,
+    ""
    ]
   ],
   "t": [
@@ -1166,12 +1222,17 @@
     "T-4193",
     1795912020,
     0
+   ],
+   [
+    "T-6015",
+    1795912580,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4065,
+   4067,
    6
   ]
  },
@@ -1182,8 +1243,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T19:27:18-05:00"
+   "t": "Inbox \u2013 Evan's 7:37 PM Message on GitHub",
+   "at": "2026-11-28T19:37:46-05:00"
   },
   {
    "w": "Operator",
@@ -1199,12 +1260,34 @@
   "sent": "2026-11-28T23:19:17Z",
   "seconds": 3914.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7248236302",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Why is work not being done on all..."
+  },
+  {
+   "id": "c7248254466",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Explain why there were 110 app..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1212,13 +1295,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 5,
   "lanes": 1,
-  "total": 4,
-  "at": "7:36 PM",
+  "total": 6,
+  "at": "7:39 PM",
   "why": "",
-  "at_iso": "2026-11-29T00:36:00+00:00",
+  "at_iso": "2026-11-29T00:39:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:39 PM ET</p></section>"
  }
 }

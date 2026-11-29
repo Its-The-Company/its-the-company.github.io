@@ -50,7 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons and dated logs: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-4692, T-5047, T-5607, T-5108, T-0053, T-0044: open threads in archive.md.
-- T-4181: T-2021 bench never ran (load), patch in scratch T-4181-idris/t2021. <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> a3 11-28: T-3849 + T-5908 on personal/a3 for Pernille review; T-4638 needs a done-when decision (archive.md). Lesson: a note commit's subject must not name a step ID; a lane's board_tick goes to the outbox, so a retry queues it twice.
+- T-4181 11-28 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a2: c4ec7c2a7b T-4837, 3f0cc5efca T-4633 (2844/0/2); T-4494/T-4632/T-4836 wait on iPhone, Ines, Maren; 5 T-4633 mutants waited (load). Lesson: land_xc tests HEAD only when git can't list the tree (core.bare flip 11-28): check for 'uncommitted path(s)' and the test count.
 {% endraw %}
 
 

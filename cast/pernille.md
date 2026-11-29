@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-4192 session 11-26 f: T-0866 vo.stale.sent slice 2b5c5b7ebe (a board "waits on Maren" can be stale: check copy-card-pending.md approvals first). T-0447 all on main, only Maren's pass left. board_tick note on T-0447 refused (T-2943 notes record 7 vs 8). Lesson: a board_tick/events outbox file belongs in the step commit; name no own hash in it.
 - T-4181 review 11-26 (bd6dc016d5..a386912369) FAIL M: L3 treeInLink <span title="A test written in advance. If it fires, we drop the idea.">kills</span> the glyph tap in systemSmall, where a Link is no target. Lesson: a fix scoped "medium and up" in my finding must be checked per family.
 - T-4181 review 11-27 (48b783b922..425d683497) FAIL M: the firing's expiry cancel never reaches RefreshBatch.run (WidgetPasses.pass runs it in an unstructured Task). Lesson: trace a cancel through every `Task {}` hop before trusting an isCancelled check.
 - T-4181 re-review 11-27 (08ab0da964..57356ba4e4) nothing blocking. Lesson: grep every test a mutants file names; a renamed test leaves a stale entry.
@@ -53,6 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4778 review 11-27 (cdf7793f9d, Idris) pass, 2 L. Lesson: a "rewrite when missing" on a file two processes share lets whichever wakes first win; check it against the doc's "newest" claim.
 - T-4181 review 11-27 (51a9cd5095..c9a116234c, slice 12) nothing blocking. Lesson: a debt ended on a "locked" outcome is only as fresh as the gates read behind it.
 - T-4181 review 11-27 (2f02b9e496..f1ab573098, slice 13) nothing blocking. Lesson: a re-read moved to a new point is "one read at most" per pass only; count the worst case per trigger (a <span title="The rule that decides whether an idea gets two blind graders now, waits (park), or stops.">T1</span> can now ask StoreKit 3 times).
+- T-4181 review 11-28 (c4ec7c2a..4f1495ba, T-4633/T-4837) PASS, 4 L. Lesson: an unlocked check before a write, when the write is a margin input, can refuse twice and demote; follow a stale figure to its refusal path.
 {% endraw %}
 
 

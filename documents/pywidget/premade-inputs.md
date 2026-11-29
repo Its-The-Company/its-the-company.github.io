@@ -382,7 +382,10 @@ added for everyone.
 ## 3. The seven
 
 Limits follow what each premade's draw actually shows (the slices in its code), so nothing saved is silently
-invisible. Character limits are design widths; Pernille's render test checks each at its `max` (s6).
+invisible. Character limits are the measured ones, the `SETTINGS` literal each module carries (T-4468, measured
+2026-11-15; T-4648 brought this page to them): Countdown Name 16, Sky Name on Widget 20, Overlap clocks Name 11,
+Distance Name 10, Habits Name 13, Shortcuts Name 40, GitHub Repository 140. `tests/widgets/test_premade_text_max.py`
+decides them: it draws every family at each `max`, and a number here that it does not pass is the page's mistake.
 
 ### 3.1 Countdown (`countdown.py`; frames 1 to 5, 10)
 
@@ -392,7 +395,7 @@ invisible. Character limits are design widths; Pernille's render test checks eac
 | Field | Kind | Limits and checks |
 |---|---|---|
 | Events | `list`, sorted by `at`, `max` 20 (upcoming and past together), `unique` name | Upcoming in date order; past events in a second card, "Past", detail `page.cd.ended`, swipe to delete |
-| · Name | `text`, required, `max` 28 | unique among events (`pinned` names an event by its name): `page.cd.dup` |
+| · Name | `text`, required, `max` 16 | unique among events (`pinned` names an event by its name): `page.cd.dup`. 16 is where Small's name still fits its line at the 0.8 scale floor; Medium's next-up column takes two lines, and the day count takes layout priority over a name in the list |
 | · Date | `date` | later than now on Save (`page.cd.past`); Time off by default |
 | · Symbol | `symbol`: calendar, airplane, star.fill, house.fill, flag.fill, book.fill, car.fill, figure.walk | default calendar |
 | · Short Name | `text`, `max` 12, optional | the Lock Screen inline line; footer `page.cd.short` |
@@ -568,7 +571,7 @@ crowd; on a change day a quarter of the bar is not six hours, so they are up to 
 |---|---|---|
 | Places | `list`, `order: manual`, `max` 3 | the premade reads the first three |
 | · Place | `place`, with Use Current Location (s2.4) | |
-| · Name | `text`, required, `max` 20, unique | "Home", "Work" |
+| · Name | `text`, required, `max` 10, unique | "Home", "Work" |
 | · Symbol | `symbol`: mappin, house.fill, building.2.fill, briefcase.fill, cart.fill, figure.walk, tram.fill, star.fill | default mappin |
 | Units | `choice`: `metric` "Kilometres", `imperial` "Miles" | when absent, the Page shows the device's measurement system and writes it with the first save |
 
@@ -587,7 +590,7 @@ still save.
 | Field | Kind | Limits and checks |
 |---|---|---|
 | Habits | `list`, `order: manual`, `max` 6 (Large shows six) | |
-| · Name | `text`, required, `max` 24, unique | |
+| · Name | `text`, required, `max` 13, unique | 13, measured (s7 item 3) |
 | · Check-ins | `days` → `done` | each row shows this week's seven dots, Monday first (the premade's `DAY_LETTERS`); today and the six days before are tappable, each a 44 pt target; VoiceOver per dot "Tuesday 10 November, done", adjustable |
 | · id | written once by the app on add | `"h"` and 8 lowercase hex digits, never shown, never changed; the widget's links use it |
 
@@ -599,11 +602,11 @@ Deleting a habit asks first (`page.hb.del`). Renaming keeps the id and every che
 ### 3.6 GitHub repository (`github.py`)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 3.6 GitHub repository (github.py), scrolls sideways" style="--tw:662px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 3.6 GitHub repository (github.py), scrolls sideways" style="--tw:725px" markdown="1">
 
 | Field | Kind | Limits and checks |
 |---|---|---|
-| Repository | `text`, `format: github-repo` → `repo` | accepts `owner/name` or a pasted `https://github.com/owner/name` (any further path and a `.git` end are dropped); owner 1 to 39 letters, digits and hyphens, not starting with a hyphen; name 1 to 100 letters, digits, `.`, `_`, `-`, not `.` or `..`; refusal `page.gh.bad` |
+| Repository | `text`, `format: github-repo`, `max` 140 → `repo` | accepts `owner/name` or a pasted `https://github.com/owner/name` (any further path and a `.git` end are dropped); owner 1 to 39 letters, digits and hyphens, not starting with a hyphen; name 1 to 100 letters, digits, `.`, `_`, `-`, not `.` or `..`; refusal `page.gh.bad` |
 
 </div>
 
@@ -715,7 +718,7 @@ decodes (`GalleryEntry`). Countdown's, in full:
     {"key": "events", "kind": "list", "label": "Events", "add": "Add Event", "max": 20, "unique": "name",
      "sort": "at", "past_section": true, "footer": "page.cd.foot",
      "item": [
-       {"key": "name", "kind": "text", "label": "Name", "required": true, "max": 28},
+       {"key": "name", "kind": "text", "label": "Name", "required": true, "max": 16},
        {"key": "at", "kind": "date", "label": "Date", "after_now": true, "stamp": "set_at"},
        {"key": "symbol", "kind": "symbol", "label": "Symbol",
         "options": ["calendar", "airplane", "star.fill", "house.fill", "flag.fill", "book.fill", "car.fill", "figure.walk"]},
@@ -842,6 +845,7 @@ For Pernille (Python, small):
    10). render.py does not apply `minimum_scale_factor`, so SwiftUI may shrink the name instead; the day count must
    never be the part that is cut. A 28-character name will not fit that column at any scale. Either the day count
    gets layout priority in `countdown.py` (my recommendation), or Name's `max` drops; the test decides which.
+   *Settled (T-4468):* both: the day count has layout priority, and Name's `max` is 16.
 
 ## 7. Open items (company decisions; none needs the Investors)
 
@@ -1209,8 +1213,8 @@ and Large screenshots with hit areas outlined, plus Medium and Large at the larg
 2. **The `entry()` lint and `accessibility_label`.** ADR-011 s3 has the lint print "Button 'x' has no text" when a
    label has no text. The habit button's label is a symbol with an `accessibility_label`; the lint should count that
    as text. Pernille's, in step 5.
-3. **Name length.** s3.5 above says Name `max` 24; `habits.py` `SETTINGS` has 13 (measured, c00ce27e15). The layouts
-   here use 13. s3.5 is the stale one; I correct it with the frames.
+3. **Name length.** Settled: s3.5 says Name `max` 13, as `habits.py` `SETTINGS` has it (measured, c00ce27e15); the
+   layouts here use 13 (T-4648 corrected s3.5).
 4. **Strings** are DRAFT, like every app string, until a copy guide is approved (C51).
 5. **Which text sizes a widget draws** (s9.2, "When the text grows"): ADR-011 s3 says Large to AX5, the renderer's
    clamp says xxxLarge. Idris checks in the Simulator; the AX row of the table is built only if the clamp lifts.

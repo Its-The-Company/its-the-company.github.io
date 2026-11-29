@@ -753,6 +753,28 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - T-4633: not started, for time (a mirror generation check in ExtensionLane before the size move, and lift-only-on-new-
   text in WidgetScriptSave.newText, with lane-moved cleared only after a lift that worked; its remove and judged-marker
   halves landed with T-4630). Next session's first step.
+
+## Session 2026-11-28 18:2x-19:5x ET (Idris, lane a2, from main 0c1efd292c)
+
+- Once-first build: PyWidgetTests 2840/0/2 on the MacBook runner (J-20261128-1827-land-chk-a5ab71-6-336f5f).
+- T-4837 c4ec7c2a7b: the scratch draft applied as it was. host_keep 4620/0 (2 interpreters), whole target 2840/0/2 with it
+  (J-20261128-1841-...55eaa8), LaneWarmWindowTests 6/0 (J-20261128-1853-...57f22b). Committed while the shared config had
+  core.bare = true (6:56 PM to about 7:25 PM, not set by this lane), with a per-command GIT_DIR/GIT_WORK_TREE. It was first
+  a403298606, amended because the subject named a second step. While core.bare was true, land_xc tested HEAD alone
+  (J-20261128-1910, 2840 tests, no "uncommitted paths"): not a result.
+- T-4633 3f0cc5efca: liftForNewText clears lane-moved under the lock, only after a lift that worked. clearLastRun keeps
+  it. The size move is LaneDemotions.add(_:while:moved:), with the mirror's generation (LaneEntry.generation: the
+  lane-scripts/<id> folder's device and inode) read before the run. The peak is kept only while it holds. A send lifts
+  only when WidgetScriptSave.isNew. A mirror moved with the same text still forgets peak and refusal. Whole target
+  2844/0/2 with the tree (J-20261128-1925-...309f5a), LaneWarmWindowTests 6/0 (J-20261128-1939-...0425e7). Mutants:
+  "no generation check" killed. Five waited on exit 75 (Mac mini load 363-390), list in scratch
+  T-4181-idris/t4633-mutants.json; run them again when the load is under 40.
+- Open from T-4633: a kill marker left by the old text's run still demotes the new text at the next call. The marker
+  path has no generation check, and newText does not clear the marker (testNewTextForgetsTheLastRun pins that). This
+  needs a decision before any code.
+- Still no commit, needs a person or a device: T-4494 (item 3, the internal build on the Investors' iPhone; item 4, Ines's
+  readings); T-4632 (no Ines ruling in ADR-007 s3 or ops/decisions; the T-4630 decision record names it as open); T-4836
+  (Maren's review of the words; draft on c82bba0c94).
 {% endraw %}
 
 </div>

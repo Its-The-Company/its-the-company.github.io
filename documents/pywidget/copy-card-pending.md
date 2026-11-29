@@ -142,11 +142,14 @@ Found in Idris's review of T-4746 (M1, L3). These lines wrote the name "pywidget
 | 22 | Settings page, widget settings unreadable, not saved, from a newer version (`SettingsPage.swift` `page.unreadable`, `page.cantsave`, `page.newer`) | PyWidget couldn't read this widget's settings, so it changed nothing. / PyWidget couldn't save this change. Try again. / These settings come from a newer PyWidget. Update PyWidget to change them. | case; in `page.newer` also "the app" becomes "PyWidget" |
 | 23 | Settings page, location and city list (`page.loc.off`, `page.sun.cur`, `page.sc.foot`, `page.nocities`, `page.loc.nofix`) | Location is off for PyWidget. / Uses where this iPhone was when PyWidget was last open, ... / ... PyWidget can’t see your shortcuts to check it. / PyWidget couldn't read its city list. Reinstall PyWidget to get it back. / PyWidget couldn't find where this iPhone is. Try again outside or near a window. | case; in `page.nocities` also "the app" becomes "PyWidget" |
 | 24 | Acknowledgements intro (`Acknowledgements.swift`, `Localizable.xcstrings`, `set.ack.intro`) | PyWidget is built on open-source software. Thank you to the people who wrote it. | case (it also started a sentence in lower case) |
+| 25 | Steps, Motion & Fitness off (`steps.py`, the empty-state line) | Turn on Motion & Fitness for PyWidget in Settings. | case |
 
 </div>
 
 
 "Add a habit in PyWidget." and "Add a countdown in PyWidget." are the lines the two bundled first renders draw before PyWidget's first open. `check_states.py` now fails on any `copy` or `voiceover` value in state-tokens.json that writes the name in lower case (a scheme, module or file name is not copy), and `test_choose_card_lock_voiceover.py` adds two mutants (a lower-case name in `voiceover`, one in `copy`) and one false-positive guard (`test_code_names_are_not_copy`).
+
+Row 25 and two more, T-4895 (Maren, 2026-11-28, from Idris's review of T-4886, M1 and L1): the Steps line was the one premade line T-4886 missed, so it is row 25 and cleared under the rule like the rest. Two strings outside the widgets also wrote the name in lower case and now read "PyWidget", case only: the Console note "the %s package built into PyWidget is used instead." (`runner.py`, DRAFT words; `test_runner_t0632.py` asserts it) and the update-card mockup's first step "Open PyWidget" (`draw_states.py`; the sheets `states-small`, `states-medium`, `states-large`, `states-xl`, `states-lock` and `states-too-large` and `qa.json` are redrawn). `test_name_case_in_copy.py` no longer exempts the Steps line (`KNOWN_OPEN` is empty).
 
 Corrected T-4896 (Maren, 2026-11-23, from Idris's review T-4889, L2): rows 22 and 23 first said "the app" became "PyWidget" in all eight strings. It did in two, `page.newer` and `page.nocities`; the other six changed the case only. This paragraph first named one first render of two, and counted three mutants where there are two and a false-positive guard.
 

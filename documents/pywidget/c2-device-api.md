@@ -115,16 +115,16 @@ The Python modules are thin. Every check (context, permission, scope) is made ag
 
 Calls block the script's thread. The bridge does any main-thread work (prompts, pickers) and returns, or raises `BridgeTimeout` after `timeout` seconds (default 10; in a widget run, <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> by the run's remaining budget). Completion handlers that Apple delivers on its own queues (CMPedometer: "returned on a serial queue" [SDK]) are joined in Swift, never in Python.
 
-### 1.7 The widget-extension <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> (`"lane": "widget"`, behind the flag; T-0676)
+### 1.7 The widget-extension <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> (behind the flag; T-0676, T-4494)
 
-ADR-007 chair line 2026-10-29 8:03 AM, item 2, adds a fourth place for one kind of script: a project whose `pywidget.json` says `"lane": "widget"` (default `"app"`) may run **inside the widget extension**, on each budgeted reload, with no app process. The flag is off in code; its default is set from device numbers before the release candidate (ADR-007, same line, items 1 and 5). Everything in 1.1 and section 2 still holds for `"lane": "app"`, and for every widget when the flag is off or the widget has been demoted.
+ADR-007 chair line 2026-10-29 8:03 AM, item 2, adds a fourth place: a widget's script may run **inside the widget extension**, on each budgeted reload, with no app process. Since T-4494 every premade the build places there and every sent script starts in it: a project whose `pywidget.json` has no `"lane"` key, or no `pywidget.json` at all, or `"lane": "widget"`, runs in the widget; a typed other value (`"app"`) keeps it out; and a run that does not fit (its memory, its time, or an import the extension refuses) moves the widget to the app by itself, until new script text sends it back. The flag is off in code; its default is set from device numbers before the release candidate (ADR-007, same line, items 1 and 5). Everything in 1.1 and section 2 still holds for `"lane": "app"`, and for every widget when the flag is off or the widget has been demoted.
 
 **Threat model (ADR-007 chair line 2026-10-29 4:54 PM, item 1; T-0733).** The lane runs the person's own scripts, which they wrote or pasted, on their own phone, inside our sandbox. It is a memory guard and a fair way to assign blame. It is not a security boundary, and it gives a script nothing the app lane lacks: same App Group, same files, and the full stdlib in the app. So there is no attacker to hold off. What could hurt is a crash, lost data, a stale picture shown as fresh, or an ordinary script punished for something it did not do. An ordinary script does not walk frames into runtime code (`sys._getframe`, `gc` referrers), does not rebind runtime or runner names, cells or defaults, does not set `__class__` on modules, and does not plant descriptors (item 2c). A route that needs one of those goes under "Not held" below.
 
 **Cold-peak target: the extension's cold peak with a lane script <= 15 MB** (0.5 x the recalled ceiling C of about 30 MB; the tiny set measured 11.9-12.1 MB cold on the Simulator, L3). The target holds until the device C is measured (ADR-007 item 5, step 2); then the allowlist below is cut to fit, not the target raised.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 1.7 The widget-extension lane (&quot;lane&quot;: &quot;widget&quot;, behind the flag; T-0676), scrolls sideways" style="--tw:937px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 1.7 The widget-extension lane (behind the flag; T-0676, T-4494), scrolls sideways" style="--tw:937px" markdown="1">
 
 | | Modules | Who it binds |
 |---|---|---|

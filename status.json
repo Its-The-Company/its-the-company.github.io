@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T10:59:31.771359+00:00",
+ "at": "2026-11-29T11:02:43.707909+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4476 T-5960 tap notice flake",
    "model": "opus",
    "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 3486,
+   "seconds": 3678,
    "finished": null
   },
   {
@@ -81,20 +81,20 @@
    "task": "[build] T-4476 T-5912 review fixes",
    "model": "opus",
    "started": "2026-11-29T10:27:28.105Z",
-   "seconds": 1923,
+   "seconds": 2115,
    "finished": null
-  },
+  }
+ ],
+ "who": "Pernille, Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-4187 prompt end batch",
    "model": "opus",
    "started": "2026-11-29T10:59:23.466Z",
-   "seconds": 8,
-   "finished": null
-  }
- ],
- "who": "Pernille x2, Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T11:02:20.372000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4187 prompt end fixes",
@@ -118,14 +118,6 @@
    "started": "2026-11-29T06:26:39.560Z",
    "seconds": null,
    "finished": "2026-11-29T10:21:38.813000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4187 bridge batch",
-   "model": "opus",
-   "started": "2026-11-29T09:41:59.719Z",
-   "seconds": null,
-   "finished": "2026-11-29T09:46:39.413000+00:00"
   }
  ],
  "queue": {
@@ -136,20 +128,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 7.0,
-   "resets_at": "2026-11-29T14:30:00.338229+00:00",
+   "pct": 8.0,
+   "resets_at": "2026-11-29T09:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T05:52:22.396644-05:00",
-   "source": "usage",
-   "left": 93.0,
+   "read_at": "2026-11-29T05:59:41.580982-05:00",
+   "source": "live",
+   "left": 92.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 6.0,
-   "resets_at": "2026-12-06T07:00:00.338247+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T05:52:22.396644-05:00",
-   "source": "usage",
+   "read_at": "2026-11-29T05:59:41.580982-05:00",
+   "source": "live",
    "left": 94.0,
    "left_words": "of your weekly allowance left"
   },
@@ -160,7 +152,7 @@
    "read_at": "2026-11-29T05:52:22.396644-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T05:52:22.396644-05:00"
+  "read_at": "2026-11-29T05:59:41.580982-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -180,7 +172,7 @@
   "week_pct": 1.4,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T10:59:00+00:00",
+  "read_at": "2026-11-29T11:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -242,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-11-29T05:59:00-05:00",
+  "at": "2026-11-29T06:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -326,15 +318,6 @@
     "at": "2026-11-29T10:27:28.105Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Scripts run, ask questions and stop cleanly",
-    "m": "opus",
-    "at": "2026-11-29T10:59:23.466Z",
-    "o": "c",
-    "task": "T-4187"
    }
   ],
   "src": "plan",
@@ -502,7 +485,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T10:59:31Z",
+  "at": "2026-11-29T11:02:26Z",
   "s": {
    "T-5960": [
     "mergetest",
@@ -520,25 +503,17 @@
     "on main 3:58 AM ET",
     1795942706000,
     "Odalys"
-   ],
-   "T-4187": [
-    "merged",
-    "on main 2:28 AM ET",
-    1795937286000,
-    "Idris"
    ]
   },
   "nm": {
    "T-5960": "Make the tap notice test pass every time",
    "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4193": "TestFlight builds and the App Store page are ready",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
+   "T-4193": "TestFlight builds and the App Store page are ready"
   },
   "wk": {
    "T-5960": "Idris",
    "T-4476": "Idris",
    "T-4193": "Idris",
-   "T-4187": "Idris",
    "T-1100": "Idris",
    "T-6116": "Idris",
    "T-2487": "Idris",
@@ -554,7 +529,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T10:59:31Z",
+  "at": "2026-11-29T11:02:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -569,10 +544,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 712,
-    "held": 712,
+    "failed": 715,
+    "held": 715,
     "retry": null,
-    "parked": 1119
+    "parked": 1122
    },
    "cur": [],
    "ld": [
@@ -582,12 +557,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T10:59:33Z",
-    "ld": 11.87,
+    "at": "2026-11-29T11:01:43Z",
+    "ld": 11.34,
     "c": 8,
     "sb": 0,
     "dk": [
-     13.6,
+     14.3,
      228.3
     ],
     "ss": [
@@ -597,15 +572,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T10:59:17Z",
-    "ld": 35.62,
+    "at": "2026-11-29T10:59:47Z",
+    "ld": 34.17,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     311.8,
+     311.4,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2"
     ]
    }
@@ -637,15 +613,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T10:59:31+00:00"
+   "at": "2026-11-29T11:02:43+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T10:59:31+00:00"
+   "at": "2026-11-29T11:02:36+00:00"
   }
  },
  "fw": {
-  "at": 1795949828,
+  "at": 1795950079,
   "s": [
    [
     "main",
@@ -825,13 +801,20 @@
    [
     "main",
     "T-4187",
-    "building",
-    1795947354,
+    "review",
+    1795949950,
     [
      [
       "T-6143",
+      2,
+      1795949950,
       1,
-      1795947354,
+      0
+     ],
+     [
+      "T-6144",
+      2,
+      1795949950,
       1,
       0
      ],
@@ -962,7 +945,7 @@
   ],
   "mh": [
    1,
-   1795949415,
+   1795949950,
    0
   ],
   "pr": 1,
@@ -1138,7 +1121,7 @@
   "x": [
    "held",
    "T-4191",
-   4686,
+   4691,
    7
   ]
  },
@@ -1190,13 +1173,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 2,
-  "total": 5,
-  "at": "5:59 AM",
+  "total": 4,
+  "at": "6:02 AM",
   "why": "",
-  "at_iso": "2026-11-29T10:59:00+00:00",
+  "at_iso": "2026-11-29T11:02:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:02 AM ET</p></section>"
  }
 }

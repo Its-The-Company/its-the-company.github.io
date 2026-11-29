@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T03:36:55.439906+00:00",
+ "at": "2026-11-29T03:40:00.150431+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -79,20 +79,11 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[tools] T-5983 two pieces a merge",
-   "model": "opus",
-   "started": "2026-11-29T01:48:22.554Z",
-   "seconds": 6512,
-   "finished": null,
-   "effort": "high"
-  },
-  {
    "name": "idris",
    "task": "[build] T-4187 review fix",
    "model": "opus",
    "started": "2026-11-29T02:40:52.563Z",
-   "seconds": 3362,
+   "seconds": 3547,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +92,7 @@
    "task": "[build] T-4190 Developer mode",
    "model": "opus",
    "started": "2026-11-29T03:08:15.276Z",
-   "seconds": 1720,
+   "seconds": 1904,
    "finished": null,
    "effort": "high"
   },
@@ -110,7 +101,7 @@
    "task": "[design] T-6068 Projects Builder Page",
    "model": "fable",
    "started": "2026-11-29T03:18:07.216Z",
-   "seconds": 1128,
+   "seconds": 1312,
    "finished": null
   },
   {
@@ -118,7 +109,7 @@
    "task": "[design] T-6068 First run Editor",
    "model": "fable",
    "started": "2026-11-29T03:18:16.970Z",
-   "seconds": 1118,
+   "seconds": 1303,
    "finished": null
   },
   {
@@ -126,7 +117,7 @@
    "task": "[design] T-6068 Gallery Settings",
    "model": "fable",
    "started": "2026-11-29T03:18:25.617Z",
-   "seconds": 1109,
+   "seconds": 1294,
    "finished": null
   },
   {
@@ -134,7 +125,7 @@
    "task": "[build] T-5796 memory fix",
    "model": "opus",
    "started": "2026-11-29T03:32:39.923Z",
-   "seconds": 255,
+   "seconds": 440,
    "finished": null,
    "effort": "high"
   },
@@ -143,13 +134,30 @@
    "task": "[site] T-6073 Home flowchart B",
    "model": "opus",
    "started": "2026-11-29T03:36:51.296Z",
-   "seconds": 4,
+   "seconds": 188,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-5983",
+   "model": "opus",
+   "started": "2026-11-29T03:37:27.524Z",
+   "seconds": 152,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Odalys, Idris x2, Maren x2, Ines, Pernille x2",
+ "who": "Idris x2, Maren x2, Ines, Pernille x3",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-5983 two pieces a merge",
+   "model": "opus",
+   "started": "2026-11-29T01:48:22.554Z",
+   "seconds": null,
+   "finished": "2026-11-29T03:37:13.631000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-5796 two widgets",
@@ -173,14 +181,6 @@
    "started": "2026-11-29T03:18:35.212Z",
    "seconds": null,
    "finished": "2026-11-29T03:28:52.505000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4476 re-read",
-   "model": "opus",
-   "started": "2026-11-29T03:18:41.674Z",
-   "seconds": null,
-   "finished": "2026-11-29T03:20:50.428000+00:00"
   }
  ],
  "queue": {
@@ -235,7 +235,7 @@
   "week_pct": 60.81,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T03:37:00+00:00",
+  "read_at": "2026-11-29T03:40:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -285,7 +285,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T22:37:00-05:00",
+  "at": "2026-11-28T22:40:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -301,15 +301,6 @@
   "at": "2026-11-28T19:26:57.138763-05:00"
  },
  "lanes": [
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-5983 two pieces a merge",
-   "model": "opus",
-   "since": "2026-11-29T01:48:22.554Z",
-   "next": [],
-   "effort": "high"
-  },
   {
    "name": "Idris",
    "state": "running",
@@ -350,20 +341,18 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P3, host-only, from...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Merge a feature's pieces two or three at a time",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T01:48:22.554Z",
-    "o": "c",
-    "task": "T-5983"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -430,6 +419,16 @@
     "at": "2026-11-29T03:36:51.296Z",
     "o": "c",
     "task": "T-6073"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Merge a feature's pieces two or three at a time",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T03:37:27.524Z",
+    "o": "c",
+    "task": "T-5983"
    }
   ],
   "src": "plan",
@@ -597,17 +596,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T03:36:38Z",
+  "at": "2026-11-29T03:39:29Z",
   "s": {
    "T-6045": [
     "mergeq",
     "1st to merge",
-    1795922258435
-   ],
-   "T-5661": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1795922249181
    ],
    "T-4190": [
     "merged",
@@ -618,12 +612,10 @@
   },
   "nm": {
    "T-6045": "Judge a widget only by runs of its current text",
-   "T-5661": "Build the shipped libraries test widget",
    "T-4190": "Settings and Pro: buy, restore, themes"
   },
   "wk": {
    "T-6045": "Idris",
-   "T-5661": "Pernille",
    "T-4190": "Idris",
    "T-4710": "Pernille",
    "T-6025": "Odalys",
@@ -638,7 +630,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T03:36:38Z",
+  "at": "2026-11-29T03:39:29Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -651,12 +643,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 22,
     "conflicted": null,
-    "failed": 269,
-    "held": 269,
+    "failed": 272,
+    "held": 272,
     "retry": null,
-    "parked": 847
+    "parked": 850
    },
    "cur": [],
    "ld": [
@@ -666,12 +658,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T03:36:31Z",
-    "ld": 6.01,
+    "at": "2026-11-29T03:39:34Z",
+    "ld": 6.63,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.9,
+     21.8,
      228.3
     ],
     "ss": [
@@ -681,18 +673,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T03:27:29Z",
-    "ld": 2.55,
+    "at": "2026-11-29T03:38:29Z",
+    "ld": 1.22,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     322.1,
+     324.7,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -722,15 +711,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T03:36:55+00:00"
+   "at": "2026-11-29T03:40:00+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T03:36:47+00:00"
+   "at": "2026-11-29T03:40:00+00:00"
   }
  },
  "fw": {
-  "at": 1795923308,
+  "at": 1795923433,
   "s": [
    [
     "main",
@@ -1094,7 +1083,12 @@
   "t": [
    "T-4476",
    1795922468,
-   [],
+   [
+    [
+     "T-6045",
+     1795923345
+    ]
+   ],
    null
   ],
   "m": [
@@ -1367,8 +1361,8 @@
   "x": [
    "held",
    "T-4191",
-   4244,
-   7
+   4247,
+   8
   ]
  },
  "operators": [
@@ -1379,7 +1373,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-28T22:35:57-05:00"
+   "at": "2026-11-28T22:40:00-05:00"
   },
   {
    "w": "Operator",
@@ -1392,7 +1386,7 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-29T03:34:24Z",
+  "sent": "2026-11-29T03:38:25Z",
   "seconds": 92.0
  },
  "inbox": [],
@@ -1413,10 +1407,10 @@
   "main": 8,
   "lanes": 1,
   "total": 9,
-  "at": "10:37 PM",
+  "at": "10:40 PM",
   "why": "",
-  "at_iso": "2026-11-29T03:37:00+00:00",
+  "at_iso": "2026-11-29T03:40:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 8, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 8, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:40 PM ET</p></section>"
  }
 }

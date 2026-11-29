@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T16:20:32.934692+00:00",
+ "at": "2026-11-29T16:23:36.718795+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 prompts and stop",
    "model": "opus",
    "started": "2026-11-29T15:54:32.109Z",
-   "seconds": 1560,
+   "seconds": 1744,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4476 review fixes Swift",
    "model": "opus",
    "started": "2026-11-29T15:54:44.160Z",
-   "seconds": 1548,
+   "seconds": 1732,
    "finished": null
   },
   {
@@ -108,7 +108,7 @@
    "task": "[build] T-4476 review fixes runtime half",
    "model": "opus",
    "started": "2026-11-29T16:19:02.563Z",
-   "seconds": 90,
+   "seconds": 274,
    "finished": null
   }
  ],
@@ -199,7 +199,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T16:20:00+00:00",
+  "read_at": "2026-11-29T16:23:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -236,7 +236,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T11:20:00-05:00",
+  "at": "2026-11-29T11:23:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -471,9 +471,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T16:20:20Z",
+  "at": "2026-11-29T16:23:18Z",
   "s": {
-   "T-0447": [
+   "T-5913": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -492,18 +492,17 @@
    ]
   },
   "nm": {
-   "T-0447": "Show native prompts when a script asks the user",
+   "T-5913": "Send widgets by their output key",
    "T-4476": "Projects get one file, one ID and guarded outside code",
    "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
-   "T-0447": "Idris",
    "T-4476": "Idris",
    "T-4187": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T16:20:20Z",
+  "at": "2026-11-29T16:23:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -518,10 +517,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1032,
-    "held": 1032,
+    "failed": 1035,
+    "held": 1035,
     "retry": null,
-    "parked": 825
+    "parked": 828
    },
    "cur": [],
    "ld": [
@@ -531,12 +530,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T16:19:58Z",
-    "ld": 3.42,
+    "at": "2026-11-29T16:22:55Z",
+    "ld": 4.52,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.8,
+     33.1,
      228.3
     ],
     "ss": [
@@ -546,16 +545,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T16:14:01Z",
-    "ld": 1.93,
+    "at": "2026-11-29T16:21:37Z",
+    "ld": 2.96,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     358.3,
+     357.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -586,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T16:20:32+00:00"
+   "at": "2026-11-29T16:23:36+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T16:20:27+00:00"
+   "at": "2026-11-29T16:23:25+00:00"
   }
  },
  "fw": {
-  "at": 1795969183,
+  "at": 1795969303,
   "s": [
    [
     "main",
@@ -623,7 +623,7 @@
       1,
       1795967620,
       1,
-      1
+      2
      ],
      [
       "T-6175",
@@ -876,7 +876,7 @@
       1,
       1795969116,
       1,
-      1
+      2
      ]
     ],
     0,
@@ -1096,7 +1096,7 @@
   "x": [
    "held",
    "T-4191",
-   5009,
+   5011,
    7
   ]
  },
@@ -1130,10 +1130,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "11:20 AM",
+  "at": "11:23 AM",
   "why": "",
-  "at_iso": "2026-11-29T16:20:00+00:00",
+  "at_iso": "2026-11-29T16:23:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:23 AM ET</p></section>"
  }
 }

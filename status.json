@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T17:27:17.499275+00:00",
+ "at": "2026-11-29T17:29:00.065101+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,20 +92,20 @@
    "task": "[build] T-4187 prompts and stop",
    "model": "opus",
    "started": "2026-11-29T15:54:32.109Z",
-   "seconds": 5565,
+   "seconds": 5667,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-4476 Idris's Swift half again",
    "model": "opus",
    "started": "2026-11-29T17:23:04.141Z",
-   "seconds": 253,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T17:27:34.730000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4476 fix Pernille's second review",
@@ -129,20 +129,12 @@
    "started": "2026-11-29T17:10:05.464Z",
    "seconds": null,
    "finished": "2026-11-29T17:13:26.934000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4476 review fixes runtime half",
-   "model": "opus",
-   "started": "2026-11-29T16:19:02.563Z",
-   "seconds": null,
-   "finished": "2026-11-29T17:09:46.566000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 260,
+  "runnable_count": 265,
   "blocked_count": 1
  },
  "meter": {
@@ -191,7 +183,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T17:27:00+00:00",
+  "read_at": "2026-11-29T17:29:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -212,7 +204,7 @@
   }
  ],
  "disk": {
-  "free_gb": 36,
+  "free_gb": 35,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -221,14 +213,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T12:25:00-05:00",
+   "at": "2026-11-29T12:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T12:27:00-05:00",
+  "at": "2026-11-29T12:29:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -254,10 +246,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-4476 Idris's Swift half again",
-   "model": "opus",
-   "since": "2026-11-29T17:23:04.141Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -303,15 +295,6 @@
     "at": "2026-11-29T15:54:32.109Z",
     "o": "c",
     "task": "T-4187"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "m": "opus",
-    "at": "2026-11-29T17:23:04.141Z",
-    "o": "c",
-    "task": "T-4476"
    }
   ],
   "src": "plan",
@@ -405,7 +388,7 @@
    }
   ],
   "count": {
-   "next": 260,
+   "next": 265,
    "wait": 0,
    "blocked": 1,
    "you": 0
@@ -454,7 +437,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T17:27:08Z",
+  "at": "2026-11-29T17:28:42Z",
   "s": {
    "T-4476": [
     "mergetest",
@@ -478,7 +461,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T17:27:08Z",
+  "at": "2026-11-29T17:28:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -493,10 +476,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1099,
-    "held": 1099,
+    "failed": 1101,
+    "held": 1101,
     "retry": null,
-    "parked": 892
+    "parked": 894
    },
    "cur": [],
    "ld": [
@@ -506,12 +489,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T17:27:09Z",
-    "ld": 6.24,
+    "at": "2026-11-29T17:28:21Z",
+    "ld": 5.46,
     "c": 8,
     "sb": 0,
     "dk": [
-     35.5,
+     35.4,
      228.3
     ],
     "ss": [
@@ -561,11 +544,11 @@
      "open": true
     }
    },
-   "at": "2026-11-29T17:27:17+00:00"
+   "at": "2026-11-29T17:29:00+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T17:27:08+00:00"
+   "at": "2026-11-29T17:28:54+00:00"
   }
  },
  "fw": {
@@ -1096,29 +1079,19 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 12:25 PM Message on GitHub",
-   "at": "2026-11-29T12:26:29-05:00"
+   "t": "Work session",
+   "at": "2026-11-29T12:28:59-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-11-29T17:15:18Z",
-  "seconds": 424.0
+  "sent": "2026-11-29T17:25:57Z",
+  "seconds": 181.0
  },
  "inbox": [
   {
-   "id": "c7259685913",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Plan answers to the questions of..."
-  },
-  {
    "id": "c7259696536",
    "state": "received",
-   "position": 2,
+   "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
@@ -1139,13 +1112,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "12:27 PM",
+  "total": 1,
+  "at": "12:29 PM",
   "why": "",
-  "at_iso": "2026-11-29T17:27:00+00:00",
+  "at_iso": "2026-11-29T17:29:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:29 PM ET</p></section>"
  }
 }

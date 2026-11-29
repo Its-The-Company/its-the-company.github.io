@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T02:51:19.316455+00:00",
+ "at": "2026-11-29T02:54:22.289919+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[tools] T-5983 two pieces a merge",
    "model": "opus",
    "started": "2026-11-29T01:48:22.554Z",
-   "seconds": 3776,
+   "seconds": 3959,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-4187 review fix",
    "model": "opus",
    "started": "2026-11-29T02:40:52.563Z",
-   "seconds": 626,
+   "seconds": 809,
    "finished": null,
    "effort": "high"
   },
@@ -101,12 +101,21 @@
    "task": "[build] T-4476 review fixes",
    "model": "opus",
    "started": "2026-11-29T02:43:23.979Z",
-   "seconds": 475,
+   "seconds": 658,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-5796 two test widgets",
+   "model": "opus",
+   "started": "2026-11-29T02:52:35.756Z",
+   "seconds": 106,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Odalys, Idris x2",
+ "who": "Odalys, Idris x2, Pernille",
  "recent": [
   {
    "name": "idris",
@@ -149,20 +158,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 34.0,
-   "resets_at": "2026-11-29T04:29:59.876843+00:00",
+   "pct": 35.0,
+   "resets_at": "2026-11-28T23:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T21:46:14.844768-05:00",
-   "source": "usage",
-   "left": 66.0,
+   "read_at": "2026-11-28T21:53:42.753591-05:00",
+   "source": "live",
+   "left": 65.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 79.0,
-   "resets_at": "2026-11-29T06:59:59.876863+00:00",
+   "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T21:46:14.844768-05:00",
-   "source": "usage",
+   "read_at": "2026-11-28T21:53:42.753591-05:00",
+   "source": "live",
    "left": 21.0,
    "left_words": "of your weekly allowance left"
   },
@@ -173,7 +182,7 @@
    "read_at": "2026-11-28T21:46:14.844768-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T21:46:14.844768-05:00"
+  "read_at": "2026-11-28T21:53:42.753591-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -193,7 +202,7 @@
   "week_pct": 60.05,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T02:51:00+00:00",
+  "read_at": "2026-11-29T02:54:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -223,14 +232,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T21:47:00-05:00",
+   "at": "2026-11-28T21:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T21:51:00-05:00",
+  "at": "2026-11-28T21:54:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -266,11 +275,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-5796 two test widgets",
+   "model": "opus",
+   "since": "2026-11-29T02:52:35.756Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Maren",
@@ -328,6 +338,16 @@
     "at": "2026-11-29T02:43:23.979Z",
     "o": "c",
     "task": "T-4476"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Internal TestFlight builds carry the test widgets",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-29T02:52:35.756Z",
+    "o": "c",
+    "task": "T-5796"
    }
   ],
   "src": "plan",
@@ -495,14 +515,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T02:51:19Z",
+  "at": "2026-11-29T02:54:22Z",
   "s": {
    "T-6045": [
     "mergeq",
     "1st to merge",
-    1795920259316
+    1795920262289
    ],
-   "T-5658": [
+   "T-3098": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -510,11 +530,11 @@
   },
   "nm": {
    "T-6045": "Judge a widget only by runs of its current text",
-   "T-5658": "Build the permissions test widget"
+   "T-3098": "Keep input prompts from following a finished run"
   },
   "wk": {
    "T-6045": "Idris",
-   "T-5658": "Pernille",
+   "T-3098": "Idris",
    "T-6025": "Odalys",
    "T-5981": "Odalys",
    "T-5017": "Idris",
@@ -527,7 +547,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T02:51:19Z",
+  "at": "2026-11-29T02:54:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -540,12 +560,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": 10,
     "conflicted": null,
-    "failed": 223,
-    "held": 223,
+    "failed": 227,
+    "held": 227,
     "retry": null,
-    "parked": 802
+    "parked": 805
    },
    "cur": [],
    "ld": [
@@ -555,8 +575,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T02:50:53Z",
-    "ld": 4.66,
+    "at": "2026-11-29T02:54:23Z",
+    "ld": 3.96,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -570,15 +590,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T02:43:45Z",
-    "ld": 0.82,
+    "at": "2026-11-29T02:52:25Z",
+    "ld": 1.84,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     324.1,
+     323.4,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2"
     ]
    }
@@ -610,15 +631,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T02:51:19+00:00"
+   "at": "2026-11-29T02:54:22+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T02:51:13+00:00"
+   "at": "2026-11-29T02:54:15+00:00"
   }
  },
  "fw": {
-  "at": 1795920558,
+  "at": 1795920810,
   "s": [
    [
     "main",
@@ -640,7 +661,7 @@
       1,
       1795920225,
       1,
-      0
+      1
      ],
      [
       "T-5960",
@@ -670,26 +691,34 @@
    [
     "main",
     "T-5795",
-    "review",
-    1795920548,
+    "merging",
+    1795920717,
     [
      [
       "T-4710",
-      2,
-      1795920548,
+      4,
+      1795920717,
       1,
       0
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-5796",
     "held",
     1795696491,
-    [],
+    [
+     [
+      "T-5658",
+      5,
+      1795920425,
+      0,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -850,24 +879,16 @@
    [
     "main",
     "T-5796/Pernille",
-    "merging",
-    1795920428,
-    [
-     [
-      "T-5658",
-      4,
-      1795920428,
-      1,
-      0
-     ]
-    ],
+    "building",
+    1795920743,
+    [],
     0,
     0
    ]
   ],
   "mh": [
    1,
-   1795920548,
+   1795920743,
    0
   ],
   "pr": 1,
@@ -950,8 +971,8 @@
    ]
   ],
   "t": [
-   "T-5796",
-   1795920428,
+   "T-5795",
+   1795920717,
    [],
    null
   ],
@@ -1205,12 +1226,17 @@
     "T-5935",
     1795920370,
     0
+   ],
+   [
+    "T-5796",
+    1795920713,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   4199,
+   4203,
    7
   ]
  },
@@ -1244,13 +1270,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 0,
-  "total": 3,
-  "at": "9:51 PM",
+  "total": 4,
+  "at": "9:54 PM",
   "why": "",
-  "at_iso": "2026-11-29T02:51:00+00:00",
+  "at_iso": "2026-11-29T02:54:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:54 PM ET</p></section>"
  }
 }

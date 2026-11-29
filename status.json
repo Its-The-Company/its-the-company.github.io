@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T20:13:54.650309+00:00",
+ "at": "2026-11-29T20:16:56.644527+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -89,18 +89,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-4476 wire bound sources",
-   "model": "",
-   "started": "2026-11-29T19:15:48.508Z",
-   "seconds": 3486,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-6221 editor Settings Swiss",
    "model": "",
    "started": "2026-11-29T19:55:51.926Z",
-   "seconds": 1082,
+   "seconds": 1264,
    "finished": null
   },
   {
@@ -108,7 +100,7 @@
    "task": "[build] T-4187 Motion test proof",
    "model": "",
    "started": "2026-11-29T20:00:05.994Z",
-   "seconds": 828,
+   "seconds": 1010,
    "finished": null
   },
   {
@@ -116,7 +108,7 @@
    "task": "[build] T-4183 settle finished commits",
    "model": "",
    "started": "2026-11-29T20:00:19.598Z",
-   "seconds": 815,
+   "seconds": 997,
    "finished": null
   },
   {
@@ -124,12 +116,28 @@
    "task": "[build] T-4189 web calls OpenSSL",
    "model": "",
    "started": "2026-11-29T20:10:47.490Z",
-   "seconds": 187,
+   "seconds": 369,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4476",
+   "model": "",
+   "started": "2026-11-29T20:16:08.871Z",
+   "seconds": 47,
    "finished": null
   }
  ],
- "who": "Idris x5",
+ "who": "Idris x4, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4476 wire bound sources",
+   "model": "",
+   "started": "2026-11-29T19:15:48.508Z",
+   "seconds": null,
+   "finished": "2026-11-29T20:15:43.780000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4191",
@@ -153,14 +161,6 @@
    "started": "2026-11-29T20:03:43.708Z",
    "seconds": null,
    "finished": "2026-11-29T20:04:25.082000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4191",
-   "model": "",
-   "started": "2026-11-29T20:02:39.955Z",
-   "seconds": null,
-   "finished": "2026-11-29T20:03:24.295000+00:00"
   }
  ],
  "queue": {
@@ -215,7 +215,7 @@
   "week_pct": 20.61,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T20:13:00+00:00",
+  "read_at": "2026-11-29T20:16:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -236,7 +236,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 29,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -245,14 +245,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T15:09:00-05:00",
+   "at": "2026-11-29T15:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T15:13:00-05:00",
+  "at": "2026-11-29T15:16:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -271,17 +271,17 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-4476 wire bound sources",
+   "task": "[build] T-6221 editor Settings Swiss",
    "model": null,
-   "since": "2026-11-29T19:15:48.508Z",
+   "since": "2026-11-29T19:55:51.926Z",
    "next": []
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "state": "running",
+   "task": "[review] T-4476",
    "model": null,
-   "since": null,
+   "since": "2026-11-29T20:16:08.871Z",
    "next": []
   },
   {
@@ -322,14 +322,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "at": "2026-11-29T19:15:48.508Z",
-    "o": "c",
-    "task": "T-4476"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Move the editor and Settings onto the theme",
     "at": "2026-11-29T19:55:51.926Z",
     "o": "c",
@@ -358,6 +350,14 @@
     "at": "2026-11-29T20:10:47.490Z",
     "o": "c",
     "task": "T-4189"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Projects get one file, one ID and guarded outside code",
+    "at": "2026-11-29T20:16:08.871Z",
+    "o": "c",
+    "task": "T-4476"
    }
   ],
   "src": "plan",
@@ -509,13 +509,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T20:13:31Z",
+  "at": "2026-11-29T20:16:37Z",
   "s": {
-   "T-5916": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-4183": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -524,7 +519,7 @@
    "T-6221": [
     "testq",
     "1st for a Simulator",
-    1795983091390
+    1795983097117
    ],
    "T-4476": [
     "merged",
@@ -540,14 +535,12 @@
    ]
   },
   "nm": {
-   "T-5916": "Bind widget values to data functions, with reference checks",
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-6221": "Move the editor and Settings onto the theme",
    "T-4476": "Projects get one file, one ID and guarded outside code",
    "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
-   "T-5916": "Idris",
    "T-4183": "Idris",
    "T-6221": "Idris",
    "T-4476": "Idris",
@@ -557,7 +550,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T20:13:31Z",
+  "at": "2026-11-29T20:16:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -572,10 +565,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1266,
-    "held": 1266,
+    "failed": 1269,
+    "held": 1269,
     "retry": null,
-    "parked": 1059
+    "parked": 1062
    },
    "cur": [],
    "ld": [
@@ -585,12 +578,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T20:13:33Z",
-    "ld": 5.41,
+    "at": "2026-11-29T20:16:15Z",
+    "ld": 5.85,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.8,
+     27.9,
      228.3
     ],
     "ss": [
@@ -600,12 +593,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T20:10:41Z",
-    "ld": 2.43,
+    "at": "2026-11-29T20:15:08Z",
+    "ld": 7.08,
     "c": 12,
     "sb": 0,
     "dk": [
-     353.7,
+     353.4,
      926.4
     ],
     "sn": []
@@ -638,15 +631,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T20:13:54+00:00"
+   "at": "2026-11-29T20:16:56+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T20:13:54+00:00"
+   "at": "2026-11-29T20:16:44+00:00"
   }
  },
  "fw": {
-  "at": 1795983167,
+  "at": 1795983296,
   "s": [
    [
     "main",
@@ -676,7 +669,7 @@
       1,
       1795979665,
       1,
-      1
+      0
      ],
      [
       "T-6228",
@@ -690,7 +683,7 @@
       5,
       1795978171,
       0,
-      1
+      0
      ],
      [
       "T-5915",
@@ -891,7 +884,7 @@
       5,
       1795978224,
       0,
-      1
+      0
      ],
      [
       "T-0447",
@@ -1224,7 +1217,7 @@
   "x": [
    "held",
    "T-5796",
-   4777,
+   4780,
    6
   ]
  },
@@ -1260,10 +1253,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "3:13 PM",
+  "at": "3:16 PM",
   "why": "",
-  "at_iso": "2026-11-29T20:13:00+00:00",
+  "at_iso": "2026-11-29T20:16:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:16 PM ET</p></section>"
  }
 }

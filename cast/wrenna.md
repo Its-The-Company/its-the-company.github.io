@@ -60,6 +60,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## 2026-11-20 T-5301 Altitude heights vs policy: chose (b), T-5315 for Idris (backup-excluded file, delete when access goes); draft note 28d3630209; T-5301 and T-4649 noted, open until T-5315 lands.
 - 2026-11-23 Report 60 (Day 33 evening) sent, d0a3c65983. report_check.py takes no --sent flag (exit 2); requests_close sweep closes the new copy issue itself.
 - 2026-11-24 T-5635 widget animations: timer-mask (tolerated, 2.5.1 "intended purposes") + documented transitions recommended; T-5829-31 added. board_tick add: no Base/By (pass --by), app Done when names a docs page, title 3-10 words.
+- 2026-11-28 T-6068 button-placement patterns (pywidget/docs/design/ui-review/patterns.md): 9 HIG pages fetched via fetch_cite --apple (day <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> 12, company-wide); HIG .md URLs give clean text; saved pages stay; tools/apple_saved_text.py was dropped (ece73f335d). Toolbars page now holds the old Navigation bars guidance.
 {% endraw %}
 
 

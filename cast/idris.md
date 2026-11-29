@@ -46,7 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
-- T-4187 11-28 22:30: scratch T-4187-idris/wt, uncommitted on 522ce7f36a: Pernille M1 fix (request_line returns None when g_run_id is 0) + test + contract + mutant row. Units 2847/0/2 J-...2143-...401008, UI 2/0, host 4618/0. Open: mutant (waited 4x on load/merge), commit, review.
+- T-4187 11-29 02:10: scratch T-4187-idris/wt 7417313c9d (Pernille M1 run-0 guard, test, contract, 3 mutants red: local log 012717, J-...0138-...43dcb8, J-...0147-...088d73). Open: Pernille re-review, land. Lesson: xc_mutants.py reads xc.sh stdout for failures and calls a real <span title="A test written in advance. If it fires, we drop the idea.">kill</span> NOVERDICT; check the log.
 
 ## Lessons
 - Older lessons and dated logs: archive.md.

@@ -782,6 +782,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-28 11:27 PM ET** ((private)): Tapping a widget already got opens it from Projects, never Get again; today's widget configuration screen becomes a Page, made for every project with a widget; a widget can be added to the Home Screen only after Get; a widget with no Page has no configuration screen: tapping it opens the Builder (a Builder widget) or its code; each person chooses per widget whether tapping it opens its Page or the Builder (a Page may serve as the widget's settings or as a separate app using the project's functions)
 - **2026-11-28 11:31 PM ET** ((private)): Anyone may Get a Pro premade; without Pro it cannot be edited as code or in the Builder and is configured only through its Page's own settings; Pro opens its code and the Builder
 - **2026-11-29 6:30 AM ET** ((private)): Find and fix the root cause of T-6162 so an account never sits idle that way again; keep every account's workers busy at all times; support 10 or more workers building at once across all accounts
+- **2026-11-29 10:49 AM ET** ((private)): Workers are not to stay paused: the main account is on Lock In until daily usage for 11-29, so it runs at full speed until its share for the day is used; the cause of the personal accounts' failed usage readings (possibly Jeremy's Ultra upgrade on 11-28) is looked into now (T-6178); Jeremy's account may run at double usage targets where the Mac mini isn't slowed (it is already on Double Spread).
 {% endraw %}
 
 </div>

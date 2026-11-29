@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T20:01:44.820952+00:00",
+ "at": "2026-11-29T20:04:45.110297+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4476 wire bound sources",
    "model": "",
    "started": "2026-11-29T19:15:48.508Z",
-   "seconds": 2756,
+   "seconds": 2936,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-6221 editor Settings Swiss",
    "model": "",
    "started": "2026-11-29T19:55:51.926Z",
-   "seconds": 352,
+   "seconds": 533,
    "finished": null
   },
   {
@@ -108,7 +108,7 @@
    "task": "[build] T-4187 Motion test proof",
    "model": "",
    "started": "2026-11-29T20:00:05.994Z",
-   "seconds": 98,
+   "seconds": 279,
    "finished": null
   },
   {
@@ -116,20 +116,44 @@
    "task": "[build] T-4183 settle finished commits",
    "model": "",
    "started": "2026-11-29T20:00:19.598Z",
-   "seconds": 85,
+   "seconds": 265,
    "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-4191 se.pro row text",
+   "model": "sonnet",
+   "started": "2026-11-29T20:04:37.451Z",
+   "seconds": 7,
+   "finished": null
+  }
+ ],
+ "who": "Idris x4, Maren",
+ "recent": [
+  {
+   "name": "maren",
+   "task": "[build] T-4191 label case fix",
+   "model": "sonnet",
+   "started": "2026-11-29T20:03:43.708Z",
+   "seconds": null,
+   "finished": "2026-11-29T20:04:25.082000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4191",
+   "model": "",
+   "started": "2026-11-29T20:02:39.955Z",
+   "seconds": null,
+   "finished": "2026-11-29T20:03:24.295000+00:00"
   },
   {
    "name": "maren",
    "task": "[build] T-4191 spoken-label table",
    "model": "sonnet",
    "started": "2026-11-29T20:01:24.024Z",
-   "seconds": 20,
-   "finished": null
-  }
- ],
- "who": "Idris x4, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T20:02:25.207000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-4476",
@@ -137,30 +161,6 @@
    "started": "2026-11-29T19:50:14.233Z",
    "seconds": null,
    "finished": "2026-11-29T19:50:43.375000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4476 ADR rule wording",
-   "model": "",
-   "started": "2026-11-29T19:49:35.068Z",
-   "seconds": null,
-   "finished": "2026-11-29T19:50:02.579000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-4476",
-   "model": "",
-   "started": "2026-11-29T19:48:13.474Z",
-   "seconds": null,
-   "finished": "2026-11-29T19:49:21.333000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4476 review findings fix",
-   "model": "",
-   "started": "2026-11-29T19:31:25.913Z",
-   "seconds": null,
-   "finished": "2026-11-29T19:47:46.814000+00:00"
   }
  ],
  "queue": {
@@ -171,19 +171,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 2.0,
+   "pct": 3.0,
    "resets_at": "2026-11-29T19:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T14:58:12.094269-05:00",
+   "read_at": "2026-11-29T15:03:15.011943-05:00",
    "source": "live",
-   "left": 98.0,
+   "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 17.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T14:58:12.094269-05:00",
+   "read_at": "2026-11-29T15:03:15.011943-05:00",
    "source": "live",
    "left": 83.0,
    "left_words": "of your weekly allowance left"
@@ -195,7 +195,7 @@
    "read_at": "2026-11-29T14:47:21.626697-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T14:58:12.094269-05:00"
+  "read_at": "2026-11-29T15:03:15.011943-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -215,7 +215,7 @@
   "week_pct": 20.61,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T20:01:00+00:00",
+  "read_at": "2026-11-29T20:04:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -245,14 +245,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T15:01:00-05:00",
+   "at": "2026-11-29T15:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T15:01:00-05:00",
+  "at": "2026-11-29T15:04:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -279,9 +279,9 @@
   {
    "name": "Maren",
    "state": "running",
-   "task": "[build] T-4191 spoken-label table",
+   "task": "[build] T-4191 se.pro row text",
    "model": "sonnet",
-   "since": "2026-11-29T20:01:24.024Z",
+   "since": "2026-11-29T20:04:37.451Z",
    "next": []
   },
   {
@@ -356,7 +356,7 @@
     "k": "build",
     "t": "VoiceOver and large text work on every screen",
     "m": "sonnet",
-    "at": "2026-11-29T20:01:24.024Z",
+    "at": "2026-11-29T20:04:37.451Z",
     "o": "c",
     "task": "T-4191"
    }
@@ -506,7 +506,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T20:01:38Z",
+  "at": "2026-11-29T20:04:35Z",
   "s": {
    "T-4476": [
     "mergetest",
@@ -517,20 +517,27 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-4183": [
+    "testq",
+    "1st for a Simulator",
+    1795982615744
    ]
   },
   "nm": {
    "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
+   "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4476": "Idris",
    "T-4187": "Idris",
+   "T-4183": "Idris",
    "T-6220": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T20:01:38Z",
+  "at": "2026-11-29T20:04:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -545,10 +552,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1254,
-    "held": 1254,
+    "failed": 1257,
+    "held": 1257,
     "retry": null,
-    "parked": 1047
+    "parked": 1050
    },
    "cur": [],
    "ld": [
@@ -558,12 +565,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T20:00:52Z",
-    "ld": 5.02,
+    "at": "2026-11-29T20:04:12Z",
+    "ld": 3.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.0,
+     29.8,
      228.3
     ],
     "ss": [
@@ -611,22 +618,30 @@
      "open": true
     }
    },
-   "at": "2026-11-29T20:01:44+00:00"
+   "at": "2026-11-29T20:04:45+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T20:01:38+00:00"
+   "at": "2026-11-29T20:04:45+00:00"
   }
  },
  "fw": {
-  "at": 1795982417,
+  "at": 1795982662,
   "s": [
    [
     "main",
     "T-4191",
-    "held",
-    1795668612,
-    [],
+    "building",
+    1795982629,
+    [
+     [
+      "T-5881",
+      1,
+      1795982629,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -923,7 +938,7 @@
   ],
   "mh": [
    1,
-   1795982387,
+   1795982629,
    0
   ],
   "pr": 1,
@@ -1178,9 +1193,9 @@
   ],
   "x": [
    "held",
-   "T-4191",
-   5230,
-   7
+   "T-5796",
+   4769,
+   6
   ]
  },
  "operators": [
@@ -1215,10 +1230,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "3:01 PM",
+  "at": "3:04 PM",
   "why": "",
-  "at_iso": "2026-11-29T20:01:00+00:00",
+  "at_iso": "2026-11-29T20:04:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:04 PM ET</p></section>"
  }
 }

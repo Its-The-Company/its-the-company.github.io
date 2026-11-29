@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T12:40:45.782379+00:00",
+ "at": "2026-11-29T12:44:04.591962+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 T-5960 tap notice flake",
    "model": "opus",
    "started": "2026-11-29T10:01:25.036Z",
-   "seconds": 9560,
+   "seconds": 9759,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-4187 T-2629 T-0392",
    "model": "opus",
    "started": "2026-11-29T11:20:00.393Z",
-   "seconds": 4845,
+   "seconds": 5044,
    "finished": null
   },
   {
@@ -99,7 +99,7 @@
    "task": "[build] T-4478 T-6117 T-4556",
    "model": "opus",
    "started": "2026-11-29T11:33:43.955Z",
-   "seconds": 4021,
+   "seconds": 4220,
    "finished": null
   },
   {
@@ -107,7 +107,7 @@
    "task": "[ops] big storage sweep",
    "model": "opus",
    "started": "2026-11-29T12:15:51.445Z",
-   "seconds": 1494,
+   "seconds": 1693,
    "finished": null
   },
   {
@@ -115,7 +115,7 @@
    "task": "[build] T-6174 idle account alert",
    "model": "opus",
    "started": "2026-11-29T12:28:19.641Z",
-   "seconds": 746,
+   "seconds": 944,
    "finished": null
   }
  ],
@@ -157,25 +157,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 259,
+  "runnable_count": 260,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": 28.0,
-   "resets_at": "2026-11-29T14:30:00.118464+00:00",
+   "pct": 30.0,
+   "resets_at": "2026-11-29T09:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T07:39:10.169971-05:00",
-   "source": "usage",
-   "left": 72.0,
+   "read_at": "2026-11-29T07:44:03.570784-05:00",
+   "source": "live",
+   "left": 70.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 9.0,
-   "resets_at": "2026-12-06T07:00:00.118484+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T07:39:10.169971-05:00",
-   "source": "usage",
+   "read_at": "2026-11-29T07:44:03.570784-05:00",
+   "source": "live",
    "left": 91.0,
    "left_words": "of your weekly allowance left"
   },
@@ -186,7 +186,7 @@
    "read_at": "2026-11-29T07:39:10.169971-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T07:39:10.169971-05:00"
+  "read_at": "2026-11-29T07:44:03.570784-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -206,7 +206,7 @@
   "week_pct": 12.64,
   "usage_pct": 10.1,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T12:41:00+00:00",
+  "read_at": "2026-11-29T12:44:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -243,7 +243,7 @@
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-11-29T07:41:00-05:00",
+  "at": "2026-11-29T07:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -446,7 +446,7 @@
    }
   ],
   "count": {
-   "next": 259,
+   "next": 260,
    "wait": 0,
    "blocked": 1,
    "you": 0
@@ -520,7 +520,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T12:40:45Z",
+  "at": "2026-11-29T12:43:47Z",
   "s": {
    "T-2629": [
     "mergetest",
@@ -572,7 +572,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T12:40:45Z",
+  "at": "2026-11-29T12:43:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -587,10 +587,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 813,
-    "held": 813,
+    "failed": 816,
+    "held": 816,
     "retry": null,
-    "parked": 1050
+    "parked": 1053
    },
    "cur": [],
    "ld": [
@@ -600,12 +600,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T12:40:53Z",
-    "ld": 4.44,
+    "at": "2026-11-29T12:43:26Z",
+    "ld": 4.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.1,
+     23.0,
      228.3
     ],
     "ss": [
@@ -653,15 +653,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T12:40:45+00:00"
+   "at": "2026-11-29T12:44:04+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T12:40:45+00:00"
+   "at": "2026-11-29T12:43:47+00:00"
   }
  },
  "fw": {
-  "at": 1795956020,
+  "at": 1795956146,
   "s": [
    [
     "main",
@@ -1120,7 +1120,7 @@
   "x": [
    "held",
    "T-4191",
-   4790,
+   4792,
    8
   ]
  },
@@ -1157,10 +1157,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "7:41 AM",
+  "at": "7:44 AM",
   "why": "",
-  "at_iso": "2026-11-29T12:41:00+00:00",
+  "at_iso": "2026-11-29T12:44:00+00:00",
   "started": "1:19 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:41 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:19 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:44 AM ET</p></section>"
  }
 }

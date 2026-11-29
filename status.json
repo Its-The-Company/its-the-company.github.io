@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T04:20:17.820935+00:00",
+ "at": "2026-11-29T04:23:43.021190+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4187 review fix",
    "model": "opus",
    "started": "2026-11-29T02:40:52.563Z",
-   "seconds": 5965,
+   "seconds": 6170,
    "finished": null,
    "effort": "high"
   },
@@ -92,24 +92,16 @@
    "task": "[build] T-4476 one ID per project",
    "model": "opus",
    "started": "2026-11-29T03:40:36.049Z",
-   "seconds": 2381,
+   "seconds": 2586,
    "finished": null,
    "effort": "high"
-  },
-  {
-   "name": "maren",
-   "task": "[site] T-6073 B3 workers mockup",
-   "model": "fable",
-   "started": "2026-11-29T04:12:44.470Z",
-   "seconds": 453,
-   "finished": null
   },
   {
    "name": "maren",
    "task": "[design] T-6068 combine and finish",
    "model": "fable",
    "started": "2026-11-29T04:17:38.592Z",
-   "seconds": 159,
+   "seconds": 364,
    "finished": null
   },
   {
@@ -117,13 +109,21 @@
    "task": "[build] T-4478 buttons and habits",
    "model": "opus",
    "started": "2026-11-29T04:17:58.858Z",
-   "seconds": 138,
+   "seconds": 344,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Maren x2",
+ "who": "Idris x3, Maren",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[site] T-6073 B3 workers mockup",
+   "model": "fable",
+   "started": "2026-11-29T04:12:44.470Z",
+   "seconds": null,
+   "finished": "2026-11-29T04:22:23.511000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-5983 re-read",
@@ -147,14 +147,6 @@
    "started": "2026-11-29T03:44:37.998Z",
    "seconds": null,
    "finished": "2026-11-29T04:15:17.767000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[design] T-6068 Gallery Settings",
-   "model": "fable",
-   "started": "2026-11-29T03:18:25.617Z",
-   "seconds": null,
-   "finished": "2026-11-29T04:14:21.830000+00:00"
   }
  ],
  "queue": {
@@ -165,21 +157,21 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 79.0,
+   "pct": 82.0,
    "resets_at": "2026-11-28T23:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-28T23:16:25.325662-05:00",
+   "read_at": "2026-11-28T23:21:48.269199-05:00",
    "source": "live",
-   "left": 21.0,
+   "left": 18.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 86.0,
+   "pct": 87.0,
    "resets_at": "2026-11-29T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-28T23:16:25.325662-05:00",
+   "read_at": "2026-11-28T23:21:48.269199-05:00",
    "source": "live",
-   "left": 14.0,
+   "left": 13.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -189,7 +181,7 @@
    "read_at": "2026-11-28T22:51:37.256927-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-28T23:16:25.325662-05:00"
+  "read_at": "2026-11-28T23:21:48.269199-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -209,7 +201,7 @@
   "week_pct": 64.61,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T04:20:00+00:00",
+  "read_at": "2026-11-29T04:23:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -222,6 +214,18 @@
     "at": "2026-11-28T22:54:51-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-6076",
+    "w": "Idris",
+    "k": "build",
+    "t": "Open and close the console, and zoom the code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-28T23:22:49-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -256,7 +260,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 19,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -265,14 +269,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-28T23:18:00-05:00",
+   "at": "2026-11-28T23:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T23:20:00-05:00",
+  "at": "2026-11-28T23:23:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -283,8 +287,8 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
+  "why": "Locked in for today by an Investor: full speed until midnight; the 5-hour window allows 7; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 7,
   "at": "2026-11-28T19:26:57.138763-05:00"
  },
  "lanes": [
@@ -300,9 +304,9 @@
   {
    "name": "Maren",
    "state": "running",
-   "task": "[site] T-6073 B3 workers mockup",
+   "task": "[design] T-6068 combine and finish",
    "model": "fable",
-   "since": "2026-11-29T04:12:44.470Z",
+   "since": "2026-11-29T04:17:38.592Z",
    "next": []
   },
   {
@@ -359,15 +363,6 @@
     "at": "2026-11-29T03:40:36.049Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Maren",
-    "k": "site",
-    "t": "Build Home's task flowchart from option B",
-    "m": "fable",
-    "at": "2026-11-29T04:12:44.470Z",
-    "o": "c",
-    "task": "T-6073"
    },
    {
     "w": "Maren",
@@ -554,20 +549,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T04:20:17Z",
+  "at": "2026-11-29T04:23:43Z",
   "s": {
-   "T-6073": [
-    "merged",
-    "on main 11:03 PM ET",
-    1795925004000,
-    "Maren"
+   "T-4478": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-6073": "Build Home's task flowchart from option B"
+   "T-4478": "A project shows a full-screen Page that answers taps"
   },
   "wk": {
-   "T-6073": "Maren",
+   "T-4478": "Idris",
    "T-5706": "Idris",
    "T-4710": "Pernille",
    "T-6025": "Odalys",
@@ -582,7 +576,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T04:20:17Z",
+  "at": "2026-11-29T04:23:43Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -597,10 +591,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 312,
-    "held": 312,
+    "failed": 316,
+    "held": 316,
     "retry": null,
-    "parked": 720
+    "parked": 723
    },
    "cur": [],
    "ld": [
@@ -610,12 +604,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T04:20:00Z",
-    "ld": 9.03,
+    "at": "2026-11-29T04:23:38Z",
+    "ld": 8.37,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.0,
+     19.4,
      228.3
     ],
     "ss": [
@@ -625,8 +619,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T04:13:34Z",
-    "ld": 0.73,
+    "at": "2026-11-29T04:21:46Z",
+    "ld": 0.28,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -663,15 +657,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T04:20:17+00:00"
+   "at": "2026-11-29T04:23:43+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T04:20:17+00:00"
+   "at": "2026-11-29T04:23:33+00:00"
   }
  },
  "fw": {
-  "at": 1795925977,
+  "at": 1795926100,
   "s": [
    [
     "main",
@@ -964,7 +958,7 @@
       1,
       1795924491,
       0,
-      0
+      1
      ],
      [
       "T-5305",
@@ -1349,7 +1343,7 @@
   "x": [
    "held",
    "T-4191",
-   4289,
+   4291,
    7
   ]
  },
@@ -1371,6 +1365,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T22:54:51-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-28T23:22:49-05:00"
   },
   {
    "w": "Operator",
@@ -1401,13 +1404,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
-  "lanes": 2,
+  "main": 4,
+  "lanes": 3,
   "total": 7,
-  "at": "11:20 PM",
+  "at": "11:23 PM",
   "why": "",
-  "at_iso": "2026-11-29T04:20:00+00:00",
+  "at_iso": "2026-11-29T04:23:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:23 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T03:52:45.078155+00:00",
+ "at": "2026-11-29T03:55:49.335823+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4187 review fix",
    "model": "opus",
    "started": "2026-11-29T02:40:52.563Z",
-   "seconds": 4312,
+   "seconds": 4496,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[design] T-6068 Projects Builder Page",
    "model": "fable",
    "started": "2026-11-29T03:18:07.216Z",
-   "seconds": 2077,
+   "seconds": 2262,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[design] T-6068 Gallery Settings",
    "model": "fable",
    "started": "2026-11-29T03:18:25.617Z",
-   "seconds": 2059,
+   "seconds": 2243,
    "finished": null
   },
   {
@@ -108,16 +108,7 @@
    "task": "[build] T-5796 memory fix",
    "model": "opus",
    "started": "2026-11-29T03:32:39.923Z",
-   "seconds": 1205,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "maren",
-   "task": "[site] T-6073 Home flowchart B",
-   "model": "opus",
-   "started": "2026-11-29T03:36:51.296Z",
-   "seconds": 953,
+   "seconds": 1389,
    "finished": null,
    "effort": "high"
   },
@@ -126,7 +117,7 @@
    "task": "[build] T-4476 one ID per project",
    "model": "opus",
    "started": "2026-11-29T03:40:36.049Z",
-   "seconds": 729,
+   "seconds": 913,
    "finished": null,
    "effort": "high"
   },
@@ -135,7 +126,7 @@
    "task": "[tools] T-5983 review fixes",
    "model": "opus",
    "started": "2026-11-29T03:44:37.998Z",
-   "seconds": 487,
+   "seconds": 671,
    "finished": null,
    "effort": "high"
   },
@@ -144,12 +135,20 @@
    "task": "[design] T-6068 First run Editor",
    "model": "fable",
    "started": "2026-11-29T03:18:16.970Z",
-   "seconds": 2068,
+   "seconds": 2252,
    "finished": null
   }
  ],
- "who": "Idris x2, Maren x2, Pernille x2, Odalys, Ines",
+ "who": "Idris x2, Maren, Pernille x2, Odalys, Ines",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[site] T-6073 Home flowchart B",
+   "model": "opus",
+   "started": "2026-11-29T03:36:51.296Z",
+   "seconds": null,
+   "finished": "2026-11-29T03:55:48.858000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4190",
@@ -173,14 +172,6 @@
    "started": "2026-11-29T03:37:27.524Z",
    "seconds": null,
    "finished": "2026-11-29T03:43:10.370000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4190 Developer mode",
-   "model": "opus",
-   "started": "2026-11-29T03:08:15.276Z",
-   "seconds": null,
-   "finished": "2026-11-29T03:42:07.092000+00:00"
   }
  ],
  "queue": {
@@ -235,8 +226,20 @@
   "week_pct": 64.61,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T03:53:00+00:00",
+  "read_at": "2026-11-29T03:56:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-4193",
+    "w": "Idris",
+    "k": "build",
+    "t": "TestFlight builds and the App Store page are ready",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-28T22:54:51-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b2",
     "task": "T-5086",
@@ -286,7 +289,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T22:53:00-05:00",
+  "at": "2026-11-28T22:56:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -401,16 +404,6 @@
     "at": "2026-11-29T03:32:39.923Z",
     "o": "c",
     "task": "T-5796"
-   },
-   {
-    "w": "Maren",
-    "k": "site",
-    "t": "Build Home's task flowchart from option B",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T03:36:51.296Z",
-    "o": "c",
-    "task": "T-6073"
    },
    {
     "w": "Idris",
@@ -598,12 +591,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T03:52:31Z",
+  "at": "2026-11-29T03:55:31Z",
   "s": {
    "T-6045": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1795923871911
+    "mergeq",
+    "1st to merge",
+    1795922251499
    ]
   },
   "nm": {
@@ -624,7 +617,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T03:52:31Z",
+  "at": "2026-11-29T03:55:31Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -636,13 +629,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 8,
+    "checking": 11,
     "inline": null,
     "conflicted": null,
-    "failed": 285,
-    "held": 285,
+    "failed": 288,
+    "held": 288,
     "retry": null,
-    "parked": 863
+    "parked": 866
    },
    "cur": [
     [
@@ -651,7 +644,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     8
+     11
     ]
    ],
    "ld": [
@@ -661,12 +654,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T03:51:55Z",
-    "ld": 9.59,
+    "at": "2026-11-29T03:54:51Z",
+    "ld": 8.02,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.2,
+     21.5,
      228.3
     ],
     "ss": [
@@ -716,15 +709,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T03:52:45+00:00"
+   "at": "2026-11-29T03:55:49+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T03:52:45+00:00"
+   "at": "2026-11-29T03:55:31+00:00"
   }
  },
  "fw": {
-  "at": 1795924203,
+  "at": 1795924457,
   "s": [
    [
     "main",
@@ -746,7 +739,7 @@
       5,
       1795923512,
       0,
-      0
+      1
      ],
      [
       "T-5960",
@@ -979,7 +972,7 @@
       1,
       1795923164,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -1371,7 +1364,7 @@
   "x": [
    "held",
    "T-4191",
-   4259,
+   4264,
    8
   ]
  },
@@ -1382,8 +1375,17 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-11-28T22:51:11-05:00"
+   "t": "Inbox \u2013 Evan's 10:55 PM Message on GitHub",
+   "at": "2026-11-28T22:55:46-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-28T22:54:51-05:00"
   },
   {
    "w": "Operator",
@@ -1399,7 +1401,18 @@
   "sent": "2026-11-29T03:47:59Z",
   "seconds": 191.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7250339119",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "A"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1414,13 +1427,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
-  "lanes": 1,
+  "main": 7,
+  "lanes": 2,
   "total": 9,
-  "at": "10:53 PM",
+  "at": "10:56 PM",
   "why": "",
-  "at_iso": "2026-11-29T03:53:00+00:00",
+  "at_iso": "2026-11-29T03:56:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 8, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:53 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 7, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:56 PM ET</p></section>"
  }
 }

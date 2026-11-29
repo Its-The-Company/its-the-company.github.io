@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T15:49:42.313260+00:00",
+ "at": "2026-11-29T15:52:46.081626+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -141,7 +141,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T15:49:00+00:00",
+  "read_at": "2026-11-29T15:52:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -176,12 +176,12 @@
   }
  },
  "lock_in": {
-  "on": false,
+  "on": true,
   "pool": 1,
-  "at": "2026-11-29T10:49:00-05:00",
-  "mode": null,
+  "at": "2026-11-29T10:52:00-05:00",
+  "mode": "daily",
   "modes": {
-   "main": "double-spread",
+   "main": "daily",
    "a": "double-spread",
    "b": "double-spread"
   }
@@ -385,11 +385,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T15:49:36Z",
+  "at": "2026-11-29T15:52:27Z",
   "s": {}
  },
  "ln": {
-  "at": "2026-11-29T15:49:36Z",
+  "at": "2026-11-29T15:52:27Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -404,10 +404,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1002,
-    "held": 1002,
+    "failed": 1005,
+    "held": 1005,
     "retry": null,
-    "parked": 795
+    "parked": 798
    },
    "cur": [],
    "ld": [
@@ -417,12 +417,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T15:49:36Z",
-    "ld": 0.55,
+    "at": "2026-11-29T15:52:27Z",
+    "ld": 0.59,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.5,
+     19.9,
      228.3
     ],
     "ss": [
@@ -470,15 +470,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T15:49:42+00:00"
+   "at": "2026-11-29T15:52:46+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T15:49:36+00:00"
+   "at": "2026-11-29T15:52:40+00:00"
   }
  },
  "fw": {
-  "at": 1795967269,
+  "at": 1795967515,
   "s": [
    [
     "main",
@@ -966,7 +966,7 @@
   "x": [
    "held",
    "T-4191",
-   4977,
+   4981,
    9
   ]
  },
@@ -978,12 +978,12 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-29T10:46:07-05:00"
+   "at": "2026-11-29T10:52:29-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-11-29T15:45:02Z",
-  "seconds": 64.0
+  "sent": "2026-11-29T15:50:06Z",
+  "seconds": 100.0
  },
  "inbox": [],
  "trimmed": [
@@ -1000,10 +1000,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "10:49 AM",
+  "at": "10:52 AM",
   "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-11-29T15:49:00+00:00",
+  "at_iso": "2026-11-29T15:52:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:49 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:52 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

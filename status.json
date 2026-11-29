@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T17:45:37.403361+00:00",
+ "at": "2026-11-29T17:48:43.034894+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -89,23 +89,39 @@
  "workers": [
   {
    "name": "pernille",
-   "task": "[review] T-4476 fifth read",
+   "task": "[review] T-4187 prompts and pictures",
    "model": "opus",
-   "started": "2026-11-29T17:44:12.544Z",
-   "seconds": 84,
+   "started": "2026-11-29T17:45:53.724Z",
+   "seconds": 169,
    "finished": null
   },
+  {
+   "name": "maren",
+   "task": "[design] T-6218 fix Idris's review",
+   "model": "opus",
+   "started": "2026-11-29T17:47:35.433Z",
+   "seconds": 67,
+   "finished": null
+  }
+ ],
+ "who": "Pernille, Maren",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-6218 Swiss token sheet",
    "model": "opus",
    "started": "2026-11-29T17:45:03.662Z",
-   "seconds": 33,
-   "finished": null
-  }
- ],
- "who": "Pernille, Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T17:47:23.185000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4476 fifth read",
+   "model": "opus",
+   "started": "2026-11-29T17:44:12.544Z",
+   "seconds": null,
+   "finished": "2026-11-29T17:46:04.623000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4187 prompts and stop",
@@ -121,22 +137,6 @@
    "started": "2026-11-29T17:32:51.049Z",
    "seconds": null,
    "finished": "2026-11-29T17:44:49.869000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 commit Lows, test on runner",
-   "model": "opus",
-   "started": "2026-11-29T17:42:37.325Z",
-   "seconds": null,
-   "finished": "2026-11-29T17:44:00.725000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 fourth-read Lows",
-   "model": "opus",
-   "started": "2026-11-29T17:36:51.561Z",
-   "seconds": null,
-   "finished": "2026-11-29T17:42:20.082000+00:00"
   }
  ],
  "queue": {
@@ -147,19 +147,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 18.0,
+   "pct": 19.0,
    "resets_at": "2026-11-29T14:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T12:44:49.678638-05:00",
+   "read_at": "2026-11-29T12:47:42.224680-05:00",
    "source": "live",
-   "left": 82.0,
+   "left": 81.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 14.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T12:44:49.678638-05:00",
+   "read_at": "2026-11-29T12:47:42.224680-05:00",
    "source": "live",
    "left": 86.0,
    "left_words": "of your weekly allowance left"
@@ -171,7 +171,7 @@
    "read_at": "2026-11-29T10:03:53.531467-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T12:44:49.678638-05:00"
+  "read_at": "2026-11-29T12:47:42.224680-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -191,7 +191,7 @@
   "week_pct": 46.36,
   "usage_pct": 13.3,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T17:45:00+00:00",
+  "read_at": "2026-11-29T17:48:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -221,14 +221,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T12:41:00-05:00",
+   "at": "2026-11-29T12:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-11-29T12:45:00-05:00",
+  "at": "2026-11-29T12:48:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -247,31 +247,31 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-4476 fifth read",
+   "task": "[review] T-4187 prompts and pictures",
    "model": "opus",
-   "since": "2026-11-29T17:44:12.544Z",
+   "since": "2026-11-29T17:45:53.724Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-6218 fix Idris's review",
+   "model": "opus",
+   "since": "2026-11-29T17:47:35.433Z",
    "next": []
   },
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[review] T-6218 Swiss token sheet",
-   "model": "opus",
-   "since": "2026-11-29T17:45:03.662Z",
+   "state": "next",
+   "task": "Idris, P2, from T-1282 F1 (not before TestFlight):...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183 (Pernille's review, 11-28 7:35...",
    "model": null,
    "since": null,
    "next": []
@@ -298,18 +298,18 @@
    {
     "w": "Pernille",
     "k": "review",
-    "t": "Projects get one file, one ID and guarded outside code",
+    "t": "Scripts run, ask questions and stop cleanly",
     "m": "opus",
-    "at": "2026-11-29T17:44:12.544Z",
+    "at": "2026-11-29T17:45:53.724Z",
     "o": "c",
-    "task": "T-4476"
+    "task": "T-4187"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Maren",
+    "k": "design",
     "t": "Write the Swiss token sheet for the app",
     "m": "opus",
-    "at": "2026-11-29T17:45:03.662Z",
+    "at": "2026-11-29T17:47:35.433Z",
     "o": "c",
     "task": "T-6218"
    }
@@ -454,24 +454,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T17:45:37Z",
+  "at": "2026-11-29T17:48:30Z",
   "s": {
    "T-4476": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4187": [
     "merged",
-    "on main 9:14 AM ET",
-    1795961666000,
-    "Pernille"
+    "on main 2:28 AM ET",
+    1795937286000,
+    "Idris"
    ]
   },
   "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code"
+   "T-4476": "Projects get one file, one ID and guarded outside code",
+   "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
-   "T-4476": "Idris"
+   "T-4476": "Idris",
+   "T-4187": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-29T17:45:37Z",
+  "at": "2026-11-29T17:48:30Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -486,10 +493,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1118,
-    "held": 1118,
+    "failed": 1121,
+    "held": 1121,
     "retry": null,
-    "parked": 911
+    "parked": 914
    },
    "cur": [],
    "ld": [
@@ -499,12 +506,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T17:45:38Z",
-    "ld": 1.29,
+    "at": "2026-11-29T17:48:33Z",
+    "ld": 2.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.9,
+     35.2,
      228.3
     ],
     "ss": [
@@ -514,8 +521,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-29T17:44:29Z",
-    "ld": 1.04,
+    "at": "2026-11-29T17:46:34Z",
+    "ld": 0.72,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -552,15 +559,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T17:45:37+00:00"
+   "at": "2026-11-29T17:48:43+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T17:45:37+00:00"
+   "at": "2026-11-29T17:48:30+00:00"
   }
  },
  "fw": {
-  "at": 1795974211,
+  "at": 1795974467,
   "s": [
    [
     "main",
@@ -574,27 +581,27 @@
    [
     "main",
     "T-4476",
-    "building",
-    1795973813,
+    "merging",
+    1795974382,
     [
      [
       "T-6175",
-      1,
-      1795973813,
+      4,
+      1795974382,
       1,
       0
      ],
      [
       "T-5913",
-      1,
-      1795973813,
+      4,
+      1795974382,
       1,
       0
      ],
      [
       "T-5915",
-      1,
-      1795973813,
+      4,
+      1795974382,
       1,
       0
      ],
@@ -635,7 +642,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -789,13 +796,13 @@
    [
     "main",
     "T-4187",
-    "building",
-    1795967619,
+    "review",
+    1795974354,
     [
      [
       "T-0447",
-      1,
-      1795967619,
+      2,
+      1795974354,
       1,
       0
      ],
@@ -855,7 +862,7 @@
   ],
   "mh": [
    1,
-   1795973813,
+   1795974375,
    0
   ],
   "pr": 1,
@@ -946,8 +953,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4476",
+   1795974382,
    [],
    null
   ],
@@ -1071,8 +1078,8 @@
   "x": [
    "held",
    "T-4191",
-   5093,
-   7
+   5097,
+   8
   ]
  },
  "operators": [
@@ -1106,10 +1113,10 @@
   "main": 2,
   "lanes": 0,
   "total": 2,
-  "at": "12:45 PM",
+  "at": "12:48 PM",
   "why": "",
-  "at_iso": "2026-11-29T17:45:00+00:00",
+  "at_iso": "2026-11-29T17:48:00+00:00",
   "started": "10:13 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:13 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:48 PM ET</p></section>"
  }
 }

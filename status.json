@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T22:29:13.708585+00:00",
+ "at": "2026-11-29T22:32:15.492155+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,15 +92,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 2702,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4476 missing-project hold fixes",
-   "model": "",
-   "started": "2026-11-29T21:47:30.666Z",
-   "seconds": 2503,
+   "seconds": 2884,
    "finished": null
   },
   {
@@ -108,20 +100,28 @@
    "task": "[build] T-4477 new project choices",
    "model": "",
    "started": "2026-11-29T22:02:04.278Z",
-   "seconds": 1629,
+   "seconds": 1811,
    "finished": null
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4476 missing-project hold fixes",
+   "model": "",
+   "started": "2026-11-29T21:47:30.666Z",
+   "seconds": null,
+   "finished": "2026-11-29T22:32:10.422000+00:00"
   },
   {
    "name": "pernille",
    "task": "[review] T-6221",
    "model": "",
    "started": "2026-11-29T22:27:35.468Z",
-   "seconds": 98,
-   "finished": null
-  }
- ],
- "who": "Idris x3, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T22:29:58.229000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6221 nav title and shadows",
@@ -137,22 +137,6 @@
    "started": "2026-11-29T22:17:00.543Z",
    "seconds": null,
    "finished": "2026-11-29T22:18:02.232000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4189 OpenSSL check strict",
-   "model": "",
-   "started": "2026-11-29T20:55:45.707Z",
-   "seconds": null,
-   "finished": "2026-11-29T22:16:43.604000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4183",
-   "model": "",
-   "started": "2026-11-29T21:56:35.307Z",
-   "seconds": null,
-   "finished": "2026-11-29T21:57:28.021000+00:00"
   }
  ],
  "queue": {
@@ -207,7 +191,7 @@
   "week_pct": 4.22,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-29T22:29:00+00:00",
+  "read_at": "2026-11-29T22:32:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -244,7 +228,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T17:29:00-05:00",
+  "at": "2026-11-29T17:32:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -270,10 +254,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6221",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-11-29T22:27:35.468Z",
+   "since": null,
    "next": []
   },
   {
@@ -322,26 +306,10 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Projects get one file, one ID and guarded outside code",
-    "at": "2026-11-29T21:47:30.666Z",
-    "o": "c",
-    "task": "T-4476"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "People build a widget from blocks without code",
     "at": "2026-11-29T22:02:04.278Z",
     "o": "i",
     "task": "T-4477"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Move the editor and Settings onto the theme",
-    "at": "2026-11-29T22:27:35.468Z",
-    "o": "c",
-    "task": "T-6221"
    }
   ],
   "src": "plan",
@@ -509,7 +477,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T22:29:05Z",
+  "at": "2026-11-29T22:32:15Z",
   "s": {
    "T-4189": [
     "mergetest",
@@ -521,23 +489,15 @@
     "on main 4:27 PM ET",
     1795987668000,
     "Idris"
-   ],
-   "T-4476": [
-    "merged",
-    "on main 3:38 PM ET",
-    1795984736000,
-    "Pernille"
    ]
   },
   "nm": {
    "T-4189": "Scripts reach any https service through iOS",
-   "T-4478": "A project shows a full-screen Page that answers taps",
-   "T-4476": "Projects get one file, one ID and guarded outside code"
+   "T-4478": "A project shows a full-screen Page that answers taps"
   },
   "wk": {
    "T-4189": "Pernille",
    "T-4478": "Idris",
-   "T-4476": "Idris",
    "T-6042": "Maren",
    "T-6117": "Idris",
    "T-3821": "Idris",
@@ -547,7 +507,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-29T22:29:05Z",
+  "at": "2026-11-29T22:32:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,10 +522,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1401,
-    "held": 1401,
+    "failed": 1404,
+    "held": 1404,
     "retry": null,
-    "parked": 1194
+    "parked": 1197
    },
    "cur": [],
    "ld": [
@@ -575,12 +535,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T22:29:06Z",
-    "ld": 6.53,
+    "at": "2026-11-29T22:32:15Z",
+    "ld": 3.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     62.8,
+     62.7,
      228.3
     ],
     "ss": [
@@ -615,7 +575,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-11-29T22:13:19+00:00",
+   "counted": "2026-11-29T22:29:56+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -633,15 +593,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T22:29:13+00:00"
+   "at": "2026-11-29T22:32:15+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T22:29:00+00:00"
+   "at": "2026-11-29T22:32:15+00:00"
   }
  },
  "fw": {
-  "at": 1795991340,
+  "at": 1795991466,
   "s": [
    [
     "main",
@@ -1063,7 +1023,12 @@
   "t": [
    "T-4189",
    1795990693,
-   [],
+   [
+    [
+     "T-6221",
+     1795991408
+    ]
+   ],
    null
   ],
   "m": [
@@ -1266,8 +1231,8 @@
   "x": [
    "held",
    "T-5796",
-   4914,
-   8
+   4916,
+   9
   ]
  },
  "operators": [
@@ -1278,7 +1243,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-29T17:09:34-05:00"
+   "at": "2026-11-29T14:12:37-05:00"
   }
  ],
  "reply": {
@@ -1299,13 +1264,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 2,
   "lanes": 0,
-  "total": 4,
-  "at": "5:29 PM",
+  "total": 2,
+  "at": "5:32 PM",
   "why": "",
-  "at_iso": "2026-11-29T22:29:00+00:00",
+  "at_iso": "2026-11-29T22:32:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:32 PM ET</p></section>"
  }
 }

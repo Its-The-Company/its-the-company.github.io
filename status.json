@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-29T00:42:37.211926+00:00",
+ "at": "2026-11-29T00:44:40.420236+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 Foundations project moves",
    "model": "opus",
    "started": "2026-11-29T00:29:40.186Z",
-   "seconds": 777,
+   "seconds": 900,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-5795 Site status premade",
    "model": "opus",
    "started": "2026-11-29T00:32:30.698Z",
-   "seconds": 606,
+   "seconds": 729,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-5981 review fixes",
    "model": "opus",
    "started": "2026-11-29T00:35:26.676Z",
-   "seconds": 430,
+   "seconds": 553,
    "finished": null,
    "effort": "high"
   },
@@ -110,22 +110,21 @@
    "task": "[build] T-4187 prompts and Stop",
    "model": "opus",
    "started": "2026-11-29T00:36:50.214Z",
-   "seconds": 346,
+   "seconds": 470,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2, Pernille, Odalys",
+ "recent": [
   {
    "name": "maren",
    "task": "[build] T-4183 Maren review fixes",
    "model": "opus",
    "started": "2026-11-29T00:36:56.660Z",
-   "seconds": 340,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2, Pernille, Odalys, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-29T00:43:48.656000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4183",
@@ -203,7 +202,7 @@
   "week_pct": 56.25,
   "usage_pct": 43.2,
   "work_pct": 99.1,
-  "read_at": "2026-11-29T00:42:00+00:00",
+  "read_at": "2026-11-29T00:46:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -253,7 +252,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-28T19:42:00-05:00",
+  "at": "2026-11-28T19:46:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -297,15 +296,6 @@
    "effort": "high"
   },
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[build] T-4183 Maren review fixes",
-   "model": "opus",
-   "since": "2026-11-29T00:36:56.660Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
@@ -317,6 +307,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -363,16 +361,6 @@
     "at": "2026-11-29T00:36:50.214Z",
     "o": "c",
     "task": "T-4187"
-   },
-   {
-    "w": "Maren",
-    "k": "build",
-    "t": "The Gallery shows, previews and opens every premade",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-29T00:36:56.660Z",
-    "o": "c",
-    "task": "T-4183"
    }
   ],
   "src": "plan",
@@ -520,7 +508,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-29T00:42:23Z",
+  "at": "2026-11-29T00:44:40Z",
   "s": {
    "T-4476": [
     "mergetest",
@@ -528,32 +516,23 @@
     null
    ],
    "T-4181": [
-    "merged",
-    "on main 6:18 PM ET",
-    1795907906000,
-    "Pernille"
-   ],
-   "T-4183": [
-    "merged",
-    "on main 7:55 AM ET",
-    1795870548000,
-    "Maren"
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
    "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-4181": "Widgets refresh on their own and by a tap",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
    "T-4476": "Idris",
    "T-4181": "Idris",
-   "T-4183": "Idris",
    "T-6015": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-29T00:42:23Z",
+  "at": "2026-11-29T00:44:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -568,10 +547,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 95,
-    "held": 95,
+    "failed": 97,
+    "held": 97,
     "retry": null,
-    "parked": 673
+    "parked": 675
    },
    "cur": [],
    "ld": [
@@ -581,10 +560,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-29T00:42:24Z",
-    "ld": 2.41,
+    "at": "2026-11-29T00:45:53Z",
+    "ld": 17.32,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
      28.1,
      228.3
@@ -593,7 +572,9 @@
      138.3,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
     "at": "2026-11-29T00:39:18Z",
@@ -637,15 +618,15 @@
      "open": true
     }
    },
-   "at": "2026-11-29T00:42:37+00:00"
+   "at": "2026-11-29T00:44:40+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-29T00:42:30+00:00"
+   "at": "2026-11-29T00:44:40+00:00"
   }
  },
  "fw": {
-  "at": 1795912912,
+  "at": 1795913039,
   "s": [
    [
     "main",
@@ -1233,7 +1214,7 @@
   "x": [
    "held",
    "T-4191",
-   4071,
+   4073,
    6
   ]
  },
@@ -1251,8 +1232,6 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
-   "m": "opus",
-   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-28T19:27:05-05:00"
   }
@@ -1274,13 +1253,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 1,
-  "total": 6,
-  "at": "7:42 PM",
+  "total": 5,
+  "at": "7:46 PM",
   "why": "",
-  "at_iso": "2026-11-29T00:42:00+00:00",
+  "at_iso": "2026-11-29T00:46:00+00:00",
   "started": "7:27 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:27 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:46 PM ET</p></section>"
  }
 }

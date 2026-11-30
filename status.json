@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T18:30:14.661309+00:00",
+ "at": "2026-11-30T18:33:33.319686+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -89,24 +89,32 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-6325 test host start tab",
-   "model": "opus",
-   "started": "2026-11-30T17:23:56.754Z",
-   "seconds": 3977,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-4183 run the habit fix",
    "model": "opus",
    "started": "2026-11-30T18:19:17.158Z",
-   "seconds": 657,
+   "seconds": 856,
    "finished": null
   }
  ],
- "who": "Pernille, Idris",
+ "who": "Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-6325 final",
+   "model": "opus",
+   "started": "2026-11-30T18:31:03.258Z",
+   "seconds": null,
+   "finished": "2026-11-30T18:32:37.745000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-6325 test host start tab",
+   "model": "opus",
+   "started": "2026-11-30T17:23:56.754Z",
+   "seconds": null,
+   "finished": "2026-11-30T18:30:43.777000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4183 second habit link",
@@ -122,28 +130,12 @@
    "started": "2026-11-30T18:14:25.538Z",
    "seconds": null,
    "finished": "2026-11-30T18:18:25.549000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6386 review fix",
-   "model": "opus",
-   "started": "2026-11-30T18:04:46.227Z",
-   "seconds": null,
-   "finished": "2026-11-30T18:14:05.979000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 finish projects setup",
-   "model": "opus",
-   "started": "2026-11-30T15:24:55.552Z",
-   "seconds": null,
-   "finished": "2026-11-30T18:09:58.536000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 271,
+  "runnable_count": 272,
   "blocked_count": 1
  },
  "meter": {
@@ -192,7 +184,7 @@
   "week_pct": 16.55,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T18:30:00+00:00",
+  "read_at": "2026-11-30T18:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,6 +219,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-30T12:47:33-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-6393",
+    "w": "Pernille",
+    "k": "test",
+    "t": "Record the evidence for Python in the app",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-30T13:31:02-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -266,7 +270,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T13:30:00-05:00",
+  "at": "2026-11-30T13:33:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -283,19 +287,19 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-6325 test host start tab",
-   "model": "opus",
-   "since": "2026-11-30T17:23:56.754Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-4183 run the habit fix",
    "model": "opus",
    "since": "2026-11-30T18:19:17.158Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -333,15 +337,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Find why the net footprint test fails every app merge",
-    "m": "opus",
-    "at": "2026-11-30T17:23:56.754Z",
-    "o": "c",
-    "task": "T-6325"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -443,7 +438,7 @@
    }
   ],
   "count": {
-   "next": 271,
+   "next": 272,
    "wait": 0,
    "blocked": 1,
    "you": 0
@@ -517,9 +512,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T18:30:14Z",
+  "at": "2026-11-30T18:33:18Z",
   "s": {
-   "T-5797": [
+   "T-6062": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -538,12 +533,12 @@
    ]
   },
   "nm": {
-   "T-5797": "Widgets animate smoothly within what Apple allows",
+   "T-6062": "A save's swap can't pair the old peak",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-5797": "Idris",
+   "T-6062": "Idris",
    "T-4181": "Idris",
    "T-4183": "Idris",
    "T-6357": "Odalys",
@@ -559,7 +554,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T18:30:14Z",
+  "at": "2026-11-30T18:33:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -574,10 +569,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2602,
-    "held": 2602,
+    "failed": 2605,
+    "held": 2605,
     "retry": null,
-    "parked": 999
+    "parked": 1002
    },
    "cur": [],
    "ld": [
@@ -587,12 +582,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T18:30:24Z",
-    "ld": 7.39,
+    "at": "2026-11-30T18:33:19Z",
+    "ld": 4.79,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.4,
+     35.1,
      228.3
     ],
     "ss": [
@@ -604,18 +599,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-30T18:28:24Z",
-    "ld": 37.33,
+    "at": "2026-11-30T18:33:05Z",
+    "ld": 30.33,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     407.3,
+     409.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -629,7 +622,7 @@
    "parked": 17,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T18:20:53+00:00",
+   "counted": "2026-11-30T18:31:10+00:00",
    "by": {
     "app": {
      "n": 14,
@@ -647,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T18:30:14+00:00"
+   "at": "2026-11-30T18:33:33+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T18:30:14+00:00"
+   "at": "2026-11-30T18:33:33+00:00"
   }
  },
  "fw": {
-  "at": 1796063292,
+  "at": 1796063554,
   "s": [
    [
     "main",
@@ -973,7 +966,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -1042,6 +1035,15 @@
     [],
     0,
     1
+   ],
+   [
+    "b",
+    "T-6393/Pernille",
+    "building",
+    1796063462,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1265,7 +1267,7 @@
   "x": [
    "held",
    "T-5796",
-   6113,
+   6117,
    10
   ]
  },
@@ -1305,6 +1307,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T12:47:33-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-30T13:31:01-05:00"
   }
  ],
  "reply": {
@@ -1326,13 +1337,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
-  "lanes": 3,
+  "main": 1,
+  "lanes": 4,
   "total": 5,
-  "at": "1:30 PM",
+  "at": "1:33 PM",
   "why": "",
-  "at_iso": "2026-11-30T18:30:00+00:00",
+  "at_iso": "2026-11-30T18:33:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:33 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T21:09:41.654656+00:00",
+ "at": "2026-11-30T21:12:46.843516+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-6408 review fixes",
    "model": "opus",
    "started": "2026-11-30T20:20:40.826Z",
-   "seconds": 2940,
+   "seconds": 3126,
    "finished": null,
    "effort": "max"
   }
@@ -185,7 +185,7 @@
   "week_pct": 18.3,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T21:09:00+00:00",
+  "read_at": "2026-11-30T21:12:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -252,14 +252,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T16:08:00-05:00",
+   "at": "2026-11-30T16:12:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T16:09:00-05:00",
+  "at": "2026-11-30T16:12:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -503,17 +503,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T21:09:41Z",
+  "at": "2026-11-30T21:12:28Z",
   "s": {
    "T-6393": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796072981654
+    1796072968165
    ],
    "T-5797": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796071841654
+    "mergeq",
+    "2nd to merge",
+    1796072968165
    ],
    "T-4181": [
     "merged",
@@ -546,7 +546,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T21:09:41Z",
+  "at": "2026-11-30T21:12:28Z",
   "mq": {
    "n": {
     "checking": 2,
@@ -558,22 +558,22 @@
     "parked": 14
    },
    "m": {
-    "checking": 9,
+    "checking": 12,
     "inline": null,
     "conflicted": null,
-    "failed": 2762,
-    "held": 2762,
+    "failed": 2765,
+    "held": 2765,
     "retry": null,
-    "parked": 1136
+    "parked": 1139
    },
    "cur": [
     [
      [
       "T-6393"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     0
+     3
     ],
     [
      [
@@ -581,7 +581,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     19
+     21
     ]
    ],
    "ld": [
@@ -591,8 +591,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T21:09:42Z",
-    "ld": 1.03,
+    "at": "2026-11-30T21:12:28Z",
+    "ld": 2.03,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -608,17 +608,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-30T21:08:23Z",
-    "ld": 71.42,
+    "at": "2026-11-30T21:09:48Z",
+    "ld": 62.07,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     417.5,
+     416.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-4",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3"
     ]
    }
@@ -650,15 +651,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T21:09:41+00:00"
+   "at": "2026-11-30T21:12:46+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T21:09:41+00:00"
+   "at": "2026-11-30T21:12:46+00:00"
   }
  },
  "fw": {
-  "at": 1796072915,
+  "at": 1796073037,
   "s": [
    [
     "main",
@@ -1126,8 +1127,8 @@
    ]
   ],
   "t": [
-   "T-5797",
-   1796071834,
+   "T-6393",
+   1796072956,
    [],
    null
   ],
@@ -1301,7 +1302,7 @@
   "x": [
    "held",
    "T-5796",
-   6273,
+   6275,
    12
   ]
  },
@@ -1339,8 +1340,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 4:08 PM Message on GitHub",
-   "at": "2026-11-30T16:08:57-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-30T16:10:27-05:00"
   },
   {
    "w": "Operator",
@@ -1353,28 +1354,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-30T19:22:18Z",
-  "seconds": 87.0
+  "sent": "2026-11-30T21:08:37Z",
+  "seconds": 109.0
  },
- "inbox": [
-  {
-   "id": "c7291976025",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Why is the main account not doing..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1386,10 +1375,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "4:09 PM",
+  "at": "4:12 PM",
   "why": "",
-  "at_iso": "2026-11-30T21:09:00+00:00",
+  "at_iso": "2026-11-30T21:12:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:09 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:12 PM ET</p></section>"
  }
 }

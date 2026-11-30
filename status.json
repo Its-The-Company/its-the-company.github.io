@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T15:06:13.543994+00:00",
+ "at": "2026-11-30T15:09:51.895001+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,28 +73,44 @@
    "task": "[build] T-4183 setup from Projects",
    "model": "",
    "started": "2026-11-30T14:14:53.755Z",
-   "seconds": 3079,
+   "seconds": 3298,
    "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-6342",
+   "model": "",
+   "started": "2026-11-30T15:08:35.599Z",
+   "seconds": 76,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4191 T-0894 runs",
+   "model": "",
+   "started": "2026-11-30T15:08:57.605Z",
+   "seconds": 54,
+   "finished": null
+  }
+ ],
+ "who": "Idris x3",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-6325 bisect footprint failure",
+   "model": "",
+   "started": "2026-11-30T14:14:42.501Z",
+   "seconds": null,
+   "finished": "2026-11-30T15:08:49.310000+00:00"
   },
   {
    "name": "odalys",
    "task": "[build] T-6342 T-6341 Odalys",
    "model": "",
    "started": "2026-11-30T14:15:12.635Z",
-   "seconds": 3060,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-11-30T15:07:55.281000+00:00"
   },
-  {
-   "name": "pernille",
-   "task": "[build] T-6325 bisect footprint failure",
-   "model": "",
-   "started": "2026-11-30T14:14:42.501Z",
-   "seconds": 3091,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys, Pernille",
- "recent": [
   {
    "name": "idris",
    "task": "[build] T-4191 large text card",
@@ -110,22 +126,6 @@
    "started": "2026-11-30T14:40:15.126Z",
    "seconds": null,
    "finished": "2026-11-30T14:42:35.615000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-6337 review fixes",
-   "model": "",
-   "started": "2026-11-30T14:23:48.551Z",
-   "seconds": null,
-   "finished": "2026-11-30T14:39:48.342000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6337",
-   "model": "",
-   "started": "2026-11-30T14:15:04.482Z",
-   "seconds": null,
-   "finished": "2026-11-30T14:23:27.892000+00:00"
   }
  ],
  "queue": {
@@ -136,19 +136,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 27.0,
+   "pct": 28.0,
    "resets_at": "2026-11-30T10:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T09:56:15.104040-05:00",
+   "read_at": "2026-11-30T10:07:49.358925-05:00",
    "source": "live",
-   "left": 73.0,
+   "left": 72.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 33.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T09:56:15.104040-05:00",
+   "read_at": "2026-11-30T10:07:49.358925-05:00",
    "source": "live",
    "left": 67.0,
    "left_words": "of your weekly allowance left"
@@ -160,7 +160,7 @@
    "read_at": "2026-11-30T09:43:33.254059-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T09:56:15.104040-05:00"
+  "read_at": "2026-11-30T10:07:49.358925-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -180,7 +180,7 @@
   "week_pct": 14.08,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T15:06:00+00:00",
+  "read_at": "2026-11-30T15:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -205,19 +205,6 @@
     "at": "2026-11-30T09:54:57-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-6315",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Tidy the editor look after the Swiss fixes",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-30T10:04:21-05:00",
-    "n": "Jeremy",
-    "d": 1,
-    "src": "plan-b"
    }
   ]
  },
@@ -248,14 +235,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T10:04:00-05:00",
+   "at": "2026-11-30T10:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T10:06:00-05:00",
+  "at": "2026-11-30T10:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,14 +259,6 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-6325 bisect footprint failure",
-   "model": null,
-   "since": "2026-11-30T14:14:42.501Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-4183 setup from Projects",
@@ -288,11 +267,19 @@
    "next": []
   },
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-6342 T-6341 Odalys",
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-11-30T14:15:12.635Z",
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -323,14 +310,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Find why the net footprint test fails every app merge",
-    "at": "2026-11-30T14:14:42.501Z",
-    "o": "c",
-    "task": "T-6325"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "The Gallery shows, previews and opens every premade",
@@ -339,12 +318,20 @@
     "task": "T-4183"
    },
    {
-    "w": "Odalys",
-    "k": "build",
+    "w": "Idris",
+    "k": "review",
     "t": "Warn at once when the Mac mini's tools change",
-    "at": "2026-11-30T14:15:12.635Z",
+    "at": "2026-11-30T15:08:35.599Z",
     "o": "c",
     "task": "T-6342"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "VoiceOver and large text work on every screen",
+    "at": "2026-11-30T15:08:57.605Z",
+    "o": "c",
+    "task": "T-4191"
    }
   ],
   "src": "plan",
@@ -487,23 +474,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T15:05:54Z",
+  "at": "2026-11-30T15:09:51Z",
   "s": {
-   "T-5938": [
-    "mergeq",
-    "1st to merge",
-    1796051154734
-   ],
-   "T-6325": [
+   "T-4181": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-4181": [
-    "merged",
-    "on main 6:48 AM ET",
-    1796039280000,
-    "Pernille"
    ],
    "T-4185": [
     "merged",
@@ -519,40 +495,36 @@
    ]
   },
   "nm": {
-   "T-5938": "Propose the fixed sandbox for the rules copy",
-   "T-6325": "Find why the net footprint test fails every app merge",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4185": "Launcher widgets open the apps a person chose",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-5938": "Pernille",
-   "T-6325": "Pernille",
    "T-4181": "Idris",
    "T-4185": "Idris",
    "T-4183": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-30T15:05:54Z",
+  "at": "2026-11-30T15:09:51Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 1,
     "held": 2,
     "retry": 0,
-    "parked": 15
+    "parked": 16
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
-    "failed": 2398,
-    "held": 1204,
+    "failed": 2402,
+    "held": 1208,
     "retry": null,
-    "parked": 795
+    "parked": 799
    },
    "cur": [],
    "ld": [
@@ -562,32 +534,33 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T15:05:55Z",
-    "ld": 8.26,
+    "at": "2026-11-30T15:09:55Z",
+    "ld": 10.11,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     43.1,
+     43.0,
      228.3
     ],
     "ss": [
      75.8,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "pywidget-wk-check"
+    ]
    },
    "macbook": {
-    "at": "2026-11-30T15:03:28Z",
-    "ld": 10.12,
+    "at": "2026-11-30T15:08:59Z",
+    "ld": 13.36,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     404.1,
+     404.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -619,15 +592,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T15:06:13+00:00"
+   "at": "2026-11-30T15:09:51+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T15:06:13+00:00"
+   "at": "2026-11-30T15:09:51+00:00"
   }
  },
  "fw": {
-  "at": 1796051096,
+  "at": 1796051338,
   "s": [
    [
     "main",
@@ -875,8 +848,8 @@
    [
     "main",
     "T-4191",
-    "held",
-    1796051047,
+    "building",
+    1796051327,
     [],
     0,
     0
@@ -972,20 +945,11 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-5938/Pernille",
-    "building",
-    1796051061,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1796051047,
+   1796051327,
    0
   ],
   "pr": 1,
@@ -1127,8 +1091,8 @@
   "x": [
    "held",
    "T-5796",
-   5910,
-   10
+   5914,
+   9
   ]
  },
  "operators": [
@@ -1158,15 +1122,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T09:54:57-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-11-30T10:04:21-05:00"
   }
  ],
  "reply": {
@@ -1177,6 +1132,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "task_title",
   "done_text",
@@ -1186,12 +1142,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 3,
-  "total": 6,
-  "at": "10:06 AM",
+  "lanes": 2,
+  "total": 5,
+  "at": "10:10 AM",
   "why": "",
-  "at_iso": "2026-11-30T15:06:00+00:00",
+  "at_iso": "2026-11-30T15:10:00+00:00",
   "started": "9:10 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:10 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:10 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:10 AM ET</p></section>"
  }
 }

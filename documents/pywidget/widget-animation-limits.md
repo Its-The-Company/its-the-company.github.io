@@ -20,7 +20,9 @@ Simulator. The 11-27 run found why: that Simulator's Home Screen does not redraw
 it (a timer in the system font read the same, pixel for pixel, 3 s apart), so a frame rate cannot be measured there,
 only on an iPhone. It also fixed the mask cell, so a masked frame, not the unmasked base frame, now covers the widget.
 There is still no gap-free frame rate, timer count or loop length to state, and no cap for T-5662 or T-5829 to use.
-The 11-29 run, with the strip test frame fixed, drew 301 timers in one widget with no blank frame.
+The 11-29 run, with the strip test frame fixed, drew 301 timers in one widget with no blank frame. The 11-30 runs, with the cap
+raised for the run only, drew 1201 timers with the breathing frame; the strip frame stopped drawing at 1001, by its
+own view count, not the timers.
 Section "Limits" says what was measured and what was not.
 
 ## How it is built
@@ -70,13 +72,15 @@ ops/runs/:
 | 11-27 7:07 AM | With the cell fix above (ops/runs/xcodebuild-20261127-070715.log, scratch T-4185-idris/t5640-redraw/). **Redraw probe:** the medium font probe shot twice 3 s apart: Vision read "7932:11:20" both times from the system-font timer, and 0 pixels changed in either half of the widget. The Home Screen did not redraw the timer in those 3 s. The system-font timer is drawn from the widget's leading edge and the small one is cut at its tail ("7932:1..."), as the 2:51 AM run saw. **Phases:** a masked frame now shows across the whole strip and the whole circle (cells 9, 48, 26, 12 and 100 in the five phases that drew), not the base frame; still one cell in every shot of a phase, as the probe predicts. 151 to 301 timers: no cell read, the strip's spacing again |
 | 11-27 1:04 PM | The redraw probe again, a longer wait (scratch T-4185-idris/anim10/, its log anim10.log and try1.log). One shot of the placed font probe 65 s after the first: the status bar reads 1:08 PM, and the medium widget's system-font timer still reads "7938:06:56", which is 1:06:56 PM EST counted from the reference date, the time the widget was drawn. So in at least 65 s the Home Screen did not redraw the timer, as XCUIScreen sees it, while the rest of the screen did (the clock). Two shot pairs, 3 s and 65 s, one Simulator and one iOS; not tried on another Simulator model |
 | 11-29 11:08 PM | The strip test frame fixed (What is next 3: past 60 frames the strip keeps 60 cells, 1 pt apart, and each frame lights its share), and two phases added past the renderer's cap (ops/runs/xcodebuild-20261129-230822.log, scratch T-4185-idris/anim11/, 8 s a phase). **151, 201 and 301 timers now draw**: a lit cell read in every shot (39 or 40 a phase, no gap), so the 11-26 "no cell read" was the old strip, as said. **451 and 601 timers:** the medium widget is blank in every shot, but 450 and 600 frames are over `TreeAnimation.maxFrames` (300), so the node drew nothing by our own rule; that is our cap holding, not an iOS limit. Still one cell lit in every phase (the loop does not move here). The extension's footprint over the run: 154 samples, median 18.8 MiB, highest 66.1 MiB |
+| 11-30 5:16 AM | The cap raised to 3000 for the run only (`TreeAnimation.maxFrames`, scratch copy, not committed), strip phases of 300 to 2400 frames at 10 s, 8 s a phase (scratch T-4185-idris/anim12/, its xcodebuild log in the scratch copy's ops/runs/xcodebuild-20261130-051555.log). **301, 451, 601 and 901 timers draw** (a lit cell in every shot). **1201, 1801 and 2401: no cell lit in any shot**, and each phase's saved screenshot shows WidgetKit's placeholder (a grey bar on white) where the medium widget was. The extension did not crash (one process through the run, 0 crash reports, 0 fatal errors); its footprint's median rose from 21 to 23 MiB (300 to 900 frames) to 39, 228 and 341 MiB (1200, 1800, 2400), single samples up to 928 MiB |
+| 11-30 5:30 AM | Narrowed and split (scratch T-4185-idris/anim13/, harness diff anim13-harness.diff beside it, log ops/runs/xcodebuild-20261130-053032.log in the scratch copy). Strip: **901 draws; 1001, 1101 and 1201 light no cell in any shot**, and their saved screenshots show the placeholder. Then the same 1201 and 901 timers with the **breathing** frame instead of the strip: **both draw** (red on the widget in every shot; the saved screenshots show a frame of the circle), footprint median 23 MiB, at most 46. So the break at 1001 is the strip test frame, not the timer count: the strip draws 60 cells in each of its N frames (54,000 cell views at 900 frames, 60,000 at 1000). The breathing phases' cell reading means only "red is on the widget", not a frame due; the shot shows which frame |
 
 </div>
 
 
 ## Limits
 
-Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26:
+Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30:
 
 - **Frames on screen without a gap:** no gap in any shot with 21, 51, 61, 121, 151, 201 and 301 timers in the
   medium widget (the base frame under the stacks is always there; 151 to 301 read on 11-29 with the fixed strip). A
@@ -85,15 +89,20 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26:
   through every 12 s phase) because the Home Screen there does not redraw a `.timer` text, as XCUIScreen sees it
   (the 11-27 probes, 3 s and 65 s apart). It needs an iPhone: the test widget in a TestFlight build (T-5662), filmed
   by an Investor.
-- **Timers per widget before it stops drawing:** **not reached on this Simulator.** 301 timers in one medium widget
-  (beside 21 in the small one) drew on 11-29. Past 301 our own renderer draws nothing (`TreeAnimation.maxFrames`,
-  300 frames), so iOS's own limit, if there is one under the transcript's 150 to 200, was not met up to 301 here and
-  was not looked for above it. Whether it holds on an iPhone, where the timers actually redraw, is not measured.
+- **Timers per widget before it stops drawing:** **not reached on this Simulator up to 1201.** With the cap raised for
+  the run only (11-30), 1201 timers in one medium widget drew with the breathing frame (beside 21 in the small one), so
+  the transcript's 150 to 200 is not a limit here. What stopped drawing was our strip test frame: 901 timers draw,
+  1001 to 2401 show WidgetKit's placeholder, with no extension crash. The strip draws 60 cells in each frame, so that
+  break follows the view count of the frame we draw (between 54,000 and 60,000 cell views), not the timers. Above 1201
+  was not looked for with a light frame. On an iPhone, where the timers actually redraw and the extension has a memory
+  limit, not measured.
 - **Loop length:** **not measured.**
 - **After a reload** (the same tree installed again): it draws with no gap; whether the phase carries on cannot be
   read while the loop does not move.
 - **Extension memory:** the median footprint while a phase held was 18.5 to 23.1 MiB for 20 to 300 frames
   (11-26); over the whole 11-29 run, with the 60-cell strip, 18.8 MiB median and 66.1 MiB at most.
+  On 11-30, 1201 breathing frames: 23 MiB median, 46 MiB at most; the strip at 1200 to 2400 frames, 39 to 341 MiB
+  median, so a frame's own drawing, not the timer count, drives the memory.
   Single 2 s samples jumped to 116 to 491 MiB: in the 2:24 AM run at 150, 200 and 300 frames (116, 248, 451 MiB), in
   the 2:51 AM run at 20 frames just after the probe (298) and at 300 (491), so a peak cannot be tied to the frame count
   yet, and the strip frame draws N cells in each of N frames (N squared views). The Simulator has no extension memory
@@ -110,9 +119,11 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26:
    its median says nothing.
 2. Done 11-27: the ones digit is inside the cell (a 12-em trailing-aligned frame); a masked frame covers the widget.
 3. Done 11-29: the strip keeps 60 cells past 60 frames, and 151 to 301 timers read.
-4. Still open: the frame rate, the loop length and the timer count at which an iPhone falls behind, from the Test:
-   Animation widget (T-5662) in a TestFlight build; then the measured caps, in the two lines T-5662's test reads. To
-   look for a limit above 301 on this Simulator, raise `TreeAnimation.maxFrames` for the run only.
+4. Done 11-30: above 301 on this Simulator, with the cap raised for the run only. 1201 timers draw with a light frame;
+   the strip frame stops drawing at 1001 by its own view count. `TreeAnimation.maxFrames` stays 300 until an iPhone
+   number replaces it.
+5. Still open: the frame rate, the loop length and the timer count at which an iPhone falls behind, from the Test:
+   Animation widget (T-5662) in a TestFlight build; then the measured caps, in the two lines T-5662's test reads.
 {% endraw %}
 
 </div>

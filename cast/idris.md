@@ -46,16 +46,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 
-- T-6257 11-30 03:45: scratch T-6257-idris/wt d3d979a3ef (M3/L3/L4/L6 + Odalys's e.edit and lock-comment Lows). Touched classes + UI 106/0 (J-...0342-...277e2e); whole unit target 3102 run, '1 failure' with no failing test named, 2 second-try passes (J-...0323-...57cf0a), unexplained. Open: Pernille review, rerun target, Maren on Swiss light red 4.38 on marked current line.
+- T-6257 11-30 05:45: land check red at Tests:168 (J-...0425-...387235): Runestone tells its delegate of a set selection only at next layoutSubviews. Fix uncommitted in wt (selectedRange setter calls drawCurrentLineWash); msg in T-6257-wash-setter-commit-msg.txt beside wt. Untested: 3 tries exit 75 (CPU idle, then T-5972 45-min boot spacing). Open: run EditorGutterMarksTests, commit, merge, Pernille review, Maren on Swiss light red.
 
-- T-6081 11-30: scratch T-4477-idris/wt d4048654ed slice 1 (Test + sample, units 3108/0). Slice 2 untested, as T-6081-slice2-no-network-service-error.patch beside wt. Lesson: from a scratch copy xc.sh runs only here, under the CPU-idle gate.
+- T-6081 11-30: scratch T-4477-idris/wt dd9233b957 slice 2 (no network, service error, Pernille's lone-surrogate Low; host 5014/0, units 3117/0 log 061203). Preview-states draft (bound values v5.21, PreviewStates*.swift) in preview-draft/, Swift untested, not in project.yml. Open: Pernille review, land. Lesson: the boot gate counts others' boots; sleep the gap in one background job.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check.
-- 11-30 T-4185: kept T-5829 commit (feature T-5797) on personal/a faults T-4185 check; stopped, no steps. Check a kept piece's feature first.
 - T-4181 11-30 MERGE POINT: T-5280, T-5004, T-4586, 216a96a526 T-5843 partial (Sim seen open). T-6062 draft in scratch t6062/ (L1 test needs a seam after `earlier`). Blocked: T-4494, T-4632 (Ines), T-4836 (Maren). Lessons: 4 whole-suite runner jobs at once hung StoreKit; a Task in a Swift 6 test must not capture self.
+- T-4185 11-30 MERGE POINT: 4ebf2a9785 T-5640 doc (Sim: 1201 timers draw; strip breaks at 1001 by view count). T-5829 Pro row waits on Ines (would gate a person's own widget, T-4277). Lessons: pgrep 'run_host.py' matches the coordinator's prompt; a scratch copy needs xcodegen first.
 {% endraw %}
 
 

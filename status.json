@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T03:47:54.764950+00:00",
+ "at": "2026-11-30T03:50:56.202403+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,25 +92,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 259,
+  "runnable_count": 258,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
    "pct": 13.0,
-   "resets_at": "2026-11-30T05:30:00.199596+00:00",
+   "resets_at": "2026-11-30T00:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T22:43:32.254365-05:00",
-   "source": "usage",
+   "read_at": "2026-11-29T22:49:52.349358-05:00",
+   "source": "live",
    "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 25.0,
-   "resets_at": "2026-12-06T07:00:00.199616+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T22:43:32.254365-05:00",
-   "source": "usage",
+   "read_at": "2026-11-29T22:49:52.349358-05:00",
+   "source": "live",
    "left": 75.0,
    "left_words": "of your weekly allowance left"
   },
@@ -121,7 +121,7 @@
    "read_at": "2026-11-29T22:43:32.254365-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T22:43:32.254365-05:00"
+  "read_at": "2026-11-29T22:49:52.349358-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -141,7 +141,7 @@
   "week_pct": 7.02,
   "usage_pct": 15.9,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T03:47:00+00:00",
+  "read_at": "2026-11-30T03:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -187,7 +187,7 @@
   }
  ],
  "disk": {
-  "free_gb": 53,
+  "free_gb": 50,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T22:44:00-05:00",
+   "at": "2026-11-29T22:49:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-29T22:47:00-05:00",
+  "at": "2026-11-29T22:50:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -212,12 +212,7 @@
   }
  },
  "next_tick_why": "session",
- "idle": {
-  "since": "2026-11-29T22:15:45-05:00",
-  "minutes": 32,
-  "why": "a tick has spent 0 min on steps before the session",
-  "healed": []
- },
+ "idle": null,
  "pool": {
   "why": "Locked in by an Investor until today's share was used: it is used, so work waits until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 1,
@@ -350,6 +345,11 @@
   ],
   "done": [
    {
+    "w": "Wrenna",
+    "t": "The notes telling the CEO when to ask Apple for the 15% small-business rate and for featuring...",
+    "at": "2026-11-29T22:49:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "the box that would run an outside Python package now also refuses the last five ways out the...",
     "at": "2026-11-29T21:54:00-05:00"
@@ -358,22 +358,22 @@
     "w": "Idris",
     "t": "the + sheet showed too little at its half height, so Create and the two smaller ways were not...",
     "at": "2026-11-29T20:11:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Guard refusals per day stayed within its limit of 16.92 refusals for a full day, so the...",
-    "at": "2026-11-29T20:03:00-05:00"
    }
   ],
   "count": {
-   "next": 259,
+   "next": 258,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-5526",
+     "Work out the store-ask dates..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -415,16 +415,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T03:47:46Z",
+  "at": "2026-11-30T03:50:39Z",
   "s": {
    "T-4193": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796009866372
-   ],
-   "T-4181": [
-    "testing",
-    "Mac Mini \u00b7 test",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-4185": [
@@ -432,50 +427,48 @@
     "on main 10:20 PM ET",
     1796008830000,
     "Idris"
+   ],
+   "T-4181": [
+    "merged",
+    "on main 9:21 PM ET",
+    1796005309000,
+    "Idris"
    ]
   },
   "nm": {
    "T-4193": "TestFlight builds and the App Store page are ready",
-   "T-4181": "Widgets refresh on their own and by a tap",
-   "T-4185": "Launcher widgets open the apps a person chose"
+   "T-4185": "Launcher widgets open the apps a person chose",
+   "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
    "T-4193": "Idris",
+   "T-4185": "Idris",
    "T-4181": "Idris",
-   "T-4185": "Idris"
+   "T-5526": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-11-30T03:47:46Z",
+  "at": "2026-11-30T03:50:39Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 1,
     "held": 1,
     "retry": 0,
-    "parked": 10
+    "parked": 11
    },
    "m": {
-    "checking": 10,
+    "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1720,
-    "held": 1720,
+    "failed": 1723,
+    "held": 1723,
     "retry": null,
-    "parked": 1306
+    "parked": 1309
    },
-   "cur": [
-    [
-     [
-      "T-4193"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     10
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -483,12 +476,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T03:47:47Z",
-    "ld": 1.89,
+    "at": "2026-11-30T03:49:51Z",
+    "ld": 1.63,
     "c": 8,
     "sb": 0,
     "dk": [
-     52.3,
+     49.9,
      228.3
     ],
     "ss": [
@@ -498,16 +491,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T03:40:53Z",
-    "ld": 3.8,
+    "at": "2026-11-30T03:48:31Z",
+    "ld": 1.6,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     410.1,
+     408.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -538,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T03:47:54+00:00"
+   "at": "2026-11-30T03:50:56+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T03:47:54+00:00"
+   "at": "2026-11-30T03:50:56+00:00"
   }
  },
  "fw": {
-  "at": 1796010417,
+  "at": 1796010541,
   "s": [
    [
     "main",
@@ -1235,7 +1229,7 @@
   "x": [
    "held",
    "T-5796",
-   5232,
+   5234,
    13
   ]
  },
@@ -1247,7 +1241,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-11-29T22:44:50-05:00"
+   "at": "2026-11-29T22:49:07-05:00"
   },
   {
    "w": "Operator",
@@ -1264,31 +1258,20 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 10:43 PM Message on GitHub",
-   "at": "2026-11-29T22:44:18-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-29T22:47:58-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-11-30T02:41:19Z",
-  "seconds": 156.0
+  "sent": "2026-11-30T03:43:48Z",
+  "seconds": 39.0
  },
- "inbox": [
-  {
-   "id": "c7268145185",
-   "state": "in_progress",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "what\u2019s the point of the accounts..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "inbox_title",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1299,10 +1282,10 @@
   "main": 0,
   "lanes": 2,
   "total": 2,
-  "at": "10:47 PM",
+  "at": "10:50 PM",
   "why": "",
-  "at_iso": "2026-11-30T03:47:00+00:00",
+  "at_iso": "2026-11-30T03:50:00+00:00",
   "started": "10:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:47 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:50 PM ET</p></section>"
  }
 }

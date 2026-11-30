@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T16:10:52.470254+00:00",
+ "at": "2026-11-30T16:13:58.005754+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,6 +12,16 @@
    "last_handoff": 1796051946
   },
   "flow": [
+   {
+    "t": "T-6315",
+    "name": "Tidy the editor look after the Swiss fixes",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1796055198
+     }
+    ]
+   },
    {
     "t": "T-4190",
     "name": "Settings and Pro: buy, restore, themes",
@@ -83,7 +93,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 2756,
+   "seconds": 2942,
    "finished": null
   },
   {
@@ -91,7 +101,7 @@
    "task": "[build] T-4190 settings pro steps",
    "model": "opus",
    "started": "2026-11-30T15:26:27.359Z",
-   "seconds": 2665,
+   "seconds": 2850,
    "finished": null
   },
   {
@@ -99,7 +109,7 @@
    "task": "[build] T-6342 fix, T-6356 holds",
    "model": "opus",
    "started": "2026-11-30T15:32:23.957Z",
-   "seconds": 2308,
+   "seconds": 2494,
    "finished": null
   },
   {
@@ -107,7 +117,7 @@
    "task": "[build] T-6357 MacBook job stall",
    "model": "opus",
    "started": "2026-11-30T15:32:32.907Z",
-   "seconds": 2299,
+   "seconds": 2485,
    "finished": null
   },
   {
@@ -115,7 +125,7 @@
    "task": "[build] T-6325 review fix M1",
    "model": "opus",
    "started": "2026-11-30T15:52:02.533Z",
-   "seconds": 1129,
+   "seconds": 1315,
    "finished": null
   },
   {
@@ -123,7 +133,7 @@
    "task": "[build] T-4477 review fix M1",
    "model": "opus",
    "started": "2026-11-30T16:09:46.368Z",
-   "seconds": 66,
+   "seconds": 251,
    "finished": null
   }
  ],
@@ -157,24 +167,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 272,
+  "runnable_count": 271,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
+   "pct": 11.0,
    "resets_at": "2026-11-30T15:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T11:08:26.543577-05:00",
+   "read_at": "2026-11-30T11:13:12.606267-05:00",
    "source": "live",
-   "left": 91.0,
+   "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 35.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T11:08:26.543577-05:00",
+   "read_at": "2026-11-30T11:13:12.606267-05:00",
    "source": "live",
    "left": 65.0,
    "left_words": "of your weekly allowance left"
@@ -186,7 +196,7 @@
    "read_at": "2026-11-30T10:49:49.215926-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T11:08:26.543577-05:00"
+  "read_at": "2026-11-30T11:13:12.606267-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -206,7 +216,7 @@
   "week_pct": 14.81,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T16:10:00+00:00",
+  "read_at": "2026-11-30T16:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,14 +259,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T11:08:00-05:00",
+   "at": "2026-11-30T11:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T11:10:00-05:00",
+  "at": "2026-11-30T11:14:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -453,6 +463,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Closed as a duplicate: both review findings are already open, in T-6338 (test the look change...",
+    "at": "2026-11-30T11:13:00-05:00"
+   },
+   {
     "w": "Pernille+operator",
     "t": "The package sandbox's rules copy now has the reviewed profile: Pernille's card was posted as,...",
     "at": "2026-11-30T10:55:00-05:00"
@@ -461,15 +476,10 @@
     "w": "Odalys",
     "t": "The nightly test job's log file was ignored by git but missing from the records list, which...",
     "at": "2026-11-30T10:47:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The records guard again refuses the f-string commands it is meant to stop under the new Python...",
-    "at": "2026-11-30T10:32:00-05:00"
    }
   ],
   "count": {
-   "next": 272,
+   "next": 271,
    "wait": 0,
    "blocked": 1,
    "you": 0
@@ -535,22 +545,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T16:10:52Z",
+  "at": "2026-11-30T16:13:46Z",
   "s": {
    "T-4181": [
     "mergeq",
     "1st to merge",
-    1796054692470
+    1796054686585
    ],
    "T-4192": [
     "mergeq",
     "2nd to merge",
-    1796054392470
-   ],
-   "T-6315": [
-    "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796054332470
+    1796054386585
    ],
    "T-6331": [
     "mergetest",
@@ -579,7 +584,6 @@
   "nm": {
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4192": "Python in the app: smaller bundle, installable packages",
-   "T-6315": "Tidy the editor look after the Swiss fixes",
    "T-6331": "Set up widgets from Projects, with swipeable previews",
    "T-6342": "Warn at once when the Mac mini's tools change",
    "T-4477": "People build a widget from blocks without code",
@@ -588,7 +592,6 @@
   "wk": {
    "T-4181": "Idris",
    "T-4192": "Idris",
-   "T-6315": "Idris",
    "T-6331": "Idris",
    "T-6342": "Odalys",
    "T-4477": "Idris",
@@ -599,36 +602,27 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T16:10:52Z",
+  "at": "2026-11-30T16:13:46Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 0,
     "failed": 2,
     "held": 1,
     "retry": 0,
-    "parked": 14
+    "parked": 15
    },
    "m": {
-    "checking": 12,
-    "inline": 11,
+    "checking": null,
+    "inline": 14,
     "conflicted": null,
-    "failed": 1355,
-    "held": 2463,
+    "failed": 1358,
+    "held": 2466,
     "retry": null,
-    "parked": 920
+    "parked": 863
    },
-   "cur": [
-    [
-     [
-      "T-6315"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     12
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -636,12 +630,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T16:10:25Z",
-    "ld": 3.61,
+    "at": "2026-11-30T16:13:21Z",
+    "ld": 3.63,
     "c": 8,
     "sb": 0,
     "dk": [
-     41.8,
+     41.6,
      228.3
     ],
     "ss": [
@@ -669,13 +663,13 @@
  },
  "hc": {
   "wait": {
-   "n": 18,
+   "n": 19,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 3,
    "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T16:03:00+00:00",
+   "counted": "2026-11-30T16:13:14+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -683,7 +677,7 @@
      "open": true
     },
     "other": {
-     "n": 8,
+     "n": 9,
      "limit": 20,
      "open": true
     },
@@ -693,15 +687,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T16:10:52+00:00"
+   "at": "2026-11-30T16:13:58+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T16:10:52+00:00"
+   "at": "2026-11-30T16:13:58+00:00"
   }
  },
  "fw": {
-  "at": 1796054957,
+  "at": 1796055207,
   "s": [
    [
     "main",
@@ -732,14 +726,14 @@
       1,
       1796052281,
       1,
-      2
+      1
      ],
      [
       "T-6331",
       5,
       1796044201,
       0,
-      2
+      1
      ],
      [
       "T-6247",
@@ -909,13 +903,13 @@
    [
     "main",
     "T-4477",
-    "review",
-    1796053815,
+    "building",
+    1796054972,
     [
      [
       "T-6081",
-      2,
-      1796053815,
+      1,
+      1796054972,
       1,
       0
      ],
@@ -966,7 +960,7 @@
       1,
       1796054150,
       0,
-      0
+      1
      ],
      [
       "T-4579",
@@ -977,12 +971,12 @@
      ]
     ],
     0,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1796053815,
+   1796054972,
    0
   ],
   "pr": 1,
@@ -1068,8 +1062,8 @@
    ]
   ],
   "t": [
-   "T-6315",
-   1796054257,
+   "",
+   0,
    [],
    null
   ],
@@ -1153,13 +1147,18 @@
     "T-5938",
     1796054110,
     0
+   ],
+   [
+    "T-6315",
+    1796055196,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   5974,
-   9
+   5978,
+   8
   ]
  },
  "operators": [
@@ -1202,10 +1201,10 @@
   "main": 6,
   "lanes": 1,
   "total": 7,
-  "at": "11:10 AM",
+  "at": "11:14 AM",
   "why": "",
-  "at_iso": "2026-11-30T16:10:00+00:00",
+  "at_iso": "2026-11-30T16:14:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:10 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:14 AM ET</p></section>"
  }
 }

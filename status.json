@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T05:31:34.989259+00:00",
+ "at": "2026-11-30T05:34:36.811071+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4183 premade state reset",
    "model": "opus",
    "started": "2026-11-30T05:30:45.821Z",
-   "seconds": 49,
+   "seconds": 230,
    "finished": null
   }
  ],
@@ -118,7 +118,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 257,
+  "runnable_count": 255,
   "blocked_count": 2
  },
  "meter": {
@@ -167,7 +167,7 @@
   "week_pct": 7.02,
   "usage_pct": 15.9,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T05:31:00+00:00",
+  "read_at": "2026-11-30T05:34:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -179,6 +179,7 @@
     "e": "high",
     "at": "2026-11-29T22:23:39-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    }
   ]
@@ -210,14 +211,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T00:30:00-05:00",
+   "at": "2026-11-30T00:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-11-30T00:31:00-05:00",
+  "at": "2026-11-30T00:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -369,30 +370,38 @@
   ],
   "done": [
    {
-    "w": "Wrenna",
-    "t": "The notes telling the CEO when to ask Apple for the 15% small-business rate and for featuring...",
-    "at": "2026-11-29T22:49:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "the box that would run an outside Python package now also refuses the last five ways out the...",
-    "at": "2026-11-29T21:54:00-05:00"
+    "w": "Idris",
+    "t": "When a widget button is tapped just as the widget is closing, its line in Activity and its red...",
+    "at": "2026-11-30T00:34:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "the + sheet showed too little at its half height, so Create and the two smaller ways were not...",
-    "at": "2026-11-29T20:11:00-05:00"
+    "t": "The Python guide no longer says pressing Stop, or running out of time, is a script error in a...",
+    "at": "2026-11-30T00:34:00-05:00"
+   },
+   {
+    "w": "Wrenna",
+    "t": "The notes telling the CEO when to ask Apple for the 15% small-business rate and for featuring...",
+    "at": "2026-11-29T22:49:00-05:00"
    }
   ],
   "count": {
-   "next": 257,
+   "next": 255,
    "wait": 0,
    "blocked": 2,
    "you": 0
   },
   "fin": {
-   "n": 1,
+   "n": 3,
    "rows": [
+    [
+     "T-6199",
+     "Cover the last widget tap..."
+    ],
+    [
+     "T-4863",
+     "Tell apart Stop and script..."
+    ],
     [
      "T-5526",
      "Work out the store-ask dates..."
@@ -439,12 +448,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T05:31:34Z",
+  "at": "2026-11-30T05:34:22Z",
   "s": {
    "T-4185": [
     "mergeq",
     "1st to merge",
-    1796016154989
+    1796016202466
    ],
    "T-4478": [
     "mergetest",
@@ -475,11 +484,13 @@
    "T-4478": "Idris",
    "T-4181": "Idris",
    "T-4183": "Idris",
+   "T-6199": "Idris",
+   "T-4863": "Pernille",
    "T-5526": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-11-30T05:31:34Z",
+  "at": "2026-11-30T05:34:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -492,12 +503,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 11,
     "conflicted": null,
-    "failed": 1824,
-    "held": 1824,
+    "failed": 1827,
+    "held": 1827,
     "retry": null,
-    "parked": 1410
+    "parked": 1413
    },
    "cur": [],
    "ld": [
@@ -507,12 +518,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T05:31:09Z",
-    "ld": 2.86,
+    "at": "2026-11-30T05:33:36Z",
+    "ld": 2.83,
     "c": 8,
     "sb": 0,
     "dk": [
-     48.3,
+     47.9,
      228.3
     ],
     "ss": [
@@ -560,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T05:31:34+00:00"
+   "at": "2026-11-30T05:34:36+00:00"
   },
   "bl": {
    "n": 2,
-   "at": "2026-11-30T05:31:34+00:00"
+   "at": "2026-11-30T05:34:22+00:00"
   }
  },
  "fw": {
-  "at": 1796016565,
+  "at": 1796016810,
   "s": [
    [
     "main",
@@ -609,13 +620,13 @@
    [
     "main",
     "T-4183",
-    "review",
-    1796016022,
+    "building",
+    1796016633,
     [
      [
       "T-6247",
-      2,
-      1796016022,
+      1,
+      1796016633,
       1,
       0
      ]
@@ -626,27 +637,27 @@
    [
     "main",
     "T-4190",
-    "review",
-    1796016045,
+    "waiting",
+    1796016693,
     [
      [
       "T-2988",
-      2,
-      1796016045,
+      3,
+      1796016693,
       1,
       0
      ],
      [
       "T-5654",
-      2,
-      1796016045,
+      3,
+      1796016693,
       1,
       0
      ],
      [
       "T-4688",
-      2,
-      1796016045,
+      3,
+      1796016693,
       1,
       0
      ],
@@ -857,7 +868,7 @@
   ],
   "mh": [
    1,
-   1796016045,
+   1796016685,
    0
   ],
   "pr": 1,
@@ -937,6 +948,10 @@
     [
      "T-4185",
      1796016150
+    ],
+    [
+     "T-4190",
+     1796016693
     ]
    ],
    null
@@ -945,8 +960,8 @@
   "x": [
    "held",
    "T-5796",
-   5334,
-   11
+   5338,
+   12
   ]
  },
  "operators": [
@@ -989,10 +1004,10 @@
   "main": 1,
   "lanes": 1,
   "total": 2,
-  "at": "12:31 AM",
+  "at": "12:34 AM",
   "why": "",
-  "at_iso": "2026-11-30T05:31:00+00:00",
+  "at_iso": "2026-11-30T05:34:00+00:00",
   "started": "10:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:34 AM ET</p></section>"
  }
 }

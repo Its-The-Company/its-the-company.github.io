@@ -1006,6 +1006,42 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   3. extension.md:21: "only if the old text is still the widget's script" claims more than the mirror check does.
 - Her own run of LaneChoiceTests waited (xc.sh exit 75); its queued outbox request was dropped, not committed.
 - Still waiting: T-4494, T-4632 (Ines), T-4836 (Maren), T-5843 (no UI check can make a lane run stuck).
+
+## Session 2026-11-30 12:2x-13:5x ET (Idris, lane a2, from main 027425f3e0)
+
+- Once-first build: whole unit target 3128/0/3 at 027425f3 (J-20261130-1221-land-chk-a5ab71-6-376807).
+- The packet's seven steps (T-0678, T-4280, T-1882, T-0793, T-2021, T-4433, T-4435): no commit for any, rechecked at
+  027425f3. T-0678: its Done needs an iOS 18 runtime (this Mac has iOS 26.0 and 27.0 only); T-4415's decision A keeps
+  the tap app-side on 26/27. T-1882: still nothing writes fields.json (only doc comments in RefreshOutcomeRule and
+  RunLogRecorder); part (1)'s wiring waits on T-0678. T-0793: T-5957 (Ines, two background questions) still open; no
+  "background oom_guard ruling" in ADR-007. T-4280: proof is T-4494 (open: item 4 Ines's readings, item 3 recording).
+  T-4433, T-4435: need iOS 18 / 27.1 / 27.2 Simulators, still not installed here.
+- T-2021, new finding, no commit: the scratch harness was refreshed for 027425f3 (T-4181-idris/t2021/
+  t2021-harness-027425f3.patch; the first ExtensionLane hunk moved after T-6045's second T-1851 check; host tests 7/0)
+  and it RAN for the first time (scratch clone t2021/wt with Vendor linked from this worktree; 12:44-1:08 PM, iOS 27.0,
+  forced Debug build). It cannot measure what it is for: every Refresh tap ran in the APP (runs.jsonl rows lane "app",
+  trigger "intent", 45-56 ms, the app's token copy), not in the extension, so lane-bench.jsonl was never written and
+  no span was timed. Same cause as T-0678's 11-16 finding (iOS 26/27 run the Button intent in the app). I stopped
+  the run at 29 taps rather than hold the Simulator for its 50-minute bound. Next: drive the extension's turns by
+  timeline reloads instead of taps (e.g. the app's open and close, which reloads, with the app's copy not lane-run), or
+  a debug-only hook in the extension; turnNeedsSeconds stays 2.5 s.
+- Pernille's three Lows from t4181-7d937aa7 (commit below, feature's own, no step): L1 new
+  LaneChoiceTests.testARefusalWrittenAgainAfterTheSavesClearDemotesNoNewText (seam clears, then records "first") and
+  its `!= nil` mutant in Tests/mutants-t6062.json; L3 extension.md's sentence now says what the lock checks and that a
+  later save takes a move back. Commit bba9b393d8 (subject under T-4181, no step; no app code). Whole unit target
+  3129/0/3 with it (J-20261130-1238-land-chk-a5ab71-4-371a22), LaneWarmWindowTests 6/0 (J-20261130-1256-...-08bf43),
+  host 5010/0. The new `!= nil` mutant planted by hand: whole target with only the new test red, :358
+  (J-20261130-1320-land-chk-a5ab71-5-05d670).
+- L2 (mutants-t6062.json through xc_mutants), still open: 1:19 PM all three WAITED (45-min boot gate, my bench's boot);
+  1:27 PM F's run failed exactly its test (LaneChoiceTests.swift:340-341, ops/runs/xcodebuild-20261130-132709.log), but
+  xc_mutants printed NOVERDICT: it counts ": error: -[" and "' failed (" in xc.sh's stdout, and xc.sh no longer prints
+  those lines (tools/xc_mutants.py:66). G and the new entry WAITED (CPU idle under 40%) at 1:27 PM and 1:40 PM. That
+  parser is a tools/ fix for whoever owns xc_mutants (event queued), not this feature's. Next: rerun G and the new
+  entry; read the log, not the verdict line, for F.
+- I cleared xc_route's pass after killing the bench (`xc_route.py pass --clear`, no output); the bench's Simulator
+  87E108D4 (pywidget-wk-check) was already shut down.
+- MERGE POINT: no per `check` (no step commit; none of the seven can be finished here). Pernille's review of
+  bba9b393d8 is test and docs only.
 {% endraw %}
 
 </div>

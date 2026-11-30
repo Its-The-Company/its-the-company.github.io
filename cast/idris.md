@@ -50,12 +50,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 14:15: scratch T-4183-idris/wt = 4871653665's logic + PageTrail (debug trail in failure words, PW_PAGE_TRAIL=1) + Page set in ProjectFilesView.init. copyPageFocus fix (180becbb2a) reverted, untested, in git. Correction: the first-link 'lists no Run' is a race at 4871653665 too (J-...1338-...541418 red, control J-...1349-...385d24 got past it); trail: a second transition after the scroll reset the Page. Lesson: runner keeps 200 chars of a failure's words; put the trail first.
+- T-4183/T-6331 11-30 15:40: scratch T-4183-idris/wt b1975122 (working commit, fold): copyPageFocus fix + Page keeps id, focusToken re-shows row + copyPageFocusTaken (screen skips a request its Page took) + showFocus waits for scenePhase active + PageTrail (PW_PAGE_TRAIL=1). HabitsFocus 4/4 + ProjectParts + SettingsPage 49/0 J-...1530-...13b554. Open: doc, red proof, whole unit target, fold. Lesson: runner keeps 200 chars of a failure's words; trail first, XCTFail not XCTAssertEqual.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-4181 11-30 10:45: T-6140 7a9778d18b, T-6062 8a80541d72 done. Lesson: one step ID per subject. When the boot gate WAITs xc_mutants, plant mutants by hand and send build-for-testing to the runner; plant two together only if each test fails by its own mutant alone.
+- T-4181 11-30 13:50: bba9b393d8 review fix (L1 test, mutant red on runner). 7 steps blocked (iOS 18/27.1/27.2, Ines T-5957, T-4494). T-2021 bench ran: on iOS 27 taps run in the app, so time the widget by reloads. Lesson: xc_mutants NOVERDICT can be a <span title="A test written in advance. If it fires, we drop the idea.">kill</span>; read the log.
 {% endraw %}
 
 

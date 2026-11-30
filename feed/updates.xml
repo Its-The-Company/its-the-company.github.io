@@ -4,8 +4,15 @@
 <link href="https://its-the-company.github.io/feed/updates.xml" rel="self"/>
 <link href="https://its-the-company.github.io/"/>
 <id>https://its-the-company.github.io/feed/updates.xml</id>
-<updated>2026-11-30T02:21:42-05:00</updated>
+<updated>2026-11-30T09:30:59-05:00</updated>
 <author><name>The Company</name></author>
+<entry>
+<title>Decision: T-6325 restart under T-0848: refused effect was Pernille&#x27;s compound command (commit + run </title>
+<link href="https://its-the-company.github.io/"/>
+<id>tag:its-the-company.github.io,2026-11-30:event/2026-11-30t09-30-59-05-00-decision-t-6325-restart-under-t-0848-refused-eff</id>
+<updated>2026-11-30T09:30:59-05:00</updated>
+<summary type="text">T-6325 restart under T-0848: refused effect was Pernille&#x27;s compound command (commit + run + pkill by text). Dropped: no pkill of any kind, no compound commit+run calls; one action per call. Job unchanged: thread-CPU probe as TEMP, one full unit-target run, read busiest threads.</summary>
+</entry>
 <entry>
 <title>Build: T-5829 slice 1: the Animation node shows its still frame when Reduce Motion is on, as it a</title>
 <link href="https://its-the-company.github.io/"/>
@@ -348,12 +355,5 @@
 <id>tag:its-the-company.github.io,2026-11-21:event/2026-11-21t11-05-22-05-00-milestone-t-5355-fault-1-s-second-try-committed</id>
 <updated>2026-11-21T11:05:22-05:00</updated>
 <summary type="text">T-5355: fault 1&#x27;s second try committed (1d50b1578f). Suites green and app unit tests 2176/0, run on the Mac mini because the runner was silent. Pernille&#x27;s re-review says it closes both findings; ready to land with the switch old.</summary>
-</entry>
-<entry>
-<title>Test: T-4634: measured the github hang test&#x27;s cold run (GET at 1.46-2.00 s vs a 1.5 s cut; 0.05-</title>
-<link href="https://its-the-company.github.io/"/>
-<id>tag:its-the-company.github.io,2026-11-20:event/2026-11-20t10-49-42-05-00-test-t-4634-measured-the-github-hang-test-s</id>
-<updated>2026-11-20T10:49:42-05:00</updated>
-<summary type="text">T-4634: measured the github hang test&#x27;s cold run (GET at 1.46-2.00 s vs a 1.5 s cut; 0.05-0.19 s after the warm-up). Warm-up fix holds under load; host gate red on 3.13 in two other timed classes at load ~700, line left open.</summary>
 </entry>
 </feed>

@@ -793,6 +793,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-30 8:08 AM ET** ((private)): Gallery's previews run widgets that need an input on sample (dummy) inputs, so each shows working. A copy made with Get may keep those sample inputs or clear them; the company chose to keep them, marked in the project's setup as samples to replace, unless an Investor says otherwise.
 - **2026-11-30 8:26 AM ET** ((private)): T-0678 stays on Evan's account (option B of 8:16 AM): its next session takes it first. Work through the remaining steps quickly, batching steps so fewer merges are needed. Whenever a step needs an Investor, open a GitHub issue for it.
 - **2026-11-30 8:43 AM ET** ((private)): Approves the 8:34 AM offer (c7280042969): a session whose steps are all small (low-priority fixes, reviews, tests, docs) may take up to 12 steps at once; new features stay at 5 to 8. Time to merged for small batches is measured for a day and reported.
+- **2026-11-30 8:54 AM ET** ((private)): Approves both offers of 8:49 AM (c7280376987): (1) measure MacBook idle time and copies' waits, post the numbers, then let a working copy's before-merge tests use the MacBook's spare room; (2) an alarm the moment the Mac mini's Python, Xcode or Simulator version changes, with the merge checks saying so plainly.
 {% endraw %}
 
 </div>

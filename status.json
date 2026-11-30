@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T20:11:20.854489+00:00",
+ "at": "2026-11-30T20:14:22.099309+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 habit link with evidence",
    "model": "opus",
    "started": "2026-11-30T18:34:54.457Z",
-   "seconds": 5786,
+   "seconds": 5967,
    "finished": null
   },
   {
@@ -101,21 +101,28 @@
    "task": "[build] T-4477 Builder next steps",
    "model": "opus",
    "started": "2026-11-30T19:06:54.695Z",
-   "seconds": 3866,
+   "seconds": 4047,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-6408",
+   "model": "opus",
+   "started": "2026-11-30T20:12:42.231Z",
+   "seconds": 99,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-6408 general tap animation",
    "model": "opus",
    "started": "2026-11-30T19:23:32.521Z",
-   "seconds": 2868,
-   "finished": null,
-   "effort": "max"
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-30T20:12:24.202000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6386 record",
@@ -139,20 +146,12 @@
    "started": "2026-11-30T19:13:38.300Z",
    "seconds": null,
    "finished": "2026-11-30T19:40:30.011000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6408 general tap animation",
-   "model": "fable",
-   "started": "2026-11-30T19:05:23.732Z",
-   "seconds": null,
-   "finished": "2026-11-30T19:23:13.159000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 275,
+  "runnable_count": 276,
   "blocked_count": 1
  },
  "meter": {
@@ -201,7 +200,7 @@
   "week_pct": 17.43,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T20:11:00+00:00",
+  "read_at": "2026-11-30T20:14:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -263,7 +262,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T15:11:00-05:00",
+  "at": "2026-11-30T15:14:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -289,10 +288,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-6408",
+   "model": "opus",
+   "since": "2026-11-30T20:12:42.231Z",
    "next": []
   },
   {
@@ -349,12 +348,11 @@
     "task": "T-4477"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "Find a general way to play tap-started animations once",
     "m": "opus",
-    "e": "max",
-    "at": "2026-11-30T19:23:32.521Z",
+    "at": "2026-11-30T20:12:42.231Z",
     "o": "c",
     "task": "T-6408"
    }
@@ -450,7 +448,7 @@
    }
   ],
   "count": {
-   "next": 275,
+   "next": 276,
    "wait": 0,
    "blocked": 1,
    "you": 0
@@ -524,27 +522,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T20:11:07Z",
+  "at": "2026-11-30T20:14:04Z",
   "s": {
    "T-4181": [
     "mergeq",
     "1st to merge",
-    1796065627919
+    1796065624221
    ],
    "T-6386": [
     "mergeq",
     "2nd to merge",
-    1796067667919
+    1796067664221
    ],
    "T-5797": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796067367919
+    1796067364221
    ],
    "T-6321": [
     "mergeq",
     "4th to merge",
-    1796067247919
+    1796067244221
    ],
    "T-4477": [
     "merged",
@@ -579,7 +577,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T20:11:07Z",
+  "at": "2026-11-30T20:14:04Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -591,13 +589,13 @@
     "parked": 13
    },
    "m": {
-    "checking": 35,
-    "inline": 30,
+    "checking": 38,
+    "inline": 33,
     "conflicted": null,
-    "failed": 35,
-    "held": 2703,
+    "failed": 38,
+    "held": 2706,
     "retry": null,
-    "parked": 1100
+    "parked": 1103
    },
    "cur": [
     [
@@ -606,7 +604,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     35
+     38
     ]
    ],
    "ld": [
@@ -616,8 +614,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T20:10:21Z",
-    "ld": 1.14,
+    "at": "2026-11-30T20:13:18Z",
+    "ld": 1.0,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -633,12 +631,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-30T20:01:35Z",
-    "ld": 49.63,
+    "at": "2026-11-30T20:12:08Z",
+    "ld": 32.2,
     "c": 12,
     "sb": 4,
     "dk": [
-     426.2,
+     421.1,
      926.4
     ],
     "sn": [
@@ -676,15 +674,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T20:11:20+00:00"
+   "at": "2026-11-30T20:14:22+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T20:11:07+00:00"
+   "at": "2026-11-30T20:14:16+00:00"
   }
  },
  "fw": {
-  "at": 1796069357,
+  "at": 1796069605,
   "s": [
    [
     "main",
@@ -1222,7 +1220,7 @@
   "x": [
    "held",
    "T-5796",
-   6214,
+   6218,
    11
   ]
  },
@@ -1277,10 +1275,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "3:11 PM",
+  "at": "3:14 PM",
   "why": "",
-  "at_iso": "2026-11-30T20:11:00+00:00",
+  "at_iso": "2026-11-30T20:14:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:11 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:14 PM ET</p></section>"
  }
 }

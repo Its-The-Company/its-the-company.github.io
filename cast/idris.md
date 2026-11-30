@@ -49,7 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 16:10: scratch T-4183-idris/wt d0abdb9191 (working commit, fold; merges clean onto main db191ef1f7). HabitsFocus 3/3 J-...1530-...13b554. Red proof: no scenePhase wait -> red (J-...1543-...5437a7); no copyPageFocusTaken -> still green (J-...1555-...202f92), docs say redundant-or-untested. Docs Open bullet rewritten. Open: whole unit target, fold, review. Lesson: runner keeps 200 chars of a failure's words; trail first.
+- T-4183/T-6331 11-30 17:35: scratch T-4183-idris/wt 157c433a54 = folded T-6331 on Maren e4266769c0. copyPageFocusTaken mark KEPT: without it, red in J-...1655-...53303d (push during pop at Back). Pending: units+UI on 157c433a54, Plain/Evidence/ws amend, review. T-6381 next batch: stash@{0} in wt (tree cache, need cache, Equatable well); before-probe 093f39: Gallery 88-90% CPU, ~1000 dropped/10 s scrolling while runs land. Lesson: one green without a guard proves nothing for a race.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

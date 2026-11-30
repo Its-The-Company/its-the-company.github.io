@@ -799,6 +799,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-30 12:40 PM ET** ((private)): Approves A of the Operator's c7286554299: a dice and coin flip premade that rolls on a tap inside the widget, drawn with shapes, no animation. Also: actively research one-shot widget animations (start at a tap, play once, stop on a result), including his non-fixed-interval idea; report the ideas, the best ones and the odds of having one-shot animations in the final product.
 - **2026-11-30 2:03 PM ET** ((private)): A general-purpose way to play a non-looping animation started by a tap is very important; if the current path (T-6386's step masks, 45% on a phone) is not enough, put more effort into a new approach. Fable may be used at whatever effort is needed (named 'Fable 5.2'; Fable 5.1 is the model available).
 - **2026-11-30 2:22 PM ET** ((private)): Fable work uses Fable 5.2 only, never Fable 5.1; where Fable 5.2 cannot be chosen, use Opus instead.
+- **2026-11-30 4:55 PM ET** ((private)): The dice and coin flip premade, with its tap animation, moves up so it ships in a TestFlight build within a few days: a proof of concept of an advantage over other widget builders.
+- **2026-11-30 5:02 PM ET** ((private)): Fable 5.2 may be used on any account, chosen automatically when a task needs it or when it is asked for, always weighing usage and what the task needs; Opus otherwise. The main session's agents get Fable 5.2 as the other accounts' sessions do.
 {% endraw %}
 
 </div>

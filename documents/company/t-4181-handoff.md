@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 38 · Sat Nov 28</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 39 · Sun Nov 29</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -775,6 +775,45 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Still no commit, needs a person or a device: T-4494 (item 3, the internal build on the Investors' iPhone; item 4, Ines's
   readings); T-4632 (no Ines ruling in ADR-007 s3 or ops/decisions; the T-4630 decision record names it as open); T-4836
   (Maren's review of the words; draft on c82bba0c94).
+
+## Session 2026-11-29 18:5x-21:1x ET (Idris, lane a, from main ec4da2336a)
+
+- Once-first build: the first try waited 20 min on the Xcode lock and was stopped by the session's background limit
+  (nothing ran); the plan's own build for T-4658 stood in for it (J-20261129-1912-land-chk-a5ab71-4-338ac4).
+- T-4658 42110e3f18: send_lane breaks ties by place in the statement (`import ssl, sqlite3` names ssl), and a typed
+  null is a bad lane: `typed` is the key's raw JSON value, lane.NO_KEY (the default) is no key, and SendLaneScan's glue
+  passes NO_KEY for nil. New SendLaneTests (host) and a Swift "null" row. Five hand mutants killed. host_keep 4900/0,
+  card classes 239/0 (J-...1933-...08a309), LaneWarmWindowTests 6/0 (J-...1943-...22ce53).
+- T-5279 920ae7da60: the tap-cost plan and extension.md say tap-to-row stops at the run row and leaves out the
+  redraw; the token is tree.json's, not the screen's. Timing the value on screen is under Open.
+- T-5278 2d296fe1f4: remeasured on 27.0 (17e) and 26.0 (16e), 12/12 taps each, every sample kept in
+  pywidget/ios/bench/t4774-tap-cost/2026-11-29/ (summaries reproduce from them); old files in 2026-11-17-no-samples/.
+  New peaks are about 20-24 MiB higher than 11-17's (54.5 MiB cold on 27.0, 72.8 on 26.0); about 20 MiB of it comes
+  in the second after the run row. Nobody has looked into why yet. Ran through a scratch copy of tap_cost.sh that
+  waits for load and retries on exit 75 (scratch T-4181-idris/tap_cost_wait.sh). Whole unit target 3062/0/3
+  (J-20261129-2051-land-chk-a5ab71-1-246251), LaneWarmWindowTests 6/0 (J-...2105-...145064).
+- Not taken, for time (hand-in at minute 141): T-5280. Its L2 plan figures are already right for the new runs; what is
+  left is the test's per-tap asserts, the summary's unmeasured-tap lines, the extension.md wording (most of the time
+  is the system starting the app and Python; "for at least the next 9 s"; "Debug build"), and L3's for-else, trap and
+  pid-reuse note. A tap_cost run on 27.0 proves the asserts.
+- No commit, needs a person or a device: T-4494 (the Investors' iPhone; Ines's readings), T-4632 (no Ines ruling in
+  ADR-007 s3 or ops/decisions), T-4836 (Maren's review of the words; draft on c82bba0c94).
+- T-4633's five mutants (scratch t4633-mutants.json) still not run: they need a local slot, and the Mac mini's load
+  and CPU idle kept the Simulator gate shut for most of the session.
+- MERGE POINT: yes. Pernille reviews main..2d296fe1f4 once (app code: lane.py, SendLaneScan.swift).
+
+## Review, 2026-11-29 ET (Operator, lane a)
+
+- Pernille read ec4da2336a..4077f89b41 (T-4658, T-5279, T-5278 and the note): nothing blocking. Host 89/0; her scratch
+  mutants (no place, reversed place, null read as no key, `hits[0]` in both branches) each killed by a new
+  SendLaneTests case; both bench summaries reproduce byte for byte from the kept jsonl. Non-blocking, for the next session:
+  1. ops/plans/T-4774-tap-cost.md:38: "34 MiB at the row" is the lifetime peak; the footprint at the row is 31-32 MiB.
+  2. lane.py `_send_hits`: wire calls take place 0, so `__import__('x').f()` ties on line and column and the name
+     decides; a mutant there survives.
+  3. She could not trace the J- job ids; the two xcodebuild logs do show TEST SUCCEEDED.
+- Investor note for the next session (an Investor #325 c7266537020, Sun 8:54 PM ET, held and answered by another
+  session): a formal phone test is not needed and should not block progress; add an issue when one is needed. Check
+  how it is recorded in log/rulings.md before treating T-4494's phone item as a blocker.
 {% endraw %}
 
 </div>

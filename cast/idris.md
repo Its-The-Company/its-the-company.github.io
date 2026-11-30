@@ -34,7 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 
 
-- T-4190 11-28 10:45 PM (scratch T-4190-idris/wt): 775436c168 T-5706 (locked line only where Pro gives Get, GalleryGet.opensWithPro; units 2845/0, host 4716/0); mutants-t5706.json all WAITED (load 86), rerun. Earlier 1dbb252bc4, a6f7a3c583 wait on Odalys re-review. T-4688 still waits on the T-4865 phone check; T-5654 next. T-2987/T-2988 wait on themes split. Lesson: SKTestSession buys go with the app running (T-5909).
 - T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt (archive.md).
 - T-4478 11-29: 3acfeb0740 in scratch (Pernille M1+L1-L3; units 2913/0). Open: 5 WAITED mutants (mutants-t4478.json), re-review, Maren on o.tapnorun.
 - T-4476 11-29 12:20: scratch T-4476-idris/wt: 227b25e2ff T-5913 Pernille M1+L1-L4 (units 2974/0, M1 mutant red by hand), 31cb88c693 her third-read L4 (repeated id counts once, 'may not draw'; class 49/0); earlier 2c058beaac T-6175 (mutants no verdict, rerun), b0502de034+dbb7dad9e6, cdd5db88d5 T-5915. Open: Pernille re-review of 5911/5912/6175/5913/5915; Maren on two DRAFT lines (keys taken, many widgets); T-5913 tap/Activity by key, non-view line, runtime half; T-5915 iPhone look. Lesson: a run snapshots the tree at queue time; edits after it aren't tested.
@@ -49,10 +48,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: a Swift-side off-main call doesn't trip the isolation check; only the ObjC handoff does.
 
+- T-4181 11-29 9:10 PM MERGE POINT: 42110e3f18 T-4658, 920ae7da60 T-5279, 2d296fe1f4 T-5278 (tap cost remeasured, peaks +20 MiB, unexplained), handoff 4077f89b41. Open: T-5280, T-4633 mutants. Lesson: a long xc.sh run goes in the background with a long timeout, or the foreground limit <span title="A test written in advance. If it fires, we drop the idea.">kills</span> it.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check.
+- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone kill+stuck check.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T13:19:29.015356+00:00",
+ "at": "2026-11-30T13:22:33.782555+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[test] T-6325 footprint test red",
    "model": "",
    "started": "2026-11-30T12:56:56.937Z",
-   "seconds": 1352,
+   "seconds": 1536,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4183 setup in Projects",
    "model": "",
    "started": "2026-11-30T13:15:38.014Z",
-   "seconds": 231,
+   "seconds": 415,
    "finished": null
   }
  ],
@@ -164,7 +164,7 @@
   "week_pct": 12.85,
   "usage_pct": 22.8,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T13:19:00+00:00",
+  "read_at": "2026-11-30T13:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -238,7 +238,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T08:19:00-05:00",
+  "at": "2026-11-30T08:22:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -462,9 +462,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T13:19:09Z",
+  "at": "2026-11-30T13:22:22Z",
   "s": {
-   "T-6240": [
+   "T-6325": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -483,18 +483,18 @@
    ]
   },
   "nm": {
-   "T-6240": "Decide the Tinted Toggle's on-off track contrast",
+   "T-6325": "Find why the net footprint test fails every app merge",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-6240": "Maren",
+   "T-6325": "Pernille",
    "T-4181": "Idris",
    "T-4183": "Idris"
   }
  },
  "ln": {
-  "at": "2026-11-30T13:19:09Z",
+  "at": "2026-11-30T13:22:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -503,16 +503,16 @@
     "failed": 1,
     "held": 1,
     "retry": 0,
-    "parked": 15
+    "parked": 16
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2291,
-    "held": 2291,
+    "failed": 2295,
+    "held": 2295,
     "retry": null,
-    "parked": 810
+    "parked": 752
    },
    "cur": [],
    "ld": [
@@ -522,8 +522,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T13:18:47Z",
-    "ld": 0.83,
+    "at": "2026-11-30T13:21:35Z",
+    "ld": 0.67,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -539,30 +539,31 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-30T13:14:27Z",
-    "ld": 11.59,
+    "at": "2026-11-30T13:19:55Z",
+    "ld": 17.53,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     409.6,
+     407.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 17,
+   "n": 18,
    "limit": 20,
    "in_line": 0,
-   "parked": 17,
+   "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T13:09:43+00:00",
+   "counted": "2026-11-30T13:19:58+00:00",
    "by": {
     "app": {
      "n": 14,
@@ -570,7 +571,7 @@
      "open": true
     },
     "other": {
-     "n": 7,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -580,15 +581,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T13:19:29+00:00"
+   "at": "2026-11-30T13:22:33+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T13:19:29+00:00"
+   "at": "2026-11-30T13:22:28+00:00"
   }
  },
  "fw": {
-  "at": 1796044667,
+  "at": 1796044913,
   "s": [
    [
     "main",
@@ -644,7 +645,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -906,6 +907,15 @@
     1796043311,
     [],
     0,
+    0
+   ],
+   [
+    "b",
+    "T-6315/Idris",
+    "building",
+    1796044695,
+    [],
+    0,
     1
    ]
   ],
@@ -1062,7 +1072,7 @@
   "x": [
    "held",
    "T-5796",
-   5802,
+   5807,
    9
   ]
  },
@@ -1123,10 +1133,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "8:19 AM",
+  "at": "8:22 AM",
   "why": "",
-  "at_iso": "2026-11-30T13:19:00+00:00",
+  "at_iso": "2026-11-30T13:22:00+00:00",
   "started": "7:55 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:19 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:22 AM ET</p></section>"
  }
 }

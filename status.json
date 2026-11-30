@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T15:30:46.663397+00:00",
+ "at": "2026-11-30T15:33:51.679914+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-6325 fix footprint test",
    "model": "opus",
    "started": "2026-11-30T15:24:26.306Z",
-   "seconds": 380,
+   "seconds": 565,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 351,
+   "seconds": 536,
    "finished": null
   },
   {
@@ -89,34 +89,49 @@
    "task": "[build] T-4190 settings pro steps",
    "model": "opus",
    "started": "2026-11-30T15:26:27.359Z",
-   "seconds": 259,
+   "seconds": 444,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6342 fix, T-6356 holds",
+   "model": "opus",
+   "started": "2026-11-30T15:32:23.957Z",
+   "seconds": 87,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6357 MacBook job stall",
+   "model": "opus",
+   "started": "2026-11-30T15:32:32.907Z",
+   "seconds": 78,
    "finished": null
   }
  ],
- "who": "Pernille, Idris x2",
+ "who": "Pernille, Idris x2, Odalys x2",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 272,
+  "runnable_count": 273,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": null,
-   "resets_at": null,
+   "pct": 1.0,
+   "resets_at": "2026-11-30T15:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T10:26:38.578469-05:00",
+   "read_at": "2026-11-30T10:33:09.773271-05:00",
    "source": "live",
-   "last_reset": "2026-11-30T10:30:00-05:00",
-   "left": null,
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 34.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T10:26:38.578469-05:00",
+   "read_at": "2026-11-30T10:33:09.773271-05:00",
    "source": "live",
    "left": 66.0,
    "left_words": "of your weekly allowance left"
@@ -128,7 +143,7 @@
    "read_at": "2026-11-30T10:16:36.398482-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T10:26:38.578469-05:00"
+  "read_at": "2026-11-30T10:33:09.773271-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -148,7 +163,7 @@
   "week_pct": 14.88,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T15:30:00+00:00",
+  "read_at": "2026-11-30T15:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -194,7 +209,7 @@
   }
  ],
  "disk": {
-  "free_gb": 39,
+  "free_gb": 37,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -203,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T10:30:00-05:00",
+   "at": "2026-11-30T10:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T10:30:00-05:00",
+  "at": "2026-11-30T10:33:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -244,10 +259,10 @@
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-6342 fix, T-6356 holds",
+   "model": "opus",
+   "since": "2026-11-30T15:32:23.957Z",
    "next": []
   },
   {
@@ -303,6 +318,24 @@
     "at": "2026-11-30T15:26:27.359Z",
     "o": "c",
     "task": "T-4190"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Warn at once when the Mac mini's tools change",
+    "m": "opus",
+    "at": "2026-11-30T15:32:23.957Z",
+    "o": "c",
+    "task": "T-6342"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Find why the MacBook stopped taking jobs",
+    "m": "opus",
+    "at": "2026-11-30T15:32:32.907Z",
+    "o": "c",
+    "task": "T-6357"
    }
   ],
   "src": "plan",
@@ -380,6 +413,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "The records guard again refuses the f-string commands it is meant to stop under the new Python...",
+    "at": "2026-11-30T10:32:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "A session of small fixes, reviews, tests and docs that takes in a build step from the next...",
     "at": "2026-11-30T10:26:00-05:00"
@@ -388,22 +426,21 @@
     "w": "Idris",
     "t": "The tests now hold the rule that decides which compiled Python folder the widget trusts, so...",
     "at": "2026-11-30T07:52:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A test that checks a widget preview never writes the widget's real files can now actually catch...",
-    "at": "2026-11-30T07:52:00-05:00"
    }
   ],
   "count": {
-   "next": 272,
+   "next": 273,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-6328",
+     "Keep the records guard whole..."
+    ],
     [
      "T-6337",
      "Let small-step sessions take..."
@@ -450,7 +487,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T15:30:46Z",
+  "at": "2026-11-30T15:33:45Z",
   "s": {
    "T-6331": [
     "mergetest",
@@ -487,11 +524,12 @@
    "T-4181": "Idris",
    "T-4185": "Idris",
    "T-4183": "Idris",
+   "T-6328": "Odalys",
    "T-6337": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-11-30T15:30:46Z",
+  "at": "2026-11-30T15:33:45Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -506,10 +544,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2423,
-    "held": 2423,
+    "failed": 2426,
+    "held": 2426,
     "retry": null,
-    "parked": 820
+    "parked": 823
    },
    "cur": [],
    "ld": [
@@ -519,12 +557,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T15:30:25Z",
-    "ld": 2.44,
+    "at": "2026-11-30T15:33:45Z",
+    "ld": 2.36,
     "c": 8,
     "sb": 0,
     "dk": [
-     39.1,
+     36.8,
      228.3
     ],
     "ss": [
@@ -534,17 +572,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T15:28:52Z",
-    "ld": 4.15,
+    "at": "2026-11-30T15:30:27Z",
+    "ld": 6.83,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     404.5,
+     403.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -575,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T15:30:46+00:00"
+   "at": "2026-11-30T15:33:51+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T15:30:46+00:00"
+   "at": "2026-11-30T15:33:39+00:00"
   }
  },
  "fw": {
-  "at": 1796052589,
+  "at": 1796052714,
   "s": [
    [
     "main",
@@ -705,7 +744,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1070,7 +1109,7 @@
   "x": [
    "held",
    "T-5796",
-   5934,
+   5937,
    9
   ]
  },
@@ -1081,8 +1120,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:28 AM Message on GitHub",
-   "at": "2026-11-30T10:30:14-05:00"
+   "t": "Work session",
+   "at": "2026-11-30T10:31:05-05:00"
   },
   {
    "w": "Operator",
@@ -1104,27 +1143,15 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-30T15:26:25Z",
-  "seconds": 88.0
+  "sent": "2026-11-30T15:28:42Z",
+  "seconds": 141.0
  },
- "inbox": [
-  {
-   "id": "c7283063033",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "do it! Also, have Odalys find why..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1132,13 +1159,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 5,
   "lanes": 2,
-  "total": 5,
-  "at": "10:30 AM",
+  "total": 7,
+  "at": "10:33 AM",
   "why": "",
-  "at_iso": "2026-11-30T15:30:00+00:00",
+  "at_iso": "2026-11-30T15:33:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:30 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:33 AM ET</p></section>"
  }
 }

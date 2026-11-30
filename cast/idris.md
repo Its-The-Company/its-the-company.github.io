@@ -35,7 +35,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 - T-4183 11-28: Pernille M1 fix uncommitted in scratch T-4183-idris/wt (archive.md).
-- T-4478 11-29: 3acfeb0740 in scratch (Pernille M1+L1-L3; units 2913/0). Open: 5 WAITED mutants (mutants-t4478.json), re-review, Maren on o.tapnorun.
 - T-4476 11-29 12:20: scratch T-4476-idris/wt: 227b25e2ff T-5913 Pernille M1+L1-L4 (units 2974/0, M1 mutant red by hand), 31cb88c693 her third-read L4 (repeated id counts once, 'may not draw'; class 49/0); earlier 2c058beaac T-6175 (mutants no verdict, rerun), b0502de034+dbb7dad9e6, cdd5db88d5 T-5915. Open: Pernille re-review of 5911/5912/6175/5913/5915; Maren on two DRAFT lines (keys taken, many widgets); T-5913 tap/Activity by key, non-view line, runtime half; T-5915 iPhone look. Lesson: a run snapshots the tree at queue time; edits after it aren't tested.
 
 - T-5926 11-27: scratch T-5926-idris/wt 08e4f44cfd + 7c91d65c12 (comments). HabitsFocus 2/0 on 18 Pro (J-20261127-0145-land-chk-a5ab71-2-0418a0) and 17e (Mac mini log 021930). Open: review, land. Lesson: XC_LOCAL=here keeps a run on this Mac.
@@ -49,6 +48,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: a Swift-side off-main call doesn't trip the isolation check; only the ObjC handoff does.
 
 - T-4181 11-29 9:10 PM MERGE POINT: 42110e3f18 T-4658, 920ae7da60 T-5279, 2d296fe1f4 T-5278 (tap cost remeasured, peaks +20 MiB, unexplained), handoff 4077f89b41. Open: T-5280, T-4633 mutants. Lesson: a long xc.sh run goes in the background with a long timeout, or the foreground limit <span title="A test written in advance. If it fires, we drop the idea.">kills</span> it.
+
+- T-4185 11-29 10:10 PM MERGE POINT: packet gave T-4578/5640/4579/5662/5829, not the caller's five (all held by T-2232's session). eb745499b2 T-5640 partial (<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> 120117e55a + L2/L3; unit 3082/0). T-5662 resolved files in scratch T-4185-idris/t5662, not committed. Lesson: xc.sh logs stay on the runner; read the job id.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

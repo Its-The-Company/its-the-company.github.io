@@ -16,8 +16,11 @@ Idris, 2026-11-26. Part of T-5797. Feeds pywidget/docs/research/widget-animation
 nothing is copied from the transcript (widget-animations.md [transcript]) as if it were ours.
 
 **Status: not finished.** The first Home Screen runs found that the loop, as built, does **not move** on the iPhone 17e
-Simulator: so there is no gap-free frame rate, timer count or loop length to state yet, and no cap for T-5662 or
-T-5829 to use. Section "Limits" says what was measured and what was not.
+Simulator. The 11-27 run found why: that Simulator's Home Screen does not redraw a `.timer` text, as XCUIScreen sees
+it (a timer in the system font read the same, pixel for pixel, 3 s apart), so a frame rate cannot be measured there,
+only on an iPhone. It also fixed the mask cell, so a masked frame, not the unmasked base frame, now covers the widget.
+There is still no gap-free frame rate, timer count or loop length to state, and no cap for T-5662 or T-5829 to use.
+Section "Limits" says what was measured and what was not.
 
 ## How it is built
 
@@ -26,8 +29,10 @@ T-5829 to use. Section "Limits" says what was measured and what was not.
   ones digits d with d % P = 0 and nothing for the rest; a split font S*P* draws a box for the loop's second half.
   1.4 KB each; bundled in the app and the widget extension (UIAppFonts).
 - **View:** `Shared/Animation/TimerMaskView.swift`. Each frame is masked by `Text(date, style: .timer)` in a mask
-  font, pinned so only the ones digit shows, so the frame is visible for 1 s of every P. Frame *i* starts *i* x P / N
-  seconds after one fixed reference date; frames stack in order, so the newest one on is on top. Two half-stacks
+  font, pinned so only the ones digit shows, so the frame is visible for 1 s of every P. In a widget a `.timer` text
+  takes all the width it is offered and starts at its leading edge, so the cell offers it 12 ems, trailing-aligned
+  (head truncation as a fallback), and pins that wide frame's trailing edge into its one-em square (T-5640, 11-27).
+  Frame *i* starts *i* x P / N seconds after one fixed reference date; frames stack in order, so the newest one on is on top. Two half-stacks
   (the second under the split font's mask) and an unmasked last frame underneath mean a late timer shows the frame
   before it, never a gap. Timers per widget: N + 1. Public APIs only; no private clock API (2.5.1).
 - **Node:** `ui.Animation(drawn, frames, seconds, fill, ground)` (pywidget_ui, viewtree.schema.json,
@@ -48,10 +53,11 @@ frame due at the shot's time. One JSON line a phase goes to `<out>/anim-limits.j
 against the plan, and how many distinct cells were lit (`lit_distinct`: a loop that moves lights many, a stuck one
 lights one). The script samples the extension's footprint every 2 s into `<out>/anim-footprint.tsv`.
 
-Runs, 2026-11-26 (all kept in scratch T-5797-idris/, each with its xcodebuild log in ops/runs/):
+Runs, 2026-11-26 (kept in scratch T-5797-idris/) and 11-27 (scratch T-4185-idris/), each with its xcodebuild log in
+ops/runs/:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: How it is measured, scrolls sideways" style="--tw:404px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: How it is measured, scrolls sideways" style="--tw:421px" markdown="1">
 
 | Run | What it showed |
 |---|---|
@@ -60,6 +66,8 @@ Runs, 2026-11-26 (all kept in scratch T-5797-idris/, each with its xcodebuild lo
 | 2:24 AM | The loops draw: no gap in phases of 21 to 121 timers. The lag is spread over the whole loop (2 fps: within one frame in 15 of 58 shots) |
 | 2:51 AM | With `lit_distinct`: **one cell lit in every shot of every phase, always the last** (the unmasked base frame). The font probe: the mask font does reach the widget (box glyphs drawn), and the timer reads "7903:54:00" (hours since the reference date) and is **truncated at its tail** ("7903:5..." in the small size), so the ones digit the mask needs is never drawn |
 | 3:04 AM | Trial, not kept: the cell given four ems and `.truncationMode(.head)`. A masked frame now shows (cell 12 of 20, 46 of 60), but over the left part of the small circle only, and **still one cell in every shot of a phase**: the loop did not move in any 12 s window |
+| 11-27 7:07 AM | With the cell fix above (ops/runs/xcodebuild-20261127-070715.log, scratch T-4185-idris/t5640-redraw/). **Redraw probe:** the medium font probe shot twice 3 s apart: Vision read "7932:11:20" both times from the system-font timer, and 0 pixels changed in either half of the widget. The Home Screen did not redraw the timer in those 3 s. The system-font timer is drawn from the widget's leading edge and the small one is cut at its tail ("7932:1..."), as the 2:51 AM run saw. **Phases:** a masked frame now shows across the whole strip and the whole circle (cells 9, 48, 26, 12 and 100 in the five phases that drew), not the base frame; still one cell in every shot of a phase, as the probe predicts. 151 to 301 timers: no cell read, the strip's spacing again |
+| 11-27 1:04 PM | The redraw probe again, a longer wait (scratch T-4185-idris/anim10/, its log anim10.log and try1.log). One shot of the placed font probe 65 s after the first: the status bar reads 1:08 PM, and the medium widget's system-font timer still reads "7938:06:56", which is 1:06:56 PM EST counted from the reference date, the time the widget was drawn. So in at least 65 s the Home Screen did not redraw the timer, as XCUIScreen sees it, while the rest of the screen did (the clock). Two shot pairs, 3 s and 65 s, one Simulator and one iOS; not tried on another Simulator model |
 
 </div>
 
@@ -72,7 +80,10 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26:
   base frame under the stacks is always there). With 151, 201 and 301 timers no cell was read at all, but the test
   frame itself is the cause: the strip's 2 pt spacing leaves cells under a point wide past about 120 cells, so the
   widget draws only its green ground. Not a timer limit; not measured.
-- **Gap-free frame rate:** **not measured.** The loop did not move: one cell lit through every 12 s phase.
+- **Gap-free frame rate:** **not measured, and not measurable on this Simulator.** The loop did not move (one cell lit
+  through every 12 s phase) because the Home Screen there does not redraw a `.timer` text, as XCUIScreen sees it
+  (the 11-27 probes, 3 s and 65 s apart). It needs an iPhone: the test widget in a TestFlight build (T-5662), filmed
+  by an Investor.
 - **Timers per widget before it stops drawing:** **not measured.** Up to 121 + 21 (two widgets) drew; above that the
   test frame cannot show.
 - **Loop length:** **not measured.**
@@ -88,11 +99,12 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26:
 
 ## What is next
 
-1. Why the masked timers do not change: a probe with two shots a few seconds apart shows whether the Home Screen
-   redraws `Text(date, style: .timer)` at all on this Simulator, and whether XCUIScreen sees it.
-2. Keep the ones digit inside the cell however the system lays out the timer: a reference date close to the widget's
-   placing (a whole number of loops before it, so a reload keeps the phase) keeps the text short; or a frame wide
-   enough for the whole text.
+1. Done 11-27: the probe. The Simulator's Home Screen does not redraw a `.timer` text, so the rate, the timer count
+   at which drawing falls behind, and the loop length are for an iPhone, not this harness. What the Simulator can
+   still show: that a masked frame, not the base frame, covers the widget when it is drawn. It cannot show that it
+   is the frame due then: with the picture still for 12 s, the lag against the plan runs through the whole loop, so
+   its median says nothing.
+2. Done 11-27: the ones digit is inside the cell (a 12-em trailing-aligned frame); a masked frame covers the widget.
 3. A strip test frame whose cells stay readable past 120 frames (no spacing, or one cell for several frames).
 4. Then the measured caps, here, in the two lines T-5662's test reads.
 {% endraw %}

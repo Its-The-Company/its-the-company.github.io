@@ -50,10 +50,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
+- T-4183/T-6331 11-30 13:35: scratch T-4183-idris/wt 180becbb2a (folded partial; Maren e4266769c0). ProjectPartsTests 18/0 J-...1319-...32cc72. HabitsFocus UI RED J-...1325-...454f4a: both Run-link tests fail "lists no Run" (first link; was green at 4871653665, so the copyPageFocus refocus fix regressed it). Log stays on the MacBook. Lesson: XC_LOCAL=1 from wt rides a check ref, no push needed.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-6315 11-30: 1210bb0f68 (open editor takes a changed look; no expected-failure mark in gutter test). Focused 9/0, mutant red. BridgeTests/testNetGetPeakFootprintByBody is intermittent on the runner (red 2:45 AM, 6:24 AM). Open: Pernille review, merge. Lesson: runner result.json on origin/macbook-results holds a run's summary when the log stays on the MacBook.
 - T-4181 11-30 10:45: T-6140 7a9778d18b, T-6062 8a80541d72 done. Lesson: one step ID per subject. When the boot gate WAITs xc_mutants, plant mutants by hand and send build-for-testing to the runner; plant two together only if each test fails by its own mutant alone.
 {% endraw %}
 

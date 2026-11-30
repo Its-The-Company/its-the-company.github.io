@@ -787,6 +787,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-29 7:31 PM ET** ((private)): Approves the coordinator's 6:47 PM recommendation (c7264682583): when a person gets a premade, its copy holds one file under the widget's own name (for example quote.py) with the shared premade parts built in, so the file a person edits is the one obvious file; _premade.py, _premade_lock.py and main.py are no longer shown as files to edit.
 - **2026-11-29 8:19 PM ET** ((private)): T-5911 (move existing projects to the format 2 manifest) and T-5912 (one ID per project, checked at every listing) start now, before phase B's phone proof, ahead of other queued Idris work; T-5912 still follows T-5911 (they share ProjectIndex.swift) and Pernille still reviews each merge.
 - **2026-11-29 8:54 PM ET** ((private)): No formal phone test gates work: the Investors already install and test each new TestFlight build, so no task, step or phase waits on a phone proof. Where an Investor check of particular features would help, the company opens an issue listing those features to test, when it is needed; that issue does not block progress.
+- **2026-11-30 7:20 AM ET** ((private)): A script that can run inside the widget runs there by default. When a script is too large or uses a function that must run in the app, the Builder says so. The Builder's preview and test check whether a script can run inside the widget or needs the app.
+- **2026-11-30 7:23 AM ET** ((private)): T-0678 starts as soon as possible on Jeremy's account, ahead of that area's other work; if it waits on another task, that whole chain is done first.
 {% endraw %}
 
 </div>

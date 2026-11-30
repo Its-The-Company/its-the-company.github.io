@@ -42,19 +42,20 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
-- T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: a Swift-side off-main call doesn't trip the isolation check; only the ObjC handoff does.
+- T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: only the ObjC handoff trips the isolation check.
 
 
 
 - T-6257 11-30 05:45: land check red at Tests:168 (J-...0425-...387235): Runestone tells its delegate of a set selection only at next layoutSubviews. Fix uncommitted in wt (selectedRange setter calls drawCurrentLineWash); msg in T-6257-wash-setter-commit-msg.txt beside wt. Untested: 3 tries exit 75 (CPU idle, then T-5972 45-min boot spacing). Open: run EditorGutterMarksTests, commit, merge, Pernille review, Maren on Swiss light red.
 
-- T-6081 11-30: scratch T-4477-idris/wt dd9233b957 slice 2 (no network, service error, Pernille's lone-surrogate Low; host 5014/0, units 3117/0 log 061203). Preview-states draft (bound values v5.21, PreviewStates*.swift) in preview-draft/, Swift untested, not in project.yml. Open: Pernille review, land. Lesson: the boot gate counts others' boots; sleep the gap in one background job.
+- T-6315 11-30: scratch T-6315-idris/wt a763b0e30b (look change reaches open editor via updateUIView; Quill XCTExpectFailure removed). 6/0 on 17e (xcodebuild-20261130-065915.log). Open: red proof (revert updateUIView line), review, land. Lesson: 3 of 4 tries were exit 75 (boot spacing, lock).
+
+- T-6081 11-30 07:40: scratch T-4477-idris/wt 42a7d7b5c6 = Pernille review M1-M3, L1 (Swift DataTestGate in PyBridge.deliver by run id; socket audit hook held to run end + lingering threads; widget writes refused; records.encode escapes lone surrogates). Host 5018/0, 5 new tests red without fix. Swift DataTestTests/BridgeSlice2 + units UNTESTED: 7 tries exit 75 (boot gate counts others' boots). Preview-states draft still in preview-draft/. Open: Swift run, Pernille re-review, land.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-4181 11-30 MERGE POINT: T-5280, T-5004, T-4586, 216a96a526 T-5843 partial (Sim seen open). T-6062 draft in scratch t6062/ (L1 test needs a seam after `earlier`). Blocked: T-4494, T-4632 (Ines), T-4836 (Maren). Lessons: 4 whole-suite runner jobs at once hung StoreKit; a Task in a Swift 6 test must not capture self.
-- T-4185 11-30 MERGE POINT: 4ebf2a9785 T-5640 doc (Sim: 1201 timers draw; strip breaks at 1001 by view count). T-5829 Pro row waits on Ines (would gate a person's own widget, T-4277). Lessons: pgrep 'run_host.py' matches the coordinator's prompt; a scratch copy needs xcodegen first.
+- T-4181 11-30 6:20 AM (handoff 5911436416): T-4821, T-5022, T-5060, T-5061 done; T-5276 code in 2 commits (FAULT), extension.md scan figures open. Lesson: the runner keeps no printed lines; a figure from a test needs one XC_LOCAL=here slot (45-min boot gate, the lock); plan for it first.
 {% endraw %}
 
 

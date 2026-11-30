@@ -190,11 +190,11 @@ both.
 **What each rung measures.** The table splits the two axes, so one never hides the other:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The size ladder: what each rung measures and how often (T-4282, T-4643), scrolls sideways" style="--tw:912px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The size ladder: what each rung measures and how often (T-4282, T-4643), scrolls sideways" style="--tw:928px" markdown="1">
 
 | Rungs | Kind | Holds | Works | Measures |
 |---|---|---|---|---|
-| 1-9 | memory | 10, 12, 13, 14, 15, 16, 17, 18, 20 MiB | 0.10 s each | the kill point, to within 1 MiB |
+| 1-9 | memory | 10, 12, 13, 14, 15, 16, 17, 18, 20 MiB | 0.10 s each | the kill point, to within 1-2 MiB (1 MiB steps from 12 to 18, 2 MiB at the ends) |
 | 10-12 | time | 4 MiB each | 1.00, 1.50, 1.90 s | how much of the 2 s budget a script gets |
 
 </div>
@@ -229,7 +229,11 @@ reader can put each `runs-<id>.jsonl` beside what that rung was asked to do.
   `GatePremade.titles`' and in no title table. Without it, the picker adds nothing.
 - `tests/widgets/test_gate_premade.py` (host): the shipping files name no rung, and the copy script puts them in.
 - The same file runs `ladder1`'s provider on a temp `Store`: the climb (the MiB it holds, the time it works), the tree
-  checked with `doc_errors`, its text and the record it leaves in the folder.
+  checked with `doc_errors`, its text and the record it leaves in the folder. Then the preview check runs on an empty
+  folder (T-5022): a preview carries the premade's file in its request, so it must open no `Store` at all; the test
+  points the `Store` at a second, empty temp folder, runs the preview, and asserts that folder is still empty. A preview
+  that opened the `Store` anyway would leave its `lane-held` record there and fail. (Before T-5022 the preview ran on
+  the folder the real run had just written, where a second record with the same bytes passed.)
 
 **How often.** In this build, every placed rung runs in the widget on every reload, not once per install:
 
@@ -245,7 +249,29 @@ reader can put each `runs-<id>.jsonl` beside what that rung was asked to do.
   promise. Each reload adds one more widget-lane row for that rung.
 - A rung that the system kills still moves to the app on the next call (`killed`, with `held_mib`), exactly as
   `overrun` does. The kill is the reading, and running a known kill again every 15 minutes would only end the
-  extension process over and over. To read a killed rung again, remove it and place it again, or reinstall.
+  extension process over and over. To read a killed rung again, <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span> it from its Activity screen (T-5061, T-3791):
+  1. Bring PyWidget to the front with the rung still placed. The foreground pass (`refreshPlaced`, trigger
+     `app_foreground`) runs every placed widget in the app, demoted ones included, and writes an app-lane row. A pass
+     within 30 s of the last one is skipped, so wait that long if the app was just open.
+  2. Open Settings > Developer mode > Widget run logs > the rung's id (`pywidget.premade.ladder7`, for example). The
+     section is compiled in this build because upload.sh `--internal` sets `PYWIDGET_TESTER_PRO` (DeveloperMode.swift).
+  3. The card "Runs in PyWidget for now" shows under the strip. Its button, "Try in the Widget", is there only once
+     the rung has an app-lane `ok` row dated after `.lane-demoted.json` was last written (`ActivityList.lift`,
+     `LaneDemotions.proves`). Any later demotion rewrites the list, of this rung or another one, so the rung then
+     needs one more app run (step 1) before the button comes back. A rung whose app run does not end `ok` keeps the
+     card without a button.
+  4. Tap it. `WidgetActivityModel.sayLift` calls `LaneDemotions.remove` with the rung's rows read again under the
+     list's lock. That removes the id, reads the list back, clears the rung's `lane-moved` reason (and with it the
+     moved badge), and reloads the widget's timeline. The kill marker went when `turn` demoted the rung
+     (ExtensionLane.swift, `clearMarker`), so the next call that WidgetKit makes runs the rung in the widget again.
+     Every row read so far stays.
+
+  Removing the widget and placing it again does not lift it: the rung keeps its id, its entry in `.lane-demoted.json`
+  stays, and the new widget runs in the app. Installing an update over the top keeps the App Group, list included.
+  We have read this path in the code but not run it on a phone, so the session's first step checks that the card and
+  its button appear for one killed rung. If they do not, the fallback is to delete the app and install it again.
+  **Export measurements first.** PyWidget is the only app in its App Group, so deleting it also deletes every
+  `runs-<id>.jsonl`, sensors.jsonl and the list, and those files are what Export measurements collects.
 - Two rungs in one warm process: `LaneFootprint` keeps only a peak the run raised itself. A rung that runs after a
   larger one in the same process gets no peak on its row, only its duration and its margin figures. A later reload
   in a fresh process measures it again.

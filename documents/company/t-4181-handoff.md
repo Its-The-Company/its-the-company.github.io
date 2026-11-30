@@ -878,6 +878,58 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   J-20261130-0343-land-chk-a5ab71-5-44b074 ran on a tree with 7 uncommitted files and land_xc.jsonl names no failing
   test, so its red was checked by reading only. Her first review's notes: `answering` in RefreshWidgetIntent.swift:55
   covers the lane call only; T-5280's Evidence names a source file whose asserts have never run.
+
+## Session 2026-11-30 4:40-6:20 AM ET (Idris, lane a, from main ede4fabc5c)
+
+- Once-first build: whole unit target 3106/0/2 at ede4fabc (J-20261130-0443-land-chk-a5ab71-5-339d70).
+- T-5276 1c9d4b6b0d (folded from 210ce3b1a6 + 24931bbade), partial (code done, figures not): text, filename and typed go to Python by
+  PyUnicode_FromStringAndSize over their UTF-8 bytes (a NUL no longer hides later imports); ConsoleModel.boot calls
+  SendLaneScan.shared.warm() after start(); answer() puts the send's request at the head of the queue (inFlight keeps
+  the one under way from being queued twice); `warmed` keeps the boot's warm scan time and whether lane.py was already
+  imported. Four new SendLaneTests. Whole unit target 3112/0/3 at 24931bbade's tree (same as 1c9d4b6b0d's)
+  (J-20261130-0548-land-chk-a5ab71-2-26bc91), LaneWarmWindowTests 6/0 (J-...0602-...1618dd); host 4952/0.
+  NOT done: extension.md's measured first and warm scan times. The test prints them ("T-5276 BOOT WARM", "T-5276 SCAN")
+  but the runner keeps no printed lines, and all three tries to run SendLaneTests on the Mac mini (XC_LOCAL=here) were
+  sent to the runner (a Simulator booted within 45 min, twice; another run at the Xcode lock, once). No iPhone figure
+  either. Next: one XC_LOCAL=here run of -only-testing:PyWidgetTests/SendLaneTests when the gate allows; grep the log
+  for "T-5276 ", put the figures in extension.md's "A person's script is read when it is sent", and finish the step.
+  No mutants run for it (FromString back, warm() removed, `first: true` -> false); they need a local slot.
+  feature_session check FAULTs T-5276 in 2 commits; no amend or rebase here, so the folding is the merger's call.
+- T-4821 a613b338a3: ADR-007 s12 dated line "background refresh is free" (#278); s3 item 7, the s4.1 T2 row and s12
+  "For whom" no longer say Pro. No code gates T2 on Pro.
+- T-5022 f86e32828d: the ladder test's preview runs with OPENER on a second, empty folder and asserts it stays empty;
+  mutant open_store ignoring FILE_KEY red ({'lane-held': b'10'}); doc_errors from sys.modules. Docs in
+  gate-session-build.md.
+- T-5060 eeebd60756: `intent` takes `rest` with it (SensorProbe.takesWith); SensorProbe.prepareLockProbe() at the
+  app's launch (gated as record); LaneRestBenchTests' pin counts three gate defaults and holds the launch call;
+  DeviceModulesTests' comment fixed; L3 s8 says how created/not created read. Whole unit target 3112/0/3
+  (J-20261130-0518-land-chk-a5ab71-2-1874fc), plan filters 263/0 (J-...0531-...53aec9), UI 6/0 (J-...0536-...532d9e).
+- T-5061 48a2a2fdfd (6ebcf82f8a with the B1 fix 7637ab16d8 folded in): gate-session-build.md first said "delete the app and install it again" to read a killed rung, and the
+  table says 1-2 MiB, as _ladder.py does.
+- MERGE POINT: no, only because of the T-5276 fault above and its open figures; the other four steps are finished.
+  Pernille reviews main..this handoff commit once (app code: SendLaneScan.swift, PyWidgetApp.swift, SensorProbe.swift).
+
+## Fold, 2026-11-30 ET (Operator, lane a)
+
+- T-5276's two commits folded into one, 1c9d4b6b0d (partial, no Plain/Evidence/ws), and the handoff commit's subject now
+  names no steps (4afffadab8); the tree is identical to the old tip e704c47244. Hashes above updated. `check`: MERGE POINT: yes.
+
+## Review fix, 2026-11-30 ET (Idris, lane a)
+
+- Pernille's review of ede4fabc5c..68ac8237 (pywidget/docs/reviews/t4181-68ac8237-pernille.md): B1 fixed in 7637ab16d8
+  (T-5061, docs only, for the Operator to fold into 6ebcf82f8a). gate-session-build.md now gives the lift: the app's
+  foreground pass gives the demoted rung an `ok` app-lane row, then Settings > Developer mode > Widget run logs > the
+  rung > "Try in the Widget" (`sayLift` -> `LaneDemotions.remove`). Delete-and-reinstall is kept as the fallback, with
+  "Export measurements first". Host 4952/0 (host_keep, both interpreters). The lift is read in the code, not seen on a
+  phone; the phone session's first step checks the card. T-5061's done-note must not repeat 6ebcf82f8a's "only
+  deleting the app" claim.
+- Next (Pernille's Lows, not done):
+  - L1: a SendLaneTests case that counts `perform` calls for a request already in flight (SendLaneScan.swift:134 `inFlight != r`).
+  - L2: SendLaneTests.swift:195 cannot fail (the host launch already warmed `warmRequest`); fix the comment at :185 or check this console's boot.
+  - L3: SendLaneScan.swift:108-113, 161-166: set `warmAsked` only when the warm request was actually queued.
+  - L4: SendLaneTests.swift:160-162's "first in its process" comment is stale; T-5276's body cites J-...0500-06d954, the 0548 job is this tree's.
+- Operator, 11-30: 7637ab16d8 folded into the T-5061 commit, now 48a2a2fdfd, with a message that matches the page (Try in
+  the Widget first, reinstall as a fallback). The tree is identical. `check`: MERGE POINT: yes.
 {% endraw %}
 
 </div>

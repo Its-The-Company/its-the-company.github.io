@@ -39,8 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-6045 review 11-28 (3532783487, Idris) PASS, 4 L. Lesson: a generation read before a figure guards nothing when the writer swaps first and clears later; check under the lock the file the clear removes.
-- T-6054 review 11-29 (846a74ddf4, Idris) PASS, 4 L (69f36e28e0). Lesson: xc.sh from a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> session only queues the job for land; read the author's result in main's ops/metrics/land_xc.jsonl and diff its pre-merge commit against the build. Never type `git checkout <sha> --` without a path: it detaches HEAD.
 - T-5796 review fix 11-28 (05539340ab, T-5661 copy): lzma's default preset 6 alone adds ~16 MB to a peak; measure a "heaviest run" claim under the real finder in a fresh -I process, and make the widget judge its own peak, not leave it to a sentence.
 - T-5914 session 11-29 (c36fa91ebb in the T-4476 copy; file check): an audit hook's dir_fd is -1 when none was given, not None; test mutants with tools/mutants.py need --also for pywidget/docs/design/bridge-contract.md (the driver reads it). A guard's "why it is enough" must name what is on main today, not what a later step will add.
 - T-5914 review fix 11-29 (uncommitted in the T-4476 copy): a hook that follows links must not follow them for remove/rename, which act on the link; tools/mutants.py copies tools/ and tests/ only, so pass the runtime and pywidget/tests with --also. An audit hook sees no path for fd-based chmod/utime/chown, and subinterpreters raise no event: write those down as limits.
@@ -49,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5916 runtime half 11-29 (9df65ecc34 on pernille/t5916-bound-run, T-4476 copy; review: Idris; Swift sender is Idris's): the extension never reads format 2, so bound data rides the request (widget.data), not the manifest; check the wire by the manifest's own rules and refuse extras, never ignore them.
 - T-6081 review 11-30 (d4048654ed, Idris) CHANGES, 2 M. Lesson: a report built from user values must hold only exact str/int (repr can return a str subclass whose slice is anything), be encoded inside Stop's window, and <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> each name's length, not just the count.
 - T-4181 re-review 11-30 (2f14b34784, Idris) PASS, 2 L. Lesson: land_xc.jsonl keeps no failing test names, and a red job on a dirty tree can't be rebuilt; check the named assertion line in the message against the test, and reason the red through.
+- T-4181 review 11-30 (68ac8237, Idris) CHANGES, B1 + 4 L. Lesson: before a fix repeats my old finding, grep the claim again (T-3791 gave LaneDemotions.remove a caller after my T-4931 L1); "delete the app" wipes the App Group's readings, so say export first.
 {% endraw %}
 
 

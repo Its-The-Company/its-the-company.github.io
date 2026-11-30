@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T17:16:53.554972+00:00",
+ "at": "2026-11-30T17:19:56.044759+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 6718,
+   "seconds": 6900,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-6325 settle boot noise",
    "model": "opus",
    "started": "2026-11-30T16:40:25.898Z",
-   "seconds": 2187,
+   "seconds": 2370,
    "finished": null
   },
   {
@@ -109,28 +109,44 @@
    "task": "[build] T-6356 review fixes",
    "model": "opus",
    "started": "2026-11-30T16:46:17.652Z",
-   "seconds": 1835,
+   "seconds": 2018,
    "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6357 review fix",
+   "model": "opus",
+   "started": "2026-11-30T17:17:41.449Z",
+   "seconds": 134,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-6380",
+   "model": "opus",
+   "started": "2026-11-30T17:18:47.348Z",
+   "seconds": 68,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille, Odalys x2",
+ "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-6380 checks show done",
+   "model": "opus",
+   "started": "2026-11-30T17:15:03.699Z",
+   "seconds": null,
+   "finished": "2026-11-30T17:18:37.439000+00:00"
   },
   {
    "name": "idris",
    "task": "[review] T-6357",
    "model": "opus",
    "started": "2026-11-30T16:46:45.610Z",
-   "seconds": 1807,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-11-30T17:17:26.245000+00:00"
   },
-  {
-   "name": "odalys",
-   "task": "[build] T-6380 checks show done",
-   "model": "opus",
-   "started": "2026-11-30T17:15:03.699Z",
-   "seconds": 109,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille, Odalys x2",
- "recent": [
   {
    "name": "pernille",
    "task": "[review] T-4477 record",
@@ -146,22 +162,6 @@
    "started": "2026-11-30T16:46:37.152Z",
    "seconds": null,
    "finished": "2026-11-30T17:15:41.556000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4191 large text checks",
-   "model": "opus",
-   "started": "2026-11-30T16:45:59.119Z",
-   "seconds": null,
-   "finished": "2026-11-30T16:47:24.149000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-6357 MacBook job stall",
-   "model": "opus",
-   "started": "2026-11-30T15:32:32.907Z",
-   "seconds": null,
-   "finished": "2026-11-30T16:46:20.482000+00:00"
   }
  ],
  "queue": {
@@ -172,19 +172,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 25.0,
+   "pct": 28.0,
    "resets_at": "2026-11-30T15:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T12:13:53.795461-05:00",
+   "read_at": "2026-11-30T12:19:02.341489-05:00",
    "source": "live",
-   "left": 75.0,
+   "left": 72.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 37.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T12:13:53.795461-05:00",
+   "read_at": "2026-11-30T12:19:02.341489-05:00",
    "source": "live",
    "left": 63.0,
    "left_words": "of your weekly allowance left"
@@ -196,7 +196,7 @@
    "read_at": "2026-11-30T11:58:54.545018-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T12:13:53.795461-05:00"
+  "read_at": "2026-11-30T12:19:02.341489-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -216,7 +216,7 @@
   "week_pct": 15.68,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T17:16:00+00:00",
+  "read_at": "2026-11-30T17:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -290,7 +290,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T12:16:00-05:00",
+  "at": "2026-11-30T12:20:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -301,7 +301,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 15.5 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-30T10:21:26.885662-05:00"
  },
@@ -385,20 +385,20 @@
     "task": "T-6356"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Odalys",
+    "k": "build",
     "t": "Find why the MacBook stopped taking jobs",
     "m": "opus",
-    "at": "2026-11-30T16:46:45.610Z",
+    "at": "2026-11-30T17:17:41.449Z",
     "o": "c",
     "task": "T-6357"
    },
    {
-    "w": "Odalys",
-    "k": "build",
+    "w": "Idris",
+    "k": "review",
     "t": "Show finished MacBook runs as done on Checks",
     "m": "opus",
-    "at": "2026-11-30T17:15:03.699Z",
+    "at": "2026-11-30T17:18:47.348Z",
     "o": "c",
     "task": "T-6380"
    }
@@ -564,9 +564,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T17:16:38Z",
+  "at": "2026-11-30T17:19:56Z",
   "s": {
-   "T-4181": [
+   "T-6325": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -579,11 +579,11 @@
    ]
   },
   "nm": {
-   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-6325": "Find why the net footprint test fails every app merge",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-4181": "Idris",
+   "T-6325": "Pernille",
    "T-4183": "Idris",
    "T-5803": "Idris",
    "T-5938": "Pernille",
@@ -593,7 +593,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T17:16:38Z",
+  "at": "2026-11-30T17:19:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -608,10 +608,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2529,
-    "held": 2529,
+    "failed": 2532,
+    "held": 2532,
     "retry": null,
-    "parked": 925
+    "parked": 929
    },
    "cur": [],
    "ld": [
@@ -621,8 +621,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T17:16:14Z",
-    "ld": 11.74,
+    "at": "2026-11-30T17:19:57Z",
+    "ld": 7.36,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -636,40 +636,38 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T17:07:50Z",
-    "ld": 17.26,
+    "at": "2026-11-30T17:19:07Z",
+    "ld": 5.86,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     408.9,
+     413.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 17,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 0,
    "parked": 17,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T17:07:08+00:00",
+   "counted": "2026-11-30T17:19:07+00:00",
    "by": {
     "app": {
-     "n": 15,
+     "n": 14,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 9,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -679,15 +677,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T17:16:53+00:00"
+   "at": "2026-11-30T17:19:56+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T17:16:38+00:00"
+   "at": "2026-11-30T17:19:49+00:00"
   }
  },
  "fw": {
-  "at": 1796058952,
+  "at": 1796059073,
   "s": [
    [
     "main",
@@ -718,7 +716,7 @@
       1,
       1796052281,
       1,
-      1
+      0
      ],
      [
       "T-6380",
@@ -732,7 +730,7 @@
       5,
       1796044201,
       0,
-      1
+      0
      ],
      [
       "T-6247",
@@ -902,13 +900,13 @@
    [
     "main",
     "T-4477",
-    "review",
-    1796057183,
+    "held",
+    1796058997,
     [
      [
       "T-6081",
-      2,
-      1796057183,
+      1,
+      1796058997,
       1,
       0
      ],
@@ -965,7 +963,7 @@
       "T-4579",
       1,
       1796054150,
-      0,
+      1,
       0
      ]
     ],
@@ -1001,7 +999,7 @@
   ],
   "mh": [
    1,
-   1796058098,
+   1796058997,
    0
   ],
   "pr": 1,
@@ -1198,8 +1196,8 @@
   "x": [
    "held",
    "T-5796",
-   6041,
-   9
+   6043,
+   10
   ]
  },
  "operators": [
@@ -1244,13 +1242,25 @@
   "sent": "2026-11-30T17:13:13Z",
   "seconds": 117.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7286095845",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "the animation premade is a great..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1261,10 +1271,10 @@
   "main": 5,
   "lanes": 3,
   "total": 8,
-  "at": "12:16 PM",
+  "at": "12:20 PM",
   "why": "",
-  "at_iso": "2026-11-30T17:16:00+00:00",
+  "at_iso": "2026-11-30T17:20:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:16 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:20 PM ET</p></section>"
  }
 }

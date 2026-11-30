@@ -640,6 +640,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `grp.editor` | Editor | group header; the group exists only while `themes` is on | DRAFT |
    | `set.theme.default` | Quill and Lumen | Editor theme detail and the picker's first row: the free pair | DRAFT |
    | `set.theme.foot.on` | Each theme follows the Light and Dark setting, with a high-contrast set. | picker footer once Pro is active | DRAFT |
+   | `set.theme.pro` | Pro | the chip, with a lock glyph, on a Pro theme row of the picker until Pro is active | DRAFT |
    | `grp.help` | Help | group header | DRAFT |
    | `set.tour` | Show the tour again | Help row: presents the s5.6 tour from page 1 | DRAFT |
    | `set.support` | Support | Help row: opens [support URL] | DRAFT |

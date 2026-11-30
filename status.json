@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T17:35:12.577139+00:00",
+ "at": "2026-11-30T17:38:18.044228+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 7817,
+   "seconds": 8002,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-6357 review fix",
    "model": "opus",
    "started": "2026-11-30T17:17:41.449Z",
-   "seconds": 1051,
+   "seconds": 1236,
    "finished": null
   },
   {
@@ -109,20 +109,28 @@
    "task": "[build] T-6325 test host start tab",
    "model": "opus",
    "started": "2026-11-30T17:23:56.754Z",
-   "seconds": 675,
+   "seconds": 861,
    "finished": null
   },
+  {
+   "name": "odalys",
+   "task": "[build] T-6356 explicit waits only",
+   "model": "opus",
+   "started": "2026-11-30T17:36:22.204Z",
+   "seconds": 115,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x2, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-6356 third",
    "model": "opus",
    "started": "2026-11-30T17:34:58.035Z",
-   "seconds": 14,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Odalys, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-30T17:35:20.239000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-6356 second review fixes",
@@ -146,14 +154,6 @@
    "started": "2026-11-30T16:46:17.652Z",
    "seconds": null,
    "finished": "2026-11-30T17:28:16.455000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-6325 settle boot noise",
-   "model": "opus",
-   "started": "2026-11-30T16:40:25.898Z",
-   "seconds": null,
-   "finished": "2026-11-30T17:23:32.882000+00:00"
   }
  ],
  "queue": {
@@ -208,7 +208,7 @@
   "week_pct": 16.12,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T17:35:00+00:00",
+  "read_at": "2026-11-30T17:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -275,14 +275,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T12:34:00-05:00",
+   "at": "2026-11-30T12:37:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T12:35:00-05:00",
+  "at": "2026-11-30T12:38:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -377,11 +377,11 @@
     "task": "T-6325"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Odalys",
+    "k": "build",
     "t": "Show only problem holds on Home",
     "m": "opus",
-    "at": "2026-11-30T17:34:58.035Z",
+    "at": "2026-11-30T17:36:22.204Z",
     "o": "c",
     "task": "T-6356"
    }
@@ -551,7 +551,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T17:35:12Z",
+  "at": "2026-11-30T17:38:01Z",
   "s": {
    "T-6331": [
     "mergetest",
@@ -590,7 +590,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T17:35:12Z",
+  "at": "2026-11-30T17:38:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -605,10 +605,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2547,
-    "held": 2547,
+    "failed": 2550,
+    "held": 2550,
     "retry": null,
-    "parked": 944
+    "parked": 947
    },
    "cur": [],
    "ld": [
@@ -618,12 +618,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T17:35:12Z",
-    "ld": 1.13,
+    "at": "2026-11-30T17:38:01Z",
+    "ld": 0.81,
     "c": 8,
     "sb": 0,
     "dk": [
-     41.8,
+     41.7,
      228.3
     ],
     "ss": [
@@ -675,15 +675,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T17:35:12+00:00"
+   "at": "2026-11-30T17:38:18+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T17:35:12+00:00"
+   "at": "2026-11-30T17:38:12+00:00"
   }
  },
  "fw": {
-  "at": 1796060067,
+  "at": 1796060193,
   "s": [
    [
     "main",
@@ -714,7 +714,7 @@
       1,
       1796052281,
       1,
-      1
+      0
      ],
      [
       "T-6380",
@@ -728,7 +728,7 @@
       5,
       1796044201,
       0,
-      1
+      0
      ],
      [
       "T-6247",
@@ -1025,7 +1025,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1238,7 +1238,7 @@
   "x": [
    "held",
    "T-5796",
-   6059,
+   6061,
    10
   ]
  },
@@ -1249,8 +1249,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 12:34 PM Message on GitHub",
-   "at": "2026-11-30T12:35:10-05:00"
+   "t": "Work session",
+   "at": "2026-11-30T12:35:48-05:00"
   },
   {
    "w": "Operator",
@@ -1281,28 +1281,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-11-30T17:26:26Z",
-  "seconds": 102.0
+  "sent": "2026-11-30T17:34:53Z",
+  "seconds": 54.0
  },
- "inbox": [
-  {
-   "id": "c7286531101",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "a dice premade isn\u2019t made yet; it..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1314,10 +1302,10 @@
   "main": 4,
   "lanes": 3,
   "total": 7,
-  "at": "12:35 PM",
+  "at": "12:38 PM",
   "why": "",
-  "at_iso": "2026-11-30T17:35:00+00:00",
+  "at_iso": "2026-11-30T17:38:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:38 PM ET</p></section>"
  }
 }

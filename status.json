@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T05:22:22.040646+00:00",
+ "at": "2026-11-30T05:25:24.683375+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[review] T-4183",
    "model": "opus",
    "started": "2026-11-30T05:20:35.262Z",
-   "seconds": 106,
+   "seconds": 289,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[review] T-4190",
    "model": "opus",
    "started": "2026-11-30T05:20:56.590Z",
-   "seconds": 85,
+   "seconds": 268,
    "finished": null
   }
  ],
@@ -158,7 +158,7 @@
   "week_pct": 7.02,
   "usage_pct": 15.9,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T05:22:00+00:00",
+  "read_at": "2026-11-30T05:25:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -201,14 +201,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T00:19:00-05:00",
+   "at": "2026-11-30T00:25:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-11-30T00:22:00-05:00",
+  "at": "2026-11-30T00:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -439,8 +439,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T05:22:22Z",
+  "at": "2026-11-30T05:25:05Z",
   "s": {
+   "T-4185": [
+    "mergeq",
+    "1st to merge",
+    1796016185549
+   ],
    "T-4478": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -460,11 +465,13 @@
    ]
   },
   "nm": {
+   "T-4185": "Launcher widgets open the apps a person chose",
    "T-4478": "A project shows a full-screen Page that answers taps",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
+   "T-4185": "Idris",
    "T-4478": "Idris",
    "T-4181": "Idris",
    "T-4183": "Idris",
@@ -472,11 +479,11 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T05:22:22Z",
+  "at": "2026-11-30T05:25:05Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 1,
     "held": 1,
@@ -485,12 +492,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
-    "failed": 1815,
-    "held": 1815,
+    "failed": 1817,
+    "held": 1817,
     "retry": null,
-    "parked": 1401
+    "parked": 1403
    },
    "cur": [],
    "ld": [
@@ -500,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T05:22:23Z",
-    "ld": 2.94,
+    "at": "2026-11-30T05:25:00Z",
+    "ld": 3.25,
     "c": 8,
     "sb": 0,
     "dk": [
-     48.3,
+     47.7,
      228.3
     ],
     "ss": [
@@ -553,15 +560,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T05:22:22+00:00"
+   "at": "2026-11-30T05:25:24+00:00"
   },
   "bl": {
    "n": 2,
-   "at": "2026-11-30T05:22:09+00:00"
+   "at": "2026-11-30T05:25:24+00:00"
   }
  },
  "fw": {
-  "at": 1796016070,
+  "at": 1796016194,
   "s": [
    [
     "main",
@@ -783,23 +790,6 @@
    ],
    [
     "a",
-    "T-4185/Idris",
-    "building",
-    1796009965,
-    [
-     [
-      "T-4638",
-      1,
-      1796009965,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4181/Idris",
     "building",
     1796009019,
@@ -901,6 +891,14 @@
     ""
    ],
    [
+    "T-4185",
+    [
+     "T-4638"
+    ],
+    0,
+    ""
+   ],
+   [
     "T-4193",
     [
      "T-2943",
@@ -935,15 +933,20 @@
   "t": [
    "T-4478",
    1796016011,
-   [],
+   [
+    [
+     "T-4185",
+     1796016150
+    ]
+   ],
    null
   ],
   "m": [],
   "x": [
    "held",
    "T-5796",
-   5326,
-   10
+   5328,
+   11
   ]
  },
  "operators": [
@@ -986,10 +989,10 @@
   "main": 2,
   "lanes": 1,
   "total": 3,
-  "at": "12:22 AM",
+  "at": "12:25 AM",
   "why": "",
-  "at_iso": "2026-11-30T05:22:00+00:00",
+  "at_iso": "2026-11-30T05:25:00+00:00",
   "started": "10:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:22 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:25 AM ET</p></section>"
  }
 }

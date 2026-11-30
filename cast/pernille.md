@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6081 review 11-30 (d4048654ed, Idris) CHANGES, 2 M. Lesson: a report built from user values must hold only exact str/int (repr can return a str subclass whose slice is anything), be encoded inside Stop's window, and <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> each name's length, not just the count.
 - T-4181 re-review 11-30 (2f14b34784, Idris) PASS, 2 L. Lesson: land_xc.jsonl keeps no failing test names, and a red job on a dirty tree can't be rebuilt; check the named assertion line in the message against the test, and reason the red through.
 - T-4181 review 11-30 (68ac8237, Idris) CHANGES, B1 + 4 L. Lesson: before a fix repeats my old finding, grep the claim again (T-3791 gave LaneDemotions.remove a caller after my T-4931 L1); "delete the app" wipes the App Group's readings, so say export first.
+- T-6325 11-30 (49b1de0d03 on pernille/t6325-footprint-budget, T-6325 copy; review: Idris): a footprint sample is the whole process's, so other tests' threads land in it. Bound a path's cost by its quietest run against a fixed budget, prove it red with a held allocation, and keep one case that must measure large so a <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> instrument fails.
 {% endraw %}
 
 

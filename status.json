@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T18:05:47.235097+00:00",
+ "at": "2026-11-30T18:08:52.704646+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 9651,
+   "seconds": 9837,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-6325 test host start tab",
    "model": "opus",
    "started": "2026-11-30T17:23:56.754Z",
-   "seconds": 2510,
+   "seconds": 2695,
    "finished": null
   },
   {
@@ -109,7 +109,7 @@
    "task": "[build] T-6386 review fix",
    "model": "opus",
    "started": "2026-11-30T18:04:46.227Z",
-   "seconds": 61,
+   "seconds": 246,
    "finished": null
   }
  ],
@@ -156,31 +156,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 40.0,
-   "resets_at": "2026-11-30T15:30:00-05:00",
+   "pct": 41.0,
+   "resets_at": "2026-11-30T20:30:00.106228+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T13:04:33.929039-05:00",
-   "source": "live",
-   "left": 60.0,
+   "read_at": "2026-11-30T13:07:44.252394-05:00",
+   "source": "usage",
+   "left": 59.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 38.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "pct": 39.0,
+   "resets_at": "2026-12-06T07:00:00.106253+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T13:04:33.929039-05:00",
-   "source": "live",
-   "left": 62.0,
+   "read_at": "2026-11-30T13:07:44.252394-05:00",
+   "source": "usage",
+   "left": 61.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 7.0,
-   "resets_at": "2026-12-06T06:59:59.604250+00:00",
+   "resets_at": "2026-12-06T07:00:00.106444+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-30T12:35:01.601179-05:00",
+   "read_at": "2026-11-30T13:07:44.252394-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T13:04:33.929039-05:00"
+  "read_at": "2026-11-30T13:07:44.252394-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -197,10 +197,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 16.12,
+  "week_pct": 16.55,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T18:05:00+00:00",
+  "read_at": "2026-11-30T18:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -237,6 +237,18 @@
     "at": "2026-11-30T12:47:33-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-4192",
+    "w": "Idris",
+    "k": "build",
+    "t": "Python in the app: smaller bundle, installable packages",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-30T13:07:43-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -267,14 +279,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T13:03:00-05:00",
+   "at": "2026-11-30T13:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T13:05:00-05:00",
+  "at": "2026-11-30T13:08:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -444,6 +456,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "When a long test job was too late to start, the MacBook stopped starting anything, even a...",
+    "at": "2026-11-30T13:06:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "The package test box's known escape routes are now closed and reviewed on both of its copies, so...",
     "at": "2026-11-30T12:46:00-05:00"
@@ -452,11 +469,6 @@
     "w": "Odalys",
     "t": "Home now hides a held feature only when the Operator says outright what it is waiting for and...",
     "at": "2026-11-30T12:41:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "the five fixes that close the package sandbox's last known gaps were checked by someone other...",
-    "at": "2026-11-30T12:29:00-05:00"
    }
   ],
   "count": {
@@ -466,8 +478,12 @@
    "you": 0
   },
   "fin": {
-   "n": 9,
+   "n": 10,
    "rows": [
+    [
+     "T-6357",
+     "Find why the MacBook stopped..."
+    ],
     [
      "T-0299",
      "Keep real packages out until..."
@@ -487,10 +503,6 @@
     [
      "T-5803",
      "Say truly why a token widget..."
-    ],
-    [
-     "T-5938",
-     "Propose the fixed sandbox..."
     ]
    ]
   }
@@ -534,7 +546,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T18:05:41Z",
+  "at": "2026-11-30T18:08:52Z",
   "s": {
    "T-5672": [
     "mergetest",
@@ -542,9 +554,10 @@
     null
    ],
    "T-4181": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 12:08 PM ET",
+    1796058519000,
+    "Pernille"
    ],
    "T-4183": [
     "merged",
@@ -562,6 +575,7 @@
    "T-5672": "Idris",
    "T-4181": "Idris",
    "T-4183": "Idris",
+   "T-6357": "Odalys",
    "T-0299": "Pernille",
    "T-6356": "Odalys",
    "T-6370": "Odalys",
@@ -574,7 +588,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T18:05:41Z",
+  "at": "2026-11-30T18:08:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -589,10 +603,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2578,
-    "held": 2578,
+    "failed": 2581,
+    "held": 2581,
     "retry": null,
-    "parked": 975
+    "parked": 978
    },
    "cur": [],
    "ld": [
@@ -602,21 +616,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T18:05:17Z",
-    "ld": 1.23,
+    "at": "2026-11-30T18:08:12Z",
+    "ld": 0.93,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     40.4,
+     40.6,
      228.3
     ],
     "ss": [
      75.8,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-11-30T17:38:58Z",
@@ -660,15 +672,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T18:05:47+00:00"
+   "at": "2026-11-30T18:08:52+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T18:05:47+00:00"
+   "at": "2026-11-30T18:08:45+00:00"
   }
  },
  "fw": {
-  "at": 1796061928,
+  "at": 1796062053,
   "s": [
    [
     "main",
@@ -1228,12 +1240,17 @@
     "T-4192",
     1796060800,
     0
+   ],
+   [
+    "T-6357",
+    1796061970,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   6090,
+   6092,
    10
   ]
  },
@@ -1273,6 +1290,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T12:47:33-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-30T13:07:43-05:00"
   }
  ],
  "reply": {
@@ -1295,12 +1321,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 3,
-  "total": 6,
-  "at": "1:05 PM",
+  "lanes": 4,
+  "total": 7,
+  "at": "1:08 PM",
   "why": "",
-  "at_iso": "2026-11-30T18:05:00+00:00",
+  "at_iso": "2026-11-30T18:08:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:08 PM ET</p></section>"
  }
 }

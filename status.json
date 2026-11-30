@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T20:17:25.744221+00:00",
+ "at": "2026-11-30T20:20:28.020171+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 habit link with evidence",
    "model": "opus",
    "started": "2026-11-30T18:34:54.457Z",
-   "seconds": 6151,
+   "seconds": 6333,
    "finished": null
   },
   {
@@ -101,20 +101,20 @@
    "task": "[build] T-4477 Builder next steps",
    "model": "opus",
    "started": "2026-11-30T19:06:54.695Z",
-   "seconds": 4231,
+   "seconds": 4413,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6408",
    "model": "opus",
    "started": "2026-11-30T20:12:42.231Z",
-   "seconds": 283,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-30T20:20:22.741000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6408 general tap animation",
@@ -138,14 +138,6 @@
    "started": "2026-11-30T19:40:44.045Z",
    "seconds": null,
    "finished": "2026-11-30T19:41:11.606000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-6386 fix red unit tests",
-   "model": "opus",
-   "started": "2026-11-30T19:13:38.300Z",
-   "seconds": null,
-   "finished": "2026-11-30T19:40:30.011000+00:00"
   }
  ],
  "queue": {
@@ -200,7 +192,7 @@
   "week_pct": 17.43,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T20:17:00+00:00",
+  "read_at": "2026-11-30T20:20:00+00:00",
   "running": [
    {
     "lane": "b3",
@@ -250,7 +242,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T15:17:00-05:00",
+  "at": "2026-11-30T15:20:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -276,10 +268,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6408",
-   "model": "opus",
-   "since": "2026-11-30T20:12:42.231Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -334,15 +326,6 @@
     "at": "2026-11-30T19:06:54.695Z",
     "o": "c",
     "task": "T-4477"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Find a general way to play tap-started animations once",
-    "m": "opus",
-    "at": "2026-11-30T20:12:42.231Z",
-    "o": "c",
-    "task": "T-6408"
    }
   ],
   "src": "plan",
@@ -510,32 +493,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T20:17:11Z",
+  "at": "2026-11-30T20:20:06Z",
   "s": {
    "T-4181": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796069831256
+    1796069826584
    ],
    "T-6386": [
     "mergeq",
     "2nd to merge",
-    1796067671256
+    1796067666584
    ],
    "T-5797": [
     "mergeq",
     "3rd to merge",
-    1796068451256
+    1796068446584
    ],
    "T-6393": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1796069831256
+    1796069826584
    ],
    "T-6321": [
     "mergeq",
     "5th to merge",
-    1796067251256
+    1796067246584
    ],
    "T-6407": [
     "mergetest",
@@ -579,7 +562,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T20:17:11Z",
+  "at": "2026-11-30T20:20:06Z",
   "mq": {
    "n": {
     "checking": 2,
@@ -591,13 +574,13 @@
     "parked": 13
    },
    "m": {
-    "checking": 0,
-    "inline": 29,
+    "checking": 3,
+    "inline": 32,
     "conflicted": null,
-    "failed": 1375,
-    "held": 2709,
+    "failed": 1378,
+    "held": 2712,
     "retry": null,
-    "parked": 1106
+    "parked": 1109
    },
    "cur": [
     [
@@ -606,7 +589,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     0
+     3
     ],
     [
      [
@@ -614,7 +597,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     0
+     3
     ]
    ],
    "ld": [
@@ -624,12 +607,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T20:17:12Z",
-    "ld": 1.09,
+    "at": "2026-11-30T20:19:41Z",
+    "ld": 1.42,
     "c": 8,
     "sb": 1,
     "dk": [
-     35.3,
+     35.5,
      228.3
     ],
     "ss": [
@@ -683,15 +666,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T20:17:25+00:00"
+   "at": "2026-11-30T20:20:28+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T20:17:25+00:00"
+   "at": "2026-11-30T20:20:28+00:00"
   }
  },
  "fw": {
-  "at": 1796069727,
+  "at": 1796069975,
   "s": [
    [
     "main",
@@ -1055,14 +1038,9 @@
    ]
   ],
   "t": [
-   "T-6386",
-   1796068399,
-   [
-    [
-     "T-4181",
-     1796068430
-    ]
-   ],
+   "T-4181",
+   1796069764,
+   [],
    null
   ],
   "m": [
@@ -1215,13 +1193,18 @@
     "T-4477",
     1796065520,
     0
+   ],
+   [
+    "T-6386",
+    1796069761,
+    706
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   6220,
-   11
+   6224,
+   10
   ]
  },
  "operators": [
@@ -1263,13 +1246,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 1,
-  "total": 4,
-  "at": "3:17 PM",
+  "total": 3,
+  "at": "3:20 PM",
   "why": "",
-  "at_iso": "2026-11-30T20:17:00+00:00",
+  "at_iso": "2026-11-30T20:20:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:20 PM ET</p></section>"
  }
 }

@@ -930,6 +930,82 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   - L4: SendLaneTests.swift:160-162's "first in its process" comment is stale; T-5276's body cites J-...0500-06d954, the 0548 job is this tree's.
 - Operator, 11-30: 7637ab16d8 folded into the T-5061 commit, now 48a2a2fdfd, with a message that matches the page (Try in
   the Widget first, reinstall as a fallback). The tree is identical. `check`: MERGE POINT: yes.
+
+## Session 2026-11-30 06:5x-08:4x ET (Idris, lane a, from main d9aa29ae1b)
+
+- Once-first build: whole unit target 3124/0/2 at d9aa29ae (J-20261130-0657-land-chk-a5ab71-1-158848).
+- The packet gave one step: T-5276. T-4578, T-4579, T-5640 and T-5662 were not in it (they share ExtensionLane.swift or
+  PyWidget.swift with another session's T-4494 and T-5843), so they were not taken.
+- T-5276 5778562577 (finishes the step): Pernille's L1-L4 (an in-flight request is not scanned twice, with a test that
+  counts scans; the boot test checks this console's warm() call; warm() times only a scan it queued; the stale comment)
+  and extension.md's measured times: first scan after Python started 2.4 ms, 25 warm scans 0.1-1.6 ms, 17e Simulator
+  iOS 27.0, Debug, unit-test host. lane.py was already imported when the boot's warm scan ran, so 2.4 ms does not
+  include its import. Not measured on an iPhone. Five mutants red (job ids in the commit body). Whole unit target 3125/0/3 at
+  its tree (J-20261130-0813-land-chk-a5ab71-2-59564b), LaneWarmWindowTests 6/0 (J-...0829-...01132c), host 5002/0.
+- The figures came from a run that went to the Mac mini by chance: `-test-iterations 5` is not a run the runner
+  reproduces, so xc.sh ran it here (ops/runs/xcodebuild-20261130-075328.log). In that run
+  testASendWhileARunHoldsTheGILWaitsAtMostSendWait failed in iterations 2-5. Its request is kept in the shared scanner
+  after the first pass, so that is an effect of repeating the test, not a regression. It passes in single runs.
+- Open: the L1 mutant (no inFlight check) turns the test red at :269 (the answer is nil after 20 s), not at the scan
+  count as expected. I did not trace why, because the log stays on the MacBook. The first form of the L1 test failed
+  once on the runner (J-...0747-...33c58a), and that is why it now holds the GIL from C. tests/site_how_it_works_test.py
+  still fails only part 7 (T-5043), as before.
+- MERGE POINT: no per `check` (1 of 8 steps; the other 7 are held by other sessions or wait on a person). Pernille
+  reviews main..this handoff once (app code: SendLaneScan.swift).
+
+## Session 2026-11-30 09:5x-10:3x ET (Idris, lane a2, from main 04d9e85257 + 65828f6d4b)
+
+- Once-first build: whole unit target 3123/0/3 at 65828f6d (J-20261130-0956-land-chk-a5ab71-2-1875f1).
+- T-6140 7a9778d18b (reworded from 3e3c0f8cff by the Operator; finishes the step, docs only): Pernille's two Lows from her pass on bad8cd3012. L1: extension.md's
+  kept-blame sentence names the one race forgetMarker's comment admits (a save in the instant `keep` marks the marker
+  judged can lose that blame once; the new text is then judged on its own run). L2: ADR-007 s7.2 dated T-6112 line
+  (keep judges an existing marker; a save does not forget it; the next call demotes by the judged-marker path: T-2836's
+  `report` row, no lane-moved reason, badged). Host 5002/0 on 3.9 and 3.13 (host_keep). No Xcode run (plan: nothing
+  the build reads).
+- FAULT (fixed by the Operator as 7a9778d18b, same tree), my error: `check` said 3e3c0f8cff named 2 steps in its subject (T-6140, T-6112). No amend/rebase here, so I
+  stopped as the rule says. Fix for the Operator: reword the subject to "T-6140 Idris: ADR-007 dates the judged keep,
+  and extension.md names the one lost blame" (the body already names T-6112); the tree stays the same.
+- Not started because of the stop: T-6062. The draft is still only on parked/a2/20261130-095408-53409 (8ca2aeb80b),
+  untested: it now has the `refusalRead` seam the 2:58 AM note asked for. Next session: `git cherry-pick -n 8ca2aeb80b`,
+  build, mutant F (refusal-file-not-asked-under-the-lock in Tests/mutants-t6062.json) red on
+  testASaveThatClearsAfterTheMarginReadTheOldPeakDemotesNoNewText, G red on its test, green with the fix, whole unit
+  target, then commit as T-6062.
+- No commit, needs a person (nothing new since 2:58 AM in log/rulings.md, ops/decisions, pywidget/docs/reviews, or
+  ops/board_notes/T-4494.md): T-4494 (item 4, Ines's two readings; item 3's Simulator recording), T-4632 (Ines's
+  ruling on how many slow runs move a widget), T-4836 (Maren's review of the lane_import words). T-5843: its Simulator
+  run still needs a UI check that can make a lane run stuck; not taken.
+- MERGE POINT: no (the fault above). Pernille reviews nothing new from this session's app code (docs only).
+- Memory: a commit of the memory file alone was refused by pre-commit (T-4446); it goes in with this note (it folds the
+  parked 24b39dd0fd line and records the subject fault).
+- Operator, 11-30: subject reworded with identical trees; branch 65828f6d4b, 7a9778d18b (T-6140), 5799e7192d, de7df69db6.
+
+## Session continued, 2026-11-30 10:1x-10:4x ET (Idris, lane a2)
+
+- T-6062 8a80541d72 (finishes the step): the draft from parked 8ca2aeb80b, which holds the `refusalRead` seam the 2:58 AM
+  note asked for. Its extension.md paragraph conflicted with T-6140's; resolved as T-6140's wording plus the draft's one
+  new sentence. The "stays short" stamp 3dc6ea29cca7 reads ok in tools/site/how_it_works.py.
+  Whole unit target 3126/0/2 (J-20261130-1013-land-chk-a5ab71-2-495c17); LaneWarmWindowTests 6/0
+  (J-20261130-1039-...-51ab17); host 5002/0. Mutants: xc_mutants.py WAITED on both (the Mac mini's 45-min boot gate),
+  so F and G were planted together by hand and the unit target sent to the runner: exactly their two tests red
+  (J-20261130-1026-...-19790d; F's at LaneChoiceTests:340, G's at :362). Each can only fail by its own mutant: G alone
+  leaves F's test green (the cleared refusal file blocks the demotion), and F alone leaves G's green (sameText sees the
+  swap).
+- T-5843 not taken: no UI test in pywidget/ios/UITests can make a lane run stuck.
+- MERGE POINT: no per `check` (2 of 6; the other 4 wait on a person or that UI check). Pernille reviews main..this
+  handoff once (app code: ExtensionLane.swift `refused` and its `refusalRead` seam).
+
+## Review, 2026-11-30 ET (Operator, lane a2)
+
+- Subjects reworded with identical trees (no rebase): T-6140 is 7a9778d18b, the handoff 7d937aa71d. `check`: 2 of 6
+  steps (T-6062 8a80541d72, T-6140 7a9778d18b), no fault.
+- Pernille read 04d9e85257..7d937aa71d: PASS, nothing blocking (pywidget/docs/reviews/t4181-7d937aa7-pernille.md,
+  00fadea73c). Lows, for the next session:
+  1. ExtensionLane.swift:722: no test needs `== earlier`; a `!= nil` mutant would survive. A seam that clears, then
+     records "first", would pin it.
+  2. Tests/mutants-t6062.json has never been run through xc_mutants (F and G were planted by hand, J-...1026-...19790d).
+  3. extension.md:21: "only if the old text is still the widget's script" claims more than the mirror check does.
+- Her own run of LaneChoiceTests waited (xc.sh exit 75); its queued outbox request was dropped, not committed.
+- Still waiting: T-4494, T-4632 (Ines), T-4836 (Maren), T-5843 (no UI check can make a lane run stuck).
 {% endraw %}
 
 </div>

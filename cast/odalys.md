@@ -42,8 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-5954 11-28 e373cf8d26: Fable gating lives in two places: governor fable_status (dollar <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>, now removed) and dispatch FABLE_WEEK_PCT 50% per account (Tenet 6, untouched). Name both when a <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> says "Fable cap".
-- T-5954 11-28: bash reads a suite file as it runs: editing tests/x_test.sh while tests/run.sh runs it shifts the read offset ("unexpected EOF", a group's output lost). Edit between runs only; stage diagnostics as a separate run. `moved: command not found` at the eval'd board_stale in supervisor_test is pre-existing noise, not a red.
 - T-5975 11-28 f3d50c10af: for a sweep, count from logs with awk/python first (dispatch 'start' vs tick 'session on' showed a 132-start loop). machine.jsonl sim_runnable explains load1>200 (Simulator daemons, not work); main_green lands exit 124 every run is the biggest load source. order --json in a copy shows 'done on a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>' for 60: copy artifact.
 - T-5964 11-28 d60b5cfb15: a disk pile no du finds is swap: read vm.swapusage and `top -o cmprs` first (fseventsd 30 GB, only a restart frees it). zsh `log` is a builtin: use /usr/bin/log. Rerunning a test in a scratch copy with mkdir log was refused by the guard; use tests/run.sh for the clean-copy run.
 - T-5983 11-28 ea0325cc4f: a lone feature piece waits on kept/<feature> for the next session (option A); the tick's take-in needs a clean worktree (resume leaves uncommitted work). personal_pool parts take 7-19 min each under load: run them in the background.
@@ -52,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6174 11-29 5106bbaaa6: test_health refuses a test that reads tool source as text (even slicing a bash function out): put the logic behind a tool CLI and call that. Reds on base e9a0fa1842, not mine: dispatch_tick_test.sh 10, records_test .gitignore block, merge_limit_split 2a'.
 - T-6357 11-30 54d3bbc019: MacBook stalls with free slots: read origin/macbook-results commit log (check-in/progress/result times) first. A batch stops starting jobs at start_limit_s; batches over 90 min are the tell. Runner change = VERSION bump + macbook_runner_test pin.
 - T-5972 11-29 cd4dd7e1b3: mini_load (hourly mean load/core) over 10 = Simulator cold boots (38/40 hours; boot: load 19->92 for 15 min). Count boots as rises in machine.jsonl `simulators`; xc.jsonl in lanes undercounts. Gate now spaces boots 45 min (BOOT_GAP_S). xc_inputs_test 3 reds pre-exist on base.
+- T-6370 11-30: sandbox_check is variadic: pass the name past three fixed ctypes argtypes (a 4th fixed argtype gives -1 on arm64). PKG_SANDBOX_UNDER_TEST takes a file path; an O1 copy in scratch proves it reaches run.sh's copy.
 {% endraw %}
 
 

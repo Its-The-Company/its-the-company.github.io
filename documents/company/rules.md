@@ -795,6 +795,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-30 8:43 AM ET** ((private)): Approves the 8:34 AM offer (c7280042969): a session whose steps are all small (low-priority fixes, reviews, tests, docs) may take up to 12 steps at once; new features stay at 5 to 8. Time to merged for small batches is measured for a day and reported.
 - **2026-11-30 8:54 AM ET** ((private)): Approves both offers of 8:49 AM (c7280376987): (1) measure MacBook idle time and copies' waits, post the numbers, then let a working copy's before-merge tests use the MacBook's spare room; (2) an alarm the moment the Mac mini's Python, Xcode or Simulator version changes, with the merge checks saying so plainly.
 - **2026-11-30 10:28 AM ET** ((private)): Approves the Operator's offer in c7283040003: a held feature names what it waits on, and Home's long-hold line counts only holds that name no wait or were stopped by a fault. Also: Odalys finds why the MacBook stopped picking up jobs (2:22-3:01 AM ET 11-30, T-6341) and fixes it.
+- **2026-11-30 12:13 PM ET** ((private)): Approves the Operator's offer in c7285820161: the Checks tab also counts a result the MacBook has already posted, so a run whose reader went away (T-6331's 10:08 AM run, 10:42 AM to 12:02 PM ET 11-30) shows done, not waiting for a machine.
+- **2026-11-30 12:40 PM ET** ((private)): Approves A of the Operator's c7286554299: a dice and coin flip premade that rolls on a tap inside the widget, drawn with shapes, no animation. Also: actively research one-shot widget animations (start at a tap, play once, stop on a result), including his non-fixed-interval idea; report the ideas, the best ones and the odds of having one-shot animations in the final product.
 {% endraw %}
 
 </div>

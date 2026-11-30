@@ -249,6 +249,15 @@ The bridge's `status` maps to the widget's outcome (contract s11 A4): `ok` with 
   its true path, the one generation read in `ExtensionLane.turn` used for the stamp and `sameText`, and the marker
   demotion's `add(_:while:moved:)` asking that the marker is still there; s3 item 6 and s5 say so. Tests: LaneMirrorTests,
   ExtensionLaneTests, LaneGuardTests (T-6054). The iPhone check of one kill and one stuck run is still owed.
+- **Dated line (Idris), 2026-11-30, T-6112** (from Pernille's L3 in `docs/reviews/t6054-846a74dd-pernille.md`;
+  T-6140 records it, from her pass on bad8cd3012). When the guard blames a run but the list's lock times out,
+  `WidgetLaneGuard.keep` now marks the marker already there judged (a kill, a stuck mark or junk), keeping its stamp,
+  figures and stuck mark, as `markStuck` does. The blame is a verdict on the process, so a save of new text does not
+  forget it (`forgetMarker` keeps a judged marker), and the next call demotes with item 2's judged-marker path: T-2836's
+  `report` row and no `lane-moved` reason, so the widget is badged, not the old run's `killed` row and reason. One gap
+  stays: `forgetMarker` unlinks by path, so `keep`'s rename landing after its second `lstat` is removed with it and that
+  blame is lost once; the new text then starts in the widget and is judged on its own run. Test:
+  ExtensionLaneTests `testABlameKeptOnAnOldRunsMarkerSurvivesNewText`.
 - **`entitlement_lost`.** The app rewrites `entitlement.json`, stops writing Pro widgets' timelines, and reloads each Pro kind at once; Pro timelines are written at most 24 h ahead, which bounds the refund lag (r1 s7.2, A2).
 
 ### 7.3 Timeline and the stale entry

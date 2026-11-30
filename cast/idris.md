@@ -54,6 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-6315 11-30: 1210bb0f68 (open editor takes a changed look; no expected-failure mark in gutter test). Focused 9/0, mutant red. BridgeTests/testNetGetPeakFootprintByBody is intermittent on the runner (red 2:45 AM, 6:24 AM). Open: Pernille review, merge. Lesson: runner result.json on origin/macbook-results holds a run's summary when the log stays on the MacBook.
+- T-4181 11-30 10:45: T-6140 7a9778d18b, T-6062 8a80541d72 done. Lesson: one step ID per subject. When the boot gate WAITs xc_mutants, plant mutants by hand and send build-for-testing to the runner; plant two together only if each test fails by its own mutant alone.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T00:25:45.545030+00:00",
+ "at": "2026-11-30T00:28:47.778554+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -92,7 +92,7 @@
    "task": "[build] T-4478 tap gaps and notes",
    "model": "",
    "started": "2026-11-29T21:44:10.973Z",
-   "seconds": 9694,
+   "seconds": 9876,
    "finished": null
   },
   {
@@ -100,7 +100,7 @@
    "task": "[build] T-4190 Pro themes and flags",
    "model": "",
    "started": "2026-11-29T22:50:54.401Z",
-   "seconds": 5691,
+   "seconds": 5873,
    "finished": null
   },
   {
@@ -108,20 +108,28 @@
    "task": "[build] T-4477 new-project sheet fixes",
    "model": "",
    "started": "2026-11-29T23:44:31.865Z",
-   "seconds": 2473,
+   "seconds": 2655,
    "finished": null
   },
   {
    "name": "pernille",
-   "task": "[build] T-4202 strip OpenSSL",
+   "task": "[build] T-4202 test and commit",
    "model": "",
-   "started": "2026-11-29T23:45:15.246Z",
-   "seconds": 2430,
+   "started": "2026-11-30T00:27:28.421Z",
+   "seconds": 79,
    "finished": null
   }
  ],
  "who": "Idris x3, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-4202 strip OpenSSL",
+   "model": "",
+   "started": "2026-11-29T23:45:15.246Z",
+   "seconds": null,
+   "finished": "2026-11-30T00:27:41.779000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4476",
@@ -145,14 +153,6 @@
    "started": "2026-11-29T23:32:09.267Z",
    "seconds": null,
    "finished": "2026-11-29T23:44:00.513000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4476",
-   "model": "",
-   "started": "2026-11-29T23:33:07.026Z",
-   "seconds": null,
-   "finished": "2026-11-29T23:34:03.529000+00:00"
   }
  ],
  "queue": {
@@ -163,20 +163,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 30.0,
-   "resets_at": "2026-11-30T00:30:00.144910+00:00",
+   "pct": 32.0,
+   "resets_at": "2026-11-29T19:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-29T19:20:38.465505-05:00",
-   "source": "usage",
-   "left": 70.0,
+   "read_at": "2026-11-29T19:27:57.896394-05:00",
+   "source": "live",
+   "left": 68.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 22.0,
-   "resets_at": "2026-12-06T07:00:00.144930+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-29T19:20:38.465505-05:00",
-   "source": "usage",
+   "read_at": "2026-11-29T19:27:57.896394-05:00",
+   "source": "live",
    "left": 78.0,
    "left_words": "of your weekly allowance left"
   },
@@ -187,7 +187,7 @@
    "read_at": "2026-11-29T19:20:38.465505-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-29T19:20:38.465505-05:00"
+  "read_at": "2026-11-29T19:27:57.896394-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -207,7 +207,7 @@
   "week_pct": 4.64,
   "usage_pct": 11.2,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T00:25:00+00:00",
+  "read_at": "2026-11-30T00:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -274,14 +274,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-29T19:24:00-05:00",
+   "at": "2026-11-29T19:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-29T19:25:00-05:00",
+  "at": "2026-11-29T19:28:00-05:00",
   "mode": "daily",
   "modes": {
    "main": "daily",
@@ -292,7 +292,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (at its floor: load 10.7 a core is over 10)",
+  "why": "Locked in by an Investor until today's share is used: full speed; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-11-29T14:12:21.379806-05:00"
  },
@@ -308,9 +308,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[build] T-4202 strip OpenSSL",
+   "task": "[build] T-4202 test and commit",
    "model": null,
-   "since": "2026-11-29T23:45:15.246Z",
+   "since": "2026-11-30T00:27:28.421Z",
    "next": []
   },
   {
@@ -376,7 +376,7 @@
     "w": "Pernille",
     "k": "build",
     "t": "Strip OpenSSL from the app with system https",
-    "at": "2026-11-29T23:45:15.246Z",
+    "at": "2026-11-30T00:27:28.421Z",
     "o": "c",
     "task": "T-4202"
    }
@@ -546,16 +546,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T00:25:24Z",
+  "at": "2026-11-30T00:28:47Z",
   "s": {
    "T-4658": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4202": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-4478": [
@@ -567,12 +562,10 @@
   },
   "nm": {
    "T-4658": "Close two small gaps in the send lane's tests",
-   "T-4202": "Strip OpenSSL from the app with system https",
    "T-4478": "A project shows a full-screen Page that answers taps"
   },
   "wk": {
    "T-4658": "Idris",
-   "T-4202": "Pernille",
    "T-4478": "Idris",
    "T-6222": "Maren",
    "T-6221": "Idris",
@@ -587,7 +580,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T00:25:24Z",
+  "at": "2026-11-30T00:28:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -602,10 +595,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 1518,
-    "held": 1518,
+    "failed": 1521,
+    "held": 1521,
     "retry": null,
-    "parked": 1104
+    "parked": 1107
    },
    "cur": [],
    "ld": [
@@ -615,12 +608,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T00:25:26Z",
-    "ld": 8.72,
+    "at": "2026-11-30T00:28:02Z",
+    "ld": 6.2,
     "c": 8,
     "sb": 1,
     "dk": [
-     58.7,
+     58.5,
      228.3
     ],
     "ss": [
@@ -675,15 +668,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T00:25:45+00:00"
+   "at": "2026-11-30T00:28:47+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T00:25:32+00:00"
+   "at": "2026-11-30T00:28:41+00:00"
   }
  },
  "fw": {
-  "at": 1795998240,
+  "at": 1795998489,
   "s": [
    [
     "main",
@@ -828,7 +821,7 @@
       1,
       1795992623,
       0,
-      0
+      1
      ],
      [
       "T-4688",
@@ -1363,7 +1356,7 @@
   "x": [
    "held",
    "T-5796",
-   5029,
+   5033,
    8
   ]
  },
@@ -1427,10 +1420,10 @@
   "main": 4,
   "lanes": 3,
   "total": 7,
-  "at": "7:25 PM",
+  "at": "7:28 PM",
   "why": "",
-  "at_iso": "2026-11-30T00:25:00+00:00",
+  "at_iso": "2026-11-30T00:28:00+00:00",
   "started": "2:12 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 2:12 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:28 PM ET</p></section>"
  }
 }

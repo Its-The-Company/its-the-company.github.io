@@ -801,6 +801,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-30 2:22 PM ET** ((private)): Fable work uses Fable 5.2 only, never Fable 5.1; where Fable 5.2 cannot be chosen, use Opus instead.
 - **2026-11-30 4:55 PM ET** ((private)): The dice and coin flip premade, with its tap animation, moves up so it ships in a TestFlight build within a few days: a proof of concept of an advantage over other widget builders.
 - **2026-11-30 5:02 PM ET** ((private)): Fable 5.2 may be used on any account, chosen automatically when a task needs it or when it is asked for, always weighing usage and what the task needs; Opus otherwise. The main session's agents get Fable 5.2 as the other accounts' sessions do.
+- **2026-11-30 6:17 PM ET** ((private)): Nothing waits on an Investor silently: every such task links an issue, a ruling or an Investor test with numbered steps and a way to send a full-size screen recording. A task waiting on another task never holds a worker: it is skipped and picked up when the other finishes. Circular waits are refused at add and caught by the daily sweep. Every task has a start condition or starts in its turn. A missing test log is built, not waited on. Fix what can be fixed here, and open an issue when Investor testing is needed. This is the Investor's do it for these tool changes.
 {% endraw %}
 
 </div>

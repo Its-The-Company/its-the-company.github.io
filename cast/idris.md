@@ -49,13 +49,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 17:35: scratch T-4183-idris/wt 157c433a54 = folded T-6331 on Maren e4266769c0. copyPageFocusTaken mark KEPT: without it, red in J-...1655-...53303d (push during pop at Back). Pending: units+UI on 157c433a54, Plain/Evidence/ws amend, review. T-6381 next batch: stash@{0} in wt (tree cache, need cache, Equatable well); before-probe 093f39: Gallery 88-90% CPU, ~1000 dropped/10 s scrolling while runs land. Lesson: one green without a guard proves nothing for a race.
+- T-4183/T-6331 11-30 18:00: wt 157c433a54 = folded T-6331 (code = d0abdb9191), mark kept. Second-tap UI test flaky both ways: red without mark (53303d :149), red with it (34ca87 :306, move after second tap). Net footprint red = lacks T-6325 fix (rebase on main). Open: fix the race, rebase, Plain/Evidence/ws, review. T-6381: stash@{0}; probe 093f39 Gallery 88-90% CPU, ~1000 drops/10 s. Lesson: one green without a guard proves nothing for a race.
+
+- T-6459 11-30 18:15: blocked, no commit. Its code (T-5481/5273/5438) is only on personal/a2 (land J-...1801-land-a2 running); cherry-pick refused by classifier. Redo once a2 is on main.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-4181 11-30 13:50: bba9b393d8 review fix (L1 test, mutant red on runner). 7 steps blocked (iOS 18/27.1/27.2, Ines T-5957, T-4494). T-2021 bench ran: on iOS 27 taps run in the app, so time the widget by reloads. Lesson: xc_mutants NOVERDICT can be a <span title="A test written in advance. If it fires, we drop the idea.">kill</span>; read the log.
 - T-5797 11-30 1:00 PM session: 887e0e270e T-4578 (Maren's Circle/Rings/Bars as a Shape setting), d49a195546 T-4579 (tile pulse 0.70-0.80, disc+dot), T-5672 (M1, M2, L1; red 3/3 J-...1217-...401ee5). Next: Odalys review; phone proofs. T-3291/T-2232 still wait on Ines (11-26 1:25 PM events), T-3291 also Maren. Lesson: ask Maren for a numbers-only spec while the first build runs.
+- T-6338 11-30 17:00: hosted look test now counts key-row observers per keyboard notice and checks a same-look update keeps row/list. Red 3 ways, full 3141/0. Open: the old EditorKeyRow outlives a look change (holder unknown). Lesson: a backgrounded xc.sh dies at 10 min; the same request reads the runner job.
 {% endraw %}
 
 

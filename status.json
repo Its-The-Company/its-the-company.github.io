@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T22:07:04.793159+00:00",
+ "at": "2026-11-30T22:10:06.941438+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,11 +93,27 @@
    "task": "[build] T-4183 finish Projects setup",
    "model": "opus",
    "started": "2026-11-30T21:51:01.725Z",
-   "seconds": 963,
+   "seconds": 1145,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6451 Fable 5.2 for main",
+   "model": "opus",
+   "started": "2026-11-30T22:08:40.601Z",
+   "seconds": 86,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-6452 widget functions catalogue",
+   "model": "opus",
+   "started": "2026-11-30T22:08:53.648Z",
+   "seconds": 73,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris x2, Odalys",
  "recent": [
   {
    "name": "pernille",
@@ -176,7 +192,7 @@
   "week_pct": 19.28,
   "usage_pct": 25.4,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T22:07:00+00:00",
+  "read_at": "2026-11-30T22:10:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -250,7 +266,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T17:07:00-05:00",
+  "at": "2026-11-30T17:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -275,17 +291,17 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "name": "Odalys",
+   "state": "running",
+   "task": "[build] T-6451 Fable 5.2 for main",
+   "model": "opus",
+   "since": "2026-11-30T22:08:40.601Z",
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "next",
-   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -325,6 +341,24 @@
     "at": "2026-11-30T21:51:01.725Z",
     "o": "c",
     "task": "T-4183"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Let the main session's agents use Fable 5.2",
+    "m": "opus",
+    "at": "2026-11-30T22:08:40.601Z",
+    "o": "i",
+    "task": "T-6451"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Write the widget functions catalogue, animation first",
+    "m": "opus",
+    "at": "2026-11-30T22:08:53.648Z",
+    "o": "c",
+    "task": "T-6452"
    }
   ],
   "src": "plan",
@@ -467,7 +501,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T22:07:04Z",
+  "at": "2026-11-30T22:09:54Z",
   "s": {
    "T-6331": [
     "mergetest",
@@ -491,7 +525,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T22:07:04Z",
+  "at": "2026-11-30T22:09:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -506,10 +540,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2819,
-    "held": 2819,
+    "failed": 2822,
+    "held": 2822,
     "retry": null,
-    "parked": 1069
+    "parked": 1071
    },
    "cur": [],
    "ld": [
@@ -519,8 +553,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T22:07:05Z",
-    "ld": 1.81,
+    "at": "2026-11-30T22:09:06Z",
+    "ld": 1.38,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -580,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T22:07:04+00:00"
+   "at": "2026-11-30T22:10:06+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T22:07:04+00:00"
+   "at": "2026-11-30T22:10:06+00:00"
   }
  },
  "fw": {
-  "at": 1796076303,
+  "at": 1796076546,
   "s": [
    [
     "main",
@@ -619,7 +653,7 @@
       1,
       1796075447,
       1,
-      3
+      2
      ],
      [
       "T-6381",
@@ -640,7 +674,7 @@
       5,
       1796044201,
       0,
-      3
+      2
      ],
      [
       "T-6247",
@@ -810,20 +844,20 @@
    [
     "main",
     "T-4477",
-    "merging",
-    1796075588,
+    "held",
+    1796076476,
     [
      [
       "T-5817",
-      4,
-      1796075588,
+      1,
+      1796076476,
       1,
       0
      ],
      [
       "T-6323",
-      4,
-      1796075588,
+      1,
+      1796076476,
       1,
       0
      ],
@@ -1008,7 +1042,7 @@
   ],
   "mh": [
    1,
-   1796075588,
+   1796076476,
    0
   ],
   "pr": 1,
@@ -1066,8 +1100,8 @@
    ]
   ],
   "t": [
-   "T-6338",
-   1796076300,
+   "",
+   0,
    [],
    null
   ],
@@ -1251,7 +1285,7 @@
   "x": [
    "held",
    "T-4187",
-   1527,
+   1531,
    5
   ]
  },
@@ -1309,13 +1343,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 3,
   "lanes": 3,
-  "total": 4,
-  "at": "5:07 PM",
+  "total": 6,
+  "at": "5:10 PM",
   "why": "",
-  "at_iso": "2026-11-30T22:07:00+00:00",
+  "at_iso": "2026-11-30T22:10:00+00:00",
   "started": "4:48 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:10 PM ET</p></section>"
  }
 }

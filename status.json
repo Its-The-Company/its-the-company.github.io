@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T08:53:10.232910+00:00",
+ "at": "2026-11-30T08:56:13.043787+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4477 data test button",
    "model": "opus",
    "started": "2026-11-30T07:31:55.084Z",
-   "seconds": 4875,
+   "seconds": 5057,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[build] T-6257 Swiss review findings",
    "model": "opus",
    "started": "2026-11-30T07:32:07.839Z",
-   "seconds": 4862,
+   "seconds": 5045,
    "finished": null
   }
  ],
@@ -182,20 +182,8 @@
   "week_pct": 7.02,
   "usage_pct": 15.9,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T08:53:00+00:00",
+  "read_at": "2026-11-30T08:56:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4185",
-    "w": "Idris",
-    "k": "build",
-    "t": "Launcher widgets open the apps a person chose",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-30T03:50:17-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-4181",
@@ -245,7 +233,7 @@
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-11-30T03:53:00-05:00",
+  "at": "2026-11-30T03:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -496,13 +484,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T08:53:10Z",
+  "at": "2026-11-30T08:56:06Z",
   "s": {
    "T-4185": [
-    "merged",
-    "on main 12:48 AM ET",
-    1796017733000,
-    "Idris"
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796028846561
    ],
    "T-4181": [
     "merged",
@@ -528,10 +515,10 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T08:53:10Z",
+  "at": "2026-11-30T08:56:06Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 0,
     "conflicted": 0,
     "failed": 1,
@@ -540,15 +527,24 @@
     "parked": 16
    },
    "m": {
-    "checking": null,
+    "checking": 2,
     "inline": null,
     "conflicted": null,
-    "failed": 2025,
-    "held": 1099,
+    "failed": 2028,
+    "held": 1102,
     "retry": null,
-    "parked": 483
+    "parked": 485
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4185"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -556,12 +552,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T08:52:45Z",
-    "ld": 2.07,
+    "at": "2026-11-30T08:55:42Z",
+    "ld": 1.64,
     "c": 8,
     "sb": 0,
     "dk": [
-     47.8,
+     48.0,
      228.3
     ],
     "ss": [
@@ -571,16 +567,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T08:51:42Z",
-    "ld": 9.38,
+    "at": "2026-11-30T08:53:45Z",
+    "ld": 7.46,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     415.3,
+     413.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -588,13 +585,13 @@
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 20,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 19,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T08:43:09+00:00",
+   "counted": "2026-11-30T08:54:42+00:00",
    "by": {
     "app": {
      "n": 16,
@@ -602,7 +599,7 @@
      "open": true
     },
     "other": {
-     "n": 6,
+     "n": 7,
      "limit": 20,
      "open": true
     },
@@ -612,15 +609,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T08:53:10+00:00"
+   "at": "2026-11-30T08:56:13+00:00"
   },
   "bl": {
    "n": 2,
-   "at": "2026-11-30T08:52:57+00:00"
+   "at": "2026-11-30T08:56:06+00:00"
   }
  },
  "fw": {
-  "at": 1796028777,
+  "at": 1796028898,
   "s": [
    [
     "main",
@@ -846,23 +843,6 @@
    ],
    [
     "a",
-    "T-4185/Idris",
-    "building",
-    1796028617,
-    [
-     [
-      "T-4638",
-      1,
-      1796028617,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4181/Idris",
     "building",
     1796018463,
@@ -961,6 +941,14 @@
     ""
    ],
    [
+    "T-4185",
+    [
+     "T-4638"
+    ],
+    0,
+    ""
+   ],
+   [
     "T-4193",
     [
      "T-2943",
@@ -1003,17 +991,11 @@
     [],
     0,
     ""
-   ],
-   [
-    "T-5795",
-    [],
-    0,
-    "T-4183"
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4185",
+   1796028811,
    [],
    null
   ],
@@ -1052,8 +1034,8 @@
   "x": [
    "held",
    "T-5796",
-   5538,
-   9
+   5540,
+   10
   ]
  },
  "operators": [
@@ -1065,15 +1047,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-11-29T22:49:07-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-11-30T03:50:17-05:00"
   },
   {
    "w": "Operator",
@@ -1105,12 +1078,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "3:53 AM",
+  "lanes": 1,
+  "total": 3,
+  "at": "3:56 AM",
   "why": "",
-  "at_iso": "2026-11-30T08:53:00+00:00",
+  "at_iso": "2026-11-30T08:56:00+00:00",
   "started": "10:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:53 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:56 AM ET</p></section>"
  }
 }

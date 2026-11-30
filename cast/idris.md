@@ -34,7 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 
 
-- T-4182 11-28 10:50 AM MERGE POINT (time): f549117e59 T-4801, e4e68694e7 T-5272 (whole target 2836/0). T-5672 drafted in scratch, untested; T-3291/T-2232 wait on Ines, Maren. Handoff ops/plans/T-4182-handoff.md. Lesson: xc_mutants.py stays local (-collect-test-diagnostics); runner wants class filters.
 
 - T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
 
@@ -50,12 +49,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 15:40: scratch T-4183-idris/wt b1975122 (working commit, fold): copyPageFocus fix + Page keeps id, focusToken re-shows row + copyPageFocusTaken (screen skips a request its Page took) + showFocus waits for scenePhase active + PageTrail (PW_PAGE_TRAIL=1). HabitsFocus 4/4 + ProjectParts + SettingsPage 49/0 J-...1530-...13b554. Open: doc, red proof, whole unit target, fold. Lesson: runner keeps 200 chars of a failure's words; trail first, XCTFail not XCTAssertEqual.
+- T-4183/T-6331 11-30 16:10: scratch T-4183-idris/wt d0abdb9191 (working commit, fold; merges clean onto main db191ef1f7). HabitsFocus 3/3 J-...1530-...13b554. Red proof: no scenePhase wait -> red (J-...1543-...5437a7); no copyPageFocusTaken -> still green (J-...1555-...202f92), docs say redundant-or-untested. Docs Open bullet rewritten. Open: whole unit target, fold, review. Lesson: runner keeps 200 chars of a failure's words; trail first.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
 - T-4181 11-30 13:50: bba9b393d8 review fix (L1 test, mutant red on runner). 7 steps blocked (iOS 18/27.1/27.2, Ines T-5957, T-4494). T-2021 bench ran: on iOS 27 taps run in the app, so time the widget by reloads. Lesson: xc_mutants NOVERDICT can be a <span title="A test written in advance. If it fires, we drop the idea.">kill</span>; read the log.
+- T-5797 11-30 1:00 PM session: 887e0e270e T-4578 (Maren's Circle/Rings/Bars as a Shape setting), d49a195546 T-4579 (tile pulse 0.70-0.80, disc+dot), T-5672 (M1, M2, L1; red 3/3 J-...1217-...401ee5). Next: Odalys review; phone proofs. T-3291/T-2232 still wait on Ines (11-26 1:25 PM events), T-3291 also Maren. Lesson: ask Maren for a numbers-only spec while the first build runs.
 {% endraw %}
 
 

@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 39 · Sun Nov 29</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 40 · Mon Nov 30</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -814,6 +814,70 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Investor note for the next session (an Investor #325 c7266537020, Sun 8:54 PM ET, held and answered by another
   session): a formal phone test is not needed and should not block progress; add an issue when one is needed. Check
   how it is recorded in log/rulings.md before treating T-4494's phone item as a blocker.
+
+## Session 2026-11-30 1:00-2:58 AM ET (Idris, lane a2, from main 9fa99be492)
+
+- Once-first build: PyWidgetTests 3098/0/3 at 9fa99be4 (J-20261130-0102-land-chk-a5ab71-6-1764d8).
+- T-5280 2baa29af7d (finishes the step): per-tap asserts in TapCostTests (lane app, trigger intent, outcome ok, token
+  changed), the summary names every tap it could not measure, extension.md and plan wording (Debug build, "most of
+  that is the system starting the app and Python", 5.6-8.7 s), Pernille's 11-29 low 1 (31-32 MiB at the row), the
+  poller's for-else, an EXIT trap, the pid-reuse note. Not run: a tap_cost.sh measurement with the new asserts.
+- T-5004 905fe36ba1 (finishes): lane._note_refusal waits NOTE_WAIT_S (0.2 s) cut to the budget less the reserve,
+  still sent with 0 left; Premades.appLane wants a non-Bool, non-float 1. Whole unit target 3097/0/4 at its tree
+  (J-20261130-0116-land-chk-a5ab71-5-2153f5).
+- T-4586 8855454847 (finishes): learned-root rejects (/var, python3, python315.zip, python) and the vendored keep;
+  Pernille's M2, M4, M5 each red on 3.9 and 3.13.
+- T-5843 216a96a526, partial: option (b), recorded in ops/decisions/2026-11-30-t5843-exit-after-draw.md. The closed
+  lane ends the process only after every caller inside ExtensionLane.answering (provider, refresh tap, Button tap)
+  has answered, then 0.5 s later. Three new ExtensionLaneTests; mutant "end-ignores-answering" red on both its tests
+  (J-20261130-0205-land-chk-a5ab71-1-51ea41); four stale finds in mutants-t1852.json repointed, NOT re-run.
+  Whole unit target at its tree 3101/0/3 (J-20261130-0217-land-chk-a5ab71-1-05b3fe). Left: the Simulator run (a widget queued behind a stuck one draws before the end; it also measures the
+  0.5 s); no UI check can make a run stuck yet. The guard's own exit after a judged report still exits in its turn.
+- T-6062: done in code, NOT committed. Its L1 test never reached the window: with mutant F planted it stayed green
+  (J-20261130-0217-land-chk-a5ab71-6-485eef; G's test was red there). Draft and the fix for the test in scratch
+  T-4181-idris/t6062/ (NOTES.txt, t6062.patch, mutants-t6062.json): add a sync seam in refused() after `earlier` is
+  read, clear the last run there, rebuild, rerun F alone. With the draft on, the whole unit target was 3104/0/3
+  (J-20261130-0217-land-chk-a5ab71-5-233a9a).
+- No commit, needs a person: T-4494 (item 4, Ines's two readings, still unanswered in ops/board_notes/T-4494.md;
+  item 3's Simulator recording not made. The Investors' 11-29 ruling in log/rulings.md, "no formal phone test gates
+  work", lifts the iPhone half, not Ines's readings); T-4632 (no Ines ruling in ADR-007 s3 or ops/decisions on how
+  many slow runs move a widget); T-4836 (Maren's review of the new lane_import words; no review of them in
+  pywidget/docs/reviews; the draft is still on the parked ref c82bba0c94).
+- Runner note: running four build-for-testing jobs side by side made StoreKit stop answering in one of them
+  (J-20261130-0115-land-chk-a5ab71-4-398aa2: 11 ProStoreTests "StoreKit did not answer within 30.0 s", then the
+  1200 s limit, exit 143). The baseline job alone and the T-5004 job beside it passed. No code of this branch is in
+  ProStoreTests' path; not looked into further.
+- T-5843's first two builds did not compile (J-20261130-0123-...-10c62b, J-20261130-0132-...-323efc; the results keep
+  no error line, the full logs stay on the MacBook). The second differs from the first that compiled only in the new
+  test helpers, now static (no Task captures self). The next was red on ExtensionBridgeTests' source pin
+  (J-20261130-0151-land-chk-a5ab71-2-435c18): each file must name ExtensionLane.shared once, on its flag line, which
+  the committed form does.
+- tests/site_how_it_works_test.py: 62 passed, 1 failed, part 7 (Purchases, T-5043 Developer mode), which reads no file this
+  branch changed; not rechecked at main.
+- Whole unit target at the branch tip's tree (216a96a526): 3101/0/3 (J-20261130-0217-land-chk-a5ab71-1-05b3fe).
+  The plan's UI filters at the tip: queued as J-20261130-0238-land-chk-a5ab71-1-471644, not started on the runner
+  by 2:56 AM (another job held it); the local waiter was stopped, so read that job's result next session. They passed at
+  the tree before the flag-line form (J-20261130-0139-land-chk-a5ab71-5-22dd2f).
+- MERGE POINT: yes (hand-in time, minute 112). 4 of 8 steps committed (T-5843 partial). Pernille reviews
+  main..this handoff commit once (app code: lane.py, Premades.swift, ExtensionLane.swift, PyWidget.swift, the two
+  intents).
+- Next: T-6062 from scratch (the seam above); T-5843's Simulator run, which needs a UI check that can make a lane run
+  stuck; re-run the four repointed mutants in mutants-t1852.json; Ines's readings (T-4494 item 4, T-4632) and Maren's
+  words (T-4836).
+- 11-30 4:05 AM, Pernille's blocking finding on 905fe36ba1 (lane.refused at 0 s raced the mark): fixed in 2f14b34784 (T-5004),
+  marked synchronously in PyBridge.deliver (an `arrival` hook) rather than a floor under the wait; red without it
+  (J-20261130-0343-land-chk-a5ab71-5-44b074), whole unit target 3103/0/2 at 2f14b34784
+  (J-20261130-0351-land-chk-a5ab71-5-331d20). feature_session check now FAULTs T-5004 in 2 commits (no amend/rebase
+  allowed here: the folding is the merger's call). Open: RefreshWidgetIntent's `answering` around the whole perform
+  (T-5843); T-5280's asserts still unrun (needs a TAP_COST measurement); the four repointed mutants in
+  mutants-t1852.json all WAITED at 4:04 AM (exit 75, Mac mini under 40% idle): no verdict, run again. Pernille re-reviews 2f14b34784.
+- 11-30, Pernille re-read 81651bdfc6..7337489d46: not blocking; the T-5004 race is closed (br_call runs deliver before
+  slot_wait, so `arrive` marks on the Python thread; leaf locks only, once per call, `handle` no longer marks). Low:
+  L1 `arrive` and `handle` each read runInfo and LocationRefresh.installed on their own, so a change between the two
+  could mark one route and answer another (pass the Route from one to the other); L2 the red job
+  J-20261130-0343-land-chk-a5ab71-5-44b074 ran on a tree with 7 uncommitted files and land_xc.jsonl names no failing
+  test, so its red was checked by reading only. Her first review's notes: `answering` in RefreshWidgetIntent.swift:55
+  covers the lane call only; T-5280's Evidence names a source file whose asserts have never run.
 {% endraw %}
 
 </div>

@@ -52,8 +52,8 @@ before the tap. The warm peak is mostly what the app already holds from its cold
   two Simulators are different models (17e is not offered on 26.0), and nothing here splits the launch into its parts.
 - The run row's own `peak_mb` (the app's lifetime peak at the end of the run, rounded) reads 34-35 on 27.0 and 44-47 on
   26.0 for the cold taps (warm rows carry none). That is 19-29 MiB under the process's peak read from outside, because
-  the app goes on using memory after the row is written: in the first 27.0 cold tap the footprint is 34 MiB at the row
-  and 54 MiB 1.1 s later (ios27.0-poll.jsonl). What that second's growth is has not been looked into. On a phone,
+  the app goes on using memory after the row is written: in the first 27.0 cold tap the footprint is 31-32 MiB at the row
+  (its lifetime peak then 34 MiB, the figure the row's `peak_mb` reads) and 54 MiB 1.1 s later (ios27.0-poll.jsonl). What that second's growth is has not been looked into. On a phone,
   `peak_mb` is a lower bound, and here a low one.
 - **Against 2026-11-17** (end of this file): the peaks are 20-24 MiB higher on both runtimes, the 27.0 cold tap is
   about 0.5 s quicker, and the warm script time went from 2-6 ms to 33-54 ms. The app has had twelve days of changes

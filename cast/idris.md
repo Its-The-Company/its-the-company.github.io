@@ -34,9 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 
 
-- T-4183/T-6247 11-30 01:50: scratch T-4183-idris/wt b01dfb3f40 (Pernille's M: premade_v1 parts fresh each run, both <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>; L: inverted no-line wait + Steps line test). Open: Pernille re-review, iPhone run. Lesson: the app asks send_lane with location_lane=True, so location-only scripts get no console line.
-- T-4476 11-29 12:20: scratch T-4476-idris/wt: 227b25e2ff T-5913 Pernille M1+L1-L4 (units 2974/0, M1 mutant red by hand), 31cb88c693 her third-read L4 (repeated id counts once, 'may not draw'; class 49/0); earlier 2c058beaac T-6175 (mutants no verdict, rerun), b0502de034+dbb7dad9e6, cdd5db88d5 T-5915. Open: Pernille re-review of 5911/5912/6175/5913/5915; Maren on two DRAFT lines (keys taken, many widgets); T-5913 tap/Activity by key, non-view line, runtime half; T-5915 iPhone look. Lesson: a run snapshots the tree at queue time; edits after it aren't tested.
-
 - T-5926 11-27: scratch T-5926-idris/wt 08e4f44cfd + 7c91d65c12 (comments). HabitsFocus 2/0 on 18 Pro (J-20261127-0145-land-chk-a5ab71-2-0418a0) and 17e (Mac mini log 021930). Open: review, land. Lesson: XC_LOCAL=here keeps a run on this Mac.
 
 - T-5890 11-27: scratch T-5890-idris/wt 59dc270061 (L1 walk once per draw key, L2 flock+O_APPEND log, L3 lock only around register; Registrar keeps Result, which T-4778 can use). 12/0 J-...1702-...0070fd; mutants red J-...1708-...09c802. Open: Pernille review, land. Lesson: xc.sh needs -destination or it signs for a device; the docs page's checked: fingerprint spans the whole anchored type.
@@ -47,14 +44,18 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: a Swift-side off-main call doesn't trip the isolation check; only the ObjC handoff does.
 
-- T-4181 11-29 9:10 PM MERGE POINT: 42110e3f18 T-4658, 920ae7da60 T-5279, 2d296fe1f4 T-5278 (tap cost remeasured, peaks +20 MiB, unexplained), handoff 4077f89b41. Open: T-5280, T-4633 mutants. Lesson: a long xc.sh run goes in the background with a long timeout, or the foreground limit <span title="A test written in advance. If it fires, we drop the idea.">kills</span> it.
 
-- T-4185 11-30 12:10 AM (lane a): c81f370b71 T-5640 (strip 60 cells; 301 timers draw on Sim, >300 is our <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>), 0fa67d64b1 T-5662 slice (from scratch t5662). No commit: T-4638 (Ines), T-4578/4579 (Maren, iPhone), T-5829 (no measured cap). Lesson: a phase over our own cap tests the cap, not iOS.
+
+- T-6257 11-30 03:45: scratch T-6257-idris/wt d3d979a3ef (M3/L3/L4/L6 + Odalys's e.edit and lock-comment Lows). Touched classes + UI 106/0 (J-...0342-...277e2e); whole unit target 3102 run, '1 failure' with no failing test named, 2 second-try passes (J-...0323-...57cf0a), unexplained. Open: Pernille review, rerun target, Maren on Swiss light red 4.38 on marked current line.
+
+- T-6081 11-30: scratch T-4477-idris/wt d4048654ed slice 1 (Test + sample, units 3108/0). Slice 2 untested, as T-6081-slice2-no-network-service-error.patch beside wt. Lesson: from a scratch copy xc.sh runs only here, under the CPU-idle gate.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4188 11-27 9:50 PM scratch T-4188-idris/wt: 60bd1aa924 T-4832, 2286eca3cc T-5903 (cherry-pick of 454bbf681c). T-5850 test X exit 75 twice (load 394 once the Simulator is booted). T-3554 (F7 needs an iPhone), T-0543 (L4 has no hook) are still no-commit. T-5796 re-review open; archive.md.
-- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone kill+stuck check.
+- T-6054 11-29: 846a74ddf4 B' passed Pernille (4 Lows). T-6112 settled them; L3: keep marks an existing marker judged (blame is on the process). Open: iPhone <span title="A test written in advance. If it fires, we drop the idea.">kill</span>+stuck check.
+- 11-30 T-4185: kept T-5829 commit (feature T-5797) on personal/a faults T-4185 check; stopped, no steps. Check a kept piece's feature first.
+- T-4181 11-30 MERGE POINT: T-5280, T-5004, T-4586, 216a96a526 T-5843 partial (Sim seen open). T-6062 draft in scratch t6062/ (L1 test needs a seam after `earlier`). Blocked: T-4494, T-4632 (Ines), T-4836 (Maren). Lessons: 4 whole-suite runner jobs at once hung StoreKit; a Task in a Swift 6 test must not capture self.
 {% endraw %}
 
 

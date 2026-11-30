@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T15:09:51.895001+00:00",
+ "at": "2026-11-30T15:13:05.349671+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,28 +73,28 @@
    "task": "[build] T-4183 setup from Projects",
    "model": "",
    "started": "2026-11-30T14:14:53.755Z",
-   "seconds": 3298,
+   "seconds": 3491,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-6342",
    "model": "",
    "started": "2026-11-30T15:08:35.599Z",
-   "seconds": 76,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-11-30T15:11:59.042000+00:00"
   },
   {
    "name": "idris",
    "task": "[build] T-4191 T-0894 runs",
    "model": "",
    "started": "2026-11-30T15:08:57.605Z",
-   "seconds": 54,
-   "finished": null
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-11-30T15:10:57.274000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-6325 bisect footprint failure",
@@ -110,22 +110,6 @@
    "started": "2026-11-30T14:15:12.635Z",
    "seconds": null,
    "finished": "2026-11-30T15:07:55.281000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4191 large text card",
-   "model": "",
-   "started": "2026-11-30T14:16:25.125Z",
-   "seconds": null,
-   "finished": "2026-11-30T15:04:04.465000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6337 re-review",
-   "model": "",
-   "started": "2026-11-30T14:40:15.126Z",
-   "seconds": null,
-   "finished": "2026-11-30T14:42:35.615000+00:00"
   }
  ],
  "queue": {
@@ -136,19 +120,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 28.0,
+   "pct": 29.0,
    "resets_at": "2026-11-30T10:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T10:07:49.358925-05:00",
+   "read_at": "2026-11-30T10:10:02.999319-05:00",
    "source": "live",
-   "left": 72.0,
+   "left": 71.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 33.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T10:07:49.358925-05:00",
+   "read_at": "2026-11-30T10:10:02.999319-05:00",
    "source": "live",
    "left": 67.0,
    "left_words": "of your weekly allowance left"
@@ -160,7 +144,7 @@
    "read_at": "2026-11-30T09:43:33.254059-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T10:07:49.358925-05:00"
+  "read_at": "2026-11-30T10:10:02.999319-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -180,7 +164,7 @@
   "week_pct": 14.08,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T15:10:00+00:00",
+  "read_at": "2026-11-30T15:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -242,7 +226,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T10:10:00-05:00",
+  "at": "2026-11-30T10:13:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -316,22 +300,6 @@
     "at": "2026-11-30T14:14:53.755Z",
     "o": "c",
     "task": "T-4183"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Warn at once when the Mac mini's tools change",
-    "at": "2026-11-30T15:08:35.599Z",
-    "o": "c",
-    "task": "T-6342"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "VoiceOver and large text work on every screen",
-    "at": "2026-11-30T15:08:57.605Z",
-    "o": "c",
-    "task": "T-4191"
    }
   ],
   "src": "plan",
@@ -474,7 +442,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T15:09:51Z",
+  "at": "2026-11-30T15:12:48Z",
   "s": {
    "T-4181": [
     "mergetest",
@@ -506,7 +474,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T15:09:51Z",
+  "at": "2026-11-30T15:12:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -521,10 +489,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2402,
-    "held": 1208,
+    "failed": 2405,
+    "held": 1211,
     "retry": null,
-    "parked": 799
+    "parked": 802
    },
    "cur": [],
    "ld": [
@@ -534,10 +502,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T15:09:55Z",
-    "ld": 10.11,
+    "at": "2026-11-30T15:12:26Z",
+    "ld": 9.69,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
      43.0,
      228.3
@@ -546,9 +514,7 @@
      75.8,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-11-30T15:08:59Z",
@@ -574,7 +540,7 @@
    "parked": 19,
    "open": true,
    "mq": false,
-   "counted": "2026-11-30T14:59:37+00:00",
+   "counted": "2026-11-30T15:09:59+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -592,15 +558,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T15:09:51+00:00"
+   "at": "2026-11-30T15:13:05+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T15:09:51+00:00"
+   "at": "2026-11-30T15:13:05+00:00"
   }
  },
  "fw": {
-  "at": 1796051338,
+  "at": 1796051580,
   "s": [
    [
     "main",
@@ -623,13 +589,13 @@
    [
     "main",
     "T-4183",
-    "building",
-    1796048069,
+    "held",
+    1796051402,
     [
      [
       "T-6331",
       1,
-      1796048069,
+      1796051402,
       1,
       1
      ],
@@ -848,8 +814,8 @@
    [
     "main",
     "T-4191",
-    "building",
-    1796051327,
+    "held",
+    1796051402,
     [],
     0,
     0
@@ -877,6 +843,13 @@
     "building",
     1796050497,
     [
+     [
+      "T-6140",
+      1,
+      1796050497,
+      1,
+      0
+     ],
      [
       "T-0678",
       1,
@@ -925,31 +898,15 @@
       1796050497,
       0,
       0
-     ],
-     [
-      "T-4494",
-      1,
-      1796050497,
-      0,
-      0
      ]
     ],
-    0,
-    1
-   ],
-   [
-    "b",
-    "T-6315/Idris",
-    "building",
-    1796051061,
-    [],
-    0,
+    1,
     0
    ]
   ],
   "mh": [
    1,
-   1796051327,
+   1796051402,
    0
   ],
   "pr": 1,
@@ -1091,8 +1048,8 @@
   "x": [
    "held",
    "T-5796",
-   5914,
-   9
+   5918,
+   11
   ]
  },
  "operators": [
@@ -1141,13 +1098,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 1,
   "lanes": 2,
-  "total": 5,
-  "at": "10:10 AM",
+  "total": 3,
+  "at": "10:13 AM",
   "why": "",
-  "at_iso": "2026-11-30T15:10:00+00:00",
+  "at_iso": "2026-11-30T15:13:00+00:00",
   "started": "9:10 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:10 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:10 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 9:10 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:13 AM ET</p></section>"
  }
 }

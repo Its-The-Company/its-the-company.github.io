@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T09:23:44.075819+00:00",
+ "at": "2026-11-30T09:26:49.248438+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4477 data test fixes",
    "model": "opus",
    "started": "2026-11-30T09:23:18.314Z",
-   "seconds": 25,
+   "seconds": 210,
    "finished": null
   }
  ],
@@ -115,7 +115,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 254,
+  "runnable_count": 251,
   "blocked_count": 2
  },
  "meter": {
@@ -164,7 +164,7 @@
   "week_pct": 7.02,
   "usage_pct": 15.9,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T09:23:00+00:00",
+  "read_at": "2026-11-30T09:26:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -194,14 +194,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T04:23:00-05:00",
+   "at": "2026-11-30T04:24:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-11-30T04:23:00-05:00",
+  "at": "2026-11-30T04:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -354,29 +354,41 @@
   "done": [
    {
     "w": "Idris",
-    "t": "A widget you got from the Gallery can no longer pass settings left by one run on to the next run...",
-    "at": "2026-11-30T02:31:00-05:00"
+    "t": "When a script imports two things the widget can't use, the app's message now names the one the...",
+    "at": "2026-11-30T04:25:00-05:00"
    },
    {
-    "w": "Operator",
-    "t": "Not needed, so nothing changed: the privacy policy draft writes the name in lower case on...",
-    "at": "2026-11-30T02:13:00-05:00"
+    "w": "Idris",
+    "t": "The measurements of what a widget refresh tap costs were redone and their raw samples saved...",
+    "at": "2026-11-30T04:25:00-05:00"
    },
    {
-    "w": "Maren",
-    "t": "The Packages screen's footer now writes the app's name as PyWidget, the same as the installer's...",
-    "at": "2026-11-30T02:05:00-05:00"
+    "w": "Idris",
+    "t": "The write-up of how long a refresh tap takes now says plainly that the figure stops when the app...",
+    "at": "2026-11-30T04:25:00-05:00"
    }
   ],
   "count": {
-   "next": 254,
+   "next": 251,
    "wait": 0,
    "blocked": 2,
    "you": 0
   },
   "fin": {
-   "n": 7,
+   "n": 10,
    "rows": [
+    [
+     "T-4658",
+     "Close two small gaps in the..."
+    ],
+    [
+     "T-5278",
+     "Keep the samples behind the..."
+    ],
+    [
+     "T-5279",
+     "Say what tap-to-row timing..."
+    ],
     [
      "T-6247",
      "A got premade is one file..."
@@ -388,18 +400,6 @@
     [
      "T-5960",
      "Make the tap notice test..."
-    ],
-    [
-     "T-5654",
-     "Editing a Pro-tagged premade..."
-    ],
-    [
-     "T-6199",
-     "Cover the last widget tap..."
-    ],
-    [
-     "T-4863",
-     "Tell apart Stop and script..."
     ]
    ]
   }
@@ -443,19 +443,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T09:23:30Z",
-  "s": {
-   "T-4181": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796029950492
-   ]
-  },
-  "nm": {
-   "T-4181": "Widgets refresh on their own and by a tap"
-  },
+  "at": "2026-11-30T09:26:36Z",
+  "s": {},
   "wk": {
-   "T-4181": "Idris",
+   "T-4658": "Idris",
+   "T-5278": "Idris",
+   "T-5279": "Idris",
    "T-6247": "Idris",
    "T-6231": "Maren",
    "T-5960": "Idris",
@@ -466,10 +459,10 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T09:23:30Z",
+  "at": "2026-11-30T09:26:36Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 1,
@@ -478,24 +471,15 @@
     "parked": 16
    },
    "m": {
-    "checking": 11,
+    "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2056,
-    "held": 2056,
+    "failed": 2059,
+    "held": 2059,
     "retry": null,
-    "parked": 513
+    "parked": 516
    },
-   "cur": [
-    [
-     [
-      "T-4181"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     11
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -503,12 +487,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T09:23:08Z",
-    "ld": 2.86,
+    "at": "2026-11-30T09:26:16Z",
+    "ld": 2.21,
     "c": 8,
     "sb": 0,
     "dk": [
-     45.2,
+     45.1,
      228.3
     ],
     "ss": [
@@ -518,12 +502,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T09:13:55Z",
-    "ld": 1.12,
+    "at": "2026-11-30T09:25:12Z",
+    "ld": 0.45,
     "c": 12,
     "sb": 0,
     "dk": [
-     417.8,
+     417.5,
      926.4
     ],
     "sn": []
@@ -556,15 +540,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T09:23:44+00:00"
+   "at": "2026-11-30T09:26:49+00:00"
   },
   "bl": {
    "n": 2,
-   "at": "2026-11-30T09:23:30+00:00"
+   "at": "2026-11-30T09:26:36+00:00"
   }
  },
  "fw": {
-  "at": 1796030498,
+  "at": 1796030744,
   "s": [
    [
     "main",
@@ -765,13 +749,13 @@
    [
     "main",
     "T-4477",
-    "review",
-    1796030122,
+    "building",
+    1796030581,
     [
      [
       "T-6081",
-      2,
-      1796030122,
+      1,
+      1796030581,
       1,
       0
      ]
@@ -791,7 +775,7 @@
   ],
   "mh": [
    1,
-   1796030122,
+   1796030581,
    0
   ],
   "pr": 1,
@@ -805,8 +789,7 @@
      "T-0793",
      "T-2021",
      "T-4433",
-     "T-4435",
-     "T-4494"
+     "T-4435"
     ],
     0,
     ""
@@ -884,14 +867,9 @@
    ]
   ],
   "t": [
-   "T-4181",
-   1796029931,
-   [
-    [
-     "T-6257",
-     1796030408
-    ]
-   ],
+   "T-6257",
+   1796030732,
+   [],
    null
   ],
   "m": [
@@ -929,13 +907,18 @@
     "T-4185",
     1796029686,
     0
+   ],
+   [
+    "T-4181",
+    1796030732,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   5566,
-   11
+   5570,
+   10
   ]
  },
  "operators": [
@@ -971,10 +954,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "4:23 AM",
+  "at": "4:26 AM",
   "why": "",
-  "at_iso": "2026-11-30T09:23:00+00:00",
+  "at_iso": "2026-11-30T09:26:00+00:00",
   "started": "10:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:23 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:26 AM ET</p></section>"
  }
 }

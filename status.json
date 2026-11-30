@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-11-30T10:41:05.034954+00:00",
+ "at": "2026-11-30T10:44:05.241940+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-11-30T05:30:17-05:00",
+  "kind": "coord",
+  "started": "2026-11-29T22:44:50-05:00",
   "coord": {
    "active": true,
    "started": 1795341309,
@@ -67,16 +67,57 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
    "name": "idris",
-   "task": "[report] morning",
+   "task": "[build] T-6257 wash test red",
    "model": "opus",
-   "started": "2026-11-30T10:30:37.000Z",
+   "started": "2026-11-30T09:38:55.345Z",
+   "seconds": 3909,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4477 data test slice 2",
+   "model": "opus",
+   "started": "2026-11-30T09:52:40.898Z",
+   "seconds": 3084,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-4477",
+   "model": "opus",
+   "started": "2026-11-30T09:30:45.349Z",
    "seconds": null,
-   "finished": "2026-11-30T10:32:05.083000+00:00"
+   "finished": "2026-11-30T09:34:30.675000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4477 data test fixes",
+   "model": "opus",
+   "started": "2026-11-30T09:23:18.314Z",
+   "seconds": null,
+   "finished": "2026-11-30T09:30:30.648000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4477",
+   "model": "opus",
+   "started": "2026-11-30T09:15:34.511Z",
+   "seconds": null,
+   "finished": "2026-11-30T09:22:54.662000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-6257",
+   "model": "opus",
+   "started": "2026-11-30T09:17:58.409Z",
+   "seconds": null,
+   "finished": "2026-11-30T09:19:59.910000+00:00"
   }
  ],
  "queue": {
@@ -87,20 +128,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": null,
-   "resets_at": null,
+   "pct": 1.0,
+   "resets_at": "2026-11-30T10:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T05:08:25.752791-05:00",
+   "read_at": "2026-11-30T05:44:00.250411-05:00",
    "source": "live",
-   "last_reset": "2026-11-30T05:30:00-05:00",
-   "left": null,
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 30.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T05:08:25.752791-05:00",
+   "read_at": "2026-11-30T05:44:00.250411-05:00",
    "source": "live",
    "left": 70.0,
    "left_words": "of your weekly allowance left"
@@ -112,7 +152,7 @@
    "read_at": "2026-11-29T22:43:32.254365-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T05:08:25.752791-05:00"
+  "read_at": "2026-11-30T05:44:00.250411-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +172,7 @@
   "week_pct": 7.02,
   "usage_pct": 15.8,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T10:41:00+00:00",
+  "read_at": "2026-11-30T10:44:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,7 +194,7 @@
     "t": "Launcher widgets open the apps a person chose",
     "m": "opus",
     "e": "high",
-    "at": "2026-11-30T04:42:36-05:00",
+    "at": "2026-11-30T05:42:45-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -194,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-11-30T05:41:00-05:00",
+  "at": "2026-11-30T05:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -204,14 +244,18 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Locked in by an Investor until today's share was used: it is used, so work waits until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 1,
+  "at": "2026-11-29T22:44:22.386182-05:00"
+ },
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P2, from T-1282 F1 (not before TestFlight):...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-6257 wash test red",
+   "model": "opus",
+   "since": "2026-11-30T09:38:55.345Z",
    "next": []
   },
   {
@@ -256,7 +300,27 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Finish the Swiss review's findings",
+    "m": "opus",
+    "at": "2026-11-30T09:38:55.345Z",
+    "o": "c",
+    "task": "T-6257"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "at": "2026-11-30T09:52:40.898Z",
+    "o": "i",
+    "task": "T-4477"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -353,8 +417,33 @@
    "you": 0
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 10,
+   "rows": [
+    [
+     "T-4658",
+     "Close two small gaps in the..."
+    ],
+    [
+     "T-5278",
+     "Keep the samples behind the..."
+    ],
+    [
+     "T-5279",
+     "Say what tap-to-row timing..."
+    ],
+    [
+     "T-6247",
+     "A got premade is one file..."
+    ],
+    [
+     "T-6231",
+     "Spell PyWidget right in the..."
+    ],
+    [
+     "T-5960",
+     "Make the tap notice test..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -396,39 +485,57 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T10:40:52Z",
+  "at": "2026-11-30T10:43:45Z",
   "s": {
-   "T-5060": [
+   "T-5276": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-4185": [
+    "merged",
+    "on main 5:41 AM ET",
+    1796035305000,
+    "Idris"
+   ],
+   "T-4477": [
+    "merged",
+    "on main 4:38 AM ET",
+    1796031515000,
+    "Idris"
    ],
    "T-4181": [
     "merged",
     "on main 4:25 AM ET",
     1796030730000,
     "Pernille"
-   ],
-   "T-4185": [
-    "merged",
-    "on main 4:08 AM ET",
-    1796029683000,
-    "Idris"
    ]
   },
   "nm": {
-   "T-5060": "Mark sensor rows taken after a widget run",
-   "T-4181": "Widgets refresh on their own and by a tap",
-   "T-4185": "Launcher widgets open the apps a person chose"
+   "T-5276": "Warm the send scan and pass its whole text",
+   "T-4185": "Launcher widgets open the apps a person chose",
+   "T-4477": "People build a widget from blocks without code",
+   "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
-   "T-5060": "Idris",
+   "T-5276": "Idris",
+   "T-4185": "Idris",
+   "T-4477": "Idris",
    "T-4181": "Idris",
-   "T-4185": "Idris"
+   "T-4658": "Idris",
+   "T-5278": "Idris",
+   "T-5279": "Idris",
+   "T-6247": "Idris",
+   "T-6231": "Maren",
+   "T-5960": "Idris",
+   "T-5654": "Idris",
+   "T-6199": "Idris",
+   "T-4863": "Pernille",
+   "T-5526": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-11-30T10:40:52Z",
+  "at": "2026-11-30T10:43:45Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -443,10 +550,10 @@
     "checking": null,
     "inline": null,
     "conflicted": null,
-    "failed": 2133,
-    "held": 2133,
+    "failed": 2136,
+    "held": 2136,
     "retry": null,
-    "parked": 590
+    "parked": 593
    },
    "cur": [],
    "ld": [
@@ -456,8 +563,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T10:40:53Z",
-    "ld": 2.28,
+    "at": "2026-11-30T10:42:57Z",
+    "ld": 1.74,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -471,12 +578,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-11-30T10:38:49Z",
-    "ld": 0.88,
+    "at": "2026-11-30T10:42:50Z",
+    "ld": 1.22,
     "c": 12,
     "sb": 0,
     "dk": [
-     416.1,
+     416.0,
      926.4
     ],
     "sn": []
@@ -509,15 +616,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T10:41:05+00:00"
+   "at": "2026-11-30T10:44:05+00:00"
   },
   "bl": {
    "n": 2,
-   "at": "2026-11-30T10:41:05+00:00"
+   "at": "2026-11-30T10:43:59+00:00"
   }
  },
  "fw": {
-  "at": 1796035210,
+  "at": 1796035333,
   "s": [
    [
     "main",
@@ -806,23 +913,6 @@
     ],
     0,
     0
-   ],
-   [
-    "a",
-    "T-4185/Idris",
-    "building",
-    1796031756,
-    [
-     [
-      "T-4638",
-      1,
-      1796031756,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -853,6 +943,14 @@
      "T-0510",
      "T-5634",
      "T-4588"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4185",
+    [
+     "T-4638"
     ],
     0,
     ""
@@ -893,12 +991,6 @@
     [],
     0,
     "T-4183"
-   ],
-   [
-    "T-5797",
-    [],
-    0,
-    ""
    ]
   ],
   "t": [
@@ -952,21 +1044,29 @@
     "T-4477",
     1796032332,
     235
+   ],
+   [
+    "T-4185",
+    1796035307,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   5645,
+   5647,
    9
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-11-30T05:30:17-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-11-29T22:44:50-05:00"
   },
   {
    "w": "Operator",
@@ -984,7 +1084,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-11-30T04:42:36-05:00"
+   "at": "2026-11-30T05:42:45-05:00"
   }
  ],
  "reply": {
@@ -995,21 +1095,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 2,
-  "total": 2,
-  "at": "5:41 AM",
+  "total": 4,
+  "at": "5:44 AM",
   "why": "",
-  "at_iso": "2026-11-30T10:41:00+00:00",
-  "started": "5:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:41 AM ET</p></section>"
+  "at_iso": "2026-11-30T10:44:00+00:00",
+  "started": "10:44 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:44 AM ET</p></section>"
  }
 }

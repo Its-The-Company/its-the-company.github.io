@@ -797,6 +797,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-11-30 10:28 AM ET** ((private)): Approves the Operator's offer in c7283040003: a held feature names what it waits on, and Home's long-hold line counts only holds that name no wait or were stopped by a fault. Also: Odalys finds why the MacBook stopped picking up jobs (2:22-3:01 AM ET 11-30, T-6341) and fixes it.
 - **2026-11-30 12:13 PM ET** ((private)): Approves the Operator's offer in c7285820161: the Checks tab also counts a result the MacBook has already posted, so a run whose reader went away (T-6331's 10:08 AM run, 10:42 AM to 12:02 PM ET 11-30) shows done, not waiting for a machine.
 - **2026-11-30 12:40 PM ET** ((private)): Approves A of the Operator's c7286554299: a dice and coin flip premade that rolls on a tap inside the widget, drawn with shapes, no animation. Also: actively research one-shot widget animations (start at a tap, play once, stop on a result), including his non-fixed-interval idea; report the ideas, the best ones and the odds of having one-shot animations in the final product.
+- **2026-11-30 2:03 PM ET** ((private)): A general-purpose way to play a non-looping animation started by a tap is very important; if the current path (T-6386's step masks, 45% on a phone) is not enough, put more effort into a new approach. Fable may be used at whatever effort is needed (named 'Fable 5.2'; Fable 5.1 is the model available).
+- **2026-11-30 2:22 PM ET** ((private)): Fable work uses Fable 5.2 only, never Fable 5.1; where Fable 5.2 cannot be chosen, use Opus instead.
 {% endraw %}
 
 </div>

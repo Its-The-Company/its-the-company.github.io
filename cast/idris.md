@@ -50,7 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 13:35: scratch T-4183-idris/wt 180becbb2a (folded partial; Maren e4266769c0). ProjectPartsTests 18/0 J-...1319-...32cc72. HabitsFocus UI RED J-...1325-...454f4a: both Run-link tests fail "lists no Run" (first link; was green at 4871653665, so the copyPageFocus refocus fix regressed it). Log stays on the MacBook. Lesson: XC_LOCAL=1 from wt rides a check ref, no push needed.
+- T-4183/T-6331 11-30 14:15: scratch T-4183-idris/wt = 4871653665's logic + PageTrail (debug trail in failure words, PW_PAGE_TRAIL=1) + Page set in ProjectFilesView.init. copyPageFocus fix (180becbb2a) reverted, untested, in git. Correction: the first-link 'lists no Run' is a race at 4871653665 too (J-...1338-...541418 red, control J-...1349-...385d24 got past it); trail: a second transition after the scroll reset the Page. Lesson: runner keeps 200 chars of a failure's words; put the trail first.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T19:54:40.270515+00:00",
+ "at": "2026-11-30T19:59:08.789144+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 habit link with evidence",
    "model": "opus",
    "started": "2026-11-30T18:34:54.457Z",
-   "seconds": 4785,
+   "seconds": 5054,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-4477 Builder next steps",
    "model": "opus",
    "started": "2026-11-30T19:06:54.695Z",
-   "seconds": 2865,
+   "seconds": 3134,
    "finished": null
   },
   {
@@ -109,7 +109,7 @@
    "task": "[build] T-6408 general tap animation",
    "model": "opus",
    "started": "2026-11-30T19:23:32.521Z",
-   "seconds": 1867,
+   "seconds": 2136,
    "finished": null,
    "effort": "max"
   }
@@ -157,20 +157,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 58.0,
-   "resets_at": "2026-11-30T20:29:59.799821+00:00",
+   "pct": 59.0,
+   "resets_at": "2026-11-30T15:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T14:48:31.170822-05:00",
-   "source": "usage",
-   "left": 42.0,
+   "read_at": "2026-11-30T14:54:46.861352-05:00",
+   "source": "live",
+   "left": 41.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 41.0,
-   "resets_at": "2026-12-06T06:59:59.799847+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T14:48:31.170822-05:00",
-   "source": "usage",
+   "read_at": "2026-11-30T14:54:46.861352-05:00",
+   "source": "live",
    "left": 59.0,
    "left_words": "of your weekly allowance left"
   },
@@ -181,7 +181,7 @@
    "read_at": "2026-11-30T14:48:31.170822-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T14:48:31.170822-05:00"
+  "read_at": "2026-11-30T14:54:46.861352-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -201,7 +201,7 @@
   "week_pct": 17.43,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T19:54:00+00:00",
+  "read_at": "2026-11-30T19:59:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -263,7 +263,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T14:54:00-05:00",
+  "at": "2026-11-30T14:59:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -524,31 +524,36 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T19:54:33Z",
+  "at": "2026-11-30T19:58:56Z",
   "s": {
    "T-4181": [
     "mergeq",
     "1st to merge",
-    1796065593096
+    1796065616522
    ],
    "T-6386": [
     "mergeq",
     "2nd to merge",
-    1796067693096
+    1796067656522
    ],
    "T-5797": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796067333096
+    1796067356522
    ],
    "T-6321": [
     "mergeq",
     "4th to merge",
-    1796067213096
+    1796067236522
    ],
-   "T-6407": [
+   "T-6323": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-6407": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4477": [
@@ -563,6 +568,7 @@
    "T-6386": "Find whether widgets can play a one-shot animation",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-6321": "Finish the open editor's look change",
+   "T-6323": "Show in the Builder where a script runs",
    "T-6407": "Finish a stuck project move so New Project works",
    "T-4477": "People build a widget from blocks without code"
   },
@@ -571,6 +577,7 @@
    "T-6386": "Idris",
    "T-5797": "Idris",
    "T-6321": "Idris",
+   "T-6323": "Idris",
    "T-6407": "Idris",
    "T-4477": "Idris",
    "T-6357": "Odalys",
@@ -586,7 +593,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T19:54:33Z",
+  "at": "2026-11-30T19:58:56Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -598,13 +605,13 @@
     "parked": 13
    },
    "m": {
-    "checking": 19,
-    "inline": 13,
+    "checking": 23,
+    "inline": 18,
     "conflicted": null,
-    "failed": 19,
-    "held": 2687,
+    "failed": 23,
+    "held": 2691,
     "retry": null,
-    "parked": 1083
+    "parked": 1088
    },
    "cur": [
     [
@@ -613,7 +620,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     19
+     23
     ]
    ],
    "ld": [
@@ -623,12 +630,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T19:54:25Z",
-    "ld": 0.82,
+    "at": "2026-11-30T19:58:57Z",
+    "ld": 3.38,
     "c": 8,
     "sb": 1,
     "dk": [
-     35.5,
+     33.0,
      228.3
     ],
     "ss": [
@@ -640,19 +647,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-11-30T19:51:04Z",
-    "ld": 32.46,
+    "at": "2026-11-30T19:56:40Z",
+    "ld": 17.38,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     423.9,
+     426.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-5",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -683,15 +689,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T19:54:40+00:00"
+   "at": "2026-11-30T19:59:08+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T19:54:40+00:00"
+   "at": "2026-11-30T19:59:03+00:00"
   }
  },
  "fw": {
-  "at": 1796068368,
+  "at": 1796068737,
   "s": [
    [
     "main",
@@ -959,7 +965,7 @@
     1796063462,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1064,12 +1070,12 @@
    ]
   ],
   "t": [
-   "T-5797",
-   1796067263,
+   "T-6386",
+   1796068399,
    [
     [
-     "T-6386",
-     1796067693
+     "T-4181",
+     1796068430
     ]
    ],
    null
@@ -1229,7 +1235,7 @@
   "x": [
    "held",
    "T-5796",
-   6197,
+   6204,
    11
   ]
  },
@@ -1284,10 +1290,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "2:54 PM",
+  "at": "2:59 PM",
   "why": "",
-  "at_iso": "2026-11-30T19:54:00+00:00",
+  "at_iso": "2026-11-30T19:59:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:59 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-11-30T15:45:50.690857+00:00",
+ "at": "2026-11-30T15:49:04.537366+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,6 +12,16 @@
    "last_handoff": 1796051946
   },
   "flow": [
+   {
+    "t": "T-4190",
+    "name": "Settings and Pro: buy, restore, themes",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1796053605
+     }
+    ]
+   },
    {
     "t": "T-6325",
     "name": "Find why the net footprint test fails every app merge",
@@ -73,7 +83,7 @@
    "task": "[build] T-6325 fix footprint test",
    "model": "opus",
    "started": "2026-11-30T15:24:26.306Z",
-   "seconds": 1284,
+   "seconds": 1478,
    "finished": null
   },
   {
@@ -81,7 +91,7 @@
    "task": "[build] T-4183 finish projects setup",
    "model": "opus",
    "started": "2026-11-30T15:24:55.552Z",
-   "seconds": 1255,
+   "seconds": 1448,
    "finished": null
   },
   {
@@ -89,7 +99,7 @@
    "task": "[build] T-4190 settings pro steps",
    "model": "opus",
    "started": "2026-11-30T15:26:27.359Z",
-   "seconds": 1163,
+   "seconds": 1357,
    "finished": null
   },
   {
@@ -97,7 +107,7 @@
    "task": "[build] T-6342 fix, T-6356 holds",
    "model": "opus",
    "started": "2026-11-30T15:32:23.957Z",
-   "seconds": 806,
+   "seconds": 1000,
    "finished": null
   },
   {
@@ -105,7 +115,7 @@
    "task": "[build] T-6357 MacBook job stall",
    "model": "opus",
    "started": "2026-11-30T15:32:32.907Z",
-   "seconds": 797,
+   "seconds": 991,
    "finished": null
   }
  ],
@@ -114,24 +124,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 274,
+  "runnable_count": 273,
   "blocked_count": 1
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-11-30T15:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T10:38:13.066645-05:00",
+   "read_at": "2026-11-30T10:48:16.458056-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 34.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T10:38:13.066645-05:00",
+   "read_at": "2026-11-30T10:48:16.458056-05:00",
    "source": "live",
    "left": 66.0,
    "left_words": "of your weekly allowance left"
@@ -143,7 +153,7 @@
    "read_at": "2026-11-30T10:16:36.398482-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T10:38:13.066645-05:00"
+  "read_at": "2026-11-30T10:48:16.458056-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -163,7 +173,7 @@
   "week_pct": 14.88,
   "usage_pct": 23.5,
   "work_pct": 100.0,
-  "read_at": "2026-11-30T15:46:00+00:00",
+  "read_at": "2026-11-30T15:49:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -219,14 +229,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T10:41:00-05:00",
+   "at": "2026-11-30T10:46:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T10:46:00-05:00",
+  "at": "2026-11-30T10:49:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -414,6 +424,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The nightly test job's log file was ignored by git but missing from the records list, which...",
+    "at": "2026-11-30T10:47:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "The records guard again refuses the f-string commands it is meant to stop under the new Python...",
     "at": "2026-11-30T10:32:00-05:00"
@@ -422,22 +437,21 @@
     "w": "Odalys",
     "t": "A session of small fixes, reviews, tests and docs that takes in a build step from the next...",
     "at": "2026-11-30T10:26:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The tests now hold the rule that decides which compiled Python folder the widget trusts, so...",
-    "at": "2026-11-30T07:52:00-05:00"
    }
   ],
   "count": {
-   "next": 274,
+   "next": 273,
    "wait": 0,
    "blocked": 1,
    "you": 0
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-6342",
+     "Warn at once when the Mac..."
+    ],
     [
      "T-6328",
      "Keep the records guard whole..."
@@ -488,22 +502,28 @@
   ]
  ],
  "stg": {
-  "at": "2026-11-30T15:45:50Z",
+  "at": "2026-11-30T15:48:48Z",
   "s": {
    "T-5938": [
     "mergeq",
     "1st to merge",
-    1796053550690
+    1796053548901
    ],
    "T-4185": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796053070690
+    1796053068901
    ],
    "T-6331": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-6342": [
+    "merged",
+    "on main 10:47 AM ET",
+    1796053657000,
+    "Odalys"
    ],
    "T-4181": [
     "merged",
@@ -522,6 +542,7 @@
    "T-5938": "Propose the fixed sandbox for the rules copy",
    "T-4185": "Launcher widgets open the apps a person chose",
    "T-6331": "Set up widgets from Projects, with swipeable previews",
+   "T-6342": "Warn at once when the Mac mini's tools change",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
@@ -529,6 +550,7 @@
    "T-5938": "Pernille",
    "T-4185": "Idris",
    "T-6331": "Idris",
+   "T-6342": "Odalys",
    "T-4181": "Idris",
    "T-4183": "Idris",
    "T-6328": "Odalys",
@@ -536,7 +558,7 @@
   }
  },
  "ln": {
-  "at": "2026-11-30T15:45:50Z",
+  "at": "2026-11-30T15:48:48Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -548,13 +570,13 @@
     "parked": 14
    },
    "m": {
-    "checking": 8,
-    "inline": 0,
+    "checking": 11,
+    "inline": 3,
     "conflicted": null,
-    "failed": 2438,
-    "held": 2438,
+    "failed": 2441,
+    "held": 2441,
     "retry": null,
-    "parked": 895
+    "parked": 898
    },
    "cur": [
     [
@@ -563,7 +585,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     8
+     11
     ]
    ],
    "ld": [
@@ -573,12 +595,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-11-30T15:45:19Z",
-    "ld": 4.9,
+    "at": "2026-11-30T15:48:50Z",
+    "ld": 4.18,
     "c": 8,
     "sb": 0,
     "dk": [
-     40.8,
+     38.4,
      228.3
     ],
     "ss": [
@@ -631,15 +653,15 @@
      "open": true
     }
    },
-   "at": "2026-11-30T15:45:50+00:00"
+   "at": "2026-11-30T15:49:04+00:00"
   },
   "bl": {
    "n": 1,
-   "at": "2026-11-30T15:45:50+00:00"
+   "at": "2026-11-30T15:48:48+00:00"
   }
  },
  "fw": {
-  "at": 1796053466,
+  "at": 1796053716,
   "s": [
    [
     "main",
@@ -761,7 +783,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -907,6 +929,13 @@
       0
      ],
      [
+      "T-6062",
+      1,
+      1796050497,
+      1,
+      0
+     ],
+     [
       "T-0678",
       1,
       1796050497,
@@ -947,16 +976,9 @@
       1796050497,
       0,
       0
-     ],
-     [
-      "T-4435",
-      1,
-      1796050497,
-      0,
-      0
      ]
     ],
-    1,
+    2,
     0
    ],
    [
@@ -964,15 +986,6 @@
     "T-6315/Idris",
     "building",
     1796053424,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-5938/Pernille",
-    "building",
-    1796053426,
     [],
     0,
     0
@@ -1130,12 +1143,17 @@
     "T-6337",
     1796052412,
     0
+   ],
+   [
+    "T-6342",
+    1796053660,
+    0
    ]
   ],
   "x": [
    "held",
    "T-5796",
-   5949,
+   5953,
    10
   ]
  },
@@ -1164,7 +1182,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-11-30T10:43:44-05:00"
   }
  ],
@@ -1188,10 +1206,10 @@
   "main": 5,
   "lanes": 2,
   "total": 7,
-  "at": "10:46 AM",
+  "at": "10:49 AM",
   "why": "",
-  "at_iso": "2026-11-30T15:46:00+00:00",
+  "at_iso": "2026-11-30T15:49:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:49 AM ET</p></section>"
  }
 }

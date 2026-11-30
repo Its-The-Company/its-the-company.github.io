@@ -23,6 +23,10 @@ There is still no gap-free frame rate, timer count or loop length to state, and 
 The 11-29 run, with the strip test frame fixed, drew 301 timers in one widget with no blank frame. The 11-30 runs, with the cap
 raised for the run only, drew 1201 timers with the breathing frame; the strip frame stopped drawing at 1001, by its
 own view count, not the timers.
+On an iPhone the loops do move: an Investor, 11-30 8:02 AM ET (#325 c7279261760, log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md), on the Test: Animation
+widget of the TestFlight build then installed (build 10: each Home Screen loop 50 frames in 10 s, 5 a second; the Lock
+Screen circle 20 frames in 10 s, 2 a second): "They are working (on both the home screen and lock screen) but are very
+choppy". That is a report, not a measurement of ours: no frame rate, gap count or memory figure came with it.
 Section "Limits" says what was measured and what was not.
 
 ## How it is built
@@ -88,7 +92,9 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
 - **Gap-free frame rate:** **not measured, and not measurable on this Simulator.** The loop did not move (one cell lit
   through every 12 s phase) because the Home Screen there does not redraw a `.timer` text, as XCUIScreen sees it
   (the 11-27 probes, 3 s and 65 s apart). It needs an iPhone: the test widget in a TestFlight build (T-5662), filmed
-  by an Investor.
+  by an Investor. On an iPhone, reported not measured (11-30, above): the Home Screen loops play at 5 a second and the
+  Lock Screen circle at 2 a second, and both read as "very choppy", which is what 5 and 2 frames a second look like;
+  it says nothing yet about where a faster loop falls behind.
 - **Timers per widget before it stops drawing:** **not reached on this Simulator up to 1201.** With the cap raised for
   the run only (11-30), 1201 timers in one medium widget drew with the breathing frame (beside 21 in the small one), so
   the transcript's 150 to 200 is not a limit here. What stopped drawing was our strip test frame: 901 timers draw,
@@ -107,7 +113,16 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
   the 2:51 AM run at 20 frames just after the probe (298) and at 300 (491), so a peak cannot be tied to the frame count
   yet, and the strip frame draws N cells in each of N frames (N squared views). The Simulator has no extension memory
   limit; a device figure against ADR-007 s6's margin needs a real iPhone. Not measured there.
-- **Lock Screen and Always On:** **not measured** (the harness places Home Screen widgets only).
+- **Lock Screen and Always On:** **not measured** (the harness places Home Screen widgets only). Reported on an
+  iPhone (11-30, above): the Lock Screen circle plays, as the Home Screen loops do. Always On not reported.
+- **30 and 60 frames a second (T-6330):** **not measured, and not measurable on this Simulator** for the same reason
+  as the rate above. The Test: Animation widget now plays 5, 30 or 60 a second by its settings (5: 50 frames in 10 s
+  at every size, the Lock Screen circle included, where build 10 had 20; 30 and 60: 150 and 300 frames in 5 s; the
+  strip 20 cells a loop), with 30 the default until an iPhone recording says which rate stays gap-free on the Home
+  Screen and the Lock Screen and inside the extension's memory limit. On this Simulator the 1201-timer run above
+  already holds more timers than the 60-a-second Large size (623), but the Simulator has no extension memory limit:
+  the 30-a-second counts (151 Small, 302 Medium) and the 60-a-second ones are not measured against ADR-007's C (30 MB
+  on the one phone measured). 5 a second is the fallback if a widget draws blank.
 - **Cap, timers per widget view, and cap, frames a second:** none yet. T-5662's widget and T-5829's node wait for them.
 
 ## What is next

@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6105 11-29 1fe2b0d767: coordinator_running() only checks the pid; a handed-off coordinator stays alive for its agents. ops/session_end.json up = ending. Never `| tail` a run.sh log you may need: write it whole.
 - T-4193 11-29 793448a407: xc.sh exit 75 can be the Simulator CPU gate (T-5865), not disk: a personal-branch HEAD can't go to the runner (pins origin/main), so a review may end with 0 tests run; say so, retry 23x no use. board_tick add needs --by "review of T-X", 3-10 word title, 'from T-X' for any other T- named; a refusal of one line refuses the batch.
 - T-6174 11-29 5106bbaaa6: test_health refuses a test that reads tool source as text (even slicing a bash function out): put the logic behind a tool CLI and call that. Reds on base e9a0fa1842, not mine: dispatch_tick_test.sh 10, records_test .gitignore block, merge_limit_split 2a'.
+- T-6357 11-30 54d3bbc019: MacBook stalls with free slots: read origin/macbook-results commit log (check-in/progress/result times) first. A batch stops starting jobs at start_limit_s; batches over 90 min are the tell. Runner change = VERSION bump + macbook_runner_test pin.
 - T-5972 11-29 cd4dd7e1b3: mini_load (hourly mean load/core) over 10 = Simulator cold boots (38/40 hours; boot: load 19->92 for 15 min). Count boots as rises in machine.jsonl `simulators`; xc.jsonl in lanes undercounts. Gate now spaces boots 45 min (BOOT_GAP_S). xc_inputs_test 3 reds pre-exist on base.
 {% endraw %}
 

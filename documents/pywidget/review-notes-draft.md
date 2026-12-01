@@ -25,7 +25,7 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python development environment for iPhone and iPad. Users write and run their own Python scripts, and a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-The app runs code from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage, or a Files folder they pick)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets, compiled into this build. ]Examples open in the editor, where the user can read and edit them before they run.[T-0901: Premades open as editable copies.] A user's own script may make network requests it writes; the app itself never fetches code.
+The app runs code from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit before running.[T-0901: Premades open as editable copies.] A user's script may make its own network requests.
 
 RUNTIME
 CPython [3.15.1] and its standard library are bundled in the app. Bundled packages: [requests, jedi, pyflakes]. Compiled packages such as numpy are not in this version, and there is no package installer. Native modules are signed frameworks inside the bundle.
@@ -35,10 +35,10 @@ DEVICE FEATURES
 Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for the user's own secrets. Location and motion are asked the first time a script needs them, with a purpose string, and notifications through the system prompt; the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. There is no HealthKit, contacts, photos or calendar access.
 
 WIDGETS [G5: delete this section if widgets are cut]
-A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh is used only to update the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship in the build[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; it works without an account, and an optional personal token stays in the Keychain.
+A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh is used only to update the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship in the build[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; it works without an account, and an optional personal token stays in the Keychain. [T-5829: Animated widgets (Pro) show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
 
 SHORTCUTS
-App Intents: Run Script, Run Script with Input, Refresh Widgets. They run one of the user's widget scripts[T-0790: , or any script from the user's library]; the input is data passed to that script, not code.
+App Intents: Run Script, Run Script with Input, Refresh Widgets. They run one of the user's widget scripts[T-0790: , or any script from the user's library]; the input is data, not code.
 
 IN-APP PURCHASE
 One non-consumable, "[Pro name]", unlocks [G6: [T-2373: background refresh]]. [T-5815: Settings tab > pywidget Pro shows it and has a Restore purchase link.] The free app is complete for writing and running your own Python.
@@ -50,7 +50,7 @@ NO HIDDEN FEATURES
 There are no hidden, dormant or server-enabled features. [G8: lane out of the Release extension: The build has no code paths for features not described here.]
 
 DEMO (no account needed)
-1. [iPad: More > Open in New Window > tip_splitter.py > Run.][T-0811: iPhone: [Examples entry] > tip_splitter.py > Run.][T-5815: iPhone: Projects tab > Examples > tip_splitter.py > Run.] It asks three questions with input() and prints the result.
+1. [iPad: More > Open in New Window > tip_splitter.py > Run.][T-0811: iPhone: [T-5815: Projects tab > ]Examples > tip_splitter.py > Run.] It asks three questions with input().
 2. [T-5815: On Projects, tap With Python and name the project; its editor opens.] In the editor type print("hello") and tap Run.
 3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion when asked.]
 4. [G5: Long-press the home screen > + > [App Name] > Python widget, then Edit Widget > [Sunrise].][T-0191: Open its source in the app.]
@@ -77,11 +77,45 @@ DEMO (no account needed)
 | IN-APP PURCHASE section at all | G7 App Store Connect product exists |
 | "no code paths for features not described" (bracket G8: lane out of the Release extension; Ines ruling T-2309, R1) | G8 Release-extension symbol check passes with the lane and its Shared/ bridge code compiled out (HEAD today: `pywidget/ios/Shared/LaneGuard.swift:13-17`, `pywidget/ios/project.yml:329-331`, `:341`). Fallback if Python must stay linked there: replace the sentence with "Nothing is switched on at runtime or from a server." |
 | Demo step 3 wording | G9 purpose strings final |
+| T-5829 bracket (animated widgets) | The Pro Animation component (T-5829) is in the build that is submitted, seen on an iPhone, with its frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> set from a measured iPhone limit (T-5640). Fails: the sentence goes, and section "Animation" below says what replaces it. Never sent with a frame rate in it |
 
 </div>
 
 
 G3 (packages), G4 (Control Center) and G10 (install from file) are decided for 1.0: not in this version, and their sentences are gone (store page draft, section 7 rows 5, 24, 25).
+
+## Animation (T-5831, Idris, 2026-12-01; draft)
+
+What the [T-5829] sentence in WIDGETS covers, so a reviewer who reads it finds the build doing exactly that (2.3.1, 2.5.19). Three
+ways a widget moves, all in `ui.Animation` and `ui.Flipbook` (pywidget_ui) and drawn by the widget extension:
+
+1. **A loop that plays by itself** (T-5640, T-5662): each frame is drawn by the widget's code; each is masked by a
+   `Text(date, style: .timer)` in a mask font the app bundles. The fonts are made in our own code
+   (`pywidget/ios/scripts/make_mask_fonts.py`, no outside font or tool) and draw the seconds digits as a filled or an
+   empty box, so each frame shows during its own turn. No reload, no private clock API.
+2. **A run that plays once from a date** (T-6412): the same, with a date text whose sign ("-" before the date, "+" after
+   it, as Apple documents) is the mask; it rests on its last frame.
+3. **A run that plays once on a tap** (T-6506, `ui.Flipbook`): WidgetKit's own update animation, at most 2 s, which
+   Apple documents for widgets. The free Dice premade uses only this one.
+
+Why the notes say it at all: 1 and 2 use public APIs only (2.5.1, first sentence), but a date text used as a frame mask
+is not a purpose Apple describes, which 2.5.1's "intended purposes" sentence reaches, and 2.5.1 also asks that the
+integration be indicated in the app description; 2.5.19 bars undocumented features. So the notes name the method in
+one sentence, and the store description's [[AN]] sentence says a widget can animate, with Pro (store-page-draft.md s6,
+s9). Matrix row 47. Risk: **Medium, provisional** for 1 and 2, Low for 3 (pywidget/docs/research/widget-animations.md
+s2.6, T-5635). **Ines's rating is owed**; until she gives it, Medium stands, and ratings move only up on a person's read.
+
+What the notes do not say, on purpose: no frame rate and no smoothness. Nothing has been measured on an iPhone
+(pywidget/docs/research/widget-animation-limits.md "Limits": the iPhone 17e Simulator never redraws a timer text;
+build 10 played 5 and 2 frames a second on an Investor's iPhone, called "very choppy"). The Test: Animation widget is
+TestFlight-only and absent from the App Store build (T-5657), so the notes do not name it.
+
+Not in the notes for lack of room (3995 of 4,000 with every bracket in): the IN-APP PURCHASE line still lists only
+background refresh. The "(Pro)" in the [T-5829] sentence says it is part of Pro (2.3.2); whoever fills G6 adds
+"animated widgets" to that line if there is room after the fill, or keeps "(Pro)" as the only mention.
+
+If the gate fails (the component is not in the build): the sentence goes whole. If only the tap run (3) ships, it
+becomes: "Widgets can play a short animation on a tap with WidgetKit's update animation." (78 characters.)
 
 ## HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run)
 
@@ -137,6 +171,15 @@ Trim 2026-11-02 (T-1084, Wrenna): repetition cut, no fact removed. Worst case, e
 Recount 2026-11-04 (T-2397, Wrenna), tools/store_copy_check.py --notes, every bracket in: 3993 characters, 3993 bytes, of 4,000 (was 3,890). Changed for B-staged 6a (#142): (a) the T-0191 bracket "the Pro ones once bought" is gone, replaced by [T-0901: Premades open as editable copies.]; (b) "Twelve premade widgets" gains [T-2372: , all free]; (c) the background refresh sentence gains [T-2373: Pro unlocks it.] with the 6b fallback beside it (if T-0795 cuts refresh, the sentence goes and Pro is themes only); (d) [contents - G6] now reads [G6: [T-2373: background refresh and ][T-0272: editor themes]]. Nothing at HEAD changed: no entitlement check on refresh and no theme picker were found (scope map rows below), so every new claim is bracketed. Seven characters of headroom: the next added bracket needs a cut first.
 
 Recount 2026-11-30 (T-4190, Idris), tools/store_copy_check.py --notes, every bracket in: 4019 characters, 4019 bytes, of 4,000 (4062 before this change, already over). #410 C (an Investor 2026-11-30 7:42 PM ET) makes every editor theme free to everyone, so [contents - G6] lost its [T-0272: editor themes] bracket and the 6b note no longer says Pro is themes. Still 19 over: the next edit must cut before anything is pasted.
+
+Recount 2026-12-01 (T-5831, Idris), tools/store_copy_check.py --notes, every bracket in: 3995 characters, 3995 bytes, of 4,000
+(4019 before). Added the [T-5829] animated widgets sentence (section "Animation"), 170 characters with its leading space. Cut
+to make room, no claim removed: ", compiled into this build" in the T-0191 bracket (said in (2) before it); "the app itself
+never fetches code" (the sentence before it says the app does not download or run code); "passed to that script" in
+SHORTCUTS; "and prints the result" in demo step 1; the Files sentence shortened; "where the user can read and edit them before
+they run" to "to read and edit before running"; the two iPhone demo brackets merged into
+"[T-0811: iPhone: [T-5815: Projects tab > ]Examples > tip_splitter.py > Run.]" (T-5815's path fills T-0811's
+[Examples entry]). Five characters of headroom.
 
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 

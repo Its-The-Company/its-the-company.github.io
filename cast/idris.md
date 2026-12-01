@@ -51,6 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-5795 11-30 23:59: scratch T-5795-idris/wt replayed onto main 482170bd8f (detached; lane_settle refuses off a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> branch, cherry-pick by hand). 14c291410d frames 14/15 (128 KB check binds; 30/s needs a render-memory route, none today), cd49955397 Pernille's L1. Units 3215/0 J-...2336-...22fa44, host 5112 OK, landcheck green. Open: review, iPhone look. Lesson: an even flip frame count repeats the middle frame.
 - T-6575 12-01 04:35: scratch T-6575-idris/wt 02db0ea627 (detached): coin flip starts on coin_was (half-turn to the other face, whole turn to the same), worst tree by hand 127,889 B, DiceThroughTheRunner holds the action clock still. Host 5116/0 first run, runner 3222/0 J-...0415-...1459b4. Open: Pernille review, land, iPhone look. Lesson: a timing test on the wall clock is a load test; freeze the clock it reads.
+- T-5797 12-01 06:10: 48b6bc0284 T-6506 (Play once flipbooks), covers T-6591. Units 3236/0 J-...0557-...02eee8. Other 5 steps wait on an iPhone.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

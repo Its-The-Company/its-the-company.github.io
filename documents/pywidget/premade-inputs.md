@@ -619,6 +619,24 @@ Footer `page.gh.foot`. Saving asks nothing of GitHub; the widget run does, as to
 state after its run (private or gone) and shows in the well; the field does not guess. No token field: public
 repositories need none, and a token is a secret the Page would have to hold (s7 item 4).
 
+**Star history (T-4713).** The premade keeps the star count of each of its own fetches in its `cache`, as
+`history`: `[["YYYY-MM-DD", stars], ...]`, oldest first, one member a local day (that day's last reading), the last
+30 days with today counted; older days are dropped at the next reading. It asks GitHub for nothing more: the history
+is filled only by the fetch it already makes, at most every 15 minutes (L16), so a day with no run, or whose fetches
+all failed, has no member. Medium draws the 30 days under the star count as one `Path` line in the star's colour
+(`stroke` 1.5 pt, round <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>), one point a day across the column, the lowest count at the foot and the highest at the
+top (flat through the middle when they are equal). A day with no reading is a gap: the line stops and starts again,
+and a reading with no neighbour draws nothing, so a new widget shows no line until its second day. Small and the Lock
+Screen draw no line. Since the line is drawn only, the widget's description adds what it shows ("up 84 stars in 29
+days"). A member of any other shape is dropped when read, and another repository starts its own history. The
+Gallery's sample (`PremadeSamples`, python/cpython) carries 30 days so the preview shows the line. Tests:
+`tests/widgets/test_premade_github.py` (kept across runs, the day's last reading, capped at 30 days, no extra
+request, a failed fetch adds nothing, a malformed or hand-edited history, the gap drawn as a gap, Medium only, the
+description), and Swift `PremadeSnapshotTests.testGitHubMediumDrawsItsStarLine`, which draws the bundled Medium tree
+in the Simulator's renderer, light and dark, against the same tree with the line emptied, and writes the pictures to
+`pywidget/app-guide-shots/premades/github-systemMedium-light.png` and `-dark.png` on the machine that runs it (a
+MacBook runner job sends back no picture from a passing run, so none is checked in yet).
+
 ### 3.7 Shortcuts launcher (`shortcuts.py`)
 
 
@@ -740,7 +758,7 @@ so the strip moves on with no run (an hour with no check is drawn as no reading)
 **Where it asks, and how often.** In PyWidget's run, never in the widget: the script uses `pywidget.http`, so the lane
 scan places it in the app lane (`urllib.parse` is its first hit). Each due address gets one GET per run with the
 User-Agent `PyWidget-iOS/1.0 (Site status) its-the-company.github.io`, `Range: bytes=0-0` (a server that honours it
-sends one byte; one that does not sends the page, up to `pywidget.http`'s 10 MiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>) and `Cache-Control: no-cache`.
+sends one byte; one that does not sends the page, up to `pywidget.http`'s 10 MiB cap) and `Cache-Control: no-cache`.
 An address asked in the last 5 minutes is not asked again, so opening PyWidget twice in a minute asks each server
 once. The requests go out together, one thread each: a widget run has 5 seconds in all
 (`BridgeLimits.stopDeadlineSeconds`), and one server that never answers must not use up the others' time.

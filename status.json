@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T16:45:52.712348+00:00",
+ "at": "2026-12-01T16:49:07.206159+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 buttons and suspension",
    "model": "opus",
    "started": "2026-12-01T15:55:47.038Z",
-   "seconds": 3005,
+   "seconds": 3200,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T15:56:18.870Z",
-   "seconds": 2973,
+   "seconds": 3168,
    "finished": null
   },
   {
@@ -88,20 +88,20 @@
    "task": "[build] T-4477 blocks compiler",
    "model": "opus",
    "started": "2026-12-01T16:23:20.424Z",
-   "seconds": 1352,
+   "seconds": 1546,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "pernille",
    "task": "[build] T-5795 review fix",
    "model": "opus",
    "started": "2026-12-01T16:45:39.343Z",
-   "seconds": 13,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T16:49:03.030000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-5795",
@@ -125,14 +125,6 @@
    "started": "2026-12-01T15:51:50.638Z",
    "seconds": null,
    "finished": "2026-12-01T16:12:50.753000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6658",
-   "model": "opus",
-   "started": "2026-12-01T15:51:42.713Z",
-   "seconds": null,
-   "finished": "2026-12-01T16:01:20.549000+00:00"
   }
  ],
  "queue": {
@@ -143,19 +135,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-12-01T16:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T11:45:29.356733-05:00",
+   "read_at": "2026-12-01T11:46:34.797644-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 69.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T11:45:29.356733-05:00",
+   "read_at": "2026-12-01T11:46:34.797644-05:00",
    "source": "live",
    "left": 31.0,
    "left_words": "of your weekly allowance left"
@@ -167,7 +159,7 @@
    "read_at": "2026-12-01T11:25:29.065658-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T11:45:29.356733-05:00"
+  "read_at": "2026-12-01T11:46:34.797644-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -187,7 +179,7 @@
   "week_pct": 34.21,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T16:45:00+00:00",
+  "read_at": "2026-12-01T16:49:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -221,7 +213,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -237,7 +229,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T11:45:00-05:00",
+  "at": "2026-12-01T11:49:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -330,15 +322,6 @@
     "at": "2026-12-01T16:23:20.424Z",
     "o": "c",
     "task": "T-4477"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "at": "2026-12-01T16:45:39.343Z",
-    "o": "c",
-    "task": "T-5795"
    }
   ],
   "src": "plan",
@@ -498,42 +481,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T16:45:52Z",
+  "at": "2026-12-01T16:49:07Z",
   "s": {
-   "T-6652": [
+   "T-5797": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-4478": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-5797": [
-    "merged",
-    "on main 10:38 AM ET",
-    1796139499000,
-    "Idris"
-   ],
-   "T-5795": [
-    "merged",
-    "on main 12:25 AM ET",
-    1796102721000,
-    "Idris"
    ]
   },
   "nm": {
-   "T-6652": "Turn Get into Added once a premade is added",
-   "T-4478": "A project shows a full-screen Page that answers taps",
-   "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
+   "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
-   "T-6652": "Idris",
-   "T-4478": "Idris",
    "T-5797": "Idris",
-   "T-5795": "Pernille",
    "T-6360": "Odalys",
    "T-6658": "Pernille",
    "T-6319": "Odalys",
@@ -541,7 +501,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T16:45:52Z",
+  "at": "2026-12-01T16:49:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -557,9 +517,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 774,
+    "held": 777,
     "retry": null,
-    "parked": 352
+    "parked": 355
    },
    "cur": [],
    "ld": [
@@ -569,34 +529,31 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T16:45:04Z",
-    "ld": 1.54,
+    "at": "2026-12-01T16:49:07Z",
+    "ld": 1.89,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     19.5,
+     17.2,
      228.3
     ],
     "ss": [
      71.6,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check-se-26"
-    ]
+    "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T16:37:46Z",
-    "ld": 10.19,
+    "at": "2026-12-01T16:48:27Z",
+    "ld": 3.77,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     415.2,
+     426.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -609,7 +566,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T16:38:16+00:00",
+   "counted": "2026-12-01T16:48:38+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -627,15 +584,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T16:45:52+00:00"
+   "at": "2026-12-01T16:49:07+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-01T16:45:39+00:00"
+   "at": "2026-12-01T16:49:07+00:00"
   }
  },
  "fw": {
-  "at": 1796143483,
+  "at": 1796143728,
   "s": [
    [
     "main",
@@ -885,20 +842,20 @@
    [
     "main",
     "T-5795",
-    "review",
-    1796143218,
+    "building",
+    1796143557,
     [
      [
       "T-4673",
-      2,
-      1796143218,
+      1,
+      1796143557,
       1,
       0
      ],
      [
       "T-4713",
-      2,
-      1796143218,
+      1,
+      1796143557,
       1,
       0
      ]
@@ -956,21 +913,12 @@
      ]
     ],
     0,
-    1
-   ],
-   [
-    "b",
-    "T-6597/Odalys",
-    "building",
-    1796143422,
-    [],
-    0,
     0
    ]
   ],
   "mh": [
    1,
-   1796143256,
+   1796143557,
    0
   ],
   "pr": 1,
@@ -1292,12 +1240,17 @@
     "T-6466",
     1796143359,
     0
+   ],
+   [
+    "T-6597",
+    1796143530,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   2501,
+   2505,
    4
   ]
  },
@@ -1329,6 +1282,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1338,13 +1292,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 1,
-  "total": 5,
-  "at": "11:45 AM",
+  "total": 4,
+  "at": "11:49 AM",
   "why": "",
-  "at_iso": "2026-12-01T16:45:00+00:00",
+  "at_iso": "2026-12-01T16:49:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:45 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:49 AM ET</p></section>"
  }
 }

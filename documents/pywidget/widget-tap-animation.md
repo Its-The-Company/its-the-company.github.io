@@ -538,8 +538,8 @@ The animation is then T-6386's stack with this cover:
    guarantee a timeline reload" (Apple, Interactivity). That reload draws the stack from the saved date plus a short
    lead. A refresh or a scheduled timeline entry uses its own entry date the same way, so a widget can play without
    a tap. A late redraw joins the animation part way; nothing ever replays.
-3. **End.** (Planned; **not built** by T-6412, see "Built (T-6412)" below.) A clean-up timeline entry a few minutes
-   after the end draws the result alone with no texts, with its
+3. **End.** (Not built by T-6412; built by T-6483 as an entry at the end itself, see "Built (T-6412)" below.) A
+   clean-up timeline entry a few minutes after the end draws the result alone with no texts, with its
    change animation off ("pass `identity` ...", Apple, Animating), so the widget stops carrying the stack.
 4. **Smooth arrival (optional).** The result frame may also arrive with Apple's own change animation (up to two
    seconds; Apple, Animating), and the default text blur turned off on the covers so it does not eat the first frames.
@@ -653,18 +653,22 @@ stay as the phone check's B side; that was not built (below).
 Built (T-6412): steps 1, 2 and 5 of "How it works", and from step 4 only the covers' blur turned off
 (`.contentTransition(.identity)`). Not built, so not "as above":
 
-- **Step 3, the clean-up entry.** No timeline entry is added after the end. A widget drawn during the run keeps its
-  stack, which shows the last frame for good (the covers stay solid), until its next reload for any other reason, which
-  draws the last frame alone (`OneShotPlan.restingFrame`). The cost is the stack's texts carried until then, and one
-  fault (**not measured**, read from the code; board, part of T-5797): the node reads the time when it is drawn, so an
-  Always On or Reduce Motion picture drawn before the start (the tap's own reload, inside the lead) shows frame 0, and
-  without the entry it can keep showing frame 0 until that next reload.
+- **Step 3, the clean-up entry.** Not built by T-6412: no timeline entry was added after the end, and the node read
+  the time when it was drawn, so an Always On or Reduce Motion picture drawn before the start (the tap's own reload,
+  inside the lead) showed frame 0 and could keep showing it until the next reload (read from the code, not measured).
+  **Built by T-6483 (12-01):** the timeline planner adds an entry at the start and one at the end of every one-shot
+  in the entry in force there (`TreeTimelinePlanner.oneShotTurns`), each a clone of that entry, and the node draws
+  for its entry's moment (`TreeWidgetEntry.drawnAt`, the `treeNow` environment value), not the clock at drawing. A
+  still turns to the result at the start; at the end the stack gives way to the last frame drawn alone, with
+  `.transition(.identity)`. The entry sits at the end, not "a few minutes after": the frame is the same either way.
+  Tested in `OneShotTimelineTests` (the iPhone 17e Simulator); on an iPhone, **not seen yet**.
 - **Step 4's arrival animation** for the result frame.
 - **The count-down B side.** The node keeps one cover and one prop (`start`). If the sign stack fails on the phone,
   the count-down's own record is OneShotRenderTests' CountdownStepCell and widget-one-shot-animation.md.
 
-No test yet draws the node's one-shot choice between the still frame, the resting frame and the stack
-(TreeAnimationContent; board, part of T-5797).
+T-6484 (12-01): `OneShotChoiceTests` draws the node's one-shot choice between the still frame, the resting frame and
+the stack (TreeAnimationContent) before the start, during the run and after the end, with the still on and off, and
+with the entry's moment and the clock set apart, so a swapped branch shows a different frame.
 
 ## Sources
 

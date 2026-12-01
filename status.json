@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:07:32.408906+00:00",
+ "at": "2026-12-01T19:10:36.352840+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 2879,
+   "seconds": 3063,
    "finished": null
   },
   {
@@ -80,20 +80,20 @@
    "task": "[build] T-5796 test widgets",
    "model": "opus",
    "started": "2026-12-01T19:02:11.141Z",
-   "seconds": 321,
+   "seconds": 505,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T19:05:09.337Z",
-   "seconds": 143,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T19:09:31.317000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6650 review fix",
@@ -117,49 +117,41 @@
    "started": "2026-12-01T16:23:20.424Z",
    "seconds": null,
    "finished": "2026-12-01T18:24:28.501000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4478 buttons and suspension",
-   "model": "opus",
-   "started": "2026-12-01T15:55:47.038Z",
-   "seconds": null,
-   "finished": "2026-12-01T18:19:16.539000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 262,
+  "runnable_count": 261,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 45.0,
-   "resets_at": "2026-12-01T16:30:00-05:00",
+   "pct": 46.0,
+   "resets_at": "2026-12-01T21:29:59.587848+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T14:02:51.155970-05:00",
-   "source": "live",
-   "left": 55.0,
+   "read_at": "2026-12-01T14:10:02.713794-05:00",
+   "source": "usage",
+   "left": 54.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 74.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "resets_at": "2026-12-06T06:59:59.587871+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T14:02:51.155970-05:00",
-   "source": "live",
+   "read_at": "2026-12-01T14:10:02.713794-05:00",
+   "source": "usage",
    "left": 26.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 8.0,
-   "resets_at": "2026-12-06T06:59:59.563585+00:00",
+   "resets_at": "2026-12-06T06:59:59.588031+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-01T13:36:18.490423-05:00",
+   "read_at": "2026-12-01T14:10:02.713794-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T14:02:51.155970-05:00"
+  "read_at": "2026-12-01T14:10:02.713794-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -179,7 +171,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:07:00+00:00",
+  "read_at": "2026-12-01T19:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -204,18 +196,6 @@
     "at": "2026-12-01T12:43:39-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6507",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Let a feature session take every step, whoever is named",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T14:06:24-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -237,7 +217,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -246,14 +226,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T14:03:00-05:00",
+   "at": "2026-12-01T14:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:07:00-05:00",
+  "at": "2026-12-01T14:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -279,10 +259,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6650 recording fixes",
-   "model": "opus",
-   "since": "2026-12-01T19:05:09.337Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -337,15 +317,6 @@
     "at": "2026-12-01T19:02:11.141Z",
     "o": "c",
     "task": "T-5796"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Stop the Pro screen saying offline on Wi-Fi",
-    "m": "opus",
-    "at": "2026-12-01T19:05:09.337Z",
-    "o": "c",
-    "task": "T-6650"
    }
   ],
   "src": "plan",
@@ -375,13 +346,6 @@
     "w": "Pernille",
     "k": "fix",
     "t": "Find why the net footprint test fails every...",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Let a feature session take every step,...",
     "s": "next",
     "o": "c"
    },
@@ -419,9 +383,21 @@
     "t": "Fix the failed MacBook job for...",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Keep the Mac mini disk free for good",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "A feature's build session now takes every open step of the feature, whoever's name is on it; the...",
+    "at": "2026-12-01T14:10:00-05:00"
+   },
    {
     "w": "Odalys",
     "t": "the nightly disk-sweep test went red because one test file it reads had moved to retired/ and...",
@@ -431,22 +407,21 @@
     "w": "Idris",
     "t": "The app's design notes now say a widget marked Pro still works on everyone's Home Screen, and...",
     "at": "2026-12-01T13:15:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Tapping Roll or Flip on the Dice and coin widget failed every time on the phone, because the app...",
-    "at": "2026-12-01T13:05:00-05:00"
    }
   ],
   "count": {
-   "next": 262,
+   "next": 261,
    "wait": 0,
    "blocked": 17,
    "you": 9
   },
   "fin": {
-   "n": 9,
+   "n": 10,
    "rows": [
+    [
+     "T-6507",
+     "Let a feature session take..."
+    ],
     [
      "T-6296",
      "Fix the red disk sweep temp test"
@@ -466,10 +441,6 @@
     [
      "T-4713",
      "Add a star-history line to..."
-    ],
-    [
-     "T-6360",
-     "Find why account a took no work"
     ]
    ]
   }
@@ -513,18 +484,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:07:20Z",
+  "at": "2026-12-01T19:10:36Z",
   "s": {
-   "T-6650": [
+   "T-5273": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6507": [
-    "merged",
-    "on main 1:24 PM ET",
-    1796149483000,
-    "Odalys"
    ],
    "T-5797": [
     "merged",
@@ -534,14 +499,13 @@
    ]
   },
   "nm": {
-   "T-6650": "Stop the Pro screen saying offline on Wi-Fi",
-   "T-6507": "Let a feature session take every step, whoever is named",
+   "T-5273": "Show the file changed note when the run's text differs",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
-   "T-6650": "Idris",
-   "T-6507": "Odalys",
+   "T-5273": "Idris",
    "T-5797": "Idris",
+   "T-6507": "Odalys",
    "T-6296": "Odalys",
    "T-5503": "Idris",
    "T-6674": "Idris",
@@ -554,7 +518,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:07:20Z",
+  "at": "2026-12-01T19:10:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -570,9 +534,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 916,
+    "held": 919,
     "retry": null,
-    "parked": 494
+    "parked": 497
    },
    "cur": [],
    "ld": [
@@ -582,12 +546,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:06:57Z",
-    "ld": 1.73,
+    "at": "2026-12-01T19:10:37Z",
+    "ld": 2.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.9,
+     16.6,
      228.3
     ],
     "ss": [
@@ -597,18 +561,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T19:02:44Z",
-    "ld": 4.68,
+    "at": "2026-12-01T19:09:47Z",
+    "ld": 4.59,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     414.6,
+     415.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -639,15 +602,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:07:32+00:00"
+   "at": "2026-12-01T19:10:36+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:07:26+00:00"
+   "at": "2026-12-01T19:10:24+00:00"
   }
  },
  "fw": {
-  "at": 1796152005,
+  "at": 1796152129,
   "s": [
    [
     "main",
@@ -887,7 +850,7 @@
       1,
       1796147019,
       1,
-      1
+      0
      ],
      [
       "T-5640",
@@ -1311,7 +1274,7 @@
   "x": [
    "held",
    "T-4189",
-   2643,
+   2645,
    4
   ]
  },
@@ -1340,17 +1303,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-01T12:43:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T14:06:24-05:00"
   }
  ],
  "reply": {
@@ -1372,13 +1326,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
-  "lanes": 3,
-  "total": 6,
-  "at": "2:07 PM",
+  "main": 2,
+  "lanes": 2,
+  "total": 4,
+  "at": "2:10 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:07:00+00:00",
+  "at_iso": "2026-12-01T19:10:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:10 PM ET</p></section>"
  }
 }

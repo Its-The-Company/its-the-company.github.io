@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T05:58:00.603931+00:00",
+ "at": "2026-12-01T06:07:53.567845+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -100,18 +100,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-6552 faster dice tumbles",
-   "model": "opus",
-   "started": "2026-12-01T05:27:38.010Z",
-   "seconds": 1822,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 1810,
+   "seconds": 2403,
    "finished": null
   },
   {
@@ -119,7 +111,7 @@
    "task": "[build] T-4478 Pages steps",
    "model": "opus",
    "started": "2026-12-01T05:28:02.961Z",
-   "seconds": 1797,
+   "seconds": 2390,
    "finished": null
   },
   {
@@ -127,12 +119,28 @@
    "task": "[build] T-4187 script prompts",
    "model": "opus",
    "started": "2026-12-01T05:29:14.705Z",
-   "seconds": 1725,
+   "seconds": 2318,
    "finished": null
   }
  ],
- "who": "Idris x4",
+ "who": "Idris x3",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-6552",
+   "model": "opus",
+   "started": "2026-12-01T06:01:25.651Z",
+   "seconds": null,
+   "finished": "2026-12-01T06:07:17.236000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-6552 faster dice tumbles",
+   "model": "opus",
+   "started": "2026-12-01T05:27:38.010Z",
+   "seconds": null,
+   "finished": "2026-12-01T06:01:15.849000+00:00"
+  },
   {
    "name": "maren",
    "task": "[site] T-6567 mobile graph mock-up",
@@ -148,22 +156,6 @@
    "started": "2026-12-01T05:07:22.698Z",
    "seconds": null,
    "finished": "2026-12-01T05:11:15.019000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5795",
-   "model": "opus",
-   "started": "2026-12-01T04:59:36.533Z",
-   "seconds": null,
-   "finished": "2026-12-01T05:06:32.845000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-5795 settle and smooth",
-   "model": "opus",
-   "started": "2026-12-01T04:27:07.469Z",
-   "seconds": null,
-   "finished": "2026-12-01T04:59:15.468000+00:00"
   }
  ],
  "queue": {
@@ -174,31 +166,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 37.0,
-   "resets_at": "2026-12-01T01:30:00-05:00",
+   "pct": 39.0,
+   "resets_at": "2026-12-01T06:29:59.621208+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T00:49:40.686489-05:00",
-   "source": "live",
-   "left": 63.0,
+   "read_at": "2026-12-01T01:05:16.253873-05:00",
+   "source": "usage",
+   "left": 61.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 56.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "pct": 57.0,
+   "resets_at": "2026-12-06T06:59:59.621229+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T00:49:40.686489-05:00",
-   "source": "live",
-   "left": 44.0,
+   "read_at": "2026-12-01T01:05:16.253873-05:00",
+   "source": "usage",
+   "left": 43.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 8.0,
-   "resets_at": "2026-12-06T07:00:00.439431+00:00",
+   "resets_at": "2026-12-06T06:59:59.621372+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-01T00:29:47.095430-05:00",
+   "read_at": "2026-12-01T01:05:16.253873-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T00:49:40.686489-05:00"
+  "read_at": "2026-12-01T01:05:16.253873-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -215,10 +207,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 25.23,
+  "week_pct": 25.68,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T05:58:00+00:00",
+  "read_at": "2026-12-01T06:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -243,30 +235,6 @@
     "at": "2026-12-01T00:20:04-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-6542",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Find a moved orphan's folder by its id first",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T00:12:41-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-6572",
-    "w": "Maren",
-    "k": "design",
-    "t": "Approve the Pro card's words for store archives",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T00:50:11-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -300,7 +268,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -309,14 +277,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T00:54:00-05:00",
+   "at": "2026-12-01T01:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T00:58:00-05:00",
+  "at": "2026-12-01T01:07:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -335,9 +303,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-6552 faster dice tumbles",
+   "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
-   "since": "2026-12-01T05:27:38.010Z",
+   "since": "2026-12-01T05:27:50.513Z",
    "next": []
   },
   {
@@ -383,15 +351,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Play the dice and coin tumbles faster",
-    "m": "opus",
-    "at": "2026-12-01T05:27:38.010Z",
-    "o": "c",
-    "task": "T-6552"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -585,12 +544,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T05:57:41Z",
+  "at": "2026-12-01T06:07:33Z",
   "s": {
-   "T-6552": [
+   "T-6572": [
+    "mergeq",
+    "1st to merge",
+    1796105133881
+   ],
+   "T-6542": [
     "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796104773881
    ],
    "T-4183": [
     "merged",
@@ -600,11 +564,13 @@
    ]
   },
   "nm": {
-   "T-6552": "Play the dice and coin tumbles faster",
+   "T-6572": "Approve the Pro card's words for store archives",
+   "T-6542": "Find a moved orphan's folder by its id first",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-6552": "Idris",
+   "T-6572": "Maren",
+   "T-6542": "Idris",
    "T-4183": "Idris",
    "T-6567": "Maren",
    "T-6385": "Idris",
@@ -619,11 +585,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T05:57:41Z",
+  "at": "2026-12-01T06:07:33Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 0,
+    "checking": 1,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -631,15 +597,24 @@
     "parked": 12
    },
    "m": {
-    "checking": null,
-    "inline": null,
+    "checking": 8,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 462,
+    "held": 472,
     "retry": null,
-    "parked": 989
+    "parked": 999
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-6542"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     8
+    ]
+   ],
    "ld": [
     0,
     null
@@ -647,12 +622,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T05:57:17Z",
-    "ld": 3.55,
+    "at": "2026-12-01T06:07:34Z",
+    "ld": 4.55,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.3,
+     26.3,
      228.3
     ],
     "ss": [
@@ -662,40 +637,40 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T05:55:28Z",
-    "ld": 15.63,
+    "at": "2026-12-01T06:07:28Z",
+    "ld": 41.13,
     "c": 12,
     "sb": 4,
     "dk": [
-     409.8,
+     409.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-5",
+     "itsthecompany-runner-6"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 13,
+   "n": 14,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 13,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T05:50:14+00:00",
+   "counted": "2026-12-01T06:00:31+00:00",
    "by": {
     "app": {
-     "n": 10,
+     "n": 11,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 8,
+     "n": 9,
      "limit": 20,
      "open": true
     },
@@ -705,15 +680,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T05:58:00+00:00"
+   "at": "2026-12-01T06:07:53+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T05:57:54+00:00"
+   "at": "2026-12-01T06:07:53+00:00"
   }
  },
  "fw": {
-  "at": 1796104602,
+  "at": 1796105220,
   "s": [
    [
     "main",
@@ -1035,24 +1010,6 @@
    ],
    [
     "b",
-    "T-6542/Idris",
-    "building",
-    1796101961,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-6572/Maren",
-    "building",
-    1796104211,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-6305/Idris",
     "building",
     1796102825,
@@ -1141,8 +1098,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-6542",
+   1796104701,
    [],
    null
   ],
@@ -1196,8 +1153,8 @@
   "x": [
    "held",
    "T-4188",
-   3331,
-   5
+   3341,
+   6
   ]
  },
  "operators": [
@@ -1216,8 +1173,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T00:57:59-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T00:20:03-05:00"
   },
   {
    "w": "Operator",
@@ -1227,24 +1184,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T00:20:03-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T00:12:41-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T00:50:11-05:00"
   },
   {
    "w": "Operator",
@@ -1275,13 +1214,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
-  "lanes": 5,
-  "total": 9,
-  "at": "12:58 AM",
+  "main": 3,
+  "lanes": 3,
+  "total": 6,
+  "at": "1:07 AM",
   "why": "",
-  "at_iso": "2026-12-01T05:58:00+00:00",
+  "at_iso": "2026-12-01T06:07:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:07 AM ET</p></section>"
  }
 }

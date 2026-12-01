@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-6325 11-30 (fe686f5683, branch pernille/t6325-footprint-budget, awaits Idris): the unit-test host restored @SceneStorage tabs; the Gallery's live tiles then ran beside every unit test. Lesson: a whole-process footprint test sees the host app's own UI; check what the host window shows before blaming a commit. A runner job's result.json is on origin/macbook-results.
 - T-4181 review 11-30 (04f35e50, Idris) PASS, L2 carried. Lesson: xc_mutants.py:66 counts lines xc.sh no longer prints (NOVERDICT on a real <span title="A test written in advance. If it fires, we drop the idea.">kill</span>); read the run log, and say a mutant's first red line, not its only one.
 - T-6393 11-30 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b3): dealt a step already finished and reviewed on a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> branch (parked/b2/20261130-162709-51451). Lesson: before building, run `git log --all --grep=<task id>`; a parked reviewed copy that merge-tree applies cleanly is for landing, not for a redo. Also: simctl recordVideo can't write to the SSD (write to /tmp), and a plain Release build stops at the legal links check until the privacy URL exists (PW_EDITOR_BENCH=YES waives it).
 - T-6482 review 11-30 (ccaff00274, Odalys) PASS, 1 L. Lesson: feature_session.py packet/plan/check write the live take record (git common dir) from any copy; never run them in a review. Compare features with `areas.py features main`. My 7:41 PM runs held 54 steps until the Operator cleared them.
@@ -48,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6393 land red 11-30 (my own UI test built a bare XCUIApplication; UITestLaunchScanTests refused it). Fixed with XCUIApplication.pywidget(fresh: false, start: .home, firstRun: .asIs): the helper with every hook off is still a person's launch. Lesson: run UITestLaunchScanTests (whole PyWidgetTests) before sending any new file under UITests/. xc.sh exit 75 while "slots are waiting on the runner" is a wait, not a disk stop: run the same command again in a loop with a long timeout.
 - T-4192 11-30: held, not ticked; open step T-6557 (thinned App Store size on store page + press kit). Lesson: board_tick add writes the live board; note queues to ops/lane-outbox (commit it).
 - T-6557 12-01: stopped (C14). Every non-internal Release archive fails in state_words.py while pro_card.$status in state-tokens.json is PROPOSED; only Maren's APPROVED clears it. Lesson: grep that line before any store archive.
+- T-5086 redo 12-01 (from parked 6dcffd8036+b1adb3dae8): python.org's .pkg receipt says PackageVersion "0"; read the framework's Resources/Info.plist for the version. tools/mutants.py copies tools/ and tests/ only: a test reading pywidget/ needs --also. The Investor also installed UnixTools, so python3 is now 3.15.
 {% endraw %}
 
 

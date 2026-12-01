@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T15:33:50.102206+00:00",
+ "at": "2026-12-01T15:36:55.207527+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-6658 Builder design file",
    "model": "opus",
    "started": "2026-12-01T14:44:02.775Z",
-   "seconds": 2987,
+   "seconds": 3172,
    "finished": null
   }
  ],
@@ -125,7 +125,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 277,
+  "runnable_count": 278,
   "blocked_count": 13
  },
  "meter": {
@@ -174,7 +174,7 @@
   "week_pct": 30.24,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T15:33:00+00:00",
+  "read_at": "2026-12-01T15:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -236,7 +236,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T10:33:00-05:00",
+  "at": "2026-12-01T10:36:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -388,6 +388,11 @@
   ],
   "done": [
    {
+    "w": "Idris+operator",
+    "t": "Tapping Play once in the Test: Animation widget plays the same short run two ways side by side,...",
+    "at": "2026-12-01T10:36:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "Tapping Play once in the Test: Animation widget now plays the same short animation two ways side...",
     "at": "2026-12-01T10:10:00-05:00"
@@ -396,22 +401,21 @@
     "w": "Ines",
     "t": "The Builder's design record is accepted. Pernille passed the Python side after the fix that...",
     "at": "2026-12-01T09:42:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Every waiting link on the open app tasks was checked: 33 real ones kept, 6 arbitrary ones...",
-    "at": "2026-12-01T09:33:00-05:00"
    }
   ],
   "count": {
-   "next": 277,
+   "next": 278,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 29,
+   "n": 30,
    "rows": [
+    [
+     "T-6591",
+     "Python side and Play once..."
+    ],
     [
      "T-6506",
      "Play the tap flipbook from..."
@@ -431,10 +435,6 @@
     [
      "T-6502",
      "Open the right Habits copy..."
-    ],
-    [
-     "T-6483",
-     "Show a one-shot result in..."
     ]
    ]
   }
@@ -478,17 +478,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T15:33:32Z",
+  "at": "2026-12-01T15:36:55Z",
   "s": {
    "T-6033": [
     "mergeq",
     "1st to merge",
-    1796137592461
-   ],
-   "T-6591": [
-    "mergeq",
-    "2nd to merge",
-    1796138132461
+    1796137615207
    ],
    "T-5797": [
     "mergetest",
@@ -504,15 +499,14 @@
   },
   "nm": {
    "T-6033": "Find why account a took no work",
-   "T-6591": "Python side and Play once row for the tap flipbook",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-6658": "Read and write the Builder design file"
   },
   "wk": {
    "T-6033": "Odalys",
-   "T-6591": "Idris",
    "T-5797": "Idris",
    "T-6658": "Pernille",
+   "T-6591": "Idris",
    "T-6506": "Idris",
    "T-6641": "Idris",
    "T-6655": "Odalys",
@@ -523,16 +517,15 @@
    "T-6381": "Idris",
    "T-6087": "Odalys",
    "T-6575": "Idris",
-   "T-6408": "Idris",
-   "T-6412": "Idris"
+   "T-6408": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-01T15:33:32Z",
+  "at": "2026-12-01T15:36:55Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -541,12 +534,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 22,
+    "inline": 30,
     "conflicted": null,
     "failed": null,
-    "held": 702,
+    "held": 705,
     "retry": null,
-    "parked": 978
+    "parked": 982
    },
    "cur": [],
    "ld": [
@@ -556,8 +549,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T15:33:29Z",
-    "ld": 0.96,
+    "at": "2026-12-01T15:36:28Z",
+    "ld": 0.75,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -612,15 +605,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T15:33:50+00:00"
+   "at": "2026-12-01T15:36:55+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T15:33:44+00:00"
+   "at": "2026-12-01T15:36:55+00:00"
   }
  },
  "fw": {
-  "at": 1796139187,
+  "at": 1796139310,
   "s": [
    [
     "main",
@@ -1300,7 +1293,7 @@
   "x": [
    "held",
    "T-4188",
-   3907,
+   3909,
    11
   ]
  },
@@ -1320,8 +1313,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T09:33:37-05:00"
+   "t": "Inbox \u2013 Evan's 10:35 AM Message on GitHub",
+   "at": "2026-12-01T10:35:32-05:00"
   },
   {
    "w": "Operator",
@@ -1337,13 +1330,25 @@
   "sent": "2026-12-01T14:31:14Z",
   "seconds": 54.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7316167582",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "let me know if the three issues..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1355,10 +1360,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "10:33 AM",
+  "at": "10:36 AM",
   "why": "",
-  "at_iso": "2026-12-01T15:33:00+00:00",
+  "at_iso": "2026-12-01T15:36:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:36 AM ET</p></section>"
  }
 }

@@ -38,20 +38,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (2026-11-17)
 
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
-- T-3859 (11-17, 1dfd0c7799): keep rule narrowed; free 16.8 -> 21.0 GB, under 30, not ticked. Owed: 17e poster store (refused erase, needs a person); code hold by destinations only (iPad Pro M5 kept by xc_sim_test fixture text).
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6105 11-29 1fe2b0d767: coordinator_running() only checks the pid; a handed-off coordinator stays alive for its agents. ops/session_end.json up = ending. Never `| tail` a run.sh log you may need: write it whole.
-- T-4193 11-29 793448a407: xc.sh exit 75 can be the Simulator CPU gate (T-5865), not disk: a personal-branch HEAD can't go to the runner (pins origin/main), so a review may end with 0 tests run; say so, retry 23x no use. board_tick add needs --by "review of T-X", 3-10 word title, 'from T-X' for any other T- named; a refusal of one line refuses the batch.
-- T-6174 11-29 5106bbaaa6: test_health refuses a test that reads tool source as text (even slicing a bash function out): put the logic behind a tool CLI and call that. Reds on base e9a0fa1842, not mine: dispatch_tick_test.sh 10, records_test .gitignore block, merge_limit_split 2a'.
-- T-6357 11-30 54d3bbc019: MacBook stalls with free slots: read origin/macbook-results commit log (check-in/progress/result times) first. A batch stops starting jobs at start_limit_s; batches over 90 min are the tell. Runner change = VERSION bump + macbook_runner_test pin.
-- T-5972 11-29 cd4dd7e1b3: mini_load (hourly mean load/core) over 10 = Simulator cold boots (38/40 hours; boot: load 19->92 for 15 min). Count boots as rises in machine.jsonl `simulators`; xc.jsonl in <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> undercounts. Gate now spaces boots 45 min (BOOT_GAP_S). xc_inputs_test 3 reds pre-exist on base.
-- T-6370 11-30: sandbox_check is variadic: pass the name past three fixed ctypes argtypes (a 4th fixed argtype gives -1 on arm64). PKG_SANDBOX_UNDER_TEST takes a file path; an O1 copy in scratch proves it reaches run.sh's copy.
-- T-6473 11-30 7438d1e630: runner job logs ride refs/heads/joblogs/<id> (parentless), kept by xc_route.state() in ops/runs/macbook-jobs/<id>/. Pre-existing reds on base d2d0088fdc: merge_limit_split 2a', xc_inputs 3, macbook_runner T-5813; merge_group M3 is load-flaky. `git -C X worktree add base` puts it inside X.
-- T-6474 11-30 a6776f1d63: Investor-facing issues go as request cards (tools/request_card.py, both @mentions); the Operator posts. A 'needs an iPhone' in a Done when is no wait yet; only 'waits on'/owner/held-feature waits count. ~/Downloads is readable (AirDrop lands there).
-- T-6493/T-6475 11-30 074cbf3dd7: no `timeout` on the mini (exit 127); .sh suites refuse a direct run: use tests/run.sh <names>. Reds on base b9207d288f: audit_losses, lane_env, lane_outbox, land_parallel. Board edits never from a copy: give the Operator board_tick commands.
 - T-6393 review 11-30: xc.sh on a personal HEAD queued a land-check job (unit target too), which timed out on ProStoreTests StoreKit; 0 of my UI test ran. Find a job's result as ops/jobs/<id>/result.json on origin/macbook-results, not by commit subject.
+- T-6507 11-30 049cbf2006: a feature session's batch is every open step whoever is named; the name only picks the builder (packet "by"). Person/issue-wait steps stay out. Check tests/feature_two_sessions_test.py on any packet change: it pins the split. coordinator.md 104-107 still hands one agent the whole list.
 {% endraw %}
 
 

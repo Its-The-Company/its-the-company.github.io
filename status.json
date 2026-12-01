@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:13:42.166659+00:00",
+ "at": "2026-12-01T19:16:43.109355+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 3249,
+   "seconds": 3430,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-5796 test widgets",
    "model": "opus",
    "started": "2026-12-01T19:02:11.141Z",
-   "seconds": 691,
+   "seconds": 871,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:13:00+00:00",
+  "read_at": "2026-12-01T19:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -196,6 +196,18 @@
     "at": "2026-12-01T12:43:39-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-6686",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Tidy three small findings from the Animation crash fix review",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-01T14:16:35-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -229,7 +241,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +250,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T14:09:00-05:00",
+   "at": "2026-12-01T14:16:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:13:00-05:00",
+  "at": "2026-12-01T14:16:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -496,9 +508,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:13:42Z",
+  "at": "2026-12-01T19:16:33Z",
   "s": {
-   "T-5273": [
+   "T-5796": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -511,11 +523,11 @@
    ]
   },
   "nm": {
-   "T-5273": "Show the file changed note when the run's text differs",
+   "T-5796": "Internal TestFlight builds carry the test widgets",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
-   "T-5273": "Idris",
+   "T-5796": "Idris",
    "T-5797": "Idris",
    "T-6507": "Odalys",
    "T-6296": "Odalys",
@@ -530,7 +542,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:13:42Z",
+  "at": "2026-12-01T19:16:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -546,9 +558,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 922,
+    "held": 925,
     "retry": null,
-    "parked": 500
+    "parked": 503
    },
    "cur": [],
    "ld": [
@@ -558,12 +570,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:13:42Z",
-    "ld": 2.37,
+    "at": "2026-12-01T19:16:13Z",
+    "ld": 2.28,
     "c": 8,
     "sb": 0,
     "dk": [
-     14.6,
+     14.5,
      228.3
     ],
     "ss": [
@@ -573,16 +585,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T19:09:47Z",
-    "ld": 4.59,
+    "at": "2026-12-01T19:14:52Z",
+    "ld": 2.93,
     "c": 12,
     "sb": 2,
     "dk": [
-     415.9,
+     415.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
+     "itsthecompany-runner",
      "itsthecompany-runner-4"
     ]
    }
@@ -596,7 +608,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T19:04:34+00:00",
+   "counted": "2026-12-01T19:14:52+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -614,15 +626,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:13:42+00:00"
+   "at": "2026-12-01T19:16:43+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:13:42+00:00"
+   "at": "2026-12-01T19:16:33+00:00"
   }
  },
  "fw": {
-  "at": 1796152376,
+  "at": 1796152499,
   "s": [
    [
     "main",
@@ -1277,7 +1289,7 @@
   "x": [
    "held",
    "T-4189",
-   2649,
+   2651,
    5
   ]
  },
@@ -1297,8 +1309,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T12:43:38-05:00"
+   "t": "Work session",
+   "at": "2026-12-01T14:16:41-05:00"
   },
   {
    "w": "Operator",
@@ -1308,6 +1320,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-01T12:43:39-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T14:16:35-05:00"
   },
   {
    "w": "Operator",
@@ -1339,12 +1360,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "2:13 PM",
+  "lanes": 4,
+  "total": 6,
+  "at": "2:16 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:13:00+00:00",
+  "at_iso": "2026-12-01T19:16:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 2:16 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T09:38:53.288625+00:00",
+ "at": "2026-12-01T09:41:57.533318+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -87,18 +87,17 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-4183 scroll fix",
    "model": "opus",
    "started": "2026-12-01T09:37:48.109Z",
-   "seconds": 65,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T09:41:21.296000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4183 scroll stutter fix",
@@ -122,14 +121,6 @@
    "started": "2026-12-01T08:38:07.700Z",
    "seconds": null,
    "finished": "2026-12-01T09:33:08.245000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6599 audit fix",
-   "model": "opus",
-   "started": "2026-12-01T09:05:14.680Z",
-   "seconds": null,
-   "finished": "2026-12-01T09:06:49.859000+00:00"
   }
  ],
  "queue": {
@@ -184,7 +175,7 @@
   "week_pct": 27.06,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T09:38:00+00:00",
+  "read_at": "2026-12-01T09:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +225,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T04:38:00-05:00",
+  "at": "2026-12-01T04:41:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -251,17 +242,17 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-4183 scroll fix",
-   "model": "opus",
-   "since": "2026-12-01T09:37:48.109Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -300,17 +291,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "The Gallery shows, previews and opens every premade",
-    "m": "opus",
-    "at": "2026-12-01T09:37:48.109Z",
-    "o": "c",
-    "task": "T-4183"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -476,41 +457,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T09:38:47Z",
+  "at": "2026-12-01T09:41:38Z",
   "s": {
    "T-6087": [
     "mergeq",
     "1st to merge",
-    1796116367223
+    1796116358978
    ],
    "T-5797": [
     "mergeq",
     "2nd to merge",
-    1796116727223
+    1796116718978
    ],
    "T-6575": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-4183": [
-    "merged",
-    "on main 8:55 PM ET",
-    1796090120000,
-    "Idris"
    ]
   },
   "nm": {
    "T-6087": "Shorten the app merge wait for good",
    "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-6575": "Start the coin flip from the face it shows",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-6575": "Start the coin flip from the face it shows"
   },
   "wk": {
    "T-6087": "Odalys",
    "T-5797": "Idris",
    "T-6575": "Idris",
-   "T-4183": "Idris",
    "T-6542": "Idris",
    "T-5086": "Pernille",
    "T-6552": "Idris",
@@ -526,7 +499,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T09:38:47Z",
+  "at": "2026-12-01T09:41:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -539,12 +512,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 23,
+    "inline": 26,
     "conflicted": null,
     "failed": null,
-    "held": 347,
+    "held": 350,
     "retry": null,
-    "parked": 1182
+    "parked": 1185
    },
    "cur": [],
    "ld": [
@@ -554,8 +527,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T09:37:58Z",
-    "ld": 1.0,
+    "at": "2026-12-01T09:41:13Z",
+    "ld": 0.8,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -595,7 +568,7 @@
    "parked": 15,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T09:28:07+00:00",
+   "counted": "2026-12-01T09:39:10+00:00",
    "by": {
     "app": {
      "n": 13,
@@ -613,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T09:38:53+00:00"
+   "at": "2026-12-01T09:41:57+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T09:38:53+00:00"
+   "at": "2026-12-01T09:41:57+00:00"
   }
  },
  "fw": {
-  "at": 1796117896,
+  "at": 1796118019,
   "s": [
    [
     "main",
@@ -1101,7 +1074,7 @@
   "x": [
    "held",
    "T-4188",
-   3552,
+   3554,
    9
   ]
  },
@@ -1144,13 +1117,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 1,
-  "total": 2,
-  "at": "4:38 AM",
+  "total": 1,
+  "at": "4:41 AM",
   "why": "",
-  "at_iso": "2026-12-01T09:38:00+00:00",
+  "at_iso": "2026-12-01T09:41:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:41 AM ET</p></section>"
  }
 }

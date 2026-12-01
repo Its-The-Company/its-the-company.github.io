@@ -41,8 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6537 11-30: process worker = slot 3 (past an area's slots) of the personal account with most room_usd; state in dispatch_state.json "process". dispatch_tick_test.sh 10 reds pre-exist on base 24ed6d8adf. Main is no host yet (areas on: start_main starts none).
-- T-6050 11-30 a0093972e3: runner check-in "busy" = any 1 of 6 slots; utilisation is jobs/slots from result.json spans (bottleneck_watch runner_slots). Load = land-chk one-class XC_LOCAL=1 checks (T-6556).
 - T-6087 12-01 469a917dd7: a merge-count rise can be a stuck archiver, not a slow merge: read supervisor.log "STOP ... salvage put back" first. One wrong board-notes pointer refused every record note (fixed: check own change only). Follow-up T-6566.
 - T-6087 12-01 check: the 6 STOPped drafts were archived (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/..) and noted 12:45 AM ET; waiting_app 17.8 -> 10.5 (limit 11.4). 10 app left: 6 truly waiting, 4 landed-but-counted = T-6566. v is a windowed mean: read n in merge_limit status, not one v.
 - T-6087 12-01 holding check: a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s ops/metrics/*.jsonl is a stale copy; read main's. Park settle runs every tick AND inside the jobs loop's hourly merge_reset apply (jobs.log keeps only its last line).
@@ -53,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6655 12-01 5b2aedb323: a needs on a feature umbrella is arbitrary (an Investor c7296191229): narrow to the exact step. board_links held_by frees a need on an open line whose 'part of' pieces all merged (T-0678): text waits still hold via can_start.
 - T-6319 12-01: dispatch-opened freeze lines can outlive their spell: grep dispatch.log "freeze a: took work again" first; the 11-30 6:38 AM spell closed 6:55 AM (same slot-3 fault as T-6033).
 - T-6360 12-01: a freeze P0 line outlives its spell (closed in 13 min, dispatched 25 h later); first grep the line's opening tick for the cause and git log for a fix already landed.
+- T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
+- T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
 {% endraw %}
 
 

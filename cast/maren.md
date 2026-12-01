@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 11-27 T-5950 ecba85e8b8 (copy, not landed): 11 details on /app/looks/ from details.so item names (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> c7232337947: names only, 8/10 pages, no copy). Lesson: Playwright evaluate in a sandboxed iframe makes later mouse moves log "Blocked script execution"; read it via the parent's contentDocument.
 
 - 11-28 T-6068 (UI review, assembler): projects-2 and new-project screens in the picker (screens.NEW_SCREENS, HTML only, PNGs untouched); ui-review/README.md ranked; /app/looks/ui-review/ pages. Lesson: parallel copies editing screens.py collide on names (Ines's PROPOSED dict vs my list): pick a distinct name early and write merge notes in the README.
+- 12-01 T-6572: pro_card.$status APPROVED (inside voice item 8; state_words.py archive gate passes). Lesson: a PROPOSED row inside the guide blocks the store archive; approve it when the guide covers it.
 {% endraw %}
 
 

@@ -35,9 +35,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 
-- T-4192 11-28 4:30 PM MERGE POINT: 8881f0d26c T-5933 (UI 3/3, mutant red, units 2838/0). T-0553 erase cycles wait on T-5935 (Ines). Next: Odalys review, iPhone run. Lesson: the Simulator gate sends XC_LOCAL=here to the runner when this Mac is loaded; build-for-testing XC_LOCAL=1 runs the whole unit target there.
-
-- T-4187 11-29 13:25: scratch T-4187-idris/wt: 387926e646 Pernille's Medium (GalleryAskTests, real pedometer query; green; red proof open, mutant runs exit 65 unexplained). 5262fb7faf's claim was wrong (passed with fix out). 2e3bedb5e2/5d8ec089ae/52464071ff wait on Pernille. Lesson: only the ObjC handoff trips the isolation check.
+- T-4187 12-01 01:38: scratch T-4187-idris/wt (detached) on main 11d13ff5a1: d1f32f5fa5 T-0447 partial (alert+text through the bridge; Maren's shot pass open), 6556f507e2 T-6159 done (3223/0 J-...0110-...204a18). T-0518 blocked: no evaluator, spec half already on main. Old T-6229 partial <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> on branch idris/T-6229-partial. Not at merge point (2/5). Lesson: runner build logs come back via `xc_route.py logs J-...` (gz under ops/runs/macbook-jobs/), so warnings can be checked.
 
 
 
@@ -56,7 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-6338 12-01: ticked (bc82b6aed4 landed earlier). Green 7/0 xcodebuild-20261130-235936, red exit 65 xcodebuild-20261201-000303. Lesson: xc.sh from pywidget/ios queues to the land lane (unlanded HEAD); a local run is repo root + ENABLE_DEBUG_DYLIB=NO. Board ws has no 'app': use editor/widgets/etc.
+- T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 {% endraw %}
 
 

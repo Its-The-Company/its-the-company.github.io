@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6537 11-30: process worker = slot 3 (past an area's slots) of the personal account with most room_usd; state in dispatch_state.json "process". dispatch_tick_test.sh 10 reds pre-exist on base 24ed6d8adf. Main is no host yet (areas on: start_main starts none).
 - T-6050 11-30 a0093972e3: runner check-in "busy" = any 1 of 6 slots; utilisation is jobs/slots from result.json spans (bottleneck_watch runner_slots). Load = land-chk one-class XC_LOCAL=1 checks (T-6556).
 - T-6087 12-01 469a917dd7: a merge-count rise can be a stuck archiver, not a slow merge: read supervisor.log "STOP ... salvage put back" first. One wrong board-notes pointer refused every record note (fixed: check own change only). Follow-up T-6566.
+- T-6087 12-01 check: the 6 STOPped drafts were archived (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/..) and noted 12:45 AM ET; waiting_app 17.8 -> 10.5 (limit 11.4). 10 app left: 6 truly waiting, 4 landed-but-counted = T-6566. v is a windowed mean: read n in merge_limit status, not one v.
 {% endraw %}
 
 

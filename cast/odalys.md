@@ -41,8 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6393 review 11-30: xc.sh on a personal HEAD queued a land-check job (unit target too), which timed out on ProStoreTests StoreKit; 0 of my UI test ran. Find a job's result as ops/jobs/<id>/result.json on origin/macbook-results, not by commit subject.
-- T-6507 11-30 049cbf2006: a feature session's batch is every open step whoever is named; the name only picks the builder (packet "by"). Person/issue-wait steps stay out. Check tests/feature_two_sessions_test.py on any packet change: it pins the split. coordinator.md 104-107 still hands one agent the whole list.
 - T-6529 11-30: graph red NO ISSUE = steps of features main-in-hand.json holds; fix at the feature (block umbrella on its issue, link step needs). That record is main's own live file: give the Operator main-feature commands, don't write it from a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.
 - T-6530 11-30: "no usage report" with a report present (shape line "in 1 of 1") came when a's ticks read /usage every ~35 s (T-5812 loop); a 16-min rest fixed it. Way-out and dispatcher readings now spaced (personal_meter_copy.py spaced). Profile folder ~/.claude-personal is guard-refused: use logs.
 - T-6537 11-30: process worker = slot 3 (past an area's slots) of the personal account with most room_usd; state in dispatch_state.json "process". dispatch_tick_test.sh 10 reds pre-exist on base 24ed6d8adf. Main is no host yet (areas on: start_main starts none).
@@ -50,6 +48,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6087 12-01 469a917dd7: a merge-count rise can be a stuck archiver, not a slow merge: read supervisor.log "STOP ... salvage put back" first. One wrong board-notes pointer refused every record note (fixed: check own change only). Follow-up T-6566.
 - T-6087 12-01 check: the 6 STOPped drafts were archived (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/..) and noted 12:45 AM ET; waiting_app 17.8 -> 10.5 (limit 11.4). 10 app left: 6 truly waiting, 4 landed-but-counted = T-6566. v is a windowed mean: read n in merge_limit status, not one v.
 - T-6087 12-01 holding check: a lane's ops/metrics/*.jsonl is a stale copy; read main's. Park settle runs every tick AND inside the jobs loop's hourly merge_reset apply (jobs.log keeps only its last line).
+- T-6033 12-01 d09a72ef25: freeze "no free slot that reads" = freeze_refresh tried slots 1-2 only while areas deal slot 3 (T-5808); read pass works on any slot. "no usable reading" = /usage gave no report (outside cause).
+- T-6109 12-01: a "no usable reading" spell = grep personal-tick-<id>.log "errors:"; authentication_failed = signed out, Investors' gate, no code.
+- T-6178 12-01: a's 11-29 freeze = b's twin, but a's log has no auth code (errors: field landed after 7:00 AM); say "same shape", not "logged". Readings back 6:20 PM, a working.
+- T-6039 12-01: the T-6033 slot-1-2 fault had a twin: cmd_tick gave refresh_first "free" (aside removed by number), so a stale reading with only slot 3 free was never read. Grep every slot list for by-number filters.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T05:03:35.223704+00:00",
+ "at": "2026-12-01T05:06:47.424990+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -97,18 +97,17 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-5795",
    "model": "opus",
    "started": "2026-12-01T04:59:36.533Z",
-   "seconds": 238,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T05:06:32.845000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-5795 settle and smooth",
@@ -132,20 +131,12 @@
    "started": "2026-12-01T04:27:18.630Z",
    "seconds": null,
    "finished": "2026-12-01T04:47:19.182000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5795",
-   "model": "opus",
-   "started": "2026-12-01T04:24:16.562Z",
-   "seconds": null,
-   "finished": "2026-12-01T04:26:43.686000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 276,
+  "runnable_count": 272,
   "blocked_count": 13
  },
  "meter": {
@@ -194,7 +185,7 @@
   "week_pct": 25.23,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T05:03:00+00:00",
+  "read_at": "2026-12-01T05:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -261,14 +252,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T00:00:00-05:00",
+   "at": "2026-12-01T00:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-01T00:03:00-05:00",
+  "at": "2026-12-01T00:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -279,23 +270,23 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
+  "why": "Double Spread: 44% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 3,
   "at": "2026-11-30T23:23:12.780806-05:00"
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-5795",
-   "model": "opus",
-   "since": "2026-12-01T04:59:36.533Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -334,17 +325,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "at": "2026-12-01T04:59:36.533Z",
-    "o": "c",
-    "task": "T-5795"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -420,30 +401,47 @@
   ],
   "done": [
    {
-    "w": "Operator",
-    "t": "The main session lifted the Builder's idle hold, recorded the waits for Location and Scripts,...",
-    "at": "2026-11-30T23:30:00-05:00"
+    "w": "Idris",
+    "t": "The three extra code editor colour themes, Ember, Fern and Graphite, are now free for everyone,...",
+    "at": "2026-12-01T00:05:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "A widget whose code was lost no longer has its saved passwords copied and then deleted by the...",
-    "at": "2026-11-30T23:19:00-05:00"
+    "t": "Every user now finds the code editor's colour themes in Settings, under Editor theme, without...",
+    "at": "2026-12-01T00:05:00-05:00"
    },
    {
-    "w": "Pernille",
-    "t": "the app's Python, a package installed from Files and a refused package are recorded on a Release...",
-    "at": "2026-11-30T22:46:00-05:00"
+    "w": "Idris",
+    "t": "A new automatic test picks each code editor theme as a user who bought nothing and checks it...",
+    "at": "2026-12-01T00:05:00-05:00"
    }
   ],
   "count": {
-   "next": 276,
+   "next": 272,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 4,
+   "rows": [
+    [
+     "T-2987",
+     "Turn on the approved Pro..."
+    ],
+    [
+     "T-2988",
+     "Finish the editor theme..."
+    ],
+    [
+     "T-2989",
+     "Add the theme picker UI test..."
+    ],
+    [
+     "T-4688",
+     "Build a Developer mode for..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -485,21 +483,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T05:03:35Z",
+  "at": "2026-12-01T05:06:47Z",
   "s": {
    "T-6050": [
     "mergeq",
     "1st to merge",
-    1796099975223
+    1796099987424
    ],
    "T-4192": [
     "mergeq",
     "2nd to merge",
-    1796100395223
+    1796100407424
    ],
    "T-5829": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-6501": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-6338": [
@@ -513,17 +516,23 @@
    "T-6050": "Give the test runner room to breathe",
    "T-4192": "Python in the app: smaller bundle, installable packages",
    "T-5829": "Animate a widget from frames as a Pro view",
+   "T-6501": "Picture the key row as a plain view",
    "T-6338": "Test the editor look change through SwiftUI"
   },
   "wk": {
    "T-6050": "Odalys",
    "T-4192": "Idris",
    "T-5829": "Idris",
-   "T-6338": "Idris"
+   "T-6501": "Idris",
+   "T-6338": "Idris",
+   "T-2987": "Idris",
+   "T-2988": "Idris",
+   "T-2989": "Idris",
+   "T-4688": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-01T05:03:35Z",
+  "at": "2026-12-01T05:06:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -536,12 +545,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": 23,
     "conflicted": null,
     "failed": null,
-    "held": 408,
+    "held": 411,
     "retry": null,
-    "parked": 1201
+    "parked": 1204
    },
    "cur": [],
    "ld": [
@@ -551,8 +560,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T05:03:38Z",
-    "ld": 8.46,
+    "at": "2026-12-01T05:06:46Z",
+    "ld": 13.37,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -568,17 +577,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-01T04:52:07Z",
-    "ld": 6.86,
+    "at": "2026-12-01T05:06:19Z",
+    "ld": 1.14,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     417.5,
+     418.5,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-4"
-    ]
+    "sn": []
    }
   }
  },
@@ -608,15 +615,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T05:03:35+00:00"
+   "at": "2026-12-01T05:06:47+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T05:03:35+00:00"
+   "at": "2026-12-01T05:06:47+00:00"
   }
  },
  "fw": {
-  "at": 1796101355,
+  "at": 1796101481,
   "s": [
    [
     "main",
@@ -678,46 +685,46 @@
     "main",
     "T-4190",
     "merging",
-    1796100706,
+    1796100538,
     [
-     [
-      "T-2987",
-      4,
-      1796100706,
-      1,
-      0
-     ],
-     [
-      "T-2988",
-      4,
-      1796100706,
-      1,
-      0
-     ],
-     [
-      "T-4688",
-      4,
-      1796100706,
-      1,
-      0
-     ],
-     [
-      "T-2989",
-      4,
-      1796100706,
-      1,
-      0
-     ],
      [
       "T-5050",
       0,
       0,
       0,
       0
+     ],
+     [
+      "T-2987",
+      5,
+      1796101472,
+      0,
+      0
+     ],
+     [
+      "T-2988",
+      5,
+      1796101472,
+      0,
+      0
+     ],
+     [
+      "T-4688",
+      5,
+      1796101472,
+      0,
+      0
+     ],
+     [
+      "T-2989",
+      5,
+      1796101472,
+      0,
+      0
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -946,7 +953,7 @@
      "T-4435",
      "T-4494"
     ],
-    5,
+    0,
     ""
    ],
    [
@@ -961,7 +968,7 @@
      "T-5851",
      "T-5855"
     ],
-    2,
+    0,
     ""
    ],
    [
@@ -976,7 +983,7 @@
      "T-5310",
      "T-4894"
     ],
-    1,
+    0,
     ""
    ],
    [
@@ -1018,17 +1025,23 @@
    ]
   ],
   "t": [
-   "T-4190",
-   1796100706,
+   "",
+   0,
    [],
    null
   ],
-  "m": [],
+  "m": [
+   [
+    "T-4190",
+    1796101474,
+    165
+   ]
+  ],
   "x": [
    "held",
    "T-4188",
-   3276,
-   8
+   3279,
+   7
   ]
  },
  "operators": [
@@ -1045,6 +1058,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T22:46:00-05:00"
   },
@@ -1052,6 +1067,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T22:56:12-05:00"
   },
@@ -1059,6 +1076,8 @@
    "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-11-30T23:57:59-05:00"
   }
@@ -1073,6 +1092,7 @@
   "queue_text",
   "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1080,13 +1100,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 3,
-  "total": 4,
-  "at": "12:03 AM",
+  "total": 3,
+  "at": "12:06 AM",
   "why": "",
-  "at_iso": "2026-12-01T05:03:00+00:00",
+  "at_iso": "2026-12-01T05:06:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:06 AM ET</p></section>"
  }
 }

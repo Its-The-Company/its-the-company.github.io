@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T16:12:30.617088+00:00",
+ "at": "2026-12-01T16:15:32.775484+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,16 +18,6 @@
      {
       "s": "testq",
       "at": 1796098791
-     }
-    ]
-   },
-   {
-    "t": "T-6315",
-    "name": "Tidy the editor look after the Swiss fixes",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1796055198
      }
     ]
    }
@@ -79,18 +69,10 @@
  "workers": [
   {
    "name": "pernille",
-   "task": "[review] T-6656",
-   "model": "opus",
-   "started": "2026-12-01T15:51:50.638Z",
-   "seconds": 1239,
-   "finished": null
-  },
-  {
-   "name": "pernille",
    "task": "[build] T-5795 transit and stars",
    "model": "opus",
    "started": "2026-12-01T15:55:35.031Z",
-   "seconds": 1015,
+   "seconds": 1197,
    "finished": null
   },
   {
@@ -98,7 +80,7 @@
    "task": "[build] T-4478 buttons and suspension",
    "model": "opus",
    "started": "2026-12-01T15:55:47.038Z",
-   "seconds": 1003,
+   "seconds": 1185,
    "finished": null
   },
   {
@@ -106,12 +88,20 @@
    "task": "[build] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T15:56:18.870Z",
-   "seconds": 971,
+   "seconds": 1153,
    "finished": null
   }
  ],
- "who": "Pernille x2, Idris x2",
+ "who": "Pernille, Idris x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-6656",
+   "model": "opus",
+   "started": "2026-12-01T15:51:50.638Z",
+   "seconds": null,
+   "finished": "2026-12-01T16:12:50.753000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-6658",
@@ -173,7 +163,7 @@
   "week_pct": 33.7,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T16:12:00+00:00",
+  "read_at": "2026-12-01T16:15:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -184,18 +174,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-01T10:56:40-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-6667",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Match a failing file by its full path",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T11:11:42-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -219,7 +197,7 @@
   }
  ],
  "disk": {
-  "free_gb": 20,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -228,14 +206,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T11:10:00-05:00",
+   "at": "2026-12-01T11:14:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T11:12:00-05:00",
+  "at": "2026-12-01T11:15:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -254,9 +232,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-6656",
+   "task": "[build] T-5795 transit and stars",
    "model": "opus",
-   "since": "2026-12-01T15:51:50.638Z",
+   "since": "2026-12-01T15:55:35.031Z",
    "next": []
   },
   {
@@ -302,15 +280,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Rank tasks by work held up; holds clear themselves",
-    "m": "opus",
-    "at": "2026-12-01T15:51:50.638Z",
-    "o": "i",
-    "task": "T-6656"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -488,52 +457,51 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T16:12:24Z",
+  "at": "2026-12-01T16:15:15Z",
   "s": {
    "T-4182": [
     "mergeq",
     "1st to merge",
-    1796141484689
+    1796141475949
    ],
-   "T-5795": [
+   "T-6667": [
+    "mergeq",
+    "2nd to merge",
+    1796141595949
+   ],
+   "T-5797": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-5797": [
+   "T-5795": [
     "merged",
-    "on main 10:38 AM ET",
-    1796139499000,
+    "on main 12:25 AM ET",
+    1796102721000,
     "Idris"
-   ],
-   "T-6656": [
-    "merged",
-    "on main 9:32 AM ET",
-    1796135553000,
-    "Operator"
    ]
   },
   "nm": {
    "T-4182": "A failing widget says so and can recover",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
+   "T-6667": "Match a failing file by its full path",
    "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-6656": "Rank tasks by work held up; holds clear themselves"
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
    "T-4182": "Idris",
-   "T-5795": "Pernille",
+   "T-6667": "Idris",
    "T-5797": "Idris",
-   "T-6656": "Odalys",
+   "T-5795": "Pernille",
    "T-6319": "Odalys",
    "T-6259": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-01T16:12:24Z",
+  "at": "2026-12-01T16:15:15Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 1,
     "held": 2,
@@ -542,12 +510,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
-    "failed": 905,
-    "held": 741,
+    "failed": 908,
+    "held": 743,
     "retry": null,
-    "parked": 1017
+    "parked": 1020
    },
    "cur": [],
    "ld": [
@@ -557,12 +525,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T16:12:24Z",
-    "ld": 2.24,
+    "at": "2026-12-01T16:14:58Z",
+    "ld": 1.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.6,
+     22.0,
      228.3
     ],
     "ss": [
@@ -572,19 +540,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T16:07:44Z",
-    "ld": 33.4,
+    "at": "2026-12-01T16:14:22Z",
+    "ld": 16.9,
     "c": 12,
-    "sb": 4,
+    "sb": 3,
     "dk": [
-     401.1,
+     402.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-4",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -615,15 +582,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T16:12:30+00:00"
+   "at": "2026-12-01T16:15:32+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T16:12:30+00:00"
+   "at": "2026-12-01T16:15:32+00:00"
   }
  },
  "fw": {
-  "at": 1796141504,
+  "at": 1796141626,
   "s": [
    [
     "main",
@@ -895,7 +862,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -948,15 +915,6 @@
     ],
     0,
     1
-   ],
-   [
-    "a",
-    "T-6667/Idris",
-    "building",
-    1796141502,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -992,6 +950,21 @@
      "T-5482",
      "T-5851",
      "T-5855"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4184",
+    [
+     "T-0866",
+     "T-0510",
+     "T-5634",
+     "T-4588",
+     "T-4893",
+     "T-4654",
+     "T-5310",
+     "T-4894"
     ],
     0,
     ""
@@ -1278,7 +1251,7 @@
   "x": [
    "held",
    "T-4188",
-   3946,
+   3948,
    11
   ]
  },
@@ -1300,15 +1273,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T10:56:40-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T11:11:42-05:00"
   }
  ],
  "reply": {
@@ -1327,13 +1291,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
-  "lanes": 2,
-  "total": 6,
-  "at": "11:12 AM",
+  "main": 3,
+  "lanes": 1,
+  "total": 4,
+  "at": "11:15 AM",
   "why": "",
-  "at_iso": "2026-12-01T16:12:00+00:00",
+  "at_iso": "2026-12-01T16:15:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:12 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:15 AM ET</p></section>"
  }
 }

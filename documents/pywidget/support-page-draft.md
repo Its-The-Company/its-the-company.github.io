@@ -55,7 +55,7 @@ Source: `ios/App/Store/ProStore.swift` (`restore()` calls `AppStore.sync()`, the
 
 ### 6. What does Pro unlock?
 
-Pro is one purchase, not a subscription. In the build's flag file it unlocks one ready-made widget, Habit tracker. The other eleven are free: Countdown, Sunrise and sunset, Steps and floors, Distance to a saved place, Altitude, Shortcuts launcher, Storage, Day progress, Quote of the day, World clocks and GitHub repository. Editor themes are off in this build and no package is gated behind Pro. The price comes from the App Store, not from a file in the app. The app guide says $14.99 once (issue #87); the build does not hold that figure.
+Pro is one purchase, not a subscription. In the build's flag file it unlocks one ready-made widget, Habit tracker. The other eleven are free: Countdown, Sunrise and sunset, Steps and floors, Distance to a saved place, Altitude, Shortcuts launcher, Storage, Day progress, Quote of the day, World clocks and GitHub repository. Every editor theme is free to everyone and none is part of Pro (issue #410, option C); no package is gated behind Pro either. The price comes from the App Store, not from a file in the app. The app guide says $14.99 once (issue #87); the build does not hold that figure.
 
 Source: `runtime/pro-flags.json` (premades free or pro by id; `themes.on` false; `packages.on` false); `runtime/pro_flags.py`; `ios/Shared/ProFlags.swift`. Names: the `make()` calls in `widgets/premade/*.py`.
 

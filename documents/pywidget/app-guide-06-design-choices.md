@@ -21,7 +21,7 @@ Every look-and-feel decision made for the app, with the pictures that exist for 
 
 <p class="guide-shots"><img src="app-guide-shots/design-mockups-A-console.png" alt="Console in Paper (light)" loading="lazy"> <img src="app-guide-shots/design-mockups-B-console.png" alt="Console in Studio (dark)" loading="lazy"></p>
 
-**6.2 The Pro purchase screen: its look and words (issue #94). Approved 2026-10-28.** The screen that offers pywidget Pro, and the small entry points to it. The price and what Pro contains were not part of this approval; issue #87 decided them on 2026-10-30 (one purchase, $14.99, 7 Pro premades and 3 themes).
+**6.2 The Pro purchase screen: its look and words (issue #94). Approved 2026-10-28.** The screen that offers pywidget Pro, and the small entry points to it. The price and what Pro contains were not part of this approval; issue #87 decided them on 2026-10-30 (one purchase, $14.99, 7 Pro premades and 3 themes). Issue #410, option C, made every editor theme free on 2026-11-30, so Pro no longer includes the themes.
 
 <p class="guide-shots"><img src="app-guide-shots/design-ide-A-pro-phone.png" alt="Pro screen, light" loading="lazy"> <img src="app-guide-shots/design-ide-B-pro-phone.png" alt="Pro screen, dark" loading="lazy"></p>
 <p class="guide-shots"><img src="app-guide-shots/design-ide-A-proentry-phone.png" alt="Pro entry point, light" loading="lazy"> <img src="app-guide-shots/design-ide-B-proentry-phone.png" alt="Pro entry point, dark" loading="lazy"></p>
@@ -30,7 +30,7 @@ Every look-and-feel decision made for the app, with the pictures that exist for 
 
 <p class="guide-shots"><img src="app-guide-shots/design-ide-find-options.png" alt="Search-match colour options" loading="lazy"></p>
 
-**6.4 Three extra editor colour themes: Ember, Fern, Graphite (issue #93). Approved 2026-10-28.** Each comes as a light and a dark pair. They are part of Pro (decided 2026-10-30, issue #87); the theme picker is not built yet (T-0272).
+**6.4 Three extra editor colour themes: Ember, Fern, Graphite (issue #93). Approved 2026-10-28.** Each comes as a light and a dark pair. Issue #87 put them in Pro on 2026-10-30; issue #410, option C (2026-11-30), made them free to everyone, so Pro does not include them. Every user picks them in Settings, under Editor theme (T-2988).
 
 <p class="guide-shots"><img src="app-guide-shots/design-themes-pro-preview.png" alt="The extra editor themes, light and dark" loading="lazy"></p>
 

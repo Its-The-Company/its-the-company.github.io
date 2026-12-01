@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-2375: B-staged copy (items 3, 6, 8): internet from Python, every premade free, Shortcuts"
 section: "documents"
-description: "So every sentence about background refresh sits under gate BR (T-0793 and T-2373 on main, T-0680 has seen a firing on a signed phone, T-0795 has not struck it). If BR fails, Pro is themes only (6b) and those sentences\u2026"
+description: "So every sentence about background refresh sits under gate BR (T-0793 and T-2373 on main, T-0680 has seen a firing on a signed phone, T-0795 has not struck it). If BR fails, those sentences go whole (6b; Pro was then\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/app-store-drafts/' | relative_url }}">← App Store Drafts</a><a href="{{ '/documents/pywidget/t2375-internet-copy.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Draft</span><span>Day 14 · Wed Nov 4</span><span><code>pywidget/docs/release/t2375-internet-copy.md</code></span></div><h1>T-2375: B-staged copy (items 3, 6, 8): internet from Python, every premade free, Shortcuts</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
@@ -33,14 +33,14 @@ Wrenna, market and product researcher, 2026-11-04 10:16 PM ET (`date`). For the 
 </div>
 
 
-So every sentence about background refresh sits under gate **BR** (T-0793 and T-2373 on main, T-0680 has seen a firing on a signed phone, T-0795 has not struck it). If BR fails, Pro is themes only (6b) and those sentences go whole; nothing is softened into a weaker promise.
+So every sentence about background refresh sits under gate **BR** (T-0793 and T-2373 on main, T-0680 has seen a firing on a signed phone, T-0795 has not struck it). If BR fails, those sentences go whole (6b; Pro was then themes only until #410 C made every editor theme free on 2026-11-30); nothing is softened into a weaker promise.
 
 ## 2. The rules for the words
 
 - **Freshness:** "keeps itself fresh through the day", under BR only. Never "real-time", "live data", "instant", "every minute" or any number. Apple's page: "For a widget the user frequently views, a daily budget typically includes from 40 to 70 refreshes. This rate roughly translates to widget reloads every 15 to 60 minutes, but it's common for these intervals to vary" ([Keeping a widget up to date](https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date), fetched signed out 2026-10-26 1:15 AM ET, saved at research/inbound/apple/developer.apple.com/documentation_widgetkit_keeping-a-widget-up-to-date.md-0b3389e1.html). "Typically" and "frequently views" are Apple's conditions, so we quote no figure to customers.
 - **Without Pro:** "updates when you open the app or a Shortcut runs". True today (s1).
 - **Other apps:** "works with your apps through Shortcuts". Never "integrates other apps' widgets", "reads your other apps", or any app's name.
-- **Pro:** background refresh plus the three themes. Never premades, packages, numpy or Pillow, remixing, sharing, the Builder, AI, or "more coming".
+- **Pro:** background refresh. Never the editor themes (free to everyone since #410 C, 2026-11-30), premades, packages, numpy or Pillow, remixing, sharing, the Builder, AI, or "more coming".
 - **Premades:** "all free", "every premade". Never "Pro premades", "unlock premades", "source opens with Pro".
 
 ## 3. Store page (pywidget/docs/release/store-page-draft.md, edited in place)
@@ -69,16 +69,16 @@ Page 1's visual may want a fetched value (a status code or a number from a feed)
 ### 4b. Pro screen (PRO_STR in draw_ide.py; approved item 4 covered the old headlines, so the new ones are C51)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 4b. Pro screen (PRO_STR in draw_ide.py; approved item 4 covered the old…, scrolls sideways" style="--tw:755px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 4b. Pro screen (PRO_STR in draw_ide.py; approved item 4 covered the old…, scrolls sideways" data-n="3" style="--tw:692px" markdown="1">
 
 | Key | Proposed words | Gate |
 |---|---|---|
 | h.refresh (new headline, 6a) | Widgets that keep themselves fresh. | BR |
-| h.themes (headline, 6b) | More editor themes, light and dark. (as now) | F13, BR fails |
+| h.themes (headline, 6b) | Not used: the themes are free (#410 C) and h.themes is retired (T-4715) | none |
 | sub | One purchase, no subscription. (as now) | |
 | row.refresh.t | Background refresh | BR |
 | row.refresh.l | Widgets that fetch from the internet update through the day with the app closed. iOS decides when. | BR |
-| row.themes.t / .l | as now | F13 |
+| row.themes.t / .l | Not shown in 1.0: the themes row stays off (#410 C) | none |
 | free.eye | Always free (as now) | |
 | free.base | Running any Python, internet from your scripts, the editor and console, projects and files, Shortcuts actions and the device modules | |
 | free.widgets | , your own widgets and every premade, updated when you open the app or a Shortcut runs | |

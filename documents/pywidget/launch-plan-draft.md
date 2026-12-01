@@ -19,6 +19,8 @@ Companion file: [press-kit-draft.md](press-kit-draft.html). **store-page-draft.m
 
 **Decided since the first draft.** Option A with every room (#91, an Investor, 2026-10-30 8:37 AM, card "Decided"). Pro is one-time $14.99 with 7 Pro premades and 3 themes, Family Sharing off, no trial (#87 "Decided"). numpy, Pillow and matplotlib are 1.1 and appear here only as things 1.0 lacks, with no date ([ADR-003 s4](adr-003-package-policy.html), T-0287). **Third draft, 2026-11-02, T-1151:** sections 4 and 5 are re-based on the release-date plan (freeze 2026-11-30, submit 2026-12-08, release 2026-12-15, Day 55; [plan.md](pywidget-plan.html)). There is no revenue target or need-date (amendment 2026-10-31 12:43 PM); the Investors do all outreach and the company only plans it. Sections 1-3, 5a and 8 are from the second draft and **section 8 is still read against HEAD 16ffb92b**; its re-read at today's HEAD is a board line, and T-0788 [release-candidate sweep, 2026-12-06] repeats it. NAME stays a placeholder until #90.
 
+**#410 C (T-4190, Idris, 2026-11-30).** an Investor's #410 option C (2026-11-30 7:42 PM ET, log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md) makes every editor theme free to everyone, Ember, Fern and Graphite included; Pro does not include them. No Pro sentence in this draft names a theme any more, and gate F13 removes no words. Where an earlier note above says Pro holds the themes, that was the reading before #410.
+
 **Gates.** A gated sentence is deleted, never softened, if its gate fails. Gates are the checklist's own freeze rows ([alpha-day10-checklist.md](alpha-day10-checklist.html)) where one exists. The drafts go to the Investors on Day 41 (Tue 2026-12-01) with their gates showing, because some gates close only at the sweep; the company removes them in a final sweep on Day 46, 2026-12-06 (release candidate, T-0788), and nothing is posted with a gate still in it.
 
 
@@ -26,9 +28,9 @@ Companion file: [press-kit-draft.md](press-kit-draft.html). **store-page-draft.m
 
 | Gate | What must be true | Decided | If it fails |
 |---|---|---|---|
-| **W** | Widgets ship: at least 8 of 12 premades pass (F1), a person's tap reaches the Home Screen (F19, T-0684), Maren's screens pass | Widget cut line, Freeze 2026-11-30 | Every [[W: ]] sentence goes; <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> P-C; Pro is the themes alone, as in 6b, with no price stated (open: see section 4; $4.99 was the 2026-10-30 figure for widgets cut, Ines T-0888, and is not decided) |
+| **W** | Widgets ship: at least 8 of 12 premades pass (F1), a person's tap reaches the Home Screen (F19, T-0684), Maren's screens pass | Widget cut line, Freeze 2026-11-30 | Every [[W: ]] sentence goes; <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> P-C; the themes are free (#410 C), so Pro has no theme to fall back on: what Pro then holds, and its price, are the Investors' (open: see section 4; $4.99 was the 2026-10-30 figure for widgets cut, Ines T-0888, and is not decided) |
 | **N** | The count of premades that pass (F1) | Freeze 2026-11-30 | "12" and "7" become the real counts, from pro-flags.json |
-| **<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-ON / LANE-OFF** | The flag default for Python in the widget extension, set from device numbers ([ADR-007 <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> line 2026-10-29 8:03 AM](adr-007-execution-architecture.html) item 1, T-0680) | Before the release candidate, 2026-12-06 | Exactly one of the two survives. A Simulator number never opens it |
+| **<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-ON / LANE-OFF** | The flag default for Python in the widget extension, set from device numbers ([ADR-007 chair line 2026-10-29 8:03 AM](adr-007-execution-architecture.html) item 1, T-0680) | Before the release candidate, 2026-12-06 | Exactly one of the two survives. A Simulator number never opens it |
 | **E** | Completion and inline errors in the editor (T-0656) | Feature freeze | The words go |
 | **F3** | Projects and Files (T-0355) | Feature freeze | No submission as scoped (checklist F3) |
 | **F18** | Open a script from the Home Screen (T-0449), press kit only | Feature freeze | The row goes |
@@ -36,7 +38,7 @@ Companion file: [press-kit-draft.md](press-kit-draft.html). **store-page-draft.m
 | **F6** | Gallery, and a way to open a premade's source (T-0191) | Feature freeze | "Open and change" goes |
 | **F7** | Pro premades place only while entitled (T-0051) | Feature freeze | No Pro premades; the Investors decide what Pro holds (checklist F7) |
 | **F9** | A traceback opens the failing line (T-0389) | Feature freeze | The words go |
-| **F13** | The 3 themes are in the build (T-0769, T-0272) | Feature freeze | "and 3 editor themes" goes |
+| **F13** | The 3 themes are in the build, free to everyone (#410 C, 2026-11-30; T-2987, T-2988) | Feature freeze | No Pro sentence names a theme, pass or fail (#410 C); F13 removes no words |
 | **F17** | Native prompts, Swift half (T-0447) | Feature freeze | The words go |
 | **S** | A person's own saved script can be picked in the Run Script actions (T-0510; see section 8, row 14) | Feature freeze | The Shortcuts sentences about "your scripts" go; Refresh Widgets stays under W |
 
@@ -159,7 +161,7 @@ Arithmetic by script (downloads x rate x price x 0.70 or 0.85), 2026-11-02. An e
 
 Here is the shape of it. The number of downloads the Investors' posts and the store listing bring is the unknown, and no file in the repo measures it. I do not forecast it. What I can say [judgment] is that the organic floor (5-20 a day) is small beside what a single well-received post can bring, which is why the outreach plan in section 5 puts the rooms in the order of expected fit and leaves the Investors room to run it over more than one week if a thread goes quiet.
 
-The fallback: since #142 (B-staged) the themes-only form is **6b**: background refresh fails (gate BR), Pro is the 3 themes alone, and every premade stays free; widgets are not cut. The price of that Pro is the Investors' to answer in the Day 41 packet ([t2375-internet-copy.md](t2375-internet-copy.html) s6); no price is decided, and $4.99 above is only the earlier case table's figure (it applied if widgets were cut, Ines T-0888). If W itself fails, every widget claim goes and Pro is the themes alone on the same open price. If F13 also fails, the Pro sentence is deleted and "Writing and running your own code is free" stands alone.
+The fallback: since #142 (B-staged) it is **6b**: background refresh fails (gate BR) and every premade stays free; widgets are not cut. Until 2026-11-30 Pro was then the 3 themes alone; #410 C made every editor theme free to everyone, so in 6b Pro has nothing these drafts can name. The Pro sentence is deleted and "Writing and running your own code is free" stands alone, unless the Investors give Pro other contents and a price ([t2375-internet-copy.md](t2375-internet-copy.html) s6); no price is decided, and $4.99 above is only the earlier case table's figure (it applied if widgets were cut, Ines T-0888). If W itself fails, every widget claim goes and the same holds.
 
 ### 4a. Measured figures from comparable apps: what the repo holds
 
@@ -268,7 +270,7 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 >
 > [[W: A script can also save a widget for the Home Screen, the Lock Screen or StandBy. It saves a description of the widget (stacks, text, gauges), and the widget extension draws it. [[LANE-OFF: The extension runs no Python: your script runs in the app, so a widget is as fresh as its last run, which is when you open the app or when a Shortcuts automation runs the Refresh Widgets action.]][[LANE-ON: A script can also declare that it runs inside the extension, with the app closed, each time iOS wakes the widget. It gets 2 seconds and a short list of modules (json, datetime, math, re and a few more), plus pywidget.net for a network call. Anything heavier runs in the app.]] A widget shows its script's last run, not a live feed. Clocks, countdowns and progress bars tick by themselves. The [[N: 12]] built-in widgets[[F6:  are Python you can open and change, the Pro ones once bought]][[not-F6:  come with the app]].]]
 >
-> Writing and running your own code is free, with no paywall on Run. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] more premade widgets[[F13:  and 3 editor themes]]]]. No account, no analytics; nothing leaves the device unless a script you run sends it.
+> Writing and running your own code is free, with no paywall on Run. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] more premade widgets]]. No account, no analytics; nothing leaves the device unless a script you run sends it.
 >
 > Not in this version: widgets with buttons or toggles, pip or any online package installer, numpy, Pillow, matplotlib or any other compiled package, and sharing widgets between users.
 >
@@ -280,7 +282,7 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 
 > NAME: write and run Python 3.15 on iPhone and iPad[[W: , and put your scripts on the Home Screen]]
 >
-> What it does: a code editor, a console and CPython 3.15 with most of its standard library, on the phone and offline. requests is built in. Compiled packages such as numpy are not in this version, and there is no pip. Scripts can use device features such as location, step counts and the Keychain[[F17: , show native iOS dialogs and forms]][[S: , run from Shortcuts]][[W: , and save Home Screen and Lock Screen widgets, which show the script's last run, not a live feed]]. Running your own code is free; one one-time purchase, $14.99, adds [[W: more premade widgets[[F13:  and editor themes]]]].
+> What it does: a code editor, a console and CPython 3.15 with most of its standard library, on the phone and offline. requests is built in. Compiled packages such as numpy are not in this version, and there is no pip. Scripts can use device features such as location, step counts and the Keychain[[F17: , show native iOS dialogs and forms]][[S: , run from Shortcuts]][[W: , and save Home Screen and Lock Screen widgets, which show the script's last run, not a live feed]]. Running your own code is free; one one-time purchase, $14.99, adds [[W: more premade widgets]].
 >
 > Who it is for: people who write Python and want it to do something on their phone. Not a beginner course, and not a notebook.
 >
@@ -325,7 +327,7 @@ D3 as a whole carries gate **S**: if S fails, the worked example cannot be run b
 > Tagline: Python 3.15 on iPhone, with your scripts as widgets
 > First comment: D4's paragraph.
 
-**If W fails.** D1 title: "Show HN: NAME – Python 3.15 on iPhone and iPad". D1's Pro line: "One one-time purchase, NAME Pro, is [6b price, open] with no subscription[[F13: , and adds 3 editor themes]]"; if F13 also fails, delete it and keep "Writing and running your own code is free." D2's clause becomes "one one-time purchase, [6b price, open], adds 3 editor themes" on the same terms. The earlier drafts had $4.99 here; it stays out of a post until the Investors answer the 6b price question, and nothing is posted with the bracket in it. D6 tagline: "Python 3.15 on iPhone and iPad, free to run". The "Not in this version" line drops "widgets with buttons or toggles" and adds "widgets".
+**If W fails.** D1 title: "Show HN: NAME – Python 3.15 on iPhone and iPad". D1's Pro line goes and D1 keeps "Writing and running your own code is free."; D2 drops its Pro clause. The 3 editor themes were all Pro had left in this case, and #410 C (2026-11-30) made every editor theme free, so neither line names them, unless the Investors give Pro other contents and a price. The earlier drafts had "adds 3 editor themes" and $4.99 here; it stays out of a post until the Investors answer the 6b price question, and nothing is posted with the bracket in it. D6 tagline: "Python 3.15 on iPhone and iPad, free to run". The "Not in this version" line drops "widgets with buttons or toggles" and adds "widgets".
 
 **If W passes and T-0678 ships** (LANE-ON only): the "Not in this version" line reads "widgets with buttons or toggles, apart from a Refresh button".
 
@@ -490,7 +492,7 @@ Each row is a checkable claim in D1-D6 or the press kit. **Confirmed** means I r
 | 24 | 12 premades, 5 free, 7 Pro | 12 files in `widgets/premade/`; `runtime/pro-flags.json` | Confirmed as files and tiers. Passing count is **Gated N** |
 | 25 | Premade source you can open and change | No path at HEAD; T-0191 open | **Gated F6** |
 | 26 | $14.99 one-time, no subscription, no trial, Family Sharing off | PROPOSAL-001 card "Decided". Build still has the test price; `family_sharing: false` in pro-flags.json. T-0769, T-0771 pending | Confirmed as decided |
-| 27 | 3 themes in Pro | #93, #87; `entitlements.themes.on` is false at HEAD | **Gated F13** |
+| 27 | 3 themes, free to everyone, not in Pro | #93; #410 C (2026-11-30) took them out of #87's Pro; `entitlements.themes.on` false, picker in Settings for every user (T-2987, T-2988) | Gated F13 (in the build); never a Pro claim |
 | 28 | No account, no analytics, no tracking | [privacy-label.md](privacy-label.html); `NSPrivacyTracking` false in `ios/Privacy/App/PrivacyInfo.xcprivacy` | Confirmed |
 | 29 | Nothing leaves the device unless a script you run sends it | The GitHub premade calls api.github.com (`widgets/premade/github.py`), which is shipped code, so the first draft's "your own code" was wrong | Confirmed in the new wording |
 | 30 | No image generator used | Commandment 9; no image files in App, Shared or Widget at HEAD | Confirmed. "Every image is drawn by code" **Cut**: the app shows Apple's SF Symbols, and store screenshots are captures of the app (PROPOSAL-003 card) |

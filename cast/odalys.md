@@ -46,6 +46,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6529 11-30: graph red NO ISSUE = steps of features main-in-hand.json holds; fix at the feature (block umbrella on its issue, link step needs). That record is main's own live file: give the Operator main-feature commands, don't write it from a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.
 - T-6530 11-30: "no usage report" with a report present (shape line "in 1 of 1") came when a's ticks read /usage every ~35 s (T-5812 loop); a 16-min rest fixed it. Way-out and dispatcher readings now spaced (personal_meter_copy.py spaced). Profile folder ~/.claude-personal is guard-refused: use logs.
 - T-6537 11-30: process worker = slot 3 (past an area's slots) of the personal account with most room_usd; state in dispatch_state.json "process". dispatch_tick_test.sh 10 reds pre-exist on base 24ed6d8adf. Main is no host yet (areas on: start_main starts none).
+- T-6050 11-30 a0093972e3: runner check-in "busy" = any 1 of 6 slots; utilisation is jobs/slots from result.json spans (bottleneck_watch runner_slots). Load = land-chk one-class XC_LOCAL=1 checks (T-6556).
+- T-6087 12-01 469a917dd7: a merge-count rise can be a stuck archiver, not a slow merge: read supervisor.log "STOP ... salvage put back" first. One wrong board-notes pointer refused every record note (fixed: check own change only). Follow-up T-6566.
 {% endraw %}
 
 

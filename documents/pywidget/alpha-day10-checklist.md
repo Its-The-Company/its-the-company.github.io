@@ -68,7 +68,7 @@ Simulator destination for every row: `-project PyWidget.xcodeproj -scheme PyWidg
 Rule: a feature without a passing row by 11-03 11:59 PM is out of 1.0. It is compiled out, and the store and review text say nothing about it (2.5.19). From 11-04 12:00 AM, bug fixes only. The ADR-001 3.3 widget cut (Day 14) is applied separately, by its own rule; F1 is its evidence. Grading follows section 0, with the freeze commit in place of the alpha commit, and records go in `ops/site-checks/freeze-day13/<commit>/`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 3. Day 13 freeze list (2026-11-03 23:59 ET), scrolls sideways" data-n="1" style="--tw:1681px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 3. Day 13 freeze list (2026-11-03 23:59 ET), scrolls sideways" data-n="1" style="--tw:1772px" markdown="1">
 
 | # | Feature | Evidence that counts | Produces | By | Pass rule | A fail triggers |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Rule: a feature without a passing row by 11-03 11:59 PM is out of 1.0. It is com
 | F10 | Preview pane (T-0192) and tour page 3 (T-0193) | As each board line's Done says | Idris | Day 12 build | As each line's Done | T-0192 goes to 1.1 if it misses the Day 12 build, as already ruled |
 | F11 | Bundle strip and escape tests (T-0052, T-0339, T-0043) | The denylist build check fails on a planted name (mutant run); L12 s12 escape tests green | Pernille, Idris | 11-03 11:59 PM | Green, and the mutant is killed | No submission. This is a security gate, not a feature |
 | F12 | Run Script intents, if A10 failed | A10's evidence | Idris | 11-03 11:59 PM | A10's rule | Out of 1.0, and the Shortcuts lines leave the store page |
-| F13 | Themes (T-0272), only under memo s8 | Picker UI test behind the `themes` flag | Idris | 11-03 11:59 PM | Green, with T-0271 approved | The Settings row comes out before the freeze; nothing dormant ships |
+| F13 | Editor themes (T-0272), all free under #410 C (an Investor 2026-11-30 7:42 PM ET; before it, #87 and #93) | Picker UI test with the shipped flag file and nothing bought (T-2989, `SettingsUITests/testFreeUserPicksEachEditorThemeAndTheChoiceHolds`): a free user picks each of the 5 editor themes (Quill and Lumen, the default pair, in light and in dark; Ember, Fern, Graphite), no row carries the Pro chip, the Settings row names each pick, and the last pick holds after relaunch. Raw outcome for the chair, not a grade (section 0 rule 2): see the T-2989 commit | Idris | 2026-11-30 11:59 PM (freeze) | Green | The Settings row comes out before the freeze; nothing dormant ships |
 | F14 | Purpose strings and privacy manifest (T-0047, T-0259) | Info.plist has the four strings in Maren's copy; privacy_scan clean | Idris, Wrenna | 11-03 11:59 PM | Clean | No submission |
 | F15 | Rating request (T-0273, T-0346) | `swift test` of the trigger rule green, and wired | Pernille, Idris | 11-03 11:59 PM | Green | 1.1 |
 | F16 | Whole regression, crash-free | A11 at the freeze commit | Odalys | 11-03 11:59 PM | A11's rule | No freeze until it passes |

@@ -27,7 +27,7 @@ This sheet holds every value the theme layer (T-6219, Idris) needs for three set
 - **Each set has an Increase Contrast twin** (marked IC below). It is used when the person turns on Increase Contrast, and it takes text to 7:1, as the asset catalogue's "high" variants do today. Every set has the same tokens, so a screen never has to ask which set it's in.
 - **Two tokens are new:** `field` and `rule`. Swiss needs them for its grey field under widgets and its heavy black rules. Paper and Studio get values for both, so all three sets have the same shape.
 - **Left out of the sets: the widget tokens.** `WidgetCardStart`, `WidgetCardEnd` and the seven `WidgetOnCard*` tokens colour the premade widgets. Item 9 says premades use Paper and Studio for now, and Swiss leaves widgets in their own colours (README section 10). These tokens stay in the asset catalogue, which the widget extension reads, and the theme layer doesn't hold them.
-- **Also left out:** the Pro editor themes (Ember, Fern and Graphite, item 5, in `App/EditorThemes.xcassets`). They are code colours the person picks, and the look doesn't change them. Swiss adds its own code colours (section 3), which are used when the editor theme follows the look.
+- **Also left out:** the extra editor themes (Ember, Fern and Graphite, item 5, in `App/EditorThemes.xcassets`; free to everyone since #410 C). They are code colours the person picks, and the look doesn't change them. Swiss adds its own code colours (section 3), which are used when the editor theme follows the look.
 
 ## 2. Colours
 

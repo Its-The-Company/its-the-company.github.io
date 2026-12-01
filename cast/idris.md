@@ -51,12 +51,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4183/T-6331 11-30 19:57: wt f604d2abde = Pernille's review fixed on 3ad239f2c2 (M1: copy's row link names its key &widget=; L1 doc; L2 PageTrail out). 37/37 green J-...1939-...436cdf, mutant red J-...1949-...2855b4, host widgets 742 OK. Next: re-review, land. T-6381 stash@{0}. Lesson: a premade's own link is shared by every copy; anything it names must name the copy.
 
+- T-5795 11-30 23:59: scratch T-5795-idris/wt replayed onto main 482170bd8f (detached; lane_settle refuses off a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> branch, cherry-pick by hand). 14c291410d frames 14/15 (128 KB check binds; 30/s needs a render-memory route, none today), cd49955397 Pernille's L1. Units 3215/0 J-...2336-...22fa44, host 5112 OK, landcheck green. Open: review, iPhone look. Lesson: an even flip frame count repeats the middle frame.
+- T-6552 12-01: scratch T-6552-idris/wt 08e8dfa013 (detached): 0.6 s, coin 2 half-turns, 49-state size check (worst 127,785). Runner J-...0045-...158f2a 3221/0, host 5114 OK (dice runner flake 1st run, not mine). Open: Pernille review, land, iPhone look. Lesson: xc.sh build-for-testing without XC_LOCAL=1 builds locally and runs no tests when the runner is busy.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-6501 11-30 21:05: stopped, no shots. Scratch T-6501-idris/wt2 at 8ccb3c1a8f + probe (probe/: -probe-paper-studio look arg, -editor-force-key-row in the real editor, KeyRowLookShotsUITests); before build done. Local run: gate 75 twice, retry loop refused. Paper and Studio has no picker in the app. Lesson: scratch worktrees need Vendor linked to the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s copy (main's lacks Runestone patch 0003).
-- T-6483/T-6484 11-30 21:45: not started twice; T-6412's one-shot code is only on personal/b (land/b check running). T-6483 links 'needs T-6412' (outbox). Retry after T-6412 merges.
-- T-6459 11-30 20:00: blocked 3x; its code (T-5481/5273/5438) is only on <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261130-181437-8025. Links now 'needs T-5481, T-5273' (outbox). Lesson: a fix whose base is parked gets a needs link, not a retry.
-- T-6446 11-30: key row a plain UIView (UIKit never frees a UIInputView, even bare); committed on personal/b with its red/green test. Land RED was another test's 0.5 s timeout on a loaded runner. Open: Pernille's review, iPhone look. Lesson: probe the bare base class before blaming your own captures.
+- T-6338 12-01: ticked (bc82b6aed4 landed earlier). Green 7/0 xcodebuild-20261130-235936, red exit 65 xcodebuild-20261201-000303. Lesson: xc.sh from pywidget/ios queues to the land lane (unlanded HEAD); a local run is repo root + ENABLE_DEBUG_DYLIB=NO. Board ws has no 'app': use editor/widgets/etc.
 {% endraw %}
 
 

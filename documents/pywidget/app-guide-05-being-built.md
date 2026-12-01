@@ -16,7 +16,7 @@ Part 5 of 10 of the pywidget app guide. The index, with the reading notes, is [a
 Status is taken from the task board on 2026-10-28; the dates were re-checked on 2026-10-30 against the board, the build plan and the milestones file. "Alpha" is Day 10 (2026-10-31); "freeze" is Day 21 (2026-11-11); "submit" is Day 25 (2026-11-15), or Day 28 (2026-11-18) if Python in the widget fails its device tests.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1082px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1194px" markdown="1">
 
 | What | What is missing | Task | Date |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Status is taken from the task board on 2026-10-28; the dates were re-checked on 
 | Editor: tappable error lines | Not built | T-0389 | Not dated |
 | Shortcuts actions (Run Script) | Refresh Widgets is in the code, not measured on a phone from a background launch; Run Script was a stub and was wired for the alpha check A10; follow-ups open | T-0510 | Alpha |
 | Background refresh (iOS runs the app briefly to update widgets) | Added 2026-10-30. Not built: this guide wrongly called it shipped. Moves to 1.1 if not in the main code by Day 21, or not seen running on a real iPhone by Day 24 (ADR-007, <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> line 2026-10-30 1:35 PM) | T-0793 | Day 21 (2026-11-11) |
-| Editor themes in Pro | Designs approved (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, 2026-10-28) and decided as part of Pro (#87, 2026-10-30); the theme picker is not built and the flag file has themes off | T-0272, T-0769 | Freeze (Day 21) |
+| Editor themes (free, not Pro) | Designs approved (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, 2026-10-28). #87 (2026-10-30) put them in Pro; #410 option C (2026-11-30) made every editor theme free to everyone, so Pro does not include them. The picker is in Settings for every user and the Pro screen names no theme; the flag file's themes row stays off for 1.0 | T-0272, T-2987, T-2988, T-2989 | Freeze (Day 21) |
 | First-run tour | Not built | T-0193 | Freeze (Day 21) |
 | App-rating request after a real success | Rule written; screen not built | T-0273, T-0346 | Not dated |
 | Install from a file | Stretch goal; 1.1 if not done | T-0212 | Version 1.1 |

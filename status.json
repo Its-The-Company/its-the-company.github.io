@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:10:36.352840+00:00",
+ "at": "2026-12-01T19:13:42.166659+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 3063,
+   "seconds": 3249,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-5796 test widgets",
    "model": "opus",
    "started": "2026-12-01T19:02:11.141Z",
-   "seconds": 505,
+   "seconds": 691,
    "finished": null
   }
  ],
@@ -122,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 261,
+  "runnable_count": 262,
   "blocked_count": 17
  },
  "meter": {
@@ -171,7 +171,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:10:00+00:00",
+  "read_at": "2026-12-01T19:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -196,6 +196,18 @@
     "at": "2026-12-01T12:43:39-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6681",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Let unowned feature lines reach the start list",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T14:11:06-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -233,7 +245,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:10:00-05:00",
+  "at": "2026-12-01T14:13:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -410,7 +422,7 @@
    }
   ],
   "count": {
-   "next": 261,
+   "next": 262,
    "wait": 0,
    "blocked": 17,
    "you": 9
@@ -484,7 +496,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:10:36Z",
+  "at": "2026-12-01T19:13:42Z",
   "s": {
    "T-5273": [
     "mergetest",
@@ -518,7 +530,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:10:36Z",
+  "at": "2026-12-01T19:13:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -534,9 +546,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 919,
+    "held": 922,
     "retry": null,
-    "parked": 497
+    "parked": 500
    },
    "cur": [],
    "ld": [
@@ -546,12 +558,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:10:37Z",
-    "ld": 2.77,
+    "at": "2026-12-01T19:13:42Z",
+    "ld": 2.37,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.6,
+     14.6,
      228.3
     ],
     "ss": [
@@ -602,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:10:36+00:00"
+   "at": "2026-12-01T19:13:42+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:10:24+00:00"
+   "at": "2026-12-01T19:13:42+00:00"
   }
  },
  "fw": {
-  "at": 1796152129,
+  "at": 1796152376,
   "s": [
    [
     "main",
@@ -698,23 +710,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-3554",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0703",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    2,
+    4,
     0
    ],
    [
@@ -893,9 +891,9 @@
    ],
    [
     "b",
-    "T-6507/Odalys",
+    "T-6681/Odalys",
     "building",
-    1796151984,
+    1796152266,
     [],
     0,
     0
@@ -909,8 +907,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "",
-   0,
+   "T-6650",
+   1796152179,
    [],
    null
   ],
@@ -1269,13 +1267,18 @@
     "T-6297",
     1796151939,
     0
+   ],
+   [
+    "T-6507",
+    1796152203,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   2645,
-   4
+   2649,
+   5
   ]
  },
  "operators": [
@@ -1286,7 +1289,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-01T12:30:19-05:00"
+   "at": "2026-12-01T14:12:45-05:00"
   },
   {
    "w": "Operator",
@@ -1305,11 +1308,20 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-01T12:43:39-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T14:11:06-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-01T17:29:48Z",
-  "seconds": 30.0
+  "sent": "2026-12-01T19:11:48Z",
+  "seconds": 56.0
  },
  "inbox": [],
  "trimmed": [
@@ -1327,12 +1339,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "2:10 PM",
+  "lanes": 3,
+  "total": 5,
+  "at": "2:13 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:10:00+00:00",
+  "at_iso": "2026-12-01T19:13:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:10 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:13 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T03:44:11.847219+00:00",
+ "at": "2026-12-01T03:46:15.138017+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4190 free themes",
    "model": "opus",
    "started": "2026-12-01T00:47:13.604Z",
-   "seconds": 10618,
+   "seconds": 10741,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-5795 dice and coin flip",
    "model": "opus",
    "started": "2026-12-01T01:57:53.472Z",
-   "seconds": 6378,
+   "seconds": 6501,
    "finished": null
   }
  ],
@@ -192,8 +192,20 @@
   "week_pct": 23.72,
   "usage_pct": 25.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T03:44:00+00:00",
+  "read_at": "2026-12-01T03:46:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-6501",
+    "w": "Idris",
+    "k": "test",
+    "t": "Picture the key row as a plain view",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-11-30T22:46:00-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b2",
     "task": "T-6442",
@@ -226,7 +238,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -235,14 +247,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T22:40:00-05:00",
+   "at": "2026-11-30T22:46:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-11-30T22:44:00-05:00",
+  "at": "2026-11-30T22:46:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -403,6 +415,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "the app's Python, a package installed from Files and a refused package are recorded on a Release...",
+    "at": "2026-11-30T22:46:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "The tap flipbook now lives in the app itself and its at-rest tests pass there; the rest (the...",
     "at": "2026-11-30T21:57:00-05:00"
@@ -411,11 +428,6 @@
     "w": "Idris",
     "t": "Widgets are now set up from their own project in Projects, and tapping a habit on the widget...",
     "at": "2026-11-30T20:55:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "On the iPhone 17e Simulator whose stuck project move had just finished, the \"Your projects were...",
-    "at": "2026-11-30T20:42:00-05:00"
    }
   ],
   "count": {
@@ -425,8 +437,12 @@
    "you": 5
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-6393",
+     "Record the evidence for..."
+    ],
     [
      "T-6485",
      "Add the tap flipbook to the..."
@@ -446,10 +462,6 @@
     [
      "T-6475",
      "Sweep the board for circular..."
-    ],
-    [
-     "T-6474",
-     "Link every Investor wait to..."
     ]
    ]
   }
@@ -493,26 +505,20 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T03:43:53Z",
+  "at": "2026-12-01T03:46:15Z",
   "s": {
-   "T-4192": [
-    "mergeq",
-    "1st to merge",
-    1796096033117
-   ],
    "T-5797": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796095913117
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-4192": "Python in the app: smaller bundle, installable packages",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
-   "T-4192": "Idris",
    "T-5797": "Idris",
+   "T-6393": "Pernille",
    "T-6485": "Idris",
    "T-6331": "Idris",
    "T-6432": "Idris",
@@ -527,11 +533,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T03:43:53Z",
+  "at": "2026-12-01T03:46:15Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -539,24 +545,15 @@
     "parked": 17
    },
    "m": {
-    "checking": 12,
-    "inline": 10,
+    "checking": null,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 328,
+    "held": 330,
     "retry": null,
-    "parked": 940
+    "parked": 942
    },
-   "cur": [
-    [
-     [
-      "T-5797"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     12
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -564,12 +561,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T03:43:53Z",
-    "ld": 1.4,
+    "at": "2026-12-01T03:45:56Z",
+    "ld": 1.17,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.2,
+     26.8,
      228.3
     ],
     "ss": [
@@ -579,12 +576,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T03:40:26Z",
-    "ld": 28.22,
+    "at": "2026-12-01T03:45:00Z",
+    "ld": 18.37,
     "c": 12,
     "sb": 2,
     "dk": [
-     418.9,
+     417.6,
      926.4
     ],
     "sn": [
@@ -602,7 +599,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T03:35:14+00:00",
+   "counted": "2026-12-01T03:45:24+00:00",
    "by": {
     "app": {
      "n": 17,
@@ -620,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T03:44:11+00:00"
+   "at": "2026-12-01T03:46:15+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-01T03:44:00+00:00"
+   "at": "2026-12-01T03:46:09+00:00"
   }
  },
  "fw": {
-  "at": 1796096627,
+  "at": 1796096748,
   "s": [
    [
     "main",
@@ -1300,7 +1297,7 @@
   "x": [
    "held",
    "T-4188",
-   3198,
+   3200,
    11
   ]
  },
@@ -1313,6 +1310,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-11-30T20:13:02-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-11-30T22:46:00-05:00"
   },
   {
    "w": "Operator",
@@ -1344,12 +1350,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 1,
-  "total": 3,
-  "at": "10:44 PM",
+  "lanes": 2,
+  "total": 4,
+  "at": "10:46 PM",
   "why": "",
-  "at_iso": "2026-12-01T03:44:00+00:00",
+  "at_iso": "2026-12-01T03:46:00+00:00",
   "started": "4:48 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:44 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:46 PM ET</p></section>"
  }
 }

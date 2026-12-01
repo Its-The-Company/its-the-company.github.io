@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T09:41:57.533318+00:00",
+ "at": "2026-12-01T09:45:02.080351+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -126,7 +126,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 275,
+  "runnable_count": 286,
   "blocked_count": 13
  },
  "meter": {
@@ -175,7 +175,7 @@
   "week_pct": 27.06,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T09:41:00+00:00",
+  "read_at": "2026-12-01T09:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -209,7 +209,7 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -218,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T04:38:00-05:00",
+   "at": "2026-12-01T04:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T04:41:00-05:00",
+  "at": "2026-12-01T04:45:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -367,23 +367,23 @@
   ],
   "done": [
    {
-    "w": "Idris",
-    "t": "If the app stopped partway through moving projects and a folder was deleted before it opened...",
-    "at": "2026-12-01T03:52:00-05:00"
+    "w": "Operator",
+    "t": "The test file supervisor_test.sh passes again on a clean copy of main (ff4825229) in the nightly...",
+    "at": "2026-12-01T04:42:00-05:00"
    },
    {
-    "w": "Pernille",
-    "t": "the tool that turns numpy, Pillow and matplotlib into iPhone packages no longer needs any...",
-    "at": "2026-12-01T03:47:00-05:00"
+    "w": "Operator",
+    "t": "The test file known_red_test.py passes again on a clean copy of main (ff4825229) in the nightly...",
+    "at": "2026-12-01T04:42:00-05:00"
    },
    {
-    "w": "Idris",
-    "t": "The dice and coin animations in the widget now play faster and smoother, about 23 to 25 pictures...",
-    "at": "2026-12-01T02:40:00-05:00"
+    "w": "Operator",
+    "t": "The test file records_test.py passes again on a clean copy of main (ff4825229) in the nightly...",
+    "at": "2026-12-01T04:42:00-05:00"
    }
   ],
   "count": {
-   "next": 275,
+   "next": 286,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -457,17 +457,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T09:41:38Z",
+  "at": "2026-12-01T09:44:48Z",
   "s": {
    "T-6087": [
     "mergeq",
     "1st to merge",
-    1796116358978
+    1796116368529
    ],
    "T-5797": [
     "mergeq",
     "2nd to merge",
-    1796116718978
+    1796118288529
    ],
    "T-6575": [
     "mergetest",
@@ -499,7 +499,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T09:41:38Z",
+  "at": "2026-12-01T09:44:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -512,12 +512,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 26,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
-    "held": 350,
+    "held": 353,
     "retry": null,
-    "parked": 1185
+    "parked": 1188
    },
    "cur": [],
    "ld": [
@@ -527,12 +527,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T09:41:13Z",
-    "ld": 0.8,
+    "at": "2026-12-01T09:44:25Z",
+    "ld": 0.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     26.0,
+     23.9,
      228.3
     ],
     "ss": [
@@ -586,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T09:41:57+00:00"
+   "at": "2026-12-01T09:45:02+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T09:41:57+00:00"
+   "at": "2026-12-01T09:44:56+00:00"
   }
  },
  "fw": {
-  "at": 1796118019,
+  "at": 1796118265,
   "s": [
    [
     "main",
@@ -617,13 +617,13 @@
    [
     "main",
     "T-4183",
-    "review",
-    1796117857,
+    "waiting",
+    1796118087,
     [
      [
       "T-6381",
-      2,
-      1796117857,
+      3,
+      1796118087,
       1,
       0
      ],
@@ -835,7 +835,7 @@
       1,
       1796116115,
       0,
-      1
+      0
      ],
      [
       "T-5851",
@@ -858,7 +858,7 @@
   ],
   "mh": [
    1,
-   1796117857,
+   1796118085,
    0
   ],
   "pr": 1,
@@ -960,6 +960,10 @@
     [
      "T-6575",
      1796117833
+    ],
+    [
+     "T-4183",
+     1796118087
     ]
    ],
    null
@@ -1074,8 +1078,8 @@
   "x": [
    "held",
    "T-4188",
-   3554,
-   9
+   3558,
+   10
   ]
  },
  "operators": [
@@ -1120,10 +1124,10 @@
   "main": 0,
   "lanes": 1,
   "total": 1,
-  "at": "4:41 AM",
+  "at": "4:45 AM",
   "why": "",
-  "at_iso": "2026-12-01T09:41:00+00:00",
+  "at_iso": "2026-12-01T09:45:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:41 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:45 AM ET</p></section>"
  }
 }

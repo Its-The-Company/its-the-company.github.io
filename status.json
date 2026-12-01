@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T08:53:01.293001+00:00",
+ "at": "2026-12-01T08:56:07.120632+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 12310,
+   "seconds": 12496,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-6575 coin flip start",
    "model": "opus",
    "started": "2026-12-01T08:38:07.700Z",
-   "seconds": 893,
+   "seconds": 1079,
    "finished": null
   }
  ],
@@ -143,7 +143,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 270,
+  "runnable_count": 271,
   "blocked_count": 13
  },
  "meter": {
@@ -192,7 +192,7 @@
   "week_pct": 26.6,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T08:53:00+00:00",
+  "read_at": "2026-12-01T08:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -266,7 +266,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T03:53:00-05:00",
+  "at": "2026-12-01T03:56:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -443,7 +443,7 @@
    }
   ],
   "count": {
-   "next": 270,
+   "next": 271,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -517,8 +517,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T08:52:50Z",
+  "at": "2026-12-01T08:55:51Z",
   "s": {
+   "T-5797": [
+    "mergeq",
+    "1st to merge",
+    1796115231842
+   ],
    "T-4187": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -544,12 +549,14 @@
    ]
   },
   "nm": {
+   "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-6305": "Fix the red personal land test",
    "T-6575": "Start the coin flip from the face it shows",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
+   "T-5797": "Idris",
    "T-4187": "Idris",
    "T-6305": "Idris",
    "T-6575": "Idris",
@@ -569,11 +576,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T08:52:50Z",
+  "at": "2026-12-01T08:55:51Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -582,12 +589,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 637,
+    "held": 640,
     "retry": null,
-    "parked": 1164
+    "parked": 1167
    },
    "cur": [],
    "ld": [
@@ -597,12 +604,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T08:52:52Z",
-    "ld": 6.77,
+    "at": "2026-12-01T08:55:31Z",
+    "ld": 6.13,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.5,
+     24.4,
      228.3
     ],
     "ss": [
@@ -614,18 +621,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-01T08:50:39Z",
-    "ld": 45.93,
+    "at": "2026-12-01T08:54:41Z",
+    "ld": 59.1,
     "c": 12,
     "sb": 5,
     "dk": [
-     415.6,
+     414.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
+     "itsthecompany-runner-5",
      "itsthecompany-runner-6",
      "itsthecompany-runner-4"
     ]
@@ -634,13 +641,13 @@
  },
  "hc": {
   "wait": {
-   "n": 15,
+   "n": 14,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 1,
    "parked": 13,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T08:44:04+00:00",
+   "counted": "2026-12-01T08:54:23+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -648,7 +655,7 @@
      "open": true
     },
     "other": {
-     "n": 10,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -658,15 +665,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T08:53:01+00:00"
+   "at": "2026-12-01T08:56:07+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T08:52:50+00:00"
+   "at": "2026-12-01T08:55:51+00:00"
   }
  },
  "fw": {
-  "at": 1796115062,
+  "at": 1796115302,
   "s": [
    [
     "main",
@@ -928,72 +935,6 @@
     0
    ],
    [
-    "a",
-    "T-5797/Idris",
-    "building",
-    1796102404,
-    [
-     [
-      "T-5829",
-      1,
-      1796102404,
-      1,
-      0
-     ],
-     [
-      "T-6483",
-      1,
-      1796102404,
-      1,
-      0
-     ],
-     [
-      "T-6484",
-      1,
-      1796102404,
-      1,
-      0
-     ],
-     [
-      "T-6506",
-      1,
-      1796102404,
-      1,
-      0
-     ],
-     [
-      "T-5640",
-      1,
-      1796102404,
-      0,
-      0
-     ],
-     [
-      "T-6330",
-      1,
-      1796102404,
-      0,
-      0
-     ],
-     [
-      "T-5662",
-      1,
-      1796102404,
-      0,
-      0
-     ],
-     [
-      "T-5831",
-      1,
-      1796102404,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
     "b",
     "T-4184/Idris",
     "building",
@@ -1103,6 +1044,21 @@
     ""
    ],
    [
+    "T-5797",
+    [
+     "T-5640",
+     "T-6330",
+     "T-6483",
+     "T-6484",
+     "T-6506",
+     "T-5662",
+     "T-5829",
+     "T-5831"
+    ],
+    0,
+    ""
+   ],
+   [
     "T-4185",
     [],
     0,
@@ -1140,6 +1096,10 @@
     [
      "T-2943",
      1796110903
+    ],
+    [
+     "T-5797",
+     1796115197
     ]
    ],
    null
@@ -1234,13 +1194,18 @@
     "T-6087",
     1796114901,
     0
+   ],
+   [
+    "T-6542",
+    1796115140,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3505,
-   8
+   3509,
+   9
   ]
  },
  "operators": [
@@ -1259,7 +1224,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-01T00:20:03-05:00"
   },
   {
@@ -1303,10 +1268,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "3:53 AM",
+  "at": "3:56 AM",
   "why": "",
-  "at_iso": "2026-12-01T08:53:00+00:00",
+  "at_iso": "2026-12-01T08:56:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:53 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:56 AM ET</p></section>"
  }
 }

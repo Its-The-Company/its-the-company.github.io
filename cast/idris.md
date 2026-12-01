@@ -49,12 +49,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 19:30: wt 3ad239f2c2 = T-6331 finished (Plain/Evidence/ws), HabitsFocus 3x green 016f24/076c92/12ac83; race was the test's isHittable wait (row in place, 024d49). check: not a merge point (1 of 5 steps). Next: review. T-6381 stash@{0}, after the dice premade. Lesson: a modifier after .id(anchor) in a List row breaks scrollTo; check the app's view before blaming it.
+- T-4183/T-6331 11-30 19:57: wt f604d2abde = Pernille's review fixed on 3ad239f2c2 (M1: copy's row link names its key &widget=; L1 doc; L2 PageTrail out). 37/37 green J-...1939-...436cdf, mutant red J-...1949-...2855b4, host widgets 742 OK. Next: re-review, land. T-6381 stash@{0}. Lesson: a premade's own link is shared by every copy; anything it names must name the copy.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-5797 11-30 1:00 PM session: 887e0e270e T-4578 (Maren's Circle/Rings/Bars as a Shape setting), d49a195546 T-4579 (tile pulse 0.70-0.80, disc+dot), T-5672 (M1, M2, L1; red 3/3 J-...1217-...401ee5). Next: Odalys review; phone proofs. T-3291/T-2232 still wait on Ines (11-26 1:25 PM events), T-3291 also Maren. Lesson: ask Maren for a numbers-only spec while the first build runs.
 - T-6338 11-30 17:00: hosted look test now counts key-row observers per keyboard notice and checks a same-look update keeps row/list. Red 3 ways, full 3141/0. Open: the old EditorKeyRow outlives a look change (holder unknown). Lesson: a backgrounded xc.sh dies at 10 min; the same request reads the runner job.
+- T-6459 11-30 20:00: blocked 3x; its code (T-5481/5273/5438) is only on <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261130-181437-8025. Links now 'needs T-5481, T-5273' (outbox). Lesson: a fix whose base is parked gets a needs link, not a retry.
 {% endraw %}
 
 

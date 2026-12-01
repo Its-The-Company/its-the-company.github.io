@@ -50,6 +50,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6370 11-30: sandbox_check is variadic: pass the name past three fixed ctypes argtypes (a 4th fixed argtype gives -1 on arm64). PKG_SANDBOX_UNDER_TEST takes a file path; an O1 copy in scratch proves it reaches run.sh's copy.
 - T-6473 11-30 7438d1e630: runner job logs ride refs/heads/joblogs/<id> (parentless), kept by xc_route.state() in ops/runs/macbook-jobs/<id>/. Pre-existing reds on base d2d0088fdc: merge_limit_split 2a', xc_inputs 3, macbook_runner T-5813; merge_group M3 is load-flaky. `git -C X worktree add base` puts it inside X.
 - T-6474 11-30 a6776f1d63: Investor-facing issues go as request cards (tools/request_card.py, both @mentions); the Operator posts. A 'needs an iPhone' in a Done when is no wait yet; only 'waits on'/owner/held-feature waits count. ~/Downloads is readable (AirDrop lands there).
+- T-6493/T-6475 11-30 074cbf3dd7: no `timeout` on the mini (exit 127); .sh suites refuse a direct run: use tests/run.sh <names>. Reds on base b9207d288f: audit_losses, lane_env, lane_outbox, land_parallel. Board edits never from a copy: give the Operator board_tick commands.
+- T-6393 review 11-30: xc.sh on a personal HEAD queued a land-check job (unit target too), which timed out on ProStoreTests StoreKit; 0 of my UI test ran. Find a job's result as ops/jobs/<id>/result.json on origin/macbook-results, not by commit subject.
 {% endraw %}
 
 

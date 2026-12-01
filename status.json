@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:57:34.117160+00:00",
+ "at": "2026-12-01T20:02:34.482752+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 5881,
+   "seconds": 6181,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 1957,
+   "seconds": 2257,
    "finished": null
   },
   {
@@ -88,28 +88,44 @@
    "task": "[build] T-4187 native prompts",
    "model": "opus",
    "started": "2026-12-01T19:25:07.711Z",
-   "seconds": 1946,
+   "seconds": 2246,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-5796 test widgets",
+   "model": "opus",
+   "started": "2026-12-01T20:01:59.535Z",
+   "seconds": 34,
+   "finished": null
+  }
+ ],
+ "who": "Idris x3, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-5796 review fix",
    "model": "opus",
    "started": "2026-12-01T19:40:37.056Z",
-   "seconds": 1017,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-12-01T20:01:50.030000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-6689",
+   "model": "opus",
+   "started": "2026-12-01T19:58:21.895Z",
+   "seconds": null,
+   "finished": "2026-12-01T19:59:14.921000+00:00"
   },
   {
    "name": "pernille",
    "task": "[build] T-6689 review fix",
    "model": "opus",
    "started": "2026-12-01T19:51:40.937Z",
-   "seconds": 353,
-   "finished": null
-  }
- ],
- "who": "Idris x4, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T19:58:14.700000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-6689",
@@ -117,30 +133,6 @@
    "started": "2026-12-01T19:45:11.843Z",
    "seconds": null,
    "finished": "2026-12-01T19:51:32.776000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4477 empty design",
-   "model": "opus",
-   "started": "2026-12-01T19:34:41.462Z",
-   "seconds": null,
-   "finished": "2026-12-01T19:45:00.121000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5796 test widgets",
-   "model": "opus",
-   "started": "2026-12-01T19:34:12.314Z",
-   "seconds": null,
-   "finished": "2026-12-01T19:40:20.300000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-5796 test widgets",
-   "model": "opus",
-   "started": "2026-12-01T19:02:11.141Z",
-   "seconds": null,
-   "finished": "2026-12-01T19:34:01.575000+00:00"
   }
  ],
  "queue": {
@@ -195,7 +187,7 @@
   "week_pct": 37.22,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:57:00+00:00",
+  "read_at": "2026-12-01T20:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -229,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T14:57:00-05:00",
+   "at": "2026-12-01T15:02:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:57:00-05:00",
+  "at": "2026-12-01T15:02:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,9 +264,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[build] T-6689 review fix",
+   "task": "[review] T-5796 test widgets",
    "model": "opus",
-   "since": "2026-12-01T19:51:40.937Z",
+   "since": "2026-12-01T20:01:59.535Z",
    "next": []
   },
   {
@@ -340,22 +332,13 @@
     "task": "T-4187"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "Internal TestFlight builds carry the test widgets",
     "m": "opus",
-    "at": "2026-12-01T19:40:37.056Z",
+    "at": "2026-12-01T20:01:59.535Z",
     "o": "c",
     "task": "T-5796"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Say nothing to draw yet for an empty Builder design",
-    "m": "opus",
-    "at": "2026-12-01T19:51:40.937Z",
-    "o": "c",
-    "task": "T-6689"
    }
   ],
   "src": "plan",
@@ -523,17 +506,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:57:12Z",
+  "at": "2026-12-01T20:02:34Z",
   "s": {
    "T-6681": [
     "mergeq",
     "1st to merge",
-    1796152932878
+    1796152954482
    ],
    "T-5797": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796154792878
+    1796154814482
    ],
    "T-6677": [
     "mergetest",
@@ -565,7 +548,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:57:12Z",
+  "at": "2026-12-01T20:02:34Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -577,13 +560,13 @@
     "parked": 16
    },
    "m": {
-    "checking": 4,
-    "inline": 35,
+    "checking": 9,
+    "inline": 40,
     "conflicted": null,
     "failed": null,
-    "held": 965,
+    "held": 971,
     "retry": null,
-    "parked": 543
+    "parked": 549
    },
    "cur": [
     [
@@ -592,7 +575,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     4
+     9
     ]
    ],
    "ld": [
@@ -602,12 +585,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:57:13Z",
-    "ld": 3.54,
+    "at": "2026-12-01T20:02:09Z",
+    "ld": 2.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.7,
+     13.6,
      228.3
     ],
     "ss": [
@@ -617,17 +600,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T19:53:23Z",
-    "ld": 4.63,
+    "at": "2026-12-01T19:57:29Z",
+    "ld": 5.0,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     414.2,
+     412.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -640,7 +624,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T19:46:46+00:00",
+   "counted": "2026-12-01T19:58:48+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -658,15 +642,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:57:34+00:00"
+   "at": "2026-12-01T20:02:34+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:57:21+00:00"
+   "at": "2026-12-01T20:02:21+00:00"
   }
  },
  "fw": {
-  "at": 1796154956,
+  "at": 1796155321,
   "s": [
    [
     "main",
@@ -871,27 +855,27 @@
    [
     "main",
     "T-4477/Pernille",
-    "building",
-    1796154703,
+    "waiting",
+    1796155162,
     [
      [
       "T-6689",
-      1,
-      1796154703,
+      3,
+      1796155162,
       1,
       0
      ],
      [
       "T-5817",
-      1,
-      1796154703,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6081",
-      1,
-      1796154703,
+      0,
+      0,
       0,
       0
      ],
@@ -944,12 +928,12 @@
     1796147018,
     [],
     8,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1796154703,
+   1796155160,
    0
   ],
   "pr": 1,
@@ -957,7 +941,12 @@
   "t": [
    "T-5797",
    1796154766,
-   [],
+   [
+    [
+     "T-6689",
+     1796155162
+    ]
+   ],
    null
   ],
   "m": [
@@ -1330,8 +1319,8 @@
   "x": [
    "held",
    "T-4189",
-   2692,
-   5
+   2698,
+   6
   ]
  },
  "operators": [
@@ -1350,7 +1339,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-01T12:43:38-05:00"
   }
  ],
@@ -1373,13 +1362,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 1,
-  "total": 6,
-  "at": "2:57 PM",
+  "total": 5,
+  "at": "3:02 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:57:00+00:00",
+  "at_iso": "2026-12-01T20:02:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:02 PM ET</p></section>"
  }
 }

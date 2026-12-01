@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T14:38:49.918152+00:00",
+ "at": "2026-12-01T14:41:50.599735+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,20 +83,36 @@
    "task": "[tools] T-6656 rank and self-clearing holds",
    "model": "opus",
    "started": "2026-12-01T14:32:47.340Z",
-   "seconds": 362,
+   "seconds": 543,
    "finished": null
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-6641 accept ADR-008",
+   "model": "opus",
+   "started": "2026-12-01T14:41:36.802Z",
+   "seconds": 13,
+   "finished": null
+  }
+ ],
+ "who": "Odalys, Ines",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-6641 ADR-008 import-path fix",
+   "model": "opus",
+   "started": "2026-12-01T14:39:16.231Z",
+   "seconds": null,
+   "finished": "2026-12-01T14:40:21.946000+00:00"
   },
   {
    "name": "idris",
    "task": "[build] T-6641 ADR-008 import-path fix",
    "model": "opus",
    "started": "2026-12-01T14:35:39.174Z",
-   "seconds": 190,
-   "finished": null
-  }
- ],
- "who": "Odalys, Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T14:39:09.787000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6641 ADR-008 since 5af925d",
@@ -112,22 +128,6 @@
    "started": "2026-12-01T14:32:59.992Z",
    "seconds": null,
    "finished": "2026-12-01T14:34:40.809000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6641 ADR-008 preview ruling",
-   "model": "opus",
-   "started": "2026-12-01T14:31:03.003Z",
-   "seconds": null,
-   "finished": "2026-12-01T14:32:55.961000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-6655 link audit",
-   "model": "opus",
-   "started": "2026-12-01T14:24:52.483Z",
-   "seconds": null,
-   "finished": "2026-12-01T14:31:36.734000+00:00"
   }
  ],
  "queue": {
@@ -182,7 +182,7 @@
   "week_pct": 29.78,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T14:38:00+00:00",
+  "read_at": "2026-12-01T14:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -237,14 +237,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T09:37:00-05:00",
+   "at": "2026-12-01T09:39:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T09:38:00-05:00",
+  "at": "2026-12-01T09:41:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -269,11 +269,19 @@
    "next": []
   },
   {
-   "name": "Idris",
+   "name": "Ines",
    "state": "running",
-   "task": "[build] T-6641 ADR-008 import-path fix",
+   "task": "[plan] T-6641 accept ADR-008",
    "model": "opus",
-   "since": "2026-12-01T14:35:39.174Z",
+   "since": "2026-12-01T14:41:36.802Z",
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -288,14 +296,6 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
    "model": null,
    "since": null,
    "next": []
@@ -321,11 +321,11 @@
     "task": "T-6656"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Ines",
+    "k": "plan",
     "t": "Write the Builder's design decision record",
     "m": "opus",
-    "at": "2026-12-01T14:35:39.174Z",
+    "at": "2026-12-01T14:41:36.802Z",
     "o": "c",
     "task": "T-6641"
    }
@@ -495,35 +495,35 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T14:38:31Z",
+  "at": "2026-12-01T14:41:50Z",
   "s": {
    "T-4476": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
+   "T-6641": [
+    "merged",
+    "on main 9:40 AM ET",
+    1796136029000,
+    "Idris"
+   ],
    "T-6656": [
     "merged",
     "on main 9:32 AM ET",
     1796135553000,
     "Operator"
-   ],
-   "T-6641": [
-    "merged",
-    "on main 9:28 AM ET",
-    1796135295000,
-    "Idris"
    ]
   },
   "nm": {
    "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-6656": "Rank tasks by work held up; holds clear themselves",
-   "T-6641": "Write the Builder's design decision record"
+   "T-6641": "Write the Builder's design decision record",
+   "T-6656": "Rank tasks by work held up; holds clear themselves"
   },
   "wk": {
    "T-4476": "Idris",
-   "T-6656": "Odalys",
    "T-6641": "Idris",
+   "T-6656": "Odalys",
    "T-6655": "Odalys",
    "T-6643": "Maren",
    "T-6502": "Idris",
@@ -539,7 +539,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T14:38:31Z",
+  "at": "2026-12-01T14:41:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -555,9 +555,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 647,
+    "held": 650,
     "retry": null,
-    "parked": 923
+    "parked": 927
    },
    "cur": [],
    "ld": [
@@ -567,8 +567,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T14:38:05Z",
-    "ld": 0.88,
+    "at": "2026-12-01T14:41:51Z",
+    "ld": 0.85,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -623,15 +623,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T14:38:49+00:00"
+   "at": "2026-12-01T14:41:50+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T14:38:49+00:00"
+   "at": "2026-12-01T14:41:50+00:00"
   }
  },
  "fw": {
-  "at": 1796135852,
+  "at": 1796135977,
   "s": [
    [
     "main",
@@ -1254,7 +1254,7 @@
   "x": [
    "held",
    "T-4188",
-   3851,
+   3853,
    10
   ]
  },
@@ -1309,10 +1309,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "9:38 AM",
+  "at": "9:41 AM",
   "why": "",
-  "at_iso": "2026-12-01T14:38:00+00:00",
+  "at_iso": "2026-12-01T14:41:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:41 AM ET</p></section>"
  }
 }

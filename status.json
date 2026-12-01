@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:38:09.463339+00:00",
+ "at": "2026-12-01T19:41:12.074445+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 4716,
+   "seconds": 4899,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 792,
+   "seconds": 975,
    "finished": null
   },
   {
@@ -88,15 +88,7 @@
    "task": "[build] T-4187 native prompts",
    "model": "opus",
    "started": "2026-12-01T19:25:07.711Z",
-   "seconds": 781,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5796 test widgets",
-   "model": "opus",
-   "started": "2026-12-01T19:34:12.314Z",
-   "seconds": 237,
+   "seconds": 964,
    "finished": null
   },
   {
@@ -104,12 +96,28 @@
    "task": "[build] T-4477 empty design",
    "model": "opus",
    "started": "2026-12-01T19:34:41.462Z",
-   "seconds": 208,
+   "seconds": 390,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-5796 review fix",
+   "model": "opus",
+   "started": "2026-12-01T19:40:37.056Z",
+   "seconds": 35,
    "finished": null
   }
  ],
- "who": "Idris x3, Pernille x2",
+ "who": "Idris x4, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-5796 test widgets",
+   "model": "opus",
+   "started": "2026-12-01T19:34:12.314Z",
+   "seconds": null,
+   "finished": "2026-12-01T19:40:20.300000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-5796 test widgets",
@@ -133,14 +141,6 @@
    "started": "2026-12-01T18:16:42.577Z",
    "seconds": null,
    "finished": "2026-12-01T19:04:59.490000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6669",
-   "model": "opus",
-   "started": "2026-12-01T18:24:42.474Z",
-   "seconds": null,
-   "finished": "2026-12-01T18:30:38.142000+00:00"
   }
  ],
  "queue": {
@@ -195,7 +195,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:38:00+00:00",
+  "read_at": "2026-12-01T19:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -245,7 +245,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:38:00-05:00",
+  "at": "2026-12-01T14:41:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,9 +272,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-5796 test widgets",
+   "task": "[build] T-4477 empty design",
    "model": "opus",
-   "since": "2026-12-01T19:34:12.314Z",
+   "since": "2026-12-01T19:34:41.462Z",
    "next": []
   },
   {
@@ -341,21 +341,21 @@
    },
    {
     "w": "Pernille",
-    "k": "review",
-    "t": "Internal TestFlight builds carry the test widgets",
-    "m": "opus",
-    "at": "2026-12-01T19:34:12.314Z",
-    "o": "c",
-    "task": "T-5796"
-   },
-   {
-    "w": "Pernille",
     "k": "build",
     "t": "People build a widget from blocks without code",
     "m": "opus",
     "at": "2026-12-01T19:34:41.462Z",
     "o": "c",
     "task": "T-4477"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Internal TestFlight builds carry the test widgets",
+    "m": "opus",
+    "at": "2026-12-01T19:40:37.056Z",
+    "o": "c",
+    "task": "T-5796"
    }
   ],
   "src": "plan",
@@ -523,19 +523,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:37:56Z",
+  "at": "2026-12-01T19:41:06Z",
   "s": {
    "T-6681": [
     "mergeq",
     "1st to merge",
-    1796152976175
+    1796152926101
    ],
    "T-5797": [
     "mergeq",
     "2nd to merge",
-    1796153036175
+    1796153046101
    ],
-   "T-5659": [
+   "T-4183": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -549,13 +549,13 @@
   "nm": {
    "T-6681": "Let unowned feature lines reach the start list",
    "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-5659": "Build the taps and buttons test widget",
+   "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4478": "A project shows a full-screen Page that answers taps"
   },
   "wk": {
    "T-6681": "Odalys",
    "T-5797": "Idris",
-   "T-5659": "Idris",
+   "T-4183": "Idris",
    "T-4478": "Idris",
    "T-6649": "Idris",
    "T-6650": "Idris",
@@ -572,7 +572,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:37:56Z",
+  "at": "2026-12-01T19:41:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -585,12 +585,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 14,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
-    "held": 946,
+    "held": 949,
     "retry": null,
-    "parked": 524
+    "parked": 527
    },
    "cur": [],
    "ld": [
@@ -600,12 +600,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:37:27Z",
-    "ld": 2.67,
+    "at": "2026-12-01T19:40:40Z",
+    "ld": 1.8,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.0,
+     18.8,
      228.3
     ],
     "ss": [
@@ -617,18 +617,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-01T19:26:36Z",
-    "ld": 7.38,
+    "at": "2026-12-01T19:37:48Z",
+    "ld": 3.85,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     414.6,
+     414.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -659,15 +658,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:38:09+00:00"
+   "at": "2026-12-01T19:41:12+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:37:56+00:00"
+   "at": "2026-12-01T19:41:06+00:00"
   }
  },
  "fw": {
-  "at": 1796153850,
+  "at": 1796153972,
   "s": [
    [
     "main",
@@ -1338,7 +1337,7 @@
   "x": [
    "held",
    "T-4189",
-   2674,
+   2676,
    4
   ]
  },
@@ -1384,10 +1383,10 @@
   "main": 5,
   "lanes": 1,
   "total": 6,
-  "at": "2:38 PM",
+  "at": "2:41 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:38:00+00:00",
+  "at_iso": "2026-12-01T19:41:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:41 PM ET</p></section>"
  }
 }

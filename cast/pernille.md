@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6557 12-01: stopped twice (C14). Store archive refusals in order: state_words.py (cleared by Maren, T-6572), then the legal links check (LegalLinks.privacyPolicy nil). Lesson: before any store archive, grep both pro_card.$status and LegalLinks.swift; upload.sh's --out must be a fresh folder.
 - T-5086 redo 12-01 (from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> 6dcffd8036+b1adb3dae8): python.org's .pkg receipt says PackageVersion "0"; read the framework's Resources/Info.plist for the version. tools/mutants.py copies tools/ and tests/ only: a test reading pywidget/ needs --also. The Investor also installed UnixTools, so python3 is now 3.15.
 - T-6669 12-01 (3 commits to caf8cc0c6c in copy T-4477-pernille): compiler, base design, k, Builder runs; xc 3282/0. Open: review (Idris) and phone proof 1. Lessons: a new .preview run must go through RunRequest.preview (PreviewQueueTests guard); mixed -only-testing unit+UI ran 0 tests: run each target alone; a host isolation test needs bundle_root set as on the device.
+- T-5796 review 12-01 (106b468862, Idris): the lane finder refuses a bundled premade's import only if NEVER/denied names it (_from_user is False for bundle code), so Runtime/pywidget_builder imports in the extension. Lesson: test "refused in the widget" claims with the real LaneFinder, not a mocked import.
 {% endraw %}
 
 

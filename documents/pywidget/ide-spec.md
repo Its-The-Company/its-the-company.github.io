@@ -325,7 +325,9 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | 4 | pending (`.pending`: Ask to Buy or a bank confirmation; this screen's own result, a new screen opens on 2) | `btn.ready` (T-0481) | `ln.pending` | yes: a declined Ask to Buy sends no transaction, so a disabled button would never come back; `Transaction.updates` turns Pro on later | yes |
    | 5 | failed (an error, or an unverified transaction) | `btn.failed` | `ln.failed` in `status.danger` | yes | yes |
    | 5b | restoreFailed (`AppStore.sync()` threw, product loaded) | `btn.ready`, never "Try again", which would buy (T-0482) | `ln.restoreFailed` in `status.danger`; on the purchased screen the same line in `text.secondary` (Pro is still active) | yes | yes |
-   | 6 | offline (no products and no network) | `btn.offline` | `ln.offline` | no | no: the button cannot buy |
+   | 6 | offline (no product, and the device's network path is down; T-6650) | `btn.offline` | `ln.offline` | no | no: the button cannot buy |
+   | 6b | storeFailed (no product: the request to the App Store failed on a working network; T-6650, #411) | `btn.offline` | `ln.storeFailed` | no | no: the button cannot buy |
+   | 6c | unavailable (no product: the App Store answered without it, as TestFlight build 10 did; T-6650, #411) | `btn.offline` | `ln.unavailable` | no | no: the button cannot buy |
    | 7 | restored / purchased (verified entitlement) | `btn.restored` with check, then the purchased screen | `ln.restored` | no | n/a |
    | 8 | none found (restore ran, no entitlement) | `btn.none` | `ln.none` | yes | yes |
 
@@ -380,7 +382,9 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `ln.pending` | The purchase is waiting for approval. Pro turns on by itself. | line under the priced, enabled btn.ready after a .pending result (Ask to Buy or a bank confirmation); T-0474 | DRAFT |
    | `ln.failed` | The App Store couldn’t complete the purchase. | line under the button, status.danger | DRAFT |
    | `ln.restoreFailed` | The App Store couldn’t restore the purchase. Try Restore purchase again. | line under btn.ready after a failed Restore, status.danger; the purchased screen's line after one, text.secondary; Settings' Pro footer (T-0474) | DRAFT |
-   | `ln.offline` | You’re offline. The price shows when you reconnect. | line under the button | DRAFT |
+   | `ln.offline` | You’re offline. The price shows when you reconnect. | line under the button, only when the device has no network path (T-6650) | DRAFT |
+   | `ln.storeFailed` | The App Store didn’t answer. The price shows when it does. | line under the disabled btn.offline when the product request fails on a working network (T-6650, #411) | DRAFT |
+   | `ln.unavailable` | The App Store didn’t list Pro. The price shows when it does. | line under the disabled btn.offline when the App Store answers without the product, as TestFlight build 10 did (T-6650, #411) | DRAFT |
    | `ln.restored` | Restored from your Apple Account. | line under the button | DRAFT |
    | `ln.none` | No Pro purchase found for this Apple Account. | line under the button | DRAFT |
    | `link.restore` | Restore purchase | footer link | DRAFT |

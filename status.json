@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T16:21:41.357878+00:00",
+ "at": "2026-12-01T16:24:39.276869+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 transit and stars",
    "model": "opus",
    "started": "2026-12-01T15:55:35.031Z",
-   "seconds": 1566,
+   "seconds": 1744,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4478 buttons and suspension",
    "model": "opus",
    "started": "2026-12-01T15:55:47.038Z",
-   "seconds": 1554,
+   "seconds": 1732,
    "finished": null
   },
   {
@@ -88,11 +88,19 @@
    "task": "[build] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T15:56:18.870Z",
-   "seconds": 1522,
+   "seconds": 1700,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-4477 blocks compiler",
+   "model": "opus",
+   "started": "2026-12-01T16:23:20.424Z",
+   "seconds": 78,
    "finished": null
   }
  ],
- "who": "Pernille, Idris x2",
+ "who": "Pernille x2, Idris x2",
  "recent": [
   {
    "name": "pernille",
@@ -114,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 267,
+  "runnable_count": 268,
   "blocked_count": 13
  },
  "meter": {
@@ -163,7 +171,7 @@
   "week_pct": 33.7,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T16:21:00+00:00",
+  "read_at": "2026-12-01T16:24:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -213,7 +221,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T11:21:00-05:00",
+  "at": "2026-12-01T11:24:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -306,6 +314,15 @@
     "at": "2026-12-01T15:56:18.870Z",
     "o": "c",
     "task": "T-6650"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "at": "2026-12-01T16:23:20.424Z",
+    "o": "c",
+    "task": "T-4477"
    }
   ],
   "src": "plan",
@@ -399,7 +416,7 @@
    }
   ],
   "count": {
-   "next": 267,
+   "next": 268,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -461,21 +478,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T16:21:19Z",
+  "at": "2026-12-01T16:24:39Z",
   "s": {
    "T-4182": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796141899341
+    1796141919276
    ],
    "T-6667": [
     "mergeq",
     "2nd to merge",
-    1796141599341
+    1796141619276
    ],
    "T-6650": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4478": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-5797": [
@@ -495,6 +517,7 @@
    "T-4182": "A failing widget says so and can recover",
    "T-6667": "Match a failing file by its full path",
    "T-6650": "Stop the Pro screen saying offline on Wi-Fi",
+   "T-4478": "A project shows a full-screen Page that answers taps",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
@@ -502,6 +525,7 @@
    "T-4182": "Idris",
    "T-6667": "Idris",
    "T-6650": "Idris",
+   "T-4478": "Idris",
    "T-5797": "Idris",
    "T-5795": "Pernille",
    "T-6658": "Pernille",
@@ -510,7 +534,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T16:21:19Z",
+  "at": "2026-12-01T16:24:39Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -522,13 +546,13 @@
     "parked": 15
    },
    "m": {
-    "checking": 3,
-    "inline": 8,
+    "checking": 6,
+    "inline": 11,
     "conflicted": null,
     "failed": null,
-    "held": 750,
+    "held": 753,
     "retry": null,
-    "parked": 1026
+    "parked": 1030
    },
    "cur": [
     [
@@ -537,7 +561,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     6
     ]
    ],
    "ld": [
@@ -547,12 +571,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T16:21:20Z",
-    "ld": 8.69,
+    "at": "2026-12-01T16:24:40Z",
+    "ld": 10.42,
     "c": 8,
     "sb": 1,
     "dk": [
-     17.8,
+     19.9,
      228.3
     ],
     "ss": [
@@ -606,15 +630,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T16:21:41+00:00"
+   "at": "2026-12-01T16:24:39+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T16:21:29+00:00"
+   "at": "2026-12-01T16:24:39+00:00"
   }
  },
  "fw": {
-  "at": 1796141992,
+  "at": 1796142240,
   "s": [
    [
     "main",
@@ -825,41 +849,32 @@
    ],
    [
     "main",
-    "T-4477",
-    "held",
-    1796135302,
+    "T-4477/Pernille",
+    "building",
+    1796142185,
     [
      [
       "T-5817",
-      0,
-      0,
+      1,
+      1796142185,
       0,
       0
      ],
      [
       "T-6081",
-      0,
-      0,
+      1,
+      1796142185,
       0,
       0
      ],
      [
-      "T-6658",
+      "T-6669",
       5,
-      1796136219,
+      1796142154,
       0,
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-4477/Pernille",
-    "merging",
-    1796140884,
-    [],
     0,
     0
    ],
@@ -935,7 +950,7 @@
   ],
   "mh": [
    1,
-   1796140884,
+   1796142185,
    0
   ],
   "pr": 1,
@@ -1272,8 +1287,8 @@
   "x": [
    "held",
    "T-4188",
-   3954,
-   10
+   3958,
+   9
   ]
  },
  "operators": [
@@ -1313,13 +1328,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 1,
-  "total": 4,
-  "at": "11:21 AM",
+  "total": 5,
+  "at": "11:24 AM",
   "why": "",
-  "at_iso": "2026-12-01T16:21:00+00:00",
+  "at_iso": "2026-12-01T16:24:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:21 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:24 AM ET</p></section>"
  }
 }

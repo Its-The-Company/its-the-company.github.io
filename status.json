@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T15:39:52.281745+00:00",
+ "at": "2026-12-01T15:42:57.748582+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-6658 Builder design file",
    "model": "opus",
    "started": "2026-12-01T14:44:02.775Z",
-   "seconds": 3349,
+   "seconds": 3534,
    "finished": null
   }
  ],
@@ -125,7 +125,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 277,
+  "runnable_count": 276,
   "blocked_count": 13
  },
  "meter": {
@@ -174,7 +174,7 @@
   "week_pct": 30.24,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T15:39:00+00:00",
+  "read_at": "2026-12-01T15:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -229,14 +229,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T10:38:00-05:00",
+   "at": "2026-12-01T10:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T10:39:00-05:00",
+  "at": "2026-12-01T10:42:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -389,6 +389,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "Personal account a sat idle because the check that notices a stale usage reading only tried two...",
+    "at": "2026-12-01T10:39:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Personal account a sat idle because its stuck-usage check only looked at two of three worker...",
     "at": "2026-12-01T10:38:00-05:00"
    },
@@ -396,22 +401,21 @@
     "w": "Idris+operator",
     "t": "Tapping Play once in the Test: Animation widget plays the same short run two ways side by side,...",
     "at": "2026-12-01T10:36:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Tapping Play once in the Test: Animation widget now plays the same short animation two ways side...",
-    "at": "2026-12-01T10:10:00-05:00"
    }
   ],
   "count": {
-   "next": 277,
+   "next": 276,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 31,
+   "n": 32,
    "rows": [
+    [
+     "T-6039",
+     "Find why account a took no work"
+    ],
     [
      "T-6033",
      "Find why account a took no work"
@@ -431,10 +435,6 @@
     [
      "T-6655",
      "Remove arbitrary links and..."
-    ],
-    [
-     "T-6643",
-     "Build the approved task..."
     ]
    ]
   }
@@ -478,13 +478,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T15:39:52Z",
+  "at": "2026-12-01T15:42:57Z",
   "s": {
-   "T-6039": [
-    "mergeq",
-    "1st to merge",
-    1796139592281
-   ],
    "T-6658": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -498,14 +493,13 @@
    ]
   },
   "nm": {
-   "T-6039": "Find why account a took no work",
    "T-6658": "Read and write the Builder design file",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
-   "T-6039": "Odalys",
    "T-6658": "Pernille",
    "T-5797": "Idris",
+   "T-6039": "Odalys",
    "T-6033": "Odalys",
    "T-6591": "Idris",
    "T-6506": "Idris",
@@ -516,16 +510,15 @@
    "T-6483": "Idris",
    "T-6484": "Idris",
    "T-6381": "Idris",
-   "T-6087": "Odalys",
-   "T-6575": "Idris"
+   "T-6087": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-01T15:39:52Z",
+  "at": "2026-12-01T15:42:57Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -534,12 +527,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 708,
+    "held": 711,
     "retry": null,
-    "parked": 985
+    "parked": 988
    },
    "cur": [],
    "ld": [
@@ -549,8 +542,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T15:39:52Z",
-    "ld": 0.66,
+    "at": "2026-12-01T15:42:19Z",
+    "ld": 0.72,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -564,15 +557,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T15:39:39Z",
-    "ld": 2.65,
+    "at": "2026-12-01T15:41:11Z",
+    "ld": 3.79,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     407.5,
+     405.9,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2"
     ]
    }
@@ -604,15 +598,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T15:39:52+00:00"
+   "at": "2026-12-01T15:42:57+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T15:39:52+00:00"
+   "at": "2026-12-01T15:42:57+00:00"
   }
  },
  "fw": {
-  "at": 1796139563,
+  "at": 1796139690,
   "s": [
    [
     "main",
@@ -985,16 +979,7 @@
      ]
     ],
     0,
-    0
-   ],
-   [
-    "b",
-    "T-6039/Odalys",
-    "building",
-    1796139533,
-    [],
-    0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1286,12 +1271,17 @@
     "T-5797",
     1796139501,
     0
+   ],
+   [
+    "T-6039",
+    1796139596,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3913,
+   3915,
    11
   ]
  },
@@ -1346,10 +1336,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "10:39 AM",
+  "at": "10:42 AM",
   "why": "",
-  "at_iso": "2026-12-01T15:39:00+00:00",
+  "at_iso": "2026-12-01T15:42:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:39 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:42 AM ET</p></section>"
  }
 }

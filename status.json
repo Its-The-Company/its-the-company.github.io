@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T13:43:40.511305+00:00",
+ "at": "2026-12-01T13:46:18.726036+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,20 +83,20 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 5785,
+   "seconds": 5943,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "maren",
    "task": "[review] T-6641 ADR-008 Evan's answers",
    "model": "opus",
    "started": "2026-12-01T13:43:05.136Z",
-   "seconds": 35,
-   "finished": null
-  }
- ],
- "who": "Idris, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T13:43:51.925000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6641 ADR-008 Evan's answers",
@@ -120,14 +120,6 @@
    "started": "2026-12-01T13:29:48.275Z",
    "seconds": null,
    "finished": "2026-12-01T13:31:24.615000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4188 review fixes",
-   "model": "opus",
-   "started": "2026-12-01T13:19:58.346Z",
-   "seconds": null,
-   "finished": "2026-12-01T13:29:43.412000+00:00"
   }
  ],
  "queue": {
@@ -182,7 +174,7 @@
   "week_pct": 28.87,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T13:43:00+00:00",
+  "read_at": "2026-12-01T13:46:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -232,7 +224,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T08:43:00-05:00",
+  "at": "2026-12-01T08:46:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -254,14 +246,6 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "since": "2026-12-01T12:07:15.366Z",
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[review] T-6641 ADR-008 Evan's answers",
-   "model": "opus",
-   "since": "2026-12-01T13:43:05.136Z",
    "next": []
   },
   {
@@ -295,6 +279,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-1011 (Idris's run 11-29 18:37,...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -307,15 +299,6 @@
     "at": "2026-12-01T12:07:15.366Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Maren",
-    "k": "review",
-    "t": "Write the Builder's design decision record",
-    "m": "opus",
-    "at": "2026-12-01T13:43:05.136Z",
-    "o": "c",
-    "task": "T-6641"
    }
   ],
   "src": "plan",
@@ -483,27 +466,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T13:43:40Z",
+  "at": "2026-12-01T13:46:12Z",
   "s": {
    "T-4476": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6641": [
-    "merged",
-    "on main 7:36 AM ET",
-    1796128568000,
-    "Operator"
    ]
   },
   "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-6641": "Write the Builder's design decision record"
+   "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
    "T-4476": "Idris",
-   "T-6641": "Idris",
    "T-6643": "Maren",
    "T-6502": "Idris",
    "T-6483": "Idris",
@@ -519,7 +494,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T13:43:40Z",
+  "at": "2026-12-01T13:46:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -535,9 +510,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 592,
+    "held": 594,
     "retry": null,
-    "parked": 869
+    "parked": 871
    },
    "cur": [],
    "ld": [
@@ -547,8 +522,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T13:43:14Z",
-    "ld": 0.72,
+    "at": "2026-12-01T13:46:13Z",
+    "ld": 0.85,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -603,15 +578,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T13:43:40+00:00"
+   "at": "2026-12-01T13:46:18+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T13:43:33+00:00"
+   "at": "2026-12-01T13:46:06+00:00"
   }
  },
  "fw": {
-  "at": 1796132546,
+  "at": 1796132668,
   "s": [
    [
     "main",
@@ -832,13 +807,13 @@
    [
     "main",
     "T-4477",
-    "held",
-    1796130297,
+    "waiting",
+    1796132639,
     [
      [
       "T-6641",
-      1,
-      1796130297,
+      3,
+      1796132639,
       1,
       0
      ]
@@ -894,7 +869,7 @@
   ],
   "mh": [
    1,
-   1796131889,
+   1796132637,
    0
   ],
   "pr": 1,
@@ -987,7 +962,12 @@
   "t": [
    "T-4188",
    1796131891,
-   [],
+   [
+    [
+     "T-6641",
+     1796132639
+    ]
+   ],
    null
   ],
   "m": [
@@ -1185,7 +1165,7 @@
   "x": [
    "held",
    "T-4188",
-   3796,
+   3798,
    10
   ]
  },
@@ -1228,13 +1208,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 1,
-  "total": 3,
-  "at": "8:43 AM",
+  "total": 2,
+  "at": "8:46 AM",
   "why": "",
-  "at_iso": "2026-12-01T13:43:00+00:00",
+  "at_iso": "2026-12-01T13:46:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:46 AM ET</p></section>"
  }
 }

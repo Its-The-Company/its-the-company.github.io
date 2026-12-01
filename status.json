@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T20:54:35.148791+00:00",
+ "at": "2026-12-01T20:57:35.930170+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 9302,
+   "seconds": 9483,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 5378,
+   "seconds": 5559,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4187 native prompts",
    "model": "opus",
    "started": "2026-12-01T19:25:07.711Z",
-   "seconds": 5367,
+   "seconds": 5548,
    "finished": null
   },
   {
@@ -96,11 +96,19 @@
    "task": "[build] T-4477 Builder files locked",
    "model": "opus",
    "started": "2026-12-01T20:34:50.710Z",
-   "seconds": 1184,
+   "seconds": 1365,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6697 empty menu fix",
+   "model": "opus",
+   "started": "2026-12-01T20:54:36.829Z",
+   "seconds": 179,
    "finished": null
   }
  ],
- "who": "Idris x4",
+ "who": "Idris x4, Odalys",
  "recent": [
   {
    "name": "pernille",
@@ -143,19 +151,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 60.0,
+   "pct": 61.0,
    "resets_at": "2026-12-01T16:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T15:54:01.839332-05:00",
+   "read_at": "2026-12-01T15:55:50.425005-05:00",
    "source": "live",
-   "left": 40.0,
+   "left": 39.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 76.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T15:54:01.839332-05:00",
+   "read_at": "2026-12-01T15:55:50.425005-05:00",
    "source": "live",
    "left": 24.0,
    "left_words": "of your weekly allowance left"
@@ -167,7 +175,7 @@
    "read_at": "2026-12-01T15:49:29.866992-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T15:54:01.839332-05:00"
+  "read_at": "2026-12-01T15:55:50.425005-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -187,7 +195,7 @@
   "week_pct": 37.73,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T20:54:00+00:00",
+  "read_at": "2026-12-01T20:57:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -233,7 +241,7 @@
   }
  ],
  "disk": {
-  "free_gb": 14,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -242,14 +250,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T15:51:00-05:00",
+   "at": "2026-12-01T15:57:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T15:54:00-05:00",
+  "at": "2026-12-01T15:57:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -274,17 +282,17 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "name": "Odalys",
+   "state": "running",
+   "task": "[build] T-6697 empty menu fix",
+   "model": "opus",
+   "since": "2026-12-01T20:54:36.829Z",
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "next",
-   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -351,6 +359,15 @@
     "at": "2026-12-01T20:34:50.710Z",
     "o": "c",
     "task": "T-4477"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Find why Jeremy's account gets an empty menu",
+    "m": "opus",
+    "at": "2026-12-01T20:54:36.829Z",
+    "o": "i",
+    "task": "T-6697"
    }
   ],
   "src": "plan",
@@ -518,7 +535,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T20:54:35Z",
+  "at": "2026-12-01T20:57:28Z",
   "s": {
    "T-4905": [
     "mergetest",
@@ -562,7 +579,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T20:54:35Z",
+  "at": "2026-12-01T20:57:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -578,9 +595,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1023,
+    "held": 1026,
     "retry": null,
-    "parked": 1273
+    "parked": 1276
    },
    "cur": [],
    "ld": [
@@ -590,12 +607,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T20:53:51Z",
-    "ld": 0.72,
+    "at": "2026-12-01T20:57:20Z",
+    "ld": 1.03,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.2,
+     17.6,
      228.3
     ],
     "ss": [
@@ -621,13 +638,13 @@
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 18,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T20:44:32+00:00",
+   "counted": "2026-12-01T20:54:50+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -635,7 +652,7 @@
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 0,
      "limit": 20,
      "open": true
     },
@@ -645,15 +662,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T20:54:35+00:00"
+   "at": "2026-12-01T20:57:35+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-01T20:54:29+00:00"
+   "at": "2026-12-01T20:57:28+00:00"
   }
  },
  "fw": {
-  "at": 1796158411,
+  "at": 1796158533,
   "s": [
    [
     "main",
@@ -1293,7 +1310,7 @@
   "x": [
    "held",
    "T-4189",
-   2750,
+   2752,
    4
   ]
  },
@@ -1345,13 +1362,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 5,
   "lanes": 2,
-  "total": 6,
-  "at": "3:54 PM",
+  "total": 7,
+  "at": "3:57 PM",
   "why": "",
-  "at_iso": "2026-12-01T20:54:00+00:00",
+  "at_iso": "2026-12-01T20:57:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:57 PM ET</p></section>"
  }
 }

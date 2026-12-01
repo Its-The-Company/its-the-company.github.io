@@ -634,8 +634,9 @@ Gallery's sample (`PremadeSamples`, python/cpython) carries 30 days so the previ
 request, a failed fetch adds nothing, a malformed or hand-edited history, the gap drawn as a gap, Medium only, the
 description), and Swift `PremadeSnapshotTests.testGitHubMediumDrawsItsStarLine`, which draws the bundled Medium tree
 in the Simulator's renderer, light and dark, against the same tree with the line emptied, and writes the pictures to
-`pywidget/app-guide-shots/premades/github-systemMedium-light.png` and `-dark.png` on the machine that runs it (a
-MacBook runner job sends back no picture from a passing run, so none is checked in yet).
+`pywidget/app-guide-shots/premades/github-systemMedium-light.png` and `-dark.png` on the machine that runs it. Both
+are checked in there (T-4713), from Idris's Simulator run of that test at 08:59 AM ET on 12-01 (a MacBook runner job
+sends back no picture from a passing run).
 
 ### 3.7 Shortcuts launcher (`shortcuts.py`)
 

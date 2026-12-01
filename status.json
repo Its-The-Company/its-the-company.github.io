@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T16:06:21.096390+00:00",
+ "at": "2026-12-01T16:09:25.308966+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,7 +82,7 @@
    "task": "[review] T-6656",
    "model": "opus",
    "started": "2026-12-01T15:51:50.638Z",
-   "seconds": 870,
+   "seconds": 1054,
    "finished": null
   },
   {
@@ -90,7 +90,7 @@
    "task": "[build] T-5795 transit and stars",
    "model": "opus",
    "started": "2026-12-01T15:55:35.031Z",
-   "seconds": 646,
+   "seconds": 830,
    "finished": null
   },
   {
@@ -98,7 +98,7 @@
    "task": "[build] T-4478 buttons and suspension",
    "model": "opus",
    "started": "2026-12-01T15:55:47.038Z",
-   "seconds": 634,
+   "seconds": 818,
    "finished": null
   },
   {
@@ -106,7 +106,7 @@
    "task": "[build] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T15:56:18.870Z",
-   "seconds": 602,
+   "seconds": 786,
    "finished": null
   }
  ],
@@ -173,7 +173,7 @@
   "week_pct": 33.7,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T16:06:00+00:00",
+  "read_at": "2026-12-01T16:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,18 +198,6 @@
     "at": "2026-12-01T10:56:40-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6319",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Find why account a took no work",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T11:06:16-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -247,7 +235,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T11:06:00-05:00",
+  "at": "2026-12-01T11:09:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -427,17 +415,17 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "Account a sat idle for 16 minutes on Nov 30 because its stuck-usage check only tried two of its...",
+    "at": "2026-12-01T11:07:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Personal account a sat idle on Nov 29 because its stuck-usage check only looked at two of three...",
     "at": "2026-12-01T11:05:00-05:00"
    },
    {
     "w": "Idris",
     "t": "In the Shortcuts app, Run Script can now pick any script a person saved in a project, not only...",
-    "at": "2026-12-01T10:47:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "When a widget has no script chosen yet, drawing it no longer looks for files in a folder that...",
     "at": "2026-12-01T10:47:00-05:00"
    }
   ],
@@ -448,8 +436,12 @@
    "you": 6
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-6319",
+     "Find why account a took no work"
+    ],
     [
      "T-6259",
      "Find why account a took no work"
@@ -496,7 +488,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T16:06:02Z",
+  "at": "2026-12-01T16:09:25Z",
   "s": {
    "T-5795": [
     "mergetest",
@@ -525,11 +517,12 @@
    "T-5795": "Pernille",
    "T-5797": "Idris",
    "T-6656": "Odalys",
+   "T-6319": "Odalys",
    "T-6259": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-01T16:06:02Z",
+  "at": "2026-12-01T16:09:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -545,9 +538,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 734,
+    "held": 738,
     "retry": null,
-    "parked": 1011
+    "parked": 1014
    },
    "cur": [],
    "ld": [
@@ -557,12 +550,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T16:05:28Z",
-    "ld": 3.0,
+    "at": "2026-12-01T16:09:03Z",
+    "ld": 2.42,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.4,
+     17.2,
      228.3
     ],
     "ss": [
@@ -572,15 +565,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T16:02:01Z",
-    "ld": 47.25,
+    "at": "2026-12-01T16:07:44Z",
+    "ld": 33.4,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     404.0,
+     401.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4"
@@ -614,15 +608,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T16:06:21+00:00"
+   "at": "2026-12-01T16:09:25+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T16:06:13+00:00"
+   "at": "2026-12-01T16:09:13+00:00"
   }
  },
  "fw": {
-  "at": 1796141132,
+  "at": 1796141259,
   "s": [
    [
     "main",
@@ -1013,6 +1007,15 @@
     ],
     0,
     1
+   ],
+   [
+    "b",
+    "T-6319/Odalys",
+    "building",
+    1796141176,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1293,7 +1296,7 @@
   "x": [
    "held",
    "T-4188",
-   3939,
+   3941,
    10
   ]
  },
@@ -1324,15 +1327,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T10:56:40-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T11:06:16-05:00"
   }
  ],
  "reply": {
@@ -1352,12 +1346,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 3,
-  "total": 7,
-  "at": "11:06 AM",
+  "lanes": 2,
+  "total": 6,
+  "at": "11:09 AM",
   "why": "",
-  "at_iso": "2026-12-01T16:06:00+00:00",
+  "at_iso": "2026-12-01T16:09:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:09 AM ET</p></section>"
  }
 }

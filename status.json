@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T04:29:26.553148+00:00",
+ "at": "2026-12-01T04:32:30.458447+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-5795 settle and smooth",
    "model": "opus",
    "started": "2026-12-01T04:27:07.469Z",
-   "seconds": 139,
+   "seconds": 322,
    "finished": null
   },
   {
@@ -111,7 +111,7 @@
    "task": "[build] T-4190 stale Pro copy",
    "model": "opus",
    "started": "2026-12-01T04:27:18.630Z",
-   "seconds": 127,
+   "seconds": 311,
    "finished": null
   }
  ],
@@ -137,7 +137,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 275,
+  "runnable_count": 274,
   "blocked_count": 13
  },
  "meter": {
@@ -186,7 +186,7 @@
   "week_pct": 24.77,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T04:29:00+00:00",
+  "read_at": "2026-12-01T04:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -221,18 +221,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-11-30T22:52:12-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-4184",
-    "w": "Idris",
-    "k": "build",
-    "t": "A person's own script becomes a Home Screen widget",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-11-30T23:26:32-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -284,7 +272,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-11-30T23:29:00-05:00",
+  "at": "2026-11-30T23:32:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -445,6 +433,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "The main session lifted the Builder's idle hold, recorded the waits for Location and Scripts,...",
+    "at": "2026-11-30T23:30:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A widget whose code was lost no longer has its saved passwords copied and then deleted by the...",
     "at": "2026-11-30T23:19:00-05:00"
@@ -453,15 +446,10 @@
     "w": "Pernille",
     "t": "the app's Python, a package installed from Files and a refused package are recorded on a Release...",
     "at": "2026-11-30T22:46:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The tap flipbook now lives in the app itself and its at-rest tests pass there; the rest (the...",
-    "at": "2026-11-30T21:57:00-05:00"
    }
   ],
   "count": {
-   "next": 275,
+   "next": 274,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -510,11 +498,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T04:29:26Z",
-  "s": {}
+  "at": "2026-12-01T04:32:30Z",
+  "s": {
+   "T-5829": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ]
+  },
+  "nm": {
+   "T-5829": "Animate a widget from frames as a Pro view"
+  },
+  "wk": {
+   "T-5829": "Idris"
+  }
  },
  "ln": {
-  "at": "2026-12-01T04:29:26Z",
+  "at": "2026-12-01T04:32:30Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -530,9 +530,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 373,
+    "held": 376,
     "retry": null,
-    "parked": 1167
+    "parked": 1170
    },
    "cur": [],
    "ld": [
@@ -542,12 +542,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T04:28:59Z",
-    "ld": 3.21,
+    "at": "2026-12-01T04:32:04Z",
+    "ld": 4.64,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.3,
+     24.7,
      228.3
     ],
     "ss": [
@@ -557,8 +557,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T04:28:39Z",
-    "ld": 2.94,
+    "at": "2026-12-01T04:30:44Z",
+    "ld": 2.03,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -595,15 +595,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T04:29:26+00:00"
+   "at": "2026-12-01T04:32:30+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T04:29:19+00:00"
+   "at": "2026-12-01T04:32:24+00:00"
   }
  },
  "fw": {
-  "at": 1796099253,
+  "at": 1796099503,
   "s": [
    [
     "main",
@@ -628,51 +628,8 @@
     "T-4183",
     "held",
     1796090162,
-    [
-     [
-      "T-6502",
-      5,
-      1796090168,
-      0,
-      0
-     ],
-     [
-      "T-6381",
-      5,
-      1796075386,
-      0,
-      0
-     ],
-     [
-      "T-6380",
-      5,
-      1796058834,
-      0,
-      0
-     ],
-     [
-      "T-6331",
-      5,
-      1796044201,
-      0,
-      0
-     ],
-     [
-      "T-6247",
-      5,
-      1796023856,
-      0,
-      0
-     ],
-     [
-      "T-6231",
-      5,
-      1796021434,
-      0,
-      0
-     ]
-    ],
-    0,
+    [],
+    9,
     0
    ],
    [
@@ -680,8 +637,44 @@
     "T-4190",
     "building",
     1796099206,
-    [],
-    10,
+    [
+     [
+      "T-2987",
+      1,
+      1796099206,
+      1,
+      0
+     ],
+     [
+      "T-2988",
+      1,
+      1796099206,
+      1,
+      0
+     ],
+     [
+      "T-4688",
+      1,
+      1796099206,
+      1,
+      0
+     ],
+     [
+      "T-2989",
+      1,
+      1796099206,
+      1,
+      0
+     ],
+     [
+      "T-5050",
+      1,
+      1796099206,
+      0,
+      0
+     ]
+    ],
+    5,
     0
    ],
    [
@@ -809,6 +802,13 @@
       1796099205,
       1,
       0
+     ],
+     [
+      "T-6450",
+      1,
+      1796099205,
+      1,
+      0
      ]
     ],
     0,
@@ -828,8 +828,65 @@
     "T-5797/Idris",
     "building",
     1796097372,
-    [],
-    8,
+    [
+     [
+      "T-5640",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-6330",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-6483",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-6484",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-6506",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-5662",
+      1,
+      1796097372,
+      0,
+      0
+     ],
+     [
+      "T-5829",
+      1,
+      1796097372,
+      0,
+      1
+     ],
+     [
+      "T-5831",
+      1,
+      1796097372,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -839,58 +896,6 @@
     1796097132,
     [],
     0,
-    0
-   ],
-   [
-    "b",
-    "T-4184/Idris",
-    "building",
-    1796099192,
-    [
-     [
-      "T-0866",
-      1,
-      1796099192,
-      0,
-      0
-     ],
-     [
-      "T-0510",
-      1,
-      1796099192,
-      0,
-      0
-     ],
-     [
-      "T-5634",
-      1,
-      1796099192,
-      0,
-      0
-     ],
-     [
-      "T-4588",
-      1,
-      1796099192,
-      0,
-      0
-     ],
-     [
-      "T-4893",
-      1,
-      1796099192,
-      0,
-      0
-     ],
-     [
-      "T-4654",
-      1,
-      1796099192,
-      0,
-      0
-     ]
-    ],
-    2,
     0
    ],
    [
@@ -905,7 +910,7 @@
   ],
   "mh": [
    1,
-   1796099206,
+   1796099410,
    0
   ],
   "pr": 1,
@@ -1256,7 +1261,7 @@
   "x": [
    "held",
    "T-4188",
-   3241,
+   3246,
    7
   ]
  },
@@ -1304,15 +1309,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-11-30T23:26:32-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-11-30T23:21:03-05:00"
   }
  ],
@@ -1333,12 +1329,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "11:29 PM",
+  "lanes": 4,
+  "total": 6,
+  "at": "11:32 PM",
   "why": "",
-  "at_iso": "2026-12-01T04:29:00+00:00",
+  "at_iso": "2026-12-01T04:32:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:32 PM ET</p></section>"
  }
 }

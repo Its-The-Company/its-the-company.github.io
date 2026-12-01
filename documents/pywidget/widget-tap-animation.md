@@ -1,11 +1,11 @@
 ---
 layout: "default"
-title: "Tap-started one-shot widget animations: a general way (T-6408)"
+title: "Tap-started one-shot widget animations: two general ways (T-6408)"
 section: "documents"
-description: "Pernille reviewed the first version the same day and found two faults and four smaller points. All are fixed here."
+description: "They disagree on which is &quot;the general way&quot;, and this file does not settle it. On a Mac only the flipbook played live, in an off-screen NSWindow (tap_animation_desk_check.swift:511); the step clock and the sign step\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/research/' | relative_url }}">← Research</a><a href="{{ '/documents/pywidget/widget-tap-animation.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 40 · Mon Nov 30</span><span><code>pywidget/docs/research/widget-tap-animation.md</code></span></div><h1>Tap-started one-shot widget animations: a general way (T-6408)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 40 · Mon Nov 30</span><span><code>pywidget/docs/research/widget-tap-animation.md</code></span></div><h1>Tap-started one-shot widget animations: two general ways (T-6408)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -18,7 +18,56 @@ with where), **inferred** (my reading, which Apple does not state) or **not meas
 this task: the quotes come from pages saved earlier in research/inbound/ and from the documentation inside the iOS 27.1
 SDK on this Mac. Revised the same day after Pernille's review (section "Changed after review").
 
-## In short
+## Two answers, and where they disagree
+
+Two sessions of mine wrote T-6408 on 11-30 without seeing each other's work, and this file holds both:
+
+- **Session A** (landed on main as 65646adb5a, 3:12 PM ET, and b710092dcb, 4:45 PM ET, after Pernille's review): the
+  **tap flipbook** is the general way, with the **step clock** (T-6386's step masks on Apple's iOS 18 timer, whose
+  stop at "0:00" Apple documents) as the fallback beyond 2 s. Everything from "In short" to "The one phone check",
+apart from the lines marked as added when the two were joined.
+- **Session B** (personal/b, 1c37314396, 5:49 PM ET): the **sign step** (the same stack of step masks, on the
+  documented sign of an `.offset` text, which changes once and never needs to stop) is the general way. It started
+  from a main that had neither the flipbook nor the iOS 18 timer, and argued only against T-6386's
+  `Text(timerInterval:)` cover. Section "The sign step (session B)".
+
+**They disagree on which is "the general way", and this file does not settle it.** On a Mac only the flipbook played live,
+in an off-screen NSWindow (tap_animation_desk_check.swift:511); the step clock and the sign step were drawn as still
+pictures at chosen moments with ImageRenderer (tap_animation_desk_check.swift:205, sign_step_desk_check.swift:48).
+The iOS runs are still pictures too, and none has played on a phone. What separates them:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Two answers, and where they disagree, scrolls sideways" style="--tw:1131px" markdown="1">
+
+| | Tap flipbook (A) | Step clock (A) | Sign step (B) |
+|---|---|---|---|
+| Length | up to 2 s (Apple's animation <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>) | any | any |
+| Frames shown | one at a time, so see-through frames work | stacked: frames must be opaque | stacked: frames must be opaque |
+| What starts it | a change of the play count the tap's reload brings | dates in the picture (a tap's saved date plus a lead, or an entry's date) | the same as the step clock |
+| A late picture | starts late, whole (inferred) | joins part way | joins part way |
+| What times the frames | the system's animation clock | the Home Screen redrawing each clock text at its date | the same as the step clock |
+| Apple documents | each piece (`.id` with a transition, delays, `identity`, 2 s), never combined | the timer's stop at "0:00" (iOS 18) | the sign: "-" before the date, "+" after |
+| Desk check (Mac) | 6, 12, 60 frames live, opaque and see-through; 7 mutants red | a 4-frame stack held for a day | a 4-frame stack right at 11 moments to 30 days; `.relative` mutant red |
+| iOS unit tests | TapAnimationTests (still pictures), 7 tests, 0 failures | the same file | OneShotAnimationTests (T-6412) |
+| In the app | no (tests and desk script only) | no | **yes: T-6412** |
+
+</div>
+
+
+**What T-6412 built, and why.** T-6412 built the sign step: `ui.Animation(..., start=)`, `OneShotStack` and
+`SignStepCell` in the app, and a Play once row in Test: Animation, without the planned clean-up entry. It did so because session B's research named the
+sign step and was the only T-6408 that session knew; it was **not** chosen over the tap flipbook, which that session
+never saw. Neither the flipbook nor the step clock is in the app. So the phone check as built can film only the sign
+step; settling the disagreement needs the flipbook in the test build beside it (section "The one phone check").
+
+My reading now, with both in front of me (**inferred**, not measured): the sign step and the step clock are one design
+with two documented covers, both resting on the Home Screen redrawing a clock text at its date, which only our choppy
+loops have shown on a phone. The flipbook is the only route that does not rest on that and the only one that shows
+see-through frames, but it stops at 2 s and needs the host to honour delays and a transition inside a mask. Session
+A's plan, the flipbook up to 2 s and a clock-driven stack beyond, still reads right to me, with the sign step as a
+second candidate cover for that stack. The phone film decides.
+
+## In short (session A)
 
 - **Yes, there is a general way, built only from documented pieces.** I call it the **tap flipbook**. When a tap gives
   the widget a new picture, the system animates the change. For widgets Apple documents tying a view to a value with
@@ -27,7 +76,7 @@ SDK on this Mac. Revised the same day after Pernille's review (section "Changed 
   count: when the count changes, every frame comes in new, each after its own delay (frame 1 at 0.125 s, frame 2 at
   0.25 s, and so on), and each is masked out when the next one comes, so one frame shows at a time and the last one
   stays. Any change of the count plays: one tap, two taps that reach the widget in one reload, or a count that went
-  down. No clock, no loop, and none of our code runs while it plays. Apple <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> widget animations at 2 seconds, so a tap
+  down. No clock, no loop, and none of our code runs while it plays. Apple caps widget animations at 2 seconds, so a tap
   flipbook is up to 2 s of any drawn frames, opaque or see-through (tested up to 60 of them, 30 a second). Apple shows
   the pieces separately, never combined like this; that is what the phone check is for.
 - **Proven at a desk, live, on this Mac:** flipbooks of 6, 12 and 60 frames, with opaque frames and again with
@@ -197,7 +246,7 @@ start, 7.0 at the end): the default 6 frames, 12 frames, and 60 frames three tim
    that went down (-4), a tap 0.5 s into a play, and a play with Reduce Motion:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: What the desk proved, scrolls sideways" style="--tw:1723px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: What the desk proved, scrolls sideways" style="--tw:1723px" markdown="1">
 
 | Flipbook | Each frame's switch against its planned moment, counted from the change | See-through frames | Count +2, +3 (under a 1 s animation), -4 | A tap 0.5 s into a play | Other update | Reduce Motion |
 |---|---|---|---|---|---|---|
@@ -270,12 +319,13 @@ redraw clock texts (widget-animation-limits.md), and running one was out of this
 behaviour we need or we have only seen it.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Routes, ranked, scrolls sideways" data-n="1" style="--tw:2043px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Routes, ranked, scrolls sideways" data-n="1" style="--tw:2241px" markdown="1">
 
 | Rank | Route | General? | Reliable? | Home / Lock / StandBy | iOS | Battery | How soon |
 |---|---|---|---|---|---|---|---|
 | 1 | **Tap flipbook**: each frame a new view for each new play count, in at its own delay, masked out at the next frame's turn | yes, up to 2 s, any frames | built from documented pieces (`.id` with a transition, delays, `identity`, 2 s), never shown combined by Apple; desk-proven live; host not measured | yes / yes after unlock (not measured) / small widget, after unlock | 17+ (inferred) | one animation of at most 2 s per change of the count, then nothing; not counted against the budget | days: node, Python API, test widget |
 | 2 | **Step clock**: T-6386's step masks on Apple's iOS 18 timer | yes, any length; as built its frames stack (see-through frames need a second clock per frame, not built) | clock documented and desk-proven; the Home Screen's redraw at each date only seen in loops ("very choppy") | yes / yes (loops seen) / redrawn at a system rate | 18+ | each clock changes once and never again | days: reuses the T-5640 fonts |
+| 2b | **Sign step** (added when joined; session B ranks it first): the same step masks on the sign of an `.offset` text ("-" before its date, "+" after), in a font where only "+" is a box | yes, any length; frames stack, as 2 | sign documented, desk-proven to 30 days; redraw at each date as 2 | as 2 | the button 17+, our minimum 18; the style is older | each text changes once, at its date | **built: T-6412** |
 | 3 | Step masks on `Text(timerInterval:)` (T-6386) | yes | stop implied ("counting within the provided interval"), seen on the Mac and on iOS in a still | as 2 | 16+ | as 2 | done; superseded by 2 |
 | 4 | Apple's change animation alone (transitions, `.id`, content transitions, rolling numbers) | no, two states | documented | yes / expected / expected | 17+ (inferred) | small | now |
 | 5 | `ProgressView(timerInterval:)`: a bar or ring that fills once | no, progress shapes only | documented fill; no custom styles | yes / yes / yes | 16+ | small | now |
@@ -369,14 +419,15 @@ none was tried.
 
 - `.timer`, `.relative`, `.offset` date styles: "For dates in the future, the `timer` style counts down until the current
   time reaches the specified date and time, and counts up when the date passes" [Dynamic dates]. They never stop: that is
-  why today's loops loop. The iOS 18 offset and stopwatch styles also count for ever.
+  why today's loops loop. The iOS 18 offset and stopwatch styles also count for ever. (Added when joined: the `.offset`
+  date style keeps counting, but its sign changes only once, at the date, which is what session B's sign step draws.)
 - `Text(timerInterval:pauseTime:countsDown:showsHours:)`, pauseTime: "If present, the date at which to pause the timer.
   The default is `nil` which indicates to never pause"; Apple's example pauses a count-down from "12:00 PM" "when reaching
   "10:00"" with `pauseTime` 10 minutes after the start [SDK]. **Measured on the Mac** (desk check part 1c, a 10 s interval
   read at 2.5 s before its start and 1.5, 6.5, 12.5 and 60.5 s after it):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Clock texts, and every pauseTime, scrolls sideways" style="--tw:795px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Clock texts, and every pauseTime, scrolls sideways" style="--tw:795px" markdown="1">
 
 | pauseTime | counting up | counting down |
 |---|---|---|
@@ -424,6 +475,12 @@ the masks' transitions were, and then the same flipbook without masks still play
 (they stack, as in the first version), about 80%. If the flipbook fails but the step clock plays, about 70%, at whatever
 rate the step clocks hold. If both fail, about 15%, and 1.0 ships Apple's two-state change animation instead.
 
+Added when the two were joined: session B, at 5:30 PM ET, put a drawn-frame one-shot at about 70% before the phone check
+and about 90% if the sign step passes, with the sign step as its only route and without knowing of the flipbook or the
+iOS 18 timer; it kept T-6386's 85% for Apple's change animation alone. Read with both, its 70% is roughly the sign
+step's own chance on a phone (**inferred**). The sign step does not raise the 75% above: it rests on the same thing the
+step clock does, the Home Screen redrawing a clock text at its date.
+
 ## The one phone check
 
 A TestFlight build with a test widget, "Test: Tap", small, on the Home Screen, with one Roll button. Its left half plays
@@ -446,13 +503,176 @@ recording settles:
 
 It needs the TestFlight build and about five minutes of an Investor's time.
 
+Added when the two were joined: "Test: Tap" is not built. What T-6412 built is session B's check (section "The sign
+step (session B)"): a Play once row in Test: Animation, a sign-step stack only. Filming it answers points 2 and 3 for
+the sign step's cover, not point 1; the flipbook has to be in the build for the film to settle which way is general.
+
+## The sign step (session B)
+
+Idris, 2026-11-30, personal/b (1c37314396), written without sight of session A. Builds on T-6386
+(widget-one-shot-animation.md), whose step masks rest on a count-down clock stopping at its end, which Apple does not
+document for `Text(timerInterval:)` (45% on a phone at T-6386). The board asked for Fable at max effort; this session ran
+on Opus 5.5, as the Operator started it. Every claim is marked **Apple** (a saved Apple page, quoted, listed at the end),
+**measured** (ours, with where and when) or **not measured**. No outside page was fetched for this task.
+
+### How it works
+
+**The sign step.** One new kind of cover replaces T-6386's count-down, and nothing in it has to stop.
+
+Apple documents a clock text whose look changes once, at its date, and then never changes back: the `.offset` style.
+"The offset style shows the difference between the current date and time and the date specified, indicating dates in
+the future with a minus sign (`-`) prefix and dates in the past with a plus sign (`+`) prefix" (Apple, Dynamic
+dates). Drawn in a mask font of ours where "+" is a solid box and every other character is nothing, and clipped to
+its first character, `Text(on, style: .offset)` is a cover that is **clear before `on` and solid for ever after**.
+The widget keeps it current with no reload and no code of ours: "some SwiftUI views let you display content that
+continues updating while your widget is visible" (Apple, Dynamic dates), which is what today's loops already use on
+iPhones.
+
+The animation is then T-6386's stack with this cover:
+
+1. **Frames.** Frame 0 drawn plain at the bottom; frames 1 to N-1 above it, each under a sign cover dated at its own
+   start. A later frame covers an earlier one at its date; the last stays on top for ever. Frame dates are free, so
+   uneven timing (a slowing dice, a <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span>, an ease) costs nothing extra. One text per frame after the first.
+2. **Start.** A play button runs an App Intent that saves the tap's date in the App Group. "When you return from the
+   `perform()` function, the system reloads the widget's timeline", and "Interactions with a toggle or button always
+   guarantee a timeline reload" (Apple, Interactivity). That reload draws the stack from the saved date plus a short
+   lead. A refresh or a scheduled timeline entry uses its own entry date the same way, so a widget can play without
+   a tap. A late redraw joins the animation part way; nothing ever replays.
+3. **End.** (Planned; **not built** by T-6412, see "Built (T-6412)" below.) A clean-up timeline entry a few minutes
+   after the end draws the result alone with no texts, with its
+   change animation off ("pass `identity` ...", Apple, Animating), so the widget stops carrying the stack.
+4. **Smooth arrival (optional).** The result frame may also arrive with Apple's own change animation (up to two
+   seconds; Apple, Animating), and the default text blur turned off on the covers so it does not eat the first frames.
+5. **Always On, Reduce Motion.** Draw the frame due with no texts: frame 0 before the start, the result after. "The
+   system doesn't perform animations ... in Always On" (Apple, Animating).
+
+Why this is the general fix and the count-down was not:
+
+- **It rests on Apple's words, not on an observation.** The count-down step needed a `Text(timerInterval:)` clock to
+  stop at "0:00" with no `pauseTime`, which Apple does not state; session B had seen it only on a Mac (Pernille's iOS
+  still picture the same day showed it too, section "Each route" 3). The sign step needs only the documented sign,
+  which by definition stays "+" for every date in the past. There is no end to reach. (Added when joined: session A
+  found that Apple's iOS 18 timer does state its stop, so this argument holds against T-6386's cover, not against the
+  step clock.)
+- **Any frames, any timing, any start, any length after.** (Added when joined: any opaque frames; a see-through frame
+  would show the frames under it, as the step clock's do. Not tested with see-through frames.) It does not care how
+  long ago the date was: the desk run below held the last frame from 2.25 s to 30 days (a single cover read "+" from
+  0.3 s after its date).
+- **Every surface that draws dynamic dates.** Home Screen and Lock Screen widgets, and Live Activities if we ever use
+  them. iOS 17 is needed for the button (our minimum is iOS 18); the text style itself is older.
+
+What it still rests on that Apple does not promise, plainly:
+
+- **Not measured on a phone:** that the Home Screen redraws an `.offset` text at the moment its sign flips, and how
+  late. Today's `.timer` loops are redrawn each second on iPhones ("They are working ... but are very choppy",
+  an Investor, #325 c7279261760, 11-30), so a redraw at the second is likely; its timing to the tenth is not known.
+  Choppiness is a separate question from playing once, and the same for every drawn-frame method.
+- **Measured on the Mac only:** the exact words around the sign ("+0 seconds", "+1 minute", table below). The cover
+  reads only the first character, so the words do not matter as long as the sign leads; the font maps every other
+  character a POSIX-locale offset text uses to nothing, so no stray shape can appear.
+- **Not measured:** how long a tap takes to reach the screen (the lead), the same open item as T-6386.
+
+### Its routes
+
+Session B's own table of routes and its ranking are folded into "Routes, ranked" above (row 2b), whose wording is
+session A's and was reviewed. Session B ranked: 1, the sign step with the reload at the tap and a clean-up entry (the entry is not built); 2,
+Apple's change animation alone, which it took for motion between two states only (session A's desk check, which it had
+not seen, played drawn frames with that same mechanism); 3, T-6386's count-down, kept only as the phone check's B
+side; 4, a progress-bar wipe; then Live Activities, animators, symbol effects and Control widgets, not general for
+drawn frames in a widget. Its odds are under "Odds for 1.0".
+
+### Desk proof
+
+**Measured on this Mac**, 2026-11-30 5:25 PM ET, SwiftUI on macOS 27 (not iOS, not in a widget), each text drawn and
+read back by Vision text recognition in the POSIX English locale. `t` is seconds after the date.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Desk proof, scrolls sideways" style="--tw:324px" markdown="1">
+
+| t | `.offset` | `.relative` |
+|---|---|---|
+| -3,725.3 | -1 hour | 1 hr, 2 min |
+| -65.3 | -1 minute | 1 min, 5 sec |
+| -5.3 | -5 seconds | 5 sec |
+| -0.3 | **-0 seconds** | 0 sec |
+| 0.3 | **+0 seconds** | 0 sec |
+| 1.3 | +1 second | 1 sec |
+| 59.3 | +59 seconds | 59 sec |
+| 65.3 | +1 minute | 1 min, 5 sec |
+| 3,600.3 | +1 hour | 1 hr, 0 min |
+| 86,400.3 | +1 day | 1 day |
+| 2,592,000.3 | +29 days | 29 days, 23 hr |
+
+</div>
+
+
+The sign flips at the date itself, within the 0.6 s around it, and holds for every later sample. (30 days read "+29
+days" because the offset rounds down to its largest unit; the sign is what counts.)
+
+The stack: a 4-frame, 2 s one-shot (frame *i* a colour of its own), sign covers in a font made with our own
+`make_mask_fonts.py` code where only "+" is a box, sampled at the centre and four corners at eleven moments from 5 s
+before the start to 30 days after. **Green: every sample is the planned frame** (frame 0 before the start and at
+0.25 s, frames 1, 2, 3 at 0.75, 1.25, 1.75 s, frame 3 at 2.25 s, 10 s, 75 s, an hour, a day and 30 days). **Mutant
+red:** the same stack with `.relative` (no sign) in place of `.offset` showed frame 0 throughout, 9 of 11 samples
+wrong, so the check fails for the right reason.
+
+Run it again:
+
+    swiftc -O -parse-as-library -o /tmp/sign_step pywidget/ios/scripts/sign_step_desk_check.swift
+    /tmp/sign_step pywidget/ios/Shared/Animation/Fonts/PyWidgetMask-Plus.ttf            # green, exit 0
+    /tmp/sign_step pywidget/ios/Shared/Animation/Fonts/PyWidgetMask-Plus.ttf relative   # the mutant, exit 1
+
+(T-6412 moved the font into the app, made by `make_mask_fonts.py`; it is byte for byte the desk run's font.)
+
+What the desk cannot show: the iOS rendering of the same still (the next unit-target run, once T-6412 puts the font
+and the cell in the app), and anything about a live Home Screen. The iOS Simulator does not redraw clock texts in
+widgets at all (11-27 probes, widget-animation-limits.md), so only a phone can show the live play.
+
+### The one phone check that settles it
+
+An internal TestFlight build whose Test: Animation widget (Large size) has a "Play once" row: a Play once button and a
+12-frame, 1.5 s circle on sign covers, starting 0.5 s after the tap. There is no count-down B side beside it
+(T-6386's count-down cover stays test-only, OneShotRenderTests' CountdownStepCell). Filmed on an iPhone Home Screen (and the
+Lock Screen once unlocked): tap, watch the run, then leave it two minutes. **Pass**: the sign stack plays once, ends
+on its last frame and stays there for the two minutes and after a scroll away and back, and a second tap plays it
+again. The same film gives the tap-to-start delay (the lead) and how smooth 8 frames a second looks. T-6412 built
+that row (documents/app/testflight-test-widgets.md, "Play once").
+
+Odds, plain, as of 2026-11-30 5:30 PM ET: a drawn-frame one-shot from a tap in 1.0, **about 70% before the phone check**
+(was 45% on the count-down; it rises because the cover's core is now documented; it is not higher because live redraw
+timing and smoothness on a phone are unmeasured) and about 90% if it passes. Apple's change animation alone (motion,
+no frames) stays about 85%.
+
+### What this changes in T-6412
+
+T-6412's board line builds the count-down cover in the F10 font. With this, the one-shot cell becomes the sign cell:
+a "Plus" mask font added to `make_mask_fonts.py` (and its `--check`), `Text(on, style: .offset)` laid out from the
+leading edge and clipped to its first character, in the POSIX locale, left to right. The count-down cover was to
+stay as the phone check's B side; that was not built (below).
+
+Built (T-6412): steps 1, 2 and 5 of "How it works", and from step 4 only the covers' blur turned off
+(`.contentTransition(.identity)`). Not built, so not "as above":
+
+- **Step 3, the clean-up entry.** No timeline entry is added after the end. A widget drawn during the run keeps its
+  stack, which shows the last frame for good (the covers stay solid), until its next reload for any other reason, which
+  draws the last frame alone (`OneShotPlan.restingFrame`). The cost is the stack's texts carried until then, and one
+  fault (**not measured**, read from the code; board, part of T-5797): the node reads the time when it is drawn, so an
+  Always On or Reduce Motion picture drawn before the start (the tap's own reload, inside the lead) shows frame 0, and
+  without the entry it can keep showing frame 0 until that next reload.
+- **Step 4's arrival animation** for the result frame.
+- **The count-down B side.** The node keeps one cover and one prop (`start`). If the sign stack fails on the phone,
+  the count-down's own record is OneShotRenderTests' CountdownStepCell and widget-one-shot-animation.md.
+
+No test yet draws the node's one-shot choice between the still frame, the resting frame and the stack
+(TreeAnimationContent; board, part of T-5797).
+
 ## Sources
 
 Apple pages saved earlier in research/inbound/apple/developer.apple.com/ (research/inbound/apple/index.tsv lists each
 with its sha256); none was fetched for this task.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Sources, scrolls sideways" style="--tw:683px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Sources, scrolls sideways" style="--tw:683px" markdown="1">
 
 | Key | URL | Saved |
 |---|---|---|

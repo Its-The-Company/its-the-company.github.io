@@ -16,6 +16,15 @@ Builds on T-5640's loop method: pywidget/docs/research/widget-animation-limits.m
 claim below is marked **measured** (ours, with where), **Apple** (a saved Apple page, listed at the end), or **not
 measured**.
 
+## Since then (T-6408, T-6412, 2026-11-30 evening)
+
+The count-down cover below is no longer the plan. T-6408 found a cover Apple documents
+(widget-tap-animation.md "General approach"): an offset text's sign, "-" before its date and "+" after it, in a
+font where only "+" is a box, so nothing has to stop. T-6412 built it into the app (Shared/Animation/OneShotStack.swift,
+`ui.Animation(..., start=)`) with the Play once row in Test: Animation's large size. **The reload delay** (how long a
+tap takes to bring the new picture to the screen) is still **not measured**: the Simulator does not redraw clock
+texts, so it comes from the Investor's film of that row; the row's lead is 0.5 s until then.
+
 ## The question, plainly
 
 Today's widget animations are loops. Each frame is uncovered by a ticking clock text (`Text(date, style: .timer)`)

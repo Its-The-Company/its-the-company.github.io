@@ -53,9 +53,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-6501 11-30 21:05: stopped, no shots. T-6446 is <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> (33e6429533 on parked/a/20261130-200712-65331). Scratch T-6501-idris/wt2 at 8ccb3c1a8f + probe (probe/: -probe-paper-studio look arg, -editor-force-key-row in the real editor, KeyRowLookShotsUITests); before build done. Local run: gate 75 twice, retry loop refused. Paper and Studio has no picker in the app. Lesson: scratch worktrees need Vendor linked to the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s copy (main's lacks Runestone patch 0003).
+- T-6501 11-30 21:05: stopped, no shots. Scratch T-6501-idris/wt2 at 8ccb3c1a8f + probe (probe/: -probe-paper-studio look arg, -editor-force-key-row in the real editor, KeyRowLookShotsUITests); before build done. Local run: gate 75 twice, retry loop refused. Paper and Studio has no picker in the app. Lesson: scratch worktrees need Vendor linked to the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s copy (main's lacks Runestone patch 0003).
 - T-6483/T-6484 11-30 21:45: not started twice; T-6412's one-shot code is only on personal/b (land/b check running). T-6483 links 'needs T-6412' (outbox). Retry after T-6412 merges.
-- T-6459 11-30 20:00: blocked 3x; its code (T-5481/5273/5438) is only on parked/a2/20261130-181437-8025. Links now 'needs T-5481, T-5273' (outbox). Lesson: a fix whose base is parked gets a needs link, not a retry.
+- T-6459 11-30 20:00: blocked 3x; its code (T-5481/5273/5438) is only on <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261130-181437-8025. Links now 'needs T-5481, T-5273' (outbox). Lesson: a fix whose base is parked gets a needs link, not a retry.
+- T-6446 11-30: key row a plain UIView (UIKit never frees a UIInputView, even bare); committed on personal/b with its red/green test. Land RED was another test's 0.5 s timeout on a loaded runner. Open: Pernille's review, iPhone look. Lesson: probe the bare base class before blaming your own captures.
 {% endraw %}
 
 

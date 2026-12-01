@@ -43,6 +43,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
 - T-6393 review 11-30: xc.sh on a personal HEAD queued a land-check job (unit target too), which timed out on ProStoreTests StoreKit; 0 of my UI test ran. Find a job's result as ops/jobs/<id>/result.json on origin/macbook-results, not by commit subject.
 - T-6507 11-30 049cbf2006: a feature session's batch is every open step whoever is named; the name only picks the builder (packet "by"). Person/issue-wait steps stay out. Check tests/feature_two_sessions_test.py on any packet change: it pins the split. coordinator.md 104-107 still hands one agent the whole list.
+- T-6529 11-30: graph red NO ISSUE = steps of features main-in-hand.json holds; fix at the feature (block umbrella on its issue, link step needs). That record is main's own live file: give the Operator main-feature commands, don't write it from a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.
+- T-6530 11-30: "no usage report" with a report present (shape line "in 1 of 1") came when a's ticks read /usage every ~35 s (T-5812 loop); a 16-min rest fixed it. Way-out and dispatcher readings now spaced (personal_meter_copy.py spaced). Profile folder ~/.claude-personal is guard-refused: use logs.
+- T-6537 11-30: process worker = slot 3 (past an area's slots) of the personal account with most room_usd; state in dispatch_state.json "process". dispatch_tick_test.sh 10 reds pre-exist on base 24ed6d8adf. Main is no host yet (areas on: start_main starts none).
 {% endraw %}
 
 

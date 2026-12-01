@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T12:29:40.641297+00:00",
+ "at": "2026-12-01T12:32:48.612287+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,11 +93,19 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 1345,
+   "seconds": 1533,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[test] steps location video",
+   "model": "opus",
+   "started": "2026-12-01T12:31:37.325Z",
+   "seconds": 71,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Pernille",
  "recent": [
   {
    "name": "maren",
@@ -140,19 +148,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
+   "pct": 10.0,
    "resets_at": "2026-12-01T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T07:27:47.465557-05:00",
+   "read_at": "2026-12-01T07:32:46.673707-05:00",
    "source": "live",
-   "left": 91.0,
+   "left": 90.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 62.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T07:27:47.465557-05:00",
+   "read_at": "2026-12-01T07:32:46.673707-05:00",
    "source": "live",
    "left": 38.0,
    "left_words": "of your weekly allowance left"
@@ -164,7 +172,7 @@
    "read_at": "2026-12-01T07:06:02.542172-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T07:27:47.465557-05:00"
+  "read_at": "2026-12-01T07:32:46.673707-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -184,7 +192,7 @@
   "week_pct": 27.49,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T12:29:00+00:00",
+  "read_at": "2026-12-01T12:32:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -239,14 +247,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T07:26:00-05:00",
+   "at": "2026-12-01T07:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T07:29:00-05:00",
+  "at": "2026-12-01T07:32:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,10 +280,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[test] steps location video",
+   "model": "opus",
+   "since": "2026-12-01T12:31:37.325Z",
    "next": []
   },
   {
@@ -321,6 +329,14 @@
     "at": "2026-12-01T12:07:15.366Z",
     "o": "c",
     "task": "T-4476"
+   },
+   {
+    "w": "Pernille",
+    "k": "test",
+    "t": "Steps location video",
+    "m": "opus",
+    "at": "2026-12-01T12:31:37.325Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -488,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T12:29:27Z",
+  "at": "2026-12-01T12:32:41Z",
   "s": {
    "T-4183": [
     "mergetest",
@@ -524,7 +540,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T12:29:27Z",
+  "at": "2026-12-01T12:32:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -540,9 +556,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 518,
+    "held": 521,
     "retry": null,
-    "parked": 794
+    "parked": 798
    },
    "cur": [],
    "ld": [
@@ -552,12 +568,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T12:29:09Z",
-    "ld": 7.29,
+    "at": "2026-12-01T12:32:42Z",
+    "ld": 5.3,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.5,
+     21.8,
      228.3
     ],
     "ss": [
@@ -607,15 +623,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T12:29:40+00:00"
+   "at": "2026-12-01T12:32:48+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T12:29:27+00:00"
+   "at": "2026-12-01T12:32:41+00:00"
   }
  },
  "fw": {
-  "at": 1796128111,
+  "at": 1796128238,
   "s": [
    [
     "main",
@@ -1150,7 +1166,7 @@
   "x": [
    "held",
    "T-4188",
-   3722,
+   3724,
    8
   ]
  },
@@ -1162,7 +1178,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-01T07:26:04-05:00"
+   "at": "2026-12-01T07:32:16-05:00"
   },
   {
    "w": "Operator",
@@ -1184,8 +1200,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-01T12:25:22Z",
-  "seconds": 39.0
+  "sent": "2026-12-01T12:31:29Z",
+  "seconds": 45.0
  },
  "inbox": [],
  "trimmed": [
@@ -1202,13 +1218,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 2,
-  "total": 3,
-  "at": "7:29 AM",
+  "total": 4,
+  "at": "7:32 AM",
   "why": "",
-  "at_iso": "2026-12-01T12:29:00+00:00",
+  "at_iso": "2026-12-01T12:32:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:32 AM ET</p></section>"
  }
 }

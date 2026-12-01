@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T07:39:41.468346+00:00",
+ "at": "2026-12-01T07:42:46.909184+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 7910,
+   "seconds": 8096,
    "finished": null
   },
   {
@@ -101,12 +101,20 @@
    "task": "[build] T-4478 Pages steps",
    "model": "opus",
    "started": "2026-12-01T05:28:02.961Z",
-   "seconds": 7898,
+   "seconds": 8083,
    "finished": null
   }
  ],
  "who": "Idris x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-2943 build 11",
+   "model": "opus",
+   "started": "2026-12-01T07:41:13.310Z",
+   "seconds": null,
+   "finished": "2026-12-01T07:41:37.476000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4187",
@@ -130,14 +138,6 @@
    "started": "2026-12-01T06:01:25.651Z",
    "seconds": null,
    "finished": "2026-12-01T06:07:17.236000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6552 faster dice tumbles",
-   "model": "opus",
-   "started": "2026-12-01T05:27:38.010Z",
-   "seconds": null,
-   "finished": "2026-12-01T06:01:15.849000+00:00"
   }
  ],
  "queue": {
@@ -192,7 +192,7 @@
   "week_pct": 26.14,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T07:39:00+00:00",
+  "read_at": "2026-12-01T07:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -259,14 +259,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T02:36:00-05:00",
+   "at": "2026-12-01T02:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T02:39:00-05:00",
+  "at": "2026-12-01T02:42:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -428,6 +428,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The dice and coin animations in the widget now play faster and smoother, about 23 to 25 pictures...",
+    "at": "2026-12-01T02:40:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "If a widget's lost project could not get its old folder name back during the one-time project...",
     "at": "2026-12-01T01:21:00-05:00"
    },
@@ -435,11 +440,6 @@
     "w": "Maren",
     "t": "A phone-width picture of the app's work for Evan to approve: counts on top (7 at work, 8 open,...",
     "at": "2026-12-01T00:49:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Gallery has a new Dice and coin widget: its Roll and Flip buttons roll one to four dice or...",
-    "at": "2026-12-01T00:25:00-05:00"
    }
   ],
   "count": {
@@ -449,8 +449,12 @@
    "you": 6
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-6552",
+     "Play the dice and coin..."
+    ],
     [
      "T-6442",
      "Stop listing a moved widget..."
@@ -470,10 +474,6 @@
     [
      "T-6501",
      "Picture the key row as a..."
-    ],
-    [
-     "T-6050",
-     "Give the test runner room to..."
     ]
    ]
   }
@@ -517,17 +517,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T07:39:33Z",
+  "at": "2026-12-01T07:42:46Z",
   "s": {
    "T-6087": [
     "mergeq",
     "1st to merge",
-    1796109513929
+    1796109466909
    ],
    "T-5086": [
     "mergeq",
     "2nd to merge",
-    1796108253929
+    1796108206909
    ],
    "T-4577": [
     "mergetest",
@@ -552,6 +552,7 @@
    "T-5086": "Pernille",
    "T-4577": "Idris",
    "T-4183": "Idris",
+   "T-6552": "Idris",
    "T-6442": "Idris",
    "T-6567": "Maren",
    "T-6385": "Idris",
@@ -566,7 +567,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T07:39:33Z",
+  "at": "2026-12-01T07:42:46Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -579,12 +580,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
-    "held": 564,
+    "held": 567,
     "retry": null,
-    "parked": 1091
+    "parked": 1094
    },
    "cur": [],
    "ld": [
@@ -594,12 +595,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T07:38:46Z",
-    "ld": 0.87,
+    "at": "2026-12-01T07:42:48Z",
+    "ld": 1.08,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.8,
+     25.2,
      228.3
     ],
     "ss": [
@@ -651,15 +652,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T07:39:41+00:00"
+   "at": "2026-12-01T07:42:46+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T07:39:41+00:00"
+   "at": "2026-12-01T07:42:40+00:00"
   }
  },
  "fw": {
-  "at": 1796110757,
+  "at": 1796110883,
   "s": [
    [
     "main",
@@ -806,26 +807,26 @@
    [
     "main",
     "T-4187",
-    "waiting",
-    1796107179,
+    "merging",
+    1796110795,
     [
      [
       "T-0447",
-      3,
-      1796107179,
+      4,
+      1796110795,
       1,
       0
      ],
      [
       "T-6159",
-      3,
-      1796107179,
+      4,
+      1796110795,
       1,
       0
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1118,16 +1119,16 @@
    ]
   ],
   "t": [
-   "T-6552",
-   1796109486,
+   "T-4187",
+   1796110795,
    [
-    [
-     "T-4187",
-     1796107179
-    ],
     [
      "T-5086",
      1796108207
+    ],
+    [
+     "T-2943",
+     1796110903
     ]
    ],
    null
@@ -1207,12 +1208,17 @@
     "T-6087",
     1796108178,
     0
+   ],
+   [
+    "T-6552",
+    1796110791,
+    1793
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3433,
+   3435,
    8
   ]
  },
@@ -1276,10 +1282,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "2:39 AM",
+  "at": "2:42 AM",
   "why": "",
-  "at_iso": "2026-12-01T07:39:00+00:00",
+  "at_iso": "2026-12-01T07:42:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:39 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:42 AM ET</p></section>"
  }
 }

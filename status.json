@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T00:36:48.540834+00:00",
+ "at": "2026-12-01T00:39:50.262556+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4478 safe runs, button intents",
    "model": "opus",
    "started": "2026-11-30T23:04:11.077Z",
-   "seconds": 5557,
+   "seconds": 5739,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[review] T-6482",
    "model": "opus",
    "started": "2026-12-01T00:28:46.943Z",
-   "seconds": 481,
+   "seconds": 663,
    "finished": null
   },
   {
@@ -109,7 +109,7 @@
    "task": "[tools] T-6493 and T-6475 board links",
    "model": "opus",
    "started": "2026-12-01T00:29:15.823Z",
-   "seconds": 452,
+   "seconds": 634,
    "finished": null
   },
   {
@@ -117,7 +117,7 @@
    "task": "[build] T-4183 review fix M1",
    "model": "opus",
    "started": "2026-12-01T00:32:34.152Z",
-   "seconds": 254,
+   "seconds": 436,
    "finished": null
   },
   {
@@ -125,20 +125,28 @@
    "task": "[site] T-6494 live task graph page",
    "model": "opus",
    "started": "2026-12-01T00:35:14.467Z",
-   "seconds": 94,
+   "seconds": 275,
    "finished": null
   },
+  {
+   "name": "odalys",
+   "task": "[tools] T-6474 review fixes 2",
+   "model": "opus",
+   "started": "2026-12-01T00:38:31.985Z",
+   "seconds": 78,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille, Odalys x2, Maren",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6474 fixes",
    "model": "opus",
    "started": "2026-12-01T00:35:20.710Z",
-   "seconds": 87,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille x2, Odalys, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T00:38:13.800000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-6482 close stale feature records",
@@ -162,49 +170,41 @@
    "started": "2026-12-01T00:28:21.055Z",
    "seconds": null,
    "finished": "2026-12-01T00:34:28.463000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6473",
-   "model": "opus",
-   "started": "2026-12-01T00:22:35.476Z",
-   "seconds": null,
-   "finished": "2026-12-01T00:32:33.859000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 275,
+  "runnable_count": 274,
   "blocked_count": 14
  },
  "meter": {
   "five_hour": {
-   "pct": 36.0,
-   "resets_at": "2026-11-30T20:30:00-05:00",
+   "pct": 39.0,
+   "resets_at": "2026-12-01T01:30:00.216749+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-11-30T19:35:26.965940-05:00",
-   "source": "live",
-   "left": 64.0,
+   "read_at": "2026-11-30T19:39:05.078012-05:00",
+   "source": "usage",
+   "left": 61.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 48.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "pct": 49.0,
+   "resets_at": "2026-12-06T07:00:00.216775+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-11-30T19:35:26.965940-05:00",
-   "source": "live",
-   "left": 52.0,
+   "read_at": "2026-11-30T19:39:05.078012-05:00",
+   "source": "usage",
+   "left": 51.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 8.0,
-   "resets_at": "2026-12-06T06:59:59.939993+00:00",
+   "resets_at": "2026-12-06T07:00:00.216953+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-11-30T19:05:41.033605-05:00",
+   "read_at": "2026-11-30T19:39:05.078012-05:00",
    "source": "usage"
   },
-  "read_at": "2026-11-30T19:35:26.965940-05:00"
+  "read_at": "2026-11-30T19:39:05.078012-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -221,10 +221,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 20.14,
+  "week_pct": 21.48,
   "usage_pct": 25.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T00:36:00+00:00",
+  "read_at": "2026-12-01T00:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -291,14 +291,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-11-30T19:32:00-05:00",
+   "at": "2026-11-30T19:38:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
-  "pool": 3,
-  "at": "2026-11-30T19:36:00-05:00",
+  "pool": 1,
+  "at": "2026-11-30T19:39:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -411,11 +411,11 @@
     "task": "T-6494"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Odalys",
+    "k": "tools",
     "t": "Link every Investor wait to an issue",
     "m": "opus",
-    "at": "2026-12-01T00:35:20.710Z",
+    "at": "2026-12-01T00:38:31.985Z",
     "o": "c",
     "task": "T-6474"
    }
@@ -495,6 +495,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "A code-drawn picture of all 203 open app tasks, nested by account, category and feature, with...",
+    "at": "2026-11-30T19:38:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "When the company's main session or its workers ask for the Fable model, they now get the newer...",
     "at": "2026-11-30T17:56:00-05:00"
@@ -503,22 +508,21 @@
     "w": "Idris",
     "t": "The open code editor now fully follows a look change: the lint labels, key row and completion...",
     "at": "2026-11-30T17:48:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "One page now lists every kind of widget animation and every way of building it we have tried,...",
-    "at": "2026-11-30T17:48:00-05:00"
    }
   ],
   "count": {
-   "next": 275,
+   "next": 274,
    "wait": 0,
    "blocked": 14,
    "you": 6
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-6492",
+     "Draw a mockup of the app..."
+    ],
     [
      "T-6451",
      "Let the main session's..."
@@ -573,7 +577,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T00:36:42Z",
+  "at": "2026-12-01T00:39:33Z",
   "s": {
    "T-4577": [
     "mergetest",
@@ -593,13 +597,14 @@
   "wk": {
    "T-4577": "Idris",
    "T-4478": "Idris",
+   "T-6492": "Maren",
    "T-6451": "Odalys",
    "T-6321": "Idris",
    "T-6452": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-01T00:36:42Z",
+  "at": "2026-12-01T00:39:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -615,9 +620,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 141,
+    "held": 144,
     "retry": null,
-    "parked": 753
+    "parked": 756
    },
    "cur": [],
    "ld": [
@@ -627,12 +632,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T00:35:57Z",
-    "ld": 1.63,
+    "at": "2026-12-01T00:39:11Z",
+    "ld": 2.05,
     "c": 8,
     "sb": 1,
     "dk": [
-     30.7,
+     30.8,
      228.3
     ],
     "ss": [
@@ -686,15 +691,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T00:36:48+00:00"
+   "at": "2026-12-01T00:39:50+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-01T00:36:36+00:00"
+   "at": "2026-12-01T00:39:43+00:00"
   }
  },
  "fw": {
-  "at": 1796085324,
+  "at": 1796085578,
   "s": [
    [
     "main",
@@ -764,7 +769,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1330,12 +1335,17 @@
     "T-6483",
     1796084357,
     0
+   ],
+   [
+    "T-6492",
+    1796085523,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3009,
+   3013,
    6
   ]
  },
@@ -1398,10 +1408,10 @@
   "main": 6,
   "lanes": 3,
   "total": 9,
-  "at": "7:36 PM",
+  "at": "7:39 PM",
   "why": "",
-  "at_iso": "2026-12-01T00:36:00+00:00",
+  "at_iso": "2026-12-01T00:39:00+00:00",
   "started": "4:48 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:48 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:39 PM ET</p></section>"
  }
 }

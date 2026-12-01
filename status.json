@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T21:41:56.533184+00:00",
+ "at": "2026-12-01T21:44:56.417559+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,15 +72,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 8219,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6697",
-   "model": "opus",
-   "started": "2026-12-01T21:22:38.396Z",
-   "seconds": 1158,
+   "seconds": 8399,
    "finished": null
   },
   {
@@ -88,7 +80,7 @@
    "task": "[build] T-6701 bisect bare fix",
    "model": "opus",
    "started": "2026-12-01T21:25:52.524Z",
-   "seconds": 964,
+   "seconds": 1143,
    "finished": null
   },
   {
@@ -96,7 +88,7 @@
    "task": "[build] T-6700 Edit with AI",
    "model": "opus",
    "started": "2026-12-01T21:26:06.988Z",
-   "seconds": 949,
+   "seconds": 1129,
    "finished": null
   },
   {
@@ -104,7 +96,7 @@
    "task": "[review] T-6694 Builder files",
    "model": "opus",
    "started": "2026-12-01T21:36:32.220Z",
-   "seconds": 324,
+   "seconds": 504,
    "finished": null
   },
   {
@@ -112,12 +104,28 @@
    "task": "[build] T-4187 prompts design fixes",
    "model": "opus",
    "started": "2026-12-01T21:39:20.140Z",
-   "seconds": 156,
+   "seconds": 336,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6703 proposals on Issues",
+   "model": "opus",
+   "started": "2026-12-01T21:42:27.188Z",
+   "seconds": 149,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille x3, Odalys",
+ "who": "Idris x2, Odalys x2, Pernille x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-6697",
+   "model": "opus",
+   "started": "2026-12-01T21:22:38.396Z",
+   "seconds": null,
+   "finished": "2026-12-01T21:44:30.677000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-0447 prompts design pass",
@@ -141,14 +149,6 @@
    "started": "2026-12-01T19:25:07.711Z",
    "seconds": null,
    "finished": "2026-12-01T21:34:05.609000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4478 run test Y",
-   "model": "opus",
-   "started": "2026-12-01T18:19:32.550Z",
-   "seconds": null,
-   "finished": "2026-12-01T21:28:35.128000+00:00"
   }
  ],
  "queue": {
@@ -159,19 +159,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-12-01T21:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T16:39:28.826099-05:00",
+   "read_at": "2026-12-01T16:44:31.408082-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 78.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T16:39:28.826099-05:00",
+   "read_at": "2026-12-01T16:44:31.408082-05:00",
    "source": "live",
    "left": 22.0,
    "left_words": "of your weekly allowance left"
@@ -183,7 +183,7 @@
    "read_at": "2026-12-01T16:22:28.672001-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T16:39:28.826099-05:00"
+  "read_at": "2026-12-01T16:44:31.408082-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -203,7 +203,7 @@
   "week_pct": 38.23,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T21:42:00+00:00",
+  "read_at": "2026-12-01T21:45:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -253,7 +253,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T16:42:00-05:00",
+  "at": "2026-12-01T16:45:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -278,19 +278,19 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6697",
-   "model": "opus",
-   "since": "2026-12-01T21:22:38.396Z",
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "running",
    "task": "[build] T-6701 bisect bare fix",
    "model": "opus",
    "since": "2026-12-01T21:25:52.524Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-6700 Edit with AI",
+   "model": "opus",
+   "since": "2026-12-01T21:26:06.988Z",
    "next": []
   },
   {
@@ -330,15 +330,6 @@
     "task": "T-4183"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Find why Jeremy's account gets an empty menu",
-    "m": "opus",
-    "at": "2026-12-01T21:22:38.396Z",
-    "o": "c",
-    "task": "T-6697"
-   },
-   {
     "w": "Odalys",
     "k": "build",
     "t": "Stop the bisect from making the main folder bare",
@@ -373,6 +364,15 @@
     "at": "2026-12-01T21:39:20.140Z",
     "o": "c",
     "task": "T-4187"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Show proposals on the site's Issues tab",
+    "m": "opus",
+    "at": "2026-12-01T21:42:27.188Z",
+    "o": "i",
+    "task": "T-6703"
    }
   ],
   "src": "plan",
@@ -540,22 +540,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T21:41:42Z",
+  "at": "2026-12-01T21:44:56Z",
   "s": {
    "T-6697": [
     "mergeq",
     "1st to merge",
-    1796161302584
-   ],
-   "T-6692": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796160762584
-   ],
-   "T-6694": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796161316417
    ],
    "T-5797": [
     "merged",
@@ -566,14 +556,10 @@
   },
   "nm": {
    "T-6697": "Find why Jeremy's account gets an empty menu",
-   "T-6692": "Open run lines in the failing file, with VoiceOver",
-   "T-6694": "Keep the Builder's files locked, fingerprinted and shown",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
    "T-6697": "Odalys",
-   "T-6692": "Idris",
-   "T-6694": "Idris",
    "T-5797": "Idris",
    "T-6656": "Odalys",
    "T-6681": "Odalys",
@@ -590,10 +576,10 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T21:41:42Z",
+  "at": "2026-12-01T21:44:56Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 0,
     "failed": 0,
@@ -602,24 +588,15 @@
     "parked": 16
    },
    "m": {
-    "checking": 9,
-    "inline": 0,
+    "checking": null,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 1070,
+    "held": 1073,
     "retry": null,
-    "parked": 1320
+    "parked": 1323
    },
-   "cur": [
-    [
-     [
-      "T-6692"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     9
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -627,12 +604,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T21:41:46Z",
-    "ld": 6.87,
+    "at": "2026-12-01T21:44:28Z",
+    "ld": 6.2,
     "c": 8,
     "sb": 0,
     "dk": [
-     28.5,
+     31.4,
      228.3
     ],
     "ss": [
@@ -642,17 +619,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T21:32:08Z",
-    "ld": 1.63,
+    "at": "2026-12-01T21:44:15Z",
+    "ld": 0.66,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     410.6,
+     412.2,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -682,15 +657,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T21:41:56+00:00"
+   "at": "2026-12-01T21:44:56+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-01T21:41:42+00:00"
+   "at": "2026-12-01T21:44:56+00:00"
   }
  },
  "fw": {
-  "at": 1796161244,
+  "at": 1796161368,
   "s": [
    [
     "main",
@@ -853,9 +828,23 @@
       0,
       0,
       0
+     ],
+     [
+      "T-6694",
+      5,
+      1796156466,
+      0,
+      0
+     ],
+     [
+      "T-6689",
+      5,
+      1796153663,
+      0,
+      0
      ]
     ],
-    3,
+    1,
     0
    ],
    [
@@ -906,15 +895,6 @@
     1796155952,
     [],
     7,
-    0
-   ],
-   [
-    "b",
-    "T-6697/Odalys",
-    "building",
-    1796160288,
-    [],
-    0,
     0
    ]
   ],
@@ -1331,7 +1311,7 @@
   "x": [
    "held",
    "T-4189",
-   2797,
+   2799,
    6
   ]
  },
@@ -1377,10 +1357,10 @@
   "main": 6,
   "lanes": 1,
   "total": 7,
-  "at": "4:42 PM",
+  "at": "4:45 PM",
   "why": "",
-  "at_iso": "2026-12-01T21:42:00+00:00",
+  "at_iso": "2026-12-01T21:45:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:45 PM ET</p></section>"
  }
 }

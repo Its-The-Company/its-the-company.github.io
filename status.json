@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T14:23:27.670795+00:00",
+ "at": "2026-12-01T14:26:30.154234+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -77,8 +77,17 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "odalys",
+   "task": "[ops] T-6655 link audit",
+   "model": "opus",
+   "started": "2026-12-01T14:24:52.483Z",
+   "seconds": 97,
+   "finished": null
+  }
+ ],
+ "who": "Odalys",
  "recent": [
   {
    "name": "pernille",
@@ -116,36 +125,36 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 277,
+  "runnable_count": 278,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 34.0,
-   "resets_at": "2026-12-01T11:30:00-05:00",
+   "pct": 36.0,
+   "resets_at": "2026-12-01T16:30:00.339179+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T09:17:28.943837-05:00",
-   "source": "live",
-   "left": 66.0,
+   "read_at": "2026-12-01T09:24:18.516848-05:00",
+   "source": "usage",
+   "left": 64.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 65.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "pct": 66.0,
+   "resets_at": "2026-12-06T07:00:00.339198+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T09:17:28.943837-05:00",
-   "source": "live",
-   "left": 35.0,
+   "read_at": "2026-12-01T09:24:18.516848-05:00",
+   "source": "usage",
+   "left": 34.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 8.0,
-   "resets_at": "2026-12-06T07:00:00.360370+00:00",
+   "resets_at": "2026-12-06T07:00:00.339342+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-01T08:50:15.727171-05:00",
+   "read_at": "2026-12-01T09:24:18.516848-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T09:17:28.943837-05:00"
+  "read_at": "2026-12-01T09:24:18.516848-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -162,10 +171,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 29.33,
+  "week_pct": 29.78,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T14:23:00+00:00",
+  "read_at": "2026-12-01T14:26:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -208,14 +217,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T09:19:00-05:00",
+   "at": "2026-12-01T09:24:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T09:23:00-05:00",
+  "at": "2026-12-01T09:26:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -232,6 +241,14 @@
  },
  "lanes": [
   {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] T-6655 link audit",
+   "model": "opus",
+   "since": "2026-12-01T14:24:52.483Z",
+   "next": []
+  },
+  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, Refresh button intent in the extension lane...",
@@ -243,14 +260,6 @@
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -281,7 +290,17 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Remove arbitrary links and text waits from app tasks",
+    "m": "opus",
+    "at": "2026-12-01T14:24:52.483Z",
+    "o": "c",
+    "task": "T-6655"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -373,7 +392,7 @@
    }
   ],
   "count": {
-   "next": 277,
+   "next": 278,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -447,19 +466,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T14:23:13Z",
+  "at": "2026-12-01T14:26:24Z",
   "s": {
    "T-5797": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-6655": [
+    "merged",
+    "on main 9:24 AM ET",
+    1796135079000,
+    "Operator"
    ]
   },
   "nm": {
-   "T-5797": "Widgets animate smoothly within what Apple allows"
+   "T-5797": "Widgets animate smoothly within what Apple allows",
+   "T-6655": "Remove arbitrary links and text waits from app tasks"
   },
   "wk": {
    "T-5797": "Idris",
+   "T-6655": "Odalys",
    "T-6643": "Maren",
    "T-6502": "Idris",
    "T-6483": "Idris",
@@ -475,7 +502,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T14:23:13Z",
+  "at": "2026-12-01T14:26:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -491,9 +518,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 631,
+    "held": 635,
     "retry": null,
-    "parked": 908
+    "parked": 911
    },
    "cur": [],
    "ld": [
@@ -503,12 +530,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T14:22:48Z",
-    "ld": 0.57,
+    "at": "2026-12-01T14:25:46Z",
+    "ld": 0.55,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.9,
+     20.5,
      228.3
     ],
     "ss": [
@@ -558,15 +585,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T14:23:27+00:00"
+   "at": "2026-12-01T14:26:30+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T14:23:27+00:00"
+   "at": "2026-12-01T14:26:24+00:00"
   }
  },
  "fw": {
-  "at": 1796134988,
+  "at": 1796135112,
   "s": [
    [
     "main",
@@ -1146,7 +1173,7 @@
   "x": [
    "held",
    "T-4188",
-   3837,
+   3839,
    10
   ]
  },
@@ -1158,7 +1185,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-01T08:48:34-05:00"
+   "at": "2026-12-01T09:24:32-05:00"
   },
   {
    "w": "Operator",
@@ -1171,8 +1198,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-01T13:47:56Z",
-  "seconds": 37.0
+  "sent": "2026-12-01T14:23:25Z",
+  "seconds": 66.0
  },
  "inbox": [],
  "trimmed": [
@@ -1189,13 +1216,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 1,
-  "total": 1,
-  "at": "9:23 AM",
+  "total": 2,
+  "at": "9:26 AM",
   "why": "",
-  "at_iso": "2026-12-01T14:23:00+00:00",
+  "at_iso": "2026-12-01T14:26:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:23 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:26 AM ET</p></section>"
  }
 }

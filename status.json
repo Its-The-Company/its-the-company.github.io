@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T13:18:46.676577+00:00",
+ "at": "2026-12-01T13:21:46.726594+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 4291,
+   "seconds": 4471,
    "finished": null
   },
   {
@@ -91,20 +91,28 @@
    "task": "[site] T-6643 task graph build",
    "model": "opus",
    "started": "2026-12-01T12:53:38.098Z",
-   "seconds": 1508,
+   "seconds": 1688,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[build] T-4188 review fixes",
+   "model": "opus",
+   "started": "2026-12-01T13:19:58.346Z",
+   "seconds": 108,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Maren, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-4188 fixes",
    "model": "opus",
    "started": "2026-12-01T13:16:46.391Z",
-   "seconds": 120,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T13:19:43.204000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[test] steps location video",
@@ -128,14 +136,6 @@
    "started": "2026-12-01T13:00:42.702Z",
    "seconds": null,
    "finished": "2026-12-01T13:03:14.354000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6641 ADR-008 Python side",
-   "model": "opus",
-   "started": "2026-12-01T12:59:03.609Z",
-   "seconds": null,
-   "finished": "2026-12-01T13:00:30.668000+00:00"
   }
  ],
  "queue": {
@@ -190,7 +190,7 @@
   "week_pct": 28.87,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T13:18:00+00:00",
+  "read_at": "2026-12-01T13:21:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -233,14 +233,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T08:16:00-05:00",
+   "at": "2026-12-01T08:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T08:18:00-05:00",
+  "at": "2026-12-01T08:21:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -274,10 +274,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-4188 review fixes",
+   "model": "opus",
+   "since": "2026-12-01T13:19:58.346Z",
    "next": []
   },
   {
@@ -326,11 +326,11 @@
     "task": "T-6643"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Location, steps and notifications work in scripts and widgets",
     "m": "opus",
-    "at": "2026-12-01T13:16:46.391Z",
+    "at": "2026-12-01T13:19:58.346Z",
     "o": "c",
     "task": "T-4188"
    }
@@ -500,7 +500,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T13:18:33Z",
+  "at": "2026-12-01T13:21:35Z",
   "s": {
    "T-4476": [
     "mergetest",
@@ -536,7 +536,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T13:18:33Z",
+  "at": "2026-12-01T13:21:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -552,9 +552,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 567,
+    "held": 570,
     "retry": null,
-    "parked": 843
+    "parked": 846
    },
    "cur": [],
    "ld": [
@@ -564,12 +564,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T13:18:20Z",
-    "ld": 1.55,
+    "at": "2026-12-01T13:20:52Z",
+    "ld": 1.81,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.2,
+     23.1,
      228.3
     ],
     "ss": [
@@ -619,15 +619,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T13:18:46+00:00"
+   "at": "2026-12-01T13:21:46+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T13:18:40+00:00"
+   "at": "2026-12-01T13:21:46+00:00"
   }
  },
  "fw": {
-  "at": 1796131064,
+  "at": 1796131188,
   "s": [
    [
     "main",
@@ -873,7 +873,7 @@
       1,
       1796126812,
       1,
-      0
+      1
      ],
      [
       "T-5640",
@@ -1196,7 +1196,7 @@
   "x": [
    "held",
    "T-4188",
-   3772,
+   3774,
    9
   ]
  },
@@ -1242,10 +1242,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "8:18 AM",
+  "at": "8:21 AM",
   "why": "",
-  "at_iso": "2026-12-01T13:18:00+00:00",
+  "at_iso": "2026-12-01T13:21:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:21 AM ET</p></section>"
  }
 }

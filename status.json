@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T12:08:05.659553+00:00",
+ "at": "2026-12-01T12:11:11.656424+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 Builder batch",
    "model": "opus",
    "started": "2026-12-01T10:34:07.815Z",
-   "seconds": 5637,
+   "seconds": 5823,
    "finished": null
   },
   {
@@ -101,12 +101,28 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 50,
+   "seconds": 236,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[test] T-4865 Developer mode video",
+   "model": "opus",
+   "started": "2026-12-01T12:08:20.633Z",
+   "seconds": 171,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[check] T-4865 Developer mode video",
+   "model": "opus",
+   "started": "2026-12-01T12:08:12.657Z",
+   "seconds": null,
+   "finished": "2026-12-01T12:08:12.723Z"
+  },
   {
    "name": "idris",
    "task": "[build] T-6229 Motion test proof",
@@ -130,14 +146,6 @@
    "started": "2026-12-01T05:27:50.513Z",
    "seconds": null,
    "finished": "2026-12-01T09:37:33.392000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6575",
-   "model": "opus",
-   "started": "2026-12-01T09:33:19.600Z",
-   "seconds": null,
-   "finished": "2026-12-01T09:37:08.507000+00:00"
   }
  ],
  "queue": {
@@ -192,7 +200,7 @@
   "week_pct": 27.49,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T12:08:00+00:00",
+  "read_at": "2026-12-01T12:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,7 +258,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -259,14 +267,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T07:05:00-05:00",
+   "at": "2026-12-01T07:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T07:08:00-05:00",
+  "at": "2026-12-01T07:11:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -292,10 +300,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[test] T-4865 Developer mode video",
+   "model": "opus",
+   "since": "2026-12-01T12:08:20.633Z",
    "next": []
   },
   {
@@ -350,6 +358,15 @@
     "at": "2026-12-01T12:07:15.366Z",
     "o": "c",
     "task": "T-4476"
+   },
+   {
+    "w": "Pernille",
+    "k": "test",
+    "t": "Check Developer mode on a phone",
+    "m": "opus",
+    "at": "2026-12-01T12:08:20.633Z",
+    "o": "c",
+    "task": "T-4865"
    }
   ],
   "src": "plan",
@@ -517,9 +534,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T12:08:05Z",
+  "at": "2026-12-01T12:10:58Z",
   "s": {
-   "T-4182": [
+   "T-6081": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -538,12 +555,12 @@
    ]
   },
   "nm": {
-   "T-4182": "A failing widget says so and can recover",
+   "T-6081": "Test a project's data and its widget in the app",
    "T-6335": "Shorten the process merge wait for good",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-4182": "Idris",
+   "T-6081": "Idris",
    "T-6335": "Odalys",
    "T-4183": "Idris",
    "T-6483": "Idris",
@@ -561,7 +578,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T12:08:05Z",
+  "at": "2026-12-01T12:10:58Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -577,9 +594,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 496,
+    "held": 499,
     "retry": null,
-    "parked": 1331
+    "parked": 1334
    },
    "cur": [],
    "ld": [
@@ -589,12 +606,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T12:07:37Z",
-    "ld": 3.04,
+    "at": "2026-12-01T12:10:52Z",
+    "ld": 2.5,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.9,
+     20.8,
      228.3
     ],
     "ss": [
@@ -606,16 +623,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-01T12:06:58Z",
-    "ld": 1.61,
+    "at": "2026-12-01T12:08:31Z",
+    "ld": 2.87,
     "c": 12,
     "sb": 1,
     "dk": [
-     413.6,
+     414.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -646,15 +663,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T12:08:05+00:00"
+   "at": "2026-12-01T12:11:11+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T12:08:05+00:00"
+   "at": "2026-12-01T12:11:05+00:00"
   }
  },
  "fw": {
-  "at": 1796126863,
+  "at": 1796126987,
   "s": [
    [
     "main",
@@ -913,7 +930,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -958,7 +975,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1234,7 +1251,7 @@
   "x": [
    "held",
    "T-4188",
-   3702,
+   3704,
    7
   ]
  },
@@ -1295,13 +1312,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 3,
-  "total": 5,
-  "at": "7:08 AM",
+  "total": 6,
+  "at": "7:11 AM",
   "why": "",
-  "at_iso": "2026-12-01T12:08:00+00:00",
+  "at_iso": "2026-12-01T12:11:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:08 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:11 AM ET</p></section>"
  }
 }

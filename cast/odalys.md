@@ -52,6 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6109 12-01: a "no usable reading" spell = grep personal-tick-<id>.log "errors:"; authentication_failed = signed out, Investors' gate, no code.
 - T-6178 12-01: a's 11-29 freeze = b's twin, but a's log has no auth code (errors: field landed after 7:00 AM); say "same shape", not "logged". Readings back 6:20 PM, a working.
 - T-6039 12-01: the T-6033 slot-1-2 fault had a twin: cmd_tick gave refresh_first "free" (aside removed by number), so a stale reading with only slot 3 free was never read. Grep every slot list for by-number filters.
+- T-6655 12-01 5b2aedb323: a needs on a feature umbrella is arbitrary (an Investor c7296191229): narrow to the exact step. board_links held_by frees a need on an open line whose 'part of' pieces all merged (T-0678): text waits still hold via can_start.
 {% endraw %}
 
 

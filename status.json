@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T18:37:01.861977+00:00",
+ "at": "2026-12-01T18:40:00.803192+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-6650 review fix",
    "model": "opus",
    "started": "2026-12-01T18:16:42.577Z",
-   "seconds": 1219,
+   "seconds": 1398,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 1049,
+   "seconds": 1228,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T18:37:00+00:00",
+  "read_at": "2026-12-01T18:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -196,18 +196,6 @@
     "at": "2026-12-01T12:43:39-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6656",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Rank tasks by work held up; holds clear themselves",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T13:28:16-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -238,14 +226,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T13:36:00-05:00",
+   "at": "2026-12-01T13:37:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T13:37:00-05:00",
+  "at": "2026-12-01T13:40:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -496,7 +484,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T18:36:49Z",
+  "at": "2026-12-01T18:40:00Z",
   "s": {
    "T-6650": [
     "mergetest",
@@ -508,23 +496,15 @@
     "on main 12:07 PM ET",
     1796144823000,
     "Idris"
-   ],
-   "T-6656": [
-    "merged",
-    "on main 11:12 AM ET",
-    1796141578000,
-    "Odalys"
    ]
   },
   "nm": {
    "T-6650": "Stop the Pro screen saying offline on Wi-Fi",
-   "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-6656": "Rank tasks by work held up; holds clear themselves"
+   "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
    "T-6650": "Idris",
    "T-5797": "Idris",
-   "T-6656": "Odalys",
    "T-5503": "Idris",
    "T-6674": "Idris",
    "T-6466": "Odalys",
@@ -536,7 +516,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T18:36:49Z",
+  "at": "2026-12-01T18:40:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -552,9 +532,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 885,
+    "held": 888,
     "retry": null,
-    "parked": 463
+    "parked": 466
    },
    "cur": [],
    "ld": [
@@ -564,12 +544,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T18:36:24Z",
-    "ld": 1.29,
+    "at": "2026-12-01T18:40:01Z",
+    "ld": 0.97,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.6,
+     16.6,
      228.3
     ],
     "ss": [
@@ -621,15 +601,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T18:37:01+00:00"
+   "at": "2026-12-01T18:40:00+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T18:36:49+00:00"
+   "at": "2026-12-01T18:39:48+00:00"
   }
  },
  "fw": {
-  "at": 1796150124,
+  "at": 1796150369,
   "s": [
    [
     "main",
@@ -670,9 +650,23 @@
       0,
       0,
       0
+     ],
+     [
+      "T-5742",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4865",
+      5,
+      1796128102,
+      0,
+      0
      ]
     ],
-    6,
+    4,
     0
    ],
    [
@@ -936,15 +930,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-6656/Odalys",
-    "building",
-    1796149696,
-    [],
     0,
     0
    ]
@@ -1302,7 +1287,7 @@
   "x": [
    "held",
    "T-4189",
-   2611,
+   2616,
    5
   ]
  },
@@ -1333,15 +1318,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T12:43:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T13:28:16-05:00"
   }
  ],
  "reply": {
@@ -1364,12 +1340,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "1:37 PM",
+  "lanes": 2,
+  "total": 4,
+  "at": "1:40 PM",
   "why": "",
-  "at_iso": "2026-12-01T18:37:00+00:00",
+  "at_iso": "2026-12-01T18:40:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:40 PM ET</p></section>"
  }
 }

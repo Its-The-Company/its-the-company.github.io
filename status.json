@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:04:29.473247+00:00",
+ "at": "2026-12-01T19:07:32.408906+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -69,18 +69,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-6650 review fix",
-   "model": "opus",
-   "started": "2026-12-01T18:16:42.577Z",
-   "seconds": 2866,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 2696,
+   "seconds": 2879,
    "finished": null
   },
   {
@@ -88,12 +80,28 @@
    "task": "[build] T-5796 test widgets",
    "model": "opus",
    "started": "2026-12-01T19:02:11.141Z",
-   "seconds": 138,
+   "seconds": 321,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-6650 recording fixes",
+   "model": "opus",
+   "started": "2026-12-01T19:05:09.337Z",
+   "seconds": 143,
    "finished": null
   }
  ],
- "who": "Idris x3",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-6650 review fix",
+   "model": "opus",
+   "started": "2026-12-01T18:16:42.577Z",
+   "seconds": null,
+   "finished": "2026-12-01T19:04:59.490000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-6669",
@@ -117,14 +125,6 @@
    "started": "2026-12-01T15:55:47.038Z",
    "seconds": null,
    "finished": "2026-12-01T18:19:16.539000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6650 recording fixes",
-   "model": "opus",
-   "started": "2026-12-01T18:11:25.238Z",
-   "seconds": null,
-   "finished": "2026-12-01T18:16:28.058000+00:00"
   }
  ],
  "queue": {
@@ -179,7 +179,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:04:00+00:00",
+  "read_at": "2026-12-01T19:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -207,13 +207,13 @@
    },
    {
     "lane": "b3",
-    "task": "T-6297",
+    "task": "T-6507",
     "w": "Odalys",
     "k": "tools",
-    "t": "Fix the red five hour test",
+    "t": "Let a feature session take every step, whoever is named",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-01T14:03:32-05:00",
+    "at": "2026-12-01T14:06:24-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -253,7 +253,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:04:00-05:00",
+  "at": "2026-12-01T14:07:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,17 +272,17 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-6650 review fix",
+   "task": "[build] T-4478 run test Y",
    "model": "opus",
-   "since": "2026-12-01T18:16:42.577Z",
+   "since": "2026-12-01T18:19:32.550Z",
    "next": []
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-6650 recording fixes",
+   "model": "opus",
+   "since": "2026-12-01T19:05:09.337Z",
    "next": []
   },
   {
@@ -323,15 +323,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Stop the Pro screen saying offline on Wi-Fi",
-    "m": "opus",
-    "at": "2026-12-01T18:16:42.577Z",
-    "o": "c",
-    "task": "T-6650"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "A project shows a full-screen Page that answers taps",
     "m": "opus",
     "at": "2026-12-01T18:19:32.550Z",
@@ -346,6 +337,15 @@
     "at": "2026-12-01T19:02:11.141Z",
     "o": "c",
     "task": "T-5796"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Stop the Pro screen saying offline on Wi-Fi",
+    "m": "opus",
+    "at": "2026-12-01T19:05:09.337Z",
+    "o": "c",
+    "task": "T-6650"
    }
   ],
   "src": "plan",
@@ -513,12 +513,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:04:18Z",
+  "at": "2026-12-01T19:07:20Z",
   "s": {
    "T-6650": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-6507": [
+    "merged",
+    "on main 1:24 PM ET",
+    1796149483000,
+    "Odalys"
    ],
    "T-5797": [
     "merged",
@@ -529,10 +535,12 @@
   },
   "nm": {
    "T-6650": "Stop the Pro screen saying offline on Wi-Fi",
+   "T-6507": "Let a feature session take every step, whoever is named",
    "T-5797": "Widgets animate smoothly within what Apple allows"
   },
   "wk": {
    "T-6650": "Idris",
+   "T-6507": "Odalys",
    "T-5797": "Idris",
    "T-6296": "Odalys",
    "T-5503": "Idris",
@@ -546,7 +554,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:04:18Z",
+  "at": "2026-12-01T19:07:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,9 +570,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 913,
+    "held": 916,
     "retry": null,
-    "parked": 491
+    "parked": 494
    },
    "cur": [],
    "ld": [
@@ -574,12 +582,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:04:11Z",
-    "ld": 1.69,
+    "at": "2026-12-01T19:06:57Z",
+    "ld": 1.73,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.3,
+     16.9,
      228.3
     ],
     "ss": [
@@ -613,7 +621,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T18:54:29+00:00",
+   "counted": "2026-12-01T19:04:34+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -631,15 +639,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:04:29+00:00"
+   "at": "2026-12-01T19:07:32+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:04:29+00:00"
+   "at": "2026-12-01T19:07:26+00:00"
   }
  },
  "fw": {
-  "at": 1796151762,
+  "at": 1796152005,
   "s": [
    [
     "main",
@@ -673,23 +681,8 @@
     "T-4190",
     "held",
     1796101507,
-    [
-     [
-      "T-5631",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5742",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    5,
+    [],
+    7,
     0
    ],
    [
@@ -756,23 +749,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-0543",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4834",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    0,
+    2,
     0
    ],
    [
@@ -946,6 +925,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-6507/Odalys",
+    "building",
+    1796151984,
+    [],
     0,
     0
    ]
@@ -1313,12 +1301,17 @@
     "T-6669",
     1796150852,
     0
+   ],
+   [
+    "T-6297",
+    1796151939,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   2639,
+   2643,
    4
   ]
  },
@@ -1357,7 +1350,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T14:03:32-05:00"
+   "at": "2026-12-01T14:06:24-05:00"
   }
  ],
  "reply": {
@@ -1382,10 +1375,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "2:04 PM",
+  "at": "2:07 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:04:00+00:00",
+  "at_iso": "2026-12-01T19:07:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:07 PM ET</p></section>"
  }
 }

@@ -53,6 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6360 12-01: a freeze P0 line outlives its spell (closed in 13 min, dispatched 25 h later); first grep the line's opening tick for the cause and git log for a fix already landed.
 - T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
 - T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
+- T-6681 12-01: board.py lanes keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
 {% endraw %}
 
 

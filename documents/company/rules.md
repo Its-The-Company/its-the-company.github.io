@@ -810,6 +810,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-01 8:37 AM ET** ((private)): Q1 A: a blocks-only file from someone else may draw its preview before Make It Mine (buttons inert, no network, labelled as the sender's sample); a template of screenshots or recordings in shared files is asked for the company's view. Q2 B: a design file changed outside the app keeps the Builder on while the change is still in the Builder's format; a change it cannot read turns it off, with Undo.
 - **2026-12-01 8:47 AM ET** ((private)): A shared file from someone else previews before Make It Mine as follows: a Builder-compatible (blocks-only) file draws a live preview (Q1 A conditions); every other shared file shows only the pictures the app made when it was shared (each size, light and dark), labelled as the sender's; no sender-made images or video.
 - **2026-12-01 9:31 AM ET** ((private)): Do it: dispatch ranks startable tasks by how much work waits on them (Investor asks and P0 first). Holds are only for Investor issues or real dependencies: a task waiting on an issue opens itself when the issue closes; every hold with no issue gets an issue or a clear next step; a failed test is picked up as fix work automatically; anything else resolves itself.
+- **2026-12-01 3:52 PM ET** ((private)): Do it (option B of c7324877028): find why Jeremy's account (b) gets 0 tasks on its menu while its editor feature T-4186 has steps ready, fix it, and fix the same fault for the other accounts if it is widespread.
 {% endraw %}
 
 </div>

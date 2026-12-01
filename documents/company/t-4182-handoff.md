@@ -1,64 +1,68 @@
 ---
 layout: "default"
-title: "T-4182 handoff (lane a, 2026-11-28, Idris)"
+title: "T-4182 handoff (lane a, 2026-12-01 afternoon, Idris)"
 section: "documents"
-description: "Rewritten at the end of the 8:55-10:50 AM ET session (branch personal/a from main 4945d7432d). Pernille reviews once at the merge point. Earlier steps on main: T-2497, T-3294, T-4800, T-3792 (ticked); T-3291&#x27;s slices\u2026"
+description: "Rewritten at the end of the 12:43-2:50 PM ET session (branch personal/a from main 2db542e03b). MERGE POINT: yes (by time, 121 min) with 3 of 8 steps on the branch. Pernille reviews once at the merge point. The session&#x27;s\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4182-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 38 · Sat Nov 28</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a, 2026-11-28, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 41 · Tue Dec 1</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a, 2026-12-01 afternoon, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Rewritten at the end of the 8:55-10:50 AM ET session (branch personal/a from main 4945d7432d). Pernille reviews once at
-the merge point. Earlier steps on main: T-2497, T-3294, T-4800, T-3792 (ticked); T-3291's slices 605f376561 and
-cdd665197b (the Simulator badge measure); T-4802 is main's 2113fee266.
+Rewritten at the end of the 12:43-2:50 PM ET session (branch personal/a from main 2db542e03b). MERGE POINT: yes
+(by time, 121 min) with 3 of 8 steps on the branch. Pernille reviews once at the
+merge point. The session's first build-for-testing ran the whole unit target at 2db542e0: 3276 run, 3 skipped,
+0 failed (J-20261201-1245-land-chk-a5ab71-1-04ace4).
 
-- Session's first build-for-testing at 4945d743 ran on the MacBook runner as a whole-target test: 2835 executed,
-  2 skipped, 0 failed (J-20261128-0857-land-chk-a5ab71-6-52847d).
-- MERGE POINT: yes, by time (check said hand in at 111 min), with 2 of 5 steps on the branch:
-  - **T-4801 f549117e59.** WidgetActivityView.init(request:) takes the export's project from the request, not a
-    parameter (the L1 fault's way in); WidgetActivityModelTests.testTheExportHeaderForALinkWithNoFileNamesNoProject.
-    Red first J-20261128-0912-...-15c11c; whole target 2836/0 J-20261128-0918-...-303e6f; RunLogUITests 2/0.
-  - **T-5272 e4e68694e7.** No code change (built in c0e4a0f0b7); pywidget/ios/Tests/mutants-t5272.json and
-    ops/runs/t5272-mutants.txt: control green, M1 (goToLine removed), M2 (path check), M3 (no open) all killed.
-- Both commits carry Plain/Evidence/ws, so the merge with --task ticks them. Pernille's review covers these two.
+## On the branch, unmerged
+
+- **T-5438 d3447d9676, done.** The whole step, built fresh this session (it replaces the <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> partial 9a8f59ad22):
+  large's Recent runs (newest 4 failed runs, read from the run log's last 16 KB), the XL side list, the update
+  card's "Update in the App Store" and its three "What to do" steps. Words copied unchanged from Maren's sheet
+  (draw_states.py) into state-tokens.json (PROPOSED, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, `runs_steps.$status`; Maren may reword). Mutant red
+  J-20261201-1323-...-2129e5; whole unit target 3279/0 J-20261201-1305-...-39542e; RunLogUITests 2/0; host 5236/0.
+  Home Screen shots from BadgeSlotCheckTests: ops/runs/t5438-home-badge-medium-light.png, -small-dark.png.
+- **T-5273 38d615593b, done:** replayed from parked/a/20261201-113258-48093 (c31ace0039), clean. Whole unit
+  target 3280/0 (J-20261201-1359-...-511dcf); RunLogUITests 2/0 (J-20261201-1414-...-36ac91); host 5236/0.
+- **T-5481 f5db0aea99, done:** replayed from the same branch (cc593304ad), auto-merged onto main's WidgetTapRouting
+  (no T-4638 partial under it now); screens.md's WidgetActivityView box re-read, checked: 419a9418406b. Whole unit
+  target 3281/0 (J-20261201-1423-...-37e3b0); RunLogUITests 2/0 (J-20261201-1437-...-367014); host 5236/0.
+  Pernille's L1 stays open (see item 3 below).
+- Session's closing whole unit target at f5db0aea99: 3281 run, 3 skipped, 0 failed (J-20261201-1445-land-chk-a5ab71-1-15aa1d).
 
 ## Open, in the packet's order
 
-1. **T-3291, no commit: waits on people.**
-   1. Ines (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, event 2026-11-26 1:25 PM), unanswered at 10:50 AM 11-28: s11 row 6 (`expired` with `failing_since`
-      keeps the badge) against ADR-007 2026-10-26 2:40 AM item 1. If she rules for s11, flip that case in
-      WidgetStatus.showsBadge and the two tests that pin it (WidgetBadgeTests, WidgetStatusTests).
-   2. Done on main (cdd665197b): the Simulator measure. Dark small 2.97 and large 2.91 are under 3:1; the ring's
-      colour is asked of Maren (event 2026-11-27 4:47 AM), unanswered.
-   3. Maren (event 2026-11-26 5:55 PM): s11's stale "At HEAD the no-tree case draws No view for this size" sentence.
-2. **T-2232, no commit:** waits on Ines (event 2026-11-26 1:25 PM). ADR-007 s3 item 5 (line 40) still records no answer
-   on whether the app row's `peak_mb` becomes the estimate or stays the lifetime peak.
-3. **T-5672, not started in the tree; drafted only, never built or run.** In company-scratch/T-4182-idris/:
-   - `t5672_apply.py <pywidget/ios>`: M1, StateCardView gets `now` (the entry's date; TreeEntryView passes
-     `entry.date`) and stateCardTimeline(…, calendar:) adds an entry at the next local midnight for an error card
-     with `failing_since`; L1, `.accessibilityValue(StateCardView.spokenSince(...))`, the since line read where it is
-     drawn (medium and larger), with no new words (Maren's <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> table untouched).
-   - `t5672_tests.py <pywidget/ios>`: three StateCardTests (midnight entry, the card told against its entry's date,
-     VoiceOver's value per family). Run them red first (apply the tests, then the code), then a mutants file like
-     mutants-t5272.json: drop the midnight entry; `since(f)` with no `now`; TreeView without `now: entry.date`; no
-     accessibilityValue.
-   - M2 is not drafted: script-to-home-screen.md:53 "Every size shows the widget's name, Script error and the line"
-     is false on the Lock Screen (circular "Line 12"; rectangular "Script error", the line, "Tap to open", no name;
-     inline "Error, line 12"). Rewrite per family, add the midnight turn and VoiceOver, and move that box's `checked:`
-     after re-reading it (`python3 -I tools/site/how_it_works.py` prints the fingerprint).
-   - Open point for Maren, not a blocker: VoiceOver reads the value after the label, so "…Double-tap to open the
-     script. Failing since 8:48." A sentence inside the label would need a new voiceover key, which is hers.
-4. **Run notes.** tools/xc_mutants.py passes -collect-test-diagnostics, which keeps a run on the Mac mini; at load
-   over 40 it exits 75 on every mutant. `company-scratch/T-4182-idris/run_mutants.py <proj> <mutants.json> <task>`
-   plants each one and runs it through tools/xc.sh `test` with class filters (method filters also got 75), which the
-   runner takes. Host suites took 20 min at load 70-150.
+1. **T-3291, no commit: waits on people.** No answer in log/events.jsonl or ops/board.md through 12-01 1 PM.
+   Ines (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, event 2026-11-26 1:25 PM): s11 row 6 (`expired` with `failing_since` keeps the badge) against ADR-007
+   2026-10-26 2:40 AM item 1; if she rules for s11, flip that case in WidgetStatus.showsBadge and the tests pinning it
+   (WidgetBadgeTests, WidgetStatusTests). Maren: the dark ring's colour (event 11-27 4:47 AM; dark small 2.97 and
+   large 2.91 under 3:1, measured again 12-01 in company-scratch/T-4182-idris/wk-t5438/badge-slot.jsonl) and s11's
+   stale "At HEAD..." sentence (event 11-26 5:55 PM).
+2. **T-2232, no commit:** waits on Ines (event 11-26 1:25 PM): ADR-007 s3 item 5, `peak_mb` as the estimate or the
+   lifetime peak. Drafts for either answer: 323de1a27b (refs/archive/parked/a2/20261129-200430-80399).
+3. **T-5481's L1 (Pernille, 2871dfa29e, not blocking):** WidgetTapRouting.lineFile keeps only status.json's
+   lastPathComponent, so a failure in pkg/helpers.py opens a project-root helpers.py when both exist; compare the
+   path under widgets/<id>/ with the project folder. A follow-up line, not a step here.
+4. **T-5482, T-5851, T-5855: replay** from parked/a/20261201-071957-24474: a9698a9835 (T-5482, done), e268fd8550 +
+   3efb26cf3d (T-5851, fold into one commit; 3efb26cf3d also carries Pernille's two T-5482 notes), 0a20930a39 (T-5855
+   partial: L1, L3). T-5855's rest: L2 <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span>.no and L4 lift.go's case are Maren's (spec.md 12.12); L5, the card on
+   the row that moved it (frame 18), is not built.
+5. T-6458 and T-6459 need T-5481 and T-5273 merged; this branch carries both.
 
-## Next step
+## Run notes
 
-After the merge: T-5672 from the scratch drafts (red first), then T-3291 and T-2232 when Ines and Maren answer.
+- The build-for-testing job runs the whole unit target (about 15 min); the plan's unit line then reads that job.
+  RunLogUITests about 7 min. widgetkit_check.sh boots its own Simulator at most once per 45 min (exit 75 inside
+  that gap); BadgeSlotCheckTests took about 20 min at load 140.
+- Before building a step, look for parked work: `git branch -a --contains` / `git log parked/a/... ^main`. This
+  session rebuilt T-5438 before finding the parked partial (its whole version replaces it).
+- Docs boxes still stale against code they anchor (not this branch's doing, but T-5438 adds a read): extension.md
+  "The widget only reads the saved drawing" and script-to-home-screen.md "The widget reads it" (TreeProvider also reads
+  status.json and, for the large error card, the run log's tail). Re-read and move their checked: with a reword.
+- StateCardView's static family helpers are called from the provider and StateCardWords, so they are `nonisolated`
+  (a View's statics are main-actor).
 {% endraw %}
 
 </div>

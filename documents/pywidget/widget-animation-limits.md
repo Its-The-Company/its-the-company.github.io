@@ -123,6 +123,11 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
   already holds more timers than the 60-a-second Large size (623), but the Simulator has no extension memory limit:
   the 30-a-second counts (151 Small, 302 Medium) and the 60-a-second ones are not measured against ADR-007's C (30 MB
   on the one phone measured). 5 a second is the fallback if a widget draws blank.
+  On an iPhone, reported not measured: on build 11 (12-01), an Investor said the 30 a second default works and the
+  Home Screen animation is smooth (#325 c7319082271, as T-6675's board line records it). No frame count, gap count,
+  Lock Screen word, 60 a second word or memory figure came with it, so 30 stays the default and no rate is yet
+  written down as measured. In the same message, tapping the widget in the Gallery crashed the app: the app's own
+  preview drew the mask stack, not the widget (T-6675, documents/app/animation-premade.md).
 - **Cap, timers per widget view, and cap, frames a second:** none yet. T-5662's widget and T-5829's node wait for them.
 - **T-5829's own frames, held until an iPhone measures them** (Odalys's review of a309fccbbe, 12-01): not the drawn
   loop's 300. At most **50 frames** a loop, the largest single loop an iPhone has been seen drawing (build 10's Home

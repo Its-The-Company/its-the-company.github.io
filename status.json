@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T13:03:20.931455+00:00",
+ "at": "2026-12-01T13:06:27.653992+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 3365,
+   "seconds": 3552,
    "finished": null
   },
   {
@@ -91,7 +91,7 @@
    "task": "[test] steps location video",
    "model": "opus",
    "started": "2026-12-01T12:31:37.325Z",
-   "seconds": 1903,
+   "seconds": 2090,
    "finished": null
   },
   {
@@ -99,20 +99,20 @@
    "task": "[site] T-6643 task graph build",
    "model": "opus",
    "started": "2026-12-01T12:53:38.098Z",
-   "seconds": 582,
+   "seconds": 769,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris, Pernille, Maren",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6641 ADR-008 round two",
    "model": "opus",
    "started": "2026-12-01T13:03:20.396Z",
-   "seconds": 0,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T13:04:47.554000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-6641 ADR-008 round two",
@@ -136,14 +136,6 @@
    "started": "2026-12-01T12:58:58.010Z",
    "seconds": null,
    "finished": "2026-12-01T12:59:41.399000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6641 ADR-008 review fixes",
-   "model": "opus",
-   "started": "2026-12-01T12:51:56.286Z",
-   "seconds": null,
-   "finished": "2026-12-01T12:58:49.544000+00:00"
   }
  ],
  "queue": {
@@ -198,7 +190,7 @@
   "week_pct": 28.41,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T13:03:00+00:00",
+  "read_at": "2026-12-01T13:06:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -253,14 +245,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T08:01:00-05:00",
+   "at": "2026-12-01T08:04:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T08:03:00-05:00",
+  "at": "2026-12-01T08:06:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -352,15 +344,6 @@
     "at": "2026-12-01T12:53:38.098Z",
     "o": "c",
     "task": "T-6643"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Write the Builder's design decision record",
-    "m": "opus",
-    "at": "2026-12-01T13:03:20.396Z",
-    "o": "c",
-    "task": "T-6641"
    }
   ],
   "src": "plan",
@@ -528,18 +511,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T13:03:01Z",
+  "at": "2026-12-01T13:06:13Z",
   "s": {
+   "T-4188": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-6643": [
     "merged",
     "on main 7:53 AM ET",
     1796129588000,
-    "Operator"
-   ],
-   "T-6641": [
-    "merged",
-    "on main 7:36 AM ET",
-    1796128568000,
     "Operator"
    ],
    "T-6335": [
@@ -550,13 +532,13 @@
    ]
   },
   "nm": {
+   "T-4188": "Location, steps and notifications work in scripts and...",
    "T-6643": "Build the approved task graph on phone and desktop",
-   "T-6641": "Write the Builder's design decision record",
    "T-6335": "Shorten the process merge wait for good"
   },
   "wk": {
+   "T-4188": "Idris",
    "T-6643": "Maren",
-   "T-6641": "Idris",
    "T-6335": "Odalys",
    "T-6502": "Idris",
    "T-6483": "Idris",
@@ -573,7 +555,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T13:03:01Z",
+  "at": "2026-12-01T13:06:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -589,9 +571,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 551,
+    "held": 554,
     "retry": null,
-    "parked": 828
+    "parked": 831
    },
    "cur": [],
    "ld": [
@@ -601,12 +583,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T13:02:14Z",
-    "ld": 2.5,
+    "at": "2026-12-01T13:05:52Z",
+    "ld": 3.47,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.8,
+     20.7,
      228.3
     ],
     "ss": [
@@ -616,8 +598,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T12:58:32Z",
-    "ld": 1.65,
+    "at": "2026-12-01T13:02:40Z",
+    "ld": 0.81,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -636,7 +618,7 @@
    "parked": 19,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T12:55:59+00:00",
+   "counted": "2026-12-01T13:06:14+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -654,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T13:03:20+00:00"
+   "at": "2026-12-01T13:06:27+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T13:03:11+00:00"
+   "at": "2026-12-01T13:06:27+00:00"
   }
  },
  "fw": {
-  "at": 1796130082,
+  "at": 1796130329,
   "s": [
    [
     "main",
@@ -671,7 +653,7 @@
     1796126821,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -883,13 +865,13 @@
    [
     "main",
     "T-4477",
-    "review",
-    1796129353,
+    "held",
+    1796130297,
     [
      [
       "T-6641",
-      2,
-      1796129353,
+      1,
+      1796130297,
       1,
       0
      ]
@@ -954,7 +936,7 @@
   ],
   "mh": [
    1,
-   1796129353,
+   1796130297,
    0
   ],
   "pr": 1,
@@ -1235,8 +1217,8 @@
   "x": [
    "held",
    "T-4188",
-   3755,
-   8
+   3759,
+   9
   ]
  },
  "operators": [
@@ -1287,13 +1269,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 2,
-  "total": 6,
-  "at": "8:03 AM",
+  "total": 5,
+  "at": "8:06 AM",
   "why": "",
-  "at_iso": "2026-12-01T13:03:00+00:00",
+  "at_iso": "2026-12-01T13:06:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:06 AM ET</p></section>"
  }
 }

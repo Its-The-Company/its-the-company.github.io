@@ -35,8 +35,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 
-- T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
-
 - T-4183/T-6331 11-30 19:57: wt f604d2abde = Pernille's review fixed on 3ad239f2c2 (M1: copy's row link names its key &widget=; L1 doc; L2 PageTrail out). 37/37 green J-...1939-...436cdf, mutant red J-...1949-...2855b4, host widgets 742 OK. Next: re-review, land. T-6381 stash@{0}. Lesson: a premade's own link is shared by every copy; anything it names must name the copy.
 
 - T-5795 11-30 23:59: scratch T-5795-idris/wt replayed onto main 482170bd8f (detached; lane_settle refuses off a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> branch, cherry-pick by hand). 14c291410d frames 14/15, cd49955397 Pernille's L1. Units 3215/0 J-...2336-...22fa44, host 5112 OK, landcheck green. Open: review, iPhone look. Lesson: an even flip frame count repeats the middle frame.
@@ -46,6 +44,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4577/T-4556 12-01 13:15: scratch T-4478-idris/wt dacd3bc7f8, 6a2c5619f1. SE shots green (testZ, testZZ). testY red cause: first lane run 19 MiB Debug peak -> memory move -> link; <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> in test, perform() then ran in PyWidgetExtension but TapNotRun 'no run.lock' (test now makes it, unrun: gate 12/12). Open: testY green, save 12:05 PM run lines (guard refused my save cmd), Pernille: no run.lock refuses every tap. Lesson: read the draw's own why-line before re-placing.
 
 - T-5659/T-5663 12-01 15:05: scratch T-5796-idris/wt 575dfbd33e = Pernille review fix on d45019ff9e/106b468862 (M1 pywidget_builder in lane.NEVER, L1 flip past LIMIT is look:, L2 Empty self-judging, L3 no task numbers). Host 5350/0, xc J-...1457-...11979a 3/0, NEVER mutant red. Open: re-review, land, iPhone. Lesson: a bundled file's import is never "user"; only NEVER stops it.
+
+- T-6692 12-01 4:15 PM a2: Pernille T-4182 M1/M2/L1-L3 fixed on ea89294f68. Red J-...1538-...025736 (4/5; sentMark is coverage), green J-...1546-...547cbb, all units 3309/0 J-...1552-...54d209. Open: review. Lesson: a review's "stored X, shown Y" can be backwards (tokens were caps); read the store first. Main repo core.bare=true at 15:56: use GIT_WORK_TREE.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

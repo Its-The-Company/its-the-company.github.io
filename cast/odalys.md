@@ -41,9 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6087 12-01 469a917dd7: a merge-count rise can be a stuck archiver, not a slow merge: read supervisor.log "STOP ... salvage put back" first. One wrong board-notes pointer refused every record note (fixed: check own change only). Follow-up T-6566.
-- T-6087 12-01 check: the 6 STOPped drafts were archived (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/..) and noted 12:45 AM ET; waiting_app 17.8 -> 10.5 (limit 11.4). 10 app left: 6 truly waiting, 4 landed-but-counted = T-6566. v is a windowed mean: read n in merge_limit status, not one v.
-- T-6087 12-01 holding check: a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s ops/metrics/*.jsonl is a stale copy; read main's. Park settle runs every tick AND inside the jobs loop's hourly merge_reset apply (jobs.log keeps only its last line).
+- T-6087 12-01 holding check: a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s ops/metrics/*.jsonl is a stale copy; read main's. <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">Park</span> settle runs every tick AND inside the jobs loop's hourly merge_reset apply (jobs.log keeps only its last line).
 - T-6033 12-01 d09a72ef25: freeze "no free slot that reads" = freeze_refresh tried slots 1-2 only while areas deal slot 3 (T-5808); read pass works on any slot. "no usable reading" = /usage gave no report (outside cause).
 - T-6109 12-01: a "no usable reading" spell = grep personal-tick-<id>.log "errors:"; authentication_failed = signed out, Investors' gate, no code.
 - T-6178 12-01: a's 11-29 freeze = b's twin, but a's log has no auth code (errors: field landed after 7:00 AM); say "same shape", not "logged". Readings back 6:20 PM, a working.
@@ -54,6 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
 - T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
 - T-6681 12-01: board.py lanes keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
+- T-6701 12-01 0d9b755df7: git bisect run exports GIT_DIR to each step; any old-commit script that runs git init under it makes the shared repo bare. Guard in the caller (env), not only the callee, and check core.bare after.
 {% endraw %}
 
 

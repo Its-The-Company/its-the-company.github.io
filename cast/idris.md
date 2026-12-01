@@ -49,9 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4190 11-30 11:40: scratch T-4190-idris/wt 596697f3ac T-5803 (how-it-works check 7 read the box T-5654 renamed; token wording was already in 330baa7a80). Units 3123/0 J-...1030-...06540d. T-2988 shots: 4 local tries exit 75 (boot gap, load, CPU 0% idle). T-2987/T-2989 wait on the Investors' themes split; T-5050/T-4865 on T-4866 and a phone. Open: shots, Odalys review, land.
 
-- T-4183/T-6331 11-30 18:00: wt 157c433a54 = folded T-6331 (code = d0abdb9191), mark kept. Second-tap UI test flaky both ways: red without mark (53303d :149), red with it (34ca87 :306, move after second tap). Net footprint red = lacks T-6325 fix (rebase on main). Open: fix the race, rebase, Plain/Evidence/ws, review. T-6381: stash@{0}; probe 093f39 Gallery 88-90% CPU, ~1000 drops/10 s. Lesson: one green without a guard proves nothing for a race.
-
-- T-6459 11-30 18:15: blocked, no commit. Its code (T-5481/5273/5438) is only on personal/a2 (land J-...1801-land-a2 running); cherry-pick refused by classifier. Redo once a2 is on main.
+- T-4183/T-6331 11-30 19:30: wt 3ad239f2c2 = T-6331 finished (Plain/Evidence/ws), HabitsFocus 3x green 016f24/076c92/12ac83; race was the test's isHittable wait (row in place, 024d49). check: not a merge point (1 of 5 steps). Next: review. T-6381 stash@{0}, after the dice premade. Lesson: a modifier after .id(anchor) in a List row breaks scrollTo; check the app's view before blaming it.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

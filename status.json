@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:44:16.742005+00:00",
+ "at": "2026-12-01T19:47:13.038677+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 5084,
+   "seconds": 5260,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 1159,
+   "seconds": 1336,
    "finished": null
   },
   {
@@ -88,15 +88,7 @@
    "task": "[build] T-4187 native prompts",
    "model": "opus",
    "started": "2026-12-01T19:25:07.711Z",
-   "seconds": 1149,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4477 empty design",
-   "model": "opus",
-   "started": "2026-12-01T19:34:41.462Z",
-   "seconds": 575,
+   "seconds": 1325,
    "finished": null
   },
   {
@@ -104,12 +96,28 @@
    "task": "[build] T-5796 review fix",
    "model": "opus",
    "started": "2026-12-01T19:40:37.056Z",
-   "seconds": 219,
+   "seconds": 395,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-6689",
+   "model": "opus",
+   "started": "2026-12-01T19:45:11.843Z",
+   "seconds": 121,
    "finished": null
   }
  ],
- "who": "Idris x4, Pernille",
+ "who": "Idris x5",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-4477 empty design",
+   "model": "opus",
+   "started": "2026-12-01T19:34:41.462Z",
+   "seconds": null,
+   "finished": "2026-12-01T19:45:00.121000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-5796 test widgets",
@@ -133,14 +141,6 @@
    "started": "2026-12-01T19:05:09.337Z",
    "seconds": null,
    "finished": "2026-12-01T19:09:31.317000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-6650 review fix",
-   "model": "opus",
-   "started": "2026-12-01T18:16:42.577Z",
-   "seconds": null,
-   "finished": "2026-12-01T19:04:59.490000+00:00"
   }
  ],
  "queue": {
@@ -195,7 +195,7 @@
   "week_pct": 37.22,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:44:00+00:00",
+  "read_at": "2026-12-01T19:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -229,7 +229,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T14:42:00-05:00",
+   "at": "2026-12-01T14:46:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:44:00-05:00",
+  "at": "2026-12-01T14:47:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -271,10 +271,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-4477 empty design",
-   "model": "opus",
-   "since": "2026-12-01T19:34:41.462Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -340,15 +340,6 @@
     "task": "T-4187"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "at": "2026-12-01T19:34:41.462Z",
-    "o": "c",
-    "task": "T-4477"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Internal TestFlight builds carry the test widgets",
@@ -356,6 +347,15 @@
     "at": "2026-12-01T19:40:37.056Z",
     "o": "c",
     "task": "T-5796"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Say nothing to draw yet for an empty Builder design",
+    "m": "opus",
+    "at": "2026-12-01T19:45:11.843Z",
+    "o": "c",
+    "task": "T-6689"
    }
   ],
   "src": "plan",
@@ -523,40 +523,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:44:02Z",
+  "at": "2026-12-01T19:47:13Z",
   "s": {
    "T-6681": [
     "mergeq",
     "1st to merge",
-    1796152922112
+    1796152933038
    ],
    "T-5797": [
     "mergeq",
     "2nd to merge",
-    1796153042112
+    1796152993038
    ],
-   "T-4183": [
+   "T-6677": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4478": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ]
   },
   "nm": {
    "T-6681": "Let unowned feature lines reach the start list",
    "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-4183": "The Gallery shows, previews and opens every premade",
-   "T-4478": "A project shows a full-screen Page that answers taps"
+   "T-6677": "Retry Gallery previews that didn't run by themselves"
   },
   "wk": {
    "T-6681": "Odalys",
    "T-5797": "Idris",
-   "T-4183": "Idris",
-   "T-4478": "Idris",
+   "T-6677": "Idris",
    "T-6649": "Idris",
    "T-6650": "Idris",
    "T-6652": "Idris",
@@ -572,7 +565,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:44:02Z",
+  "at": "2026-12-01T19:47:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -585,12 +578,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 21,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
-    "held": 952,
+    "held": 955,
     "retry": null,
-    "parked": 530
+    "parked": 533
    },
    "cur": [],
    "ld": [
@@ -600,35 +593,30 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:44:02Z",
-    "ld": 1.53,
+    "at": "2026-12-01T19:47:14Z",
+    "ld": 1.97,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     18.6,
+     18.4,
      228.3
     ],
     "ss": [
      71.1,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check-26"
-    ]
+    "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T19:37:48Z",
-    "ld": 3.85,
+    "at": "2026-12-01T19:46:15Z",
+    "ld": 1.62,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     414.7,
+     418.2,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
-    ]
+    "sn": []
    }
   }
  },
@@ -640,7 +628,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T19:35:46+00:00",
+   "counted": "2026-12-01T19:46:46+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -658,15 +646,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:44:16+00:00"
+   "at": "2026-12-01T19:47:13+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:44:10+00:00"
+   "at": "2026-12-01T19:47:05+00:00"
   }
  },
  "fw": {
-  "at": 1796154218,
+  "at": 1796154340,
   "s": [
    [
     "main",
@@ -885,20 +873,27 @@
    [
     "main",
     "T-4477/Pernille",
-    "building",
-    1796153670,
+    "review",
+    1796154316,
     [
      [
-      "T-5817",
+      "T-6689",
+      2,
+      1796154316,
       1,
-      1796153670,
+      0
+     ],
+     [
+      "T-5817",
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6081",
-      1,
-      1796153670,
+      0,
+      0,
       0,
       0
      ],
@@ -951,12 +946,12 @@
     1796147018,
     [],
     8,
-    0
+    1
    ]
   ],
   "mh": [
    1,
-   1796154040,
+   1796154316,
    0
   ],
   "pr": 1,
@@ -1337,7 +1332,7 @@
   "x": [
    "held",
    "T-4189",
-   2680,
+   2682,
    4
   ]
  },
@@ -1383,10 +1378,10 @@
   "main": 5,
   "lanes": 1,
   "total": 6,
-  "at": "2:44 PM",
+  "at": "2:47 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:44:00+00:00",
+  "at_iso": "2026-12-01T19:47:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:44 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:47 PM ET</p></section>"
  }
 }

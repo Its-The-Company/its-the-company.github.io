@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T21:35:39.401353+00:00",
+ "at": "2026-12-01T21:38:49.181565+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,15 +72,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 7842,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4477 Builder files locked",
-   "model": "opus",
-   "started": "2026-12-01T20:34:50.710Z",
-   "seconds": 3648,
+   "seconds": 8032,
    "finished": null
   },
   {
@@ -88,7 +80,7 @@
    "task": "[review] T-6697",
    "model": "opus",
    "started": "2026-12-01T21:22:38.396Z",
-   "seconds": 781,
+   "seconds": 970,
    "finished": null
   },
   {
@@ -96,7 +88,7 @@
    "task": "[build] T-6701 bisect bare fix",
    "model": "opus",
    "started": "2026-12-01T21:25:52.524Z",
-   "seconds": 586,
+   "seconds": 776,
    "finished": null
   },
   {
@@ -104,7 +96,7 @@
    "task": "[build] T-6700 Edit with AI",
    "model": "opus",
    "started": "2026-12-01T21:26:06.988Z",
-   "seconds": 572,
+   "seconds": 762,
    "finished": null
   },
   {
@@ -112,12 +104,28 @@
    "task": "[review] T-0447 prompts design pass",
    "model": "opus",
    "started": "2026-12-01T21:34:20.340Z",
-   "seconds": 79,
+   "seconds": 268,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-6694 Builder files",
+   "model": "opus",
+   "started": "2026-12-01T21:36:32.220Z",
+   "seconds": 136,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille x2, Odalys, Maren",
+ "who": "Idris, Pernille x3, Odalys, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4477 Builder files locked",
+   "model": "opus",
+   "started": "2026-12-01T20:34:50.710Z",
+   "seconds": null,
+   "finished": "2026-12-01T21:36:18.234000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4187 native prompts",
@@ -141,14 +149,6 @@
    "started": "2026-12-01T20:54:36.829Z",
    "seconds": null,
    "finished": "2026-12-01T21:21:44.784000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-5796 test widgets",
-   "model": "opus",
-   "started": "2026-12-01T20:01:59.535Z",
-   "seconds": null,
-   "finished": "2026-12-01T20:12:19.725000+00:00"
   }
  ],
  "queue": {
@@ -203,7 +203,7 @@
   "week_pct": 38.23,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T21:35:00+00:00",
+  "read_at": "2026-12-01T21:38:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -265,7 +265,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T16:35:00-05:00",
+  "at": "2026-12-01T16:38:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -342,15 +342,6 @@
     "task": "T-4183"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "at": "2026-12-01T20:34:50.710Z",
-    "o": "c",
-    "task": "T-4477"
-   },
-   {
     "w": "Pernille",
     "k": "review",
     "t": "Find why Jeremy's account gets an empty menu",
@@ -385,6 +376,15 @@
     "at": "2026-12-01T21:34:20.340Z",
     "o": "c",
     "task": "T-0447"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Keep the Builder's files locked, fingerprinted and shown",
+    "m": "opus",
+    "at": "2026-12-01T21:36:32.220Z",
+    "o": "c",
+    "task": "T-6694"
    }
   ],
   "src": "plan",
@@ -552,23 +552,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T21:35:39Z",
+  "at": "2026-12-01T21:38:49Z",
   "s": {
    "T-6692": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796160759401
+    1796160769181
    ],
    "T-6694": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-4477": [
-    "merged",
-    "on main 3:20 PM ET",
-    1796156407000,
-    "Pernille"
    ],
    "T-5797": [
     "merged",
@@ -586,14 +580,12 @@
   "nm": {
    "T-6692": "Open run lines in the failing file, with VoiceOver",
    "T-6694": "Keep the Builder's files locked, fingerprinted and shown",
-   "T-4477": "People build a widget from blocks without code",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-0447": "Show native prompts when a script asks the user"
   },
   "wk": {
    "T-6692": "Idris",
    "T-6694": "Idris",
-   "T-4477": "Idris",
    "T-5797": "Idris",
    "T-0447": "Idris",
    "T-6656": "Odalys",
@@ -611,7 +603,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T21:35:39Z",
+  "at": "2026-12-01T21:38:49Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -623,13 +615,13 @@
     "parked": 16
    },
    "m": {
-    "checking": 3,
+    "checking": 6,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1064,
+    "held": 1067,
     "retry": null,
-    "parked": 1314
+    "parked": 1317
    },
    "cur": [
     [
@@ -638,7 +630,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     6
     ]
    ],
    "ld": [
@@ -648,8 +640,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T21:35:08Z",
-    "ld": 5.55,
+    "at": "2026-12-01T21:38:30Z",
+    "ld": 7.92,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -679,16 +671,16 @@
  },
  "hc": {
   "wait": {
-   "n": 18,
+   "n": 19,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T21:25:41+00:00",
+   "counted": "2026-12-01T21:35:48+00:00",
    "by": {
     "app": {
-     "n": 18,
+     "n": 19,
      "limit": 20,
      "open": true
     },
@@ -703,15 +695,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T21:35:39+00:00"
+   "at": "2026-12-01T21:38:49+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-01T21:35:39+00:00"
+   "at": "2026-12-01T21:38:49+00:00"
   }
  },
  "fw": {
-  "at": 1796160754,
+  "at": 1796160999,
   "s": [
    [
     "main",
@@ -752,7 +744,7 @@
     "building",
     1796153079,
     [],
-    4,
+    11,
     1
    ],
    [
@@ -761,7 +753,7 @@
     "held",
     1796101507,
     [],
-    5,
+    7,
     0
    ],
    [
@@ -793,33 +785,39 @@
     "T-4188",
     "held",
     1795904741,
-    [
-     [
-      "T-5850",
-      1,
-      1795904741,
-      1,
-      0
-     ]
-    ],
-    0,
+    [],
+    7,
     0
    ],
    [
     "main",
     "T-4187",
-    "building",
-    1796153079,
+    "review",
+    1796160875,
     [
      [
       "T-0447",
+      2,
+      1796160875,
       1,
-      1796153079,
-      1,
+      0
+     ],
+     [
+      "T-0447",
+      5,
+      1796119280,
+      0,
+      0
+     ],
+     [
+      "T-6159",
+      5,
+      1796119280,
+      0,
       0
      ]
     ],
-    2,
+    0,
     0
    ],
    [
@@ -856,28 +854,21 @@
     1796156467,
     [
      [
-      "T-6694",
-      5,
-      1796156466,
+      "T-5817",
       0,
-      1
-     ],
-     [
-      "T-6689",
-      5,
-      1796153663,
+      0,
       0,
       0
      ],
      [
-      "T-6669",
-      5,
-      1796142154,
+      "T-6081",
+      0,
+      0,
       0,
       0
      ]
     ],
-    0,
+    3,
     0
    ],
    [
@@ -909,7 +900,15 @@
     "T-4477",
     "building",
     1796157278,
-    [],
+    [
+     [
+      "T-6694",
+      1,
+      1796157278,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -919,7 +918,7 @@
     "building",
     1796155952,
     [],
-    0,
+    7,
     0
    ],
    [
@@ -934,11 +933,11 @@
   ],
   "mh": [
    1,
-   1796160528,
+   1796160875,
    0
   ],
   "pr": 1,
-  "q": null,
+  "q": [],
   "t": [
    "T-6692",
    1796160600,
@@ -1345,7 +1344,7 @@
   "x": [
    "held",
    "T-4189",
-   2789,
+   2793,
    6
   ]
  },
@@ -1400,10 +1399,10 @@
   "main": 6,
   "lanes": 2,
   "total": 8,
-  "at": "4:35 PM",
+  "at": "4:38 PM",
   "why": "",
-  "at_iso": "2026-12-01T21:35:00+00:00",
+  "at_iso": "2026-12-01T21:38:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:38 PM ET</p></section>"
  }
 }

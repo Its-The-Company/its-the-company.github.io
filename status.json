@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T12:51:19.175039+00:00",
+ "at": "2026-12-01T12:54:23.055357+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 2643,
+   "seconds": 2827,
    "finished": null
   },
   {
@@ -101,20 +101,36 @@
    "task": "[test] steps location video",
    "model": "opus",
    "started": "2026-12-01T12:31:37.325Z",
-   "seconds": 1181,
+   "seconds": 1365,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[build] T-6641 ADR-008 review fixes",
+   "model": "opus",
+   "started": "2026-12-01T12:51:56.286Z",
+   "seconds": 146,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[site] T-6643 task graph build",
+   "model": "opus",
+   "started": "2026-12-01T12:53:38.098Z",
+   "seconds": 44,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille, Maren",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6641 ADR-008 Python side",
    "model": "opus",
    "started": "2026-12-01T12:49:08.756Z",
-   "seconds": 130,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T12:51:26.737000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-6641 ADR-008 user side",
@@ -138,37 +154,29 @@
    "started": "2026-12-01T12:27:49.152Z",
    "seconds": null,
    "finished": "2026-12-01T12:28:13.104000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[review] T-4865 results page",
-   "model": "opus",
-   "started": "2026-12-01T12:26:39.053Z",
-   "seconds": null,
-   "finished": "2026-12-01T12:27:29.272000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 274,
+  "runnable_count": 275,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 13.0,
+   "pct": 14.0,
    "resets_at": "2026-12-01T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T07:47:51.940850-05:00",
+   "read_at": "2026-12-01T07:52:55.034287-05:00",
    "source": "live",
-   "left": 87.0,
+   "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 63.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T07:47:51.940850-05:00",
+   "read_at": "2026-12-01T07:52:55.034287-05:00",
    "source": "live",
    "left": 37.0,
    "left_words": "of your weekly allowance left"
@@ -180,7 +188,7 @@
    "read_at": "2026-12-01T07:41:47.325379-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T07:47:51.940850-05:00"
+  "read_at": "2026-12-01T07:52:55.034287-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -200,7 +208,7 @@
   "week_pct": 28.41,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T12:51:00+00:00",
+  "read_at": "2026-12-01T12:54:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -246,7 +254,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -255,14 +263,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T07:48:00-05:00",
+   "at": "2026-12-01T07:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T07:51:00-05:00",
+  "at": "2026-12-01T07:54:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -295,6 +303,14 @@
    "next": []
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[site] T-6643 task graph build",
+   "model": "opus",
+   "since": "2026-12-01T12:53:38.098Z",
+   "next": []
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
@@ -314,14 +330,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-1011 (Idris's run 11-29 18:37,...",
    "model": null,
    "since": null,
    "next": []
@@ -347,13 +355,22 @@
     "o": "c"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Write the Builder's design decision record",
     "m": "opus",
-    "at": "2026-12-01T12:49:08.756Z",
+    "at": "2026-12-01T12:51:56.286Z",
     "o": "c",
     "task": "T-6641"
+   },
+   {
+    "w": "Maren",
+    "k": "site",
+    "t": "Build the approved task graph on phone and desktop",
+    "m": "opus",
+    "at": "2026-12-01T12:53:38.098Z",
+    "o": "c",
+    "task": "T-6643"
    }
   ],
   "src": "plan",
@@ -447,7 +464,7 @@
    }
   ],
   "count": {
-   "next": 274,
+   "next": 275,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -521,12 +538,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T12:51:19Z",
+  "at": "2026-12-01T12:54:23Z",
   "s": {
    "T-4476": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-6643": [
+    "merged",
+    "on main 7:53 AM ET",
+    1796129588000,
+    "Operator"
    ],
    "T-6641": [
     "merged",
@@ -543,11 +566,13 @@
   },
   "nm": {
    "T-4476": "Projects get one file, one ID and guarded outside code",
+   "T-6643": "Build the approved task graph on phone and desktop",
    "T-6641": "Write the Builder's design decision record",
    "T-6335": "Shorten the process merge wait for good"
   },
   "wk": {
    "T-4476": "Idris",
+   "T-6643": "Maren",
    "T-6641": "Idris",
    "T-6335": "Odalys",
    "T-6502": "Idris",
@@ -565,7 +590,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T12:51:19Z",
+  "at": "2026-12-01T12:54:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -581,9 +606,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 540,
+    "held": 543,
     "retry": null,
-    "parked": 816
+    "parked": 819
    },
    "cur": [],
    "ld": [
@@ -593,12 +618,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T12:51:20Z",
-    "ld": 1.69,
+    "at": "2026-12-01T12:53:54Z",
+    "ld": 1.59,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.8,
+     21.3,
      228.3
     ],
     "ss": [
@@ -646,15 +671,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T12:51:19+00:00"
+   "at": "2026-12-01T12:54:23+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T12:51:07+00:00"
+   "at": "2026-12-01T12:54:11+00:00"
   }
  },
  "fw": {
-  "at": 1796129468,
+  "at": 1796129591,
   "s": [
    [
     "main",
@@ -1227,7 +1252,7 @@
   "x": [
    "held",
    "T-4188",
-   3745,
+   3747,
    8
   ]
  },
@@ -1239,7 +1264,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-01T07:32:16-05:00"
+   "at": "2026-12-01T07:52:54-05:00"
   },
   {
    "w": "Operator",
@@ -1261,8 +1286,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-01T12:31:29Z",
-  "seconds": 45.0
+  "sent": "2026-12-01T12:52:01Z",
+  "seconds": 51.0
  },
  "inbox": [],
  "trimmed": [
@@ -1279,13 +1304,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 2,
-  "total": 5,
-  "at": "7:51 AM",
+  "total": 6,
+  "at": "7:54 AM",
   "why": "",
-  "at_iso": "2026-12-01T12:51:00+00:00",
+  "at_iso": "2026-12-01T12:54:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:54 AM ET</p></section>"
  }
 }

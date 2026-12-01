@@ -124,6 +124,14 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
   the 30-a-second counts (151 Small, 302 Medium) and the 60-a-second ones are not measured against ADR-007's C (30 MB
   on the one phone measured). 5 a second is the fallback if a widget draws blank.
 - **Cap, timers per widget view, and cap, frames a second:** none yet. T-5662's widget and T-5829's node wait for them.
+- **T-5829's own frames, held until an iPhone measures them** (Odalys's review of a309fccbbe, 12-01): not the drawn
+  loop's 300. At most **50 frames** a loop, the largest single loop an iPhone has been seen drawing (build 10's Home
+  Screen loops, the 11-30 report above; a report, not a limit found). Their bitmaps together decode to at most
+  **2,750,000 pixels**: every frame sits in the mask stack at once, so every bitmap is decoded together, at 4 bytes a
+  pixel, against ADR-007 s3 item 3's 11 MB widget peak (W = 23 MB free at rest on the one phone measured, C = 30 MB
+  there, with the 2 x margin). That is about five full-size Medium frames at 3x (1.9 MB each) or twelve Small ones.
+  Past it the renderer draws the still frame alone (`TreeAnimation.ownPictureBudgetPixels`, `ownMaxFrames`);
+  ui.validate refuses inline pictures past it and every loop past 50 frames, and the schema holds 50.
 
 ## What is next
 

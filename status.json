@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T06:20:06.927242+00:00",
+ "at": "2026-12-01T06:23:15.359509+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,16 +12,6 @@
    "last_handoff": 1796093069
   },
   "flow": [
-   {
-    "t": "T-6442",
-    "name": "Stop listing a moved widget at another project's folder",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1796098791
-     }
-    ]
-   },
    {
     "t": "T-6315",
     "name": "Tidy the editor look after the Swiss fixes",
@@ -103,7 +93,7 @@
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 3136,
+   "seconds": 3324,
    "finished": null
   },
   {
@@ -111,7 +101,7 @@
    "task": "[build] T-4478 Pages steps",
    "model": "opus",
    "started": "2026-12-01T05:28:02.961Z",
-   "seconds": 3123,
+   "seconds": 3312,
    "finished": null
   },
   {
@@ -119,7 +109,7 @@
    "task": "[build] T-4187 script prompts",
    "model": "opus",
    "started": "2026-12-01T05:29:14.705Z",
-   "seconds": 3052,
+   "seconds": 3240,
    "finished": null
   }
  ],
@@ -161,7 +151,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 270,
+  "runnable_count": 269,
   "blocked_count": 13
  },
  "meter": {
@@ -210,7 +200,7 @@
   "week_pct": 25.68,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T06:20:00+00:00",
+  "read_at": "2026-12-01T06:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,13 +240,13 @@
    },
    {
     "lane": "b2",
-    "task": "T-6442",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Stop listing a moved widget at another project's folder",
+    "task": "T-5086",
+    "w": "Pernille",
+    "k": "tools",
+    "t": "Clear cibuildwheel's last offline build blockers",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-01T01:20:06-05:00",
+    "at": "2026-12-01T01:22:19-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -301,14 +291,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T01:17:00-05:00",
+   "at": "2026-12-01T01:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T01:20:00-05:00",
+  "at": "2026-12-01T01:23:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -478,6 +468,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "If a widget's lost project could not get its old folder name back during the one-time project...",
+    "at": "2026-12-01T01:21:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "A phone-width picture of the app's work for Evan to approve: counts on top (7 at work, 8 open,...",
     "at": "2026-12-01T00:49:00-05:00"
@@ -486,22 +481,21 @@
     "w": "Idris",
     "t": "The Gallery has a new Dice and coin widget: its Roll and Flip buttons roll one to four dice or...",
     "at": "2026-12-01T00:25:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Pressing Roll now makes the dice tumble for under a second before they land, and Flip turns the...",
-    "at": "2026-12-01T00:25:00-05:00"
    }
   ],
   "count": {
-   "next": 270,
+   "next": 269,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 10,
+   "n": 11,
    "rows": [
+    [
+     "T-6442",
+     "Stop listing a moved widget..."
+    ],
     [
      "T-6567",
      "Draw a friendlier mobile..."
@@ -521,10 +515,6 @@
     [
      "T-6050",
      "Give the test runner room to..."
-    ],
-    [
-     "T-6338",
-     "Test the editor look change..."
     ]
    ]
   }
@@ -568,7 +558,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T06:19:58Z",
+  "at": "2026-12-01T06:23:15Z",
   "s": {
    "T-4478": [
     "testing",
@@ -596,6 +586,7 @@
    "T-4478": "Idris",
    "T-5262": "Odalys",
    "T-4183": "Idris",
+   "T-6442": "Idris",
    "T-6567": "Maren",
    "T-6385": "Idris",
    "T-6450": "Idris",
@@ -609,7 +600,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T06:19:58Z",
+  "at": "2026-12-01T06:23:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -625,9 +616,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 484,
+    "held": 487,
     "retry": null,
-    "parked": 1011
+    "parked": 1014
    },
    "cur": [],
    "ld": [
@@ -637,12 +628,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T06:19:44Z",
-    "ld": 8.26,
+    "at": "2026-12-01T06:23:16Z",
+    "ld": 7.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     26.2,
+     26.0,
      228.3
     ],
     "ss": [
@@ -673,21 +664,21 @@
  },
  "hc": {
   "wait": {
-   "n": 15,
+   "n": 13,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 0,
    "parked": 13,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T06:10:36+00:00",
+   "counted": "2026-12-01T06:20:47+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 10,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 9,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -697,15 +688,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T06:20:06+00:00"
+   "at": "2026-12-01T06:23:15+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T06:20:06+00:00"
+   "at": "2026-12-01T06:23:09+00:00"
   }
  },
  "fw": {
-  "at": 1796105956,
+  "at": 1796106082,
   "s": [
    [
     "main",
@@ -864,7 +855,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1027,6 +1018,72 @@
    ],
    [
     "b",
+    "T-4184/Idris",
+    "building",
+    1796105957,
+    [
+     [
+      "T-0866",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-0510",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-5634",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-4588",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-4893",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-4654",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-5310",
+      1,
+      1796105957,
+      0,
+      0
+     ],
+     [
+      "T-4894",
+      1,
+      1796105957,
+      0,
+      0
+     ]
+    ],
+    0,
+    1
+   ],
+   [
+    "b",
     "T-6305/Idris",
     "building",
     1796102825,
@@ -1053,21 +1110,6 @@
      "T-4433",
      "T-4435",
      "T-4494"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866",
-     "T-0510",
-     "T-5634",
-     "T-4588",
-     "T-4893",
-     "T-4654",
-     "T-5310",
-     "T-4894"
     ],
     0,
     ""
@@ -1175,12 +1217,17 @@
     "T-6572",
     1796105941,
     0
+   ],
+   [
+    "T-6442",
+    1796106065,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3353,
+   3355,
    6
   ]
  },
@@ -1228,7 +1275,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T01:20:06-05:00"
+   "at": "2026-12-01T01:22:19-05:00"
   },
   {
    "w": "Operator",
@@ -1262,10 +1309,10 @@
   "main": 3,
   "lanes": 5,
   "total": 8,
-  "at": "1:20 AM",
+  "at": "1:23 AM",
   "why": "",
-  "at_iso": "2026-12-01T06:20:00+00:00",
+  "at_iso": "2026-12-01T06:23:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:23 AM ET</p></section>"
  }
 }

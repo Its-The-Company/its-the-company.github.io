@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T21:23:06.746814+00:00",
+ "at": "2026-12-01T21:26:22.469040+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 11014,
+   "seconds": 11209,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery previews",
    "model": "opus",
    "started": "2026-12-01T19:24:56.811Z",
-   "seconds": 7089,
+   "seconds": 7285,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4187 native prompts",
    "model": "opus",
    "started": "2026-12-01T19:25:07.711Z",
-   "seconds": 7079,
+   "seconds": 7274,
    "finished": null
   },
   {
@@ -96,7 +96,7 @@
    "task": "[build] T-4477 Builder files locked",
    "model": "opus",
    "started": "2026-12-01T20:34:50.710Z",
-   "seconds": 2896,
+   "seconds": 3091,
    "finished": null
   },
   {
@@ -104,11 +104,27 @@
    "task": "[review] T-6697",
    "model": "opus",
    "started": "2026-12-01T21:22:38.396Z",
-   "seconds": 28,
+   "seconds": 224,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-6701 bisect bare fix",
+   "model": "opus",
+   "started": "2026-12-01T21:25:52.524Z",
+   "seconds": 29,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-6700 Edit with AI",
+   "model": "opus",
+   "started": "2026-12-01T21:26:06.988Z",
+   "seconds": 15,
    "finished": null
   }
  ],
- "who": "Idris x4, Pernille",
+ "who": "Idris x4, Pernille x2, Odalys",
  "recent": [
   {
    "name": "odalys",
@@ -146,25 +162,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 260,
+  "runnable_count": 261,
   "blocked_count": 18
  },
  "meter": {
   "five_hour": {
    "pct": 66.0,
-   "resets_at": "2026-12-01T21:29:59.873189+00:00",
+   "resets_at": "2026-12-01T16:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T16:22:28.672001-05:00",
-   "source": "usage",
+   "read_at": "2026-12-01T16:24:22.035879-05:00",
+   "source": "live",
    "left": 34.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 77.0,
-   "resets_at": "2026-12-06T06:59:59.873218+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T16:22:28.672001-05:00",
-   "source": "usage",
+   "read_at": "2026-12-01T16:24:22.035879-05:00",
+   "source": "live",
    "left": 23.0,
    "left_words": "of your weekly allowance left"
   },
@@ -175,7 +191,7 @@
    "read_at": "2026-12-01T16:22:28.672001-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T16:22:28.672001-05:00"
+  "read_at": "2026-12-01T16:24:22.035879-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -195,7 +211,7 @@
   "week_pct": 38.23,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T21:23:00+00:00",
+  "read_at": "2026-12-01T21:26:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -220,6 +236,18 @@
     "at": "2026-12-01T15:12:32-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6697",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Find why Jeremy's account gets an empty menu",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T16:24:48-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -241,7 +269,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -250,14 +278,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T16:22:00-05:00",
+   "at": "2026-12-01T16:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T16:23:00-05:00",
+  "at": "2026-12-01T16:26:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -291,10 +319,10 @@
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, Investor an Investor c7255160286 (6:30 AM ET...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-6701 bisect bare fix",
+   "model": "opus",
+   "since": "2026-12-01T21:25:52.524Z",
    "next": []
   },
   {
@@ -368,6 +396,24 @@
     "at": "2026-12-01T21:22:38.396Z",
     "o": "c",
     "task": "T-6697"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Stop the bisect from making the main folder bare",
+    "m": "opus",
+    "at": "2026-12-01T21:25:52.524Z",
+    "o": "c",
+    "task": "T-6701"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Edit a widget with AI using your own key",
+    "m": "opus",
+    "at": "2026-12-01T21:26:06.988Z",
+    "o": "c",
+    "task": "T-6700"
    }
   ],
   "src": "plan",
@@ -461,7 +507,7 @@
    }
   ],
   "count": {
-   "next": 260,
+   "next": 261,
    "wait": 0,
    "blocked": 18,
    "you": 10
@@ -535,7 +581,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T21:23:06Z",
+  "at": "2026-12-01T21:26:09Z",
   "s": {
    "T-4905": [
     "mergetest",
@@ -579,7 +625,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T21:23:06Z",
+  "at": "2026-12-01T21:26:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -595,9 +641,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1051,
+    "held": 1054,
     "retry": null,
-    "parked": 1301
+    "parked": 1304
    },
    "cur": [],
    "ld": [
@@ -607,12 +653,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T21:23:08Z",
-    "ld": 2.79,
+    "at": "2026-12-01T21:26:12Z",
+    "ld": 4.81,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.9,
+     26.8,
      228.3
     ],
     "ss": [
@@ -644,7 +690,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T21:15:26+00:00",
+   "counted": "2026-12-01T21:25:41+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -662,15 +708,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T21:23:06+00:00"
+   "at": "2026-12-01T21:26:22+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-01T21:23:06+00:00"
+   "at": "2026-12-01T21:26:09+00:00"
   }
  },
  "fw": {
-  "at": 1796160137,
+  "at": 1796160264,
   "s": [
    [
     "main",
@@ -1310,7 +1356,7 @@
   "x": [
    "held",
    "T-4189",
-   2778,
+   2780,
    4
   ]
  },
@@ -1321,8 +1367,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 4:22 PM Message on GitHub",
-   "at": "2026-12-01T16:23:07-05:00"
+   "t": "Work session",
+   "at": "2026-12-01T16:23:32-05:00"
   },
   {
    "w": "Operator",
@@ -1341,31 +1387,28 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T15:12:32-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T16:24:48-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-01T21:20:22Z",
-  "seconds": 94.0
+  "sent": "2026-12-01T21:22:43Z",
+  "seconds": 48.0
  },
- "inbox": [
-  {
-   "id": "c7326163048",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "The claude subscriptions renew their..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1374,13 +1417,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
-  "lanes": 2,
-  "total": 7,
-  "at": "4:23 PM",
+  "main": 7,
+  "lanes": 3,
+  "total": 10,
+  "at": "4:26 PM",
   "why": "",
-  "at_iso": "2026-12-01T21:23:00+00:00",
+  "at_iso": "2026-12-01T21:26:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 7, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:26 PM ET</p></section>"
  }
 }

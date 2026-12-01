@@ -32,12 +32,12 @@ ul.tg-key.tg-key{max-width:none}
 .tg-list code{font-weight:600}.lk-star{all:unset;box-sizing:border-box;flex:none;align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;margin:-6px -8px -6px 0;border-radius:50%;font-size:18px;line-height:1;color:var(--muted);cursor:pointer}
 .lk-star.on,.lk-star[aria-pressed="true"]{color:var(--amber-fg)}span.lk-star{cursor:default}.lk-star:focus-visible{outline:2px solid var(--accent)}
 .lk-q .lk-star{align-self:center}</style>
-<div class="lk-home tg-root" data-fav="[&quot;T-3114&quot;,&quot;T-3190&quot;,&quot;T-3219&quot;,&quot;T-3249&quot;,&quot;T-3297&quot;,&quot;T-3339&quot;,&quot;T-3356&quot;,&quot;T-3424&quot;,&quot;T-3425&quot;,&quot;T-3434&quot;,&quot;T-3670&quot;,&quot;T-3751&quot;,&quot;T-3907&quot;,&quot;T-3961&quot;,&quot;T-3978&quot;,&quot;T-3992&quot;,&quot;T-3995&quot;,&quot;T-4010&quot;,&quot;T-4012&quot;,&quot;T-4092&quot;,&quot;T-4097&quot;,&quot;T-4098&quot;,&quot;T-4099&quot;,&quot;T-4101&quot;,&quot;T-4102&quot;,&quot;T-4103&quot;,&quot;T-4104&quot;,&quot;T-4105&quot;,&quot;T-4117&quot;,&quot;T-4123&quot;,&quot;T-4129&quot;,&quot;T-4146&quot;,&quot;T-4161&quot;,&quot;T-4194&quot;,&quot;T-4195&quot;,&quot;T-4196&quot;,&quot;T-4223&quot;,&quot;T-4228&quot;,&quot;T-4247&quot;,&quot;T-4276&quot;,&quot;T-4307&quot;,&quot;T-4314&quot;,&quot;T-4315&quot;,&quot;T-4317&quot;,&quot;T-4583&quot;,&quot;T-4587&quot;,&quot;T-4616&quot;,&quot;T-4617&quot;,&quot;T-4619&quot;,&quot;T-4817&quot;,&quot;T-5675&quot;,&quot;T-5919&quot;]" data-repo="Its-The-Company/itsthecompany"><div class="page-head tg-head"><div class="kicker"><span class="kind blue">Live graph</span><span>Drawn 2026-12-01 4:05 AM ET, again every 15 minutes</span></div><h1>The app's tasks</h1><p>Every open app task: one row per account, as wide as it needs (scroll sideways), nested by category and feature. A task that waits on nothing is in the top row; a task that needs another sits below it, joined by an arrow. A task being built names the account session building it and its stage; a task that can't start names the work holding its files. Star a task or a feature as on Home. Open tasks only, unless you show the finished ones.</p></div>
+<div class="lk-home tg-root" data-fav="[&quot;T-3114&quot;,&quot;T-3190&quot;,&quot;T-3219&quot;,&quot;T-3249&quot;,&quot;T-3297&quot;,&quot;T-3339&quot;,&quot;T-3356&quot;,&quot;T-3424&quot;,&quot;T-3425&quot;,&quot;T-3434&quot;,&quot;T-3670&quot;,&quot;T-3751&quot;,&quot;T-3907&quot;,&quot;T-3961&quot;,&quot;T-3978&quot;,&quot;T-3992&quot;,&quot;T-3995&quot;,&quot;T-4010&quot;,&quot;T-4012&quot;,&quot;T-4092&quot;,&quot;T-4097&quot;,&quot;T-4098&quot;,&quot;T-4099&quot;,&quot;T-4101&quot;,&quot;T-4102&quot;,&quot;T-4103&quot;,&quot;T-4104&quot;,&quot;T-4105&quot;,&quot;T-4117&quot;,&quot;T-4123&quot;,&quot;T-4129&quot;,&quot;T-4146&quot;,&quot;T-4161&quot;,&quot;T-4194&quot;,&quot;T-4195&quot;,&quot;T-4196&quot;,&quot;T-4223&quot;,&quot;T-4228&quot;,&quot;T-4247&quot;,&quot;T-4276&quot;,&quot;T-4307&quot;,&quot;T-4314&quot;,&quot;T-4315&quot;,&quot;T-4317&quot;,&quot;T-4583&quot;,&quot;T-4587&quot;,&quot;T-4616&quot;,&quot;T-4617&quot;,&quot;T-4619&quot;,&quot;T-4817&quot;,&quot;T-5675&quot;,&quot;T-5919&quot;]" data-repo="Its-The-Company/itsthecompany"><div class="page-head tg-head"><div class="kicker"><span class="kind blue">Live graph</span><span>Drawn 2026-12-01 4:11 AM ET, again every 15 minutes</span></div><h1>The app's tasks</h1><p>Every open app task: one row per account, as wide as it needs (scroll sideways), nested by category and feature. A task that waits on nothing is in the top row; a task that needs another sits below it, joined by an arrow. A task being built names the account session building it and its stage; a task that can't start names the work holding its files. Star a task or a feature as on Home. Open tasks only, unless you show the finished ones.</p></div>
 <input type="checkbox" id="tg-done" class="tg-in"><label for="tg-done" class="tg-sw"><span>Show finished<small>381 merged steps of these features</small></span></label>
 <ul class="tg-key"><li><span class="tg-sq" style="background:linear-gradient(90deg,#1D7442 0 4px,#D9EFDF 4px)" aria-hidden="true"></span><span><b>Being built</b><span>an account session holds it: Main 1, Evan&#x27;s 2, Jeremy&#x27;s 1, with its stage (building, review or merging)</span></span></li><li><span class="tg-sq" style="background:#FFFFFF" aria-hidden="true"></span><span><b>Free to start</b><span>waits on nothing and no running work holds its files</span></span></li><li><span class="tg-sq" style="background:linear-gradient(90deg,#B07A00 0 4px,#FBEBB0 4px)" aria-hidden="true"></span><span><b>Can&#x27;t start: files held</b><span>running work shares its files: it names the task and feature holding them and their stage, a link there; the holder lists it back</span></span></li><li><span class="tg-sq" style="background:linear-gradient(90deg,#C8281D 0 4px,#F8D9D5 4px)" aria-hidden="true"></span><span><b>Held</b><span>its issue number, or NO ISSUE (the company&#x27;s to fix)</span></span></li><li><span class="tg-sq" style="background:#F1F1EF" aria-hidden="true"></span><span><b>Waits on an open task above it</b><span>row 2 and down; an arrow from what it needs</span></span></li><li><span class="tg-sq" style="background:#fff;border:2.5px solid #1F4FA8" aria-hidden="true"></span><span><b>Main account</b><span>outline and label of its sessions' work</span></span></li><li><span class="tg-sq" style="background:#fff;border:2.5px solid #8A2C7A" aria-hidden="true"></span><span><b>Evan&#x27;s account</b><span>outline and label of its sessions' work</span></span></li><li><span class="tg-sq" style="background:#fff;border:2.5px solid #0B6563" aria-hidden="true"></span><span><b>Jeremy&#x27;s account</b><span>outline and label of its sessions' work</span></span></li></ul>
-<p class="tg-sum">197 open app tasks in 20 features (17 in no feature), 5 account sessions at work. Top row 155: 30 being built, 86 free to start, 12 can't start, 27 held (17 with no issue). 42 wait on a task above.</p>
+<p class="tg-sum">198 open app tasks in 20 features (18 in no feature), 5 account sessions at work. Top row 156: 33 being built, 84 free to start, 12 can't start, 27 held (17 with no issue). 42 wait on a task above.</p>
 <p class="tg-point"><b>Held with no session:</b> 1 of main&#x27;s features can&#x27;t be lent for that (a grey note on each). The rule: a feature main holds with no session blocks only the lending of main&#x27;s features that share its files to another account (tools/dispatch.py lend_pick, T-5888); each account&#x27;s own work waits only for work running, so a <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> makes nothing yellow.</p>
-<div class="tg-figs"><figure class="tg-fig tg-open" tabindex="0" role="group" aria-label="The graph, open tasks; scrolls sideways"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5088 3203" width="5088" height="3203" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="group" aria-labelledby="tg-o-t tg-o-d"><title id="tg-o-t">The app's tasks as a graph</title><desc id="tg-o-d">197 open app tasks in 20 features, one row per account, by category and feature; rows by what each needs. 5 account sessions at work. Top row: 30 being built, 86 free to start, 12 can't start (running work holds their files), 27 held (17 with no issue).</desc><defs><marker id="tg-o-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#595959"/></marker><marker id="tg-o-arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#C8281D"/></marker></defs><rect width="100%" height="100%" fill="#FFFFFF"/><text x="16.0" y="198.0" font-size="13" fill="#111111" font-weight="700">Top row</text>
+<div class="tg-figs"><figure class="tg-fig tg-open" tabindex="0" role="group" aria-label="The graph, open tasks; scrolls sideways"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5088 3203" width="5088" height="3203" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="group" aria-labelledby="tg-o-t tg-o-d"><title id="tg-o-t">The app's tasks as a graph</title><desc id="tg-o-d">198 open app tasks in 20 features, one row per account, by category and feature; rows by what each needs. 5 account sessions at work. Top row: 33 being built, 84 free to start, 12 can't start (running work holds their files), 27 held (17 with no issue).</desc><defs><marker id="tg-o-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#595959"/></marker><marker id="tg-o-arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#C8281D"/></marker></defs><rect width="100%" height="100%" fill="#FFFFFF"/><text x="16.0" y="198.0" font-size="13" fill="#111111" font-weight="700">Top row</text>
 <text x="16.0" y="214.0" font-size="11" fill="#595959" font-weight="400">waits on nothing</text>
 <line x1="16.0" y1="176.0" x2="106.0" y2="176.0" stroke="#111111" stroke-width="2"/>
 <text x="16.0" y="728.0" font-size="13" fill="#111111" font-weight="700">Row 2</text>
@@ -177,7 +177,7 @@ ul.tg-key.tg-key{max-width:none}
 <text x="4412.0" y="94.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">No category (paths outside every area)</text>
 <rect x="4412.0" y="102.0" width="396.0" height="1194.0" rx="8" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="4422.0" y="119.0" font-size="12" fill="#111111" font-weight="700">Not in any feature</text>
-<text x="4422.0" y="152.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">8 open tasks</text>
+<text x="4422.0" y="152.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">9 open tasks</text>
 <rect x="4828.0" y="76.0" width="228.0" height="1232.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="4840.0" y="94.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">Pages</text>
 <g id="tg-o-T-4478">
@@ -202,20 +202,19 @@ ul.tg-key.tg-key{max-width:none}
 </g>
 <text x="136.0" y="1369.0" font-size="17" fill="#111111" font-weight="700">Evan's account</text>
 <text x="280.6" y="1369.0" font-size="12" fill="#595959" font-weight="400">1 of 2 sessions at work</text>
-<a href="#tg-o-T-5797">
+<a href="#tg-o-T-4182">
 <rect x="136.0" y="1379.0" width="150.1" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#8A2C7A" stroke-width="1.6"/>
-<text x="145.0" y="1393.0" font-size="10.5"><tspan fill="#8A2C7A" font-weight="700">Evan's 2</tspan><tspan fill="#111111"> T-5797 building</tspan></text></a>
+<text x="145.0" y="1393.0" font-size="10.5"><tspan fill="#8A2C7A" font-weight="700">Evan's 1</tspan><tspan fill="#111111"> T-4182 building</tspan></text></a>
 <rect x="292.1" y="1382.0" width="12.0" height="14.0" rx="4" fill="none" stroke="#8A2C7A" stroke-width="1.2" stroke-dasharray="2 2"/>
 <text x="310.1" y="1393.0" font-size="10.5" fill="#595959" font-weight="400">1 free</text>
 <rect x="136.0" y="1410.0" width="2228.0" height="928.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="148.0" y="1428.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">Widgets on the Home Screen</text>
-<g id="tg-o-T-5797">
+<g id="tg-o-T-4182">
 <rect x="148.0" y="1436.0" width="396.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#8A2C7A" stroke-width="2.2"/>
 </g>
-<text x="158.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-5797 Widgets animate smoothly within what Apple</text>
-<text x="158.0" y="1468.0" font-size="12" fill="#111111" font-weight="700">allows</text>
-<foreignObject x="512.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5797"></span></foreignObject>
-<text x="158.0" y="1486.0" font-size="10" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">13 open · IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="158.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-4182 A failing widget says so and can recover</text>
+<foreignObject x="512.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4182"></span></foreignObject>
+<text x="158.0" y="1486.0" font-size="10" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">11 open · IN HAND · EVAN'S 1 · BUILDING</text>
 <g id="tg-o-T-4180">
 <rect x="552.0" y="1436.0" width="588.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
 </g>
@@ -229,19 +228,20 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1158.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-4181 Widgets refresh on their own and by a tap</text>
 <foreignObject x="1704.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4181"></span></foreignObject>
 <text x="1158.0" y="1486.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">21 open · FREE TO START</text>
-<g id="tg-o-T-4182">
-<rect x="1744.0" y="1436.0" width="396.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
-</g>
-<text x="1754.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-4182 A failing widget says so and can recover</text>
-<foreignObject x="2108.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4182"></span></foreignObject>
-<text x="1754.0" y="1486.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">11 open · FREE TO START</text>
 <g id="tg-o-T-4185">
-<rect x="2148.0" y="1436.0" width="204.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="1744.0" y="1436.0" width="204.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
 </g>
-<text x="2158.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-4185 Launcher</text>
-<text x="2158.0" y="1468.0" font-size="12" fill="#111111" font-weight="700">widgets open the apps a…</text>
-<foreignObject x="2320.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4185"></span></foreignObject>
-<text x="2158.0" y="1486.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">2 open · FREE TO START</text>
+<text x="1754.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-4185 Launcher</text>
+<text x="1754.0" y="1468.0" font-size="12" fill="#111111" font-weight="700">widgets open the apps a…</text>
+<foreignObject x="1916.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4185"></span></foreignObject>
+<text x="1754.0" y="1486.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">2 open · FREE TO START</text>
+<g id="tg-o-T-5797">
+<rect x="1956.0" y="1436.0" width="396.0" height="890.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+</g>
+<text x="1966.0" y="1453.0" font-size="12" fill="#111111" font-weight="700">T-5797 Widgets animate smoothly within what Apple</text>
+<text x="1966.0" y="1468.0" font-size="12" fill="#111111" font-weight="700">allows</text>
+<foreignObject x="2320.0" y="1437.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5797"></span></foreignObject>
+<text x="1966.0" y="1486.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">13 open · FREE TO START</text>
 <text x="16.0" y="2549.0" font-size="13" fill="#111111" font-weight="700">Top row</text>
 <text x="16.0" y="2565.0" font-size="11" fill="#595959" font-weight="400">waits on nothing</text>
 <line x1="16.0" y1="2527.0" x2="106.0" y2="2527.0" stroke="#111111" stroke-width="2"/>
@@ -256,9 +256,9 @@ ul.tg-key.tg-key{max-width:none}
 <a href="#tg-o-T-4184">
 <rect x="136.0" y="2409.0" width="165.4" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#0B6563" stroke-width="1.6"/>
 <text x="145.0" y="2423.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 1</tspan><tspan fill="#111111"> T-4184 building</tspan></text></a>
-<a href="#tg-o-T-6305">
+<a href="#tg-o-T-6087">
 <rect x="307.4" y="2409.0" width="165.4" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#0B6563" stroke-width="1.6"/>
-<text x="316.4" y="2423.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 3</tspan><tspan fill="#111111"> T-6305 building</tspan></text></a>
+<text x="316.4" y="2423.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 3</tspan><tspan fill="#111111"> T-6087 building</tspan></text></a>
 <text x="480.9" y="2423.0" font-size="10.5" fill="#595959" font-weight="400">none free</text>
 <rect x="136.0" y="2440.0" width="1228.0" height="721.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="148.0" y="2458.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">The editor and a person's own scripts</text>
@@ -310,24 +310,24 @@ ul.tg-key.tg-key{max-width:none}
 <path d="M3638.0,258.0 C3638.0,485.0 2762.0,485.0 2762.0,711.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M1342.0,1554.0 C1382.0,1554.0 2630.0,750.0 2670.0,750.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
 <path d="M3638.0,342.0 C3638.0,527.0 2762.0,527.0 2762.0,711.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M250.0,1592.0 C250.0,1861.0 250.0,1861.0 250.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M2058.0,1592.0 C2058.0,1861.0 2058.0,1861.0 2058.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M3190.0,182.0 C3190.0,544.0 2762.0,544.0 2762.0,905.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M4942.0,182.0 C4942.0,696.0 2762.0,696.0 2762.0,1209.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M2338.0,342.0 C2338.0,1236.0 1250.0,1236.0 1250.0,2129.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
-<path d="M3190.0,182.0 C3190.0,1211.0 250.0,1211.0 250.0,2239.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
-<path d="M250.0,1592.0 C250.0,1916.0 250.0,1916.0 250.0,2239.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M3190.0,182.0 C3190.0,1211.0 2058.0,1211.0 2058.0,2239.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
+<path d="M2058.0,1592.0 C2058.0,1916.0 2058.0,1916.0 2058.0,2239.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M3638.0,426.0 C3638.0,569.0 3638.0,569.0 3638.0,711.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M3426.0,342.0 C3426.0,1236.0 2250.0,1236.0 2250.0,2129.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
+<path d="M3426.0,342.0 C3426.0,1236.0 1846.0,1236.0 1846.0,2129.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-o-arr)"/>
 <path d="M250.0,2777.0 C250.0,2920.0 250.0,2920.0 250.0,3062.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M3638.0,182.0 C3638.0,586.0 4942.0,586.0 4942.0,989.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M1038.0,2945.0 C1038.0,3004.0 654.0,3004.0 654.0,3062.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M4942.0,1066.0 C4942.0,1083.0 4942.0,1083.0 4942.0,1099.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M3190.0,342.0 C3190.0,527.0 3190.0,527.0 3190.0,711.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M2038.0,1760.0 C2038.0,1945.0 1846.0,1945.0 1846.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M2038.0,1676.0 C2038.0,1903.0 1846.0,1903.0 1846.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M250.0,1760.0 C250.0,1945.0 250.0,1945.0 250.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M442.0,1760.0 C442.0,1945.0 250.0,1945.0 250.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M442.0,1676.0 C442.0,1903.0 250.0,1903.0 250.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M2058.0,1760.0 C2058.0,1945.0 2058.0,1945.0 2058.0,2129.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <path d="M1486.0,2609.0 C1486.0,2836.0 1486.0,2836.0 1486.0,3062.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
-<path d="M250.0,2206.0 C250.0,2223.0 250.0,2223.0 250.0,2239.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
+<path d="M2058.0,2206.0 C2058.0,2223.0 2058.0,2223.0 2058.0,2239.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-o-arr)"/>
 <g id="tg-o-T-4622">
 <rect x="158.0" y="182.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#1F4FA8" stroke-width="2.2"/>
 <rect x="159.1" y="183.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
@@ -1139,6 +1139,15 @@ ul.tg-key.tg-key{max-width:none}
 <text x="4430.0" y="491.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">RECORD: F-162 · T-6482</text>
 <path d="M4592.0,510.0 L4606.0,496.0 L4606.0,506.0 Q4606.0,510.0 4602.0,510.0 z" fill="#111111"/>
 </g>
+<g id="tg-o-T-6604">
+<rect x="4614.0" y="434.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="4622.0" y="449.0" font-size="11" fill="#111111" font-weight="700">T-6604</text>
+<foreignObject x="4768.0" y="434.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6604"></span></foreignObject>
+<text x="4622.0" y="463.0" font-size="10" fill="#595959" font-weight="400">Fix the failed MacBook job for</text>
+<text x="4622.0" y="475.0" font-size="10" fill="#595959" font-weight="400">PyWidgetTests</text>
+<text x="4622.0" y="491.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">RECORD: F-281 · T-6482</text>
+<path d="M4784.0,510.0 L4798.0,496.0 L4798.0,506.0 Q4798.0,510.0 4794.0,510.0 z" fill="#111111"/>
+</g>
 <g id="tg-o-T-0044">
 <rect x="4422.0" y="712.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
 <text x="4430.0" y="727.0" font-size="11" fill="#111111" font-weight="700">T-0044</text>
@@ -1211,82 +1220,95 @@ ul.tg-key.tg-key{max-width:none}
 <text x="4858.0" y="1157.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
 <a href="#tg-o-T-6084"><text x="4891.6" y="1157.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6084</text></a>
 </g>
-<g id="tg-o-T-5640">
+<g id="tg-o-T-1766">
 <rect x="158.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="1517.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-5640</text>
-<foreignObject x="312.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5640"></span></foreignObject>
-<text x="169.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Animated test widgets that find</text>
-<text x="169.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">the timer method's limits</text>
-<text x="169.0" y="1573.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-1766</text>
+<foreignObject x="312.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-1766"></span></foreignObject>
+<text x="169.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Document the forging risk in the</text>
+<text x="169.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">widget runtime header</text>
+<text x="169.0" y="1573.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-6330">
+<g id="tg-o-T-2232">
 <rect x="350.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="1517.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-6330</text>
-<foreignObject x="504.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6330"></span></foreignObject>
-<text x="361.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Smoother animation widgets with</text>
-<text x="361.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">a frame-rate setting</text>
-<text x="361.0" y="1573.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-2232</text>
+<foreignObject x="504.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-2232"></span></foreignObject>
+<text x="361.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Make the peak memory figure</text>
+<text x="361.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">mean one thing</text>
+<text x="361.0" y="1573.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-6400">
+<g id="tg-o-T-3291">
 <rect x="158.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="1601.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-6400</text>
-<foreignObject x="312.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6400"></span></foreignObject>
-<text x="169.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Fix the review findings on the</text>
-<text x="169.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">animation shapes</text>
-<text x="169.0" y="1657.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-3291</text>
+<foreignObject x="312.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-3291"></span></foreignObject>
+<text x="169.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Mark failed widgets with the red</text>
+<text x="169.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">badge</text>
+<text x="169.0" y="1657.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-6408">
+<g id="tg-o-T-5273">
 <rect x="350.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="1601.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-6408</text>
-<foreignObject x="504.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6408"></span></foreignObject>
-<text x="361.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Find a general way to play</text>
-<text x="361.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">tap-started animations once</text>
-<text x="361.0" y="1657.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-5273</text>
+<foreignObject x="504.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5273"></span></foreignObject>
+<text x="361.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Show the file changed note when</text>
+<text x="361.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">the run's text differs</text>
+<text x="361.0" y="1657.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-6412">
+<g id="tg-o-T-5438">
 <rect x="158.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="1685.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-6412</text>
-<foreignObject x="312.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6412"></span></foreignObject>
-<text x="169.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Play a widget animation once</text>
-<text x="169.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">from a tap</text>
-<text x="169.0" y="1741.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-5438</text>
+<foreignObject x="312.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5438"></span></foreignObject>
+<text x="169.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Show recent runs and update</text>
+<text x="169.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">steps on failing widgets</text>
+<text x="169.0" y="1741.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-6484">
+<g id="tg-o-T-5481">
 <rect x="350.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="1685.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-6484</text>
-<foreignObject x="504.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6484"></span></foreignObject>
-<text x="361.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Test the one-shot still, result and</text>
-<text x="361.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">stack choice</text>
-<text x="361.0" y="1741.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-5481</text>
+<foreignObject x="504.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5481"></span></foreignObject>
+<text x="361.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Open the file a failing widget card</text>
+<text x="361.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">names</text>
+<text x="361.0" y="1741.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-o-T-5662"><g id="tg-o-T-5829"><g id="tg-o-T-5831"><g id="tg-o-T-6483"><g id="tg-o-T-6506"><title>T-5662, T-5829, T-5831, T-6483, T-6506</title>
+<g id="tg-o-T-5482">
+<rect x="158.0" y="1768.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="159.1" y="1769.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="169.0" y="1783.0" font-size="11" fill="#111111" font-weight="700">T-5482</text>
+<foreignObject x="312.0" y="1768.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5482"></span></foreignObject>
+<text x="169.0" y="1797.0" font-size="10" fill="#595959" font-weight="400">Redraw a widget when its run</text>
+<text x="169.0" y="1809.0" font-size="10" fill="#595959" font-weight="400">starts failing</text>
+<text x="169.0" y="1825.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-o-T-5851">
+<rect x="350.0" y="1768.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="351.1" y="1769.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="361.0" y="1783.0" font-size="11" fill="#111111" font-weight="700">T-5851</text>
+<foreignObject x="504.0" y="1768.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5851"></span></foreignObject>
+<text x="361.0" y="1797.0" font-size="10" fill="#595959" font-weight="400">Close the three Lows from the</text>
+<text x="361.0" y="1809.0" font-size="10" fill="#595959" font-weight="400">forged-expiry review</text>
+<text x="361.0" y="1825.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-o-T-5855">
+<rect x="158.0" y="1852.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="159.1" y="1853.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="169.0" y="1867.0" font-size="11" fill="#111111" font-weight="700">T-5855</text>
+<foreignObject x="312.0" y="1852.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5855"></span></foreignObject>
+<text x="169.0" y="1881.0" font-size="10" fill="#595959" font-weight="400">Pin the lift card's button and</text>
+<text x="169.0" y="1893.0" font-size="10" fill="#595959" font-weight="400">word its refusal</text>
+<text x="169.0" y="1909.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-o-T-6458"><g id="tg-o-T-6459"><title>T-6458, T-6459</title>
 <rect x="158.0" y="2130.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="166.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">5 steps wait here</text>
+<text x="166.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
 <text x="166.0" y="2159.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-o-T-5640"><text x="193.6" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
-<a href="#tg-o-T-6412"><text x="229.8" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6412</text></a>
-<text x="166.0" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506 →</text>
-<a href="#tg-o-T-6591"><text x="209.6" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6591</text></a>
-<text x="166.0" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5662</text>
-<text x="202.1" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5829</text>
-<text x="238.2" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5831</text>
-<text x="274.4" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6483</text>
-</g></g></g></g></g>
-<g id="tg-o-T-5830"><g id="tg-o-T-6591"><title>T-5830, T-6591</title>
-<rect x="158.0" y="2240.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="166.0" y="2255.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
-<text x="166.0" y="2269.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-o-T-4477"><text x="193.6" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-4477</text></a>
-<a href="#tg-o-T-5640"><text x="229.8" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
-<a href="#tg-o-T-6506"><text x="265.9" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506</text></a>
-<text x="166.0" y="2310.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5830</text>
-<text x="202.1" y="2310.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6591</text>
+<a href="#tg-o-T-5273"><text x="193.6" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5273</text></a>
+<a href="#tg-o-T-5481"><text x="229.8" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5481</text></a>
+<text x="166.0" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6458</text>
+<text x="202.1" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6459</text>
 </g></g>
 <g id="tg-o-T-0245">
 <rect x="562.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
@@ -1543,94 +1565,87 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1166.0" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5522</text>
 <text x="1202.1" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5820</text>
 </g></g>
-<g id="tg-o-T-1766">
-<rect x="1754.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-1766</text>
-<foreignObject x="1908.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-1766"></span></foreignObject>
-<text x="1762.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Document the forging risk in the</text>
-<text x="1762.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">widget runtime header</text>
-</g>
-<g id="tg-o-T-2232">
-<rect x="1946.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-2232</text>
-<foreignObject x="2100.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-2232"></span></foreignObject>
-<text x="1954.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Make the peak memory figure</text>
-<text x="1954.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">mean one thing</text>
-</g>
-<g id="tg-o-T-3291">
-<rect x="1754.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-3291</text>
-<foreignObject x="1908.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-3291"></span></foreignObject>
-<text x="1762.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Mark failed widgets with the red</text>
-<text x="1762.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">badge</text>
-</g>
-<g id="tg-o-T-5273">
-<rect x="1946.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-5273</text>
-<foreignObject x="2100.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5273"></span></foreignObject>
-<text x="1954.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Show the file changed note when</text>
-<text x="1954.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">the run's text differs</text>
-</g>
-<g id="tg-o-T-5438">
-<rect x="1754.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-5438</text>
-<foreignObject x="1908.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5438"></span></foreignObject>
-<text x="1762.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Show recent runs and update</text>
-<text x="1762.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">steps on failing widgets</text>
-</g>
-<g id="tg-o-T-5481">
-<rect x="1946.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-5481</text>
-<foreignObject x="2100.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5481"></span></foreignObject>
-<text x="1954.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Open the file a failing widget card</text>
-<text x="1954.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">names</text>
-</g>
-<g id="tg-o-T-5482">
-<rect x="1754.0" y="1768.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="1783.0" font-size="11" fill="#111111" font-weight="700">T-5482</text>
-<foreignObject x="1908.0" y="1768.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5482"></span></foreignObject>
-<text x="1762.0" y="1797.0" font-size="10" fill="#595959" font-weight="400">Redraw a widget when its run</text>
-<text x="1762.0" y="1809.0" font-size="10" fill="#595959" font-weight="400">starts failing</text>
-</g>
-<g id="tg-o-T-5851">
-<rect x="1946.0" y="1768.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="1783.0" font-size="11" fill="#111111" font-weight="700">T-5851</text>
-<foreignObject x="2100.0" y="1768.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5851"></span></foreignObject>
-<text x="1954.0" y="1797.0" font-size="10" fill="#595959" font-weight="400">Close the three Lows from the</text>
-<text x="1954.0" y="1809.0" font-size="10" fill="#595959" font-weight="400">forged-expiry review</text>
-</g>
-<g id="tg-o-T-5855">
-<rect x="1754.0" y="1852.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="1867.0" font-size="11" fill="#111111" font-weight="700">T-5855</text>
-<foreignObject x="1908.0" y="1852.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5855"></span></foreignObject>
-<text x="1762.0" y="1881.0" font-size="10" fill="#595959" font-weight="400">Pin the lift card's button and</text>
-<text x="1762.0" y="1893.0" font-size="10" fill="#595959" font-weight="400">word its refusal</text>
-</g>
-<g id="tg-o-T-6458"><g id="tg-o-T-6459"><title>T-6458, T-6459</title>
-<rect x="1754.0" y="2130.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="1762.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
-<text x="1762.0" y="2159.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-o-T-5273"><text x="1789.6" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5273</text></a>
-<a href="#tg-o-T-5481"><text x="1825.8" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5481</text></a>
-<text x="1762.0" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6458</text>
-<text x="1798.1" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6459</text>
-</g></g>
 <g id="tg-o-T-4638">
-<rect x="2158.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="2166.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-4638</text>
-<foreignObject x="2312.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4638"></span></foreignObject>
-<text x="2166.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Time the script-widget tap's file</text>
-<text x="2166.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">scan on a large library</text>
+<rect x="1754.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1762.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-4638</text>
+<foreignObject x="1908.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4638"></span></foreignObject>
+<text x="1762.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Time the script-widget tap's file</text>
+<text x="1762.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">scan on a large library</text>
 </g>
 <g id="tg-o-T-5978">
-<rect x="2158.0" y="2130.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
-<text x="2166.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">T-5978</text>
-<foreignObject x="2312.0" y="2130.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5978"></span></foreignObject>
-<text x="2166.0" y="2159.0" font-size="10" fill="#595959" font-weight="400">Send a tap outside launcher app</text>
-<text x="2166.0" y="2171.0" font-size="10" fill="#595959" font-weight="400">boxes to Launcher Apps</text>
-<text x="2166.0" y="2187.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
-<a href="#tg-o-T-3107"><text x="2199.6" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-3107</text></a>
+<rect x="1754.0" y="2130.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1762.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">T-5978</text>
+<foreignObject x="1908.0" y="2130.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5978"></span></foreignObject>
+<text x="1762.0" y="2159.0" font-size="10" fill="#595959" font-weight="400">Send a tap outside launcher app</text>
+<text x="1762.0" y="2171.0" font-size="10" fill="#595959" font-weight="400">boxes to Launcher Apps</text>
+<text x="1762.0" y="2187.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
+<a href="#tg-o-T-3107"><text x="1795.6" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-3107</text></a>
 </g>
+<g id="tg-o-T-5640">
+<rect x="1966.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-5640</text>
+<foreignObject x="2120.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5640"></span></foreignObject>
+<text x="1974.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Animated test widgets that find</text>
+<text x="1974.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">the timer method's limits</text>
+</g>
+<g id="tg-o-T-6330">
+<rect x="2158.0" y="1516.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="1531.0" font-size="11" fill="#111111" font-weight="700">T-6330</text>
+<foreignObject x="2312.0" y="1516.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6330"></span></foreignObject>
+<text x="2166.0" y="1545.0" font-size="10" fill="#595959" font-weight="400">Smoother animation widgets with</text>
+<text x="2166.0" y="1557.0" font-size="10" fill="#595959" font-weight="400">a frame-rate setting</text>
+</g>
+<g id="tg-o-T-6400">
+<rect x="1966.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-6400</text>
+<foreignObject x="2120.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6400"></span></foreignObject>
+<text x="1974.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Fix the review findings on the</text>
+<text x="1974.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">animation shapes</text>
+</g>
+<g id="tg-o-T-6408">
+<rect x="2158.0" y="1600.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="1615.0" font-size="11" fill="#111111" font-weight="700">T-6408</text>
+<foreignObject x="2312.0" y="1600.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6408"></span></foreignObject>
+<text x="2166.0" y="1629.0" font-size="10" fill="#595959" font-weight="400">Find a general way to play</text>
+<text x="2166.0" y="1641.0" font-size="10" fill="#595959" font-weight="400">tap-started animations once</text>
+</g>
+<g id="tg-o-T-6412">
+<rect x="1966.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-6412</text>
+<foreignObject x="2120.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6412"></span></foreignObject>
+<text x="1974.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Play a widget animation once from</text>
+<text x="1974.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">a tap</text>
+</g>
+<g id="tg-o-T-6484">
+<rect x="2158.0" y="1684.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="1699.0" font-size="11" fill="#111111" font-weight="700">T-6484</text>
+<foreignObject x="2312.0" y="1684.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6484"></span></foreignObject>
+<text x="2166.0" y="1713.0" font-size="10" fill="#595959" font-weight="400">Test the one-shot still, result and</text>
+<text x="2166.0" y="1725.0" font-size="10" fill="#595959" font-weight="400">stack choice</text>
+</g>
+<g id="tg-o-T-5662"><g id="tg-o-T-5829"><g id="tg-o-T-5831"><g id="tg-o-T-6483"><g id="tg-o-T-6506"><title>T-5662, T-5829, T-5831, T-6483, T-6506</title>
+<rect x="1966.0" y="2130.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1974.0" y="2145.0" font-size="11" fill="#111111" font-weight="700">5 steps wait here</text>
+<text x="1974.0" y="2159.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
+<a href="#tg-o-T-5640"><text x="2001.6" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
+<a href="#tg-o-T-6412"><text x="2037.8" y="2159.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6412</text></a>
+<text x="1974.0" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506 →</text>
+<a href="#tg-o-T-6591"><text x="2017.6" y="2187.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6591</text></a>
+<text x="1974.0" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5662</text>
+<text x="2010.1" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5829</text>
+<text x="2046.2" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5831</text>
+<text x="2082.4" y="2200.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6483</text>
+</g></g></g></g></g>
+<g id="tg-o-T-5830"><g id="tg-o-T-6591"><title>T-5830, T-6591</title>
+<rect x="1966.0" y="2240.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1974.0" y="2255.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
+<text x="1974.0" y="2269.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
+<a href="#tg-o-T-4477"><text x="2001.6" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-4477</text></a>
+<a href="#tg-o-T-5640"><text x="2037.8" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
+<a href="#tg-o-T-6506"><text x="2073.9" y="2269.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506</text></a>
+<text x="1974.0" y="2310.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5830</text>
+<text x="2010.1" y="2310.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6591</text>
+</g></g>
 <g id="tg-o-T-0510">
 <rect x="158.0" y="2533.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#0B6563" stroke-width="2.2"/>
 <rect x="159.1" y="2534.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
@@ -1907,7 +1922,7 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1402.0" y="3104.0" font-size="10" fill="#595959" font-weight="400">the store page</text>
 <text x="1402.0" y="3120.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
 <a href="#tg-o-T-6572"><text x="1435.6" y="3120.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6572</text></a>
-</g></svg></figure><figure class="tg-fig tg-all" tabindex="0" role="group" aria-label="The graph with finished steps; scrolls sideways"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5088 4403" width="5088" height="4403" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="group" aria-labelledby="tg-f-t tg-f-d"><title id="tg-f-t">The app's tasks as a graph</title><desc id="tg-f-d">197 open app tasks in 20 features, one row per account, by category and feature; rows by what each needs. 5 account sessions at work. Top row: 30 being built, 86 free to start, 12 can't start (running work holds their files), 27 held (17 with no issue). With 381 finished steps.</desc><defs><marker id="tg-f-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#595959"/></marker><marker id="tg-f-arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#C8281D"/></marker></defs><rect width="100%" height="100%" fill="#FFFFFF"/><text x="16.0" y="208.0" font-size="13" fill="#6B6B69" font-weight="700">Finished</text>
+</g></svg></figure><figure class="tg-fig tg-all" tabindex="0" role="group" aria-label="The graph with finished steps; scrolls sideways"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5088 4403" width="5088" height="4403" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="group" aria-labelledby="tg-f-t tg-f-d"><title id="tg-f-t">The app's tasks as a graph</title><desc id="tg-f-d">198 open app tasks in 20 features, one row per account, by category and feature; rows by what each needs. 5 account sessions at work. Top row: 33 being built, 84 free to start, 12 can't start (running work holds their files), 27 held (17 with no issue). With 381 finished steps.</desc><defs><marker id="tg-f-arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#595959"/></marker><marker id="tg-f-arr-red" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L8,4 L0,8 z" fill="#C8281D"/></marker></defs><rect width="100%" height="100%" fill="#FFFFFF"/><text x="16.0" y="208.0" font-size="13" fill="#6B6B69" font-weight="700">Finished</text>
 <text x="16.0" y="224.0" font-size="11" fill="#6B6B69" font-weight="400">steps merged</text>
 <text x="16.0" y="752.0" font-size="13" fill="#111111" font-weight="700">Top row</text>
 <text x="16.0" y="768.0" font-size="11" fill="#595959" font-weight="400">waits on nothing</text>
@@ -2049,7 +2064,7 @@ ul.tg-key.tg-key{max-width:none}
 <text x="4412.0" y="94.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">No category (paths outside every area)</text>
 <rect x="4412.0" y="102.0" width="396.0" height="1748.0" rx="8" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="4 3"/>
 <text x="4422.0" y="119.0" font-size="12" fill="#111111" font-weight="700">Not in any feature</text>
-<text x="4422.0" y="152.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">8 open tasks</text>
+<text x="4422.0" y="152.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">9 open tasks</text>
 <rect x="4828.0" y="76.0" width="228.0" height="1786.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="4840.0" y="94.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">Pages</text>
 <g id="tg-f-T-4478">
@@ -2076,20 +2091,19 @@ ul.tg-key.tg-key{max-width:none}
 </g>
 <text x="136.0" y="1923.0" font-size="17" fill="#111111" font-weight="700">Evan's account</text>
 <text x="280.6" y="1923.0" font-size="12" fill="#595959" font-weight="400">1 of 2 sessions at work</text>
-<a href="#tg-f-T-5797">
+<a href="#tg-f-T-4182">
 <rect x="136.0" y="1933.0" width="150.1" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#8A2C7A" stroke-width="1.6"/>
-<text x="145.0" y="1947.0" font-size="10.5"><tspan fill="#8A2C7A" font-weight="700">Evan's 2</tspan><tspan fill="#111111"> T-5797 building</tspan></text></a>
+<text x="145.0" y="1947.0" font-size="10.5"><tspan fill="#8A2C7A" font-weight="700">Evan's 1</tspan><tspan fill="#111111"> T-4182 building</tspan></text></a>
 <rect x="292.1" y="1936.0" width="12.0" height="14.0" rx="4" fill="none" stroke="#8A2C7A" stroke-width="1.2" stroke-dasharray="2 2"/>
 <text x="310.1" y="1947.0" font-size="10.5" fill="#595959" font-weight="400">1 free</text>
 <rect x="136.0" y="1964.0" width="2228.0" height="1350.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="148.0" y="1982.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">Widgets on the Home Screen</text>
-<g id="tg-f-T-5797">
+<g id="tg-f-T-4182">
 <rect x="148.0" y="1990.0" width="396.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#8A2C7A" stroke-width="2.2"/>
 </g>
-<text x="158.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-5797 Widgets animate smoothly within what Apple</text>
-<text x="158.0" y="2022.0" font-size="12" fill="#111111" font-weight="700">allows</text>
-<foreignObject x="512.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5797"></span></foreignObject>
-<text x="158.0" y="2040.0" font-size="10" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">13 open · IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="158.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-4182 A failing widget says so and can recover</text>
+<foreignObject x="512.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4182"></span></foreignObject>
+<text x="158.0" y="2040.0" font-size="10" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">11 open · IN HAND · EVAN'S 1 · BUILDING</text>
 <g id="tg-f-T-4180">
 <rect x="552.0" y="1990.0" width="588.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
 </g>
@@ -2103,19 +2117,20 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1158.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-4181 Widgets refresh on their own and by a tap</text>
 <foreignObject x="1704.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4181"></span></foreignObject>
 <text x="1158.0" y="2040.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">21 open · FREE TO START</text>
-<g id="tg-f-T-4182">
-<rect x="1744.0" y="1990.0" width="396.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
-</g>
-<text x="1754.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-4182 A failing widget says so and can recover</text>
-<foreignObject x="2108.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4182"></span></foreignObject>
-<text x="1754.0" y="2040.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">11 open · FREE TO START</text>
 <g id="tg-f-T-4185">
-<rect x="2148.0" y="1990.0" width="204.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+<rect x="1744.0" y="1990.0" width="204.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
 </g>
-<text x="2158.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-4185 Launcher</text>
-<text x="2158.0" y="2022.0" font-size="12" fill="#111111" font-weight="700">widgets open the apps a…</text>
-<foreignObject x="2320.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4185"></span></foreignObject>
-<text x="2158.0" y="2040.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">2 open · FREE TO START</text>
+<text x="1754.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-4185 Launcher</text>
+<text x="1754.0" y="2022.0" font-size="12" fill="#111111" font-weight="700">widgets open the apps a…</text>
+<foreignObject x="1916.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4185"></span></foreignObject>
+<text x="1754.0" y="2040.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">2 open · FREE TO START</text>
+<g id="tg-f-T-5797">
+<rect x="1956.0" y="1990.0" width="396.0" height="1312.0" rx="8" fill="#FFFFFF" stroke="#111111" stroke-width="1.4"/>
+</g>
+<text x="1966.0" y="2007.0" font-size="12" fill="#111111" font-weight="700">T-5797 Widgets animate smoothly within what Apple</text>
+<text x="1966.0" y="2022.0" font-size="12" fill="#111111" font-weight="700">allows</text>
+<foreignObject x="2320.0" y="1991.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5797"></span></foreignObject>
+<text x="1966.0" y="2040.0" font-size="10" fill="#595959" font-weight="700" letter-spacing="0.2">13 open · FREE TO START</text>
 <text x="16.0" y="3535.0" font-size="13" fill="#6B6B69" font-weight="700">Finished</text>
 <text x="16.0" y="3551.0" font-size="11" fill="#6B6B69" font-weight="400">steps merged</text>
 <text x="16.0" y="3749.0" font-size="13" fill="#111111" font-weight="700">Top row</text>
@@ -2132,9 +2147,9 @@ ul.tg-key.tg-key{max-width:none}
 <a href="#tg-f-T-4184">
 <rect x="136.0" y="3385.0" width="165.4" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#0B6563" stroke-width="1.6"/>
 <text x="145.0" y="3399.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 1</tspan><tspan fill="#111111"> T-4184 building</tspan></text></a>
-<a href="#tg-f-T-6305">
+<a href="#tg-f-T-6087">
 <rect x="307.4" y="3385.0" width="165.4" height="20.0" rx="10.0" fill="#FFFFFF" stroke="#0B6563" stroke-width="1.6"/>
-<text x="316.4" y="3399.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 3</tspan><tspan fill="#111111"> T-6305 building</tspan></text></a>
+<text x="316.4" y="3399.0" font-size="10.5"><tspan fill="#0B6563" font-weight="700">Jeremy's 3</tspan><tspan fill="#111111"> T-6087 building</tspan></text></a>
 <text x="480.9" y="3399.0" font-size="10.5" fill="#595959" font-weight="400">none free</text>
 <rect x="136.0" y="3416.0" width="1228.0" height="945.0" rx="10" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="148.0" y="3434.0" font-size="12" fill="#111111" font-weight="700" letter-spacing="0.1">The editor and a person's own scripts</text>
@@ -2186,24 +2201,24 @@ ul.tg-key.tg-key{max-width:none}
 <path d="M3638.0,812.0 C3638.0,1039.0 2762.0,1039.0 2762.0,1265.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M1342.0,2530.0 C1382.0,2530.0 2630.0,1304.0 2670.0,1304.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
 <path d="M3638.0,896.0 C3638.0,1081.0 2762.0,1081.0 2762.0,1265.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M250.0,2568.0 C250.0,2837.0 250.0,2837.0 250.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M2058.0,2568.0 C2058.0,2837.0 2058.0,2837.0 2058.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M3190.0,182.0 C3190.0,821.0 2762.0,821.0 2762.0,1459.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M4942.0,182.0 C4942.0,973.0 2762.0,973.0 2762.0,1763.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M2338.0,896.0 C2338.0,2001.0 1250.0,2001.0 1250.0,3105.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
-<path d="M3190.0,182.0 C3190.0,1699.0 250.0,1699.0 250.0,3215.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
-<path d="M250.0,2568.0 C250.0,2892.0 250.0,2892.0 250.0,3215.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M3190.0,182.0 C3190.0,1699.0 2058.0,1699.0 2058.0,3215.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
+<path d="M2058.0,2568.0 C2058.0,2892.0 2058.0,2892.0 2058.0,3215.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M3638.0,980.0 C3638.0,1123.0 3638.0,1123.0 3638.0,1265.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M3426.0,896.0 C3426.0,2001.0 2250.0,2001.0 2250.0,3105.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
+<path d="M3426.0,896.0 C3426.0,2001.0 1846.0,2001.0 1846.0,3105.0" fill="none" stroke="#8B8B89" stroke-width="1.1" stroke-dasharray="5 4" marker-end="url(#tg-f-arr)"/>
 <path d="M250.0,3977.0 C250.0,4120.0 250.0,4120.0 250.0,4262.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M3638.0,182.0 C3638.0,863.0 4942.0,863.0 4942.0,1543.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M1038.0,4145.0 C1038.0,4204.0 654.0,4204.0 654.0,4262.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M4942.0,1620.0 C4942.0,1637.0 4942.0,1637.0 4942.0,1653.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M3190.0,896.0 C3190.0,1081.0 3190.0,1081.0 3190.0,1265.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M2038.0,2736.0 C2038.0,2921.0 1846.0,2921.0 1846.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M2038.0,2652.0 C2038.0,2879.0 1846.0,2879.0 1846.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M250.0,2736.0 C250.0,2921.0 250.0,2921.0 250.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M442.0,2736.0 C442.0,2921.0 250.0,2921.0 250.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M442.0,2652.0 C442.0,2879.0 250.0,2879.0 250.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M2058.0,2736.0 C2058.0,2921.0 2058.0,2921.0 2058.0,3105.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <path d="M1486.0,3809.0 C1486.0,4036.0 1486.0,4036.0 1486.0,4262.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
-<path d="M250.0,3182.0 C250.0,3199.0 250.0,3199.0 250.0,3215.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
+<path d="M2058.0,3182.0 C2058.0,3199.0 2058.0,3199.0 2058.0,3215.0" fill="none" stroke="#595959" stroke-width="1.3" marker-end="url(#tg-f-arr)"/>
 <rect x="158.0" y="196.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="189.0" y="208.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0191</text>
 <rect x="224.0" y="196.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
@@ -3377,6 +3392,15 @@ ul.tg-key.tg-key{max-width:none}
 <text x="4430.0" y="1045.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">RECORD: F-162 · T-6482</text>
 <path d="M4592.0,1064.0 L4606.0,1050.0 L4606.0,1060.0 Q4606.0,1064.0 4602.0,1064.0 z" fill="#111111"/>
 </g>
+<g id="tg-f-T-6604">
+<rect x="4614.0" y="988.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="4622.0" y="1003.0" font-size="11" fill="#111111" font-weight="700">T-6604</text>
+<foreignObject x="4768.0" y="988.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6604"></span></foreignObject>
+<text x="4622.0" y="1017.0" font-size="10" fill="#595959" font-weight="400">Fix the failed MacBook job for</text>
+<text x="4622.0" y="1029.0" font-size="10" fill="#595959" font-weight="400">PyWidgetTests</text>
+<text x="4622.0" y="1045.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">RECORD: F-281 · T-6482</text>
+<path d="M4784.0,1064.0 L4798.0,1050.0 L4798.0,1060.0 Q4798.0,1064.0 4794.0,1064.0 z" fill="#111111"/>
+</g>
 <g id="tg-f-T-0044">
 <rect x="4422.0" y="1266.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
 <text x="4430.0" y="1281.0" font-size="11" fill="#111111" font-weight="700">T-0044</text>
@@ -3474,87 +3498,150 @@ ul.tg-key.tg-key{max-width:none}
 <a href="#tg-f-T-6084"><text x="4891.6" y="1711.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6084</text></a>
 </g>
 <rect x="158.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="189.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4578</text>
+<text x="189.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0048</text>
 <rect x="224.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="255.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4579</text>
+<text x="255.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0198</text>
 <rect x="290.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="321.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5635</text>
-<g id="tg-f-T-5640">
+<text x="321.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1643</text>
+<rect x="356.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="387.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1677</text>
+<rect x="422.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="453.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1764</text>
+<rect x="158.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="189.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1765</text>
+<rect x="224.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="255.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2491</text>
+<rect x="290.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="321.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2492</text>
+<rect x="356.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="387.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2493</text>
+<rect x="422.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="453.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2497</text>
+<rect x="158.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="189.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2836</text>
+<rect x="224.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="255.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2841</text>
+<rect x="290.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="321.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3282</text>
+<rect x="356.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="387.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3294</text>
+<rect x="422.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="453.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3310</text>
+<rect x="158.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="189.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3758</text>
+<rect x="224.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="255.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3791</text>
+<rect x="290.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="321.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3792</text>
+<rect x="356.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="387.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3895</text>
+<rect x="422.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="453.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4076</text>
+<rect x="158.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="189.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4205</text>
+<rect x="224.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="255.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4244</text>
+<rect x="290.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="321.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4623</text>
+<rect x="356.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="387.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4800</text>
+<rect x="422.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="453.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4801</text>
+<rect x="158.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="189.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4802</text>
+<rect x="224.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="255.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5272</text>
+<rect x="290.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="321.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5672</text>
+<g id="tg-f-T-1766">
 <rect x="158.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="2493.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-5640</text>
-<foreignObject x="312.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5640"></span></foreignObject>
-<text x="169.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Animated test widgets that find</text>
-<text x="169.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">the timer method's limits</text>
-<text x="169.0" y="2549.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-1766</text>
+<foreignObject x="312.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-1766"></span></foreignObject>
+<text x="169.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Document the forging risk in the</text>
+<text x="169.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">widget runtime header</text>
+<text x="169.0" y="2549.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-6330">
+<g id="tg-f-T-2232">
 <rect x="350.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="2493.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-6330</text>
-<foreignObject x="504.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6330"></span></foreignObject>
-<text x="361.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Smoother animation widgets with</text>
-<text x="361.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">a frame-rate setting</text>
-<text x="361.0" y="2549.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-2232</text>
+<foreignObject x="504.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-2232"></span></foreignObject>
+<text x="361.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Make the peak memory figure</text>
+<text x="361.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">mean one thing</text>
+<text x="361.0" y="2549.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-6400">
+<g id="tg-f-T-3291">
 <rect x="158.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="2577.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-6400</text>
-<foreignObject x="312.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6400"></span></foreignObject>
-<text x="169.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Fix the review findings on the</text>
-<text x="169.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">animation shapes</text>
-<text x="169.0" y="2633.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-3291</text>
+<foreignObject x="312.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-3291"></span></foreignObject>
+<text x="169.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Mark failed widgets with the red</text>
+<text x="169.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">badge</text>
+<text x="169.0" y="2633.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-6408">
+<g id="tg-f-T-5273">
 <rect x="350.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="2577.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-6408</text>
-<foreignObject x="504.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6408"></span></foreignObject>
-<text x="361.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Find a general way to play</text>
-<text x="361.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">tap-started animations once</text>
-<text x="361.0" y="2633.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-5273</text>
+<foreignObject x="504.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5273"></span></foreignObject>
+<text x="361.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Show the file changed note when</text>
+<text x="361.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">the run's text differs</text>
+<text x="361.0" y="2633.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-6412">
+<g id="tg-f-T-5438">
 <rect x="158.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="159.1" y="2661.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="169.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-6412</text>
-<foreignObject x="312.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6412"></span></foreignObject>
-<text x="169.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Play a widget animation once</text>
-<text x="169.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">from a tap</text>
-<text x="169.0" y="2717.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="169.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-5438</text>
+<foreignObject x="312.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5438"></span></foreignObject>
+<text x="169.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Show recent runs and update</text>
+<text x="169.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">steps on failing widgets</text>
+<text x="169.0" y="2717.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-6484">
+<g id="tg-f-T-5481">
 <rect x="350.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
 <rect x="351.1" y="2661.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
-<text x="361.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-6484</text>
-<foreignObject x="504.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6484"></span></foreignObject>
-<text x="361.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Test the one-shot still, result and</text>
-<text x="361.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">stack choice</text>
-<text x="361.0" y="2717.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 2 · BUILDING</text>
+<text x="361.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-5481</text>
+<foreignObject x="504.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5481"></span></foreignObject>
+<text x="361.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Open the file a failing widget card</text>
+<text x="361.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">names</text>
+<text x="361.0" y="2717.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
 </g>
-<g id="tg-f-T-5662"><g id="tg-f-T-5829"><g id="tg-f-T-5831"><g id="tg-f-T-6483"><g id="tg-f-T-6506"><title>T-5662, T-5829, T-5831, T-6483, T-6506</title>
+<g id="tg-f-T-5482">
+<rect x="158.0" y="2744.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="159.1" y="2745.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="169.0" y="2759.0" font-size="11" fill="#111111" font-weight="700">T-5482</text>
+<foreignObject x="312.0" y="2744.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5482"></span></foreignObject>
+<text x="169.0" y="2773.0" font-size="10" fill="#595959" font-weight="400">Redraw a widget when its run</text>
+<text x="169.0" y="2785.0" font-size="10" fill="#595959" font-weight="400">starts failing</text>
+<text x="169.0" y="2801.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-f-T-5851">
+<rect x="350.0" y="2744.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="351.1" y="2745.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="361.0" y="2759.0" font-size="11" fill="#111111" font-weight="700">T-5851</text>
+<foreignObject x="504.0" y="2744.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5851"></span></foreignObject>
+<text x="361.0" y="2773.0" font-size="10" fill="#595959" font-weight="400">Close the three Lows from the</text>
+<text x="361.0" y="2785.0" font-size="10" fill="#595959" font-weight="400">forged-expiry review</text>
+<text x="361.0" y="2801.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-f-T-5855">
+<rect x="158.0" y="2828.0" width="184.0" height="76.0" rx="4" fill="#D9EFDF" stroke="#8A2C7A" stroke-width="2.2"/>
+<rect x="159.1" y="2829.1" width="5.0" height="73.8" rx="2" fill="#1D7442" stroke="none" stroke-width="1"/>
+<text x="169.0" y="2843.0" font-size="11" fill="#111111" font-weight="700">T-5855</text>
+<foreignObject x="312.0" y="2828.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5855"></span></foreignObject>
+<text x="169.0" y="2857.0" font-size="10" fill="#595959" font-weight="400">Pin the lift card's button and</text>
+<text x="169.0" y="2869.0" font-size="10" fill="#595959" font-weight="400">word its refusal</text>
+<text x="169.0" y="2885.0" font-size="8.5" fill="#8A2C7A" font-weight="700" letter-spacing="0.2">IN HAND · EVAN'S 1 · BUILDING</text>
+</g>
+<g id="tg-f-T-6458"><g id="tg-f-T-6459"><title>T-6458, T-6459</title>
 <rect x="158.0" y="3106.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="166.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">5 steps wait here</text>
+<text x="166.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
 <text x="166.0" y="3135.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-f-T-5640"><text x="193.6" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
-<a href="#tg-f-T-6412"><text x="229.8" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6412</text></a>
-<text x="166.0" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506 →</text>
-<a href="#tg-f-T-6591"><text x="209.6" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6591</text></a>
-<text x="166.0" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5662</text>
-<text x="202.1" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5829</text>
-<text x="238.2" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5831</text>
-<text x="274.4" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6483</text>
-</g></g></g></g></g>
-<g id="tg-f-T-5830"><g id="tg-f-T-6591"><title>T-5830, T-6591</title>
-<rect x="158.0" y="3216.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="166.0" y="3231.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
-<text x="166.0" y="3245.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-f-T-4477"><text x="193.6" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-4477</text></a>
-<a href="#tg-f-T-5640"><text x="229.8" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
-<a href="#tg-f-T-6506"><text x="265.9" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506</text></a>
-<text x="166.0" y="3286.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5830</text>
-<text x="202.1" y="3286.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6591</text>
+<a href="#tg-f-T-5273"><text x="193.6" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5273</text></a>
+<a href="#tg-f-T-5481"><text x="229.8" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5481</text></a>
+<text x="166.0" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6458</text>
+<text x="202.1" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6459</text>
 </g></g>
 <rect x="562.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="593.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0024</text>
@@ -3968,219 +4055,162 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1202.1" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5820</text>
 </g></g>
 <rect x="1754.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0048</text>
+<text x="1785.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2551</text>
 <rect x="1820.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0198</text>
-<rect x="1886.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1643</text>
-<rect x="1952.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1983.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1677</text>
-<rect x="2018.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2049.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1764</text>
+<text x="1851.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3664</text>
 <rect x="1754.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-1765</text>
+<text x="1785.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3674</text>
 <rect x="1820.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2491</text>
-<rect x="1886.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2492</text>
-<rect x="1952.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1983.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2493</text>
-<rect x="2018.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2049.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2497</text>
+<text x="1851.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3675</text>
 <rect x="1754.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2836</text>
+<text x="1785.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3688</text>
 <rect x="1820.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2841</text>
-<rect x="1886.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3282</text>
-<rect x="1952.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1983.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3294</text>
-<rect x="2018.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2049.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3310</text>
+<text x="1851.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3764</text>
 <rect x="1754.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3758</text>
+<text x="1785.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3765</text>
 <rect x="1820.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3791</text>
-<rect x="1886.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3792</text>
-<rect x="1952.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1983.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3895</text>
-<rect x="2018.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2049.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4076</text>
+<text x="1851.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3766</text>
 <rect x="1754.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4205</text>
+<text x="1785.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3847</text>
 <rect x="1820.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4244</text>
-<rect x="1886.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4623</text>
-<rect x="1952.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1983.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4800</text>
-<rect x="2018.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2049.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4801</text>
+<text x="1851.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3848</text>
 <rect x="1754.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1785.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4802</text>
+<text x="1785.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3849</text>
 <rect x="1820.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1851.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5272</text>
-<rect x="1886.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="1917.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5672</text>
-<g id="tg-f-T-1766">
-<rect x="1754.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-1766</text>
-<foreignObject x="1908.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-1766"></span></foreignObject>
-<text x="1762.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Document the forging risk in the</text>
-<text x="1762.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">widget runtime header</text>
-</g>
-<g id="tg-f-T-2232">
-<rect x="1946.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-2232</text>
-<foreignObject x="2100.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-2232"></span></foreignObject>
-<text x="1954.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Make the peak memory figure</text>
-<text x="1954.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">mean one thing</text>
-</g>
-<g id="tg-f-T-3291">
-<rect x="1754.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-3291</text>
-<foreignObject x="1908.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-3291"></span></foreignObject>
-<text x="1762.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Mark failed widgets with the red</text>
-<text x="1762.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">badge</text>
-</g>
-<g id="tg-f-T-5273">
-<rect x="1946.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-5273</text>
-<foreignObject x="2100.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5273"></span></foreignObject>
-<text x="1954.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Show the file changed note when</text>
-<text x="1954.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">the run's text differs</text>
-</g>
-<g id="tg-f-T-5438">
-<rect x="1754.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-5438</text>
-<foreignObject x="1908.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5438"></span></foreignObject>
-<text x="1762.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Show recent runs and update</text>
-<text x="1762.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">steps on failing widgets</text>
-</g>
-<g id="tg-f-T-5481">
-<rect x="1946.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-5481</text>
-<foreignObject x="2100.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5481"></span></foreignObject>
-<text x="1954.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Open the file a failing widget card</text>
-<text x="1954.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">names</text>
-</g>
-<g id="tg-f-T-5482">
-<rect x="1754.0" y="2744.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="2759.0" font-size="11" fill="#111111" font-weight="700">T-5482</text>
-<foreignObject x="1908.0" y="2744.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5482"></span></foreignObject>
-<text x="1762.0" y="2773.0" font-size="10" fill="#595959" font-weight="400">Redraw a widget when its run</text>
-<text x="1762.0" y="2785.0" font-size="10" fill="#595959" font-weight="400">starts failing</text>
-</g>
-<g id="tg-f-T-5851">
-<rect x="1946.0" y="2744.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1954.0" y="2759.0" font-size="11" fill="#111111" font-weight="700">T-5851</text>
-<foreignObject x="2100.0" y="2744.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5851"></span></foreignObject>
-<text x="1954.0" y="2773.0" font-size="10" fill="#595959" font-weight="400">Close the three Lows from the</text>
-<text x="1954.0" y="2785.0" font-size="10" fill="#595959" font-weight="400">forged-expiry review</text>
-</g>
-<g id="tg-f-T-5855">
-<rect x="1754.0" y="2828.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="1762.0" y="2843.0" font-size="11" fill="#111111" font-weight="700">T-5855</text>
-<foreignObject x="1908.0" y="2828.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5855"></span></foreignObject>
-<text x="1762.0" y="2857.0" font-size="10" fill="#595959" font-weight="400">Pin the lift card's button and</text>
-<text x="1762.0" y="2869.0" font-size="10" fill="#595959" font-weight="400">word its refusal</text>
-</g>
-<g id="tg-f-T-6458"><g id="tg-f-T-6459"><title>T-6458, T-6459</title>
-<rect x="1754.0" y="3106.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
-<text x="1762.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
-<text x="1762.0" y="3135.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
-<a href="#tg-f-T-5273"><text x="1789.6" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5273</text></a>
-<a href="#tg-f-T-5481"><text x="1825.8" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5481</text></a>
-<text x="1762.0" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6458</text>
-<text x="1798.1" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6459</text>
-</g></g>
-<rect x="2158.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-2551</text>
-<rect x="2224.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3664</text>
-<rect x="2158.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3674</text>
-<rect x="2224.0" y="2106.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2118.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3675</text>
-<rect x="2158.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3688</text>
-<rect x="2224.0" y="2128.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2140.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3764</text>
-<rect x="2158.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3765</text>
-<rect x="2224.0" y="2150.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2162.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3766</text>
-<rect x="2158.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3847</text>
-<rect x="2224.0" y="2172.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2184.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3848</text>
-<rect x="2158.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3849</text>
-<rect x="2224.0" y="2194.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3852</text>
-<rect x="2158.0" y="2216.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2228.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3970</text>
-<rect x="2224.0" y="2216.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2228.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4020</text>
-<rect x="2158.0" y="2238.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2250.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4068</text>
-<rect x="2224.0" y="2238.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2250.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4220</text>
-<rect x="2158.0" y="2260.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2272.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4570</text>
-<rect x="2224.0" y="2260.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2272.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4575</text>
-<rect x="2158.0" y="2282.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2294.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4576</text>
-<rect x="2224.0" y="2282.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2294.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4581</text>
-<rect x="2158.0" y="2304.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2316.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4582</text>
-<rect x="2224.0" y="2304.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2316.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4615</text>
-<rect x="2158.0" y="2326.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2338.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4679</text>
-<rect x="2224.0" y="2326.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2338.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4906</text>
-<rect x="2158.0" y="2348.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2360.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5016</text>
-<rect x="2224.0" y="2348.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2360.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5268</text>
-<rect x="2158.0" y="2370.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2382.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5283</text>
-<rect x="2224.0" y="2370.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2382.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5284</text>
-<rect x="2158.0" y="2392.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2404.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5285</text>
-<rect x="2224.0" y="2392.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2404.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5314</text>
-<rect x="2158.0" y="2414.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2426.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5633</text>
-<rect x="2224.0" y="2414.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2426.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5898</text>
-<rect x="2158.0" y="2436.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2448.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5904</text>
-<rect x="2224.0" y="2436.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2255.0" y="2448.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5908</text>
-<rect x="2158.0" y="2458.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
-<text x="2189.0" y="2470.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5921</text>
+<text x="1851.0" y="2206.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3852</text>
+<rect x="1754.0" y="2216.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2228.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-3970</text>
+<rect x="1820.0" y="2216.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2228.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4020</text>
+<rect x="1754.0" y="2238.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2250.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4068</text>
+<rect x="1820.0" y="2238.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2250.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4220</text>
+<rect x="1754.0" y="2260.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2272.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4570</text>
+<rect x="1820.0" y="2260.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2272.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4575</text>
+<rect x="1754.0" y="2282.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2294.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4576</text>
+<rect x="1820.0" y="2282.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2294.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4581</text>
+<rect x="1754.0" y="2304.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2316.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4582</text>
+<rect x="1820.0" y="2304.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2316.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4615</text>
+<rect x="1754.0" y="2326.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2338.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4679</text>
+<rect x="1820.0" y="2326.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2338.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4906</text>
+<rect x="1754.0" y="2348.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2360.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5016</text>
+<rect x="1820.0" y="2348.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2360.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5268</text>
+<rect x="1754.0" y="2370.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2382.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5283</text>
+<rect x="1820.0" y="2370.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2382.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5284</text>
+<rect x="1754.0" y="2392.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2404.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5285</text>
+<rect x="1820.0" y="2392.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2404.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5314</text>
+<rect x="1754.0" y="2414.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2426.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5633</text>
+<rect x="1820.0" y="2414.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2426.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5898</text>
+<rect x="1754.0" y="2436.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2448.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5904</text>
+<rect x="1820.0" y="2436.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1851.0" y="2448.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5908</text>
+<rect x="1754.0" y="2458.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1785.0" y="2470.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5921</text>
 <g id="tg-f-T-4638">
-<rect x="2158.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
-<text x="2166.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-4638</text>
-<foreignObject x="2312.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4638"></span></foreignObject>
-<text x="2166.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Time the script-widget tap's file</text>
-<text x="2166.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">scan on a large library</text>
+<rect x="1754.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1762.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-4638</text>
+<foreignObject x="1908.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-4638"></span></foreignObject>
+<text x="1762.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Time the script-widget tap's file</text>
+<text x="1762.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">scan on a large library</text>
 </g>
 <g id="tg-f-T-5978">
-<rect x="2158.0" y="3106.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
-<text x="2166.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">T-5978</text>
-<foreignObject x="2312.0" y="3106.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5978"></span></foreignObject>
-<text x="2166.0" y="3135.0" font-size="10" fill="#595959" font-weight="400">Send a tap outside launcher app</text>
-<text x="2166.0" y="3147.0" font-size="10" fill="#595959" font-weight="400">boxes to Launcher Apps</text>
-<text x="2166.0" y="3163.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
-<a href="#tg-f-T-3107"><text x="2199.6" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-3107</text></a>
+<rect x="1754.0" y="3106.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1762.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">T-5978</text>
+<foreignObject x="1908.0" y="3106.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5978"></span></foreignObject>
+<text x="1762.0" y="3135.0" font-size="10" fill="#595959" font-weight="400">Send a tap outside launcher app</text>
+<text x="1762.0" y="3147.0" font-size="10" fill="#595959" font-weight="400">boxes to Launcher Apps</text>
+<text x="1762.0" y="3163.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
+<a href="#tg-f-T-3107"><text x="1795.6" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-3107</text></a>
 </g>
+<rect x="1966.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="1997.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4578</text>
+<rect x="2032.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="2063.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-4579</text>
+<rect x="2098.0" y="2084.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
+<text x="2129.0" y="2096.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-5635</text>
+<g id="tg-f-T-5640">
+<rect x="1966.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-5640</text>
+<foreignObject x="2120.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-5640"></span></foreignObject>
+<text x="1974.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Animated test widgets that find</text>
+<text x="1974.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">the timer method's limits</text>
+</g>
+<g id="tg-f-T-6330">
+<rect x="2158.0" y="2492.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="2507.0" font-size="11" fill="#111111" font-weight="700">T-6330</text>
+<foreignObject x="2312.0" y="2492.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6330"></span></foreignObject>
+<text x="2166.0" y="2521.0" font-size="10" fill="#595959" font-weight="400">Smoother animation widgets with</text>
+<text x="2166.0" y="2533.0" font-size="10" fill="#595959" font-weight="400">a frame-rate setting</text>
+</g>
+<g id="tg-f-T-6400">
+<rect x="1966.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-6400</text>
+<foreignObject x="2120.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6400"></span></foreignObject>
+<text x="1974.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Fix the review findings on the</text>
+<text x="1974.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">animation shapes</text>
+</g>
+<g id="tg-f-T-6408">
+<rect x="2158.0" y="2576.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="2591.0" font-size="11" fill="#111111" font-weight="700">T-6408</text>
+<foreignObject x="2312.0" y="2576.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6408"></span></foreignObject>
+<text x="2166.0" y="2605.0" font-size="10" fill="#595959" font-weight="400">Find a general way to play</text>
+<text x="2166.0" y="2617.0" font-size="10" fill="#595959" font-weight="400">tap-started animations once</text>
+</g>
+<g id="tg-f-T-6412">
+<rect x="1966.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="1974.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-6412</text>
+<foreignObject x="2120.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6412"></span></foreignObject>
+<text x="1974.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Play a widget animation once from</text>
+<text x="1974.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">a tap</text>
+</g>
+<g id="tg-f-T-6484">
+<rect x="2158.0" y="2660.0" width="184.0" height="76.0" rx="4" fill="#FFFFFF" stroke="#8B8B89" stroke-width="1"/>
+<text x="2166.0" y="2675.0" font-size="11" fill="#111111" font-weight="700">T-6484</text>
+<foreignObject x="2312.0" y="2660.0" width="30" height="30"><span xmlns="http://www.w3.org/1999/xhtml" class="tg-star" data-star="T-6484"></span></foreignObject>
+<text x="2166.0" y="2689.0" font-size="10" fill="#595959" font-weight="400">Test the one-shot still, result and</text>
+<text x="2166.0" y="2701.0" font-size="10" fill="#595959" font-weight="400">stack choice</text>
+</g>
+<g id="tg-f-T-5662"><g id="tg-f-T-5829"><g id="tg-f-T-5831"><g id="tg-f-T-6483"><g id="tg-f-T-6506"><title>T-5662, T-5829, T-5831, T-6483, T-6506</title>
+<rect x="1966.0" y="3106.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1974.0" y="3121.0" font-size="11" fill="#111111" font-weight="700">5 steps wait here</text>
+<text x="1974.0" y="3135.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
+<a href="#tg-f-T-5640"><text x="2001.6" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
+<a href="#tg-f-T-6412"><text x="2037.8" y="3135.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6412</text></a>
+<text x="1974.0" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506 →</text>
+<a href="#tg-f-T-6591"><text x="2017.6" y="3163.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6591</text></a>
+<text x="1974.0" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5662</text>
+<text x="2010.1" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5829</text>
+<text x="2046.2" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5831</text>
+<text x="2082.4" y="3176.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6483</text>
+</g></g></g></g></g>
+<g id="tg-f-T-5830"><g id="tg-f-T-6591"><title>T-5830, T-6591</title>
+<rect x="1966.0" y="3216.0" width="184.0" height="76.0" rx="4" fill="#F1F1EF" stroke="#8B8B89" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1974.0" y="3231.0" font-size="11" fill="#111111" font-weight="700">2 steps wait here</text>
+<text x="1974.0" y="3245.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEED</text>
+<a href="#tg-f-T-4477"><text x="2001.6" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-4477</text></a>
+<a href="#tg-f-T-5640"><text x="2037.8" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-5640</text></a>
+<a href="#tg-f-T-6506"><text x="2073.9" y="3245.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6506</text></a>
+<text x="1974.0" y="3286.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-5830</text>
+<text x="2010.1" y="3286.0" font-size="8.5" fill="#6B6B69" font-weight="600" letter-spacing="0.2">T-6591</text>
+</g></g>
 <rect x="158.0" y="3523.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
 <text x="189.0" y="3535.5" font-size="9.5" fill="#6B6B69" font-weight="600" text-anchor="middle">✓ T-0725</text>
 <rect x="224.0" y="3523.0" width="62.0" height="18.0" rx="3" fill="#F1F1EF" stroke="#D6D6D3" stroke-width="1"/>
@@ -4546,6 +4576,6 @@ ul.tg-key.tg-key{max-width:none}
 <text x="1402.0" y="4320.0" font-size="8.5" fill="#595959" font-weight="700" letter-spacing="0.2">NEEDS</text>
 <a href="#tg-f-T-6572"><text x="1435.6" y="4320.0" font-size="8.5" fill="#111111" font-weight="700" letter-spacing="0.2">T-6572</text></a>
 </g></svg></figure></div>
-<details class="tg-list"><summary>The top row as a list</summary><h3>Being built (30)</h3><ul><li><code>T-0392</code> Move test sources into fixture files · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0447</code> Show native prompts when a script asks the user · <b>MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0510</code> Save widget scripts where Shortcuts expects them · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0518</code> Draw the idle console input bar when ready · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0790</code> List saved scripts in the Shortcuts run picker · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0866</code> Tell people when a sibling file leaves widgets stale · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0893</code> Fix three small widget card faults · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-2629</code> Finish the prompt alert checks once the suite is green · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-4588</code> Hold the New widget id in the widget library too · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-4622</code> Earthquakes example treats an oversized magnitude as unknown · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4647</code> Say the date under Today on Countdown Medium · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4654</code> Say true things when a Shortcut&#x27;s premade is held back · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-4835</code> Show an all-day event on its own date after travel · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4893</code> Count the Shortcut&#x27;s Pro check against its run time · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5011</code> Test the settings save&#x27;s failed flush and document it · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5310</code> Keep the recipe drawings honestly · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5634</code> Retry a refused widget send at the project boundary · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5640</code> Animated test widgets that find the timer method&#x27;s limits · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-5684</code> Review the import main warning in the console · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5708</code> Clear the add-to-home steps before TestFlight · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5896</code> Fix the failed MacBook job for PyWidgetTests · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5930</code> Fix the failed MacBook job for AcknowledgementsUITests · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-6159</code> Quiet two unused Restart tasks in bridge tests · <b>MAIN 2 · MERGING</b> · T-4187</li><li><code>T-6330</code> Smoother animation widgets with a frame-rate setting · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-6381</code> Make scrolling Projects and widget previews smooth · <b>MAIN 1 · BUILDING</b> · T-4183 · holds T-4672, T-4713, T-4794, T-4797, T-4799, T-5494, T-5495, T-5496, T-5497, T-5503, T-5816, T-6058</li><li><code>T-6400</code> Fix the review findings on the animation shapes · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-6408</code> Find a general way to play tap-started animations once · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-6412</code> Play a widget animation once from a tap · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-6484</code> Test the one-shot still, result and stack choice · <b>IN HAND · EVAN&#x27;S 2 · BUILDING</b> · T-5797</li><li><code>T-6502</code> Open the right Habits copy from an older link · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li></ul><h3>Can&#x27;t start: files held (12)</h3><ul><li><code>T-4672</code> Plan the 1.0 showcase premades · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4713</code> Add a star-history line to the GitHub premade · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4794</code> Show background refresh on the Pro screen only when built · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4797</code> Name the Sky premade&#x27;s almanac source and its cost · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4799</code> Correct two citations in the showcase premades plan · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5494</code> Give Day phases one way to fetch train times · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5495</code> Make the Day phases Gallery claim always true · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5496</code> Carry the Day phases refresh hedges into s0 and s9 · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5497</code> Note how train data can reach the widget intact · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5503</code> Make the run design let Pro-tagged premades draw for everyo… · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5816</code> Give every premade and test widget a refresh button · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-6058</code> Check a site address when the Page saves · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li></ul><h3>Held (27)</h3><ul><li><code>T-0046</code> Read Apple pages to confirm 24 device API facts · <b>NO ISSUE</b> · T-4188</li><li><code>T-0047</code> Add the privacy strings for location and motion · <b>NO ISSUE</b> · T-4188</li><li><code>T-0479</code> Check VoiceOver and text size on a real iPhone · <b>#414</b> · T-4191</li><li><code>T-0543</code> Add limits to notification scheduling · <b>NO ISSUE</b> · T-4188</li><li><code>T-0703</code> Read time zone data in the extension on a phone · <b>NO ISSUE</b> · T-4188</li><li><code>T-0894</code> Check the widget card at large text sizes · <b>#414</b> · T-4191</li><li><code>T-1216</code> Ask Investors for App Store Connect contact details · <b>#90</b> · T-4193</li><li><code>T-3401</code> Add a general web request call and an OpenSSL check · <b>NO ISSUE</b> · T-4189</li><li><code>T-3554</code> Tidy the time reserve&#x27;s edge cases and docs · <b>NO ISSUE</b> · T-4188</li><li><code>T-3822</code> Turn on the OpenSSL check in the app build · <b>NO ISSUE</b> · T-4189</li><li><code>T-4552</code> Route a widget tap by its chosen action · <b>#412</b> · T-4476</li><li><code>T-4556</code> Draw buttons as links or intents · <b>NO ISSUE</b> · T-4478</li><li><code>T-4557</code> Build the When tapped setting · <b>#412</b> · T-4476</li><li><code>T-4577</code> Keep a widget run safe when the app is suspended · <b>NO ISSUE</b> · T-4478</li><li><code>T-4834</code> Cite the code that keeps no fix in privacy sources · <b>NO ISSUE</b> · T-4188</li><li><code>T-4865</code> Check Developer mode on a phone · <b>#411</b> · T-4190</li><li><code>T-5050</code> Send the Developer mode build for a phone check · <b>NO ISSUE</b> · T-4190</li><li><code>T-5631</code> Review the step 9 test fixes · <b>NO ISSUE</b> · T-4190</li><li><code>T-5658</code> Build the permissions test widget · <b>#413</b> · T-5796</li><li><code>T-5660</code> Build the Python in the widget test widget · <b>NO ISSUE</b> · T-5796</li><li><code>T-5661</code> Build the shipped libraries test widget · <b>#413</b> · T-5796</li><li><code>T-5665</code> Review the test widget list · <b>NO ISSUE</b> · T-5796</li><li><code>T-5742</code> Review the slow store check fix for tester widgets · <b>NO ISSUE</b> · T-4190</li><li><code>T-5850</code> Second widget extension for location widgets · <b>NO ISSUE</b> · T-4188</li><li><code>T-5911</code> Move existing projects to the format 2 manifest · <b>#412</b> · T-4476</li><li><code>T-6057</code> Run a test widget&#x27;s checks in the app itself · <b>NO ISSUE</b> · T-5796</li><li><code>T-6236</code> Fix the Swiss review&#x27;s findings · <b>#405</b></li></ul><h3>Free to start (86)</h3><ul><li><code>T-0192</code> Add the editor preview pane · T-4186</li><li><code>T-0245</code> <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span> the size of widget view trees · T-4180</li><li><code>T-0337</code> Confirm the revenue memo&#x27;s facts from Apple pages · T-4193</li><li><code>T-0389</code> Show a folded traceback with tappable frames · T-4186</li><li><code>T-0556</code> Take the app pictures that were missing · T-4193</li><li><code>T-0588</code> Test the on-screen keyboard&#x27;s delete key · T-4186</li><li><code>T-0590</code> Test the widget extension&#x27;s default widget choice · T-4180</li><li><code>T-0630</code> Add alternates to the quote key in the key row · T-4186</li><li><code>T-0635</code> Tint editor search matches amber · T-4186</li><li><code>T-0678</code> Run the refresh button inside the widget extension · T-4181</li><li><code>T-0680</code> Run the device test session for the widget extension</li><li><code>T-0788</code> Do the final sweep of launch posts and press kit · T-4193</li><li><code>T-0793</code> Add background refresh for widgets in version 1.0 · T-4181</li><li><code>T-0863</code> Fix a 2,000-line file picture test failing palette check · T-4186</li><li><code>T-0956</code> Replay the widget tests with the shipped Python layout · T-4181</li><li><code>T-1033</code> Rewrite four stale tests after the lock fix · T-4181</li><li><code>T-1181</code> Fix a held finding from the Pernille review · T-4180</li><li><code>T-1284</code> Test that unsafe links in tree views draw no link · T-4180</li><li><code>T-1290</code> Stop test runs rewriting time-based snapshot images · T-4180</li><li><code>T-1766</code> Document the forging risk in the widget runtime header · T-4182</li><li><code>T-1882</code> Count a fetch as good when the data arrived · T-4181</li><li><code>T-2021</code> Measure the widget time budget before setting it · T-4181</li><li><code>T-2232</code> Make the peak memory figure mean one thing · T-4182</li><li><code>T-2912</code> Two small follow-ups from the refresh-ask review · T-4181</li><li><code>T-2938</code> Review the shared wait for the widget burst · T-4181</li><li><code>T-2943</code> Send up the gate build and confirm it stays internal · T-4193</li><li><code>T-3081</code> Add the Python frameworks&#x27; debug symbols to test builds · T-4193</li><li><code>T-3107</code> Read the phones&#x27; real numbers from the gate build</li><li><code>T-3291</code> Mark failed widgets with the red badge · T-4182</li><li><code>T-4257</code> Show problem words beside the marked line · T-4186</li><li><code>T-4280</code> Run each widget in the widget or app by size · T-4181</li><li><code>T-4290</code> Measure the list text inset per size · T-4186</li><li><code>T-4291</code> Prove AX rows grow to fit · T-4186</li><li><code>T-4433</code> Confirm the Lock Screen refresh tap first · T-4181</li><li><code>T-4435</code> Draw the wrapped refresh glyph on both runtimes · T-4181</li><li><code>T-4494</code> Prove widgets move to the app by size · T-4181</li><li><code>T-4590</code> Check widget sizes and label line breaks more strictly · T-4180</li><li><code>T-4592</code> Fix two stale comments about the editor bench appearance · T-4186</li><li><code>T-4632</code> Decide how many slow runs move a widget · T-4181</li><li><code>T-4638</code> Time the script-widget tap&#x27;s file scan on a large library · T-4185</li><li><code>T-4836</code> Stop asking people to edit a file they cannot make · T-4181</li><li><code>T-4840</code> Read the sensor rows from the gate build&#x27;s export</li><li><code>T-5008</code> Fold Cyrillic lookalikes before matching a widget token · T-4180</li><li><code>T-5009</code> Make the token test fail on a digit · T-4180</li><li><code>T-5010</code> Give the live-text fixtures letters-only tokens · T-4180</li><li><code>T-5020</code> Test the first render&#x27;s refusal of a run&#x27;s stale time · T-4180</li><li><code>T-5093</code> Tap a wrapped long word at the largest text · T-4186</li><li><code>T-5273</code> Show the file changed note when the run&#x27;s text differs · T-4182</li><li><code>T-5275</code> Have Maren review the send-time console sentence · T-4181</li><li><code>T-5276</code> Warm the send scan and pass its whole text · T-4181</li><li><code>T-5305</code> Cancelled tap row and steady lock wait clock · T-4193</li><li><code>T-5326</code> Clamp the restored editor scroll and record failure reasons · T-4186</li><li><code>T-5438</code> Show recent runs and update steps on failing widgets · T-4182</li><li><code>T-5462</code> Measure marketplace Python on a real iPhone</li><li><code>T-5481</code> Open the file a failing widget card names · T-4182</li><li><code>T-5482</code> Redraw a widget when its run starts failing · T-4182</li><li><code>T-5500</code> Check every free premade&#x27;s Home Screen colours · T-4180</li><li><code>T-5546</code> Check the copied versions of licence parts</li><li><code>T-5656</code> Review the let-go widget pass fix · T-4180</li><li><code>T-5806</code> Close the editor warnings and stub gaps · T-4186</li><li><code>T-5817</code> Start every Builder widget with a refresh button · T-4477</li><li><code>T-5827</code> Keep the problem lens out of the way · T-4186</li><li><code>T-5843</code> End the widget process only after widgets draw · T-4181</li><li><code>T-5851</code> Close the three Lows from the forged-expiry review · T-4182</li><li><code>T-5855</code> Pin the <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span> card&#x27;s button and word its refusal · T-4182</li><li><code>T-5952</code> Give the Projects screen one background · T-4193</li><li><code>T-5957</code> Decide two open background refresh questions · T-4181</li><li><code>T-6076</code> Open and close the console, and zoom the code · T-4186</li><li><code>T-6077</code> Give each project its own console · T-4186</li><li><code>T-6078</code> Preview a Page in the editor when its file runs · T-4186</li><li><code>T-6080</code> Test the pinned virtualenv zipapp in the real build sandbox</li><li><code>T-6081</code> Test a project&#x27;s data and its widget in the app · T-4477</li><li><code>T-6112</code> Settle the four Lows of the stuck marker review · T-4181</li><li><code>T-6122</code> Re-shoot the Toggle gallery pair after the dimmer track · T-4180</li><li><code>T-6153</code> Fix two Button fault checks that miss the code · T-4180</li><li><code>T-6229</code> Prove the Motion crash test fails without its fix</li><li><code>T-6240</code> Decide the Tinted Toggle&#x27;s on-off track contrast · T-4180</li><li><code>T-6267</code> Tidy the tap clock tests and s7 row wording · T-4193</li><li><code>T-6315</code> Tidy the editor look after the Swiss fixes</li><li><code>T-6325</code> Find why the net footprint test fails every app merge</li><li><code>T-6422</code> Settle whether install from a file is in 1.0</li><li><code>T-6446</code> Free the old key row after a look change</li><li><code>T-6572</code> Approve the Pro card&#x27;s words for store archives · T-4192</li><li><code>T-6575</code> Start the coin flip from the face it shows</li><li><code>T-6598</code> Fix the failed MacBook job for AddWidgetTests</li><li><code>T-6599</code> Bring the acknowledgements audit up to date</li></ul></details>
+<details class="tg-list"><summary>The top row as a list</summary><h3>Being built (33)</h3><ul><li><code>T-0392</code> Move test sources into fixture files · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0447</code> Show native prompts when a script asks the user · <b>MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0510</code> Save widget scripts where Shortcuts expects them · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0518</code> Draw the idle console input bar when ready · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-0790</code> List saved scripts in the Shortcuts run picker · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0866</code> Tell people when a sibling file leaves widgets stale · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-0893</code> Fix three small widget card faults · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-1766</code> Document the forging risk in the widget runtime header · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-2232</code> Make the peak memory figure mean one thing · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-2629</code> Finish the prompt alert checks once the suite is green · <b>IN HAND · MAIN 2 · MERGING</b> · T-4187</li><li><code>T-3291</code> Mark failed widgets with the red badge · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-4588</code> Hold the New widget id in the widget library too · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-4622</code> Earthquakes example treats an oversized magnitude as unknown · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4647</code> Say the date under Today on Countdown Medium · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4654</code> Say true things when a Shortcut&#x27;s premade is held back · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-4835</code> Show an all-day event on its own date after travel · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-4893</code> Count the Shortcut&#x27;s Pro check against its run time · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5011</code> Test the settings save&#x27;s failed flush and document it · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5273</code> Show the file changed note when the run&#x27;s text differs · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5310</code> Keep the recipe drawings honestly · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5438</code> Show recent runs and update steps on failing widgets · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5481</code> Open the file a failing widget card names · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5482</code> Redraw a widget when its run starts failing · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5634</code> Retry a refused widget send at the project boundary · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5684</code> Review the import main warning in the console · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-5708</code> Clear the add-to-home steps before TestFlight · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5851</code> Close the three Lows from the forged-expiry review · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5855</code> Pin the <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span> card&#x27;s button and word its refusal · <b>IN HAND · EVAN&#x27;S 1 · BUILDING</b> · T-4182</li><li><code>T-5896</code> Fix the failed MacBook job for PyWidgetTests · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li><li><code>T-5930</code> Fix the failed MacBook job for AcknowledgementsUITests · <b>IN HAND · JEREMY&#x27;S 1 · BUILDING</b> · T-4184</li><li><code>T-6159</code> Quiet two unused Restart tasks in bridge tests · <b>MAIN 2 · MERGING</b> · T-4187</li><li><code>T-6381</code> Make scrolling Projects and widget previews smooth · <b>MAIN 1 · BUILDING</b> · T-4183 · holds T-4672, T-4713, T-4794, T-4797, T-4799, T-5494, T-5495, T-5496, T-5497, T-5503, T-5816, T-6058</li><li><code>T-6502</code> Open the right Habits copy from an older link · <b>IN HAND · MAIN 1 · BUILDING</b> · T-4183</li></ul><h3>Can&#x27;t start: files held (12)</h3><ul><li><code>T-4672</code> Plan the 1.0 showcase premades · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4713</code> Add a star-history line to the GitHub premade · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4794</code> Show background refresh on the Pro screen only when built · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4797</code> Name the Sky premade&#x27;s almanac source and its cost · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-4799</code> Correct two citations in the showcase premades plan · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5494</code> Give Day phases one way to fetch train times · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5495</code> Make the Day phases Gallery claim always true · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5496</code> Carry the Day phases refresh hedges into s0 and s9 · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5497</code> Note how train data can reach the widget intact · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5503</code> Make the run design let Pro-tagged premades draw for everyo… · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-5816</code> Give every premade and test widget a refresh button · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li><li><code>T-6058</code> Check a site address when the Page saves · <b>HELD BY T-6381 (T-4183) · BUILDING</b> · T-5795</li></ul><h3>Held (27)</h3><ul><li><code>T-0046</code> Read Apple pages to confirm 24 device API facts · <b>NO ISSUE</b> · T-4188</li><li><code>T-0047</code> Add the privacy strings for location and motion · <b>NO ISSUE</b> · T-4188</li><li><code>T-0479</code> Check VoiceOver and text size on a real iPhone · <b>#414</b> · T-4191</li><li><code>T-0543</code> Add limits to notification scheduling · <b>NO ISSUE</b> · T-4188</li><li><code>T-0703</code> Read time zone data in the extension on a phone · <b>NO ISSUE</b> · T-4188</li><li><code>T-0894</code> Check the widget card at large text sizes · <b>#414</b> · T-4191</li><li><code>T-1216</code> Ask Investors for App Store Connect contact details · <b>#90</b> · T-4193</li><li><code>T-3401</code> Add a general web request call and an OpenSSL check · <b>NO ISSUE</b> · T-4189</li><li><code>T-3554</code> Tidy the time reserve&#x27;s edge cases and docs · <b>NO ISSUE</b> · T-4188</li><li><code>T-3822</code> Turn on the OpenSSL check in the app build · <b>NO ISSUE</b> · T-4189</li><li><code>T-4552</code> Route a widget tap by its chosen action · <b>#412</b> · T-4476</li><li><code>T-4556</code> Draw buttons as links or intents · <b>NO ISSUE</b> · T-4478</li><li><code>T-4557</code> Build the When tapped setting · <b>#412</b> · T-4476</li><li><code>T-4577</code> Keep a widget run safe when the app is suspended · <b>NO ISSUE</b> · T-4478</li><li><code>T-4834</code> Cite the code that keeps no fix in privacy sources · <b>NO ISSUE</b> · T-4188</li><li><code>T-4865</code> Check Developer mode on a phone · <b>#411</b> · T-4190</li><li><code>T-5050</code> Send the Developer mode build for a phone check · <b>NO ISSUE</b> · T-4190</li><li><code>T-5631</code> Review the step 9 test fixes · <b>NO ISSUE</b> · T-4190</li><li><code>T-5658</code> Build the permissions test widget · <b>#413</b> · T-5796</li><li><code>T-5660</code> Build the Python in the widget test widget · <b>NO ISSUE</b> · T-5796</li><li><code>T-5661</code> Build the shipped libraries test widget · <b>#413</b> · T-5796</li><li><code>T-5665</code> Review the test widget list · <b>NO ISSUE</b> · T-5796</li><li><code>T-5742</code> Review the slow store check fix for tester widgets · <b>NO ISSUE</b> · T-4190</li><li><code>T-5850</code> Second widget extension for location widgets · <b>NO ISSUE</b> · T-4188</li><li><code>T-5911</code> Move existing projects to the format 2 manifest · <b>#412</b> · T-4476</li><li><code>T-6057</code> Run a test widget&#x27;s checks in the app itself · <b>NO ISSUE</b> · T-5796</li><li><code>T-6236</code> Fix the Swiss review&#x27;s findings · <b>#405</b></li></ul><h3>Free to start (84)</h3><ul><li><code>T-0192</code> Add the editor preview pane · T-4186</li><li><code>T-0245</code> <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span> the size of widget view trees · T-4180</li><li><code>T-0337</code> Confirm the revenue memo&#x27;s facts from Apple pages · T-4193</li><li><code>T-0389</code> Show a folded traceback with tappable frames · T-4186</li><li><code>T-0556</code> Take the app pictures that were missing · T-4193</li><li><code>T-0588</code> Test the on-screen keyboard&#x27;s delete key · T-4186</li><li><code>T-0590</code> Test the widget extension&#x27;s default widget choice · T-4180</li><li><code>T-0630</code> Add alternates to the quote key in the key row · T-4186</li><li><code>T-0635</code> Tint editor search matches amber · T-4186</li><li><code>T-0678</code> Run the refresh button inside the widget extension · T-4181</li><li><code>T-0680</code> Run the device test session for the widget extension</li><li><code>T-0788</code> Do the final sweep of launch posts and press kit · T-4193</li><li><code>T-0793</code> Add background refresh for widgets in version 1.0 · T-4181</li><li><code>T-0863</code> Fix a 2,000-line file picture test failing palette check · T-4186</li><li><code>T-0956</code> Replay the widget tests with the shipped Python layout · T-4181</li><li><code>T-1033</code> Rewrite four stale tests after the lock fix · T-4181</li><li><code>T-1181</code> Fix a held finding from the Pernille review · T-4180</li><li><code>T-1284</code> Test that unsafe links in tree views draw no link · T-4180</li><li><code>T-1290</code> Stop test runs rewriting time-based snapshot images · T-4180</li><li><code>T-1882</code> Count a fetch as good when the data arrived · T-4181</li><li><code>T-2021</code> Measure the widget time budget before setting it · T-4181</li><li><code>T-2912</code> Two small follow-ups from the refresh-ask review · T-4181</li><li><code>T-2938</code> Review the shared wait for the widget burst · T-4181</li><li><code>T-2943</code> Send up the gate build and confirm it stays internal · T-4193</li><li><code>T-3081</code> Add the Python frameworks&#x27; debug symbols to test builds · T-4193</li><li><code>T-3107</code> Read the phones&#x27; real numbers from the gate build</li><li><code>T-4257</code> Show problem words beside the marked line · T-4186</li><li><code>T-4280</code> Run each widget in the widget or app by size · T-4181</li><li><code>T-4290</code> Measure the list text inset per size · T-4186</li><li><code>T-4291</code> Prove AX rows grow to fit · T-4186</li><li><code>T-4433</code> Confirm the Lock Screen refresh tap first · T-4181</li><li><code>T-4435</code> Draw the wrapped refresh glyph on both runtimes · T-4181</li><li><code>T-4494</code> Prove widgets move to the app by size · T-4181</li><li><code>T-4590</code> Check widget sizes and label line breaks more strictly · T-4180</li><li><code>T-4592</code> Fix two stale comments about the editor bench appearance · T-4186</li><li><code>T-4632</code> Decide how many slow runs move a widget · T-4181</li><li><code>T-4638</code> Time the script-widget tap&#x27;s file scan on a large library · T-4185</li><li><code>T-4836</code> Stop asking people to edit a file they cannot make · T-4181</li><li><code>T-4840</code> Read the sensor rows from the gate build&#x27;s export</li><li><code>T-5008</code> Fold Cyrillic lookalikes before matching a widget token · T-4180</li><li><code>T-5009</code> Make the token test fail on a digit · T-4180</li><li><code>T-5010</code> Give the live-text fixtures letters-only tokens · T-4180</li><li><code>T-5020</code> Test the first render&#x27;s refusal of a run&#x27;s stale time · T-4180</li><li><code>T-5093</code> Tap a wrapped long word at the largest text · T-4186</li><li><code>T-5275</code> Have Maren review the send-time console sentence · T-4181</li><li><code>T-5276</code> Warm the send scan and pass its whole text · T-4181</li><li><code>T-5305</code> Cancelled tap row and steady lock wait clock · T-4193</li><li><code>T-5326</code> Clamp the restored editor scroll and record failure reasons · T-4186</li><li><code>T-5462</code> Measure marketplace Python on a real iPhone</li><li><code>T-5500</code> Check every free premade&#x27;s Home Screen colours · T-4180</li><li><code>T-5546</code> Check the copied versions of licence parts</li><li><code>T-5640</code> Animated test widgets that find the timer method&#x27;s limits · T-5797</li><li><code>T-5656</code> Review the let-go widget pass fix · T-4180</li><li><code>T-5806</code> Close the editor warnings and stub gaps · T-4186</li><li><code>T-5817</code> Start every Builder widget with a refresh button · T-4477</li><li><code>T-5827</code> Keep the problem lens out of the way · T-4186</li><li><code>T-5843</code> End the widget process only after widgets draw · T-4181</li><li><code>T-5952</code> Give the Projects screen one background · T-4193</li><li><code>T-5957</code> Decide two open background refresh questions · T-4181</li><li><code>T-6076</code> Open and close the console, and zoom the code · T-4186</li><li><code>T-6077</code> Give each project its own console · T-4186</li><li><code>T-6078</code> Preview a Page in the editor when its file runs · T-4186</li><li><code>T-6080</code> Test the pinned virtualenv zipapp in the real build sandbox</li><li><code>T-6081</code> Test a project&#x27;s data and its widget in the app · T-4477</li><li><code>T-6112</code> Settle the four Lows of the stuck marker review · T-4181</li><li><code>T-6122</code> Re-shoot the Toggle gallery pair after the dimmer track · T-4180</li><li><code>T-6153</code> Fix two Button fault checks that miss the code · T-4180</li><li><code>T-6229</code> Prove the Motion crash test fails without its fix</li><li><code>T-6240</code> Decide the Tinted Toggle&#x27;s on-off track contrast · T-4180</li><li><code>T-6267</code> Tidy the tap clock tests and s7 row wording · T-4193</li><li><code>T-6315</code> Tidy the editor look after the Swiss fixes</li><li><code>T-6325</code> Find why the net footprint test fails every app merge</li><li><code>T-6330</code> Smoother animation widgets with a frame-rate setting · T-5797</li><li><code>T-6400</code> Fix the review findings on the animation shapes · T-5797</li><li><code>T-6408</code> Find a general way to play tap-started animations once · T-5797</li><li><code>T-6412</code> Play a widget animation once from a tap · T-5797</li><li><code>T-6422</code> Settle whether install from a file is in 1.0</li><li><code>T-6446</code> Free the old key row after a look change</li><li><code>T-6484</code> Test the one-shot still, result and stack choice · T-5797</li><li><code>T-6572</code> Approve the Pro card&#x27;s words for store archives · T-4192</li><li><code>T-6575</code> Start the coin flip from the face it shows</li><li><code>T-6598</code> Fix the failed MacBook job for AddWidgetTests</li><li><code>T-6599</code> Bring the acknowledgements audit up to date</li><li><code>T-6604</code> Fix the failed MacBook job for PyWidgetTests</li></ul></details>
 <p class="latest">Drawn by tools/site/task_graph.py from the board, the areas file and plan, main's record of features in hand, the feature switch and the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>' claims, at each site build and every 15 minutes while a session runs. Marks: NO LINKS (the line has no Links field, T-6475), RECORD (the features record names another feature, T-6482), FEATURE-LEVEL NEEDS (being removed, T-6493). Task IDs, short titles, states, account sessions and issue numbers only. No model draws this page.</p>
 <script defer src="{{ '/assets/look.js' | relative_url }}"></script><script defer src="{{ '/assets/taskgraph.js' | relative_url }}"></script></div>

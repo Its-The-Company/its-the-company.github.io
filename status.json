@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T05:37:09.534364+00:00",
+ "at": "2026-12-01T05:40:16.766309+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-6552 faster dice tumbles",
    "model": "opus",
    "started": "2026-12-01T05:27:38.010Z",
-   "seconds": 571,
+   "seconds": 758,
    "finished": null
   },
   {
@@ -111,7 +111,7 @@
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 559,
+   "seconds": 746,
    "finished": null
   },
   {
@@ -119,7 +119,7 @@
    "task": "[build] T-4478 Pages steps",
    "model": "opus",
    "started": "2026-12-01T05:28:02.961Z",
-   "seconds": 546,
+   "seconds": 733,
    "finished": null
   },
   {
@@ -127,7 +127,7 @@
    "task": "[site] T-6567 mobile graph mock-up",
    "model": "opus",
    "started": "2026-12-01T05:28:15.862Z",
-   "seconds": 533,
+   "seconds": 720,
    "finished": null
   },
   {
@@ -135,7 +135,7 @@
    "task": "[build] T-4187 script prompts",
    "model": "opus",
    "started": "2026-12-01T05:29:14.705Z",
-   "seconds": 474,
+   "seconds": 662,
    "finished": null
   }
  ],
@@ -226,7 +226,7 @@
   "week_pct": 25.23,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T05:37:00+00:00",
+  "read_at": "2026-12-01T05:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -265,6 +265,18 @@
     "src": "plan-b"
    },
    {
+    "lane": "b2",
+    "task": "T-6557",
+    "w": "Pernille",
+    "k": "measure",
+    "t": "State the app's download size on the store page",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T00:38:46-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b3",
     "task": "T-6305",
     "w": "Idris",
@@ -296,7 +308,7 @@
   }
  ],
  "disk": {
-  "free_gb": 27,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -305,14 +317,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T00:36:00-05:00",
+   "at": "2026-12-01T00:38:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T00:37:00-05:00",
+  "at": "2026-12-01T00:40:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -590,7 +602,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T05:37:09Z",
+  "at": "2026-12-01T05:40:16Z",
   "s": {
    "T-5797": [
     "mergetest",
@@ -601,6 +613,11 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-6557": [
+    "testq",
+    "1st for a Simulator",
+    1796103616766
    ],
    "T-6567": [
     "merged",
@@ -618,12 +635,14 @@
   "nm": {
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-6552": "Play the dice and coin tumbles faster",
+   "T-6557": "State the app's download size on the store page",
    "T-6567": "Draw a friendlier mobile task graph mock-up",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-5797": "Idris",
    "T-6552": "Idris",
+   "T-6557": "Pernille",
    "T-6567": "Maren",
    "T-4183": "Idris",
    "T-6385": "Idris",
@@ -638,7 +657,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T05:37:09Z",
+  "at": "2026-12-01T05:40:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -654,9 +673,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 441,
+    "held": 444,
     "retry": null,
-    "parked": 1235
+    "parked": 1238
    },
    "cur": [],
    "ld": [
@@ -666,12 +685,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T05:37:13Z",
-    "ld": 2.42,
+    "at": "2026-12-01T05:39:51Z",
+    "ld": 3.14,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.2,
+     24.7,
      228.3
     ],
     "ss": [
@@ -707,7 +726,7 @@
    "parked": 17,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T05:29:45+00:00",
+   "counted": "2026-12-01T05:39:59+00:00",
    "by": {
     "app": {
      "n": 14,
@@ -725,15 +744,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T05:37:09+00:00"
+   "at": "2026-12-01T05:40:16+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T05:36:59+00:00"
+   "at": "2026-12-01T05:40:05+00:00"
   }
  },
  "fw": {
-  "at": 1796103334,
+  "at": 1796103485,
   "s": [
    [
     "main",
@@ -764,7 +783,7 @@
       1,
       1796102841,
       0,
-      1
+      0
      ],
      [
       "T-6502",
@@ -985,7 +1004,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -1051,7 +1070,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1197,7 +1216,7 @@
   "x": [
    "held",
    "T-4188",
-   3309,
+   3312,
    5
   ]
  },
@@ -1245,6 +1264,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T00:38:45-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-01T00:27:05-05:00"
   }
  ],
@@ -1268,12 +1296,12 @@
  ],
  "agents_now": {
   "main": 5,
-  "lanes": 4,
-  "total": 9,
-  "at": "12:37 AM",
+  "lanes": 5,
+  "total": 10,
+  "at": "12:40 AM",
   "why": "",
-  "at_iso": "2026-12-01T05:37:00+00:00",
+  "at_iso": "2026-12-01T05:40:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:37 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:40 AM ET</p></section>"
  }
 }

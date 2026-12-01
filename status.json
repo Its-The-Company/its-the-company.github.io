@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T06:53:50.165105+00:00",
+ "at": "2026-12-01T06:56:54.242976+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 scroll stutter fix",
    "model": "opus",
    "started": "2026-12-01T05:27:50.513Z",
-   "seconds": 5159,
+   "seconds": 5343,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-4478 Pages steps",
    "model": "opus",
    "started": "2026-12-01T05:28:02.961Z",
-   "seconds": 5147,
+   "seconds": 5331,
    "finished": null
   }
  ],
@@ -143,7 +143,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 269,
+  "runnable_count": 270,
   "blocked_count": 13
  },
  "meter": {
@@ -192,7 +192,7 @@
   "week_pct": 25.68,
   "usage_pct": 27.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T06:53:00+00:00",
+  "read_at": "2026-12-01T06:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,30 +227,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-01T01:19:17-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-5086",
-    "w": "Pernille",
-    "k": "tools",
-    "t": "Clear cibuildwheel's last offline build blockers",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T01:22:19-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6087",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Shorten the app merge wait for good",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T01:52:23-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -290,7 +266,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T01:53:00-05:00",
+  "at": "2026-12-01T01:56:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -467,7 +443,7 @@
    }
   ],
   "count": {
-   "next": 269,
+   "next": 270,
    "wait": 0,
    "blocked": 13,
    "you": 6
@@ -541,18 +517,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T06:53:50Z",
+  "at": "2026-12-01T06:56:34Z",
   "s": {
    "T-4556": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6087": [
-    "merged",
-    "on main 1:51 AM ET",
-    1796107870000,
-    "Odalys"
    ],
    "T-4183": [
     "merged",
@@ -563,12 +533,10 @@
   },
   "nm": {
    "T-4556": "Draw buttons as links or intents",
-   "T-6087": "Shorten the app merge wait for good",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4556": "Idris",
-   "T-6087": "Odalys",
    "T-4183": "Idris",
    "T-6442": "Idris",
    "T-6567": "Maren",
@@ -584,7 +552,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T06:53:50Z",
+  "at": "2026-12-01T06:56:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -600,9 +568,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 518,
+    "held": 521,
     "retry": null,
-    "parked": 1045
+    "parked": 1048
    },
    "cur": [],
    "ld": [
@@ -612,12 +580,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T06:53:34Z",
-    "ld": 1.64,
+    "at": "2026-12-01T06:55:51Z",
+    "ld": 1.54,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.6,
+     24.5,
      228.3
     ],
     "ss": [
@@ -671,15 +639,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T06:53:50+00:00"
+   "at": "2026-12-01T06:56:54+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T06:53:50+00:00"
+   "at": "2026-12-01T06:56:41+00:00"
   }
  },
  "fw": {
-  "at": 1796107941,
+  "at": 1796108186,
   "s": [
    [
     "main",
@@ -961,6 +929,13 @@
       0
      ],
      [
+      "T-6484",
+      1,
+      1796102404,
+      1,
+      0
+     ],
+     [
       "T-5640",
       1,
       1796102404,
@@ -975,18 +950,11 @@
       0
      ],
      [
-      "T-6484",
-      1,
-      1796102404,
-      0,
-      1
-     ],
-     [
       "T-6506",
       1,
       1796102404,
       0,
-      0
+      1
      ],
      [
       "T-5662",
@@ -1227,12 +1195,17 @@
     "T-6087",
     1796107901,
     0
+   ],
+   [
+    "T-6087",
+    1796108178,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3386,
+   3390,
    7
   ]
  },
@@ -1272,24 +1245,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T01:19:17-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T01:22:19-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T01:52:23-05:00"
   }
  ],
  "reply": {
@@ -1312,12 +1267,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "1:53 AM",
+  "lanes": 3,
+  "total": 5,
+  "at": "1:56 AM",
   "why": "",
-  "at_iso": "2026-12-01T06:53:00+00:00",
+  "at_iso": "2026-12-01T06:56:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:53 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:56 AM ET</p></section>"
  }
 }

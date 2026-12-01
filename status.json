@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T19:19:48.057725+00:00",
+ "at": "2026-12-01T19:22:52.540286+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 run test Y",
    "model": "opus",
    "started": "2026-12-01T18:19:32.550Z",
-   "seconds": 3615,
+   "seconds": 3799,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-5796 test widgets",
    "model": "opus",
    "started": "2026-12-01T19:02:11.141Z",
-   "seconds": 1056,
+   "seconds": 1241,
    "finished": null
   }
  ],
@@ -122,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 262,
+  "runnable_count": 263,
   "blocked_count": 17
  },
  "meter": {
@@ -171,7 +171,7 @@
   "week_pct": 36.72,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T19:19:00+00:00",
+  "read_at": "2026-12-01T19:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -184,18 +184,6 @@
     "at": "2026-12-01T12:43:38-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6681",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Let unowned feature lines reach the start list",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T14:11:06-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -226,14 +214,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T14:16:00-05:00",
+   "at": "2026-12-01T14:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T14:19:00-05:00",
+  "at": "2026-12-01T14:22:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -410,7 +398,7 @@
    }
   ],
   "count": {
-   "next": 262,
+   "next": 263,
    "wait": 0,
    "blocked": 17,
    "you": 9
@@ -484,26 +472,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T19:19:41Z",
+  "at": "2026-12-01T19:22:34Z",
   "s": {
-   "T-5797": [
+   "T-6681": [
     "mergeq",
     "1st to merge",
-    1796152661891
+    1796152954613
    ],
-   "T-5796": [
+   "T-5797": [
+    "mergeq",
+    "2nd to merge",
+    1796152654613
+   ],
+   "T-6650": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
+   "T-6681": "Let unowned feature lines reach the start list",
    "T-5797": "Widgets animate smoothly within what Apple allows",
-   "T-5796": "Internal TestFlight builds carry the test widgets"
+   "T-6650": "Stop the Pro screen saying offline on Wi-Fi"
   },
   "wk": {
+   "T-6681": "Odalys",
    "T-5797": "Idris",
-   "T-5796": "Idris",
+   "T-6650": "Idris",
    "T-6507": "Odalys",
    "T-6296": "Odalys",
    "T-5503": "Idris",
@@ -517,11 +512,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T19:19:41Z",
+  "at": "2026-12-01T19:22:34Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -533,9 +528,9 @@
     "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 928,
+    "held": 931,
     "retry": null,
-    "parked": 506
+    "parked": 509
    },
    "cur": [],
    "ld": [
@@ -545,12 +540,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T19:18:55Z",
-    "ld": 1.88,
+    "at": "2026-12-01T19:21:46Z",
+    "ld": 1.85,
     "c": 8,
     "sb": 0,
     "dk": [
-     14.5,
+     16.9,
      228.3
     ],
     "ss": [
@@ -560,17 +555,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T19:14:52Z",
-    "ld": 2.93,
+    "at": "2026-12-01T19:19:58Z",
+    "ld": 2.33,
     "c": 12,
     "sb": 2,
     "dk": [
-     415.7,
+     415.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -601,15 +596,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T19:19:48+00:00"
+   "at": "2026-12-01T19:22:52+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-01T19:19:48+00:00"
+   "at": "2026-12-01T19:22:52+00:00"
   }
  },
  "fw": {
-  "at": 1796152748,
+  "at": 1796152871,
   "s": [
    [
     "main",
@@ -1281,7 +1276,7 @@
   "x": [
    "held",
    "T-4189",
-   2655,
+   2657,
    6
   ]
  },
@@ -1303,15 +1298,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T12:43:38-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T14:11:06-05:00"
   }
  ],
  "reply": {
@@ -1334,12 +1320,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "2:19 PM",
+  "lanes": 1,
+  "total": 3,
+  "at": "2:22 PM",
   "why": "",
-  "at_iso": "2026-12-01T19:19:00+00:00",
+  "at_iso": "2026-12-01T19:22:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:19 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:22 PM ET</p></section>"
  }
 }

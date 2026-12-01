@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T12:42:03.048652+00:00",
+ "at": "2026-12-01T12:48:14.838047+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 2087,
+   "seconds": 2459,
    "finished": null
   },
   {
@@ -101,7 +101,7 @@
    "task": "[build] T-6641 Builder ADR-008",
    "model": "opus",
    "started": "2026-12-01T12:36:29.821Z",
-   "seconds": 333,
+   "seconds": 705,
    "finished": null
   },
   {
@@ -109,7 +109,7 @@
    "task": "[test] steps location video",
    "model": "opus",
    "started": "2026-12-01T12:31:37.325Z",
-   "seconds": 625,
+   "seconds": 997,
    "finished": null
   }
  ],
@@ -156,20 +156,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 12.0,
-   "resets_at": "2026-12-01T16:30:00.217347+00:00",
+   "pct": 13.0,
+   "resets_at": "2026-12-01T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T07:41:47.325379-05:00",
-   "source": "usage",
-   "left": 88.0,
+   "read_at": "2026-12-01T07:47:51.940850-05:00",
+   "source": "live",
+   "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 63.0,
-   "resets_at": "2026-12-06T07:00:00.217367+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T07:41:47.325379-05:00",
-   "source": "usage",
+   "read_at": "2026-12-01T07:47:51.940850-05:00",
+   "source": "live",
    "left": 37.0,
    "left_words": "of your weekly allowance left"
   },
@@ -180,7 +180,7 @@
    "read_at": "2026-12-01T07:41:47.325379-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T07:41:47.325379-05:00"
+  "read_at": "2026-12-01T07:47:51.940850-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -200,7 +200,7 @@
   "week_pct": 28.41,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T12:42:00+00:00",
+  "read_at": "2026-12-01T12:48:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -255,14 +255,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T07:41:00-05:00",
+   "at": "2026-12-01T07:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T07:42:00-05:00",
+  "at": "2026-12-01T07:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -521,9 +521,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T12:41:54Z",
+  "at": "2026-12-01T12:48:02Z",
   "s": {
-   "T-5829": [
+   "T-4476": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -542,12 +542,12 @@
    ]
   },
   "nm": {
-   "T-5829": "Animate a widget from frames as a Pro view",
+   "T-4476": "Projects get one file, one ID and guarded outside code",
    "T-6641": "Write the Builder's design decision record",
    "T-6335": "Shorten the process merge wait for good"
   },
   "wk": {
-   "T-5829": "Idris",
+   "T-4476": "Idris",
    "T-6641": "Idris",
    "T-6335": "Odalys",
    "T-6502": "Idris",
@@ -565,7 +565,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T12:41:54Z",
+  "at": "2026-12-01T12:48:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -581,9 +581,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 530,
+    "held": 536,
     "retry": null,
-    "parked": 807
+    "parked": 813
    },
    "cur": [],
    "ld": [
@@ -593,12 +593,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T12:41:29Z",
-    "ld": 3.86,
+    "at": "2026-12-01T12:47:18Z",
+    "ld": 2.67,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.4,
+     24.0,
      228.3
     ],
     "ss": [
@@ -608,12 +608,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T12:40:41Z",
-    "ld": 2.13,
+    "at": "2026-12-01T12:45:08Z",
+    "ld": 2.67,
     "c": 12,
     "sb": 0,
     "dk": [
-     414.5,
+     414.3,
      926.4
     ],
     "sn": []
@@ -628,7 +628,7 @@
    "parked": 19,
    "open": true,
    "mq": false,
-   "counted": "2026-12-01T12:32:50+00:00",
+   "counted": "2026-12-01T12:45:37+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -646,15 +646,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T12:42:03+00:00"
+   "at": "2026-12-01T12:48:14+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T12:42:03+00:00"
+   "at": "2026-12-01T12:48:02+00:00"
   }
  },
  "fw": {
-  "at": 1796128851,
+  "at": 1796129218,
   "s": [
    [
     "main",
@@ -663,7 +663,7 @@
     1796126821,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -888,6 +888,13 @@
     1796126812,
     [
      [
+      "T-5829",
+      1,
+      1796126812,
+      1,
+      0
+     ],
+     [
       "T-5640",
       1,
       1796126812,
@@ -909,13 +916,6 @@
       0
      ],
      [
-      "T-5829",
-      1,
-      1796126812,
-      0,
-      1
-     ],
-     [
       "T-5831",
       1,
       1796126812,
@@ -924,7 +924,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1219,7 +1219,7 @@
   "x": [
    "held",
    "T-4188",
-   3735,
+   3741,
    8
   ]
  },
@@ -1274,10 +1274,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "7:42 AM",
+  "at": "7:48 AM",
   "why": "",
-  "at_iso": "2026-12-01T12:42:00+00:00",
+  "at_iso": "2026-12-01T12:48:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:42 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:48 AM ET</p></section>"
  }
 }

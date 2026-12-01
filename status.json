@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T11:59:00.322851+00:00",
+ "at": "2026-12-01T12:02:01.142303+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-4183 Builder batch",
    "model": "opus",
    "started": "2026-12-01T10:34:07.815Z",
-   "seconds": 5092,
+   "seconds": 5273,
    "finished": null
   }
  ],
@@ -135,7 +135,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 276,
+  "runnable_count": 274,
   "blocked_count": 13
  },
  "meter": {
@@ -184,7 +184,7 @@
   "week_pct": 27.49,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T11:59:00+00:00",
+  "read_at": "2026-12-01T12:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -239,14 +239,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T06:54:00-05:00",
+   "at": "2026-12-01T06:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T06:59:00-05:00",
+  "at": "2026-12-01T07:02:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -398,30 +398,38 @@
   ],
   "done": [
    {
-    "w": "Odalys",
-    "t": "Account a stopped taking work on Nov 29 because the account was cut off the same way as account...",
-    "at": "2026-12-01T06:20:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Account b stopped taking work on Nov 29 because it was signed out, not because of a dispatcher...",
-    "at": "2026-12-01T06:17:00-05:00"
+    "w": "Idris",
+    "t": "After a tap on Play once, a locked phone's Always On screen now switches to the animation's last...",
+    "at": "2026-12-01T07:00:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "Scrolling the Gallery and swiping a project's widget previews no longer stutters: the Gallery...",
-    "at": "2026-12-01T05:32:00-05:00"
+    "t": "The Play once animation now has tests that check which picture it shows before, during and after...",
+    "at": "2026-12-01T07:00:00-05:00"
+   },
+   {
+    "w": "Odalys",
+    "t": "Account a stopped taking work on Nov 29 because the account was cut off the same way as account...",
+    "at": "2026-12-01T06:20:00-05:00"
    }
   ],
   "count": {
-   "next": 276,
+   "next": 274,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 22,
+   "n": 24,
    "rows": [
+    [
+     "T-6483",
+     "Show a one-shot result in..."
+    ],
+    [
+     "T-6484",
+     "Test the one-shot still,..."
+    ],
     [
      "T-6381",
      "Make scrolling Projects and..."
@@ -437,14 +445,6 @@
     [
      "T-6408",
      "Find a general way to play..."
-    ],
-    [
-     "T-6412",
-     "Play a widget animation once..."
-    ],
-    [
-     "T-6400",
-     "Fix the review findings on..."
     ]
    ]
   }
@@ -488,12 +488,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T11:58:39Z",
+  "at": "2026-12-01T12:02:01Z",
   "s": {
    "T-5797": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796125599210
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-6335": [
     "merged",
@@ -517,6 +517,8 @@
    "T-5797": "Idris",
    "T-6335": "Odalys",
    "T-4183": "Idris",
+   "T-6483": "Idris",
+   "T-6484": "Idris",
    "T-6381": "Idris",
    "T-6087": "Odalys",
    "T-6575": "Idris",
@@ -526,16 +528,14 @@
    "T-6159": "Idris",
    "T-6599": "Operator",
    "T-6542": "Idris",
-   "T-5086": "Pernille",
-   "T-6552": "Idris",
-   "T-6442": "Idris"
+   "T-5086": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-01T11:58:39Z",
+  "at": "2026-12-01T12:02:01Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 0,
@@ -544,24 +544,15 @@
     "parked": 13
    },
    "m": {
-    "checking": 12,
+    "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 487,
+    "held": 490,
     "retry": null,
-    "parked": 1322
+    "parked": 1325
    },
-   "cur": [
-    [
-     [
-      "T-5797"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     12
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -569,12 +560,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T11:58:40Z",
-    "ld": 2.59,
+    "at": "2026-12-01T12:02:01Z",
+    "ld": 3.32,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.9,
+     21.5,
      228.3
     ],
     "ss": [
@@ -627,15 +618,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T11:59:00+00:00"
+   "at": "2026-12-01T12:02:01+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T11:58:48+00:00"
+   "at": "2026-12-01T12:02:01+00:00"
   }
  },
  "fw": {
-  "at": 1796126247,
+  "at": 1796126489,
   "s": [
    [
     "main",
@@ -969,7 +960,6 @@
     [
      "T-5640",
      "T-6330",
-     "T-6506",
      "T-5662",
      "T-5829",
      "T-5831"
@@ -997,8 +987,8 @@
    ]
   ],
   "t": [
-   "T-5797",
-   1796125555,
+   "",
+   0,
    [],
    null
   ],
@@ -1167,13 +1157,18 @@
     "T-6178",
     1796124038,
     0
+   ],
+   [
+    "T-5797",
+    1796126432,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   3691,
-   8
+   3695,
+   7
   ]
  },
  "operators": [
@@ -1227,10 +1222,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "6:59 AM",
+  "at": "7:02 AM",
   "why": "",
-  "at_iso": "2026-12-01T11:59:00+00:00",
+  "at_iso": "2026-12-01T12:02:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:02 AM ET</p></section>"
  }
 }

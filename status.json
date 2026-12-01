@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T17:57:11.108390+00:00",
+ "at": "2026-12-01T18:00:11.754756+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4478 buttons and suspension",
    "model": "opus",
    "started": "2026-12-01T15:55:47.038Z",
-   "seconds": 7284,
+   "seconds": 7464,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-6650 recording fixes",
    "model": "opus",
    "started": "2026-12-01T15:56:18.870Z",
-   "seconds": 7252,
+   "seconds": 7432,
    "finished": null
   },
   {
@@ -88,20 +88,28 @@
    "task": "[build] T-4477 blocks compiler",
    "model": "opus",
    "started": "2026-12-01T16:23:20.424Z",
-   "seconds": 5630,
+   "seconds": 5811,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-5795 Pro premades",
+   "model": "opus",
+   "started": "2026-12-01T17:59:54.970Z",
+   "seconds": 16,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille x2",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-5795 refresh buttons",
    "model": "opus",
    "started": "2026-12-01T16:54:46.337Z",
-   "seconds": 3744,
-   "finished": null
-  }
- ],
- "who": "Idris x3, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T17:59:20.057000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6674",
@@ -125,21 +133,13 @@
    "started": "2026-12-01T16:49:13.157Z",
    "seconds": null,
    "finished": "2026-12-01T16:49:26.639000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-5795 review fix",
-   "model": "opus",
-   "started": "2026-12-01T16:45:39.343Z",
-   "seconds": null,
-   "finished": "2026-12-01T16:49:03.030000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 265,
-  "blocked_count": 16
+  "runnable_count": 264,
+  "blocked_count": 17
  },
  "meter": {
   "five_hour": {
@@ -187,7 +187,7 @@
   "week_pct": 35.21,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T17:57:00+00:00",
+  "read_at": "2026-12-01T18:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,7 +249,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T12:57:00-05:00",
+  "at": "2026-12-01T13:00:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -344,11 +344,11 @@
     "task": "T-4477"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "The 1.0 showcase premades are built and in the Gallery",
     "m": "opus",
-    "at": "2026-12-01T16:54:46.337Z",
+    "at": "2026-12-01T17:59:54.970Z",
     "o": "c",
     "task": "T-5795"
    }
@@ -444,10 +444,10 @@
    }
   ],
   "count": {
-   "next": 265,
+   "next": 264,
    "wait": 0,
-   "blocked": 16,
-   "you": 8
+   "blocked": 17,
+   "you": 9
   },
   "fin": {
    "n": 6,
@@ -518,16 +518,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T17:56:57Z",
+  "at": "2026-12-01T18:00:03Z",
   "s": {
    "T-6669": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4477": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-5797": [
@@ -545,13 +540,11 @@
   },
   "nm": {
    "T-6669": "Compile blocks to a widget's Python on the phone",
-   "T-4477": "People build a widget from blocks without code",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
    "T-6669": "Pernille",
-   "T-4477": "Idris",
    "T-5797": "Idris",
    "T-5795": "Pernille",
    "T-6466": "Odalys",
@@ -563,7 +556,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-01T17:56:57Z",
+  "at": "2026-12-01T18:00:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -579,9 +572,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 845,
+    "held": 848,
     "retry": null,
-    "parked": 423
+    "parked": 426
    },
    "cur": [],
    "ld": [
@@ -591,21 +584,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T17:56:36Z",
-    "ld": 9.85,
+    "at": "2026-12-01T17:59:17Z",
+    "ld": 7.12,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     17.1,
+     17.2,
      228.3
     ],
     "ss": [
      71.6,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-01T17:46:16Z",
@@ -649,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T17:57:11+00:00"
+   "at": "2026-12-01T18:00:11+00:00"
   },
   "bl": {
-   "n": 16,
-   "at": "2026-12-01T17:56:57+00:00"
+   "n": 17,
+   "at": "2026-12-01T18:00:03+00:00"
   }
  },
  "fw": {
-  "at": 1796147783,
+  "at": 1796147908,
   "s": [
    [
     "main",
@@ -1321,7 +1312,7 @@
   "x": [
    "held",
    "T-4189",
-   2572,
+   2575,
    5
   ]
  },
@@ -1375,10 +1366,10 @@
   "main": 4,
   "lanes": 2,
   "total": 6,
-  "at": "12:57 PM",
+  "at": "1:00 PM",
   "why": "",
-  "at_iso": "2026-12-01T17:57:00+00:00",
+  "at_iso": "2026-12-01T18:00:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:00 PM ET</p></section>"
  }
 }

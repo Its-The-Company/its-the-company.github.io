@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-01T13:31:02.321324+00:00",
+ "at": "2026-12-01T13:34:05.884488+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,28 +83,28 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "started": "2026-12-01T12:07:15.366Z",
-   "seconds": 5026,
+   "seconds": 5210,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "maren",
    "task": "[site] T-6643 task graph build",
    "model": "opus",
    "started": "2026-12-01T12:53:38.098Z",
-   "seconds": 2244,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-12-01T13:32:51.647000+00:00"
   },
   {
    "name": "idris",
    "task": "[review] T-4188 re-review",
    "model": "opus",
    "started": "2026-12-01T13:29:48.275Z",
-   "seconds": 74,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-01T13:31:24.615000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-4188 review fixes",
@@ -120,45 +120,29 @@
    "started": "2026-12-01T13:16:46.391Z",
    "seconds": null,
    "finished": "2026-12-01T13:19:43.204000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[test] steps location video",
-   "model": "opus",
-   "started": "2026-12-01T12:31:37.325Z",
-   "seconds": null,
-   "finished": "2026-12-01T13:16:33.822000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6641 ADR-008 round two",
-   "model": "opus",
-   "started": "2026-12-01T13:03:20.396Z",
-   "seconds": null,
-   "finished": "2026-12-01T13:04:47.554000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 275,
+  "runnable_count": 274,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 26.0,
+   "pct": 27.0,
    "resets_at": "2026-12-01T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-01T08:30:25.573695-05:00",
+   "read_at": "2026-12-01T08:33:10.008438-05:00",
    "source": "live",
-   "left": 74.0,
+   "left": 73.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 64.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-01T08:30:25.573695-05:00",
+   "read_at": "2026-12-01T08:33:10.008438-05:00",
    "source": "live",
    "left": 36.0,
    "left_words": "of your weekly allowance left"
@@ -170,7 +154,7 @@
    "read_at": "2026-12-01T08:16:59.392780-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-01T08:30:25.573695-05:00"
+  "read_at": "2026-12-01T08:33:10.008438-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -190,7 +174,7 @@
   "week_pct": 28.87,
   "usage_pct": 26.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-01T13:31:00+00:00",
+  "read_at": "2026-12-01T13:34:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -233,14 +217,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T08:30:00-05:00",
+   "at": "2026-12-01T08:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T08:31:00-05:00",
+  "at": "2026-12-01T08:34:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -262,14 +246,6 @@
    "task": "[build] T-4476 phone test findings",
    "model": "opus",
    "since": "2026-12-01T12:07:15.366Z",
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[site] T-6643 task graph build",
-   "model": "opus",
-   "since": "2026-12-01T12:53:38.098Z",
    "next": []
   },
   {
@@ -303,6 +279,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-1011 (Idris's run 11-29 18:37,...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -315,24 +299,6 @@
     "at": "2026-12-01T12:07:15.366Z",
     "o": "c",
     "task": "T-4476"
-   },
-   {
-    "w": "Maren",
-    "k": "site",
-    "t": "Build the approved task graph on phone and desktop",
-    "m": "opus",
-    "at": "2026-12-01T12:53:38.098Z",
-    "o": "c",
-    "task": "T-6643"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Location, steps and notifications work in scripts and widgets",
-    "m": "opus",
-    "at": "2026-12-01T13:29:48.275Z",
-    "o": "c",
-    "task": "T-4188"
    }
   ],
   "src": "plan",
@@ -410,6 +376,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The app's task graph page now matches the approved phone design: one tap-to-open cell per...",
+    "at": "2026-12-01T08:33:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A Habits widget copied before the last fix now opens its own copy's settings when you tap a...",
     "at": "2026-12-01T07:35:00-05:00"
@@ -418,22 +389,21 @@
     "w": "Idris",
     "t": "After a tap on Play once, a locked phone's Always On screen now switches to the animation's last...",
     "at": "2026-12-01T07:00:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Play once animation now has tests that check which picture it shows before, during and after...",
-    "at": "2026-12-01T07:00:00-05:00"
    }
   ],
   "count": {
-   "next": 275,
+   "next": 274,
    "wait": 0,
    "blocked": 13,
    "you": 6
   },
   "fin": {
-   "n": 25,
+   "n": 26,
    "rows": [
+    [
+     "T-6643",
+     "Build the approved task..."
+    ],
     [
      "T-6502",
      "Open the right Habits copy..."
@@ -453,10 +423,6 @@
     [
      "T-6087",
      "Shorten the app merge wait..."
-    ],
-    [
-     "T-6575",
-     "Start the coin flip from the..."
     ]
    ]
   }
@@ -500,23 +466,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-01T13:30:44Z",
+  "at": "2026-12-01T13:33:59Z",
   "s": {
    "T-4476": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6643": [
-    "merged",
-    "on main 7:53 AM ET",
-    1796129588000,
-    "Operator"
    ]
   },
   "nm": {
-   "T-4476": "Projects get one file, one ID and guarded outside code",
-   "T-6643": "Build the approved task graph on phone and desktop"
+   "T-4476": "Projects get one file, one ID and guarded outside code"
   },
   "wk": {
    "T-4476": "Idris",
@@ -531,12 +490,11 @@
    "T-6412": "Idris",
    "T-6400": "Idris",
    "T-6159": "Idris",
-   "T-6599": "Operator",
-   "T-6542": "Idris"
+   "T-6599": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-01T13:30:44Z",
+  "at": "2026-12-01T13:33:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -552,9 +510,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 579,
+    "held": 582,
     "retry": null,
-    "parked": 856
+    "parked": 859
    },
    "cur": [],
    "ld": [
@@ -564,8 +522,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-01T13:30:45Z",
-    "ld": 2.29,
+    "at": "2026-12-01T13:33:12Z",
+    "ld": 1.78,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -579,15 +537,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-01T13:30:23Z",
-    "ld": 5.32,
+    "at": "2026-12-01T13:31:56Z",
+    "ld": 7.27,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     412.1,
+     410.4,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2"
     ]
    }
@@ -619,15 +578,15 @@
      "open": true
     }
    },
-   "at": "2026-12-01T13:31:02+00:00"
+   "at": "2026-12-01T13:34:05+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-01T13:30:56+00:00"
+   "at": "2026-12-01T13:33:51+00:00"
   }
  },
  "fw": {
-  "at": 1796131811,
+  "at": 1796131934,
   "s": [
    [
     "main",
@@ -783,7 +742,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -839,11 +798,11 @@
    [
     "main",
     "T-4188/Pernille",
-    "review",
-    1796131006,
+    "merging",
+    1796131891,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -910,7 +869,7 @@
   ],
   "mh": [
    1,
-   1796131006,
+   1796131889,
    0
   ],
   "pr": 1,
@@ -1001,8 +960,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4188",
+   1796131891,
    [],
    null
   ],
@@ -1196,8 +1155,8 @@
   "x": [
    "held",
    "T-4188",
-   3784,
-   9
+   3786,
+   10
   ]
  },
  "operators": [
@@ -1239,13 +1198,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 1,
   "lanes": 1,
-  "total": 4,
-  "at": "8:31 AM",
+  "total": 2,
+  "at": "8:34 AM",
   "why": "",
-  "at_iso": "2026-12-01T13:31:00+00:00",
+  "at_iso": "2026-12-01T13:34:00+00:00",
   "started": "11:23 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:23 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:34 AM ET</p></section>"
  }
 }

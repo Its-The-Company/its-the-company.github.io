@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T06:28:48.261762+00:00",
+ "at": "2026-12-02T06:31:52.267346+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 7315,
+   "seconds": 7499,
    "finished": null
   }
  ],
@@ -121,30 +121,30 @@
  "meter": {
   "five_hour": {
    "pct": 21.0,
-   "resets_at": "2026-12-02T02:30:00-05:00",
+   "resets_at": "2026-12-02T07:29:59.587504+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T01:20:25.842245-05:00",
-   "source": "live",
+   "read_at": "2026-12-02T01:28:50.360006-05:00",
+   "source": "usage",
    "left": 79.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 85.0,
-   "resets_at": "2026-12-06T02:00:00-05:00",
+   "resets_at": "2026-12-06T06:59:59.587528+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T01:20:25.842245-05:00",
-   "source": "live",
+   "read_at": "2026-12-02T01:28:50.360006-05:00",
+   "source": "usage",
    "left": 15.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 8.0,
-   "resets_at": "2026-12-06T06:59:59.977276+00:00",
+   "resets_at": "2026-12-06T06:59:59.587712+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-02T00:56:20.129288-05:00",
+   "read_at": "2026-12-02T01:28:50.360006-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T01:20:25.842245-05:00"
+  "read_at": "2026-12-02T01:28:50.360006-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -164,7 +164,7 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T06:28:00+00:00",
+  "read_at": "2026-12-02T06:31:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -214,7 +214,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T01:28:00-05:00",
+  "at": "2026-12-02T01:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -444,7 +444,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T06:28:42Z",
+  "at": "2026-12-02T06:31:35Z",
   "s": {
    "T-5262": [
     "testing",
@@ -471,7 +471,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T06:28:42Z",
+  "at": "2026-12-02T06:31:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -487,9 +487,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1597,
+    "held": 1600,
     "retry": null,
-    "parked": 1088
+    "parked": 1091
    },
    "cur": [],
    "ld": [
@@ -499,8 +499,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T06:28:18Z",
-    "ld": 0.79,
+    "at": "2026-12-02T06:31:13Z",
+    "ld": 0.72,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -531,16 +531,16 @@
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 18,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T06:15:20+00:00",
+   "counted": "2026-12-02T06:29:02+00:00",
    "by": {
     "app": {
-     "n": 17,
+     "n": 16,
      "limit": 20,
      "open": true
     },
@@ -555,15 +555,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T06:28:48+00:00"
+   "at": "2026-12-02T06:31:52+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T06:28:48+00:00"
+   "at": "2026-12-02T06:31:46+00:00"
   }
  },
  "fw": {
-  "at": 1796192899,
+  "at": 1796193023,
   "s": [
    [
     "main",
@@ -867,6 +867,51 @@
    ],
    [
     "b",
+    "T-4193/Idris",
+    "building",
+    1796192978,
+    [
+     [
+      "T-2943",
+      1,
+      1796192978,
+      0,
+      0
+     ],
+     [
+      "T-3081",
+      1,
+      1796192978,
+      0,
+      0
+     ],
+     [
+      "T-0556",
+      1,
+      1796192978,
+      0,
+      0
+     ],
+     [
+      "T-0337",
+      1,
+      1796192978,
+      0,
+      0
+     ],
+     [
+      "T-0788",
+      1,
+      1796192978,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "b",
     "T-6746/Idris",
     "building",
     1796189118,
@@ -951,18 +996,6 @@
     ""
    ],
    [
-    "T-4193",
-    [
-     "T-2943",
-     "T-3081",
-     "T-0556",
-     "T-0337",
-     "T-0788"
-    ],
-    0,
-    ""
-   ],
-   [
     "T-4192",
     [],
     0,
@@ -1006,7 +1039,7 @@
   "x": [
    "held",
    "T-4189",
-   3324,
+   3326,
    9
   ]
  },
@@ -1051,10 +1084,10 @@
   "main": 1,
   "lanes": 1,
   "total": 2,
-  "at": "1:28 AM",
+  "at": "1:31 AM",
   "why": "",
-  "at_iso": "2026-12-02T06:28:00+00:00",
+  "at_iso": "2026-12-02T06:31:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:28 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:31 AM ET</p></section>"
  }
 }

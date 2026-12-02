@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T16:00:07.311715+00:00",
+ "at": "2026-12-02T16:03:10.362681+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 review fixes",
    "model": "",
    "started": "2026-12-02T15:33:42.389Z",
-   "seconds": 1584,
+   "seconds": 1767,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4477 design file v2",
    "model": "",
    "started": "2026-12-02T15:48:24.340Z",
-   "seconds": 702,
+   "seconds": 886,
    "finished": null
   }
  ],
@@ -127,19 +127,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 19.0,
+   "pct": 20.0,
    "resets_at": "2026-12-02T12:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T10:51:09.191002-05:00",
+   "read_at": "2026-12-02T11:01:13.969806-05:00",
    "source": "live",
-   "left": 81.0,
+   "left": 80.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 90.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T10:51:09.191002-05:00",
+   "read_at": "2026-12-02T11:01:13.969806-05:00",
    "source": "live",
    "left": 10.0,
    "left_words": "of your weekly allowance left"
@@ -151,7 +151,7 @@
    "read_at": "2026-12-02T10:28:53.699262-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T10:51:09.191002-05:00"
+  "read_at": "2026-12-02T11:01:13.969806-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -171,17 +171,17 @@
   "week_pct": 47.57,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T16:00:00+00:00",
+  "read_at": "2026-12-02T16:03:00+00:00",
   "running": [
    {
     "lane": "a",
-    "task": "T-4182",
+    "task": "T-4181",
     "w": "Idris",
     "k": "build",
-    "t": "A failing widget says so and can recover",
+    "t": "Widgets refresh on their own and by a tap",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-02T07:50:58-05:00",
+    "at": "2026-12-02T11:02:38-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -238,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T10:56:00-05:00",
+   "at": "2026-12-02T11:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 6,
-  "at": "2026-12-02T11:00:00-05:00",
+  "at": "2026-12-02T11:03:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -474,12 +474,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T15:59:58Z",
+  "at": "2026-12-02T16:03:10Z",
   "s": {
    "T-6315": [
     "mergeq",
     "1st to merge",
-    1796222518706
+    1796222530362
+   ],
+   "T-4185": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4477": [
     "merged",
@@ -490,16 +495,18 @@
   },
   "nm": {
    "T-6315": "Tidy the editor look after the Swiss fixes",
+   "T-4185": "Launcher widgets open the apps a person chose",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-6315": "Idris",
+   "T-4185": "Idris",
    "T-4477": "Idris",
    "T-6752": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-02T15:59:58Z",
+  "at": "2026-12-02T16:03:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -512,12 +519,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 78,
+    "inline": 81,
     "conflicted": null,
     "failed": null,
-    "held": 1833,
+    "held": 1836,
     "retry": null,
-    "parked": 786
+    "parked": 789
    },
    "cur": [],
    "ld": [
@@ -527,12 +534,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T15:59:32Z",
-    "ld": 1.23,
+    "at": "2026-12-02T16:02:22Z",
+    "ld": 1.05,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.9,
+     40.8,
      228.3
     ],
     "ss": [
@@ -582,15 +589,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T16:00:07+00:00"
+   "at": "2026-12-02T16:03:10+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T15:59:52+00:00"
+   "at": "2026-12-02T16:03:10+00:00"
   }
  },
  "fw": {
-  "at": 1796227095,
+  "at": 1796227336,
   "s": [
    [
     "main",
@@ -735,48 +742,6 @@
       1,
       1795904741,
       1,
-      0
-     ],
-     [
-      "T-0047",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0046",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-3554",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0703",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0543",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4834",
-      0,
-      0,
-      0,
       0
      ]
     ],
@@ -923,72 +888,6 @@
    ],
    [
     "a",
-    "T-4182/Idris",
-    "building",
-    1796215858,
-    [
-     [
-      "T-1766",
-      1,
-      1796215858,
-      0,
-      1
-     ],
-     [
-      "T-3291",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-2232",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-5482",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-5851",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-5855",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-6458",
-      1,
-      1796215858,
-      0,
-      0
-     ],
-     [
-      "T-6459",
-      1,
-      1796215858,
-      0,
-      0
-     ]
-    ],
-    1,
-    0
-   ],
-   [
-    "a",
     "T-4185/Idris",
     "building",
     1796216106,
@@ -1037,6 +936,21 @@
     ""
    ],
    [
+    "T-4182",
+    [
+     "T-1766",
+     "T-3291",
+     "T-2232",
+     "T-5482",
+     "T-5851",
+     "T-5855",
+     "T-6458",
+     "T-6459"
+    ],
+    1,
+    ""
+   ],
+   [
     "T-4184",
     [
      "T-5930",
@@ -1049,6 +963,21 @@
      "T-4894"
     ],
     1,
+    ""
+   ],
+   [
+    "T-4186",
+    [
+     "T-0389",
+     "T-0635",
+     "T-0630",
+     "T-0588",
+     "T-0863",
+     "T-5326",
+     "T-5806",
+     "T-5827"
+    ],
+    8,
     ""
    ],
    [
@@ -1068,12 +997,6 @@
     ""
    ],
    [
-    "T-4186",
-    [],
-    0,
-    "T-4182"
-   ],
-   [
     "T-4192",
     [],
     0,
@@ -1081,8 +1004,8 @@
    ]
   ],
   "t": [
-   "T-4186",
-   1796225785,
+   "",
+   0,
    [],
    null
   ],
@@ -1171,8 +1094,8 @@
   "x": [
    "held",
    "T-4189",
-   3894,
-   9
+   3898,
+   8
   ]
  },
  "operators": [
@@ -1192,7 +1115,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T07:50:57-05:00"
+   "at": "2026-12-02T11:02:38-05:00"
   },
   {
    "w": "Operator",
@@ -1234,10 +1157,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "11:00 AM",
+  "at": "11:03 AM",
   "why": "",
-  "at_iso": "2026-12-02T16:00:00+00:00",
+  "at_iso": "2026-12-02T16:03:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:03 AM ET</p></section>"
  }
 }

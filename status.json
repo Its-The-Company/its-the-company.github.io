@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T01:58:48.741256+00:00",
+ "at": "2026-12-02T02:01:53.115761+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,15 +72,7 @@
    "task": "[build] T-4477 Builder save fixes",
    "model": "",
    "started": "2026-12-02T01:24:32.779Z",
-   "seconds": 2055,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-6700 review fixes",
-   "model": "",
-   "started": "2026-12-02T01:26:35.161Z",
-   "seconds": 1933,
+   "seconds": 2240,
    "finished": null
   },
   {
@@ -88,12 +80,28 @@
    "task": "[build] T-4183 preview retry fixes",
    "model": "",
    "started": "2026-12-02T01:27:02.951Z",
-   "seconds": 1905,
+   "seconds": 2090,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille",
+ "who": "Idris x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-6700 second pass",
+   "model": "",
+   "started": "2026-12-02T01:59:29.987Z",
+   "seconds": null,
+   "finished": "2026-12-02T02:00:37.193000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-6700 review fixes",
+   "model": "",
+   "started": "2026-12-02T01:26:35.161Z",
+   "seconds": null,
+   "finished": "2026-12-02T01:58:53.299000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6711",
@@ -109,22 +117,6 @@
    "started": "2026-12-02T01:25:29.559Z",
    "seconds": null,
    "finished": "2026-12-02T01:38:12.096000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6701",
-   "model": "",
-   "started": "2026-12-02T01:25:08.204Z",
-   "seconds": null,
-   "finished": "2026-12-02T01:28:37.714000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4187 prompt shots retake",
-   "model": "",
-   "started": "2026-12-02T01:27:38.379Z",
-   "seconds": null,
-   "finished": "2026-12-02T01:28:16.682000+00:00"
   }
  ],
  "queue": {
@@ -179,7 +171,7 @@
   "week_pct": 39.17,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T01:58:00+00:00",
+  "read_at": "2026-12-02T02:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -241,7 +233,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T20:58:00-05:00",
+  "at": "2026-12-01T21:01:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -267,10 +259,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-6700 review fixes",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
-   "since": "2026-12-02T01:26:35.161Z",
+   "since": null,
    "next": []
   },
   {
@@ -315,14 +307,6 @@
     "at": "2026-12-02T01:24:32.779Z",
     "o": "c",
     "task": "T-4477"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Edit a widget with AI using your own key",
-    "at": "2026-12-02T01:26:35.161Z",
-    "o": "c",
-    "task": "T-6700"
    },
    {
     "w": "Idris",
@@ -482,7 +466,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T01:58:48Z",
+  "at": "2026-12-02T02:01:53Z",
   "s": {
    "T-6711": [
     "mergetest",
@@ -523,7 +507,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T01:58:48Z",
+  "at": "2026-12-02T02:01:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -539,9 +523,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1327,
+    "held": 1330,
     "retry": null,
-    "parked": 905
+    "parked": 908
    },
    "cur": [],
    "ld": [
@@ -551,8 +535,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T01:58:43Z",
-    "ld": 1.26,
+    "at": "2026-12-02T02:01:53Z",
+    "ld": 1.0,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -591,7 +575,7 @@
    "parked": 20,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T01:50:20+00:00",
+   "counted": "2026-12-02T02:01:09+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -609,11 +593,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T01:58:48+00:00"
+   "at": "2026-12-02T02:01:53+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T01:58:41+00:00"
+   "at": "2026-12-02T02:01:41+00:00"
   }
  },
  "operators": [
@@ -663,13 +647,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 2,
-  "total": 5,
-  "at": "8:58 PM",
+  "total": 4,
+  "at": "9:01 PM",
   "why": "",
-  "at_iso": "2026-12-02T01:58:00+00:00",
+  "at_iso": "2026-12-02T02:01:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:01 PM ET</p></section>"
  }
 }

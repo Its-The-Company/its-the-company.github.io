@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T02:26:15.444849+00:00",
+ "at": "2026-12-02T02:29:21.437648+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 lock out, warning in",
    "model": "",
    "started": "2026-12-02T02:16:04.598Z",
-   "seconds": 610,
+   "seconds": 796,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[plan] T-6712 timed screens, outside data",
    "model": "",
    "started": "2026-12-02T02:22:07.160Z",
-   "seconds": 248,
+   "seconds": 434,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4183 commit retry patch",
    "model": "",
    "started": "2026-12-02T02:22:27.915Z",
-   "seconds": 227,
+   "seconds": 413,
    "finished": null
   }
  ],
@@ -179,7 +179,7 @@
   "week_pct": 39.17,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T02:26:00+00:00",
+  "read_at": "2026-12-02T02:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -241,7 +241,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T21:26:00-05:00",
+  "at": "2026-12-01T21:29:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -498,8 +498,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T02:26:15Z",
+  "at": "2026-12-02T02:29:21Z",
   "s": {
+   "T-0389": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-5797": [
     "merged",
     "on main 7:38 PM ET",
@@ -520,11 +525,13 @@
    ]
   },
   "nm": {
+   "T-0389": "Show a folded traceback with tappable frames",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
+   "T-0389": "Idris",
    "T-5797": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
@@ -537,7 +544,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T02:26:15Z",
+  "at": "2026-12-02T02:29:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -553,9 +560,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1354,
+    "held": 1358,
     "retry": null,
-    "parked": 932
+    "parked": 936
    },
    "cur": [],
    "ld": [
@@ -565,12 +572,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T02:26:17Z",
-    "ld": 4.35,
+    "at": "2026-12-02T02:29:24Z",
+    "ld": 4.71,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.2,
+     21.9,
      228.3
     ],
     "ss": [
@@ -582,12 +589,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T02:20:18Z",
-    "ld": 1.93,
+    "at": "2026-12-02T02:26:27Z",
+    "ld": 0.72,
     "c": 12,
     "sb": 0,
     "dk": [
-     404.3,
+     404.2,
      926.4
     ],
     "sn": []
@@ -620,11 +627,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T02:26:15+00:00"
+   "at": "2026-12-02T02:29:21+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T02:26:15+00:00"
+   "at": "2026-12-02T02:29:13+00:00"
   }
  },
  "operators": [
@@ -677,10 +684,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "9:26 PM",
+  "at": "9:29 PM",
   "why": "",
-  "at_iso": "2026-12-02T02:26:00+00:00",
+  "at_iso": "2026-12-02T02:29:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:29 PM ET</p></section>"
  }
 }

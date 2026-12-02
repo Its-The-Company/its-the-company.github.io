@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T02:32:29.635579+00:00",
+ "at": "2026-12-02T02:35:34.350152+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,20 +72,44 @@
    "task": "[build] T-4477 lock out, warning in",
    "model": "",
    "started": "2026-12-02T02:16:04.598Z",
-   "seconds": 985,
+   "seconds": 1169,
    "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4183 retry fix round 2",
+   "model": "",
+   "started": "2026-12-02T02:33:31.481Z",
+   "seconds": 122,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[plan] T-6712 review fixes",
+   "model": "",
+   "started": "2026-12-02T02:35:06.749Z",
+   "seconds": 27,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-6712 plan",
+   "model": "",
+   "started": "2026-12-02T02:32:29.864Z",
+   "seconds": null,
+   "finished": "2026-12-02T02:34:53.517000+00:00"
   },
   {
    "name": "pernille",
    "task": "[review] T-4183 retry fix",
    "model": "",
    "started": "2026-12-02T02:31:19.380Z",
-   "seconds": 70,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-02T02:33:18.403000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[plan] T-6712 timed screens, outside data",
@@ -101,22 +125,6 @@
    "started": "2026-12-02T02:22:27.915Z",
    "seconds": null,
    "finished": "2026-12-02T02:31:06.941000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4477 Builder save fixes",
-   "model": "",
-   "started": "2026-12-02T01:24:32.779Z",
-   "seconds": null,
-   "finished": "2026-12-02T02:15:38.267000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 preview retry fixes",
-   "model": "",
-   "started": "2026-12-02T01:27:02.951Z",
-   "seconds": null,
-   "finished": "2026-12-02T02:02:04.381000+00:00"
   }
  ],
  "queue": {
@@ -171,7 +179,7 @@
   "week_pct": 39.17,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T02:32:00+00:00",
+  "read_at": "2026-12-02T02:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -199,13 +207,13 @@
    },
    {
     "lane": "b3",
-    "task": "T-6299",
+    "task": "T-6302",
     "w": "Odalys",
     "k": "tools",
-    "t": "Fix the red account env test",
+    "t": "Fix the red personal account test",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-01T21:32:07-05:00",
+    "at": "2026-12-01T21:34:06-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -245,7 +253,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T21:32:00-05:00",
+  "at": "2026-12-01T21:35:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,9 +280,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-4183 retry fix",
+   "task": "[plan] T-6712 review fixes",
    "model": null,
-   "since": "2026-12-02T02:31:19.380Z",
+   "since": "2026-12-02T02:35:06.749Z",
    "next": []
   },
   {
@@ -321,12 +329,20 @@
     "task": "T-4477"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "The Gallery shows, previews and opens every premade",
-    "at": "2026-12-02T02:31:19.380Z",
+    "at": "2026-12-02T02:33:31.481Z",
     "o": "c",
     "task": "T-4183"
+   },
+   {
+    "w": "Pernille",
+    "k": "plan",
+    "t": "Plan timed screens and outside data for widgets",
+    "at": "2026-12-02T02:35:06.749Z",
+    "o": "c",
+    "task": "T-6712"
    }
   ],
   "src": "plan",
@@ -494,18 +510,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T02:32:15Z",
+  "at": "2026-12-02T02:35:34Z",
   "s": {
    "T-0389": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6299": [
-    "merged",
-    "on main 7:45 PM ET",
-    1796172330000,
-    "Odalys"
    ],
    "T-5797": [
     "merged",
@@ -528,14 +538,12 @@
   },
   "nm": {
    "T-0389": "Show a folded traceback with tappable frames",
-   "T-6299": "Fix the red account env test",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-0389": "Idris",
-   "T-6299": "Odalys",
    "T-5797": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
@@ -548,7 +556,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T02:32:15Z",
+  "at": "2026-12-02T02:35:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -564,9 +572,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1360,
+    "held": 1364,
     "retry": null,
-    "parked": 938
+    "parked": 942
    },
    "cur": [],
    "ld": [
@@ -576,12 +584,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T02:31:52Z",
-    "ld": 3.88,
+    "at": "2026-12-02T02:35:34Z",
+    "ld": 2.18,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.7,
+     24.6,
      228.3
     ],
     "ss": [
@@ -615,7 +623,7 @@
    "parked": 20,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T02:22:48+00:00",
+   "counted": "2026-12-02T02:32:59+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -633,11 +641,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T02:32:29+00:00"
+   "at": "2026-12-02T02:35:34+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T02:32:29+00:00"
+   "at": "2026-12-02T02:35:23+00:00"
   }
  },
  "operators": [
@@ -675,7 +683,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T21:32:06-05:00"
+   "at": "2026-12-01T21:34:06-05:00"
   }
  ],
  "reply": {
@@ -696,13 +704,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 3,
-  "total": 5,
-  "at": "9:32 PM",
+  "total": 6,
+  "at": "9:35 PM",
   "why": "",
-  "at_iso": "2026-12-02T02:32:00+00:00",
+  "at_iso": "2026-12-02T02:35:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:35 PM ET</p></section>"
  }
 }

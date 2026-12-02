@@ -822,6 +822,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-02 7:39 AM ET** ((private)): The support email waits until launch is near: the company does not ask for it again before then; the privacy policy stays unpublished and the outside-tester and App Store builds that need its link wait; internal TestFlight builds go on
 - **2026-12-02 8:18 AM ET** ((private)): Launch-only work is held behind #428 until launch is near; internal TestFlight work, test widgets and app fixes go on; T-5305 and T-6267 move to Pages (T-4478), T-5952 to Foundations (T-4476), T-3081 to T-4187; no file-based feature picker (the count did not show it common)
 - **2026-12-02 8:19 AM ET** ((private)): Each report shows every mockup made in its own period, and no mockup made in an earlier period or already shown in another report
+- **2026-12-02 11:34 AM ET** ((private)): The company writes a proposal for a permission rule allowing the app's unit test run (xc.sh test -only-testing:PyWidgetTests) in a work copy, which the classifier refused on 12-02; it applies only after the Investors approve it through the applier
 {% endraw %}
 
 </div>

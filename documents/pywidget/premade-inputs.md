@@ -289,6 +289,14 @@ end and the date shown are all read from that written date in the phone's zone.
   on and off wrote it again as Dec 17. Tests in `PremadeSettingsTests.swift`:
   `testThePageShowsAndEditsAnAllDayRowOnItsWrittenDateAfterTravel` and `testAnAllDayRowSortsByItsWrittenDateAfterTravel`
   (Tokyo to Honolulu, New York to Bangkok; the sort also Kiritimati to New York).
+- The list is put in order when the Page reads it, not only when a row is saved (T-6755; review L1 of T-4904): an
+  all-day row's place in the order depends on the phone's zone, so a list saved in Tokyo and opened on a Honolulu phone
+  would keep the Tokyo order until the next edit. `SettingsKinds.rows` (every read of a list: the Page, the focus
+  anchor, the tap routing) returns `sorted` in the phone's zone now, and every index the Page holds (edit, delete,
+  anchor) is an index into that order. A `manual` list keeps its saved order. The file on disk is not rewritten by a
+  read: it takes the new order at the next save. The date editor's DatePicker selection is `SettingsKinds.editorDate`
+  (review L2), so a test reads it. Tests: `testTheListIsInOrderWhenThePageReadsItAfterTravelWithNoSave` and
+  `testTheDateEditorSelectsTheWrittenDateAfterTravel`.
 - Python owns the widget's half: `countdown.py` `_local` (12:00 PM on the written date in the phone's zone), which
   `_end` (`local_midnight(..., 1)`), `_goal`, `_start`, `_days` and the shown date read. Tests: `AllDay` in
   `test_premade_settings.py` (11:59 PM and midnight, a 25-hour day, a timeline entry at the boundary, a phone 12 h

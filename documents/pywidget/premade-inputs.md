@@ -280,11 +280,15 @@ end and the date shown are all read from that written date in the phone's zone.
   (Havana 7 and 8 March 2026, and the 25-hour New York 1 November 2026); the `...OnAPhone12HoursEast`, `12HoursWest`
   and `19HoursWest` cases in `PremadeSettingsTests.swift`, and the same three on a Buddhist and a Japanese calendar
   phone (`...OnABuddhistCalendarPhone`, `...OnAJapaneseCalendarPhone`).
-- Not yet on the Page (T-4904, Idris; review t4183-c8f89e0d-idris.md M1): the row's date under its name
-  (`SettingsPage.detail`), the date editor's DatePicker and its Time switch, and `SettingsKinds.sorted` still read the
-  stamp's instant in the phone's zone. Until T-4904 lands, a Dec 18 picked in New York shows Dec 19 on a Bangkok
-  phone's Page while the widget and the Past section say Dec 18, and turning Time on and off there writes it again
-  as Dec 19.
+- The Page reads a row's date in one place, `SettingsKinds.rowDate` (T-4904; review t4183-c8f89e0d-idris.md M1): a
+  timed row's instant, an all-day row's `writtenNoon` in the phone's zone. `isUpcoming` (above) reads it, and so do the
+  Page's three other readers: the row's date under its name (`SettingsKinds.detail`, in the phone's own calendar), the
+  date editor's DatePicker selection and its Time switch (`SettingsKinds.withTime`), and the list's order
+  (`SettingsKinds.sorted`, as `_upcoming` sorts: an all-day row at 12:00 PM of its written date). Before, those three read
+  the stamp's instant in the phone's zone: on a Honolulu phone a Dec 18 picked in Tokyo showed Dec 17, and turning Time
+  on and off wrote it again as Dec 17. Tests in `PremadeSettingsTests.swift`:
+  `testThePageShowsAndEditsAnAllDayRowOnItsWrittenDateAfterTravel` and `testAnAllDayRowSortsByItsWrittenDateAfterTravel`
+  (Tokyo to Honolulu, New York to Bangkok; the sort also Kiritimati to New York).
 - Python owns the widget's half: `countdown.py` `_local` (12:00 PM on the written date in the phone's zone), which
   `_end` (`local_midnight(..., 1)`), `_goal`, `_start`, `_days` and the shown date read. Tests: `AllDay` in
   `test_premade_settings.py` (11:59 PM and midnight, a 25-hour day, a timeline entry at the boundary, a phone 12 h
@@ -298,8 +302,11 @@ end and the date shown are all read from that written date in the phone's zone.
   before the App Store release, not before TestFlight: it loses no data, crashes nothing, and App Review does not see
   it, but a countdown that names the wrong day to a traveller is a visible wrong answer on the one widget whose whole
   job is the date.
-- A stamp written with `Z` or no zone is read as the UTC date it says. The Page never writes one for an all-day row
-  (`SettingsKinds.date` uses the picking zone's own offset), so the written date is always the picked date.
+- A stamp written with `Z` or no zone is read as the UTC date it says. `SettingsKinds.date` writes the picking zone's
+  own offset, and at a zero offset (London in winter, Reykjavik, UTC) it writes that offset as `Z`
+  (`2026-12-18T12:00:00Z`, `ISO8601DateFormatter`'s form), which names the same date. Either way the written date is
+  the picked date (`testAZeroOffsetPickWritesZAndKeepsItsDate`). A `Z` or zone-less stamp written by hand is read as
+  UTC.
 
 ### 2.4 Choose a Place (frame 7)
 

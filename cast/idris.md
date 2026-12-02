@@ -45,7 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-6741 12-02 01:15: review fixes 5cfa54d1bc in T-4477-idris/wt. Units 38/0 J-...0100-...4655ee, UI 2/0 J-...0105-...02d467. Open: re-review, land, a person's look. Lesson: SwiftUI builds AX elements in a unit host only with _AXSSetAutomationEnabled; it hands .accessibilityActions to UIKit last first.
 
-- T-4183 review 12-02 01:50: c8f89e0d not ready (H1 Buddhist/Japanese Calendar.current in isUpcoming, M1 Page detail/editor show instant). Record t4183-c8f89e0d-idris.md in scratch T-4183-idris/wt, uncommitted. Swift XCTest not run (T-5972 boot gate, 75). Lesson: build Gregorian Y-M-D with Calendar(.gregorian), never .current; PW_PREMADE_DIR mutants of countdown are masked by premade_catalog's sys.path, mutate in place.
+- T-4904 12-02 03:20: 82fca0fd07 in scratch T-4183-idris/wt (Pernille's draft + Z test, s2.3.2). Green J-...0306-...393675 100/0, red J-...0310-...525b29, host 5660/0. Open: Pernille review, land. T-5896: full suite green J-...0249-...41d499 (3450/0); runner_watch ticks it on the next daily. Lesson: build Gregorian Y-M-D with Calendar(.gregorian), never .current; mutate countdown.py in place (PW_PREMADE_DIR masked).
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

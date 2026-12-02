@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T06:07:22.527252+00:00",
+ "at": "2026-12-02T06:10:26.015235+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 6029,
+   "seconds": 6213,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4477 canvas review fixes",
    "model": "opus",
    "started": "2026-12-02T05:12:56.025Z",
-   "seconds": 3266,
+   "seconds": 3449,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 283,
+  "runnable_count": 280,
   "blocked_count": 15
  },
  "meter": {
@@ -172,7 +172,7 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T06:07:00+00:00",
+  "read_at": "2026-12-02T06:10:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -183,6 +183,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T00:25:18-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6310",
+    "w": "Idris",
+    "k": "tools",
+    "t": "Fix the red Xcode inputs test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T01:10:02-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -206,7 +218,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 26,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -215,14 +227,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T01:02:00-05:00",
+   "at": "2026-12-02T01:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T01:07:00-05:00",
+  "at": "2026-12-02T01:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -383,30 +395,43 @@
   ],
   "done": [
    {
-    "w": "Pernille",
-    "t": "The app build now checks every finished app for OpenSSL code and stops with a clear error if any...",
-    "at": "2026-12-01T23:00:00-05:00"
+    "w": "Idris",
+    "t": "At the largest text size the test now also checks the small word under each completion...",
+    "at": "2026-12-02T01:10:00-05:00"
    },
    {
-    "w": "Pernille",
-    "t": "the app no longer carries a second copy of the encryption library, and the build now checks that...",
-    "at": "2026-12-01T22:58:00-05:00"
+    "w": "Idris",
+    "t": "Two animation tests sometimes failed once and passed on retry because they checked a picture...",
+    "at": "2026-12-02T01:10:00-05:00"
    },
    {
-    "w": "Odalys",
-    "t": "A safety check on the personal account lane was failing because the checking code and its list...",
-    "at": "2026-12-01T22:58:00-05:00"
+    "w": "Idris",
+    "t": "The editor page's picture of the completion list at the largest text size now shows every row...",
+    "at": "2026-12-02T01:10:00-05:00"
    }
   ],
   "count": {
-   "next": 283,
+   "next": 280,
    "wait": 0,
    "blocked": 15,
    "you": 7
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 3,
+   "rows": [
+    [
+     "T-6708",
+     "Check the kind label in the..."
+    ],
+    [
+     "T-6709",
+     "Find why the bitmap frames..."
+    ],
+    [
+     "T-6710",
+     "Draw the cos completion row..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -448,17 +473,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T06:07:22Z",
+  "at": "2026-12-02T06:10:11Z",
   "s": {
-   "T-4186": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796190862527
-   ],
    "T-4193": [
     "mergeq",
-    "2nd to merge",
-    1796191582527
+    "1st to merge",
+    1796191571110
+   ],
+   "T-4186": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-6310": [
+    "merged",
+    "on main 11:26 PM ET",
+    1796185615000,
+    "Idris"
    ],
    "T-4477": [
     "merged",
@@ -474,49 +505,45 @@
    ]
   },
   "nm": {
-   "T-4186": "The editor completes code, shows errors and previews",
    "T-4193": "TestFlight builds and the App Store page are ready",
+   "T-4186": "The editor completes code, shows errors and previews",
+   "T-6310": "Fix the red Xcode inputs test",
    "T-4477": "People build a widget from blocks without code",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
-   "T-4186": "Idris",
    "T-4193": "Idris",
+   "T-4186": "Idris",
+   "T-6310": "Idris",
    "T-4477": "Idris",
-   "T-4183": "Idris"
+   "T-4183": "Idris",
+   "T-6708": "Idris",
+   "T-6709": "Idris",
+   "T-6710": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T06:07:22Z",
+  "at": "2026-12-02T06:10:11Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 19
+    "parked": 20
    },
    "m": {
-    "checking": 13,
-    "inline": 1,
+    "checking": null,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 1576,
+    "held": 1578,
     "retry": null,
-    "parked": 814
+    "parked": 817
    },
-   "cur": [
-    [
-     [
-      "T-4186"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     13
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -524,8 +551,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T06:06:37Z",
-    "ld": 1.07,
+    "at": "2026-12-02T06:10:11Z",
+    "ld": 0.85,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -539,15 +566,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-02T06:05:15Z",
-    "ld": 19.15,
+    "at": "2026-12-02T06:07:47Z",
+    "ld": 13.97,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     393.2,
+     391.2,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-5"
     ]
    }
@@ -579,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T06:07:22+00:00"
+   "at": "2026-12-02T06:10:26+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T06:07:22+00:00"
+   "at": "2026-12-02T06:10:19+00:00"
   }
  },
  "fw": {
-  "at": 1796191547,
+  "at": 1796191790,
   "s": [
    [
     "main",
@@ -660,7 +688,7 @@
       1,
       1796185594,
       0,
-      0
+      1
      ],
      [
       "T-4904",
@@ -798,6 +826,13 @@
       "T-6081",
       0,
       0,
+      0,
+      0
+     ],
+     [
+      "T-6713",
+      5,
+      1796191797,
       0,
       0
      ]
@@ -954,8 +989,8 @@
    ]
   ],
   "t": [
-   "T-4186",
-   1796190828,
+   "",
+   0,
    [],
    null
   ],
@@ -969,13 +1004,18 @@
     "T-6236",
     1796189070,
     958
+   ],
+   [
+    "T-4186",
+    1796191800,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   3302,
-   9
+   3306,
+   8
   ]
  },
  "operators": [
@@ -996,6 +1036,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T00:25:18-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T01:10:02-05:00"
   }
  ],
  "reply": {
@@ -1008,6 +1057,7 @@
   "queue_text",
   "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1016,12 +1066,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 1,
-  "total": 3,
-  "at": "1:07 AM",
+  "lanes": 2,
+  "total": 4,
+  "at": "1:10 AM",
   "why": "",
-  "at_iso": "2026-12-02T06:07:00+00:00",
+  "at_iso": "2026-12-02T06:10:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:10 AM ET</p></section>"
  }
 }

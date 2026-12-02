@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-02T12:42:04.765201+00:00",
+ "at": "2026-12-02T12:46:16.270383+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-02T07:34:57-05:00",
+  "kind": "coord",
+  "started": "2026-12-02T07:37:02-05:00",
   "coord": {
    "active": true,
    "started": 1795341309,
@@ -66,18 +66,42 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-4477 Builder design edits",
+   "model": "",
+   "started": "2026-12-02T12:43:04.368Z",
+   "seconds": 191,
+   "finished": null
+  },
   {
    "name": "pernille",
-   "task": "[report] morning",
-   "model": "opus",
-   "started": "2026-12-02T12:35:20.489Z",
-   "seconds": null,
-   "finished": "2026-12-02T12:36:44.744Z"
+   "task": "[build] T-4189 recipe review fix",
+   "model": "",
+   "started": "2026-12-02T12:43:15.521Z",
+   "seconds": 180,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4478 widget button test",
+   "model": "",
+   "started": "2026-12-02T12:43:27.810Z",
+   "seconds": 168,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4187 native prompt shots",
+   "model": "",
+   "started": "2026-12-02T12:43:39.127Z",
+   "seconds": 157,
+   "finished": null
   }
  ],
+ "who": "Idris x3, Pernille",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -89,7 +113,7 @@
    "pct": 1.0,
    "resets_at": "2026-12-02T12:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T07:42:04.689035-05:00",
+   "read_at": "2026-12-02T07:44:20.544759-05:00",
    "source": "live",
    "left": 99.0,
    "left_words": "of your 5-hour allowance left"
@@ -98,7 +122,7 @@
    "pct": 88.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T07:42:04.689035-05:00",
+   "read_at": "2026-12-02T07:44:20.544759-05:00",
    "source": "live",
    "left": 12.0,
    "left_words": "of your weekly allowance left"
@@ -110,7 +134,7 @@
    "read_at": "2026-12-02T07:36:40.462494-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T07:42:04.689035-05:00"
+  "read_at": "2026-12-02T07:44:20.544759-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -130,7 +154,7 @@
   "week_pct": 46.52,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T12:42:00+00:00",
+  "read_at": "2026-12-02T12:46:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -151,7 +175,7 @@
   }
  ],
  "disk": {
-  "free_gb": 47,
+  "free_gb": 46,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -160,14 +184,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T07:42:00-05:00",
+   "at": "2026-12-02T07:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-12-02T07:42:00-05:00",
+  "at": "2026-12-02T07:46:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -185,18 +209,18 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[build] T-4477 Builder design edits",
    "model": null,
-   "since": null,
+   "since": "2026-12-02T12:43:04.368Z",
    "next": []
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "state": "running",
+   "task": "[build] T-4189 recipe review fix",
    "model": null,
-   "since": null,
+   "since": "2026-12-02T12:43:15.521Z",
    "next": []
   },
   {
@@ -233,7 +257,41 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "at": "2026-12-02T12:43:04.368Z",
+    "o": "c",
+    "task": "T-4477"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Scripts reach any https service through iOS",
+    "at": "2026-12-02T12:43:15.521Z",
+    "o": "c",
+    "task": "T-4189"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "A project shows a full-screen Page that answers taps",
+    "at": "2026-12-02T12:43:27.810Z",
+    "o": "c",
+    "task": "T-4478"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Scripts run, ask questions and stop cleanly",
+    "at": "2026-12-02T12:43:39.127Z",
+    "o": "c",
+    "task": "T-4187"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -373,11 +431,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T12:41:58Z",
-  "s": {}
+  "at": "2026-12-02T12:45:56Z",
+  "s": {
+   "T-4477": [
+    "merged",
+    "on main 4:53 AM ET",
+    1796205201000,
+    "Idris"
+   ]
+  },
+  "nm": {
+   "T-4477": "People build a widget from blocks without code"
+  },
+  "wk": {
+   "T-4477": "Idris"
+  }
  },
  "ln": {
-  "at": "2026-12-02T12:41:58Z",
+  "at": "2026-12-02T12:45:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -393,9 +464,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1635,
+    "held": 1639,
     "retry": null,
-    "parked": 1462
+    "parked": 1465
    },
    "cur": [],
    "ld": [
@@ -405,12 +476,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T12:41:59Z",
-    "ld": 4.95,
+    "at": "2026-12-02T12:45:10Z",
+    "ld": 4.64,
     "c": 8,
     "sb": 0,
     "dk": [
-     46.7,
+     46.4,
      228.3
     ],
     "ss": [
@@ -458,15 +529,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T12:42:04+00:00"
+   "at": "2026-12-02T12:46:16+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T12:41:58+00:00"
+   "at": "2026-12-02T12:46:10+00:00"
   }
  },
  "fw": {
-  "at": 1796215268,
+  "at": 1796215516,
   "s": [
    [
     "main",
@@ -579,20 +650,20 @@
    [
     "main",
     "T-4478",
-    "held",
-    1796174830,
+    "building",
+    1796215337,
     [
      [
       "T-4577",
       1,
-      1796174830,
+      1796215337,
       1,
       0
      ],
      [
       "T-4556",
       1,
-      1796174830,
+      1796215337,
       1,
       0
      ]
@@ -620,19 +691,19 @@
    [
     "main",
     "T-4187",
-    "held",
-    1796174905,
+    "building",
+    1796215337,
     [
      [
       "T-0447",
       1,
-      1796174905,
+      1796215337,
       1,
       0
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -736,7 +807,7 @@
   ],
   "mh": [
    1,
-   1796215156,
+   1796215338,
    0
   ],
   "pr": 1,
@@ -812,8 +883,6 @@
    [
     "T-4193",
     [
-     "T-2943",
-     "T-3081",
      "T-0556",
      "T-0337",
      "T-0788",
@@ -918,21 +987,24 @@
   "x": [
    "held",
    "T-4189",
-   3697,
-   8
+   3701,
+   6
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-02T07:34:57-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-02T07:37:02-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-02T12:39:49Z",
-  "seconds": 35.0
+  "sent": "2026-12-02T12:42:46Z",
+  "seconds": 93.0
  },
  "inbox": [],
  "trimmed": [
@@ -946,13 +1018,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 4,
   "lanes": 0,
-  "total": 0,
-  "at": "7:42 AM",
-  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-02T12:42:00+00:00",
-  "started": "7:34 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:34 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:42 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "total": 4,
+  "at": "7:46 AM",
+  "why": "",
+  "at_iso": "2026-12-02T12:46:00+00:00",
+  "started": "7:37 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:46 AM ET</p></section>"
  }
 }

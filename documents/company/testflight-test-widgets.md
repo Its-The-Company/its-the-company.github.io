@@ -226,7 +226,7 @@ refresh. A screen recording is the evidence.
 | Many | blocks up to the tree size <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>, then one more: the cap's plain message |
 | Missing data | a block bound to a value that is not there: its placeholder |
 | Every block | each block kind once |
-| As code | the same project after "Edit as code" and back |
+| As code | the same project after the first hand edit of its compiled Python (which turns the Builder off), and back to the Builder |
 | Component | a custom block saved as a component and used twice |
 
 </div>

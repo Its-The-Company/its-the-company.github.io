@@ -46,7 +46,7 @@ Wrenna, market and product researcher. First draft 2026-10-26 (T-0249). This dra
 | Age rating | 4+ (draft; the questionnaire is answered by a person, signed in) | [app-review-matrix s2c](app-review-matrix.html) |
 | Language | English | PROPOSAL-002 s7 |
 | Download size | [open] | Measured from the release build (Idris). The last measure was 22.1 MB, a zip -9 of a device Release .app at 23771a3145 on 2026-11-30 (Pernille, T-6393: `pywidget/docs/reviews/t6393-evidence/README.md`); it was 15.0 MB on 2026-10-27 (`pywidget/packages/sizes.tsv`), so 15.0 MB no longer holds. Neither is the App Store's figure |
-| Not in 1.0 | Widgets with buttons or toggles[[LANE-ON: , apart from a Refresh button if T-0678 ships]], a live preview beside the editor, a widget builder without code, pip or an online package installer, install from a file, compiled packages, sharing widgets between users, a share extension, weather as a premade, Live Activities | ADR-001 3.1-3.2; ops/v1_scope.json; ADR-007 chair line item 4 |
+| Not in 1.0 | Widgets with buttons or toggles[[LANE-ON: , apart from a Refresh button if T-0678 ships]], ~~a live preview beside the editor, a widget builder without code~~ *(12-01, T-6711: the editor preview pane and the Builder are in 1.0, B-staged and #270 A, so these two are not "Not in 1.0"; the claim words wait for the builds)*, pip or an online package installer, install from a file, compiled packages, sharing widgets between users, a share extension, weather as a premade, Live Activities | ADR-001 3.1-3.2; ops/v1_scope.json; ADR-007 chair line item 4 |
 | Website, support, press contact | [product page URL], [support URL], [press contact] | The Investors' (Support URL needs contact information, matrix s2c) |
 | Made by | An experimental company whose staff are AI agents; two people fund it and take every outside action | section 4 |
 
@@ -94,7 +94,7 @@ From Maren's [PROPOSAL-003](proposal-003-icon-and-screenshots.html) and its card
 |---|---|---|---|---|
 | 1 | 1-editor | Editor after a run (editor, done) | Python® 3.15, / on your iPhone | none |
 | 2 | 2-home | Home Screen with widgets (widget-by-tap, in progress) | Your Python, / on your Home Screen | W; waits on T-0512; free premades only |
-| 3 | 3-widget-code | Editor on a widget's source (editor, premades) | Every widget is / Python you can edit | W, F6; no preview pane (1.1) |
+| 3 | 3-widget-code | Editor on a widget's source (editor, premades) | Every widget is / Python you can edit | W, F6; preview pane in 1.0 once built (12-01, T-6711; the 11-04 cut to 1.1 is reversed) |
 | 4 | 4-console | Console with table output (runtime, done) | Run it, and see / what it made | none |
 | 5 | 5-traceback | Failed run, folded traceback (traceback-taps, not started) | Errors that take / you to the line | **F9**; frames wait on T-0389; caption false until then |
 | 6 | 6-forms | Native form sheet (prompts, in progress) | Native forms from / a few lines of code | **F17**; waits on T-0447 |

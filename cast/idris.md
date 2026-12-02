@@ -47,8 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
-- T-6708 12-01 7:15 PM (personal/b): 37b48a2360 Pernille L1 on T-4291: assertWhole on name and kind; red J-...1846-...07d642 (kind 1 pt + row 96), units 3313/0 J-...1856-...1990d8 (2 OwnFrames second tries). editor.md+svg AX3 panel. Open: review, flake line for OwnFramesAnimationTests. Lesson: test the label a short row cuts first, not the one the comment assumes.
-- T-5797 12-01 7:40 PM a: no commit; units 3311/0 J-...1922-...30e234 at 86453a89. All 5 steps wait: T-5640/6330/5662/5829 on iPhone numbers (none since build 11's "30 smooth"); T-5830 on ADR-008 s19 step 5 (no board line). The iPhone SE ordered (#325 c7316167582) may let a runner measure. Lesson: XC_LOCAL build-for-testing runs the whole unit target.
+- T-6709 12-01 8:30 PM (personal/b3): OwnFramesAnimationTests second tries = timer masks read a clock up to 21.5 ms ahead of Date(); tests read only 100 ms inside a frame. 200/0 x20 no retry (log 20261201-202218), units 3311/0 J-...1948-...5077b4. Lesson: the runner can't carry -test-iterations; local boot gate 45 min.
 {% endraw %}
 
 

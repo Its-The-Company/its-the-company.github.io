@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T05:58:17.477588+00:00",
+ "at": "2026-12-02T06:01:18.224589+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 5484,
+   "seconds": 5665,
    "finished": null
   },
   {
@@ -81,7 +81,7 @@
    "task": "[build] T-4477 canvas review fixes",
    "model": "opus",
    "started": "2026-12-02T05:12:56.025Z",
-   "seconds": 2721,
+   "seconds": 2902,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 281,
+  "runnable_count": 283,
   "blocked_count": 15
  },
  "meter": {
@@ -172,7 +172,7 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T05:58:00+00:00",
+  "read_at": "2026-12-02T06:01:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -195,6 +195,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T00:25:18-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6309",
+    "w": "Pernille",
+    "k": "tools",
+    "t": "Fix the red swift strings catalog test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T01:00:58-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -234,7 +246,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T00:58:00-05:00",
+  "at": "2026-12-02T01:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -411,7 +423,7 @@
    }
   ],
   "count": {
-   "next": 281,
+   "next": 283,
    "wait": 0,
    "blocked": 15,
    "you": 7
@@ -460,17 +472,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T05:58:11Z",
+  "at": "2026-12-02T06:01:18Z",
   "s": {
    "T-4186": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796190851624
+    1796190858224
    ],
    "T-6236": [
     "testing",
     "MacBook \u00b7 test",
     null
+   ],
+   "T-6309": [
+    "merged",
+    "on main 11:19 PM ET",
+    1796185189000,
+    "Pernille"
    ],
    "T-4477": [
     "merged",
@@ -488,18 +506,20 @@
   "nm": {
    "T-4186": "The editor completes code, shows errors and previews",
    "T-6236": "Fix the Swiss review's findings",
+   "T-6309": "Fix the red swift strings catalog test",
    "T-4477": "People build a widget from blocks without code",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4186": "Idris",
    "T-6236": "Idris",
+   "T-6309": "Pernille",
    "T-4477": "Idris",
    "T-4183": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T05:58:11Z",
+  "at": "2026-12-02T06:01:18Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -511,13 +531,13 @@
     "parked": 19
    },
    "m": {
-    "checking": 4,
+    "checking": 7,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1566,
+    "held": 1570,
     "retry": null,
-    "parked": 805
+    "parked": 808
    },
    "cur": [
     [
@@ -526,7 +546,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     4
+     7
     ]
    ],
    "ld": [
@@ -536,12 +556,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T05:57:37Z",
-    "ld": 1.08,
+    "at": "2026-12-02T06:00:55Z",
+    "ld": 0.84,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.4,
+     26.4,
      228.3
     ],
     "ss": [
@@ -594,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T05:58:17+00:00"
+   "at": "2026-12-02T06:01:18+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T05:58:11+00:00"
+   "at": "2026-12-02T06:01:05+00:00"
   }
  },
  "fw": {
-  "at": 1796191050,
+  "at": 1796191174,
   "s": [
    [
     "main",
@@ -919,7 +939,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1040,7 +1060,7 @@
   "x": [
    "held",
    "T-4189",
-   3294,
+   3296,
    9
   ]
  },
@@ -1060,7 +1080,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-01T22:30:06-05:00"
   },
   {
@@ -1071,6 +1091,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T00:25:18-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T01:00:58-05:00"
   }
  ],
  "reply": {
@@ -1091,12 +1120,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "12:58 AM",
+  "lanes": 3,
+  "total": 5,
+  "at": "1:01 AM",
   "why": "",
-  "at_iso": "2026-12-02T05:58:00+00:00",
+  "at_iso": "2026-12-02T06:01:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:01 AM ET</p></section>"
  }
 }

@@ -260,36 +260,46 @@ Tests: `pywidget/tests/widgets/test_premade_store_lock.py` (a writer in another 
 this process, an unreadable file, keys the run did not set, no locked save installed, orphan temp files, and which
 premades import `_premade_lock`).
 
-#### 2.3.2 When an all-day event stops being upcoming (T-4468 M5)
+#### 2.3.2 When an all-day event stops being upcoming (T-4468 M5; rule changed by T-4835)
 
 One rule for the widget and the Page. A timed event is upcoming while now is before its `at`. An event with
-`all_day: true` (stamped 12:00 PM of the picked day in the zone it was picked in) belongs to the local day, in the phone's
-zone now, that contains its stamp, and stays upcoming until the next local midnight after that day began: a calendar
-day added, not `+ 86,400` seconds, which is an hour wrong on the two days a year the clocks change.
+`all_day: true` (stamped 12:00 PM of the picked day, with the offset of the zone it was picked in) belongs to the date
+written in its stamp, the `YYYY-MM-DD` before the `T`, wherever the phone is now. It stays upcoming until the phone's
+local midnight, in its zone now, that ends that date: the start of that date plus a calendar day, not `+ 86,400`
+seconds, which is an hour wrong on the two days a year the clocks change. Its day count, "Today", "Tomorrow", the bar's
+end and the date shown are all read from that written date in the phone's zone.
 
-- Swift owns the Page's half: `SettingsKinds.isUpcoming` (Idris, 86cf6f47bd), used by the Past section and the save
-  check: `calendar.startOfDay(for: at)`, and the end is the start of the next day, found from that day's 12:00 PM
-  (`startOfDay` of 12:00 PM plus one calendar day; T-4905). The skipped-midnight day: where the clocks spring forward at
-  midnight (Havana, Beirut, Santiago, Cairo) a day starts at 1:00 AM, and the start plus one calendar day kept that
-  1:00 AM, so the Page ended an event an hour after the widget did (an all-day 8 March 2026 event on a Havana phone:
-  Swift 9 March 1:00 AM, Python 12:00 AM). Test: `testAnAllDayEventEndsAtMidnightOnASkippedMidnightDay` (Havana 7 and 8
-  March 2026, and the 25-hour New York 1 November 2026).
-- Python owns the widget's half: `countdown.py` `_end` (`local_midnight(at, tz, 1)`), since c00ce27e15. The same
-  boundary; nothing in Python changed for M5. Tests: `AllDay` in `test_premade_settings.py` (11:59 PM and midnight,
-  a 25-hour day, a timeline entry at the boundary, a phone in another zone).
-- Open, both sides together or neither: a phone that has moved more than 11 hours east or west of where the event was
-  picked reads its stamp as the next or the previous day. Reading the date written in the stamp instead would fix it;
-  it is a change to this rule, not to one side.
-- Decided (Pernille, T-4533, 2026-11-17; from Idris's review t4468-lock-idris.md): fixed before the App Store
-  release, not before TestFlight. The rule becomes: an all-day event's day is the date written in its stamp (the
-  `YYYY-MM-DD` before the `T`, which the Page writes in the zone it was picked in), and it is upcoming until the
-  phone's local midnight that ends that date, in the phone's zone now. Both halves in one commit, never one alone:
-  `SettingsKinds.isUpcoming` and countdown.py's `_start`/`_end` and day count, with tests for a phone 12 hours east
-  and 12 hours west (the event shows on its own date in both) beside the existing `AllDay` cases. Work: T-4835
-  (the date in an all-day stamp).
-  Why not before TestFlight: it loses no data, crashes nothing, App Review does not see it, and the two halves agree
-  with each other today. Why before the App Store: a countdown that names the wrong day to a traveller is a visible
-  wrong answer to a paying user, on the one widget whose whole job is the date.
+- Swift owns the Page's half: `SettingsKinds.isUpcoming` (Idris, 86cf6f47bd; T-4835), used by the Past section and
+  the save check: the written date at 12:00 PM in `calendar`'s zone (`SettingsKinds.writtenNoon`, built in a Gregorian
+  calendar: the stamp's year is Gregorian, and read in the phone's own Buddhist or Japanese calendar 2026 is 1483 CE or
+  the year 4044; T-4183 review H1), `startOfDay` of that, and the end is the start of the next
+  day, found from that 12:00 PM (`startOfDay` of 12:00 PM plus one calendar day; T-4905). The skipped-midnight day: where the
+  clocks spring forward at midnight (Havana, Beirut, Santiago, Cairo) a day starts at 1:00 AM, and the start plus one
+  calendar day kept that 1:00 AM, so the Page ended an event an hour after the widget did (an all-day 8 March 2026 event
+  on a Havana phone: Swift 9 March 1:00 AM, Python 12:00 AM). Tests: `testAnAllDayEventEndsAtMidnightOnASkippedMidnightDay`
+  (Havana 7 and 8 March 2026, and the 25-hour New York 1 November 2026); the `...OnAPhone12HoursEast`, `12HoursWest`
+  and `19HoursWest` cases in `PremadeSettingsTests.swift`, and the same three on a Buddhist and a Japanese calendar
+  phone (`...OnABuddhistCalendarPhone`, `...OnAJapaneseCalendarPhone`).
+- Not yet on the Page (T-4904, Idris; review t4183-c8f89e0d-idris.md M1): the row's date under its name
+  (`SettingsPage.detail`), the date editor's DatePicker and its Time switch, and `SettingsKinds.sorted` still read the
+  stamp's instant in the phone's zone. Until T-4904 lands, a Dec 18 picked in New York shows Dec 19 on a Bangkok
+  phone's Page while the widget and the Past section say Dec 18, and turning Time on and off there writes it again
+  as Dec 19.
+- Python owns the widget's half: `countdown.py` `_local` (12:00 PM on the written date in the phone's zone), which
+  `_end` (`local_midnight(..., 1)`), `_goal`, `_start`, `_days` and the shown date read. Tests: `AllDay` in
+  `test_premade_settings.py` (11:59 PM and midnight, a 25-hour day, a timeline entry at the boundary, a phone 12 h
+  east, 14 h east, 12 h west and 19 h west of where the event was picked, each on its day, the day before and three
+  days before, in every family's tree, `describe`, and the bar's start with no `set_at`; and the sort order, an
+  all-day Dec 18 picked at +2:00 PM after a timed Dec 17 11:00 PM on a New York phone).
+- Why it changed (Pernille, T-4533, 2026-11-17, from Idris's review t4468-lock-idris.md; work T-4835): the old rule
+  took the local day, in the phone's zone now, that contains the stamp's instant. A phone 12 h or more east of where
+  the event was picked read the next day; one more than 12 h west read the day before (exactly 12 h west lands on
+  12:00 AM of the right day). The written date does not move. Both halves change in one commit, never one alone. Fixed
+  before the App Store release, not before TestFlight: it loses no data, crashes nothing, and App Review does not see
+  it, but a countdown that names the wrong day to a traveller is a visible wrong answer on the one widget whose whole
+  job is the date.
+- A stamp written with `Z` or no zone is read as the UTC date it says. The Page never writes one for an all-day row
+  (`SettingsKinds.date` uses the picking zone's own offset), so the written date is always the picked date.
 
 ### 2.4 Choose a Place (frame 7)
 
@@ -417,6 +427,11 @@ Footer under Events: `page.cd.foot`. Empty (frame 2): the well shows the premade
 not sample data); the Events card holds only the add row. Refusals: a past date, a duplicate name; at 20,
 `page.cd.full`. On add the app writes `set_at` (now), so the bar starts when the event was made; changing the date
 writes a new `set_at`.
+
+The caption under the hero (T-4647; words Maren's, 2026-12-01): on Medium, an all-day event on its own day has the
+hero "Today", so the caption under it is the date in `k.day_month` ("Fri, Dec 18"), with no prefix, as Small's caption
+is. A timed event today keeps "Today, 3:00 PM" (its hero is a timer); an all-day event tomorrow says "Tomorrow";
+further out, the date. Test: `AllDay.test_medium_says_today_once_and_the_date_once_on_its_day`.
 
 ### 3.2 Sky, formerly Sunrise and sunset (`sun.py`; frames 6 to 9)
 

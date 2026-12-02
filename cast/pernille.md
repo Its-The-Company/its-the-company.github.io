@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-6393 11-30 (9181a73953): T-4192 evidence on a Release Simulator build, app 22.07 MB zip -9. Lesson: Release ignores every PW_* launch hook, so a Release UI test walks a person's path: rating prompt, keyboard over the tab bar, and a stuck project move (T-6407) blocking New Project; plan around them before the first run. Recorder can't write to the SANDISK volume; record to mktemp and avconvert Preset960x540.
 - T-6393 land red 11-30 (my own UI test built a bare XCUIApplication; UITestLaunchScanTests refused it). Fixed with XCUIApplication.pywidget(fresh: false, start: .home, firstRun: .asIs): the helper with every hook off is still a person's launch. Lesson: run UITestLaunchScanTests (whole PyWidgetTests) before sending any new file under UITests/. xc.sh exit 75 while "slots are waiting on the runner" is a wait, not a disk stop: run the same command again in a loop with a long timeout.
 - T-4192 11-30: held, not ticked; open step T-6557 (thinned App Store size on store page + press kit). Lesson: board_tick add writes the live board; note queues to ops/<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox (commit it).
 - T-6557 12-01: stopped twice (C14). Store archive refusals in order: state_words.py (cleared by Maren, T-6572), then the legal links check (LegalLinks.privacyPolicy nil). Lesson: before any store archive, grep both pro_card.$status and LegalLinks.swift; upload.sh's --out must be a fresh folder.
@@ -48,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5796 review 12-01 (106b468862, Idris): the lane finder refuses a bundled premade's import only if NEVER/denied names it (_from_user is False for bundle code), so Runtime/pywidget_builder imports in the extension. Lesson: test "refused in the widget" claims with the real LaneFinder, not a mocked import.
 - T-6309 12-01: swift_strings_catalog_test went red because the app's Swift outgrew the catalog (158 distinct unlocalized strings, 2 stale keys, 7 T-0025 edits), not a checker bug. Fix: tests/swift_strings_catalog_baseline.json (172 rows) as a ratchet: new findings and fixed-but-listed rows both fail; `--write-baseline` regenerates. The catalog itself (Idris) still owes the 158 keys.
 - T-4835/T-4647/T-4622 12-02 in copy T-4183-idris (a6306c3538, 1ab6624c23): a parked cherry-pick conflicted with T-4905's Swift end rule; kept both. Lesson: a long xc.sh chain prints several "exit 0" lines per step (build prints 2), so a monitor counting exits stops early; wait on the shell's own pid.
+- T-4183 review fix 12-02 (c218bae5be, d07d1d12ce, Idris's H1/L1/L2): a Gregorian YYYY-MM-DD must be built in Calendar(identifier: .gregorian) with the phone's zone, never `.current` (Buddhist 2026 = 1483 CE). Lesson: mutant a test module with plain `python3 -m unittest` from its folder; `-I` drops the folder and every mutant "dies" of ImportError. Open: T-4904 (Idris) draft in scratch t4904-draft/.
 {% endraw %}
 
 

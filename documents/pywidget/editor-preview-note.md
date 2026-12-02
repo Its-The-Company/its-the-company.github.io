@@ -115,6 +115,13 @@ Measured on the iPhone 17e Simulator on the MacBook test machine (job J-20261201
 - **The pane's memory:** the app's footprint went from 139.8 MiB to 140.3 MiB when the pane was laid out in a window with the tree drawn, a 0.5 MiB step. The runs themselves are in the 139.8.
 
 These are Simulator numbers on a Mac; the iPhone's are not measured. They are the 1.1 starting point that ruling item 2 asked for.
+
+## 8. Review fixes, 2026-12-02 (T-6746, Idris; Pernille's review of T-4186)
+
+- **An error in another file of the project is not marked in the open file.** The pane marks a line only when the error's innermost frame of the person's code is the editor's own text (the runner names it `<editor:NAME>`). When it is in another file (say `helper.py`, line 3), the state strip says so, "ZeroDivisionError: division by zero (helper.py, line 3)", and no line of the open file is marked: line 3 there is a different line. The same holds for a run stopped at the budget and for a syntax error in another file.
+- **Closing the pane cancels its run.** The Preview button, the sheet's swipe on iPhone and a tap on Failed (iPhone) all close it; a wait behind a console run stops, text queued behind the run in flight is dropped, and the strip goes back to what it said before (never left at Waiting or Running). A bridge run already sent ends on its own 2 s budget and its result is not shown.
+- **A family change keeps the entry stepper in range** (never "Entry 4 of 2").
+- **Found, not fixed here:** on the MacBook Simulator (jobs J-20261202-0115-land-chk-a5ab71-1-0875b9 and J-20261202-0120-land-chk-a5ab71-1-192076), a preview of a file in a folder under Documents that runs `import helper`, with `helper.py` beside it, failed with `ModuleNotFoundError: No module named 'helper'`. The pane's `.text` run with a `cwd` changes the working folder, and runner.py puts no folder on `sys.path` for a text source, so section 7's "imports find the project's other files" does not hold yet. Until it does, an error inside a helper cannot reach the pane; the rule above is in place for when it can.
 {% endraw %}
 
 </div>

@@ -50,7 +50,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
-- T-5797 12-01 10:55 PM a: no commit (4th session running). Units 3388/0 J-...2254-...372489 at d2e27294. Blocks: iPhone numbers (T-5640/6330/5662/5829); T-5830 per ADR-008 s19 note "after step 5" (Animation is step 15); T-5831 Wrenna's. Lesson: until #325 brings iPhone numbers or step 5 lands, this feature's session has nothing to build; say so to the Operator rather than re-run.
 - T-4186 12-01 11:40 PM (personal/b): <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work cherry-picked (T-0192 settle: land() keeps T-6677 logging). New: T-0635 s1 ac3bc1cb12, T-0630 s1 8686239f08, T-4592 c330208962, T-5093 54103854ba. Parked in scratch T-4186-idris: T-0635 find picture test (Cmd-F opened no find bar on runner), T-0588 tests (no Keyboard element on runner), T-0863 bench probe (read 0,0). Left: T-0389 flood (needs TEST_RUNNER_FLOOD local). Lesson: a UIAction drops accessibilityLabel; plan reads the whole tree, so one combined build+UI run covers all steps.
 {% endraw %}
 

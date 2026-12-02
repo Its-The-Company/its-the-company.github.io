@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T05:05:13.044465+00:00",
+ "at": "2026-12-02T05:08:16.628751+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -58,24 +58,32 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[build] T-4477 Builder canvas resume",
-   "model": "opus",
-   "started": "2026-12-02T04:22:37.833Z",
-   "seconds": 2555,
-   "finished": null
-  },
-  {
    "name": "pernille",
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 2300,
+   "seconds": 2484,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4477",
+   "model": "opus",
+   "started": "2026-12-02T05:07:56.899Z",
+   "seconds": 19,
    "finished": null
   }
  ],
- "who": "Idris, Pernille",
+ "who": "Pernille x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4477 Builder canvas resume",
+   "model": "opus",
+   "started": "2026-12-02T04:22:37.833Z",
+   "seconds": null,
+   "finished": "2026-12-02T05:07:44.173000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-4189",
@@ -99,14 +107,6 @@
    "started": "2026-12-02T04:36:58.583Z",
    "seconds": null,
    "finished": "2026-12-02T04:40:23.008000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4189 outside data fetch",
-   "model": "opus",
-   "started": "2026-12-02T04:23:39.021Z",
-   "seconds": null,
-   "finished": "2026-12-02T04:36:40.044000+00:00"
   }
  ],
  "queue": {
@@ -161,7 +161,7 @@
   "week_pct": 41.87,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T05:05:00+00:00",
+  "read_at": "2026-12-02T05:08:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -223,7 +223,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T00:05:00-05:00",
+  "at": "2026-12-02T00:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -240,19 +240,19 @@
  },
  "lanes": [
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-4477 Builder canvas resume",
-   "model": "opus",
-   "since": "2026-12-02T04:22:37.833Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "running",
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "since": "2026-12-02T04:26:52.593Z",
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -291,15 +291,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "at": "2026-12-02T04:22:37.833Z",
-    "o": "c",
-    "task": "T-4477"
-   },
-   {
     "w": "Pernille",
     "k": "build",
     "t": "The Gallery shows, previews and opens every premade",
@@ -307,6 +298,15 @@
     "at": "2026-12-02T04:26:52.593Z",
     "o": "c",
     "task": "T-4183"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "at": "2026-12-02T05:07:56.899Z",
+    "o": "c",
+    "task": "T-4477"
    }
   ],
   "src": "plan",
@@ -449,12 +449,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T05:05:13Z",
+  "at": "2026-12-02T05:08:16Z",
   "s": {
    "T-6236": [
     "mergeq",
     "1st to merge",
-    1796187253044
+    1796187256628
    ],
    "T-4835": [
     "mergetest",
@@ -496,7 +496,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T05:05:13Z",
+  "at": "2026-12-02T05:08:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -509,12 +509,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 14,
     "conflicted": null,
     "failed": null,
-    "held": 1513,
+    "held": 1517,
     "retry": null,
-    "parked": 752
+    "parked": 755
    },
    "cur": [],
    "ld": [
@@ -524,12 +524,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T05:04:25Z",
-    "ld": 1.03,
+    "at": "2026-12-02T05:07:31Z",
+    "ld": 0.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.2,
+     26.3,
      228.3
     ],
     "ss": [
@@ -582,15 +582,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T05:05:13+00:00"
+   "at": "2026-12-02T05:08:16+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T05:05:01+00:00"
+   "at": "2026-12-02T05:08:11+00:00"
   }
  },
  "fw": {
-  "at": 1796187853,
+  "at": 1796187975,
   "s": [
    [
     "main",
@@ -1064,7 +1064,7 @@
   "x": [
    "held",
    "T-4189",
-   3240,
+   3242,
    9
   ]
  },
@@ -1105,6 +1105,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "task_title",
   "done_text",
@@ -1116,10 +1117,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "12:05 AM",
+  "at": "12:08 AM",
   "why": "",
-  "at_iso": "2026-12-02T05:05:00+00:00",
+  "at_iso": "2026-12-02T05:08:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:08 AM ET</p></section>"
  }
 }

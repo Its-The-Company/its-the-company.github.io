@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T13:07:51.282347+00:00",
+ "at": "2026-12-02T13:10:57.312611+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 Builder design edits",
    "model": "",
    "started": "2026-12-02T12:43:04.368Z",
-   "seconds": 1486,
+   "seconds": 1672,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4189 recipe review fix",
    "model": "",
    "started": "2026-12-02T12:43:15.521Z",
-   "seconds": 1475,
+   "seconds": 1661,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4187 native prompt shots",
    "model": "",
    "started": "2026-12-02T12:43:39.127Z",
-   "seconds": 1452,
+   "seconds": 1638,
    "finished": null
   }
  ],
@@ -155,7 +155,7 @@
   "week_pct": 46.52,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T13:07:00+00:00",
+  "read_at": "2026-12-02T13:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -178,18 +178,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T07:55:06-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-6752",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Free features that parked work holds off every menu",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T07:50:57-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -246,14 +234,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T08:06:00-05:00",
+   "at": "2026-12-02T08:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-12-02T08:07:00-05:00",
+  "at": "2026-12-02T08:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -485,19 +473,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T13:07:51Z",
+  "at": "2026-12-02T13:10:44Z",
   "s": {
+   "T-6752": [
+    "mergeq",
+    "1st to merge",
+    1796216924308
+   ],
    "T-4477": [
     "merged",
     "on main 4:53 AM ET",
     1796205201000,
     "Idris"
-   ],
-   "T-6752": [
-    "merged",
-    "on main 3:47 AM ET",
-    1796201254000,
-    ""
    ],
    "T-4186": [
     "merged",
@@ -507,22 +494,22 @@
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
    "T-6752": "Free features that parked work holds off every menu",
+   "T-4477": "People build a widget from blocks without code",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
-   "T-4477": "Idris",
    "T-6752": "Odalys",
+   "T-4477": "Idris",
    "T-4186": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T13:07:51Z",
+  "at": "2026-12-02T13:10:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -531,12 +518,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 1661,
+    "held": 1664,
     "retry": null,
-    "parked": 924
+    "parked": 927
    },
    "cur": [],
    "ld": [
@@ -546,8 +533,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T13:07:26Z",
-    "ld": 3.47,
+    "at": "2026-12-02T13:10:29Z",
+    "ld": 3.43,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -599,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T13:07:51+00:00"
+   "at": "2026-12-02T13:10:57+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T13:07:51+00:00"
+   "at": "2026-12-02T13:10:44+00:00"
   }
  },
  "fw": {
-  "at": 1796216765,
+  "at": 1796217006,
   "s": [
    [
     "main",
@@ -1000,15 +987,6 @@
     1
    ],
    [
-    "a",
-    "T-6752/Odalys",
-    "building",
-    1796215857,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-4186/Idris",
     "building",
@@ -1060,6 +1038,13 @@
       0
      ],
      [
+      "T-5684",
+      1,
+      1796215828,
+      1,
+      0
+     ],
+     [
       "T-5930",
       1,
       1796215828,
@@ -1075,13 +1060,6 @@
      ],
      [
       "T-0510",
-      1,
-      1796215828,
-      0,
-      0
-     ],
-     [
-      "T-5684",
       1,
       1796215828,
       0,
@@ -1237,7 +1215,7 @@
   "x": [
    "held",
    "T-4189",
-   3722,
+   3726,
    7
   ]
  },
@@ -1268,15 +1246,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T07:55:06-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-02T07:50:57-05:00"
   },
   {
    "w": "Operator",
@@ -1314,12 +1283,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "8:07 AM",
+  "lanes": 4,
+  "total": 7,
+  "at": "8:10 AM",
   "why": "",
-  "at_iso": "2026-12-02T13:07:00+00:00",
+  "at_iso": "2026-12-02T13:10:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:10 AM ET</p></section>"
  }
 }

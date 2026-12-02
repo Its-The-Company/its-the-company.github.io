@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T10:04:02.985583+00:00",
+ "at": "2026-12-02T10:07:09.595442+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,24 +68,32 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-4189 service recipe files",
-   "model": "opus",
-   "started": "2026-12-02T08:44:21.889Z",
-   "seconds": 4781,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-4477 design edits, code display",
    "model": "opus",
    "started": "2026-12-02T09:55:04.774Z",
-   "seconds": 538,
+   "seconds": 724,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-4189",
+   "model": "opus",
+   "started": "2026-12-02T10:06:11.561Z",
+   "seconds": 58,
    "finished": null
   }
  ],
- "who": "Pernille, Idris",
+ "who": "Idris x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-4189 service recipe files",
+   "model": "opus",
+   "started": "2026-12-02T08:44:21.889Z",
+   "seconds": null,
+   "finished": "2026-12-02T10:05:52.761000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4477",
@@ -109,14 +117,6 @@
    "started": "2026-12-02T08:47:30.322Z",
    "seconds": null,
    "finished": "2026-12-02T08:49:49.693000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4183",
-   "model": "opus",
-   "started": "2026-12-02T08:22:31.721Z",
-   "seconds": null,
-   "finished": "2026-12-02T08:24:04.300000+00:00"
   }
  ],
  "queue": {
@@ -171,7 +171,7 @@
   "week_pct": 45.33,
   "usage_pct": 31.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T10:04:00+00:00",
+  "read_at": "2026-12-02T10:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -269,7 +269,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T05:04:00-05:00",
+  "at": "2026-12-02T05:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -280,25 +280,25 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 13% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Double Spread: 13% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 16.8 a core is over 10)",
   "n": 3,
   "at": "2026-12-02T02:42:46.823176-05:00"
  },
  "lanes": [
-  {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-4189 service recipe files",
-   "model": "opus",
-   "since": "2026-12-02T08:44:21.889Z",
-   "next": []
-  },
   {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-4477 design edits, code display",
    "model": "opus",
    "since": "2026-12-02T09:55:04.774Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -337,15 +337,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Scripts reach any https service through iOS",
-    "m": "opus",
-    "at": "2026-12-02T08:44:21.889Z",
-    "o": "c",
-    "task": "T-4189"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "People build a widget from blocks without code",
@@ -353,6 +344,15 @@
     "at": "2026-12-02T09:55:04.774Z",
     "o": "c",
     "task": "T-4477"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Scripts reach any https service through iOS",
+    "m": "opus",
+    "at": "2026-12-02T10:06:11.561Z",
+    "o": "c",
+    "task": "T-4189"
    }
   ],
   "src": "plan",
@@ -504,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T10:04:02Z",
+  "at": "2026-12-02T10:06:50Z",
   "s": {
    "T-4186": [
     "mergetest",
@@ -530,7 +530,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T10:04:02Z",
+  "at": "2026-12-02T10:06:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -546,9 +546,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1477,
+    "held": 1480,
     "retry": null,
-    "parked": 1304
+    "parked": 1306
    },
    "cur": [],
    "ld": [
@@ -558,12 +558,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T10:03:39Z",
-    "ld": 13.91,
+    "at": "2026-12-02T10:06:51Z",
+    "ld": 22.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.3,
+     23.1,
      228.3
     ],
     "ss": [
@@ -575,18 +575,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T09:58:43Z",
-    "ld": 51.34,
+    "at": "2026-12-02T10:05:51Z",
+    "ld": 46.97,
     "c": 12,
-    "sb": 5,
+    "sb": 3,
     "dk": [
-     377.7,
+     378.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
      "itsthecompany-runner-4",
      "itsthecompany-runner-6"
     ]
@@ -619,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T10:04:02+00:00"
+   "at": "2026-12-02T10:07:09+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T10:04:02+00:00"
+   "at": "2026-12-02T10:07:03+00:00"
   }
  },
  "fw": {
-  "at": 1796205683,
+  "at": 1796205932,
   "s": [
    [
     "main",
@@ -888,7 +886,7 @@
       1,
       1796201045,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -1037,7 +1035,7 @@
       1,
       1796202006,
       0,
-      2
+      1
      ]
     ],
     0,
@@ -1239,7 +1237,7 @@
   "x": [
    "held",
    "T-4189",
-   3537,
+   3542,
    8
   ]
  },
@@ -1320,10 +1318,10 @@
   "main": 2,
   "lanes": 5,
   "total": 7,
-  "at": "5:04 AM",
+  "at": "5:07 AM",
   "why": "",
-  "at_iso": "2026-12-02T10:04:00+00:00",
+  "at_iso": "2026-12-02T10:07:00+00:00",
   "started": "2:42 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:04 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:07 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T12:52:23.453171+00:00",
+ "at": "2026-12-02T12:55:30.855845+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 Builder design edits",
    "model": "",
    "started": "2026-12-02T12:43:04.368Z",
-   "seconds": 559,
+   "seconds": 746,
    "finished": null
   },
   {
@@ -80,15 +80,7 @@
    "task": "[build] T-4189 recipe review fix",
    "model": "",
    "started": "2026-12-02T12:43:15.521Z",
-   "seconds": 547,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4478 widget button test",
-   "model": "",
-   "started": "2026-12-02T12:43:27.810Z",
-   "seconds": 535,
+   "seconds": 735,
    "finished": null
   },
   {
@@ -96,12 +88,21 @@
    "task": "[build] T-4187 native prompt shots",
    "model": "",
    "started": "2026-12-02T12:43:39.127Z",
-   "seconds": 524,
+   "seconds": 711,
    "finished": null
   }
  ],
- "who": "Idris x3, Pernille",
- "recent": [],
+ "who": "Idris x2, Pernille",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4478 widget button test",
+   "model": "",
+   "started": "2026-12-02T12:43:27.810Z",
+   "seconds": null,
+   "finished": "2026-12-02T12:54:52.267000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -154,7 +155,7 @@
   "week_pct": 46.52,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T12:52:00+00:00",
+  "read_at": "2026-12-02T12:55:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -165,6 +166,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T07:50:58-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-4185",
+    "w": "Idris",
+    "k": "build",
+    "t": "Launcher widgets open the apps a person chose",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T07:55:06-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -233,14 +246,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T07:50:00-05:00",
+   "at": "2026-12-02T07:55:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-12-02T07:52:00-05:00",
+  "at": "2026-12-02T07:55:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -322,14 +335,6 @@
     "at": "2026-12-02T12:43:15.521Z",
     "o": "c",
     "task": "T-4189"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "A project shows a full-screen Page that answers taps",
-    "at": "2026-12-02T12:43:27.810Z",
-    "o": "c",
-    "task": "T-4478"
    },
    {
     "w": "Idris",
@@ -480,7 +485,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T12:52:23Z",
+  "at": "2026-12-02T12:55:30Z",
   "s": {
    "T-4477": [
     "merged",
@@ -513,7 +518,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T12:52:23Z",
+  "at": "2026-12-02T12:55:30Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -529,9 +534,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1646,
+    "held": 1649,
     "retry": null,
-    "parked": 908
+    "parked": 912
    },
    "cur": [],
    "ld": [
@@ -541,12 +546,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T12:52:06Z",
-    "ld": 4.94,
+    "at": "2026-12-02T12:55:17Z",
+    "ld": 4.07,
     "c": 8,
     "sb": 0,
     "dk": [
-     46.2,
+     46.1,
      228.3
     ],
     "ss": [
@@ -594,15 +599,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T12:52:23+00:00"
+   "at": "2026-12-02T12:55:30+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T12:52:17+00:00"
+   "at": "2026-12-02T12:55:30+00:00"
   }
  },
  "fw": {
-  "at": 1796215896,
+  "at": 1796216021,
   "s": [
    [
     "main",
@@ -975,7 +980,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -991,9 +996,38 @@
     "T-4186/Idris",
     "building",
     1796215827,
-    [],
+    [
+     [
+      "T-0635",
+      1,
+      1796215827,
+      1,
+      0
+     ],
+     [
+      "T-5326",
+      1,
+      1796215827,
+      1,
+      0
+     ],
+     [
+      "T-5806",
+      1,
+      1796215827,
+      1,
+      0
+     ],
+     [
+      "T-5827",
+      1,
+      1796215827,
+      1,
+      0
+     ]
+    ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1041,7 +1075,7 @@
       1,
       1796215828,
       0,
-      1
+      0
      ],
      [
       "T-4893",
@@ -1059,7 +1093,7 @@
      ]
     ],
     0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1199,7 +1233,7 @@
   "x": [
    "held",
    "T-4189",
-   3708,
+   3710,
    6
   ]
  },
@@ -1221,6 +1255,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T07:50:57-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T07:55:06-05:00"
   },
   {
    "w": "Operator",
@@ -1266,13 +1309,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
-  "lanes": 4,
+  "main": 3,
+  "lanes": 5,
   "total": 8,
-  "at": "7:52 AM",
+  "at": "7:55 AM",
   "why": "",
-  "at_iso": "2026-12-02T12:52:00+00:00",
+  "at_iso": "2026-12-02T12:55:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:52 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:55 AM ET</p></section>"
  }
 }

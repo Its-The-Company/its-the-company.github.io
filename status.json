@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T01:25:21.215908+00:00",
+ "at": "2026-12-02T01:28:21.769455+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,31 +72,7 @@
    "task": "[build] T-4477 Builder save fixes",
    "model": "",
    "started": "2026-12-02T01:24:32.779Z",
-   "seconds": 48,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4478 testY one run",
-   "model": "",
-   "started": "2026-12-02T01:24:44.159Z",
-   "seconds": 37,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4183",
-   "model": "",
-   "started": "2026-12-02T01:24:51.851Z",
-   "seconds": 29,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-6700",
-   "model": "",
-   "started": "2026-12-02T01:25:00.603Z",
-   "seconds": 20,
+   "seconds": 228,
    "finished": null
   },
   {
@@ -104,19 +80,67 @@
    "task": "[review] T-6701",
    "model": "",
    "started": "2026-12-02T01:25:08.204Z",
-   "seconds": 13,
+   "seconds": 193,
+   "finished": null
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-6711 align editor docs",
+   "model": "",
+   "started": "2026-12-02T01:25:29.559Z",
+   "seconds": 172,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-6700 review fixes",
+   "model": "",
+   "started": "2026-12-02T01:26:35.161Z",
+   "seconds": 106,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4183 preview retry fixes",
+   "model": "",
+   "started": "2026-12-02T01:27:02.951Z",
+   "seconds": 78,
    "finished": null
   }
  ],
- "who": "Idris x3, Pernille x2",
+ "who": "Idris x2, Pernille x2, Ines",
  "recent": [
   {
-   "name": "ines",
-   "task": "[docs] T-6711 align editor docs",
+   "name": "idris",
+   "task": "[build] T-4187 prompt shots retake",
    "model": "",
-   "started": "2026-12-02T01:25:19.659Z",
+   "started": "2026-12-02T01:27:38.379Z",
    "seconds": null,
-   "finished": "2026-12-02T01:25:19.694Z"
+   "finished": "2026-12-02T01:28:16.682000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4478 testY one run",
+   "model": "",
+   "started": "2026-12-02T01:24:44.159Z",
+   "seconds": null,
+   "finished": "2026-12-02T01:27:00.314000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4183",
+   "model": "",
+   "started": "2026-12-02T01:24:51.851Z",
+   "seconds": null,
+   "finished": "2026-12-02T01:26:44.698000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-6700",
+   "model": "",
+   "started": "2026-12-02T01:25:00.603Z",
+   "seconds": null,
+   "finished": "2026-12-02T01:26:18.954000+00:00"
   }
  ],
  "queue": {
@@ -171,7 +195,7 @@
   "week_pct": 46.59,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T01:25:00+00:00",
+  "read_at": "2026-12-02T01:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -238,14 +262,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T20:24:00-05:00",
+   "at": "2026-12-01T20:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T20:25:00-05:00",
+  "at": "2026-12-01T20:28:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -272,9 +296,17 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-4183",
+   "task": "[review] T-6701",
    "model": null,
-   "since": "2026-12-02T01:24:51.851Z",
+   "since": "2026-12-02T01:25:08.204Z",
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-6711 align editor docs",
+   "model": null,
+   "since": "2026-12-02T01:25:29.559Z",
    "next": []
   },
   {
@@ -289,14 +321,6 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
    "model": null,
    "since": null,
    "next": []
@@ -321,36 +345,36 @@
     "task": "T-4477"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "A project shows a full-screen Page that answers taps",
-    "at": "2026-12-02T01:24:44.159Z",
-    "o": "c",
-    "task": "T-4478"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "The Gallery shows, previews and opens every premade",
-    "at": "2026-12-02T01:24:51.851Z",
-    "o": "c",
-    "task": "T-4183"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Edit a widget with AI using your own key",
-    "at": "2026-12-02T01:25:00.603Z",
-    "o": "c",
-    "task": "T-6700"
-   },
-   {
     "w": "Pernille",
     "k": "review",
     "t": "Stop the bisect from making the main folder bare",
     "at": "2026-12-02T01:25:08.204Z",
     "o": "c",
     "task": "T-6701"
+   },
+   {
+    "w": "Ines",
+    "k": "plan",
+    "t": "Align editor, Builder and preview docs with the ruling",
+    "at": "2026-12-02T01:25:29.559Z",
+    "o": "c",
+    "task": "T-6711"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Edit a widget with AI using your own key",
+    "at": "2026-12-02T01:26:35.161Z",
+    "o": "c",
+    "task": "T-6700"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
+    "at": "2026-12-02T01:27:02.951Z",
+    "o": "c",
+    "task": "T-4183"
    }
   ],
   "src": "plan",
@@ -498,18 +522,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T01:25:21Z",
+  "at": "2026-12-02T01:28:15Z",
   "s": {
-   "T-0192": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-6709": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
    "T-5797": [
     "merged",
     "on main 7:38 PM ET",
@@ -530,15 +544,11 @@
    ]
   },
   "nm": {
-   "T-0192": "Add the editor preview pane",
-   "T-6709": "Find why the bitmap frames test needed a second try",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-0192": "Idris",
-   "T-6709": "Idris",
    "T-5797": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
@@ -546,7 +556,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T01:25:21Z",
+  "at": "2026-12-02T01:28:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,9 +572,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1294,
+    "held": 1296,
     "retry": null,
-    "parked": 872
+    "parked": 874
    },
    "cur": [],
    "ld": [
@@ -574,12 +584,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T01:24:57Z",
-    "ld": 2.23,
+    "at": "2026-12-02T01:27:49Z",
+    "ld": 1.61,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.6,
+     25.5,
      228.3
     ],
     "ss": [
@@ -591,12 +601,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T01:13:00Z",
-    "ld": 1.35,
+    "at": "2026-12-02T01:27:00Z",
+    "ld": 1.82,
     "c": 12,
     "sb": 0,
     "dk": [
-     406.6,
+     406.2,
      926.4
     ],
     "sn": []
@@ -605,21 +615,21 @@
  },
  "hc": {
   "wait": {
-   "n": 22,
+   "n": 20,
    "limit": 20,
    "in_line": 0,
-   "parked": 22,
+   "parked": 20,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T01:16:46+00:00",
+   "counted": "2026-12-02T01:27:05+00:00",
    "by": {
     "app": {
-     "n": 20,
+     "n": 19,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -629,15 +639,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T01:25:21+00:00"
+   "at": "2026-12-02T01:28:21+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T01:25:13+00:00"
+   "at": "2026-12-02T01:28:15+00:00"
   }
  },
  "fw": {
-  "at": 1796174600,
+  "at": 1796174842,
   "s": [
    [
     "main",
@@ -660,8 +670,8 @@
    [
     "main",
     "T-4183",
-    "held",
-    1796162047,
+    "building",
+    1796174811,
     [],
     12,
     0
@@ -679,7 +689,7 @@
     "main",
     "T-4478",
     "held",
-    1796160528,
+    1796174830,
     [],
     2,
     0
@@ -750,13 +760,13 @@
    [
     "main",
     "T-4477",
-    "held",
-    1796161926,
+    "building",
+    1796174617,
     [
      [
       "T-6694",
       1,
-      1796161926,
+      1796174617,
       1,
       0
      ]
@@ -771,7 +781,7 @@
     1796173777,
     [],
     6,
-    2
+    1
    ],
    [
     "b",
@@ -802,7 +812,7 @@
   ],
   "mh": [
    1,
-   1796174395,
+   1796174830,
    0
   ],
   "pr": 1,
@@ -1263,8 +1273,8 @@
   "x": [
    "held",
    "T-4189",
-   3019,
-   8
+   3023,
+   6
   ]
  },
  "operators": [
@@ -1301,7 +1311,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-01T19:52:22-05:00"
   }
  ],
@@ -1313,6 +1323,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1325,10 +1336,10 @@
   "main": 5,
   "lanes": 3,
   "total": 8,
-  "at": "8:25 PM",
+  "at": "8:28 PM",
   "why": "",
-  "at_iso": "2026-12-02T01:25:00+00:00",
+  "at_iso": "2026-12-02T01:28:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:28 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T08:20:22.466319+00:00",
+ "at": "2026-12-02T08:23:27.738469+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,24 +72,33 @@
    "task": "[build] T-4477 refresh button tests",
    "model": "opus",
    "started": "2026-12-02T07:48:15.013Z",
-   "seconds": 1927,
+   "seconds": 2112,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-4183",
+   "model": "opus",
+   "started": "2026-12-02T08:22:31.721Z",
+   "seconds": 56,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-4183 Gallery job and dates",
    "model": "opus",
    "started": "2026-12-02T07:49:06.549Z",
-   "seconds": 1875,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-12-02T08:22:11.869000+00:00"
   }
  ],
- "who": "Idris x2",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 264,
+  "runnable_count": 263,
   "blocked_count": 16
  },
  "meter": {
@@ -138,7 +147,7 @@
   "week_pct": 44.81,
   "usage_pct": 31.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T08:20:00+00:00",
+  "read_at": "2026-12-02T08:23:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -188,7 +197,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T03:20:00-05:00",
+  "at": "2026-12-02T03:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -214,10 +223,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-4183",
+   "model": "opus",
+   "since": "2026-12-02T08:22:31.721Z",
    "next": []
   },
   {
@@ -265,11 +274,11 @@
     "task": "T-4477"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "The Gallery shows, previews and opens every premade",
     "m": "opus",
-    "at": "2026-12-02T07:49:06.549Z",
+    "at": "2026-12-02T08:22:31.721Z",
     "o": "c",
     "task": "T-4183"
    }
@@ -365,7 +374,7 @@
    }
   ],
   "count": {
-   "next": 264,
+   "next": 263,
    "wait": 0,
    "blocked": 16,
    "you": 8
@@ -414,12 +423,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T08:19:59Z",
+  "at": "2026-12-02T08:23:19Z",
   "s": {
    "T-6704": [
     "mergeq",
     "1st to merge",
-    1796198759074
+    1796198779479
    ],
    "T-6081": [
     "mergetest",
@@ -453,7 +462,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T08:19:59Z",
+  "at": "2026-12-02T08:23:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -466,12 +475,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 14,
+    "inline": 17,
     "conflicted": null,
     "failed": null,
-    "held": 1373,
+    "held": 1377,
     "retry": null,
-    "parked": 1200
+    "parked": 1203
    },
    "cur": [],
    "ld": [
@@ -481,12 +490,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T08:20:00Z",
-    "ld": 5.11,
+    "at": "2026-12-02T08:22:59Z",
+    "ld": 4.07,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.5,
+     21.3,
      228.3
     ],
     "ss": [
@@ -516,7 +525,7 @@
    "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T08:13:02+00:00",
+   "counted": "2026-12-02T08:23:09+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -534,15 +543,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T08:20:22+00:00"
+   "at": "2026-12-02T08:23:27+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T08:20:10+00:00"
+   "at": "2026-12-02T08:23:19+00:00"
   }
  },
  "fw": {
-  "at": 1796199518,
+  "at": 1796199641,
   "s": [
    [
     "main",
@@ -1012,7 +1021,7 @@
   "x": [
    "held",
    "T-4189",
-   3435,
+   3437,
    8
   ]
  },
@@ -1055,10 +1064,10 @@
   "main": 2,
   "lanes": 1,
   "total": 3,
-  "at": "3:20 AM",
+  "at": "3:23 AM",
   "why": "",
-  "at_iso": "2026-12-02T08:20:00+00:00",
+  "at_iso": "2026-12-02T08:23:00+00:00",
   "started": "2:42 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:23 AM ET</p></section>"
  }
 }

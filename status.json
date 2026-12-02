@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T17:01:29.463721+00:00",
+ "at": "2026-12-02T17:04:33.499264+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -68,16 +68,24 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[review] T-5795",
+   "model": "",
+   "started": "2026-12-02T17:02:37.253Z",
+   "seconds": 116,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
+ "recent": [
+  {
    "name": "idris",
    "task": "[build] T-5795 refresh buttons",
    "model": "",
    "started": "2026-12-02T16:28:05.806Z",
-   "seconds": 2003,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-02T17:02:24.587000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4477 fixes",
@@ -101,14 +109,6 @@
    "started": "2026-12-02T16:18:22.216Z",
    "seconds": null,
    "finished": "2026-12-02T16:22:41.766000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4477 two review Lows",
-   "model": "",
-   "started": "2026-12-02T16:12:46.183Z",
-   "seconds": null,
-   "finished": "2026-12-02T16:22:32.719000+00:00"
   }
  ],
  "queue": {
@@ -163,7 +163,7 @@
   "week_pct": 47.57,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T17:01:00+00:00",
+  "read_at": "2026-12-02T17:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,14 +254,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T12:01:00-05:00",
+   "at": "2026-12-02T12:02:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
-  "pool": 9,
-  "at": "2026-12-02T12:01:00-05:00",
+  "pool": 10,
+  "at": "2026-12-02T12:04:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -278,17 +278,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-5795 refresh buttons",
+   "task": "[review] T-5795",
    "model": null,
-   "since": "2026-12-02T16:28:05.806Z",
+   "since": "2026-12-02T17:02:37.253Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
    "since": null,
    "next": []
@@ -329,10 +329,10 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "The 1.0 showcase premades are built and in the Gallery",
-    "at": "2026-12-02T16:28:05.806Z",
+    "at": "2026-12-02T17:02:37.253Z",
     "o": "c",
     "task": "T-5795"
    }
@@ -486,7 +486,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T17:01:17Z",
+  "at": "2026-12-02T17:04:27Z",
   "s": {},
   "wk": {
    "T-6315": "Idris",
@@ -494,7 +494,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T17:01:17Z",
+  "at": "2026-12-02T17:04:27Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -510,9 +510,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1895,
+    "held": 1898,
     "retry": null,
-    "parked": 500
+    "parked": 504
    },
    "cur": [],
    "ld": [
@@ -522,12 +522,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T17:01:18Z",
-    "ld": 3.02,
+    "at": "2026-12-02T17:03:41Z",
+    "ld": 2.17,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.4,
+     40.3,
      228.3
     ],
     "ss": [
@@ -537,17 +537,6 @@
     "sn": [
      "iPhone 17e"
     ]
-   },
-   "macbook": {
-    "at": "2026-12-02T16:23:44Z",
-    "ld": 0.77,
-    "c": 12,
-    "sb": 0,
-    "dk": [
-     413.2,
-     926.4
-    ],
-    "sn": []
    }
   }
  },
@@ -559,7 +548,7 @@
    "parked": 17,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T16:53:56+00:00",
+   "counted": "2026-12-02T17:04:07+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -577,15 +566,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T17:01:29+00:00"
+   "at": "2026-12-02T17:04:33+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T17:01:23+00:00"
+   "at": "2026-12-02T17:04:27+00:00"
   }
  },
  "fw": {
-  "at": 1796230796,
+  "at": 1796231046,
   "s": [
    [
     "main",
@@ -864,14 +853,22 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
     "T-5795",
-    "building",
-    1796228875,
-    [],
+    "review",
+    1796230957,
+    [
+     [
+      "T-5816",
+      2,
+      1796230957,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -904,7 +901,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -962,14 +959,14 @@
       1,
       1796227358,
       0,
-      1
+      0
      ],
      [
       "T-0793",
       1,
       1796227358,
       0,
-      1
+      0
      ],
      [
       "T-2021",
@@ -1053,7 +1050,7 @@
      ]
     ],
     1,
-    1
+    0
    ],
    [
     "b",
@@ -1091,7 +1088,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1114,7 +1111,7 @@
   ],
   "mh": [
    1,
-   1796229888,
+   1796230957,
    0
   ],
   "pr": 1,
@@ -1280,7 +1277,7 @@
   "x": [
    "held",
    "T-4189",
-   3956,
+   3960,
    9
   ]
  },
@@ -1361,10 +1358,10 @@
   "main": 1,
   "lanes": 5,
   "total": 6,
-  "at": "12:01 PM",
+  "at": "12:04 PM",
   "why": "",
-  "at_iso": "2026-12-02T17:01:00+00:00",
+  "at_iso": "2026-12-02T17:04:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:04 PM ET</p></section>"
  }
 }

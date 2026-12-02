@@ -33,6 +33,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
+- T-6716/6717/6740 12-02 10:30: partial commits 830ffa441c, fb286465b5, 86f23e1e6a in scratch T-4477-idris/wt. Host 5692/0, build-for-testing exit 0; unit run never ran (runner silent from 7:46 AM, mini gated, 6 tries). Open: unit run, seen parts, review. Lesson: a main-actor test must call Self.make(store, copies), never self.make; the power-loss test file had that error.
+
+
 
 
 
@@ -51,6 +54,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 - T-4186 12-01 11:40 PM (personal/b): <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work cherry-picked (T-0192 settle: land() keeps T-6677 logging). New: T-0635 s1 ac3bc1cb12, T-0630 s1 8686239f08, T-4592 c330208962, T-5093 54103854ba. Parked in scratch T-4186-idris: T-0635 find picture test (Cmd-F opened no find bar on runner), T-0588 tests (no Keyboard element on runner), T-0863 bench probe (read 0,0). Left: T-0389 flood (needs TEST_RUNNER_FLOOD local). Lesson: a UIAction drops accessibilityLabel; plan reads the whole tree, so one combined build+UI run covers all steps.
+
+- T-0447 12-02 10:50: hud still over Stop/trash on the real Console (iPhone). Uncommitted test testTheHUDIsUnderTheBarOfAPushedSwiftUIScreen in T-4187-idris/wt PromptPlacementTests (never run: runner silent since 9:51 AM, Mini busy/boot gate). Lesson: never squash/rebase in a feature copy (packet forbids); say "check faults" instead.
 {% endraw %}
 
 

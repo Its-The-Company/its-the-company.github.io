@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T02:08:02.213994+00:00",
+ "at": "2026-12-02T02:11:02.663641+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 Builder save fixes",
    "model": "",
    "started": "2026-12-02T01:24:32.779Z",
-   "seconds": 2609,
+   "seconds": 2789,
    "finished": null
   }
  ],
@@ -114,7 +114,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 278,
+  "runnable_count": 277,
   "blocked_count": 14
  },
  "meter": {
@@ -163,7 +163,7 @@
   "week_pct": 39.17,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T02:08:00+00:00",
+  "read_at": "2026-12-02T02:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T21:04:00-05:00",
+   "at": "2026-12-01T21:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T21:08:00-05:00",
+  "at": "2026-12-01T21:11:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -376,6 +376,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The red merge-limit test row already passes: it pinned the hub queue to one at a time, and...",
+    "at": "2026-12-01T21:10:00-05:00"
+   },
+   {
     "w": "Ines",
     "t": "The editor, Builder and preview now agree with the Investors' ruling that code and blocks work...",
     "at": "2026-12-01T21:04:00-05:00"
@@ -384,22 +389,21 @@
     "w": "Odalys",
     "t": "A self-check that hunts for the commit that broke main could again leave git broken for everyone...",
     "at": "2026-12-01T20:32:00-05:00"
-   },
-   {
-    "w": "Odalys+operator",
-    "t": "Proposals waiting on the Investors now show on the site's Issues tab like every other issue,...",
-    "at": "2026-12-01T20:22:00-05:00"
    }
   ],
   "count": {
-   "next": 278,
+   "next": 277,
    "wait": 0,
    "blocked": 14,
    "you": 7
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-6301",
+     "Fix the red merge limit..."
+    ],
     [
      "T-6711",
      "Align editor, Builder and..."
@@ -454,13 +458,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T02:07:43Z",
+  "at": "2026-12-02T02:10:55Z",
   "s": {
-   "T-6300": [
-    "mergeq",
-    "1st to merge",
-    1796177263937
-   ],
    "T-6700": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -485,29 +484,28 @@
    ]
   },
   "nm": {
-   "T-6300": "Fix the red account outbox test",
    "T-6700": "Edit a widget with AI using your own key",
    "T-4477": "People build a widget from blocks without code",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
-   "T-6300": "Idris",
    "T-6700": "Pernille",
    "T-4477": "Idris",
    "T-5797": "Idris",
    "T-4186": "Idris",
+   "T-6301": "Odalys",
    "T-6711": "Ines",
    "T-6701": "Odalys",
    "T-6703": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-02T02:07:43Z",
+  "at": "2026-12-02T02:10:55Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -516,12 +514,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1336,
+    "held": 1339,
     "retry": null,
-    "parked": 914
+    "parked": 917
    },
    "cur": [],
    "ld": [
@@ -531,8 +529,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T02:07:22Z",
-    "ld": 1.04,
+    "at": "2026-12-02T02:10:30Z",
+    "ld": 0.89,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -586,11 +584,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T02:08:02+00:00"
+   "at": "2026-12-02T02:11:02+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T02:08:02+00:00"
+   "at": "2026-12-02T02:10:55+00:00"
   }
  },
  "operators": [
@@ -643,10 +641,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "9:08 PM",
+  "at": "9:11 PM",
   "why": "",
-  "at_iso": "2026-12-02T02:08:00+00:00",
+  "at_iso": "2026-12-02T02:11:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:08 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:11 PM ET</p></section>"
  }
 }

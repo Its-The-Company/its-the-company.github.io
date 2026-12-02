@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T06:16:36.174797+00:00",
+ "at": "2026-12-02T06:19:41.517705+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 6583,
+   "seconds": 6768,
    "finished": null
   }
  ],
@@ -164,7 +164,7 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T06:16:00+00:00",
+  "read_at": "2026-12-02T06:19:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -175,18 +175,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T00:25:18-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6310",
-    "w": "Idris",
-    "k": "tools",
-    "t": "Fix the red Xcode inputs test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T01:10:02-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -226,7 +214,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T01:16:00-05:00",
+  "at": "2026-12-02T01:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -456,23 +444,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T06:16:16Z",
+  "at": "2026-12-02T06:19:41Z",
   "s": {
    "T-4193": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796191876708
+    1796191901517
    ],
    "T-4622": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6310": [
-    "merged",
-    "on main 11:26 PM ET",
-    1796185615000,
-    "Idris"
    ],
    "T-4183": [
     "merged",
@@ -484,13 +466,11 @@
   "nm": {
    "T-4193": "TestFlight builds and the App Store page are ready",
    "T-4622": "Earthquakes example treats an oversized magnitude as unknown",
-   "T-6310": "Fix the red Xcode inputs test",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4193": "Idris",
    "T-4622": "Pernille",
-   "T-6310": "Idris",
    "T-4183": "Idris",
    "T-6708": "Idris",
    "T-6709": "Idris",
@@ -498,7 +478,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T06:16:16Z",
+  "at": "2026-12-02T06:19:41Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -510,13 +490,13 @@
     "parked": 16
    },
    "m": {
-    "checking": 5,
+    "checking": 8,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1585,
+    "held": 1588,
     "retry": null,
-    "parked": 1076
+    "parked": 1079
    },
    "cur": [
     [
@@ -525,7 +505,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     5
+     8
     ]
    ],
    "ld": [
@@ -535,12 +515,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T06:15:53Z",
-    "ld": 2.38,
+    "at": "2026-12-02T06:19:19Z",
+    "ld": 1.58,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.0,
+     26.4,
      228.3
     ],
     "ss": [
@@ -591,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T06:16:36+00:00"
+   "at": "2026-12-02T06:19:41+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T06:16:36+00:00"
+   "at": "2026-12-02T06:19:41+00:00"
   }
  },
  "fw": {
-  "at": 1796192163,
+  "at": 1796192287,
   "s": [
    [
     "main",
@@ -912,9 +892,9 @@
    ],
    [
     "b",
-    "T-6310/Idris",
+    "T-6607/Odalys",
     "building",
-    1796191802,
+    1796192254,
     [],
     0,
     0
@@ -1054,7 +1034,7 @@
   "x": [
    "held",
    "T-4189",
-   3312,
+   3314,
    10
   ]
  },
@@ -1076,15 +1056,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T00:25:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T01:10:02-05:00"
   }
  ],
  "reply": {
@@ -1106,12 +1077,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 2,
-  "total": 3,
-  "at": "1:16 AM",
+  "lanes": 1,
+  "total": 2,
+  "at": "1:19 AM",
   "why": "",
-  "at_iso": "2026-12-02T06:16:00+00:00",
+  "at_iso": "2026-12-02T06:19:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:16 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:19 AM ET</p></section>"
  }
 }

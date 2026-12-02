@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T17:31:55.736104+00:00",
+ "at": "2026-12-02T17:34:57.930431+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 review fixes",
    "model": "",
    "started": "2026-12-02T17:08:40.514Z",
-   "seconds": 1395,
+   "seconds": 1577,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 commit stash",
    "model": "",
    "started": "2026-12-02T17:21:09.333Z",
-   "seconds": 646,
+   "seconds": 828,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4189 Swift M1 commit",
    "model": "",
    "started": "2026-12-02T17:21:16.833Z",
-   "seconds": 638,
+   "seconds": 821,
    "finished": null
   },
   {
@@ -96,7 +96,7 @@
    "task": "[build] T-4478 test Y quiet try",
    "model": "",
    "started": "2026-12-02T17:21:24.436Z",
-   "seconds": 631,
+   "seconds": 813,
    "finished": null
   }
  ],
@@ -187,7 +187,7 @@
   "week_pct": 48.1,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T17:31:00+00:00",
+  "read_at": "2026-12-02T17:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -236,18 +236,6 @@
     "at": "2026-12-02T09:56:33-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6609",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Fix the red land fix test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T11:20:16-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -269,7 +257,7 @@
   }
  ],
  "disk": {
-  "free_gb": 35,
+  "free_gb": 40,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -278,14 +266,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T12:28:00-05:00",
+   "at": "2026-12-02T12:34:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
-  "pool": 11,
-  "at": "2026-12-02T12:31:00-05:00",
+  "pool": 12,
+  "at": "2026-12-02T12:35:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -534,50 +522,50 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T17:31:47Z",
+  "at": "2026-12-02T17:34:57Z",
   "s": {
-   "T-4189": [
-    "testq",
-    "1st for a Simulator",
-    1796232527591
+   "T-6609": [
+    "mergeq",
+    "1st to merge",
+    1796232837930
    ],
-   "T-4183": [
-    "testq",
-    "2nd for a Simulator",
-    1796232527591
+   "T-4189": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-4189": "Scripts reach any https service through iOS",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-6609": "Fix the red land fix test",
+   "T-4189": "Scripts reach any https service through iOS"
   },
   "wk": {
+   "T-6609": "Odalys",
    "T-4189": "Pernille",
-   "T-4183": "Idris",
    "T-6315": "Idris",
    "T-6752": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-02T17:31:47Z",
+  "at": "2026-12-02T17:34:57Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 17
+    "parked": 16
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 1925,
+    "held": 1928,
     "retry": null,
-    "parked": 531
+    "parked": 707
    },
    "cur": [],
    "ld": [
@@ -587,12 +575,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T17:31:23Z",
-    "ld": 2.29,
+    "at": "2026-12-02T17:34:25Z",
+    "ld": 1.73,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.6,
+     39.8,
      228.3
     ],
     "ss": [
@@ -620,11 +608,11 @@
   "wait": {
    "n": 17,
    "limit": 20,
-   "in_line": 0,
-   "parked": 17,
+   "in_line": 1,
+   "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T17:24:46+00:00",
+   "counted": "2026-12-02T17:34:47+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -642,15 +630,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T17:31:55+00:00"
+   "at": "2026-12-02T17:34:57+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T17:31:55+00:00"
+   "at": "2026-12-02T17:34:57+00:00"
   }
  },
  "fw": {
-  "at": 1796232660,
+  "at": 1796232781,
   "s": [
    [
     "main",
@@ -1173,15 +1161,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-6609/Odalys",
-    "building",
-    1796228416,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1358,7 +1337,7 @@
   "x": [
    "held",
    "T-4189",
-   3987,
+   3989,
    6
   ]
  },
@@ -1405,17 +1384,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T09:56:33-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
    "t": "Work session",
-   "at": "2026-12-02T11:20:16-05:00"
+   "at": "2026-12-02T09:56:33-05:00"
   }
  ],
  "reply": {
@@ -1437,12 +1407,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 5,
-  "total": 9,
-  "at": "12:31 PM",
+  "lanes": 4,
+  "total": 8,
+  "at": "12:35 PM",
   "why": "",
-  "at_iso": "2026-12-02T17:31:00+00:00",
+  "at_iso": "2026-12-02T17:35:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:31 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:35 PM ET</p></section>"
  }
 }

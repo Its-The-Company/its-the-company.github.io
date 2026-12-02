@@ -104,6 +104,17 @@ Read for this ruling: sections 1-5 above; ADR-001 3.1, 3.3 and 4; plan.md milest
 **Cost weighed.** A is 2 to 2.5 Xcode days [est] on a lane that holds 15 open P0/P1 lines before Day 12. That is the real risk, and the fall-back in item 6 is the answer to it: the cost is <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> by a date, not by hope. The gallery route is paid by the gallery either way (section 2), so A's increment is the pane, the buffer run, the failed-run state, the switches, the stepper and its tests.
 
 **Scope recorded in:** ADR-001 (chair note of this time), PROPOSAL-002 (dated note on s5). Board: the lines placed with this ruling under "## Build: pywidget" (IDs in the T-0173 tick).
+
+## 7. Built and measured, 2026-12-01 (T-0192, Idris)
+
+Part A is built: App/Editor/EditorPreview.swift. The pane runs the editor's text as a `.preview` run on Run (⌘R) while it is open and on its own Refresh; not on the save at each pause in typing, which would be B. iPad: the editor's right column, 380 pt. iPhone: a sheet at half height first; the console is no longer a sheet (T-5815), so the "second tab in the console sheet" of s1 became that. A failed run keeps the last good tree at 40% opacity with Failed and the error in the state strip, and marks the error's line in the editor; a tap on the error opens the line. A console run that is queued or running (one waiting in `input()`) comes first: the pane says it is waiting and runs when that run ends.
+
+Measured on the iPhone 17e Simulator on the MacBook test machine (job J-20261201-2011-land-chk-a5ab71-1-29d6c8, EditorPreviewTests.testRedrawTimeMedianOfTwenty), a two-family `pywidget_ui` widget, after one warm run:
+
+- **Redraw time, start of the run to the decoded tree:** median 40 ms of 20 (min 40, max 56). That is 2% of the 2 s budget, so the budget stays at 2 s: it is there to stop a script that never returns, not to hurry a normal one.
+- **The pane's memory:** the app's footprint went from 139.8 MiB to 140.3 MiB when the pane was laid out in a window with the tree drawn, a 0.5 MiB step. The runs themselves are in the 139.8.
+
+These are Simulator numbers on a Mac; the iPhone's are not measured. They are the 1.1 starting point that ruling item 2 asked for.
 {% endraw %}
 
 </div>

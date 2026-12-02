@@ -130,7 +130,7 @@ The editor stays calm in Swiss: black and greys, with keywords and numbers in re
 - **`code.selection`** is the darkest grey every code colour still reaches its floor on: `#E8E8E8` in light, `#333333` in dark, and `#F1F1F1` and `#232323` in the IC sets.
 - **`code.findMatch`** is item 3's pale amber, which is approved for every editor theme (`#FAE6D4` light, `#3B2602` dark). The IC sets move it one step, to `#FEEFE1` and `#321F00`, so the IC red and greys reach 7:1 on it. It is the one other hue in Swiss, and it appears only while searching.
 
-Paper and Studio are the catalogue's `Syntax/` sets, Quill light and Lumen dark, as shipped. In the catalogue, `findMatch` is still the selection colour, not item 3's amber.
+Paper and Studio are the catalogue's `Syntax/` sets, Quill light and Lumen dark, as shipped. T-0635 gave the catalogue's `findMatch` item 3's amber too (`#FAE6D4`, `#3B2602`); its Increase Contrast sets keep the fill and move the words, two light ones and six dark ones by one step each, so every code colour reaches 7:1 on it. Studio grey takes Swiss's four ambers. In every theme the current match keeps the selection colour, so it stands apart from the other matches.
 
 **Lumen's violet `#C59BFF` doesn't stay in Studio.** Lumen is not one of item 5's separately approved editor themes (those are Ember, Fern and Graphite). It is Studio's own code theme, approved with Studio in item 2, and item 9 changes item 2's Studio to "not purple". So in the Studio grey columns the violet roles take the grey of the same luminance: the keyword is `#AEAEAE` (IC `#B5B5B5`), the caret is the grey accent `#9C9C9C`, and the selection, marked-text and current-line grounds and the blue-tinted greys (text, comment, operator, gutter, invisibles) turn grey the same way. Lumen's other hues aren't purple, so they stay: green strings, orange numbers, blue functions, yellow types, pink builtins and decorators, and the red error. Two IC values moved one step to reach 7:1 on the greyed marked-text ground (`#2A2A2A`, a little lighter than `#2A2350` was). The pink `#FC96B7` became `#F999B7` and the error `#FF97A0` became `#FD99A1`, at the same OKLCH hue within half a degree.
 
@@ -143,26 +143,26 @@ This leaves keywords in the same grey as operators (and, in IC, as comments too)
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | `code.bg` | bgEditor | `#FFFFFF` | `#FFFFFF` | `#121212` | `#121212` | `#FCFBF8` | `#FCFBF8` | `#0E1120` | `#0E1120` | `#121212` | `#121212` |
 | `code.text` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#1C1B19` | `#1C1B19` | `#E6E9F5` | `#E6E9F5` | `#E9E9E9` | `#E9E9E9` |
-| `code.comment` | textSecondary | `#595959` | `#515151` | `#AFAFAF` | `#AFAFAF` | `#6B675E` | `#504C44` | `#9198B5` | `#ACB4D1` | `#999999` | `#B5B5B5` |
-| `code.keyword` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#8A2F8F` | `#7F2384` | `#C59BFF` | `#C9A4FE` | `#AEAEAE` | `#B5B5B5` |
+| `code.comment` | textSecondary | `#595959` | `#515151` | `#AFAFAF` | `#AFAFAF` | `#6B675E` | `#504C44` | `#9198B5` | `#ADB5D2` | `#999999` | `#B5B5B5` |
+| `code.keyword` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#8A2F8F` | `#7F2384` | `#C59BFF` | `#CAA4FF` | `#AEAEAE` | `#B5B5B5` |
 | `code.string` | textSecondary | `#595959` | `#515151` | `#AFAFAF` | `#AFAFAF` | `#1D6B40` | `#095831` | `#7FE3BA` | `#7FE3BA` | `#7FE3BA` | `#7FE3BA` |
 | `code.number` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#9A4500` | `#7F3803` | `#FFB86E` | `#FFB86E` | `#FFB86E` | `#FFB86E` |
 | `code.function` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#2350B0` | `#1A46A6` | `#72BBFF` | `#72BBFF` | `#72BBFF` | `#72BBFF` |
-| `code.type` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#795700` | `#654805` | `#FFD970` | `#FFD970` | `#FFD970` | `#FFD970` |
-| `code.builtin` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#0B6670` | `#03555E` | `#FF93B6` | `#FC96B7` | `#FF93B6` | `#F999B7` |
-| `code.decorator` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#8A2F8F` | `#7F2384` | `#FF93B6` | `#FC96B7` | `#FF93B6` | `#F999B7` |
-| `code.operator` | textSecondary | `#595959` | `#515151` | `#AFAFAF` | `#AFAFAF` | `#5C5850` | `#504C45` | `#A9AFC5` | `#AEB4CB` | `#AFAFAF` | `#B5B5B5` |
+| `code.type` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#795700` | `#644805` | `#FFD970` | `#FFD970` | `#FFD970` | `#FFD970` |
+| `code.builtin` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#0B6670` | `#03555E` | `#FF93B6` | `#FD97B7` | `#FF93B6` | `#F999B7` |
+| `code.decorator` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#8A2F8F` | `#7F2384` | `#FF93B6` | `#FD97B7` | `#FF93B6` | `#F999B7` |
+| `code.operator` | textSecondary | `#595959` | `#515151` | `#AFAFAF` | `#AFAFAF` | `#5C5850` | `#504C45` | `#A9AFC5` | `#AEB5CB` | `#AFAFAF` | `#B5B5B5` |
 | `code.gutter` | textTertiary | `#6B6B69` | `#515151` | `#929292` | `#AEAEAE` | `#6A665D` | `#56524A` | `#8089A6` | `#9AA4C1` | `#8A8A8A` | `#A4A4A4` |
 | `code.currentLine` | a step off the page | `#F7F7F6` | `#F7F7F6` | `#1A1A1A` | `#1A1A1A` | `#F6F4EE` | `#F6F4EE` | `#151929` | `#151929` | `#1A1A1A` | `#1A1A1A` |
 | `code.selection` | the darkest grey every code colour passes on | `#E8E8E8` | `#F1F1F1` | `#333333` | `#232323` | `#E3EAF8` | `#E3EAF8` | `#28234F` | `#28234F` | `#292929` | `#292929` |
-| `code.error` | statusDanger | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#B3261E` | `#9E0506` | `#FF7A8A` | `#FF97A0` | `#FF7A8A` | `#FD99A1` |
+| `code.error` | statusDanger | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#B3261E` | `#9E0406` | `#FF7A8A` | `#FD99A2` | `#FF7A8A` | `#FD99A1` |
 | `code.caret` | accent | `#C8281D` | `#A70201` | `#FF6B5B` | `#FF8E7F` | `#2350B0` | `#2350B0` | `#A08BFF` | `#A08BFF` | `#9C9C9C` | `#9C9C9C` |
 | `code.gutterBackground` | bgEditor | `#FFFFFF` | `#FFFFFF` | `#121212` | `#121212` | `#FCFBF8` | `#FCFBF8` | `#0E1120` | `#0E1120` | `#121212` | `#121212` |
 | `code.gutterHairline` | lineHairline | `#D6D6D3` | `#8B8B89` | `#2C2C2C` | `#414141` | `#E3DFD6` | `#C9C4B8` | `#262C3E` | `#394158` | `#2C2C2C` | `#414141` |
 | `code.currentLineNumber` | textPrimary | `#111111` | `#111111` | `#F0F0F0` | `#F0F0F0` | `#1C1B19` | `#1C1B19` | `#E6E9F5` | `#E6E9F5` | `#E9E9E9` | `#E9E9E9` |
 | `code.invisibles` | lineStrong | `#8B8B89` | `#6E6E6B` | `#6D6D6D` | `#8A8A8A` | `#8B867B` | `#6E695F` | `#68728B` | `#858FA9` | `#727272` | `#8F8F8F` |
 | `code.markedText` | accentSoft | `#F1F1EF` | `#F1F1EF` | `#232323` | `#232323` | `#E4EBF8` | `#E4EBF8` | `#2A2350` | `#2A2350` | `#2A2A2A` | `#2A2A2A` |
-| `code.findMatch` | item 3's pale amber | `#FAE6D4` | `#FEEFE1` | `#3B2602` | `#321F00` | `#E3EAF8` | `#E3EAF8` | `#28234F` | `#28234F` | `#292929` | `#292929` |
+| `code.findMatch` | item 3's pale amber | `#FAE6D4` | `#FEEFE1` | `#3B2602` | `#321F00` | `#FAE6D4` | `#FAE6D4` | `#3B2602` | `#3B2602` | `#3B2602` | `#321F00` |
 
 </div>
 
@@ -363,62 +363,62 @@ Every pair below is worked out by the script in section 9, from the tables in th
 | text | `code.text` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 15.43 | 15.43 | 16.63 | 16.63 | 15.48 | 15.48 |
 | text | `code.text` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 14.34 | 14.34 | 15.65 | 15.65 | 14.41 | 14.41 |
 | text | `code.text` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 11.98 | 11.98 | 14.25 | 14.25 | 12.01 | 12.01 |
-| text | `code.text` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 11.98 | 11.98 | 14.25 | 14.25 | 12.01 | 12.01 |
+| text | `code.text` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 11.81 | 12.99 | 14.21 | 14.21 | 11.84 | 11.84 |
 | text | `code.text` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 11.82 | 11.82 | 14.37 | 14.37 | 11.92 | 11.92 |
-| text | `code.comment` | `code.bg` | 7.00 | 7.94 | 8.54 | 8.54 | 6.58 | 9.14 | 5.45 | 8.25 | 6.58 | 9.11 |
-| text | `code.comment` | `code.currentLine` | 6.53 | 7.40 | 7.93 | 7.93 | 6.11 | 8.49 | 5.12 | 7.77 | 6.12 | 8.48 |
-| text | `code.comment` | `code.selection` | 5.72 | 7.03 | 5.76 | 7.17 | 5.11 | 7.10 | 4.67 | 7.07 | 5.10 | 7.07 |
-| text | `code.comment` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 5.11 | 7.10 | 4.67 | 7.07 | 5.10 | 7.07 |
-| text | `code.comment` | `code.markedText` | 6.19 | 7.02 | 7.17 | 7.17 | 5.04 | 7.00 | 4.71 | 7.13 | 5.06 | 7.01 |
-| text | `code.keyword` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 8.44 | 9.14 | 7.04 | 8.20 | 8.49 | 9.13 |
-| text | `code.keyword` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 7.84 | 8.49 | 6.62 | 7.71 | 7.90 | 8.50 |
-| text | `code.keyword` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 6.56 | 7.10 | 6.03 | 7.02 | 6.59 | 7.08 |
-| text | `code.keyword` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 6.56 | 7.10 | 6.03 | 7.02 | 6.59 | 7.08 |
-| text | `code.keyword` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 6.47 | 7.00 | 6.08 | 7.08 | 6.54 | 7.03 |
+| text | `code.comment` | `code.bg` | 7.00 | 7.94 | 8.54 | 8.54 | 6.58 | 9.14 | 5.45 | 8.25 | 6.58 | 9.21 |
+| text | `code.comment` | `code.currentLine` | 6.53 | 7.40 | 7.93 | 7.93 | 6.11 | 8.49 | 5.12 | 7.77 | 6.12 | 8.58 |
+| text | `code.comment` | `code.selection` | 5.72 | 7.03 | 5.76 | 7.17 | 5.11 | 7.10 | 4.67 | 7.07 | 5.10 | 7.15 |
+| text | `code.comment` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 5.03 | 7.69 | 4.65 | 7.05 | 5.03 | 7.05 |
+| text | `code.comment` | `code.markedText` | 6.19 | 7.02 | 7.17 | 7.17 | 5.04 | 7.00 | 4.71 | 7.13 | 5.06 | 7.09 |
+| text | `code.keyword` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 8.44 | 9.14 | 7.04 | 8.20 | 8.49 | 9.17 |
+| text | `code.keyword` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 7.84 | 8.49 | 6.62 | 7.71 | 7.90 | 8.53 |
+| text | `code.keyword` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 6.56 | 7.10 | 6.03 | 7.02 | 6.59 | 7.11 |
+| text | `code.keyword` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 6.47 | 7.69 | 6.01 | 7.00 | 6.49 | 7.01 |
+| text | `code.keyword` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 6.47 | 7.00 | 6.08 | 7.08 | 6.54 | 7.06 |
 | text | `code.string` | `code.bg` | 7.00 | 7.94 | 8.54 | 8.54 | 12.13 | 12.13 | 6.28 | 8.28 | 12.15 | 12.15 |
 | text | `code.string` | `code.currentLine` | 6.53 | 7.40 | 7.93 | 7.93 | 11.27 | 11.27 | 5.91 | 7.79 | 11.30 | 11.30 |
 | text | `code.string` | `code.selection` | 5.72 | 7.03 | 5.76 | 7.17 | 9.42 | 9.42 | 5.39 | 7.09 | 9.42 | 9.42 |
-| text | `code.string` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 9.42 | 9.42 | 5.39 | 7.09 | 9.42 | 9.42 |
+| text | `code.string` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 9.29 | 10.21 | 5.37 | 7.07 | 9.29 | 9.29 |
 | text | `code.string` | `code.markedText` | 6.19 | 7.02 | 7.17 | 7.17 | 9.29 | 9.29 | 5.43 | 7.15 | 9.35 | 9.35 |
 | text | `code.number` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 11.00 | 11.00 | 6.29 | 8.22 | 11.01 | 11.01 |
 | text | `code.number` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 10.22 | 10.22 | 5.92 | 7.73 | 10.25 | 10.25 |
 | text | `code.number` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 8.54 | 8.54 | 5.39 | 7.04 | 8.54 | 8.54 |
-| text | `code.number` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 8.54 | 8.54 | 5.39 | 7.04 | 8.54 | 8.54 |
+| text | `code.number` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 8.42 | 9.26 | 5.37 | 7.02 | 8.42 | 8.42 |
 | text | `code.number` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 8.43 | 8.43 | 5.44 | 7.10 | 8.48 | 8.48 |
 | text | `code.function` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 9.16 | 9.16 | 7.13 | 8.21 | 9.17 | 9.17 |
 | text | `code.function` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 8.51 | 8.51 | 6.71 | 7.73 | 8.54 | 8.54 |
 | text | `code.function` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 7.11 | 7.11 | 6.11 | 7.04 | 7.11 | 7.11 |
-| text | `code.function` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 7.11 | 7.11 | 6.11 | 7.04 | 7.11 | 7.11 |
+| text | `code.function` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 7.01 | 7.71 | 6.09 | 7.02 | 7.01 | 7.01 |
 | text | `code.function` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 7.02 | 7.02 | 6.16 | 7.10 | 7.06 | 7.06 |
-| text | `code.type` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 13.75 | 13.75 | 6.39 | 8.17 | 13.76 | 13.76 |
-| text | `code.type` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 12.77 | 12.77 | 6.01 | 7.69 | 12.81 | 12.81 |
-| text | `code.type` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 10.68 | 10.68 | 5.48 | 7.01 | 10.68 | 10.68 |
-| text | `code.type` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 10.68 | 10.68 | 5.48 | 7.01 | 10.68 | 10.68 |
-| text | `code.type` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 10.53 | 10.53 | 5.52 | 7.06 | 10.59 | 10.59 |
-| text | `code.builtin` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 9.01 | 9.16 | 6.44 | 8.23 | 9.02 | 9.10 |
-| text | `code.builtin` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 8.37 | 8.51 | 6.06 | 7.75 | 8.40 | 8.47 |
-| text | `code.builtin` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 7.00 | 7.11 | 5.52 | 7.06 | 7.00 | 7.06 |
-| text | `code.builtin` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 7.00 | 7.11 | 5.52 | 7.06 | 7.00 | 7.06 |
-| text | `code.builtin` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 6.90 | 7.02 | 5.57 | 7.11 | 6.94 | 7.00 |
-| text | `code.decorator` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 9.01 | 9.16 | 7.04 | 8.20 | 9.02 | 9.10 |
-| text | `code.decorator` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 8.37 | 8.51 | 6.62 | 7.71 | 8.40 | 8.47 |
-| text | `code.decorator` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 7.00 | 7.11 | 6.03 | 7.02 | 7.00 | 7.06 |
-| text | `code.decorator` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 7.00 | 7.11 | 6.03 | 7.02 | 7.00 | 7.06 |
-| text | `code.decorator` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 6.90 | 7.02 | 6.08 | 7.08 | 6.94 | 7.00 |
-| text | `code.operator` | `code.bg` | 7.00 | 7.94 | 8.54 | 8.54 | 8.54 | 9.14 | 6.84 | 8.25 | 8.60 | 9.10 |
-| text | `code.operator` | `code.currentLine` | 6.53 | 7.40 | 7.93 | 7.93 | 7.93 | 8.49 | 6.44 | 7.76 | 8.00 | 8.47 |
-| text | `code.operator` | `code.selection` | 5.72 | 7.03 | 5.76 | 7.17 | 6.63 | 7.10 | 5.86 | 7.07 | 6.67 | 7.06 |
-| text | `code.operator` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 6.63 | 7.10 | 5.86 | 7.07 | 6.67 | 7.06 |
-| text | `code.operator` | `code.markedText` | 6.19 | 7.02 | 7.17 | 7.17 | 6.54 | 7.00 | 5.91 | 7.13 | 6.62 | 7.01 |
-| text | `code.error` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 7.50 | 9.14 | 6.32 | 8.19 | 7.50 | 9.10 |
-| text | `code.error` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 6.96 | 8.49 | 5.94 | 7.70 | 6.99 | 8.47 |
-| text | `code.error` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 5.82 | 7.10 | 5.41 | 7.02 | 5.82 | 7.06 |
-| text | `code.error` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 5.82 | 7.10 | 5.41 | 7.02 | 5.82 | 7.06 |
-| text | `code.error` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 5.74 | 7.00 | 5.46 | 7.08 | 5.78 | 7.00 |
+| text | `code.type` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 13.75 | 13.75 | 6.39 | 8.21 | 13.76 | 13.76 |
+| text | `code.type` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 12.77 | 12.77 | 6.01 | 7.73 | 12.81 | 12.81 |
+| text | `code.type` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 10.68 | 10.68 | 5.48 | 7.04 | 10.68 | 10.68 |
+| text | `code.type` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 10.53 | 11.57 | 5.46 | 7.02 | 10.53 | 10.53 |
+| text | `code.type` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 10.53 | 10.53 | 5.52 | 7.10 | 10.59 | 10.59 |
+| text | `code.builtin` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 9.01 | 9.16 | 6.44 | 8.23 | 9.02 | 9.19 |
+| text | `code.builtin` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 8.37 | 8.51 | 6.06 | 7.75 | 8.40 | 8.55 |
+| text | `code.builtin` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 7.00 | 7.11 | 5.52 | 7.06 | 7.00 | 7.13 |
+| text | `code.builtin` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 6.90 | 7.71 | 5.51 | 7.03 | 6.90 | 7.03 |
+| text | `code.builtin` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 6.90 | 7.02 | 5.57 | 7.11 | 6.94 | 7.07 |
+| text | `code.decorator` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 9.01 | 9.16 | 7.04 | 8.20 | 9.02 | 9.19 |
+| text | `code.decorator` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 8.37 | 8.51 | 6.62 | 7.71 | 8.40 | 8.55 |
+| text | `code.decorator` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 7.00 | 7.11 | 6.03 | 7.02 | 7.00 | 7.13 |
+| text | `code.decorator` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 6.90 | 7.71 | 6.01 | 7.00 | 6.90 | 7.03 |
+| text | `code.decorator` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 6.90 | 7.02 | 6.08 | 7.08 | 6.94 | 7.07 |
+| text | `code.operator` | `code.bg` | 7.00 | 7.94 | 8.54 | 8.54 | 8.54 | 9.14 | 6.84 | 8.25 | 8.60 | 9.17 |
+| text | `code.operator` | `code.currentLine` | 6.53 | 7.40 | 7.93 | 7.93 | 7.93 | 8.49 | 6.44 | 7.76 | 8.00 | 8.54 |
+| text | `code.operator` | `code.selection` | 5.72 | 7.03 | 5.76 | 7.17 | 6.63 | 7.10 | 5.86 | 7.07 | 6.67 | 7.12 |
+| text | `code.operator` | `code.findMatch` | 5.78 | 7.05 | 6.54 | 7.19 | 6.54 | 7.69 | 5.84 | 7.04 | 6.57 | 7.02 |
+| text | `code.operator` | `code.markedText` | 6.19 | 7.02 | 7.17 | 7.17 | 6.54 | 7.00 | 5.91 | 7.13 | 6.62 | 7.06 |
+| text | `code.error` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 7.50 | 9.14 | 6.32 | 8.20 | 7.50 | 9.16 |
+| text | `code.error` | `code.currentLine` | 5.19 | 7.39 | 6.22 | 7.81 | 6.96 | 8.49 | 5.94 | 7.72 | 6.99 | 8.52 |
+| text | `code.error` | `code.selection` | 4.54 | 7.01 | 4.52 | 7.06 | 5.82 | 7.10 | 5.41 | 7.03 | 5.82 | 7.10 |
+| text | `code.error` | `code.findMatch` | 4.59 | 7.03 | 5.13 | 7.08 | 5.74 | 7.70 | 5.40 | 7.01 | 5.74 | 7.00 |
+| text | `code.error` | `code.markedText` | 4.92 | 7.00 | 5.62 | 7.06 | 5.74 | 7.00 | 5.46 | 7.09 | 5.78 | 7.05 |
 | text | `code.currentLineNumber` | `code.bg` | 18.88 | 18.88 | 16.44 | 16.44 | 15.43 | 15.43 | 16.63 | 16.63 | 15.48 | 15.48 |
 | text | `code.currentLineNumber` | `code.currentLine` | 17.62 | 17.62 | 15.27 | 15.27 | 14.34 | 14.34 | 15.65 | 15.65 | 14.41 | 14.41 |
 | text | `code.currentLineNumber` | `code.selection` | 15.41 | 16.72 | 11.09 | 13.79 | 11.98 | 11.98 | 14.25 | 14.25 | 12.01 | 12.01 |
-| text | `code.currentLineNumber` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 11.98 | 11.98 | 14.25 | 14.25 | 12.01 | 12.01 |
+| text | `code.currentLineNumber` | `code.findMatch` | 15.59 | 16.77 | 12.59 | 13.84 | 11.81 | 12.99 | 14.21 | 14.21 | 11.84 | 11.84 |
 | text | `code.currentLineNumber` | `code.markedText` | 16.70 | 16.70 | 13.79 | 13.79 | 11.82 | 11.82 | 14.37 | 14.37 | 11.92 | 11.92 |
 | text | `code.gutter` | `code.gutterBackground` | 5.34 | 7.94 | 6.02 | 8.44 | 5.43 | 7.52 | 5.53 | 7.51 | 5.40 | 7.55 |
 | mark (3:1) | `lineStrong` | `bgCanvas` | 3.41 | 5.11 | 3.78 | 5.67 | 3.78 | 5.67 | **1.60 under 3** | 3.28 | **1.93 under 3** | 3.75 |
@@ -432,7 +432,7 @@ Every pair below is worked out by the script in section 9, from the tables in th
 | mark (3:1) | `rule` | `bgRaised` | 18.88 | 18.88 | 13.79 | 13.79 | 13.79 | 13.79 | 17.21 | 17.21 | 13.74 | 13.74 |
 | mark (3:1) | `code.caret` | `code.bg` | 5.56 | 7.92 | 6.70 | 8.41 | 6.82 | 6.82 | 7.13 | 7.13 | 6.82 | 6.82 |
 | mark (3:1) | `code.invisibles` | `code.bg` | 3.41 | 5.11 | 3.62 | 5.43 | 3.89 | 5.79 | 3.50 | 5.27 | 3.90 | 5.80 |
-| **lowest text** | | | 4.54 | 7.00 | 4.52 | 7.06 | 5.04 | 7.00 | 4.67 | 7.01 | 5.00 | 6.62 |
+| **lowest text** | | | 4.54 | 7.00 | 4.52 | 7.06 | 5.03 | 7.00 | 4.65 | 7.00 | 5.00 | 6.62 |
 
 </div>
 
@@ -550,7 +550,7 @@ Still open:
 2. **The iPad grid. Follow-up for me, before T-6220.** The Swiss frames are iPhone only. Four columns across an iPad page would make cards very wide. I'll set the iPad's column count, margins and gutters before T-6220. The grid piece takes its numbers from the set, so no screen changes when they're set.
 3. **Paper's `lineStrong` to 3:1.** This is its own follow-up line (section 8).
 4. **To check by eye in T-6222:** the 80 pt cap at the accessibility sizes; a wrapped title on natural leading; the warning as words and symbol; the squared app-drawn shapes, the risk most likely to read as not-iOS (section 7); and the light IC red `#A70201`, which sits at the edge of sRGB and next to `#C8281D` reads as a purer red. It passes, but it should be seen on the device.
-5. **Item 3's search amber is not in the catalogue's `SyntaxFindMatch`,** which is still the selection colour. Paper and Studio grey follow the catalogue (Studio grey's find match is the greyed selection, `#292929`). Swiss uses the amber.
+5. **Item 3's search amber is in every theme since T-0635:** Swiss and Studio grey as section 3 gives it, Paper and Studio through the catalogue's `SyntaxFindMatch`. The current match draws in the selection colour.
 {% endraw %}
 
 </div>

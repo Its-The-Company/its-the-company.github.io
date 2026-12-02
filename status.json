@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T03:05:49.402843+00:00",
+ "at": "2026-12-02T03:09:10.777593+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 lock out, warning in",
    "model": "",
    "started": "2026-12-02T02:16:04.598Z",
-   "seconds": 2984,
+   "seconds": 3186,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4477 screens by time or value",
    "model": "",
    "started": "2026-12-02T02:41:24.547Z",
-   "seconds": 1464,
+   "seconds": 1666,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4189 commit OpenSSL strip",
    "model": "",
    "started": "2026-12-02T02:56:52.440Z",
-   "seconds": 536,
+   "seconds": 738,
    "finished": null
   }
  ],
@@ -179,8 +179,20 @@
   "week_pct": 39.66,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T03:06:00+00:00",
+  "read_at": "2026-12-02T03:09:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-5797",
+    "w": "Idris",
+    "k": "build",
+    "t": "Widgets animate smoothly within what Apple allows",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T22:06:12-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b",
     "task": "T-4186",
@@ -234,14 +246,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T22:04:00-05:00",
+   "at": "2026-12-01T22:06:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T22:06:00-05:00",
+  "at": "2026-12-01T22:09:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -498,7 +510,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T03:05:49Z",
+  "at": "2026-12-02T03:09:02Z",
   "s": {
    "T-5797": [
     "mergetest",
@@ -539,7 +551,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T03:05:49Z",
+  "at": "2026-12-02T03:09:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -555,9 +567,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1394,
+    "held": 1397,
     "retry": null,
-    "parked": 885
+    "parked": 889
    },
    "cur": [],
    "ld": [
@@ -567,12 +579,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T03:05:03Z",
-    "ld": 4.68,
+    "at": "2026-12-02T03:08:38Z",
+    "ld": 4.73,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.6,
+     21.9,
      228.3
     ],
     "ss": [
@@ -625,11 +637,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T03:05:49+00:00"
+   "at": "2026-12-02T03:09:10+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T03:05:49+00:00"
+   "at": "2026-12-02T03:08:55+00:00"
   }
  },
  "operators": [
@@ -641,6 +653,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-01T20:19:17-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T22:06:12-05:00"
   },
   {
    "w": "Operator",
@@ -681,12 +702,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 2,
-  "total": 5,
-  "at": "10:06 PM",
+  "lanes": 3,
+  "total": 6,
+  "at": "10:09 PM",
   "why": "",
-  "at_iso": "2026-12-02T03:06:00+00:00",
+  "at_iso": "2026-12-02T03:09:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:09 PM ET</p></section>"
  }
 }

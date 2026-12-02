@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T19:07:27.731821+00:00",
+ "at": "2026-12-02T19:10:34.406365+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -69,23 +69,32 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-5795 settle rebase conflict",
-   "model": "opus",
-   "started": "2026-12-02T19:00:14.220Z",
-   "seconds": 433,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-6745 catalog keys strings",
    "model": "opus",
    "started": "2026-12-02T19:04:38.297Z",
-   "seconds": 169,
+   "seconds": 356,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-5795",
+   "model": "opus",
+   "started": "2026-12-02T19:09:04.670Z",
+   "seconds": 89,
    "finished": null
   }
  ],
- "who": "Idris x2",
- "recent": [],
+ "who": "Idris, Pernille",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-5795 settle rebase conflict",
+   "model": "opus",
+   "started": "2026-12-02T19:00:14.220Z",
+   "seconds": null,
+   "finished": "2026-12-02T19:07:35.244000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -97,7 +106,7 @@
    "pct": 7.0,
    "resets_at": "2026-12-02T17:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T14:03:11.450971-05:00",
+   "read_at": "2026-12-02T14:08:12.791315-05:00",
    "source": "live",
    "left": 93.0,
    "left_words": "of your 5-hour allowance left"
@@ -106,7 +115,7 @@
    "pct": 92.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T14:03:11.450971-05:00",
+   "read_at": "2026-12-02T14:08:12.791315-05:00",
    "source": "live",
    "left": 8.0,
    "left_words": "of your weekly allowance left"
@@ -118,7 +127,7 @@
    "read_at": "2026-12-02T13:57:36.520442-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T14:03:11.450971-05:00"
+  "read_at": "2026-12-02T14:08:12.791315-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -138,7 +147,7 @@
   "week_pct": 52.21,
   "usage_pct": 33.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T19:07:00+00:00",
+  "read_at": "2026-12-02T19:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -175,6 +184,7 @@
     "e": "high",
     "at": "2026-12-02T13:47:11-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -221,7 +231,7 @@
   }
  ],
  "disk": {
-  "free_gb": 37,
+  "free_gb": 35,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -230,14 +240,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T14:05:00-05:00",
+   "at": "2026-12-02T14:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T14:07:00-05:00",
+  "at": "2026-12-02T14:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -256,17 +266,17 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-5795 settle rebase conflict",
+   "task": "[build] T-6745 catalog keys strings",
    "model": "opus",
-   "since": "2026-12-02T19:00:14.220Z",
+   "since": "2026-12-02T19:04:38.297Z",
    "next": []
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-5795",
+   "model": "opus",
+   "since": "2026-12-02T19:09:04.670Z",
    "next": []
   },
   {
@@ -307,20 +317,20 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "at": "2026-12-02T19:00:14.220Z",
-    "o": "c",
-    "task": "T-5795"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Add catalog keys for the app's unlocalized strings",
     "m": "opus",
     "at": "2026-12-02T19:04:38.297Z",
     "o": "c",
     "task": "T-6745"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "The 1.0 showcase premades are built and in the Gallery",
+    "m": "opus",
+    "at": "2026-12-02T19:09:04.670Z",
+    "o": "c",
+    "task": "T-5795"
    }
   ],
   "src": "plan",
@@ -463,30 +473,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T19:07:27Z",
+  "at": "2026-12-02T19:10:16Z",
   "s": {
    "T-6770": [
     "mergeq",
     "1st to merge",
-    1796237007731
-   ],
-   "T-0956": [
-    "testq",
-    "1st for a Simulator",
-    1796238447731
+    1796237056476
    ]
   },
   "nm": {
-   "T-6770": "Close the editor review's three small findings",
-   "T-0956": "Replay the widget tests with the shipped Python layout"
+   "T-6770": "Close the editor review's three small findings"
   },
   "wk": {
-   "T-6770": "Idris",
-   "T-0956": "Pernille"
+   "T-6770": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T19:07:27Z",
+  "at": "2026-12-02T19:10:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -499,12 +502,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 24,
+    "inline": 26,
     "conflicted": null,
     "failed": null,
-    "held": 2021,
+    "held": 2024,
     "retry": null,
-    "parked": 800
+    "parked": 802
    },
    "cur": [],
    "ld": [
@@ -514,12 +517,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T19:07:29Z",
-    "ld": 6.08,
+    "at": "2026-12-02T19:09:49Z",
+    "ld": 4.61,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.7,
+     37.9,
      228.3
     ],
     "ss": [
@@ -569,15 +572,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T19:07:27+00:00"
+   "at": "2026-12-02T19:10:34+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T19:07:18+00:00"
+   "at": "2026-12-02T19:10:27+00:00"
   }
  },
  "fw": {
-  "at": 1796238386,
+  "at": 1796238509,
   "s": [
    [
     "main",
@@ -605,6 +608,20 @@
     [
      [
       "T-5896",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6818",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6825",
       0,
       0,
       0,
@@ -639,28 +656,14 @@
       0
      ],
      [
-      "T-6808",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
       "T-6755",
       5,
       1796215199,
       0,
       0
-     ],
-     [
-      "T-4904",
-      5,
-      1796200778,
-      0,
-      0
      ]
     ],
-    3,
+    4,
     0
    ],
    [
@@ -986,7 +989,7 @@
      ]
     ],
     1,
-    0
+    2
    ],
    [
     "a",
@@ -1154,6 +1157,19 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-5640",
+     "T-6330",
+     "T-5662",
+     "T-5829",
+     "T-5830",
+     "T-5831"
+    ],
+    0,
+    ""
    ]
   ],
   "t": [
@@ -1292,7 +1308,7 @@
   "x": [
    "held",
    "T-4189",
-   4082,
+   4085,
    10
   ]
  },
@@ -1303,8 +1319,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 2:06 PM Message on GitHub",
-   "at": "2026-12-02T14:06:36-05:00"
+   "t": "Work session",
+   "at": "2026-12-02T14:08:06-05:00"
   },
   {
    "w": "Operator",
@@ -1348,51 +1364,19 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-02T13:56:48-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-02T18:21:32Z",
-  "seconds": 174.0
+  "sent": "2026-12-02T19:06:43Z",
+  "seconds": 81.0
  },
- "inbox": [
-  {
-   "id": "c7355620878",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Can we allow the macbook runner to..."
-  },
-  {
-   "id": "c7355629269",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "approve"
-  },
-  {
-   "id": "c7355638977",
-   "state": "received",
-   "position": 3,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "approve"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1403,10 +1387,10 @@
   "main": 2,
   "lanes": 5,
   "total": 7,
-  "at": "2:07 PM",
+  "at": "2:10 PM",
   "why": "",
-  "at_iso": "2026-12-02T19:07:00+00:00",
+  "at_iso": "2026-12-02T19:10:00+00:00",
   "started": "1:58 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:58 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:10 PM ET</p></section>"
  }
 }

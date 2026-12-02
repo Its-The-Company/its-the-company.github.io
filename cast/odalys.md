@@ -41,8 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6087 12-01 holding check: a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s ops/metrics/*.jsonl is a stale copy; read main's. <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">Park</span> settle runs every tick AND inside the jobs loop's hourly merge_reset apply (jobs.log keeps only its last line).
-- T-6033 12-01 d09a72ef25: freeze "no free slot that reads" = freeze_refresh tried slots 1-2 only while areas deal slot 3 (T-5808); read pass works on any slot. "no usable reading" = /usage gave no report (outside cause).
 - T-6109 12-01: a "no usable reading" spell = grep personal-tick-<id>.log "errors:"; authentication_failed = signed out, Investors' gate, no code.
 - T-6178 12-01: a's 11-29 freeze = b's twin, but a's log has no auth code (errors: field landed after 7:00 AM); say "same shape", not "logged". Readings back 6:20 PM, a working.
 - T-6039 12-01: the T-6033 slot-1-2 fault had a twin: cmd_tick gave refresh_first "free" (aside removed by number), so a stale reading with only slot 3 free was never read. Grep every slot list for by-number filters. Third twin T-6466: freeze_inputs counted ANOTHER account's slots 1..N by number (b full on slots 1 3, slot 2 "free" = false stuck); its own ticks leave the idle clock alone (idle None when free=[]).
@@ -51,10 +49,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6360 12-01: a freeze P0 line outlives its spell (closed in 13 min, dispatched 25 h later); first grep the line's opening tick for the cause and git log for a fix already landed.
 - T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
 - T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
-- T-6681 12-01: board.py lanes keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
+- T-6681 12-01: board.py <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
 - T-6701 12-01 0d9b755df7: git bisect run exports GIT_DIR to each step; any old-commit script that runs git init under it makes the shared repo bare. Guard in the caller (env), not only the callee, and check core.bare after.
 - T-6703 12-01: an Issues filter lives in three places: build (needs.skipped), needs.js off()/KEEP, issuecount.js off()/KEEP; change all. No Playwright here, so browser parts skip: say the JS ran untested. run.sh refuses tests that read code as text.
 - T-6308 12-01: a test that cuts a slice of supervisor.sh and runs it under set -u breaks when a variable is set above the slice (LAND_JOB_LIVE, T-5399); set it in the harness, leave supervisor.sh.
+- T-6752 12-02: a re-dealt P0 may already be on main; git log --all --grep=<id> first, then verify live and report, no second commit.
+- T-6306 12-02: a page sentence about a rule must keep the rule's scope: a pin refusal holds a line from its account only (dispatch.refusal_holds); T-6681 owner is any umbrella up the 'part of' chain, not only an "app feature". DIGEST pins code, not wording, so a sentence fix leaves it. tests/run.sh may sit long in the heavy-slot queue; run the suite file directly.
 {% endraw %}
 
 

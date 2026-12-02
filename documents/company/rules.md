@@ -819,6 +819,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-01 7:48 PM ET** ((private)): Builder and code editor work together on one project: new builds with a Page or Widget get the Builder's framework (empty) by default; code stays editable, Builder structure edits warn they disable the Builder or offer to restore it; previews always run, Builder-compatible or not; the Builder's own display is the preview and handles multi-display and animated widgets; only from-scratch projects never offer the Builder.
 - **2026-12-01 8:13 PM ET** ((private)): Functional work comes before theming unless the work is explicitly about visuals or UX; the Paper and Studio looks become the Builder's default theme options when it is built; switching a widget's screen at a set time or on a condition, and pulling data from outside APIs (MTA first), are explicit supported features of the widget system and the Builder (T-6712, T-6713).
 - **2026-12-01 10:58 PM ET** ((private)): The company writes a proposal for a permission rule allowing the Simulator and UI test runs the classifier refused on 12-01 (widget button test, prompt screenshots, Builder first-edit UI test); it applies only after the Investors approve or refuse it through the applier
+- **2026-12-02 7:39 AM ET** ((private)): The support email waits until launch is near: the company does not ask for it again before then; the privacy policy stays unpublished and the outside-tester and App Store builds that need its link wait; internal TestFlight builds go on
 {% endraw %}
 
 </div>

@@ -38,7 +38,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
-- 11-19 T-5000 ef0cffe6bc: transit frames clock times only (no count-down); fmt_rel draws SwiftUI .relative ("3 min, 59 sec", counts up after). Lesson: any relative text needs a timeline entry at its date or it counts up; iOS has no self-stopping "in 4 min".
 - 11-19 T-4813 (live Home counts, hc payload + look.js redraw) brought from my copy onto a2; follow-up T-5181 holds what is not live (Queued 24.8 s a read, Work done 6.5 s, Flow, Progress, 10-min sample). Lesson: time each source before promising it live; under load ~100 a full-build test needs 10 min, run it alone.
 - 11-21 T-4999: link screen title "Web Page" to "Web page" (sentence case). Lesson: T-5255 retired tools/png_small.py but ide/draw_ide.py still imports it; every design script fails until it is restored (ran with retired/tools on PYTHONPATH).
 - 11-21 T-5193: five build-added page strings kept word for word, written into premade-inputs s5; no Swift change. Apostrophes mixed (straight in four "couldn't" lines, curly elsewhere); left as built.
@@ -48,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - 11-28 T-6068 (UI review, assembler): projects-2 and new-project screens in the picker (screens.NEW_SCREENS, HTML only, PNGs untouched); ui-review/README.md ranked; /app/looks/ui-review/ pages. Lesson: parallel copies editing screens.py collide on names (Ines's PROPOSED dict vs my list): pick a distinct name early and write merge notes in the README.
 - 12-01 T-6572: pro_card.$status APPROVED (inside voice item 8; state_words.py archive gate passes). Lesson: a PROPOSED row inside the guide blocks the store archive; approve it when the guide covers it.
+- 12-01 T-6307: site_t4109 red: titles "T-5047 at <hash>: ..." and "T-4914 handoff: ..." kept their ID. Fixed in tools/site/shorttitle.py (LEAD_ID_AT; REVIEW takes a bracket after the ID), no document edited. Lesson: fix the derivation, not the records; new review-record title shapes need a lead rule.
 {% endraw %}
 
 

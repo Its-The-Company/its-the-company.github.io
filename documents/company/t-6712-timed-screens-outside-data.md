@@ -96,12 +96,20 @@ data, so the same schedule can be written as JSON by the Builder.
 | `ui.Is(name, value)` | The bound value equals a text, number or bool (a bool is never equal to a number). |
 | `ui.Empty(name)` | The bound value is missing, `None`, `""`, `[]` or `{}`. |
 | `ui.Failed(name)`, `ui.Stale(name)` | `name` is a feed's `state` output (2.2), one of `"fresh"`, `"stale"`, `"failed"`, `"skipped"`. `Failed` holds only for `"failed"`: the request was made and nothing came back to draw, no kept answer either. `Stale` holds only for `"stale"`: the request failed but a kept answer (`keep_for`, 2.3) is in the data. A `"skipped"` feed (its `only` did not hold, so no request was made) is neither, so a run before a window opens draws no failure; and a stale answer is never read as no data, so what `keep_for` keeps is drawn unless a rule chooses otherwise. Neither raises for a missing name (false). The Builder offers them as "the fetch failed" and "the data is old" beside each Outside data block. |
-| `ui.Screens(*displays, rules, stale_after=None)` | The schedule. `rules` is a tuple of `Show`, in order; the last has no tests (refused otherwise, so some display always shows). A rule naming no display, a bound name the widget does not bind, or two displays of one name is refused at construction, with words naming it. `stale_after` is the Timeline's, in seconds. |
+| `ui.Screens(*displays, rules, stale_after=None)` | The schedule. `rules` is a tuple of `Show`, in order; the last has no tests (refused otherwise, so some display always shows). A rule naming no display, or two displays of one name, is refused at construction, with words naming it; a bound name the widget does not bind is refused when the bound run starts (the Screens does not know the bind). `stale_after` is the Timeline's, in seconds. |
 | `Screens.pick(when, data)` | The display name that shows at `when` with `data`. Pure; the tests call it. |
 | `Screens.timeline(now, data, policy=None)` | The `ui.Timeline` for a run: entries as in 1.3, `sampled_at=now`. |
 
 </div>
 
+
+**Built (T-6731, 12-01), where it differs from the table:** `ui.Bind("name")` is a small class for a time taken from a
+bound name (a bad text there makes the test false); `Between` with equal ends is refused (empty or all day, never
+guessed), and a window over midnight belongs to the day it starts; a `tick` needs `draw(data, now)` and is refused with
+words beside `draw(data)`; `Screens.names()` and `display_names()` list what a rule reads and what exists; entries are
+`Entry(view=...)`, one view for every family (a display holds its layouts under `When("family")`); the horizon is 24 hours
+inclusive; and SCREENS in a bound run is **never beside** `draw`, `@widget.render` or a timeline provider (each refused
+with words), as the Wiring paragraph below says, not "beside or instead of" as the board line was worded.
 
 A Python author may also write `ui.Show("x", when=(fn,))`, where `fn(data, when)` returns a bool. That is code, so the
 Builder never writes it and a project holding one is shown as code (ADR-008 22.3 c); nothing about it is refused.
@@ -162,13 +170,25 @@ For a run at `now` with `data`:
    and, for the next display that has a `refresh`, its start minus 5 minutes (`LEAD`, DRAFT), so a transit display's
    data is fresh as it begins. With neither: `at_end()`. The runtime and Swift clamp it as they do any ask (24 h cap;
    a lane reruns only 15 minutes after its last run).
-4. **Size.** At most 60 entries (`MAX_ENTRIES`, DRAFT) and at most 256 KiB of `tree.json`, half the cap, which leaves
-   the rest to the widget's other bytes. Over either, the ticks farthest ahead go first; boundaries are never dropped; if
-   the boundaries alone are over, the run ends `error` with words naming the largest display. Step 3 measures real
-   trees (Day phases has four displays at three families) and fixes the numbers.
+4. **Size.** At most 60 entries (`MAX_ENTRIES`) and at most 256 KiB of entries (`MAX_TREE_BYTES`, the bytes the
+   entries write, half the `tree.json` cap, which leaves the rest to the widget's other bytes). Over either, the ticks
+   farthest ahead go first; boundaries are never dropped; if the boundaries alone are over, the run ends `error` with
+   words naming the count, or the largest display. **Measured (T-6731, 12-01, host Python 3.15.0, `Measured` in
+   `pywidget/tests/dsl/test_screens_t6731.py`):** Day phases' shape, four displays (two transit lists of six rows with
+   ticks every 5 minutes, two plain), each view holding all three families under `When("family")`, is 29 entries
+   (5 switches and 24 ticks) and 144 to 149 KB of document, 5.1 KB an entry: 56 percent of the byte cap and 48 percent
+   of the entry cap, so both numbers stand, and the byte cap would bind first (about 50 entries) for displays this
+   size. `TICK_SPAN` (3600 s, one hour) and `LEAD` (300 s) stand: the span is what keeps a tick display's cost to 12
+   entries, and two ticking displays used 24 of the 60.
 5. **Time.** The run's time inside the widget is the lane's 2.0 s (ADR-007 s5). `draw` is called once per entry, so a
-   display that never reads `now` is drawn once and its tree reused; one that does is drawn per entry. Step 3 measures it
-   in the widget lane, and `Screens.timeline` ends `error` rather than overrun.
+   display that never reads `now` is drawn once and its tree reused; one that does is drawn per entry.
+   `Screens.timeline` keeps a drawing budget of 1.5 s (`DRAW_BUDGET`): ticks not yet drawn go first when it is spent,
+   and a run whose boundaries alone overrun ends `error` naming the slowest display, rather than overrun the lane.
+   **Measured (same fixture, host Python 3.15.0):** `Screens.timeline` 0.008 to 0.012 s for the 29 entries, the whole
+   document (checks included) 0.03 to 0.06 s; a bound run through the real runner in the widget lane's mode takes
+   0.025 to 0.028 s. These are a host's figures, a floor: a phone's CPU is slower and the widget's own process starts
+   cold, so the time on a phone is T-6739's to measure (and the Simulator run of T-6731, which shares the Mac's CPU, says
+   nothing more). Until then 1.5 s of the lane's 2.0 s is the guard, not a figure anyone is expected to need.
 6. **How long the switches last without a run.** The entries reach 24 hours past the run that made them (item 1). A
    `lane: widget` script is rerun when iOS reloads it, by the policy's ask (the 15 minute floor), so its entries are made
    again and again. An app-lane widget's reload only redraws the saved tree and runs no Python (ADR-007 s4.1 T6), so it

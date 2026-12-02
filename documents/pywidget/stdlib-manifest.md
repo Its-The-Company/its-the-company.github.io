@@ -152,6 +152,16 @@ Known and accepted, not module-level so not on the list: `from profiling import 
 ### Enforcement in the build phase (Pernille, 2026-10-26, T-0339)
 
 `ios/scripts/install_stdlib.sh` no longer has a strip list of its own. In `stripped` and `zip` modes it runs `ios/scripts/stdlib_cut.py apply`, which removes exactly the `stripped` names as the table above defines them (plus the opt-1/opt-2 `.pyc`, and `Frameworks/<name>.framework` for an extension, since `install_python` has already moved the `.so`), and fails when a name removes nothing. Then `stdlib_cut.py check` fails the phase when the bundle holds an L12 denylist name (pinned in the script, not read from the manifest, so a manifest that stops stripping `ctypes` still fails), any other stripped name, or lacks a shipped name; in `zip` mode it also checks python/lib and Frameworks/ (without `Python.framework/Headers` and `_CodeSignature`) against `modes.app` or `modes.app_device_arm64` within 5%. `full` mode is unchanged and unchecked. `STDLIB_MANIFEST` overrides the manifest path for a seeded check. Host run of the real phase (no Xcode), device slice, zip: python/lib 11,321,344 B (10.80 MiB, -0.1% against the manifest), Frameworks/ 23,834,624 B (+1.8%; the `.origin` files and upstream privacy manifests the generator does not model). Tests: `tests/stdlib/test_stdlib_cut.py`, 21 (17 on a fake bundle, 4 on the real phase: stripped against full differs by exactly the 30 names, zip sizes device and simulator, a manifest that ships ctypes fails the phase); 26 seeded mutants of the reader and 4 of the phase wiring, all caught.
+
+## 6. Manifest v3: OpenSSL leaves the app (Pernille, T-4202; ADR-009 s3 and s6 items 2 and 4)
+
+`format_version` is 3. This overrules item 4 of the chair ruling above for `_ssl` and `_hashlib`, which shipped in v2; the three names are now in `stripped`: `_ssl` and `_hashlib` (the two extension modules that link OpenSSL) and `ssl` (needs `_ssl`). Same format rules as v2; the one new key is `strip_rules.tls`, the three names, so a reader can tell why they are gone. Reader: `ios/scripts/stdlib_cut.py` knows format 3 only.
+
+What a script sees: `import ssl` is a ModuleNotFoundError that says https goes through Apple's TLS (`_pywidget_runtime/systls.py`); `urllib.request`, `requests` and `pywidget.http` reach https through `net.request` with nothing changed in the script. `hashlib` keeps md5, sha1, sha2, sha3 and blake2 (built-in modules, not OpenSSL); `hashlib.pbkdf2_hmac`, `hashlib.scrypt` and the OpenSSL-only hash names (ripemd160, sm3, md5-sha1 and others, whatever `_hashlib` alone provided) are not in 1.0. Downloads over the <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> fail.
+
+Sizes (`modes.app`, `modes.app_device_arm64`): device `Frameworks/` 22.32 to 14.43 MiB (8,278,016 B less), simulator 27.53 to 19.66 MiB; `python/` about 78 KB less (ssl.py and its .pyc). The 5% bundle check reads these figures, so the manifest and the strip land in one commit.
+
+Never the strip alone: the bundle check, the OpenSSL gate (`tools/openssl_gate.py`, run as a post-build phase of the app target, T-3822) and Swift's `net.request` (T-3401) are what make a build without `_ssl` a build that can still reach https.
 {% endraw %}
 
 </div>

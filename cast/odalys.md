@@ -54,6 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6681 12-01: board.py lanes keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
 - T-6701 12-01 0d9b755df7: git bisect run exports GIT_DIR to each step; any old-commit script that runs git init under it makes the shared repo bare. Guard in the caller (env), not only the callee, and check core.bare after.
 - T-6703 12-01: an Issues filter lives in three places: build (needs.skipped), needs.js off()/KEEP, issuecount.js off()/KEEP; change all. No Playwright here, so browser parts skip: say the JS ran untested. run.sh refuses tests that read code as text.
+- T-6308 12-01: a test that cuts a slice of supervisor.sh and runs it under set -u breaks when a variable is set above the slice (LAND_JOB_LIVE, T-5399); set it in the harness, leave supervisor.sh.
 {% endraw %}
 
 

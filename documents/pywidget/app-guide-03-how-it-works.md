@@ -15,7 +15,7 @@ Part 3 of 10 of the pywidget app guide. The index, with the reading notes, is [a
 
 ## 3.1 The Python inside the app
 
-The app carries a complete Python (version 3.15.1) taken from python.org, unmodified. Python runs in the app, not on a server, so scripts work without a connection. Apple does not let an app download code that changes how it works, so the scripts are your own and the pieces Python needs ship inside the app. A small fixed set of extra Python packages (add-on libraries of ready-made code) is bundled (pure Python only; native packages such as NumPy, Pillow and matplotlib come in 1.1, ADR-003 s4.1, 638f21ff), and Python's built-in toolbox (its standard library) has a few unneeded parts cut out to save space (ADR-003).
+The app carries a complete Python (version 3.15.1) taken from python.org, unmodified. Python runs in the app, not on a server, so scripts work without a connection. Apple does not let an app download code that changes how it works, so the scripts are your own and the pieces Python needs ship inside the app. A small fixed set of extra Python packages (add-on libraries of ready-made code) is bundled (pure Python only; native packages such as NumPy, Pillow and matplotlib come in 1.1, ADR-003 s4.1, 638f21ff), and Python's built-in toolbox (its standard library) has a few unneeded parts cut out to save space (ADR-003); one of them is `ssl`, with OpenSSL itself, so `import ssl`, `hashlib.pbkdf2_hmac`, `hashlib.scrypt` and OpenSSL-only hash names are not in 1.0, while https works through `urllib.request`, requests and `pywidget.http` on Apple's TLS (ADR-009 s6 item 4, T-4202).
 
 ## 3.2 From a script to a Home Screen widget
 

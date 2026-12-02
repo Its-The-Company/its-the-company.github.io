@@ -67,9 +67,9 @@ Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest
 
 ### 8. Which version of Python is it?
 
-Python 3.15.1, taken from python.org and unmodified. The app needs iOS 18.0 or later. A few unused parts of Python's standard library are cut out to save space, so a module such as `turtle` is not there.
+Python 3.15.1, taken from python.org and unmodified. The app needs iOS 18.0 or later. A few unused parts of Python's standard library are cut out to save space, so a module such as `turtle` is not there. So is `ssl`: pywidget 1.0 carries no OpenSSL, and `import ssl` says so. `hashlib.pbkdf2_hmac`, `hashlib.scrypt` and the hash names only OpenSSL provides (such as ripemd160 and sm3) are not in 1.0; md5, sha1, sha2, sha3 and blake2 are. https still works: use `urllib.request`, requests or `pywidget.http`, which go through Apple's own TLS, trust store and App Transport Security. A server whose certificate does not verify, or one App Transport Security refuses, gives a named error that says which; a download over the bridge's size <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> fails.
 
-Source: `packages/manifest.toml` (`python = "3.15.1"`, `ios_min = "18.0"`); `ios/project.yml` (`deploymentTarget iOS "18.0"`); `ios/App/Runtime/_pywidget_runtime/runner.py` header ("Runs on CPython 3.15.1 on the device"); `runtime/stdlib_manifest.py`; ADR-003.
+Source: `packages/manifest.toml` (`python = "3.15.1"`, `ios_min = "18.0"`); `ios/project.yml` (`deploymentTarget iOS "18.0"`); `ios/App/Runtime/_pywidget_runtime/runner.py` header ("Runs on CPython 3.15.1 on the device"); `runtime/stdlib_manifest.py`; ADR-003; ADR-009 s6 items 1 and 4 and `runtime/stdlib-manifest.json` format 3 (T-4202).
 
 ### 9. Does pywidget work with Shortcuts?
 

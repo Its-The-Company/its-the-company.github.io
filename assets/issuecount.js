@@ -1,7 +1,7 @@
 // Source with comments: tools/site/assets/issuecount.js in the company repository.
 (() => {
 'use strict';
-var S = window.CompanySite, D = document, me = D.currentScript, K = 'company.issues.count', AGE = 6e4, KEEP = ['emergency', 'urgent', 'approval', 'pitch'];
+var S = window.CompanySite, D = document, me = D.currentScript, K = 'company.issues.count', AGE = 6e4, KEEP = ['proposal', 'emergency', 'urgent', 'approval', 'pitch'];  // T-6703: proposals count as issues
 var DAY = 864e5, SM = '<!-- site-state issues -->', SL = 'company.issues.state';
 function etMs(d, t) {
 var g = Date.parse(d + 'T' + (t || '23:59') + ':00Z'), o = 0;
@@ -51,7 +51,7 @@ function login(u) { return String((u && u.login) || '').toLowerCase(); }
 function answered(i, last, inv) { return last ? /\(automatic receipt\)\s*$/.test(last.body || '') || inv(login(last.user || last.author)) : inv(login(i.user || i.author)); }
 function count(b, open, all, st, now) {
 var n = b.rest || 0, ans = 0, later = 0, red = 0, shown = {};
-function off(o, k) { return b.skip.indexOf(k) >= 0 || ['main', 'site-state'].some((x) => o.l.indexOf(x) >= 0) || (o.l.indexOf('proposal') >= 0 && b.props.indexOf(k) < 0); }
+function off(o, k) { return b.skip.indexOf(k) >= 0 || ['main', 'site-state'].some((x) => o.l.indexOf(x) >= 0); }
 function add(o, k) { if (o && o.ans) ans++; else if (!st || !o || badged(k, o, st, now)) { n++; if (st && o && queue(k, o, st, now) === 'L') later++; if (o && tier(k, o, st, now) === 'r') red++; } }
 (b.rows || []).forEach((ns) => {
 ns.forEach((k) => { shown[k] = 1; });

@@ -10,12 +10,12 @@ var chatTab = document.querySelector('nav.hometabs [data-chat-tab]'); if (chatTa
 var repo = root.getAttribute('data-repo'), RI = C.use(repo), el = S.el, VIEW = root.getAttribute('data-view');
 var DAY = 864e5, answered = C.answered, day = C.day, getJ = C.getJ, allow = C.allow, thread = C.thread;
 function nums(a) { return (root.getAttribute(a) || '').split(/\s+/).filter(Boolean).map(Number); }
-var named = nums('data-named'), skip = nums('data-skip'), props = nums('data-props'), rest = nums('data-rest')[0] || 0, shut = document.getElementById('needs-closed'), names = [];
-var KEEP = ['emergency', 'urgent', 'approval', 'pitch'];
+var named = nums('data-named'), skip = nums('data-skip'), rest = nums('data-rest')[0] || 0, shut = document.getElementById('needs-closed'), names = [];
+var KEEP = ['proposal', 'emergency', 'urgent', 'approval', 'pitch'];
 function mk(p, tag, cls, text) { return p.appendChild(el(tag, cls, text)); }
 function labels(i) { return (i.labels || []).map((x) => String(x.name || x).toLowerCase()); }
 function inv(l) { return names.indexOf(l) >= 0; }
-function off(i) { var l = labels(i), q = l.indexOf('proposal') >= 0; return skip.indexOf(i.number) >= 0 || l.indexOf('main') >= 0 || l.indexOf('site-state') >= 0 || (q && props.indexOf(i.number) < 0); }
+function off(i) { var l = labels(i); return skip.indexOf(i.number) >= 0 || l.indexOf('main') >= 0 || l.indexOf('site-state') >= 0; }
 function cap(k) { return k.charAt(0).toUpperCase() + k.slice(1); }
 function row(i, note) {
 var li = el('li', 'ny iq-row'), a, m, k = KEEP.concat('chat').filter((x) => labels(i).indexOf(x) >= 0)[0];

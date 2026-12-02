@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 - T-6709 12-01 8:30 PM (personal/b3): OwnFramesAnimationTests second tries = timer masks read a clock up to 21.5 ms ahead of Date(); tests read only 100 ms inside a frame. 200/0 x20 no retry (log 20261201-202218), units 3311/0 J-...1948-...5077b4. Lesson: the runner can't carry -test-iterations; local boot gate 45 min.
+- T-5797 12-01 10:10 PM a: no commit, no Xcode run (no app code). Nothing new since 21:50: no Investor comment anywhere, no <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> after 8:13 PM; build 12 line on #418 awaits upload. T-5830 starts after ADR-008 s19 step 5 (not on board); T-5831 needs T-5640. Lesson: when nothing changed and no code is built, skip the unit gate; main's landings ran it.
 {% endraw %}
 
 

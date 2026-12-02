@@ -205,6 +205,13 @@ both.
   - *Still frame:* which frame shows in Always On and when motion is reduced (default: the first).
   - *Tap:* none, step one frame, or start and stop (M4).
   - *Data changes:* transition (none, fade, push, numeric text) for other blocks in the widget (M1, M2).
+  - *Preview:* the Builder's canvas, the widget itself, is the preview (an Investor #325 c7330984689, 12-01: the
+    Builder's display is the preview, and widgets with animations are previewed and edited on it). The block plays
+    there at the chosen rate, drawn one frame at a time as the app's other previews already draw a loop (`InAppFrames`,
+    documents/app/animation-premade.md), so the canvas holds one frame's memory, not the widget's mask stack. To edit,
+    the loop pauses on a frame so that frame, the still frame and the blocks over it can be picked and moved, then
+    plays again; the controls are Maren's to design in T-5830. A project written in code previews its loop the same
+    way: previews always run, Builder or not.
 - **Back end (runtime):** a `ui.Animation(frames, fps, still, tap)` node in `pywidget_ui`, compiled from the block by
   the L17 compiler (values as data, never spliced code); the extension renders it with T-5640's mask view and one
   bundled, code-generated mask font; frames saved scaled to the widget size in the App Group; one fixed reference

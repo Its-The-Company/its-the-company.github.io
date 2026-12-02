@@ -268,7 +268,12 @@ zone now, that contains its stamp, and stays upcoming until the next local midni
 day added, not `+ 86,400` seconds, which is an hour wrong on the two days a year the clocks change.
 
 - Swift owns the Page's half: `SettingsKinds.isUpcoming` (Idris, 86cf6f47bd), used by the Past section and the save
-  check: `calendar.startOfDay(for: at)`, then `date(byAdding: .day, value: 1, ...)`.
+  check: `calendar.startOfDay(for: at)`, and the end is the start of the next day, found from that day's 12:00 PM
+  (`startOfDay` of 12:00 PM plus one calendar day; T-4905). The skipped-midnight day: where the clocks spring forward at
+  midnight (Havana, Beirut, Santiago, Cairo) a day starts at 1:00 AM, and the start plus one calendar day kept that
+  1:00 AM, so the Page ended an event an hour after the widget did (an all-day 8 March 2026 event on a Havana phone:
+  Swift 9 March 1:00 AM, Python 12:00 AM). Test: `testAnAllDayEventEndsAtMidnightOnASkippedMidnightDay` (Havana 7 and 8
+  March 2026, and the 25-hour New York 1 November 2026).
 - Python owns the widget's half: `countdown.py` `_end` (`local_midnight(at, tz, 1)`), since c00ce27e15. The same
   boundary; nothing in Python changed for M5. Tests: `AllDay` in `test_premade_settings.py` (11:59 PM and midnight,
   a 25-hour day, a timeline entry at the boundary, a phone in another zone).

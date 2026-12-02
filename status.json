@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T06:38:00.297371+00:00",
+ "at": "2026-12-02T06:40:59.514053+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -67,18 +67,17 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "pernille",
    "task": "[build] T-4183 Countdown dates earthquakes",
    "model": "opus",
    "started": "2026-12-02T04:26:52.593Z",
-   "seconds": 7867,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-02T06:40:44.967000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4477",
@@ -102,14 +101,6 @@
    "started": "2026-12-02T05:07:56.899Z",
    "seconds": null,
    "finished": "2026-12-02T05:12:28.502000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4477 Builder canvas resume",
-   "model": "opus",
-   "started": "2026-12-02T04:22:37.833Z",
-   "seconds": null,
-   "finished": "2026-12-02T05:07:44.173000+00:00"
   }
  ],
  "queue": {
@@ -164,8 +155,20 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T06:38:00+00:00",
+  "read_at": "2026-12-02T06:41:00+00:00",
   "running": [
+   {
+    "lane": "a3",
+    "task": "T-6309",
+    "w": "Pernille",
+    "k": "tools",
+    "t": "Fix the red swift strings catalog test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T01:40:41-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b2",
     "task": "T-6746",
@@ -214,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T01:38:00-05:00",
+  "at": "2026-12-02T01:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -231,17 +234,17 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-4183 Countdown dates earthquakes",
-   "model": "opus",
-   "since": "2026-12-02T04:26:52.593Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -280,17 +283,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "The Gallery shows, previews and opens every premade",
-    "m": "opus",
-    "at": "2026-12-02T04:26:52.593Z",
-    "o": "c",
-    "task": "T-4183"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -444,34 +437,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T06:37:53Z",
+  "at": "2026-12-02T06:40:59Z",
   "s": {
    "T-5262": [
     "testing",
     "MacBook \u00b7 test",
     null
    ],
-   "T-4183": [
+   "T-6309": [
     "merged",
-    "on main 9:54 PM ET",
-    1796180095000,
-    "Idris"
+    "on main 11:19 PM ET",
+    1796185189000,
+    "Pernille"
    ]
   },
   "nm": {
    "T-5262": "Trim step 9, merge checks agree on every run",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-6309": "Fix the red swift strings catalog test"
   },
   "wk": {
    "T-5262": "Odalys",
-   "T-4183": "Idris",
+   "T-6309": "Pernille",
    "T-6708": "Idris",
    "T-6709": "Idris",
    "T-6710": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T06:37:53Z",
+  "at": "2026-12-02T06:40:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -487,9 +480,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1606,
+    "held": 1609,
     "retry": null,
-    "parked": 1097
+    "parked": 1101
    },
    "cur": [],
    "ld": [
@@ -499,8 +492,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T06:37:53Z",
-    "ld": 0.84,
+    "at": "2026-12-02T06:40:13Z",
+    "ld": 0.65,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -537,7 +530,7 @@
    "parked": 18,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T06:29:02+00:00",
+   "counted": "2026-12-02T06:40:05+00:00",
    "by": {
     "app": {
      "n": 16,
@@ -555,15 +548,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T06:38:00+00:00"
+   "at": "2026-12-02T06:40:59+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T06:37:53+00:00"
+   "at": "2026-12-02T06:40:52+00:00"
   }
  },
  "fw": {
-  "at": 1796193393,
+  "at": 1796193637,
   "s": [
    [
     "main",
@@ -604,6 +597,13 @@
       0
      ],
      [
+      "T-4622",
+      1,
+      1796185594,
+      1,
+      0
+     ],
+     [
       "T-5896",
       1,
       1796185594,
@@ -630,13 +630,6 @@
       1796185594,
       0,
       0
-     ],
-     [
-      "T-4622",
-      1,
-      1796185594,
-      0,
-      1
      ],
      [
       "T-4904",
@@ -1006,7 +999,7 @@
   "x": [
    "held",
    "T-4189",
-   3333,
+   3337,
    9
   ]
  },
@@ -1019,6 +1012,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-01T23:18:59-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T01:40:41-05:00"
   },
   {
    "w": "Operator",
@@ -1048,13 +1050,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 1,
+  "main": 0,
+  "lanes": 2,
   "total": 2,
-  "at": "1:38 AM",
+  "at": "1:41 AM",
   "why": "",
-  "at_iso": "2026-12-02T06:38:00+00:00",
+  "at_iso": "2026-12-02T06:41:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:41 AM ET</p></section>"
  }
 }

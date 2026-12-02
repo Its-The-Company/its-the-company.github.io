@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T19:52:04.569270+00:00",
+ "at": "2026-12-02T19:56:08.732679+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[review] T-6745 catalog keys",
    "model": "opus",
    "started": "2026-12-02T19:49:51.012Z",
-   "seconds": 133,
+   "seconds": 377,
    "finished": null
   },
   {
@@ -80,50 +80,66 @@
    "task": "[build] T-4478 Pages test Y",
    "model": "opus",
    "started": "2026-12-02T19:50:37.247Z",
-   "seconds": 87,
+   "seconds": 331,
    "finished": null
+  }
+ ],
+ "who": "Pernille, Idris",
+ "recent": [
+  {
+   "name": "ines",
+   "task": "[review] T-6807 third read",
+   "model": "opus",
+   "started": "2026-12-02T19:54:55.662Z",
+   "seconds": null,
+   "finished": "2026-12-02T19:55:23.011000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[design] T-4183 rest of plan fixes",
+   "model": "opus",
+   "started": "2026-12-02T19:54:03.534Z",
+   "seconds": null,
+   "finished": "2026-12-02T19:54:46.151000+00:00"
+  },
+  {
+   "name": "ines",
+   "task": "[review] T-6807 re-read",
+   "model": "opus",
+   "started": "2026-12-02T19:53:03.924Z",
+   "seconds": null,
+   "finished": "2026-12-02T19:53:46.045000+00:00"
   },
   {
    "name": "idris",
    "task": "[design] T-4183 plan fixes for 2:14 rule",
    "model": "opus",
    "started": "2026-12-02T19:50:53.375Z",
-   "seconds": 71,
-   "finished": null
-  }
- ],
- "who": "Pernille, Idris x2",
- "recent": [
-  {
-   "name": "ines",
-   "task": "[review] T-6807",
-   "model": "opus",
-   "started": "2026-12-02T19:49:41.259Z",
    "seconds": null,
-   "finished": "2026-12-02T19:50:31.582000+00:00"
+   "finished": "2026-12-02T19:52:40.270000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 286,
+  "runnable_count": 285,
   "blocked_count": 18
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
+   "pct": 10.0,
    "resets_at": "2026-12-02T17:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T14:51:59.884552-05:00",
+   "read_at": "2026-12-02T14:53:32.141695-05:00",
    "source": "live",
-   "left": 91.0,
+   "left": 90.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 92.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T14:51:59.884552-05:00",
+   "read_at": "2026-12-02T14:53:32.141695-05:00",
    "source": "live",
    "left": 8.0,
    "left_words": "of your weekly allowance left"
@@ -135,7 +151,7 @@
    "read_at": "2026-12-02T14:46:44.165567-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T14:51:59.884552-05:00"
+  "read_at": "2026-12-02T14:53:32.141695-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -155,7 +171,7 @@
   "week_pct": 53.01,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T19:52:00+00:00",
+  "read_at": "2026-12-02T19:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -223,14 +239,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T14:51:00-05:00",
+   "at": "2026-12-02T14:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T14:52:00-05:00",
+  "at": "2026-12-02T14:56:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -314,15 +330,6 @@
     "at": "2026-12-02T19:50:37.247Z",
     "o": "c",
     "task": "T-4478"
-   },
-   {
-    "w": "Idris",
-    "k": "design",
-    "t": "The Gallery shows, previews and opens every premade",
-    "m": "opus",
-    "at": "2026-12-02T19:50:53.375Z",
-    "o": "c",
-    "task": "T-4183"
    }
   ],
   "src": "plan",
@@ -400,6 +407,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Guard refusals per day stayed within its limit of 18.64 refusals for a full day, so the...",
+    "at": "2026-12-02T14:52:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "When a helper file in a project imports main, which can't work on the Home Screen, the console...",
     "at": "2026-12-02T13:52:00-05:00"
@@ -408,15 +420,10 @@
     "w": "Operator",
     "t": "Guard refusals per day stayed within its limit of 18.64 refusals for a full day, so the...",
     "at": "2026-12-02T12:51:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "An open code editor now takes a changed look, and the contrast test's leftover expected-failure...",
-    "at": "2026-12-02T11:03:00-05:00"
    }
   ],
   "count": {
-   "next": 286,
+   "next": 285,
    "wait": 1,
    "blocked": 17,
    "you": 8
@@ -465,38 +472,30 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T19:51:48Z",
+  "at": "2026-12-02T19:56:02Z",
   "s": {
    "T-6804": [
     "mergeq",
     "1st to merge",
-    1796239188401
+    1796239202126
    ],
    "T-6770": [
     "mergeq",
     "2nd to merge",
-    1796240628401
-   ],
-   "T-4183": [
-    "merged",
-    "on main 1:52 PM ET",
-    1796237573000,
-    "Idris"
+    1796240642126
    ]
   },
   "nm": {
    "T-6804": "Find why steps keep being refused",
-   "T-6770": "Close the editor review's three small findings",
-   "T-4183": "The Gallery shows, previews and opens every premade"
+   "T-6770": "Close the editor review's three small findings"
   },
   "wk": {
    "T-6804": "Odalys",
-   "T-6770": "Idris",
-   "T-4183": "Idris"
+   "T-6770": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-02T19:51:48Z",
+  "at": "2026-12-02T19:56:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -509,12 +508,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
-    "held": 2065,
+    "held": 2069,
     "retry": null,
-    "parked": 671
+    "parked": 675
    },
    "cur": [],
    "ld": [
@@ -524,8 +523,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T19:51:48Z",
-    "ld": 2.0,
+    "at": "2026-12-02T19:55:39Z",
+    "ld": 3.15,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -550,7 +549,7 @@
    "parked": 15,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T19:44:44+00:00",
+   "counted": "2026-12-02T19:54:53+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -568,15 +567,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T19:52:04+00:00"
+   "at": "2026-12-02T19:56:08+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T19:52:04+00:00"
+   "at": "2026-12-02T19:55:55+00:00"
   }
  },
  "fw": {
-  "at": 1796241061,
+  "at": 1796241315,
   "s": [
    [
     "main",
@@ -599,55 +598,55 @@
    [
     "main",
     "T-4183",
-    "building",
-    1796241059,
+    "waiting",
+    1796241334,
     [
      [
       "T-5896",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-4468",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-5708",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-5011",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6807",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6818",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-6825",
-      1,
-      1796241059,
+      0,
+      0,
       0,
       0
      ],
@@ -1122,7 +1121,7 @@
   ],
   "mh": [
    1,
-   1796241059,
+   1796241301,
    0
   ],
   "pr": 1,
@@ -1143,6 +1142,25 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-5640",
+     "T-6330",
+     "T-5662",
+     "T-5829",
+     "T-5830",
+     "T-5831"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4186",
+    [],
+    0,
+    "T-4182"
    ]
   ],
   "t": [
@@ -1156,6 +1174,10 @@
     [
      "T-4189",
      1796237987
+    ],
+    [
+     "T-6807",
+     1796241334
     ]
    ],
    null
@@ -1285,8 +1307,8 @@
   "x": [
    "held",
    "T-4189",
-   4127,
-   9
+   4131,
+   10
   ]
  },
  "operators": [
@@ -1335,6 +1357,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "task_title",
   "done_text",
@@ -1343,13 +1366,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 3,
-  "total": 6,
-  "at": "2:52 PM",
+  "total": 5,
+  "at": "2:56 PM",
   "why": "",
-  "at_iso": "2026-12-02T19:52:00+00:00",
+  "at_iso": "2026-12-02T19:56:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:56 PM ET</p></section>"
  }
 }

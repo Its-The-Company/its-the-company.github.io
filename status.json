@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-02T12:48:22.425735+00:00",
+ "at": "2026-12-02T12:52:23.453171+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-02T07:34:57-05:00",
+  "kind": "coord",
+  "started": "2026-12-02T07:37:02-05:00",
   "coord": {
    "active": true,
    "started": 1795341309,
@@ -66,18 +66,42 @@
   "landed": 1,
   "failed": 4
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-4477 Builder design edits",
+   "model": "",
+   "started": "2026-12-02T12:43:04.368Z",
+   "seconds": 559,
+   "finished": null
+  },
   {
    "name": "pernille",
-   "task": "[report] morning",
-   "model": "opus",
-   "started": "2026-12-02T12:35:20.489Z",
-   "seconds": null,
-   "finished": "2026-12-02T12:36:44.744Z"
+   "task": "[build] T-4189 recipe review fix",
+   "model": "",
+   "started": "2026-12-02T12:43:15.521Z",
+   "seconds": 547,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4478 widget button test",
+   "model": "",
+   "started": "2026-12-02T12:43:27.810Z",
+   "seconds": 535,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4187 native prompt shots",
+   "model": "",
+   "started": "2026-12-02T12:43:39.127Z",
+   "seconds": 524,
+   "finished": null
   }
  ],
+ "who": "Idris x3, Pernille",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -130,8 +154,57 @@
   "week_pct": 46.52,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T12:48:00+00:00",
-  "running": []
+  "read_at": "2026-12-02T12:52:00+00:00",
+  "running": [
+   {
+    "lane": "a",
+    "task": "T-4182",
+    "w": "Idris",
+    "k": "build",
+    "t": "A failing widget says so and can recover",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T07:50:58-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-6752",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Free features that parked work holds off every menu",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T07:50:57-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-4186",
+    "w": "Idris",
+    "k": "build",
+    "t": "The editor completes code, shows errors and previews",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T07:50:27-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-4184",
+    "w": "Idris",
+    "k": "build",
+    "t": "A person's own script becomes a Home Screen widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T07:50:28-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   }
+  ]
  },
  "api_credits": [
   {
@@ -160,14 +233,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T07:45:00-05:00",
+   "at": "2026-12-02T07:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 4,
-  "at": "2026-12-02T07:48:00-05:00",
+  "at": "2026-12-02T07:52:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -185,18 +258,18 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[build] T-4477 Builder design edits",
    "model": null,
-   "since": null,
+   "since": "2026-12-02T12:43:04.368Z",
    "next": []
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "state": "running",
+   "task": "[build] T-4189 recipe review fix",
    "model": null,
-   "since": null,
+   "since": "2026-12-02T12:43:15.521Z",
    "next": []
   },
   {
@@ -233,7 +306,41 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "at": "2026-12-02T12:43:04.368Z",
+    "o": "c",
+    "task": "T-4477"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Scripts reach any https service through iOS",
+    "at": "2026-12-02T12:43:15.521Z",
+    "o": "c",
+    "task": "T-4189"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "A project shows a full-screen Page that answers taps",
+    "at": "2026-12-02T12:43:27.810Z",
+    "o": "c",
+    "task": "T-4478"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Scripts run, ask questions and stop cleanly",
+    "at": "2026-12-02T12:43:39.127Z",
+    "o": "c",
+    "task": "T-4187"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -373,11 +480,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T12:48:02Z",
-  "s": {}
+  "at": "2026-12-02T12:52:23Z",
+  "s": {
+   "T-4477": [
+    "merged",
+    "on main 4:53 AM ET",
+    1796205201000,
+    "Idris"
+   ],
+   "T-6752": [
+    "merged",
+    "on main 3:47 AM ET",
+    1796201254000,
+    ""
+   ],
+   "T-4186": [
+    "merged",
+    "on main 1:09 AM ET",
+    1796191798000,
+    "Idris"
+   ]
+  },
+  "nm": {
+   "T-4477": "People build a widget from blocks without code",
+   "T-6752": "Free features that parked work holds off every menu",
+   "T-4186": "The editor completes code, shows errors and previews"
+  },
+  "wk": {
+   "T-4477": "Idris",
+   "T-6752": "Odalys",
+   "T-4186": "Idris"
+  }
  },
  "ln": {
-  "at": "2026-12-02T12:48:02Z",
+  "at": "2026-12-02T12:52:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -386,16 +522,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 18
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1641,
+    "held": 1646,
     "retry": null,
-    "parked": 1468
+    "parked": 908
    },
    "cur": [],
    "ld": [
@@ -405,8 +541,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T12:47:13Z",
-    "ld": 5.12,
+    "at": "2026-12-02T12:52:06Z",
+    "ld": 4.94,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -440,7 +576,7 @@
    "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T07:36:40-05:00",
+   "counted": "2026-12-02T12:49:06+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -458,15 +594,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T12:48:22+00:00"
+   "at": "2026-12-02T12:52:23+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-02T12:48:22+00:00"
+   "at": "2026-12-02T12:52:17+00:00"
   }
  },
  "fw": {
-  "at": 1796215641,
+  "at": 1796215896,
   "s": [
    [
     "main",
@@ -774,6 +910,156 @@
     ],
     0,
     0
+   ],
+   [
+    "a",
+    "T-4182/Idris",
+    "building",
+    1796215858,
+    [
+     [
+      "T-1766",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-3291",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-2232",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-5482",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-5851",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-5855",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-6458",
+      1,
+      1796215858,
+      0,
+      0
+     ],
+     [
+      "T-6459",
+      1,
+      1796215858,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-6752/Odalys",
+    "building",
+    1796215857,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-4186/Idris",
+    "building",
+    1796215827,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-4184/Idris",
+    "building",
+    1796215828,
+    [
+     [
+      "T-5930",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-0866",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-0510",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-5634",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-5684",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-4588",
+      1,
+      1796215828,
+      0,
+      1
+     ],
+     [
+      "T-4893",
+      1,
+      1796215828,
+      0,
+      0
+     ],
+     [
+      "T-4654",
+      1,
+      1796215828,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -799,54 +1085,9 @@
     ""
    ],
    [
-    "T-4182",
-    [
-     "T-1766",
-     "T-3291",
-     "T-2232",
-     "T-5482",
-     "T-5851",
-     "T-5855",
-     "T-6458",
-     "T-6459"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-5930",
-     "T-0866",
-     "T-0510",
-     "T-5634",
-     "T-5684",
-     "T-4588",
-     "T-4893",
-     "T-4654"
-    ],
-    0,
-    ""
-   ],
-   [
     "T-4185",
     [
      "T-4638"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4186",
-    [
-     "T-0389",
-     "T-0635",
-     "T-0630",
-     "T-0588",
-     "T-0863",
-     "T-5326",
-     "T-5806",
-     "T-5827"
     ],
     0,
     ""
@@ -958,16 +1199,55 @@
   "x": [
    "held",
    "T-4189",
-   3703,
+   3708,
    6
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-02T07:34:57-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-02T07:37:02-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T07:50:57-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T07:50:57-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T07:50:27-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T07:50:28-05:00"
   }
  ],
  "reply": {
@@ -986,13 +1266,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 0,
-  "total": 0,
-  "at": "7:48 AM",
-  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-02T12:48:00+00:00",
-  "started": "7:34 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:34 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:48 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "main": 4,
+  "lanes": 4,
+  "total": 8,
+  "at": "7:52 AM",
+  "why": "",
+  "at_iso": "2026-12-02T12:52:00+00:00",
+  "started": "7:37 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:52 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T07:27:02.130825+00:00",
+ "at": "2026-12-02T07:30:03.097638+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -111,12 +111,13 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 24.0,
-   "resets_at": "2026-12-02T02:30:00-05:00",
+   "pct": null,
+   "resets_at": null,
    "used_words": "of your 5-hour allowance used",
    "read_at": "2026-12-02T02:14:23.266969-05:00",
    "source": "live",
-   "left": 76.0,
+   "last_reset": "2026-12-02T02:30:00-05:00",
+   "left": null,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
@@ -155,7 +156,7 @@
   "week_pct": 42.37,
   "usage_pct": 30.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T07:27:00+00:00",
+  "read_at": "2026-12-02T07:30:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -185,14 +186,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T02:20:00-05:00",
+   "at": "2026-12-02T02:27:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T02:27:00-05:00",
+  "at": "2026-12-02T02:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -412,12 +413,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T07:26:56Z",
+  "at": "2026-12-02T07:30:03Z",
   "s": {
    "T-6746": [
     "mergeq",
     "1st to merge",
-    1796194376187
+    1796194383097
    ]
   },
   "nm": {
@@ -431,7 +432,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T07:26:56Z",
+  "at": "2026-12-02T07:30:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -444,12 +445,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 34,
+    "inline": 37,
     "conflicted": null,
     "failed": null,
-    "held": 1655,
+    "held": 1658,
     "retry": null,
-    "parked": 1146
+    "parked": 1150
    },
    "cur": [],
    "ld": [
@@ -459,8 +460,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T07:26:56Z",
-    "ld": 0.64,
+    "at": "2026-12-02T07:30:03Z",
+    "ld": 0.6,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -515,15 +516,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T07:27:02+00:00"
+   "at": "2026-12-02T07:30:03+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T07:26:50+00:00"
+   "at": "2026-12-02T07:30:03+00:00"
   }
  },
  "fw": {
-  "at": 1796196344,
+  "at": 1796196592,
   "s": [
    [
     "main",
@@ -823,51 +824,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-4193/Idris",
-    "building",
-    1796196327,
-    [
-     [
-      "T-2943",
-      1,
-      1796196327,
-      0,
-      0
-     ],
-     [
-      "T-3081",
-      1,
-      1796196327,
-      0,
-      0
-     ],
-     [
-      "T-0556",
-      1,
-      1796196327,
-      0,
-      0
-     ],
-     [
-      "T-0337",
-      1,
-      1796196327,
-      0,
-      0
-     ],
-     [
-      "T-0788",
-      1,
-      1796196327,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -946,6 +902,18 @@
     ""
    ],
    [
+    "T-4193",
+    [
+     "T-2943",
+     "T-3081",
+     "T-0556",
+     "T-0337",
+     "T-0788"
+    ],
+    0,
+    ""
+   ],
+   [
     "T-4192",
     [],
     0,
@@ -999,7 +967,7 @@
   "x": [
    "held",
    "T-4189",
-   3382,
+   3386,
    11
   ]
  },
@@ -1035,10 +1003,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "2:27 AM",
+  "at": "2:30 AM",
   "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-02T07:27:00+00:00",
+  "at_iso": "2026-12-02T07:30:00+00:00",
   "started": "11:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:27 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:30 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

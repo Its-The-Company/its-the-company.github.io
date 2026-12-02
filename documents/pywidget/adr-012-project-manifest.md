@@ -285,6 +285,8 @@ Its preconditions, each a test that passes on the shipped build before it could 
 
 ## 9. Where tap and button actions live (ADR-011 s10)
 
+*2026-12-02, T-6807 (an Investor #325 c7354015890): unchanged. The `tap` and `buttons` of each widget output stay with that widget, and are edited from its Settings section on the widget's screen (ADR-008 s23.2), not from a separate detail. A choice made in the Home Screen's Edit Widget card is written back here (one place, as approved), and the card shows what is stored here. 2026-12-02: a "no" from the spike T-6825 (the two can't be kept in step both ways) leaves Edit Widget out of 1.0 (an Investor's 2:14 PM ET rule, #325 c7355832862; ADR-008 s23.5); no value is kept per placed widget.*
+
 ADR-011 s10 stands as written, with these words fixed by this record:
 - `tap` and `buttons` sit on each `widget` output in `outputs`, and `formats.actions` is `1` when any output has either; absent means the default. A newer `actions` format is refused in words (section 4).
 - ADR-011's `widgets/<id>/actions.json` is `widgets/<key>/actions.json`: the output's key. The app writes it on save, inside the send's one rename, as each action's canonical bytes; the extension reads only that cache, never the manifest.

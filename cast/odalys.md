@@ -52,6 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6752 12-02: a re-dealt P0 may already be on main; git log --all --grep=<id> first, then verify live and report, no second commit.
 - T-6306 12-02: a page sentence about a rule must keep the rule's scope: a pin refusal holds a line from its account only (dispatch.refusal_holds); T-6681 owner is any umbrella up the 'part of' chain, not only an "app feature". DIGEST pins code, not wording, so a sentence fix leaves it. tests/run.sh may sit long in the heavy-slot queue; run the suite file directly.
 - T-6797 12-02 657be2275f: refusal study = join stream tool_use input to refused tool_result id, run from the MAIN checkout (worktree ops/runs is partial); watcher days are rolling 24 h. model-guard refusals come from prompts naming too few tags; tests/agent_tags_test.py runs the real hook over ops/prompts.
+- T-6804 12-02 1d480b5830: classifier refused Xcode runs = compound shape our packets printed (cd, XC_ prefix, redirect, rm, &); fix the text that prescribes it (tools/xc_run.sh). Big tool output is saved under the profile folder: reading it is refused; write to scratch.
 {% endraw %}
 
 

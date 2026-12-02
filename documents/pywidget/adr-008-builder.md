@@ -14,6 +14,7 @@ description: "The Builder is how someone who doesn&#x27;t write Python makes a w
 - Status: accepted, 2026-12-01, accepted by Ines (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>), after Pernille passed 787bcf77c8 (the Python side: nothing left lets a stranger's file run code before Make It Mine; her two Lows go to step 2) and Maren's pass of the person's side. Proposed by Idris, 2026-12-01, T-6641, the first step of the Builder feature, T-4477; revised the same morning after Maren's and Pernille's reviews of 6bcd2b9e31, which passed neither, and again after their reviews of 7de6da4060, where Maren passed the person's side and Pernille did not pass the Python side; both passed 5af925d28e; then brought in line the same morning with the Investors' answers to Q1 and Q2, #325 c7312924712, and with an Investor's approval of the share-time pictures, #325 c7313195686; then after Pernille's review of fa5b4ad475, which passed Q2 and not the record: a stranger's preview runs with the project folder off the import path, share pictures have a scale, sizes and totals, a save checks the fingerprints first, and design files are read as UTF-8 only). Acceptance is the reviewers' (Pernille for the Python side, Maren for the person's side, Commandment 13) and then the chair's. Nothing here is built by this commit; no Builder code is written against this record until it is accepted (T-4477: "ADR-008 (the Builder) is written before any Builder code").
 - For the chair: Q2 B's extra day in step 3 moves the likely release by one day, from Mon 2027-07-12 to Tue 2027-07-13. This record does not change `ops/milestones.json`; the release row moves only by its own dated line. Chair, 12-01: accepted with Q2 B, so the likely release is Tue 2027-07-13; `ops/milestones.json` moves in its own commit.
 - Amended 2026-12-01 (Ines, chair, T-6711) by the Investors' ruling, #325 c7330984689 (an Investor, 7:48 PM ET): the Builder and the code editor work on one project together, not one or the other. Section 22 says what changes in sections 3 (item 5), 8, 9 and 19 (steps 3, 4, 5 and 7), and adds steps; where an earlier section differs from section 22, section 22 is right. Marked below with "Amended" where it bites.
+- Amended 2026-12-02 (Idris, T-6807) by an Investor's "do it", #325 c7354015890 (1:09 PM ET 12-02), to the proposal c7352449012: the Builder edits the parts of one project screen (Widgets, Pages, Shared); a widget opens to its display, one Settings section and its files; a one-part project opens straight on that part; Edit Widget on the Home Screen shows the widget's Settings in 1.0. Section 23; where an earlier section differs, section 23 is right.
 - Asked by: the Investors' answers that shape the Builder, each read where it is recorded (`log/rulings.md`, [`documents/restructuring/06-decisions.md`](../restructuring/06-decisions.html)):
   - #270 A (an Investor, 10:41 AM ET 11-13): 1.0 waits for the Builder; the firm release date is fixed at the Builder's first phone proof.
   - #276 A "for now" (10:50 AM ET 11-13): the Gallery holds only our premade projects, widgets and components; the Builder lets a person pick from premade components; sharing Python is for a later build.
@@ -391,6 +392,104 @@ The Builder's code view (step 7) shows the same files with the same rule. Change
 **22.6 Steps.** Section 19's steps 3, 4, 5 and 7 are narrowed as marked. Added, in this order after step 11, each a step of T-4477: 12. a design file edited in the editor is kept, with "Add it back"; 13. every new Widget project starts with the frame (and Page, when Pages land); 14. the canvas shows and edits every display; 15. the canvas plays and edits animations; 16. the Builder's display draws a widget that is code, read-only. The effect on the release date is not estimated here: Ines re-estimates with Idris (the release-range tool, `ops/plans/T-4266-release-range.py`) once step 14's size is known. The board lines are in [`ops/plans/T-6711-builder-with-code.md`](../company/t-6711-builder-with-code.html).
 
 Ines
+
+
+## 23. Amendment of 2026-12-02 (T-6807): one project screen in three parts, the widget's one Settings section, Edit Widget in 1.0
+
+Source: an Investor, #325 c7354015890 (1:09 PM ET 12-02): "do it" to the Operator's proposal c7352449012 (11:46 AM ET 12-02), with two of its open points decided: a widget's Settings are also reachable from the Home Screen (iOS's "Edit Widget" on long-press), planned for 1.0; and a project with only one widget, Page or extension skips the three-part screen and opens straight on that part. He also asked that every document and task be brought in line. Limited by an Investor's 2:14 PM ruling (#325 c7355832862, `log/rulings.md` 2026-12-02 2:14 PM): Edit Widget is built only if the settings it shows stay in step both ways with each widget's own Settings in the app, a change on either side showing on the other; if iOS can't do that, it is left out. Plan: Idris (T-6807). Drawing: Maren, `documents/app/project-screen.md` and `.svg` (code-drawn, light and dark); where the drawing and this section differ on what a person sees, the drawing is right and this section is corrected. Build: T-6808 and the steps in 23.7. Nothing here is built by this commit.
+
+**What stands.** Sections 3 to 22: one way and strict, the design file, the compiler, the canvas being the preview (22.3), several displays and animations (22.4, 22.5), and every rule about files from someone else. What changes is where a person meets them: on one screen per project, not on a Builder screen of its own.
+
+### 23.1 The three parts
+
+Opening a project shows one screen, in this order:
+1. **Widgets**, each widget output of `pywidget.json` (ADR-012 s4), with its live display at a glance.
+2. **Pages**, each Page output (T-4478).
+3. **Shared**, what every part uses: the data functions (`sources`), helpers and other files, marked "Used by every part" in Maren's drawing. A project's other outputs, a Script (`run`) or a Shortcuts action (`shortcut`), are listed here with their file (23.4 asks whether they are the Investor's "extension").
+
+**An empty part shows no heading** (company decision, T-6807; Maren confirms it in her drawing, which leaves it open): a project with widgets and no Pages shows Widgets and Shared only, as iOS lists hide an empty section, and the screen's + offers a new Widget or Page. Shared shows whenever it holds a file.
+
+The order follows how people think ("my widget", "my page"), not how the files are stored. Today's pager of `ProjectParts` and `ProjectSetup` (T-6331, `documents/app/project-setup.md`) is the start of it: its parts are grouped under the three headings instead of paged in one row.
+
+### 23.2 A widget opens to its display, its one Settings section, then its files
+
+- **Display.** The Builder's display (section 7), which is also the preview (22.3 b): the sizes, light and dark, and the `sample`, `empty` and `long` states act on it. A widget that is code shows the latest run, read-only (22.3 c).
+- **Settings**, one section holding both kinds a widget has today:
+  - *What it shows* (Countdown's events, Sky's place): the fields a premade declares ([`pywidget/docs/design/premade-inputs.md`](premade-inputs.html) s4) and, later, the ones a person's own project declares, drawn by today's `SettingsPage` field kinds as rows of this section. The separate settings Page the app made for each premade (T-4468, T-4904) goes; its rows, saving and lock (premade-inputs s2.3) are kept as they are.
+  - *What taps and buttons do*: ADR-011 s9's When tapped row and Buttons rows (`WidgetActionSetting`, T-4557), moved from "the widget's settings" detail into this section unchanged.
+- **Files**: the widget's view and design files, opened in the code editor (section 22.2).
+
+**Kept with the widget.** Both kinds are stored where they are today and reached only from the widget: what it shows in the widget's settings file (`premade.json` for a premade; the project's settings file in phase C), what taps and buttons do in the widget's `tap` and `buttons` in `pywidget.json` (ADR-011 s10, ADR-012 s9; a premade's in `premades.json`). A Page is something a person builds. A Page that changes a widget's settings edits that same file through the same reader and lock, never a copy, so there is still one place they are kept.
+
+### 23.3 The Builder edits the parts of that screen
+
+The Builder is not a screen of its own reached from the project. On a widget's screen, Edit makes the display the canvas of section 7 in place, with the palette and inspector of section 8; the Settings section is the same rows, and the files under it open in the code editor. A Page's screen does the same for the Page. Nothing is in two places. Where sections 7 to 9 say "the project page" or "the Builder's menu", read the widget's (or Page's) screen. The banner, Undo and "Back to the Builder" of section 9 sit on the part's screen they concern.
+
+### 23.4 One part: straight to it
+
+A project whose outputs are exactly one part (Shared files are not parts and do not count) opens straight on that part's screen: a widget on its widget screen (23.2), a Page on the Page, an extension on its file. Adding a second part shows the three-part screen from then on; removing back to one opens straight again.
+
+**Settled here (company decisions, T-6807), from what Maren's drawing shows without deciding (`documents/app/project-screen.md`, "Drawn as a reading, not decided"):** on a skipped project Back goes to Projects, and the project's Shared files are listed under that part's Files, so nothing becomes unreachable.
+
+**Open: what an "extension" is.** The word is the Investor's (c7354015890); the + sheet today makes a Widget, a Page or a Script (`documents/app/new-project.md`), and ADR-012 s4's outputs are `widget`, `run` (a Script) and `shortcut` (a Shortcuts action). The company's reading, until the Investors say otherwise: an extension is an output that runs outside a widget or a Page, a Script or a Shortcuts action, and each counts as a part; so a project made with only a Script opens straight on its file. The question is asked in the date-effect reply ([`ops/plans/T-6807-date-effect.md`](../company/t-6807-date-effect.html)); T-6818 builds the reading and changes one rule if the answer differs.
+
+### 23.5 Edit Widget on the Home Screen, in 1.0
+
+Today a placed widget is an `AppIntentConfiguration` with one parameter, which widget it shows (`ChooseWidgetIntent` in `pywidget/ios/Shared/WidgetPlacement.swift`); Edit Widget shows that one row. In 1.0 it also shows the widget's Settings, but only if the spike T-6825 answers yes to both of its checks below; a "no" on either means Edit Widget is left out of 1.0, per an Investor's 2:14 PM ruling (#325 c7355832862, `log/rulings.md` 2026-12-02 2:14 PM), and the rest of section 23 is built without it. What iOS allows, and so what the plan is built on:
+- The rows are the intent's parameters, fixed when the app is built, the same for every widget of that kind. Which choices a row offers can depend on the widget chosen (an entity query reading the chosen widget, iOS 17 and later). Whether a row can be hidden for a widget that has no such setting is the first thing the spike (step T-6825) settles on the iPhone 17e Simulator; if it can't, the rows read "Not used by this widget".
+- iOS draws the Edit Widget card as **one list with no section headings** (Maren's frame 4), so the Settings section's two groups show as one list in the section's order.
+- The sheet edits only simple values: pick one from a list, a place, text, a link, on or off, a number, a date. Lists a person builds (events, habits, cities) are built in the app; Edit Widget can pick among them where the widget shows one ("Show: next event" or a named event).
+- **Not checked yet: whether what taps and buttons do can be offered there at all**, as a choice from a fixed list whose entries depend on the widget (its Page, its code, Projects, a declared function, one row per button name). Maren drew it as if it can. The spike T-6825 checks it on the iPhone 17e Simulator. If it can't, Edit Widget is left out of 1.0, by the same ruling: it is not offered with part of the Settings, and it is not worked around. T-6827 is built only if the spike finds it can.
+- The app can read a placed widget's choices but never write them (`WidgetCenter` lists the configurations). So the sheet cannot show the app's latest values.
+
+**One place, both ways, or no Edit Widget.** The ruling of 2:14 PM requires one place: a change in Edit Widget shows in the app's Settings section, and a change in the app shows in the card. What iOS gives (above) makes the second half hard: the card shows the values stored in the placed widget's configuration, and the app cannot rewrite them. The spike T-6825 tries it: each row's value resolved from the widget's Settings when the card is drawn (an entity whose title is read fresh), and a choice made in the card written back to the widget's Settings through the same reader and lock. If the card can show a value that the app has since changed, the two are not kept in step, and Edit Widget is left out of 1.0. There is no per-placed-copy way: a value that belongs to one placed widget and not to its Settings is what the ruling rules out, so T-6829 (one run per set of placed choices) is dropped by it, and T-6828 only carries the app's value to the card and the card's to the app.
+
+### 23.6 What this changes in other records (dated lines added in this commit)
+
+- [`pywidget/docs/design/premade-inputs.md`](premade-inputs.html): s1, s2.1, s2.5 and s2.6. The settings Page becomes the widget's Settings section (23.2); its fields, saving, lock, place picker, privacy and strings stand.
+- [`pywidget/docs/decisions/ADR-011-widget-actions.md`](adr-011-widget-actions.html) s9: "the widget's settings" is the widget screen's Settings section; the rows are unchanged. s10 stands.
+- [`pywidget/docs/decisions/ADR-012-project-manifest.md`](adr-012-project-manifest.html) s9: stands; the choices stay on the widget output, edited from its Settings section.
+- [`pywidget/app-guide-05-being-built.md`](app-guide-05-being-built.html), `documents/app/project-setup.md`, [`ops/plans/app-features.md`](../company/app-features.html) s12.
+- Open board lines, by a note each (`tools/board_tick.py note`): T-6084 (a widget's settings become its Settings section, not a Page), T-6755, T-4704 and T-6058 (their "settings Page" is the Settings section; their work stands), T-4557 (its rows move into the section), T-4478 (the premade settings screens no longer move into Pages).
+
+### 23.7 Steps (board lines, each about 45 minutes of work; part of T-6808)
+
+Idris, P1, from T-6807/T-6808 (an Investor #325 c7354015890, limited by c7355832862). T-6826 to T-6830 are built only if T-6825 answers yes to both of its checks; a "no" on either leaves Edit Widget out of 1.0 and drops them. Pernille reviews once per merge (Commandment 13), Maren checks the look against her drawing.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 23.7 Steps (board lines, each about 45 minutes of work; part of T-6808), scrolls sideways" style="--tw:734px" markdown="1">
+
+| ID | Step | Proof |
+|---|---|---|
+| T-6818 | Group a project's parts as Widgets, Pages and Shared, and find the one-part case (`ProjectParts`) | ProjectPartsTests |
+| T-6819 | Draw the project screen in three parts | seen, light and dark |
+| T-6820 | Open a one-part project straight on its part | ProjectSetupUITests |
+| T-6821 | Open a widget on its display, Settings and files | seen |
+| T-6822 | Show what a widget shows in its Settings section (SettingsPage's rows; the Gallery and widget-tap routes open the widget) | PremadeSettingsTests: an edit is read by the widget's next run |
+| T-6823 | Put When tapped and Buttons in the same Settings section | WidgetActionSettingTests |
+| T-6824 | Edit a widget's display in place with the Builder | BuilderCanvasUITests |
+| T-6825 | Find what Edit Widget can show on iOS 27 (spike): rows per widget; tap and button choices in the one list; the card and the app's Settings kept in step both ways. A "no" on either of the last two leaves Edit Widget out of 1.0 (2:14 PM ruling) | this section, "Spike result" |
+| T-6826 | Add the widget's Settings to the Edit Widget sheet | WidgetPlacementTests |
+| T-6827 | Add When tapped to the Edit Widget sheet (built only if T-6825 finds it can be offered; if not, Edit Widget is left out) | WidgetPlacementTests |
+| T-6828 | Keep the card and the widget's Settings in step: a card choice written to its Settings under the lock, the app's value shown in the card; nothing per placed copy | WidgetPlacementTests |
+| ~~T-6829~~ | Dropped by the 2:14 PM ruling (#325 c7355832862): no per-placed-copy choices, so no run per set of them | none |
+| T-6830 | Change a setting from Edit Widget on a long-press, in a UI test | EditWidgetUITests, light and dark |
+| T-6831 | Bring the project screen's docs page and the app guide in line with the build | the page and its diagram |
+
+</div>
+
+
+### 23.8 Date effect
+
+Release row now (`ops/milestones.json`, 12-01): likely Tue 2027-07-13, range 2027-04-04 to 2027-12-06. Figures in working days on the Xcode slot, mine, not yet measured:
+- Edit Widget: likely 7.5 days, 1.5 weeks (best 1.0, worst 3.0): the spike 0.5, the Settings rows with choices from the chosen widget 2, When tapped 0.5, keeping the card and the app's Settings in step both ways under the lock 1.5, the app's side of it 2, the long-press UI test 1.
+- The three-part screen, the one-part skip, the widget screen and the Builder in place: about 3.5 days, less what they replace (T-6084's settings Page and Pages' "premade settings screens registered as Pages", about 2.25 days): net 0.25 weeks (0 to 0.75).
+- **Built** (T-6825 answers yes to both): likely 1.5 + 0.25 = 1.75 weeks later, 1.75 x 7 = 12.25, so 12 days: Sun 2027-07-25; range best 1.0 + 0 = 1.0 week, 7 days after 2027-04-04: Sun 2027-04-11; worst 3.0 + 0.75 = 3.75 weeks, 26.25 so 26 days after 2027-12-06: Sat 2028-01-01 (every low end and every high end added together, weeks times 7 rounded to the nearest day, the cautious way of `ops/plans/T-4266-release-range.py`).
+- **Left out** (a "no" on either T-6825 check, per the 2:14 PM ruling): only the spike stays, 0.5 days, 0.1 week (taken at 0.5 days at both ends: it is a half-day check that stops at its answer). Likely 0.1 + 0.25 = 0.35 weeks, 2.45 so 2 days after Tue 2027-07-13: Thu 2027-07-15; range best 0.1 + 0 = 0.1 week, 0.7 so 1 day after Sun 2027-04-04: Mon 2027-04-05; worst 0.1 + 0.75 = 0.85 weeks, 5.95 so 6 days after Mon 2027-12-06: Sun 2027-12-12.
+
+This record does not move `ops/milestones.json`; the release row moves by its own dated line if the chair takes these figures. The reply to the Investors is drafted in [`ops/plans/T-6807-date-effect.md`](../company/t-6807-date-effect.html).
+
+Idris
 {% endraw %}
 
 </div>

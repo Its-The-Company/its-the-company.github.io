@@ -357,6 +357,7 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - T-0588 [test] Idris, P3, held: Test the on-screen keyboard's delete key
 - T-0863 [test] Idris, P2, held: Fix a 2,000-line file picture test failing palette check
 - T-4048 [review] Pernille, P1, open: Check finished work before it ships
+- T-6807 [plan] and T-6808 [build], Idris, P1, added 12-02: the three-part project screen and Edit Widget (section 12)
 
 ### 2.8 T-4187: Scripts run, ask questions and stop cleanly
 
@@ -1115,6 +1116,47 @@ with the Operator's reply c6998606674 item 2. Every task is in one feature; feat
   is why most grouped process lines come back flagged (they run alone, as before).
 - Misplacement rate: 0 of 14 app placements, 1 of 25 process placements (4%), 0 of the 19 links the add would
   write. `ops/feature_place.json` is set to place on that count. Hold stays off.
+
+## 12. T-6807 and T-6808: the three-part project screen, the widget's Settings and Edit Widget (12-02)
+
+Part of T-4186 (T-6807's Links). Asked: an Investor #325 c7354015890 (1:09 PM ET 12-02), "do it" to the proposal
+c7352449012 (11:46 AM ET), with Edit Widget on the Home Screen in 1.0 and the one-part skip; limited by c7355832862
+(2:14 PM ET 12-02): Edit Widget only if it and the app's Settings stay in step both ways. Plan: ADR-008 section 23.
+Drawing: `documents/app/project-screen.md` (Maren, 54127455c9).
+
+- **Owner:** Idris. **Reviewer (Commandment 13, once per merge):** Pernille; Maren checks the look. **Priority:** P1.
+- **Done when:** `seen:` on the iPhone 17e Simulator, a project opens on Widgets, Pages and Shared; a one-widget
+  project opens straight on its widget; a widget shows its display, one Settings section and its files; a Settings
+  edit is seen by the placed widget; Edit Widget on a long-press shows the same Settings, kept in step both ways (or is
+  left out of 1.0 if T-6825 says no); light and dark.
+- **Evidence:** screenshots of the three-part screen, a widget opened and the Edit Widget card, light and dark; the
+  land:xc runs of the steps' tests.
+- **Targets:** `pywidget/ios/App/Projects`, `pywidget/ios/App/Pages`, `pywidget/ios/Shared/WidgetPlacement.swift`,
+  `pywidget/ios/Widget`, `documents/app/project-screen.md`.
+- **Test classes for a step:** ProjectPartsTests, ProjectSetupUITests, PremadeSettingsTests, WidgetActionSettingTests,
+  WidgetPlacementTests, ProjectSendPlanTests, BuilderCanvasUITests, EditWidgetUITests (new).
+- **Open before building:** whether tap and button choices can be offered in the Edit Widget card, and whether its
+  card and the app's Settings can be kept in step both ways (spike T-6825); a "no" on either check means Edit Widget is
+  left out of 1.0, per the 2:14 PM ruling (#325 c7355832862), and T-6826 to T-6830 are dropped; what an
+  "extension" is (asked in [`ops/plans/T-6807-date-effect.md`](t-6807-date-effect.html)).
+- **Date effect:** built, likely 1.75 slot weeks later (Sun 2027-07-25); Edit Widget left out, 0.35 (Thu 2027-07-15)
+  (ADR-008 s23.8), not yet in `ops/milestones.json`.
+- **Steps (each about 45 minutes, Idris, P1, part of T-6808), in order:**
+
+- T-6818 [build] Group a project's parts as Widgets, Pages and Shared
+- T-6819 [build] Draw the project screen in three parts
+- T-6820 [build] Open a one-part project straight on its part
+- T-6821 [build] Open a widget on its display, Settings and files
+- T-6822 [build] Show what a widget shows in its Settings section
+- T-6823 [build] Put When tapped and Buttons in the widget's Settings
+- T-6824 [build] Edit a widget's display in place with the Builder
+- T-6825 [build] Find what Edit Widget can show on iOS 27
+- T-6826 [build] Add the widget's Settings to the Edit Widget sheet
+- T-6827 [build] Add When tapped to the Edit Widget sheet (only if T-6825 finds it can)
+- T-6828 [build] Keep the Edit Widget card and the widget's Settings in step both ways (nothing per placed copy)
+- T-6829 dropped by the 2:14 PM ruling (#325 c7355832862): no per-placed-copy choices
+- T-6830 [build] Change a setting from Edit Widget in a UI test
+- T-6831 [build] Bring the project screen's docs page and app guide in line
 {% endraw %}
 
 </div>

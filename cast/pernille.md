@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6309 12-01: swift_strings_catalog_test went red because the app's Swift outgrew the catalog (158 distinct unlocalized strings, 2 stale keys, 7 T-0025 edits), not a checker bug. Fix: tests/swift_strings_catalog_baseline.json (172 rows) as a ratchet: new findings and fixed-but-listed rows both fail; `--write-baseline` regenerates. The catalog itself (Idris) still owes the 158 keys.
 - T-4835/T-4647/T-4622 12-02 in copy T-4183-idris (a6306c3538, 1ab6624c23): a parked cherry-pick conflicted with T-4905's Swift end rule; kept both. Lesson: a long xc.sh chain prints several "exit 0" lines per step (build prints 2), so a monitor counting exits stops early; wait on the shell's own pid.
 - T-4183 review fix 12-02 (c218bae5be, d07d1d12ce, Idris's H1/L1/L2): a Gregorian YYYY-MM-DD must be built in Calendar(identifier: .gregorian) with the phone's zone, never `.current` (Buddhist 2026 = 1483 CE). Lesson: mutant a test module with plain `python3 -m unittest` from its folder; `-I` drops the folder and every mutant "dies" of ImportError. Open: T-4904 (Idris) draft in scratch t4904-draft/.
+- T-6745 review 12-02 (b8bbaedaf0, Idris): approved on reading plus the Python check; Simulator tests never ran (xc.sh 75 for 50+ min). Lesson: xc.sh with no -destination picks a device and fails exit 65 on signing; always pass platform=iOS Simulator,name=iPhone 17.
 {% endraw %}
 
 

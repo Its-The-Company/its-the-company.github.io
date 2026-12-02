@@ -116,6 +116,16 @@ drawn on a placed widget (Apple 4.4); the tag lives on the Gallery tile and the 
 
 ## 1. The reading, and what is built now
 
+*2026-12-02, T-6807 (an Investor #325 c7354015890, 1:09 PM ET, "do it" to the proposal c7352449012): the settings
+Page this document designs becomes the widget's **Settings section**, on the widget's own screen inside its project
+(ADR-008 s23.2; Maren's drawing `documents/app/project-screen.md`). It is no longer a Page: a Page is something a
+person builds, and a Page that changes a widget's settings edits the same file. The section holds both kinds of
+setting a widget has: what it shows (this document's fields, kinds, saving, lock, place picker, privacy and strings,
+all unchanged) and what taps and buttons do (ADR-011 s9's rows). The same rows also reach the Home Screen's Edit
+Widget sheet where iOS allows (ADR-008 s23.5). Where this document says "the Page" of a premade, read "the
+widget's Settings section"; s2.1's nav bar and preview well become the widget screen's display above the section,
+and s2.5 and s2.6 are re-read below. Build: T-6822 (part of T-6808).*
+
 - **"A Page within the same project."** In phase C a premade is a project ([`documents/restructuring/03-structure.md`](../restructuring/03-structure.html)
   s1: "A premade is a project"), and a Page is one of a project's outputs (#272: Pages in 1.0; #281: the Project
   first in phase C). A premade added from the Gallery has no project today. So this build makes each premade's
@@ -350,6 +360,10 @@ city's label ("Lisbon, Portugal"), else the zone, else the rounded coordinates (
 
 ### 2.5 Where the Page is reached from
 
+*2026-12-02, T-6807: each route below now opens the premade's widget screen with its Settings section (ADR-008
+s23.2), not a pushed Page; a project with only that widget opens straight on it (s23.4). Route 1's habit row still
+scrolls to that habit. The Gallery card of route 2 opens the widget's screen in Projects once the premade is got.*
+
 Now (before phase C):
 1. **The placed widget.** A tap on any of the seven opens the app at the Gallery with that premade's detail sheet
    and its Page pushed on top (T-3671's route, plus one push). Habits rows already link to
@@ -369,6 +383,10 @@ Route 1 is the widget's **default action** in ADR-011 (T-4542, proposed): from p
 action for the widget's tap and its buttons on the project page; with nothing chosen, route 1 stays exactly as above.
 
 ### 2.6 How it becomes an ordinary Page in phase C, unchanged
+
+*2026-12-02, T-6807: superseded in its last row and its conclusion. The settings are not a `page` output: they
+are the widget's Settings section, drawn by the same `SettingsPage` field kinds, with the same declaration and file
+(the first two rows stand). The view can stay in `pywidget/ios/App/Pages/` as the field kinds' home.*
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: 2.6 How it becomes an ordinary Page in phase C, unchanged, scrolls sideways" style="--tw:960px" markdown="1">
@@ -1001,6 +1019,9 @@ For Pernille (Python, small):
 2. **Copy.** Every string is DRAFT, with the rest of the app's strings.
 3. **One file per premade.** Two placed Countdowns show the same events. Settings per placed copy need the widget's
    configuration to carry a settings id; phase C's project model is the place to decide it (Ines, Idris).
+   *2026-12-02: settled. A widget's settings live in one place, its Settings section, and nothing is kept per placed
+   widget (an Investor's 2:14 PM ET rule, #325 c7355832862; ADR-008 s23.5); a "no" from T-6825 leaves Edit Widget
+   out of 1.0.*
 4. **GitHub token.** Private repositories need the person's token in the Keychain; a secure field is a later step,
    reviewed on its own.
 5. **Measured, not judged.** The character limits in s3 are design widths until s6 item 3 measures them.

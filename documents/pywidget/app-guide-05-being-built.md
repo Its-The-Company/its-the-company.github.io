@@ -16,7 +16,7 @@ Part 5 of 10 of the pywidget app guide. The index, with the reading notes, is [a
 Status is taken from the task board on 2026-10-28; the dates were re-checked on 2026-10-30 against the board, the build plan and the milestones file. "Alpha" is Day 10 (2026-10-31); "freeze" is Day 21 (2026-11-11); "submit" is Day 25 (2026-11-15), or Day 28 (2026-11-18) if Python in the widget fails its device tests.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1194px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:1201px" markdown="1">
 
 | What | What is missing | Task | Date |
 | --- | --- | --- | --- |
@@ -25,6 +25,7 @@ Status is taken from the task board on 2026-10-28; the dates were re-checked on 
 | Premade gallery | Built: thirteen premades with live previews (part 2) | T-0191 | Days 16 to 20 (2026-11-06 to 2026-11-10) |
 | Widget preview beside the editor | Not built | T-0192 | Version 1.1 |
 | Projects and Files | Not built; floor: container projects and .py import and export, "open in place" to 1.1 if late | T-0355 | Freeze (Day 21) |
+| The project screen in three parts, a widget's one Settings section, Edit Widget | Added 2026-12-02 (an Investor #325 c7354015890, 1:09 PM ET). Not built. Opening a project shows Widgets, then Pages, then Shared; a widget opens to its live display, one Settings section (what it shows, which was the premade's settings Page, and what taps and buttons do) and its files; a project with one part opens straight on it; the Home Screen's Edit Widget shows the same Settings. Whether taps and buttons can be offered in Edit Widget, and whether its values can stay in one place both ways, are checked first (T-6825). 2026-12-02: a "no" from T-6825 leaves Edit Widget out of 1.0 (Evan's 2:14 PM ET rule, #325 c7355832862); no choice is kept per placed widget. Design: documents/app/project-screen.md; plan: ADR-008 section 23 | T-6808 (steps T-6818 to T-6831) | Planned for 1.0; with Edit Widget built, adds about 1.75 weeks to the likely release; with it left out, about 0.35 weeks (ADR-008 s23.8) |
 | Pro placement and refund handling | Free users must not see Pro widgets placed; refunds must lock them again | T-0051 | Freeze |
 | Pop-up questions from scripts | The screen half (alerts, forms, lists, toast) is not built; the Python half is a separate task (T-0446) | T-0447 | Freeze (Day 21) |
 | Home Screen scripts and the full-screen run screen | Designed (design notes for the run screen and the setup walkthrough); the app half is not built. Copy is a draft until one hand-run test | T-0449 | Freeze |

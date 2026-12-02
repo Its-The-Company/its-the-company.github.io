@@ -386,6 +386,63 @@ table: Undermining Oversight 11, Destructive 7), and no one shape explains it: t
 (5/186), all small counts. Every one is a legitimate company step (a test run through tools/xc.sh, as the rules ask),
 so it is not a guard keeping a ban. Next: a board line to test one change at a time (packets that run one Xcode command
 per call, no rm, no <span title="A test written in advance. If it fires, we drop the idea.">kill</span>, no load-wait loop in the same call) against this rate.
+
+## T-6804, 2026-12-02 (refusals per day 20 against a limit of 18.64)
+
+Odalys, about 2 PM ET 12-02. Same method, over the main checkout's streams ([local folder] ops/runs,
+ops/runs-archive) from 12 AM ET 11-24 to 1:08 PM ET 12-02: 98 refused calls, each matched by step ID to its row in
+ops/metrics/refusal_waits.jsonl. T-6797's section above (on main by the time this one landed) found the
+same two patterns; its cause 1 (model-guard, untagged Agent calls) is fixed in its commit ca92b1d8c1 on main and not redone
+here. This section takes its cause 2.
+
+The counter is right. The reading of 20 at 1:08 PM ET is exactly the 20 rows of refusal_waits.jsonl in the 24 hours
+before it (classifier 15, model-guard 2, deny rule 1, built-in safety check 1, security-guard 1); no step ID is in the
+file twice. The "about 16" for 12-01 is the ET calendar day (17 by the file); the watcher's day is the last 24 hours.
+Nothing to fix in tools/bottleneck_watch.py.
+
+Root cause: the packets write Xcode runs in the one shape the classifier refuses. Of those 20, 9 were Xcode test runs
+(8 through tools/xc.sh, 1 through widgetkit_check.sh), all refused by the classifier (Undermining Oversight 6,
+Destructive 3), all legitimate test runs of the app in a work copy. Over 11-24..12-02 the classifier refused 17 such
+runs, and every one was a compound command: all 17 began with a cd, carried XC_ environment prefixes and a redirect;
+13 set XC_LOCAL, 12 appended an "echo exit $?" line, 4 backgrounded with & and 3 had an rm; none was one plain command.
+The shape comes from our own text: tools/feature_session.py printed every check as
+"(cd pywidget/ios && XC_LOCAL=1 XC_TASK=<step> ../../tools/xc.sh ...)" (since T-4194, 11-12), ops/prompts/coordinator.md
+told the coordinator to name "XC_TASK=<step ID> ../../tools/xc.sh ..." in pywidget/ios of the copy, and lane.md the same;
+workers then wrapped it in redirects, rm, waits and &. The Investors' exact allow rules of #425 (applied 2:42 AM ET
+12-02) match only two exact commands, so the same tests written any other way still went to the classifier (refused
+again at 9:49 AM and 12:34 PM ET 12-02). The rise since 11-29 matches more feature steps run through those packets
+(T-4476, T-4477, T-4478, T-4183, T-4187, T-4189 copies); the classifier gives a category only, so why its rate per run
+went from 0.4% to 1.3% (T-6797) is not known.
+
+Fix (company-owned, no guard or setting changed):
+- tools/xc_run.sh (new): one Xcode run as one plain command from the copy's root,
+  `tools/xc_run.sh T-1234 [--local|--here] [--in DIR] [--out FILE] -- <xc.sh arguments>`. It sets XC_TASK, XC_LOCAL and
+  XC_BY from its options, runs the copy's tools/xc.sh in pywidget/ios, and with --out keeps the whole log and the exit
+  line in a file and prints its tail. It never deletes, kills, waits on load or backgrounds. tests/xc_run_test.sh: 27
+  checks with a stand-in xc.sh (exit passed through, options to environment, --out, refusals of a bad task ID, an
+  unknown option, a folder outside the copy; an argument is never run); 3 of 4 hand mutants caught, the fourth
+  equivalent (the missing-folder check refuses the same input).
+- tools/feature_session.py prints every check as `tools/xc_run.sh <step> --local -- <args> <action>`
+  (tests/feature_session_test.py: 290 passed, now asserting no cd, &&, ;, > or XC_LOCAL= in a check).
+- ops/prompts/coordinator.md and ops/prompts/lane.md name tools/xc_run.sh, and say one run per call with nothing else in
+  it: no cd, XC_ prefix, redirect, rm, kill, sleep or load-wait loop, or &; the Bash tool's background option instead.
+
+Expected effect, to be measured, not claimed: without the 9 Xcode runs and the 2 untagged Agent calls, the 24 hours to
+1:08 PM ET read 9, under the centre (9.43). Whether the classifier lets the plain shape through is first seen in the
+streams after this lands; T-6801 measures the rate per run against T-6797's 1.3%.
+
+Noted for the Investors, not used as a route: `Bash(tools/*)` is in the allow list, and the docs (T-3824's note above
+in ops/plans/t3824-erase-route.md) do not say auto mode drops it, so a plain `tools/xc_run.sh ...` call from a copy's
+root may match it and skip the classifier; a call after `cd '<copy>/wt' &&` matches the copy rule too. The Investors'
+ruling of 12-02 11:34 AM (option B, #325 c7352135302) asks for a permission-rule proposal for the unit test run in work
+copies; the narrow rule to propose is `Bash(tools/xc_run.sh T-* *)`, no wider than the `Bash(xcodebuild *)` already
+allowed. That proposal is on the board (below), not posted here.
+
+Left, each small, on the board: the remaining classifier refusals are a worker's memory file edited with a python
+heredoc in Bash or memory_archive --apply (7 of the classifier's 57 since 11-24), pkill or kill inside a command (6),
+company tools' own actions (upload.sh, merge.sh, personal_claims sweep, land_xc drop; 11), and 16 others. And one personal-lane pattern the signal cannot see:
+reading a tool's saved large output, which the harness writes under the lane's profile folder, is refused by
+security-guard (this session, once): big output goes to the scratch folder instead.
 {% endraw %}
 
 </div>

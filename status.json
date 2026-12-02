@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T17:34:57.930431+00:00",
+ "at": "2026-12-02T17:38:07.535137+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,23 +72,7 @@
    "task": "[build] T-5795 review fixes",
    "model": "",
    "started": "2026-12-02T17:08:40.514Z",
-   "seconds": 1577,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 commit stash",
-   "model": "",
-   "started": "2026-12-02T17:21:09.333Z",
-   "seconds": 828,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4189 Swift M1 commit",
-   "model": "",
-   "started": "2026-12-02T17:21:16.833Z",
-   "seconds": 821,
+   "seconds": 1767,
    "finished": null
   },
   {
@@ -96,12 +80,36 @@
    "task": "[build] T-4478 test Y quiet try",
    "model": "",
    "started": "2026-12-02T17:21:24.436Z",
-   "seconds": 813,
+   "seconds": 1003,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4183",
+   "model": "",
+   "started": "2026-12-02T17:37:48.204Z",
+   "seconds": 19,
    "finished": null
   }
  ],
- "who": "Idris x3, Pernille",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-4189 Swift M1 commit",
+   "model": "",
+   "started": "2026-12-02T17:21:16.833Z",
+   "seconds": null,
+   "finished": "2026-12-02T17:38:06.774000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4183 commit stash",
+   "model": "",
+   "started": "2026-12-02T17:21:09.333Z",
+   "seconds": null,
+   "finished": "2026-12-02T17:37:15.441000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-5795",
@@ -117,45 +125,29 @@
    "started": "2026-12-02T16:28:05.806Z",
    "seconds": null,
    "finished": "2026-12-02T17:02:24.587000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4477 fixes",
-   "model": "",
-   "started": "2026-12-02T16:31:37.947Z",
-   "seconds": null,
-   "finished": "2026-12-02T16:41:26.165000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4477 review fixes",
-   "model": "",
-   "started": "2026-12-02T15:33:42.389Z",
-   "seconds": null,
-   "finished": "2026-12-02T16:31:25.934000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 265,
+  "runnable_count": 266,
   "blocked_count": 18
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
+   "pct": 1.0,
    "resets_at": "2026-12-02T17:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T12:31:47.792358-05:00",
+   "read_at": "2026-12-02T12:36:50.415370-05:00",
    "source": "live",
-   "left": 100.0,
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 91.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T12:31:47.792358-05:00",
+   "read_at": "2026-12-02T12:36:50.415370-05:00",
    "source": "live",
    "left": 9.0,
    "left_words": "of your weekly allowance left"
@@ -167,7 +159,7 @@
    "read_at": "2026-12-02T12:14:21.117505-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T12:31:47.792358-05:00"
+  "read_at": "2026-12-02T12:36:50.415370-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -187,7 +179,7 @@
   "week_pct": 48.1,
   "usage_pct": 31.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T17:35:00+00:00",
+  "read_at": "2026-12-02T17:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -273,7 +265,7 @@
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-02T12:35:00-05:00",
+  "at": "2026-12-02T12:38:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -300,9 +292,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[build] T-4189 Swift M1 commit",
+   "task": "[review] T-4183",
    "model": null,
-   "since": "2026-12-02T17:21:16.833Z",
+   "since": "2026-12-02T17:37:48.204Z",
    "next": []
   },
   {
@@ -351,26 +343,18 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "The Gallery shows, previews and opens every premade",
-    "at": "2026-12-02T17:21:09.333Z",
-    "o": "c",
-    "task": "T-4183"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Scripts reach any https service through iOS",
-    "at": "2026-12-02T17:21:16.833Z",
-    "o": "c",
-    "task": "T-4189"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "A project shows a full-screen Page that answers taps",
     "at": "2026-12-02T17:21:24.436Z",
     "o": "c",
     "task": "T-4478"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "The Gallery shows, previews and opens every premade",
+    "at": "2026-12-02T17:37:48.204Z",
+    "o": "c",
+    "task": "T-4183"
    }
   ],
   "src": "plan",
@@ -464,7 +448,7 @@
    }
   ],
   "count": {
-   "next": 265,
+   "next": 266,
    "wait": 1,
    "blocked": 17,
    "you": 8
@@ -522,12 +506,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T17:34:57Z",
+  "at": "2026-12-02T17:37:57Z",
   "s": {
    "T-6609": [
     "mergeq",
     "1st to merge",
-    1796232837930
+    1796232837155
    ],
    "T-4189": [
     "testing",
@@ -547,7 +531,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T17:34:57Z",
+  "at": "2026-12-02T17:37:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -556,16 +540,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 16
+    "parked": 14
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 1928,
+    "held": 1931,
     "retry": null,
-    "parked": 707
+    "parked": 710
    },
    "cur": [],
    "ld": [
@@ -575,12 +559,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T17:34:25Z",
-    "ld": 1.73,
+    "at": "2026-12-02T17:37:58Z",
+    "ld": 4.25,
     "c": 8,
     "sb": 1,
     "dk": [
-     39.8,
+     36.8,
      228.3
     ],
     "ss": [
@@ -630,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T17:34:57+00:00"
+   "at": "2026-12-02T17:38:07+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T17:34:57+00:00"
+   "at": "2026-12-02T17:38:07+00:00"
   }
  },
  "fw": {
-  "at": 1796232781,
+  "at": 1796233028,
   "s": [
    [
     "main",
@@ -664,6 +648,13 @@
     "building",
     1796232089,
     [
+     [
+      "T-6755",
+      1,
+      1796232089,
+      1,
+      0
+     ],
      [
       "T-5896",
       1,
@@ -712,16 +703,9 @@
       1796196781,
       0,
       0
-     ],
-     [
-      "T-4622",
-      5,
-      1796196781,
-      0,
-      0
      ]
     ],
-    1,
+    2,
     0
    ],
    [
@@ -1337,7 +1321,7 @@
   "x": [
    "held",
    "T-4189",
-   3989,
+   3993,
    6
   ]
  },
@@ -1406,13 +1390,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 4,
-  "total": 8,
-  "at": "12:35 PM",
+  "total": 7,
+  "at": "12:38 PM",
   "why": "",
-  "at_iso": "2026-12-02T17:35:00+00:00",
+  "at_iso": "2026-12-02T17:38:00+00:00",
   "started": "7:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:38 PM ET</p></section>"
  }
 }

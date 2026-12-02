@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T22:10:41.746670+00:00",
+ "at": "2026-12-02T22:13:46.758251+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4183 project screen steps",
    "model": "opus",
    "started": "2026-12-02T20:22:24.273Z",
-   "seconds": 6497,
+   "seconds": 6682,
    "finished": null
   }
  ],
@@ -163,20 +163,8 @@
   "week_pct": 53.59,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T22:10:00+00:00",
+  "read_at": "2026-12-02T22:13:00+00:00",
   "running": [
-   {
-    "lane": "a2",
-    "task": "T-4182",
-    "w": "Idris",
-    "k": "build",
-    "t": "A failing widget says so and can recover",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T14:46:10-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a3",
     "task": "T-4185",
@@ -188,19 +176,6 @@
     "at": "2026-12-02T17:07:31-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6837",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Let the MacBook runner work on battery down to 30%",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T17:00:55-05:00",
-    "n": "Jeremy",
-    "d": 1,
-    "src": "plan-b"
    }
   ]
  },
@@ -231,14 +206,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T17:07:00-05:00",
+   "at": "2026-12-02T17:11:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T17:10:00-05:00",
+  "at": "2026-12-02T17:13:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -472,24 +447,39 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T22:10:34Z",
+  "at": "2026-12-02T22:13:46Z",
   "s": {
+   "T-4182": [
+    "mergeq",
+    "1st to merge",
+    1796249626758
+   ],
+   "T-6837": [
+    "mergeq",
+    "2nd to merge",
+    1796249506758
+   ],
    "T-4181": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796249014271
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796249026758
    ],
    "T-4183": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 3:19 PM ET",
+    1796242757000,
+    "Idris"
    ]
   },
   "nm": {
+   "T-4182": "A failing widget says so and can recover",
+   "T-6837": "Let the MacBook runner work on battery down to 30%",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
+   "T-4182": "Idris",
+   "T-6837": "Odalys",
    "T-4181": "Idris",
    "T-4183": "Idris",
    "T-6807": "Idris",
@@ -498,25 +488,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T22:10:34Z",
+  "at": "2026-12-02T22:13:46Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 14
+    "parked": 12
    },
    "m": {
-    "checking": 7,
-    "inline": null,
+    "checking": 10,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 12,
+    "held": 15,
     "retry": null,
-    "parked": 983
+    "parked": 986
    },
    "cur": [
     [
@@ -525,7 +515,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     7
+     10
     ]
    ],
    "ld": [
@@ -535,12 +525,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T22:10:11Z",
-    "ld": 1.33,
+    "at": "2026-12-02T22:13:47Z",
+    "ld": 1.02,
     "c": 8,
     "sb": 1,
     "dk": [
-     36.7,
+     39.0,
      228.3
     ],
     "ss": [
@@ -590,15 +580,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T22:10:41+00:00"
+   "at": "2026-12-02T22:13:46+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T22:10:41+00:00"
+   "at": "2026-12-02T22:13:46+00:00"
   }
  },
  "fw": {
-  "at": 1796249337,
+  "at": 1796249584,
   "s": [
    [
     "main",
@@ -1014,16 +1004,7 @@
      ]
     ],
     0,
-    0
-   ],
-   [
-    "b",
-    "T-6837/Odalys",
-    "building",
-    1796248855,
-    [],
-    0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1252,7 +1233,7 @@
   "x": [
    "held",
    "T-4189",
-   4265,
+   4269,
    9
   ]
  },
@@ -1273,25 +1254,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T14:46:10-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-02T17:07:31-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-02T17:00:55-05:00"
   }
  ],
  "reply": {
@@ -1325,12 +1288,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 3,
-  "total": 4,
-  "at": "5:10 PM",
+  "lanes": 1,
+  "total": 2,
+  "at": "5:13 PM",
   "why": "",
-  "at_iso": "2026-12-02T22:10:00+00:00",
+  "at_iso": "2026-12-02T22:13:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:10 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:13 PM ET</p></section>"
  }
 }

@@ -337,6 +337,55 @@ board_tick.py add refused the six lines below at 5:4x PM 11-18 (links check: the
 | 11-18 4:35 PM | main_folder_guard | a write in the shared main folder instead of the worker's copy | PreToolUse:Edit hook error: [f="${CLAUDE_PROJECT_DIR}/tools/main_folder_guard.py | as designed (copy rule) | process: packets name the copy |
 
 </div>
+
+
+## T-6797, 2026-12-02 (refusals per day 19 against a limit of 18.64)
+
+Odalys, 12:5x PM ET 12-02. Same method as above, over the main checkout's session streams (ops/runs, ops/runs-archive)
+from 7:00 PM ET 11-24 to 12:40 PM ET 12-02: 91 refused calls (87 of them already in ops/metrics/refusal_waits.jsonl,
+every one matched by step ID; 4 still waiting). Main lane only, as before. The watcher's days are rolling 24 hours;
+the table is by ET calendar day.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: T-6797, 2026-12-02 (refusals per day 19 against a limit of 18.64), scrolls sideways" data-n="2 3 4 5 6 7 8 9 10 11" style="--tw:763px" markdown="1">
+
+| pattern | 11-24 | 25 | 26 | 27 | 28 | 29 | 30 | 12-01 | 02 | all |
+|---|---|---|---|---|---|---|---|---|---|---|
+| model-guard: Agent call with no tag or an unknown one | 0 | 1 | 1 | 2 | 2 | 5 | 5 | 3 | 0 | 19 |
+| classifier: Xcode test runs (tools/xc.sh) | 0 | 1 | 0 | 1 | 1 | 2 | 4 | 7 | 2 | 18 |
+| classifier: company tools (merge.sh review, upload.sh, personal_claims, land_xc drop) | 2 | 0 | 3 | 1 | 1 | 1 | 0 | 3 | 0 | 11 |
+| classifier: edits of a worker's memory file, memory_archive | 0 | 2 | 2 | 0 | 0 | 2 | 1 | 0 | 1 | 8 |
+| classifier: other (reads, git reset in a copy, sed on the board, a write) | 0 | 3 | 1 | 1 | 3 | 2 | 5 | 2 | 2 | 19 |
+| security-guard | 0 | 0 | 2 | 0 | 3 | 1 | 2 | 1 | 0 | 9 |
+| built-in safety check, main_folder_guard, deny rule | 1 | 0 | 1 | 1 | 0 | 1 | 0 | 1 | 2 | 7 |
+| total | 3 | 7 | 10 | 6 | 10 | 14 | 17 | 17 | 7 | 91 |
+
+</div>
+
+
+Cause 1, fixed: all 19 model-guard refusals were Agent calls, 18 from the coordinator's own sessions and 1 from the backlog audit, on
+descriptions the guard cannot place: no tag at all (13: diagnoses, page reads, review reads, three card forks, a words
+question, an Explore "placeholder") or a tag it does not know (6: [audit], [fix], [chair], [cards], [check], [docs]). The guard is
+right (the usage page needs the kind); the prompts were wrong. ops/prompts/coordinator.md named only [build], [review]
+and [report], for its three standard calls, so every other call was improvised; ops/prompts/backlog-audit.md
+prescribed "[audit] reader K of N" word for word, a tag the guard refuses. This is T-4913's B3 again (25 such refusals
+in 11-04..18), never put on the board, now in the coordinator's prompt.
+
+Fix (company-owned, no guard changed): coordinator.md gets a paragraph near its top naming every tag the guard accepts,
+that it holds for forks, Explore, web-fetch and diagnoses too, and which tag each of the improvised kinds takes;
+backlog-audit.md prescribes "[plan] audit reader K of N". tests/agent_tags_test.py runs the real
+rules/hooks/model-guard.py over every quoted "[tag] ..." description in ops/prompts/*.md in a company work session, so
+no prompt can prescribe a refused tag again, and checks coordinator.md names every tag the guard knows (red on the old
+prompts: 16 failures; green now: 50 passed). Without these 19 the ET days 11-29..12-01 read 9, 12, 14 instead of 14,
+17, 17.
+
+Cause 2, measured, not fixed: the classifier refusing Xcode test runs (any refuser) rose from 5 of about 1,210 runs
+(0.4%, 11-23..11-28 UTC) to 16 of 1,202 (1.3%, 11-29 12:00 AM ET..12-02; 15 classifier, 1 deny rule). The classifier gives a category only (of the 18 in the
+table: Undermining Oversight 11, Destructive 7), and no one shape explains it: the share refused is higher for runs with XC_LOCAL (11/575,
+1.9%, against 5/627), with an rm in the same command (3/19), with & or nohup (3/55), and for the whole unit suite
+(5/186), all small counts. Every one is a legitimate company step (a test run through tools/xc.sh, as the rules ask),
+so it is not a guard keeping a ban. Next: a board line to test one change at a time (packets that run one Xcode command
+per call, no rm, no <span title="A test written in advance. If it fires, we drop the idea.">kill</span>, no load-wait loop in the same call) against this rate.
 {% endraw %}
 
 </div>

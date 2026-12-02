@@ -41,10 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6109 12-01: a "no usable reading" spell = grep personal-tick-<id>.log "errors:"; authentication_failed = signed out, Investors' gate, no code.
-- T-6178 12-01: a's 11-29 freeze = b's twin, but a's log has no auth code (errors: field landed after 7:00 AM); say "same shape", not "logged". Readings back 6:20 PM, a working.
-- T-6039 12-01: the T-6033 slot-1-2 fault had a twin: cmd_tick gave refresh_first "free" (aside removed by number), so a stale reading with only slot 3 free was never read. Grep every slot list for by-number filters. Third twin T-6466: freeze_inputs counted ANOTHER account's slots 1..N by number (b full on slots 1 3, slot 2 "free" = false stuck); its own ticks leave the idle clock alone (idle None when free=[]).
-- T-6655 12-01 5b2aedb323: a needs on a feature umbrella is arbitrary (an Investor c7296191229): narrow to the exact step. board_links held_by frees a need on an open line whose 'part of' pieces all merged (T-0678): text waits still hold via can_start.
 - T-6319 12-01: dispatch-opened freeze lines can outlive their spell: grep dispatch.log "freeze a: took work again" first; the 11-30 6:38 AM spell closed 6:55 AM (same slot-3 fault as T-6033).
 - T-6360 12-01: a freeze P0 line outlives its spell (closed in 13 min, dispatched 25 h later); first grep the line's opening tick for the cause and git log for a fix already landed.
 - T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
@@ -55,6 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6308 12-01: a test that cuts a slice of supervisor.sh and runs it under set -u breaks when a variable is set above the slice (LAND_JOB_LIVE, T-5399); set it in the harness, leave supervisor.sh.
 - T-6752 12-02: a re-dealt P0 may already be on main; git log --all --grep=<id> first, then verify live and report, no second commit.
 - T-6306 12-02: a page sentence about a rule must keep the rule's scope: a pin refusal holds a line from its account only (dispatch.refusal_holds); T-6681 owner is any umbrella up the 'part of' chain, not only an "app feature". DIGEST pins code, not wording, so a sentence fix leaves it. tests/run.sh may sit long in the heavy-slot queue; run the suite file directly.
+- T-6797 12-02 657be2275f: refusal study = join stream tool_use input to refused tool_result id, run from the MAIN checkout (worktree ops/runs is partial); watcher days are rolling 24 h. model-guard refusals come from prompts naming too few tags; tests/agent_tags_test.py runs the real hook over ops/prompts.
 {% endraw %}
 
 

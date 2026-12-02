@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T08:11:13.966763+00:00",
+ "at": "2026-12-02T08:14:17.748335+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 refresh button tests",
    "model": "opus",
    "started": "2026-12-02T07:48:15.013Z",
-   "seconds": 1378,
+   "seconds": 1562,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4183 Gallery job and dates",
    "model": "opus",
    "started": "2026-12-02T07:49:06.549Z",
-   "seconds": 1327,
+   "seconds": 1511,
    "finished": null
   }
  ],
@@ -95,19 +95,19 @@
  "meter": {
   "five_hour": {
    "pct": 3.0,
-   "resets_at": "2026-12-02T12:29:59.566146+00:00",
+   "resets_at": "2026-12-02T07:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T03:10:31.097198-05:00",
-   "source": "usage",
+   "read_at": "2026-12-02T03:13:39.315242-05:00",
+   "source": "live",
    "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 86.0,
-   "resets_at": "2026-12-06T06:59:59.566172+00:00",
+   "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T03:10:31.097198-05:00",
-   "source": "usage",
+   "read_at": "2026-12-02T03:13:39.315242-05:00",
+   "source": "live",
    "left": 14.0,
    "left_words": "of your weekly allowance left"
   },
@@ -118,7 +118,7 @@
    "read_at": "2026-12-02T03:10:31.097198-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T03:10:31.097198-05:00"
+  "read_at": "2026-12-02T03:13:39.315242-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -138,7 +138,7 @@
   "week_pct": 44.81,
   "usage_pct": 31.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T08:11:00+00:00",
+  "read_at": "2026-12-02T08:14:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -188,7 +188,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T03:11:00-05:00",
+  "at": "2026-12-02T03:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -199,7 +199,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 14% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 23.9 a core is over 10)",
+  "why": "Double Spread: 14% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 12.4 a core is over 10)",
   "n": 3,
   "at": "2026-12-02T02:42:46.823176-05:00"
  },
@@ -414,12 +414,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T08:10:55Z",
+  "at": "2026-12-02T08:14:11Z",
   "s": {
    "T-6704": [
     "mergeq",
     "1st to merge",
-    1796198755282
+    1796198771477
    ],
    "T-4904": [
     "mergetest",
@@ -460,7 +460,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T08:10:55Z",
+  "at": "2026-12-02T08:14:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -473,12 +473,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 1364,
+    "held": 1367,
     "retry": null,
-    "parked": 1190
+    "parked": 1194
    },
    "cur": [],
    "ld": [
@@ -488,8 +488,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T08:10:08Z",
-    "ld": 19.59,
+    "at": "2026-12-02T08:13:22Z",
+    "ld": 12.87,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -505,12 +505,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T08:08:08Z",
-    "ld": 2.53,
+    "at": "2026-12-02T08:12:28Z",
+    "ld": 2.56,
     "c": 12,
     "sb": 0,
     "dk": [
-     391.7,
+     391.6,
      926.4
     ],
     "sn": []
@@ -525,7 +525,7 @@
    "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T07:59:02+00:00",
+   "counted": "2026-12-02T08:13:02+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -543,15 +543,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T08:11:13+00:00"
+   "at": "2026-12-02T08:14:17+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T08:11:13+00:00"
+   "at": "2026-12-02T08:14:05+00:00"
   }
  },
  "fw": {
-  "at": 1796199026,
+  "at": 1796199148,
   "s": [
    [
     "main",
@@ -610,7 +610,7 @@
       1,
       1796197729,
       0,
-      0
+      1
      ],
      [
       "T-4647",
@@ -1021,7 +1021,7 @@
   "x": [
    "held",
    "T-4189",
-   3426,
+   3429,
    8
   ]
  },
@@ -1064,10 +1064,10 @@
   "main": 2,
   "lanes": 1,
   "total": 3,
-  "at": "3:11 AM",
+  "at": "3:14 AM",
   "why": "",
-  "at_iso": "2026-12-02T08:11:00+00:00",
+  "at_iso": "2026-12-02T08:14:00+00:00",
   "started": "2:42 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:14 AM ET</p></section>"
  }
 }

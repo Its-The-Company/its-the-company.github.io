@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T01:46:40.277507+00:00",
+ "at": "2026-12-02T01:49:45.237898+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4477 Builder save fixes",
    "model": "",
    "started": "2026-12-02T01:24:32.779Z",
-   "seconds": 1327,
+   "seconds": 1512,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-6700 review fixes",
    "model": "",
    "started": "2026-12-02T01:26:35.161Z",
-   "seconds": 1205,
+   "seconds": 1390,
    "finished": null
   },
   {
@@ -88,7 +88,7 @@
    "task": "[build] T-4183 preview retry fixes",
    "model": "",
    "started": "2026-12-02T01:27:02.951Z",
-   "seconds": 1177,
+   "seconds": 1362,
    "finished": null
   }
  ],
@@ -179,7 +179,7 @@
   "week_pct": 39.17,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T01:46:00+00:00",
+  "read_at": "2026-12-02T01:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -204,6 +204,18 @@
     "at": "2026-12-01T19:51:39-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6297",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Fix the red five hour test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T20:48:34-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -225,7 +237,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -234,14 +246,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T20:45:00-05:00",
+   "at": "2026-12-01T20:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-01T20:46:00-05:00",
+  "at": "2026-12-01T20:49:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -282,17 +294,17 @@
    "next": []
   },
   {
-   "name": "Wrenna",
+   "name": "Ines",
    "state": "next",
-   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
+   "task": "Ines, P0, from an Investor c7330984689 (2026-12-01 19:48,...",
    "model": null,
    "since": null,
    "next": []
   },
   {
-   "name": "Ines",
+   "name": "Wrenna",
    "state": "next",
-   "task": "Ines with Wrenna, P3, from T-0902 (ADR-006 s13.5, s13.7...",
+   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
    "model": null,
    "since": null,
    "next": []
@@ -350,6 +362,13 @@
     "o": "i"
    },
    {
+    "w": "Ines",
+    "k": "docs",
+    "t": "Align editor, Builder and preview docs with...",
+    "s": "next",
+    "o": "c"
+   },
+   {
     "w": "Idris",
     "k": "build",
     "t": "Widgets refresh on their own and by a tap",
@@ -395,13 +414,6 @@
     "w": "Operator",
     "k": "fix",
     "t": "Fix the failed MacBook job for...",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Keep the Mac mini disk free for good",
     "s": "next",
     "o": "c"
    }
@@ -482,18 +494,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T01:46:22Z",
+  "at": "2026-12-02T01:49:32Z",
   "s": {
-   "T-6709": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796175262619
-   ],
-   "T-0192": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-4183": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -516,58 +518,53 @@
     "on main 3:20 PM ET",
     1796156407000,
     "Pernille"
+   ],
+   "T-6297": [
+    "merged",
+    "on main 2:05 PM ET",
+    1796151937000,
+    "Odalys"
    ]
   },
   "nm": {
-   "T-6709": "Find why the bitmap frames test needed a second try",
-   "T-0192": "Add the editor preview pane",
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-5797": "Widgets animate smoothly within what Apple allows",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-4477": "People build a widget from blocks without code"
+   "T-4477": "People build a widget from blocks without code",
+   "T-6297": "Fix the red five hour test"
   },
   "wk": {
-   "T-6709": "Idris",
-   "T-0192": "Idris",
    "T-4183": "Idris",
    "T-5797": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
+   "T-6297": "Odalys",
    "T-6701": "Odalys",
    "T-6703": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-02T01:46:22Z",
+  "at": "2026-12-02T01:49:32Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 17
+    "parked": 18
    },
    "m": {
-    "checking": 12,
+    "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1315,
+    "held": 1318,
     "retry": null,
-    "parked": 980
+    "parked": 896
    },
-   "cur": [
-    [
-     [
-      "T-6709"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     12
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -575,12 +572,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T01:46:01Z",
-    "ld": 1.48,
+    "at": "2026-12-02T01:49:09Z",
+    "ld": 1.4,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.5,
+     24.8,
      228.3
     ],
     "ss": [
@@ -592,18 +589,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T01:43:55Z",
-    "ld": 4.25,
+    "at": "2026-12-02T01:47:02Z",
+    "ld": 5.04,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     401.3,
+     405.3,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -633,15 +627,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T01:46:40+00:00"
+   "at": "2026-12-02T01:49:45+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T01:46:34+00:00"
+   "at": "2026-12-02T01:49:45+00:00"
   }
  },
  "fw": {
-  "at": 1796175961,
+  "at": 1796176083,
   "s": [
    [
     "main",
@@ -795,14 +789,9 @@
   "pr": 1,
   "q": [],
   "t": [
-   "T-6709",
-   1796175213,
-   [
-    [
-     "T-6711",
-     1796175678
-    ]
-   ],
+   "T-6711",
+   1796176016,
+   [],
    null
   ],
   "m": [
@@ -1255,13 +1244,18 @@
     "T-6701",
     1796175171,
     0
+   ],
+   [
+    "T-6709",
+    1796176015,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   3042,
-   8
+   3044,
+   7
   ]
  },
  "operators": [
@@ -1291,6 +1285,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-01T20:15:39-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-01T20:48:34-05:00"
   }
  ],
  "reply": {
@@ -1312,12 +1315,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 2,
-  "total": 5,
-  "at": "8:46 PM",
+  "lanes": 3,
+  "total": 6,
+  "at": "8:49 PM",
   "why": "",
-  "at_iso": "2026-12-02T01:46:00+00:00",
+  "at_iso": "2026-12-02T01:49:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:49 PM ET</p></section>"
  }
 }

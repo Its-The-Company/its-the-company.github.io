@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T10:07:09.595442+00:00",
+ "at": "2026-12-02T10:10:12.938136+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,20 +72,28 @@
    "task": "[build] T-4477 design edits, code display",
    "model": "opus",
    "started": "2026-12-02T09:55:04.774Z",
-   "seconds": 724,
+   "seconds": 908,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[build] T-4189 review fixes",
+   "model": "opus",
+   "started": "2026-12-02T10:08:59.264Z",
+   "seconds": 73,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-4189",
    "model": "opus",
    "started": "2026-12-02T10:06:11.561Z",
-   "seconds": 58,
-   "finished": null
-  }
- ],
- "who": "Idris x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-02T10:08:42.053000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-4189 service recipe files",
@@ -109,14 +117,6 @@
    "started": "2026-12-02T07:48:15.013Z",
    "seconds": null,
    "finished": "2026-12-02T09:10:58.397000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4477",
-   "model": "opus",
-   "started": "2026-12-02T08:47:30.322Z",
-   "seconds": null,
-   "finished": "2026-12-02T08:49:49.693000+00:00"
   }
  ],
  "queue": {
@@ -127,19 +127,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 12.0,
+   "pct": 13.0,
    "resets_at": "2026-12-02T07:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T04:59:19.229871-05:00",
+   "read_at": "2026-12-02T05:09:30.890699-05:00",
    "source": "live",
-   "left": 88.0,
+   "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 87.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T04:59:19.229871-05:00",
+   "read_at": "2026-12-02T05:09:30.890699-05:00",
    "source": "live",
    "left": 13.0,
    "left_words": "of your weekly allowance left"
@@ -151,7 +151,7 @@
    "read_at": "2026-12-02T04:56:38.784159-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T04:59:19.229871-05:00"
+  "read_at": "2026-12-02T05:09:30.890699-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -171,7 +171,7 @@
   "week_pct": 45.33,
   "usage_pct": 31.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T10:07:00+00:00",
+  "read_at": "2026-12-02T10:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -269,7 +269,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T05:07:00-05:00",
+  "at": "2026-12-02T05:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -280,7 +280,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 13% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 16.8 a core is over 10)",
+  "why": "Double Spread: 13% of the week left, paced to last until Wed 13:59, the week's halfway point; the machine allows 8 (at its floor: load 19.4 a core is over 10)",
   "n": 3,
   "at": "2026-12-02T02:42:46.823176-05:00"
  },
@@ -295,10 +295,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-4189 review fixes",
+   "model": "opus",
+   "since": "2026-12-02T10:08:59.264Z",
    "next": []
   },
   {
@@ -346,11 +346,11 @@
     "task": "T-4477"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Scripts reach any https service through iOS",
     "m": "opus",
-    "at": "2026-12-02T10:06:11.561Z",
+    "at": "2026-12-02T10:08:59.264Z",
     "o": "c",
     "task": "T-4189"
    }
@@ -504,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T10:06:50Z",
+  "at": "2026-12-02T10:10:12Z",
   "s": {
    "T-4186": [
     "mergetest",
@@ -530,7 +530,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T10:06:50Z",
+  "at": "2026-12-02T10:10:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -546,9 +546,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1480,
+    "held": 1483,
     "retry": null,
-    "parked": 1306
+    "parked": 1310
    },
    "cur": [],
    "ld": [
@@ -558,12 +558,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T10:06:51Z",
-    "ld": 22.99,
+    "at": "2026-12-02T10:10:13Z",
+    "ld": 17.81,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.1,
+     22.8,
      228.3
     ],
     "ss": [
@@ -575,17 +575,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T10:05:51Z",
-    "ld": 46.97,
+    "at": "2026-12-02T10:07:48Z",
+    "ld": 39.95,
     "c": 12,
     "sb": 3,
     "dk": [
-     378.7,
+     379.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-6"
     ]
    }
@@ -617,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T10:07:09+00:00"
+   "at": "2026-12-02T10:10:12+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T10:07:03+00:00"
+   "at": "2026-12-02T10:10:06+00:00"
   }
  },
  "fw": {
-  "at": 1796205932,
+  "at": 1796206181,
   "s": [
    [
     "main",
@@ -879,12 +879,12 @@
     "main",
     "T-4189/Idris",
     "building",
-    1796201045,
+    1796206143,
     [
      [
       "T-6730",
       1,
-      1796201045,
+      1796206143,
       1,
       0
      ]
@@ -1035,7 +1035,7 @@
       1,
       1796202006,
       0,
-      1
+      0
      ]
     ],
     0,
@@ -1119,7 +1119,7 @@
   ],
   "mh": [
    1,
-   1796205288,
+   1796206143,
    0
   ],
   "pr": 1,
@@ -1237,7 +1237,7 @@
   "x": [
    "held",
    "T-4189",
-   3542,
+   3546,
    8
   ]
  },
@@ -1318,10 +1318,10 @@
   "main": 2,
   "lanes": 5,
   "total": 7,
-  "at": "5:07 AM",
+  "at": "5:10 AM",
   "why": "",
-  "at_iso": "2026-12-02T10:07:00+00:00",
+  "at_iso": "2026-12-02T10:10:00+00:00",
   "started": "2:42 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:10 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T00:32:33.397036+00:00",
+ "at": "2026-12-02T00:35:51.464941+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4187 prompts design fixes",
    "model": "opus",
    "started": "2026-12-01T21:39:20.140Z",
-   "seconds": 10393,
+   "seconds": 10591,
    "finished": null
   }
  ],
@@ -163,7 +163,7 @@
   "week_pct": 39.69,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T00:32:00+00:00",
+  "read_at": "2026-12-02T00:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -178,6 +178,18 @@
     "src": "plan-a"
    },
    {
+    "lane": "b",
+    "task": "T-4186",
+    "w": "Idris",
+    "k": "build",
+    "t": "The editor completes code, shows errors and previews",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T19:34:50-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b2",
     "task": "T-6709",
     "w": "Idris",
@@ -186,6 +198,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-01T18:31:03-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6297",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Fix the red five hour test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-01T19:35:50-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -218,14 +242,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T19:32:00-05:00",
+   "at": "2026-12-01T19:35:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T19:32:00-05:00",
+  "at": "2026-12-01T19:35:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -467,17 +491,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T00:32:33Z",
+  "at": "2026-12-02T00:35:41Z",
   "s": {
-   "T-6703": [
-    "mergeq",
-    "1st to merge",
-    1796171373397
-   ],
    "T-6708": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796170713397
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-6709": [
     "testing",
@@ -489,19 +508,25 @@
     "on main 7:04 PM ET",
     1796169862000,
     "Operator"
+   ],
+   "T-4186": [
+    "merged",
+    "on main 6:44 PM ET",
+    1796168653000,
+    "Pernille"
    ]
   },
   "nm": {
-   "T-6703": "Show proposals on the site's Issues tab",
    "T-6708": "Check the kind label in the AX3 row fit test",
    "T-6709": "Find why the bitmap frames test needed a second try",
-   "T-5797": "Widgets animate smoothly within what Apple allows"
+   "T-5797": "Widgets animate smoothly within what Apple allows",
+   "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
-   "T-6703": "Odalys",
    "T-6708": "Idris",
    "T-6709": "Idris",
    "T-5797": "Idris",
+   "T-4186": "Idris",
    "T-6675": "Idris",
    "T-6656": "Odalys",
    "T-6681": "Odalys",
@@ -517,11 +542,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T00:32:33Z",
+  "at": "2026-12-02T00:35:41Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -529,24 +554,15 @@
     "parked": 17
    },
    "m": {
-    "checking": 14,
-    "inline": 3,
+    "checking": null,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1241,
+    "held": 1244,
     "retry": null,
-    "parked": 906
+    "parked": 909
    },
-   "cur": [
-    [
-     [
-      "T-6708"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     14
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -554,12 +570,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T00:32:01Z",
-    "ld": 8.63,
+    "at": "2026-12-02T00:35:16Z",
+    "ld": 5.58,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.3,
+     27.1,
      228.3
     ],
     "ss": [
@@ -613,15 +629,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T00:32:33+00:00"
+   "at": "2026-12-02T00:35:51+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T00:32:33+00:00"
+   "at": "2026-12-02T00:35:51+00:00"
   }
  },
  "fw": {
-  "at": 1796171514,
+  "at": 1796171636,
   "s": [
    [
     "main",
@@ -821,8 +837,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "T-6708",
-   1796170698,
+   "",
+   0,
    [],
    null
   ],
@@ -1246,13 +1262,18 @@
     "T-6697",
     1796170016,
     0
+   ],
+   [
+    "T-6708",
+    1796171632,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   2968,
-   8
+   2970,
+   7
   ]
  },
  "operators": [
@@ -1281,7 +1302,25 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T19:34:50-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-01T19:30:45-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-01T19:35:50-05:00"
   }
  ],
  "reply": {
@@ -1304,12 +1343,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 2,
-  "total": 3,
-  "at": "7:32 PM",
+  "lanes": 4,
+  "total": 5,
+  "at": "7:35 PM",
   "why": "",
-  "at_iso": "2026-12-02T00:32:00+00:00",
+  "at_iso": "2026-12-02T00:35:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:35 PM ET</p></section>"
  }
 }

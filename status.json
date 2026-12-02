@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T23:45:24.054290+00:00",
+ "at": "2026-12-02T23:47:05.617779+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4183 project screen steps",
    "model": "opus",
    "started": "2026-12-02T20:22:24.273Z",
-   "seconds": 12179,
+   "seconds": 12281,
    "finished": null
   }
  ],
@@ -163,7 +163,7 @@
   "week_pct": 54.13,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T23:45:00+00:00",
+  "read_at": "2026-12-02T23:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -176,6 +176,18 @@
     "at": "2026-12-02T17:57:58-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-4184",
+    "w": "Idris",
+    "k": "build",
+    "t": "A person's own script becomes a Home Screen widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T18:47:04-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -206,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T18:42:00-05:00",
+   "at": "2026-12-02T18:46:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T18:45:00-05:00",
+  "at": "2026-12-02T18:47:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -451,17 +463,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T23:45:24Z",
+  "at": "2026-12-02T23:46:58Z",
   "s": {
    "T-6837": [
     "mergeq",
     "1st to merge",
-    1796253624054
+    1796253598401
    ],
    "T-4193": [
     "mergeq",
     "2nd to merge",
-    1796253744054
+    1796253778401
+   ],
+   "T-6819": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-4183": [
     "merged",
@@ -473,11 +490,13 @@
   "nm": {
    "T-6837": "Let the MacBook runner work on battery down to 30%",
    "T-4193": "TestFlight builds and the App Store page are ready",
+   "T-6819": "Draw the project screen in three parts",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-6837": "Odalys",
    "T-4193": "Idris",
+   "T-6819": "Idris",
    "T-4183": "Idris",
    "T-6806": "Odalys",
    "T-6807": "Idris",
@@ -486,7 +505,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T23:45:24Z",
+  "at": "2026-12-02T23:46:58Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -499,12 +518,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 24,
+    "inline": 25,
     "conflicted": null,
     "failed": null,
-    "held": 1173,
+    "held": 1175,
     "retry": null,
-    "parked": 655
+    "parked": 657
    },
    "cur": [],
    "ld": [
@@ -514,8 +533,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T23:44:38Z",
-    "ld": 0.76,
+    "at": "2026-12-02T23:46:58Z",
+    "ld": 0.73,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -531,8 +550,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-02T23:37:27Z",
-    "ld": 0.75,
+    "at": "2026-12-02T23:45:42Z",
+    "ld": 0.4,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -569,15 +588,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T23:45:24+00:00"
+   "at": "2026-12-02T23:47:05+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-02T23:45:12+00:00"
+   "at": "2026-12-02T23:46:58+00:00"
   }
  },
  "fw": {
-  "at": 1796255002,
+  "at": 1796255124,
   "s": [
    [
     "main",
@@ -1223,7 +1242,7 @@
   "x": [
    "held",
    "T-4189",
-   4359,
+   4361,
    8
   ]
  },
@@ -1245,6 +1264,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T17:57:58-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T18:47:04-05:00"
   }
  ],
  "reply": {
@@ -1278,12 +1306,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 1,
-  "total": 2,
-  "at": "6:45 PM",
+  "lanes": 2,
+  "total": 3,
+  "at": "6:47 PM",
   "why": "",
-  "at_iso": "2026-12-02T23:45:00+00:00",
+  "at_iso": "2026-12-02T23:47:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 6:47 PM ET</p></section>"
  }
 }

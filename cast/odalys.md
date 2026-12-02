@@ -41,8 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6319 12-01: dispatch-opened freeze lines can outlive their spell: grep dispatch.log "freeze a: took work again" first; the 11-30 6:38 AM spell closed 6:55 AM (same slot-3 fault as T-6033).
-- T-6360 12-01: a freeze P0 line outlives its spell (closed in 13 min, dispatched 25 h later); first grep the line's opening tick for the cause and git log for a fix already landed.
 - T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
 - T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
 - T-6681 12-01: board.py <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
@@ -53,6 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6306 12-02: a page sentence about a rule must keep the rule's scope: a pin refusal holds a line from its account only (dispatch.refusal_holds); T-6681 owner is any umbrella up the 'part of' chain, not only an "app feature". DIGEST pins code, not wording, so a sentence fix leaves it. tests/run.sh may sit long in the heavy-slot queue; run the suite file directly.
 - T-6797 12-02 657be2275f: refusal study = join stream tool_use input to refused tool_result id, run from the MAIN checkout (worktree ops/runs is partial); watcher days are rolling 24 h. model-guard refusals come from prompts naming too few tags; tests/agent_tags_test.py runs the real hook over ops/prompts.
 - T-6804 12-02 1d480b5830: classifier refused Xcode runs = compound shape our packets printed (cd, XC_ prefix, redirect, rm, &); fix the text that prescribes it (tools/xc_run.sh). Big tool output is saved under the profile folder: reading it is refused; write to scratch.
+- T-6837 12-02: a runner bump moves macbook_runner_test's VERSION pin (~line 531) too. config.json merges into DEFAULT_CONFIG, so "set in the file" needs Runner.config_set, not the value.
 {% endraw %}
 
 

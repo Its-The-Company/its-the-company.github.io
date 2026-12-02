@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T03:36:41.231800+00:00",
+ "at": "2026-12-02T03:39:47.228525+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,11 +72,19 @@
    "task": "[build] T-4477 fall-back timeline fix",
    "model": "",
    "started": "2026-12-02T03:19:56.866Z",
-   "seconds": 1004,
+   "seconds": 1190,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4477 the Builder canvas",
+   "model": "",
+   "started": "2026-12-02T03:37:29.392Z",
+   "seconds": 137,
    "finished": null
   }
  ],
- "who": "Pernille",
+ "who": "Pernille, Idris",
  "recent": [
   {
    "name": "idris",
@@ -114,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 282,
+  "runnable_count": 283,
   "blocked_count": 15
  },
  "meter": {
@@ -163,7 +171,7 @@
   "week_pct": 40.15,
   "usage_pct": 29.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T03:36:00+00:00",
+  "read_at": "2026-12-02T03:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -221,7 +229,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -230,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T22:33:00-05:00",
+   "at": "2026-12-01T22:38:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T22:36:00-05:00",
+  "at": "2026-12-01T22:39:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -263,10 +271,10 @@
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[build] T-4477 the Builder canvas",
    "model": null,
-   "since": null,
+   "since": "2026-12-02T03:37:29.392Z",
    "next": []
   },
   {
@@ -309,6 +317,14 @@
     "k": "build",
     "t": "People build a widget from blocks without code",
     "at": "2026-12-02T03:19:56.866Z",
+    "o": "c",
+    "task": "T-4477"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "at": "2026-12-02T03:37:29.392Z",
     "o": "c",
     "task": "T-4477"
    }
@@ -404,7 +420,7 @@
    }
   ],
   "count": {
-   "next": 282,
+   "next": 283,
    "wait": 0,
    "blocked": 15,
    "you": 8
@@ -478,12 +494,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T03:36:33Z",
+  "at": "2026-12-02T03:39:47Z",
   "s": {
    "T-6302": [
     "mergeq",
     "1st to merge",
-    1796182533006
+    1796182487228
    ],
    "T-4477": [
     "mergetest",
@@ -527,7 +543,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T03:36:33Z",
+  "at": "2026-12-02T03:39:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -540,12 +556,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 1425,
+    "held": 1428,
     "retry": null,
-    "parked": 663
+    "parked": 666
    },
    "cur": [],
    "ld": [
@@ -555,8 +571,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T03:35:44Z",
-    "ld": 2.12,
+    "at": "2026-12-02T03:39:04Z",
+    "ld": 2.31,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -589,13 +605,13 @@
  },
  "hc": {
   "wait": {
-   "n": 23,
+   "n": 24,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 23,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T03:28:03+00:00",
+   "counted": "2026-12-02T03:38:11+00:00",
    "by": {
     "app": {
      "n": 21,
@@ -603,7 +619,7 @@
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 3,
      "limit": 20,
      "open": true
     },
@@ -613,11 +629,11 @@
      "open": true
     }
    },
-   "at": "2026-12-02T03:36:41+00:00"
+   "at": "2026-12-02T03:39:47+00:00"
   },
   "bl": {
-   "n": 14,
-   "at": "2026-12-02T03:36:27+00:00"
+   "n": 15,
+   "at": "2026-12-02T03:39:34+00:00"
   }
  },
  "operators": [
@@ -677,13 +693,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 3,
-  "total": 4,
-  "at": "10:36 PM",
+  "total": 5,
+  "at": "10:39 PM",
   "why": "",
-  "at_iso": "2026-12-02T03:36:00+00:00",
+  "at_iso": "2026-12-02T03:39:00+00:00",
   "started": "8:19 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:19 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:39 PM ET</p></section>"
  }
 }

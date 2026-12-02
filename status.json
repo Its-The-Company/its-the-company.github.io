@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T08:57:05.845898+00:00",
+ "at": "2026-12-02T09:00:04.400177+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4189 service recipe files",
    "model": "opus",
    "started": "2026-12-02T08:44:21.889Z",
-   "seconds": 763,
+   "seconds": 942,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-4477 refresh button tests",
    "model": "opus",
    "started": "2026-12-02T07:48:15.013Z",
-   "seconds": 4130,
+   "seconds": 4309,
    "finished": null
   }
  ],
@@ -163,8 +163,20 @@
   "week_pct": 44.81,
   "usage_pct": 31.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T08:57:00+00:00",
+  "read_at": "2026-12-02T09:00:00+00:00",
   "running": [
+   {
+    "lane": "b",
+    "task": "T-4186",
+    "w": "Idris",
+    "k": "build",
+    "t": "The editor completes code, shows errors and previews",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T04:00:06-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
    {
     "lane": "b3",
     "task": "T-6609",
@@ -213,7 +225,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-02T03:57:00-05:00",
+  "at": "2026-12-02T04:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -448,7 +460,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T08:56:52Z",
+  "at": "2026-12-02T08:59:50Z",
   "s": {
    "T-4477": [
     "merged",
@@ -467,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T08:56:52Z",
+  "at": "2026-12-02T08:59:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -483,9 +495,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1410,
+    "held": 1413,
     "retry": null,
-    "parked": 1236
+    "parked": 1239
    },
    "cur": [],
    "ld": [
@@ -495,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T08:56:53Z",
-    "ld": 3.89,
+    "at": "2026-12-02T08:59:01Z",
+    "ld": 3.26,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.6,
+     21.5,
      228.3
     ],
     "ss": [
@@ -527,39 +539,39 @@
  },
  "hc": {
   "wait": {
-   "n": 14,
+   "n": 12,
    "limit": 20,
-   "in_line": 1,
-   "parked": 13,
+   "in_line": 0,
+   "parked": 12,
    "open": true,
    "mq": false,
-   "counted": "2026-12-02T08:45:30+00:00",
+   "counted": "2026-12-02T08:59:13+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 11,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 1,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-02T08:57:05+00:00"
+   "at": "2026-12-02T09:00:04+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-02T08:56:52+00:00"
+   "at": "2026-12-02T08:59:50+00:00"
   }
  },
  "fw": {
-  "at": 1796201740,
+  "at": 1796201985,
   "s": [
    [
     "main",
@@ -1053,7 +1065,7 @@
   "x": [
    "held",
    "T-4189",
-   3472,
+   3476,
    8
   ]
  },
@@ -1095,12 +1107,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 1,
-  "total": 3,
-  "at": "3:57 AM",
+  "lanes": 2,
+  "total": 4,
+  "at": "4:00 AM",
   "why": "",
-  "at_iso": "2026-12-02T08:57:00+00:00",
+  "at_iso": "2026-12-02T09:00:00+00:00",
   "started": "2:42 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:57 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:42 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:00 AM ET</p></section>"
  }
 }

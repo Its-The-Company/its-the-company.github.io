@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-02T00:45:02.208033+00:00",
+ "at": "2026-12-02T00:48:03.696436+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-4187 prompts design fixes",
    "model": "opus",
    "started": "2026-12-01T21:39:20.140Z",
-   "seconds": 11142,
+   "seconds": 11323,
    "finished": null
   }
  ],
@@ -163,7 +163,7 @@
   "week_pct": 39.69,
   "usage_pct": 29.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-02T00:45:00+00:00",
+  "read_at": "2026-12-02T00:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -190,26 +190,14 @@
     "src": "plan-b"
    },
    {
-    "lane": "b2",
-    "task": "T-6710",
-    "w": "Idris",
-    "k": "docs",
-    "t": "Draw the cos completion row whole in the editor diagram",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-01T19:44:33-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
     "lane": "b3",
-    "task": "T-6299",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Fix the red account env test",
+    "task": "T-6709",
+    "w": "Idris",
+    "k": "test",
+    "t": "Find why the bitmap frames test needed a second try",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-01T19:42:20-05:00",
+    "at": "2026-12-01T19:47:42-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -233,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 27,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -242,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-01T19:40:00-05:00",
+   "at": "2026-12-01T19:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-01T19:45:00-05:00",
+  "at": "2026-12-01T19:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -491,7 +479,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-02T00:44:47Z",
+  "at": "2026-12-02T00:47:57Z",
   "s": {
    "T-4186": [
     "mergetest",
@@ -527,7 +515,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-02T00:44:47Z",
+  "at": "2026-12-02T00:47:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -543,9 +531,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1253,
+    "held": 1256,
     "retry": null,
-    "parked": 744
+    "parked": 748
    },
    "cur": [],
    "ld": [
@@ -555,12 +543,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-02T00:44:27Z",
-    "ld": 1.47,
+    "at": "2026-12-02T00:47:58Z",
+    "ld": 1.06,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.5,
+     28.1,
      228.3
     ],
     "ss": [
@@ -610,15 +598,15 @@
      "open": true
     }
    },
-   "at": "2026-12-02T00:45:02+00:00"
+   "at": "2026-12-02T00:48:03+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-02T00:44:56+00:00"
+   "at": "2026-12-02T00:48:03+00:00"
   }
  },
  "fw": {
-  "at": 1796172248,
+  "at": 1796172370,
   "s": [
    [
     "main",
@@ -661,8 +649,16 @@
     "T-4478",
     "held",
     1796160528,
-    [],
-    2,
+    [
+     [
+      "T-4577",
+      1,
+      1796160528,
+      1,
+      0
+     ]
+    ],
+    1,
     0
    ],
    [
@@ -739,9 +735,16 @@
       1796145150,
       0,
       0
+     ],
+     [
+      "T-4673",
+      5,
+      1796143773,
+      0,
+      0
      ]
     ],
-    1,
+    0,
     0
    ],
    [
@@ -778,15 +781,6 @@
     [],
     8,
     1
-   ],
-   [
-    "b",
-    "T-6299/Odalys",
-    "building",
-    1796172140,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1242,7 +1236,7 @@
   "x": [
    "held",
    "T-4189",
-   2980,
+   2982,
    7
   ]
  },
@@ -1281,16 +1275,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-01T19:44:33-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-01T19:42:19-05:00"
+   "at": "2026-12-01T19:47:42-05:00"
   }
  ],
  "reply": {
@@ -1313,12 +1298,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 4,
-  "total": 5,
-  "at": "7:45 PM",
+  "lanes": 3,
+  "total": 4,
+  "at": "7:48 PM",
   "why": "",
-  "at_iso": "2026-12-02T00:45:00+00:00",
+  "at_iso": "2026-12-02T00:48:00+00:00",
   "started": "10:51 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 10:51 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:48 PM ET</p></section>"
  }
 }

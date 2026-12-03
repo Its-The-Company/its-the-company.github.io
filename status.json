@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T01:05:33.676757+00:00",
+ "at": "2026-12-03T01:08:38.520131+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 2006,
+   "seconds": 2191,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[test] T-4187 HUD then T-4478 test Y",
    "model": "opus",
    "started": "2026-12-03T00:32:39.638Z",
-   "seconds": 1974,
+   "seconds": 2158,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 54.71,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T01:05:00+00:00",
+  "read_at": "2026-12-03T01:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -229,7 +229,7 @@
   }
  ],
  "disk": {
-  "free_gb": 35,
+  "free_gb": 34,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T20:04:00-05:00",
+   "at": "2026-12-02T20:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T20:05:00-05:00",
+  "at": "2026-12-02T20:08:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -256,7 +256,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 15.9 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 11.4 a core is over 10)",
   "n": 8,
   "at": "2026-12-02T14:46:44.326410-05:00"
  },
@@ -496,8 +496,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T01:05:27Z",
+  "at": "2026-12-03T01:08:38Z",
   "s": {
+   "T-1766": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-5795": [
     "merged",
     "on main 3:29 PM ET",
@@ -506,9 +511,11 @@
    ]
   },
   "nm": {
+   "T-1766": "Document the forging risk in the widget runtime header",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
+   "T-1766": "Pernille",
    "T-5795": "Pernille",
    "T-6837": "Odalys",
    "T-6806": "Odalys",
@@ -518,7 +525,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T01:05:27Z",
+  "at": "2026-12-03T01:08:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -534,9 +541,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1253,
+    "held": 1257,
     "retry": null,
-    "parked": 735
+    "parked": 738
    },
    "cur": [],
    "ld": [
@@ -546,12 +553,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T01:05:28Z",
-    "ld": 12.89,
+    "at": "2026-12-03T01:07:50Z",
+    "ld": 8.44,
     "c": 8,
     "sb": 0,
     "dk": [
-     34.4,
+     34.7,
      228.3
     ],
     "ss": [
@@ -561,8 +568,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T01:03:23Z",
-    "ld": 1.55,
+    "at": "2026-12-03T01:05:32Z",
+    "ld": 1.09,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -581,7 +588,7 @@
    "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T00:55:46+00:00",
+   "counted": "2026-12-03T01:06:15+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -599,15 +606,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T01:05:33+00:00"
+   "at": "2026-12-03T01:08:38+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T01:05:27+00:00"
+   "at": "2026-12-03T01:08:32+00:00"
   }
  },
  "fw": {
-  "at": 1796259860,
+  "at": 1796260103,
   "s": [
    [
     "main",
@@ -1025,7 +1032,7 @@
       "T-0556",
       1,
       1796255694,
-      0,
+      1,
       0
      ]
     ],
@@ -1074,6 +1081,13 @@
       0
      ],
      [
+      "T-4894",
+      1,
+      1796255224,
+      1,
+      0
+     ],
+     [
       "T-5930",
       1,
       1796255224,
@@ -1082,13 +1096,6 @@
      ],
      [
       "T-0866",
-      1,
-      1796255224,
-      0,
-      0
-     ],
-     [
-      "T-0510",
       1,
       1796255224,
       0,
@@ -1313,7 +1320,7 @@
   "x": [
    "held",
    "T-4189",
-   4440,
+   4444,
    5
   ]
  },
@@ -1351,7 +1358,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-02T18:47:04-05:00"
   }
  ],
@@ -1376,10 +1383,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "8:05 PM",
+  "at": "8:08 PM",
   "why": "",
-  "at_iso": "2026-12-03T01:05:00+00:00",
+  "at_iso": "2026-12-03T01:08:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:08 PM ET</p></section>"
  }
 }

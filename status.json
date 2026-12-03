@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T00:46:17.492336+00:00",
+ "at": "2026-12-03T00:47:53.168823+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 849,
+   "seconds": 945,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[test] T-4187 HUD then T-4478 test Y",
    "model": "opus",
    "started": "2026-12-03T00:32:39.638Z",
-   "seconds": 817,
+   "seconds": 913,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 54.71,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T00:46:00+00:00",
+  "read_at": "2026-12-03T00:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -206,6 +206,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-02T18:47:04-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6612",
+    "w": "Idris",
+    "k": "tools",
+    "t": "Fix the red main gate test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T19:46:25-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -245,7 +257,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T19:46:00-05:00",
+  "at": "2026-12-02T19:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -496,7 +508,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T00:46:09Z",
+  "at": "2026-12-03T00:47:46Z",
   "s": {
    "T-4183": [
     "mergetest",
@@ -504,10 +516,9 @@
     null
    ],
    "T-5795": [
-    "merged",
-    "on main 3:29 PM ET",
-    1796243356000,
-    "Idris"
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
@@ -525,7 +536,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T00:46:09Z",
+  "at": "2026-12-03T00:47:46Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -541,9 +552,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1234,
+    "held": 1236,
     "retry": null,
-    "parked": 716
+    "parked": 717
    },
    "cur": [],
    "ld": [
@@ -553,12 +564,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T00:46:09Z",
-    "ld": 1.68,
+    "at": "2026-12-03T00:47:21Z",
+    "ld": 1.49,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.5,
+     37.4,
      228.3
     ],
     "ss": [
@@ -611,15 +622,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T00:46:17+00:00"
+   "at": "2026-12-03T00:47:53+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T00:46:17+00:00"
+   "at": "2026-12-03T00:47:53+00:00"
   }
  },
  "fw": {
-  "at": 1796258682,
+  "at": 1796258805,
   "s": [
    [
     "main",
@@ -1090,7 +1101,7 @@
       1,
       1796255224,
       0,
-      0
+      1
      ],
      [
       "T-5310",
@@ -1108,6 +1119,15 @@
      ]
     ],
     1,
+    0
+   ],
+   [
+    "b",
+    "T-6612/Idris",
+    "building",
+    1796258785,
+    [],
+    0,
     0
    ]
   ],
@@ -1131,26 +1151,6 @@
      "T-1033"
     ],
     9,
-    ""
-   ],
-   [
-    "T-4185",
-    [
-     "T-4638"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4186",
-    [],
-    0,
-    "T-4182"
-   ],
-   [
-    "T-4192",
-    [],
-    0,
     ""
    ]
   ],
@@ -1335,12 +1335,17 @@
     "T-6610",
     1796258241,
     0
+   ],
+   [
+    "T-6611",
+    1796258734,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4189",
-   4421,
+   4423,
    6
   ]
  },
@@ -1380,6 +1385,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T18:47:04-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T19:46:25-05:00"
   }
  ],
  "reply": {
@@ -1401,12 +1415,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "7:46 PM",
+  "lanes": 4,
+  "total": 6,
+  "at": "7:48 PM",
   "why": "",
-  "at_iso": "2026-12-03T00:46:00+00:00",
+  "at_iso": "2026-12-03T00:48:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:48 PM ET</p></section>"
  }
 }

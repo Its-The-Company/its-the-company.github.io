@@ -48,11 +48,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-6716 12-03 01:00: 911b3c4ad5 seen part (UI walk light/dark, 18 shots in docs/reviews/t6716-evidence). Open: review; reader words for "version": 2 and red-on-blue Add it back (Maren). Lesson: runner returns only failing shots; take shots with --here and -resultBundlePath.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-4477 12-03: e0cbd84111 T-5817 seen; 547216fd41 T-6081 partial. Open: weather seen proof, review. Lesson: a runner job outlives a killed xc_run.
 - T-6923 12-03 01:50: 209d705bb0 on personal/b: version error words (design.py+Swift reader), Add it back not default. Units 3503/0 J-...0125-...337793, UI 1/0 mini. Open: review, land; Maren on all-red buttons. Lesson: runner returns shots only for failing runs; passing shots need --here (45 min boot gap).
 - T-4185 12-03: 405b3a90f2 T-5830 partial (AnimationFrames: pictures/video to PNG frames; unit 45/0 J-...0223-...300352). T-4638 still only needs the Release run: Mac mini CPU gate held it 60+ min; patch in scratch T-4638-idris. Lesson: H.264 shifts pure green to (67,251,0); classify frames by nearest colour.
+- T-4477 12-03: T-5640 closed 687a126b69; T-6081 seen part 1 is a patch in scratch T-4477-idris (untested, runner exit 75). Lesson: List rows off screen are not in the XCUI tree.
 {% endraw %}
 
 

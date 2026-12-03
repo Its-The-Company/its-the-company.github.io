@@ -2,7 +2,7 @@
 layout: "default"
 title: "Widget animation limits: the timer-mask method, measured (T-5640)"
 section: "documents"
-description: "WK_ANIM=1 WK_ONLY=testWAnimationLimitsOnTheHomeScreen pywidget/ios/scripts/widgetkit_check.sh &lt;out&gt; on the pywidget-wk-check Simulator (iPhone 17e, iOS 27.0), UITests/AnimationLimitsTests.swift. It first installs a font\u2026"
+description: "The first Home Screen runs found that the loop, as built, does not move on the iPhone 17e Simulator. The 11-27 run found why: that Simulator&#x27;s Home Screen does not redraw a .timer text, as XCUIScreen sees it (a timer in\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/research/' | relative_url }}">← Research</a><a href="{{ '/documents/pywidget/widget-animation-limits.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 36 · Thu Nov 26</span><span><code>pywidget/docs/research/widget-animation-limits.md</code></span></div><h1>Widget animation limits: the timer-mask method, measured (T-5640)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -15,7 +15,14 @@ Idris, 2026-11-26. Part of T-5797. Feeds pywidget/docs/research/widget-animation
 "Ours" column) and T-5829's frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>. Every number here is a measurement of ours or is marked **not measured**;
 nothing is copied from the transcript (widget-animations.md [transcript]) as if it were ours.
 
-**Status: not finished.** The first Home Screen runs found that the loop, as built, does **not move** on the iPhone 17e
+**Status, 12-03: the Simulator part is finished; the iPhone part moves to T-7015.** What the iPhone 17e Simulator can
+measure is below in "Limits"; what it cannot (the frame rate, the timer count at which an iPhone falls behind, the
+extension's memory against its device limit, the Lock Screen) is marked so, and needs the test widget on an iPhone.
+Both widgets the task asked for, the breathing circle and the launcher squircle that grows and shrinks, are in the
+Test: Animation widget (T-5662; a test widget, not a premade, by an Investor #325 c7091558334), and the Investors have
+seen them on an iPhone in TestFlight builds 10 and 11 (the reports below). The history of the runs follows.
+
+The first Home Screen runs found that the loop, as built, does **not move** on the iPhone 17e
 Simulator. The 11-27 run found why: that Simulator's Home Screen does not redraw a `.timer` text, as XCUIScreen sees
 it (a timer in the system font read the same, pixel for pixel, 3 s apart), so a frame rate cannot be measured there,
 only on an iPhone. It also fixed the mask cell, so a masked frame, not the unmasked base frame, now covers the widget.
@@ -104,7 +111,10 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
   break follows the view count of the frame we draw (between 54,000 and 60,000 cell views), not the timers. Above 1201
   was not looked for with a light frame. On an iPhone, where the timers actually redraw and the extension has a memory
   limit, not measured.
-- **Loop length:** **not measured.**
+- **Loop length:** **not measured** as a limit. As built, a loop lasts 2, 5 or 10 s (`AnimationPlan.periods`: the
+  seconds' ones digit repeats every 10 s, so a loop's length divides 10), holding at most 300 frames
+  (`TreeAnimation.maxFrames`). Whether a longer loop of known frames (one font per frame slot) plays without a jump
+  needs a timer that redraws, so an iPhone.
 - **After a reload** (the same tree installed again): it draws with no gap; whether the phase carries on cannot be
   read while the loop does not move.
 - **Extension memory:** the median footprint while a phase held was 18.5 to 23.1 MiB for 20 to 300 frames
@@ -152,7 +162,7 @@ Measured on the iPhone 17e Simulator, iOS 27.0, Home Screen, 2026-11-26 to 11-30
 4. Done 11-30: above 301 on this Simulator, with the cap raised for the run only. 1201 timers draw with a light frame;
    the strip frame stops drawing at 1001 by its own view count. `TreeAnimation.maxFrames` stays 300 until an iPhone
    number replaces it.
-5. Still open: the frame rate, the loop length and the timer count at which an iPhone falls behind, from the Test:
+5. Moved to T-7015 (12-03): the frame rate, the loop length and the timer count at which an iPhone falls behind, from the Test:
    Animation widget (T-5662) in a TestFlight build; then the measured caps, in the two lines T-5662's test reads.
 {% endraw %}
 

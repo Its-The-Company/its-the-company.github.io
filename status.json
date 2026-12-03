@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T04:21:39.104755+00:00",
+ "at": "2026-12-03T04:24:44.006245+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 finish snapshot fix",
    "model": "opus",
    "started": "2026-12-03T04:02:35.650Z",
-   "seconds": 1143,
+   "seconds": 1328,
    "finished": null
   }
  ],
@@ -86,19 +86,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 1.0,
+   "pct": 2.0,
    "resets_at": "2026-12-03T03:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T23:03:11.717826-05:00",
+   "read_at": "2026-12-02T23:23:18.772654-05:00",
    "source": "live",
-   "left": 99.0,
+   "left": 98.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 98.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T23:03:11.717826-05:00",
+   "read_at": "2026-12-02T23:23:18.772654-05:00",
    "source": "live",
    "left": 2.0,
    "left_words": "of your weekly allowance left"
@@ -110,7 +110,7 @@
    "read_at": "2026-12-02T23:00:03.177415-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T23:03:11.717826-05:00"
+  "read_at": "2026-12-02T23:23:18.772654-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -130,20 +130,8 @@
   "week_pct": 62.06,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T04:21:00+00:00",
+  "read_at": "2026-12-03T04:24:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4185",
-    "w": "Idris",
-    "k": "build",
-    "t": "Launcher widgets open the apps a person chose",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T23:14:12-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-4182",
@@ -192,7 +180,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T23:21:00-05:00",
+  "at": "2026-12-02T23:24:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -409,7 +397,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T04:21:26Z",
+  "at": "2026-12-03T04:24:31Z",
   "s": {
    "T-5795": [
     "mergetest",
@@ -425,7 +413,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T04:21:26Z",
+  "at": "2026-12-03T04:24:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -441,9 +429,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1288,
+    "held": 1292,
     "retry": null,
-    "parked": 153
+    "parked": 156
    },
    "cur": [],
    "ld": [
@@ -453,12 +441,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T04:21:27Z",
-    "ld": 1.38,
+    "at": "2026-12-03T04:23:43Z",
+    "ld": 1.32,
     "c": 8,
     "sb": 0,
     "dk": [
-     44.5,
+     44.4,
      228.3
     ],
     "ss": [
@@ -482,39 +470,39 @@
  },
  "hc": {
   "wait": {
-   "n": 24,
+   "n": 26,
    "limit": 20,
    "in_line": 0,
-   "parked": 24,
+   "parked": 26,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T04:12:54+00:00",
+   "counted": "2026-12-03T04:23:13+00:00",
    "by": {
     "app": {
-     "n": 23,
+     "n": 25,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 3,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": 2,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-03T04:21:39+00:00"
+   "at": "2026-12-03T04:24:44+00:00"
   },
   "bl": {
    "n": 37,
-   "at": "2026-12-03T04:21:39+00:00"
+   "at": "2026-12-03T04:24:31+00:00"
   }
  },
  "fw": {
-  "at": 1796271645,
+  "at": 1796271765,
   "s": [
    [
     "main",
@@ -1165,7 +1153,7 @@
   "x": [
    "held",
    "T-4189",
-   4637,
+   4639,
    5
   ]
  },
@@ -1176,17 +1164,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 11:20 PM Message on GitHub",
-   "at": "2026-12-02T23:20:45-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T23:14:12-05:00"
+   "t": "Work session",
+   "at": "2026-12-02T23:22:13-05:00"
   },
   {
    "w": "Operator",
@@ -1199,21 +1178,10 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-03T03:23:46Z",
-  "seconds": 67.0
+  "sent": "2026-12-03T04:20:18Z",
+  "seconds": 113.0
  },
- "inbox": [
-  {
-   "id": "c7367527933",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "done"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1226,12 +1194,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 2,
-  "total": 3,
-  "at": "11:21 PM",
+  "lanes": 1,
+  "total": 2,
+  "at": "11:24 PM",
   "why": "",
-  "at_iso": "2026-12-03T04:21:00+00:00",
+  "at_iso": "2026-12-03T04:24:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:24 PM ET</p></section>"
  }
 }

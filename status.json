@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T04:52:04.686405+00:00",
+ "at": "2026-12-03T04:55:07.511828+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[site] T-6905 every open issue listed",
    "model": "opus",
    "started": "2026-12-03T04:37:50.546Z",
-   "seconds": 854,
+   "seconds": 1036,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[build] T-5795 review fixes",
    "model": "opus",
    "started": "2026-12-03T04:44:05.579Z",
-   "seconds": 479,
+   "seconds": 661,
    "finished": null
   }
  ],
@@ -155,7 +155,7 @@
   "week_pct": 62.06,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T04:52:00+00:00",
+  "read_at": "2026-12-03T04:55:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -180,6 +180,18 @@
     "at": "2026-12-02T23:18:46-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-4193",
+    "w": "Idris",
+    "k": "build",
+    "t": "TestFlight builds and the App Store page are ready",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-02T23:54:13-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -229,7 +241,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T23:52:00-05:00",
+  "at": "2026-12-02T23:55:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -460,9 +472,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T04:51:52Z",
+  "at": "2026-12-03T04:54:52Z",
   "s": {
-   "T-4477": [
+   "T-4189": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -472,20 +484,28 @@
     "on main 3:29 PM ET",
     1796243356000,
     "Idris"
+   ],
+   "T-4477": [
+    "merged",
+    "on main 12:20 PM ET",
+    1796232024000,
+    "Idris"
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
+   "T-4189": "Scripts reach any https service through iOS",
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-4477": "Idris",
+   "T-4189": "Pernille",
    "T-5795": "Pernille",
+   "T-4477": "Idris",
    "T-6746": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-03T04:51:52Z",
+  "at": "2026-12-03T04:54:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -501,9 +521,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1319,
+    "held": 1322,
     "retry": null,
-    "parked": 183
+    "parked": 186
    },
    "cur": [],
    "ld": [
@@ -513,8 +533,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T04:51:23Z",
-    "ld": 4.38,
+    "at": "2026-12-03T04:54:26Z",
+    "ld": 4.34,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -528,18 +548,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T04:48:45Z",
-    "ld": 11.14,
+    "at": "2026-12-03T04:53:19Z",
+    "ld": 18.45,
     "c": 12,
     "sb": 3,
     "dk": [
-     412.2,
+     413.0,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -570,15 +590,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T04:52:04+00:00"
+   "at": "2026-12-03T04:55:07+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-03T04:51:52+00:00"
+   "at": "2026-12-03T04:54:52+00:00"
   }
  },
  "fw": {
-  "at": 1796273484,
+  "at": 1796273604,
   "s": [
    [
     "main",
@@ -858,7 +878,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -882,7 +902,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -962,7 +982,7 @@
   ],
   "mh": [
    1,
-   1796273034,
+   1796273594,
    0
   ],
   "pr": 1,
@@ -1251,7 +1271,7 @@
   "x": [
    "held",
    "T-4191",
-   3603,
+   3605,
    5
   ]
  },
@@ -1290,6 +1310,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T23:54:13-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-02T23:42:06-05:00"
   }
  ],
@@ -1311,12 +1340,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "11:52 PM",
+  "lanes": 4,
+  "total": 6,
+  "at": "11:55 PM",
   "why": "",
-  "at_iso": "2026-12-03T04:52:00+00:00",
+  "at_iso": "2026-12-03T04:55:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:55 PM ET</p></section>"
  }
 }

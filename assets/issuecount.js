@@ -1,7 +1,7 @@
 // Source with comments: tools/site/assets/issuecount.js in the company repository.
 (() => {
 'use strict';
-var S = window.CompanySite, D = document, me = D.currentScript, K = 'company.issues.count', AGE = 6e4, KEEP = ['proposal', 'emergency', 'urgent', 'approval', 'pitch'];  // T-6703: proposals count as issues
+var S = window.CompanySite, D = document, me = D.currentScript, K = 'company.issues.count', AGE = 6e4, NEVER = ['unrelated', 'report'];
 var DAY = 864e5, SM = '<!-- site-state issues -->', SL = 'company.issues.state';
 function etMs(d, t) {
 var g = Date.parse(d + 'T' + (t || '23:59') + ':00Z'), o = 0;
@@ -60,7 +60,7 @@ if (live.length) add(open[live[0]], live[0]);
 });
 Object.keys(open).forEach((s) => {
 var k = +s, o = open[s];
-if (!shown[k] && b.named.indexOf(k) < 0 && !off(o, k) && o.l.indexOf('unrelated') < 0 && o.l.some((x) => KEEP.indexOf(x) >= 0)) add(o, k);
+if (!shown[k] && b.named.indexOf(k) < 0 && !off(o, k) && !o.l.some((x) => NEVER.indexOf(x) >= 0)) add(o, k);
 });
 return { n: n, ans: ans, later: later, red: red };
 }
@@ -151,7 +151,7 @@ r.i.nodes.forEach((i) => {
 open[i.number] = { l: i.labels.nodes.map((x) => String(x.name).toLowerCase()), ans: answered(i, i.comments.nodes[0] || null, (l) => names.indexOf(l) >= 0), dl: dl(i.body), t: String(i.title || '').slice(0, 120) };
 });
 var all = !r.i.pageInfo.hasNextPage, now = Date.now(), qs = {};
-Object.keys(open).forEach((k) => { var o = open[k]; if (o.l.some((x) => KEEP.indexOf(x) >= 0) && o.l.indexOf('unrelated') < 0 && o.l.indexOf('main') < 0 && o.l.indexOf('site-state') < 0) qs[k] = o; });
+Object.keys(open).forEach((k) => { var o = open[k]; if (b.skip.indexOf(+k) < 0 && !o.l.some((x) => NEVER.indexOf(x) >= 0) && o.l.indexOf('main') < 0 && o.l.indexOf('site-state') < 0) qs[k] = o; });
 return load(b.repo).then((st) => { if (my !== gen) return; sync(st, qs, now, all); var x = count(b, open, all, st, now); put(x.n, x.ans, x.later, x.red); });
 }, () => draw(last() || { n: b.n, t: Date.parse(b.at) }));
 }).catch(() => last() || build());

@@ -50,7 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 
-- T-0447 12-02 22:50: 9373639505 in T-4187-idris/wt: hud tests on a pushed SwiftUI screen (alone, in a tab) green 9:33 PM; 8:46 PM red was the test reading the bar mid-settle. Suspect: hud placed while the answered form sheet leaves; testTheHUDAfterAnAnsweredFormIsUnderTheBar builds, unrun. Lesson: read frames after layoutIfNeeded with the new view in, and dump the tree in the failure message.
+- T-5795 12-03: cf956c6ad6 (midnight: shared AM/PM only on one date) on 96d69348f8 on 6b4dd4834c in scratch T-5795-idris/wt: Pernille review fix (half-hour spans cut beside refresh circle; small_span(), From form, ROW_FIT, real-draw fixture clocks-small-heads.json). Sim green J-...0008-...03fab7, host 5862/0. Open: re-review, land. Lesson: never swap a text into another tree's draw to test fit; the padding belongs to the text.
 {% endraw %}
 
 

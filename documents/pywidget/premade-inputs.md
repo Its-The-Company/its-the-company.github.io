@@ -596,8 +596,9 @@ York has moved and London has not). The bars cover the phone's own day, midnight
 long on a change day; each place's hours are `line.strong` cells and the shared part `accent` beside them, never
 stacked (Maren: stacking fell under 3:1).
 
-**Words.** "Shared hours / 9:00 AM–12:00 PM, in 39 min, 59 sec" before the next shared span (the count is a relative
-Text that ticks alone; per-minute entries replace it), "Shared now / to 12:00 PM" (Small: "Until 12:00 PM") during
+**Words.** "Shared hours / 9:00 AM–12:00 PM, in 39 min, 59 sec" before the next shared span (Small: "Shared / 9 AM–12 PM",
+short beside the refresh button, T-5795: one AM or PM when both ends share it on one day ("8 AM–12 AM" to midnight), "7:30–10:30 PM", and only the start,
+"From 10:30 AM", when more than 13 characters would not fit; the count is a relative Text that ticks alone; per-minute entries replace it), "Shared now / to 12:00 PM" (Small: "Until 12:00 PM") during
 one, ending where the shared span really ends, past the phone's midnight if it runs on (10 PM to 4 AM reads "to 4:00
 AM"), and "Shared all day" (Small and Medium: "Shared now / All day") when every place works the whole day, so the
 span has no end to name (T-4709 review: it read "to 12:00 AM", where the three-day look cut it), "No shared hour /

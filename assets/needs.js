@@ -12,13 +12,14 @@ var DAY = 864e5, answered = C.answered, day = C.day, getJ = C.getJ, allow = C.al
 function nums(a) { return (root.getAttribute(a) || '').split(/\s+/).filter(Boolean).map(Number); }
 var named = nums('data-named'), skip = nums('data-skip'), rest = nums('data-rest')[0] || 0, shut = document.getElementById('needs-closed'), names = [];
 var KEEP = ['proposal', 'emergency', 'urgent', 'approval', 'pitch'];
+function listed(i) { var l = labels(i); return l.indexOf('unrelated') < 0 && l.indexOf('report') < 0; }
 function mk(p, tag, cls, text) { return p.appendChild(el(tag, cls, text)); }
 function labels(i) { return (i.labels || []).map((x) => String(x.name || x).toLowerCase()); }
 function inv(l) { return names.indexOf(l) >= 0; }
 function off(i) { var l = labels(i); return skip.indexOf(i.number) >= 0 || l.indexOf('main') >= 0 || l.indexOf('site-state') >= 0; }
 function cap(k) { return k.charAt(0).toUpperCase() + k.slice(1); }
 function row(i, note) {
-var li = el('li', 'ny iq-row'), a, m, k = KEEP.concat('chat').filter((x) => labels(i).indexOf(x) >= 0)[0];
+var li = el('li', 'ny iq-row'), a, m, k = KEEP.concat('chat').filter((x) => labels(i).indexOf(x) >= 0)[0] || 'request';
 li.id = 'i' + i.number; mk(li, 'span', 'iq-dot off');
 a = mk(li, 'a', 'iq-a'); a.href = VIEW + '#' + i.number;
 mk(a, 'b', 'iq-t', i.title); mk(a, 'span', 'iq-d', note || C.clean(C.plain(i.body).split('\n').filter((x) => x.trim())[0] || ''));
@@ -259,7 +260,7 @@ li.getAttribute('data-nums').split(' ').forEach((n) => { shown[n] = 1; });
 if (!ns.length) { li.hidden = true; hidden++; return; }
 rows.push([li, ns[0], ns]);
 });
-var fresh = Object.keys(open).map((k) => open[k]).filter((i) => !shown[i.number] && named.indexOf(i.number) < 0 && labels(i).indexOf('unrelated') < 0 && labels(i).some((l) => KEEP.indexOf(l) >= 0));
+var fresh = Object.keys(open).map((k) => open[k]).filter((i) => !shown[i.number] && named.indexOf(i.number) < 0 && listed(i));
 if (fresh.length) {
 var ul = document.querySelector('ul[data-group="open"]') || mk(root, 'ul', 'iq-list');
 fresh.forEach((i) => { var li = ul.appendChild(row(i)); rows.push([li, i.number, [i.number]]); });

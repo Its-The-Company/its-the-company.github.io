@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4183 review fix 12-02 (c218bae5be, d07d1d12ce, Idris's H1/L1/L2): a Gregorian YYYY-MM-DD must be built in Calendar(identifier: .gregorian) with the phone's zone, never `.current` (Buddhist 2026 = 1483 CE). Lesson: mutant a test module with plain `python3 -m unittest` from its folder; `-I` drops the folder and every mutant "dies" of ImportError. Open: T-4904 (Idris) draft in scratch t4904-draft/.
 - T-6745 review 12-02 (b8bbaedaf0, Idris): approved on reading plus the Python check; Simulator tests never ran (xc.sh 75 for 50+ min). Lesson: xc.sh with no -destination picks a device and fails exit 65 on signing; always pass platform=iOS Simulator,name=iPhone 17.
 - T-5795 review 12-02 (6b4dd4834c, Idris): changes asked; a half-hour shared span still cuts in Clocks Small. Lesson: Playwright only on /usr/bin/python3 user site; run render probes without -I, from a scratch folder.
+- T-5795 re-review 12-03 (96d69348f8): changes asked again, one bug: AM/PM merge by suffix alone gives "8–12 AM" for 8 AM to midnight. Lesson: a short-range formatter needs a test at a span ending at 12:00 AM and one of 12 h or more.
 {% endraw %}
 
 

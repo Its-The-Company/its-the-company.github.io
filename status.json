@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T04:18:32.938683+00:00",
+ "at": "2026-12-03T04:21:39.104755+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 finish snapshot fix",
    "model": "opus",
    "started": "2026-12-03T04:02:35.650Z",
-   "seconds": 957,
+   "seconds": 1143,
    "finished": null
   }
  ],
@@ -81,8 +81,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 272,
-  "blocked_count": 18
+  "runnable_count": 254,
+  "blocked_count": 37
  },
  "meter": {
   "five_hour": {
@@ -130,7 +130,7 @@
   "week_pct": 62.06,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T04:18:00+00:00",
+  "read_at": "2026-12-03T04:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -146,13 +146,13 @@
    },
    {
     "lane": "a2",
-    "task": "T-4181",
+    "task": "T-4182",
     "w": "Idris",
     "k": "build",
-    "t": "Widgets refresh on their own and by a tap",
+    "t": "A failing widget says so and can recover",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-02T20:42:46-05:00",
+    "at": "2026-12-02T23:18:46-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -176,7 +176,7 @@
   }
  ],
  "disk": {
-  "free_gb": 45,
+  "free_gb": 44,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -185,14 +185,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T23:12:00-05:00",
+   "at": "2026-12-02T23:18:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T23:18:00-05:00",
+  "at": "2026-12-02T23:21:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -300,6 +300,13 @@
     "o": "c"
    },
    {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Run reports and the coordinator on whichever...",
+    "s": "next",
+    "o": "c"
+   },
+   {
     "w": "Idris",
     "k": "tools",
     "t": "Fix the MacBook test jobs that keep failing",
@@ -333,13 +340,6 @@
     "t": "Fix the failed MacBook job for...",
     "s": "next",
     "o": "c"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Keep the Mac mini disk free for good",
-    "s": "next",
-    "o": "c"
    }
   ],
   "done": [
@@ -360,10 +360,10 @@
    }
   ],
   "count": {
-   "next": 272,
+   "next": 254,
    "wait": 1,
-   "blocked": 17,
-   "you": 8
+   "blocked": 36,
+   "you": 17
   },
   "fin": {
    "n": 0,
@@ -409,7 +409,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T04:18:32Z",
+  "at": "2026-12-03T04:21:26Z",
   "s": {
    "T-5795": [
     "mergetest",
@@ -425,7 +425,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T04:18:32Z",
+  "at": "2026-12-03T04:21:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -441,9 +441,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1286,
+    "held": 1288,
     "retry": null,
-    "parked": 150
+    "parked": 153
    },
    "cur": [],
    "ld": [
@@ -453,12 +453,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T04:18:08Z",
-    "ld": 1.22,
+    "at": "2026-12-03T04:21:27Z",
+    "ld": 1.38,
     "c": 8,
     "sb": 0,
     "dk": [
-     44.6,
+     44.5,
      228.3
     ],
     "ss": [
@@ -506,15 +506,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T04:18:32+00:00"
+   "at": "2026-12-03T04:21:39+00:00"
   },
   "bl": {
-   "n": 18,
-   "at": "2026-12-03T04:18:25+00:00"
+   "n": 37,
+   "at": "2026-12-03T04:21:39+00:00"
   }
  },
  "fw": {
-  "at": 1796271396,
+  "at": 1796271645,
   "s": [
    [
     "main",
@@ -812,6 +812,72 @@
     ],
     0,
     0
+   ],
+   [
+    "a",
+    "T-4182/Idris",
+    "building",
+    1796271526,
+    [
+     [
+      "T-1766",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-3291",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-2232",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-5482",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-5851",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-5855",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-6458",
+      1,
+      1796271526,
+      0,
+      0
+     ],
+     [
+      "T-6459",
+      1,
+      1796271526,
+      0,
+      0
+     ]
+    ],
+    1,
+    0
    ]
   ],
   "mh": [
@@ -837,21 +903,6 @@
     ""
    ],
    [
-    "T-4182",
-    [
-     "T-1766",
-     "T-3291",
-     "T-2232",
-     "T-5482",
-     "T-5851",
-     "T-5855",
-     "T-6458",
-     "T-6459"
-    ],
-    1,
-    ""
-   ],
-   [
     "T-4184",
     [
      "T-5930",
@@ -864,21 +915,6 @@
      "T-4894"
     ],
     1,
-    ""
-   ],
-   [
-    "T-4186",
-    [
-     "T-0389",
-     "T-0635",
-     "T-0630",
-     "T-0588",
-     "T-0863",
-     "T-5806",
-     "T-5827",
-     "T-6076"
-    ],
-    9,
     ""
    ],
    [
@@ -896,6 +932,12 @@
      "T-5817",
      "T-6081"
     ],
+    0,
+    ""
+   ],
+   [
+    "T-4186",
+    [],
     0,
     ""
    ],
@@ -1123,7 +1165,7 @@
   "x": [
    "held",
    "T-4189",
-   4633,
+   4637,
    5
   ]
  },
@@ -1134,8 +1176,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-02T23:00:20-05:00"
+   "t": "Inbox \u2013 Evan's 11:20 PM Message on GitHub",
+   "at": "2026-12-02T23:20:45-05:00"
   },
   {
    "w": "Operator",
@@ -1145,13 +1187,33 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-02T23:14:12-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T23:18:46-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-03T03:23:46Z",
   "seconds": 67.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7367527933",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "done"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1166,10 +1228,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "11:18 PM",
+  "at": "11:21 PM",
   "why": "",
-  "at_iso": "2026-12-03T04:18:00+00:00",
+  "at_iso": "2026-12-03T04:21:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:18 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:21 PM ET</p></section>"
  }
 }

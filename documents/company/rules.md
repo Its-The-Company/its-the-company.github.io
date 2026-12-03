@@ -830,6 +830,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-02 5:01 PM ET** ((private)): Answers option A of the Operator's c7357921150: every project opens on its project page, even one with a single Widget, Page or Script (shown as one card), with Add for a Script, Widget or Page always in view. The 1:09 PM rule's one-part skip is withdrawn; T-6820 is not built
 - **2026-12-02 6:38 PM ET** ((private)): Confirms A again. Pages get looser guards than Widgets wherever possible: no widget memory, size or animation limits; a Page can run nearly any code a person writes and draw at any size, like a small app or site of its own. Limits stay only where the law, Apple's rules or the phone itself require them
 - **2026-12-02 7:48 PM ET** ((private)): Do it to four of the Operator's recommendations (c7363088506): one coder's guide that the AI prompt also reads; button functions live in Shared and any Widget or Page may use them (ends the one-widget rule); ready-made button actions for non-coders; a button's action set by tapping it on the Builder's display. The fifth (Works in widgets / Pages only marks) waits on his question about Shared and its name
+- **2026-12-02 7:53 PM ET** ((private)): Answers option A of the Operator's c7363625455: the section keeps the name Shared, holding shared functions and shared data files; a function only one part uses stays with that part
 {% endraw %}
 
 </div>

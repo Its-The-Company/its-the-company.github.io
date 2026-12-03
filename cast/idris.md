@@ -52,6 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6923 12-03 01:50: 209d705bb0 on personal/b: version error words (design.py+Swift reader), Add it back not default. Units 3503/0 J-...0125-...337793, UI 1/0 mini. Open: review, land; Maren on all-red buttons. Lesson: runner returns shots only for failing runs; passing shots need --here (45 min boot gap).
 - T-4185 12-03: 405b3a90f2 T-5830 partial (AnimationFrames: pictures/video to PNG frames; unit 45/0 J-...0223-...300352). T-4638 still only needs the Release run: Mac mini CPU gate held it 60+ min; patch in scratch T-4638-idris. Lesson: H.264 shifts pure green to (67,251,0); classify frames by nearest colour.
 - T-4477 12-03: T-5640 closed 687a126b69; T-6081 seen part 1 is a patch in scratch T-4477-idris (untested, runner exit 75). Lesson: List rows off screen are not in the XCUI tree.
+- T-7015 12-03: no iPhone numbers; card ops/requests/t7015-animation-iphone-card.md (803cd78b44) awaits the Operator's post; T-7042 = self-reporting probe. Lesson: board_tick add/note write the main board or lane-outbox; commit the outbox file.
 {% endraw %}
 
 

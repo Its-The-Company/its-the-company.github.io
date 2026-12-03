@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T03:29:40.999013+00:00",
+ "at": "2026-12-03T03:32:45.626294+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 10653,
+   "seconds": 10838,
    "finished": null
   }
  ],
@@ -119,12 +119,13 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 27.0,
-   "resets_at": "2026-12-03T03:30:00.954290+00:00",
+   "pct": null,
+   "resets_at": null,
    "used_words": "of your 5-hour allowance used",
    "read_at": "2026-12-02T22:28:32.638168-05:00",
    "source": "usage",
-   "left": 73.0,
+   "last_reset": "2026-12-03T03:30:00.954290+00:00",
+   "left": null,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
@@ -163,7 +164,7 @@
   "week_pct": 56.46,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T03:29:00+00:00",
+  "read_at": "2026-12-03T03:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,7 +251,7 @@
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T22:29:00-05:00",
+  "at": "2026-12-02T22:32:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -492,7 +493,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T03:29:29Z",
+  "at": "2026-12-03T03:32:34Z",
   "s": {
    "T-0588": [
     "mergetest",
@@ -532,7 +533,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T03:29:29Z",
+  "at": "2026-12-03T03:32:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -548,9 +549,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1397,
+    "held": 1400,
     "retry": null,
-    "parked": 117
+    "parked": 120
    },
    "cur": [],
    "ld": [
@@ -560,12 +561,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T03:28:53Z",
-    "ld": 2.59,
+    "at": "2026-12-03T03:32:11Z",
+    "ld": 1.68,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.1,
+     31.0,
      228.3
     ],
     "ss": [
@@ -575,20 +576,20 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T03:27:37Z",
-    "ld": 46.6,
+    "at": "2026-12-03T03:30:09Z",
+    "ld": 68.99,
     "c": 12,
     "sb": 5,
     "dk": [
-     407.4,
+     407.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
      "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-5",
+     "itsthecompany-runner-6"
     ]
    }
   }
@@ -619,15 +620,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T03:29:40+00:00"
+   "at": "2026-12-03T03:32:45+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T03:29:29+00:00"
+   "at": "2026-12-03T03:32:45+00:00"
   }
  },
  "fw": {
-  "at": 1796268464,
+  "at": 1796268707,
   "s": [
    [
     "main",
@@ -1048,7 +1049,7 @@
       1,
       1796268231,
       0,
-      0
+      1
      ],
      [
       "T-4654",
@@ -1320,7 +1321,7 @@
   "x": [
    "held",
    "T-4189",
-   4584,
+   4588,
    5
   ]
  },
@@ -1393,10 +1394,10 @@
   "main": 1,
   "lanes": 4,
   "total": 5,
-  "at": "10:29 PM",
+  "at": "10:32 PM",
   "why": "",
-  "at_iso": "2026-12-03T03:29:00+00:00",
+  "at_iso": "2026-12-03T03:32:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:32 PM ET</p></section>"
  }
 }

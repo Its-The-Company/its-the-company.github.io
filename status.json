@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T06:45:32.513171+00:00",
+ "at": "2026-12-03T06:48:33.532498+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -144,7 +144,7 @@
   "week_pct": 62.7,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T06:45:00+00:00",
+  "read_at": "2026-12-03T06:48:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -156,6 +156,7 @@
     "e": "high",
     "at": "2026-12-03T01:44:49-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -229,7 +230,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-03T01:45:00-05:00",
+  "at": "2026-12-03T01:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -461,17 +462,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T06:45:32Z",
+  "at": "2026-12-03T06:48:21Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796279912513
+    1796279901556
    ],
    "T-6765": [
     "mergeq",
     "2nd to merge",
-    1796278712513
+    1796278701556
    ],
    "T-4182": [
     "mergetest",
@@ -506,7 +507,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T06:45:32Z",
+  "at": "2026-12-03T06:48:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -519,12 +520,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 27,
+    "inline": 30,
     "conflicted": null,
-    "failed": 4,
-    "held": 1433,
+    "failed": 6,
+    "held": 1435,
     "retry": null,
-    "parked": 297
+    "parked": 300
    },
    "cur": [],
    "ld": [
@@ -534,12 +535,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T06:45:18Z",
-    "ld": 6.01,
+    "at": "2026-12-03T06:47:32Z",
+    "ld": 4.15,
     "c": 8,
     "sb": 0,
     "dk": [
-     38.8,
+     41.2,
      228.3
     ],
     "ss": [
@@ -570,11 +571,11 @@
   "wait": {
    "n": 31,
    "limit": 20,
-   "in_line": 3,
-   "parked": 28,
+   "in_line": 2,
+   "parked": 29,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T06:37:33+00:00",
+   "counted": "2026-12-03T06:47:51+00:00",
    "by": {
     "app": {
      "n": 28,
@@ -592,15 +593,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T06:45:32+00:00"
+   "at": "2026-12-03T06:48:33+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-03T06:45:32+00:00"
+   "at": "2026-12-03T06:48:33+00:00"
   }
  },
  "fw": {
-  "at": 1796280199,
+  "at": 1796280446,
   "s": [
    [
     "main",
@@ -729,17 +730,76 @@
    ],
    [
     "a",
+    "T-4181/Idris",
+    "building",
+    1796280289,
+    [
+     [
+      "T-0678",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-4280",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-1882",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-2912",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-0793",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-2021",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-0956",
+      1,
+      1796280289,
+      0,
+      0
+     ],
+     [
+      "T-1033",
+      1,
+      1796280289,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-4185/Idris",
     "building",
     1796278410,
     [
-     [
-      "T-4638",
-      1,
-      1796278410,
-      0,
-      0
-     ],
      [
       "T-6876",
       1,
@@ -751,6 +811,13 @@
       "T-6892",
       1,
       1796278410,
+      0,
+      0
+     ],
+     [
+      "T-4638",
+      5,
+      1796280231,
       0,
       0
      ]
@@ -842,21 +909,6 @@
   "pr": 1,
   "q": [
    [
-    "T-4181",
-    [
-     "T-0678",
-     "T-4280",
-     "T-1882",
-     "T-2912",
-     "T-0793",
-     "T-2021",
-     "T-0956",
-     "T-1033"
-    ],
-    0,
-    ""
-   ],
-   [
     "T-4182",
     [
      "T-1766",
@@ -927,11 +979,17 @@
     [],
     0,
     ""
+   ],
+   [
+    "T-4189",
+    [],
+    0,
+    "T-4181"
    ]
   ],
   "t": [
-   "T-4182",
-   1796279917,
+   "",
+   0,
    [],
    null
   ],
@@ -960,13 +1018,18 @@
     "T-4183",
     1796278826,
     1115
+   ],
+   [
+    "T-4182",
+    1796280235,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   6257,
-   5
+   6261,
+   4
   ]
  },
  "operators": [
@@ -1038,10 +1101,10 @@
   "main": 0,
   "lanes": 4,
   "total": 4,
-  "at": "1:45 AM",
+  "at": "1:48 AM",
   "why": "",
-  "at_iso": "2026-12-03T06:45:00+00:00",
+  "at_iso": "2026-12-03T06:48:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:45 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:48 AM ET</p></section>"
  }
 }

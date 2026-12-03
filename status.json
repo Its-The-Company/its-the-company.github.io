@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T02:50:42.194318+00:00",
+ "at": "2026-12-03T02:52:51.367590+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 8314,
+   "seconds": 8443,
    "finished": null
   },
   {
@@ -80,20 +80,28 @@
    "task": "[test] T-4187 HUD then T-4478 test Y",
    "model": "opus",
    "started": "2026-12-03T00:32:39.638Z",
-   "seconds": 8282,
+   "seconds": 8411,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[design] T-6860 report review fixes",
+   "model": "opus",
+   "started": "2026-12-03T02:52:07.950Z",
+   "seconds": 43,
+   "finished": null
+  }
+ ],
+ "who": "Idris x3",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-6860 widget interactions report",
    "model": "opus",
    "started": "2026-12-03T02:49:25.068Z",
-   "seconds": 77,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-03T02:51:58.553000+00:00"
+  },
   {
    "name": "idris",
    "task": "[research] T-6860 widget interactions answer",
@@ -117,14 +125,6 @@
    "started": "2026-12-03T00:16:08.118Z",
    "seconds": null,
    "finished": "2026-12-03T00:20:42.420000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4183 move spike out of app",
-   "model": "opus",
-   "started": "2026-12-03T00:19:30.411Z",
-   "seconds": null,
-   "finished": "2026-12-03T00:20:25.017000+00:00"
   }
  ],
  "queue": {
@@ -179,7 +179,7 @@
   "week_pct": 55.29,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T02:50:00+00:00",
+  "read_at": "2026-12-03T02:52:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -222,14 +222,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T21:48:00-05:00",
+   "at": "2026-12-02T21:51:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T21:50:00-05:00",
+  "at": "2026-12-02T21:52:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -255,10 +255,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-6860 widget interactions report",
-   "model": "opus",
-   "since": "2026-12-03T02:49:25.068Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -315,11 +315,11 @@
     "task": "T-4187"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "design",
     "t": "Write down what a widget can do with taps",
     "m": "opus",
-    "at": "2026-12-03T02:49:25.068Z",
+    "at": "2026-12-03T02:52:07.950Z",
     "o": "c",
     "task": "T-6860"
    }
@@ -489,22 +489,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T02:50:36Z",
+  "at": "2026-12-03T02:52:39Z",
   "s": {
    "T-4182": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796265696346
+    1796265699756
    ],
    "T-6611": [
     "mergeq",
     "2nd to merge",
-    1796261676346
+    1796261679756
    ],
    "T-4185": [
     "mergeq",
     "3rd to merge",
-    1796265696346
+    1796265699756
    ],
    "T-2912": [
     "mergetest",
@@ -539,7 +539,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T02:50:36Z",
+  "at": "2026-12-03T02:52:39Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -551,13 +551,13 @@
     "parked": 20
    },
    "m": {
-    "checking": 9,
-    "inline": 76,
+    "checking": 11,
+    "inline": 78,
     "conflicted": null,
-    "failed": 4,
-    "held": 1359,
+    "failed": 6,
+    "held": 1361,
     "retry": null,
-    "parked": 215
+    "parked": 217
    },
    "cur": [
     [
@@ -566,7 +566,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     11
     ]
    ],
    "ld": [
@@ -576,8 +576,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T02:50:24Z",
-    "ld": 0.66,
+    "at": "2026-12-03T02:52:40Z",
+    "ld": 0.61,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -615,7 +615,7 @@
    "parked": 21,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T02:40:49+00:00",
+   "counted": "2026-12-03T02:51:47+00:00",
    "by": {
     "app": {
      "n": 22,
@@ -633,15 +633,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T02:50:42+00:00"
+   "at": "2026-12-03T02:52:51+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T02:50:30+00:00"
+   "at": "2026-12-03T02:52:51+00:00"
   }
  },
  "fw": {
-  "at": 1796266128,
+  "at": 1796266253,
   "s": [
    [
     "main",
@@ -1250,7 +1250,7 @@
   "x": [
    "held",
    "T-4189",
-   4545,
+   4547,
    4
   ]
  },
@@ -1295,10 +1295,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "9:50 PM",
+  "at": "9:52 PM",
   "why": "",
-  "at_iso": "2026-12-03T02:50:00+00:00",
+  "at_iso": "2026-12-03T02:52:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:50 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:52 PM ET</p></section>"
  }
 }

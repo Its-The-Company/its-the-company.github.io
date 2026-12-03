@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-03T03:41:55.220230+00:00",
+ "at": "2026-12-03T04:03:20.707873+00:00",
  "session": {
   "active": true,
   "kind": "coord",
-  "started": "2026-12-02T14:46:53-05:00",
+  "started": "2026-12-02T23:00:20-05:00",
   "coord": {
    "active": true,
    "started": 1795341309,
@@ -69,48 +69,15 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-5795 snapshot tests red on main",
+   "task": "[build] T-5795 finish snapshot fix",
    "model": "opus",
-   "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 11387,
+   "started": "2026-12-03T04:02:35.650Z",
+   "seconds": 45,
    "finished": null
   }
  ],
  "who": "Idris",
- "recent": [
-  {
-   "name": "ines",
-   "task": "[plan] sort process lines to keep or close",
-   "model": "sonnet",
-   "started": "2026-12-03T03:26:44.391Z",
-   "seconds": null,
-   "finished": "2026-12-03T03:28:49.676000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-4187 HUD then T-4478 test Y",
-   "model": "opus",
-   "started": "2026-12-03T00:32:39.638Z",
-   "seconds": null,
-   "finished": "2026-12-03T03:25:55.181000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-6860 re-check",
-   "model": "opus",
-   "started": "2026-12-03T02:53:01.696Z",
-   "seconds": null,
-   "finished": "2026-12-03T02:53:19.733000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[design] T-6860 report review fixes",
-   "model": "opus",
-   "started": "2026-12-03T02:52:07.950Z",
-   "seconds": null,
-   "finished": "2026-12-03T02:52:52.997000+00:00"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -119,31 +86,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
+   "pct": 1.0,
    "resets_at": "2026-12-03T03:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-02T22:35:09.632983-05:00",
+   "read_at": "2026-12-02T23:03:11.717826-05:00",
    "source": "live",
-   "left": 100.0,
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 98.0,
    "resets_at": "2026-12-06T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-02T22:35:09.632983-05:00",
+   "read_at": "2026-12-02T23:03:11.717826-05:00",
    "source": "live",
    "left": 2.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 11.0,
-   "resets_at": "2026-12-06T06:59:59.954444+00:00",
+   "resets_at": "2026-12-06T07:00:00.318523+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-02T22:28:32.638168-05:00",
+   "read_at": "2026-12-02T23:00:03.177415-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-02T22:35:09.632983-05:00"
+  "read_at": "2026-12-02T23:03:11.717826-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -160,73 +127,11 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 56.46,
-  "usage_pct": 33.7,
+  "week_pct": 62.06,
+  "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T03:41:00+00:00",
-  "running": [
-   {
-    "lane": "a",
-    "task": "T-4477",
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T22:15:07-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-4181",
-    "w": "Idris",
-    "k": "build",
-    "t": "Widgets refresh on their own and by a tap",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T20:42:46-05:00",
-    "n": "Evan",
-    "d": 1,
-    "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-4186",
-    "w": "Idris",
-    "k": "build",
-    "t": "The editor completes code, shows errors and previews",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T21:53:10-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-4184",
-    "w": "Idris",
-    "k": "build",
-    "t": "A person's own script becomes a Home Screen widget",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T22:23:51-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6612",
-    "w": "Idris",
-    "k": "tools",
-    "t": "Fix the red main gate test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-02T22:33:30-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   }
-  ]
+  "read_at": "2026-12-03T04:03:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -246,7 +151,7 @@
   }
  ],
  "disk": {
-  "free_gb": 31,
+  "free_gb": 37,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -255,14 +160,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T22:41:00-05:00",
+   "at": "2026-12-02T22:58:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T22:41:00-05:00",
+  "at": "2026-12-02T23:03:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -275,15 +180,15 @@
  "pool": {
   "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
-  "at": "2026-12-02T14:46:44.326410-05:00"
+  "at": "2026-12-02T23:00:03.353684-05:00"
  },
  "lanes": [
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-5795 snapshot tests red on main",
+   "task": "[build] T-5795 finish snapshot fix",
    "model": "opus",
-   "since": "2026-12-03T00:32:07.518Z",
+   "since": "2026-12-03T04:02:35.650Z",
    "next": []
   },
   {
@@ -334,7 +239,7 @@
     "k": "build",
     "t": "The 1.0 showcase premades are built and in the Gallery",
     "m": "opus",
-    "at": "2026-12-03T00:32:07.518Z",
+    "at": "2026-12-03T04:02:35.650Z",
     "o": "c",
     "task": "T-5795"
    }
@@ -436,33 +341,8 @@
    "you": 8
   },
   "fin": {
-   "n": 9,
-   "rows": [
-    [
-     "T-6609",
-     "Fix the red land fix test"
-    ],
-    [
-     "T-6611",
-     "Fix the red live status..."
-    ],
-    [
-     "T-6860",
-     "Write down what a widget can..."
-    ],
-    [
-     "T-6837",
-     "Let the MacBook runner work..."
-    ],
-    [
-     "T-6806",
-     "Keep the governor tests off..."
-    ],
-    [
-     "T-6807",
-     "Plan the three-part project..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -504,9 +384,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T03:41:46Z",
+  "at": "2026-12-03T04:03:00Z",
   "s": {
-   "T-0630": [
+   "T-4184": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -516,35 +396,19 @@
     "on main 3:29 PM ET",
     1796243356000,
     "Idris"
-   ],
-   "T-4477": [
-    "merged",
-    "on main 12:20 PM ET",
-    1796232024000,
-    "Idris"
    ]
   },
   "nm": {
-   "T-0630": "Add alternates to the quote key in the key row",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
-   "T-4477": "People build a widget from blocks without code"
+   "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
-   "T-0630": "Idris",
-   "T-5795": "Pernille",
-   "T-4477": "Idris",
-   "T-6609": "Odalys",
-   "T-6611": "Maren",
-   "T-6860": "Idris",
-   "T-6837": "Odalys",
-   "T-6806": "Odalys",
-   "T-6807": "Idris",
-   "T-6770": "Idris",
-   "T-5326": "Idris"
+   "T-4184": "Idris",
+   "T-5795": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-03T03:41:46Z",
+  "at": "2026-12-03T04:03:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -560,9 +424,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1410,
+    "held": 1431,
     "retry": null,
-    "parked": 130
+    "parked": 151
    },
    "cur": [],
    "ld": [
@@ -572,12 +436,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T03:41:46Z",
-    "ld": 0.81,
+    "at": "2026-12-03T04:02:35Z",
+    "ld": 5.64,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.0,
+     44.9,
      228.3
     ],
     "ss": [
@@ -587,18 +451,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T03:40:46Z",
-    "ld": 46.81,
+    "at": "2026-12-03T03:47:00Z",
+    "ld": 39.3,
     "c": 12,
     "sb": 4,
     "dk": [
-     405.9,
+     407.5,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5",
      "itsthecompany-runner-6"
     ]
    }
@@ -612,7 +476,7 @@
    "parked": 24,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T03:32:55+00:00",
+   "counted": "2026-12-02T23:00:03-05:00",
    "by": {
     "app": {
      "n": 23,
@@ -630,15 +494,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T03:41:55+00:00"
+   "at": "2026-12-03T04:03:20+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T03:41:46+00:00"
+   "at": "2026-12-03T04:03:13+00:00"
   }
  },
  "fw": {
-  "at": 1796269202,
+  "at": 1796270542,
   "s": [
    [
     "main",
@@ -863,246 +727,110 @@
     ],
     0,
     0
-   ],
-   [
-    "a",
-    "T-4477/Idris",
-    "building",
-    1796267707,
-    [
-     [
-      "T-5817",
-      1,
-      1796267707,
-      0,
-      0
-     ],
-     [
-      "T-6081",
-      1,
-      1796267707,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-4181/Idris",
-    "building",
-    1796262166,
-    [
-     [
-      "T-2912",
-      1,
-      1796262166,
-      1,
-      0
-     ],
-     [
-      "T-0793",
-      1,
-      1796262166,
-      1,
-      0
-     ],
-     [
-      "T-1033",
-      1,
-      1796262166,
-      1,
-      0
-     ],
-     [
-      "T-0678",
-      1,
-      1796262166,
-      0,
-      0
-     ],
-     [
-      "T-4280",
-      1,
-      1796262166,
-      0,
-      0
-     ],
-     [
-      "T-1882",
-      1,
-      1796262166,
-      0,
-      0
-     ],
-     [
-      "T-2021",
-      1,
-      1796262166,
-      0,
-      0
-     ],
-     [
-      "T-0956",
-      1,
-      1796262166,
-      0,
-      0
-     ]
-    ],
-    12,
-    1
-   ],
-   [
-    "b",
-    "T-4186/Idris",
-    "building",
-    1796266390,
-    [
-     [
-      "T-0635",
-      1,
-      1796266390,
-      1,
-      0
-     ],
-     [
-      "T-0389",
-      1,
-      1796266390,
-      0,
-      0
-     ],
-     [
-      "T-0630",
-      1,
-      1796266390,
-      0,
-      0
-     ],
-     [
-      "T-0588",
-      1,
-      1796266390,
-      0,
-      1
-     ],
-     [
-      "T-0863",
-      1,
-      1796266390,
-      0,
-      0
-     ],
-     [
-      "T-5806",
-      1,
-      1796266390,
-      0,
-      0
-     ],
-     [
-      "T-5827",
-      1,
-      1796266390,
-      0,
-      0
-     ],
-     [
-      "T-6076",
-      1,
-      1796266390,
-      0,
-      0
-     ]
-    ],
-    9,
-    0
-   ],
-   [
-    "b",
-    "T-4184/Idris",
-    "building",
-    1796268231,
-    [
-     [
-      "T-5930",
-      1,
-      1796268231,
-      0,
-      0
-     ],
-     [
-      "T-0866",
-      1,
-      1796268231,
-      0,
-      0
-     ],
-     [
-      "T-0510",
-      1,
-      1796268231,
-      0,
-      0
-     ],
-     [
-      "T-4588",
-      1,
-      1796268231,
-      0,
-      1
-     ],
-     [
-      "T-4893",
-      1,
-      1796268231,
-      0,
-      1
-     ],
-     [
-      "T-4654",
-      1,
-      1796268231,
-      0,
-      1
-     ],
-     [
-      "T-5310",
-      1,
-      1796268231,
-      0,
-      0
-     ],
-     [
-      "T-4894",
-      1,
-      1796268231,
-      0,
-      0
-     ]
-    ],
-    1,
-    1
-   ],
-   [
-    "b",
-    "T-6612/Idris",
-    "building",
-    1796268810,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1796268364,
+   1796270434,
    0
   ],
   "pr": 1,
-  "q": [],
+  "q": [
+   [
+    "T-4181",
+    [
+     "T-0678",
+     "T-4280",
+     "T-1882",
+     "T-2912",
+     "T-0793",
+     "T-2021",
+     "T-0956",
+     "T-1033"
+    ],
+    12,
+    ""
+   ],
+   [
+    "T-4182",
+    [
+     "T-1766",
+     "T-3291",
+     "T-2232",
+     "T-5482",
+     "T-5851",
+     "T-5855",
+     "T-6458",
+     "T-6459"
+    ],
+    1,
+    ""
+   ],
+   [
+    "T-4184",
+    [
+     "T-5930",
+     "T-0866",
+     "T-0510",
+     "T-4588",
+     "T-4893",
+     "T-4654",
+     "T-5310",
+     "T-4894"
+    ],
+    1,
+    ""
+   ],
+   [
+    "T-4185",
+    [
+     "T-4638",
+     "T-6876",
+     "T-6892"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4186",
+    [
+     "T-0389",
+     "T-0635",
+     "T-0630",
+     "T-0588",
+     "T-0863",
+     "T-5806",
+     "T-5827",
+     "T-6076"
+    ],
+    9,
+    ""
+   ],
+   [
+    "T-4193",
+    [
+     "T-2943",
+     "T-0556"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4477",
+    [
+     "T-5817",
+     "T-6081"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4192",
+    [],
+    0,
+    ""
+   ]
+  ],
   "t": [
    "",
    0,
@@ -1314,7 +1042,7 @@
   "x": [
    "held",
    "T-4189",
-   4596,
+   4618,
    5
   ]
  },
@@ -1326,52 +1054,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-02T22:24:54-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T22:15:07-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-02T20:42:46-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T21:53:10-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T22:23:50-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T22:33:30-05:00"
+   "at": "2026-12-02T23:00:20-05:00"
   }
  ],
  "reply": {
@@ -1382,24 +1065,21 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "10:41 PM",
+  "lanes": 0,
+  "total": 1,
+  "at": "11:03 PM",
   "why": "",
-  "at_iso": "2026-12-03T03:41:00+00:00",
-  "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:41 PM ET</p></section>"
+  "at_iso": "2026-12-03T04:03:00+00:00",
+  "started": "11:00 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:03 PM ET</p></section>"
  }
 }

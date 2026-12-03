@@ -50,7 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 
-- T-0447 12-02 10:50: hud still over Stop/trash on the real Console (iPhone). Uncommitted test testTheHUDIsUnderTheBarOfAPushedSwiftUIScreen in T-4187-idris/wt PromptPlacementTests (never run: runner silent since 9:51 AM, Mini busy/boot gate). Lesson: never squash/rebase in a feature copy (packet forbids); say "check faults" instead.
+- T-0447 12-02 22:50: 9373639505 in T-4187-idris/wt: hud tests on a pushed SwiftUI screen (alone, in a tab) green 9:33 PM; 8:46 PM red was the test reading the bar mid-settle. Suspect: hud placed while the answered form sheet leaves; testTheHUDAfterAnAnsweredFormIsUnderTheBar builds, unrun. Lesson: read frames after layoutIfNeeded with the new view in, and dump the tree in the failure message.
 {% endraw %}
 
 

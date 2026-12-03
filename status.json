@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T01:30:07.637720+00:00",
+ "at": "2026-12-03T01:33:15.419192+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 3480,
+   "seconds": 3667,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[test] T-4187 HUD then T-4478 test Y",
    "model": "opus",
    "started": "2026-12-03T00:32:39.638Z",
-   "seconds": 3447,
+   "seconds": 3635,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 55.29,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T01:30:00+00:00",
+  "read_at": "2026-12-03T01:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,14 +198,14 @@
     "src": "plan-a"
    },
    {
-    "lane": "b2",
-    "task": "T-4184",
-    "w": "Idris",
-    "k": "build",
-    "t": "A person's own script becomes a Home Screen widget",
+    "lane": "b3",
+    "task": "T-6611",
+    "w": "Maren",
+    "k": "tools",
+    "t": "Fix the red live status counts test",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-02T18:47:04-05:00",
+    "at": "2026-12-02T20:32:41-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -229,7 +229,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T20:28:00-05:00",
+   "at": "2026-12-02T20:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T20:30:00-05:00",
+  "at": "2026-12-02T20:33:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -496,12 +496,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T01:30:07Z",
+  "at": "2026-12-03T01:32:56Z",
   "s": {
    "T-4193": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796260687637
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-6611": [
+    "merged",
+    "on main 7:45 PM ET",
+    1796258732000,
+    "Maren"
    ],
    "T-5795": [
     "merged",
@@ -512,10 +518,12 @@
   },
   "nm": {
    "T-4193": "TestFlight builds and the App Store page are ready",
+   "T-6611": "Fix the red live status counts test",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
    "T-4193": "Idris",
+   "T-6611": "Maren",
    "T-5795": "Pernille",
    "T-6837": "Odalys",
    "T-6806": "Odalys",
@@ -525,36 +533,27 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T01:30:07Z",
+  "at": "2026-12-03T01:32:56Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 15
+    "parked": 17
    },
    "m": {
-    "checking": 12,
+    "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1278,
+    "held": 1281,
     "retry": null,
-    "parked": 760
+    "parked": 156
    },
-   "cur": [
-    [
-     [
-      "T-4193"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     12
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -562,8 +561,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T01:30:08Z",
-    "ld": 1.81,
+    "at": "2026-12-03T01:32:32Z",
+    "ld": 2.43,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -594,16 +593,16 @@
  },
  "hc": {
   "wait": {
-   "n": 16,
+   "n": 17,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T01:16:25+00:00",
+   "counted": "2026-12-03T01:31:10+00:00",
    "by": {
     "app": {
-     "n": 15,
+     "n": 16,
      "limit": 20,
      "open": true
     },
@@ -618,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T01:30:07+00:00"
+   "at": "2026-12-03T01:33:15+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T01:30:07+00:00"
+   "at": "2026-12-03T01:33:15+00:00"
   }
  },
  "fw": {
-  "at": 1796261338,
+  "at": 1796261584,
   "s": [
    [
     "main",
@@ -972,7 +971,7 @@
       1,
       1796252278,
       0,
-      1
+      0
      ],
      [
       "T-3291",
@@ -1109,6 +1108,15 @@
     ],
     1,
     0
+   ],
+   [
+    "b",
+    "T-6611/Maren",
+    "building",
+    1796261561,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1117,26 +1125,10 @@
    0
   ],
   "pr": 1,
-  "q": [
-   [
-    "T-4181",
-    [
-     "T-0678",
-     "T-4280",
-     "T-1882",
-     "T-2912",
-     "T-0793",
-     "T-2021",
-     "T-0956",
-     "T-1033"
-    ],
-    0,
-    ""
-   ]
-  ],
+  "q": [],
   "t": [
-   "T-4193",
-   1796260638,
+   "",
+   0,
    [],
    null
   ],
@@ -1325,8 +1317,8 @@
   "x": [
    "held",
    "T-4189",
-   4465,
-   6
+   4469,
+   5
   ]
  },
  "operators": [
@@ -1363,8 +1355,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-02T18:47:04-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-02T20:32:41-05:00"
   }
  ],
  "reply": {
@@ -1388,10 +1380,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "8:30 PM",
+  "at": "8:33 PM",
   "why": "",
-  "at_iso": "2026-12-03T01:30:00+00:00",
+  "at_iso": "2026-12-03T01:33:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:33 PM ET</p></section>"
  }
 }

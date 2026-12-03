@@ -407,6 +407,8 @@ Opening a project shows one screen, in this order:
 2. **Pages**, each Page output (T-4478).
 3. **Shared**, what every part uses: the data functions (`sources`), helpers and other files, marked "Used by every part" in Maren's drawing. A project's other outputs, a Script (`run`) or a Shortcuts action (`shortcut`), are listed here with their file (23.4 asks whether they are the Investor's "extension").
 
+*2026-12-02, T-6818 (an Investor #325 c7357859810, 3:31 PM ET, `log/rulings.md`): the parts are a project's final products, widgets, Pages and plain Scripts (no visual part), more kinds later (an iMessage extension, not in 1.0). Built as `ProjectProductKind` (one list: Widgets, Pages, Scripts) and `ProjectParts.groups`: a `run` output is a Script; a `shortcut` output joins the Script whose file it runs, or makes that file a Script when no `run` output runs it (one that runs a widget's file adds nothing); Shared is the data functions, then every other file no product is made of. 23.4's open question is answered by the same rule: a Script is a product, a Shortcuts action is not one. Every project opens on this page, one product too (23.4, the 5:01 PM rule).*
+
 **An empty part shows no heading** (company decision, T-6807; Maren confirms it in her drawing, which leaves it open): a project with widgets and no Pages shows Widgets and Shared only, as iOS lists hide an empty section, and the screen's + offers a new Widget or Page. Shared shows whenever it holds a file.
 
 The order follows how people think ("my widget", "my page"), not how the files are stored. Today's pager of `ProjectParts` and `ProjectSetup` (T-6331, `documents/app/project-setup.md`) is the start of it: its parts are grouped under the three headings instead of paged in one row.
@@ -427,6 +429,8 @@ The Builder is not a screen of its own reached from the project. On a widget's s
 
 ### 23.4 One part: straight to it
 
+*2026-12-02, withdrawn by Evan's rule of 5:01 PM ET (#325 c7360113379, `log/rulings.md` 5:01 PM): every project opens on its project page, one with a single Widget, Page or Script too, shown there as one card, with Add for a Script, Widget or Page always in view. There is no path straight to a part, and T-6820 is not built.* On a one-product project the page shows that product's group alone (an empty group has no heading, 23.1) and Shared when it holds a file; 23.4's two settled points (Back to Projects on a skipped project, Shared under the part's Files) fall with it.
+
 A project whose outputs are exactly one part (Shared files are not parts and do not count) opens straight on that part's screen: a widget on its widget screen (23.2), a Page on the Page, an extension on its file. Adding a second part shows the three-part screen from then on; removing back to one opens straight again.
 
 **Settled here (company decisions, T-6807), from what Maren's drawing shows without deciding (`documents/app/project-screen.md`, "Drawn as a reading, not decided"):** on a skipped project Back goes to Projects, and the project's Shared files are listed under that part's Files, so nothing becomes unreachable.
@@ -443,6 +447,13 @@ Today a placed widget is an `AppIntentConfiguration` with one parameter, which w
 - The app can read a placed widget's choices but never write them (`WidgetCenter` lists the configurations). So the sheet cannot show the app's latest values.
 
 **One place, both ways, or no Edit Widget.** The ruling of 2:14 PM requires one place: a change in Edit Widget shows in the app's Settings section, and a change in the app shows in the card. What iOS gives (above) makes the second half hard: the card shows the values stored in the placed widget's configuration, and the app cannot rewrite them. The spike T-6825 tries it: each row's value resolved from the widget's Settings when the card is drawn (an entity whose title is read fresh), and a choice made in the card written back to the widget's Settings through the same reader and lock. If the card can show a value that the app has since changed, the two are not kept in step, and Edit Widget is left out of 1.0. There is no per-placed-copy way: a value that belongs to one placed widget and not to its Settings is what the ruling rules out, so T-6829 (one run per set of placed choices) is dropped by it, and T-6828 only carries the app's value to the card and the card's to the app.
+
+**Spike result (T-6825, 2026-12-02, Idris): no. Edit Widget is left out of 1.0.** Run on the iPhone 17e Simulator (iOS 27) at 5:21 PM ET, with a throwaway configuration intent built only with `PYWIDGET_SPIKE_6825` (`documents/app/t6825-spike/src/`, outside the app tree and every target; its first lines say how to run it again). Its rows: Widget (Countdown or Sky), Show and When tapped (each list read from the chosen widget through `@IntentParameterDependency`), and Refresh button. Show was kept in one place, a Settings file in the App Group, as T-6828 would keep it: the query answered every stored value with that file's value now, and the widget's provider wrote a card choice to the file under the lock only when the choice was newer than the file. Evidence: `documents/app/t6825-spike/` (three screenshots and the call log, `notes.txt`).
+- **Tap and button choices in the one-list card: yes.** When tapped listed Open its Page, Open its code, Open Projects and Run refresh() for Countdown, and Refresh button the same list as a row of its own; choosing Run refresh() and Open Projects was kept (shot 3).
+- **The card and the app's Settings kept in step both ways: no.** Card to app works: choosing Named event in the card reached the provider (`show.id=named@…`), which wrote it to the Settings under the lock (the app then read `show=named`), and a later reload with the old choice did not write over a newer change made in the app (`wrote=false`). App to card does not: after the app set the Settings back to Next event and reloaded the timeline, iOS asked the query again and got the title Next event (`show.entities(for: …) settings=next`, and the provider saw `show.title=Next event`), yet the reopened card still read **Named event** (shot 3). The card draws the value as it was stored when it was chosen, and the app cannot rewrite a placed widget's stored choices, so a change made in the app never shows in the card.
+- Not finished, and no longer needed: whether a row can be hidden for a widget that does not use it, and Show's list for Sky (the test did not find the Widget row a second time). Countdown's Show list was Next event and Named event, from the chosen widget.
+
+So, by an Investor's 2:14 PM ruling (#325 c7355832862), Edit Widget is not built for 1.0: T-6826, T-6827, T-6828 and T-6830 are dropped, and frame 4 of the drawing is not built. Placing a widget still uses today's one-row card (Choose a widget); a widget's settings are changed in the app only. Nothing is built around it.
 
 ### 23.6 What this changes in other records (dated lines added in this commit)
 
@@ -463,7 +474,7 @@ Idris, P1, from T-6807/T-6808 (an Investor #325 c7354015890, limited by c7355832
 |---|---|---|
 | T-6818 | Group a project's parts as Widgets, Pages and Shared, and find the one-part case (`ProjectParts`) | ProjectPartsTests |
 | T-6819 | Draw the project screen in three parts | seen, light and dark |
-| T-6820 | Open a one-part project straight on its part | ProjectSetupUITests |
+| ~~T-6820~~ | Withdrawn by the 5:01 PM rule (#325 c7360113379): every project opens on its project page | none |
 | T-6821 | Open a widget on its display, Settings and files | seen |
 | T-6822 | Show what a widget shows in its Settings section (SettingsPage's rows; the Gallery and widget-tap routes open the widget) | PremadeSettingsTests: an edit is read by the widget's next run |
 | T-6823 | Put When tapped and Buttons in the same Settings section | WidgetActionSettingTests |

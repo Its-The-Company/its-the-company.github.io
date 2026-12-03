@@ -1129,6 +1129,9 @@ Drawing: `documents/app/project-screen.md` (Maren, 54127455c9).
   project opens straight on its widget; a widget shows its display, one Settings section and its files; a Settings
   edit is seen by the placed widget; Edit Widget on a long-press shows the same Settings, kept in step both ways (or is
   left out of 1.0 if T-6825 says no); light and dark.
+  *2026-12-02: "a one-widget project opens straight on its widget" is withdrawn by Evan's rule of 5:01 PM ET (#325
+  c7360113379, `log/rulings.md` 5:01 PM): every project opens on its project page, one with a single Widget, Page or
+  Script too (one card), with Add for a Script, Widget or Page always in view; T-6820 is not built.*
 - **Evidence:** screenshots of the three-part screen, a widget opened and the Edit Widget card, light and dark; the
   land:xc runs of the steps' tests.
 - **Targets:** `pywidget/ios/App/Projects`, `pywidget/ios/App/Pages`, `pywidget/ios/Shared/WidgetPlacement.swift`,
@@ -1145,7 +1148,7 @@ Drawing: `documents/app/project-screen.md` (Maren, 54127455c9).
 
 - T-6818 [build] Group a project's parts as Widgets, Pages and Shared
 - T-6819 [build] Draw the project screen in three parts
-- T-6820 [build] Open a one-part project straight on its part
+- T-6820 withdrawn by the 5:01 PM rule (#325 c7360113379): every project opens on its project page, not built
 - T-6821 [build] Open a widget on its display, Settings and files
 - T-6822 [build] Show what a widget shows in its Settings section
 - T-6823 [build] Put When tapped and Buttons in the widget's Settings

@@ -33,7 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-6650/6649/6652 12-01 14:05: scratch T-6650-idris/wt replayed onto main 227248631d (detached): ad3c962a9a/0012fd5c5b/8a6ed4d222 + 1d3e067a1e Pernille's M1 (import not a copy) and L1 (retry vs Restore); L2 left. Units 3286/0 J-...1349-...447966, mutants red J-...1345-...11050b, landcheck green. Open: re-review, land. Lesson: only an indexed ProjectStore's Get writes pywidget.json; a plain test store has no origin.
 - T-4577/T-4556 12-02 14:57: scratch T-4478-idris/wt d495d715d6 (slice 10): testY watches its clock (stop redraws >1100 s, fail before tap >1500 s). 12-01 PM: 480/634 s were SpringBoard 60 s idle waits per long-press, not the tap; perform() ran in PyWidgetExtension. Open: testY green (gate 75 x2 12-02, CPU 0% idle), save run lines. Lesson: read the t= lines before blaming the step that was cut off.
 
 - T-5659/T-5663 12-01 15:05: scratch T-5796-idris/wt 575dfbd33e = Pernille review fix on d45019ff9e/106b468862 (M1 pywidget_builder in <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.NEVER, L1 flip past LIMIT is look:, L2 Empty self-judging, L3 no task numbers). Host 5350/0, xc J-...1457-...11979a 3/0, NEVER mutant red. Open: re-review, land, iPhone. Lesson: a bundled file's import is never "user"; only NEVER stops it.
@@ -48,9 +47,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. ProjectMove's disk tests are class ProjectMoveDiskTests; a wrong class filter runs 0. T-6446 open (Pernille's review): archive.md.
 
 - T-5795 12-03: cf956c6ad6 (midnight: shared AM/PM only on one date) on 96d69348f8 on 6b4dd4834c in scratch T-5795-idris/wt: Pernille review fix (half-hour spans cut beside refresh circle; small_span(), From form, ROW_FIT, real-draw fixture clocks-small-heads.json). Sim green J-...0008-...03fab7, host 5862/0. Open: re-review, land. Lesson: never swap a text into another tree's draw to test fit; the padding belongs to the text.
+- T-6716 12-03 01:00: 911b3c4ad5 seen part (UI walk light/dark, 18 shots in docs/reviews/t6716-evidence). Open: review; reader words for "version": 2 and red-on-blue Add it back (Maren). Lesson: runner returns only failing shots; take shots with --here and -resultBundlePath.
+- T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
+- T-4477 12-03: e0cbd84111 T-5817 seen; 547216fd41 T-6081 partial. Open: weather seen proof, review. Lesson: a runner job outlives a killed xc_run.
 {% endraw %}
 
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/python/pywidget_builder/diagrams/builder_files_version_svg.py (Idris, T-6923, 2026-12-03). No generated image. -->
+<title id="t">The version error and Add it back, in a design file edited as code</title>
+<desc id="d">Left: a design laid out as version 1, with a root, whose version line was changed to 2. At Save the reader reads it as version 2 and refuses the root; the question says: This design says "version": 2, but it is laid out as version 1. then This edit turns off the Builder for this project. Undo puts the Builder's version back. with Turn off the Builder and Cancel. Any other unknown field at the top of the file says: This design has a field the Builder doesn't know. Right: a design with no version line is offered Add it back, first of three buttons, Add it back, Turn off the Builder and Cancel, each a grey capsule with the app's red text, the alert's normal colours. None is a default action, so none is filled blue.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 15px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .b { font-size: 14px; fill: #b3261e; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .m { font-size: 12px; font-family: Menlo, monospace; fill: #1d1f23; }</style>
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="30" y="40" class="big">The version error and Add it back</text>
+<text x="30" y="72" class="e">"VERSION": 2 ON A VERSION 1 DESIGN</text>
+<rect x="30" y="86" width="210" height="132" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="106" class="m">{</text>
+<text x="58" y="122" class="m">"schema": ...,</text>
+<text x="58" y="138" class="m">"version": 2,</text>
+<text x="58" y="154" class="m">"catalog": 1,</text>
+<text x="58" y="170" class="m">"output": "widget",</text>
+<text x="58" y="186" class="m">"root": { ... }</text>
+<text x="44" y="202" class="m">}</text>
+<rect x="52" y="125" width="112" height="18" rx="4" fill="none" stroke="#8a5a00" stroke-width="1.4"/>
+<text x="30" y="240" class="s">Read as version 2, whose blocks</text>
+<text x="30" y="257" class="s">are in "displays": the "root" is</text>
+<text x="30" y="274" class="s">version 1's. The words name both.</text>
+<line x1="242" y1="152" x2="268" y2="152" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="272" y="86" width="300" height="254" rx="24" fill="#eeeef0" stroke="#b9bbc1" stroke-width="1.2"/>
+<text x="294" y="118" class="h">Turn off the Builder</text>
+<text x="294" y="142" class="s">This design says "version": 2, but it is</text>
+<text x="294" y="159" class="s">laid out as version 1.</text>
+<text x="294" y="176" class="s"></text>
+<text x="294" y="193" class="s">This edit turns off the Builder for this</text>
+<text x="294" y="210" class="s">project. Undo puts the Builder's version</text>
+<text x="294" y="227" class="s">back.</text>
+<rect x="290" y="252" width="264" height="36" rx="18" fill="#dcdcdf"/>
+<text x="422" y="275" class="b" text-anchor="middle">Turn off the Builder</text>
+<rect x="290" y="296" width="264" height="36" rx="18" fill="#dcdcdf"/>
+<text x="422" y="319" class="b" text-anchor="middle">Cancel</text>
+<text x="612" y="72" class="e">A MISSING VERSION LINE</text>
+<rect x="612" y="86" width="320" height="247" rx="24" fill="#eeeef0" stroke="#b9bbc1" stroke-width="1.2"/>
+<text x="634" y="118" class="h">Add it back</text>
+<text x="634" y="142" class="s">This design is missing its version line. Add</text>
+<text x="634" y="159" class="s">it back writes "version": 1, and the Builder</text>
+<text x="634" y="176" class="s">stays on.</text>
+<rect x="630" y="201" width="284" height="36" rx="18" fill="#dcdcdf"/>
+<text x="772" y="224" class="b" text-anchor="middle">Add it back</text>
+<rect x="630" y="245" width="284" height="36" rx="18" fill="#dcdcdf"/>
+<text x="772" y="268" class="b" text-anchor="middle">Turn off the Builder</text>
+<rect x="630" y="289" width="284" height="36" rx="18" fill="#dcdcdf"/>
+<text x="772" y="312" class="b" text-anchor="middle">Cancel</text>
+<text x="612" y="357" class="s">Add it back is first, in the alert's normal</text>
+<text x="612" y="374" class="s">colours. It is no default action, so it is not</text>
+<text x="612" y="391" class="s">filled blue (before T-6923: red text on blue).</text>
+<text x="30" y="430" class="e">ANY OTHER FIELD AT THE TOP OF THE FILE</text>
+<rect x="30" y="444" width="900" height="76" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="46" y="468" class="s">An unknown field there is the file's, not a block's: “This design has a field the Builder doesn't know.”</text>
+<text x="46" y="488" class="s">A version 1 design with "displays" and no "root" says “This design says "version": 1, but it is laid out as version 2.”</text>
+<text x="46" y="508" class="s">Both layouts at once is not a version fault: the plain words above.</text>
+</svg>

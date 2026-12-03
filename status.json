@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T07:38:05.170394+00:00",
+ "at": "2026-12-03T07:41:05.634079+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -144,7 +144,7 @@
   "week_pct": 62.7,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T07:38:00+00:00",
+  "read_at": "2026-12-03T07:41:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -219,7 +219,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-03T02:38:00-05:00",
+  "at": "2026-12-03T02:41:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -451,39 +451,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T07:37:57Z",
+  "at": "2026-12-03T07:40:58Z",
   "s": {
    "T-6765": [
     "mergeq",
     "1st to merge",
-    1796278677690
+    1796278678713
    ],
    "T-6923": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796283477690
+    1796283478713
    ],
-   "T-6859": [
+   "T-6749": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
    "T-4183": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 1:20 AM ET",
+    1796278820000,
+    "Idris"
    ]
   },
   "nm": {
    "T-6765": "Reports show only their own period's mockups",
    "T-6923": "Clearer version error and Add it back colours",
-   "T-6859": "Offer Edit with AI with your own key in Pro",
+   "T-6749": "Let the editor preview import a project's other files",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-6765": "Odalys",
    "T-6923": "Idris",
-   "T-6859": "Pernille",
+   "T-6749": "Idris",
    "T-4183": "Idris",
    "T-6716": "Idris",
    "T-6818": "Idris",
@@ -495,7 +496,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T07:37:57Z",
+  "at": "2026-12-03T07:40:58Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -507,22 +508,22 @@
     "parked": 24
    },
    "m": {
-    "checking": 0,
-    "inline": 80,
+    "checking": 3,
+    "inline": 83,
     "conflicted": null,
     "failed": null,
-    "held": 1646,
+    "held": 1649,
     "retry": null,
-    "parked": 366
+    "parked": 369
    },
    "cur": [
     [
      [
       "T-6923"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     0
+     3
     ]
    ],
    "ld": [
@@ -532,12 +533,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T07:37:34Z",
-    "ld": 2.15,
+    "at": "2026-12-03T07:40:12Z",
+    "ld": 2.39,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.3,
+     40.4,
      228.3
     ],
     "ss": [
@@ -549,16 +550,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-03T07:36:59Z",
-    "ld": 26.54,
+    "at": "2026-12-03T07:37:57Z",
+    "ld": 41.37,
     "c": 12,
-    "sb": 5,
+    "sb": 4,
     "dk": [
-     420.5,
+     420.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-5",
      "itsthecompany-runner-6",
@@ -569,39 +569,39 @@
  },
  "hc": {
   "wait": {
-   "n": 31,
+   "n": 27,
    "limit": 20,
    "in_line": 2,
-   "parked": 29,
+   "parked": 25,
    "open": true,
    "mq": false,
-   "counted": "2026-12-03T07:29:47+00:00",
+   "counted": "2026-12-03T07:39:49+00:00",
    "by": {
     "app": {
-     "n": 28,
+     "n": 25,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 5,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 3,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-03T07:38:05+00:00"
+   "at": "2026-12-03T07:41:05+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-03T07:38:05+00:00"
+   "at": "2026-12-03T07:40:58+00:00"
   }
  },
  "fw": {
-  "at": 1796283432,
+  "at": 1796283555,
   "s": [
    [
     "main",
@@ -1029,7 +1029,7 @@
   "x": [
    "held",
    "T-4188",
-   6311,
+   6313,
    6
   ]
  },
@@ -1093,10 +1093,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "2:38 AM",
+  "at": "2:41 AM",
   "why": "",
-  "at_iso": "2026-12-03T07:38:00+00:00",
+  "at_iso": "2026-12-03T07:41:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:41 AM ET</p></section>"
  }
 }

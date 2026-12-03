@@ -836,6 +836,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-02 11:18 PM ET** (typed into a Claude session on the Mac mini (about 11:18 PM 12-02)): For this week, Evan's account takes over BYOK (own-key Edit with AI) and the editor's previews: the T-4186 feature and its open steps are built in direct sessions typed into the Mac mini on Evan's account, not by lane sessions; the lines are held on a tracking issue so no lane takes them, and progress is posted there. This replaces, for T-4186 only, option A of an Investor's 10:23 PM ruling (the editor stays with Jeremy's account); T-4184 stays with Jeremy's account
 - **2026-12-03 12:11 AM ET** ((private)): Progress and status updates go on the main thread (#325). Any other issue is opened only for a request that needs an Investor's answer or action, and is not used for updates; the direct BYOK and Previews session on Evan's account is already running
 - **2026-12-03 1:22 AM ET** ((private)): While the main account is at full usage and Evan's account takes its high-priority work, Jeremy's account takes more of the main account's app work too, so it always has work to do
+- **2026-12-03 3:13 AM ET** ((private)): Until 2:00 AM ET Sun 12-06 (the main account's weekly reset), the stand-in coordinator on Evan's account stays in charge even when it sees the main account's coordinator running: it does not hand back, turn the report runner back on, or stop for those short main-account runs. Answers the question in #325 c7371952926
 {% endraw %}
 
 </div>

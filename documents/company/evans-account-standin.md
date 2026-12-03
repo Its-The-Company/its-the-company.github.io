@@ -51,8 +51,10 @@ Opening line: `Read ops/plans/evans-account-standin.md and act as section 1, the
    when its `run` is morning, evening or weekly and reports/last_report.txt does not already show that report sent,
    run `python3 tools/report_facts.py --kind <run>` and start one background report agent described
    "[report] <run>" with ops/prompts/work.md's "A report due" packet (coordinator.md step 5). One report each time.
-4. **Hand back.** When main's coordinator runs again (step 1's check, on each wake; main resets 2:00 AM ET 12-06), or
-   when T-6902 has landed: set ops/report_run.json back to `{"on": true}`, write ops/coord_handoff.md as step 6 of the
+4. **Hand back.** At 2:00 AM ET Sun 12-06 (main's weekly reset), or when T-6902 has landed. Not for main's coordinator
+   running before then: an Investor #325 c7371990156 (3:13 AM 12-03, log/rulings.md) keeps the stand-in in charge through
+   the keeper's short main runs, which check the inbox and end. Step 1's check applies only at the stand-in's start.
+   Then: set ops/report_run.json back to `{"on": true}`, write ops/coord_handoff.md as step 6 of the
    prompt says, commit both by path, say so on the main thread, and stop.
 
 ## 2. BYOK and Previews (#437)

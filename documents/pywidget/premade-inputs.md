@@ -233,7 +233,16 @@ contract:
   not a UTF-8 JSON object, write nothing and stop. Merge: for each key the writer owns, set it to the writer's value
   (or remove it, as the Page removes `pinned`); every other key keeps the value the file has **now**, not the one the
   writer read earlier. The Page owns its s4.2 keys; a Python run owns exactly the keys it `set()` during the run.
-  Write a temp file in the same folder, rename it over `premade.json`, then release.
+  Write a temp file in the same folder, then flush it, then rename it over `premade.json`, then release. Both halves
+  keep this order (2026-11-18, T-4533; T-5011: the Python half is tested, the Swift half is pending a run): (1) write the whole merged file to the temp file and flush
+  the writer's buffer; (2) sync the temp file's descriptor, `fcntl(F_FULLFSYNC)` first (on Apple systems plain
+  `fsync` only hands the bytes to the drive, which may reorder them after the rename), then plain `fsync` if the
+  filesystem refuses F_FULLFSYNC; (3) fail closed: an error from both means no rename, the temp file is removed,
+  `premade.json` stays byte for byte, and the writer reports failure (Swift `.writeFailed`; Python `save()` returns
+  `False` and keeps its keys dirty for the next save); (4) rename, then release. No fsync of the folder after the
+  rename: a rename lost in a power cut leaves the old file complete and readable, so the writer's change waits for its
+  next save, and a second full flush under the lock would only make the other writer wait. Python: `_premade_lock._sync`;
+  Swift: `PremadeSettingsFile.sync`.
 - **Hold.** Only the read, merge, write and rename: milliseconds. Never across a fetch, a sensor wait or an `await`.
   An app suspended while it holds a file lock in the App Group container is killed (`0xdead10cc`), so the Swift
   writer takes and releases the lock inside one synchronous block.

@@ -41,17 +41,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
-- T-6507 12-01: feature packet takes every step; "by" names builder; review left out when its builder codes here. Owner-split tests live in feature_two_sessions_test too.
-- T-6296 12-01: disk_sweep_temp_test goes red when a test it names is moved to retired/tests/ or its prefix leaves the code; take samples from code_prefixes(REPO), read both places.
-- T-6681 12-01: board.py <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> keeps off only person_owned lines (Investors/Person); Operator, unassigned, former workers already pass it. Owner rule lives once, in dispatch.feature_owner.
-- T-6701 12-01 0d9b755df7: git bisect run exports GIT_DIR to each step; any old-commit script that runs git init under it makes the shared repo bare. Guard in the caller (env), not only the callee, and check core.bare after.
-- T-6703 12-01: an Issues filter lives in three places: build (needs.skipped), needs.js off()/KEEP, issuecount.js off()/KEEP; change all. No Playwright here, so browser parts skip: say the JS ran untested. run.sh refuses tests that read code as text.
-- T-6308 12-01: a test that cuts a slice of supervisor.sh and runs it under set -u breaks when a variable is set above the slice (LAND_JOB_LIVE, T-5399); set it in the harness, leave supervisor.sh.
-- T-6752 12-02: a re-dealt P0 may already be on main; git log --all --grep=<id> first, then verify live and report, no second commit.
-- T-6306 12-02: a page sentence about a rule must keep the rule's scope: a pin refusal holds a line from its account only (dispatch.refusal_holds); T-6681 owner is any umbrella up the 'part of' chain, not only an "app feature". DIGEST pins code, not wording, so a sentence fix leaves it. tests/run.sh may sit long in the heavy-slot queue; run the suite file directly.
-- T-6797 12-02 657be2275f: refusal study = join stream tool_use input to refused tool_result id, run from the MAIN checkout (worktree ops/runs is partial); watcher days are rolling 24 h. model-guard refusals come from prompts naming too few tags; tests/agent_tags_test.py runs the real hook over ops/prompts.
-- T-6804 12-02 1d480b5830: classifier refused Xcode runs = compound shape our packets printed (cd, XC_ prefix, redirect, rm, &); fix the text that prescribes it (tools/xc_run.sh). Big tool output is saved under the profile folder: reading it is refused; write to scratch.
 - T-6837 12-02: a runner bump moves macbook_runner_test's VERSION pin (~line 531) too. config.json merges into DEFAULT_CONFIG, so "set in the file" needs Runner.config_set, not the value.
+- T-6953 12-03: a "waiting" reading is only as true as the pass that archives drafts; the tick's settle (step 1d1) is starved by a long coordinator tick, and the jobs loop's merge_reset job skipped on a dirty board, settle with it (jobs.log 12-02 10:36 PM..03:36). Settle now runs on a dirty board too. Watcher/count fixes: f77330889c, ad30439602. Direct `python3 tests/<file>` when run.sh sits queued.
 {% endraw %}
 
 

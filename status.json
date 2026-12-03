@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T05:29:04.107581+00:00",
+ "at": "2026-12-03T05:32:11.720410+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -58,16 +58,24 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[review] T-5795 midnight fix",
+   "model": "opus",
+   "started": "2026-12-03T05:31:47.688Z",
+   "seconds": 24,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
+ "recent": [
+  {
    "name": "idris",
    "task": "[build] T-5795 review fixes",
    "model": "opus",
    "started": "2026-12-03T04:44:05.579Z",
-   "seconds": 2698,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-03T05:31:37.849000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[site] T-6905 every open issue listed",
@@ -91,14 +99,6 @@
    "started": "2026-12-03T04:28:01.067Z",
    "seconds": null,
    "finished": "2026-12-03T04:43:42.740000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-5795 finish snapshot fix",
-   "model": "opus",
-   "started": "2026-12-03T04:02:35.650Z",
-   "seconds": null,
-   "finished": "2026-12-03T04:27:45.911000+00:00"
   }
  ],
  "queue": {
@@ -153,7 +153,7 @@
   "week_pct": 62.7,
   "usage_pct": 35.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T05:29:00+00:00",
+  "read_at": "2026-12-03T05:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -199,7 +199,7 @@
   }
  ],
  "disk": {
-  "free_gb": 40,
+  "free_gb": 39,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -208,14 +208,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-03T00:23:00-05:00",
+   "at": "2026-12-03T00:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-12-03T00:29:00-05:00",
+  "at": "2026-12-03T00:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -232,17 +232,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-5795 review fixes",
+   "task": "[review] T-5795 midnight fix",
    "model": "opus",
-   "since": "2026-12-03T04:44:05.579Z",
+   "since": "2026-12-03T05:31:47.688Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
    "since": null,
    "next": []
@@ -283,11 +283,11 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "The 1.0 showcase premades are built and in the Gallery",
     "m": "opus",
-    "at": "2026-12-03T04:44:05.579Z",
+    "at": "2026-12-03T05:31:47.688Z",
     "o": "c",
     "task": "T-5795"
    }
@@ -441,7 +441,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T05:29:04Z",
+  "at": "2026-12-03T05:31:51Z",
   "s": {
    "T-6749": [
     "mergetest",
@@ -467,7 +467,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T05:29:04Z",
+  "at": "2026-12-03T05:31:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -476,16 +476,16 @@
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 29
+    "parked": 28
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1356,
+    "held": 1359,
     "retry": null,
-    "parked": 221
+    "parked": 223
    },
    "cur": [],
    "ld": [
@@ -495,8 +495,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T05:28:16Z",
-    "ld": 3.16,
+    "at": "2026-12-03T05:31:51Z",
+    "ld": 2.19,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -510,17 +510,19 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T05:25:44Z",
-    "ld": 50.4,
+    "at": "2026-12-03T05:28:52Z",
+    "ld": 43.53,
     "c": 12,
-    "sb": 2,
+    "sb": 4,
     "dk": [
-     416.9,
+     414.2,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -551,15 +553,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T05:29:04+00:00"
+   "at": "2026-12-03T05:32:11+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-03T05:28:58+00:00"
+   "at": "2026-12-03T05:32:00+00:00"
   }
  },
  "fw": {
-  "at": 1796275636,
+  "at": 1796275880,
   "s": [
    [
     "main",
@@ -903,7 +905,7 @@
   ],
   "mh": [
    1,
-   1796275477,
+   1796275708,
    0
   ],
   "pr": 1,
@@ -989,12 +991,17 @@
     "T-6765",
     1796275643,
     0
+   ],
+   [
+    "T-6905",
+    1796275692,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4191",
-   3639,
+   3643,
    5
   ]
  },
@@ -1035,6 +1042,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1047,10 +1055,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "12:29 AM",
+  "at": "12:32 AM",
   "why": "",
-  "at_iso": "2026-12-03T05:29:00+00:00",
+  "at_iso": "2026-12-03T05:32:00+00:00",
   "started": "11:00 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:00 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:32 AM ET</p></section>"
  }
 }

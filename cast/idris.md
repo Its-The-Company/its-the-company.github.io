@@ -48,10 +48,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-5795 12-03: cf956c6ad6 (midnight: shared AM/PM only on one date) on 96d69348f8 on 6b4dd4834c in scratch T-5795-idris/wt: Pernille review fix (half-hour spans cut beside refresh circle; small_span(), From form, ROW_FIT, real-draw fixture clocks-small-heads.json). Sim green J-...0008-...03fab7, host 5862/0. Open: re-review, land. Lesson: never swap a text into another tree's draw to test fit; the padding belongs to the text.
 - T-6716 12-03 01:00: 911b3c4ad5 seen part (UI walk light/dark, 18 shots in docs/reviews/t6716-evidence). Open: review; reader words for "version": 2 and red-on-blue Add it back (Maren). Lesson: runner returns only failing shots; take shots with --here and -resultBundlePath.
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
 - T-4477 12-03: e0cbd84111 T-5817 seen; 547216fd41 T-6081 partial. Open: weather seen proof, review. Lesson: a runner job outlives a killed xc_run.
+- T-6923 12-03 01:50: 209d705bb0 on personal/b: version error words (design.py+Swift reader), Add it back not default. Units 3503/0 J-...0125-...337793, UI 1/0 mini. Open: review, land; Maren on all-red buttons. Lesson: runner returns shots only for failing runs; passing shots need --here (45 min boot gap).
 {% endraw %}
 
 

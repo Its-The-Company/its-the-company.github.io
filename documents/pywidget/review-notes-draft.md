@@ -2,7 +2,7 @@
 layout: "default"
 title: "pywidget v1: App Review notes, draft"
 section: "documents"
-description: "[App Name] is a Python development environment for iPhone and iPad. Users write and run their own Python scripts, and a script can draw a home screen or Lock Screen widget."
+description: "[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/app-store-drafts/' | relative_url }}">← App Store Drafts</a><a href="{{ '/documents/pywidget/review-notes-draft.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Draft</span><span>Day 4 · Sun Oct 25</span><span><code>pywidget/docs/release/review-notes-draft.md</code></span></div><h1>pywidget v1: App Review notes, draft</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
@@ -22,29 +22,29 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 ## Notes text
 
 
-[App Name] is a Python development environment for iPhone and iPad. Users write and run their own Python scripts, and a script can draw a home screen or Lock Screen widget.
+[App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-The app runs code from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit before running.[T-0901: Premades open as editable copies.] A user's script may make its own network requests.
+Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends one file and the user's request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
 
 RUNTIME
-CPython [3.15.1] and its standard library are bundled in the app. Bundled packages: [requests, jedi, pyflakes]. Compiled packages such as numpy are not in this version, and there is no package installer. Native modules are signed frameworks inside the bundle.
+CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. No compiled packages (such as numpy) and no package installer in this version. Native modules are signed frameworks in the bundle.
 [T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. The ctypes module and the Objective-C runtime bridge are removed from the build, so scripts cannot call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for the user's own secrets. Location and motion are asked the first time a script needs them, with a purpose string, and notifications through the system prompt; the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. There is no HealthKit, contacts, photos or calendar access.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for the user's secrets. Location, motion and notifications are asked the first time a script needs them (purpose strings, system prompt); the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. No HealthKit, contacts, photos or calendar access.
 
 WIDGETS [G5: delete this section if widgets are cut]
-A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh is used only to update the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship in the build[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; it works without an account, and an optional personal token stays in the Keychain. [T-5829: Animated widgets (Pro) show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
+A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh only updates the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; no account needed; an optional token stays in the Keychain. [T-5829: Animated widgets (Pro) show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
 
 SHORTCUTS
 App Intents: Run Script, Run Script with Input, Refresh Widgets. They run one of the user's widget scripts[T-0790: , or any script from the user's library]; the input is data, not code.
 
 IN-APP PURCHASE
-One non-consumable, "[Pro name]", unlocks [G6: [T-2373: background refresh]]. [T-5815: Settings tab > pywidget Pro shows it and has a Restore purchase link.] The free app is complete for writing and running your own Python.
+One non-consumable, "[Pro name]", unlocks [G6: [T-2373: background refresh]]. [T-5815: Settings tab > pywidget Pro shows it and has a Restore purchase link.] The free app is complete for the user's own Python.
 
 PRIVACY
-No account, no sign-in, no server, no analytics, no tracking. Scripts, widgets and logs stay on the device and in folders the user chooses.
+No account, sign-in, server, analytics or tracking. Scripts, widgets and logs stay on the device and in folders the user chooses unless the user sends them.
 
 NO HIDDEN FEATURES
 There are no hidden, dormant or server-enabled features. [G8: lane out of the Release extension: The build has no code paths for features not described here.]
@@ -77,6 +77,7 @@ DEMO (no account needed)
 | IN-APP PURCHASE section at all | G7 App Store Connect product exists |
 | "no code paths for features not described" (bracket G8: lane out of the Release extension; Ines ruling T-2309, R1) | G8 Release-extension symbol check passes with the lane and its Shared/ bridge code compiled out (HEAD today: `pywidget/ios/Shared/LaneGuard.swift:13-17`, `pywidget/ios/project.yml:329-331`, `:341`). Fallback if Python must stay linked there: replace the sentence with "Nothing is switched on at runtime or from a server." |
 | Demo step 3 wording | G9 purpose strings final |
+| T-6859 bracket (Edit with AI) | Edit with AI is in the submitted build, in Settings > Editor, with Pro (T-6859, `pywidget/ios/App/AIEdit/AIEditAccess.swift`), and the published privacy policy has its "Edit with AI (Pro)" section (privacy-policy-draft.md). Fails: the sentence goes whole. If Pro is not for sale the row is not shown, and the sentence goes too |
 | T-5829 bracket (animated widgets) | The Pro Animation component (T-5829) is in the build that is submitted, seen on an iPhone, with its frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> set from a measured iPhone limit (T-5640). Fails: the sentence goes, and section "Animation" below says what replaces it. Never sent with a frame rate in it |
 
 </div>
@@ -116,6 +117,31 @@ background refresh. The "(Pro)" in the [T-5829] sentence says it is part of Pro 
 
 If the gate fails (the component is not in the build): the sentence goes whole. If only the tap run (3) ships, it
 becomes: "Widgets can play a short animation on a tap with WidgetKit's update animation." (78 characters.)
+
+## Edit with AI (T-6859, Pernille, 2026-12-02; draft)
+
+What the [T-6859] sentence in HOW CODE RUNS covers. With Pro, Settings > Editor > Edit with AI (your own key) lets the
+person paste their own Anthropic API key, pick one of their .py files and type a request. Send sends that file's text,
+its name and the request from the device straight to Anthropic's Messages API with the person's key; the answer is the
+whole new file, shown as a line diff, written only on Keep, with Undo after. Nothing goes through the company. Without
+Pro the row carries the Pro tag and opens the Pro screen, and nothing is sent. Code: `pywidget/ios/App/AIEdit/`;
+docs: `documents/app/ai-edit.md`.
+
+Why the notes say it: HOW CODE RUNS says the app runs code only from the user and the build and downloads none from our
+servers or other users. An AI edit is text from Anthropic that becomes the user's file, so the notes say where it comes
+from and that the user sees and accepts each change (2.5.2: nothing runs that the user has not kept, and it runs as the
+user's own script would). The privacy sentence is the same fact as the policy's "Edit with AI (Pro)" section (5.1.1,
+5.1.2: the data goes to a third party only at the user's action, with their own account).
+
+Open, not decided here:
+- A reviewer needs an Anthropic key to see an edit. The company cannot give one without spending money (the Investors'
+  "approve", the charter's third gate); without a key the screen shows the key field and Send says no key is saved,
+  and nothing is sent. Whoever fills the notes decides with the Investors whether a demo key is offered, or whether
+  the notes say the feature needs the user's own key and nothing else.
+- The IN-APP PURCHASE line's [G6] contents do not name Edit with AI; "Pro's" in the bracket says it is part of Pro
+  (2.3.2). Whoever fills G6 adds it there if there is room.
+- Guideline 4.7 and 5.1.2(i) readings for an AI feature with the user's own key are mine from memory, not from a saved
+  Apple page; a person reads the pages before submission (matrix section 0).
 
 ## HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run)
 
@@ -180,6 +206,25 @@ SHORTCUTS; "and prints the result" in demo step 1; the Files sentence shortened;
 they run" to "to read and edit before running"; the two iPhone demo brackets merged into
 "[T-0811: iPhone: [T-5815: Projects tab > ]Examples > tip_splitter.py > Run.]" (T-5815's path fills T-0811's
 [Examples entry]). Five characters of headroom.
+
+Recount 2026-12-02 (T-6859, Pernille), tools/store_copy_check.py --notes, every bracket in: 3991 characters, 3991 bytes, of
+4,000 (3995 before). Added the [T-6859] Edit with AI sentence in HOW CODE RUNS (section "Edit with AI"), 156 characters with
+its leading space. Cut to make room, no claim removed: "development environment" to "IDE"; "The app runs code from" to
+"Code comes from"; "Users write and run their own Python scripts, and" to "Users write and run their own Python;"; "in the app"
+after the bundled standard library; the numpy sentence to "No compiled packages (such as numpy) and no package installer
+in this version."; "inside" to "in" for native modules; "the user's own secrets" to "the user's secrets"; the permission
+sentence to "Location, motion and notifications are asked the first time a script needs them (purpose strings, system
+prompt)"; "There is no HealthKit" to "No HealthKit"; "ship in the build" to "ship"; the GitHub token clause to "no account
+needed; an optional token stays in the Keychain."; "complete for writing and running your own Python" to "complete for the
+user's own Python"; the PRIVACY list to "No account, sign-in, server, analytics or tracking." Nine characters of headroom.
+
+Recount 2026-12-03 (T-6859 review, Idris's medium 3; Pernille), same check: 3996 characters, 3996 bytes, of 4,000 (3991
+before). PRIVACY's "Scripts, widgets and logs stay on the device and in folders the user chooses" was not true with the
+[T-6859] bracket in (a file goes to Anthropic when the user sends it), nor of a user's script that sends data; it now
+ends "unless the user sends them", as the policy draft's short version says, and it holds with or without the bracket.
+Cut to make room, no claim removed: "to read and edit before running" to "to read and edit first"; "Background refresh is
+used only to update the user's widgets." to "Background refresh only updates the user's widgets."; "changes show as a diff,
+saved only on Keep" to "edits show as a diff, kept only on Keep" in the [T-6859] bracket. Four characters of headroom.
 
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 

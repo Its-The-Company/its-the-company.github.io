@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-6393 land red 11-30 (my own UI test built a bare XCUIApplication; UITestLaunchScanTests refused it). Fixed with XCUIApplication.pywidget(fresh: false, start: .home, firstRun: .asIs): the helper with every hook off is still a person's launch. Lesson: run UITestLaunchScanTests (whole PyWidgetTests) before sending any new file under UITests/. xc.sh exit 75 while "slots are waiting on the runner" is a wait, not a disk stop: run the same command again in a loop with a long timeout.
 - T-4192 11-30: held, not ticked; open step T-6557 (thinned App Store size on store page + press kit). Lesson: board_tick add writes the live board; note queues to ops/<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox (commit it).
 - T-6557 12-01: stopped twice (C14). Store archive refusals in order: state_words.py (cleared by Maren, T-6572), then the legal links check (LegalLinks.privacyPolicy nil). Lesson: before any store archive, grep both pro_card.$status and LegalLinks.swift; upload.sh's --out must be a fresh folder.
 - T-5086 redo 12-01 (from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> 6dcffd8036+b1adb3dae8): python.org's .pkg receipt says PackageVersion "0"; read the framework's Resources/Info.plist for the version. tools/mutants.py copies tools/ and tests/ only: a test reading pywidget/ needs --also. The Investor also installed UnixTools, so python3 is now 3.15.
@@ -49,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4835/T-4647/T-4622 12-02 in copy T-4183-idris (a6306c3538, 1ab6624c23): a parked cherry-pick conflicted with T-4905's Swift end rule; kept both. Lesson: a long xc.sh chain prints several "exit 0" lines per step (build prints 2), so a monitor counting exits stops early; wait on the shell's own pid.
 - T-4183 review fix 12-02 (c218bae5be, d07d1d12ce, Idris's H1/L1/L2): a Gregorian YYYY-MM-DD must be built in Calendar(identifier: .gregorian) with the phone's zone, never `.current` (Buddhist 2026 = 1483 CE). Lesson: mutant a test module with plain `python3 -m unittest` from its folder; `-I` drops the folder and every mutant "dies" of ImportError. Open: T-4904 (Idris) draft in scratch t4904-draft/.
 - T-6745 review 12-02 (b8bbaedaf0, Idris): approved on reading plus the Python check; Simulator tests never ran (xc.sh 75 for 50+ min). Lesson: xc.sh with no -destination picks a device and fails exit 65 on signing; always pass platform=iOS Simulator,name=iPhone 17.
+- T-5795 review 12-02 (6b4dd4834c, Idris): changes asked; a half-hour shared span still cuts in Clocks Small. Lesson: Playwright only on /usr/bin/python3 user site; run render probes without -I, from a scratch folder.
 {% endraw %}
 
 

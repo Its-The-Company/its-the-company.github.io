@@ -837,6 +837,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-03 12:11 AM ET** ((private)): Progress and status updates go on the main thread (#325). Any other issue is opened only for a request that needs an Investor's answer or action, and is not used for updates; the direct BYOK and Previews session on Evan's account is already running
 - **2026-12-03 1:22 AM ET** ((private)): While the main account is at full usage and Evan's account takes its high-priority work, Jeremy's account takes more of the main account's app work too, so it always has work to do
 - **2026-12-03 3:13 AM ET** ((private)): Until 2:00 AM ET Sun 12-06 (the main account's weekly reset), the stand-in coordinator on Evan's account stays in charge even when it sees the main account's coordinator running: it does not hand back, turn the report runner back on, or stop for those short main-account runs. Answers the question in #325 c7371952926
+- **2026-12-03 7:29 AM ET** ((private)): A widget's board of tap regions (T-6887) has no 44 pt floor: its cells may be as small as the widget face allows. The 44 pt minimum stays for ordinary labelled buttons, where it is Apple's guidance (44 pt default, 28 pt minimum) and a missed tap opens the app; Jeremy may still ask to drop it there. A premade dot that moves to the cell tapped (T-7006) comes before the pet premade (T-6890)
+- **2026-12-03 7:30 AM ET** ((private)): For 12-03 (a one-day trial) the merge group takes up to 4 app changes into one checked run instead of 2 (ops/merge_group.json max 4); results posted to the Investors on #325; they may go back to 2 before the day ends.
 {% endraw %}
 
 </div>

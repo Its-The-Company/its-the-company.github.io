@@ -536,11 +536,11 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `d.what` | What it shows | detail sheet label | DRAFT |
    | `d.uses` | Uses | detail sheet label | DRAFT |
    | `add.t` | Add {name} | add sheet title | DRAFT |
-   | `add.home1` | Touch and hold the Home Screen, tap Edit, then Add Widget. | add sheet step 1, Home Screen families [recall] | DRAFT |
-   | `add.home2` | Search for PyWidget and add the widget. | add sheet step 2 | DRAFT |
+   | `add.home1` | Touch and hold the Home Screen, tap Edit at the top left, then Add Widget. | add sheet step 1, Home Screen families [checked on the Simulator, T-5708] | DRAFT |
+   | `add.home2` | Search for PyWidget, swipe to Python widget, then tap Add Widget. | add sheet step 2 | DRAFT |
    | `add.home3` | Touch and hold it, tap Edit Widget, then choose {name}. | add sheet step 3 (T-0051 entity query) | DRAFT |
-   | `add.lock1` | Touch and hold the Lock Screen, then tap Customize. | add sheet step 1, Lock Screen families [recall] | DRAFT |
-   | `add.lock2` | Tap the widget area and choose PyWidget. | add sheet step 2, Lock Screen [recall] | DRAFT |
+   | `add.lock1` | Touch and hold the Lock Screen, then tap Customize. | add sheet step 1, Lock Screen families [checked on the Simulator, T-5708] | DRAFT |
+   | `add.lock2` | Tap Add Widgets, choose PyWidget, swipe to Python widget, then tap a size. | add sheet step 2, Lock Screen [checked on the Simulator, T-5708] | DRAFT |
    | `add.lock3` | Tap the widget, then choose {name}. | add sheet step 3, Lock Screen | DRAFT |
    | `add.foot` | iOS adds widgets from the Home Screen and Lock Screen; PyWidget can’t place one. | add sheet footer | DRAFT |
    | `pro:e.unlock` | Unlock with Pro | owned by s5.7 (T-0333); used here | DRAFT |

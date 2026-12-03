@@ -69,7 +69,7 @@ File: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s9.11, `python3 pywidg
 
 - **Approved 2026-11-16 (47 ids, the 12 `about.*` rows of section 1 among them):** labels `title`, `mode.*`, `sec.*`, `chip.*`, `src`, `st.retry`, `st.sample`, `st.allow.*`, `st.settings`, `fam.*`, `d.done`, `d.what`, `d.uses`, `add.t`; sentences `cap.free` "Live preview on your data."; `st.loading` "Running preview…"; `st.failed` "The preview didn't run."; `st.perm.motion`, `st.perm.loc`; `st.off.loc`, `st.off.motion` (read "PyWidget", T-1147); `st.offline` "You're offline. This shows sample data."; `st.empty`; `st.closed` "Premades can't be added right now."; `add.foot` "iOS adds widgets from the Home Screen and Lock Screen; PyWidget can't place one."
 - Class W, not this card's: `pro:e.*` (5 ids), approved with the Pro screen (approved.md item 4).
-- Not cleared: `add.home1..3`, `add.lock1..3`. Two break the rule, four are held; see the end.
+- Not cleared: `add.home1..3`, `add.lock1..3`. All six are held until the Investors approve them; see the end.
 
 ## 3. Activity, s5.12: approved 2026-11-16 (sample 2)
 
@@ -157,7 +157,9 @@ Corrected T-4896 (Maren, 2026-11-23, from Idris's review T-4889, L2): rows 22 an
 
 ## Held (not cleared, not breaking)
 
-- `add.home1`, `add.home3`, `add.lock1`, `add.lock3` (Gallery add sheet). With `add.home2` and `add.lock2` they are a six-step Home Screen walkthrough in small, which #141 did not approve, and `add.home1`, `add.lock1` and `add.lock2` describe iOS from memory ([recall]). They wait on a Simulator check and Ines's word on whether they count as the walkthrough.
+- `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.
+  Checked against iOS's own add flow on the iPhone 17e Simulator (T-5708, Maren, 12-03; screenshots in the T-5708 scratch folder). What it showed: touch and hold an empty part of the Home Screen, and the top-left button, read by VoiceOver as Edit, is drawn as an icon; it opens Add Widget, Customize, Edit Wallpaper and Edit Pages. Search finds PyWidget, and its page opens on Python location widget (only the person's own widgets that use location, never a Gallery item), with Python widget a swipe away. A placed widget's touch and hold has Edit Widget, which opens a Widget row that lists the choices. On the Lock Screen, touch and hold shows Customize, which opens the Lock Screen editor directly, with no choice between Lock Screen and Home Screen; the empty widget area reads Add Widgets; PyWidget's page opens on Python location widget too; tapping the placed widget opens the same Widget row.
+  Corrected inside the voice: `add.home1` "Touch and hold the Home Screen, tap Edit at the top left, then Add Widget." (was "..., tap Edit, then Add Widget."); `add.home2` "Search for PyWidget, swipe to Python widget, then tap Add Widget." (was "Search for PyWidget and add the widget.", which adds the location widget, where no Gallery item can be chosen); `add.lock2` "Tap Add Widgets, choose PyWidget, swipe to Python widget, then tap a size." (was "Tap the widget area and choose PyWidget."). `add.home3`, `add.lock1` and `add.lock3` match what iOS shows and are unchanged.
 - `home-setup.md`, all 55 ids (section 6).
 
 ## Note for Ines: approved Pro words that the newer rule would not pass

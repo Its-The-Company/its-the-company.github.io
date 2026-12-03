@@ -38,16 +38,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
-- 11-19 T-4813 (live Home counts, hc payload + look.js redraw) brought from my copy onto a2; follow-up T-5181 holds what is not live (Queued 24.8 s a read, Work done 6.5 s, Flow, Progress, 10-min sample). Lesson: time each source before promising it live; under load ~100 a full-build test needs 10 min, run it alone.
-- 11-21 T-4999: link screen title "Web Page" to "Web page" (sentence case). Lesson: T-5255 retired tools/png_small.py but ide/draw_ide.py still imports it; every design script fails until it is restored (ran with retired/tools on PYTHONPATH).
-- 11-21 T-5193: five build-added page strings kept word for word, written into premade-inputs s5; no Swift change. Apostrophes mixed (straight in four "couldn't" lines, curly elsewhere); left as built.
-- 11-26 T-5001 8431896520 (branch, at merge point, Pernille reviews): never_fetched flag drops Updated; idle chart 3 bars; trees take sheet now. Lesson: ui.Timeline fills a missing sampled_at with the clock, so "no sample" never hides a line; flag it in state.
 - 11-27 T-5919 follow-up 662ae9b400 (renames: Waiting to merge, Back for a fix, session): session.js checked in Chromium, not by its text. Lesson: check a page script by running it; site_t3187 red at 1280 on main too (live board row), not ours.
 - 11-27 T-5950 ecba85e8b8 (copy, not landed): 11 details on /app/looks/ from details.so item names (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> c7232337947: names only, 8/10 pages, no copy). Lesson: Playwright evaluate in a sandboxed iframe makes later mouse moves log "Blocked script execution"; read it via the parent's contentDocument.
 
 - 11-28 T-6068 (UI review, assembler): projects-2 and new-project screens in the picker (screens.NEW_SCREENS, HTML only, PNGs untouched); ui-review/README.md ranked; /app/looks/ui-review/ pages. Lesson: parallel copies editing screens.py collide on names (Ines's PROPOSED dict vs my list): pick a distinct name early and write merge notes in the README.
 - 12-01 T-6572: pro_card.$status APPROVED (inside voice item 8; state_words.py archive gate passes). Lesson: a PROPOSED row inside the guide blocks the store archive; approve it when the guide covers it.
 - 12-01 T-6307: site_t4109 red: titles "T-5047 at <hash>: ..." and "T-4914 handoff: ..." kept their ID. Fixed in tools/site/shorttitle.py (LEAD_ID_AT; REVIEW takes a bracket after the ID), no document edited. Lesson: fix the derivation, not the records; new review-record title shapes need a lead rule.
+- 12-03 T-5708: add-sheet steps checked on iPhone 17e Sim (iOS 27); home1/home2/lock2 corrected, approve card drafted (ops/requests/t5708-add-steps-card.md). Lessons: PyWidget's widget picker opens on Python location widget (no Gallery items), say "swipe to Python widget"; "TEST_RUNNER_X=" as an xc.sh arg is a build setting (never reaches the test) but keeps the run on the Mac mini.
 {% endraw %}
 
 

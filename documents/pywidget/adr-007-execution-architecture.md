@@ -126,6 +126,30 @@ On a refresh the queue calls each source once and hands the same data to every o
 - **Render path.** Decode, then render only if headroom >= 2 x the render cost of this widget's last tree, measured after the SwiftUI render; otherwise the error card's `tree_too_large` variant. No older tree is kept to fall back to.
 - **<span title="A measured fact that holds a grade below a letter, however good the rest is.">Caps</span>** (tree bytes, inline bitmap bytes) are numbers outside the schema (ADR-002 Ruling 4).
 - **The app's background batch:** the margin per widget at its start; a refusal is `oom_guard`, no badge, and the batch goes on.
+- **Decision (Ines), 2026-12-02 11:07 AM ET, T-5957 question 2, background oom_guard ruling** (from T-0793;
+  [`ops/plans/T-4181-handoff.md`](../company/t-4181-handoff.html), Session 2026-11-27 12:2x, item 2; part of T-4181). Views, taken apart, agreed on
+  both parts: Idris and Pernille each said keep a per-widget app figure and keep "no badge", and neither needs the
+  Investors. They differed only on what status.json gets (below).
+  1. **The need.** The app keeps a per-widget figure above baseline, `widgets/<id>/app-peak`: the process's lifetime
+     peak after the run minus its footprint at the run's start, written only when the run raised the lifetime peak
+     (the rule `lane-peak` follows, section 5). Need = 2 x `app-peak`, or 2 x 13.4 MB (the app first run above) until
+     the widget has one. Not 2 x `peak_mb`: that is the whole process's lifetime peak with the app's UI in it
+     (WidgetWriter.swift:684) and could refuse everything. Not 13.4 MB for all: it passes the heavy scripts the app
+     lane exists for. Headroom 0 on the Simulator still reads as unknown and passes (above). A, the app's background
+     limit, stays unmeasured; the phone sitting (section 15) is what moves 13.4 MB.
+  2. **The badge.** "No badge" stands over 7.2's `oom_guard` bullet for this one case: `WidgetStatus.oomGuard`
+     (WidgetStatus.swift:223) would badge the second firing, since firings are at least 15 min apart and the gap is
+     60 s, and would badge the first at once on a missing status. A background refusal is our scheduling, not the
+     script's failure (4.3). It writes the run row with outcome `oom_guard` (the app lane, headroom and need), and
+     status.json gets the `deferred` write (`WidgetStatus.deferred`, :206): `deferred_since` kept, `oom_guard_since`
+     neither set nor cleared, the last real outcome left in place, `wants-run` kept, and it counts toward neither the
+     loop breaker (`oom_guard` is already skipped there) nor a handler's attempts. Pernille proposed the `deferred`
+     write; Idris proposed leaving status.json alone. I take the `deferred` write: it is an existing write with the
+     meaning we want, and `deferred_since` tells the next reader the picture has been waiting. Either needs the
+     same change: RunLogRecorder's map (RunLogRecorder.swift:159) sends an `oom_guard` row on `bg_refresh` or
+     `shortcut` to `deferred`, not `oomGuard`. The batch goes on to the next widget.
+  Build: T-0793 (Idris), about 1 day plus review by Idris's estimate; unit tests with stubbed headroom on the need with
+  and without `app-peak`, the figure written only on a raised peak, and a background refusal leaving the badge off.
 
 ## 7. What a widget shows when something goes wrong
 
@@ -232,6 +256,21 @@ The bridge's `status` maps to the widget's outcome (contract s11 A4): `ok` with 
   wait bounded by the 15 s step limit. A third ask needs the T1's pass to have waited and still leave the restore a
   widget, which only a spaced-out T1's catch-up or a pass let go after `WidgetPasses.wait` without progress does; a
   pass that waited and ran every placed widget hands the restore nothing, and a T1 that joined asks nothing in its pass.
+- **Decision (Ines), 2026-12-02 11:07 AM ET, T-5957 question 1** (from T-0793; [`ops/plans/T-4181-handoff.md`](../company/t-4181-handoff.html), Session
+  2026-11-27 12:2x, item 1; part of T-4181). The extension's `system` runs of a `lane: widget` widget do not read
+  `background`: no code, this line. Views, taken apart: Idris, (b) no code and a line; Pernille, (b) no code, and the
+  line must correct the reason and "runs only on T1". The facts at c5978b1fd1: of the two counted outcomes
+  (`killed`, `stuck`; WidgetStatus.swift:409), an extension `killed` is demoted in the turn that finds the marker
+  (ExtensionLane.swift:495), and an extension `stuck` keeps its marker and closes the lane for that process, so no run
+  happens before the next process's call demotes it (ExtensionLane.swift:626, LaneGuard.swift:731). A `timeout` (the
+  time move) never counts, so it is not part of the reason. A mixed streak (one app kill on `shortcut`, then one
+  extension kill) demotes through the extension's own kill. The one case left is two app kills on `shortcut`, and T3
+  already leaves that widget out (slice 8). Those kills are the app process's (one interpreter, the 25 s batch,
+  heavier neighbours), not the lane's, where one kill demotes on its own; skipping the extension's runs would freeze a
+  working widget with no badge until the app is opened. So "runs only on T1" in the loop breaker bullet means the
+  app's triggers (T2, T3 and T4 through it run it no more; T1 does); the extension's `system` runs are guarded by the
+  marker, not by `background`. Stated limit (Idris): a demotion list write that fails leaves the widget in the lane
+  (ExtensionLane.swift:604-606), which is a broken App Group, not a loop.
 - **`oom_guard` and the badge.** `oom_guard_since` is set by the first refusal and kept by later ones and by `deferred`; any outcome of a run that started clears it. A refusal reads as already under way, and badges at once, unless the old status is a fresh picture's (an outcome present and no `failing_since`); this covers a missing status and a refusal during a failure streak. Otherwise `showsBadge` is true for `oom_guard` when `ts` is at least 60 s after `oom_guard_since`, so one reload's refusals stay unbadged and the next reload's badge; the "already under way" fallback is `ts` minus 61 s (r1 11-03 7:51 PM item 2; 8:00 PM; 11-05 2:12 AM; 2:48 PM, rule D).
 - **The drawn badge** is the demotion read or `showsBadge`, never `showsBadge` alone (r1 11-05 7:55 PM item 7). The demotion read badges an id when the list does not read, or when the id is on the list and `widgets/<id>/lane-moved` is anything but exactly `memory`, `time` or `refused_import`. A size move draws no badge; a failure move, a missing reason and an unknown one do (chair line 4:58 PM ET 11-16, below).
 - **Chair line (Ines), 4:58 PM ET 11-16, T-4630** (from T-4518 H1, `docs/reviews/t4280-pernille.md`; part of T-4181). Row 4 badges only the failure moves. The app lane is the widget's fallback (s3 item 7), and a widget the size rule placed there is working as designed; drawing it as an error would put a badge on half the premades for good. The badge says a run failed or the lane stopped trusting the widget, nothing more.

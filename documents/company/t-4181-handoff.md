@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 40 · Mon Nov 30</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 43 · Thu Dec 3</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -1042,6 +1042,73 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   87E108D4 (pywidget-wk-check) was already shut down.
 - MERGE POINT: no per `check` (no step commit; none of the seven can be finished here). Pernille's review of
   bba9b393d8 is test and docs only.
+
+## Session 2026-12-02 20:4x-22:1x ET (Idris, lane a2, from main b2e12b8a84)
+
+- Once-first: the runner runs build-for-testing as a whole-suite job. J-20261202-2044-land-chk-a5ab71-5-12bc1c at
+  23372b45 (nothing of this branch): 3502 run, 2 red, both PremadeSnapshotTests (clocks small ellipsis, progress small
+  "14 hr, 19 min lett"). Main's own reds, not this branch's; nobody here looked into them.
+- T-2912 efd2609bd6 (finishes; Odalys's parked 15e6a679cb unchanged, re-checked and committed by Idris): unit line
+  246/0 J-...2101-...5-018d4f, LaneWarmWindowTests 6/0 J-...2101-...6-033726, host 5852/0.
+- eac60a6f38: Ines's T-5957 ruling (her 6ca8785b49 from the parked ref, unchanged text, Idris as author with her named
+  as the decider). `check` counts it as T-5957's step commit. It has no Plain/Evidence/ws, so the merge will not tick
+  T-5957; the Operator ticks it or folds in her original message (Plain/Evidence/ws in 6ca8785b49).
+- T-0793 6fd6a0c861 (finishes): the oom_guard slice from scratch t0793-oom-guard-4a998f592d.patch, applied clean.
+  Unit line 333/0 J-...2104-...2-54cbc0, LaneWarmWindowTests 6/0 J-...2104-...3-553f76, host 5852/0. Mutants (a), (b),
+  (c) are now in Tests/mutants-t0793.json. Each was planted by hand and sent to the runner, and each turned exactly its
+  named tests red (J-...2120-...2-230e3d, -3-3915aa, -5-5641a7). Helper: scratch T-4181-idris/plant_queue.py (plants,
+  queues, restores once the job is queued).
+- T-1033 6eb7b116ca, partial (Pernille's step, built here): the lane.py and C2 lock-wait sentences (0.5 s bound, not
+  "no bound") and personal_land.sh's cold-start comment (the review's text). Unit 227/0 J-...2144-...2-2092f9, UI 6/0
+  J-...2144-...3-204aa3. Left: B1's mutants. Core's `swift test` no longer builds LaneGuard.swift alone (`LaneEntry`
+  is missing from the package), so core_mutants.sh's baseline runs 0 tests. Use T-5921's scratch-copy method to add
+  the `LOCK_EX | LOCK_NB` -> `LOCK_EX` mutant and to settle "NSLock dropped".
+- Whole unit target at the final tree: J-20261202-2131-land-chk-a5ab71-6-35e25d, 3507 run, only the same two
+  PremadeSnapshotTests reds. The plan's build-for-testing lines for T-2912 and T-0793 are whole-suite jobs. With six
+  jobs running side by side they hit the runner's 1200 s limit twice (J-...2100/2123-...4-*, J-...2104/2127-...1-*).
+  That is no verdict, and the whole-target run above stands for them. The 2127 rerun may still report.
+- No commit, unchanged reasons: T-0678 (runtimes are still iOS 26.0 and 27.0), T-4280 (T-4494 still open), T-1882
+  (part 1 waits on T-0678), T-2021 (needs the extension driven by timeline reloads), T-0956 (Pernille's WIP patch in
+  scratch T-0956-pernille. It needs replay 2 over all 81 scenarios on the Simulator, and class A needs the owners'
+  answer).
+- MERGE POINT: yes. Pernille reviews main..this handoff once (app code: AppMargin.swift, WidgetWriter.swift,
+  RunLogRecorder.swift, lane.py comment). Her open question stands: does a text save drop `app-peak`?
+- 22:2x, after the hand-back: the 2127 rerun of T-0793's build line (J-20261202-2127-land-chk-a5ab71-1-2074f8, tree
+  25862ca0) ended exit 65. All 12 errors are ProStoreTests "StoreKit did not answer within 30.0 s", which is the same
+  runner StoreKit stall seen 11-30 (J-...0115-...4-398aa2). Nothing outside ProStoreTests failed, and this branch has no
+  code in that path. The 2123 rerun of T-2912's build line timed out again (exit 143), so it gave no verdict. The
+  memory line is committed here because pre-commit refuses a memory-only commit (T-4446).
+
+## Session 2026-12-03 01:2x-03:0x ET (Idris, lane a2, from main 545ad6821f)
+
+- Carried by cherry-pick, in order: 23372b45a7 as b892a6d519 (lane record), efd2609bd6 as c356b83441 (T-2912),
+  eac60a6f38 as 469d277175 (Ines's T-5957 ruling), 6fd6a0c861 (T-0793, now folded, below), 6eb7b116ca (T-1033 part,
+  now 0bb37bae5b), df00df214d and 407bd2bc1c (handoff, now 0a82b2deb0, fce96e08af), ce8021d72c (Pernille's review,
+  now f875debb84). 76afca107c is the same outbox record as 23372b45a7, so its pick was empty and skipped.
+  d5fc19fbb0 (the parked half-made B1 fix) was not picked; its diff was the start of the fix.
+- Correction to the 22:2x item above (Pernille L6): the 2127 rerun's 12 ProStoreTests errors were its first
+  xcodebuild only. Its counted run executed 3507 tests and failed only main's two PremadeSnapshotTests.
+- B1 and the review's findings are in T-0793's one commit, 36a9b10b04 (`check` faults a step in two commits, so the
+  fix was folded into 6fd6a0c861 by reset and cherry-pick; the final tree is byte-identical to the tested unfolded
+  tip d50111c12b). B1: WidgetScriptSave.newText removes `app-peak` beside clearLastRun. M1: `app-peak` in
+  ProjectSendPlan.runFileNames. L1: C2 and lane.py stated limits name it. L2: RunLogRecorder.isBackgroundMargin (app
+  lane, loop breaker's background side), pinned against WidgetWriter.readsBackground over every RunTrigger. L3: the
+  `>=` boundary, T3's `shortcut` through the writer. L4: a doc line (MiB, as LaneMargin reads "9 MB"). L5: wraps (the
+  personal_land.sh one in T-1033's commit), the `///` above `@discardableResult`. Not done: L3's `.unknown` headroom
+  column on a device (no seam reaches zeroIsUnknown = false through the writer); the ruling's stale line anchors are
+  Ines's text.
+- Tests at that tree: whole unit target 3517 run, 0 failures, J-20261203-0151-land-chk-a5ab71-2-23aec2 (the plan's
+  build-for-testing line; one ProStoreTests case passed on xc.sh's second try). Main's two PremadeSnapshotTests reds
+  are gone at 545ad6821f: both passed in that run. LaneWarmWindowTests 6/0 J-20261203-0236-land-chk-a5ab71-6-429886.
+  Host 5868/0. Mutants, each planted and sent with scratch T-4181-idris/b1/plant_many.py: (d) B1, (e) `>`, (g) lane
+  check dropped, together J-20261203-0210-land-chk-a5ab71-2-415530, each red at its own assertion; (f)
+  readsBackground true J-20261203-0211-land-chk-a5ab71-6-0360f6; (a) with its new find J-20261203-0236-...-2-238fda.
+- Rechecked, no commit: T-0678 (runtimes still iOS 26.0 and 27.0, no iOS 18); T-4280 (T-4494 open); T-1882 (part 1
+  waits on T-0678; still nothing writes fields.json); T-2021 (the extension must be driven by timeline reloads, not
+  taps); T-0956 (Pernille's replay 2 over 81 scenarios and the owners' class A answer); T-1033's B1 mutants
+  (LaneGuard.swift does not build alone in Core's package; needs the T-5921 scratch-copy method).
+- MERGE POINT: yes (check at 36a9b10b04 + the T-1033/handoff/review commits). Next: Pernille re-reviews main..HEAD
+  (the fix is in 36a9b10b04; her findings map one to one above), then one iPhone run and the merge.
 {% endraw %}
 
 </div>

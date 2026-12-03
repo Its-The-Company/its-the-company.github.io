@@ -49,10 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-6923 12-03 01:50: 209d705bb0 on personal/b: version error words (design.py+Swift reader), Add it back not default. Units 3503/0 J-...0125-...337793, UI 1/0 mini. Open: review, land; Maren on all-red buttons. Lesson: runner returns shots only for failing runs; passing shots need --here (45 min boot gap).
-- T-4185 12-03: 405b3a90f2 T-5830 partial (AnimationFrames: pictures/video to PNG frames; unit 45/0 J-...0223-...300352). T-4638 still only needs the Release run: Mac mini CPU gate held it 60+ min; patch in scratch T-4638-idris. Lesson: H.264 shifts pure green to (67,251,0); classify frames by nearest colour.
 - T-4477 12-03: T-5640 closed 687a126b69; T-6081 seen part 1 is a patch in scratch T-4477-idris (untested, runner exit 75). Lesson: List rows off screen are not in the XCUI tree.
 - T-7015 12-03: no iPhone numbers; card ops/requests/t7015-animation-iphone-card.md (803cd78b44) awaits the Operator's post; T-7042 = self-reporting probe. Lesson: board_tick add/note write the main board or lane-outbox; commit the outbox file.
+- T-4184 12-03 16:50: Pernille-passed batch e933a4a1c9 (T-5310/6032/6058) was <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at parked/b2/20261203-160331-45867, not lost; Operator restored it on b2 (fca63c9729, 7285865586, dd3a8d794f, review 443e776d42). T-4894 84a6a675f2 on b2. Lesson: read `git reflog` before redoing a step.
 {% endraw %}
 
 

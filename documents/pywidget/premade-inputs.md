@@ -797,7 +797,7 @@ The 1.0 showcase set's second fetched premade (plan s2 row 7, free, no tag). Fra
 | Field | Kind | Limits and checks |
 |---|---|---|
 | Sites | `list` → `sites`, `order: manual`, `max` 4 (Medium and Large show four), `unique: name` | footer `page.st.foot` |
-| · Address | `text` → `name`, required, `max` 200 | footer `page.st.addr`. Not checked on Save (see Open 1): the widget reads it, and a row it cannot read shows "Invalid" and is never asked |
+| · Address | `text` → `name`, required, `max` 200 | footer `page.st.addr`. Checked as it is typed, by the rule below (T-6058): an address the widget could not read shows `page.st.bad` under the field and Save stays off, so the list keeps what it had. A file written some other way is still read by the widget, and a row it cannot read shows "Invalid" and is never asked |
 
 </div>
 
@@ -807,6 +807,15 @@ The 1.0 showcase set's second fetched premade (plan s2 row 7, free, no tag). Fra
 character; at most 200 characters. The host is lowercased and sent as IDNA (`bücher.example` asks
 `xn--bcher-kva.example`); the fragment is dropped and the query kept. The same address typed twice is asked once. The
 name drawn is the host, its port and its path, cut at 160 UTF-8 bytes at a whole character (T-5939's rule).
+The Page asks the same rule before Save (T-6058; `SettingsKinds.isWebAddress` in Pages/SettingsPage.swift, tested on
+test_premade_sites.py's own good and bad addresses and the review's cases in SettingsPageTests, each with Python's
+verdict). It follows urlsplit and ipaddress too: host and port split at the first colon; a bracket only around the
+whole host, with nothing after it but a port; inside, an IPv6 address (an optional `%zone`) or an IPvFuture
+`v1.fe`, which Python then reads as a host name; and a host part refused when its NFKC form holds `/ ? # @ :`
+(`example.com／x`). Two differences remain (T-6058 review). A host that is not all ASCII is not run through IDNA on the
+Page, so one IDNA refuses (a label too long once encoded, a character nameprep forbids, an empty label between
+ideographic dots as in `a.。b`) passes the Page and reads "Invalid" on the widget. And the Page normalises with the
+system's Unicode tables, Python with its own (17.0), so a character only one of them knows can be judged differently.
 
 **What it draws.** Maren's frames: each address with its mark (`checkmark.circle.fill` in `status.success`,
 `xmark.octagon.fill` in `status.danger`), its time ("182 ms", "1.2 s" from a second on) or "Down", and the strip, one
@@ -861,9 +870,9 @@ server. The Simulator check is `PremadePageUITests
 testSiteStatusSheetShowsTwoAddressesAndTheirStrips`, from a seeded file on the reserved example domains, with
 nothing asked.
 
-**Open (for Idris, Maren and Ines).** (1) The Address field is a plain `text` field: the keyboard is not the URL
-keyboard and autocorrect can change what is typed. A `format: web-address` (a Swift normaliser and check on Save, as
-`github-repo` has) would refuse a bad address on the Page instead of on the widget; for Idris. (2) The words
+**Open (for Idris, Maren and Ines).** (1) Built (T-6058): the Address field takes the URL keyboard with no
+capitals or autocorrect, and the check on Save above. Both are keyed on the Site status list rather than a
+`format: web-address` in the declaration; moving them to such a format is for Idris when a second premade needs it. (2) The words
 "Invalid", "Not yet", "Address not valid", "1 of 2 up", "No sites" and the two footers are DRAFT for Maren, as is the
 slow bar's height and the 1,000 ms line. (3) A server slower than the wait (4 s at most) reads "down"; a status widget
 in a 5-second run cannot wait longer. (4) When T-0793's background refresh lands, each wake would ask these servers
@@ -984,6 +993,7 @@ mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can�
 | `page.wx.foot` | The widget asks MET Norway for this place’s forecast, when PyWidget is open. Its coordinates and this iPhone’s address are sent and logged there. | Next 24 hours footer (DRAFT, T-4707) |
 | `page.st.foot` | Up to four. PyWidget asks each one at most every 5 minutes, when PyWidget is open, and keeps 24 hours of answers on this iPhone. | Site status footer (DRAFT, T-4710) |
 | `page.st.addr` | A web address, like example.com. Without http:// or https:// in front, https:// is used. | under Address, in a site's sheet (DRAFT, T-4710) |
+| `page.st.bad` | Enter a web address, like example.com. | refusal under Address, in a site's sheet (DRAFT for Maren, T-6058) |
 | `page.sc.foot` | Type the name exactly as it is in Shortcuts. PyWidget can’t see your shortcuts to check it. | Shortcuts footer |
 | `page.try` | Try It | Shortcuts edit sheet's row; the launcher editor's own word |
 | `page.try.hint` | Runs the shortcut with this name, to check that it is right. | its VoiceOver hint |

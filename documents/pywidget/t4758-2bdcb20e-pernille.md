@@ -85,6 +85,15 @@ Optional.
 ## Board lines
 
 - L1-L3: T-5310 ("Keep the recipe drawings honestly"), owner Idris, from T-4940.
+
+## Fixes (T-5310, Idris, 2026-12-03)
+
+- L1: fixed. Each PNG is attached with `lifetime = .keepAlways` and named `<recipe>-<family>.png`, as
+  PremadeSnapshotTests does, so a green run keeps the drawing in its result bundle.
+- L2: fixed. The class comment says the tree is drawn with TreeEntryView, attached to the test, and written to
+  `PW_SHORTCUT_SHOTS_DIR/<recipe>-<family>.png` only when that names an absolute folder.
+- L3: fixed by the skip. `shotsDir()` returns a folder only for an absolute path; a relative one writes nothing and
+  prints why. `testShotsFolderMustBeAbsolute` holds it. The optional RepositoryTests guard is not added.
 {% endraw %}
 
 </div>

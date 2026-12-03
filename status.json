@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-03T01:17:57.167761+00:00",
+ "at": "2026-12-03T01:21:02.263786+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,7 +72,7 @@
    "task": "[build] T-5795 snapshot tests red on main",
    "model": "opus",
    "started": "2026-12-03T00:32:07.518Z",
-   "seconds": 2749,
+   "seconds": 2934,
    "finished": null
   },
   {
@@ -80,7 +80,7 @@
    "task": "[test] T-4187 HUD then T-4478 test Y",
    "model": "opus",
    "started": "2026-12-03T00:32:39.638Z",
-   "seconds": 2717,
+   "seconds": 2902,
    "finished": null
   }
  ],
@@ -171,7 +171,7 @@
   "week_pct": 55.29,
   "usage_pct": 33.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-03T01:17:00+00:00",
+  "read_at": "2026-12-03T01:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -199,13 +199,13 @@
    },
    {
     "lane": "b3",
-    "task": "T-6609",
+    "task": "T-6610",
     "w": "Odalys",
     "k": "tools",
-    "t": "Fix the red land fix test",
+    "t": "Fix the red land stats test",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-02T20:16:46-05:00",
+    "at": "2026-12-02T20:19:51-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -229,7 +229,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 34,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -238,14 +238,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-02T20:15:00-05:00",
+   "at": "2026-12-02T20:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 3,
-  "at": "2026-12-02T20:17:00-05:00",
+  "at": "2026-12-02T20:21:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -496,42 +496,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-03T01:17:57Z",
+  "at": "2026-12-03T01:20:55Z",
   "s": {
    "T-4193": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796260677167
+    1796260675611
    ],
    "T-1766": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
+   "T-6610": [
+    "merged",
+    "on main 7:35 PM ET",
+    1796258109000,
+    "Odalys"
+   ],
    "T-5795": [
     "merged",
     "on main 3:29 PM ET",
     1796243356000,
     "Idris"
-   ],
-   "T-6609": [
-    "merged",
-    "on main 12:40 PM ET",
-    1796233233000,
-    "Odalys"
    ]
   },
   "nm": {
    "T-4193": "TestFlight builds and the App Store page are ready",
    "T-1766": "Document the forging risk in the widget runtime header",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
-   "T-6609": "Fix the red land fix test"
+   "T-6610": "Fix the red land stats test",
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
    "T-4193": "Idris",
    "T-1766": "Pernille",
+   "T-6610": "Odalys",
    "T-5795": "Pernille",
-   "T-6609": "Odalys",
    "T-6837": "Odalys",
    "T-6806": "Odalys",
    "T-6807": "Idris",
@@ -540,7 +540,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-03T01:17:57Z",
+  "at": "2026-12-03T01:20:55Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -552,13 +552,13 @@
     "parked": 15
    },
    "m": {
-    "checking": 0,
+    "checking": 3,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 1266,
+    "held": 1269,
     "retry": null,
-    "parked": 747
+    "parked": 750
    },
    "cur": [
     [
@@ -567,7 +567,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     0
+     3
     ]
    ],
    "ld": [
@@ -577,12 +577,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-03T01:17:19Z",
-    "ld": 5.87,
+    "at": "2026-12-03T01:20:40Z",
+    "ld": 4.25,
     "c": 8,
     "sb": 0,
     "dk": [
-     34.6,
+     34.5,
      228.3
     ],
     "ss": [
@@ -592,15 +592,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-03T01:14:01Z",
-    "ld": 1.06,
+    "at": "2026-12-03T01:17:37Z",
+    "ld": 1.99,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     404.3,
+     402.3,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -630,15 +632,15 @@
      "open": true
     }
    },
-   "at": "2026-12-03T01:17:57+00:00"
+   "at": "2026-12-03T01:21:02+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-03T01:17:51+00:00"
+   "at": "2026-12-03T01:20:49+00:00"
   }
  },
  "fw": {
-  "at": 1796260598,
+  "at": 1796260850,
   "s": [
    [
     "main",
@@ -984,7 +986,7 @@
       1,
       1796252278,
       0,
-      1
+      0
      ],
      [
       "T-3291",
@@ -1033,30 +1035,6 @@
       1,
       1796252278,
       0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-4193/Idris",
-    "building",
-    1796255694,
-    [
-     [
-      "T-2943",
-      1,
-      1796255694,
-      1,
-      0
-     ],
-     [
-      "T-0556",
-      1,
-      1796255694,
-      1,
       0
      ]
     ],
@@ -1128,6 +1106,15 @@
     ],
     1,
     0
+   ],
+   [
+    "b",
+    "T-6610/Odalys",
+    "building",
+    1796260791,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1151,11 +1138,19 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-4185",
+    [
+     "T-4638"
+    ],
+    0,
+    ""
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4193",
+   1796260638,
    [],
    null
   ],
@@ -1344,8 +1339,8 @@
   "x": [
    "held",
    "T-4189",
-   4453,
-   5
+   4457,
+   6
   ]
  },
  "operators": [
@@ -1383,7 +1378,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-02T20:16:46-05:00"
+   "at": "2026-12-02T20:19:51-05:00"
   }
  ],
  "reply": {
@@ -1407,10 +1402,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "8:17 PM",
+  "at": "8:21 PM",
   "why": "",
-  "at_iso": "2026-12-03T01:17:00+00:00",
+  "at_iso": "2026-12-03T01:21:00+00:00",
   "started": "2:46 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:46 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:21 PM ET</p></section>"
  }
 }

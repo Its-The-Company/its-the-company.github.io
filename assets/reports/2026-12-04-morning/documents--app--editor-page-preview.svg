@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/editor_page_preview_svg.py (Odalys, T-6078, 2026-12-03). No generated image. -->
+<title id="t">The editor's Preview draws a Page: the file's text runs as a page run, and a failed run keeps the last good Page dimmed with its line marked</title>
+<desc id="d">On the left, the editor holds page.py, saved or not, whose code makes a ui.Page. Run, or the pane's Refresh, sends its text as a page run on the one run queue, with no state and no tap, and a 30 second budget; a file that declares a widget runs as a widget preview instead, and a plain script draws nothing. In the middle, Python runs the text and render draws the Page's one view; the document comes back and nothing is written for a widget. On the right, the pane draws the Page as the person would see it, with the Page screen's own drawing, at the pane's width: on iPhone in the Preview sheet, on iPad in the right column. Below, a run that fails keeps the last good Page dimmed, with Line 8 and the error under the strip, and the same line marked in the editor.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="500.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">THE EDITOR</text>
+<text x="340.0" y="34.0" class="e">ONE RUN QUEUE</text>
+<text x="650.0" y="34.0" class="e">THE PREVIEW PANE</text>
+<rect x="30.0" y="50.0" width="270.0" height="190.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">page.py, saved or not</text>
+<text x="44.0" y="96.0" class="m">page = ui.Page(title=...)</text>
+<text x="44.0" y="114.0" class="s"></text>
+<text x="44.0" y="132.0" class="m">@page.render</text>
+<text x="44.0" y="150.0" class="m">def draw(ctx):</text>
+<text x="44.0" y="168.0" class="m">    return ui.VStack(...)</text>
+<text x="44.0" y="186.0" class="s"></text>
+<text x="44.0" y="204.0" class="s">Run, or the pane's Refresh</text>
+<rect x="340.0" y="50.0" width="270.0" height="190.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="354.0" y="74.0" class="h">A page run (v5.27)</text>
+<text x="354.0" y="96.0" class="s">the editor's text, its folder</text>
+<text x="354.0" y="114.0" class="s">no state, no tap</text>
+<text x="354.0" y="132.0" class="s">30 s, the Page's budget</text>
+<text x="354.0" y="150.0" class="s">render(ctx) -&gt; the view</text>
+<text x="354.0" y="168.0" class="s">one widget_tree record</text>
+<text x="354.0" y="186.0" class="s">nothing written</text>
+<rect x="650.0" y="50.0" width="280.0" height="190.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="664.0" y="74.0" class="h">The Page, as it will look</text>
+<text x="664.0" y="96.0" class="s">its title</text>
+<text x="664.0" y="114.0" class="s">the Page screen's own drawing</text>
+<text x="664.0" y="132.0" class="s">at the pane's width</text>
+<text x="664.0" y="150.0" class="s">iPhone: the Preview sheet</text>
+<text x="664.0" y="168.0" class="s">iPad: the right column</text>
+<text x="664.0" y="186.0" class="s">buttons drawn, not run</text>
+<line x1="300.0" y1="145.0" x2="336.0" y2="145.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<line x1="610.0" y1="145.0" x2="646.0" y2="145.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="30.0" y="280.0" width="270.0" height="120.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="304.0" class="h">Which run</text>
+<text x="44.0" y="326.0" class="s">a widget declared: a widget preview</text>
+<text x="44.0" y="344.0" class="s">else ui.Page(...): a page run</text>
+<text x="44.0" y="362.0" class="s">else: "declares no widget or Page"</text>
+<rect x="340.0" y="280.0" width="590.0" height="120.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="354.0" y="304.0" class="r">A run that fails</text>
+<text x="354.0" y="328.0" class="s">The last good Page stays in the pane, dimmed.</text>
+<text x="354.0" y="347.0" class="m">Under the strip: Line 8: NameError: name 'missing_name' is not defined</text>
+<text x="354.0" y="366.0" class="s">The same line is marked in the editor; a tap on it goes there.</text>
+<text x="354.0" y="385.0" class="s">The next good run takes the dimming off.</text>
+<line x1="785.0" y1="240.0" x2="785.0" y2="276.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="30.0" y="450.0" class="s">The same preview whether the project's Builder is on, off or never offered: the editor's pane runs the file as it is.</text>
+<text x="30.0" y="470.0" class="s">A tap's Python runs on the Page itself, opened full screen from the project page (documents/app/pages.md).</text>
+</svg>

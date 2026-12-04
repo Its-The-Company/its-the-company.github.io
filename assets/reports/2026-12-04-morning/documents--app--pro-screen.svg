@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="820" viewBox="0 0 820 820" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-6650 (2026-12-01); the list of what Pro includes added for T-7068
+       (2026-12-03). No generated image. -->
+  <title id="t">What Pro includes, and how the Pro screen picks its line when there is no price</title>
+  <desc id="d">The Pro screen asks the App Store for Pro. If a price comes back, the button shows it and can buy. If not, two questions are asked in order. First, does the phone have a network connection? If not, the line says you're offline. If it does, did the request to the App Store fail? If so, the line says the App Store didn't answer. Otherwise the App Store answered without Pro, and the line says the App Store didn't list Pro. In all three cases the button reads Unlock Pro with no price and cannot be tapped, and the screen asks again every three seconds while it is open. Build 10 drew all three as offline. Below, the Pro screen's list of what Pro includes: the flag file's rows (in the shipping build, Edit the Pro premades), then Edit with AI, using your own Anthropic key, shown wherever Pro is for sale, as the Settings row is. All the words are draft, waiting on the Investors' approval.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .q { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .none { fill: #f1f2f4; stroke: #8a9099; stroke-width: 1.5; }
+    .wait { fill: #fff6e5; stroke: #b7791f; stroke-width: 2; }
+    .on { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .new { fill: #eef2ff; stroke: #4c51bf; stroke-width: 2; }
+    .old { fill: #fdecec; stroke: #c53030; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .l { stroke: #4a4f57; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+    .d { stroke: #4a4f57; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; marker-end: url(#a); }
+  </style>
+
+  <text class="h" x="30" y="34">The Pro screen with no price: which line it shows</text>
+  <text class="s" x="30" y="54">Asked top to bottom (PaywallPhase.withoutProduct); the first answer that stops the arrow wins.</text>
+
+  <!-- Q0 -->
+  <rect class="q" x="30" y="76" width="310" height="56" rx="8"/>
+  <text class="b" x="46" y="100">Did the App Store send a price?</text>
+  <text class="s" x="46" y="119">Product.products for the flag file's product</text>
+  <path class="l" d="M340,104 L430,104"/>
+  <text class="s" x="360" y="96">yes</text>
+  <rect class="on" x="430" y="76" width="330" height="56" rx="8"/>
+  <text class="h" x="446" y="100">Unlock Pro · price</text>
+  <text class="s" x="446" y="119">the button can buy</text>
+  <path class="l" d="M185,132 L185,172"/>
+  <text class="s" x="193" y="157">no</text>
+
+  <!-- Q1 -->
+  <rect class="q" x="30" y="172" width="310" height="56" rx="8"/>
+  <text class="b" x="46" y="196">1. Does the phone have a connection?</text>
+  <text class="s" x="46" y="215">iOS's own network path (NWPathMonitor)</text>
+  <path class="l" d="M340,200 L430,200"/>
+  <text class="s" x="360" y="192">no</text>
+  <rect class="wait" x="430" y="172" width="330" height="56" rx="8"/>
+  <text class="b" x="446" y="196">“You’re offline. The price shows</text>
+  <text class="b" x="446" y="214">when you reconnect.”</text>
+  <path class="l" d="M185,228 L185,268"/>
+  <text class="s" x="193" y="253">yes</text>
+
+  <!-- Q2 -->
+  <rect class="q" x="30" y="268" width="310" height="56" rx="8"/>
+  <text class="b" x="46" y="292">2. Did the request to the App Store fail?</text>
+  <text class="s" x="46" y="311">StoreKit threw an error</text>
+  <path class="l" d="M340,296 L430,296"/>
+  <text class="s" x="360" y="288">yes</text>
+  <rect class="wait" x="430" y="268" width="330" height="56" rx="8"/>
+  <text class="b" x="446" y="292">“The App Store didn’t answer.</text>
+  <text class="b" x="446" y="310">The price shows when it does.”</text>
+  <path class="l" d="M185,324 L185,364"/>
+  <text class="s" x="193" y="349">no: it answered, without Pro</text>
+
+  <rect class="wait" x="30" y="364" width="310" height="56" rx="8"/>
+  <text class="b" x="46" y="388">“The App Store didn’t list Pro.</text>
+  <text class="b" x="46" y="406">The price shows when it does.”</text>
+
+  <!-- shared -->
+  <rect class="none" x="430" y="364" width="330" height="56" rx="8"/>
+  <text class="b" x="446" y="388">All three: “Unlock Pro”, no price, can’t tap</text>
+  <text class="s" x="446" y="407">the screen asks again every three seconds</text>
+  <path class="d" d="M760,392 L784,392 L784,104 L763,104" />
+  <text class="s" x="560" y="440">a price comes back: back to the top</text>
+
+  <!-- before -->
+  <rect class="old" x="30" y="452" width="730" height="76" rx="8"/>
+  <text class="b" x="46" y="476">Build 10 (issue #411, 0:30): every missing price was drawn as “You’re offline”,</text>
+  <text class="b" x="46" y="495">so full Wi-Fi bars and the App Store answering without Pro read as offline.</text>
+  <text class="s" x="46" y="515">Now only question 1 can lead to the offline line.</text>
+
+  <!-- the list (T-7068) -->
+  <text class="h" x="30" y="574">What Pro includes: the list on the offer</text>
+  <text class="s" x="30" y="594">Every row has a title and a line. All words are draft, waiting on the Investors' approval of the screen.</text>
+  <rect class="none" x="30" y="610" width="460" height="176" rx="12"/>
+  <rect class="q" x="46" y="624" width="428" height="64" rx="8"/>
+  <rect x="58" y="636" width="36" height="36" rx="10" fill="#e6e8ec"/>
+  <text class="h" x="108" y="652">Edit the Pro premades</text>
+  <text class="s" x="108" y="672">Change their layout and design, or open their code…</text>
+  <rect class="new" x="46" y="704" width="428" height="64" rx="8"/>
+  <rect x="58" y="716" width="36" height="36" rx="10" fill="#dfe4ff"/>
+  <path d="M68,744 L84,726" stroke="#4c51bf" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M84,722 l1.5,3 3,1.5 -3,1.5 -1.5,3 -1.5,-3 -3,-1.5 3,-1.5 z" fill="#4c51bf"/>
+  <text class="h" x="108" y="732">Edit with AI</text>
+  <text class="s" x="108" y="752">Using your own Anthropic key</text>
+  <text class="s" x="510" y="652">From the flag file: a row shows only</text>
+  <text class="s" x="510" y="669">when the file turns its feature on</text>
+  <text class="s" x="510" y="686">(the shipping build: this one row).</text>
+  <path class="l" d="M506,736 L480,736"/>
+  <text class="b" x="510" y="722">New, always last (#443 A):</text>
+  <text class="s" x="510" y="741">shown wherever Pro is for sale, with Pro</text>
+  <text class="s" x="510" y="758">and without, as the Settings row is.</text>
+  <text class="s" x="510" y="775">Nothing for sale: no Pro screen at all.</text>
+</svg>

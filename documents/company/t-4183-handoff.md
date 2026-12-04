@@ -22,6 +22,16 @@ open a widget straight into the Builder's Setup tab (T-7105). The 10:4x PM note 
 commits onto a lane, and the "lane b2 lands what it has already built" line is a board note, not Evan's words.
 Both commits stay at <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/b2/20261203-221910-62051 for T-7105 to reuse or close.
 
+## T-7002 (12-04, 4a3e3ffcb7): committed, waiting for Pernille's review
+- A Page link that arrives while a widget's screen is open now shows the Page over that screen; Back returns to it.
+- The review's one-line fix (clear openWidget in takePageFocus) is in but was not enough: red J-20261204-0330-land-chk-a5ab71-1-568d5d.
+  WidgetScreen now takes the link itself (as CopySettingsPage does). Red without any fix: J-20261204-0314-land-chk-a5ab71-6-1568fd.
+- Green: new test J-20261204-0414-land-chk-a5ab71-1-39bc9d; plan's UI classes 35/0 J-20261204-0423-land-chk-a5ab71-2-38ed36;
+  host 6006/0. Whole unit target (this Mac, 4:23 AM): 3613 executed, 1 failure, ProStoreTests/testClearRightAfterAnOutsidePurchaseLeavesNothing
+  (StoreKit session timeout; not touched here; passed at 3612/0 in J-20261204-0233-land-chk-a5ab71-6-456c8b). Rerun it before the land.
+- That local run rewrote the snapshot PNGs under ops/site-checks and pywidget/app-guide-shots; they were restored, not committed.
+- check: MERGE POINT yes (T-5011 b6a04dbca3 and T-7002 on the branch). Left: Pernille's review, one iPhone run, the merge.
+
 ## Steps left in the packet, and why none was built on 12-04
 - T-4468: only a person's iPhone check is left (card ops/requests/t4468-premade-pages-phone-card.md, needs T-5050).
 - T-6820: withdrawn by Evan's pick A on 12-02 5:01 PM (#325 c7360113379): every project opens on its project

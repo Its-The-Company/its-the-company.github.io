@@ -845,7 +845,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-03 8:34 PM ET** ((private)): Every premade component and layer option has its own look in each theme, with a no-theme option; imported images and the animation block fit no theme on purpose; few, high-quality themes; final designs later, proof-of-concept themes may be designed now.
 - **2026-12-03 11:02 PM ET** ((private)): Live Activities and Controls that run a person's Python are to be built now, not after the Builder: Controls no longer wait for their sizing report before taking the slot; each still gets its date effect reported on #325; a server for Live Activity pushes still needs the Investors' approve (gate 3)
 - **2026-12-03 11:39 PM ET** ((private)): Every premade, new and existing, must be buildable from scratch in the Builder and use the premade themes; build new premades fast first, then standardize them to the Builder's format, extending the Builder where its limits aren't necessary and reshaping the premade where they are; theming last.
-- **2026-12-04 12:49 AM ET** ((private)): Answers the Operator's c7402633331: the merge group takes up to 4 app changes all day Fri 12-04, 8:00 AM to midnight ET, then back to 2; the results are posted on #325 next to Wednesday's
+- **2026-12-04 12:49 AM ET** ((private)): Answers the Operator's c7402633331: the merge group takes up to 4 app changes all day Fri 12-04, 8:00 AM to midnight ET, then back to 2; the results are posted on #325 next to Thursday evening's (12-03 7:42 PM to 12:40 AM)
 {% endraw %}
 
 </div>

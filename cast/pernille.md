@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-0392 12-03: Simulator fixture check red on unicode_split_emoji (U+FFFD x3): BridgeFixtureTests.normalise joined Record.text per record. Fixed to one UTF8StreamDecoder per stream, flushed at finished, as the console does. Lesson: never compare stream text decoded per record; xc_run.sh --local still went to the MacBook as a full suite.
 - T-5656 review 12-03 (e19f6baa1f, Idris T-4239): PASS with notes, Lows T-7114, T-7115. Lesson: when a fix changes cancel semantics, grep for later Task.isCancelled readers on main (RefreshBatch read the let-go cancel as the expiry).
 - T-4181 review 12-03 (fb0c6767): PASS, Lows T-7140, T-7141. Lesson: a lock claim "the save takes it too" may hold only with the lane flag on (Release is off); check `#if` flags.
+- T-6855 12-04 (70c6c5fca7): coder's guide + AIEditGuide.swift written from its rules section (ai_edit_guide.py, pre-build --check). Lesson: commit author is <name>@itsthecompany.local, never the git user's email; another worker's edits may land in this worktree mid-session, so `git add` by path only.
 {% endraw %}
 
 

@@ -49,10 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-6081 12-03 8:20 PM: seen proof 71545e9c63 on personal/a2 (UI 2/0 J-...2009-...321fde, units 3589/0 J-...1951-...163513); T-4477 at merge point. Lesson: runner turns --local build-for-testing into the full unit run.
-- T-7015 12-03: no iPhone numbers; card ops/requests/t7015-animation-iphone-card.md (803cd78b44) awaits the Operator's post; T-7042 = self-reporting probe. Lesson: board_tick add/note write the main board or lane-outbox; commit the outbox file.
-- T-4184 12-03 16:50: Pernille-passed batch e933a4a1c9 (T-5310/6032/6058) was <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at parked/b2/20261203-160331-45867, not lost; Operator restored it on b2 (fca63c9729, 7285865586, dd3a8d794f, review 443e776d42). T-4894 84a6a675f2 on b2. Lesson: read `git reflog` before redoing a step.
 - T-5830 12-03 4:20 PM: slice 2 d5fb460fd0 on personal/a2 (Pernille review fixes; unit 15/0 J-...1550-...48781a). Next: inspector, compile. T-6081 patch still in scratch. Lesson: run xc_run.sh with run_in_background + timeout 3600000; a killed client cancels its runner job (exit 143).
+- T-4185 12-03 9:30 PM a3: T-5855 partial a3c37db250 (replay; L2/L4 Maren, L5 open), T-6459 fd2fb1c39d, T-6667 78f9b5eeb8. Unit 3597/0 local, red J-...2059-...22ac00. T-6458 = T-6692, Ines to tick. Lesson: Core swift test is broken on main (LaneEntry); runner exit 75 = slots full, retry.
+- T-4186 12-04 1:30 AM b2: 70ce754523 T-0863 partial (bench -editor-bench-at, A2c 56 s), dc4c5b21b2 T-5827, 44e9c4cfc8 T-6076, 1206da5087 T-6077 port; units 3605/0 J-...0104-...53bf23. Open, mini gate 75 all night: T-6751 x20, T-0863 SHOT_DIR+palette_check, T-0630 iPad run+shots, T-0389 flood+Maren C5. Lesson: a SwiftUI Button in a Menu keeps only its title in AX, not its identifier or label.
 {% endraw %}
 
 

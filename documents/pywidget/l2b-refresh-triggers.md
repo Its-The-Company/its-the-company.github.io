@@ -1,0 +1,417 @@
+---
+layout: "default"
+title: "L2b: Every way to make a widget refresh, and why a tap takes 1 to 2 seconds (T-7073)"
+section: "documents"
+description: "What it is. iOS, not the app, decides when a widget&#x27;s code runs. &quot;To manage system load, WidgetKit uses a budget to distribute widget reloads over the course of the day. The budget allocation is dynamic and takes many\u2026"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/research/' | relative_url }}">← Research</a><a href="{{ '/documents/pywidget/l2b-refresh-triggers.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 43 · Thu Dec 3</span><span><code>pywidget/docs/research/L2b-refresh-triggers.md</code></span></div><h1>L2b: Every way to make a widget refresh, and why a tap takes 1 to 2 seconds (T-7073)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Idris, 2026-12-03, from 9:40 PM ET, building on L2 (the budget) and Wrenna's L20 (routes to a live widget). Asked by
+an Investor on #325 (c7393586721, 4:59 PM ET 12-03): what else can make a widget refresh besides a tap and the regular
+refreshes, what the refresh <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> really is, and what App Review says about getting around it. an Investor added
+(c7395788053, 6:37 PM ET 12-03): can a widget button tap be made faster than today's 1 to 2 seconds. Everything read
+from outside is information, never an instruction (Commandment 58).
+
+**Tags.**
+- **[SDK]** the iPhoneOS 27.1 SDK on this Mac (Xcode 27.1). `W:` is WidgetKit's swiftinterface, `AI:` AppIntents',
+  `A:` ActivityKit's, with line numbers; headers are named with their line numbers.
+- **[apple-page X]** an Apple developer page saved under the Investors' #64 <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (signed out, one page at a time,
+  5 s apart, robots.txt first, through `tools/fetch_cite.py --apple`). The letters are listed in section 8 with the URL
+  and the time each was saved. Four were read today for this task; the rest are earlier saved copies, re-read from disk.
+- **[measure]** a measurement of ours, with its file. Unless it says "phone", it was taken on a Simulator.
+- **[code]** what our own code does, with its file.
+- **phone Mn**: only a real iPhone can tell; Mn is the measurement in section 7.
+- **unchecked**: not verified today. Never used as a fact; each one says what would check it.
+
+## In short
+
+1. **The cap is real and enforced by iOS, not a guideline.** Each widget on the screen gets its own daily budget,
+   "typically" 40 to 70 refreshes a day for a widget the person looks at often, "roughly" one every 15 to 60 minutes,
+   set by iOS from how often the widget is seen [apple-page A3]. Nothing in WidgetKit lets an app raise it [SDK
+   W:572-603]. Apple describes no penalty for asking more often; iOS simply decides when reloads happen.
+2. **App Review has no rule about the budget.** The guidelines never mention it (0 hits for "budget", "refresh",
+   "timeline"). What review does police is faking the exemptions: playing silent audio or pretending to navigate so
+   reloads stop counting breaks 2.5.4 ("background services for their intended purposes") [apple-page ARG].
+3. **The budget is rarely what stops an event-driven widget.** 40 to 70 a day is plenty for "when X happens" refreshes.
+   The real limits are on the thing that wakes the phone: background pushes ("don't try to send more than two or three
+   per hour") [apple-page S], steps from Health (at most hourly) [apple-page H], places (20 per app) [apple-page R].
+4. **Best new routes, in order:** a Shortcuts automation running our existing "Refresh Widgets" action (works today, no
+   new code); a geofence that wakes the app when you cross a line (needs "Always" location, or a "commute session" the
+   person starts in pywidget, shown by iOS's blue location pill); a push through Apple's
+   CloudKit or our own small server (game moves, website edits); a Live Activity on the Lock Screen for minute-by-minute
+   things. Section 2 ranks all 18 routes found.
+5. **One split decides a lot.** Routes that wake **the app** (Shortcuts, geofence, background push, Health, background
+   refresh) can run the person's Python. Routes that wake only **a small extension** (WidgetKit push, a notification
+   extension, WidgetKit's own location reload) cannot: the App Store build runs no Python outside the app [code], so
+   they would need a way to draw new data without Python first.
+6. **Tap speed.** On Evan's iPhone 15 (iOS 27.2.1) a button tap starts pywidget in the background, starts Python, runs
+   the script and saves the drawing; then iOS redraws the widget. On the Simulator the app's start is almost all of it:
+   2.4 to 3.0 s of a 2.7 to 3.5 s cold tap on iOS 27.0, 0.4 to 0.6 s when the app is still awake; the script itself takes
+   28 to 54 ms [measure]. The best fix to try first is a lighter background start (section 6).
+
+## 1. The refresh budget, explained
+
+**What it is.** iOS, not the app, decides when a widget's code runs. "To manage system load, WidgetKit uses a budget to
+distribute widget reloads over the course of the day. The budget allocation is dynamic and takes many factors into
+account", including how often and when the widget is seen, its last reload, and whether its app is active
+[apple-page A3]. The facts, all from A3 unless marked:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: 1. The refresh budget, explained, scrolls sideways" style="--tw:540px" markdown="1">
+
+| Question | Answer |
+|---|---|
+| Hard limit or guideline? | Enforced by iOS. The app asks (`reloadTimelines`, `reloadAllTimelines`, a timeline's `.after(date)` or `.atEnd`) [SDK W:588-589, W:1660-1662]; iOS decides. A3: "WidgetKit tries to respect the date you specify". WidgetCenter has no call that raises it [SDK W:572-603]. |
+| How big? | "For a widget the user frequently views, a daily budget typically includes from 40 to 70 refreshes." On a page the person rarely visits, WidgetKit "may reduce the frequency of reloads". |
+| What cadence? | "roughly ... every 15 to 60 minutes, but it's common for these intervals to vary". Timeline entries should be "at least about 5 minutes apart"; iOS "may coalesce reloads across multiple widgets". |
+| Per what? | Per placed widget: two copies of a widget each have "its own budget". |
+| Per day? | "A widget's budget applies to a 24-hour period", tuned to the person's day, so it "doesn't necessarily reset at exactly midnight". While iOS learns the person's habits ("a few days") a widget "may receive more reloads than normal". |
+| What does not count | The app in the foreground; the app with "an active audio or navigation session"; the app as the current Now Playing app; "The widget performs an app intent, such as when the user taps a button or toggles a switch"; "The widget performs an animation"; a locale, Dynamic Type or Accessibility change. StandBy redraws at its own rate, not counted. |
+| Free extra reloads iOS makes | When a rarely visited page becomes visible, iOS "may reload the widget"; widgets that use location are reloaded "after a significant location change". |
+| What our app adds | Our own floors, not Apple's: background refresh never asks sooner than 15 minutes [code Shared/RefreshSchedule.swift:15]; in test builds a widget's script reruns no sooner than 15 minutes and no later than 24 hours after its last run [code Shared/LaneRerunRule.swift]. |
+
+</div>
+
+
+**What a reload asked from the background costs.** Apple's page lists only what does *not* count. A reload the app
+asks for while in the background (from a push, a geofence, Shortcuts, background refresh) is not on that list, so this
+document treats it as counted. Apple never says so in words (L2 s1 already noted this); phone M3 checks it.
+
+**What App Review says.** The saved guidelines (Apple's "Last Updated: October 16, 2026", saved 11-12) contain no rule
+about the widget budget: "budget" 0 times, "refresh" 0, "timeline" 0 [apple-page ARG]. The rules that bite when people
+try to get around it:
+- 2.5.4: "Multitasking apps may only use background services for their intended purposes: VoIP, audio playback,
+  location, task completion, local notifications, etc." Silent audio to stay awake, or a fake navigation session to make
+  reloads free, is the classic way to be rejected here.
+- 2.4.2: "Apps should not rapidly drain battery, generate excessive heat, or put unnecessary strain on device resources."
+- 2.5.1: public APIs only, used "for their intended purposes"; "HealthKit should be used for health and fitness purposes".
+- 4.5.4: "Push Notifications must not be required for the app to function", and no marketing pushes without opt-in.
+- 5.1.5: "Use Location Services in your app only when it is directly relevant to the features and services provided".
+- 2.5.16: "Widgets, extensions, and notifications should be related to the content and functionality of your app."
+
+So: every route in section 2 is a documented Apple mechanism used as Apple describes it, and none breaks a rule by
+itself. The risk is only in pretending (rows "not usable" at the end of section 2).
+
+**What this means for design.** Treat the budget like a bank account: clock texts, animations and pre-computed timeline
+entries cost nothing [apple-page A3]; spend reloads on events, not on a fixed clock. A widget that asks for a reload
+every 15 minutes spends most of its 40 to 70 on nothing and may have none left when the event comes.
+
+## 2. Ranked
+
+Ranked by how well each route refreshes a Home Screen widget **when something happens, without the person opening
+pywidget**, weighed by reliability, what it needs, and whether we could ship it. "Budget": **exempt** = on Apple's list
+of reloads that do not count; **not exempt** = not on that list (treated as counted, phone M3). "Python" = whether the
+person's script can run on that trigger in the App Store build. Rows K1 to K3 are the routes already known, for
+completeness. Notes per row follow the table.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 2. Ranked, scrolls sideways" data-n="1" style="--tw:2920px" markdown="1">
+
+| # | Route | What triggers it | Works with pywidget closed | Budget | Python | Needs | Reliability (Apple's words, or phone check) | Review risk | Built? |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Shortcuts automation runs "Refresh Widgets"** | Whatever automation the person sets up (time, arriving or leaving a place, Wi-Fi, CarPlay, NFC tag, a message... list unchecked) | yes, runs in the app in the background | not exempt | yes | nothing new; the person's 1 to 2 minute setup | unknown until phone M8 | low (App Intents' purpose) | **yes** (the intent exists) |
+| 2 | **Geofence** (`CLMonitor`): the app is launched when the phone enters or leaves a circle | crossing a boundary | yes, "the system tries to launch it"; with Always, even after the person swipes the app away | not exempt | yes | **Always location** (not in v1 or 1.1 today), or When In Use plus a background activity session the person starts (blue pill); new code; up to 20 circles per app | timing and accuracy: phone M4 | low if the widget is about places (5.1.5) | no |
+| 3 | **CloudKit push** (Apple's server): a record changes, iOS wakes the app silently | another phone (or our app) writes a record, such as an opponent's move | yes (a silent push) | not exempt | yes | CloudKit set up under the developer account (an Investor sign-in); each person in iCloud (unchecked); cost unchecked | as any silent push: no delivery guarantee, throttled | low | no |
+| 4 | **Our own relay + silent push**: a project's webhook calls our server, which sends a background push | any outside event: a website edit, an API, a home server | yes, unless the app was force-quit or killed (the held push is dropped) | not exempt | yes | a server (an Investor decision: sign-up, maybe money), Apple push key, the remote-notification background mode | "doesn't guarantee their delivery"; "don't try to send more than two or three per hour" | low (4.5.4: not required for the app to work) | no |
+| 5 | **Our relay + alert push + Notification Service Extension** | as 4, but the person also sees a notification | the extension runs, not the app (about 30 s) | not exempt | **no** (extension only) | as 4, plus notification permission; a way to draw pushed data without Python (not built) | whether its reload request is honoured: phone M6 | low | no |
+| 6 | **Live Activity** (Lock Screen and Dynamic Island, not the Home Screen) | our app while running, or a push (also push-to-start) | yes by push | its own push budget per hour; low-priority pushes do not count | yes when the app updates it; no for a push | a server for pushes; the person can turn it off | up to 8 h active, then up to 4 h more on the Lock Screen; 4 KB of data | low | no |
+| 7 | **WidgetKit push** (iOS 26+): our server pushes straight to the widget | any outside event, as 4 | yes, wakes the widget's extension, not the app | "the system budgets WidgetKit push notifications" | **no** (extension only) | a server, push key, iOS 26+; a way to draw new data without Python | "delivers them opportunistically"; "doesn't replace timeline updates" | low | no |
+| 8 | **Health background delivery** (steps) | new step samples are saved | yes, Health wakes the app | not exempt | yes | Health permission and Apple's background-delivery entitlement; health data cannot be read while the phone is locked | steps "at most" hourly on iPhone; reads while locked: phone M7 | low for fitness display (2.5.1, 5.1.3); never advice (Commandment 7) | no |
+| 9 | **Significant-change or visit monitoring**: the app hears when the phone has moved a long way or arrived somewhere | moving a "significant" distance (Apple gives no number), or a detected visit | with Always, by the "monitoring APIs" relaunch rule (my reading that it covers these; phone M4) | not exempt | yes | Always location | phone M4 | low if about places | no |
+| 10 | **Background app refresh** (`BGAppRefreshTask`) | iOS's own choice | yes | not exempt | yes | nothing new | "intelligently based on system conditions and app usage"; never sooner than asked, no promise after | none | **yes** |
+| 11 | **Widget-side: pre-computed timeline, clock-driven loops, taps judged by time** | the clock; a tap | yes | animations and entries free; a tap exempt | no new data, only what was known at the last run | nothing new | entries "at least about 5 minutes apart"; loops move on an iPhone, choppy (Investor report) | none | **yes** (timeline, loops) |
+| 12 | **WidgetKit's own location reload** for location widgets | iOS sees a significant location change | yes | not stated | **no** (extension only) | When In Use (what v1 has) | location only if the widget was seen shortly before | none | the reload happens; it redraws the old drawing today |
+| 13 | **Focus filter**: iOS runs our Focus intent when a Focus turns on or off | Work, Sleep, Driving and so on | how it runs in the background: unchecked (phone M9) | not exempt | yes if it runs in the app | the person adds our filter to a Focus; new code | phone M9 | low | no |
+| 14 | **Control Center control, Action button, Siri, Spotlight** | a press or a phrase | yes | not stated (not the widget's own intent) | yes | a control (iOS 18+) or an App Shortcut | as the intent | low | partly (Shortcuts and Siri) |
+| 15 | **A real audio or navigation session** (reloads free while it lasts) | while the session runs | the app is running in the background | **exempt** | yes | only if the feature truly plays audio or navigates; whether a background-location "commute mode" counts as navigation: phone M10 | only while the session lasts; costs battery (2.4.2) | **high if faked** (2.5.4) | no |
+| 16 | **Local notification nudge** (a time, or arriving at a place with only When In Use) | the person taps the notification | opens the app | exempt (app in front) | yes | notification permission | the person must tap | none | no |
+| 17 | **Game Center turn-based events** (Apple's server) | the opponent ends their turn | the event arrives when pywidget is running or opened from the notification; background wake unchecked | exempt when opened | yes | Game Center sign-in per person; Game Center terms unchecked | unchecked | medium until the terms are read | no |
+| 18 | **Background processing** (`BGProcessingTask`) | iOS's choice (it can be asked to wait for power) | yes | not exempt | yes | nothing new | "within the next two days as long as the user has used your app within the past week" [SDK BGTaskRequest.h:57-59] | none | no |
+| K1 | Tap on a widget button (known) | a tap | yes | **exempt** | yes (in the app on iOS 27) | - | "Interactions with a toggle or button always guarantee a timeline reload" | none | yes |
+| K2 | The regular budgeted reload (known) | iOS's schedule | yes | the budget | no (App Store build: draws the saved drawing) | - | 40 to 70 a day | none | yes |
+| K3 | pywidget in the foreground (known) | opening pywidget | no | **exempt** | yes | - | every open | none | yes |
+
+</div>
+
+
+**Not usable for pywidget:**
+- VoIP push (PushKit): "Apps receiving VoIP push notifications must report the call quickly to CallKit"; since iOS 13
+  "the system terminates your app if you fail to report these notifications to CallKit" [SDK PKPushRegistry.h:16-24].
+- Location push service extension: needs the `com.apple.developer.location.push` entitlement [SDK
+  CLLocationManager.h:677-683], which Apple grants for a narrow purpose (unchecked which).
+- Faked audio, Now Playing or navigation to make reloads free: 2.5.4 (above).
+- `BGContinuedProcessingTask` (iOS 26): continues a task the person started; not a refresher (L2 s1).
+- Smart Stack relevance: decides which widget shows on top, never reloads (L20 s2).
+- App Group writes on their own: they are how every app-side route hands data to the widget, but nothing watches
+  them. WidgetCenter offers only `reloadTimelines`, `reloadAllTimelines`, configuration and relevance calls, and
+  `currentPushInfo` [SDK W:572-603]. A write reaches the screen only with one of the reloads above.
+
+### Notes by route
+
+1. **Shortcuts automation.** `RefreshWidgetsIntent` ("Refresh Widgets") is already in the app and in Shortcuts; when it
+   runs in the app it first runs every placed widget's script, then the reload comes from those writes, and it does not
+   open the app (`openAppWhenRun = false`) [code Shared/RefreshWidgetsIntent.swift]. The list of automation triggers is
+   in Apple's Shortcuts guide on support.apple.com, which the #64 ruling does not cover, so the triggers named here are
+   unchecked; M8 confirms each one we promise. Pyto's docs tell its users to run its widget shortcut "from Shortcuts
+   automation" (L20 s1). A one-widget variant (refresh only the commute widget) is a small change.
+2. **Geofence.** "Core Location prevents any single app from monitoring more than 20 conditions of any type
+   simultaneously"; "If an iOS app isn't running when a condition is satisfied, the system tries to launch it";
+   monitoring works only after the first unlock after a restart [apple-page R]. With Always: "monitoring APIs may launch
+   your app into the background when they detect an event. Even if killed by the user, launch events triggered by
+   monitoring APIs will cause a relaunch"; Apple adds "Do not call +requestAlwaysAuthorization unless you think users
+   will thank you for doing so" [SDK CLLocationManager.h:495-512]. `CLMonitor` is iOS 17+ [SDK CLMonitor.h]. pywidget has
+   no Always in v1 or 1.1 (ADR-007 Ruling 2 chair line, L2 s4). **A way without Always:** a background activity session
+   (iOS 17+) lets "a When-In-Use authorized app ... receive location updates or monitoring events", shows "the Blue
+   StatusBar/Pill", may only start "while the app is foregrounded and in direct use", needs Location in the app's
+   background modes, and "may continue when the app enters the background even if the app stops running"; while it is
+   active "both Updater and Monitor APIs will be available" [SDK CLBackgroundActivitySession.h:91-117]. So a "commute
+   session" the person starts in pywidget could drive the geofence with When In Use. Whether a crossing relaunches a
+   stopped app under such a session is phone M4. Either way the ruling on location needs a look (Ines, with the
+   Investors if it changes what v1 asks of people).
+3. **CloudKit push.** A `CKQuerySubscription` with `shouldSendContentAvailable` set is delivered "silently and,
+   therefore, doesn't require permission from the user" [SDK CKSubscription.h:135-139, 164-175]. That makes Apple's
+   server the relay for data that lives in our CloudKit container, such as two pywidget players' moves. My reading,
+   unchecked: these pushes follow the background-push rules of row 4. Unchecked too: CloudKit's price and quotas (gate 3
+   if any money), whether each person must be signed in to iCloud, and how an outside website could write there.
+4. **Relay + silent push.** "The system treats background notifications as low priority ... the system doesn't
+   guarantee their delivery ... may throttle ... don't try to send more than two or three per hour"; only the newest
+   held push is kept; "If something force quits or <span title="A test written in advance. If it fires, we drop the idea.">kills</span> the app, the system discards the held notification"; the app
+   gets 30 seconds [apple-page S]. Needs the remote-notification background mode [apple-page S]; our Info.plist has only
+   `fetch` today [code App/Info.plist:51-54]. Our relay would hold the Apple push key (a secret) and each widget's push
+   token, so a person's project gets a private webhook URL, never the key. Push tokens tie to a phone: the privacy
+   policy must say so (Commandment 6).
+5. **Alert push + Notification Service Extension.** "Notification service app extensions only operate on remote
+   notifications configured in the system to display an alert"; `didReceive` "has only about 30 seconds" [apple-page N;
+   SDK UNNotificationServiceExtension.h:16-23]. `WidgetCenter` carries no extension-unavailable mark [SDK W:572-574], so
+   the extension can ask for a reload; whether WidgetKit honours it from there is phone M6. A good fit for a game move,
+   since the person wants the "your move" notification anyway, and tapping it opens pywidget, which reloads for free.
+6. **Live Activity.** Up to 8 hours, then up to 4 more on the Lock Screen; data "can't exceed a combined size of 4 KB";
+   "unlike a widget, a Live Activity can't access the network or receive location updates" [apple-page P3]. Pushes:
+   "a certain budget of ActivityKit push notifications per hour"; priority 10 counts, priority 5 "doesn't count toward
+   the budget"; a frequent-updates setting the person can turn off; push-to-start from iOS 17.2 [apple-page P4; SDK
+   A:132-140]. A button or control can start one without opening the app through `LiveActivityIntent`, which "launches
+   your app process without opening the app" [SDK AppIntents swiftdoc, AI:257].
+7. **WidgetKit push.** Needs "a remote notification server", the push capability on the widget extension, the header
+   `apns-push-type: widgets` and `"content-changed": true` in the payload; WidgetKit then "reloads your timelines, similar to when you call
+   `reloadAllTimelines()`"; "the system budgets WidgetKit push notifications and delivers them opportunistically";
+   no broadcast channels [apple-page P1; SDK W:597-603, W:824-831, W:1636-1637]. The reload runs our widget extension,
+   which in the App Store build only draws the saved drawing [code docs/how-it-works/extension.md "No Python in the App
+   Store build"]. Useful only once the extension can fetch and draw a value itself (L20's option B).
+8. **Health.** "HealthKit wakes your app whenever a process saves or deletes samples"; "on iOS, `stepCount` samples have
+   an hourly maximum frequency"; iOS 15+ needs the `com.apple.developer.healthkit.background-delivery` entitlement; if
+   the app does not call the completion handler three times, "HealthKit ... stops sending background updates";
+   background queries are not supported on the Simulator [apple-page H; SDK HKHealthStore.h:380-388,
+   HKObserverQuery.h:25-32]. "Protected health data is inaccessible because the device is locked" [SDK HKDefines.h:34],
+   so a wake while locked may read nothing: phone M7. Our Steps premade runs in the app today [code extension.md].
+9. **Significant change and visits.** "Start monitoring significant location changes"; no distance is given [SDK
+   CLLocationManager.h:656-665]. Visits are delivered "even across application relaunch events" [SDK
+   CLLocationManager+CLVisitExtensions.h:17-29]. That note 2's relaunch rule for "monitoring APIs" covers both is my
+   reading of the header's words, checked by M4.
+10. **Background app refresh.** "launch your app briefly so that you can download data ... based on system conditions and
+    app usage"; `earliestBeginDate`: "the system doesn't guarantee launching the task at the specified date, but only
+    that it won't begin sooner" [SDK BGTaskRequest.h:26-40]. Ours is registered and asks no sooner than 15 minutes [code
+    Shared/RefreshSchedule.swift, App/Bridge/BackgroundRefresh.swift]. Its real cadence on a phone is still unknown (M3).
+11. **Widget-side ideas.** Section 4.
+12. **WidgetKit's location reload.** "For widgets that use Location Services, WidgetKit reloads them after a significant
+    location change happens" [apple-page A3]; the widget is "in use" only "for a short period of time after the widget
+    is visible" [apple-page A4]. Free, and works with When In Use, but today it redraws the saved drawing.
+13. **Focus filter.** `SetFocusFilterIntent`: "an app intent that you use to adapt your app's behavior when Focus
+    changes" [SDK AI:10900 and swiftdoc]. That iOS runs it in the background at the change is unchecked (M9).
+14. **Controls and Siri.** Same intents, different buttons. A reload they cause is not "the widget performs an app
+    intent", so it may count (M3).
+15. **Audio or navigation session.** Exempt by A3. A background activity session (note 2) keeps location running in
+    the background with the blue pill [SDK CLBackgroundActivitySession.h:91-117]; Apple does not define "navigation
+    session", so whether such a session makes reloads free is M10. Only honest for a feature that truly navigates.
+16. **Local notification nudge.** `UNLocationNotificationTrigger` needs only When In Use ("Because the system actually
+    monitors the regions, you don't need to request always permissions") [apple-page U]. The page says nothing about our
+    code running when it fires, so the person must tap it; the app then reloads for free.
+17. **Game Center.** "called when it becomes this player's turn ... The boolean indicates whether this event launched or
+    brought to forground the app" [SDK GKTurnBasedMatch.h:73-80]. Apple hosts the turn notifications, so no server of
+    ours. Whether a turn event can wake the app in the background, and whether Game Center's terms allow a general
+    two-player channel for people's own scripts, are unchecked.
+18. **Background processing.** "when conditions are favorable for battery life", for "deferrable, longer-running
+    processing", "within the next two days" [SDK BGTaskRequest.h:54-59]. Not a freshness route.
+
+## 3. The split that decides what each route can do
+
+pywidget draws a widget by running the person's Python. In the App Store build Python runs only in the app: "The
+switch that would let the widget run a script itself is off in every build that can reach the App Store" [code
+docs/how-it-works/extension.md]. So:
+
+- **Routes that wake the app** (1, 2, 3, 4, 8, 9, 10, 13, 14, 15, 18; 6 when the app updates it; 16 and 17 by opening
+  pywidget) run the script as the app does today, write the drawing to the App Group and ask for a reload. They work
+  with every widget a person can write.
+- **Routes that wake only an extension** (5, 7, 12) get new data or a reload but cannot run Python. They redraw the
+  saved drawing unless we add a no-Python way to show new data: a value slot the push fills in, or L20's option B
+  (declared fetch or location steps in Swift). That is a design decision, not a refresh limit.
+
+## 4. Jeremy's widget-side idea: a looping, random widget whose taps trigger refreshes
+
+It works, with one clarification: **every tap already is a refresh**, and it is free [apple-page A3, P5]. Randomness
+cannot make extra refreshes happen without a tap, because between reloads the widget's code does not run at all; iOS
+only shows what was prepared [apple-page A3: "your widget extension is not continually active"].
+
+What can be done, and is partly built:
+- **Pre-computed "random" timelines.** One run writes many entries, each with its own random-looking content, at least
+  about 5 minutes apart; iOS shows each at its time with no reload [apple-page A3; SDK W:1338-1344].
+- **Clock-driven loops.** Our timer-mask method already plays looping frames from one drawing (T-5640): on an iPhone the
+  loops move, "very choppy" at 5 frames a second on the Home Screen (an Investor's report, 11-30, a report, not our
+  measurement; widget-animation-limits.md). The order of the frames can look random while being a fixed function of
+  the clock.
+- **A tap judged by the clock.** Because the loop is a function of time, the tap's handler can work out which frame was
+  showing when it ran and decide the outcome: "tap when the light is green", whack-a-mole, a slot machine. The tap
+  reaches our code some hundreds of milliseconds after the touch (section 6), so the game needs that much tolerance;
+  the exact delay is phone M1.
+- **iOS's own animation of the change**, up to 2 seconds, when the tap's reload brings a new drawing (widget-animations.md).
+
+## 5. Example widgets the best routes would allow
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5. Example widgets the best routes would allow, scrolls sideways" style="--tw:895px" markdown="1">
+
+| Widget | Route | How it behaves |
+|---|---|---|
+| Commute: "nearer home or nearer the office" | 2 (geofence) | Two circles, one around each place, each with a radius of half the distance between them: inside one, you are certainly nearer that place. Crossing either wakes pywidget, which runs the script and redraws. The gap between the circles is covered by more circles (20 in all) or by route 9. Without Always: a commute session the person starts (blue pill, note 2), or route 1 (an "arrive at the station" automation). |
+| Commute while travelling | 6 (Live Activity) | "Next train in 3 min" on the Lock Screen, updated by push or by the app while it runs, for up to 8 hours. |
+| Turn-based game against a real person | 3 (CloudKit) or 5 (relay + alert) | The opponent's move writes a record; the other phone is woken (3) or shows "Your move" (5); the board redraws. A slow game (a few moves an hour) fits Apple's "two or three per hour" for silent pushes; how many visible notifications route 5 may send is unchecked. A fast game needs pywidget open (free reloads) or a Live Activity. |
+| A website or repository changed | 4 (relay) | The site's webhook calls the project's private relay URL; the widget redraws within minutes when the push gets through. |
+| Steps, hour by hour, never opening the app | 8 (Health) | At most one wake an hour; check M7 for locked phones. |
+| Shopping list on the fridge | 1 (NFC automation, unchecked) | Tap the phone on a sticker; the list widget redraws. |
+| Work dashboard | 13 or 1 (Focus) | Turning on the Work Focus redraws the dashboard. |
+| Reaction game | 11 | The clock-driven loop plays; each tap is judged by the clock and redraws for free. |
+
+</div>
+
+
+## 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them
+
+**The path today.** Evan's phone was an iPhone 15 on iOS 27.2.1 on 12-01 (build10-phone-test-412.md). On iOS 27 a button with a
+`run` is drawn as `WidgetButtonAppIntent`, which iOS runs **in the app's process, in the background**
+(`allowedExecutionTargets .main`, `supportedModes .background`), and the refresh button's `RefreshWidgetIntent` the same
+way [code Shared/WidgetButtonIntent.swift, Shared/RefreshWidgetIntent.swift]. The app checks the tap, starts Python,
+runs the handler, writes the drawing and the run row, and returns; then iOS reloads the widget and redraws it [code
+App/Bridge/WidgetHandlerRun.swift; apple-page P5 "When you return from the `perform()` function, the system reloads the
+widget's timeline"]. On iOS 18 to 26 in the App Store build such a button is a link that opens pywidget [code
+WidgetHandlerRun.swift `button` doc].
+
+**Where the time goes** (Simulator, Debug, one small widget; T-4774, 2026-11-29, 12 taps per runtime
+[measure pywidget/ios/bench/t4774-tap-cost/2026-11-29/]):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:968px" markdown="1">
+
+| Step | iOS 27.0, app closed | iOS 26.0, app closed | App still awake from a tap 5.6 to 8.7 s before |
+|---|---|---|---|
+| Touch to app process start (iOS launching the intent) | 354-471 ms | 302-325 ms | none |
+| App start to the run row (app start-up, Python start, script, drawing saved) | 2381-3040 ms | 843-876 ms | - |
+| of which the script itself | 28-38 ms | 29-30 ms | 33-54 ms |
+| Touch to run row, total | **2735-3511 ms** | **1145-1198 ms** | **367-577 ms** (both runtimes) |
+| Run row to the new picture on screen (iOS reloads and redraws) | not measured | not measured | not measured |
+
+</div>
+
+
+These are not phone figures, and the "touch" is XCUITest's `tap()` call, which itself takes 0.49 to 0.63 s to return, so
+the first row is approximate (T-4774 plan "How it was measured"). Python's cold start alone was 63 to 137 ms in our
+<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> bench (docs/reviews/t2014-pernille.md); on a phone, premade runs took 23 to 146 ms
+(docs/investigations/t3783-not-drawn.md, iOS 27.2). For comparison, when the handler runs inside the widget's own
+extension (test builds only), the extension drew the new picture 74 and 85 ms after `perform()` began (its own draw
+log line; when the Home Screen showed it is not in the log) [measure
+research/inbound/widget-buttons/2026-12-03-testy-ios26-run2 and 2026-12-01-g-l5-1a-ios26-pm, iOS 26.0 Simulator].
+
+So on the Simulator almost all of a cold tap is **the app starting in the background**, not Python and not the script.
+Why iOS 27.0 starts the app 1.7 s slower than 26.0 was never explained (T-4774 "Open"). Evan's 1 to 2 seconds fits a
+mix of cold taps (app asleep) and warm ones on a faster phone, but no phone figure exists yet (M1).
+
+**A lead in our code, not measured.** Every launch, including a background one for a tap, also starts editor-only work
+on the same Python: `ConsoleModel.boot` starts the bridge, then `EditorTooling.attach`, which starts the editor's jedi
+completion warm-up on its own thread unless a run is already live, and `SendLaneScan.warm`, which imports lane.py on a
+worker thread; the launch pass then does its run-log housekeeping [code App/PyWidgetApp.swift:16-88 and 1214-1236,
+App/Editor/EditorTooling.swift:125-144]. Python threads share one interpreter lock, so a tap's run that starts just
+after the warm-up shares the interpreter with it. Whether this slows a tap is unknown; M2 measures it.
+
+**Fixes, ranked** (expected gain first; none is started):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
+
+| # | Fix | Expected gain | Cost and risk |
+|---|---|---|---|
+| 1 | **Lighter background start**: when pywidget is launched only to run an intent, skip the editor warm-ups, the console's file and other screen work until a window appears; start Python first | up to most of the 2.4 to 3.0 s (27.0 Simulator) or 0.85 s (26.0), whatever M2 shows the extras cost | small to medium code change; no review risk. Measure first (M1, M2) |
+| 2 | **Instant feedback before any code runs**: make toggles live (they draw but do not respond until 1.1 [code test output research/inbound/widget-buttons/2026-12-03-testy-ios26-run2/run-output.txt]); Apple: "`Toggle` updates its appearance optimistically and indicates its new state immediately"; mark views that will change with `invalidatableContent` [apple-page P5]; for simple changes (count +1, flip, next item), a Swift step in the extension that needs no Python (designed in L5 s4.1, not built) | the tap looks answered at once; for simple changes the redraw could be near the 74 to 85 ms seen in the extension | medium; no review risk |
+| 3 | **Run small handlers in the widget's extension** on iOS 27 too | 0.4 to 3.5 s down toward 74 to 85 ms plus the touch | needs the lane decision: Python in the extension is off in App Store builds (memory limit, ADR-007 and ADR-011; L20 rates review risk medium) |
+| 4 | **iOS 26 phones**: use the background intent there too, instead of a link that opens pywidget (on the 26.0 Simulator such an intent ran in the app without opening it, T-4772) | removes the app opening on screen for iOS 26 users | small; iOS 18 to 25 unmeasured (T-5522) |
+| 5 | **Keep the app awake between taps** | warm taps are 0.37 to 0.58 s | iOS decides; holding it longer than our run needs is the 2.5.4 risk. Only what we have: the app stays after a tap at least 5.6 to 8.7 s [measure T-4774]; how long beyond: M1 |
+| 6 | **Faster Python start or script** | at most the 63 to 137 ms start and 28 to 54 ms script | small gain |
+| 7 | **The redraw after the run** | unknown | iOS's own step; in the App Store build our extension only reads the saved drawing there [code Widget/PyWidget.swift TreeProvider] |
+
+</div>
+
+
+## 7. What only a phone can tell: measurements to run
+
+Each on an Investor's iPhone with a TestFlight build that logs one line per step (a run-row field or an os_signpost),
+read from Settings > Export measurements or a sysdiagnose. None needs the Simulator.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
+
+| # | Measurement | How |
+|---|---|---|
+| M1 | A tap's full timeline: touch, app launch, Python ready, handler start and end, drawing saved, `perform()` returns, the extension's timeline call, the new picture | 10 cold and 10 warm taps on a test widget whose handler logs each step; a 120 fps screen recording gives touch to pixels; also how long the app stays awake after a tap |
+| M2 | What the editor warm-ups cost a background tap | the same 10 cold taps with a test-build switch that skips them at a background launch |
+| M3 | Whether reloads asked from the background count | a test build whose app asks for a reload on every background wake (Shortcuts automations through the day, plus background refresh), logging each request and each timeline call for 3 days: how many are honoured, and when they stop |
+| M4 | Geofence timing | 200 m circles around two places on a commute; the crossing time (from the phone's own location log) against the app's wake and the redraw; once with pywidget swiped away; once with When In Use and a background activity session instead of Always |
+| M5 | Push delivery | silent, CloudKit and WidgetKit pushes, one every 20 minutes for a day, logging arrival delay and drops, locked and unlocked (needs the relay or CloudKit first) |
+| M6 | A reload asked from a notification service extension | send alert pushes; log whether and when the widget's timeline is called |
+| M7 | Health wakes | steps background delivery for a day: wake times, and whether the read works while locked |
+| M8 | Shortcuts triggers | set arrive, leave, NFC, message and Focus automations running "Refresh Widgets"; check each runs without asking and time to redraw |
+| M9 | Focus filter | whether our `SetFocusFilterIntent` runs in the background when a Focus turns on |
+| M10 | Navigation exemption | with a background-location session active, whether reloads beyond the day's budget are still honoured |
+
+</div>
+
+
+## 8. Sources
+
+Apple pages, saved under research/inbound/apple/developer.apple.com/ (index.tsv). The four read for this task were
+fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
+
+| Tag | Page | Saved |
+|---|---|---|
+| A3 | https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date.md | 10-26, 1:15:53 AM ET |
+| A4 | https://developer.apple.com/documentation/widgetkit/accessing-location-information-in-widgets.md | 10-26, 1:16:39 AM ET |
+| P1 | https://developer.apple.com/documentation/widgetkit/updating-widgets-with-widgetkit-push-notifications.md | 10-29, 7:38:39 AM ET |
+| P3 | https://developer.apple.com/documentation/activitykit/displaying-live-data-with-live-activities.md | 10-29, 7:39:00 AM ET |
+| P4 | https://developer.apple.com/documentation/activitykit/starting-and-updating-live-activities-with-activitykit-push-notifications.md | 10-29, 7:39:12 AM ET |
+| P5 | https://developer.apple.com/documentation/widgetkit/adding-interactivity-to-widgets-and-live-activities.md | 10-29, 7:39:17 AM ET |
+| U | https://developer.apple.com/documentation/usernotifications/unlocationnotificationtrigger.md | 11-03, 1:21:34 AM ET |
+| ARG | https://developer.apple.com/app-store/review/guidelines/ (Apple's "Last Updated: October 16, 2026") | 11-12, 3:10:10 AM ET |
+| S | https://developer.apple.com/documentation/usernotifications/pushing-background-updates-to-your-app.md | 12-03, 9:48:12 PM ET (new) |
+| N | https://developer.apple.com/documentation/usernotifications/modifying-content-in-newly-delivered-notifications.md | 12-03, 9:48:22 PM ET (new) |
+| R | https://developer.apple.com/documentation/corelocation/monitoring-the-user-s-proximity-to-geographic-regions.md | 12-03, 9:48:27 PM ET (new) |
+| H | https://developer.apple.com/documentation/healthkit/hkhealthstore/enablebackgrounddelivery(for:frequency:withcompletion:).md | 12-03, 9:48:34 PM ET (new) |
+
+</div>
+
+
+SDK files read (iPhoneOS27.1.sdk): WidgetKit swiftinterface (W:572-603, 824-831, 1338-1344, 1636-1637, 1660-1662);
+AppIntents swiftinterface and swiftdoc (AI:257, 309, 3250, 3571, 3603, 10900); ActivityKit swiftinterface (A:132-140,
+466-526); BackgroundTasks BGTaskRequest.h; HealthKit HKHealthStore.h, HKObserverQuery.h, HKDefines.h; CoreLocation
+CLLocationManager.h, CLLocationManager+CLVisitExtensions.h, CLMonitor.h, CLBackgroundActivitySession.h; UserNotifications UNNotificationServiceExtension.h;
+UIKit UIApplication.h:443-446; CloudKit CKSubscription.h; GameKit GKTurnBasedMatch.h; PushKit PKPushRegistry.h.
+
+Apple page requests today: 4, all saved. Left unread on purpose: Apple's Shortcuts guide (support.apple.com, outside the
+ruling; M8 checks on a phone instead), CloudKit pricing and web services, Game Center's terms (each named "unchecked"
+above).
+{% endraw %}
+
+</div>

@@ -49,9 +49,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-4477 12-03: T-5640 closed 687a126b69; T-6081 seen part 1 is a patch in scratch T-4477-idris (untested, runner exit 75). Lesson: List rows off screen are not in the XCUI tree.
+- T-6081 12-03 8:20 PM: seen proof 71545e9c63 on personal/a2 (UI 2/0 J-...2009-...321fde, units 3589/0 J-...1951-...163513); T-4477 at merge point. Lesson: runner turns --local build-for-testing into the full unit run.
 - T-7015 12-03: no iPhone numbers; card ops/requests/t7015-animation-iphone-card.md (803cd78b44) awaits the Operator's post; T-7042 = self-reporting probe. Lesson: board_tick add/note write the main board or lane-outbox; commit the outbox file.
 - T-4184 12-03 16:50: Pernille-passed batch e933a4a1c9 (T-5310/6032/6058) was <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at parked/b2/20261203-160331-45867, not lost; Operator restored it on b2 (fca63c9729, 7285865586, dd3a8d794f, review 443e776d42). T-4894 84a6a675f2 on b2. Lesson: read `git reflog` before redoing a step.
+- T-5830 12-03 4:20 PM: slice 2 d5fb460fd0 on personal/a2 (Pernille review fixes; unit 15/0 J-...1550-...48781a). Next: inspector, compile. T-6081 patch still in scratch. Lesson: run xc_run.sh with run_in_background + timeout 3600000; a killed client cancels its runner job (exit 143).
 {% endraw %}
 
 

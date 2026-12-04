@@ -249,6 +249,30 @@ Apple, saved signed out under the #64 ruling (`research/inbound/apple/index.tsv`
 - Saved earlier, cited through ADR-011 s12: [A3] Adding interactivity to widgets and Live Activities; [A5] `IntentExecutionTargets`; [A6] `IntentModes`.
 
 Company sources: `log/rulings.md` 2026-11-18 12:09 AM; ADR-011 s1, s4, s6, s7, s10, s13; ADR-007 s3, s4.1, s5, s6; plan.md's chair notes of 11-15 10:00 PM (the slot-day method, the phase order) and 11-17 1:18 PM, its "Maybe later" table; `ops/milestones.json` (phase D, Pages, release rows, as of 11-18); `research/inbound/231/20261113T153754-lane-rest.jsonl` (T-2097's bench on a phone); `pywidget/ios/Shared/RefreshWidgetIntent.swift` (the iOS 27 split by OS), `pywidget/ios/App/Intents/RunScriptIntents.swift` (`ScriptEntity`, app-only Shortcut runs), `pywidget/ios/Widget/PyWidget.swift` (the bundle that gains the two controls). The app has no `WidgetAction` type yet (ADR-011 step 1 is not built); this plan reads nothing from code that does not exist.
+
+## 13. C0 on the Simulator (T-7148, Idris, Fri 2026-12-04)
+
+A throwaway spike, never committed: six controls in the widget extension's bundle (`Spike Run`, `Spike Both`, `Spike Chain`, `Spike Open`, `Spike Switch`, `Spike Auth`), each intent writing one row (what ran, the process name) to a file in the App Group, and one UI test that added each control from Control Center's gallery on the Simulator with pywidget closed, tapped it, and read the rows and pywidget's state. Run twice on the MacBook runner, J-20261204-0128-land-chk-a5ab71-2-013b06 (1:30 AM ET) and J-20261204-0146-land-chk-a5ab71-2-55257d (1:51 AM ET), both on its iPhone 18 Pro Simulator, **iOS 27.2**; each ran the test twice (xc.sh's second try), and all four gave the same rows. Each is red only because the test ends in a fail that carries its findings. Results: `ops/runs/macbook-jobs/<job>/xcresult-summary.json` in the main checkout. **Not run on iOS 18 to 26**, the range the in-place question is about: the second job asked for `OS=26.0`, and the runner ran 27.2 anyway (it has no iOS 26 Simulator); the Mac mini's iOS 26.0 iPhone 17 Simulator was refused at 2:08 AM ET with exit 75 because another test run was going there (not low disk). The spike's files are kept outside the repository, in the T-7148 scratch folder's `spike/` (three Swift files and the bundle diff), for that run.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 13. C0 on the Simulator (T-7148, Idris, Fri 2026-12-04), scrolls sideways" style="--tw:960px" markdown="1">
+
+| Question (s9 C0) | Answer on the Simulator | Still needs |
+|---|---|---|
+| Does an intent compiled into the extension only work as a control's action, and which process runs it? | Yes on iOS 27.2: `Spike Run`'s `perform()` ran in `PyWidgetExtension`, and pywidget stayed not running. | the same run on an iOS 26 Simulator, then P1 on the iPhone 15 (iOS 26) |
+| An intent in both the app and the extension, not an `OpenIntent` | Ran in `PyWidgetExtension` too; pywidget not launched. So on 27.2 a both-target intent does not move a run into the app by itself. | the same |
+| Can one content closure pick between two intents (or a switch and a button)? | **No.** `ControlWidgetTemplateBuilder` takes no `if`/`else` ("closure containing control flow statement cannot be used with result builder 'ControlWidgetTemplateBuilder'", Xcode 27.1). A control's kind and intent type are fixed per `ControlWidget`. | nothing |
+| Can one `perform()` either run in place or open pywidget? | Not by branching: `.result()` and `.result(opensIntent:)` in two branches are two result types, which an opaque `some IntentResult & OpensIntent` refuses. But an extension-only intent that always returns `.result(opensIntent: OpenIntent)` works: `Spike Chain` ran in `PyWidgetExtension`, then its `OpenIntent` ran in `PyWidget` with pywidget in front. | nothing |
+| `OpenIntent` from a control (both targets, as [C1] asks) | Works: `Spike Open`'s `perform()` ran in `PyWidget`, pywidget in front. | nothing |
+| A switch's `SetValueIntent` | Ran in `PyWidgetExtension`; iOS asked the value provider again right after `perform()` returned [C1], also in the extension. | P6 |
+| `authenticationPolicy` `.requiresAuthentication` | Builds and runs (`Spike Auth` in `PyWidgetExtension`); on an unlocked Simulator with no passcode iOS asked nothing, so the spike says nothing about the locked case. | P4 on a phone with a passcode |
+
+</div>
+
+
+What it changes in the plan:
+- s4's "the content closure picks the intent" cannot be built. Instead, per kind: (a) two gallery entries, "Run Python" (in place) and "Open and Run Python" (an `OpenIntent`), as s4's fallback already says (about a day, inside C2's range); or (b) an in-place control that, when the lane refuses at tap time, writes its "Didn't run" status and leaves the person to open pywidget. A chained `opensIntent` cannot be conditional, so it cannot be the fallback of one in-place control. My pick for C2: (a), with the in-place entry showing "Open pywidget to run" as its value when the lane refuses, as s4 says.
+- The figure stands for now (14 slot days, 8 to 24). The one result that would make it fall, a control's run landing in the app on iOS 18 to 26 (s10 "What would make this fail"), is still unchecked: it did not happen on iOS 27.2, which says nothing certain about 26. The iOS 26 Simulator run is C0's one open item, first in C1's session; P1 on the iPhone settles it.
 {% endraw %}
 
 </div>

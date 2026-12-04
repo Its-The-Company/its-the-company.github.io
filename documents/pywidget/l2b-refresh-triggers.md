@@ -343,7 +343,11 @@ which starts them once Python is up and the app has been active (UIApplication `
 background refresh, a Shortcut) only if the person then opens the app. Python's start, the run-log pass and the tap's
 run are unchanged; the other launch work listed above (the console's file, ProjectMove, the sweeps) still runs.
 Tested by unit tests [code Tests/LaunchWarmupsTests.swift]. The app logs one line (subsystem app.pywidget, category
-launch) when it holds the warm-ups and when they start.
+launch) when it holds the warm-ups and when they start. Run on 2026-12-04 at 3c6ddc8579 on the Mac mini (iPhone 17e
+Simulator, iOS 27.1 SDK): LaunchWarmupsTests 7 run, 0 failed (ops/runs/xcodebuild-20261204-105135.log,
+Test-PyWidget-2026.12.04_10-52-39--0500.xcresult); the whole PyWidgetTests target 3649 run, 3 skipped, passed
+(ops/runs/xcodebuild-20261204-110334.log, Test-PyWidget-2026.12.04_11-03-40--0500.xcresult); one unrelated StoreKit test,
+ProStoreTests testClearRightAfterAnOutsidePurchaseLeavesNothing, timed out on its first try and passed on xc.sh's second.
 
 Tap time, before and after T-7136:
 

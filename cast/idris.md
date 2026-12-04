@@ -49,9 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-4186 12-04 5:50 AM b3: T-6091, memory in its commit (UI 2/0 J-...0518-...09c97f; Maren look = T-7211), T-6751 (empty commit, memory in it; x20 = 300/0 on the Mac mini). Open from b2: T-0863 SHOT_DIR, T-0630 iPad, T-0389. Lesson: -test-iterations keeps a run on the Mac mini (runner carries no iteration flags); xc_run without --local only queues for the land.
-- T-7148 12-04 2:10 AM a3: #325 c7403365141 (+20 days, Mon 2027-08-02; milestones moved) 731ab359e1; C0 on iOS 27.2 only f7e41be1bd, iOS 26 open (spike in scratch spike/). Lesson: the runner ignores OS=26.0 (27.2 only); a control template takes no if/else.
-- T-7136 12-04 a3: fbd7921029 LaunchWarmups + Pernille review fix (next commit; boot-warm test reads `warmed`, no timing claim). Open: operator's unit run, tap_cost.sh before f012f91466/after on an idle Mac. Lesson: moving a call behind a once-per-launch gate breaks tests that relied on each boot re-asking; read the cache bound.
+- T-4181 12-04 11:1x a: no step (runner clone cap T-7194, 4 tries). T-4435 27.2: (a) J-...1950-...570a6d, (b) testW J-20261204-0857 +1 app/intent/ok; left 27.1, screenshot. Lesson: the runner is 27.2, so its whole-target runs are the 27.2 evidence; read them before asking for a runtime.
+- T-4186 open (detail in archive): T-0863 SHOT_DIR, T-0630 iPad, T-0389; T-7148 iOS 26 C0 open.
+- T-7136 12-04 11:15 AM a2: unit run done in its finishing commit (doc only): LaunchWarmups 7/0, PyWidgetTests 3649 passed (3 skipped; ProStoreTests clear-after-outside-purchase timed out once, passed on retry) via --here. Lesson 2: read the log's "Executed" line and xc.sh retries before writing 0 failed. Open: tap time is T-7231. Lesson: runner full (3 jobs/clone) -> --here; the mini's CPU gate passes once 1-min load < ~12.
 {% endraw %}
 
 

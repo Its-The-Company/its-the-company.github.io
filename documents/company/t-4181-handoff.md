@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 43 · Thu Dec 3</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -1135,6 +1135,53 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   stale, so it waits for T-7111, not taken here). T-7111 not taken.
 - Commits: ecef750e2f T-5009, 6f8a5102ab T-5010, 9c6625102a T-5020, d1b6088ed4 T-6153, ef861d3f87 T-6955.
   MERGE POINT: yes (hand-in time). Next: the whole-suite verdict above, Pernille's review of main..HEAD, the merge.
+
+## Session 2026-12-04 10:5x-11:1x ET (Idris, lane a, from main 901dcd42a3)
+
+- Once-first build NOT run. Four tries (10:5x to 11:06 AM) each ended exit 75 at land_xc's clone cap: "3 pre-merge checks
+  of this clone already have a job on the MacBook runner (at most 2 at once ...; T-7194)". Nothing was queued. This
+  Mac's load was 120/83/51 at 11:0x, so a local run would also have waited.
+- No step commit, for the reasons given before, rechecked at 901dcd42a3. T-0678: runtimes here are still iOS 26.0
+  and 27.0, with no iOS 18. T-4280: T-4494 is open. T-1882: part 1 waits on T-0678. T-2021: the extension must be
+  driven by timeline reloads, not taps. T-0956 and T-1033 are Pernille's steps (her replay 2 and the owners' class A
+  answer; B1's mutants). T-4433: needs iOS 18 and 27.1, and a phone.
+- T-4435, new finding, no commit: the MacBook runner is iOS 27.2 (checkin: 7 iPhone-18-Pro slots, Xcode 27.2), so
+  27.2 is partly covered already. (a) TreeNodesTests/testTheRefreshGlyphSitsTheSameInEveryWrapper passed on 27.2 in
+  the whole unit target J-20261203-1950-land-chk-a5ab71-5-570a6d (main e3a9006557, 3587/0). (b) on 27.2:
+  WidgetKitCheckTests/testWPremadeRefreshButtonTopRightAndATapRerunsIt (placed Countdown, refresh button top right,
+  one tap) passed in J-20261204-0857-land-chk-a5ab71-1-465e80 (an Operator pre-merge check of another lane's tree,
+  a9fa87a5fc): "rows +1 [app/intent/ok]", and the app never came to the foreground. The tap ran in the app lane, as
+  T-4415's decision A has it on 26/27. Left: 27.1 for (b), and for (a) again (no 27.1 runtime on either machine
+  now; the 11-16 27.1 run was on a runtime since removed), and (b)'s screenshot kept in the repo. testW's save() writes
+  PNGs only with SHOT_DIR, which the runner does not pass (T-0863 SHOT_DIR is open).
+- MERGE POINT: no (no step commit on the branch).
+
+## Session 2026-12-04 11:1x-11:5x ET (Idris, lane a, from main ad46da1508)
+
+- Once-first build NOT run: three tries (11:15 AM, 11:18 AM, 11:27 AM) each ended exit 75 at land_xc's clone cap (T-7194: 2
+  in-work checks of this clone already on the MacBook runner; the slot notes show T-4187 10:27 AM, T-3081 10:47 AM and
+  T-7108 11:17 AM in flight). Nothing was queued; no verdict.
+- Found: lane a2's session this morning (12-04 05:4x-07:3x) did five of this packet's steps and Pernille passed them,
+  but the branch was parked, not merged: refs/heads/parked/a2/20261204-074306-97356. Its commits, on f012f91466:
+  1056ffad42 T-5957 (Ines), 78064bd71b T-5276, 8311b815a0 T-7111, 9b80472b5d T-6122, 49d8dcbe74 T-7140, 2fb66c70f0
+  (its handoff section, with whole suite J-20261204-0707-land-chk-a5ab71-4-280c6a 3614/0), b51abce107 (Pernille's
+  review, PASS, Lows L1-L4 now T-7232 and T-7233), 8d98cc62e5 (task names), 2ea760a462 (review record). This note's
+  10:5x section did not know of it.
+- Carrying those commits here by cherry-pick (after dropping this session's own redo of T-7111) was refused by the
+  permission classifier at 11:3x. Commandment 14: that item stopped there, nothing ran, HEAD unchanged. The Operator
+  decides how that parked branch lands (it needs no new work from me: review PASS, whole suite green).
+- Uncommitted in this worktree, left as found by the refusal: a redo of T-7111 from Maren's patch 14c91176cf (same
+  Swift, test, mutant row, render.py and deltas as 8311b815a0, plus a foot line in widget_interactions_svg.py). It is a
+  duplicate of 8311b815a0 and must not be committed; a copy is in scratch T-4181-idris/t7111-redo-1204b.patch.
+- Drafts in scratch T-4181-idris, untested (no runner slot): t7141.patch (T-7141: the slice 7 row's find re-pointed
+  to recordNotStarted's `return Self.status(...)` / `}` / `if let new { written(replaced, new) }` /
+  `applyLoopBreaker(id)`, which occurs once; all 68 finds in mutants-t0793.json then occur once);
+  t1284-tests.patch and t1284-mutants.patch (T-1284: linkDestinations(link(url)) == [] for every E5 refused url;
+  Pernille's P3 as a mutants-t1266.json row; also the S5 row re-pointed, since its find occurs 0 times at main: the
+  widgetURL line now starts `if !TreeButtonTap.dropsTreeWidgetURL(buttonFiles), let u = Self.url(...)`). Each needs
+  its plan's checks and its mutant planted red.
+- No step commit. Unchanged reasons for steps 1-4, 7, 8 (see 10:5x); 5, 6, 15, 23, 34 are Pernille's, Ines's or
+  Maren's. MERGE POINT: no.
 {% endraw %}
 
 </div>

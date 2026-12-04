@@ -33,8 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-4577/T-4556 12-02 14:57: scratch T-4478-idris/wt d495d715d6 (slice 10): testY watches its clock (stop redraws >1100 s, fail before tap >1500 s). 12-01 PM: 480/634 s were SpringBoard 60 s idle waits per long-press, not the tap; perform() ran in PyWidgetExtension. Open: testY green (gate 75 x2 12-02, CPU 0% idle), save run lines. Lesson: read the t= lines before blaming the step that was cut off.
-
 - T-5659/T-5663 12-01 15:05: scratch T-5796-idris/wt 575dfbd33e = Pernille review fix on d45019ff9e/106b468862 (M1 pywidget_builder in <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>.NEVER, L1 flip past LIMIT is look:, L2 Empty self-judging, L3 no task numbers). Host 5350/0, xc J-...1457-...11979a 3/0, NEVER mutant red. Open: re-review, land, iPhone. Lesson: a bundled file's import is never "user"; only NEVER stops it.
 
 - T-6692 12-01 4:15 PM a2: Pernille T-4182 M1/M2/L1-L3 fixed on ea89294f68. Red J-...1538-...025736 (4/5; sentMark is coverage), green J-...1546-...547cbb, all units 3309/0 J-...1552-...54d209. Open: review. Lesson: a review's "stored X, shown Y" can be backwards (tokens were <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>); read the store first. Main repo core.bare=true at 15:56: use GIT_WORK_TREE.
@@ -45,13 +43,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-6745 12-02 14:40: b8bbaedaf0 in scratch T-6745-idris/wt: 264 catalog keys, concat/verbatim fixed, 'Part of %@' used, 'Widgets' manual; baseline empty, strings test 16/0, build-for-testing 0. Open: Ack unit run (mini gated exit 75; runner J-...2855bf no result), review, land. Lesson: runner_queue.py with no args QUEUES a job; use --help only.
 
+- T-4477 12-04 5:20 PM a2: T-5830 slice 4 (Pernille's inspector Lows) + T-6323 slice 3 (run notes app-only calls via DeviceRouter.handle -> BuilderRunAsks; offPool scan; testing.md step 4) built green, UNTESTED, uncommitted; patch in scratch T-4477-idris/20261204-1720-*.patch. Open: unit run AnimationFrames/BuilderPlace/BuilderPreview, commit, Pernille review, lane-on seen check. Lesson: an orphan Simulator app blocks --here for hours; the runner cap is per main clone, not per lane.
+
+- T-7149 12-04 17:50: slice 1 sized Live Activities 12.5 d (7.5-22), +17 d to Thu 2027-08-19, posted #325 c7426228392; T-7318/T-7319 beside. Open: L0 spike (handoff ops/plans/T-7149-handoff.md). Lesson: an activity can't read the App Group; its drawing rides the 4 KB.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-4181 12-04 11:1x a: no step (runner clone cap T-7194, 4 tries). T-4435 27.2: (a) J-...1950-...570a6d, (b) testW J-20261204-0857 +1 app/intent/ok; left 27.1, screenshot. Lesson: the runner is 27.2, so its whole-target runs are the 27.2 evidence; read them before asking for a runtime.
-- T-4186 open (detail in archive): T-0863 SHOT_DIR, T-0630 iPad, T-0389; T-7148 iOS 26 C0 open.
 - T-7136 12-04 11:15 AM a2: unit run done in its finishing commit (doc only): LaunchWarmups 7/0, PyWidgetTests 3649 passed (3 skipped; ProStoreTests clear-after-outside-purchase timed out once, passed on retry) via --here. Lesson 2: read the log's "Executed" line and xc.sh retries before writing 0 failed. Open: tap time is T-7231. Lesson: runner full (3 jobs/clone) -> --here; the mini's CPU gate passes once 1-min load < ~12.
+- T-7248 12-04 5:50 PM a3: built, UNTESTED, uncommitted; patch scratch T-7248-idris. Fix: Button in .contain group (TreeView). Open: red/green, suite. Lesson: T-7083 is on b2 only; simctl terminate is refused.
 {% endraw %}
 
 

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_canvas_place_svg.py (Idris, T-7107, 2026-12-03). No generated image. -->
+<title id="t">Size, place and text style on the Builder's canvas</title>
+<desc id="d">Left, a Small widget: its content margins dashed; a Text drawn dashed at its layout place in the middle and solid where it was let go, 13 points left and 32 points down, with an arrow between; the refresh button in its top right corner, dashed at its old 28 point size and solid at 40 points after its bottom left corner was dragged with Keep proportions on, its top right corner still, with a resize handle at each corner. Right, the style panel: Size with W and H in points and Keep proportions; Place with X and Y in points; Text with Typeface, Text size, Bold, Italic and alignment. Bottom, a table of the design file rows and what the compiler writes for each: width and height a frame, x and y an offset, font_design a font design, bold and italic, text_align a multiline text alignment.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .g { font-size: 12px; font-weight: 600; fill: #2f6fdf; } .serif { font-family: "New York", Georgia, serif; font-size: 17px; font-weight: 700; font-style: italic; } .code { font-family: Menlo, "SF Mono", monospace; font-size: 11.5px; fill: #1d1f23; }</style>
+<rect width="960" height="760" fill="#ffffff"/>
+<text x="30" y="40" class="big">Size, place and text style: a piece anywhere, at an exact size, in whole points</text>
+<text x="40" y="80" class="e">THE WIDGET (SMALL, 158 BY 158 POINTS)</text>
+<rect x="40" y="92" width="252" height="252" rx="35" fill="#ffffff" stroke="#1d1f23" stroke-width="1.6"/>
+<rect x="65" y="117" width="202" height="202" rx="4" fill="none" stroke="#c9ccd2" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="114" y="199" width="105" height="38" rx="4" fill="none" stroke="#5b616b" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="114" y1="199" x2="96" y2="252" stroke="#2f6fdf" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="94" y="250" width="105" height="38" rx="4" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="146" y="275" class="serif" text-anchor="middle">Tide</text>
+<text x="205" y="284" class="g">x -13, y 32</text>
+<rect x="203" y="117" width="64" height="64" rx="8" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.6"/>
+<rect x="223" y="117" width="44" height="44" rx="6" fill="none" stroke="#5b616b" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="245" y="144" class="s" text-anchor="middle">↻</text>
+<text x="195" y="129" class="g" text-anchor="end">28 to 40 pt</text>
+<circle cx="203" cy="117" r="5" fill="#ffffff" stroke="#2f6fdf" stroke-width="2"/>
+<circle cx="267" cy="117" r="5" fill="#ffffff" stroke="#2f6fdf" stroke-width="2"/>
+<circle cx="203" cy="181" r="5" fill="#ffffff" stroke="#2f6fdf" stroke-width="2"/>
+<circle cx="267" cy="181" r="5" fill="#ffffff" stroke="#2f6fdf" stroke-width="2"/>
+<line x1="221" y1="163" x2="206" y2="178" stroke="#2f6fdf" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="40" y="370" class="s">Dashed: where the layout puts each piece. A drag moves a piece by the</text>
+<text x="40" y="387" class="s">finger's movement on a one-point grid; a corner piece within 8 points</text>
+<text x="40" y="404" class="s">of its corner rests in it. A corner handle resizes; the opposite corner</text>
+<text x="40" y="421" class="s">stays. Moving into a row, a column or another corner clears the place.</text>
+<text x="470" y="80" class="e">THE STYLE PANEL, UNDER THE CANVAS (THE CHOSEN PIECE)</text>
+<rect x="470" y="92" width="450" height="330" rx="12" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="486" y="120" class="h">Size</text>
+<text x="486" y="150" class="s">W</text>
+<rect x="504" y="134" width="64" height="24" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="514" y="151" class="code">120</text>
+<text x="574" y="151" class="s">pt</text>
+<text x="606" y="150" class="s">H</text>
+<rect x="624" y="134" width="64" height="24" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="634" y="151" class="code">44</text>
+<text x="694" y="151" class="s">pt</text>
+<text x="486" y="184" class="s">Keep proportions</text>
+<rect x="850" y="170" width="46" height="24" rx="12" fill="#1e7a3c" stroke="#1e7a3c" stroke-width="1.2"/>
+<circle cx="884" cy="182" r="10" fill="#ffffff"/>
+<text x="486" y="216" class="h">Place</text>
+<text x="540" y="216" class="s">points from where the layout puts it</text>
+<text x="486" y="246" class="s">X</text>
+<rect x="504" y="230" width="64" height="24" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="514" y="247" class="code">-13</text>
+<text x="574" y="247" class="s">pt</text>
+<text x="606" y="246" class="s">Y</text>
+<rect x="624" y="230" width="64" height="24" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="634" y="247" class="code">32</text>
+<text x="694" y="247" class="s">pt</text>
+<text x="486" y="280" class="h">Text (a Text or a Value)</text>
+<text x="486" y="304" class="s">Typeface: System, Rounded, Serif, Monospaced (the system's own; nothing downloaded)</text>
+<text x="486" y="324" class="s">Text size: Large Title to Caption 2 (follows the person's text size)</text>
+<rect x="486" y="336" width="36" height="28" rx="6" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="504" y="355" class="h" text-anchor="middle">B</text>
+<rect x="530" y="336" width="36" height="28" rx="6" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="548" y="355" class="h" text-anchor="middle">I</text>
+<rect x="590" y="336" width="92" height="28" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="636" y="355" class="s" text-anchor="middle">Left</text>
+<rect x="686" y="336" width="92" height="28" rx="6" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="732" y="355" class="s" text-anchor="middle">Centered</text>
+<rect x="782" y="336" width="92" height="28" rx="6" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="828" y="355" class="s" text-anchor="middle">Right</text>
+<text x="30" y="470" class="e">IN THE DESIGN FILE (STYLE ROWS, CATALOG 1 MINOR 1) AND IN THE COMPILED PYTHON</text>
+<rect x="30" y="482" width="900" height="184" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="46" y="506" class="h">Row</text>
+<text x="220" y="506" class="h">Values</text>
+<text x="520" y="506" class="h">Written as</text>
+<text x="46" y="536" class="code">width, height</text>
+<text x="220" y="536" class="s">whole points, 1 to 1000</text>
+<text x="520" y="536" class="code">.frame(width=120, height=44)</text>
+<text x="46" y="566" class="code">x, y</text>
+<text x="220" y="566" class="s">whole points from the layout's place</text>
+<text x="520" y="566" class="code">.offset(x=-13, y=32)</text>
+<text x="46" y="596" class="code">font_design</text>
+<text x="220" y="596" class="s">default, rounded, serif, monospaced</text>
+<text x="520" y="596" class="code">ui.Font.text_style('title', design='serif')</text>
+<text x="46" y="626" class="code">bold, italic</text>
+<text x="220" y="626" class="s">true (false is not written)</text>
+<text x="520" y="626" class="code">.bold().italic()</text>
+<text x="46" y="656" class="code">text_align</text>
+<text x="220" y="656" class="s">leading, center, trailing</text>
+<text x="520" y="656" class="code">.multiline_text_alignment('center')</text>
+<text x="30" y="700" class="s">A file without these rows reads and compiles exactly as before; an older app refuses only a file that uses them. The root (the</text>
+<text x="30" y="717" class="s">widget itself) takes no size or place: both readers refuse it, from one shared fixture table. Words are DRAFT for Maren.</text>
+</svg>

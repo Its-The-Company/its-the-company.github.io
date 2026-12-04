@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 968" width="960" height="968" role="img" aria-label="How a data function, the Preview and the whole-widget run are tested in the app">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><style>text{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;fill:#1d1f23}.t{font-size:20px;font-weight:600}.e{font-size:12px;font-weight:600;letter-spacing:.06em;fill:#5b616b}.h{font-size:14px;font-weight:600}.s{font-size:12.5px;fill:#1d1f23}.g{font-size:12px;fill:#5b616b;font-style:italic}</style></defs>
+<rect width="960" height="968" fill="#ffffff"/>
+<text x="30" y="38" class="t">Testing a project's data and its widget, in the app</text>
+<text x="30" y="74" class="e">1. TEST A DATA FUNCTION (THE PROJECT PAGE'S DATA SECTION, TEST)</text>
+<rect x="30" y="88" width="170" height="96" rx="10" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="42" y="110" class="h">Live</text>
+<text x="42" y="130" class="s">Calls the function now,</text>
+<text x="42" y="146" class="s">as the widget will.</text>
+<rect x="214" y="88" width="170" height="96" rx="10" fill="#f6f7f9" stroke="#1e7a3c" stroke-width="1.6"/>
+<text x="226" y="110" class="h">Saved Sample</text>
+<text x="226" y="130" class="s">Runs no code: the saved</text>
+<text x="226" y="146" class="s">answer, offline, the same</text>
+<text x="226" y="162" class="s">every time.</text>
+<rect x="398" y="88" width="170" height="96" rx="10" fill="#f6f7f9" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="410" y="110" class="h">No Network</text>
+<text x="410" y="130" class="s">Every request fails, as</text>
+<text x="410" y="146" class="s">with no connection.</text>
+<rect x="582" y="88" width="170" height="96" rx="10" fill="#f6f7f9" stroke="#b3261e" stroke-width="1.6"/>
+<text x="594" y="110" class="h">Service Error</text>
+<text x="594" y="130" class="s">Every request is answered</text>
+<text x="594" y="146" class="s">503 Service Unavailable.</text>
+<rect x="776" y="88" width="154" height="96" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="788" y="110" class="h">Each output, checked</text>
+<text x="788" y="130" class="s">There or missing, its type</text>
+<text x="788" y="146" class="s">and value, checked against</text>
+<text x="788" y="162" class="s">the sample's type</text>
+<line x1="115" y1="184" x2="115" y2="222" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="224" width="354" height="52" rx="10" fill="#eef7f0" stroke="#1e7a3c" stroke-width="1.6"/>
+<text x="42" y="245" class="h">The sample: samples/&lt;function&gt;.json</text>
+<text x="42" y="264" class="s">The first live answer whose outputs all came back</text>
+<line x1="384" y1="250" x2="299" y2="186" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="410" y="245" class="g">Saved Sample tests, and the Preview below, read it:</text>
+<text x="410" y="262" class="g">no network, the same every time. A test never changes a widget.</text>
+<text x="30" y="318" class="e">2. THE PREVIEW (THE BUILDER'S CANVAS, PREVIEW): FROM THE SAMPLE, NO CODE OF THE FUNCTION RUNS</text>
+<line x1="120" y1="278" x2="120" y2="302" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="332" width="214" height="168" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="42" y="354" class="h">Saved sample</text>
+<text x="42" y="371" class="s">as saved</text>
+<rect x="42" y="384" width="40" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="49" y1="401" x2="68" y2="401" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="49" y1="409" x2="62" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="88" y="384" width="40" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="95" y1="401" x2="114" y2="401" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="95" y1="409" x2="108" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="42" y="430" width="86" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="49" y1="447" x2="114" y2="447" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="49" y1="455" x2="85" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="134" y="430" width="86" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="141" y1="447" x2="206" y2="447" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="141" y1="455" x2="177" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<text x="138" y="400" class="s">Small</text>
+<text x="138" y="416" class="s">light, dark</text>
+<text x="42" y="488" class="s">Medium, light and dark</text>
+<rect x="256" y="332" width="214" height="168" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="268" y="354" class="h">Empty values</text>
+<text x="268" y="371" class="s">each its type's empty</text>
+<rect x="268" y="384" width="40" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="275" y1="401" x2="294" y2="401" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="409" x2="288" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="314" y="384" width="40" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="321" y1="401" x2="340" y2="401" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="321" y1="409" x2="334" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="268" y="430" width="86" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="275" y1="447" x2="340" y2="447" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="275" y1="455" x2="311" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="360" y="430" width="86" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="367" y1="447" x2="432" y2="447" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="367" y1="455" x2="403" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<text x="364" y="400" class="s">Small</text>
+<text x="364" y="416" class="s">light, dark</text>
+<text x="268" y="488" class="s">Medium, light and dark</text>
+<rect x="482" y="332" width="214" height="168" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="494" y="354" class="h">Very long text</text>
+<text x="494" y="371" class="s">each text 120+ characters</text>
+<rect x="494" y="384" width="40" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="501" y1="401" x2="520" y2="401" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="501" y1="409" x2="514" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="540" y="384" width="40" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="547" y1="401" x2="566" y2="401" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="547" y1="409" x2="560" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="494" y="430" width="86" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="501" y1="447" x2="566" y2="447" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="501" y1="455" x2="537" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<rect x="586" y="430" width="86" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="593" y1="447" x2="658" y2="447" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="593" y1="455" x2="629" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<text x="590" y="400" class="s">Small</text>
+<text x="590" y="416" class="s">light, dark</text>
+<text x="494" y="488" class="s">Medium, light and dark</text>
+<rect x="708" y="332" width="214" height="168" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="720" y="354" class="h">After an error</text>
+<text x="720" y="371" class="s">last drawing + the mark</text>
+<rect x="720" y="384" width="40" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="727" y1="401" x2="746" y2="401" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="727" y1="409" x2="740" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="753" cy="391" r="5" fill="#b3261e"/>
+<rect x="766" y="384" width="40" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="773" y1="401" x2="792" y2="401" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="773" y1="409" x2="786" y2="409" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="799" cy="391" r="5" fill="#b3261e"/>
+<rect x="720" y="430" width="86" height="40" rx="8" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="727" y1="447" x2="792" y2="447" stroke="#1d1f23" stroke-width="3" stroke-linecap="round"/>
+<line x1="727" y1="455" x2="763" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="799" cy="437" r="5" fill="#b3261e"/>
+<rect x="812" y="430" width="86" height="40" rx="8" fill="#20242b" stroke="#1d1f23" stroke-width="1.2"/>
+<line x1="819" y1="447" x2="884" y2="447" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"/>
+<line x1="819" y1="455" x2="855" y2="455" stroke="#5b616b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="891" cy="437" r="5" fill="#b3261e"/>
+<text x="816" y="400" class="s">Small</text>
+<text x="816" y="416" class="s">light, dark</text>
+<text x="720" y="488" class="s">Medium, light and dark</text>
+<text x="30" y="520" class="s">Every Home Screen size the widget declares, each in light and dark, drawn by the renderer the Home Screen uses.</text>
+<text x="30" y="560" class="e">3. RUN THE WHOLE WIDGET: AS THE HOME SCREEN RUNS IT</text>
+<rect x="30" y="574" width="170" height="70" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="42" y="596" class="h">Each data function</text>
+<text x="42" y="614" class="s">called live, once</text>
+<rect x="230" y="574" width="170" height="70" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="242" y="596" class="h">The view draws</text>
+<text x="242" y="614" class="s">with what they returned</text>
+<line x1="202" y1="609" x2="226" y2="609" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="430" y="574" width="170" height="70" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="442" y="596" class="h">The drawing</text>
+<text x="442" y="614" class="s">at each size, light</text>
+<text x="442" y="630" class="s">and dark</text>
+<line x1="402" y1="609" x2="426" y2="609" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="620" y="574" width="310" height="70" rx="10" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="632" y="596" class="h">Time: the run's own, against 2.0 s</text>
+<text x="632" y="616" class="h">Memory: how far it grew, against 11.5 MB</text>
+<text x="632" y="634" class="s">(half of 23 MB: a run needs twice its growth free)</text>
+<line x1="770" y1="646" x2="770" y2="674" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="330" y="676" width="600" height="50" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="342" y="698" class="s">Over either, or a module only the app has: it runs in the app. The widget</text>
+<text x="342" y="715" class="s">lane's own rule (LaneChoice.judge) decides, as step 4 of Where It Runs.</text>
+<text x="30" y="754" class="g">Memory is sampled every 2 ms in the app, where Python is already running; a first run on the Home Screen also starts Python.</text>
+<text x="30" y="796" class="e">4. WHERE IT RUNS: THE TEST PAGE AND THE PREVIEW ASK THE RULE THE WIDGET LANE USES, IN ITS ORDER</text>
+<rect x="30" y="810" width="206" height="70" rx="10" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="42" y="832" class="h">1. This build</text>
+<text x="42" y="850" class="s">widget lane on? off:</text>
+<text x="42" y="866" class="s">every widget in the app</text>
+<line x1="133" y1="882" x2="133" y2="900" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="262" y="810" width="206" height="70" rx="10" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="274" y="832" class="h">2. pywidget.json</text>
+<text x="274" y="850" class="s">its "lane": "app" or</text>
+<text x="274" y="866" class="s">a value that is no lane</text>
+<line x1="238" y1="845" x2="258" y2="845" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="365" y1="882" x2="365" y2="900" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="494" y="810" width="206" height="70" rx="10" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="506" y="832" class="h">3. The send's scan</text>
+<text x="506" y="850" class="s">send_lane: the view and</text>
+<text x="506" y="866" class="s">every data file it binds</text>
+<line x1="470" y1="845" x2="490" y2="845" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="597" y1="882" x2="597" y2="900" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="726" y="810" width="206" height="70" rx="10" fill="#f6f7f9" stroke="#8a5a00" stroke-width="1.6"/>
+<text x="738" y="832" class="h">4. The measured run</text>
+<text x="738" y="850" class="s">over 2.0 s or 11.5 MB</text>
+<text x="738" y="866" class="s">(Run the whole widget)</text>
+<line x1="702" y1="845" x2="722" y2="845" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="829" y1="882" x2="829" y2="900" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="902" width="900" height="46" rx="10" fill="#fdf1e3" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="42" y="922" class="s">The first step that keeps it out says In the app, and why ("weather.py uses sqlite3", "Its run takes longer than a widget may").</text>
+<text x="42" y="940" class="s">Past all four: In the widget, so it updates on its own. No answer from the scan: the page says nothing rather than guess.</text>
+</svg>

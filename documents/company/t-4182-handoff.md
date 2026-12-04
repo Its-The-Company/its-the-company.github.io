@@ -1,65 +1,63 @@
 ---
 layout: "default"
-title: "T-4182 handoff (lane a, 2026-12-03 early morning, Idris)"
+title: "T-4182 handoff (lane a3, 2026-12-04 afternoon, Idris)"
 section: "documents"
-description: "Rewritten at the end of the 3:07-4:47 AM ET session (branch personal/a from main 591ef1af4f). MERGE POINT: yes by time (100 min). The MacBook runner was backed up all session (6 check slots of this clone waiting), so\u2026"
+description: "Rewritten at the end of the 4:05 PM ET session (branch personal/a3 from main f34d573d32). Packet: T-1766 (Pernille&#x27;s, in this worktree), T-3291, T-2232, T-5855, T-6458. No step of mine got a commit: each one left needs\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4182-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 43 · Thu Dec 3</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a, 2026-12-03 early morning, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 2026-12-04 afternoon, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Rewritten at the end of the 3:07-4:47 AM ET session (branch personal/a from main 591ef1af4f). MERGE POINT: yes by
-time (100 min). The MacBook runner was backed up all session (6 check slots of this clone waiting), so only one
-Xcode job of mine finished.
+Rewritten at the end of the 4:05 PM ET session (branch personal/a3 from main f34d573d32). Packet: T-1766
+(Pernille's, in this worktree), T-3291, T-2232, T-5855, T-6458. No step of mine got a commit: each one left needs a
+person's answer, or is already on main. Nothing of mine is on the branch but this note and one queued question.
 
-## Baseline
+## Done since the 12-03 note (on main, nothing to replay)
 
-- Opening build-for-testing at 591ef1af (main), whole unit target: 3510 run, 3 skipped, 1 failed,
-  ProStoreTests/testClearRightAfterAnOutsidePurchaseLeavesNothing (StoreKit 10 s wait; not this feature's code)
-  in J-20261203-0307-land-chk-a5ab71-4-47710f. Worth one rerun before calling it a real red.
+- T-5482 (ticked), T-6459 and T-6667 (ticked).
+- T-5851 is on main (f050a6e955) but not ticked: `python3 tools/feature_session.py landed T-4182` gives its tick.
+  Not run here (no step ticks of a worker's own).
+- **T-6458: nothing to build.** 52bbf1a125 (T-6692, on main) does it: WidgetActivityView.goToTarget sends Go to Line
+  through WidgetTapRouting.lineFile, so a row naming helpers.py never lands on a line of trip.py; red first in
+  WidgetActivityModelTests.testARunsLineOpensInTheFileItNames (J-20261201-1538-...-025736); screens.md's
+  WidgetActivityView box says where Go to Line lands. The line names ActivityListTests; the check lives in the app's
+  goToTarget, not in ActivityList.goTo, so the test is where the code is. Ines: tick it on 52bbf1a125, or say the
+  test should move.
+- **T-5855 L1 and L3:** on main as 35fc3067ba (liftShowsButton, the in-flight guard, <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span>.done only while the list
+  does not hold the widget; WidgetActivityLiftTests).
 
-## On the branch, unmerged
+## Open, waiting on people (no commit until they answer)
 
-- **T-5482 f60a24d360: replayed and re-tested, done.** Cherry-picked clean from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a/20261201-071957-24474
-  (a9698a9835). Host suites green (46 suites, 5862-5868 tests, 0 failed; lane_landcheck green 6:2x AM). Whole unit
-  target at d0c1f840: 3511 run, 3 skipped, 0 failed (J-20261203-0550-land-chk-a5ab71-5-33efd3; ProStoreTests' StoreKit
-  waits passed on second tries); RunLogUITests 3/0 (J-20261203-0621-land-chk-a5ab71-5-15b04d). Earlier tries timed out
-  at the runner's 1201 s limit under load (0327-4950f0, 0513-4823f4), as other lanes' did. Pernille's merge review:
-  pass, a40f0b85d6 (pywidget/docs/reviews/t4182-f60a24d3-pernille.md; new Low N3: launch recovery's `killed` status asks
-  for no redraw), record d0c1f840af.
-
-## Open, in the packet's order
-
-1. **T-5851: replay** e268fd8550 + 3efb26cf3d from parked/a/20261201-071957-24474, folded into one commit (3efb26cf3d
-   also carries Pernille's two T-5482 notes). Not started: HEAD had to stay on T-5482 while its jobs ran.
-   e268fd8550 adds documents/app/widget-run-records.svg, hand-written SVG (Commandment 6 fine). 0a20930a39 (T-5855
-   partial) is not in this session's packet (it shares spec.md with T-6720).
-2. **T-6458: nothing left to build.** T-6692 (52bbf1a125, merged) did it: RunDetailView.goToTarget sends Go to Line
-   through WidgetTapRouting.lineFile, tested red first in WidgetActivityModelTests.testARunsLineOpensInTheFileItNames
-   (J-20261201-1538-...-025736), and screens.md's WidgetActivityView box says where Go to Line lands. The board line
-   wants the test in ActivityListTests; ask Ines to tick it on 52bbf1a125 or say a move of the test is wanted.
-3. **T-6459:** of M1, L1-L4 only M1 and L2 remain. L1 (stale card line) and L3 (sentMark test) were done by T-6692;
-   L4 (home-screen.md) has no hit in pywidget/ any more. M1: status.json and run rows keep only the frame's
-   `display` (runner.py `_display` = basename), so pkg/trip.py reads as trip.py and opens the widget's trip.py at the
-   line. L2: script-to-home-screen.md "The widget draws it" still says the tap "opens the script at that line".
-4. **T-6667:** lineFile's sibling lookup by whole path (pkg/helpers.py vs a top-level helpers.py). Same code as
-   T-6459 M1; split: T-6459 = rows and status keep the path under widgets/<id>/ or lane-scripts/<id>/ plus a nested
-   path never means the widget's own file; T-6667 = the sibling found by that whole path, WidgetTapRoutingTests.
-   Drafts (not compiled) in the scratch folder company-scratch/T-4182-idris/: linefile-draft.swift,
-   runrow-draft.swift (RunRowOutcome.filePath from the frame's `path` against the run folders, realPath compared by
-   component), tests-draft.swift (StateCardTests, RunLogTests, WidgetTapRoutingTests). An absolute status file
-   (older tests) still reads by its last part.
-5. T-3291, T-2232 still wait on Ines and Maren (see git history of this file, 12-01 version, items 1-2).
+1. **T-3291, Ines and Maren.** The badge itself is on main (WidgetBadge.of, TreeProvider in Widget/PyWidget.swift,
+   causes, slot Link, norun card). Left: (a) Ines, <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, event 2026-11-26 13:25: s11 row 6 (`expired` with
+   `failing_since` keeps the badge) against ADR-007 2026-10-26 2:40 AM item 1. If s11 wins: WidgetBadge.of's
+   `.expired` case already maps to script/norun, so the flip is WidgetStatus.showsBadge plus the tests pinning it
+   (WidgetBadgeTests, WidgetStatusTests). (b) Maren, event 11-27 04:47: the dark ring (dark small 2.97, large 2.91,
+   under 3:1; cdd665197b measures it). (c) Maren, event 11-26 17:55: s11's stale "At HEAD the no-tree case..."
+   sentence. No answer in log/events.jsonl or log/decisions.md through 12-04 4 PM.
+2. **T-2232, Ines** (event 2026-11-26 1:25 PM): does the app row's `peak_mb` become ADR-007 s3 item 5's figure (peak
+   above the app's footprint at the run's start, which s3 item 1 names for lane rows), or stay the lifetime peak?
+   New since: Ines's 12-02 T-5957 ruling added `widgets/<id>/app-peak` (AppMargin.figure, exactly that delta) and,
+   in passing, describes `peak_mb` as "the whole process's lifetime peak with the app's UI in it". So option A is now
+   one line in WidgetWriter (peak_mb from AppMargin.figure in MiB) plus a dated ADR line; but it would make her
+   ruling's sentence describe the past, which is why I did not choose it alone. Draft for A: 323de1a27b
+   (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261129-200430-80399), its formula now duplicated by AppMargin.figure.
+3. **T-5855 L2, L4, Maren:** lift.no's words (ActivityList.liftRefused, "...Try again in a moment.", a retry that
+   cannot work when .lane-demoted.json is unreadable) and lift.go's sentence case, both spec.md 12.12. Asked this
+   session (queued event in ops/lane-outbox/, it reaches the log when this branch lands); no earlier question to her
+   was on record. **L5 is buildable now** (12.4.3's same card on the row that moved it, frame 18) and needs no one;
+   not built here because the step as a whole waits on Maren. If the Operator wants it, split it into its own line or
+   take it as a partial slice.
 
 ## Run notes
 
-- xc_run under a 600 s Bash limit gets moved to the background and killed at 10 min more; the runner job survives
-  (a job outlives a killed xc_run), but a whole-unit build-for-testing can hit the runner's 1206 s limit when the
-  runner is loaded. Start the build in the background with a long timeout and read it with the same command.
-- exit 75 "all 6 pre-merge check slots of this clone are waiting" means nothing ran; ask again later.
+- 12-04 4:1x PM: the opening build-for-testing went exit 75 three times ("3 pre-merge checks of this clone already
+  have a job on the MacBook runner, at most 2 at once", T-7194). Nothing ran; no app code changed this session.
+- Before building, check main first (`git log --grep=T-NNNN main`, `grep` for the symbol): T-5855's partial and
+  T-6458's fix were already there.
 {% endraw %}
 
 </div>

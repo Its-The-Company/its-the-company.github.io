@@ -1,16 +1,46 @@
 ---
 layout: "default"
-title: "T-4188 handoff (Idris, updated 2026-11-26)"
+title: "T-4188 handoff (Idris, updated 2026-12-04)"
 section: "documents"
 description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20261126-0346-land-chk-a5ab71-3-428d99, whole PyWidgetTests, 2456 run, 0 failures, 2 skipped (GalleryModesSnapshotTests, as before)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4188-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 36 · Thu Nov 26</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-11-26)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-04)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 2026-12-04 (b2), from main dc425b097b (Wrenna's T-4834 cade89f00d also on this branch): T-0046 slice 3 committed; T-0047, T-3554, T-0703, T-0543, T-5850 no commit
+
+- One-time build-for-testing: first ask exit 75 (all six land slots waiting); J-20261204-0325-land-chk-a5ab71-2-42df4e
+  stopped by the runner at its limit (143, no verdict); retried as J-20261204-0356-land-chk-a5ab71-2-130deb: passed, 1117 s, 3611 executed, 0 failures, 3 skipped
+  (GalleryAskTests' motion query, two GalleryModesSnapshotTests). No app code changed this session.
+- T-0047: no commit. NSLocationWhenInUseUsageDescription, NSLocationTemporaryUsageDescriptionDictionary and
+  NSMotionUsageDescription are on main (project.yml, App/Info.plist; the extensions carry theirs). Only
+  NSLocalNetworkUsageDescription is missing, and the only words for it in the repo are C2 s1.4's research draft
+  ("Your scripts can talk to devices on your own network, such as a home server."), not Maren's copy and not in
+  creative/approved.md. Needs: Maren's words, approved (gate 2), then one line in project.yml.
+- T-0046 slice 3 (a09489a6a1; host_keep 2 interpreters, 48 suites, 6006 tests, 0 failed): four Apple pages read signed out through `tools/fetch_cite.py --apple`, 3:13-3:14 AM ET,
+  saved in research/inbound/apple/ (P13 currentPace, P14 currentCadence, P15 startDownloadingUbiquitousItem(at:),
+  P16 UILocalNotification), plus T-2113's saved NSPrivacyAccessedAPIType page (no fetch). C2 now reads: pace and cadence
+  live only; iCloud not-yet-downloaded; the category key NSPrivacyAccessedAPICategoryFileTimestamp with stat() on its
+  list; the 64 <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>, corrected (the latest-firing are dropped, a repeating one counts once; the page is the iOS 4-10
+  class's, so UserNotifications keeping 64 is a device check). Left [M]: background pasteboard access (no page names it)
+  and the device checks (C2-Q3). Partial slice: T-0046 stays open on those.
+- T-3554: no commit. Only F7 (BridgeTimeout to `finished` on a real iPhone) is left; no phone here. Review of 0ca25f84f9
+  still Odalys's.
+- T-0703 (Pernille's): no commit; it needs a real iPhone's extension sandbox.
+- T-0543: no commit. Re-checked on dc425b097b: still nothing in Swift or the runtime purges a widget from `.trash`
+  (WidgetID.trashName and the tests only; the installer's `.trash-*` is its own staging), so L4 has nothing to hook.
+- T-4834: Wrenna's, untouched (privacy-policy-draft.md was modified in this worktree by her parallel run; left out).
+- T-5850: no commit. The 11-25 handoff's wait is stale: Pernille's word is on main (3aeac55cf4, "the location <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>
+  decision and lane.py's send_lane side"), the extension landed (d7b9aa705d, 3140357c6b; Odalys's review ac91938765),
+  and test X was written (92e43858f2). What is left is the Done when's Simulator run: `WK_LANE=1 WK_LOCATION=1
+  WK_ONLY=testXLocationWidgetRunsInTheLocationExtension pywidget/ios/scripts/widgetkit_check.sh`, a long WidgetKit job
+  never run yet; and the open items in ops/plans/T-5850-handoff.md (Maren's gallery words, the Release-flag question).
+  Not started here: the runner was at its limit all session.
+
 ## Session 2026-11-26 (b3), from main a57dd2807b: T-4650, T-4651, T-4652 committed; T-3554, T-0543 no commit
 
 Baseline, the session's build-for-testing at a57dd2807b: J-20261126-0346-land-chk-a5ab71-3-428d99, whole PyWidgetTests,
@@ -57,7 +87,7 @@ Baseline, the session's build-for-testing at a57dd2807b: J-20261126-0346-land-ch
 - T-3554, T-0543: no commit, as in (c) below (main moved only by records and T-2027's note since 9d117bc72d). F7 needs a
   real iPhone; L4 waits for a purge to exist.
 - Slip: running `tools/runner_queue.py` without `--help` to read its options queued a unit-target request at a19e52f3c9
-  in ops/<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox/; I deleted that untracked request file before anything picked it up.
+  in ops/lane-outbox/; I deleted that untracked request file before anything picked it up.
 
 ## Session 2026-11-25 (c), from main 9d117bc72d: T-3554, T-0543, T-2027
 

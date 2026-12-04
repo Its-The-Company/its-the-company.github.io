@@ -90,7 +90,7 @@ The check takes the box from the pair itself, so no coordinate is hard-coded:
 | On: knob in the right third, not the left | right 1,398, left 0 | right at least 882, left under 50 | Inverted; knob missing |
 | Off: knob in the left third, not the right | left 1,380, right 0 | left at least 882, right under 50 | Inverted; knob missing |
 | On: knob stands out from its track | 255.0 against 165.6 | gap at least 60 | Track back at full strength in accented, the fault T-0429 <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">G2</span> fixed |
-| On track lighter than off track | 165.6 against 114.6 | gap at least 25 | The state shown by the knob alone |
+| On track lighter than off track (T-6240: on the rim's same pixels, see the end) | 165.6 against 114.6 | gap at least 25 | The state shown by the knob alone |
 | No colour on the on track | 6 | at most 24 | Tinted did not take: full-colour accent is 90 dark, 141 light |
 
 </div>
@@ -271,6 +271,70 @@ This agrees with checklist s9's rule, 0:00 passes only after the end time. Galle
 
 Do not move this fixture to the run's clock as T-0862 did for countdown. A running timer would change pixels between the two shots, and the
 changed box in item 2 would stop being the switch.
+
+## T-6240: the on and off tracks after T-1100 (Maren, 2026-12-03)
+
+T-1011's run (Idris, 11-29 6:37 PM, ops/runs/xcodebuild-20261129-183722.log) failed the track row: on 189.5, off 179.7, a gap
+of 9.7 against 25. The 25 was set on the T-0862 pair, when the on track was at 0.5 (51.1 there). T-1100 put it at 0.3, my
+T-0468 rule, and I did not check the on track against the off track then. That is my miss.
+
+**Does about 10 read as on and off at a glance? No.** In the shots-1 pair the two tracks look the same, and only the knob's
+side tells the state. A Tinted Home Screen keeps luminance only, so the fill is the second cue, and at 10 it is gone. A lower
+bar would write that loss down as a pass, so I do not set one. The on track cannot get brighter: the knob needs its 60 from
+it (65.5 in shots-1). So the off track gets fainter.
+
+**Decision: the drawing changes.** In accented, vibrant and clear the off track draws at 0.12 instead of 0.24, half the
+`bg.sunken` well. The knob stays at 0.9 off and 1.0 on, the on track stays at 0.3, and full colour is unchanged. In
+TreeNodes.swift:444 that is `.opacity(mode == .fullColor ? 1 : isOn ? 0.3 : 0.5)` (bg.sunken 0.24 at half), with render.py's
+off fill at 0.12 to match. I do not change app code here: the change is T-7111, Idris's line, part of T-4181.
+
+**The measure changes too.** The row compared the on track's left third with the off track's right third. Those sit on
+different glass: 144.4 left of the switch and 158.9 right of it in shots-1, so about 13 levels of any gap are the
+wallpaper. The row should compare the same pixels in both shots: the track's rim, 0.67 to 1.33 pt in from its top and bottom
+edge, at x 13 to 25 pt. That strip is track in both states and clear of the knob. The bar stays at 25, on the rim row only.
+
+Measured with `t0883-evidence/t6240_tracks.py` (standard library, re-run 12-03 on both pairs). n=1 pair a row:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: T-6240: the on and off tracks after T-1100 (Maren, 2026-12-03), scrolls sideways" data-n="2 5" style="--tw:841px" markdown="1">
+
+| Pair | Off track | Old row (left against right) | Rim, same pixels | Knob against on track |
+|---|---|---|---|---|
+| T-0862, on at 0.5 | 0.24 | 165.6 against 114.6: 51.1 | 167.4 against 111.0: 56.5 | 89.4 |
+| T-1011 shots-1, on at 0.3 (main today) | 0.24 | 189.5 against 179.7: 9.7 | 191.9 against 176.3: 15.6 | 65.5 |
+| T-6240 trial build, on at 0.3 | **0.12** | 189.3 against 168.0: 21.3 | **192.4 against 164.2: 28.2** | 65.7 |
+
+</div>
+
+
+The T-0862 row is from 11-30 and was not re-run. The trial row's pair is in `t0883-evidence/t6240/`: one testC run on 11-30
+8:36 AM of a build with the 0.12 change, which was later reset off its <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> unmerged (kept at
+refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261130-085621-70700; its run log is not in ops/runs on main). It is the script's half-width copy
+(1.5x, the 38 x 22 pt switch at 57 x 33 px). The rim gap does not change across the strip (15 to 16 in shots-1, at every
+2 pt). From the 0.24 pair's rim (glass 151.6, the off track adds 24.7, so white at 0.24), 0.12 predicts 27.9, and 28.2 was
+measured. testC reads the 3x screenshot, so expect about 28 there: a margin of 3 on one wallpaper, which Idris's run checks.
+A dimmer off track (0.08) would give about 32, but the off switch would then be close to a knob with no track, so I keep 0.12.
+The old row would need the off track near 0.04 to pass, and that is a measure of the wallpaper, not of the switch.
+
+The test's track row, for T-1011 when it lands item 2's `toggleProblems` in testC (on main testC still only saves the pair):
+in place of the `mean(onTrack) - mean(offTrack)` line, and `offTrack` goes, as nothing else reads it:
+
+```swift
+        // T-6240: on against off on the same pixels, the rim 0.67 to 1.33 pt in from the top and bottom edge, x 13 to
+        // 25 pt: track in both shots over the same glass (left against right also measured the wallpaper, 13 levels).
+        let rows = Array((y0 + 2 * s / 3)..<(y0 + 4 * s / 3)) + Array((y1 + 1 - 4 * s / 3)..<(y1 + 1 - 2 * s / 3))
+        func rim(_ i: Pixels) -> [[Int]] { rows.flatMap { y in ((x0 + 13 * s)..<(x0 + 25 * s)).map { rgb(i, $0, y) } } }
+        if mean(rim(a)) - mean(rim(b)) < 25 { out.append("track on \(mean(rim(a))), off \(mean(rim(b))) on the rim") }
+```
+
+At 3x those are rows 2, 3, 62 and 63 of the box, the same rows `t6240_tracks.py` reads.
+
+What T-7111 carries, beside the TreeNodes.swift and render.py lines above: the unit test
+`testToggleInStrippedModesIsWhiteAtItsLevelsWithNoDarkInk` holds the off track at 0.12 and on against off at more than 15; a
+fault row in `pywidget/ios/Tests/mutants-t0365b.json` puts the off track back at 0.24 (the T-1100 row's find text follows the
+new line); the TreeToggle doc comment and `renderer-v1-deltas.md` say 0.12. The parked patch has all of these and may be
+reused where it still fits. Done when a testC pair at 3x from the new build reads 25 or more on the rim and 60 or more knob
+against on track with `t6240_tracks.py`, and the unit target is green. T-1011's row then lands on that drawing.
 {% endraw %}
 
 </div>

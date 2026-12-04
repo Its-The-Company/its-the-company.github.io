@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-6669 12-01 (3 commits to caf8cc0c6c in copy T-4477-pernille): compiler, base design, k, Builder runs; xc 3282/0. Open: review (Idris) and phone proof 1. Lessons: a new .preview run must go through RunRequest.preview (PreviewQueueTests guard); mixed -only-testing unit+UI ran 0 tests: run each target alone; a host isolation test needs bundle_root set as on the device.
 - T-5796 review 12-01 (106b468862, Idris): the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> finder refuses a bundled premade's import only if NEVER/denied names it (_from_user is False for bundle code), so Runtime/pywidget_builder imports in the extension. Lesson: test "refused in the widget" claims with the real LaneFinder, not a mocked import.
 - T-6309 12-01: swift_strings_catalog_test went red because the app's Swift outgrew the catalog (158 distinct unlocalized strings, 2 stale keys, 7 T-0025 edits), not a checker bug. Fix: tests/swift_strings_catalog_baseline.json (172 rows) as a ratchet: new findings and fixed-but-listed rows both fail; `--write-baseline` regenerates. The catalog itself (Idris) still owes the 158 keys.
 - T-4835/T-4647/T-4622 12-02 in copy T-4183-idris (a6306c3538, 1ab6624c23): a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> cherry-pick conflicted with T-4905's Swift end rule; kept both. Lesson: a long xc.sh chain prints several "exit 0" lines per step (build prints 2), so a monitor counting exits stops early; wait on the shell's own pid.
@@ -48,6 +47,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5795 review 12-02 (6b4dd4834c, Idris): changes asked; a half-hour shared span still cuts in Clocks Small. Lesson: Playwright only on /usr/bin/python3 user site; run render probes without -I, from a scratch folder.
 - T-5795 re-review 12-03 (96d69348f8): changes asked again, one bug: AM/PM merge by suffix alone gives "8–12 AM" for 8 AM to midnight. Lesson: a short-range formatter needs a test at a span ending at 12:00 AM and one of 12 h or more.
 - T-0392 12-03: Simulator fixture check red on unicode_split_emoji (U+FFFD x3): BridgeFixtureTests.normalise joined Record.text per record. Fixed to one UTF8StreamDecoder per stream, flushed at finished, as the console does. Lesson: never compare stream text decoded per record; xc_run.sh --local still went to the MacBook as a full suite.
+- T-5656 review 12-03 (e19f6baa1f, Idris T-4239): PASS with notes, Lows T-7114, T-7115. Lesson: when a fix changes cancel semantics, grep for later Task.isCancelled readers on main (RefreshBatch read the let-go cancel as the expiry).
+- T-4181 review 12-03 (fb0c6767): PASS, Lows T-7140, T-7141. Lesson: a lock claim "the save takes it too" may hold only with the lane flag on (Release is off); check `#if` flags.
 {% endraw %}
 
 

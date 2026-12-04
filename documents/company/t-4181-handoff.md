@@ -1109,6 +1109,32 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   (LaneGuard.swift does not build alone in Core's package; needs the T-5921 scratch-copy method).
 - MERGE POINT: yes (check at 36a9b10b04 + the T-1033/handoff/review commits). Next: Pernille re-reviews main..HEAD
   (the fix is in 36a9b10b04; her findings map one to one above), then one iPhone run and the merge.
+
+## Session 2026-12-03 19:4x-22:3x ET (Idris, lane a, from main e3a9006557)
+
+- Once-first whole suite at main e3a9006557: J-20261203-1950-land-chk-a5ab71-5-570a6d 3587 run, 0 failures, 3 skipped.
+- Five steps, one commit each (hashes in `git log`): T-5009 (TokenReadTests: ASCII capitals outside the misread set,
+  3/4/9 added; a case pins the check against the old alphabet), T-5010 (fixture tokens from freshToken's 18 letters;
+  scratch T-4181-idris/t5010/out: 267 cases, no digit, no shared token), T-5020 (provider stale_after mutant, red
+  with line 83 removed; render writes None; --check closes its files; N1 indent, N2 comment), T-6153 (the parked
+  draft parked/a2/20261129-070114-60940, unchanged), T-6955 (AppMargin.write(started:) under state.lock with
+  startedBeforeSend; L1 pins 60/40 MiB after a same-text resend; project-save.md one line).
+- Runs: T-5009 UI 10/0 J-20261203-2029-land-chk-a5ab71-6-35cd03, unit 227/0 J-...2029-...2-353032; full tree unit
+  (8 classes) 286/0 J-20261203-2033-land-chk-a5ab71-1-273440; host 5954/0. Mutants, each planted by scratch
+  T-4181-idris/plant_a.py (plants, queues, restores once queued): (h)+(i) J-20261203-2058-land-chk-a5ab71-1-37c365,
+  Button draws nothing J-...2058-...2-54a497, Button wired J-...2059-...6-11e3cb; each red at its own test.
+- The once-first's T-5009 build line (a whole-suite job) hit the runner's 1200 s limit twice with six jobs running
+  (J-...2029-...5-266e85, J-...2050-...5-280f49): no verdict.
+- Whole unit target at the final tree (4f7772f4 = these five commits' tree): J-20261203-2129-land-chk-a5ab71-2-13d029
+  hit the 1200 s limit too; its T-5818 rerun J-20261203-2153-land-chk-a5ab71-2-162886 was still queued (4 ahead) at
+  hand-in. NO whole-suite verdict this session: read it with the T-6955 build line (same tree) before the merge.
+  Full-tree UI line 10/0 J-20261203-2129-land-chk-a5ab71-5-13a776.
+- Every Xcode run's "why: ProStoreTests ... StoreKit did not answer" line is the runner warm-up's first xcodebuild,
+  not counted (as 12-03 01:2x).
+- Not done: T-6122 (Operator, 20:0x: Maren's T-6240 sets the off track 0.24 -> 0.12 as T-7111; a re-shoot now goes
+  stale, so it waits for T-7111, not taken here). T-7111 not taken.
+- Commits: ecef750e2f T-5009, 6f8a5102ab T-5010, 9c6625102a T-5020, d1b6088ed4 T-6153, ef861d3f87 T-6955.
+  MERGE POINT: yes (hand-in time). Next: the whole-suite verdict above, Pernille's review of main..HEAD, the merge.
 {% endraw %}
 
 </div>

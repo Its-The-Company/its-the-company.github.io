@@ -234,7 +234,7 @@ contract:
   (or remove it, as the Page removes `pinned`); every other key keeps the value the file has **now**, not the one the
   writer read earlier. The Page owns its s4.2 keys; a Python run owns exactly the keys it `set()` during the run.
   Write a temp file in the same folder, then flush it, then rename it over `premade.json`, then release. Both halves
-  keep this order (2026-11-18, T-4533; T-5011: the Python half is tested, the Swift half is pending a run): (1) write the whole merged file to the temp file and flush
+  keep this order (2026-11-18, T-4533; T-5011: both halves are tested; Python by test_premade_store_lock.py with fcntl and fsync both raising, Swift by PremadeSettingsTests.testTheRealSyncFailsOnAClosedDescriptor, which passed on the runner): (1) write the whole merged file to the temp file and flush
   the writer's buffer; (2) sync the temp file's descriptor, `fcntl(F_FULLFSYNC)` first (on Apple systems plain
   `fsync` only hands the bytes to the drive, which may reorder them after the rename), then plain `fsync` if the
   filesystem refuses F_FULLFSYNC; (3) fail closed: an error from both means no rename, the temp file is removed,

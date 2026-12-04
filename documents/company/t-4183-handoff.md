@@ -42,9 +42,44 @@ Both commits stay at <span title="An idea that reaches B or better but is held b
   The line is still open and should be closed.
 - T-5708 (Maren), T-5011 (Pernille): not mine.
 
+## 12-04 ~7 AM session (Idris, personal/b = main c04956f446 + one commit)
+- Main now has T-7002 (852d904f9b) and T-5011's Swift test (241614ec2a, not built on the runner); T-5050 is ticked.
+- Committed: 97bc91404d T-6971 (Maren, partial: L1 spec.md 9.6, L2 copy-card-pending.md; docs only). Left in T-6971: L3 (pin all six add.*
+  steps in GalleryFaceTests; patch at /Volumes/SANDISK SSD/company-scratch/T-4183-maren/T-6971-L3.patch, never run) and L4 (shots, needs Simulator).
+- Runner gated all session: tools/xc_run.sh build-for-testing exited 75 five times ("2-3 pre-merge checks already have a job"). Nothing untested was committed.
+- T-5011 (Pernille): only the runner run of PremadeSettingsTests (testTheRealSyncFailsOnAClosedDescriptor) is left, then s2.3.1's "Swift half pending" line.
+- T-5708 (Maren): checked 12-03, corrections in; waits on the Investors' approve (ops/requests/t5708-add-steps-card.md, drafted, not posted). No commit.
+- T-4468: only a person's iPhone check. T-6820 withdrawn (pick A); T-6822/6823/6824 wait for or fold into T-7105 (open); T-6826..6830 out of 1.0. No commits.
+- No app code changed this session; no whole-unit run needed.
+
+## 12-04 ~7:10 AM session (Idris, personal/b at 9fac690a)
+- xcodegen + tools/xc_run.sh build-for-testing: exit 75 three times (3 jobs ahead), then ran as
+  J-20261204-0649-land-chk-a5ab71-4-096fad at 9fac690a. The runner ran the whole unit target: 3612 executed, 2 skipped
+  (GalleryModesSnapshotTests, as before), 0 failures. In it: GalleryFaceTests passed, and
+  PremadeSettingsTests/testTheRealSyncFailsOnAClosedDescriptor passed (T-5011's last runner run).
+- Board at 7 AM: T-7105 still open; T-4468, T-6820, T-6822, T-6823, T-6824, T-6826, T-6831, T-6808 still open lines.
+  None of mine buildable, so no step commits. Not built by me: T-6971 L3 (Maren's), T-5011 (Pernille's), T-5708 (Maren's).
+- T-6971 L3 patch still applies cleanly to 9fac690a (git apply --check).
+
+## 12-04 ~8:30 AM session (Idris, personal/b = main 31a82f3c61)
+- Board at 8:20 AM: T-4468, T-5708, T-6820, T-6822, T-6823, T-6824, T-6826, T-6827 and T-7105 all still open lines.
+- T-7105's code is on main (3ee7bd5385, review record c49c8b7f10); its line stays open for screenshots and the ADR-008 paragraph.
+  It retires WidgetScreen.swift and puts the settings fields (T-6822), When tapped and Buttons (T-6823) and the
+  in-place Edit tab (T-6824) in the Builder's Setup/Edit tabs. Those three lines name the retired file and wait on a
+  rewrite or close by the coordinator; board notes queued (ops/lane-outbox) say what main covers and the tests still missing
+  (T-6822: PremadeSettingsTests edit-in-Setup read by next run; T-6823: WidgetActionSettingTests driven from Setup).
+- T-4468: a person's iPhone check. T-5708 (Maren): Investors' approve. T-6820: withdrawn by pick A. T-6826, T-6827: out of 1.0.
+- Nothing built, no build run, no app code changed.
+
 ## Next session
-Unit run at c72116a5 (HEAD with all four picks, before the drop): J-20261204-0133-land-chk-a5ab71-3-06423d, 3606 executed, 5 skipped, 0 failed.
-Open only after T-7105 lands, or after a person's iPhone check on T-4468. Nothing in the working tree.
+- Maren (T-6971 L3): git apply "/Volumes/SANDISK SSD/company-scratch/T-4183-maren/T-6971-L3.patch", then
+  tools/xc_run.sh T-4183 --local -- -project PyWidget.xcodeproj -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'
+  ENABLE_DEBUG_DYLIB=NO -only-testing:PyWidgetTests/GalleryFaceTests test (red first: revert one string). L4 shots need a Simulator.
+  12-04 7:15-7:55 AM (Operator): never ran; xc_run.sh exited 75 on every try for 40 min ("2 pre-merge checks of this clone
+  already have a job on the MacBook runner; nothing queued", T-7194). Patch unchanged in scratch; tree left clean.
+- Pernille (T-5011): done 12-04 7:11 AM, 4f4d195e9e (docs line; host suite 6006/0). Lands with this branch.
+- Maren (T-5708): waits on the Investors' approve (ops/requests/t5708-add-steps-card.md).
+- Idris: open T-7105 work only after it lands, or after a person's iPhone check on T-4468.
 {% endraw %}
 
 </div>

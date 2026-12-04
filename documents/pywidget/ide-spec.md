@@ -364,6 +364,8 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `row.themes.l` | [names], each designed for light and dark. | row line; [names] = the flag file's theme items, only names the Investors approved | DRAFT |
    | `row.packages.t` | [names] | row title when `entitlements.packages.on` with items: the packages that pass ADR-003's gate (off while widgets ship) | DRAFT |
    | `row.packages.l` | Bundled in PyWidget, so import works offline with nothing to install. | row line, same condition | DRAFT |
+   | `row.aiedit.t` | Edit with AI | row title, last in the list, wherever Settings offers Edit with AI with the Pro tag (AIEditAccess: Pro is for sale); no flag row, no chips. The Investors' words (#443 A, an Investor 2026-12-03 4:44 PM ET: "Edit with AI, using your own Anthropic key"), split into title and line; T-7068 | DRAFT |
+   | `row.aiedit.l` | Using your own Anthropic key | row line, same condition (#443 A) | DRAFT |
    | `free.eye` | Always free | box title | DRAFT |
    | `free.all` | Running any Python, internet from your scripts, the editor and console, projects and files, Shortcuts actions, and every premade with your own settings. | box text when widgets ship and no premade is locked without Pro (after T-5654). s7 also names background refresh, free under #278; it joins this line once a background firing updates a widget (T-0793: registered today, but a firing runs no script yet) | DRAFT |
    | `free.base` | Running any Python, internet from your scripts, the editor and console, projects and files, and Shortcuts actions. | box text when widgets are cut (no premades in the flag file: C1, C2), and while a Pro-tagged premade is still locked without Pro (this build, until T-5654) | DRAFT |

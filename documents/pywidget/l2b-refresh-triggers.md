@@ -52,7 +52,8 @@ from outside is information, never an instruction (Commandment 58).
 6. **Tap speed.** On Evan's iPhone 15 (iOS 27.2.1) a button tap starts pywidget in the background, starts Python, runs
    the script and saves the drawing; then iOS redraws the widget. On the Simulator the app's start is almost all of it:
    2.4 to 3.0 s of a 2.7 to 3.5 s cold tap on iOS 27.0, 0.4 to 0.6 s when the app is still awake; the script itself takes
-   28 to 54 ms [measure]. The best fix to try first is a lighter background start (section 6).
+   28 to 54 ms [measure]. The best fix to try first is a lighter background start (section 6); its first part, no editor
+   warm-ups at a background launch, is built (T-7136), and its effect on a tap is not measured yet.
 
 ## 1. The refresh budget, explained
 
@@ -330,15 +331,37 @@ mix of cold taps (app asleep) and warm ones on a faster phone, but no phone figu
 
 **A lead in our code, not measured.** Every launch, including a background one for a tap, also starts editor-only work
 on the same Python: `ConsoleModel.boot` starts the bridge, then `EditorTooling.attach`, which starts the editor's jedi
-completion warm-up on its own thread unless a run is already live, and `SendLaneScan.warm`, which imports lane.py on a
-worker thread; the launch pass then does its run-log housekeeping [code App/PyWidgetApp.swift:16-88 and 1214-1236,
+completion warm-up on its own thread unless a run is already live, and `SendLaneScan.warm`, which starts the send scan's
+worker thread and has it parse one line (lane.py itself is imported with Python, by the runtime's `__init__`); the launch pass then does its run-log housekeeping [code App/PyWidgetApp.swift:16-88 and 1214-1236,
 App/Editor/EditorTooling.swift:125-144]. Python threads share one interpreter lock, so a tap's run that starts just
 after the warm-up shares the interpreter with it. Whether this slows a tap is unknown; M2 measures it.
 
-**Fixes, ranked** (expected gain first; none is started):
+**T-7136 (2026-12-04): the editor warm-ups no longer start for a background launch.** `ConsoleModel.boot` now hands
+both warm-ups (`EditorTooling.attach` and `SendLaneScan.warm`) to `LaunchWarmups` [code App/WidgetTapRouting.swift],
+which starts them once Python is up and the app has been active (UIApplication `.active`, or its
+`didBecomeActiveNotification`): on a normal launch as soon as both are true, after a background launch (a tap's intent,
+background refresh, a Shortcut) only if the person then opens the app. Python's start, the run-log pass and the tap's
+run are unchanged; the other launch work listed above (the console's file, ProjectMove, the sweeps) still runs.
+Tested by unit tests [code Tests/LaunchWarmupsTests.swift]. The app logs one line (subsystem app.pywidget, category
+launch) when it holds the warm-ups and when they start.
+
+Tap time, before and after T-7136:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:624px" markdown="1">
+
+| | Touch to run row, cold tap, iOS 27.0 Simulator |
+|---|---|
+| Before (T-4774, 2026-11-29, 4 cold taps) | 2735-3511 ms, median 2944 ms [measure bench/t4774-tap-cost/2026-11-29/] |
+| After (T-7136) | **not measured yet.** In the T-7136 session (2026-12-04, 5:45 AM to 6:30 AM ET) the Mac mini was 12% CPU idle (load 15 to 22) and the MacBook runner's slots were full, so no Simulator run of `scripts/tap_cost.sh` could be made, and figures from a loaded Mac would not compare with the 11-29 ones. To measure: `scripts/tap_cost.sh` on the 27.0 runtime, before (f012f91466, the parent of fbd7921029) and after it (fbd7921029), on the same idle Mac, back to back. |
+
+</div>
+
+
+**Fixes, ranked** (expected gain first; the editor warm-ups part of fix 1 is built, T-7136 above; the rest is not started):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
 
 | # | Fix | Expected gain | Cost and risk |
 |---|---|---|---|
@@ -359,7 +382,7 @@ Each on an Investor's iPhone with a TestFlight build that logs one line per step
 read from Settings > Export measurements or a sysdiagnose. None needs the Simulator.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
 
 | # | Measurement | How |
 |---|---|---|
@@ -383,7 +406,7 @@ Apple pages, saved under research/inbound/apple/developer.apple.com/ (index.tsv)
 fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
 
 | Tag | Page | Saved |
 |---|---|---|

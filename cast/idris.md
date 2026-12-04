@@ -49,9 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-6542 12-01 (detail in archive): XC_LOCAL=1 from pywidget/ios sends HEAD plus uncommitted paths to the runner, so red/green needs no commit or boot here. T-6446 open: archive.md.
-- T-4185 12-03 9:30 PM a3: T-5855 partial a3c37db250 (replay; L2/L4 Maren, L5 open), T-6459 fd2fb1c39d, T-6667 78f9b5eeb8. Unit 3597/0 local, red J-...2059-...22ac00. T-6458 = T-6692, Ines to tick. Lesson: Core swift test is broken on main (LaneEntry); runner exit 75 = slots full, retry.
 - T-4186 12-04 5:50 AM b3: T-6091, memory in its commit (UI 2/0 J-...0518-...09c97f; Maren look = T-7211), T-6751 (empty commit, memory in it; x20 = 300/0 on the Mac mini). Open from b2: T-0863 SHOT_DIR, T-0630 iPad, T-0389. Lesson: -test-iterations keeps a run on the Mac mini (runner carries no iteration flags); xc_run without --local only queues for the land.
 - T-7148 12-04 2:10 AM a3: #325 c7403365141 (+20 days, Mon 2027-08-02; milestones moved) 731ab359e1; C0 on iOS 27.2 only f7e41be1bd, iOS 26 open (spike in scratch spike/). Lesson: the runner ignores OS=26.0 (27.2 only); a control template takes no if/else.
+- T-7136 12-04 a3: fbd7921029 LaunchWarmups + Pernille review fix (next commit; boot-warm test reads `warmed`, no timing claim). Open: operator's unit run, tap_cost.sh before f012f91466/after on an idle Mac. Lesson: moving a call behind a once-per-launch gate breaks tests that relied on each boot re-asking; read the cache bound.
 {% endraw %}
 
 

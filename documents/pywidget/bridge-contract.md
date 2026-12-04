@@ -109,6 +109,7 @@ run_id() -> int                                          /* 0 when no run is act
 emit(kind: str, payload: bytes) -> int                   /* structured record; returns its seq; never blocks. v3: kind may be "widget_tree" */
 rearm_wake() -> bool                                     /* v2: reinstall the SIGURG wake handler; True if it had been replaced. v4: also unblocks SIGURG */
 user_code(active: bool) -> None                          /* v4, new: false = the runner's own code is running; Stop sends no SIGURG and trips nothing */
+guard() -> str | None                                    /* v5.28 (T-7102 review): the copy's folder while the current run is a guarded preview (Swift's pw_guard_run, set before every pw_rt_run), else None; _pywidget_runtime.ai_guard's audit hook asks it. Unused since 12-04: no run is marked, the hook is not installed (T-7216) */
 ```
 
 v4 as built (a168e190): `write`, `request_line`, `emit`, `stop_requested`, `run_id`, `user_code` and `rearm_wake` exist; `call` and `write`'s back-pressure did not. Idris's slice 2 (in progress at 11:55 PM) adds both as section 4 describes; `call` with no device handler registered answers `{"error": {"class": "Unsupported", ...}}`. Idris confirms these lines when he signs. **v4.4: slice 2 (363af2cc) built `call` and back-pressure** as below; the Python wrapper over `call` is `_pywidget_runtime.device` (`device_call`), built.

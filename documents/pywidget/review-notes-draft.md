@@ -25,7 +25,7 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends one file and the user's request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
+Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends project files and the request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
 
 RUNTIME
 CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. No compiled packages (such as numpy) and no package installer in this version. Native modules are signed frameworks in the bundle.
@@ -127,10 +127,17 @@ whole new file, shown as a line diff, written only on Keep, with Undo after. Not
 Pro the row carries the Pro tag and opens the Pro screen, and nothing is sent. Code: `pywidget/ios/App/AIEdit/`;
 docs: `documents/app/ai-edit.md`.
 
+T-7102 (Pernille, 2026-12-03; Investor ruling an Investor #325 c7397144921): it is now a session over one project the
+person chooses. Claude asks the app to list, read, write and edit that project's files, round after round, and takes
+follow-ups. Claude runs no code (its preview tool is off until T-7216, decision 12-04). Each request sends the session so far: the requests, Claude's answers, the project's
+file list and the text of each file Claude reads or proposes. Each changed file waits as a line
+diff, written only on Keep, with Discard, and Undo after Keep.
+
 Why the notes say it: HOW CODE RUNS says the app runs code only from the user and the build and downloads none from our
 servers or other users. An AI edit is text from Anthropic that becomes the user's file, so the notes say where it comes
-from and that the user sees and accepts each change (2.5.2: nothing runs that the user has not kept, and it runs as the
-user's own script would). The privacy sentence is the same fact as the policy's "Edit with AI (Pro)" section (5.1.1,
+from and that the user sees and accepts each change (2.5.2: nothing is saved in the user's project that the user has
+not kept, and kept code runs as the user's own script would). Nothing Claude wrote runs before Keep: Edit with AI runs
+no code (T-7102 decision, 12-04). The privacy sentence is the same fact as the policy's "Edit with AI (Pro)" section (5.1.1,
 5.1.2: the data goes to a third party only at the user's action, with their own account).
 
 Open, not decided here:
@@ -225,6 +232,10 @@ ends "unless the user sends them", as the policy draft's short version says, and
 Cut to make room, no claim removed: "to read and edit before running" to "to read and edit first"; "Background refresh is
 used only to update the user's widgets." to "Background refresh only updates the user's widgets."; "changes show as a diff,
 saved only on Keep" to "edits show as a diff, kept only on Keep" in the [T-6859] bracket. Four characters of headroom.
+
+T-7102 (Pernille, 2026-12-03): the [T-6859] bracket's "sends one file and the user's request" became "sends project
+files and the request" (Edit with AI now sends the files Claude reads in the chosen project). Recount, same check:
+3994 characters, 3994 bytes, of 4,000. Six characters of headroom.
 
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 

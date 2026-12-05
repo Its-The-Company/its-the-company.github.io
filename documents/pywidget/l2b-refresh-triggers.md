@@ -54,6 +54,10 @@ from outside is information, never an instruction (Commandment 58).
    2.4 to 3.0 s of a 2.7 to 3.5 s cold tap on iOS 27.0, 0.4 to 0.6 s when the app is still awake; the script itself takes
    28 to 54 ms [measure]. The best fix to try first is a lighter background start (section 6); its first part, no editor
    warm-ups at a background launch, is built (T-7136), and its effect on a tap is not measured yet.
+7. **Running a button's function in the widget instead of the app** (Evan, 12-03) would remove the app's start from a
+   tap: in test builds on the iOS 26 Simulator the widget drew its new picture 74 and 85 ms after the tap's code began, against 0.4
+   to 3.5 s through the app. It is on only in test builds on iOS 18 to 26; the limits are about 11 MB and 2.0 s with the
+   drawing, and a short list of modules. Section 6a gives the check, the Builder switch and what the dice would need.
 
 ## 1. The refresh budget, explained
 
@@ -371,7 +375,7 @@ Tap time, before and after T-7136:
 |---|---|---|---|
 | 1 | **Lighter background start**: when pywidget is launched only to run an intent, skip the editor warm-ups, the console's file and other screen work until a window appears; start Python first | up to most of the 2.4 to 3.0 s (27.0 Simulator) or 0.85 s (26.0), whatever M2 shows the extras cost | small to medium code change; no review risk. Measure first (M1, M2) |
 | 2 | **Instant feedback before any code runs**: make toggles live (they draw but do not respond until 1.1 [code test output research/inbound/widget-buttons/2026-12-03-testy-ios26-run2/run-output.txt]); Apple: "`Toggle` updates its appearance optimistically and indicates its new state immediately"; mark views that will change with `invalidatableContent` [apple-page P5]; for simple changes (count +1, flip, next item), a Swift step in the extension that needs no Python (designed in L5 s4.1, not built) | the tap looks answered at once; for simple changes the redraw could be near the 74 to 85 ms seen in the extension | medium; no review risk |
-| 3 | **Run small handlers in the widget's extension** on iOS 27 too | 0.4 to 3.5 s down toward 74 to 85 ms plus the touch | needs the lane decision: Python in the extension is off in App Store builds (memory limit, ADR-007 and ADR-011; L20 rates review risk medium) |
+| 3 | **Run small handlers in the widget's extension** on iOS 27 too (section 6a) | 0.4 to 3.5 s down toward 74 to 85 ms plus the touch, for a small widget; the dice keep their own drawing time (6a.2) | needs the lane decision: Python in the extension is off in App Store builds (memory limit, ADR-007 and ADR-011; L20 rates review risk medium) |
 | 4 | **iOS 26 phones**: use the background intent there too, instead of a link that opens pywidget (on the 26.0 Simulator such an intent ran in the app without opening it, T-4772) | removes the app opening on screen for iOS 26 users | small; iOS 18 to 25 unmeasured (T-5522) |
 | 5 | **Keep the app awake between taps** | warm taps are 0.37 to 0.58 s | iOS decides; holding it longer than our run needs is the 2.5.4 risk. Only what we have: the app stays after a tap at least 5.6 to 8.7 s [measure T-4774]; how long beyond: M1 |
 | 6 | **Faster Python start or script** | at most the 63 to 137 ms start and 28 to 54 ms script | small gain |
@@ -380,13 +384,169 @@ Tap time, before and after T-7136:
 </div>
 
 
+## 6a. Run in the widget: the check and the Builder switch
+
+Idris, 2026-12-05, T-7153. Asked by an Investor on #325 (c7401063300, 11:18 PM ET 12-03): "Can tap functions running
+directly in the widget instead of in the app speed them up? If so, add this to the investigation and a simple way to
+check if a function for a button is able to be run within the widget." Nothing was built and no Simulator was run for this section;
+every figure is from a file named beside it. No Apple page was read: the SDK on this Mac answered what was needed.
+
+**Short answer.** Yes, it is faster, and the code to do it already exists, but today it is switched on only in test
+builds on iOS 18 to 26. The main limit is memory: the widget's process has about 23 MB free on the one phone measured,
+so a function and its widget's drawing must stay at or under about 11 MB, and finish, drawing included, in 2.0 s. On
+iOS 27 our buttons always run in the app; the SDK allows pinning a button to the widget there, but we have not tried it.
+
+### 6a.1 Can a button's function run inside the widget, iOS 18 to 27?
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:1044px" markdown="1">
+
+| iOS | What happens today | Can it run in the widget? | Evidence |
+|---|---|---|---|
+| 18 to 25 | Test builds with the lane on: as 26. App Store builds: the button is a signed link that opens pywidget | yes, by deduction: our extension-only intent has no other process to run in | L5 s0 (SDK: "By default, the system performs an intent ... using any available target"); **not run on 18 to 25** (T-5522) |
+| 26 | Test builds with the lane on: `WidgetButtonIntent` runs `perform()` in PyWidgetExtension. App Store builds: the link | **yes, seen** | [measure] T-4577 test Y, iOS 26.0 Simulator: "perform btn_flylxe/add in PyWidgetExtension pid 47518" (research/inbound/widget-buttons/2026-12-03-testy-ios26-run2) |
+| 27 | Every build: `WidgetButtonAppIntent`, pinned to the app (`allowedExecutionTargets .main`), run in the background | yes by the SDK, **not tried** | [SDK AI:3111-3112, 3571-3583] `IntentExecutionTargets.widgetKitExtension`: "The system performs the intent or query in a widget extension" (iOS 27). [code] `TreeButtonTap.RunForm.here` returns `.appIntent` on 27 whatever the lane says |
+
+</div>
+
+
+Two switches decide it, both ours:
+- **The lane flag** (`WidgetLane.extensionFlag`, Shared/LaneGuard.swift) is off in every build that can reach the App
+  Store, and `scripts/check_lane_gate.py` refuses to upload a build that has it on, except the internal TestFlight
+  one [code; docs/how-it-works/extension.md]. ADR-007 s3 says the store build's flag is set by the phone sitting
+  (lowest free memory on the oldest supported phone), on unless that proves the lane impossible. That sitting has not
+  happened.
+- **The iOS 27 form** (`TreeButtonTap.RunForm.here`): on 27 every button that runs a function draws the app's intent.
+
+**Limits inside the widget** (what ADR-007 s3 and s5 and ADR-011 s4 and s7 already enforce):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:776px" markdown="1">
+
+| Limit | Value | Source |
+|---|---|---|
+| Memory | 2 x P <= W, so P (the run's peak above the process's resting memory) at most about 11 MB, with W = 23 MB, the lowest free memory at rest seen (iPhone 15, iOS 26.6.2, 44 cold processes, 23.0 to 25.2 MB); the process's ceiling there was about 30 MB. A first run assumes 9 MB. Countdown used 9 MB cold, 11 to 15 MB warm | ADR-007 s3, s6; `LaneChoice.widgetBudget`, `LaneMargin.firstRunPeak` [code]. Older phones and iOS 27: **not measured** |
+| Time | One 2.0 s budget for the lock wait, the function and the drawing together (`ExtensionLane.budgetSeconds`). The button is drawn for the widget only when the function's declared `timeout` plus T (the widget's last measured drawing time in the widget) is at most 2.0 s, so the default `timeout=2.0` never qualifies | ADR-011 s4 (M1); `TreeButtonTap.tap` [code]. Apple publishes no time limit for `perform()` in a widget extension (L5 s10) |
+| Modules | Only `json`, `datetime`, `math`, `os`, `re`, `zoneinfo`, `collections`, `itertools`, `string`, `textwrap`, `pywidget`, `pywidget_ui`. Never `ssl`, `urllib`, `http`, `email`, `sqlite3`, `asyncio`, `ctypes`, `_decimal`, `multiprocessing`, `concurrent`, any native package, nor `pywidget.http`, `.prompts`, `.files`, `.clipboard`, `.keychain`, `.notifications`; `pywidget.device.location` and `.pedometer` are answered only by the app. Enforced at send by `lane.send_lane` and at run by an import finder | ADR-007 s5; `lane.ALLOWED`, `NEVER`, `DENIED_SUBMODULES`, `APP_ONLY_SUBMODULES` [code App/Runtime/_pywidget_runtime/lane.py] |
+| Network | `pywidget.net.get` only (a Swift URLSession call, the same in both processes); `net.request` and every Python HTTP module are app-only | ADR-007 s2; lane.py `APP_ONLY_NET_METHODS` [code] |
+| App Group writes | The function's new state and the redrawn tree, written under `run.lock` (one run per widget across app and widget) with `state.lock`'s short holds inside, before `perform()` returns; the extension never writes the mirrored scripts or the manifest | ADR-011 s7; ADR-007 s5 [code `ExtensionLane.tap`, `WidgetStateCommit`] |
+| Locked phone | Buttons do nothing until the person unlocks | ADR-011 s3 [apple-page A3 there] |
+
+</div>
+
+
+When a limit is hit, nothing is lost: a run the memory margin refuses writes an `oom_guard` row and shows the badge; a
+widget killed mid-run is moved to the app by its marker; either way the next drawing shows that button in its app form,
+so the next tap runs in pywidget (ADR-011 s4, ADR-007 s5).
+
+### 6a.2 How much faster
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6a.2 How much faster, scrolls sideways" style="--tw:960px" markdown="1">
+
+| Path | Tap to result | Source |
+|---|---|---|
+| In the widget, iOS 26.0 Simulator, a one-line test widget, extension already running | `perform()` began to the widget's new drawing: **74 and 85 ms** (2 taps). Touch to `perform()` and drawing to screen: not in the log | [measure] research/inbound/widget-buttons/2026-12-03-testy-ios26-run2, 2026-12-01-g-l5-1a-ios26-pm |
+| In the app, iOS 27.0 Simulator, small widget | touch to run row: cold **2735 to 3511 ms**, warm **367 to 577 ms**; app start alone 2.4 to 3.0 s of a cold tap | [measure] bench/t4774-tap-cost/2026-11-29 (section 6) |
+| In the app, iOS 27.2 Simulator, the dice and coin widget | from just before the test's tap call (which itself took 0.58 to 0.61 s): state saved 2.62 s cold, 0.80 to 0.81 s warm; tree written 3.03 s cold, 1.14 to 1.40 s warm; **picture changed 3.64 s cold, 1.58 to 1.95 s warm** | [measure] documents/app/animation-premade.md "Seen on the Home Screen" (b09de6f598, job J-20261205-0741-land-chk-a5ab71-1-34b039) |
+
+</div>
+
+
+What running in the widget removes: the app's background start (about 1.8 s of the dice's cold tap, 2.62 against 0.81 s
+to the saved state), and the hand-off from the app back to the widget after the run (on the dice, 0.21 to 0.81 s from
+tree written to picture changed). What it keeps: iOS delivering the touch, Python's start if the widget's process is
+new (63 to 137 ms in our bench), and the run itself. For the dice the run is not small: 0.33 to 0.59 s passed between
+the saved state and the written tree, most likely the drawing of its 76 KB tree (the fixture
+tests/widgets/fixtures/premade-trees/dice.json), which the widget would have to do too (my reading, not measured
+apart).
+
+**Expected, an estimate until measured:** for the one-line test widget, from 0.4 to 3.5 s through the app down to
+about 0.1 s of our own work plus iOS's touch and redraw. For the dice, cold taps from 3.6 s to about the warm figure,
+and warm taps from 1.6 to 2.0 s to roughly 1.0 to 1.3 s from the same starting point (0.6 s of it the test's tap call),
+because the dice's own drawing stays. Measured nowhere yet: any tap in the widget on iOS 27, and any tap in the widget on
+a phone (section 7, M1).
+
+### 6a.3 The check: "runs in the widget", or why not
+
+One check, built from rules that already exist, so what it says is what the widget does. For one button's function, in
+this order, the first that fails is the answer (its words are DRAFT, Maren's):
+
+1. **This build runs widgets' Python in the widget** (`WidgetLane.extensionFlag`). Else: "This version of pywidget
+   runs every function in the app."
+2. **The widget is not set to the app** (its `lane` in pywidget.json) and **was not moved there on this phone**
+   (`.lane-demoted.json`). Else: "Moved to the app after the widget was stopped on this phone."
+3. **Every file the widget runs passes the lane's scan** (`lane.send_lane` over the view and each data file,
+   `SendLane.runs`): allowed imports only, no app-only device or network call. Else: "Uses urllib, which only the app
+   has." The scan is per file, not per function, on purpose: the widget runs the whole script (the function, then the
+   drawing) in one process, so a function cannot fit when its file does not. A static walk of one function's calls
+   would add nothing the file scan misses and would miss computed imports, which the run-time finder catches.
+4. **Memory:** the widget's measured P at most W / 2 (about 11 MB). Else: "Needs 14 MB; the widget has 11."
+5. **Time:** the function's declared `timeout` plus T at most 2.0 s. Else: "Needs 2.3 s with the drawing; the widget
+   allows 2.0."
+
+Items 1 to 4 and T are exactly `BuilderPlace` (App/Builder/BuilderPlace.swift, T-6323), which the Builder already
+shows for the whole widget; item 5 is `TreeButtonTap.tap`'s rule. So the check is one small Swift function over those
+two (proposed name `ButtonPlace.check(widget:function:)`), with no new scanner. Where its figures come from is shown,
+as ADR-007 s3 item 8 asks: "measured in the widget on this phone", "estimated in the app" (the Builder's Preview run),
+or "not measured yet". Until a run in the widget has measured T, the renderer keeps the button in its app form
+(`TreeButtonFiles.laneT`), so the first taps go through the app even when the check passes on an estimate.
+
+**One line:** a button runs in the widget when its widget's files pass the lane's import and call scan, its measured
+peak is at most about 11 MB, and the function's declared time plus the widget's drawing time is at most 2.0 s;
+otherwise it runs in pywidget, and the first failing reason is named.
+
+### 6a.4 The Builder switch
+
+- **Where:** on the Button block's inspector in the Builder (ADR-008 s8), and on the button's row in the widget's
+  Settings section (ADR-011 s9, ADR-008 s23.2). Words are DRAFT, Maren's: "Run in the widget".
+- **Shown only when the check passes.** Otherwise the row says "Runs in pywidget" and the reason from 6a.3.
+- **What it sets:** the function's declared time, the switch the renderer already reads. On: the compiled
+  `@widget.action(name, timeout=0.5)` (or the function's measured time, rounded up, when that is larger and still fits);
+  off: the default `timeout=2.0`, which never runs in the widget. No new stored field and no format change. In a project
+  written by hand the Builder does not edit the Python (ADR-008 s22.2), so the row shows the state and the line to change
+  instead of a switch.
+- **On does not promise.** At each drawing the renderer re-checks with the newest figures; a button that stops fitting
+  is drawn in its app form, so the tap still works, just slower.
+
+**A no-Python step for simple changes** (the card's third part): L5 s4.1 designed `WidgetOpsIntent`, a small fixed set
+of state edits (set, toggle, add, cycle, toggle a member, clear; at most 8 per action) applied by Swift in the widget,
+"in under 10 ms" by L5's estimate, with no Python and so no memory question. It is designed for 1.1, not built, and it
+only changes state: the picture changes only if the tree already draws from that state, which nothing does yet. It does
+not fit the dice (a random roll is not one of the edits).
+
+### 6a.5 What the dice and coin widget would need
+
+The dice already fit what can be checked without a phone: their imports pass (`lane.premade_lanes` gives `dice` no
+refused import, run today with Python 3.15.0 on this Mac), and `roll` and `flip` declare `timeout=0.5`. Not known: their
+P and T in the widget, never measured.
+
+To make their taps run in the widget:
+1. **The lane on in the build that is used.** For a test build: the gate build or `WK_LANE=1`. For the App Store: the
+   Investors' decision (below), after the phone sitting sets W on the oldest supported phone.
+2. **iOS 27:** `TreeButtonTap.RunForm.here` draws the widget's own intent on 27 for a button that passes the check, with
+   the app's background intent (not the link) for one that does not; `WidgetButtonIntent` declares
+   `allowedExecutionTargets [.widgetKitExtension]` on 27; test Y's "skip on 27" goes and it runs on the 27 Simulator,
+   the first proof that `perform()` runs in the widget there. ADR-011 s4's "on 27+ in pywidget" gets a dated line.
+3. **The dice measured in the widget:** P (cold and warm) and T on the 27 Simulator and a phone. If their drawing
+   takes 0.3 to 0.6 s there as in the app, 0.5 + T fits 2.0 s.
+
+**Is it safe?** Within the guards already built, yes: the memory margin refuses before running, a kill moves the
+widget to the app, `run.lock` keeps app and widget from committing the same widget twice, and state and tree are
+written whole or not at all. The worst a person sees is one tap that shows the badge, then the next tap running in the
+app. What is not yet shown: the dice's memory on a phone, a tap in the widget on iOS 27, and ADR-011's device checks
+(G-L5-2, step 9). **The App Store question for the Investors:** turning the lane on in the store build puts Python in
+the widget's process; App Review's rules (2.5.2, 4.7) say nothing about which process runs code, and two apps of our
+kind (Scriptable, Pyto) run scripts in their widgets on the Store today (L20 s1, risk rated medium only because no
+ruling covers the process). The build follows as its own lines once the Investors have that question.
+
 ## 7. What only a phone can tell: measurements to run
 
 Each on an Investor's iPhone with a TestFlight build that logs one line per step (a run-row field or an os_signpost),
 read from Settings > Export measurements or a sysdiagnose. None needs the Simulator.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
 
 | # | Measurement | How |
 |---|---|---|
@@ -410,7 +570,7 @@ Apple pages, saved under research/inbound/apple/developer.apple.com/ (index.tsv)
 fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
 
 | Tag | Page | Saved |
 |---|---|---|
@@ -431,7 +591,7 @@ fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
 
 
 SDK files read (iPhoneOS27.1.sdk): WidgetKit swiftinterface (W:572-603, 824-831, 1338-1344, 1636-1637, 1660-1662);
-AppIntents swiftinterface and swiftdoc (AI:257, 309, 3250, 3571, 3603, 10900); ActivityKit swiftinterface (A:132-140,
+AppIntents swiftinterface and swiftdoc (AI:257, 309, 3250, 3571, 3603, 10900; for section 6a, T-7153: AI:3111-3112 and 3571-3583, `IntentExecutionTargets`); ActivityKit swiftinterface (A:132-140,
 466-526); BackgroundTasks BGTaskRequest.h; HealthKit HKHealthStore.h, HKObserverQuery.h, HKDefines.h; CoreLocation
 CLLocationManager.h, CLLocationManager+CLVisitExtensions.h, CLMonitor.h, CLBackgroundActivitySession.h; UserNotifications UNNotificationServiceExtension.h;
 UIKit UIApplication.h:443-446; CloudKit CKSubscription.h; GameKit GKTurnBasedMatch.h; PushKit PKPushRegistry.h.

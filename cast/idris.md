@@ -43,7 +43,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7149 12-04 17:50: slice 1 sized Live Activities 12.5 d (7.5-22), +17 d to Thu 2027-08-19, posted #325 c7426228392; T-7318/T-7319 beside. Open: L0 spike (handoff ops/plans/T-7149-handoff.md). Lesson: an activity can't read the App Group; its drawing rides the 4 KB.
 
-- T-7248 12-04 9:50 PM a2: Dice/Taps buttons keep their VoiceOver names (TreeHeldLabel in TreeView, held env label) + WidgetButtonNameTests + screens.md: builds, NO red/green run (gate 75 x5: orphan app.pywidget since 1:53 PM, runner 2/2). Nothing committed; patch scratch T-7248-idris/all-with-fix.patch. Open: red (unwire holds), green, PyWidgetTests, commit.
 
 
 - T-7061 12-05 01:20: (its own commit) prompt hud review fixes (5/5, red J-...0053 4/4, green 3707/0, UI 13/0), MERGE POINT yes. Open: Pernille review, iPad sim look. Lesson: XC_LOCAL build-for-testing runs the whole unit target on the runner and answers test-without-building.
@@ -54,7 +53,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-7185 12-05: all heads/feet .pixelSnapped(); cardGaps needs 6 columns (clock glyph read as gap, row 72). Green review J-...054410, units 3732/0. Open: review, land; xxxl test red on runner at :142 (row Active, StoreKit leak). Lesson: print row frames before fixing a seam.
-- T-7003 12-05 08:30: decided (1) has no route on iOS 27 (needs an Investor's answer); new testWDiceTap... seen (3)(4) green J-...0741; iOS 27.2 Sim plays no tumble after a press (one step to the landed face). Open: Investor answer, phone film. Lesson: widget buttons are AX elements on SpringBoard (frames, labels = describe()).
+- T-7003 12-05 11:30 AM (sixth session): seen test still in scratch (check 4 red 3rd time from testE, runner gallery has no Python widget, J-...1041); #465 asks (1), Jeremy: 'met if short enough'. Open: runner fix, apply patch, phone film. Lesson: build-for-testing reads the unit run for check 3.
+- T-7248 12-05 11:30 AM a3: c668a8b8a7 + review-fix commit (leaf label before its overlay Button; exact Dice names). Red J-...1100-...39347e (new test only), green J-...1105-...524fd4 4/4, units J-...1111-...461e7d 3755/0. Open: Pernille re-review, land, a VoiceOver listen on Sim/phone. Lesson: check reflog/refs/archive before trusting a handoff; runner <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> is per clone (all <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>), so retry 75s.
 {% endraw %}
 
 

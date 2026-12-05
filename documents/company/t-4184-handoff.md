@@ -162,6 +162,25 @@ J-20261205-0254. Cause not found; tell Odalys (runner). Unit checks green: whole
 patch, rerun check 4, commit.
 Open for T-7003: the Investor's answer on (1) and on where "seen" is filmed (phone vs Simulator); a phone film of a
 roll (corners whole) for the done-commit. Pernille's L2 (2,040 pt masks) still unmeasured: needs a play that shows.
+
+## T-7003 (P1): sixth session, 12-05 late morning (personal/b)
+
+No app commit: the seen test (scratch T-4184-idris/t7003-seen-test.patch, still applies clean) is NOT committed. Plan
+check 4 went red a third time for the same reason, before the new test ran: J-20261205-1041-land-chk-a5ab71-1-58f311
+(54 run, 10 failed): every Home Screen test from testE failed at addTreeWidget's "no Python widget Small page" (the
+gallery shows "page 1 of 3", no Python widget page); the two testW failures are at addTreeWidget's "Add Widget" wait
+after those. Checks 1-3 green: host 6234/0; build-for-testing ran the whole unit target on the runner,
+J-20261205-1025-land-chk-a5ab71-3-12ec50, 3751/0, 3 skipped; check 3 read from that job. Told Odalys's side by an event
+(lane outbox). Next: once a Home Screen test passes on the runner again, apply the patch, rerun check 4, commit.
+(1) "no pause": asked in <span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #465 (A reword / B split off, recommended / C keep, default C). an Investor
+answered at 10:29 AM ET (c7440477678): "What has the wait been reduced to? If it's sufficiently short then I'd say
+it's met, but a noticeable pause is still suboptimal and worth fixing". Another session replies there. The measured
+wait, iPhone 17e-class iOS 27.2 Simulator on the MacBook runner, after T-7136 (landed 12-04), from the start of the
+tap call to the first changed shot (shots every 0.2 s; XCUITest's tap() call itself takes 0.6 s, so the wait from the
+touch is up to about 0.6 s less): J-20261205-0741-land-chk-a5ab71-1-34b039: cold (first tap of the run) 3.64 s, warm
+1.61, 1.95, 1.58 s (scratch t7003-film-J-20261205-0741.txt); J-20261205-0722-land-chk-a5ab71-1-585f9d and
+J-20261205-0729-land-chk-a5ab71-1-303f8e also passed in the same 1.6-2.0 s warm and 3.6 s cold range. The picture
+changes once to the landed face; no tumble plays on the Simulator. T-7231 measures the tap time on its own line.
 {% endraw %}
 
 </div>

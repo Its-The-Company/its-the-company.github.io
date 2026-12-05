@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7071 12-04: bin run time by measured overlap (other jobs' started/finished over the run), not result "parallel" (count at start). Every xc job builds the whole app, so a cap on whole-unit jobs alone protects nothing: slots are the knob. Slots 4 = FIT_SLOTS, tripwire in land_xc_test. Verified 12-04 06:20: 0 of 5 whole-unit timed out after (755-995 s) vs 31 of 100 before; near_limit (NEAR_S 1080) flags growth. Check rows from <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> on old code lack "parallel": read result.json.
 - T-7053 12-03 (2): attribute waiting.jsonl task-hours to each task's latest sent_back cause (ref stack via merge-base); refs' "tasks" field names only the tip task. Review reds were 25%: a check run after the session ends costs a whole park.
 - T-7053 12-03: littles_wait's L is real parked work: each merge-road red parks the lane's whole stack (many tasks). Read sent_back.jsonl + merge-road logs before blaming the count. xcodebuild "with N failures" counts assertions, not tests.
+- T-7185 rev 12-04: a list seam depends on every unrounded height above the card; one fixed head proves one size.
 {% endraw %}
 
 

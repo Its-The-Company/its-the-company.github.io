@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="t d">
+  <!-- Hand-written SVG (Idris, T-7108, 2026-12-04): boxes, lines and text placed by hand. No generated image, no outside asset. The colours are the approved tokens the themes use. -->
+<title id="t">Builder themes: Paper, Studio and no theme, and a layer's own value over them</title>
+<desc id="d">Top, one Small widget drawn three times. With no theme: the app's own colours and SF Pro. With Paper, where every new widget starts: a white ground, the word Tide in New York in near-black, the refresh arrow in Paper's blue. With Studio: a dark grey ground, Tide in SF Pro Rounded in near-white, the arrow in grey. In all three a second text, 06:42, has its own typeface, Monospaced, and its own blue colour, and keeps them when the theme changes. Middle, the order a value is taken in, strongest first: the layer's own value, then this widget's own changes to the theme's values, then the theme, then the system's. Bottom left, the design file: an optional top-level theme with a name and a look of changes, and a layer's own look rows. Bottom right, a table of the six theme values, what each dresses (the accent: a Symbol, and as their tint the bars of a Gauge and a Progress bar and the refresh arrow), and its Paper and Studio values.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .big { font-size: 17px; font-weight: 600; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .g { font-size: 12px; font-weight: 600; fill: #2f6fdf; } .code { font-family: Menlo, "SF Mono", monospace; font-size: 11.5px; fill: #1d1f23; } .mono { font-family: Menlo, "SF Mono", monospace; font-size: 15px; fill: #3a7bd5; } .serif { font-family: "New York", Georgia, serif; font-size: 20px; font-weight: 600; } .round { font-family: "SF Pro Rounded", ui-rounded, -apple-system, sans-serif; font-size: 20px; font-weight: 600; } .plain { font-size: 20px; font-weight: 600; }</style>
+<rect width="960" height="720" fill="#ffffff"/>
+<text x="30" y="40" class="big">Builder themes: a new widget starts on Paper; a layer's own value always wins</text>
+
+<text x="40" y="78" class="e">NO THEME (AN OLDER FILE, OR "NO THEME")</text>
+<rect x="40" y="90" width="180" height="180" rx="26" fill="#f7f5f0" stroke="#c9ccd2" stroke-width="1.4"/>
+<text x="130" y="170" class="plain" text-anchor="middle" style="fill:#1c1b19">Tide</text>
+<text x="130" y="198" class="mono" text-anchor="middle">06:42</text>
+<text x="196" y="118" class="s" text-anchor="middle" style="font-size:16px">↻</text>
+<text x="40" y="292" class="s">The app's own colours; SF Pro.</text>
+
+<line x1="236" y1="180" x2="296" y2="180" stroke="#2f6fdf" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="266" y="170" class="g" text-anchor="middle">Paper</text>
+
+<text x="310" y="78" class="e">PAPER (EVERY NEW WIDGET)</text>
+<rect x="310" y="90" width="180" height="180" rx="26" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="400" y="170" class="serif" text-anchor="middle" style="fill:#1c1b19">Tide</text>
+<text x="400" y="198" class="mono" text-anchor="middle">06:42</text>
+<text x="466" y="118" text-anchor="middle" style="font-size:16px;fill:#2350b0">↻</text>
+<text x="310" y="292" class="s">Ground #FFFFFF (dark #1D1C18), text #1C1B19,</text>
+<text x="310" y="309" class="s">icons #2350B0, New York, corners 10.</text>
+
+<line x1="506" y1="180" x2="566" y2="180" stroke="#2f6fdf" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="536" y="170" class="g" text-anchor="middle">Studio</text>
+
+<text x="580" y="78" class="e">STUDIO (BLACK AND DARK GREY)</text>
+<rect x="580" y="90" width="180" height="180" rx="26" fill="#191919" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="670" y="170" class="round" text-anchor="middle" style="fill:#f0f0f0">Tide</text>
+<text x="670" y="198" class="mono" text-anchor="middle">06:42</text>
+<text x="736" y="118" text-anchor="middle" style="font-size:16px;fill:#9c9c9c">↻</text>
+<text x="580" y="292" class="s">Ground #191919, text #F0F0F0, icons #9C9C9C,</text>
+<text x="580" y="309" class="s">SF Pro Rounded, corners 10, in both appearances.</text>
+
+<rect x="780" y="96" width="150" height="118" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="792" y="118" class="h">06:42 is its own</text>
+<text x="792" y="138" class="s">Monospaced and blue</text>
+<text x="792" y="155" class="s">on the layer itself:</text>
+<text x="792" y="172" class="s">kept through every</text>
+<text x="792" y="189" class="s">theme change.</text>
+<line x1="780" y1="194" x2="712" y2="194" stroke="#2f6fdf" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a)"/>
+
+<text x="40" y="352" class="e">WHERE A LAYER'S COLOUR, TYPEFACE OR CORNERS COME FROM (THE FIRST THAT HAS ONE)</text>
+<rect x="40" y="364" width="200" height="54" rx="8" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.4"/>
+<text x="52" y="386" class="h">1. The layer's own</text>
+<text x="52" y="405" class="s">style panel: "Its own"</text>
+<line x1="244" y1="391" x2="266" y2="391" stroke="#5b616b" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="270" y="364" width="210" height="54" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="282" y="386" class="h">2. This widget's changes</text>
+<text x="282" y="405" class="s">Theme values for this widget</text>
+<line x1="484" y1="391" x2="506" y2="391" stroke="#5b616b" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="510" y="364" width="200" height="54" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="522" y="386" class="h">3. The theme</text>
+<text x="522" y="405" class="s">Paper or Studio</text>
+<line x1="714" y1="391" x2="736" y2="391" stroke="#5b616b" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="740" y="364" width="190" height="54" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="752" y="386" class="h">4. The system's</text>
+<text x="752" y="405" class="s">No theme, no change</text>
+<text x="40" y="442" class="s">Imported images and the Animation block take none of these on purpose: no theme dresses them.</text>
+
+<text x="40" y="484" class="e">IN THE DESIGN FILE (CATALOG 1, MINOR 2; OPTIONAL)</text>
+<rect x="40" y="496" width="400" height="196" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="56" y="520" class="code">"theme": {</text>
+<text x="56" y="538" class="code">  "name": "paper",</text>
+<text x="56" y="556" class="code">  "look": {"accent": {"color": "#c2410c"}}</text>
+<text x="56" y="574" class="code">},</text>
+<text x="56" y="600" class="code">{"block": "text", "set": {"text": "06:42"},</text>
+<text x="56" y="618" class="code"> "look": {"font_design": "monospaced",</text>
+<text x="56" y="636" class="code">          "foreground": {"color": "#3a7bd5"}}}</text>
+<text x="56" y="664" class="s">No "theme": read and compiled exactly as before.</text>
+<text x="56" y="681" class="s">The name is paper, studio or none; anything else is bad_theme.</text>
+
+<text x="470" y="484" class="e">THE THEME'S VALUES, AND WHAT EACH DRESSES</text>
+<rect x="470" y="496" width="460" height="196" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="484" y="520" class="h">Value</text>
+<text x="590" y="520" class="h">Dresses</text>
+<text x="780" y="520" class="h">Paper</text>
+<text x="860" y="520" class="h">Studio</text>
+<line x1="480" y1="530" x2="920" y2="530" stroke="#c9ccd2" stroke-width="1"/>
+<text x="484" y="552" class="code">background</text>
+<text x="590" y="552" class="s">the widget's ground</text>
+<rect x="780" y="541" width="14" height="14" rx="3" fill="#ffffff" stroke="#c9ccd2"/>
+<rect x="860" y="541" width="14" height="14" rx="3" fill="#191919"/>
+<text x="484" y="580" class="code">foreground</text>
+<text x="590" y="580" class="s">Text, Value</text>
+<rect x="780" y="569" width="14" height="14" rx="3" fill="#1c1b19"/>
+<rect x="860" y="569" width="14" height="14" rx="3" fill="#f0f0f0" stroke="#c9ccd2"/>
+<text x="484" y="608" class="code">accent</text>
+<text x="590" y="608" class="s">Symbol; bars and ↻ as tint</text>
+<rect x="780" y="597" width="14" height="14" rx="3" fill="#2350b0"/>
+<rect x="860" y="597" width="14" height="14" rx="3" fill="#9c9c9c"/>
+<text x="484" y="636" class="code">font_design</text>
+<text x="590" y="636" class="s">Value; Text at Title 3 and up</text>
+<text x="780" y="636" class="s">Serif</text>
+<text x="860" y="636" class="s">Rounded</text>
+<text x="484" y="664" class="code">corners</text>
+<text x="590" y="664" class="s">a box with a background</text>
+<text x="780" y="664" class="s">10</text>
+<text x="860" y="664" class="s">10</text>
+<text x="484" y="684" class="code">well</text>
+<text x="590" y="684" class="s">bar tracks, the ↻ disc</text>
+<text x="780" y="684" class="s">bg.sunken</text>
+<rect x="860" y="673" width="14" height="14" rx="3" fill="#2a2a2a"/>
+</svg>

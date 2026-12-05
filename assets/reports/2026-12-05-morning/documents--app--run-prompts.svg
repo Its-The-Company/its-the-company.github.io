@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/run_prompts_svg.py (Idris, T-7061, 2026-12-05). No generated image. -->
+<title id="t">How a script's prompt is placed in the app, and how the hud keeps under the bar</title>
+<desc id="d">On the left, the seven prompts a script asks for through pywidget.prompts: alert, text, number, choose, pick, form and hud. In the middle, where each goes, over the controller in front: alert, text and number as a system alert; choose as an action sheet, given a centred popover anchor when the window or the screen in front is regular width (iPad, and a form or page sheet on iPad that says compact for itself), else the bottom sheet with Cancel; pick and form as a sheet; and the hud as a capsule in the window that takes no touches. On the right, the hud's follower: every 0.2 seconds it measures where the bars of the screen in front end, walking only the views that cross the top third of the window; on a move of a point or more it lays out the rest of the window first, then animates the capsule alone; it stops its timer when the hud leaves, leaves the window, or is gone.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="560.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">THE SCRIPT ASKS</text>
+<text x="280.0" y="34.0" class="e">WHERE IT GOES (OVER THE SCREEN IN FRONT)</text>
+<text x="640.0" y="34.0" class="e">THE HUD'S FOLLOWER</text>
+<rect x="30.0" y="60.0" width="210.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="87.0" class="m">prompts.alert</text>
+<rect x="30.0" y="140.0" width="210.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="167.0" class="m">prompts.text / number</text>
+<rect x="30.0" y="230.0" width="210.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="257.0" class="m">prompts.choose</text>
+<rect x="30.0" y="340.0" width="210.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="367.0" class="m">prompts.pick / form</text>
+<rect x="30.0" y="430.0" width="210.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="457.0" class="m">prompts.hud</text>
+<rect x="280.0" y="50.0" width="320.0" height="140.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="294.0" y="74.0" class="h">System alert</text>
+<text x="294.0" y="96.0" class="s">alert: its buttons and Cancel</text>
+<text x="294.0" y="114.0" class="s">text, number: one field, Cancel and Done</text>
+<text x="294.0" y="132.0" class="s">  Return answers Done</text>
+<text x="294.0" y="150.0" class="s">waits out a sheet sliding in or out</text>
+<line x1="240.0" y1="82.0" x2="276.0" y2="100.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="240.0" y1="162.0" x2="276.0" y2="150.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="280.0" y="210.0" width="320.0" height="110.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="294.0" y="234.0" class="h">Action sheet (choose)</text>
+<text x="294.0" y="256.0" class="s">regular window or screen: a popover,</text>
+<text x="294.0" y="274.0" class="s">  anchored in the middle, no arrow</text>
+<text x="294.0" y="292.0" class="s">both compact: the bottom sheet, Cancel</text>
+<line x1="240.0" y1="252.0" x2="276.0" y2="260.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="280.0" y="335.0" width="320.0" height="75.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="294.0" y="359.0" class="h">Sheet (pick, form)</text>
+<text x="294.0" y="381.0" class="s">540 wide on iPad, centred; form not swiped away</text>
+<line x1="240.0" y1="362.0" x2="276.0" y2="372.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="280.0" y="425.0" width="320.0" height="75.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="294.0" y="449.0" class="h">Capsule in the window (hud)</text>
+<text x="294.0" y="471.0" class="s">8 pt under the bars; takes no touches</text>
+<line x1="240.0" y1="452.0" x2="276.0" y2="460.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="640.0" y="50.0" width="290.0" height="110.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="654.0" y="74.0" class="h">Every 0.2 s: measure</text>
+<text x="654.0" y="96.0" class="s">hudTop: the safe area of the screen in</text>
+<text x="654.0" y="114.0" class="s">  front and its bars in the top third</text>
+<text x="654.0" y="132.0" class="s">only views crossing that third are read</text>
+<rect x="640.0" y="190.0" width="290.0" height="110.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="654.0" y="214.0" class="h">Moved a point or more</text>
+<text x="654.0" y="236.0" class="s">lay out the rest of the window first</text>
+<text x="654.0" y="254.0" class="s">then animate the capsule alone</text>
+<text x="654.0" y="272.0" class="s">(a list changing does not slide)</text>
+<rect x="640.0" y="330.0" width="290.0" height="100.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="654.0" y="354.0" class="h">Stops its timer when</text>
+<text x="654.0" y="376.0" class="s">the hud leaves, or leaves the window,</text>
+<text x="654.0" y="394.0" class="s">or is gone (freed without leaving)</text>
+<line x1="785.0" y1="160.0" x2="785.0" y2="186.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="785.0" y1="300.0" x2="785.0" y2="326.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<path d="M600,462 C620,462 620,105 636,105" fill="none" stroke="#5b616b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a5b616b)"/>
+<text x="640.0" y="460.0" class="g">Checked by PromptPlacementTests</text>
+<text x="640.0" y="480.0" class="s">and PromptDeskTests on the Simulator.</text>
+<text x="30.0" y="528.0" class="s">One prompt at a time per run; the run ending, Stop or the call's timeout takes it down.</text>
+<text x="30.0" y="548.0" class="s">A popover with no anchor throws, so choose is anchored whenever either width is regular.</text>
+</svg>

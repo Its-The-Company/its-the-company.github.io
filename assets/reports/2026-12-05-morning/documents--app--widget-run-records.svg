@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="668" viewBox="0 0 760 668" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-5851 (2026-12-01). No generated image. -->
+  <title id="t">How one widget run's row is written, and which rows count toward moving the widget to the app</title>
+  <desc id="d">A widget run ends one of three ways. It finishes, and its row and status file are written at once. iOS stops it in the background after the app listed its run ID, and its row is marked as after an expiry. Or the app is killed and the run is found at the next launch: if it had already returned, its row says returned true; if its ID was on the expiry list, its row says returned false; otherwise it is a real kill. On the right, the count: real kills and stuck runs count, two in a row from background runs move the widget to the app; rows saying returned false count separately, four in a row move it; rows saying returned true, and rows from older builds with no answer, never count; a good run ends both counts. Below, a background pass the app lets go because it made no progress: it writes no row for a widget it never reached and leaves the deferral counts as they were.</desc>
+  <style>
+    text { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #1c1c1e; }
+    .h { font-size: 15px; font-weight: 600; }
+    .s { font-size: 12.5px; fill: #3a3a3c; }
+    .box { fill: #f2f2f7; stroke: #8e8e93; stroke-width: 1.2; }
+    .key { fill: #e8f0fe; stroke: #2f6fde; stroke-width: 1.2; }
+    .stop { fill: #fff4e5; stroke: #c77700; stroke-width: 1.2; }
+    .never { fill: #ffffff; stroke: #8e8e93; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .line { stroke: #636366; stroke-width: 1.4; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#636366"/>
+    </marker>
+  </defs>
+
+  <text class="h" x="24" y="34">One run's row</text>
+  <text class="h" x="420" y="34">What the count does with it</text>
+
+  <rect class="box" x="24" y="52" width="340" height="62" rx="10"/>
+  <text class="h" x="40" y="76">The run finishes</text>
+  <text class="s" x="40" y="98">Row and status file written together.</text>
+
+  <rect class="box" x="24" y="132" width="340" height="80" rx="10"/>
+  <text class="h" x="40" y="156">iOS stops it in the background</text>
+  <text class="s" x="40" y="178">The app lists the run's ID first (file and memory),</text>
+  <text class="s" x="40" y="196">so its row says after_expiry. Never counted.</text>
+
+  <rect class="box" x="24" y="230" width="340" height="62" rx="10"/>
+  <text class="h" x="40" y="254">The app is killed mid-run</text>
+  <text class="s" x="40" y="276">Found at the next launch:</text>
+
+  <rect class="never" x="44" y="306" width="300" height="46" rx="10"/>
+  <text class="s" x="58" y="326">It had already returned:</text>
+  <text class="s" x="58" y="343">after_expiry, returned: true</text>
+
+  <rect class="key" x="44" y="364" width="300" height="46" rx="10"/>
+  <text class="s" x="58" y="384">Its ID was on the expiry list:</text>
+  <text class="s" x="58" y="401">after_expiry, returned: false (new)</text>
+
+  <rect class="stop" x="44" y="422" width="300" height="46" rx="10"/>
+  <text class="s" x="58" y="442">Neither: a real kill (or stuck)</text>
+  <text class="s" x="58" y="459">badge, and the row counts</text>
+
+  <rect class="stop" x="420" y="52" width="316" height="80" rx="10"/>
+  <text class="h" x="436" y="76">Real kills and stuck runs</text>
+  <text class="s" x="436" y="98">Two in a row from background runs</text>
+  <text class="s" x="436" y="116">move the widget to the app.</text>
+
+  <rect class="key" x="420" y="150" width="316" height="80" rx="10"/>
+  <text class="h" x="436" y="174">Rows saying returned: false</text>
+  <text class="s" x="436" y="196">Four in a row from background runs</text>
+  <text class="s" x="436" y="214">move the widget to the app.</text>
+
+  <rect class="never" x="420" y="248" width="316" height="98" rx="10"/>
+  <text class="h" x="436" y="272">Never counted</text>
+  <text class="s" x="436" y="294">returned: true; expiries the app listed;</text>
+  <text class="s" x="436" y="312">and rows from older builds with no answer</text>
+  <text class="s" x="436" y="330">(changed 1 December, T-5851).</text>
+
+  <rect class="box" x="420" y="364" width="316" height="62" rx="10"/>
+  <text class="h" x="436" y="388">A good run</text>
+  <text class="s" x="436" y="410">ends both counts.</text>
+
+  <path class="line" d="M344,445 C390,445 390,100 418,95"/>
+  <path class="line" d="M344,387 C385,387 390,195 418,192"/>
+  <path class="line" d="M344,329 C380,329 395,300 418,298"/>
+  <path class="line" d="M364,172 C392,172 392,286 418,286"/>
+  <path class="line" d="M364,83 C395,83 395,392 418,394"/>
+
+  <text class="s" x="24" y="512">The app trusts its own in-memory list only for runs it listed this session. Two spellings of the</text>
+  <text class="s" x="24" y="530">same folder (a link, a ".." step) now find the same entries.</text>
+
+  <rect class="never" x="24" y="556" width="712" height="90" rx="10"/>
+  <text class="h" x="40" y="580">A background pass that is let go (no progress within its wait)</text>
+  <text class="s" x="40" y="602">No row for a widget it never reached, and the deferral counts left as they were:</text>
+  <text class="s" x="40" y="620">the next pass, already running, owns those (T-7114). A run it had started keeps its row.</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/pages_svg.py (Odalys, T-7026, 2026-12-03). No generated image. -->
+<title id="t">A project's own Page: listed in pywidget.json, made by its file, run on the one run queue and drawn full screen</title>
+<desc id="d">On the left, the project: pywidget.json lists an output of kind page whose view is a Python file, and that file makes one ui.Page with a render function and actions. In the middle, the app: the project page lists the Page under Pages, and a tap opens it full screen; a widget's tap and Shortcuts' Open Page open it the same way. The screen asks for a page run on the one run queue, which widget refreshes and previews share; the first run draws the Page with no state, and each tap on one of its buttons is a run of the same file with the Page's state and the button's action. On the right, Python: the file runs, the handler returns the new state, render draws the view, and the document comes back in the widget_tree record; nothing is written for a widget. The screen draws the document with the widget renderer at the screen's width. A run that fails keeps the last good Page dimmed, with the error and its line under it.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="620.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">THE PROJECT</text>
+<text x="330.0" y="34.0" class="e">THE APP</text>
+<text x="680.0" y="34.0" class="e">PYTHON, ON THE ONE RUN QUEUE</text>
+<rect x="30.0" y="50.0" width="260.0" height="130.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">pywidget.json</text>
+<text x="44.0" y="96.0" class="m">"water": {</text>
+<text x="44.0" y="114.0" class="m">  "kind": "page",</text>
+<text x="44.0" y="132.0" class="m">  "view": "pages/water.py",</text>
+<text x="44.0" y="150.0" class="m">  "title": "Water" }</text>
+<rect x="30.0" y="220.0" width="260.0" height="190.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="244.0" class="h">pages/water.py</text>
+<text x="44.0" y="266.0" class="m">page = ui.Page(title=...)</text>
+<text x="44.0" y="284.0" class="s"></text>
+<text x="44.0" y="302.0" class="m">@page.action("add")</text>
+<text x="44.0" y="320.0" class="m">def add(state, args):</text>
+<text x="44.0" y="338.0" class="m">    ... return state</text>
+<text x="44.0" y="356.0" class="s"></text>
+<text x="44.0" y="374.0" class="m">@page.render</text>
+<text x="44.0" y="392.0" class="m">def draw(ctx): return view</text>
+<line x1="160.0" y1="180.0" x2="160.0" y2="216.0" stroke="#5b616b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a5b616b)"/>
+<text x="170.0" y="204.0" class="s">view</text>
+<rect x="330.0" y="50.0" width="270.0" height="100.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="74.0" class="h">Where it opens</text>
+<text x="344.0" y="96.0" class="s">the project page's Pages row,</text>
+<text x="344.0" y="114.0" class="s">a widget's tap (ui.Open.page),</text>
+<text x="344.0" y="132.0" class="s">Shortcuts' Open Page</text>
+<rect x="330.0" y="190.0" width="270.0" height="150.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="344.0" y="214.0" class="h">The Page's screen</text>
+<text x="344.0" y="236.0" class="s">opens: a page run, state {}</text>
+<text x="344.0" y="254.0" class="s">a Button: a page run with</text>
+<text x="344.0" y="272.0" class="s">  the state and its action</text>
+<text x="344.0" y="290.0" class="s">taps in order, up to 30 s queued</text>
+<text x="344.0" y="308.0" class="s">drawn by the widget renderer,</text>
+<text x="344.0" y="326.0" class="s">  at the screen's width</text>
+<line x1="465.0" y1="150.0" x2="465.0" y2="186.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="290.0" y1="120.0" x2="326.0" y2="100.0" stroke="#5b616b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a5b616b)"/>
+<rect x="680.0" y="190.0" width="250.0" height="150.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="694.0" y="214.0" class="h">A page run (v5.27)</text>
+<text x="694.0" y="236.0" class="s">the file runs</text>
+<text x="694.0" y="254.0" class="s">a tap: handler(state, args)</text>
+<text x="694.0" y="272.0" class="s">  -&gt; the new state</text>
+<text x="694.0" y="290.0" class="s">render(ctx) -&gt; the view</text>
+<text x="694.0" y="308.0" class="s">one widget_tree record</text>
+<text x="694.0" y="326.0" class="s">nothing written</text>
+<rect x="680.0" y="50.0" width="250.0" height="100.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="694.0" y="74.0" class="h">Waits its turn</text>
+<text x="694.0" y="96.0" class="s">widget refreshes, previews,</text>
+<text x="694.0" y="114.0" class="s">console runs: one queue</text>
+<text x="694.0" y="132.0" class="s">budget 30 s, then Stop</text>
+<line x1="805.0" y1="150.0" x2="805.0" y2="186.0" stroke="#5b616b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a5b616b)"/>
+<line x1="600.0" y1="240.0" x2="676.0" y2="240.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<text x="638.0" y="232.0" class="s" text-anchor="middle">run</text>
+<line x1="676.0" y1="300.0" x2="604.0" y2="300.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<text x="638.0" y="318.0" class="s" text-anchor="middle">document</text>
+<rect x="330.0" y="380.0" width="270.0" height="120.0" rx="10" fill="#f3faf5" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="344.0" y="404.0" class="g">A good run</text>
+<text x="344.0" y="428.0" class="s">The new drawing replaces the old;</text>
+<text x="344.0" y="447.0" class="s">its state goes with the next tap.</text>
+<text x="344.0" y="466.0" class="s">The state lives while the Page is open.</text>
+<rect x="640.0" y="380.0" width="290.0" height="120.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="654.0" y="404.0" class="r">A failed run</text>
+<text x="654.0" y="428.0" class="s">The last good Page stays, dimmed,</text>
+<text x="654.0" y="447.0" class="s">with the error under it:</text>
+<text x="654.0" y="466.0" class="m">Line 14: ValueError: no water</text>
+<line x1="465.0" y1="340.0" x2="465.0" y2="376.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<line x1="560.0" y1="340.0" x2="690.0" y2="376.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="30.0" y="550.0" class="s">Looser than a widget (Evan's ruling of 2 December): no sizes, no cap on buttons, no handler timeout of its own.</text>
+<text x="30.0" y="570.0" class="s">Kept for the phone's sake: one run at a time, 30 seconds a run, a document of at most 512 KiB.</text>
+<text x="30.0" y="590.0" class="s">A Page is never a widget: no Lock Screen background, no age line, no refresh button.</text>
+</svg>

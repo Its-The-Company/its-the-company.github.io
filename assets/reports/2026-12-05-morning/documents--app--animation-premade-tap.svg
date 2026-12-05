@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 742" width="960" height="742" role="img" aria-label="When a premade's tap animation starts, and how a turned die is no longer cut at its box">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><style>text{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;fill:#1d1f23}.t{font-size:20px;font-weight:600}.e{font-size:12px;font-weight:600;letter-spacing:.06em;fill:#5b616b}.h{font-size:14px;font-weight:600}.s{font-size:12.5px;fill:#1d1f23}.g{font-size:12px;fill:#5b616b;font-style:italic}</style></defs>
+<rect width="960" height="742" fill="#ffffff"/>
+<text x="30" y="38" class="t">A premade's tap animation: when it starts, and what a frame may draw</text>
+<text x="30" y="74" class="e">1. WHEN IT STARTS</text>
+<text x="30" y="136" class="h">Today</text>
+<line x1="150" y1="172" x2="930" y2="172" stroke="#c9ccd2" stroke-width="1"/>
+<line x1="150" y1="168" x2="150" y2="176" stroke="#5b616b"/>
+<text x="150" y="190" class="g" text-anchor="middle">0 s</text>
+<line x1="350" y1="168" x2="350" y2="176" stroke="#5b616b"/>
+<text x="350" y="190" class="g" text-anchor="middle">1 s</text>
+<line x1="550" y1="168" x2="550" y2="176" stroke="#5b616b"/>
+<text x="550" y="190" class="g" text-anchor="middle">2 s</text>
+<line x1="750" y1="168" x2="750" y2="176" stroke="#5b616b"/>
+<text x="750" y="190" class="g" text-anchor="middle">3 s</text>
+<text x="150" y="108" class="s" text-anchor="middle">touch</text>
+<line x1="150" y1="114" x2="150" y2="172" stroke="#1d1f23" stroke-width="2"/>
+<text x="30" y="262" class="h">The route</text>
+<line x1="150" y1="298" x2="930" y2="298" stroke="#c9ccd2" stroke-width="1"/>
+<line x1="150" y1="294" x2="150" y2="302" stroke="#5b616b"/>
+<text x="150" y="316" class="g" text-anchor="middle">0 s</text>
+<line x1="350" y1="294" x2="350" y2="302" stroke="#5b616b"/>
+<text x="350" y="316" class="g" text-anchor="middle">1 s</text>
+<line x1="550" y1="294" x2="550" y2="302" stroke="#5b616b"/>
+<text x="550" y="316" class="g" text-anchor="middle">2 s</text>
+<line x1="750" y1="294" x2="750" y2="302" stroke="#5b616b"/>
+<text x="750" y="316" class="g" text-anchor="middle">3 s</text>
+<text x="150" y="234" class="s" text-anchor="middle">touch</text>
+<line x1="150" y1="240" x2="150" y2="298" stroke="#1d1f23" stroke-width="2"/>
+<rect x="152" y="118" width="578" height="40" rx="6" fill="#fdf1e3" stroke="#8a5a00" stroke-width="1.2"/>
+<text x="162" y="136" class="s">the press runs: the roll handler, the state saved, the timeline asked for</text>
+<text x="162" y="152" class="s">0.4 to 3.5 s (iOS 27 Simulator: 2.7 to 3.5 s cold); no frame moves</text>
+<rect x="730" y="118" width="120" height="40" rx="6" fill="#e8f0fd" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="736" y="136" class="h">play</text>
+<text x="736" y="152" class="s">0.6 s</text>
+<text x="730" y="112" class="s" text-anchor="middle">redraw</text>
+<text x="150" y="206" class="g">Apple's 2 s bounds the play, from the redraw; the wait before it is the run.</text>
+<rect x="152" y="244" width="120" height="40" rx="6" fill="#e8f0fd" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="156" y="262" class="h">play</text>
+<text x="156" y="278" class="s">0.6 s</text>
+<rect x="276" y="244" width="456" height="40" rx="6" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="286" y="262" class="s">the run saves the result the play landed on, out of sight</text>
+<text x="286" y="278" class="s">(rolled ahead at the last press); the redraw shows the same picture</text>
+<text x="150" y="332" class="g">Not built: a live Toggle, whose new face the system shows at the touch ("updates its appearance optimistically").</text>
+<text x="30" y="384" class="e">2. WHAT A FRAME MAY DRAW</text>
+<text x="30" y="412" class="s">A tumble's frame is a box in the widget's layout. Each frame shows through a mask, and the masks' moving picks the frame on top.</text>
+<text x="30" y="430" class="s">A turned die reaches past its box by up to a fifth of its side at each corner; a bounce lifts it above its row.</text>
+<text x="30" y="448" class="s">Drawn here at a roll's first turn, 330 degrees (dice.py, tumble_poses).</text>
+<rect x="30" y="466" width="430" height="250" rx="10" fill="#f6f7f9" stroke="#b3261e" stroke-width="1.6"/>
+<text x="44" y="488" class="h">Before T-7003</text>
+<clipPath id="cut"><rect x="197" y="510" width="96" height="96"/></clipPath>
+<g clip-path="url(#cut)"><g transform="rotate(330.0 245 558)"><rect x="197.0" y="510.0" width="96" height="96" rx="21.1" fill="#ffffff" stroke="#1d1f23" stroke-width="2"/><circle cx="221.0" cy="534.0" r="4.8" fill="#1d1f23"/><circle cx="269.0" cy="534.0" r="4.8" fill="#1d1f23"/><circle cx="245.0" cy="558.0" r="4.8" fill="#1d1f23"/><circle cx="221.0" cy="582.0" r="4.8" fill="#1d1f23"/><circle cx="269.0" cy="582.0" r="4.8" fill="#1d1f23"/></g></g>
+<g transform="rotate(330.0 245 558)"><rect x="197.0" y="510.0" width="96" height="96" rx="21.1" fill="none" stroke="#b3261e" stroke-width="1.4" stroke-dasharray="4 3"/></g>
+<rect x="197" y="510" width="96" height="96" rx="0" fill="none" stroke="#5b616b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="245" y="638" class="g" text-anchor="middle">the frame's box</text>
+<text x="44" y="676" class="s">The mask is the frame's box: what the turned</text>
+<text x="44" y="694" class="s">die draws outside it is cut (dashed).</text>
+<rect x="500" y="466" width="430" height="250" rx="10" fill="#f6f7f9" stroke="#1e7a3c" stroke-width="1.6"/>
+<text x="514" y="488" class="h">Now</text>
+<g><g transform="rotate(330.0 715 558)"><rect x="667.0" y="510.0" width="96" height="96" rx="21.1" fill="#ffffff" stroke="#1d1f23" stroke-width="2"/><circle cx="691.0" cy="534.0" r="4.8" fill="#1d1f23"/><circle cx="739.0" cy="534.0" r="4.8" fill="#1d1f23"/><circle cx="715.0" cy="558.0" r="4.8" fill="#1d1f23"/><circle cx="691.0" cy="582.0" r="4.8" fill="#1d1f23"/><circle cx="739.0" cy="582.0" r="4.8" fill="#1d1f23"/></g></g>
+<rect x="667" y="510" width="96" height="96" rx="0" fill="none" stroke="#5b616b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="715" y="638" class="g" text-anchor="middle">the frame's box</text>
+<text x="514" y="676" class="s">The mask reaches 1,000 pt past the box on</text>
+<text x="514" y="694" class="s">every side: the die shows whole.</text>
+<line x1="462" y1="591" x2="496" y2="591" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+</svg>

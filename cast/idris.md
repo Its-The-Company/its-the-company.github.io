@@ -56,6 +56,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5850 12-04 10:10 PM b4: 04d5aa26aa (Odalys's notes, partial), whole units J-...2147-...41f90f 3666/0. Open: test X (75, orphan app in iPhone 17e since 1:53 PM). Lesson: `pgrep -f 'X'` in a wait loop matches the loop itself.
 - T-4477 12-05 4:20 AM a3: 9e3be4dc30 (T-5830) + 385b36c4db (T-6323), MERGE POINT yes. Whole units 3719/0 (ops/runs/xcodebuild-20261205-023937.log); both mutants red with existing tests, reverted (...-041220.log, 2/2 failed). Open: Pernille review, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-on seen check. Lesson: a whole unit run rewrites ~105 snapshot PNGs; restore them by path.
 - T-4181 12-05 4:35 AM a: 09835ba8b3 T-7114; whole units 3714/0 J-...0356-...07a1e3; MERGE POINT yes. Open: T-7115 UI line (patch scratch t7115-with-docs-1205.patch), T-5008 baseline. Lesson: xc_run's 1800 s wait ends 75 while the runner still runs it; re-run the same request to read it.
+- T-7185 12-05: all heads/feet .pixelSnapped(); cardGaps needs 6 columns (clock glyph read as gap, row 72). Green review J-...054410, units 3732/0. Open: review, land; xxxl test red on runner at :142 (row Active, StoreKit leak). Lesson: print row frames before fixing a seam.
 {% endraw %}
 
 

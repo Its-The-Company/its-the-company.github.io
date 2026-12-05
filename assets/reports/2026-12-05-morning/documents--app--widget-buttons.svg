@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="470" viewBox="0 0 760 470" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-5934 (2026-11-27). No generated image. -->
+  <title id="t">The Buttons of one name in one widget tree, and the link each is drawn with</title>
+  <desc id="d">On the left, the Buttons named check in one widget tree, numbered from 0 in the order the widget counts them, through both branches of every When. On the right, the link each one is drawn with. Instance 0, 1 and so on up to 99, the 100th Button, each get their own link, pywidget://…/b/check/0 up to pywidget://…/b/check/99. A 101st Button would be instance 100, which the link cannot name, so it would do nothing when tapped. So PyWidget refuses the tree before it is drawn, with the words: 101 Buttons are named 'check' in one tree; a widget can link at most 100 Buttons of one name. Each name counts on its own, and each tree (each entry, each family's own view) counts on its own.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .c { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .file { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .row { fill: #f2f4f7; stroke: #c3c8cf; stroke-width: 1; }
+    .now { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .no { fill: #fdecec; stroke: #b42318; stroke-width: 2; stroke-dasharray: 5 4; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect x="0" y="0" width="760" height="470" fill="#f7f7f8"/>
+  <text class="h" x="180" y="34" text-anchor="middle">One widget tree</text>
+  <text class="s" x="180" y="54" text-anchor="middle">its Buttons named check, counted from 0</text>
+  <text class="h" x="590" y="34" text-anchor="middle">The link each is drawn with</text>
+  <text class="s" x="590" y="54" text-anchor="middle">green: drawn; red: refused before drawing</text>
+  <rect class="file" x="16" y="74" width="328" height="310" rx="12"/>
+  <!-- instance 0 -->
+  <rect class="row" x="28" y="86" width="304" height="48" rx="8"/>
+  <text class="c" x="40" y="105">Button check, instance 0</text>
+  <text class="s" x="40" y="124">the 1st</text>
+  <path class="line" d="M332,110 H434" marker-end="url(#a)"/>
+  <rect class="now" x="436" y="86" width="308" height="48" rx="8"/>
+  <text class="c" x="448" y="105">pywidget://&#8230;/b/check/0</text>
+  <text class="s" x="448" y="124">for now, a tap opens its widget&#8217;s screen</text>
+  <!-- instance 1 -->
+  <rect class="row" x="28" y="146" width="304" height="48" rx="8"/>
+  <text class="c" x="40" y="165">Button check, instance 1</text>
+  <text class="s" x="40" y="184">the 2nd</text>
+  <path class="line" d="M332,170 H434" marker-end="url(#a)"/>
+  <rect class="now" x="436" y="146" width="308" height="48" rx="8"/>
+  <text class="c" x="448" y="165">pywidget://&#8230;/b/check/1</text>
+  <text class="s" x="448" y="184">its own link, found again by its number</text>
+  <!-- and so on -->
+  <text class="h" x="180" y="226" text-anchor="middle">&#8942;</text>
+  <text class="h" x="590" y="226" text-anchor="middle">&#8942;</text>
+  <!-- instance 99 -->
+  <rect class="row" x="28" y="254" width="304" height="48" rx="8"/>
+  <text class="c" x="40" y="273">Button check, instance 99</text>
+  <text class="s" x="40" y="292">the 100th, the last one allowed</text>
+  <path class="line" d="M332,278 H434" marker-end="url(#a)"/>
+  <rect class="now" x="436" y="254" width="308" height="48" rx="8"/>
+  <text class="c" x="448" y="273">pywidget://&#8230;/b/check/99</text>
+  <text class="s" x="448" y="292">the link&#8217;s number has two digits: 0 to 99</text>
+  <!-- instance 100 -->
+  <rect class="row" x="28" y="318" width="304" height="54" rx="8"/>
+  <text class="c" x="40" y="339">Button check, instance 100</text>
+  <text class="s" x="40" y="359">a 101st: no link could name it</text>
+  <path class="line" d="M332,345 H434" marker-end="url(#a)"/>
+  <rect class="no" x="436" y="318" width="308" height="54" rx="8"/>
+  <text class="b" x="448" y="339">The whole tree is refused, with the words:</text>
+  <text class="s" x="448" y="359">&#8220;101 Buttons are named &#8216;check&#8217; in one tree&#8221;</text>
+  <text class="b" x="380" y="414" text-anchor="middle">Counted through both branches of every When, so a Button numbers the same wherever it is drawn.</text>
+  <text class="s" x="380" y="436" text-anchor="middle">Each name counts on its own, and each tree (each entry, each family&#8217;s own view) counts on its own.</text>
+</svg>

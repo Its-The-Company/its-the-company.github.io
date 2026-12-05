@@ -848,6 +848,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-04 12:49 AM ET** ((private)): Answers the Operator's c7402633331: the merge group takes up to 4 app changes all day Fri 12-04, 8:00 AM to midnight ET, then back to 2; the results are posted on #325 next to Thursday evening's (12-03 7:42 PM to 12:40 AM)
 - **2026-12-04 9:56 AM ET** ((private)): An account reaching its five-hour usage limit opens no GitHub issue: the main account's kept-running session says it in one line on the main thread instead. The week limit keeps its urgent issue (c7178109423) unless the Investors say otherwise.
 - **2026-12-04 10:23 AM ET** ((private)): While Evan's account (a) is held at its 5-hour limit, Jeremy's account (b) also takes a's area work (Widgets on the Home Screen, the Builder) so that work keeps moving; Jeremy's account has no 5-hour limit, so its own 5-hour hold does not stop it
+- **2026-12-04 6:51 PM ET** ((private)): Live Activities and Controls are not a build focus for now (their lines move from P1 to P3); the Investors will look at them again soon; the UI design keeps them in mind, and the project screen gets a natural place for them now (T-7331)
+- **2026-12-04 6:57 PM ET** ((private)): No usage goes to exact-day estimates of the overall release date or to small re-forecasts of it (no new projected date, no day-by-day moves in reports, state or milestones); the Investors are not targeting a release date now. Expected build times for features are still given where they help.
 {% endraw %}
 
 </div>

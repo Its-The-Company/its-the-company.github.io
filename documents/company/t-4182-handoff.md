@@ -1,11 +1,11 @@
 ---
 layout: "default"
-title: "T-4182 handoff (lane a3, 2026-12-04 afternoon, Idris)"
+title: "T-4182 handoff (lane a3, 2026-12-04 afternoon, Idris; lane a2 evening section added)"
 section: "documents"
 description: "Rewritten at the end of the 4:05 PM ET session (branch personal/a3 from main f34d573d32). Packet: T-1766 (Pernille&#x27;s, in this worktree), T-3291, T-2232, T-5855, T-6458. No step of mine got a commit: each one left needs\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4182-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 2026-12-04 afternoon, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 2026-12-04 afternoon, Idris; lane a2 evening section added)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -52,12 +52,40 @@ person's answer, or is already on main. Nothing of mine is on the branch but thi
    not built here because the step as a whole waits on Maren. If the Operator wants it, split it into its own line or
    take it as a partial slice.
 
+## Lane a2, 2026-12-04 evening (Idris): the Operator's steps were T-5797's
+
+The Operator handed this session T-5829, T-6330, T-7015 and T-7042 under T-4182, but `feature_session.py plan T-4182`
+says none is a step of T-4182: all four are T-5797's (`packet T-5797` lists them; T-4182's own packet held only
+T-5662, part of T-5797 too). Worked under `plan T-5797 <step>` and `check T-5797`.
+
+- **T-5829, T-6330 (measured rates), T-7015:** no commit. Each waits on iPhone numbers: request #444 (film Test:
+  Animation on build 12, deadline 2026-12-08) has no answer in log/events.jsonl through 12-04 6:30 PM.
+- **T-7042 slice 1 (frame numbers): built, UNTESTED in Xcode, not committed.** Patch and its two new files in scratch
+  `T-4182-idris/20261204-1845-T-7042-slice1.patch` and `20261204-1845-T-7042-new/` (git apply the patch, copy
+  FrameNumberRow.swift to Shared/Animation/ and FrameNumberRowTests.swift to Tests/, xcodegen). What it is:
+  `ui.Animation(..., numbered=True)` lays each drawn frame's number over it as nine binary cells, white 1 and black 0
+  in a grey border (FrameNumberRow), the schema and ui.validate hold `numbered` to true, Test: Animation's loops use
+  it, API.md, and testflight-test-widgets.md s5 says how to film it. Checked: Python tests red first (old sources: 2
+  errors in dsl/test_animation, 1 failure in widgets/test_testflight_animation), then green; host_keep 6066/0 on two
+  interpreters; build-for-testing exit 0 (ops/runs/xcodebuild-20261204-181521.log, not committed). **Not run:**
+  FrameNumberRowGeometryTests and FrameNumberRowRenderTests (runner full, then the run was refused, see Run notes).
+  Next session: apply, run those two classes, then the unit target, commit. Left after it: (2) the Load setting for
+  Large, (3) the extension's footprint peak in the line, (4) tools/anim_read.py and its fixture test; then the next
+  TestFlight build carries it.
+- **T-5662:** in T-4182's packet but not in the Operator's list; not looked at past its board line (it needs the
+  Investor's recording too).
+
 ## Run notes
 
 - 12-04 4:1x PM: the opening build-for-testing went exit 75 three times ("3 pre-merge checks of this clone already
   have a job on the MacBook runner, at most 2 at once", T-7194). Nothing ran; no app code changed this session.
 - Before building, check main first (`git log --grep=T-NNNN main`, `grep` for the symbol): T-5855's partial and
   T-6458's fix were already there.
+- 12-04 evening: the runner said "3 pre-merge checks of this clone already have a job" on every try (6:10 PM to 6:40 PM),
+  and a PyWidget app left running in the Mac mini's iPhone 17e Simulator (4 h+, no xcodebuild attached) kept --here
+  from testing (a build needs no Simulator, so build-for-testing went through --here). A command that chained a wait
+  loop to the unit-test run was refused by the auto-mode classifier (Undermining Oversight); per Commandment 14 the
+  run stopped there. Run each xc_run.sh alone, as the Operator's brief says.
 {% endraw %}
 
 </div>

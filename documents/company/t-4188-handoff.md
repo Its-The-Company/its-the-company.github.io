@@ -5,12 +5,33 @@ section: "documents"
 description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20261126-0346-land-chk-a5ab71-3-428d99, whole PyWidgetTests, 2456 run, 0 failures, 2 skipped (GalleryModesSnapshotTests, as before)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4188-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-04)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-04)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 2026-12-04 (b3), from main 6aa48f1d06: T-5850 no commit (nothing could run its test)
+
+- One-time: `xcodegen generate`; build-for-testing `--local` at 5:33 PM built on the Mac mini, exit 0
+  (ops/runs/xcodebuild-20261204-173301.log). A build only; no tests ran.
+- T-5850 step, test X (`WK_LANE=1 WK_LOCATION=1 WK_ONLY=testXLocationWidgetRunsInTheLocationExtension
+  pywidget/ios/scripts/widgetkit_check.sh`): exit 75 at ~5:37 PM and again at 6:00 PM, nothing booted: "the Mac mini is busy:
+  1 Simulator(s) in use here (an app running in it)". The app was the shared iPhone 17e (FCC3968B...) with app.pywidget
+  open, up 4 h, no xcodebuild or xc.sh behind it. Not this session's, so I left it running. A 25-minute wait did not free it.
+  The check asks only the Mac mini's route, so the runner cannot take it.
+- Whole PyWidgetTests `--local`: exit 75, nothing ran ("runner down: runner silent since 16:17:57 ... it waits").
+- Crash reports for the new appex: already covered on this tree. widgetkit_check.sh counts `PyWidget(Location)?Extension-`
+  reports and greps both processes' Fatal error lines (the T-5850 lines). Nothing to change; it reads them when test X runs.
+- Odalys's 11-25 notes, two small fixes written but NOT committed (untested): WidgetActivityModel's default reload also
+  reloads WidgetWriter.locationKind, so lifting a demotion redraws a location widget; and LaneMirrorTests' stray doc
+  comment moves back above testAManifestThatIsALinkOrTooLargeIsNotRead. The patch is in the scratch folder
+  T-4188-idris/t5850-review-notes.patch; the tree is reverted. Apply it with test X's run plus one whole-unit-target run.
+- Still open, not for a session alone: TreePresence/placedConfigurations count only PyTreeWidget, and the app cannot read
+  ChooseLocationWidgetIntent, which lives in WidgetLocation/ only (a design call); deleting a project does not clear
+  location-widgets.json; Maren's gallery words; the Release-flag question (Pernille/Ines); the bundle ID (Investors).
+- Next: once the iPhone 17e's stale app is closed by its owner (or the Operator), run test X first, then the patch.
+
 ## Session 2026-12-04 (b2), from main dc425b097b (Wrenna's T-4834 cade89f00d also on this branch): T-0046 slice 3 committed; T-0047, T-3554, T-0703, T-0543, T-5850 no commit
 
 - One-time build-for-testing: first ask exit 75 (all six land slots waiting); J-20261204-0325-land-chk-a5ab71-2-42df4e

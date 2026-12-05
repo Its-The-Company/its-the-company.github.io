@@ -50,8 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-7136 12-04 11:15 AM a2: unit run done in its finishing commit (doc only): LaunchWarmups 7/0, PyWidgetTests 3649 passed (3 skipped; ProStoreTests clear-after-outside-purchase timed out once, passed on retry) via --here. Lesson 2: read the log's "Executed" line and xc.sh retries before writing 0 failed. Open: tap time is T-7231. Lesson: runner full (3 jobs/clone) -> --here; the mini's CPU gate passes once 1-min load < ~12.
-- T-7248 12-04 5:50 PM a3: built, UNTESTED, uncommitted; patch scratch T-7248-idris. Fix: Button in .contain group (TreeView). Open: red/green, suite. Lesson: T-7083 is on b2 only; simctl terminate is refused.
+- T-7042 12-04 6:45 PM a2: slice 1 (frame-number row, ui.Animation numbered=True) built, host 6066/0, build green, unit run NOT run; patch scratch T-4182-idris/20261204-1845-*. Open: apply, run FrameNumberRow* classes, commit. Lesson: the Operator's step list can name another umbrella's steps (these were T-5797's); `plan` says so. Never chain a wait loop to xc_run.sh: refused (Cmd 14).
 {% endraw %}
 
 

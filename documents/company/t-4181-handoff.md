@@ -1136,6 +1136,37 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Commits: ecef750e2f T-5009, 6f8a5102ab T-5010, 9c6625102a T-5020, d1b6088ed4 T-6153, ef861d3f87 T-6955.
   MERGE POINT: yes (hand-in time). Next: the whole-suite verdict above, Pernille's review of main..HEAD, the merge.
 
+## Session 2026-12-04 05:4x-07:3x ET (Idris, lane a2, from main f012f91466 + T-5957 1056ffad42 + T-5276 78064bd71b)
+
+- Once-first whole suite at 78064bd71b (T-5276 + T-5957 on main): J-20261204-0547-land-chk-a5ab71-2-04d163, 3614 run,
+  0 failures, 3 skipped.
+- T-7111 8311b815a0 (finishes): Maren's parked T-6240 patch (14c91176cf) applied by hand: stripped-mode off track 0.12
+  (bg.sunken x 0.5), render.py and renderer-v1-deltas.md to match, unit test holds 0.12 and on-off > 15, mutant row
+  off back at 0.24, widget-interactions.md. testC on its own Simulator (ops/runs/xcodebuild-20261204-061401.log) 1/0;
+  t6240_tracks.py on its 1.5x pair: rim 30.2 (bar 25), knob against on track 79.4 (bar 60). Units 227/0
+  J-20261204-0646-land-chk-a5ab71-1-4732a1, UI 6/0 J-20261204-0701-land-chk-a5ab71-1-3103cd, host 6006/0, build here
+  (ops/runs/xcodebuild-20261204-062444.log). The new mutant row was not planted this session (runner capped).
+- T-6122 9b80472b5d (finishes): the two systemMedium shots from that testC run into ops/site-checks; old pair's knob
+  against on track 37.0, new 79.4. widget-buttons.md section + SVG panel. Shots also in scratch T-4181-idris/t7111-testC.
+- T-7140 49d8dcbe74 (finishes): AppMargin.write's comment states both windows and accepts them (lane off: no lock on the swap;
+  a run queued between the sent_at stamp and the rename); a pointer at the swap; project-save.md says so in one line.
+  Taking the lock with the lane off was not chosen: it closes window 1 only. UI 6/0
+  J-20261204-0723-land-chk-a5ab71-4-0316ee, host 6006/0.
+- Whole unit target at the final code tree (49d8dcbe74's): J-20261204-0707-land-chk-a5ab71-4-280c6a, 3614 run, 0
+  failures, 3 skipped.
+- Drafts ready in scratch T-4181-idris, not committed (no slot to test them before hand-in): t7114.patch (let-go
+  background pass: no rows, counts untouched, `letGoReason`, test, widget-run-records.md + SVG), t7115.patch (late
+  joiner at 2 s / 1.2 s / 1.6 s; new guard test). Each still needs red on today's code (T-7114: test on main's
+  BackgroundBatch.swift; T-7115: remove WidgetPasses.ended's `guard !task.isCancelled`) and the plan's checks.
+  T-7141 not started: re-point the slice 7 row's find to RunLogRecorder.recordNotStarted's
+  "            if let new { written(replaced, new) }\n            applyLoopBreaker(id)\n" (occurs once; every
+  other find in mutants-t0793.json occurs once), then plant it.
+- The runner's per-clone cap (T-7194, 2 in-work checks) held most of this session's waits; scratch slot_wait.py waits
+  for a free slot without queueing. XC_LOCAL=here is re-routed to the MacBook for test runs (only the build ran here).
+- MERGE POINT: yes (hand-in at minute 105). Next: Pernille reviews main..HEAD once (app code: TreeNodes.swift,
+  AppMargin.swift and WidgetScriptSave.swift comments), one iPhone run, the merge. Then T-7114, T-7115, T-7141 from
+  the drafts above, and T-7111's off-track mutant row planted once.
+
 ## Session 2026-12-04 10:5x-11:1x ET (Idris, lane a, from main 901dcd42a3)
 
 - Once-first build NOT run. Four tries (10:5x to 11:06 AM) each ended exit 75 at land_xc's clone cap: "3 pre-merge checks
@@ -1182,6 +1213,46 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   its plan's checks and its mutant planted red.
 - No step commit. Unchanged reasons for steps 1-4, 7, 8 (see 10:5x); 5, 6, 15, 23, 34 are Pernille's, Ines's or
   Maren's. MERGE POINT: no.
+
+## Session 2026-12-04 15:4x-17:1x ET (Idris, lane a, settle onto main 1fbb0c760c)
+
+- Settle done (the Operator's `lane_settle.py start` of parked/a2/20261204-074306-97356): personal/a is 9 commits on
+  main 1fbb0c760c: 2e39005435 T-5957 (Ines), 328d2d80df T-5276, 26b1e728ef T-7111, 808aa83e11 T-6122, 3a1787377c
+  T-7140, cf249f8a80 (a2's 05:4x handoff), fb84481466 (Pernille's review), 415ac5ff9e (task names), 69538a63b8 (review
+  record). Three stops, each settled by hand:
+  - T-5276, SendLaneTests.swift against main's T-7136 launch gate: main's testTheLaunchGateWarmedTheSharedScanner kept
+    (boot no longer calls warm(); the gate is its only caller), and T-5276's L2 kept in it as
+    `XCTAssertEqual(SendLaneScan.shared.warmCalls, 1)`; testBootWarmsTheScanner dropped (it tested a call main
+    removed). The warm-test doc comment merged ("its thread's start, the glue's setup and one parse; lane.py is imported
+    with Python ... five warm scans"). Also in that commit: `warmCalls`' comment names the gate, and extension.md says
+    the reading starts "once per launch, when Python is ready and the app is in front" (the gate's rule), not "as soon
+    as Python is ready". This assertion and these words are NEW at the settle and UNTESTED (below).
+  - T-6122, widget-buttons.md front matter: main's T-7136 summary and sources kept, T-6122's time 7:10 AM.
+  - a2's handoff commit: both 12-04 sections kept, in time order (05:4x before 10:5x).
+- Once-first build at the settled tree: build-for-testing exit 0 on this Mac (--here; the runner's clone cap was full),
+  ops/runs/xcodebuild-20261204-155127.log.
+- Carried steps' classes NOT run: SendLaneTests, LaneWarmWindowTests, LaunchWarmupsTests, TreeNodesTests,
+  WidgetScriptSaveTests, the packet's Extension*/Lane* classes and WidgetTapScanTimingTests, one run. 28 tries
+  3:56-5:09 PM, every one exit 75, nothing queued: first land_xc's clone cap (2-3 checks of this clone on the runner,
+  T-7194), then from 4:17 PM the runner silent ("runner down", 51 min at 5:09 PM); --here refused throughout because this
+  Mac's one booted Simulator (iPhone 17e, iOS 27.0) has had PyWidget.app running in it since about 2:30 PM (not this
+  lane's; left as found). So no verdict for the settle's new assertion; the parked tree's own whole suite was green
+  (J-20261204-0707-land-chk-a5ab71-4-280c6a 3614/0) before the settle.
+- No step commit: nothing could be tested. Steps 1-4, 7, 8 as before; 5, 6, 21, 29 are Pernille's or Maren's;
+  T-5275 (12) needs Maren; T-4494, T-4632 (Ines), T-4836 (Maren), T-5843 as in the 12-02 notes. Drafts ready to test
+  in scratch T-4181-idris, each applies cleanly at 69538a63b8 (`git apply --check`): t1284-tests.patch +
+  t1284-mutants.patch (T-1284), t7141.patch (T-7141), t7114.patch (T-7114, matches main's BackgroundBatch.run),
+  t7115.patch (T-7115). Each needs its plan's checks and its mutant planted red.
+- Next: the carried-class run above (it reads the settle's warmCalls line), then the whole unit target, then the
+  drafts in step order. MERGE POINT: no (the settle's own change has no verdict).
+
+## Review of the settle, 2026-12-04 17:2x ET (Operator, lane a)
+
+- Pernille d1381af9e7 (ops/reviews/T-4181-settle-20261204.md): PASS. warmCalls == 1 is sound (one caller, the gate).
+  Lows: SendLaneTests.swift:198 compiled but never run (exit 75 at 5:12 PM here too: runner silent since 4:17 PM, the
+  Simulator busy), so it goes green first in the landing check; 328d2d80df's message still says "applied cleanly",
+  names testBootWarmsTheScanner and cites 3602/0 from before the settle, so T-5276's evidence comes from the settled
+  tree. Nit from main: SendLaneScan.swift:139, warm()'s comment still names ConsoleModel.boot as its caller.
 {% endraw %}
 
 </div>

@@ -208,12 +208,16 @@ Checks: check_widget_modes 0 on every count; check_tokens 0 fails (1156 pairs); 
 Idris's T-0467 run (05f29962) shows the Button labels reading and the knob present, but on the Tinted Home Screen the on track (accent group at 0.5) is light grey and the white knob sits on it at 1.6 to 2:1 (white 1.0 over a track of 0.5 white on a ground of sRGB 0.45 to 0.6). Rule, for `TreeToggle` when `widgetRenderingMode` is not `fullColor`:
 
 1. **On: track 0.3 in the accent group, knob 1.0 in the default group** (was 0.5). Knob against track: 3.7:1 on a ground of sRGB 0.30, 2.6:1 at 0.45, 5.3:1 at 0.15; at 0.5 it was 2.4, 2.0 and 3.1. The knob's trailing position still carries the state where the ground is bright (above about 0.40 the ratio is under 3:1; a limit, not a fail).
-2. **Off: unchanged** (track `base_fg` 0.24, knob 0.9, leading).
+2. **Off: unchanged** (track `base_fg` 0.24, knob 0.9, leading). Superseded by T-6240: off track 0.12, below.
 3. **General form:** in these modes a control's moving part draws at 1.0 in the default group and its track at 0.3 or less in the accent group when on.
 4. **Button capsule label** (G1 stands, confirmed by the run): the label draws in the default group at 1.0 over a capsule in the accent group at 0.4. A capsule must never be 1.0 under a 1.0 label in these modes.
 5. No ring, no black ink: luminance layers only add in accented, so a dark outline would be re-tinted by the system.
 
 Line for Idris (board): TreeNodes.swift `TreeToggle` non-fullColor on-track opacity 0.5 -> 0.3; nothing else. Sheet: `render.py` already draws it (line 710), the drawn sheet (gallery 09, accented and clear panels) is a preview; the device pair is Idris's reshot after the change (wk-gallery-09-toggle-{on,off}-accented-systemMedium.png).
+
+## T-6240: the Toggle's off track in accented and vibrant (Maren, 2026-11-30)
+
+T-0468 dropped the on track to 0.3 and left the off track at 0.24, and I did not check the two tracks against each other. On the Tinted Home Screen (T-1011's run, 11-29 6:37 PM) they came out 15.6 levels apart on the same pixels, so only the knob's side told on from off. Rule, for `TreeToggle` when `widgetRenderingMode` is not `fullColor`: **off, the track draws at 0.12** (half the `bg.sunken` well), knob 0.9, leading. On is unchanged (0.3 accent group, knob 1.0), because the knob needs its distance from the on track. Numbers, measure and the device pair: pywidget/docs/reviews/t0883-alpha-rows-odalys.md, the T-6240 section. Swift and render.py both draw it (T-7111).
 {% endraw %}
 
 </div>

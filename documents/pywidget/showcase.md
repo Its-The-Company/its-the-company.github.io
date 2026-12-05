@@ -17,6 +17,8 @@ Maren, 2026-11-17, 1:05 PM to 1:40 PM ET, and 2026-11-18 from 2:50 AM ET (sheets
 
 **Drawn:** all eight on the board line, in its order: Day phases (all four views), Focus timer, Next 24 hours, Sky, Overlap clocks, Site status, Flashcards, and GitHub's star-history line. **Not done:** the review of Pernille's Day phases render, because it does not exist yet (see "Pernille's render").
 
+**Builder defaults (T-6713).** Paper and Studio, as these frames draw them, are the Builder's default themes. an Investor, #325 c7331458864 (2026-12-01 8:13 PM ET): "the themes included here look good and should be stored as default theming options for the Builder when we implement this". Their tokens are in `pywidget/docs/design/themes-pro/themes.json`, under `builder_defaults`. Each theme there has `builder_default: true`, and holds the catalog's 24 colour roles with their Increase Contrast twins and its display face. Paper is drawn for light, with New York, and Studio for dark, with SF Pro Rounded. The values come from the renderer's own palettes for `--set showcase` (Paper is `color.A.light`; Studio is `color.B.dark` greyed, as in "Studio grey" below), so they are what the sheets show. No colour or face is new. Nothing reads them yet: theming comes after the functional work (same message), and the Builder's theme mechanism is T-7108. Paper in dark and Studio in light are not drawn here, so they have no set. The per-part kits and open questions are in [`pywidget/docs/design/themes.md`](themes.html) (T-7123, proof of <span title="One product idea inside a lane. C1 is the lane&#x27;s first idea.">concept</span>).
+
 ## How the frames are made
 
 
@@ -222,7 +224,7 @@ Accented, clear and vibrant numbers are in `qa.json` for each mode. They are thi
 
 - **Route colours.** Showing the B and D in their route colour (orange) or in a circle would be the MTA's marks and a new colour. It waits for the terms (s4.4) and then for a C51 approval. The frames use plain letters.
 - **A moon glyph of our own.** Sky's moon is drawn from the lit fraction, which needs no new asset. A drawn moon icon for the Gallery or the app would be a new icon, so it would need its own approval.
-- **Studio's grey values as tokens.** The greys above are computed, not tokens. Writing them into `tokens.json` belongs with the theme work (item 9's "specifics later"), not to this line.
+- **Studio's grey values as tokens.** The greys above are computed by the renderer. Since T-6713 they are written down as the Builder's Studio theme in `themes-pro/themes.json` (`builder_defaults`), but not in `tokens.json`. Changing the app's own tokens belongs with the theme work (item 9's "specifics later"), not to this line.
 
 ## Left
 

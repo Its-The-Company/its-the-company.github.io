@@ -159,7 +159,7 @@ For a run at `now` with `data`:
 
 1. **Entries.** One at `now`; one at each `Between` start and end that falls in the next 24 hours, on the phone's clock
    (a boundary that does not exist that day, the spring-forward hour, moves to the first instant after it; one that
-   happens twice, fall back, takes the first); and, inside a display with `tick`, one every `tick` seconds from when it
+   happens twice, fall back, switches at both instants, with an entry where the clock goes back; T-6731 12-01); and, inside a display with `tick`, one every `tick` seconds from when it
    starts showing (or from `now`) for at most one hour (`TICK_SPAN`, DRAFT; the widget asks to run again sooner than that
    anyway). Entries that would draw the same display with no tick between them are merged into one. Dates strictly
    ascend (G6).

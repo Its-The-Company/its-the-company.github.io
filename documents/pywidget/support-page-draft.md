@@ -75,7 +75,7 @@ Source: `packages/manifest.toml` (`python = "3.15.1"`, `ios_min = "18.0"`); `ios
 
 Yes, three actions: **Run Script**, **Run Script with Input** and **Refresh Widgets**. A Shortcuts automation can run Refresh Widgets at a time you pick, for example 7:00. Whether an automation fires on time is up to iOS [unverified]. Refresh Widgets has the app run your widgets' scripts and redraw; it does not make a widget live.
 
-Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptWithInputIntent`, `PyWidgetShortcuts`); `ios/Shared/RefreshWidgetsIntent.swift`; tests `testAppShortcutsListAllThreeIntents` and `testRefreshWidgetsCallsReloadOnce` in `ios/Tests/AppIntentsTests.swift`. Automation timing: app guide 9.1.
+Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptWithInputIntent`, `PyWidgetShortcuts`); `ios/Shared/RefreshWidgetsIntent.swift`; tests `testAppShortcutsListAllFourIntents` (Open Page joined the three in T-7067) and `testRefreshWidgetsCallsReloadOnce` in `ios/Tests/AppIntentsTests.swift`. Automation timing: app guide 9.1.
 
 ### 10. What does pywidget send, and to whom?
 

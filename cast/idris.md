@@ -41,7 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-6745 12-02 14:40: b8bbaedaf0 in scratch T-6745-idris/wt: 264 catalog keys, concat/verbatim fixed, 'Part of %@' used, 'Widgets' manual; baseline empty, strings test 16/0, build-for-testing 0. Open: Ack unit run (mini gated exit 75; runner J-...2855bf no result), review, land. Lesson: runner_queue.py with no args QUEUES a job; use --help only.
 
-- T-4477 12-04 5:20 PM a2: T-5830 slice 4 (Pernille's inspector Lows) + T-6323 slice 3 (run notes app-only calls via DeviceRouter.handle -> BuilderRunAsks; offPool scan; testing.md step 4) built green, UNTESTED, uncommitted; patch in scratch T-4477-idris/20261204-1720-*.patch. Open: unit run AnimationFrames/BuilderPlace/BuilderPreview, commit, Pernille review, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-on seen check. Lesson: an orphan Simulator app blocks --here for hours; the runner cap is per main clone, not per lane.
 
 - T-7149 12-04 17:50: slice 1 sized Live Activities 12.5 d (7.5-22), +17 d to Thu 2027-08-19, posted #325 c7426228392; T-7318/T-7319 beside. Open: L0 spike (handoff ops/plans/T-7149-handoff.md). Lesson: an activity can't read the App Group; its drawing rides the 4 KB.
 
@@ -50,10 +49,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7061 12-05 01:20: (its own commit) prompt hud review fixes (5/5, red J-...0053 4/4, green 3707/0, UI 13/0), MERGE POINT yes. Open: Pernille review, iPad sim look. Lesson: XC_LOCAL build-for-testing runs the whole unit target on the runner and answers test-without-building.
 
+- T-7351 12-05 04:05: 616c2694e3 hud fix (iPhone 2/0, xcodebuild-20261205-032713); untested iPad choose test taken out in the follow-up (exit 75 again). Open: iPad Sim run (note on T-7351 board line), Pernille review. Lesson: never commit a test that hasn't run; take it out instead.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-5850 12-04 10:10 PM b4: 04d5aa26aa (Odalys's notes, partial), whole units J-...2147-...41f90f 3666/0. Open: test X (75, orphan app in iPhone 17e since 1:53 PM). Lesson: `pgrep -f 'X'` in a wait loop matches the loop itself.
+- T-4477 12-05 4:20 AM a3: 9e3be4dc30 (T-5830) + 385b36c4db (T-6323), MERGE POINT yes. Whole units 3719/0 (ops/runs/xcodebuild-20261205-023937.log); both mutants red with existing tests, reverted (...-041220.log, 2/2 failed). Open: Pernille review, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-on seen check. Lesson: a whole unit run rewrites ~105 snapshot PNGs; restore them by path.
 {% endraw %}
 
 

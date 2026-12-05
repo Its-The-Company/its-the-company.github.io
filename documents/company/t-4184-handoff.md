@@ -109,6 +109,33 @@ T-7003 cannot finish until T-7349 lands and the seen check runs; its done-commit
 
 Host widgets suite 853/0 on each interpreter; test_voiceover_reads_only_what_is_shown red with the old label. One Low, not needed to merge; fold it into the next commit that touches the file:
 - pywidget/tests/widgets/test_premade_dice.py:269: the unrolled case ("Dice, 2 dice not rolled yet") is not covered.
+
+## T-7003 (P1): fourth session, 12-05 early (personal/b)
+
+Committed as 4403088462 (partial; MERGE POINT: yes at minute 116). Host suites 6206/0 (3.9.6, 3.13.18); no Xcode run (no
+build input changed; the probe was reverted).
+(1) T-7349's Simulator check came out NO: the Toggle route is reopened, not built (animation-premade.md "Check: ...",
+log/decisions.md). Probe (never committed): scratch T-4184-idris/t7349-probe/ (ProbeToggle-v17.swift,
+ProbeToggleTests-v17.swift, probe-tracked.patch, timeline-J-20261205-0141.txt). Runner job J-20261205-0141-land-chk-a5ab71-1-0573b1,
+iOS 27.2 Simulator (slot model iPhone 18 Pro): no flipbook frame after the first and no new state at the touch on any
+of 6 taps. On taps 2, 3, 5, 6 the widget held one faded picture until the intent returned (3 s), then drew the new
+state at once; even the entry-keyed 2 s colour change (B) did not play on that redraw. On taps 1 and 4 (the first tap
+of each of the test's two runs) B and E never changed in 9 s; A and D turned grey at the touch,
+then A went to the flipbook's first frame.
+(Corrected after Pernille's review of the first cut, which failed the wording "all 6 taps drew the new state"; the fix
+is folded into 4403088462.)
+Not re-decided: the extension route (iOS 18 to 26, lane flag) or a shorter run (T-7136). T-7349 is not a step of
+T-4184 (plan refuses it); its board line carries the Operator's note that the route is reopened (lane-b 12-05).
+Pernille's Low (test_premade_dice.py:269, unrolled VoiceOver lines) is folded into 4403088462.
+(3) "seen" on the iPhone 17e Simulator still not done. Watch for it: B above suggests a redraw after a press may not
+play the dice flipbook on iOS 27.2's Simulator, the first tap of a run may not redraw at all (tap more than
+once), and Pernille's L2 (2,040 pt masks) is still unmeasured.
+How to get a widget kind under test on the runner (cost 16 runs to learn): Simulator runs go to the MacBook (T-5865),
+so no local film; the runner's slot keeps the gallery's kinds from main's build (descriptor cache), so a probe kind
+showed only after the test launched the app once and waited 15 s (with CURRENT_PROJECT_VERSION bumped and the
+location extension left out, so the gallery had one page); search "PyWidget" opens on the location kind otherwise.
+The runner keeps only attachments tied to a failure: record an XCTIssue carrying the screenshots. Pixel reads from
+XCUIScreen screenshots every 0.17 s worked; check the placed widget is yours (run 1 read "Choose a widget" text as black).
 {% endraw %}
 
 </div>

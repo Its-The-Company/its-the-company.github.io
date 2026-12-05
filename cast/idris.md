@@ -47,7 +47,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7248 12-04 9:50 PM a2: Dice/Taps buttons keep their VoiceOver names (TreeHeldLabel in TreeView, held env label) + WidgetButtonNameTests + screens.md: builds, NO red/green run (gate 75 x5: orphan app.pywidget since 1:53 PM, runner 2/2). Nothing committed; patch scratch T-7248-idris/all-with-fix.patch. Open: red (unwire holds), green, PyWidgetTests, commit.
 
-- T-7003 12-04 11:50 PM b: ea9afb3c7c + handoff 6c09ff848e (MERGE POINT yes): Toggle route decided (animation-premade.md, log/decisions.md), build T-7349; VoiceOver L1 done; units 3702/0, UI 11/0. Open: L2 mask size, seen check, Pernille review. Lesson: a handoff commit must not name the step's T-id, or the check counts it as a second step commit.
 
 - T-7061 12-05 01:20: (its own commit) prompt hud review fixes (5/5, red J-...0053 4/4, green 3707/0, UI 13/0), MERGE POINT yes. Open: Pernille review, iPad sim look. Lesson: XC_LOCAL build-for-testing runs the whole unit target on the runner and answers test-without-building.
 

@@ -80,6 +80,17 @@ Both commits stay at <span title="An idea that reaches B or better but is held b
 - Pernille (T-5011): done 12-04 7:11 AM, 4f4d195e9e (docs line; host suite 6006/0). Lands with this branch.
 - Maren (T-5708): waits on the Investors' approve (ops/requests/t5708-add-steps-card.md).
 - Idris: open T-7105 work only after it lands, or after a person's iPhone check on T-4468.
+
+## 12-04 Maren (T-6971 L3, partial)
+Pinned all six add.* steps in GalleryFaceTests (strings checked against Localizable.xcstrings). Red first (one string changed: 1 failing test), then green: GalleryFaceTests 16/0, whole PyWidgetTests unit target exit 0, host suites 6060/0. L4 (Simulator shots) not done; T-6971 stays open for it.
+
+## 12-04 ~2:20 PM session (Idris, personal/b3 = main 5a83453531 + T-6971 L3 9829e7d153 + its review record 1b49d0e482)
+- Board re-read at 2:15 PM: every step line in the packet unchanged since 8:30 AM, and no new board notes on any of them.
+- T-4468: a person's iPhone check. T-5708 (Maren): the Investors' approve. T-6820: withdrawn (pick A, note 12-02 5:02 PM).
+- T-6822, T-6823, T-6824: my 8:30 AM notes are on their lines (T-7105 on main covers them; WidgetScreen.swift retired); still wait on a rewrite or close.
+- T-6826..T-6830: out of 1.0 (spike T-6825; T-6829 dropped by the 2:14 PM <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>). Notes on each.
+- T-6831 and T-6808 have no board notes. T-6831 needs T-6830 (out of 1.0) and its "As built" page would describe the three-part screen that T-7105 replaced; T-6808 is the parent of the withdrawn and out-of-1.0 steps. Both need the coordinator to rewrite or close; I wrote no note (none was owed).
+- Nothing built, no xcodegen or Xcode run, no app code changed. T-6971 L3 lands with this branch after Pernille's review record.
 {% endraw %}
 
 </div>

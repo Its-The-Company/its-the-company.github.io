@@ -11,6 +11,23 @@ description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 2026-12-04 (b4), from main d7bbf51192: T-5850 review notes committed (partial); test X still not run
+
+- One-time: `xcodegen generate`. The 9:41 PM build-for-testing ask was turned away (75: two pre-merge checks of this clone
+  already on the MacBook); the 9:47 PM ask ran there as J-20261204-2147-land-chk-a5ab71-3-41f90f with the patch applied:
+  passed, 882 s, 3666 executed, 0 failures, 4 skipped (TicTacToe two-Simulators, GalleryAsk motion, two GalleryModes
+  snapshots). That run is the whole-unit-target run for the patch.
+- 04d5aa26aa (partial slice, no Plain/Evidence/ws): Odalys's 11-25 notes from the scratch patch, as written in b3.
+  host_keep --task T-5850: 2 interpreters, 48 suites, 6090 tests, 0 failed. MERGE POINT: yes.
+- Test X: exit 75 at ~10:05 PM and 10:08 PM, nothing booted. Same cause as b3: app.pywidget (pid 94514) open in the shared
+  iPhone 17e (FCC3968B...) since 1:53 PM, no xcodebuild behind it. Not mine; left running as told.
+- Left: test X's run (the Done when) once the iPhone 17e's app is closed by its owner or the Operator; then the step's
+  finishing commit carries Plain/Evidence/ws. The open items of b3 stand.
+- Odalys's review (12-04): pass, not blocking (04d5aa26aa and c3f9a4f9b1).
+  - The tests replace the reload, so nothing tests the new default at pywidget/ios/App/WidgetActivityView.swift:86-90;
+    a text check like LocationWidgetsTests.swift:117 would cover it.
+  - TreePresence and MeasurementExport.swift:118 still count only the tree kind (already in the b3 notes).
+
 ## Session 2026-12-04 (b3), from main 6aa48f1d06: T-5850 no commit (nothing could run its test)
 
 - One-time: `xcodegen generate`; build-for-testing `--local` at 5:33 PM built on the Mac mini, exit 0

@@ -53,6 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-7136 7:05 PM a2: tap time after NOT measured: gate exit 75 (orphan app.pywidget in shared iPhone 17e since 1:53 PM). Worktrees before/ after/ ready in scratch T-7136-idris. Lesson: tap_cost.sh's own sim boot takes load to ~340 for 5 min.
+- T-5850 12-04 10:10 PM b4: 04d5aa26aa (Odalys's notes, partial), whole units J-...2147-...41f90f 3666/0. Open: test X (75, orphan app in iPhone 17e since 1:53 PM). Lesson: `pgrep -f 'X'` in a wait loop matches the loop itself.
 {% endraw %}
 
 

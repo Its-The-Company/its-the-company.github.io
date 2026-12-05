@@ -33,7 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-6692 12-01 4:15 PM a2: Pernille T-4182 M1/M2/L1-L3 fixed on ea89294f68. Red J-...1538-...025736 (4/5; sentMark is coverage), green J-...1546-...547cbb, all units 3309/0 J-...1552-...54d209. Open: review. Lesson: a review's "stored X, shown Y" can be backwards (tokens were <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>); read the store first. Main repo core.bare=true at 15:56: use GIT_WORK_TREE.
 
 - T-6741 12-02 01:15: review fixes 5cfa54d1bc in T-4477-idris/wt. Units 38/0 J-...0100-...4655ee, UI 2/0 J-...0105-...02d467. Open: re-review, land, a person's look. Lesson: SwiftUI builds AX elements in a unit host only with _AXSSetAutomationEnabled; it hands .accessibilityActions to UIKit last first.
 
@@ -56,6 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-5850 12-04 10:10 PM b4: 04d5aa26aa (Odalys's notes, partial), whole units J-...2147-...41f90f 3666/0. Open: test X (75, orphan app in iPhone 17e since 1:53 PM). Lesson: `pgrep -f 'X'` in a wait loop matches the loop itself.
 - T-4477 12-05 4:20 AM a3: 9e3be4dc30 (T-5830) + 385b36c4db (T-6323), MERGE POINT yes. Whole units 3719/0 (ops/runs/xcodebuild-20261205-023937.log); both mutants red with existing tests, reverted (...-041220.log, 2/2 failed). Open: Pernille review, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-on seen check. Lesson: a whole unit run rewrites ~105 snapshot PNGs; restore them by path.
+- T-4181 12-05 4:35 AM a: 09835ba8b3 T-7114; whole units 3714/0 J-...0356-...07a1e3; MERGE POINT yes. Open: T-7115 UI line (patch scratch t7115-with-docs-1205.patch), T-5008 baseline. Lesson: xc_run's 1800 s wait ends 75 while the runner still runs it; re-run the same request to read it.
 {% endraw %}
 
 

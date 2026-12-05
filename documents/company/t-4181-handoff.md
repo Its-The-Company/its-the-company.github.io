@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 45 · Sat Dec 5</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -1253,6 +1253,55 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   Simulator busy), so it goes green first in the landing check; 328d2d80df's message still says "applied cleanly",
   names testBootWarmsTheScanner and cites 3602/0 from before the settle, so T-5276's evidence comes from the settled
   tree. Nit from main: SendLaneScan.swift:139, warm()'s comment still names ConsoleModel.boot as its caller.
+
+## Session 2026-12-04 21:0x-23:xx ET (Idris, lane a, from main 4115bbcf6c)
+
+- Once-first build-for-testing exit 0 on this Mac (--here; the runner's clone cap was full),
+  ops/runs/xcodebuild-20261204-210519.log. --here test runs were refused all session: the booted iPhone 17e (iOS
+  27.0) still has PyWidget.app running in it (pid up since about 2:30 PM, not this lane's; left as found, rule (d)).
+- Committed (MERGE POINT: yes at minute 105): 7c6171d4ea T-1284 (Link branch checked for every E5 refused url; P3 row
+  added, S5 row re-pointed), 1fc4dbd477 T-7141 (slice 7 row re-pointed; all 68 finds occur once).
+- Runs, one tree holding T-1284, T-5008, T-7141, T-7114 and T-7115 (runner slots were the bottleneck): unit 8
+  classes + UI LaneWarmWindowTests and TokenReadTests 349/0 J-20261204-2148-land-chk-a5ab71-1-42cf5c; host 6076/0;
+  build here ops/runs/xcodebuild-20261204-212537.log. Mutants, each red at its own test (scratch
+  t4181-red-1204e.json, planted by plant_a.py): P3, T-0793 slice 7, T-5008 fold off, T-7114 let-go branch off
+  J-20261204-2158-land-chk-a5ab71-1-065686; S5 (red at testRefusedDestinationsSetNoWidgetURL), T-7115 guard off
+  (joiner 2.08 s, bar 1.6 s) J-20261204-2202-land-chk-a5ab71-1-04e19f.
+- Tested, NOT committed (hand-in came first), in scratch T-4181-idris, each applies at 1fc4dbd477:
+  t7114-tested-1204e.patch (T-7114, as the 12-04 draft) and t7115-tested-1204e.patch (T-7115 test; its docs
+  lines still to add with t7115_docs.py after T-7114's, then re-plan). Both green and red above: commit next session
+  after their plans' checks at the tree they land on.
+- T-5008 (Cyrillic/Greek lookalike fold in WidgetKitCheckTests.holds; testG's and testR's own Vision matches now call
+  holds; TokenReadTests/testAReadWithCyrillicOrGreekTwinsMatchesTheToken) in scratch t5008-final.patch: its own test
+  green, its mutant red, but its plan's UI line (whole WidgetKitCheckTests) J-20261204-2212-land-chk-a5ab71-1-19cc95
+  was 12 passed, 8 failed, 23 skipped: all 8 at Edit Widget, "no [...] row in the widget's choices after 20 s (0
+  listed)" (testE, F, I, M, Q, R, T, W), before any Vision read. Not shown to be this change: it needs the same
+  tests at a tree without it (the baseline below) before T-5008 can be committed.
+- Not taken: steps 1-4, 7-13 as before; 5, 6, 21, 29 are Pernille's or Maren's. T-6887, T-6888, T-6889 (new
+  builds), T-1011, T-0590, T-1290, T-4590, T-5500 not started (the four drafts used the session's runner slots).
+  T-1181: the parked commit 4078d265ea (printable-ASCII % escapes in a link's host part) applies to TreeRules.swift
+  and the schema but conflicts in pywidget_ui/__init__.py; copy in scratch t1181-parked-4078d265.patch.
+
+## Session 2026-12-05 01:5x-04:3x ET (Idris, lane a, from main b351519ad8 + d3181b8b8b, 19a5c71561, 4df07a7183)
+
+- Once-first build-for-testing exit 0 on this Mac (--here; the runner's clone cap was full),
+  ops/runs/xcodebuild-20261205-015628.log. The orphan PyWidget.app in the booted iPhone 17e is gone, but --here test
+  runs were still routed to the runner (the MacBook is faster, or the mini's CPU was under 40% idle).
+- Committed: 09835ba8b3 T-7114 (a let-go background pass writes no deferred rows for widgets it never reached and
+  leaves the counts file). Its plan's checks at this tree: host 6206/0; build ops/runs/xcodebuild-20261205-021153.log;
+  unit 6 classes 252/0 J-20261205-0214-land-chk-a5ab71-2-10b725; UI LaneWarmWindowTests 6/0
+  J-20261205-0249-land-chk-a5ab71-2-351a0b. Its mutant was red at the 12-04 tree (J-20261204-2158-...-065686).
+- Whole unit target at 09835ba8b3 plus T-7115's test (uncommitted): 3714 passed, 4 skipped, 0 failed,
+  J-20261205-0356-land-chk-a5ab71-1-07a1e3. This also re-runs T-1284's and T-7141's classes at this tree.
+- T-7115 NOT committed (the Operator's 4:17 AM time check): host 6206/0, build ops/runs/xcodebuild-20261205-030357.log,
+  and its unit classes passed inside the whole-suite run above, but its plan's UI line (LaneWarmWindowTests) never got a
+  runner slot (exit 75 at the clone cap, 03:0x-04:2x). Test and docs lines (t7115_docs.py applied) are in scratch
+  T-4181-idris/t7115-with-docs-1205.patch, which applies at 09835ba8b3. Next: that UI run, then commit.
+- T-5008 not taken: its baseline (WidgetKitCheckTests at a tree without t5008-final.patch) still needs a runner slot.
+- Steps not taken, reasons unchanged at this tree: T-0678 needs an iOS 18 runtime (only 26.0 and 27.0 here); T-4280
+  waits on T-4494 (open); T-1882 part 1 waits on T-0678; T-2021 needs the extension driven by timeline reloads, not
+  taps; T-4433 needs iOS 18, 27.1 and a phone; T-4435 needs a 27.1 runtime. T-0956 and T-1033 are Pernille's (T-6507).
+- MERGE POINT: yes (check at minute 156: hand in what is committed). One review by Pernille for the branch.
 {% endraw %}
 
 </div>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="How the Builder's Animation block turns the person's own pictures or video into a widget that loops them">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><style>text{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;fill:#1d1f23}.t{font-size:20px;font-weight:600}.e{font-size:12px;font-weight:600;letter-spacing:.06em;fill:#5b616b}.h{font-size:14px;font-weight:600}.s{font-size:12.5px;fill:#1d1f23}.m{font-size:12px;font-family:"SF Mono",Menlo,monospace;fill:#1d1f23}.g{font-size:12px;fill:#5b616b;font-style:italic}</style></defs>
+<rect width="960" height="520" fill="#ffffff"/>
+<text x="30" y="38" class="t">The Builder's Animation block (Pro): the person's own frames, looped</text>
+<text x="30" y="72" class="e">ON THE PHONE, IN THE BUILDER (NOTHING LEAVES IT)</text>
+<rect x="30" y="86" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="30" y="86" width="6" height="160" rx="3" fill="#2f6fdf"/>
+<text x="48" y="112" class="h">1. The person picks</text>
+<text x="48" y="136" class="s">Two to 50 pictures from</text>
+<text x="48" y="155" class="s">Photos or Files, in their</text>
+<text x="48" y="174" class="s">order; or a video from</text>
+<text x="48" y="193" class="s">Photos or Files and a</text>
+<text x="48" y="212" class="s">stretch of it.</text>
+<rect x="345" y="86" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="345" y="86" width="6" height="160" rx="3" fill="#2f6fdf"/>
+<text x="363" y="112" class="h">2. The inspector</text>
+<text x="363" y="136" class="s">Loop: 2, 5 or 10 s.</text>
+<text x="363" y="155" class="s">Video: frames a second,</text>
+<text x="363" y="174" class="s">rate x seconds = frames.</text>
+<text x="363" y="193" class="s">A still frame for Always</text>
+<text x="363" y="212" class="s">On and Reduce Motion.</text>
+<line x1="304" y1="166" x2="339" y2="166" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="660" y="86" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="660" y="86" width="6" height="160" rx="3" fill="#1e7a3c"/>
+<text x="678" y="112" class="h">3. Make Frames</text>
+<text x="678" y="136" class="s">Made on the phone</text>
+<text x="678" y="155" class="s">(AVFoundation, ImageIO):</text>
+<text x="678" y="174" class="s">one size, opaque PNGs the</text>
+<text x="678" y="193" class="s">widget's checks accept,</text>
+<text x="678" y="212" class="s">in frames/&lt;block id&gt;/.</text>
+<line x1="619" y1="166" x2="654" y2="166" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M 795 250 L 795 274 L 165 274 L 165 306" fill="none" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="480" y="268" class="g" text-anchor="middle">the block's settings, one edit (Undo takes it back)</text>
+<rect x="30" y="312" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="30" y="312" width="6" height="160" rx="3" fill="#8a5a00"/>
+<text x="48" y="338" class="h">4. The design file</text>
+<text x="48" y="362" class="m">frames: 12</text>
+<text x="48" y="381" class="m">seconds: "5"</text>
+<text x="48" y="400" class="m">still: 3</text>
+<text x="48" y="419" class="m">label: "My cat"</text>
+<text x="48" y="438" class="m">No picture, no path.</text>
+<rect x="345" y="312" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="345" y="312" width="6" height="160" rx="3" fill="#8a5a00"/>
+<text x="363" y="338" class="h">5. The compiler</text>
+<text x="363" y="362" class="m">ui.Animation(frames=[</text>
+<text x="363" y="381" class="m">  ui.Image.bitmap(file=</text>
+<text x="363" y="400" class="m">  'frames/&lt;id&gt;/f000.png'),</text>
+<text x="363" y="419" class="m">  ...], seconds=5,</text>
+<text x="363" y="438" class="m">  still=3)</text>
+<line x1="304" y1="392" x2="339" y2="392" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="660" y="312" width="270" height="160" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="660" y="312" width="6" height="160" rx="3" fill="#1e7a3c"/>
+<text x="678" y="338" class="h">6. The widget</text>
+<text x="678" y="362" class="s">Sent with the project's</text>
+<text x="678" y="381" class="s">files; loops by itself,</text>
+<text x="678" y="400" class="s">no reload. Under 2 frames,</text>
+<text x="678" y="419" class="s">or under one a second:</text>
+<text x="678" y="438" class="s">a line, never an error.</text>
+<line x1="619" y1="392" x2="654" y2="392" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="30" y="500" class="g">Edit with AI never adds an Animation block and keeps one as it is: its frames are the person's own. Without Pro the Add menu doesn't offer it.</text>
+</svg>

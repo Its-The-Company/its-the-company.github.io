@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-7185 (2026-12-04). No generated image. Colours are the Swiss look's dark
+       tokens: bg.canvas #0C0C0C (the ground), bg.surface #191919 (the card), line.hairline #2C2C2C (the separator).
+       T-7371 (2026-12-05): the before label dated to its run, and the check's text says how it reads a seam now. -->
+  <title id="t">How the rows of the Developer mode card meet</title>
+  <desc id="d">Left: the Developer mode card is five rows, each its own cell. Each cell paints the card colour under its
+    row, and every cell but the last draws a one-point separator along its foot, starting at the title's edge, not
+    under the icon tile. Right: the seam between Unlock Pro and This copy, magnified to single pixels, at pixel rows
+    1388 to 1395 of an iPhone 17e screenshot in dark. Before the fix, the head above the card was a fraction of a
+    pixel tall, the rows sat off the pixel grid, and one pixel row (1392) between Unlock Pro and This copy had no cell
+    over it: it showed the ground from the card's left edge to where the separator starts. After the fix, the head is
+    a whole number of pixels tall, the rows meet, and row 1392 is card colour. The card-gap check reads a seam at six
+    columns, the first 6 points inside the card's left edge and then 8 points apart, scaled by the screenshot's scale
+    (at 3x: x 66 to 186, all left of the separator).</desc>
+  <style>
+    text { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #1A1A1A; }
+    .h { font-size: 17px; font-weight: 600; }
+    .s { font-size: 13px; }
+    .m { font-size: 12px; font-family: Menlo, Consolas, monospace; }
+    .w { fill: #EDEDED; }
+  </style>
+  <rect x="0" y="0" width="900" height="610" fill="#FFFFFF"/>
+
+  <!-- Left: the card as five cells -->
+  <text x="24" y="34" class="h">The card: five cells, stacked</text>
+  <rect x="24" y="52" width="340" height="420" fill="#0C0C0C"/>
+  <text x="64" y="80" class="m" style="fill:#9A9A9A">DEVELOPER MODE (the head)</text>
+  <rect x="44" y="90" width="300" height="362" rx="22" fill="#191919"/>
+  <g class="s">
+    <text x="64" y="118" class="w">Unlock Pro (a switch)</text>
+    <text x="64" y="194" class="w">This copy</text>
+    <text x="64" y="270" class="w">Refresh widgets now</text>
+    <text x="64" y="346" class="w">Widget run logs</text>
+    <text x="64" y="422" class="w">Reset to first launch</text>
+  </g>
+  <!-- separators: 1 pt at each cell's foot, from the title's edge -->
+  <rect x="64" y="148" width="280" height="2" fill="#2C2C2C"/>
+  <rect x="64" y="224" width="280" height="2" fill="#2C2C2C"/>
+  <rect x="64" y="300" width="280" height="2" fill="#2C2C2C"/>
+  <rect x="64" y="376" width="280" height="2" fill="#2C2C2C"/>
+  <rect x="44" y="140" width="300" height="20" fill="none" stroke="#C8281E" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="24" y="496" class="s">Each cell paints the card colour under its row.</text>
+  <text x="24" y="514" class="s">The separator is drawn inside the upper cell's</text>
+  <text x="24" y="532" class="s">foot, from the title's edge rightwards. The</text>
+  <text x="24" y="550" class="s">dashed box is the seam magnified on the right.</text>
+  <text x="24" y="568" class="s">The head's height sets where the card, and so</text>
+  <text x="24" y="586" class="s">every row in it, starts: every head and foot is whole pixels.</text>
+
+  <!-- Right: the seam, one band per pixel row -->
+  <text x="400" y="34" class="h">The seam, pixel by pixel (dark)</text>
+  <text x="400" y="58" class="s">Before (2026-12-04 11:52)</text>
+  <text x="620" y="58" class="s">After (T-7185)</text>
+  <g class="m">
+    <text x="400" y="86">1388</text><text x="400" y="110">1389</text><text x="400" y="134">1390</text>
+    <text x="400" y="158">1391</text><text x="400" y="182">1392</text><text x="400" y="206">1393</text>
+    <text x="400" y="230">1394</text><text x="400" y="254">1395</text>
+  </g>
+  <!-- Before: x 0-47 ground, 48-221 card, 222+ card or separator, drawn 12 px per screen pixel column group -->
+  <g>
+    <rect x="440" y="70" width="20" height="192" fill="#0C0C0C"/>
+    <rect x="460" y="70" width="80" height="192" fill="#191919"/>
+    <rect x="540" y="70" width="60" height="192" fill="#191919"/>
+    <rect x="540" y="118" width="60" height="72" fill="#2C2C2C"/>
+    <rect x="460" y="166" width="80" height="24" fill="#0C0C0C"/>
+    <rect x="460" y="166" width="80" height="24" fill="none" stroke="#C8281E" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="620" y="70" width="20" height="192" fill="#0C0C0C"/>
+    <rect x="640" y="70" width="80" height="192" fill="#191919"/>
+    <rect x="720" y="70" width="60" height="192" fill="#191919"/>
+    <rect x="720" y="142" width="60" height="72" fill="#2C2C2C"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="1" opacity="0.25">
+    <line x1="440" y1="94" x2="600" y2="94"/><line x1="440" y1="118" x2="600" y2="118"/>
+    <line x1="440" y1="142" x2="600" y2="142"/><line x1="440" y1="166" x2="600" y2="166"/>
+    <line x1="440" y1="190" x2="600" y2="190"/><line x1="440" y1="214" x2="600" y2="214"/>
+    <line x1="440" y1="238" x2="600" y2="238"/>
+    <line x1="620" y1="94" x2="780" y2="94"/><line x1="620" y1="118" x2="780" y2="118"/>
+    <line x1="620" y1="142" x2="780" y2="142"/><line x1="620" y1="166" x2="780" y2="166"/>
+    <line x1="620" y1="190" x2="780" y2="190"/><line x1="620" y1="214" x2="780" y2="214"/>
+    <line x1="620" y1="238" x2="780" y2="238"/>
+  </g>
+  <g class="s">
+    <text x="440" y="284">ground</text><text x="470" y="300">card, x 48 to 221</text><text x="540" y="284">separator, x 222 on</text>
+  </g>
+  <g class="s">
+    <text x="400" y="336">The separator is three pixel rows (1 pt at 3x).</text>
+    <text x="400" y="356">Before: Unlock Pro ran to y 464.0 pt, This copy began at 464.333,</text>
+    <text x="400" y="374">so pixel row 1392 had no cell over it and left of the separator</text>
+    <text x="400" y="392">showed the ground (outlined in red). The card-gap check</text>
+    <text x="400" y="410">reads six columns: 6 pt inside the card's left edge, 8 pt apart,</text>
+    <text x="400" y="428">scaled by the shot's scale. At 3x: x 66, 90 ... 186, all left of the</text>
+    <text x="400" y="446">separator; ground at all six, it reported [1392]. At 2x (an iPad)</text>
+    <text x="400" y="464">the columns are 12 px in and 16 px apart. A glyph is not that wide.</text>
+    <text x="400" y="494">After: the DEVELOPER MODE head, like every head and foot,</text>
+    <text x="400" y="512">is rounded up to whole pixels (34.667 pt, 104 px), as</text>
+    <text x="400" y="530">every row was, so the rows meet (both at 464.667).</text>
+    <text x="400" y="560">In light the card and the ground are both #FFFFFF, so the same</text>
+    <text x="400" y="578">seam can't be seen there, by a person or by the check.</text>
+  </g>
+</svg>

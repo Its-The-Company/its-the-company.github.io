@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/pro_test_clear_svg.py (Odalys, T-7271, 2026-12-05). No generated image. -->
+<title id="t">Clearing a test purchase: the clear waits until the app has finished the purchase</title>
+<desc id="d">Top row, in time order: a purchase made outside the app in the test StoreKit session; the app's StoreKit lists it in Transaction.all; Transaction.updates hands it to the app's listener, which finishes it. Red, the old order: the test cleared the session as soon as Transaction.all listed the purchase, before the listener had finished it; the listener then finished a transaction the session no longer held, and the app's StoreKit kept it in Transaction.all and currentEntitlements until a clear with no listener running. Green, the new order: while the listener runs, the clear waits until the listener has finished every session purchase, then clears, and nothing is left.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="470.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">A PURCHASE MADE OUTSIDE THE APP, IN TIME ORDER</text>
+<rect x="30.0" y="50.0" width="270.0" height="90.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">1. Bought in the session</text>
+<text x="44.0" y="96.0" class="m">session.buyProduct()</text>
+<text x="44.0" y="114.0" class="s">(a test only)</text>
+<rect x="345.0" y="50.0" width="270.0" height="90.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="359.0" y="74.0" class="h">2. The app's StoreKit lists it</text>
+<text x="359.0" y="96.0" class="s">Transaction.all,</text>
+<text x="359.0" y="114.0" class="s">currentEntitlements</text>
+<rect x="660.0" y="50.0" width="270.0" height="90.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="674.0" y="74.0" class="h">3. The app's listener finishes it</text>
+<text x="674.0" y="96.0" class="s">Transaction.updates</text>
+<text x="674.0" y="114.0" class="m">-&gt; transaction.finish()</text>
+<line x1="300.0" y1="95.0" x2="341.0" y2="95.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="615.0" y1="95.0" x2="656.0" y2="95.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="30.0" y="180.0" width="430.0" height="190.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="44.0" y="204.0" class="r">Before: cleared between 2 and 3</text>
+<text x="44.0" y="230.0" class="s">The test cleared as soon as step 2 was seen.</text>
+<text x="44.0" y="251.0" class="s">The listener then finished a transaction the</text>
+<text x="44.0" y="272.0" class="s">session no longer held, and the app's StoreKit</text>
+<text x="44.0" y="293.0" class="s">kept it: listed for the whole 10 s wait.</text>
+<text x="44.0" y="314.0" class="s">tearDown stops the listener first, and its</text>
+<text x="44.0" y="335.0" class="s">clear emptied it at once.</text>
+<rect x="500.0" y="180.0" width="430.0" height="190.0" rx="10" fill="#f3faf5" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="514.0" y="204.0" class="g">Now: the clear waits for step 3</text>
+<text x="514.0" y="230.0" class="s">While the listener runs, clearSession waits</text>
+<text x="514.0" y="251.0" class="s">until it has finished every session purchase</text>
+<text x="514.0" y="272.0" class="s">(finishedTransactionIDs), then clears.</text>
+<text x="514.0" y="293.0" class="s">Nothing is left: Transaction.all and</text>
+<text x="514.0" y="314.0" class="s">currentEntitlements are empty.</text>
+<text x="514.0" y="335.0" class="s">The app gains only isListening, a read.</text>
+<text x="30.0" y="410.0" class="s">No person clears a StoreKit session: the order is the test's to keep. A person's purchase is finished by the listener as before.</text>
+<text x="30.0" y="432.0" class="s">Test: ProStoreTests.testClearRightAfterAnOutsidePurchaseLeavesNothing (it checks the finish came before the clear).</text>
+</svg>

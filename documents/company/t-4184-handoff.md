@@ -136,6 +136,32 @@ showed only after the test launched the app once and waited 15 s (with CURRENT_P
 location extension left out, so the gallery had one page); search "PyWidget" opens on the location kind otherwise.
 The runner keeps only attachments tied to a failure: record an XCTIssue carrying the screenshots. Pixel reads from
 XCUIScreen screenshots every 0.17 s worked; check the placed widget is yours (run 1 read "Choose a widget" text as black).
+
+## T-7003 (P1): fifth session, 12-05 morning (personal/b)
+
+Committed as 620c5b1fbf (MERGE POINT: yes): the decision and the seen findings, docs only (animation-premade.md, log/decisions.md); partial, no
+Plain/Evidence/ws. Host 6234/0. NOT committed: the UI test (scratch T-4184-idris/t7003-seen-test.patch, applies clean
+on this branch; film and logs beside it).
+(1) Decided (animation-premade.md "Decision: no route starts the roll at the touch on iOS 27", log/decisions.md): the
+extension route needs nothing from the premade (dice.py already declares timeout=0.5; with ADR-007's flag on, iOS 18
+to 26, the renderer draws the in-widget intent) and does nothing on iOS 27; a shorter run (T-7136 landed, T-7231
+measures) is the one lever on iOS 27. **(1) as worded ("no pause" on the iPhone 17e Simulator) needs an Investor's
+answer**: reword it to the measured wait, or split it to its own line. Nothing more to build for (1) in T-7003.
+Seen: WidgetKitCheckTests.testWDiceTapRollsCoinTapFlipsAndEachShowDraws (the patch; also adds it to setUpWithError's
+always-run list, and makes setWidget's list edge read one snapshot, since a scrolled-away cell failed J-20261205-0715).
+Medium Dice and coin, two taps on a die and two on the coin, filmed; then Show "Dice only" / "Coin only". Passed alone
+3 times on the runner (J-20261205-0722, -0729, -0741, iOS 27.2): (3) and (4) hold. No tap played the tumble or flip:
+each picture changed once to the landed face (warm 1.6-2.0 s, cold 3.6 s after the tap call began). So (2)'s corners
+and (1)'s start cannot be seen on this Simulator; a phone film can.
+Why not committed: plan check 4 (WidgetKitCheckTests + ProjectsUITests + AddWidgetTests) red twice on runner clone 1
+(J-20261205-0750-land-chk-a5ab71-1-33f66f: testE/F/I/J passed, then testM and every later one failed; J-20261205-0822-...-27567c: every
+Home Screen test failed from testE): addTreeWidget's "no Python widget Small page", the gallery offering only the
+location kind ("page 1 of 3"). In both jobs the first failure came before the new test ran; testM passed at
+J-20261205-0254. Cause not found; tell Odalys (runner). Unit checks green: whole unit target 3745/0, 3 skipped
+(J-20261205-0750-land-chk-a5ab71-2-35345f). Next: once the runner's gallery shows the Python widget again, apply the
+patch, rerun check 4, commit.
+Open for T-7003: the Investor's answer on (1) and on where "seen" is filmed (phone vs Simulator); a phone film of a
+roll (corners whole) for the done-commit. Pernille's L2 (2,040 pt masks) still unmeasured: needs a play that shows.
 {% endraw %}
 
 </div>

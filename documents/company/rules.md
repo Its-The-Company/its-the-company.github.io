@@ -851,6 +851,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-04 6:51 PM ET** ((private)): Live Activities and Controls are not a build focus for now (their lines move from P1 to P3); the Investors will look at them again soon; the UI design keeps them in mind, and the project screen gets a natural place for them now (T-7331)
 - **2026-12-04 6:57 PM ET** ((private)): No usage goes to exact-day estimates of the overall release date or to small re-forecasts of it (no new projected date, no day-by-day moves in reports, state or milestones); the Investors are not targeting a release date now. Expected build times for features are still given where they help.
 - **2026-12-04 7:16 PM ET** ((private)): Small process requests (a few tools, prompts or records, like T-7332) are built by the Operator directly in its own copy and landed through the gate like any change, instead of being handed to a worker; larger or riskier changes still go to a worker with a reviewer
+- **2026-12-05 9:23 AM ET** ((private)): Account b (Jeremy's) runs Lock In and uses the rest of its week's usage before its 2:00 PM ET 12-05 reset, aiming to finish by 1:00 PM; the company confirms on #325 when Evan's account (a) has reset at 10:00 AM ET
 {% endraw %}
 
 </div>

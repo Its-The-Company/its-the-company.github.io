@@ -40,7 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-7099 12-05: merged 12-04 untagged by a tick, so it was dispatched again a day later; queue the tick in the session that commits.
 - T-7099 12-04: a redone step lands in other words (2 of 17 lines alike), so "adds nothing main lacks" by lines alone never fires; files redone by the task's after-<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">park</span> work, records left out, does. Limit: same-file partials read redone.
 - T-7194 12-04: before cutting slots, check what holds the queue's own <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>. Check slots were taken over while their job still ran (a dropped land ref stops only an unstarted job), so 24% of runner time served nobody. Cap in-work by in_work_cap(); verify with land_xc.jsonl "capped" rows. 12-04 (2): a cap in caller code binds only checkouts on a base that has it; split over-cap admissions by whether the queued commit descends from the fix (T-7226).
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.

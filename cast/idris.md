@@ -47,10 +47,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7149 12-04 17:50: slice 1 sized Live Activities 12.5 d (7.5-22), +17 d to Thu 2027-08-19, posted #325 c7426228392; T-7318/T-7319 beside. Open: L0 spike (handoff ops/plans/T-7149-handoff.md). Lesson: an activity can't read the App Group; its drawing rides the 4 KB.
 
+- T-7248 12-04 9:50 PM a2: Dice/Taps buttons keep their VoiceOver names (TreeHeldLabel in TreeView, held env label) + WidgetButtonNameTests + screens.md: builds, NO red/green run (gate 75 x5: orphan app.pywidget since 1:53 PM, runner 2/2). Nothing committed; patch scratch T-7248-idris/all-with-fix.patch. Open: red (unwire holds), green, PyWidgetTests, commit.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-7042 12-04 6:45 PM a2: slice 1 (frame-number row, ui.Animation numbered=True) built, host 6066/0, build green, unit run NOT run; patch scratch T-4182-idris/20261204-1845-*. Open: apply, run FrameNumberRow* classes, commit. Lesson: the Operator's step list can name another umbrella's steps (these were T-5797's); `plan` says so. Never chain a wait loop to xc_run.sh: refused (Cmd 14).
+- T-7136 7:05 PM a2: tap time after NOT measured: gate exit 75 (orphan app.pywidget in shared iPhone 17e since 1:53 PM). Worktrees before/ after/ ready in scratch T-7136-idris. Lesson: tap_cost.sh's own sim boot takes load to ~340 for 5 min.
 {% endraw %}
 
 

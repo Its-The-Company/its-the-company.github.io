@@ -61,6 +61,31 @@ Two Lows, not needed to merge; fold them into the next commit that touches these
 Not needed to merge; fold them into the next commit that touches pywidget/ios/App/PyWidgetApp.swift:
 - L1 pywidget/ios/App/PyWidgetApp.swift:940-942: a refresh failure that arrives while st.main stands is recorded as said, so it is never said once st.main clears. Record a failure only when it is said.
 - L2 pywidget/ios/App/PyWidgetApp.swift:934: the 1 s slack on the status.json stamp can take another run's status as this refresh's. A few ms is enough.
+
+## T-7003 (P1): partial slice committed 12-04 evening (Idris, second session)
+
+The 17:0x scratch patch applied clean on 6e690c06d5 and is committed: (2) turned dice no longer cropped
+(TapFlipbook.bleed), (3) Show: dice and coin / dice only / coin only, (4) a tap on the dice rolls, on the coin flips.
+Checks: host 6090/0 (both interpreters); whole unit target 3664/0, 4 skipped (J-20261204-2001-land-chk-a5ab71-2-322e44);
+UI ProjectsUITests + AddWidgetTests 11/0, 1 skipped (J-20261204-2022-land-chk-a5ab71-2-117bb1); new frame test red
+with the old mask (J-20261204-2022-land-chk-a5ab71-5-428950, 96 failures in 1 test), ShowAndTap red 5 of 7 on the old dice.py.
+Still open on T-7003: (1) the roll starting at the touch is NOT in code. The wait is the press's run (the app's
+background start), not the 2 s. Two routes, both written in documents/app/animation-premade.md, both a decision
+beyond this step: a live Toggle with the next result rolled ahead (Toggles take no tap yet, L5 V1), or the press run
+in the widget extension (about 80 ms on iOS 26.0, but the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> flag is off in App Store builds, ADR-007). Also not
+done: "seen" on the iPhone 17e Simulator's Home Screen (no screenshots taken; the Mac mini Simulator was busy).
+
+## Pernille's review of 0a88f2956f (12-04, PASS; record ops/reviews/daa44f49ab762b6068a5cf5a6fad09f31c7454d2502ba237f9a782d8d0921040.md, bbbcafe31f)
+
+Checked: host dice + settings suites 60/0; ShowAndTap red 5 of 7 on the old dice.py (PW_PREMADE_DIR copy); svg --check up to date;
+tap_animation_desk_check.swift with the bleed, 14 frames over 0.6 s, --after-fade: every check holds (3b see-through: no earlier
+frame shows). Masks at rest sit at 10,000 pt, so 1,000 pt of bleed covers nothing there; the 1/60 s sweep only lengthens by ~10%.
+Two Lows, not needed to merge; fold them into the next commit that touches these files:
+- L1 pywidget/widgets/premade/dice.py:403,412: Dice only and Coin only still read "Dice and coin, ..." to VoiceOver, though the
+  docstring says a dice-only widget never names a coin (the test and premade-dice.md:140 lock it in). Say "Dice, ..." / "Coin, ..."
+  or change the docstring; Maren's call on the words.
+- L2 pywidget/ios/Shared/Animation/TapFlipbook.swift:87: each frame's mask is now 2,040 pt square (14 frames per die); render and
+  memory of that in the widget host are not measured. Watch it in the device run; a bleed near the widest family would do.
 {% endraw %}
 
 </div>

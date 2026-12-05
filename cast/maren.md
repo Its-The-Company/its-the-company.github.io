@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-01 T-6572: pro_card.$status APPROVED (inside voice item 8; state_words.py archive gate passes). Lesson: a PROPOSED row inside the guide blocks the store archive; approve it when the guide covers it.
 - 12-01 T-6307: site_t4109 red: titles "T-5047 at <hash>: ..." and "T-4914 handoff: ..." kept their ID. Fixed in tools/site/shorttitle.py (LEAD_ID_AT; REVIEW takes a bracket after the ID), no document edited. Lesson: fix the derivation, not the records; new review-record title shapes need a lead rule.
 - 12-03 T-5708: add-sheet steps checked on iPhone 17e Sim (iOS 27); home1/home2/lock2 corrected, approve card drafted (ops/requests/t5708-add-steps-card.md). Lessons: PyWidget's widget picker opens on Python location widget (no Gallery items), say "swipe to Python widget"; "TEST_RUNNER_X=" as an xc.sh arg is a build setting (never reaches the test) but keeps the run on the Mac mini.
+- 12-05 T-6617: site_home_replace_test red nightly = no Playwright on host; LiveRunning now skipTest (import and launch), run passes 9 tests, 1 skipped. Lesson: macOS has no `timeout`; use tools/with_timeout.py SECONDS LOG -- cmd. This suite builds the site first (~150-220 s).
 {% endraw %}
 
 

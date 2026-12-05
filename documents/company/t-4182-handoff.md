@@ -5,7 +5,7 @@ section: "documents"
 description: "Rewritten at the end of the 4:05 PM ET session (branch personal/a3 from main f34d573d32). Packet: T-1766 (Pernille&#x27;s, in this worktree), T-3291, T-2232, T-5855, T-6458. No step of mine got a commit: each one left needs\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4182-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 2026-12-04 afternoon, Idris; lane a2 evening section added)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 45 · Sat Dec 5</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 2026-12-04 afternoon, Idris; lane a2 evening section added)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -104,6 +104,38 @@ T-5662, part of T-5797 too). Worked under `plan T-5797 <step>` and `check T-5797
 - Next: `python3 tools/feature_session.py plan T-4182 T-5855`, run its step 3 (unit) and 4 (UI), then commit as a
   partial slice (L5; L2/L4 wait on Maren), Pernille reviews.
 - 12-04 9:56 PM-22:41: plan step 1 (host 6076/0) green; step 2 build-for-testing tried 10 times on the runner, "2 pre-merge checks ... already have a job" every time (T-7194), so steps 3-4 and the whole unit target never ran. The three files are back at HEAD; L5 is in the patch and the ref above.
+
+## Lane a, 2026-12-05 morning (Idris): T-5855 L5 committed (partial slice)
+
+- Still no answer from Maren (L2/L4), Ines (T-3291, T-2232) in log/events.jsonl through 12-05 10:10 AM.
+- **7b8a808ede T-5855 L5**, the patch from the 12-04 night section, unchanged. Checks: host 6234/0 (two
+  interpreters), build-for-testing exit 0 (ops/runs/xcodebuild-20261205-101930.log), unit classes
+  J-20261205-1027-land-chk-a5ab71-1-12c077 306/0, 1 skipped (the 4 new tests passed), RunLogUITests
+  J-20261205-1111-land-chk-a5ab71-1-24055e: 2 passed, 1 failed.
+- **The UI red is already on main**, not this step's: testRunLogsAndActivityNameTheWidgetAndALostFileFails fails at
+  RunLogUITests.swift:276 ("the widget's run log is not listed") in Settings > Widget run logs, before Activity;
+  J-20261205-0340-xc-test at main 69eb405180 fails the same way. The runner's run-log list is ~5800 pt tall and the
+  entry is off-screen in a lazy List. Event queued (ops/lane-outbox). Needs its own line.
+- **T-6458:** confirmed on main again (52bbf1a125, WidgetActivityModelTests:150); nothing to build.
+- Next: Pernille reviews 7b8a808ede; L2/L4 when Maren answers.
+- 12-05 noon: Pernille's review asked for one fix: a run's card only on the move the list holds now (a size move
+  or a stuck marker writes no row). Idris did it in 4a91f4b41c: red J-20261205-1141-land-chk-a5ab71-3-04a902, the
+  class 12/0 J-20261205-1146-land-chk-a5ab71-2-16c039, the whole unit target 3756/0, 4 skipped,
+  J-20261205-1153-land-chk-a5ab71-2-583adb. Pernille approved the whole change on her second read.
+- **Open, a known limit (Pernille: acceptable for this slice):** any widget's demotion rewrites the shared list, so
+  this widget's row card hides after another widget is moved. It never shows a wrong card, and the list's card has
+  the same limit (LaneDemotions.proves). The fix is a per-widget demotion time; it needs its own line.
+
+## Lane a, 2026-12-05 afternoon (Idris): T-6458 rechecked, done on main, no app commit
+
+- Main at 08b5b633dc (in this branch). `ActivityList.goTo` (ActivityList.swift:162) still returns the row's line
+  without reading `row.file`, but it jumps nowhere: its one caller in the app is `RunDetailView.goToTarget`
+  (WidgetActivityView.swift:648), which sends the line through `WidgetTapRouting.lineFile` (:649), so a row naming
+  helpers.py opens helpers.py at its line, and a file the folder does not hold opens trip.py with no line.
+- Test: WidgetActivityModelTests.testARunsLineOpensInTheFileItNames (:150), red first at 52bbf1a125
+  (J-20261201-1538-...-025736). Docs: screens.md's Activity paragraph says where Go to Line lands (T-6692, T-6459).
+- Only the Done-when's test location differs (WidgetActivityModelTests, not ActivityListTests: ActivityList cannot
+  see the project folder). Ines: tick T-6458 on 52bbf1a125, or say the test should move.
 {% endraw %}
 
 </div>

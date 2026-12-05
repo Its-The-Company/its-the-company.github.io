@@ -49,6 +49,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7003 12-04 11:50 PM b: ea9afb3c7c + handoff 6c09ff848e (MERGE POINT yes): Toggle route decided (animation-premade.md, log/decisions.md), build T-7349; VoiceOver L1 done; units 3702/0, UI 11/0. Open: L2 mask size, seen check, Pernille review. Lesson: a handoff commit must not name the step's T-id, or the check counts it as a second step commit.
 
+- T-7061 12-05 01:20: (its own commit) prompt hud review fixes (5/5, red J-...0053 4/4, green 3707/0, UI 13/0), MERGE POINT yes. Open: Pernille review, iPad sim look. Lesson: XC_LOCAL build-for-testing runs the whole unit target on the runner and answers test-without-building.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 

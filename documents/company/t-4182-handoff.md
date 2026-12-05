@@ -86,6 +86,24 @@ T-5662, part of T-5797 too). Worked under `plan T-5797 <step>` and `check T-5797
   from testing (a build needs no Simulator, so build-for-testing went through --here). A command that chained a wait
   loop to the unit-test run was refused by the auto-mode classifier (Undermining Oversight); per Commandment 14 the
   run stopped there. Run each xc_run.sh alone, as the Operator's brief says.
+
+## Lane a3, 2026-12-04 night (Idris): T-5855 L5 built, red seen, green NOT seen
+
+- Rechecked: still no answer from Ines (T-3291, T-2232) or Maren (T-5855 L2/L4) in log/events.jsonl or decisions.md.
+- **L5 (12.4.3, frame 18): the lift card on the row that moved the widget.** `ActivityList.movedIt` (an extension-lane
+  row with `lane_outcome` `demoted` and `reason` marker, refused or report; a tap refused while already moved,
+  `reason` demoted, is not a mover), `ActivityList.mover` (the newest such row), `WidgetActivityModel.lift(on:)` (the
+  list's own card, on that row only), and RunDetailView takes the model and draws LiftCardView under the header, so one
+  say-so serves both cards. Four new tests in WidgetActivityLiftTests.
+- **Red:** on stubs, runner J-20261204-2128-land-chk-a5ab71-2-53e1f0: the 3 card tests failed, 3662 others passed
+  (the off-list test passes on a nil stub by design). **Build with the real code:** --here exit 0
+  (ops/runs/xcodebuild-20261204-215055.log). **Not run:** the plan's unit classes: runner full ("2 pre-merge checks
+  ... already have a job") and the Mac mini busy (an app in its Simulator). Not committed (untested).
+- Kept: uncommitted in this worktree, patch `/private/tmp/company-scratch/T-4182-idris/20261204-2200-T-5855-L5.patch`,
+  and ref `refs/archive/parked/a3/20261204-2200-T-5855-L5` (a stash-create commit; take only the 3 pywidget files).
+- Next: `python3 tools/feature_session.py plan T-4182 T-5855`, run its step 3 (unit) and 4 (UI), then commit as a
+  partial slice (L5; L2/L4 wait on Maren), Pernille reviews.
+- 12-04 9:56 PM-22:41: plan step 1 (host 6076/0) green; step 2 build-for-testing tried 10 times on the runner, "2 pre-merge checks ... already have a job" every time (T-7194), so steps 3-4 and the whole unit target never ran. The three files are back at HEAD; L5 is in the patch and the ref above.
 {% endraw %}
 
 </div>

@@ -86,6 +86,29 @@ Two Lows, not needed to merge; fold them into the next commit that touches these
   or change the docstring; Maren's call on the words.
 - L2 pywidget/ios/Shared/Animation/TapFlipbook.swift:87: each frame's mask is now 2,040 pt square (14 frames per die); render and
   memory of that in the widget host are not measured. Watch it in the device run; a bleed near the widest family would do.
+
+## T-7003 (P1): third session, 12-04 late (personal/b)
+
+Committed as ea9afb3c7c (MERGE POINT: yes). Checks: host 6138/0 (3.9 and 3.13); whole unit target 3702/0, 4 skipped
+(J-20261204-2322-land-chk-a5ab71-2-4437e0); UI ProjectsUITests + AddWidgetTests 11/0, 1 skipped
+(J-20261204-2337-land-chk-a5ab71-1-278ef5). Next: Pernille's review of this branch, then T-7349.
+
+(1) Decided, not built: the Toggle route (live Toggle whose other face is the tumble to a result rolled at the last
+press). Recorded in documents/app/animation-premade.md ("Decision: the Toggle route") and log/decisions.md ("Tap
+animation starts at the touch"). The extension route was set aside: it still waits for perform() and does nothing on
+iOS 27 or with ADR-007's flag off. The build is T-7349 (board, part of T-5795): first a Simulator film of whether a
+Toggle's new face plays a flipbook at the touch; if not, the decision reopens.
+(2) L1 done: VoiceOver says "Dice, ..." / "Coin, ..." for Dice only / Coin only (DRAFT for Maren), test red first
+(test_voiceover_reads_only_what_is_shown). L2 (2,040 pt masks in the widget host) not measured: needs the device or
+Simulator Home Screen run; still open, watch it in T-7349's Simulator run.
+(3) "seen" on the iPhone 17e Simulator not done: the Mac mini's only iOS 27 Simulator has had an orphan app.pywidget
+running since 1:53 PM (no xcodebuild over it), so xc.sh takes no local run, and the MacBook runner's 2-job cap was full.
+T-7003 cannot finish until T-7349 lands and the seen check runs; its done-commit then carries Plain/Evidence/ws.
+
+## Pernille's review of ea9afb3c7c (12-04, PASS; record ops/reviews/3f39d7d32364e0141d7cb315a28853830ca2a5c8f7b8bd983bec116035720a3b.md)
+
+Host widgets suite 853/0 on each interpreter; test_voiceover_reads_only_what_is_shown red with the old label. One Low, not needed to merge; fold it into the next commit that touches the file:
+- pywidget/tests/widgets/test_premade_dice.py:269: the unrolled case ("Dice, 2 dice not rolled yet") is not covered.
 {% endraw %}
 
 </div>

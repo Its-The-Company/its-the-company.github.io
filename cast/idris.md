@@ -47,10 +47,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
 - T-7232 12-05 2:45 PM a: L2 fix (skipped warm scan clears warmAsked) + test; L1 mutant red at the scans line J-...1339-...59c37c (3 not 2, answer line held both tries); L2 red J-...1344-...042172; green J-...1420-...5143b8 24/0, units J-...1425-...361389 3763/0. Open: Pernille review. Lesson: runner <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> is 2 per clone; watch land_xc.jsonl for a result row, then ask at once.
-- T-4182 12-05 11:25: 7b8a808ede T-5855 L5 (partial; L2/L4 wait on Maren), units 306/0 J-...1027, RunLogUITests 2/1 (the red is main's too, J-...0340-xc-test). Open: Pernille review. Lesson: before calling a UI red mine, grep macbook-jobs for the same test on a main commit.
+- T-4182 12-05 20:30: all 5 steps blocked or on main (Maren 12.12 words; #444 iPhone numbers; T-6458 on 52bbf1a125); handoff 2bed837d95. Lesson: check main and #444 first; no build when nothing changes.
 - T-4477 12-05 15:55: 94800619ea T-5830 (takes, AI hold, Pro) + ed74f41c9d T-6323 partial (keychain seed project; UI 3/0 J-...1539 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-off), MERGE POINT yes. Open: Pernille review, lane-on run (PYWIDGET_LANE_FORCED; no runner kind builds it), over-limit project. Lesson: a lane-off UI pass doesn't prove a lane reason; say so.
 - T-5830 12-05 16:55: review fixes of 94800619ea (sweep skips a project another Builder has open; AI hold reads an unreadable earlier design as JSON; catalog MINOR 5). Red J-...1616 (2 new tests), green J-...1635 3766/0, host 6256/0. Open: Pernille re-review. Lesson: a new setting is a new minor even mid-task once a build shipped.
 - T-7187/T-7439 12-05 19:15: the T-7439 commit, screenshot ops/evidence/T-4190/9-rating-request-light.png (--here 1/0, xcodebuild-20261205-190734). Open: Operator tick. Lesson: --here waits on CPU idle >=40%; wait in background, then retry once.
+- T-4477 12-05 19:45: 16049554bf T-5830 partial (BuilderAnimationProUITests 1/0 J-...1936; unit 3774/0 J-...1921), MERGE POINT yes at 104 min. Open: T-6323 testing.md 'What was seen' patch in scratch T-4477-idris (uncommitted), Pernille review. Lesson: the project page opens the Builder by the widget card + Edit tab (T-7105); openBuilder.widget is gone (BuilderLayoutUITests still uses it).
 {% endraw %}
 
 

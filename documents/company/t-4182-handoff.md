@@ -136,6 +136,21 @@ T-5662, part of T-5797 too). Worked under `plan T-5797 <step>` and `check T-5797
   (J-20261201-1538-...-025736). Docs: screens.md's Activity paragraph says where Go to Line lands (T-6692, T-6459).
 - Only the Done-when's test location differs (WidgetActivityModelTests, not ActivityListTests: ActivityList cannot
   see the project folder). Ines: tick T-6458 on 52bbf1a125, or say the test should move.
+
+## Lane a2, 2026-12-05 evening (Idris): no step buildable, no app code changed
+
+- Packet from main 0124c6365b: T-5855, T-6458, T-5662, T-5829, T-6330. Rechecked log/events.jsonl, decisions.md,
+  rulings.md, spec.md (no change since 12-04) and #444 (open, 0 comments) at 8:30 PM ET.
+- **T-5855 L2/L4:** Maren has not answered the 12-04 4:12 PM question (spec.md 12.12, lift.no / lift.go). L1, L3, L5
+  and its review fix are on main (35fc3067ba, 32734d6d09, aff905c398).
+- **T-6458:** on main (52bbf1a125); Ines ticks it or says the test should move.
+- **T-5662:** built on main (7d2ee86f04, 8c6ce5fe65 for T-4578's shapes). Left: Maren's words for the fixed line
+  and the settings Page's title, and the Investor's iPhone recording on #325.
+- **T-5829:** back end, docs and Pro gate on main. Left: the frame/pixel <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> from an iPhone memory figure, the
+  two-minute iPhone loop and the free account's Pro card on a phone (T-7015, #444).
+- **T-6330:** 5/30/60 setting on main (3c95b0b3a9). Left: the measured rates; the Simulator part of the limits page
+  is finished (12-03), the iPhone part waits on #444 (deadline 12-08).
+- No Xcode run: nothing built, so the opening build-for-testing and the unit target were not spent.
 {% endraw %}
 
 </div>

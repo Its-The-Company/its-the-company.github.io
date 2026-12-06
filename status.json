@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T16:51:23.697730+00:00",
+ "at": "2026-12-06T16:54:29.111573+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7492 guide pictures",
    "model": "opus",
    "started": "2026-12-06T16:46:31.376Z",
-   "seconds": 292,
+   "seconds": 477,
    "finished": null
   }
  ],
@@ -124,8 +124,20 @@
   "week_pct": 18.15,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T16:51:00+00:00",
+  "read_at": "2026-12-06T16:54:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-7441",
+    "w": "Idris",
+    "k": "build",
+    "t": "Fit the premades and wording to the extra-large sizes",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T11:51:32-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-4477",
@@ -221,7 +233,7 @@
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-12-06T11:51:00-05:00",
+  "at": "2026-12-06T11:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -232,7 +244,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 94% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (at its floor: load 32.6 a core is over 10)",
+  "why": "Double Spread: 94% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (at its floor: load 21.1 a core is over 10)",
   "n": 2,
   "at": "2026-12-06T09:51:35.407597-05:00"
  },
@@ -459,7 +471,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T16:51:15Z",
+  "at": "2026-12-06T16:54:21Z",
   "s": {
    "T-6763": [
     "mergetest",
@@ -496,7 +508,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T16:51:15Z",
+  "at": "2026-12-06T16:54:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -512,9 +524,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 4067,
+    "held": 4070,
     "retry": null,
-    "parked": 789
+    "parked": 792
    },
    "cur": [],
    "ld": [
@@ -524,12 +536,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T16:50:55Z",
-    "ld": 33.28,
+    "at": "2026-12-06T16:54:22Z",
+    "ld": 18.51,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.3,
+     23.5,
      228.3
     ],
     "ss": [
@@ -579,15 +591,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T16:51:23+00:00"
+   "at": "2026-12-06T16:54:29+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T16:51:15+00:00"
+   "at": "2026-12-06T16:54:15+00:00"
   }
  },
  "fw": {
-  "at": 1796575786,
+  "at": 1796576038,
   "s": [
    [
     "main",
@@ -721,6 +733,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-7441/Idris",
+    "building",
+    1796575892,
+    [],
     0,
     0
    ],
@@ -1164,7 +1185,7 @@
   "x": [
    "held",
    "T-4188",
-   11184,
+   11188,
    6
   ]
  },
@@ -1177,6 +1198,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-06T11:20:13-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T11:51:32-05:00"
   },
   {
    "w": "Operator",
@@ -1243,12 +1273,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "11:51 AM",
+  "lanes": 6,
+  "total": 7,
+  "at": "11:54 AM",
   "why": "",
-  "at_iso": "2026-12-06T16:51:00+00:00",
+  "at_iso": "2026-12-06T16:54:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:54 AM ET</p></section>"
  }
 }

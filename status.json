@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T12:43:32.283219+00:00",
+ "at": "2026-12-06T12:46:37.567504+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -29,16 +29,24 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[review] T-7488",
+   "model": "",
+   "started": "2026-12-06T12:44:48.123Z",
+   "seconds": 109,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
+ "recent": [
+  {
    "name": "idris",
    "task": "[build] T-7488 layout grid canvas",
    "model": "",
    "started": "2026-12-06T12:16:17.812Z",
-   "seconds": 1634,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T12:44:36.637000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7487 second read",
@@ -62,14 +70,6 @@
    "started": "2026-12-06T11:35:10.777Z",
    "seconds": null,
    "finished": "2026-12-06T11:36:25.123000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7487 layout file reader",
-   "model": "",
-   "started": "2026-12-06T10:36:50.719Z",
-   "seconds": null,
-   "finished": "2026-12-06T11:34:58.876000+00:00"
   }
  ],
  "queue": {
@@ -124,20 +124,8 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T12:43:00+00:00",
+  "read_at": "2026-12-06T12:46:00+00:00",
   "running": [
-   {
-    "lane": "a2",
-    "task": "T-4477",
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T04:52:29-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a3",
     "task": "T-7461",
@@ -179,14 +167,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T07:42:00-05:00",
+   "at": "2026-12-06T07:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T07:43:00-05:00",
+  "at": "2026-12-06T07:46:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -203,17 +191,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-7488 layout grid canvas",
+   "task": "[review] T-7488",
    "model": null,
-   "since": "2026-12-06T12:16:17.812Z",
+   "since": "2026-12-06T12:44:48.123Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
    "since": null,
    "next": []
@@ -254,10 +242,10 @@
  "tasks": {
   "run": [
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "Arrange widgets and app tiles on a phone-shaped grid",
-    "at": "2026-12-06T12:16:17.812Z",
+    "at": "2026-12-06T12:44:48.123Z",
     "o": "c",
     "task": "T-7488"
    }
@@ -427,36 +415,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T12:43:32Z",
+  "at": "2026-12-06T12:46:31Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796560592283
+    1796560591040
    ],
    "T-4184": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796560412283
+    1796560411040
    ],
    "T-4182": [
     "mergeq",
     "3rd to merge",
-    1796558252283
+    1796558251040
    ],
    "T-6902": [
     "mergeq",
     "4th to merge",
-    1796554952283
+    1796554951040
    ],
    "T-7446": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-7488": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-7461": [
@@ -478,7 +461,6 @@
    "T-4182": "A failing widget says so and can recover",
    "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-7446": "Swap the Set Up and Edit tabs for one icon",
-   "T-7488": "Arrange widgets and app tiles on a phone-shaped grid",
    "T-7461": "Find why new widgets can't be chosen on the phone",
    "T-4477": "People build a widget from blocks without code"
   },
@@ -488,7 +470,6 @@
    "T-4182": "Idris",
    "T-6902": "Odalys",
    "T-7446": "Idris",
-   "T-7488": "Idris",
    "T-7461": "Idris",
    "T-4477": "Idris",
    "T-7487": "Idris",
@@ -506,7 +487,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T12:43:32Z",
+  "at": "2026-12-06T12:46:31Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -518,13 +499,13 @@
     "parked": 5
    },
    "m": {
-    "checking": 10,
-    "inline": 46,
+    "checking": 13,
+    "inline": 49,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 693
+    "parked": 696
    },
    "cur": [
     [
@@ -533,7 +514,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     13
     ]
    ],
    "ld": [
@@ -543,12 +524,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T12:43:33Z",
-    "ld": 3.83,
+    "at": "2026-12-06T12:46:31Z",
+    "ld": 2.7,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.2,
+     22.7,
      228.3
     ],
     "ss": [
@@ -599,15 +580,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T12:43:32+00:00"
+   "at": "2026-12-06T12:46:37+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T12:43:20+00:00"
+   "at": "2026-12-06T12:46:25+00:00"
   }
  },
  "fw": {
-  "at": 1796560870,
+  "at": 1796561119,
   "s": [
    [
     "main",
@@ -1032,7 +1013,7 @@
   "x": [
    "held",
    "T-4188",
-   10935,
+   10939,
    6
   ]
  },
@@ -1045,15 +1026,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-06T02:33:25-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T04:52:29-05:00"
   },
   {
    "w": "Operator",
@@ -1085,12 +1057,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 2,
-  "total": 3,
-  "at": "7:43 AM",
+  "lanes": 1,
+  "total": 2,
+  "at": "7:46 AM",
   "why": "",
-  "at_iso": "2026-12-06T12:43:00+00:00",
+  "at_iso": "2026-12-06T12:46:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 7:46 AM ET</p></section>"
  }
 }

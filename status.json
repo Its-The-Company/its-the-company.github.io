@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T15:07:33.971802+00:00",
+ "at": "2026-12-06T15:10:38.646880+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7491 Home Screen row",
    "model": "opus",
    "started": "2026-12-06T14:56:55.065Z",
-   "seconds": 638,
+   "seconds": 823,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-7442 T-7422 UI fixes",
    "model": "opus",
    "started": "2026-12-06T14:57:43.535Z",
-   "seconds": 590,
+   "seconds": 775,
    "finished": null
   }
  ],
@@ -58,7 +58,7 @@
    "pct": 10.0,
    "resets_at": "2026-12-06T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T10:02:35.074901-05:00",
+   "read_at": "2026-12-06T10:07:38.836168-05:00",
    "source": "live",
    "left": 90.0,
    "left_words": "of your 5-hour allowance left"
@@ -67,7 +67,7 @@
    "pct": 5.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T10:02:35.074901-05:00",
+   "read_at": "2026-12-06T10:07:38.836168-05:00",
    "source": "live",
    "left": 95.0,
    "left_words": "of your weekly allowance left"
@@ -79,7 +79,7 @@
    "read_at": "2026-12-06T09:51:35.198968-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T10:02:35.074901-05:00"
+  "read_at": "2026-12-06T10:07:38.836168-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -99,7 +99,7 @@
   "week_pct": 12.82,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T15:07:00+00:00",
+  "read_at": "2026-12-06T15:10:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -177,14 +177,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T10:06:00-05:00",
+   "at": "2026-12-06T10:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T10:07:00-05:00",
+  "at": "2026-12-06T10:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -410,23 +410,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T15:07:33Z",
+  "at": "2026-12-06T15:10:30Z",
   "s": {
    "T-6763": [
-    "mergeq",
-    "1st to merge",
-    1796569053971
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796569770884
    ],
-   "T-4477": [
+   "T-7461": [
+    "mergeq",
+    "2nd to merge",
+    1796569770884
+   ],
+   "T-4181": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-4181": [
-    "merged",
-    "on main 5:41 AM ET",
-    1796553702000,
-    "Idris"
    ],
    "T-7465": [
     "merged",
@@ -437,22 +436,22 @@
   },
   "nm": {
    "T-6763": "Fix the red swift strings catalog test",
-   "T-4477": "People build a widget from blocks without code",
+   "T-7461": "Find why new widgets can't be chosen on the phone",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
    "T-6763": "Pernille",
-   "T-4477": "Idris",
+   "T-7461": "Idris",
    "T-4181": "Idris",
    "T-7465": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-06T15:07:33Z",
+  "at": "2026-12-06T15:10:30Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 1,
     "conflicted": 0,
     "failed": 0,
@@ -461,15 +460,24 @@
     "parked": 8
    },
    "m": {
-    "checking": null,
-    "inline": 10,
+    "checking": 1,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 3964,
+    "held": 3966,
     "retry": null,
-    "parked": 761
+    "parked": 764
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-6763"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     1
+    ]
+   ],
    "ld": [
     0,
     null
@@ -477,12 +485,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T15:07:08Z",
-    "ld": 2.01,
+    "at": "2026-12-06T15:09:43Z",
+    "ld": 1.74,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.1,
+     22.0,
      228.3
     ],
     "ss": [
@@ -494,12 +502,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-06T14:49:27Z",
-    "ld": 9.63,
+    "at": "2026-12-06T15:09:16Z",
+    "ld": 8.17,
     "c": 12,
     "sb": 2,
     "dk": [
-     413.5,
+     408.3,
      926.4
     ],
     "sn": [
@@ -535,15 +543,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T15:07:33+00:00"
+   "at": "2026-12-06T15:10:38+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-06T15:07:33+00:00"
+   "at": "2026-12-06T15:10:30+00:00"
   }
  },
  "fw": {
-  "at": 1796569628,
+  "at": 1796569751,
   "s": [
    [
     "main",
@@ -945,8 +953,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-6763",
+   1796569725,
    [],
    null
   ],
@@ -1135,8 +1143,8 @@
   "x": [
    "held",
    "T-4188",
-   11081,
-   5
+   11083,
+   6
   ]
  },
  "operators": [
@@ -1190,7 +1198,18 @@
   "sent": "2026-12-06T14:39:22Z",
   "seconds": 38.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7459614278",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "done!"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1205,10 +1224,10 @@
   "main": 2,
   "lanes": 4,
   "total": 6,
-  "at": "10:07 AM",
+  "at": "10:10 AM",
   "why": "",
-  "at_iso": "2026-12-06T15:07:00+00:00",
+  "at_iso": "2026-12-06T15:10:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:10 AM ET</p></section>"
  }
 }

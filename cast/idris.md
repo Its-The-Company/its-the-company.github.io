@@ -47,6 +47,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-6740 12-05 21:40: walk PASSED on runner 1/0 (J-...0584b5), handoff 2400362a8c. Open: --here run after the mini gate for shots, documents/app/t6740/, builder-files.md. Lesson: the runner sends attachments only for a failing job; shots need --here. A background time-wait and a commit --amend were both refused by the classifier.
 
+- T-7415 12-06 09:35: committed (T-7415 subject), held label taken by overlay-Button leaf / ignore-combine group (unit 7/0, PyWidgetTests 3984/0). Open: Pernille review. Lesson: a foreground until-loop on the job's result.json, then xc_run, wins a check slot.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 

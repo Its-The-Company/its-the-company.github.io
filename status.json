@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T17:22:08.658807+00:00",
+ "at": "2026-12-06T17:25:11.434126+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7492 guide pictures",
    "model": "opus",
    "started": "2026-12-06T16:46:31.376Z",
-   "seconds": 2137,
+   "seconds": 2320,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 482,
+   "seconds": 665,
    "finished": null
   },
   {
@@ -49,7 +49,7 @@
    "task": "[tools] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T17:14:17.322Z",
-   "seconds": 471,
+   "seconds": 654,
    "finished": null
   },
   {
@@ -57,7 +57,7 @@
    "task": "[build] T-4181 widget animation steps",
    "model": "opus",
    "started": "2026-12-06T17:15:28.402Z",
-   "seconds": 400,
+   "seconds": 583,
    "finished": null
   }
  ],
@@ -148,7 +148,7 @@
   "week_pct": 18.15,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T17:22:00+00:00",
+  "read_at": "2026-12-06T17:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -173,17 +173,6 @@
     "at": "2026-12-06T10:56:18-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-7465",
-    "k": "design",
-    "t": "Redesign the Projects page with previews, folders and filters",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T11:25:53-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -238,14 +227,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T12:20:00-05:00",
+   "at": "2026-12-06T12:25:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T12:22:00-05:00",
+  "at": "2026-12-06T12:25:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -514,11 +503,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T17:22:08Z",
+  "at": "2026-12-06T17:25:11Z",
   "s": {
-   "T-5830": [
+   "T-7465": [
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796577911434
+   ],
+   "T-7441": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4181": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-6763": [
@@ -526,31 +525,19 @@
     "on main 10:25 AM ET",
     1796570737000,
     "Pernille"
-   ],
-   "T-4181": [
-    "merged",
-    "on main 5:41 AM ET",
-    1796553702000,
-    "Idris"
-   ],
-   "T-7465": [
-    "merged",
-    "on main 3:47 AM ET",
-    1796546820000,
-    "Pernille"
    ]
   },
   "nm": {
-   "T-5830": "Pick animation frames or take them from a video",
-   "T-6763": "Fix the red swift strings catalog test",
+   "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-7441": "Fit the premades and wording to the extra-large sizes",
    "T-4181": "Widgets refresh on their own and by a tap",
-   "T-7465": "Redesign the Projects page with previews, folders and..."
+   "T-6763": "Fix the red swift strings catalog test"
   },
   "wk": {
-   "T-5830": "Idris",
-   "T-6763": "Pernille",
-   "T-4181": "Idris",
    "T-7465": "Maren",
+   "T-7441": "Idris",
+   "T-4181": "Idris",
+   "T-6763": "Pernille",
    "T-7532": "Ines",
    "T-7491": "Idris",
    "T-7094": "Idris",
@@ -560,27 +547,36 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T17:22:08Z",
+  "at": "2026-12-06T17:25:11Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 10
+    "parked": 9
    },
    "m": {
-    "checking": null,
+    "checking": 0,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2058,
+    "held": 2061,
     "retry": null,
-    "parked": 630
+    "parked": 823
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-7465"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     0
+    ]
+   ],
    "ld": [
     0,
     null
@@ -588,12 +584,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T17:22:09Z",
-    "ld": 2.02,
+    "at": "2026-12-06T17:25:12Z",
+    "ld": 3.86,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.8,
+     22.1,
      228.3
     ],
     "ss": [
@@ -603,16 +599,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T17:18:26Z",
-    "ld": 2.37,
+    "at": "2026-12-06T17:25:03Z",
+    "ld": 3.81,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     402.8,
+     402.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -643,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T17:22:08+00:00"
+   "at": "2026-12-06T17:25:11+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T17:22:02+00:00"
+   "at": "2026-12-06T17:25:04+00:00"
   }
  },
  "fw": {
-  "at": 1796577649,
+  "at": 1796577774,
   "s": [
    [
     "main",
@@ -1251,7 +1248,7 @@
   "x": [
    "held",
    "T-4188",
-   11215,
+   11217,
    5
   ]
  },
@@ -1282,15 +1279,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-06T10:56:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T11:25:53-05:00"
   },
   {
    "w": "Operator",
@@ -1330,12 +1318,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 5,
-  "total": 9,
-  "at": "12:22 PM",
+  "lanes": 4,
+  "total": 8,
+  "at": "12:25 PM",
   "why": "",
-  "at_iso": "2026-12-06T17:22:00+00:00",
+  "at_iso": "2026-12-06T17:25:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:25 PM ET</p></section>"
  }
 }

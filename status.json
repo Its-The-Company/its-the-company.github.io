@@ -1,10 +1,20 @@
 {
  "schema": 1,
- "at": "2026-12-06T20:12:37.270304+00:00",
+ "at": "2026-12-06T20:20:30.103110+00:00",
  "session": {
   "active": true,
   "kind": "coord",
-  "started": "2026-12-06T09:52:16-05:00"
+  "started": "2026-12-06T09:52:16-05:00",
+  "coord": {
+   "active": true,
+   "started": 1796285079,
+   "restarts": 3,
+   "last_handoff": 1796568510
+  },
+  "flow": [],
+  "done": [],
+  "landed": 0,
+  "failed": 0
  },
  "workers": [
   {
@@ -12,7 +22,7 @@
    "task": "[review] T-7531 third read",
    "model": "opus",
    "started": "2026-12-06T19:59:09.887Z",
-   "seconds": 807,
+   "seconds": 1280,
    "finished": null
   },
   {
@@ -20,7 +30,7 @@
    "task": "[tools] T-7530 review fixes",
    "model": "opus",
    "started": "2026-12-06T20:03:45.050Z",
-   "seconds": 532,
+   "seconds": 1005,
    "finished": null
   },
   {
@@ -28,7 +38,7 @@
    "task": "[build] T-7538 fix red host checks",
    "model": "opus",
    "started": "2026-12-06T20:07:22.889Z",
-   "seconds": 314,
+   "seconds": 787,
    "finished": null
   }
  ],
@@ -119,7 +129,7 @@
   "week_pct": 36.3,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T20:17:00+00:00",
+  "read_at": "2026-12-06T20:21:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -169,7 +179,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T15:17:00-05:00",
+  "at": "2026-12-06T15:21:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -429,29 +439,29 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T20:12:37Z",
+  "at": "2026-12-06T20:20:30Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796587477270
+    1796587470103
    ],
    "T-4477": [
     "mergeq",
     "2nd to merge",
-    1796585137270
+    1796585130103
    ],
    "T-6763": [
     "mergeq",
     "3rd to merge",
-    1796582137270
+    1796582130103
    ],
    "T-7441": [
     "mergeq",
     "4th to merge",
-    1796582737270
+    1796582730103
    ],
-   "T-6891": [
+   "T-7492": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -462,14 +472,14 @@
    "T-4477": "People build a widget from blocks without code",
    "T-6763": "Fix the red swift strings catalog test",
    "T-7441": "Fit the premades and wording to the extra-large sizes",
-   "T-6891": "Build a board-game premade, tic-tac-toe then checkers"
+   "T-7492": "Draw a guide picture for each Home Screen page"
   },
   "wk": {
    "T-4183": "Idris",
    "T-4477": "Idris",
    "T-6763": "Pernille",
    "T-7441": "Idris",
-   "T-6891": "Idris",
+   "T-7492": "Idris",
    "T-7557": "Maren",
    "T-7474": "Idris",
    "T-7076": "Maren",
@@ -483,15 +493,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T20:12:37Z",
+  "at": "2026-12-06T20:20:30Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2
+    "inline": 2,
+    "conflicted": 0,
+    "failed": 2,
+    "held": 2,
+    "retry": 0,
+    "parked": 9
    },
    "m": {
     "checking": null,
-    "inline": 47
+    "inline": 55,
+    "conflicted": null,
+    "failed": 66,
+    "held": 2237,
+    "retry": null,
+    "parked": 618
    },
    "cur": [],
    "ld": [
@@ -501,12 +521,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T20:15:52Z",
-    "ld": 8.2,
+    "at": "2026-12-06T20:20:07Z",
+    "ld": 6.53,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.9,
+     20.2,
      228.3
     ],
     "ss": [
@@ -516,17 +536,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T20:07:45Z",
-    "ld": 2.17,
+    "at": "2026-12-06T20:15:50Z",
+    "ld": 11.14,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     398.2,
+     397.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -539,7 +558,7 @@
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T20:04:00+00:00",
+   "counted": "2026-12-06T20:14:05+00:00",
    "by": {
     "app": {
      "n": 12,
@@ -557,15 +576,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T20:12:37+00:00"
+   "at": "2026-12-06T20:20:30+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T20:12:37+00:00"
+   "at": "2026-12-06T20:20:30+00:00"
   }
  },
  "fw": {
-  "at": 1796587891,
+  "at": 1796588272,
   "s": [
    [
     "main",
@@ -979,7 +998,7 @@
   "x": [
    "held",
    "T-4188",
-   11385,
+   11392,
    9
   ]
  },
@@ -1025,10 +1044,10 @@
   "main": 3,
   "lanes": 1,
   "total": 4,
-  "at": "3:17 PM",
+  "at": "3:21 PM",
   "why": "",
-  "at_iso": "2026-12-06T20:17:00+00:00",
+  "at_iso": "2026-12-06T20:21:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:21 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T07:22:03.029945+00:00",
+ "at": "2026-12-06T07:25:05.102689+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,64 +16,63 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
-  {
-   "name": "wrenna",
-   "task": "[research] T-7483 Home Screen planner",
-   "model": "fable",
-   "started": "2026-12-06T07:10:42.598Z",
-   "seconds": 680,
-   "finished": null
-  },
-  {
-   "name": "ines",
-   "task": "[review] T-7482",
-   "model": "opus",
-   "started": "2026-12-06T07:21:34.566Z",
-   "seconds": 28,
-   "finished": null
-  }
- ],
- "who": "Wrenna, Ines",
+ "workers": [],
+ "who": "",
  "recent": [
-  {
-   "name": "odalys",
-   "task": "[ops] T-7481 T-7482 plugin and wording proposals",
-   "model": "opus",
-   "started": "2026-12-06T07:12:27.728Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:19:55.376000+00:00"
-  },
   {
    "name": "maren",
    "task": "[build] T-7094 finish no-change reason",
    "model": "opus",
    "started": "2026-12-06T07:12:12.405Z",
    "seconds": null,
-   "finished": "2026-12-06T07:15:04.946000+00:00"
+   "finished": "2026-12-06T07:24:59.664000+00:00"
+  },
+  {
+   "name": "ines",
+   "task": "[review] T-7482 third look",
+   "model": "opus",
+   "started": "2026-12-06T07:24:16.988Z",
+   "seconds": null,
+   "finished": "2026-12-06T07:24:45.308000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-7482 second review fix",
+   "model": "opus",
+   "started": "2026-12-06T07:23:47.329Z",
+   "seconds": null,
+   "finished": "2026-12-06T07:24:04.475000+00:00"
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] T-7483 Home Screen planner",
+   "model": "fable",
+   "started": "2026-12-06T07:10:42.598Z",
+   "seconds": null,
+   "finished": "2026-12-06T07:23:44.072000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 320,
+  "runnable_count": 318,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 5.0,
+   "pct": 6.0,
    "resets_at": "2026-12-06T06:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T02:18:14.484375-05:00",
+   "read_at": "2026-12-06T02:23:19.334521-05:00",
    "source": "live",
-   "left": 95.0,
+   "left": 94.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 1.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T02:18:14.484375-05:00",
+   "read_at": "2026-12-06T02:23:19.334521-05:00",
    "source": "live",
    "left": 99.0,
    "left_words": "of your weekly allowance left"
@@ -85,7 +84,7 @@
    "read_at": "2026-12-06T02:02:39.729684-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T02:18:14.484375-05:00"
+  "read_at": "2026-12-06T02:23:19.334521-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -105,7 +104,7 @@
   "week_pct": 2.61,
   "usage_pct": 100.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T07:22:00+00:00",
+  "read_at": "2026-12-06T07:25:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -155,12 +154,12 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T02:22:00-05:00",
+  "at": "2026-12-06T02:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
    "a": "double-spread",
-   "b": "double-spread"
+   "b": "midnight"
   }
  },
  "next_tick_why": "session",
@@ -171,22 +170,6 @@
   "at": "2026-12-06T02:02:40.128049-05:00"
  },
  "lanes": [
-  {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[research] T-7483 Home Screen planner",
-   "model": "fable",
-   "since": "2026-12-06T07:10:42.598Z",
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "running",
-   "task": "[review] T-7482",
-   "model": "opus",
-   "since": "2026-12-06T07:21:34.566Z",
-   "next": []
-  },
   {
    "name": "Idris",
    "state": "next",
@@ -212,6 +195,22 @@
    "next": []
   },
   {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
@@ -221,26 +220,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Wrenna",
-    "k": "research",
-    "t": "Study a Home Screen layout planner",
-    "m": "fable",
-    "at": "2026-12-06T07:10:42.598Z",
-    "o": "c",
-    "task": "T-7483"
-   },
-   {
-    "w": "Ines",
-    "k": "review",
-    "t": "Take out the AI-run disclosure Evan lifted",
-    "m": "opus",
-    "at": "2026-12-06T07:21:34.566Z",
-    "o": "c",
-    "task": "T-7482"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -316,30 +296,39 @@
   ],
   "done": [
    {
+    "w": "Wrenna",
+    "t": "Wrenna's study of a Home Screen layout planner is written: what iOS allows, the simplest route...",
+    "at": "2026-12-06T02:24:00-05:00"
+   },
+   {
+    "w": "Odalys",
+    "t": "The nightly check of the run loop was red because on 12-02 the Investors switched off the...",
+    "at": "2026-12-06T02:24:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "The company looked at Claude Code plugins, including the five Evan found, and recommends three...",
     "at": "2026-12-06T01:50:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A check that deliberately breaks the app's \"stop a widget that keeps failing\" rule, to prove the...",
-    "at": "2026-12-06T01:13:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "the terms gate test failed only because newer Python reads robots.txt wildcards correctly; the...",
-    "at": "2026-12-05T23:42:00-05:00"
    }
   ],
   "count": {
-   "next": 320,
+   "next": 318,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 2,
+   "rows": [
+    [
+     "T-7483",
+     "Study a Home Screen layout..."
+    ],
+    [
+     "T-6761",
+     "Fix the red supervisor test"
+    ]
+   ]
   }
  },
  "qr": [
@@ -381,27 +370,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T07:21:48Z",
-  "s": {
-   "T-6761": [
-    "mergeq",
-    "1st to merge",
-    1796541408148
-   ]
-  },
-  "nm": {
-   "T-6761": "Fix the red supervisor test"
-  },
+  "at": "2026-12-06T07:24:43Z",
+  "s": {},
   "wk": {
+   "T-7483": "Wrenna",
    "T-6761": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-06T07:21:48Z",
+  "at": "2026-12-06T07:24:43Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -410,12 +391,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3498,
+    "held": 3501,
     "retry": null,
-    "parked": 393
+    "parked": 396
    },
    "cur": [],
    "ld": [
@@ -425,12 +406,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T07:21:49Z",
-    "ld": 3.18,
+    "at": "2026-12-06T07:24:44Z",
+    "ld": 2.52,
     "c": 8,
     "sb": 0,
     "dk": [
-     36.4,
+     34.3,
      228.3
     ],
     "ss": [
@@ -463,7 +444,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T07:10:43+00:00",
+   "counted": "2026-12-06T07:21:53+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -481,15 +462,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T07:22:03+00:00"
+   "at": "2026-12-06T07:25:05+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T07:22:03+00:00"
+   "at": "2026-12-06T07:25:05+00:00"
   }
  },
  "fw": {
-  "at": 1796541610,
+  "at": 1796541859,
   "s": [
    [
     "main",
@@ -808,12 +789,17 @@
     "T-7453",
     1796541609,
     971
+   ],
+   [
+    "T-6761",
+    1796541872,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   10614,
+   10618,
    6
   ]
  },
@@ -834,18 +820,20 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T01:50:59-05:00"
+   "at": "2026-12-06T02:24:41-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-06T07:18:59Z",
-  "seconds": 81.0
+  "sent": "2026-12-06T07:23:38Z",
+  "seconds": 60.0
  },
  "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -853,13 +841,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 0,
   "lanes": 1,
-  "total": 3,
-  "at": "2:22 AM",
+  "total": 1,
+  "at": "2:25 AM",
   "why": "",
-  "at_iso": "2026-12-06T07:22:00+00:00",
+  "at_iso": "2026-12-06T07:25:00+00:00",
   "started": "2:02 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:02 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:22 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 2:02 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:25 AM ET</p></section>"
  }
 }

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-06T10:37:09.882444+00:00",
+ "at": "2026-12-06T10:40:15.242033+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-06T02:33:25-05:00",
+  "kind": "morning",
+  "started": "2026-12-06T05:30:53-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -27,49 +27,16 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
-  {
-   "name": "idris",
-   "task": "[build] T-7487 layout file reader",
-   "model": "",
-   "started": "2026-12-06T10:36:50.719Z",
-   "seconds": 19,
-   "finished": null
-  }
- ],
- "who": "Idris",
+ "workers": [],
+ "who": "",
  "recent": [
   {
    "name": "idris",
-   "task": "[review] T-7486 third read",
-   "model": "",
-   "started": "2026-12-06T10:35:26.419Z",
+   "task": "[report] morning",
+   "model": "opus",
+   "started": "2026-12-06T10:31:13.372Z",
    "seconds": null,
-   "finished": "2026-12-06T10:35:38.448000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-7486 drop folder wording",
-   "model": "",
-   "started": "2026-12-06T10:35:08.786Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:35:20.107000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-7486 second read",
-   "model": "",
-   "started": "2026-12-06T10:34:35.564Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:35:02.902000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-7486 review fixes",
-   "model": "",
-   "started": "2026-12-06T10:32:47.760Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:34:20.967000+00:00"
+   "finished": "2026-12-06T10:32:42.722Z"
   }
  ],
  "queue": {
@@ -124,7 +91,7 @@
   "week_pct": 2.79,
   "usage_pct": 64.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T10:37:00+00:00",
+  "read_at": "2026-12-06T10:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -173,18 +140,6 @@
     "at": "2026-12-06T05:08:22-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6902",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Run reports and the coordinator on whichever account has usage",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T05:37:00-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -222,7 +177,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T05:37:00-05:00",
+  "at": "2026-12-06T05:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -232,18 +187,14 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Double Spread: 97% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 3,
-  "at": "2026-12-06T02:33:08.874770-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[build] T-7487 layout file reader",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
-   "since": "2026-12-06T10:36:50.719Z",
+   "since": null,
    "next": []
   },
   {
@@ -288,17 +239,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Save and read a Home Screen layout file",
-    "at": "2026-12-06T10:36:50.719Z",
-    "o": "c",
-    "task": "T-7487"
-   }
-  ],
-  "src": "plan",
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -395,31 +336,11 @@
    "you": 6
   },
   "fin": {
-   "n": 9,
+   "n": 1,
    "rows": [
     [
      "T-7486",
      "Draw the Home Screen row,..."
-    ],
-    [
-     "T-7485",
-     "Check the Home Screen..."
-    ],
-    [
-     "T-2943",
-     "Send up the gate build and..."
-    ],
-    [
-     "T-6330",
-     "Smoother animation widgets..."
-    ],
-    [
-     "T-6482",
-     "Close feature records whose..."
-    ],
-    [
-     "T-6473",
-     "Bring the full MacBook test..."
     ]
    ]
   }
@@ -463,18 +384,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T10:37:00Z",
+  "at": "2026-12-06T10:40:02Z",
   "s": {
    "T-4181": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796552700636
-   ],
-   "T-6902": [
-    "merged",
-    "on main 5:11 AM ET",
-    1796551862000,
-    "Pernille"
+    1796552702692
    ],
    "T-4182": [
     "merged",
@@ -491,28 +406,18 @@
   },
   "nm": {
    "T-4181": "Widgets refresh on their own and by a tap",
-   "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-4182": "A failing widget says so and can recover",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4181": "Idris",
-   "T-6902": "Odalys",
    "T-4182": "Idris",
    "T-4477": "Idris",
-   "T-7486": "Maren",
-   "T-7485": "Idris",
-   "T-2943": "Idris",
-   "T-6330": "Idris",
-   "T-6482": "Odalys",
-   "T-6473": "Odalys",
-   "T-4672": "Ines",
-   "T-5276": "Idris",
-   "T-7463": "Maren"
+   "T-7486": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-06T10:37:00Z",
+  "at": "2026-12-06T10:40:02Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -524,13 +429,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 12,
+    "checking": 15,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3693,
+    "held": 3696,
     "retry": null,
-    "parked": 577
+    "parked": 580
    },
    "cur": [
     [
@@ -539,7 +444,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     12
+     15
     ]
    ],
    "ld": [
@@ -549,21 +454,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T10:37:02Z",
-    "ld": 8.35,
+    "at": "2026-12-06T10:39:42Z",
+    "ld": 10.12,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     24.4,
+     24.8,
      228.3
     ],
     "ss": [
      63.4,
      953.7
     ],
-    "sn": [
-     "pywidget-wk-check"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-06T10:36:11Z",
@@ -607,15 +510,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T10:37:09+00:00"
+   "at": "2026-12-06T10:40:15+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T10:37:00+00:00"
+   "at": "2026-12-06T10:40:02+00:00"
   }
  },
  "fw": {
-  "at": 1796553290,
+  "at": 1796553539,
   "s": [
    [
     "main",
@@ -816,7 +719,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -957,7 +860,12 @@
   "t": [
    "T-4181",
    1796552667,
-   [],
+   [
+    [
+     "T-7467",
+     1796553356
+    ]
+   ],
    null
   ],
   "m": [
@@ -1045,24 +953,26 @@
     "T-7485",
     1796552612,
     0
+   ],
+   [
+    "T-7486",
+    1796553350,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   10809,
-   6
+   10813,
+   7
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-06T02:33:25-05:00"
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-12-06T05:30:53-05:00"
   },
   {
    "w": "Operator",
@@ -1099,15 +1009,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-06T05:08:22-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T05:37:00-05:00"
   }
  ],
  "reply": {
@@ -1118,24 +1019,22 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
   "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "5:37 AM",
+  "main": 0,
+  "lanes": 4,
+  "total": 4,
+  "at": "5:40 AM",
   "why": "",
-  "at_iso": "2026-12-06T10:37:00+00:00",
-  "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:37 AM ET</p></section>"
+  "at_iso": "2026-12-06T10:40:00+00:00",
+  "started": "5:30 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:40 AM ET</p></section>"
  }
 }

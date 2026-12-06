@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T11:38:34.588787+00:00",
+ "at": "2026-12-06T11:41:34.940690+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,18 +27,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7487 second read",
+   "model": "",
+   "started": "2026-12-06T11:40:54.423Z",
+   "seconds": null,
+   "finished": "2026-12-06T11:41:32.004000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7487 review fixes",
    "model": "",
    "started": "2026-12-06T11:36:34.774Z",
-   "seconds": 119,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T11:40:45.288000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7487",
@@ -54,22 +61,6 @@
    "started": "2026-12-06T10:36:50.719Z",
    "seconds": null,
    "finished": "2026-12-06T11:34:58.876000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-7486 third read",
-   "model": "",
-   "started": "2026-12-06T10:35:26.419Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:35:38.448000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-7486 drop folder wording",
-   "model": "",
-   "started": "2026-12-06T10:35:08.786Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:35:20.107000+00:00"
   }
  ],
  "queue": {
@@ -124,7 +115,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T11:38:00+00:00",
+  "read_at": "2026-12-06T11:41:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -182,7 +173,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -191,14 +182,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T06:36:00-05:00",
+   "at": "2026-12-06T06:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T06:38:00-05:00",
+  "at": "2026-12-06T06:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -216,10 +207,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[build] T-7487 review fixes",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
-   "since": "2026-12-06T11:36:34.774Z",
+   "since": null,
    "next": []
   },
   {
@@ -264,16 +255,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Save and read a Home Screen layout file",
-    "at": "2026-12-06T11:36:34.774Z",
-    "o": "c",
-    "task": "T-7487"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -439,28 +421,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T11:38:34Z",
+  "at": "2026-12-06T11:41:34Z",
   "s": {
    "T-4182": [
     "mergeq",
     "1st to merge",
-    1796556034588
+    1796556034940
    ],
    "T-6902": [
     "mergeq",
     "2nd to merge",
-    1796554954588
+    1796554954940
    ],
    "T-4188": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796556394588
+    1796556394940
    ],
    "T-7461": [
-    "merged",
-    "on main 11:57 PM ET",
-    1796533045000,
-    "Odalys"
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4477": [
     "merged",
@@ -496,7 +477,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T11:38:34Z",
+  "at": "2026-12-06T11:41:34Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -508,13 +489,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 12,
-    "inline": 36,
+    "checking": 15,
+    "inline": 39,
     "conflicted": null,
-    "failed": 13,
-    "held": 3755,
+    "failed": 16,
+    "held": 3758,
     "retry": null,
-    "parked": 639
+    "parked": 642
    },
    "cur": [
     [
@@ -523,7 +504,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     12
+     15
     ]
    ],
    "ld": [
@@ -533,8 +514,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T11:37:49Z",
-    "ld": 2.5,
+    "at": "2026-12-06T11:41:35Z",
+    "ld": 2.0,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -548,15 +529,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T11:27:31Z",
-    "ld": 18.07,
+    "at": "2026-12-06T11:40:30Z",
+    "ld": 39.96,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     418.9,
+     409.2,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner",
+     "itsthecompany-runner-3"
+    ]
    }
   }
  },
@@ -568,7 +552,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T11:30:06+00:00",
+   "counted": "2026-12-06T11:40:07+00:00",
    "by": {
     "app": {
      "n": 7,
@@ -586,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T11:38:34+00:00"
+   "at": "2026-12-06T11:41:34+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T11:38:22+00:00"
+   "at": "2026-12-06T11:41:34+00:00"
   }
  },
  "fw": {
-  "at": 1796557007,
+  "at": 1796557253,
   "s": [
    [
     "main",
@@ -676,13 +660,13 @@
    [
     "main",
     "T-4188",
-    "merging",
-    1796556028,
+    "held",
+    1795904741,
     [
      [
       "T-5850",
-      4,
-      1796556028,
+      1,
+      1795904741,
       1,
       0
      ],
@@ -723,7 +707,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -797,7 +781,7 @@
     1796553929,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -908,8 +892,8 @@
    ]
   ],
   "t": [
-   "T-4188",
-   1796556028,
+   "",
+   0,
    [],
    null
   ],
@@ -1017,8 +1001,8 @@
   ],
   "x": [
    "held",
-   "T-4476",
-   7014,
+   "T-4188",
+   10875,
    5
   ]
  },
@@ -1079,13 +1063,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 3,
-  "total": 4,
-  "at": "6:38 AM",
+  "total": 3,
+  "at": "6:41 AM",
   "why": "",
-  "at_iso": "2026-12-06T11:38:00+00:00",
+  "at_iso": "2026-12-06T11:41:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:41 AM ET</p></section>"
  }
 }

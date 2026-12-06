@@ -54,10 +54,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7537/T-7538 12-06 13:45: b34492a2f5 + 918dfa7586 in scratch T-7537-idris/wt (bft green both; unit exit 75 x4). Open: unit run, review, Simulator seen, OpenProjectFileUITests. Lesson: a restore through importEntries keeps ADR-012's guard for free.
 
+- T-7545 12-06 15:05: ceacb4256b + review fixes 8f9d4844a0 (H1/M2/M3/L4/L5) in scratch T-7545-idris/wt; bft green x3; unit exit 75 x3, 27 tests never run. Open: unit run, Sim check + frames (UI test in ops/plans/T-7545-handoff.md), re-review. Lesson: a restore must refuse when its 'before' record isn't kept, or Go Back can't be undone.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-4182 12-06 12:05: no step built in a3. <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> a's live T-4182 session holds T-2232 (no Targets), which holds every step here while its take-record stamps are fresh; stale, the same packet hands out T-5829/7015/7042. Lesson: run plan for each step before the first build; read the take record when packet and plan disagree across runs.
 - T-4183 12-06 11:00: no step built; packet handed out T-4183's 8 own lines, not the T-5795 fillers (plan refuses T-6891). Handoff 9004a0c436; unit 4084/0 (J-...27af4b). Open: build 14 phone card (Operator posts). Lesson: check the packet lists brief steps before building.
 {% endraw %}
 

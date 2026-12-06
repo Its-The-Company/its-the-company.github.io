@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T07:54:35.161543+00:00",
+ "at": "2026-12-06T07:57:40.664565+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7094 finish no-change reason",
    "model": "",
    "started": "2026-12-06T07:41:26.608Z",
-   "seconds": 788,
+   "seconds": 974,
    "finished": null
   },
   {
@@ -50,21 +50,20 @@
    "task": "[test] T-7442 widget gallery step",
    "model": "",
    "started": "2026-12-06T07:41:48.856Z",
-   "seconds": 766,
+   "seconds": 951,
    "finished": null
-  }
- ],
- "who": "Maren, Idris",
- "recent": [
+  },
   {
    "name": "idris",
    "task": "[test] T-7422 isolate Settings purchases",
    "model": "",
    "started": "2026-12-06T07:41:38.500Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:52:34.767000+00:00"
+   "seconds": 962,
+   "finished": null
   }
  ],
+ "who": "Maren, Idris x2",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -117,8 +116,20 @@
   "week_pct": 2.79,
   "usage_pct": 76.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T07:54:00+00:00",
+  "read_at": "2026-12-06T07:57:00+00:00",
   "running": [
+   {
+    "lane": "b",
+    "task": "T-4183",
+    "w": "Idris",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T02:57:35-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
    {
     "lane": "b2",
     "task": "T-7186",
@@ -172,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T02:52:00-05:00",
+   "at": "2026-12-06T02:56:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T02:54:00-05:00",
+  "at": "2026-12-06T02:57:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -206,9 +217,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[test] T-7442 widget gallery step",
+   "task": "[test] T-7422 isolate Settings purchases",
    "model": null,
-   "since": "2026-12-06T07:41:48.856Z",
+   "since": "2026-12-06T07:41:38.500Z",
    "next": []
   },
   {
@@ -253,6 +264,14 @@
     "at": "2026-12-06T07:41:26.608Z",
     "o": "c",
     "task": "T-7094"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Stop a restored purchase leaking into the next Settings test",
+    "at": "2026-12-06T07:41:38.500Z",
+    "o": "c",
+    "task": "T-7422"
    },
    {
     "w": "Idris",
@@ -403,30 +422,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T07:54:35Z",
+  "at": "2026-12-06T07:57:22Z",
   "s": {
    "T-7446": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6763": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
    ]
   },
   "nm": {
-   "T-7446": "Swap the Set Up and Edit tabs for one icon",
-   "T-6763": "Fix the red swift strings catalog test"
+   "T-7446": "Swap the Set Up and Edit tabs for one icon"
   },
   "wk": {
-   "T-7446": "Idris",
-   "T-6763": "Pernille"
+   "T-7446": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-06T07:54:35Z",
+  "at": "2026-12-06T07:57:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -442,9 +454,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3531,
+    "held": 3533,
     "retry": null,
-    "parked": 426
+    "parked": 429
    },
    "cur": [],
    "ld": [
@@ -454,21 +466,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T07:53:59Z",
-    "ld": 1.55,
+    "at": "2026-12-06T07:56:57Z",
+    "ld": 1.13,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     34.9,
+     33.3,
      228.3
     ],
     "ss": [
      63.4,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-06T07:53:45Z",
@@ -493,7 +503,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T07:46:26+00:00",
+   "counted": "2026-12-06T07:56:50+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -511,15 +521,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T07:54:35+00:00"
+   "at": "2026-12-06T07:57:40+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T07:54:23+00:00"
+   "at": "2026-12-06T07:57:40+00:00"
   }
  },
  "fw": {
-  "at": 1796543628,
+  "at": 1796543749,
   "s": [
    [
     "main",
@@ -872,7 +882,7 @@
   "x": [
    "held",
    "T-4188",
-   10648,
+   10650,
    5
   ]
  },
@@ -893,7 +903,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T02:33:25-05:00"
+   "at": "2026-12-06T02:57:35-05:00"
   },
   {
    "w": "Operator",
@@ -902,6 +912,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T02:33:25-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
    "at": "2026-12-06T02:36:50-05:00"
   }
  ],
@@ -921,13 +940,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "2:54 AM",
+  "main": 3,
+  "lanes": 3,
+  "total": 6,
+  "at": "2:57 AM",
   "why": "",
-  "at_iso": "2026-12-06T07:54:00+00:00",
+  "at_iso": "2026-12-06T07:57:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:57 AM ET</p></section>"
  }
 }

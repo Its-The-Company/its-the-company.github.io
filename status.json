@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T22:27:06.312155+00:00",
+ "at": "2026-12-06T22:30:01.839562+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,36 @@
    "task": "[build] T-7563 Home Screen guide check",
    "model": "opus",
    "started": "2026-12-06T22:13:10.515Z",
-   "seconds": 835,
+   "seconds": 1011,
    "finished": null
   },
+  {
+   "name": "ines",
+   "task": "[plan] T-4182 Ines rulings s11 peak_mb",
+   "model": "opus",
+   "started": "2026-12-06T22:29:15.948Z",
+   "seconds": 45,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[design] Maren wording for app steps",
+   "model": "opus",
+   "started": "2026-12-06T22:29:23.360Z",
+   "seconds": 38,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Ines, Maren",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-4182 failing widget recovery",
    "model": "opus",
    "started": "2026-12-06T22:25:09.616Z",
-   "seconds": 116,
-   "finished": null
-  }
- ],
- "who": "Idris x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T22:28:21.501000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7538",
@@ -48,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 292,
+  "runnable_count": 291,
   "blocked_count": 17
  },
  "meter": {
@@ -97,7 +113,7 @@
   "week_pct": 42.3,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T22:27:00+00:00",
+  "read_at": "2026-12-06T22:30:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -175,14 +191,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T17:22:00-05:00",
+   "at": "2026-12-06T17:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T17:27:00-05:00",
+  "at": "2026-12-06T17:30:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -207,6 +223,22 @@
    "next": []
   },
   {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-4182 Ines rulings s11 peak_mb",
+   "model": "opus",
+   "since": "2026-12-06T22:29:15.948Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] Maren wording for app steps",
+   "model": "opus",
+   "since": "2026-12-06T22:29:23.360Z",
+   "next": []
+  },
+  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
@@ -223,25 +255,9 @@
    "next": []
   },
   {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
    "model": null,
    "since": null,
    "next": []
@@ -259,13 +275,21 @@
     "task": "T-7563"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Ines",
+    "k": "plan",
     "t": "A failing widget says so and can recover",
     "m": "opus",
-    "at": "2026-12-06T22:25:09.616Z",
+    "at": "2026-12-06T22:29:15.948Z",
     "o": "c",
     "task": "T-4182"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Wording for app steps",
+    "m": "opus",
+    "at": "2026-12-06T22:29:23.360Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -344,6 +368,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "Tapping Go to Line on a failed widget run now opens the file the error happened in, never the...",
+    "at": "2026-12-06T17:29:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "The Builder now has been seen saying a small weather widget runs inside the widget on its own,...",
     "at": "2026-12-06T17:23:00-05:00"
    },
@@ -351,22 +380,21 @@
     "w": "Idris",
     "t": "When a script fails, the app shows the error folded to the person's own lines; tapping one jumps...",
     "at": "2026-12-06T17:19:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "At the largest text size, holding a key above the keyboard shows it large and sliding to its...",
-    "at": "2026-12-06T17:19:00-05:00"
    }
   ],
   "count": {
-   "next": 292,
+   "next": 291,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-6458",
+     "Open a run's line only in..."
+    ],
     [
      "T-6323",
      "Show in the Builder where a..."
@@ -425,16 +453,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T22:27:06Z",
+  "at": "2026-12-06T22:30:01Z",
   "s": {
    "T-7493": [
     "mergeq",
     "1st to merge",
-    1796595786312
+    1796595781839
    ],
    "T-7538": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4187": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -459,6 +492,7 @@
   "nm": {
    "T-7493": "Set guide pages by a shortcut, then restore wallpaper",
    "T-7538": "Open a shared project by tapping its file",
+   "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-4182": "A failing widget says so and can recover",
    "T-4184": "A person's own script becomes a Home Screen widget"
@@ -466,9 +500,11 @@
   "wk": {
    "T-7493": "Idris",
    "T-7538": "Idris",
+   "T-4187": "Idris",
    "T-7465": "Maren",
    "T-4182": "Idris",
    "T-4184": "Idris",
+   "T-6458": "Idris",
    "T-6323": "Idris",
    "T-0389": "Idris",
    "T-0630": "Idris",
@@ -476,7 +512,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T22:27:06Z",
+  "at": "2026-12-06T22:30:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -489,12 +525,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
-    "held": 2363,
+    "held": 2366,
     "retry": null,
-    "parked": 1124
+    "parked": 1127
    },
    "cur": [],
    "ld": [
@@ -504,50 +540,54 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T22:27:06Z",
-    "ld": 2.39,
+    "at": "2026-12-06T22:30:02Z",
+    "ld": 12.47,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     20.0,
+     19.5,
      228.3
     ],
     "ss": [
      60.6,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "T7357 iPad Air 11-inch (M4)"
+    ]
    },
    "macbook": {
-    "at": "2026-12-06T22:24:15Z",
-    "ld": 7.89,
+    "at": "2026-12-06T22:29:22Z",
+    "ld": 18.1,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     395.3,
+     393.0,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 9,
+   "n": 8,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 1,
    "parked": 7,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T22:15:54+00:00",
+   "counted": "2026-12-06T22:29:02+00:00",
    "by": {
     "app": {
-     "n": 9,
+     "n": 8,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 3,
      "limit": 20,
      "open": true
     },
@@ -557,15 +597,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T22:27:06+00:00"
+   "at": "2026-12-06T22:30:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T22:27:06+00:00"
+   "at": "2026-12-06T22:30:01+00:00"
   }
  },
  "fw": {
-  "at": 1796595908,
+  "at": 1796596157,
   "s": [
    [
     "main",
@@ -749,9 +789,30 @@
       0,
       0,
       0
+     ],
+     [
+      "T-2021",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0956",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-1033",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    9,
+    6,
     0
    ],
    [
@@ -802,34 +863,27 @@
    [
     "main",
     "T-4182",
-    "building",
-    1796595860,
+    "held",
+    1796596142,
     [
      [
       "T-3291",
-      1,
-      1796595860,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-2232",
-      1,
-      1796595860,
+      0,
+      0,
       0,
       0
      ],
      [
       "T-5855",
-      1,
-      1796595860,
       0,
-      0
-     ],
-     [
-      "T-6458",
-      1,
-      1796595860,
+      0,
       0,
       0
      ]
@@ -862,7 +916,7 @@
     1796594114,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -900,7 +954,7 @@
   ],
   "mh": [
    1,
-   1796595860,
+   1796596142,
    0
   ],
   "pr": 1,
@@ -1260,8 +1314,8 @@
   "x": [
    "held",
    "T-4188",
-   11519,
-   11
+   11523,
+   12
   ]
  },
  "operators": [
@@ -1328,13 +1382,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 4,
-  "total": 6,
-  "at": "5:27 PM",
+  "total": 7,
+  "at": "5:30 PM",
   "why": "",
-  "at_iso": "2026-12-06T22:27:00+00:00",
+  "at_iso": "2026-12-06T22:30:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:30 PM ET</p></section>"
  }
 }

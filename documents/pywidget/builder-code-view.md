@@ -51,10 +51,12 @@ The look is Swiss in dark (`creative/approved.md` item 10, `swiss-tokens.md` 2.1
 
 The line names `creative/mockups` as a target. These frames are kept with the T-7445 frames instead, under `pywidget/docs/`, beside the doc that shows them.
 
+**Redrawn for T-7470** (Maren, 2026-12-06, 12:12 AM ET by `date`). Frames 01 to 05 and 07 first drew a third view, AI, from this study's proposal. Evan's answer 2 (below) dropped it, so they are redrawn under the same names, and links stay valid: the picker is **Layers \| Code**, Edit with AI is the full-width button at the bottom in Layers, and the slim bar under the console in Code (over the keys while typing, frame 03). Frame 06 is today's separate editor and never drew an AI view, so it is unchanged.
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1: The frames, scrolls sideways" data-n="1 2 3" style="--tw:219px" markdown="1">
 
-| 01 Layers, Code, AI under the preview | 02 Code: a file and its console | 03 Folded preview while typing |
+| 01 Layers and Code under the preview | 02 Code: a file and its console | 03 Folded preview while typing |
 |---|---|---|
 |  |  |  |
 
@@ -150,7 +152,7 @@ The mission: people make, run and use Python-powered widgets and small services,
 
 ## Projects with no widget
 
-- **Pages only** (frame 05): when the Builder takes Pages, which ADR-008 s22.1 plans with the Pages feature, a Page's editing screen is the same as a widget's. The preview draws the Page at the phone's width, scaled to the stage (62% in the frame), and it scrolls. Light and Dark take the place of sizes. Layers, Code and AI work as for a widget, and Run runs the Page, with taps' output in the console. Until then, a Page opens full screen as today, and its file opens in the stand-alone editor from the project's page.
+- **Pages only** (frame 05): when the Builder takes Pages, which ADR-008 s22.1 plans with the Pages feature, a Page's editing screen is the same as a widget's. The preview draws the Page at the phone's width, scaled to the stage (62% in the frame), and it scrolls. Light and Dark take the place of sizes. Layers and Code, with Edit with AI at the bottom, work as for a widget, and Run runs the Page, with taps' output in the console. Until then, a Page opens full screen as today, and its file opens in the stand-alone editor from the project's page.
 - **A single Script, or a project from scratch:** there is no Builder and no preview, so the stand-alone editor is the whole answer, unchanged: the code and the console, opened from the project page.
 - **A project with a widget and a Script:** the widget's file menu lists the Script under "The rest of this project". It opens in the full editor, over the Builder, and Back returns to the Builder.
 
@@ -285,6 +287,8 @@ What changes in this study:
 - **iPad never folds by itself**: there is room for both, side by side (frame 26). The divider handle still folds it by hand.
 - **At accessibility text sizes** the preview starts folded on iPhone, as above; the same hand rule applies.
 - **The fold never moves the caret** and never scrolls the code: the code view keeps its line in place as the preview folds above it.
+
+The whole path, from Setup through Layers, Code and the chat to Save, is drawn as one walkthrough in [`pywidget/docs/design/builder-layout-2.md`](builder-layout-2.html), section "T-7470" (frames 17 to 25).
 
 ### Still to do on the board line
 

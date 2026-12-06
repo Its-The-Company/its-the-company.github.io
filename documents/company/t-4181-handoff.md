@@ -5,7 +5,7 @@ section: "documents"
 description: "This session resumed the 11-25 parked branch (parked/a/20261125-233308-38972) and did not start over."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4181-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 45 · Sat Dec 5</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4181-handoff.md</code></span></div><h1>T-4181 handoff (Operator, from Idris's report, 2026-11-26 ET, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -1302,6 +1302,31 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
   waits on T-4494 (open); T-1882 part 1 waits on T-0678; T-2021 needs the extension driven by timeline reloads, not
   taps; T-4433 needs iOS 18, 27.1 and a phone; T-4435 needs a 27.1 runtime. T-0956 and T-1033 are Pernille's (T-6507).
 - MERGE POINT: yes (check at minute 156: hand in what is committed). One review by Pernille for the branch.
+
+## Session 2026-12-05 22:0x - 12-06 00:4x ET (Idris, lane a, from main fec27571e0)
+
+- Once-first build-for-testing exit 0 on the MacBook runner, which also ran the whole unit target with T-7115's test:
+  3781/0, J-20261205-2219-land-chk-a5ab71-1-062c31. Runner slots (2 per clone) were the bottleneck all session: most
+  tries exited 75; the mini refused --here (CPU 0 % idle, then its 45-min boot gate).
+- Committed: 6445dc3759 T-7115 (t7115-with-docs-1205.patch as it was; UI LaneWarmWindowTests 6/0
+  J-20261205-2234-land-chk-a5ab71-1-54714e; host 6262/0). 0b55eb419e T-6887: the merge reset of 12-05 had sent it back
+  to 'to do'; reapplied from the parked 3139dac5d2 with its review fixes 89b7d095f6 and the then-untested spoken-cell
+  Swift half. Two changes at this main: the compact catalog golden regenerated, and live.py (Live Activities, new since
+  the park) refuses a Board as it refuses a Button (bridge host suite was red on it). Unit 7 classes 251/0
+  J-20261205-2320-land-chk-a5ab71-1-30949d; UI 6/0 J-20261206-0006-land-chk-a5ab71-1-2517c1; build here
+  ops/runs/xcodebuild-20261205-230259.log; host 6282/0.
+- Whole unit target at 0b55eb419e: 3787 passed, 4 skipped, 0 failed, J-20261206-0015-land-chk-a5ab71-1-38cd5b.
+- Not committed, in scratch T-4181-idris, each applies at 0b55eb419e:
+  t4590-draft-1205.patch (T-4590: DSL and schema refuse an aspect ratio of 0 or less; VT and FF are suffix line breaks;
+  TreeRules.textSuffix holds a suffix to 1-64 scalars on one line, TreeNodesTests render test). Python half tested: dsl
+  suite 496/0, the new tests red without the fix (12 fails, 1 error). Swift half NOT built or run yet: next session runs
+  its plan (build, TreeNodesTests, host) and commits.
+  t5843-parked-5d60.patch (T-5843 partial, test-only, from the parked 5d601f0696; recommit as a partial after
+  ExtensionLaneTests). t5008-final.patch (T-5008): the 12-04 Edit Widget reds were T-7084's ("no row in the widget's
+  choices"), fixed on main 12-05 (534b54f59a), so no baseline is needed now: run its plan's UI line and commit.
+- Not taken: T-4494, T-4632 (Ines's readings), T-4836, T-5275 (Maren's words), unchanged; T-6888, T-6889 (new builds,
+  P1, not started); T-5500 (testT over the five free premades; not started). T-7076 is Maren's.
+- MERGE POINT: yes at minute 114, after T-6887. One review by Pernille for the branch.
 {% endraw %}
 
 </div>

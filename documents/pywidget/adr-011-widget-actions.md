@@ -123,6 +123,17 @@ Maren checked the caps against 44 x 44 pt targets with 12 pt between them on the
 - **Dynamic Type** (widgets take Large to AX5 [A4]): a button label is one line, `.minimumScaleFactor(0.8)`, never under 11 pt [A4]; past that the button shows its symbol alone, with its VoiceOver label.
 - **No added motion.** The redraw after a button press adds no moving `.transition`; the system's own content change stays (Apple caps animated updates at 2 s [A4]), so Reduce Motion needs nothing more here.
 
+## 3a. Boards: a grid of tap regions (T-6887; an Investor #325 c7366518537, Jeremy #325 c7378340660)
+
+The Investors' ruling (12-02, "proceed with all recommendations" of documents/app/widget-interactions.md, item 1 of its most powerful capabilities) adds one allowance above section 3's caps: a widget may declare a **board**, `ui.Board(action, rows, columns, *cells)`, so a game, a picker or a picture map can use the whole face.
+
+- **What it is in the tree.** A `Board` node (viewtree.schema.json) whose children are its cells, row by row: each a run `Button` of the board's one action, with args holding its `cell` (0 to rows x columns - 1), `row` and `column` (from 0), beside any args the author gave. A tap is therefore an ordinary Button tap: its link names the action and the cell's instance (section 6), and the handler reads which cell was tapped from its args. 1 to 10 rows and columns, so a board's cells stay within the 100 Buttons of one name a tree may hold (T-5934) and each keeps its own link.
+- **Outside the caps.** Section 3's count skips a board's cells (pywidget_ui `_tap_count`, Swift `TreeTapPlan`, one fixture case for both); Buttons beside a board count as before. A family whose cap is 0 (`accessoryInline`, `accessoryCircular`) still drops every cell.
+- **No 44 pt floor for a cell** (Jeremy, 7:29 AM 12-03): a cell is its whole share of the board, so the board covers the space it is given with no gap but its `spacing`; an 8 x 8 board in Large is about 40 pt a cell on the smallest phone, between Apple's 28 pt minimum and 44 pt default [A8]. Ordinary labelled buttons keep section 3's 44 pt hit area.
+- **What VoiceOver reads.** A cell whose label has no text reads as the action's name, then its row and column counted from 1 ("move, row 2, column 3"), so a blank board needs no console line.
+- **A cell's label is a picture.** It holds no `Button`, `Toggle`, `Link` or `Board`: a tap region inside a tap region would be two targets for one touch.
+- **Not yet known:** whether iOS has a ceiling of its own on buttons in one widget, and memory at rest with 64 and 100 cells. Both need a phone (documents/app/widget-interactions.md, "The small tests").
+
 ## 4. Which actions run where
 
 

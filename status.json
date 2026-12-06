@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T22:30:01.839562+00:00",
+ "at": "2026-12-06T22:33:04.344808+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,15 +22,7 @@
    "task": "[build] T-7563 Home Screen guide check",
    "model": "opus",
    "started": "2026-12-06T22:13:10.515Z",
-   "seconds": 1011,
-   "finished": null
-  },
-  {
-   "name": "ines",
-   "task": "[plan] T-4182 Ines rulings s11 peak_mb",
-   "model": "opus",
-   "started": "2026-12-06T22:29:15.948Z",
-   "seconds": 45,
+   "seconds": 1193,
    "finished": null
   },
   {
@@ -38,12 +30,28 @@
    "task": "[design] Maren wording for app steps",
    "model": "opus",
    "started": "2026-12-06T22:29:23.360Z",
-   "seconds": 38,
+   "seconds": 220,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-4181 widget steps batch",
+   "model": "opus",
+   "started": "2026-12-06T22:31:50.442Z",
+   "seconds": 73,
    "finished": null
   }
  ],
- "who": "Idris, Ines, Maren",
+ "who": "Idris x2, Maren",
  "recent": [
+  {
+   "name": "ines",
+   "task": "[plan] T-4182 Ines rulings s11 peak_mb",
+   "model": "opus",
+   "started": "2026-12-06T22:29:15.948Z",
+   "seconds": null,
+   "finished": "2026-12-06T22:31:59.155000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4182 failing widget recovery",
@@ -69,19 +77,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 5.0,
    "resets_at": "2026-12-06T21:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T17:16:46.405950-05:00",
+   "read_at": "2026-12-06T17:31:51.109083-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 95.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 14.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T17:16:46.405950-05:00",
+   "read_at": "2026-12-06T17:31:51.109083-05:00",
    "source": "live",
    "left": 86.0,
    "left_words": "of your weekly allowance left"
@@ -93,7 +101,7 @@
    "read_at": "2026-12-06T17:05:11.591054-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T17:16:46.405950-05:00"
+  "read_at": "2026-12-06T17:31:51.109083-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,8 +121,20 @@
   "week_pct": 42.3,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T22:30:00+00:00",
+  "read_at": "2026-12-06T22:33:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-4477",
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T17:31:27-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-4187",
@@ -198,7 +218,7 @@
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T17:30:00-05:00",
+  "at": "2026-12-06T17:33:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -209,7 +229,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 12.7 a core is over 10)",
   "n": 8,
   "at": "2026-12-06T17:05:11.719643-05:00"
  },
@@ -220,14 +240,6 @@
    "task": "[build] T-7563 Home Screen guide check",
    "model": "opus",
    "since": "2026-12-06T22:13:10.515Z",
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "running",
-   "task": "[plan] T-4182 Ines rulings s11 peak_mb",
-   "model": "opus",
-   "since": "2026-12-06T22:29:15.948Z",
    "next": []
   },
   {
@@ -255,6 +267,14 @@
    "next": []
   },
   {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
@@ -275,21 +295,21 @@
     "task": "T-7563"
    },
    {
-    "w": "Ines",
-    "k": "plan",
-    "t": "A failing widget says so and can recover",
-    "m": "opus",
-    "at": "2026-12-06T22:29:15.948Z",
-    "o": "c",
-    "task": "T-4182"
-   },
-   {
     "w": "Maren",
     "k": "design",
     "t": "Wording for app steps",
     "m": "opus",
     "at": "2026-12-06T22:29:23.360Z",
     "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Widgets refresh on their own and by a tap",
+    "m": "opus",
+    "at": "2026-12-06T22:31:50.442Z",
+    "o": "c",
+    "task": "T-4181"
    }
   ],
   "src": "plan",
@@ -453,21 +473,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T22:30:01Z",
+  "at": "2026-12-06T22:33:04Z",
   "s": {
    "T-7493": [
     "mergeq",
     "1st to merge",
-    1796595781839
+    1796595784344
    ],
    "T-7538": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4187": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -476,34 +491,32 @@
     1796577880000,
     "Idris"
    ],
-   "T-4182": [
-    "merged",
-    "on main 12:09 PM ET",
-    1796576998000,
-    "Idris"
-   ],
    "T-4184": [
     "merged",
     "on main 7:51 AM ET",
     1796561512000,
+    "Idris"
+   ],
+   "T-4181": [
+    "merged",
+    "on main 5:41 AM ET",
+    1796553702000,
     "Idris"
    ]
   },
   "nm": {
    "T-7493": "Set guide pages by a shortcut, then restore wallpaper",
    "T-7538": "Open a shared project by tapping its file",
-   "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7465": "Redesign the Projects page with previews, folders and...",
-   "T-4182": "A failing widget says so and can recover",
-   "T-4184": "A person's own script becomes a Home Screen widget"
+   "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
    "T-7493": "Idris",
    "T-7538": "Idris",
-   "T-4187": "Idris",
    "T-7465": "Maren",
-   "T-4182": "Idris",
    "T-4184": "Idris",
+   "T-4181": "Idris",
    "T-6458": "Idris",
    "T-6323": "Idris",
    "T-0389": "Idris",
@@ -512,7 +525,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T22:30:01Z",
+  "at": "2026-12-06T22:33:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -525,12 +538,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": 10,
     "conflicted": null,
     "failed": null,
-    "held": 2366,
+    "held": 2369,
     "retry": null,
-    "parked": 1127
+    "parked": 1130
    },
    "cur": [],
    "ld": [
@@ -540,21 +553,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T22:30:02Z",
-    "ld": 12.47,
+    "at": "2026-12-06T22:32:40Z",
+    "ld": 10.93,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     19.5,
+     22.5,
      228.3
     ],
     "ss": [
      60.6,
      953.7
     ],
-    "sn": [
-     "T7357 iPad Air 11-inch (M4)"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-06T22:29:22Z",
@@ -597,15 +608,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T22:30:01+00:00"
+   "at": "2026-12-06T22:33:04+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T22:30:01+00:00"
+   "at": "2026-12-06T22:32:58+00:00"
   }
  },
  "fw": {
-  "at": 1796596157,
+  "at": 1796596280,
   "s": [
    [
     "main",
@@ -1314,7 +1325,7 @@
   "x": [
    "held",
    "T-4188",
-   11523,
+   11525,
    12
   ]
  },
@@ -1327,6 +1338,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-06T17:05:40-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T17:31:27-05:00"
   },
   {
    "w": "Operator",
@@ -1383,12 +1403,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 4,
-  "total": 7,
-  "at": "5:30 PM",
+  "lanes": 5,
+  "total": 8,
+  "at": "5:33 PM",
   "why": "",
-  "at_iso": "2026-12-06T22:30:00+00:00",
+  "at_iso": "2026-12-06T22:33:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:33 PM ET</p></section>"
  }
 }

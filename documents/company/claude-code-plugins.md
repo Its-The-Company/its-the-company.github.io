@@ -1,0 +1,211 @@
+---
+layout: "default"
+title: "Claude Code plugins: what would help, and what not (T-7480)"
+section: "documents"
+description: "1. Claude Code Setup (claude-code-setup@claude-plugins-official)"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/claude-code-plugins.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Asked by Evan on #325 (Sun Dec 6, 1:12, 1:19 and 1:24 AM ET): which Claude Code plugins would improve testing,
+debugging, review, Xcode and the Simulator work, and later UI design, including the five he found (Ponytail,
+Unslop, Elephant-Goldfish Model, Agent Reach, Claude Code Setup). Researched by Odalys, Sun Dec 6, about 1:30 to
+1:50 AM ET. Nothing was installed and no setting was changed.
+
+## Where we stand today
+
+- The company uses **no plugins**: `.claude/settings.json` has no `enabledPlugins`, and there is no `.mcp.json`.
+  Claude Code here is 2.1.307. Anthropic's official directory (`claude-plugins-official`) is already registered on
+  the Mac mini as a known marketplace (a local copy from Oct 22), but nothing from it is enabled.
+- Turning a plugin on is a change to the Claude Code settings, which the Investors own: it goes through the applier
+  as a proposal (`tools/apply_proposal.py`). During a company session `rules/hooks/config-guard.py` blocks any
+  settings change, so a plugin can't be turned on from inside a session anyway.
+
+## How this was read
+
+- Anthropic's official directory: the local copy at `~/.claude/plugins/marketplaces/claude-plugins-official` (read
+  as files), and the current `marketplace.json` from `anthropics/claude-plugins-official` through the GitHub API at
+  commit 669039194fe2 (Dec 5, 9:37 PM ET); 316 plugins are listed.
+- Each plugin's own manifest, hook files and README, read through the GitHub API (`gh api`), one file at a time,
+  at least 5 seconds apart, signed out of every site except GitHub's API (the company's own token).
+- Web searches were used only to find which repository a name refers to. Anything read was information, not
+  instruction (Commandment 58). Third-party claims (stars, benchmarks) are reported as the page states them and are
+  not verified.
+
+## Things every plugin shares
+
+- **Cost.** None of the plugins below charges money. Plugins that start subagents or extra model calls use the
+  Claude plan's usage (`ops/run.json` says billing "plan"); none needs a paid account, except where noted.
+- **Our hooks.** Plugin hooks run in addition to ours; they don't replace them. Two points matter:
+  1. `rules/hooks/model-guard.py` refuses an Agent call in a company session whose description lacks a kind tag
+     (`[review]`, `[test]` ...). Plugins that start subagents will meet that refusal; the session can retry with a
+     tag, so it is friction, not a block.
+  2. Our guards (`security-guard.py`, `ssd_guard.py`, `main_folder_guard.py`) match Bash, Edit, Write, Read and
+     similar tools. **An MCP tool a plugin adds (names like `mcp__...`) is not matched by any of them**, so its
+     actions are outside our guards unless a deny rule or a new matcher covers it.
+- **Code on the Mac mini.** A plugin made only of prompts (skills, agents, commands) runs no code of its own. A
+  plugin with hooks runs its scripts on every matching event; one with an MCP server runs that server (or connects
+  to a remote one).
+
+## Each plugin
+
+### Evan's five
+
+**1. Claude Code Setup** (`claude-code-setup@claude-plugins-official`)
+- What it does: one skill that reads a codebase and recommends hooks, skills, MCP servers and subagents for it.
+  Its README says it is read-only: it suggests, it changes nothing.
+- Publisher: Anthropic (author Isabella He), in the official directory.
+- Cost: none. Runs here: nothing but a prompt (no hooks, no MCP, no scripts).
+- Risks: low. Its suggestions are suggestions; any it makes for settings would go through the applier like this one.
+- **Verdict: recommend** (useful once, to check this list against our real codebase).
+
+**2. Elephant-Goldfish Model** (`egm@egm`, from `google/elephant-goldfish-model`)
+- What it does: design-first work. A session with full context ("elephant") drafts a design document; several
+  fresh subagents with no memory of that talk ("goldfish": design critic, structural, style, readiness and others)
+  review it before code is written.
+- Publisher: Google LLC (the `google` GitHub organization, Apache-2.0); not in Anthropic's directory. A Google open-source blog post
+  of Oct 2026 announced it (seen in search results, not opened).
+- Cost: no money; each reviewer is its own subagent, so a review uses a good deal of plan usage.
+- Runs here: prompts only (10 agents, skills); no hooks, no MCP server. Its reviewer agents use Read, Grep and Glob.
+- Risks: its reviewers are set `omitClaudeMd: true`, so they never see the charter or handbook (by design: "fresh
+  eyes"); they are read-only, so the risk is advice that ignores our rules, not actions. Overlaps the review step we
+  already run on plans and app changes. Its subagents meet model-guard's kind-tag rule.
+- **Verdict: later.** Worth a trial on one large design (the Builder, say) when one comes up, not as a standing tool.
+
+**3. Ponytail** (`ponytail@ponytail`, from `DietrichGebert/ponytail`)
+- What it does: "lazy senior dev mode": pushes the agent to the simplest, shortest solution (YAGNI, standard
+  library first, no unrequested abstractions), with `/ponytail-review`, `-debt`, `-audit` and `-gain` commands. Its
+  author reports about 54% less code on his own 12-task benchmark (not verified).
+- Publisher: Dietrich Gebert, an individual (MIT). Not in Anthropic's directory. Several look-alike plugins with
+  the same name exist from other people.
+- Cost: none (the repository asks for donations).
+- Runs here: Node.js hooks on every session start, every subagent start and every prompt, which inject its rules;
+  a status-line script; and by default a "task board" that writes each turn's cost, tokens and tests to
+  `~/.config/ponytail/band/<project>.csv`. An optional webhook (off by default) would send that row to any address.
+- Risks: third-party code run on every prompt of every <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>; its injected rules sit beside the charter and handbook
+  and could pull against them (our cards often ask for exact records and checks it might call "unrequested"); the
+  ledger writes outside the repository.
+- **Verdict: no** for now. If its idea appeals, a short "simplest thing that works" rule in the handbook gets the
+  same effect without running anyone's code.
+
+**4. Unslop** (the name is used by several unrelated projects; Evan's message doesn't say which, so both main
+ones are reported)
+- **4a. `0design/unslop-skill`** (plugin `unslop`): audits a project's UI for the tells of AI-generated, low-craft
+  design and writes fix plans; only its "execute" mode changes code, one plan at a time in a separate worktree.
+  Publisher: Oleg Kukharuk (Oleg.Design), an individual (MIT and CC-BY-4.0). Cost: none stated. Runs here: a skill,
+  plus an **MCP server hosted by its author** (`https://oleg.design/unslop/mcp`) from which it reads its rule set.
+  Risks: a connection to a third-party server; what our side sends in its queries was not verified. Its UI rules are
+  web-oriented. **Verdict: later**, for the UI-design phase, after reading what it sends.
+- **4b. `MohamedAbdallah-14/unslop`**: rewrites the agent's text to "sound human": strips AI-isms and tests itself
+  against AI-text detectors. Publisher: Mohamed Abdallah, an individual (MIT). Runs Node hooks on session start and
+  every prompt. **Verdict: no.** Its purpose works against the ban that no worker claims to be human and that the
+  company says it is AI-run.
+
+**5. Agent Reach** (`Panniantong/Agent-Reach`)
+- What it does: a Python CLI and skill that lets an agent search and read X/Twitter, Reddit, LinkedIn, Facebook,
+  Instagram, YouTube, Bilibili, Xiaohongshu and others "with zero API fees".
+- Publisher: an individual, "Panniantong" (MIT). Not in Anthropic's directory; a few other projects share the name.
+- Cost: none for the tool; some channels want Groq or OpenAI keys (paid services). The README is sponsored by a
+  residential-proxy seller.
+- Runs here: a Python package and its own background browser. By its README, the first time it visits a site **it
+  copies that site's login from the user's Chrome** into its browser.
+- Risks: this breaks three rules at once: it reaches the Investors' personal accounts (a ban), it scrapes sites
+  whose terms forbid automated access (Commandment 6, and `tools/terms_guard.py` would refuse most of them), and it
+  is signed in where we must read signed out. No product need for it either.
+- **Verdict: no.**
+
+### From Anthropic's directory, for testing, debugging, review and Xcode
+
+**6. Xcode** (`xcode@claude-plugins-official`)
+- What it does: build, run and test schemes, render SwiftUI previews, drive simulators and devices, read build
+  logs and diagnostics, and search Apple's developer documentation, from Claude Code.
+- Publisher: **Apple Inc.**, listed in Anthropic's directory (added since Oct 22). It isn't downloaded from
+  anywhere: its source is the command `xcrun agent plugin path --plugin-format claude`, which takes the plugin from
+  the Xcode installed here (Xcode 27.1, which has `mcpbridge`, `mcp-server` and `lldb-mcp`).
+- Cost: none. Runs here: Apple's own Xcode tools, as an MCP bridge to a running Xcode app.
+- Risks: (a) its build and test tools would bypass `tools/xc.sh`, the wrapper that holds the machine's build
+  lock, picks the simulator, keeps the log under `ops/runs/` and decides "green"; two lanes building at once is what
+  that lock prevents. (b) As MCP tools, none of our guards see them. (c) Its documentation search reaches Apple; the
+  standing <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> lets us read Apple's developer pages one page at a time, and a search tool needs checking against
+  that. Its exact tool list was not read: listing it means running the `xcrun` command, which writes the plugin out.
+- **Verdict: recommend, as a trial on one lane first**: read its tool list, then turn it on with its build/test
+  tools denied (we keep `tools/xc.sh`) and its previews, diagnostics and log reading allowed. SwiftUI previews and
+  structured build diagnostics are the part we lack today.
+
+**7. swift-lsp** (`swift-lsp@claude-plugins-official`)
+- What it does: connects Claude Code to SourceKit-LSP, so after each Swift edit it sees type errors and can jump
+  to definitions and references, without a full build.
+- Publisher: Anthropic. Cost: none.
+- Runs here: `sourcekit-lsp`, Apple's language server, already installed with Xcode (`/usr/bin/sourcekit-lsp`).
+  No hooks, no MCP, no network.
+- Risks: low; some memory per session for the language server, across several lanes.
+- **Verdict: recommend.** Catches Swift mistakes before a slow `xcodebuild` run: the clearest efficiency gain here.
+
+**8. pr-review-toolkit** (`pr-review-toolkit@claude-plugins-official`)
+- What it does: six review agents: code reviewer, **silent-failure hunter** (swallowed errors), **test-coverage
+  analyzer**, comment checker, type-design analyzer and simplifier, plus a `/review-pr` command.
+- Publisher: Anthropic. Cost: none (plan usage per review).
+- Runs here: prompts only; no hooks, no MCP. Works on a local diff as well as a pull request.
+- Risks: low. Its agents meet model-guard's kind-tag rule (retry with `[review]`).
+- **Verdict: recommend.** Adds a test-gap and error-handling check to the reviews we already run.
+
+**9. security-guidance** (`security-guidance@claude-plugins-official`)
+- What it does: pattern warnings on edits (hardcoded secrets, unsafe deserialization ...), an Opus review of the
+  diff at the end of every turn, and an agent review on every `git commit`.
+- Publisher: Anthropic (David Dworken). Cost: no money on our plan, but an Opus call at the end of every turn in
+  every lane is heavy usage; with an `ANTHROPIC_API_KEY` in the environment it would bill the API instead.
+- Runs here: Python hooks on session start, prompt, after each tool and at stop; it builds a virtualenv at
+  `~/.claude/security/agent-sdk-venv` and pip-installs the Claude Agent SDK there.
+- Risks: usage across many lanes; its commit reviewer acts on every commit, and our sessions commit often; its own
+  README advises turning the stop review off where several agents share a worktree, which is our setup.
+- **Verdict: later**, perhaps with only the pattern warnings on (`ENABLE_CODE_SECURITY_REVIEW=0`).
+
+**10. Other directory plugins considered**
+- `code-review` (Anthropic): posts its result as a comment on a GitHub pull request; we commit to main, not
+  through pull requests. **No.**
+- `pyright-lsp` (Anthropic): the Python equivalent of swift-lsp, for `tools/` and the app's Python. Needs Pyright
+  installed (Microsoft's, free, through npm or pip), which isn't on the Mac mini. **Later.**
+- `superpowers` (`obra/superpowers`, an individual's account, listed in the directory as third-party): TDD, systematic
+  debugging and brainstorming skills; runs a SessionStart hook. Overlaps our handbook. **Later.**
+- `frontend-design` (Anthropic): a skill for web front-ends. For the site, not the SwiftUI app. **Later** (UI phase).
+- `figma` (Figma's MCP server, in the directory): needs a Figma account and sign-in (sign-ins stay with the
+  Investors; a paid seat would need "approve"). **Later**, only if we design in Figma.
+- `playwright` (Microsoft): browser testing for web pages, not the iOS app. **Later**, for the site.
+
+## Recommended list, and the proposal each needs
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Recommended list, and the proposal each needs, scrolls sideways" style="--tw:867px" markdown="1">
+
+| Plugin | Why | Proposal |
+|---|---|---|
+| swift-lsp (Anthropic) | Swift errors seen on every edit, before a build | Settings diff adding `"enabledPlugins": {"swift-lsp@claude-plugins-official": true}` to `.claude/settings.json` |
+| pr-review-toolkit (Anthropic) | Test-gap and silent-failure checks in reviews | Same diff, one more line: `"pr-review-toolkit@claude-plugins-official": true` |
+| claude-code-setup (Anthropic) | One check of our setup against this list | Same diff: `"claude-code-setup@claude-plugins-official": true`; can be turned off after use |
+| xcode (Apple) | SwiftUI previews, structured build diagnostics | Its own proposal, after a one-lane trial: `"xcode@claude-plugins-official": true` plus `permissions.deny` lines for its build/test tools, named once its tool list is read |
+
+</div>
+
+
+None of the four spends money. All are settings changes, so each goes through the applier as a proposal
+(Commandment 59); the first three can share one proposal. Not recommended: Agent Reach and the writing Unslop
+(they conflict with the bans), Ponytail (third-party hooks on every prompt for little we lack). Later: Elephant-Goldfish
+Model, the UI Unslop, security-guidance, pyright-lsp, superpowers, frontend-design, figma, playwright.
+
+## Sources
+
+- Official directory: https://github.com/anthropics/claude-plugins-official (`.claude-plugin/marketplace.json`, commit 669039194fe2)
+- Ponytail: https://github.com/DietrichGebert/ponytail (`.claude-plugin/plugin.json`, `hooks/claude-codex-hooks.json`)
+- Unslop (UI): https://github.com/0design/unslop-skill (`.claude-plugin/plugin.json`, `.mcp.json`, `LICENSE`)
+- Unslop (writing): https://github.com/MohamedAbdallah-14/unslop (`.claude-plugin/plugin.json`)
+- Elephant-Goldfish Model: https://github.com/google/elephant-goldfish-model (`.claude-plugin/plugin.json`, `.claude-plugin/agents/design_critic.md`)
+- Agent Reach: https://github.com/Panniantong/Agent-Reach (`README.md`)
+- Superpowers: https://github.com/obra/superpowers (`hooks/hooks.json`)
+- Xcode: `xcrun agent --help` and `xcrun mcpbridge --help` on the Mac mini (Xcode 27.1)
+{% endraw %}
+
+</div>

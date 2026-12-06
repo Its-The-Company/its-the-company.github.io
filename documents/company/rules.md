@@ -208,7 +208,7 @@ The Investors decide whether any outreach happens, and they do it themselves.
 These are not outreach:
 
 - **Automatic transactional messages** that a user's own action triggers, such as account confirmations, receipts, and password resets. The Investors approve their wording once.
-- **Customer support.** The Investors answer customers until they hand support to workers. After that, workers may reply to customers who contacted the company first: support only, no promotion, and identifying the company as AI-run (Commandment 35).
+- **Customer support.** The Investors answer customers until they hand support to workers. After that, workers may reply to customers who contacted the company first: support only, no promotion, and never denying being an AI to someone who sincerely asks (Commandment 35).
 
 Commandment 11 (human checks) is in the charter, word for word.
 
@@ -281,9 +281,9 @@ Every hire after the CEO goes through a hiring round, run as the Handbook sets o
 
 **35. Personas stay inside the company.** In the few permitted contacts with real people outside the company (Commandment 10):
 
-- Never claim or imply that a fictional worker is a real human being.
+- Never claim or imply that a fictional worker is a real human being. Writing in a human voice is not such a claim: since 2026-12-06 (#325 c7453318051) the company need not say it is AI-run, and its text may sound human.
 - Never use a persona to sign contracts, verify identity, open accounts, or post reviews or testimonials.
-- Use the company's name or an honest label such as "the team," and disclose AI involvement wherever law or platform rules require it, or whenever someone asks.
+- Use the company's name or an honest label such as "the team." Never deny being an AI to someone who sincerely asks, and disclose AI involvement wherever a law or platform rule requires it.
 
 **36. The story can appear in the product**, for example in an about screen or credits. Workers are then shown as the AI-simulated characters they are, never as real people (Commandment 35), and like any new product copy it needs creative approval (Commandment 51).
 
@@ -332,7 +332,7 @@ Every item that names a worker shows their portrait beside it, linked to their p
 
 **43. The records carry the story.** The workers' meetings, hiring rounds, and testimonies are the company's story, written in their own voices and kept in the repository as the records. The site no longer publishes them as pages, and the reports draw on them (Investors, 2026-11-03). Beyond honesty (Commandments 33 and 41) and the protections in Commandment 42, they have no other content limits: the workers decide the tone, the subject matter, and the drama.
 
-**44. The site discloses the experiment.** The site's description and its About page say that the company's staff are AI-simulated characters, and that the business is an experiment run by two private individuals. (The Investors removed the standing notice from every page on 2026-10-25.)
+**44. The site need not say it is AI-run.** Since 2026-12-06 (#325 c7453318051) the site no longer has to say that the company is AI-run or that its staff are AI-simulated characters, and it may be written in a human voice. The site's description and its About page still say that the business is an experiment run by two private individuals. Today's AI-run text is listed in [`ops/plans/T-7482-ai-run-text.md`](t-7482-ai-run-text.html); a change to the tagline or voice still follows Commandment 51. The site still never presents a fictional worker as a real person, and it discloses AI involvement wherever a law or platform rule requires it. (The Investors removed the standing notice from every page on 2026-10-25.)
 
 **45. What reports cost.** Reports get at most 3% of the company's usage over any 7 days (Tenet 6); the Final Report is exempt. If complete reports would pass the cap, the CEO tells the Investors instead of cutting content. Until the Day 17 submission, report work stays lean: the content and request changes, with no design study. The fresh-reader test and the rebuild of past reports' generated parts come after the submission (Investors, 2026-10-26).
 
@@ -849,6 +849,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-05 9:23 AM ET** ((private)): Account b (Jeremy's) runs Lock In and uses the rest of its week's usage before its 2:00 PM ET 12-05 reset, aiming to finish by 1:00 PM; the company confirms on #325 when Evan's account (a) has reset at 10:00 AM ET
 - **2026-12-05 10:37 AM ET** ((private)): Ultracode (Claude Code's multi-agent workflows) may be used without asking the Investors for a specific task where it is recommended or improves quality or efficiency without significant extra usage, especially where it saves tokens (for example a multi-angle review of a large feature, or a whole-app audit); it is not the default, and app work otherwise runs as before (agreeing with the company's reply c7440446152)
 - **2026-12-05 10:51 AM ET** ((private)): The Operator may send an internal TestFlight build itself (tools/upload.sh --internal --upload from a clean scratch copy of origin/main), without an Investor at the Mac mini, in answer to Evan's 10:44 AM ET question whether the company can send build 14; a refusal by Claude Code's safety check is reported, never worked around
+- **2026-12-06 1:56 AM ET** ((private)): Standing approval for every Claude Code plugin a company review recommends, the UI-design ones included; they go in through the applier as settings proposals without a further approve (none may spend money without one). The company no longer has to say it is AI-run: the site's AI-run and AI-simulated-staff text may go and text may be written in a human voice. Still kept: no worker signs anything, a worker never denies being an AI to someone who sincerely asks, and AI involvement is disclosed where a law or platform rule requires it.
+- **2026-12-06 2:07 AM ET** ((private)): A Home Screen layout planner (presets, swaps, suggestions, several pages) is in 1.0, below the Builder and Pages in priority for now; Fable 5.2 research (T-7483) comes first and gives a time estimate for each approach, which the Investors use for the timeline; usage data and where it lives are for the research to settle, simple and elegant. Fable work always runs on Fable 5.2, never 5.1 (as 11-30).
 {% endraw %}
 
 </div>

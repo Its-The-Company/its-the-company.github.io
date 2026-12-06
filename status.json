@@ -1,90 +1,77 @@
 {
  "schema": 1,
- "at": "2026-12-06T07:25:05.102689+00:00",
+ "at": "2026-12-06T07:34:35.975520+00:00",
  "session": {
   "active": true,
   "kind": "coord",
-  "started": "2026-12-06T02:02:54-05:00",
+  "started": "2026-12-06T02:33:25-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
-   "restarts": 1,
-   "last_handoff": 1796285535
+   "restarts": 2,
+   "last_handoff": 1796541963
   },
-  "flow": [],
+  "flow": [
+   {
+    "t": "T-7371",
+    "w": "Odalys",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1796495733
+     }
+    ]
+   },
+   {
+    "t": "T-7318",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1796459333
+     }
+    ]
+   }
+  ],
   "done": [],
   "landed": 0,
   "failed": 0
  },
  "workers": [],
  "who": "",
- "recent": [
-  {
-   "name": "maren",
-   "task": "[build] T-7094 finish no-change reason",
-   "model": "opus",
-   "started": "2026-12-06T07:12:12.405Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:24:59.664000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[review] T-7482 third look",
-   "model": "opus",
-   "started": "2026-12-06T07:24:16.988Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:24:45.308000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-7482 second review fix",
-   "model": "opus",
-   "started": "2026-12-06T07:23:47.329Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:24:04.475000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] T-7483 Home Screen planner",
-   "model": "fable",
-   "started": "2026-12-06T07:10:42.598Z",
-   "seconds": null,
-   "finished": "2026-12-06T07:23:44.072000+00:00"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 318,
+  "runnable_count": 299,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 6.0,
+   "pct": 8.0,
    "resets_at": "2026-12-06T06:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T02:23:19.334521-05:00",
+   "read_at": "2026-12-06T02:33:37.079500-05:00",
    "source": "live",
-   "left": 94.0,
+   "left": 92.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 1.0,
+   "pct": 2.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T02:23:19.334521-05:00",
+   "read_at": "2026-12-06T02:33:37.079500-05:00",
    "source": "live",
-   "left": 99.0,
+   "left": 98.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
-   "pct": 0.0,
-   "resets_at": "2026-12-13T07:00:00+00:00",
+   "pct": 2.0,
+   "resets_at": "2026-12-13T07:00:00.065332+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-06T02:02:39.729684-05:00",
+   "read_at": "2026-12-06T02:33:08.748203-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T02:23:19.334521-05:00"
+  "read_at": "2026-12-06T02:33:37.079500-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -101,11 +88,23 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 2.61,
-  "usage_pct": 100.0,
+  "week_pct": 2.79,
+  "usage_pct": 76.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T07:25:00+00:00",
+  "read_at": "2026-12-06T07:34:00+00:00",
   "running": [
+   {
+    "lane": "b",
+    "task": "T-4183",
+    "w": "Idris",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T02:34:11-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
    {
     "lane": "b2",
     "task": "T-7186",
@@ -115,6 +114,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-06T01:50:59-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6616",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Fix the red site day30 test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T02:34:11-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -138,7 +149,7 @@
   }
  ],
  "disk": {
-  "free_gb": 36,
+  "free_gb": 37,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -147,14 +158,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T02:21:00-05:00",
+   "at": "2026-12-06T02:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T02:25:00-05:00",
+  "at": "2026-12-06T02:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -165,9 +176,9 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 99% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Double Spread: 98% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 3,
-  "at": "2026-12-06T02:02:40.128049-05:00"
+  "at": "2026-12-06T02:33:08.874770-05:00"
  },
  "lanes": [
   {
@@ -296,39 +307,30 @@
   ],
   "done": [
    {
-    "w": "Wrenna",
-    "t": "Wrenna's study of a Home Screen layout planner is written: what iOS allows, the simplest route...",
-    "at": "2026-12-06T02:24:00-05:00"
+    "w": "Idris",
+    "t": "A test now proves that a widget link to a refused address (another app, a web page, a malformed",
+    "at": "2026-12-06T02:30:00-05:00"
    },
    {
-    "w": "Odalys",
-    "t": "The nightly check of the run loop was red because on 12-02 the Investors switched off the...",
-    "at": "2026-12-06T02:24:00-05:00"
+    "w": "Idris",
+    "t": "The Site status settings page now refuses the web addresses the widget would call \"Invalid\",...",
+    "at": "2026-12-06T02:30:00-05:00"
    },
    {
-    "w": "Odalys",
-    "t": "The company looked at Claude Code plugins, including the five Evan found, and recommends three...",
-    "at": "2026-12-06T01:50:00-05:00"
+    "w": "Pernille",
+    "t": "Two simulated iPhones played a game of tic-tac-toe against each other through widgets, each...",
+    "at": "2026-12-06T02:30:00-05:00"
    }
   ],
   "count": {
-   "next": 318,
+   "next": 299,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 2,
-   "rows": [
-    [
-     "T-7483",
-     "Study a Home Screen layout..."
-    ],
-    [
-     "T-6761",
-     "Fix the red supervisor test"
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -370,15 +372,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T07:24:43Z",
-  "s": {},
+  "at": "2026-12-06T07:34:35Z",
+  "s": {
+   "T-6616": [
+    "merged",
+    "on main 4:02 PM ET",
+    1796504547000,
+    "Odalys"
+   ]
+  },
+  "nm": {
+   "T-6616": "Fix the red site day30 test"
+  },
   "wk": {
-   "T-7483": "Wrenna",
-   "T-6761": "Odalys"
+   "T-6616": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-06T07:24:43Z",
+  "at": "2026-12-06T07:34:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -394,9 +405,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3501,
+    "held": 3511,
     "retry": null,
-    "parked": 396
+    "parked": 406
    },
    "cur": [],
    "ld": [
@@ -406,12 +417,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T07:24:44Z",
-    "ld": 2.52,
+    "at": "2026-12-06T07:34:12Z",
+    "ld": 0.85,
     "c": 8,
     "sb": 0,
     "dk": [
-     34.3,
+     36.7,
      228.3
     ],
     "ss": [
@@ -438,13 +449,13 @@
  },
  "hc": {
   "wait": {
-   "n": 6,
+   "n": 5,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T07:21:53+00:00",
+   "counted": "2026-12-06T02:33:08-05:00",
    "by": {
     "app": {
      "n": 4,
@@ -452,7 +463,7 @@
      "open": true
     },
     "other": {
-     "n": 4,
+     "n": 3,
      "limit": 20,
      "open": true
     },
@@ -462,15 +473,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T07:25:05+00:00"
+   "at": "2026-12-06T07:34:35+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T07:25:05+00:00"
+   "at": "2026-12-06T07:34:35+00:00"
   }
  },
  "fw": {
-  "at": 1796541859,
+  "at": 1796542402,
   "s": [
    [
     "main",
@@ -648,7 +659,7 @@
   ],
   "mh": [
    1,
-   1796540782,
+   1796541885,
    0
   ],
   "pr": 1,
@@ -794,12 +805,17 @@
     "T-6761",
     1796541872,
     0
+   ],
+   [
+    "T-7482",
+    1796541952,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   10618,
+   10627,
    6
   ]
  },
@@ -811,7 +827,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-06T02:20:21-05:00"
+   "at": "2026-12-06T02:33:25-05:00"
   },
   {
    "w": "Operator",
@@ -820,20 +836,36 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T02:24:41-05:00"
+   "at": "2026-12-06T02:34:11-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T02:33:25-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T02:34:11-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-06T07:23:38Z",
-  "seconds": 60.0
+  "sent": "2026-12-06T07:32:19Z",
+  "seconds": 64.0
  },
  "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -842,12 +874,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 1,
-  "total": 1,
-  "at": "2:25 AM",
+  "lanes": 3,
+  "total": 3,
+  "at": "2:34 AM",
   "why": "",
-  "at_iso": "2026-12-06T07:25:00+00:00",
-  "started": "2:02 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 2:02 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:25 AM ET</p></section>"
+  "at_iso": "2026-12-06T07:34:00+00:00",
+  "started": "2:33 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:34 AM ET</p></section>"
  }
 }

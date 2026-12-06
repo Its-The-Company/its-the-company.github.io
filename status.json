@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T15:47:35.518496+00:00",
+ "at": "2026-12-06T15:50:38.550746+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7442 T-7422 UI fixes",
    "model": "opus",
    "started": "2026-12-06T14:57:43.535Z",
-   "seconds": 2991,
+   "seconds": 3175,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[build] T-7491 review fixes",
    "model": "opus",
    "started": "2026-12-06T15:47:16.108Z",
-   "seconds": 19,
+   "seconds": 202,
    "finished": null
   }
  ],
@@ -83,24 +83,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 291,
+  "runnable_count": 289,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 13.0,
+   "pct": 14.0,
    "resets_at": "2026-12-06T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T10:37:49.683632-05:00",
+   "read_at": "2026-12-06T10:47:54.682160-05:00",
    "source": "live",
-   "left": 87.0,
+   "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 5.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T10:37:49.683632-05:00",
+   "read_at": "2026-12-06T10:47:54.682160-05:00",
    "source": "live",
    "left": 95.0,
    "left_words": "of your weekly allowance left"
@@ -112,7 +112,7 @@
    "read_at": "2026-12-06T10:26:50.114176-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T10:37:49.683632-05:00"
+  "read_at": "2026-12-06T10:47:54.682160-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 15.13,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T15:47:00+00:00",
+  "read_at": "2026-12-06T15:50:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -147,14 +147,14 @@
     "src": "plan-a"
    },
    {
-    "lane": "b",
-    "task": "T-4186",
+    "lane": "b2",
+    "task": "T-7519",
     "w": "Idris",
     "k": "build",
-    "t": "The editor completes code, shows errors and previews",
+    "t": "Keep the console smooth when a script floods it",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-06T08:49:21-05:00",
+    "at": "2026-12-06T10:50:22-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -190,7 +190,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -199,14 +199,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T10:45:00-05:00",
+   "at": "2026-12-06T10:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-12-06T10:47:00-05:00",
+  "at": "2026-12-06T10:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -367,30 +367,38 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The Builder's mockups now show no AI view, walk from Setup through Layers, Code and the chat to...",
+    "at": "2026-12-06T10:48:00-05:00"
+   },
+   {
+    "w": "Idris+operator",
+    "t": "VoiceOver reads a widget's label on a text with a button laid over it, and once on a group made...",
+    "at": "2026-12-06T10:48:00-05:00"
+   },
+   {
     "w": "Idris+odalys",
     "t": "A widget made in the app now shows up straight away in the Home Screen widget's Edit Widget...",
     "at": "2026-12-06T10:29:00-05:00"
-   },
-   {
-    "w": "Odalys+pernille",
-    "t": "An approved proposal can now turn Claude Code plugins on or off, and add a plugin's GitHub...",
-    "at": "2026-12-06T09:48:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "If PyWidget cannot tell whether a widget is on your Home Screen, you can now tick that step...",
-    "at": "2026-12-06T09:47:00-05:00"
    }
   ],
   "count": {
-   "next": 291,
+   "next": 289,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 1,
+   "n": 3,
    "rows": [
+    [
+     "T-7470",
+     "Finish the Builder and code..."
+    ],
+    [
+     "T-7415",
+     "Read the label on a part..."
+    ],
     [
      "T-7461",
      "Find why new widgets can't..."
@@ -437,17 +445,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T15:47:29Z",
+  "at": "2026-12-06T15:50:30Z",
   "s": {
-   "T-4477": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796571149150
-   ],
-   "T-7415": [
+   "T-4186": [
     "mergeq",
-    "2nd to merge",
-    1796571269150
+    "1st to merge",
+    1796572230875
+   ],
+   "T-4183": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-7491": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4181": [
     "merged",
@@ -457,48 +470,43 @@
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
-   "T-7415": "Read the label on a part under its button",
+   "T-4186": "The editor completes code, shows errors and previews",
+   "T-4183": "The Gallery shows, previews and opens every premade",
+   "T-7491": "Add a Home Screen row and a Layouts shelf",
    "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
-   "T-4477": "Idris",
-   "T-7415": "Idris",
+   "T-4186": "Idris",
+   "T-4183": "Idris",
+   "T-7491": "Idris",
    "T-4181": "Idris",
+   "T-7470": "Maren",
+   "T-7415": "Idris",
    "T-7461": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-06T15:47:29Z",
+  "at": "2026-12-06T15:50:30Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 9
+    "parked": 8
    },
    "m": {
-    "checking": 15,
-    "inline": 13,
+    "checking": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 4003,
+    "held": 4006,
     "retry": null,
-    "parked": 725
+    "parked": 538
    },
-   "cur": [
-    [
-     [
-      "T-4477"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     15
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -506,12 +514,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T15:47:29Z",
-    "ld": 2.03,
+    "at": "2026-12-06T15:50:31Z",
+    "ld": 1.82,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.7,
+     24.1,
      228.3
     ],
     "ss": [
@@ -521,17 +529,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T15:45:17Z",
-    "ld": 6.07,
+    "at": "2026-12-06T15:49:15Z",
+    "ld": 18.66,
     "c": 12,
     "sb": 2,
     "dk": [
-     407.5,
+     406.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -562,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T15:47:35+00:00"
+   "at": "2026-12-06T15:50:38+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T15:47:35+00:00"
+   "at": "2026-12-06T15:50:23+00:00"
   }
  },
  "fw": {
-  "at": 1796571976,
+  "at": 1796572099,
   "s": [
    [
     "main",
@@ -928,8 +936,8 @@
    ]
   ],
   "t": [
-   "T-4477",
-   1796571103,
+   "",
+   0,
    [
     [
      "T-7094",
@@ -1128,13 +1136,18 @@
     "T-7461",
     1796570980,
     0
+   ],
+   [
+    "T-4477",
+    1796572114,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11120,
-   7
+   11122,
+   6
   ]
  },
  "operators": [
@@ -1162,8 +1175,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-06T08:49:21-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T10:50:22-05:00"
   },
   {
    "w": "Operator",
@@ -1195,10 +1208,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "10:47 AM",
+  "at": "10:50 AM",
   "why": "",
-  "at_iso": "2026-12-06T15:47:00+00:00",
+  "at_iso": "2026-12-06T15:50:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:47 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:50 AM ET</p></section>"
  }
 }

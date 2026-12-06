@@ -1,17 +1,17 @@
 ---
 layout: "default"
-title: "T-4182 handoff (lane a, 2026-12-06 08:55, Idris)"
+title: "T-4182 handoff (lane a, 2026-12-06 11:05, Idris)"
 section: "documents"
-description: "Rewritten at the end of the 12-06 08:50 session (branch personal/a, from main 633cc0e559). Packet: T-3291, T-2232, T-5855, T-6458, T-5662. No step of T-4182 got a commit: each still waits on a person, or is already on\u2026"
+description: "Rewritten at the end of the 12-06 11:00 session (branch personal/a, from main f46814ad68). Packet: T-3291, T-2232, T-5855, T-6458, T-5662. No step of T-4182 got a commit: each still waits on a person, or is already on\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4182-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a, 2026-12-06 8:55 AM, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4182-handoff.md</code></span></div><h1>T-4182 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a, 2026-12-06 11:05 AM, Idris)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Rewritten at the end of the 12-06 8:50 AM session (branch personal/a, from main 633cc0e559). Packet: T-3291, T-2232,
+Rewritten at the end of the 12-06 11:00 AM session (branch personal/a, from main f46814ad68). Packet: T-3291, T-2232,
 T-5855, T-6458, T-5662. No step of T-4182 got a commit: each still waits on a person, or is already on main. Earlier
 sections are in git history of this file (`git log -p -- ops/plans/T-4182-handoff.md`).
 
@@ -21,7 +21,15 @@ sections are in git history of this file (`git log -p -- ops/plans/T-4182-handof
   so nothing of T-6323 is on this branch and nothing needs folding. This branch has no app change, so no Xcode run
   was owed this session (none was made).
 
-## Waiting on people (no commit until they answer; rechecked events.jsonl, decisions.md, <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md and the #325 comments from 5:15 AM to 8:50 AM ET: no answer on any step)
+## 11:00 AM recheck
+
+- Rechecked 8:50-11:00 AM ET: log/events.jsonl (no event names T-3291, T-2232, T-5855, T-6458, T-5662, peak_mb, s11
+  or ADR-007), ops/decisions/ (newest file 11-30), log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md (newest 7:49 AM, not about these), main's commits and
+  ops/ diffs since 8:50 AM, and #325's comments through 15:11Z (10:11 AM ET; Edit with AI, #472, T-7094; no iPhone
+  recording). No answer on any step, so no commit, no app change and no Xcode run this session. No question was
+  asked again; each one below is still open with the person named.
+
+## Waiting on people (no commit until they answer; rechecked 5:15-8:50 AM and 8:50-11:00 AM ET: no answer on any step)
 
 1. **T-3291, Ines and Maren.** The badge is on main. Left: (a) Ines, chair (event 2026-11-26 1:25 PM): s11 row 6
    (`expired` with `failing_since` keeps the badge) against ADR-007 2026-10-26 2:40 AM item 1. If s11 wins, the flip is

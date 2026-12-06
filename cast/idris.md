@@ -49,11 +49,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7415 12-06 09:35: committed (T-7415 subject), held label taken by overlay-Button leaf / ignore-combine group (unit 7/0, PyWidgetTests 3984/0). Open: Pernille review. Lesson: a foreground until-loop on the job's result.json, then xc_run, wins a check slot.
 
+- T-7491 12-06 11:05: b766124bf7 (on 88a8fa7de4) in scratch T-7491-idris/wt: review M1/M2/L1-L4 fixed (unit 4101/0, <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> tests 19/0). Open: Sim look (light/dark/VO/AX), UI test of Get, mutation pass, re-review, land. Lesson: a rename mid-build needs a second build-for-testing.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-4181 12-06 05:25: d2b249207a T-5843 partial (unit 3844/0 J-...0338, UI 6/0 J-...0506), MERGE POINT yes at 121 min. Open: T-4590 Swift half, T-5008 UI run, Pernille review. Lesson: slot races are lost on a 60 s poll; scratch slots_free.py + 10 s poll got one.
-- T-4188 12-06 05:45: 1c9f4e4b9e T-5850 done (test X passed after xc.sh XC_SIM_POSITION). T-6891 Board games built+seen, uncommitted at merge point (patch scratch T-4188-idris/t6891-boardgames.patch; tree left dirty, revert refused). Lessons: pre-commit refuses tests that read app source as text (T-4753); widgetkit_check boots once per 45 min, so batch WK_ONLY tests in one run.
 - T-4182 12-06 05:15: 4814da435d T-6323 lane-on (host 6342/0, unit J-...304b97 296/0, build 0). FAULT: T-6323 is T-4477's step, so check T-4182 faults it; Operator decides. T-3291/2232/5855/5662 wait on Ines/Maren. Lesson: a runner job's result is readable on origin/macbook-results ops/jobs/<id>/result.json.
 {% endraw %}
 

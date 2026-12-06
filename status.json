@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T15:29:05.264944+00:00",
+ "at": "2026-12-06T15:32:11.259073+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7491 Home Screen row",
    "model": "opus",
    "started": "2026-12-06T14:56:55.065Z",
-   "seconds": 1930,
+   "seconds": 2116,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-7442 T-7422 UI fixes",
    "model": "opus",
    "started": "2026-12-06T14:57:43.535Z",
-   "seconds": 1881,
+   "seconds": 2067,
    "finished": null
   },
   {
@@ -49,7 +49,7 @@
    "task": "[build] T-7094 settle rebase conflict",
    "model": "opus",
    "started": "2026-12-06T15:12:16.738Z",
-   "seconds": 1008,
+   "seconds": 1194,
    "finished": null
   }
  ],
@@ -58,7 +58,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 291,
+  "runnable_count": 290,
   "blocked_count": 17
  },
  "meter": {
@@ -107,7 +107,7 @@
   "week_pct": 15.13,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T15:29:00+00:00",
+  "read_at": "2026-12-06T15:32:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -181,7 +181,7 @@
  "lock_in": {
   "on": false,
   "pool": 2,
-  "at": "2026-12-06T10:29:00-05:00",
+  "at": "2026-12-06T10:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -351,6 +351,11 @@
   ],
   "done": [
    {
+    "w": "Idris+odalys",
+    "t": "A widget made in the app now shows up straight away in the Home Screen widget's Edit Widget...",
+    "at": "2026-12-06T10:29:00-05:00"
+   },
+   {
     "w": "Odalys+pernille",
     "t": "An approved proposal can now turn Claude Code plugins on or off, and add a plugin's GitHub...",
     "at": "2026-12-06T09:48:00-05:00"
@@ -359,22 +364,22 @@
     "w": "Idris",
     "t": "If PyWidget cannot tell whether a widget is on your Home Screen, you can now tick that step...",
     "at": "2026-12-06T09:47:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "People can now pick a style (few or many pages, large widgets centred, small ones side by side,...",
-    "at": "2026-12-06T09:03:00-05:00"
    }
   ],
   "count": {
-   "next": 291,
+   "next": 290,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-7461",
+     "Find why new widgets can't..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -416,22 +421,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T15:29:05Z",
+  "at": "2026-12-06T15:32:11Z",
   "s": {
    "T-4477": [
-    "mergeq",
-    "1st to merge",
-    1796570645264
-   ],
-   "T-7461": [
-    "mergeq",
-    "2nd to merge",
-    1796569805264
-   ],
-   "T-7465": [
-    "mergeq",
-    "3rd to merge",
-    1796570525264
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796571131259
    ],
    "T-6888": [
     "mergetest",
@@ -447,41 +442,47 @@
   },
   "nm": {
    "T-4477": "People build a widget from blocks without code",
-   "T-7461": "Find why new widgets can't be chosen on the phone",
-   "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-6888": "Change a widget's state on a tap without Python",
    "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
    "T-4477": "Idris",
-   "T-7461": "Idris",
-   "T-7465": "Maren",
    "T-6888": "Idris",
-   "T-4181": "Idris"
+   "T-4181": "Idris",
+   "T-7461": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-06T15:29:05Z",
+  "at": "2026-12-06T15:32:11Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 3,
+    "checking": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 8
+    "parked": 9
    },
    "m": {
-    "checking": null,
-    "inline": 7,
+    "checking": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3985,
+    "held": 3988,
     "retry": null,
-    "parked": 782
+    "parked": 710
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4477"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     0
+    ]
+   ],
    "ld": [
     0,
     null
@@ -489,12 +490,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T15:29:06Z",
-    "ld": 3.95,
+    "at": "2026-12-06T15:32:12Z",
+    "ld": 4.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.7,
+     15.6,
      228.3
     ],
     "ss": [
@@ -542,15 +543,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T15:29:05+00:00"
+   "at": "2026-12-06T15:32:11+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T15:28:56+00:00"
+   "at": "2026-12-06T15:32:11+00:00"
   }
  },
  "fw": {
-  "at": 1796570860,
+  "at": 1796570984,
   "s": [
    [
     "main",
@@ -566,57 +567,7 @@
     "T-5796",
     "held",
     1796157257,
-    [
-     [
-      "T-5659",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5660",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5663",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5664",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5665",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-6057",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-6886",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -818,6 +769,72 @@
     ],
     0,
     0
+   ],
+   [
+    "b",
+    "T-4183/Idris",
+    "building",
+    1796570936,
+    [
+     [
+      "T-4468",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6820",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6822",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6824",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6826",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-7206",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6823",
+      1,
+      1796570936,
+      0,
+      0
+     ],
+     [
+      "T-6827",
+      1,
+      1796570936,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -834,21 +851,6 @@
      "T-2232",
      "T-5855",
      "T-6458"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-4468",
-     "T-6820",
-     "T-6822",
-     "T-6824",
-     "T-6826",
-     "T-7206",
-     "T-6823",
-     "T-6827"
     ],
     0,
     ""
@@ -895,6 +897,12 @@
    ],
    [
     "T-4190",
+    [],
+    0,
+    ""
+   ],
+   [
+    "T-4191",
     [],
     0,
     ""
@@ -1091,12 +1099,17 @@
     "T-6763",
     1796570740,
     0
+   ],
+   [
+    "T-7461",
+    1796570980,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11101,
+   11104,
    5
   ]
  },
@@ -1147,6 +1160,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1157,10 +1171,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "10:29 AM",
+  "at": "10:32 AM",
   "why": "",
-  "at_iso": "2026-12-06T15:29:00+00:00",
+  "at_iso": "2026-12-06T15:32:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:32 AM ET</p></section>"
  }
 }

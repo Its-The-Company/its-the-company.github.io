@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T17:28:54.262943+00:00",
+ "at": "2026-12-06T17:34:24.634363+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7492 guide pictures",
    "model": "opus",
    "started": "2026-12-06T16:46:31.376Z",
-   "seconds": 2542,
+   "seconds": 2873,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 888,
+   "seconds": 1218,
    "finished": null
   },
   {
@@ -49,20 +49,28 @@
    "task": "[tools] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T17:14:17.322Z",
-   "seconds": 876,
+   "seconds": 1207,
    "finished": null
   },
+  {
+   "name": "maren",
+   "task": "[design] T-7076 Lock Screen board",
+   "model": "opus",
+   "started": "2026-12-06T17:34:04.547Z",
+   "seconds": 20,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x2, Maren",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-4181 widget animation steps",
    "model": "opus",
    "started": "2026-12-06T17:15:28.402Z",
-   "seconds": 805,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Odalys x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T17:33:54.205000+00:00"
+  },
   {
    "name": "ines",
    "task": "[plan] T-7532 thin categories list",
@@ -86,14 +94,6 @@
    "started": "2026-12-06T14:57:43.535Z",
    "seconds": null,
    "finished": "2026-12-06T16:43:12.055000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7491 second read",
-   "model": "opus",
-   "started": "2026-12-06T16:10:01.777Z",
-   "seconds": null,
-   "finished": "2026-12-06T16:11:04.342000+00:00"
   }
  ],
  "queue": {
@@ -104,21 +104,21 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 6.0,
+   "pct": 7.0,
    "resets_at": "2026-12-06T16:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T12:28:52.247360-05:00",
+   "read_at": "2026-12-06T12:31:44.605627-05:00",
    "source": "live",
-   "left": 94.0,
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 6.0,
+   "pct": 7.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T12:28:52.247360-05:00",
+   "read_at": "2026-12-06T12:31:44.605627-05:00",
    "source": "live",
-   "left": 94.0,
+   "left": 93.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -128,7 +128,7 @@
    "read_at": "2026-12-06T12:11:00.941700-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T12:28:52.247360-05:00"
+  "read_at": "2026-12-06T12:31:44.605627-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -148,7 +148,7 @@
   "week_pct": 18.15,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T17:28:00+00:00",
+  "read_at": "2026-12-06T17:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,7 +218,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -227,14 +227,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T12:25:00-05:00",
+   "at": "2026-12-06T12:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T12:28:00-05:00",
+  "at": "2026-12-06T12:34:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -267,6 +267,14 @@
    "next": []
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-7076 Lock Screen board",
+   "model": "opus",
+   "since": "2026-12-06T17:34:04.547Z",
+   "next": []
+  },
+  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
@@ -286,14 +294,6 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
    "model": null,
    "since": null,
    "next": []
@@ -329,13 +329,13 @@
     "task": "T-7531"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Widgets refresh on their own and by a tap",
+    "w": "Maren",
+    "k": "design",
+    "t": "Decide how a board draws on the Lock Screen rectangle",
     "m": "opus",
-    "at": "2026-12-06T17:15:28.402Z",
+    "at": "2026-12-06T17:34:04.547Z",
     "o": "c",
-    "task": "T-4181"
+    "task": "T-7076"
    }
   ],
   "src": "plan",
@@ -503,21 +503,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T17:28:47Z",
+  "at": "2026-12-06T17:34:11Z",
   "s": {
    "T-7465": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796577947470
+    1796577911950
    ],
    "T-7441": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4181": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-6763": [
@@ -530,13 +525,11 @@
   "nm": {
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-7441": "Fit the premades and wording to the extra-large sizes",
-   "T-4181": "Widgets refresh on their own and by a tap",
    "T-6763": "Fix the red swift strings catalog test"
   },
   "wk": {
    "T-7465": "Maren",
    "T-7441": "Idris",
-   "T-4181": "Idris",
    "T-6763": "Pernille",
    "T-7532": "Ines",
    "T-7491": "Idris",
@@ -547,7 +540,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T17:28:47Z",
+  "at": "2026-12-06T17:34:11Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -559,13 +552,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 3,
+    "checking": 9,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2065,
+    "held": 2070,
     "retry": null,
-    "parked": 826
+    "parked": 832
    },
    "cur": [
     [
@@ -574,7 +567,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     9
     ]
    ],
    "ld": [
@@ -584,12 +577,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T17:28:48Z",
-    "ld": 4.89,
+    "at": "2026-12-06T17:33:25Z",
+    "ld": 5.92,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.6,
+     23.1,
      228.3
     ],
     "ss": [
@@ -640,15 +633,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T17:28:54+00:00"
+   "at": "2026-12-06T17:34:24+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T17:28:41+00:00"
+   "at": "2026-12-06T17:34:11+00:00"
   }
  },
  "fw": {
-  "at": 1796578022,
+  "at": 1796578270,
   "s": [
    [
     "main",
@@ -1239,7 +1232,7 @@
   "x": [
    "held",
    "T-4188",
-   11221,
+   11225,
    6
   ]
  },
@@ -1311,10 +1304,10 @@
   "main": 4,
   "lanes": 4,
   "total": 8,
-  "at": "12:28 PM",
+  "at": "12:34 PM",
   "why": "",
-  "at_iso": "2026-12-06T17:28:00+00:00",
+  "at_iso": "2026-12-06T17:34:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:34 PM ET</p></section>"
  }
 }

@@ -15,6 +15,21 @@ Rewritten at the end of the 12-06 11:00 AM session (branch personal/a, from main
 T-5855, T-6458, T-5662. No step of T-4182 got a commit: each still waits on a person, or is already on main. Earlier
 sections are in git history of this file (`git log -p -- ops/plans/T-4182-handoff.md`).
 
+## 12-06 evening session (Idris, scratch /Volumes/Company SSD/company-scratch/T-3291-idris/wt, from main 11161655d3)
+
+- T-3291 built from Ines's 5:31 PM <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> and Maren's 12-06 note, uncommitted (patch beside the copy:
+  `20261206-T-3291-expired-ring.patch`, 9 files): `WidgetStatus.showsBadge` keeps the badge on `expired` while
+  `failing_since` is set; the chair comments dropped; ADR-007 7.2 dated line and 4.3 "neither sets a badge"; Dark-only
+  18 pt bg.sunken disc under the badge (`CornerMark.drawsRing`); BadgeSlotCheckTests measures the red against the ring
+  at 8.5 pt and the XCTExpectFailure is gone; s11's stale sentence replaced and a dark-ring line added. Tests:
+  WidgetBadgeTests row 6 x2 and the clear on ok; WidgetStatusTests 2:40 AM (a) split (with and without failing_since);
+  CardMarksTests testTheBadgeSitsOnABgSunkenRingInDarkOnly.
+- Host suites green (24 suites, 3178 tests, 0 failed; host_keep kept). Not run yet: build-for-testing refused 4 times (exit 75, T-7194: 2 pre-merge checks of the clone hold the runner),
+  so no unit or UI run and no commit. Next: `python3 tools/feature_session.py plan T-4182 T-3291` in the copy and
+  run its steps 1-4, then commit (T-3291 leads the subject), then Pernille's review.
+- T-2232 (option A, WidgetWriter peak_mb from AppMargin.figure) and T-5855 L2/L4 (Maren's words) are ruled and
+  not started.
+
 ## 12-06 12:05 PM session (lane a3, from main c8740d82d5)
 
 - Dispatched with T-5829, T-7015 and T-7042, T-5797's lines that `feature_session.py` fills this batch with (T-5846).
@@ -35,7 +50,7 @@ sections are in git history of this file (`git log -p -- ops/plans/T-4182-handof
 ## 11:00 AM recheck
 
 - Rechecked 8:50-11:00 AM ET: log/events.jsonl (no event names T-3291, T-2232, T-5855, T-6458, T-5662, peak_mb, s11
-  or ADR-007), ops/decisions/ (newest file 11-30), log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md (newest 7:49 AM, not about these), main's commits and
+  or ADR-007), ops/decisions/ (newest file 11-30), log/rulings.md (newest 7:49 AM, not about these), main's commits and
   ops/ diffs since 8:50 AM, and #325's comments through 15:11Z (10:11 AM ET; Edit with AI, #472, T-7094; no iPhone
   recording). No answer on any step, so no commit, no app change and no Xcode run this session. No question was
   asked again; each one below is still open with the person named.

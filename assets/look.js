@@ -316,8 +316,8 @@ qb.onclick=function(){qa=!qa;pq()};pq()});
 if(mb&&mp){mb.onclick=function(){var o=mp.hidden;mp.hidden=!o;mb.setAttribute('aria-expanded',o?'true':'false')};
 mp.addEventListener('keydown',function(e){if(e.key==='Escape'){mp.hidden=true;mb.setAttribute('aria-expanded','false');mb.focus()}})}
 if(!S)return;
-var NM={spread:'Spread','double-spread':'Double Spread',midnight:'Lock In until midnight',daily:'Lock In until daily usage'},
-SH={spread:'Spread','double-spread':'Double Spread',midnight:'Lock In',daily:'Lock In daily'};
+var NM={full:'Full speed',spread:'Spread','double-spread':'Double Spread',midnight:'Lock In until midnight',daily:'Lock In until daily usage'},
+SH={full:'Full speed',spread:'Spread','double-spread':'Double Spread',midnight:'Lock In',daily:'Lock In daily'};
 function lis(){return ml?[].slice.call(ml.querySelectorAll('li[data-acct]')):[]}
 function bw(){var v=lis().map(function(li){var e=li.querySelector('.lk-mn'),m=e?e.getAttribute('data-mode'):'';return [li.getAttribute('data-acct'),NM[m]?m:'']});
 if(!v.some(function(x){return x[1]}))return 'not recorded';if(v.every(function(x){return x[1]===v[0][1]}))return NM[v[0][1]];
@@ -333,7 +333,7 @@ function mark(){var v=now(sel.value);bs.forEach(function(b){var on=b.getAttribut
 sel.onchange=function(){arm=null;clearTimeout(tm);note.textContent='';mark()};
 bs.forEach(function(b){b.onclick=function(){var t=Date.now(),m=b.getAttribute('data-m'),a=sel.value,k=a+' '+m,w=a==='all'?'every account':sel.options[sel.selectedIndex].text;
 if(arm!==k){arm=k;armT=t;clearTimeout(tm);tm=setTimeout(function(){arm=null;note.textContent=''},5000);note.textContent='Tap again within 5 seconds for '+NM[m]+', '+w+'. '+b.title;return}
-if(t-armT<400)return;arm=null;clearTimeout(tm);note.textContent=S.modeSet(a,m);mark()}});
+if(t-armT<400)return;arm=null;clearTimeout(tm);note.textContent=S.modeSet(a,m,function(x){note.textContent=x});mark()}});
 if(S.onStatus)S.onStatus.push(mark);mark()});
 // T-3986 (friesevan #41 c6758405270: Home's Simulators and merge queue near-live "if possible and not costly"; light only,
 // #41 c6759690460): Bottlenecks' merge line and the Machine panel follow the status's ln (tools/site/live_stage.py

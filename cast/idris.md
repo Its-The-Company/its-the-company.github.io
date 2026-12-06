@@ -33,10 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-6745 12-02 14:40: b8bbaedaf0 in scratch T-6745-idris/wt: 264 catalog keys, concat/verbatim fixed, 'Part of %@' used, 'Widgets' manual; baseline empty, strings test 16/0, build-for-testing 0. Open: Ack unit run (mini gated exit 75; runner J-...2855bf no result), review, land. Lesson: runner_queue.py with no args QUEUES a job; use --help only.
-
-- T-7149 12-04 17:50: slice 1 sized Live Activities 12.5 d (7.5-22), +17 d to Thu 2027-08-19, posted #325 c7426228392; T-7318/T-7319 beside. Open: L0 spike (handoff ops/plans/T-7149-handoff.md). Lesson: an activity can't read the App Group; its drawing rides the 4 KB.
-
 - T-7061 12-05 01:20: (its own commit) prompt hud review fixes (5/5, red J-...0053 4/4, green 3707/0, UI 13/0), MERGE POINT yes. Open: Pernille review, iPad sim look. Lesson: XC_LOCAL build-for-testing runs the whole unit target on the runner and answers test-without-building.
 
 - T-7351 12-05 04:05: 616c2694e3 hud fix (iPhone 2/0, xcodebuild-20261205-032713); untested iPad choose test taken out in the follow-up (exit 75 again). Open: iPad Sim run (note on T-7351 board line), Pernille review. Lesson: never commit a test that hasn't run; take it out instead.
@@ -57,6 +53,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7545 12-06 15:05: ceacb4256b + review fixes 8f9d4844a0 (H1/M2/M3/L4/L5) in scratch T-7545-idris/wt; bft green x3; unit exit 75 x3, 27 tests never run. Open: unit run, Sim check + frames (UI test in ops/plans/T-7545-handoff.md), re-review. Lesson: a restore must refuse when its 'before' record isn't kept, or Go Back can't be undone.
 
 - T-7564 12-06 16:55: c8bcd03ae6 in scratch T-7564-idris/wt: restore mark + set-aside count/Remove, 3 tests; host 6342/0, bft 0; unit exit 75 x2; no Sim slot (mini 23% idle). Open: unit run, Sim frames, review. Lesson: XCTAssert autoclosures can't hold an await.
+
+- T-3291 12-06 18:30: ruled (Ines expired keeps badge with failing_since; Maren dark bg.sunken ring) and built, uncommitted in scratch T-3291-idris/wt (+ patch beside it); bft exit 75 x4. Open: plan steps 1-4, commit, review; T-2232 option A and T-5855 words not started. Lesson: CornerMark draws the ring only in Dark full colour.
+
+- T-7563 12-06 18:30: 2b62b16eed in scratch T-7563-idris/wt: Display Zoom line plain (unit 33/0 runner). Open: HomeScreenGuideLookUITests (uncommitted, never run; 23 --here tries exit 75), frames, review; ops/plans/T-7563-handoff.md. Lesson: a UI test needs --here; start its retry loop first.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

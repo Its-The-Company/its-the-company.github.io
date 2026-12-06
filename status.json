@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T17:58:53.767724+00:00",
+ "at": "2026-12-06T18:01:56.905010+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7492 guide pictures",
    "model": "opus",
    "started": "2026-12-06T16:46:31.376Z",
-   "seconds": 4342,
+   "seconds": 4525,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 2688,
+   "seconds": 2871,
    "finished": null
   },
   {
@@ -49,7 +49,7 @@
    "task": "[tools] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T17:14:17.322Z",
-   "seconds": 2676,
+   "seconds": 2859,
    "finished": null
   },
   {
@@ -57,20 +57,20 @@
    "task": "[build] T-7536 Lock Screen board picture",
    "model": "opus",
    "started": "2026-12-06T17:48:28.940Z",
-   "seconds": 624,
+   "seconds": 807,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2, Odalys x2",
+ "recent": [
   {
    "name": "ines",
    "task": "[plan] T-7537..T-7545 board cards",
    "model": "opus",
    "started": "2026-12-06T17:52:02.527Z",
-   "seconds": 411,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Odalys x2, Ines",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T18:00:13.944000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-7076 Lock Screen board",
@@ -94,20 +94,12 @@
    "started": "2026-12-06T17:14:25.573Z",
    "seconds": null,
    "finished": "2026-12-06T17:20:06.702000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7442 T-7422",
-   "model": "opus",
-   "started": "2026-12-06T16:45:56.248Z",
-   "seconds": null,
-   "finished": "2026-12-06T16:49:14.266000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 291,
+  "runnable_count": 300,
   "blocked_count": 17
  },
  "meter": {
@@ -156,7 +148,7 @@
   "week_pct": 18.15,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T17:58:00+00:00",
+  "read_at": "2026-12-06T18:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -179,6 +171,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-06T10:56:18-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-7519",
+    "w": "Idris",
+    "k": "build",
+    "t": "Keep the console smooth when a script floods it",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T13:00:48-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -247,14 +251,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T12:56:00-05:00",
+   "at": "2026-12-06T13:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T12:58:00-05:00",
+  "at": "2026-12-06T13:02:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -287,17 +291,17 @@
    "next": []
   },
   {
-   "name": "Ines",
-   "state": "running",
-   "task": "[plan] T-7537..T-7545 board cards",
-   "model": "opus",
-   "since": "2026-12-06T17:52:02.527Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
    "model": null,
    "since": null,
    "next": []
@@ -356,15 +360,6 @@
     "at": "2026-12-06T17:48:28.940Z",
     "o": "c",
     "task": "T-7536"
-   },
-   {
-    "w": "Ines",
-    "k": "plan",
-    "t": "T-7537..T-7545 board cards",
-    "m": "opus",
-    "at": "2026-12-06T17:52:02.527Z",
-    "o": "c",
-    "task": "T-7537"
    }
   ],
   "src": "plan",
@@ -458,7 +453,7 @@
    }
   ],
   "count": {
-   "next": 291,
+   "next": 300,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -532,11 +527,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T17:58:34Z",
+  "at": "2026-12-06T18:01:56Z",
   "s": {
-   "T-7465": [
+   "T-4181": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-7492": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4183": [
@@ -553,12 +553,14 @@
    ]
   },
   "nm": {
-   "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-7492": "Draw a guide picture for each Home Screen page",
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-6763": "Fix the red swift strings catalog test"
   },
   "wk": {
-   "T-7465": "Maren",
+   "T-4181": "Idris",
+   "T-7492": "Idris",
    "T-4183": "Idris",
    "T-6763": "Pernille",
    "T-7532": "Ines",
@@ -570,7 +572,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T17:58:34Z",
+  "at": "2026-12-06T18:01:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -586,9 +588,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2095,
+    "held": 2098,
     "retry": null,
-    "parked": 476
+    "parked": 480
    },
    "cur": [],
    "ld": [
@@ -598,8 +600,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T17:58:36Z",
-    "ld": 6.0,
+    "at": "2026-12-06T18:01:59Z",
+    "ld": 6.24,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -613,12 +615,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T17:42:52Z",
-    "ld": 4.34,
+    "at": "2026-12-06T17:59:40Z",
+    "ld": 4.19,
     "c": 12,
     "sb": 1,
     "dk": [
-     401.8,
+     402.8,
      926.4
     ],
     "sn": [
@@ -653,15 +655,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T17:58:53+00:00"
+   "at": "2026-12-06T18:01:56+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T17:58:44+00:00"
+   "at": "2026-12-06T18:01:48+00:00"
   }
  },
  "fw": {
-  "at": 1796579818,
+  "at": 1796579961,
   "s": [
    [
     "main",
@@ -812,7 +814,7 @@
      ]
     ],
     3,
-    0
+    1
    ],
    [
     "a",
@@ -821,7 +823,7 @@
     1796575892,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -858,7 +860,7 @@
       1,
       1796579082,
       0,
-      0
+      1
      ],
      [
       "T-7443",
@@ -1314,7 +1316,7 @@
   "x": [
    "held",
    "T-4188",
-   11251,
+   11253,
    5
   ]
  },
@@ -1345,6 +1347,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-06T10:56:18-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T13:00:48-05:00"
   },
   {
    "w": "Operator",
@@ -1392,13 +1403,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
-  "lanes": 5,
+  "main": 4,
+  "lanes": 6,
   "total": 10,
-  "at": "12:58 PM",
+  "at": "1:02 PM",
   "why": "",
-  "at_iso": "2026-12-06T17:58:00+00:00",
+  "at_iso": "2026-12-06T18:02:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:02 PM ET</p></section>"
  }
 }

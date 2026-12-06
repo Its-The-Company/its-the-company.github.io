@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T11:25:57.410063+00:00",
+ "at": "2026-12-06T11:29:18.913115+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7487 layout file reader",
    "model": "",
    "started": "2026-12-06T10:36:50.719Z",
-   "seconds": 2946,
+   "seconds": 3148,
    "finished": null
   }
  ],
@@ -75,7 +75,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 294,
+  "runnable_count": 295,
   "blocked_count": 17
  },
  "meter": {
@@ -124,7 +124,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T11:25:00+00:00",
+  "read_at": "2026-12-06T11:29:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -198,7 +198,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T06:25:00-05:00",
+  "at": "2026-12-06T06:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -365,7 +365,7 @@
    }
   ],
   "count": {
-   "next": 294,
+   "next": 295,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -439,22 +439,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T11:25:22Z",
+  "at": "2026-12-06T11:29:18Z",
   "s": {
    "T-4182": [
     "mergeq",
     "1st to merge",
-    1796556022462
+    1796556018913
    ],
    "T-6902": [
     "mergeq",
     "2nd to merge",
-    1796554942462
+    1796554938913
    ],
    "T-4188": [
-    "mergeq",
-    "3rd to merge",
-    1796554822462
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796556378913
    ],
    "T-4184": [
     "testing",
@@ -503,27 +503,36 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T11:25:22Z",
+  "at": "2026-12-06T11:29:18Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 1,
     "conflicted": 0,
-    "failed": 2,
+    "failed": 1,
     "held": 1,
     "retry": 0,
     "parked": 6
    },
    "m": {
-    "checking": null,
-    "inline": 23,
+    "checking": 3,
+    "inline": 27,
     "conflicted": null,
-    "failed": 0,
-    "held": 3741,
+    "failed": 4,
+    "held": 3745,
     "retry": null,
-    "parked": 626
+    "parked": 630
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4188"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     3
+    ]
+   ],
    "ld": [
     0,
     null
@@ -531,12 +540,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T11:24:59Z",
-    "ld": 1.1,
+    "at": "2026-12-06T11:29:25Z",
+    "ld": 10.05,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.3,
+     24.9,
      228.3
     ],
     "ss": [
@@ -548,12 +557,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-06T11:03:22Z",
-    "ld": 5.81,
+    "at": "2026-12-06T11:27:31Z",
+    "ld": 18.07,
     "c": 12,
     "sb": 0,
     "dk": [
-     371.8,
+     418.9,
      926.4
     ],
     "sn": []
@@ -586,15 +595,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T11:25:57+00:00"
+   "at": "2026-12-06T11:29:18+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T11:25:22+00:00"
+   "at": "2026-12-06T11:29:18+00:00"
   }
  },
  "fw": {
-  "at": 1796556266,
+  "at": 1796556391,
   "s": [
    [
     "main",
@@ -1018,7 +1027,7 @@
   "x": [
    "held",
    "T-4476",
-   7002,
+   7004,
    5
   ]
  },
@@ -1082,10 +1091,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "6:25 AM",
+  "at": "6:29 AM",
   "why": "",
-  "at_iso": "2026-12-06T11:25:00+00:00",
+  "at_iso": "2026-12-06T11:29:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:25 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:29 AM ET</p></section>"
  }
 }

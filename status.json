@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T11:35:30.629141+00:00",
+ "at": "2026-12-06T11:38:34.588787+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -29,16 +29,24 @@
  },
  "workers": [
   {
+   "name": "idris",
+   "task": "[build] T-7487 review fixes",
+   "model": "",
+   "started": "2026-12-06T11:36:34.774Z",
+   "seconds": 119,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
    "name": "pernille",
    "task": "[review] T-7487",
    "model": "",
    "started": "2026-12-06T11:35:10.777Z",
-   "seconds": 19,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T11:36:25.123000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7487 layout file reader",
@@ -62,14 +70,6 @@
    "started": "2026-12-06T10:35:08.786Z",
    "seconds": null,
    "finished": "2026-12-06T10:35:20.107000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-7486 second read",
-   "model": "",
-   "started": "2026-12-06T10:34:35.564Z",
-   "seconds": null,
-   "finished": "2026-12-06T10:35:02.902000+00:00"
   }
  ],
  "queue": {
@@ -80,20 +80,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
-   "resets_at": null,
+   "pct": 1.0,
+   "resets_at": "2026-12-06T11:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T06:30:04.400683-05:00",
-   "source": "usage",
-   "left": 100.0,
+   "read_at": "2026-12-06T06:37:18.638138-05:00",
+   "source": "live",
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 3.0,
-   "resets_at": "2026-12-13T06:59:59.581773+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T06:30:04.400683-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T06:37:18.638138-05:00",
+   "source": "live",
    "left": 97.0,
    "left_words": "of your weekly allowance left"
   },
@@ -104,7 +104,7 @@
    "read_at": "2026-12-06T06:30:04.400683-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T06:30:04.400683-05:00"
+  "read_at": "2026-12-06T06:37:18.638138-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -124,7 +124,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T11:35:00+00:00",
+  "read_at": "2026-12-06T11:38:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -191,14 +191,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T06:34:00-05:00",
+   "at": "2026-12-06T06:36:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T06:35:00-05:00",
+  "at": "2026-12-06T06:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -215,17 +215,17 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "running",
-   "task": "[review] T-7487",
+   "task": "[build] T-7487 review fixes",
    "model": null,
-   "since": "2026-12-06T11:35:10.777Z",
+   "since": "2026-12-06T11:36:34.774Z",
    "next": []
   },
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -266,10 +266,10 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Save and read a Home Screen layout file",
-    "at": "2026-12-06T11:35:10.777Z",
+    "at": "2026-12-06T11:36:34.774Z",
     "o": "c",
     "task": "T-7487"
    }
@@ -439,22 +439,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T11:35:23Z",
+  "at": "2026-12-06T11:38:34Z",
   "s": {
    "T-4182": [
     "mergeq",
     "1st to merge",
-    1796556023057
+    1796556034588
    ],
    "T-6902": [
     "mergeq",
     "2nd to merge",
-    1796554943057
+    1796554954588
    ],
    "T-4188": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796556383057
+    1796556394588
    ],
    "T-7461": [
     "merged",
@@ -496,7 +496,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T11:35:23Z",
+  "at": "2026-12-06T11:38:34Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -508,13 +508,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 9,
-    "inline": 33,
+    "checking": 12,
+    "inline": 36,
     "conflicted": null,
-    "failed": 10,
-    "held": 3751,
+    "failed": 13,
+    "held": 3755,
     "retry": null,
-    "parked": 636
+    "parked": 639
    },
    "cur": [
     [
@@ -523,7 +523,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     12
     ]
    ],
    "ld": [
@@ -533,8 +533,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T11:35:13Z",
-    "ld": 3.78,
+    "at": "2026-12-06T11:37:49Z",
+    "ld": 2.5,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -586,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T11:35:30+00:00"
+   "at": "2026-12-06T11:38:34+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T11:35:23+00:00"
+   "at": "2026-12-06T11:38:22+00:00"
   }
  },
  "fw": {
-  "at": 1796556882,
+  "at": 1796557007,
   "s": [
    [
     "main",
@@ -1018,7 +1018,7 @@
   "x": [
    "held",
    "T-4476",
-   7012,
+   7014,
    5
   ]
  },
@@ -1082,10 +1082,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "6:35 AM",
+  "at": "6:38 AM",
   "why": "",
-  "at_iso": "2026-12-06T11:35:00+00:00",
+  "at_iso": "2026-12-06T11:38:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:35 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:38 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T13:38:50.429976+00:00",
+ "at": "2026-12-06T13:41:53.086905+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,18 +27,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7489 second read",
+   "model": "",
+   "started": "2026-12-06T13:40:53.647Z",
+   "seconds": null,
+   "finished": "2026-12-06T13:41:22.234000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7489 review fixes",
    "model": "",
    "started": "2026-12-06T13:36:44.178Z",
-   "seconds": 126,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T13:40:54.016000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7489",
@@ -54,22 +61,6 @@
    "started": "2026-12-06T13:12:24.026Z",
    "seconds": null,
    "finished": "2026-12-06T13:35:53.343000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-7507 review fixes",
-   "model": "",
-   "started": "2026-12-06T13:09:12.995Z",
-   "seconds": null,
-   "finished": "2026-12-06T13:23:01.550000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7507 applier plugin keys",
-   "model": "",
-   "started": "2026-12-06T13:03:06.020Z",
-   "seconds": null,
-   "finished": "2026-12-06T13:09:04.932000+00:00"
   }
  ],
  "queue": {
@@ -124,7 +115,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T13:38:00+00:00",
+  "read_at": "2026-12-06T13:41:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -178,14 +169,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T08:38:00-05:00",
+   "at": "2026-12-06T08:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T08:38:00-05:00",
+  "at": "2026-12-06T08:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -203,10 +194,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[build] T-7489 review fixes",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
-   "since": "2026-12-06T13:36:44.178Z",
+   "since": null,
    "next": []
   },
   {
@@ -251,16 +242,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Suggest a layout from preset styles and likely app use",
-    "at": "2026-12-06T13:36:44.178Z",
-    "o": "c",
-    "task": "T-7489"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -426,22 +408,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T13:38:43Z",
+  "at": "2026-12-06T13:41:40Z",
   "s": {
    "T-6902": [
     "mergeq",
     "1st to merge",
-    1796554963821
+    1796554960125
    ],
    "T-7461": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796563843821
+    1796563900125
    ],
    "T-7441": [
     "mergeq",
     "3rd to merge",
-    1796564323821
+    1796564320125
    ],
    "T-7465": [
     "mergetest",
@@ -475,7 +457,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T13:38:43Z",
+  "at": "2026-12-06T13:41:40Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -487,13 +469,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 8,
-    "inline": 78,
+    "checking": 10,
+    "inline": 81,
     "conflicted": null,
     "failed": null,
-    "held": 3875,
+    "held": 3878,
     "retry": null,
-    "parked": 672
+    "parked": 675
    },
    "cur": [
     [
@@ -502,7 +484,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     8
+     10
     ]
    ],
    "ld": [
@@ -512,8 +494,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T13:38:19Z",
-    "ld": 3.01,
+    "at": "2026-12-06T13:41:24Z",
+    "ld": 1.98,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -568,15 +550,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T13:38:50+00:00"
+   "at": "2026-12-06T13:41:53+00:00"
   },
   "bl": {
    "n": 19,
-   "at": "2026-12-06T13:38:37+00:00"
+   "at": "2026-12-06T13:41:40+00:00"
   }
  },
  "fw": {
-  "at": 1796564225,
+  "at": 1796564475,
   "s": [
    [
     "main",
@@ -775,21 +757,12 @@
    ],
    [
     "b",
-    "T-7441/Idris",
-    "building",
-    1796563926,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-7465",
     "building",
     1796561678,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -891,7 +864,12 @@
   "t": [
    "T-7461",
    1796563831,
-   [],
+   [
+    [
+     "T-7489",
+     1796564487
+    ]
+   ],
    null
   ],
   "m": [
@@ -1039,8 +1017,8 @@
   "x": [
    "held",
    "T-4188",
-   10991,
-   6
+   10995,
+   7
   ]
  },
  "operators": [
@@ -1091,13 +1069,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 2,
-  "total": 3,
-  "at": "8:38 AM",
+  "total": 2,
+  "at": "8:41 AM",
   "why": "",
-  "at_iso": "2026-12-06T13:38:00+00:00",
+  "at_iso": "2026-12-06T13:41:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:41 AM ET</p></section>"
  }
 }

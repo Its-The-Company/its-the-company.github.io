@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/rating_request_svg.py (Idris, T-7187, 2026-12-05). No generated image. -->
+<title id="t">When PyWidget asks for a rating: once, right after a real success</title>
+<desc id="d">Top: right after a success the app asks four things, in order: has it ever asked before (then never again); is this the second session or later; was the last thing to finish in this session a success; and has a widget or premade been placed, or have there been at least three successful runs across at least two days. Only when all four pass does the app call the system's rating request. Bottom, the path the UI test walks on the iPhone 17e Simulator: session 1 on day 1, run 1 and run 2 succeed and nothing is shown; session 2 on day 2, nothing at launch, run 3 succeeds and the system's sheet "Enjoying PyWidget?" is shown; after Not Now, run 4 succeeds and nothing is shown.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; } .g { font-size: 14px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="560.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="32.0" class="e">RIGHT AFTER A SUCCESS, THE APP ASKS (RatingRequestRule)</text>
+<rect x="30.0" y="46.0" width="190.0" height="104.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="42.0" y="68.0" class="h">1. Asked before?</text>
+<text x="42.0" y="88.0" class="s">Yes: never again.</text>
+<text x="42.0" y="105.0" class="s">Set at the call, shown</text>
+<text x="42.0" y="122.0" class="s">or not.</text>
+<line x1="220.0" y1="98.0" x2="236.0" y2="98.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="238.0" y="46.0" width="190.0" height="104.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="250.0" y="68.0" class="h">2. Session 2 or later?</text>
+<text x="250.0" y="88.0" class="s">No: the first session</text>
+<text x="250.0" y="105.0" class="s">never asks.</text>
+<line x1="428.0" y1="98.0" x2="444.0" y2="98.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="446.0" y="46.0" width="190.0" height="104.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="458.0" y="68.0" class="h">3. Last thing a success?</text>
+<text x="458.0" y="88.0" class="s">No: never straight</text>
+<text x="458.0" y="105.0" class="s">after an error.</text>
+<line x1="636.0" y1="98.0" x2="652.0" y2="98.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="654.0" y="46.0" width="190.0" height="104.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="666.0" y="68.0" class="h">4. Placed, or 3 runs?</text>
+<text x="666.0" y="88.0" class="s">A widget or premade on</text>
+<text x="666.0" y="105.0" class="s">a Home or Lock Screen,</text>
+<text x="666.0" y="122.0" class="s">or 3+ runs, 2+ days.</text>
+<line x1="850.0" y1="98.0" x2="866.0" y2="98.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<rect x="868.0" y="46.0" width="62.0" height="104.0" rx="10" fill="#f3faf5" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="880.0" y="68.0" class="g">Ask</text>
+<text x="880.0" y="88.0" class="s">once</text>
+<text x="30.0" y="196.0" class="e">WHAT THE UI TEST WALKS (RatingRequestUITests, iPhone 17e Simulator)</text>
+<rect x="30.0" y="210.0" width="340.0" height="190.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="234.0" class="h">Session 1, day 1 (a fresh record)</text>
+<rect x="44.0" y="250.0" width="150.0" height="70.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="56.0" y="272.0" class="h">Run 1: success</text>
+<text x="56.0" y="292.0" class="s">no sheet</text>
+<rect x="206.0" y="250.0" width="150.0" height="70.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="218.0" y="272.0" class="h">Run 2: success</text>
+<text x="218.0" y="292.0" class="s">no sheet</text>
+<line x1="194.0" y1="285.0" x2="204.0" y2="285.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<text x="44.0" y="346.0" class="s">Check 2 says no: the first session</text>
+<text x="44.0" y="364.0" class="s">never asks, however many runs.</text>
+<text x="44.0" y="388.0" class="s">The app is ended.</text>
+<line x1="370.0" y1="305.0" x2="404.0" y2="305.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="406.0" y="210.0" width="524.0" height="190.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="420.0" y="234.0" class="h">Session 2, day 2 (a new launch, the clock a day on)</text>
+<rect x="420.0" y="250.0" width="110.0" height="70.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="432.0" y="272.0" class="h">Launch</text>
+<text x="432.0" y="292.0" class="s">no sheet</text>
+<rect x="546.0" y="250.0" width="180.0" height="70.0" rx="10" fill="#f3faf5" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="558.0" y="272.0" class="h">Run 3: success</text>
+<text x="558.0" y="292.0" class="s">3 runs, 2 days: all</text>
+<text x="558.0" y="309.0" class="s">four pass</text>
+<rect x="742.0" y="250.0" width="174.0" height="70.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="754.0" y="272.0" class="h">Run 4: success</text>
+<text x="754.0" y="292.0" class="s">no sheet: check 1</text>
+<text x="754.0" y="309.0" class="s">says asked</text>
+<line x1="530.0" y1="285.0" x2="544.0" y2="285.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="726.0" y1="285.0" x2="740.0" y2="285.0" stroke="#5b616b" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#a5b616b)"/>
+<line x1="636.0" y1="320.0" x2="636.0" y2="340.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<rect x="546.0" y="342.0" width="370.0" height="46.0" rx="10" fill="#f3faf5" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="560.0" y="362.0" class="s">iOS draws its sheet: “Enjoying PyWidget?”,</text>
+<text x="560.0" y="379.0" class="s">five stars, Not Now. The test taps Not Now.</text>
+<text x="30.0" y="436.0" class="e">WHAT COUNTS</text>
+<text x="30.0" y="458.0" class="s">A success: a run you started with Run that ends without an error, or a widget you placed, seen on your return within a session.</text>
+<text x="30.0" y="479.0" class="s">A session: a launch of the app, or a return after 30 minutes or more away. Runs a widget or Shortcut starts do not count.</text>
+<text x="30.0" y="500.0" class="s">Never tied to a reward: nothing here reads Pro, a purchase or an unlock. One request per install, spent at the call.</text>
+<text x="30.0" y="521.0" class="s">Whether a sheet shows is iOS's choice in an App Store build; the test runs a development build, where it showed.</text>
+</svg>

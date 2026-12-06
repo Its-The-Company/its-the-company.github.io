@@ -52,7 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-4477 12-05 19:45: 16049554bf T-5830 partial (BuilderAnimationProUITests 1/0 J-...1936; unit 3774/0 J-...1921), MERGE POINT yes at 104 min. Open: T-6323 testing.md 'What was seen' patch in scratch T-4477-idris (uncommitted), Pernille review. Lesson: the project page opens the Builder by the widget card + Edit tab (T-7105); openBuilder.widget is gone (BuilderLayoutUITests still uses it).
 - T-7003 12-05 23:45: 8fb571f3e8 handoff only; seen test + review fixes + T-7442 gallery wait in scratch T-7003-idris patch. Check 4 red at placing (J-...2151); with fix placed, then setWidget '0 listed' (J-...2239); list-snapshot fix untested (<span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> full 11:00-11:40 PM). Lesson: a try? on a snapshot hides why a row is never found.
-- T-4181 12-06 00:40: 6445dc3759 T-7115, 0b55eb419e T-6887 (reapplied after the 12-05 merge reset; live.py now refuses Board), MERGE POINT yes. Open: T-4590 Swift half (scratch t4590-draft-1205.patch), T-5008 UI run, T-5843 partial, Pernille review. Lesson: reapplied <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work meets new modules that sort every node; run host first.
+- T-4181 12-06 05:25: d2b249207a T-5843 partial (unit 3844/0 J-...0338, UI 6/0 J-...0506), MERGE POINT yes at 121 min. Open: T-4590 Swift half, T-5008 UI run, Pernille review. Lesson: slot races are lost on a 60 s poll; scratch slots_free.py + 10 s poll got one.
 {% endraw %}
 
 

@@ -57,21 +57,51 @@ can draw in people who would never look for a widget builder.
 4. **Stage 4, the last:** **T-7495** (Idris): Home Screen pages built from pywidget widgets, switched from the app or
    by Focus. Needs the launcher widgets (T-4185) and their direct-launch phone test.
 
-Sums from the findings, before T-7485's check: stages 1 and 2 about 5.5 slot weeks (3.5 to 10.5); with stage 4 about
-7.5 (4.75 to 14.5); stage 3's estimate comes from T-7494. No dates: the Investors are not targeting one, and the slot
-work starts when the Builder and Pages free it; Maren's drawings and T-7485 can start sooner.
+Sums, as checked by T-7485 (section "Checked estimates" below; Wrenna's figures were lower): stages 1 and 2 about 7.15
+slot weeks (4.7 to 12.9); with stage 4 about 9.4 (6.2 to 17.4); stage 3's estimate comes from T-7494. No dates: the
+Investors are not targeting one, and the slot work starts when the Builder and Pages free it; Maren's drawings can start sooner.
 
 ## Risks
 - iOS lets no app read or rearrange the Home Screen; the person always places icons by hand. Store text must never
   say otherwise (App Review 2.3.1, 2.5.8).
 - The wallpaper actions and the new-page-then-hide flow are unproven on iOS 27 (T-7493's proof).
 - The icon grid positions per iPhone size are measured, not documented, and must be re-checked with each iOS.
-- The estimates are unchecked by an engineer until T-7485.
 
 ## Left out
 - Screen Time, Family Controls, configuration profiles, private APIs, and other apps' real icons or artwork.
 - The App Privacy Report import (findings approach E).
 - A tab of its own; the planner can earn one later if people use it.
+
+## Checked estimates
+Idris, Sun 2026-12-06 (T-7485), from the code on this copy (12f738d488): read only, no Xcode run, so these are
+estimates. Slot weeks, likely (best to worst), against Wrenna's section 6. Only the slot part is checked.
+- **Stage 1, A: Wrenna 4.0 (2.5 to 7); mine 5.4 (3.6 to 8.9).** Her figures are right in shape and low on the canvas:
+  - T-7487 layout file: 0.5, mine 0.6 (0.4 to 1.0). `ProjectIndex.swift` keeps stable project ids, so a layout can point at
+    any project's widget; the strict reader copies `BuilderDocument.swift`, but the file is new.
+  - T-7488 canvas: 1.75, mine 2.25 (1.5 to 3.5). The display exists (`BuilderCanvasWell` in `Builder/BuilderCanvasView.swift`,
+    `PreviewTreeCache`), but it draws at fixed 390-pt sizes (`GalleryFamily.size`, no extra-large) and a widget never run
+    has no tree. Snap is not reusable: `BuilderCanvasLayout.swift` is 62 lines and four corners; a cell grid, overlaps,
+    pages and moves without a drag are all new.
+  - T-7489 presets and swaps: 0.75, mine 0.9 (0.6 to 1.5). The <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">generator</span> is plain Swift and runs beside the slot (`Tests/Core`).
+  - T-7490 step list: 0.5, mine 0.4 (0.3 to 0.7). `WidgetWriter.placedConfigurations()` already returns kind, family and id.
+  - T-7491 row and shelf: not in her table, mine 0.5 (0.3 to 0.9). `ProjectsView.swift` is a List to add a row to;
+    `GalleryGet.swift` makes projects, and a layout is not one, so Get is a new path.
+  - Docs, VoiceOver, large text over T-7487 to T-7491: 0.5, mine 0.75 (0.5 to 1.25). T-7486 is Maren's: 0 on the slot.
+- **Stage 2, B (T-7492): Wrenna +0.75 (0.5 to 1.5); mine +1.0 (0.6 to 2.0).** The share-picture renderer does not exist
+  yet: no `ImageRenderer` or share code in `pywidget/ios/App` (the plan only names it, ADR-008 s19 step 10). Outlines and
+  names are simple to draw, and `ShareSheet` (`Projects/ProjectsView.swift`) saves to Photos with no new permission. The
+  grid table per iPhone size, measured on Simulators, is the larger part.
+- **Stage 2, C (T-7493): Wrenna +0.75 (0.5 to 2); mine +0.75 (0.5 to 2.0).** Agreed. `Intents/RunScriptIntents.swift` has
+  the entity, query and `AppShortcutsProvider` pattern, but no intent returns a file ("File input is not in v1.0"), so
+  that is new. The phone proof is the Investors' time, not the slot.
+- **Stage 4, D (T-7495): Wrenna +2.0 (1.25 to 4); mine +2.25 (1.5 to 4.5).** No Focus filter exists (`SetFocusFilterIntent`
+  appears nowhere). The launcher (`Launcher/LauncherEditor.swift`, 898 lines) is built, but T-4185 is open and
+  `launcher-apps.json` says no entry is confirmed on a device. Its tiles open only the 25 listed apps, not any app.
+  T-4185's own remaining slot work is not in this figure.
+- **Beside the slot:** A 1.5 and B 0.25 stand.
+**Corrected sums.** Stages 1 and 2 (A + B + C): **7.15 (4.7 to 12.9)**, against her 5.5 (3.5 to 10.5). With stage 4:
+**9.4 (6.2 to 17.4)**, against her 7.5 (4.75 to 14.5). Stage 3 stays with T-7494. Her smaller first cut (2.5) is not
+re-checked; the canvas is most of what it would save.
 {% endraw %}
 
 </div>

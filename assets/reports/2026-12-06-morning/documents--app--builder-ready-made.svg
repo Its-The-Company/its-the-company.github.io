@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+  <!-- Hand-written SVG by Idris (T-7109, 2026-12-05): rectangles, lines and text only. No generated image. -->
+  <title id="t">Ready-made data and components in the Builder: picked from the Add menu, written into the project, drawn with no code</title>
+  <desc id="d">Left, the canvas's Add menu: blocks, each with its icon; Ready-made data, Last updated and Dice, each with a short line under its name saying what it is; Components, the Die. Middle, what one pick of the Die writes in the project, in one coordinated write: sources/dice.py, the data function; samples/dice.json, its sample, so the canvas draws with no test run; pywidget.json, the source dice, the widget's bind roll and face, and formats.bind 1; and in the design file, a Column holding a Value bound to roll and a Button whose action is refresh, labelled Roll, every block with a fresh id. Right, the widget the canvas draws from the sample: the roll, 4, and the refresh arrow, which VoiceOver reads as Roll. A tap on it runs the widget again and the die rolls.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="520" fill="#ffffff"/>
+  <g font-family="-apple-system, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" fill="#1c1b19">
+    <!-- the Add menu -->
+    <text x="24" y="36" font-size="18" font-weight="600">1. Pick it from the Add menu</text>
+    <rect x="24" y="52" width="264" height="440" rx="14" fill="#f6f7f9" stroke="#c9ccd1"/>
+    <text x="44" y="82" font-size="13" fill="#4a4f57">Blocks</text>
+    <g font-size="15">
+      <rect x="44" y="94" width="20" height="16" rx="3" fill="none" stroke="#2350b0" stroke-width="2"/>
+      <text x="76" y="108">Text</text>
+      <circle cx="54" cy="134" r="9" fill="none" stroke="#2350b0" stroke-width="2"/>
+      <text x="76" y="139">Symbol</text>
+      <rect x="44" y="156" width="20" height="14" rx="7" fill="#2350b0"/>
+      <text x="76" y="169">Button</text>
+      <text x="76" y="197" fill="#4a4f57">and the other blocks</text>
+    </g>
+    <line x1="44" y1="214" x2="268" y2="214" stroke="#c9ccd1"/>
+    <text x="44" y="240" font-size="13" fill="#4a4f57">Ready-made data</text>
+    <g font-size="15">
+      <circle cx="54" cy="264" r="9" fill="none" stroke="#2350b0" stroke-width="2"/>
+      <line x1="54" y1="264" x2="54" y2="258" stroke="#2350b0" stroke-width="2"/>
+      <line x1="54" y1="264" x2="59" y2="264" stroke="#2350b0" stroke-width="2"/>
+      <text x="76" y="269">Last updated</text>
+      <rect x="45" y="287" width="18" height="18" rx="4" fill="none" stroke="#2350b0" stroke-width="2"/>
+      <circle cx="54" cy="296" r="2" fill="#2350b0"/>
+      <text x="76" y="301">Dice</text>
+    </g>
+    <line x1="44" y1="322" x2="268" y2="322" stroke="#c9ccd1"/>
+    <text x="44" y="348" font-size="13" fill="#4a4f57">Components</text>
+    <rect x="36" y="358" width="240" height="36" rx="8" fill="#e3e9f7"/>
+    <g font-size="15">
+      <rect x="45" y="367" width="18" height="18" rx="4" fill="none" stroke="#2350b0" stroke-width="2"/>
+      <circle cx="50" cy="372" r="2" fill="#2350b0"/>
+      <circle cx="58" cy="380" r="2" fill="#2350b0"/>
+      <text x="76" y="381" font-weight="600">Die</text>
+    </g>
+    <text x="44" y="424" font-size="13" fill="#4a4f57">Each choice has its icon,</text>
+    <text x="44" y="442" font-size="13" fill="#4a4f57">and VoiceOver reads what it adds.</text>
+    <text x="44" y="470" font-size="13" fill="#4a4f57">Nothing is typed. No code.</text>
+
+    <line x1="288" y1="376" x2="330" y2="376" stroke="#4a4f57" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- what is written -->
+    <text x="336" y="36" font-size="18" font-weight="600">2. The Builder writes it into the project</text>
+    <g font-size="14">
+      <rect x="336" y="52" width="320" height="74" rx="10" fill="#f6f7f9" stroke="#c9ccd1"/>
+      <text x="352" y="76" font-family="Menlo, 'SF Mono', monospace" font-weight="600">sources/dice.py</text>
+      <text x="352" y="98" fill="#4a4f57">the data function: one die, rolled</text>
+      <text x="352" y="116" fill="#4a4f57">each run; opens in the code editor</text>
+
+      <rect x="336" y="138" width="320" height="56" rx="10" fill="#f6f7f9" stroke="#c9ccd1"/>
+      <text x="352" y="162" font-family="Menlo, 'SF Mono', monospace" font-weight="600">samples/dice.json</text>
+      <text x="352" y="182" fill="#4a4f57">its sample: drawn with no test run</text>
+
+      <rect x="336" y="206" width="320" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd1"/>
+      <text x="352" y="230" font-family="Menlo, 'SF Mono', monospace" font-weight="600">pywidget.json</text>
+      <text x="352" y="252" fill="#4a4f57" font-family="Menlo, 'SF Mono', monospace" font-size="12">sources.dice  (file, function, outputs)</text>
+      <text x="352" y="270" fill="#4a4f57" font-family="Menlo, 'SF Mono', monospace" font-size="12">bind: roll, face  -&gt;  dice.roll, dice.face</text>
+      <text x="352" y="288" fill="#4a4f57" font-family="Menlo, 'SF Mono', monospace" font-size="12">formats.bind: 1</text>
+
+      <rect x="336" y="310" width="320" height="182" rx="10" fill="#f6f7f9" stroke="#c9ccd1"/>
+      <text x="352" y="334" font-family="Menlo, 'SF Mono', monospace" font-weight="600">blocks/widget.blocks.json</text>
+      <text x="352" y="356" fill="#4a4f57">ordinary blocks, each a fresh id:</text>
+      <rect x="352" y="368" width="288" height="110" rx="8" fill="#ffffff" stroke="#2350b0" stroke-dasharray="5 4"/>
+      <text x="366" y="390">Column</text>
+      <rect x="376" y="400" width="248" height="30" rx="6" fill="#ffffff" stroke="#c9ccd1"/>
+      <text x="388" y="420">Value  bound to roll</text>
+      <rect x="376" y="438" width="248" height="30" rx="6" fill="#ffffff" stroke="#c9ccd1"/>
+      <text x="388" y="458">Button  refresh, labelled Roll</text>
+    </g>
+
+    <line x1="656" y1="300" x2="698" y2="300" stroke="#4a4f57" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- the widget -->
+    <text x="704" y="36" font-size="18" font-weight="600">3. The canvas draws it</text>
+    <rect x="726" y="200" width="200" height="200" rx="28" fill="#ffffff" stroke="#1c1b19" stroke-width="1.5"/>
+    <text x="826" y="306" font-size="64" font-weight="700" text-anchor="middle" font-family="'New York', Georgia, serif">4</text>
+    <circle cx="826" cy="354" r="17" fill="#eef1f6"/>
+    <path d="M 834 346 A 10 10 0 1 0 836 356" fill="none" stroke="#2350b0" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 831 341 L 837 346 L 830 350" fill="none" stroke="#2350b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="902" cy="224" r="12" fill="#eef1f6"/>
+    <path d="M 907 219 A 6 6 0 1 0 908 226" fill="none" stroke="#2350b0" stroke-width="2" stroke-linecap="round"/>
+    <g font-size="13" fill="#4a4f57">
+      <text x="704" y="72">From the saved sample, so it needs</text>
+      <text x="704" y="90">no network and no test run.</text>
+      <text x="704" y="124">The Roll button shows the refresh</text>
+      <text x="704" y="142">arrow, as every refresh button does;</text>
+      <text x="704" y="160">VoiceOver reads its word, Roll.</text>
+      <text x="704" y="432">A tap runs the widget again,</text>
+      <text x="704" y="450">so the die rolls.</text>
+    </g>
+  </g>
+</svg>

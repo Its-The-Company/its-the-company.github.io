@@ -1327,6 +1327,25 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Not taken: T-4494, T-4632 (Ines's readings), T-4836, T-5275 (Maren's words), unchanged; T-6888, T-6889 (new builds,
   P1, not started); T-5500 (testT over the five free premades; not started). T-7076 is Maren's.
 - MERGE POINT: yes at minute 114, after T-6887. One review by Pernille for the branch.
+
+## Session 2026-12-06 03:1x - 05:2x ET (Idris, lane a, from main 443eec860a)
+
+- Once-first build-for-testing: exit 75 twice (both check slots of this clone held; T-7194). Runner slots were the
+  bottleneck all session again: other lanes (T-7443, T-7465, T-7186, T-7094, T-6891) took each slot as it freed.
+- T-5843 (partial, test-only): the parked 5d601f0696 reapplied at this main (drawsAndEnd waits for the stub's "exit"
+  line, not its count). Host 6342/0 (two interpreters). Build-for-testing with it ran the whole unit target:
+  3844 passed, 4 skipped, 0 failed, J-20261206-0338-land-chk-a5ab71-1-208ee6. Its plan's UI line
+  (LaneWarmWindowTests, test-without-building) 6/0, J-20261206-0506-land-chk-a5ab71-2-090f70 (queued 5:06 AM after
+  ~90 min of exit 75). Committed d2b249207a as a partial; left for the step: the Simulator run with a stuck lane run
+  and the mutants-t1852.json rerun with a bench file.
+- T-5008: t5008-final.patch still applies at this main (git apply --check); not run this session. The other Vision
+  reads that match words (CHOOSEAWIDGET, "No events", "Atlas") match Latin words, not tokens; T-5008 covers token
+  matches only, as its line says.
+- Not taken, unchanged: T-4494, T-4632 (Ines's readings; ADR-007 s3 still leaves T-4632 open), T-4836, T-5275
+  (Maren's words); T-6888, T-6889 (new builds, not started); T-4590 Swift half (t4590-draft-1205.patch).
+- Tool: scratch slots_free.py prints land_xc's own live-slot count and the in-work cap (reads only, queues nothing);
+  a 10 s poll before xc_run is what got a slot at all. Worth a tools/ script if a second session needs it.
+- MERGE POINT: yes at minute 121, after T-5843 (partial). One review by Pernille for the branch.
 {% endraw %}
 
 </div>

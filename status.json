@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T20:45:56.904453+00:00",
+ "at": "2026-12-06T20:49:01.892791+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,28 @@
    "task": "[tools] T-7530 review fixes",
    "model": "opus",
    "started": "2026-12-06T20:03:45.050Z",
-   "seconds": 2531,
+   "seconds": 2716,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-7538 host check fix",
+   "model": "opus",
+   "started": "2026-12-06T20:47:01.548Z",
+   "seconds": 120,
+   "finished": null
+  }
+ ],
+ "who": "Odalys, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-7538 fix red host checks",
    "model": "opus",
    "started": "2026-12-06T20:07:22.889Z",
-   "seconds": 2314,
-   "finished": null
-  }
- ],
- "who": "Odalys, Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T20:46:49.938000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7531 third read",
@@ -59,14 +67,6 @@
    "started": "2026-12-06T19:11:39.839Z",
    "seconds": null,
    "finished": "2026-12-06T20:03:33.337000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7545 review fixes",
-   "model": "opus",
-   "started": "2026-12-06T19:42:40.980Z",
-   "seconds": null,
-   "finished": "2026-12-06T20:03:00.432000+00:00"
   }
  ],
  "queue": {
@@ -121,8 +121,20 @@
   "week_pct": 36.3,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T20:45:00+00:00",
+  "read_at": "2026-12-06T20:49:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-4477",
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T15:49:01-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b",
     "task": "T-4186",
@@ -183,7 +195,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T15:45:00-05:00",
+  "at": "2026-12-06T15:49:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -208,17 +220,17 @@
    "next": []
   },
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-7538 fix red host checks",
+   "task": "[review] T-7538 host check fix",
    "model": "opus",
-   "since": "2026-12-06T20:07:22.889Z",
+   "since": "2026-12-06T20:47:01.548Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
    "since": null,
    "next": []
@@ -260,11 +272,11 @@
     "task": "T-7530"
    },
    {
-    "w": "Idris",
-    "k": "build",
+    "w": "Pernille",
+    "k": "review",
     "t": "Open a shared project by tapping its file",
     "m": "opus",
-    "at": "2026-12-06T20:07:22.889Z",
+    "at": "2026-12-06T20:47:01.548Z",
     "o": "c",
     "task": "T-7538"
    }
@@ -434,12 +446,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T20:45:44Z",
+  "at": "2026-12-06T20:48:53Z",
   "s": {
    "T-6763": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796588984551
+    1796588993393
    ],
    "T-4477": [
     "mergetest",
@@ -477,7 +489,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T20:45:44Z",
+  "at": "2026-12-06T20:48:53Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -489,13 +501,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 16,
+    "checking": 19,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2262,
+    "held": 2265,
     "retry": null,
-    "parked": 833
+    "parked": 836
    },
    "cur": [
     [
@@ -504,7 +516,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     16
+     19
     ]
    ],
    "ld": [
@@ -514,8 +526,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T20:44:55Z",
-    "ld": 4.09,
+    "at": "2026-12-06T20:48:25Z",
+    "ld": 3.21,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -547,16 +559,16 @@
  },
  "hc": {
   "wait": {
-   "n": 12,
+   "n": 10,
    "limit": 20,
-   "in_line": 4,
-   "parked": 8,
+   "in_line": 1,
+   "parked": 9,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T20:24:46+00:00",
+   "counted": "2026-12-06T20:47:11+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 10,
      "limit": 20,
      "open": true
     },
@@ -571,15 +583,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T20:45:56+00:00"
+   "at": "2026-12-06T20:49:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T20:45:50+00:00"
+   "at": "2026-12-06T20:48:53+00:00"
   }
  },
  "fw": {
-  "at": 1796589896,
+  "at": 1796590026,
   "s": [
    [
     "main",
@@ -1245,7 +1257,7 @@
   "x": [
    "held",
    "T-4188",
-   11419,
+   11421,
    7
   ]
  },
@@ -1298,12 +1310,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "3:45 PM",
+  "lanes": 3,
+  "total": 5,
+  "at": "3:49 PM",
   "why": "",
-  "at_iso": "2026-12-06T20:45:00+00:00",
+  "at_iso": "2026-12-06T20:49:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:49 PM ET</p></section>"
  }
 }

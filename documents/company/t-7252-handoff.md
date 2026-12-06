@@ -35,9 +35,20 @@ search lists "PyWidget", but its widget pages never open. That happens before se
 L1 either way. Idris reports the same message in J-20261205-0750, -1041 and -1844, all on commits without this change.
 T-7442 carries that failure.
 
+## Update (Operator, lane a, 2026-12-05 11:05 PM ET)
+
+L2 and the docs line are now on main from another task: T-7350 (Pernille, 228242e681, landed 12-05 10:48 PM) moves an
+accessibilityValue (and accessibilityHidden) written after the refresh overlay ahead of it, pins it in
+RefreshButtonNameTests (10 of 10, J-20261205-2203; PyWidgetTests 3785/0, J-20261205-2206), and screens.md says a value
+no longer reaches the button. So do NOT apply the TreeView.swift, RefreshButtonNameTests.swift or screens.md hunks
+below: they would conflict with T-7350 and add nothing. Only L1 is left, the `WidgetKitCheckTests.swift` hunk
+(setWidget's `list` excludes 'add-sheet-collection-view'); line 2942 on main is unchanged. T-7442 was still open at
+this update, so testW still fails before setWidget and this session made no commit for the fix. The line now has
+Links "needs T-7442".
+
 ## To carry on
 
-Once T-7442 is green, apply the patch (`git apply`, from the worktree root) onto main, run RefreshButtonNameTests,
+Once T-7442 is green, apply only the WidgetKitCheckTests.swift hunk of the patch (`git apply`, from the worktree root) onto main, run RefreshButtonNameTests,
 PyWidgetTests and testW, and commit "T-7252 Idris: ..." with Plain:, Evidence: and ws: lines. Pernille reviews.
 The same patch is also at `/Volumes/SANDISK SSD/company-scratch/T-7252-idris/T-7252-5c297db306.patch`.
 

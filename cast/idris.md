@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4182 12-05 11:25: 7b8a808ede T-5855 L5 (partial; L2/L4 wait on Maren), units 306/0 J-...1027, RunLogUITests 2/1 (the red is main's too, J-...0340-xc-test). Open: Pernille review. Lesson: before calling a UI red mine, grep macbook-jobs for the same test on a main commit.
 - T-4477 12-05 15:55: 94800619ea T-5830 (takes, AI hold, Pro) + ed74f41c9d T-6323 partial (keychain seed project; UI 3/0 J-...1539 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-off), MERGE POINT yes. Open: Pernille review, lane-on run (PYWIDGET_LANE_FORCED; no runner kind builds it), over-limit project. Lesson: a lane-off UI pass doesn't prove a lane reason; say so.
 - T-5830 12-05 16:55: review fixes of 94800619ea (sweep skips a project another Builder has open; AI hold reads an unreadable earlier design as JSON; catalog MINOR 5). Red J-...1616 (2 new tests), green J-...1635 3766/0, host 6256/0. Open: Pernille re-review. Lesson: a new setting is a new minor even mid-task once a build shipped.
+- T-7187 12-05 16:50: c31f5dd1db rating UI test (green J-...1623-...29333a, mutant red :59, units 3764/0). The real review sheet IS in the app's XCUI tree (its text has an NBSP before "Store"). Open: screenshot needs a --here run (runner returns failure shots only). Lesson: Mac mini allows one Sim boot per 45 min.
 {% endraw %}
 
 

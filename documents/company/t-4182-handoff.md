@@ -15,6 +15,17 @@ Rewritten at the end of the 12-06 11:00 AM session (branch personal/a, from main
 T-5855, T-6458, T-5662. No step of T-4182 got a commit: each still waits on a person, or is already on main. Earlier
 sections are in git history of this file (`git log -p -- ops/plans/T-4182-handoff.md`).
 
+## 12-06 12:05 PM session (lane a3, from main c8740d82d5)
+
+- Dispatched with T-5829, T-7015 and T-7042, T-5797's lines that `feature_session.py` fills this batch with (T-5846).
+  No commit, no app change, no Xcode run: lane a's session of T-4182 (copy [local folder]) holds
+  T-2232, T-3291, T-5855, T-6458 and T-5662 in the take record, and T-2232 names no Targets, so while lane a keeps its
+  entries fresh every step here is held ("T-2232 ... names no Targets: it can't be told apart") and `plan` exits 2.
+  When those entries go stale the same commands hand out all three (the Operator saw 3 steps and plan exit 0 twice,
+  12:00-12:10 PM), so the answer flips with lane a's stamps. Fix for the next session: give T-2232 its Targets, or run
+  one session of T-4182 at a time. T-7042's <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> slice 1 is still in scratch (below); T-7015 needs a real iPhone
+  or an Investor's recording in any case.
+
 ## Settled since 5:15 AM
 
 - The 5:15 AM FAULT is closed: T-6323's commits landed on main under T-4477 as 821161d0e4, 78b235215e and 27266603ed,
@@ -38,7 +49,7 @@ sections are in git history of this file (`git log -p -- ops/plans/T-4182-handof
    s11's stale "At HEAD the no-tree case..." sentence.
 2. **T-2232, Ines** (11-26 1:25 PM): app row `peak_mb` as ADR-007 s3 item 5's delta, or the lifetime peak. Option A is
    one line in WidgetWriter (peak_mb from AppMargin.figure, MiB) plus a dated ADR line; it would turn her 12-02 T-5957
-   ruling's sentence into history, so it is hers to choose. Draft: 323de1a27b (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261129-200430-80399).
+   ruling's sentence into history, so it is hers to choose. Draft: 323de1a27b (refs/archive/parked/a2/20261129-200430-80399).
 3. **T-5855 L2/L4, Maren:** <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span>.no's words (a retry that cannot work when .lane-demoted.json is unreadable) and
    lift.go's sentence case, spec.md 12.12; asked 12-04 4:12 PM. L1, L3, L5 and its review fix are on main.
 4. **T-6458: nothing to build.** On main as 52bbf1a125 (WidgetActivityModelTests.testARunsLineOpensInTheFileItNames,

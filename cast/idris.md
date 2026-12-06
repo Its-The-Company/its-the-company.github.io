@@ -41,9 +41,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7351 12-05 04:05: 616c2694e3 hud fix (iPhone 2/0, xcodebuild-20261205-032713); untested iPad choose test taken out in the follow-up (exit 75 again). Open: iPad Sim run (note on T-7351 board line), Pernille review. Lesson: never commit a test that hasn't run; take it out instead.
 
-- T-4183/T-4468 12-05 3:30 PM b: 6483477f17 build 14 phone card + plan (not posted; Operator posts). Open: answer, tick. Lesson: a copy shows in Edit Widget as "Name (<project id>.<premade>)"; read WidgetPlacement before writing a phone step.
 
-- T-7252 12-05 21:10: 5c297db306 L2 (red J-...2037, green J-...2041 11/0) + L1 filter. testW red twice (J-...2046, J-...2101 at HEAD) at 3315: SpringBoard's PyWidget detail never opens, before setWidget; same message in 3 jobs today without my change. Operator took the commit off; patch in ops/plans/T-7252-handoff.md. Open: T-7442 (testW gallery page), then reapply, finishing commit, Pernille review. Lesson: xc_run without --local in a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> session only queues a post-land job.
+- T-7252: waits on T-7442 (now committed); reapply patch from ops/plans/T-7252-handoff.md, then Pernille review.
 
 - T-6740 12-05 21:40: walk PASSED on runner 1/0 (J-...0584b5), handoff 2400362a8c. Open: --here run after the mini gate for shots, documents/app/t6740/, builder-files.md. Lesson: the runner sends attachments only for a failing job; shots need --here. A background time-wait and a commit --amend were both refused by the classifier.
 
@@ -51,10 +50,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7491 12-06 11:05: b766124bf7 (on 88a8fa7de4) in scratch T-7491-idris/wt: review M1/M2/L1-L4 fixed (unit 4101/0, <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> tests 19/0). Open: Sim look (light/dark/VO/AX), UI test of Get, mutation pass, re-review, land. Lesson: a rename mid-build needs a second build-for-testing.
 
+- T-7442/T-7422 12-06 11:45: a147487214+4edf432515 (testW J-...1136 1/0) and 9ad8a8cd49+c76976a82c (Settings J-...1101 15/0, first try). Open: Pernille review, land; T-7422 copy keeps main's T-7372 hunk uncommitted. Lesson: a retry loop of --local every 3 min got slots in 30 to 70 min.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 
-- T-4182 12-06 05:15: 4814da435d T-6323 lane-on (host 6342/0, unit J-...304b97 296/0, build 0). FAULT: T-6323 is T-4477's step, so check T-4182 faults it; Operator decides. T-3291/2232/5855/5662 wait on Ines/Maren. Lesson: a runner job's result is readable on origin/macbook-results ops/jobs/<id>/result.json.
+- T-4182 12-06 12:05: no step built in a3. <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> a's live T-4182 session holds T-2232 (no Targets), which holds every step here while its take-record stamps are fresh; stale, the same packet hands out T-5829/7015/7042. Lesson: run plan for each step before the first build; read the take record when packet and plan disagree across runs.
+- T-4183 12-06 11:00: no step built; packet handed out T-4183's 8 own lines, not the T-5795 fillers (plan refuses T-6891). Handoff 9004a0c436; unit 4084/0 (J-...27af4b). Open: build 14 phone card (Operator posts). Lesson: check the packet lists brief steps before building.
 {% endraw %}
 
 

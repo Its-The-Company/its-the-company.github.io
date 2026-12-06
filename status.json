@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T10:18:33.175716+00:00",
+ "at": "2026-12-06T10:21:35.954801+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,8 +27,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[research] T-7485 check planner estimates",
+   "model": "",
+   "started": "2026-12-06T10:21:07.514Z",
+   "seconds": 28,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-7486 draw planner screens",
+   "model": "",
+   "started": "2026-12-06T10:21:15.968Z",
+   "seconds": 19,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -72,19 +89,19 @@
  "meter": {
   "five_hour": {
    "pct": 15.0,
-   "resets_at": "2026-12-06T11:29:59.528727+00:00",
+   "resets_at": "2026-12-06T06:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T04:47:59.778025-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T05:21:31.777877-05:00",
+   "source": "live",
    "left": 85.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 3.0,
-   "resets_at": "2026-12-13T06:59:59.528753+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T04:47:59.778025-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T05:21:31.777877-05:00",
+   "source": "live",
    "left": 97.0,
    "left_words": "of your weekly allowance left"
   },
@@ -95,7 +112,7 @@
    "read_at": "2026-12-06T04:47:59.778025-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T04:47:59.778025-05:00"
+  "read_at": "2026-12-06T05:21:31.777877-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -115,7 +132,7 @@
   "week_pct": 2.79,
   "usage_pct": 64.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T10:18:00+00:00",
+  "read_at": "2026-12-06T10:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -197,7 +214,7 @@
   }
  ],
  "disk": {
-  "free_gb": 28,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -206,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T05:15:00-05:00",
+   "at": "2026-12-06T05:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T05:18:00-05:00",
+  "at": "2026-12-06T05:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -224,17 +241,25 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Double Spread: 98% of the week left, paced to last until Wed 14:00, the week's halfway point (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands...",
+  "why": "Double Spread: 97% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 3,
   "at": "2026-12-06T02:33:08.874770-05:00"
  },
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[research] T-7485 check planner estimates",
    "model": null,
-   "since": null,
+   "since": "2026-12-06T10:21:07.514Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-7486 draw planner screens",
+   "model": null,
+   "since": "2026-12-06T10:21:15.968Z",
    "next": []
   },
   {
@@ -268,18 +293,27 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "research",
+    "t": "Check the Home Screen planner estimates against the code",
+    "at": "2026-12-06T10:21:07.514Z",
+    "o": "c",
+    "task": "T-7485"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Draw the Home Screen row, layout editor and shelf",
+    "at": "2026-12-06T10:21:15.968Z",
+    "o": "c",
+    "task": "T-7486"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -445,7 +479,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T10:18:27Z",
+  "at": "2026-12-06T10:21:15Z",
   "s": {
    "T-4181": [
     "merged",
@@ -485,7 +519,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T10:18:27Z",
+  "at": "2026-12-06T10:21:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -501,9 +535,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3674,
+    "held": 3677,
     "retry": null,
-    "parked": 559
+    "parked": 562
    },
    "cur": [],
    "ld": [
@@ -513,12 +547,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T10:18:27Z",
-    "ld": 2.59,
+    "at": "2026-12-06T10:20:52Z",
+    "ld": 1.91,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.9,
+     29.8,
      228.3
     ],
     "ss": [
@@ -528,8 +562,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T10:15:25Z",
-    "ld": 8.22,
+    "at": "2026-12-06T10:19:38Z",
+    "ld": 8.47,
     "c": 12,
     "sb": 1,
     "dk": [
@@ -568,15 +602,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T10:18:33+00:00"
+   "at": "2026-12-06T10:21:35+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T10:18:33+00:00"
+   "at": "2026-12-06T10:21:30+00:00"
   }
  },
  "fw": {
-  "at": 1796552301,
+  "at": 1796552422,
   "s": [
    [
     "main",
@@ -777,7 +811,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -790,7 +824,7 @@
       1,
       1796550749,
       0,
-      1
+      0
      ],
      [
       "T-6731",
@@ -809,6 +843,13 @@
     "building",
     1796545044,
     [
+     [
+      "T-5843",
+      1,
+      1796545044,
+      1,
+      0
+     ],
      [
       "T-0678",
       1,
@@ -857,16 +898,9 @@
       1796545044,
       0,
       0
-     ],
-     [
-      "T-4435",
-      1,
-      1796545044,
-      0,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -1063,7 +1097,7 @@
   "x": [
    "held",
    "T-4188",
-   10792,
+   10794,
    5
   ]
  },
@@ -1101,7 +1135,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-06T03:17:23-05:00"
   },
   {
@@ -1142,13 +1176,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 5,
-  "total": 5,
-  "at": "5:18 AM",
+  "total": 7,
+  "at": "5:21 AM",
   "why": "",
-  "at_iso": "2026-12-06T10:18:00+00:00",
+  "at_iso": "2026-12-06T10:21:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:21 AM ET</p></section>"
  }
 }

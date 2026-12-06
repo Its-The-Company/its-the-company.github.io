@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T20:27:10.220708+00:00",
+ "at": "2026-12-06T20:30:27.602581+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7530 review fixes",
    "model": "opus",
    "started": "2026-12-06T20:03:45.050Z",
-   "seconds": 1405,
+   "seconds": 1602,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-7538 fix red host checks",
    "model": "opus",
    "started": "2026-12-06T20:07:22.889Z",
-   "seconds": 1187,
+   "seconds": 1384,
    "finished": null
   }
  ],
@@ -72,7 +72,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 301,
+  "runnable_count": 300,
   "blocked_count": 17
  },
  "meter": {
@@ -121,7 +121,7 @@
   "week_pct": 36.3,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T20:27:00+00:00",
+  "read_at": "2026-12-06T20:30:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -164,14 +164,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T15:26:00-05:00",
+   "at": "2026-12-06T15:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T15:27:00-05:00",
+  "at": "2026-12-06T15:30:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -332,30 +332,42 @@
   ],
   "done": [
    {
-    "w": "Maren",
-    "t": "The monthly Claude charge now really gets saved to the record when it is added, and the note...",
-    "at": "2026-12-06T14:53:00-05:00"
+    "w": "Idris",
+    "t": "With VoiceOver on, choosing a starting layout from the Home Screen row is now read out after its...",
+    "at": "2026-12-06T15:28:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "A grid of tap squares on a widget now keeps every square the same size, even when one holds an...",
-    "at": "2026-12-06T13:57:00-05:00"
+    "t": "The Home Screen planner now draws one picture per page with an outline and a name where each app...",
+    "at": "2026-12-06T15:28:00-05:00"
    },
    {
-    "w": "Maren",
-    "t": "On the Lock Screen a game board in a widget is too small to tap safely, so we decided it will...",
-    "at": "2026-12-06T13:57:00-05:00"
+    "w": "Idris",
+    "t": "Going back can no longer lose today's files when the project is too big to keep, a locked Pro...",
+    "at": "2026-12-06T15:28:00-05:00"
    }
   ],
   "count": {
-   "next": 301,
+   "next": 300,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 10,
+   "n": 13,
    "rows": [
+    [
+     "T-7528",
+     "Look at the Home Screen row..."
+    ],
+    [
+     "T-7492",
+     "Draw a guide picture for..."
+    ],
+    [
+     "T-7545",
+     "Basic version control: view..."
+    ],
     [
      "T-7557",
      "Keep the money ledger..."
@@ -367,18 +379,6 @@
     [
      "T-7076",
      "Decide how a board draws on..."
-    ],
-    [
-     "T-7536",
-     "Draw a board on the Lock..."
-    ],
-    [
-     "T-7532",
-     "List features to add where..."
-    ],
-    [
-     "T-7491",
-     "Add a Home Screen row and a..."
     ]
    ]
   }
@@ -422,29 +422,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T20:27:10Z",
+  "at": "2026-12-06T20:30:19Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796587450220
+    1796587459827
    ],
    "T-4477": [
-    "mergeq",
-    "2nd to merge",
-    1796585170220
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796588959827
    ],
    "T-6763": [
-    "mergeq",
-    "3rd to merge",
-    1796582110220
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796588959827
    ],
-   "T-7441": [
-    "mergeq",
-    "4th to merge",
-    1796582770220
-   ],
-   "T-7492": [
+   "T-7440": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -454,15 +449,16 @@
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4477": "People build a widget from blocks without code",
    "T-6763": "Fix the red swift strings catalog test",
-   "T-7441": "Fit the premades and wording to the extra-large sizes",
-   "T-7492": "Draw a guide picture for each Home Screen page"
+   "T-7440": "Say that the Code Size middle button resets"
   },
   "wk": {
    "T-4183": "Idris",
    "T-4477": "Idris",
    "T-6763": "Pernille",
-   "T-7441": "Idris",
+   "T-7440": "Idris",
+   "T-7528": "Idris",
    "T-7492": "Idris",
+   "T-7545": "Idris",
    "T-7557": "Maren",
    "T-7474": "Idris",
    "T-7076": "Maren",
@@ -471,32 +467,48 @@
    "T-7491": "Idris",
    "T-7094": "Idris",
    "T-7470": "Maren",
-   "T-7415": "Idris",
-   "T-7461": "Idris"
+   "T-7415": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-06T20:27:10Z",
+  "at": "2026-12-06T20:30:19Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 2,
+    "checking": 2,
+    "inline": 1,
     "conflicted": 0,
-    "failed": 2,
+    "failed": 0,
     "held": 2,
     "retry": 0,
     "parked": 9
    },
    "m": {
-    "checking": null,
-    "inline": 62,
+    "checking": 1,
+    "inline": 26,
     "conflicted": null,
-    "failed": 73,
-    "held": 2243,
+    "failed": null,
+    "held": 2246,
     "retry": null,
-    "parked": 625
+    "parked": 628
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4477"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     1
+    ],
+    [
+     [
+      "T-6763"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     1
+    ]
+   ],
    "ld": [
     0,
     null
@@ -504,12 +516,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T20:27:11Z",
-    "ld": 4.1,
+    "at": "2026-12-06T20:30:20Z",
+    "ld": 3.15,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.0,
+     18.3,
      228.3
     ],
     "ss": [
@@ -519,16 +531,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T20:22:26Z",
-    "ld": 4.96,
+    "at": "2026-12-06T20:29:34Z",
+    "ld": 2.72,
     "c": 12,
     "sb": 1,
     "dk": [
-     397.5,
+     396.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -559,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T20:27:10+00:00"
+   "at": "2026-12-06T20:30:27+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T20:27:10+00:00"
+   "at": "2026-12-06T20:30:27+00:00"
   }
  },
  "fw": {
-  "at": 1796588644,
+  "at": 1796588891,
   "s": [
    [
     "main",
@@ -916,18 +928,9 @@
    ]
   ],
   "t": [
-   "T-7492",
-   1796587622,
-   [
-    [
-     "T-7441",
-     1796585143
-    ],
-    [
-     "T-7545",
-     1796587563
-    ]
-   ],
+   "",
+   0,
+   [],
    null
   ],
   "m": [
@@ -1190,13 +1193,28 @@
     "T-7557",
     1796586782,
     0
+   ],
+   [
+    "T-7492",
+    1796588877,
+    3232
+   ],
+   [
+    "T-7441",
+    1796588880,
+    3737
+   ],
+   [
+    "T-7545",
+    1796588880,
+    1317
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11398,
-   9
+   11402,
+   6
   ]
  },
  "operators": [
@@ -1241,10 +1259,10 @@
   "main": 2,
   "lanes": 1,
   "total": 3,
-  "at": "3:27 PM",
+  "at": "3:30 PM",
   "why": "",
-  "at_iso": "2026-12-06T20:27:00+00:00",
+  "at_iso": "2026-12-06T20:30:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 3:30 PM ET</p></section>"
  }
 }

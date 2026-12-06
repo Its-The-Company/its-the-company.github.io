@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T12:12:36.144863+00:00",
+ "at": "2026-12-06T12:15:57.921411+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -66,7 +66,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 294,
+  "runnable_count": 293,
   "blocked_count": 17
  },
  "meter": {
@@ -115,7 +115,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T12:12:00+00:00",
+  "read_at": "2026-12-06T12:16:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -170,14 +170,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T07:12:00-05:00",
+   "at": "2026-12-06T07:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T07:12:00-05:00",
+  "at": "2026-12-06T07:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -319,6 +319,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "The Home Screen layout file can no longer be saved too big to read back, and Undo can no longer...",
+    "at": "2026-12-06T07:15:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Main passes its Xcode checks again: job J-20261206-0625-land-b-439e0d on the MacBook no longer...",
     "at": "2026-12-06T06:52:00-05:00"
@@ -327,22 +332,21 @@
     "w": "Idris",
     "t": "A widget can now be a whole grid of tappable squares (3 x 3 in Small, up to 10 x 10), and the...",
     "at": "2026-12-06T05:41:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A test now proves that when the app gives up on a stuck widget refresh, anything else waiting on...",
-    "at": "2026-12-06T05:41:00-05:00"
    }
   ],
   "count": {
-   "next": 294,
+   "next": 293,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-7487",
+     "Save and read a Home Screen..."
+    ],
     [
      "T-6887",
      "Let a widget declare a board..."
@@ -362,10 +366,6 @@
     [
      "T-2943",
      "Send up the gate build and..."
-    ],
-    [
-     "T-6330",
-     "Smoother animation widgets..."
     ]
    ]
   }
@@ -409,31 +409,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T12:12:36Z",
+  "at": "2026-12-06T12:15:57Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796557596144
+    1796557617921
    ],
    "T-4182": [
     "mergeq",
     "2nd to merge",
-    1796558256144
+    1796558217921
    ],
    "T-6902": [
     "mergeq",
     "3rd to merge",
-    1796554956144
+    1796554977921
    ],
    "T-4188": [
     "mergeq",
     "4th to merge",
-    1796557236144
+    1796557197921
    ],
-   "T-7444": [
-    "testing",
-    "Mac Mini \u00b7 test",
+   "T-7487": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-7461": [
@@ -454,7 +454,7 @@
    "T-4182": "A failing widget says so and can recover",
    "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-4188": "Location, steps and notifications work in scripts and...",
-   "T-7444": "Apply Edit with AI changes without asking",
+   "T-7487": "Save and read a Home Screen layout file",
    "T-7461": "Find why new widgets can't be chosen on the phone",
    "T-4477": "People build a widget from blocks without code"
   },
@@ -463,7 +463,7 @@
    "T-4182": "Idris",
    "T-6902": "Odalys",
    "T-4188": "Idris",
-   "T-7444": "Pernille",
+   "T-7487": "Idris",
    "T-7461": "Idris",
    "T-4477": "Idris",
    "T-6887": "Idris",
@@ -480,11 +480,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T12:12:36Z",
+  "at": "2026-12-06T12:15:57Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 3,
+    "checking": 0,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -492,24 +492,15 @@
     "parked": 6
    },
    "m": {
-    "checking": 30,
+    "checking": null,
     "inline": 32,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 673
+    "parked": 676
    },
-   "cur": [
-    [
-     [
-      "T-4182"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     30
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -517,8 +508,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T12:12:51Z",
-    "ld": 4.91,
+    "at": "2026-12-06T12:15:59Z",
+    "ld": 9.99,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -530,22 +521,20 @@
      953.7
     ],
     "sn": [
-     "iPhone 17e"
+     "pywidget-wk-check"
     ]
    },
    "macbook": {
-    "at": "2026-12-06T11:57:07Z",
-    "ld": 49.74,
+    "at": "2026-12-06T12:14:34Z",
+    "ld": 5.87,
     "c": 12,
-    "sb": 3,
+    "sb": 1,
     "dk": [
-     413.4,
+     414.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -576,15 +565,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T12:12:36+00:00"
+   "at": "2026-12-06T12:15:57+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T12:12:36+00:00"
+   "at": "2026-12-06T12:15:45+00:00"
   }
  },
  "fw": {
-  "at": 1796558980,
+  "at": 1796559228,
   "s": [
    [
     "main",
@@ -883,6 +872,10 @@
     [
      "T-4188",
      1796556028
+    ],
+    [
+     "T-7444",
+     1796559232
     ]
    ],
    null
@@ -992,8 +985,8 @@
   "x": [
    "held",
    "T-4476",
-   7047,
-   6
+   7051,
+   7
   ]
  },
  "operators": [
@@ -1010,6 +1003,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-06T04:52:29-05:00"
   },
@@ -1017,6 +1012,8 @@
    "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-06T05:45:29-05:00"
   }
@@ -1043,10 +1040,10 @@
   "main": 0,
   "lanes": 2,
   "total": 2,
-  "at": "7:12 AM",
+  "at": "7:16 AM",
   "why": "",
-  "at_iso": "2026-12-06T12:12:00+00:00",
+  "at_iso": "2026-12-06T12:16:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:12 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 7:16 AM ET</p></section>"
  }
 }

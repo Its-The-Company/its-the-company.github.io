@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T13:20:09.301133+00:00",
+ "at": "2026-12-06T13:23:09.634205+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7489 presets and ranked guess",
    "model": "",
    "started": "2026-12-06T13:12:24.026Z",
-   "seconds": 465,
+   "seconds": 645,
    "finished": null
   }
  ],
@@ -45,7 +45,7 @@
    "model": "",
    "started": "2026-12-06T13:09:12.995Z",
    "seconds": null,
-   "finished": "2026-12-06T13:19:15.772000+00:00"
+   "finished": "2026-12-06T13:23:01.550000+00:00"
   },
   {
    "name": "pernille",
@@ -75,8 +75,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 292,
-  "blocked_count": 18
+  "runnable_count": 291,
+  "blocked_count": 19
  },
  "meter": {
   "five_hour": {
@@ -124,7 +124,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T13:20:00+00:00",
+  "read_at": "2026-12-06T13:23:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -185,7 +185,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T08:20:00-05:00",
+  "at": "2026-12-06T08:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -352,10 +352,10 @@
    }
   ],
   "count": {
-   "next": 292,
+   "next": 291,
    "wait": 1,
-   "blocked": 17,
-   "you": 7
+   "blocked": 18,
+   "you": 8
   },
   "fin": {
    "n": 13,
@@ -426,31 +426,36 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T13:19:51Z",
+  "at": "2026-12-06T13:23:09Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796560611609
+    1796560629634
    ],
    "T-4182": [
     "mergeq",
     "2nd to merge",
-    1796558211609
+    1796558229634
    ],
    "T-6902": [
     "mergeq",
     "3rd to merge",
-    1796554971609
+    1796554929634
    ],
    "T-7461": [
     "mergeq",
     "4th to merge",
-    1796563191609
+    1796563149634
    ],
    "T-5830": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4477": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -466,6 +471,7 @@
    "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-7461": "Find why new widgets can't be chosen on the phone",
    "T-5830": "Pick animation frames or take them from a video",
+   "T-4477": "People build a widget from blocks without code",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
@@ -474,6 +480,7 @@
    "T-6902": "Odalys",
    "T-7461": "Idris",
    "T-5830": "Idris",
+   "T-4477": "Idris",
    "T-7465": "Maren",
    "T-7488": "Idris",
    "T-7487": "Idris",
@@ -490,7 +497,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T13:19:51Z",
+  "at": "2026-12-06T13:23:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -503,12 +510,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 63,
+    "inline": 66,
     "conflicted": null,
     "failed": null,
-    "held": 3856,
+    "held": 3859,
     "retry": null,
-    "parked": 577
+    "parked": 581
    },
    "cur": [],
    "ld": [
@@ -518,19 +525,21 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T13:19:41Z",
-    "ld": 1.7,
+    "at": "2026-12-06T13:23:10Z",
+    "ld": 7.41,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     24.8,
+     24.4,
      228.3
     ],
     "ss": [
      63.1,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
     "at": "2026-12-06T13:12:33Z",
@@ -573,15 +582,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T13:20:09+00:00"
+   "at": "2026-12-06T13:23:09+00:00"
   },
   "bl": {
-   "n": 18,
-   "at": "2026-12-06T13:20:09+00:00"
+   "n": 19,
+   "at": "2026-12-06T13:23:09+00:00"
   }
  },
  "fw": {
-  "at": 1796563100,
+  "at": 1796563346,
   "s": [
    [
     "main",
@@ -774,15 +783,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-7461/Idris",
-    "building",
-    1796553929,
-    [],
     0,
     0
    ],
@@ -1024,7 +1024,7 @@
   "x": [
    "held",
    "T-4188",
-   10972,
+   10976,
    7
   ]
  },
@@ -1079,10 +1079,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "8:20 AM",
+  "at": "8:23 AM",
   "why": "",
-  "at_iso": "2026-12-06T13:20:00+00:00",
+  "at_iso": "2026-12-06T13:23:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:23 AM ET</p></section>"
  }
 }

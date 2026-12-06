@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T08:34:08.512117+00:00",
+ "at": "2026-12-06T08:37:20.042346+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,18 +27,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "idris",
    "task": "[test] T-7442 widget gallery step",
    "model": "",
    "started": "2026-12-06T07:41:48.856Z",
-   "seconds": 3139,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T08:35:21.727000+00:00"
+  },
   {
    "name": "maren",
    "task": "[build] T-7094 finish no-change reason",
@@ -59,24 +58,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 312,
+  "runnable_count": 313,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 13.0,
+   "pct": 14.0,
    "resets_at": "2026-12-06T06:30:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T03:14:48.973262-05:00",
+   "read_at": "2026-12-06T03:35:03.333928-05:00",
    "source": "live",
-   "left": 87.0,
+   "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 2.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T03:14:48.973262-05:00",
+   "read_at": "2026-12-06T03:35:03.333928-05:00",
    "source": "live",
    "left": 98.0,
    "left_words": "of your weekly allowance left"
@@ -88,7 +87,7 @@
    "read_at": "2026-12-06T03:05:32.925033-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T03:14:48.973262-05:00"
+  "read_at": "2026-12-06T03:35:03.333928-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -108,7 +107,7 @@
   "week_pct": 2.79,
   "usage_pct": 76.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T08:34:00+00:00",
+  "read_at": "2026-12-06T08:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T03:34:00-05:00",
+  "at": "2026-12-06T03:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -236,10 +235,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[test] T-7442 widget gallery step",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
    "model": null,
-   "since": "2026-12-06T07:41:48.856Z",
+   "since": null,
    "next": []
   },
   {
@@ -284,16 +283,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "test",
-    "t": "Open PyWidget's pages in the widget test's gallery step",
-    "at": "2026-12-06T07:41:48.856Z",
-    "o": "c",
-    "task": "T-7442"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -385,7 +375,7 @@
    }
   ],
   "count": {
-   "next": 312,
+   "next": 313,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -434,7 +424,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T08:34:01Z",
+  "at": "2026-12-06T08:37:01Z",
   "s": {
    "T-4181": [
     "merged",
@@ -459,7 +449,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T08:34:01Z",
+  "at": "2026-12-06T08:37:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -475,9 +465,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3570,
+    "held": 3573,
     "retry": null,
-    "parked": 465
+    "parked": 468
    },
    "cur": [],
    "ld": [
@@ -487,32 +477,34 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T08:33:40Z",
-    "ld": 2.41,
+    "at": "2026-12-06T08:37:03Z",
+    "ld": 10.15,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     31.8,
+     31.7,
      228.3
     ],
     "ss": [
      63.4,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-12-06T08:27:47Z",
-    "ld": 3.75,
+    "at": "2026-12-06T08:34:04Z",
+    "ld": 25.51,
     "c": 12,
     "sb": 2,
     "dk": [
-     371.7,
+     370.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -543,15 +535,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T08:34:08+00:00"
+   "at": "2026-12-06T08:37:20+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T08:34:08+00:00"
+   "at": "2026-12-06T08:37:11+00:00"
   }
  },
  "fw": {
-  "at": 1796545967,
+  "at": 1796546096,
   "s": [
    [
     "main",
@@ -1014,7 +1006,7 @@
   "x": [
    "held",
    "T-4188",
-   10687,
+   10689,
    6
   ]
  },
@@ -1099,13 +1091,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "3:34 AM",
+  "total": 6,
+  "at": "3:37 AM",
   "why": "",
-  "at_iso": "2026-12-06T08:34:00+00:00",
+  "at_iso": "2026-12-06T08:37:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:37 AM ET</p></section>"
  }
 }

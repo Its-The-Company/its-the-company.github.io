@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T13:07:59.460651+00:00",
+ "at": "2026-12-06T13:09:40.944642+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -29,16 +29,24 @@
  },
  "workers": [
   {
+   "name": "odalys",
+   "task": "[tools] T-7507 review fixes",
+   "model": "",
+   "started": "2026-12-06T13:09:12.995Z",
+   "seconds": 27,
+   "finished": null
+  }
+ ],
+ "who": "Odalys",
+ "recent": [
+  {
    "name": "pernille",
    "task": "[review] T-7507 applier plugin keys",
    "model": "",
    "started": "2026-12-06T13:03:06.020Z",
-   "seconds": 293,
-   "finished": null
-  }
- ],
- "who": "Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T13:09:04.932000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[tools] T-7507 applier allows plugins",
@@ -62,14 +70,6 @@
    "started": "2026-12-06T12:16:17.812Z",
    "seconds": null,
    "finished": "2026-12-06T12:44:36.637000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7487 second read",
-   "model": "",
-   "started": "2026-12-06T11:40:54.423Z",
-   "seconds": null,
-   "finished": "2026-12-06T11:41:32.004000+00:00"
   }
  ],
  "queue": {
@@ -124,7 +124,7 @@
   "week_pct": 2.79,
   "usage_pct": 63.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T13:08:00+00:00",
+  "read_at": "2026-12-06T13:09:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -181,7 +181,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -190,14 +190,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T08:04:00-05:00",
+   "at": "2026-12-06T08:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T08:08:00-05:00",
+  "at": "2026-12-06T08:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -214,11 +214,11 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "running",
-   "task": "[review] T-7507 applier plugin keys",
+   "task": "[tools] T-7507 review fixes",
    "model": null,
-   "since": "2026-12-06T13:03:06.020Z",
+   "since": "2026-12-06T13:09:12.995Z",
    "next": []
   },
   {
@@ -230,9 +230,9 @@
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "next",
-   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
+   "task": "Pernille, P1, continuation of T-2609: after...",
    "model": null,
    "since": null,
    "next": []
@@ -265,10 +265,10 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Odalys",
+    "k": "tools",
     "t": "Let approved proposals add plugins to settings",
-    "at": "2026-12-06T13:03:06.020Z",
+    "at": "2026-12-06T13:09:12.995Z",
     "o": "c",
     "task": "T-7507"
    }
@@ -438,31 +438,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T13:07:46Z",
+  "at": "2026-12-06T13:09:23Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796560606811
+    1796560583654
    ],
    "T-4182": [
     "mergeq",
     "2nd to merge",
-    1796558206811
+    1796558243654
    ],
    "T-6902": [
     "mergeq",
     "3rd to merge",
-    1796554966811
+    1796554943654
    ],
    "T-7488": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4477": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -483,7 +478,6 @@
    "T-4182": "A failing widget says so and can recover",
    "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-7488": "Arrange widgets and app tiles on a phone-shaped grid",
-   "T-4477": "People build a widget from blocks without code",
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-7461": "Find why new widgets can't be chosen on the phone"
   },
@@ -492,7 +486,6 @@
    "T-4182": "Idris",
    "T-6902": "Odalys",
    "T-7488": "Idris",
-   "T-4477": "Idris",
    "T-7465": "Maren",
    "T-7461": "Idris",
    "T-7487": "Idris",
@@ -510,7 +503,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T13:07:46Z",
+  "at": "2026-12-06T13:09:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -523,12 +516,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 71,
+    "inline": 72,
     "conflicted": null,
     "failed": null,
-    "held": 3844,
+    "held": 3845,
     "retry": null,
-    "parked": 565
+    "parked": 567
    },
    "cur": [],
    "ld": [
@@ -538,12 +531,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T13:06:57Z",
-    "ld": 2.16,
+    "at": "2026-12-06T13:09:24Z",
+    "ld": 1.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.5,
+     22.3,
      228.3
     ],
     "ss": [
@@ -553,15 +546,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T12:55:15Z",
-    "ld": 4.77,
+    "at": "2026-12-06T13:06:58Z",
+    "ld": 5.55,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     415.3,
+     412.7,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -591,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T13:07:59+00:00"
+   "at": "2026-12-06T13:09:40+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-06T13:07:46+00:00"
+   "at": "2026-12-06T13:09:29+00:00"
   }
  },
  "fw": {
-  "at": 1796562355,
+  "at": 1796562479,
   "s": [
    [
     "main",
@@ -802,7 +797,7 @@
     1796553929,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1036,7 +1031,7 @@
   "x": [
    "held",
    "T-4188",
-   10960,
+   10962,
    7
   ]
  },
@@ -1100,10 +1095,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "8:08 AM",
+  "at": "8:09 AM",
   "why": "",
-  "at_iso": "2026-12-06T13:08:00+00:00",
+  "at_iso": "2026-12-06T13:09:00+00:00",
   "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:08 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:09 AM ET</p></section>"
  }
 }

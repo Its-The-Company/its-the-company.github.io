@@ -87,7 +87,7 @@ New strings, DRAFT C51, not yet on the sheets. 0 hits for "app".
 | `st.name` | [file] is a name a widget keeps for itself; rename it | the [reason] for s2 item 4 |
 | `vo.stale.sent` | {widget}. Last updated {good_time}. | VoiceOver for the new clock triggers; the current string needs a `stale_after` |
 | `con.part.notsent` | [file] didn't reach its widget [id] with its project's changes. [reason] | console, once per file and reason: a Widget part other than the open file refused at a boundary (T-1905), or a refused part retried (T-5634); added by Idris 11-23, not yet reviewed |
-| `con.refresh.fail` | [file] reached its widget [id], but the widget's refresh failed: [Error] in [path], line [n]. The widget keeps its last picture until a refresh works. | console, once per widget file until a refresh works, after a boundary's refresh that raised or timed out (s3 item 2); [path] is the file under the project, the widget's own file by its name; not said while that file's `st.main` line stands; added by Idris 12-04 (T-0866), not yet reviewed |
+| `con.refresh.fail` | [file] reached its widget [id], but the widget's refresh failed: [Error] in [path], line [n]. The widget keeps its last picture until a refresh works. | console, once per widget file until a refresh works, after a boundary's refresh that raised or timed out (s3 item 2); [path] is the file under the project, the widget's own file by its name; not said while that file's `st.main` line stands, and said once that line clears if the failure stays (Pernille's L1, 12-06); added by Idris 12-04 (T-0866), not yet reviewed |
 
 </div>
 

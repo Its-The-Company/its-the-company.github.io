@@ -204,6 +204,23 @@ fd5ad8ebaf's tree for these files; WidgetKitCheckTests.swift and the two docs pa
 - Next: apply the patch, build-for-testing, run testE + testWDice alone; if green, plan check 4, then commit as
   "T-7003 Idris: partial, ..." (no Plain/Evidence/ws: (1) and (2) still need a phone film). If setWidget still lists
   0, go back to the live query for the match (L2 reopened with Pernille).
+
+## Session 12-06 early (Idris, personal/b2): T-0510, T-0866, T-7186 committed (MERGE POINT: yes)
+
+- 4255e001f4 T-0510 (partial): the drafted save-then-intent test, red with source(for:in:) on another name
+  (J-20261206-0534-land-chk-a5ab71-1-16be3a, line 1921). Open: (b) ProvidesDialog + phrase (Maren's words), (c) error copy (C51).
+- 36e50dd28c T-0866 (partial): Pernille's L1 (a failure held back by st.main is said once it clears) and L2 (5 ms
+  slack on the status.json stamp, not 1 s); red at lines 887 and 894 in the same job. Open: status.json's refusal
+  for the clock, project rows st.fail / st.main, con.refresh.fail copy (C51).
+- 8b53fae391 T-7186 (finishes it, Plain/Evidence/ws): row() scrolls to certifi; the large-text test runs on every
+  UI run; documents/app/acknowledgements.md + code-drawn svg; shots in ops/evidence/T-4190. Note: the Mac mini run
+  that made the shots (xcodebuild-20261206-062456) failed earlier at open()'s 5 Settings swipes at AX5 (line 20);
+  the runner passed. Untested 20-swipe fix: scratch T-4184-idris/s1206/t7186-open-swipes-untested.patch.
+- Checks: host 6342/0; whole unit target 3865/0, 4 skipped (J-20261206-0541-land-chk-a5ab71-1-368f4d); UI
+  Acknowledgements + Projects + AddWidget 16/0, 1 skipped (J-20261206-0601-land-chk-a5ab71-1-48c302).
+- Next: Pernille's review of the branch, then the merge (feature_session.py landed T-4184 --since <main before>).
+- Runner note: the T-7194 cap (2 in-work jobs per clone) was full from 5:11 AM to 5:34 AM; scratch s1206/try_run.sh asks
+  each time a slot frees (slot_free.sh watches origin/macbook-results).
 {% endraw %}
 
 </div>

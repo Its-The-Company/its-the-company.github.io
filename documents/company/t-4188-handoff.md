@@ -1,16 +1,46 @@
 ---
 layout: "default"
-title: "T-4188 handoff (Idris, updated 2026-12-04)"
+title: "T-4188 handoff (Idris, updated 2026-12-06)"
 section: "documents"
 description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20261126-0346-land-chk-a5ab71-3-428d99, whole PyWidgetTests, 2456 run, 0 failures, 2 skipped (GalleryModesSnapshotTests, as before)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4188-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 44 · Fri Dec 4</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-04)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-06)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 2026-12-06 (b), from main 13fe492967: T-5850 finished (1c9f4e4b9e); T-6891 built and seen but NOT committed (merge point)
+
+- One-time: `xcodegen generate`; build-for-testing `--here` 3:46 AM, exit 0 (ops/runs/xcodebuild-20261206-034612.log).
+- T-5850 done, 1c9f4e4b9e (Plain/Evidence/ws). Test X ran for the first time (its own pywidget-wk-check Simulator, not
+  the shared iPhone 17e): the location widget ran in PyWidgetLocationExtension and drew a real fix, but 53.27 (xc.sh's
+  T-0532 position, set after the script's). xc.sh now takes XC_SIM_POSITION; rerun 5:34 AM passed, "drew LAT 51.5007"
+  (ops/runs/xcodebuild-20261206-053406.log; shot documents/app/t5850/). Odalys's 12-04 text-check note was written and
+  then refused by the pre-commit hook (T-4753: no test reads app source as text), so it is not in; the default reload
+  of WidgetActivityView.swift stays covered by review only.
+- Whole PyWidgetTests with the T-6891 tree: 3846 executed, 0 failures, 4 skipped, J-20261206-0406-land-chk-a5ab71-2-076648.
+  Host: 2 interpreters, 48 suites, 6396 tests, 0 failed.
+- T-6891, NOT committed: feature_session check said MERGE POINT: yes (minute 143, bound 1 step) right after T-5850.
+  The work is complete and tested, and is still in this worktree uncommitted (a revert to a clean tree was refused by
+  the classifier, so it was left in place); a copy is the patch in scratch T-4188-idris/t6891-boardgames.patch (31
+  files, with shots). What it is: a free premade "Board games" (boardgames.py, Medium and Large), Game choice
+  Tic-tac-toe or Checkers, every square a ui.Board cell running `play`, New game button; registered as dice was
+  (pro-flags free, catalog + tree, first render, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> lists incl. widgetkit_check.sh's WK_LANE_NAMES, Swift/Python
+  premade lists, 16 bundled); premade-inputs.md s10, CATALOG.md. Tests: test_premade_boardgames.py 27/0 (rules, a
+  5-tap game through the real runner in the widget lane); BoardGamesPremadeTests passed in the whole-target job above;
+  seen: WidgetKitCheckTests.testWBoardGamesTicTacToeIsPlayedToAWinOnAMediumWidget passed 5:34 AM (5 taps, each in the
+  state and the cell's name in 2.3 to 5.7 s, the widget then reads "X wins"; shots documents/app/t6891/ in the patch).
+  Next session: commit it as the T-6891 finishing commit (message draft scratch t6891-msg.txt; Evidence
+  documents/app/t6891/tictactoe-medium-5.png). The plan's UI step names all of WidgetKitCheckTests; on the runner its
+  Home Screen tests are red for T-7442, so its evidence is the widgetkit_check.sh run above.
+- T-7003, T-7004, T-7005: not started (merge point). T-7004 draft engine (own code, no copied engine): scratch
+  chess_engine_draft.py, perft 20/400/8902 from the start and 48/2039 on Kiwipete; Mac host times at levels 1-3 under
+  0.12 s; the iPhone/Simulator memory and time measurement is the step's real work. chess_ui_draft.py beside it.
+  T-7003 waits as before (T-4184 handoff: Jeremy's answer on "no pause", a phone film, check 4 / T-7442).
+
+
 ## Session 2026-12-04 (b4), from main d7bbf51192: T-5850 review notes committed (partial); test X still not run
 
 - One-time: `xcodegen generate`. The 9:41 PM build-for-testing ask was turned away (75: two pre-merge checks of this clone
@@ -72,7 +102,7 @@ description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20
 - T-0543: no commit. Re-checked on dc425b097b: still nothing in Swift or the runtime purges a widget from `.trash`
   (WidgetID.trashName and the tests only; the installer's `.trash-*` is its own staging), so L4 has nothing to hook.
 - T-4834: Wrenna's, untouched (privacy-policy-draft.md was modified in this worktree by her parallel run; left out).
-- T-5850: no commit. The 11-25 handoff's wait is stale: Pernille's word is on main (3aeac55cf4, "the location <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>
+- T-5850: no commit. The 11-25 handoff's wait is stale: Pernille's word is on main (3aeac55cf4, "the location lane
   decision and lane.py's send_lane side"), the extension landed (d7b9aa705d, 3140357c6b; Odalys's review ac91938765),
   and test X was written (92e43858f2). What is left is the Done when's Simulator run: `WK_LANE=1 WK_LOCATION=1
   WK_ONLY=testXLocationWidgetRunsInTheLocationExtension pywidget/ios/scripts/widgetkit_check.sh`, a long WidgetKit job

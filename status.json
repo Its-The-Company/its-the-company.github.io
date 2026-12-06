@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T18:45:03.863533+00:00",
+ "at": "2026-12-06T18:48:26.442878+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T17:14:17.322Z",
-   "seconds": 5446,
+   "seconds": 5649,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 5458,
+   "seconds": 5660,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7492 review fixes",
    "model": "opus",
    "started": "2026-12-06T18:39:49.463Z",
-   "seconds": 314,
+   "seconds": 516,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 18.15,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T18:45:00+00:00",
+  "read_at": "2026-12-06T18:48:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -187,7 +187,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T13:44:00-05:00",
+   "at": "2026-12-06T13:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 2,
-  "at": "2026-12-06T13:45:00-05:00",
+  "at": "2026-12-06T13:48:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -463,17 +463,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T18:45:03Z",
+  "at": "2026-12-06T18:48:26Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796580903863
+    1796580926442
    ],
    "T-6763": [
     "mergeq",
     "2nd to merge",
-    1796582103863
+    1796582126442
+   ],
+   "T-7441": [
+    "mergeq",
+    "3rd to merge",
+    1796582726442
    ],
    "T-7536": [
     "mergetest",
@@ -490,12 +495,14 @@
   "nm": {
    "T-4477": "People build a widget from blocks without code",
    "T-6763": "Fix the red swift strings catalog test",
+   "T-7441": "Fit the premades and wording to the extra-large sizes",
    "T-7536": "Draw a board on the Lock Screen as one picture",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4477": "Idris",
    "T-6763": "Pernille",
+   "T-7441": "Idris",
    "T-7536": "Idris",
    "T-4183": "Idris",
    "T-7532": "Ines",
@@ -507,11 +514,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T18:45:03Z",
+  "at": "2026-12-06T18:48:26Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 2,
     "held": 2,
@@ -520,12 +527,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 3,
     "conflicted": null,
-    "failed": 7,
-    "held": 2141,
+    "failed": 11,
+    "held": 2145,
     "retry": null,
-    "parked": 712
+    "parked": 716
    },
    "cur": [],
    "ld": [
@@ -535,12 +542,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T18:44:42Z",
-    "ld": 6.07,
+    "at": "2026-12-06T18:47:56Z",
+    "ld": 5.81,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.0,
+     20.6,
      228.3
     ],
     "ss": [
@@ -590,15 +597,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T18:45:03+00:00"
+   "at": "2026-12-06T18:48:26+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T18:45:03+00:00"
+   "at": "2026-12-06T18:48:26+00:00"
   }
  },
  "fw": {
-  "at": 1796582612,
+  "at": 1796582736,
   "s": [
    [
     "main",
@@ -712,15 +719,6 @@
       1
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-7441/Idris",
-    "building",
-    1796575892,
-    [],
     0,
     0
    ],
@@ -1029,7 +1027,7 @@
   "x": [
    "held",
    "T-4188",
-   11297,
+   11299,
    8
   ]
  },
@@ -1092,10 +1090,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "1:45 PM",
+  "at": "1:48 PM",
   "why": "",
-  "at_iso": "2026-12-06T18:45:00+00:00",
+  "at_iso": "2026-12-06T18:48:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:48 PM ET</p></section>"
  }
 }

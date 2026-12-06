@@ -15,7 +15,7 @@ Maren, 2026-12-05, redrawn from 10:55 PM ET (by `date`). Part of T-4477, the Bui
 
 **What this answers.** an Investor wrote a comment on #325 (c7450315202, 9:56 PM ET on 12-05). Its items 2 to 8 change the Builder, and item 2 says "Make mockups before implementing." Each frame below names the item it answers. Item 1 (Claude's edits apply without a Keep step, T-7444) has no screen of its own. The chat frames are drawn with it already in place.
 
-**How the frames are made.** There are 14 SVG frames in `builder-layout-2/`: 13 iPhone frames at 390 x 844 pt (the iPhone 17e's class of screen) and one 11-inch iPad frame in landscape (1180 x 820 pt). `builder-layout-2/draw.py` writes them in plain Python, as geometry and text. No image model was used, nothing was downloaded or traced, and the type uses system font names only (SF Pro, New York, SF Mono). The icons are stand-in paths. The build uses the SF Symbol named in the decisions below. Evan's three screenshots (`research/inbound/325/20261206T025557-*.png`) were read only to see today's Builder.
+**How the frames are made.** There are 17 SVG frames in `builder-layout-2/`: 16 iPhone frames at 390 x 844 pt (the iPhone 17e's class of screen) and one 11-inch iPad frame in landscape (1180 x 820 pt). `builder-layout-2/draw.py` writes them in plain Python, as geometry and text. No image model was used, nothing was downloaded or traced, and the type uses system font names only (SF Pro, New York, SF Mono). The icons are stand-in paths. The build uses the SF Symbol named in the decisions below. Evan's three screenshots (`research/inbound/325/20261206T025557-*.png`) were read only to see today's Builder.
 
 - `python3 draw.py` writes the frames.
 - `python3 draw.py --check` exits 1 unless every frame meets all of these:
@@ -145,12 +145,56 @@ Maren, 2026-12-05, redrawn from 10:55 PM ET (by `date`). Part of T-4477, the Bui
 
 **Why.** It is the same Builder, side by side. The stage and its tools are pinned on the left, and the list scrolls on the right with rows opening in place. Edit with AI sits at the bottom of the left side, and its chat opens over the right side, so the widget is never covered.
 
+### 9. Resizable preview: usual, expanded and folded, with the views under it (T-7464)
+
+Added 2026-12-05, from 11:24 PM ET (by `date`). This answers an Investor on #325 (c7451334235, 11:14 PM ET): "the ability to resize the preview screen, both to expand it (for easier resizing/moving editing), and to collapse it (for easier layer editing, and code editing (if the IDE is going to be fully integrated into the builder to be a combined view))".
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 9. Resizable preview: usual, expanded and folded, with the views under it…, scrolls sideways" data-n="1 2 3" style="--tw:212px" markdown="1">
+
+| 14 Usual | 15 Expanded, while dragging | 16 Folded |
+|---|---|---|
+|  |  |  |
+
+</div>
+
+
+**Why.** Evan asked for the preview to grow for moving and resizing pieces, and to shrink for editing layers and code. There is one control for both: a **size handle** under the tool row. It is a 36 x 5 pt grabber in a 44 pt tall target, between the pinned preview and what scrolls under it. Drag it down to expand the preview and up to fold it. When it is let go, it settles at the nearest of three sizes:
+
+- **Usual** (frame 14) is the stage at 190 pt, as in frames 02 to 12. Every editing session starts here.
+- **Expanded** (frame 15) grows the stage to leave room for the tool row, the handle, the views and about two rows of the list. That is 460 pt on this iPhone. Fit, the zoom that fills the stage, follows the stage's size: a Small widget draws at 200% here, which is the precise work frame 08 does by pinching. Pinch still zooms from there (100 to 400%), and Fit goes back to the stage's fill. The tool row moves down with the stage, so size, Undo, Redo, Theme and Add stay in reach.
+- **Folded** (frame 16) is one line, 54 pt: the widget small, its name, its size and what is chosen, with Undo and Redo. A tap on the line opens it to Usual. The size control, Theme and Add need the widget in view, so they come back with it. The list gets the height. The hidden-layers note says to open the preview to choose Medium.
+
+**The handle's states:**
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 9. Resizable preview: usual, expanded and folded, with the views under it…, scrolls sideways" style="--tw:540px" markdown="1">
+
+| State | Drawn as |
+|---|---|
+| At rest | the grey grabber (`lineStrong`), frames 14 and 16 |
+| While dragged | red (the accent) and 48 pt wide, with a chip naming the size it will settle at, frame 15 |
+| VoiceOver and Switch Control | one adjustable element, "Preview size, Usual", whose swipe up and down step through Folded, Usual and Expanded, with the actions Fold, Usual and Expand; it is never drag-only |
+
+</div>
+
+
+A double tap on the handle toggles between Folded and Usual. With Reduce Motion, the size changes without the slide.
+
+**The views under it.** The handle sits between the tool row and a view picker, **Layers \| Code \| AI**. This is T-7463's proposal ([`pywidget/docs/research/builder-code-view.md`](builder-code-view.html), frame 01), drawn here so the three sizes are seen with it. Whether the code editor sits inside the Builder, and whether AI becomes a view (in which case the bottom Edit with AI button of frames 01 to 12 goes), is the Investors' call. These frames draw it as an option, and the question is asked on #325. If the answer is no, the picker goes and the handle sits on the hairline above the list, with nothing else changed. The folded preview while typing code is T-7463's frame 03:
+
+
+
+**The size is kept for the editing session.** Leaving editing (Save or Discard) brings back Usual next time. On iPhone, the preview folds by itself while the keyboard is up in the Code view (T-7463), and it comes back when the keyboard goes, unless the person folded it.
+
+**iPad.** The preview is a column (frame 13), so the handle is the divider between the columns (T-7463's frame 07). Dragging it widens or narrows the preview, and dragging it to the edge folds the preview to one line at the column's top.
+
 ## Decisions for the builders
 
 Identifiers marked *new* are proposals. The others exist today and keep their names. SF Symbols are Maren's picks, and Idris confirms each one at build time.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Decisions for the builders, scrolls sideways" style="--tw:1152px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Decisions for the builders, scrolls sideways" style="--tw:1152px" markdown="1">
 
 | Control | Identifier | Symbol | States |
 |---|---|---|---|
@@ -182,6 +226,9 @@ Identifiers marked *new* are proposals. The others exist today and keep their na
 | Chat minimize | `builder.aiedit.minimize` *new* | `chevron.down` | |
 | Composer | `builder.aiedit.field`, `.send`, `.attach`, `.model` *new* | `arrow.up`, `plus`, `chevron.down` | Send is dimmed when the field is empty; the model menu lists the setting's models (`AIEditModel`) |
 | Change card | `builder.aiedit.change.<file>` *new* | `doc` | closed (file, +n −n), open (its lines); Undo this change |
+| Preview size handle | `builder.preview.size` *new* | none (a grabber) | at rest grey; dragged red and wider with a chip ("Folded", "Usual", "Expanded"); adjustable for VoiceOver, with Fold, Usual and Expand; a double tap toggles Folded and Usual (section 9) |
+| Folded preview line | `builder.preview.folded` *new* | `arrow.uturn.backward`, `arrow.uturn.forward` | the widget small, its name, size and choice; a tap opens it to Usual; reads the widget's spoken words |
+| Views | `builder.views` *new*, `.layers`, `.code`, `.ai` | none (segmented) | an option until the Investors answer (section 9); Layers chosen when editing starts |
 
 </div>
 
@@ -209,6 +256,15 @@ These are on the board already, from the same comment. Each one builds the frame
 - T-7452: the chat as the project's one session, without key settings (frame 11).
 - T-7453: words and data in a Text (frame 09); the Button's function action waits on question 1 (frame 10).
 - T-7444: changes apply without Keep (frame 11's cards and Undo).
+
+Section 9 (T-7464) changes these waiting lines and adds one:
+
+- T-7449 (the pinned preview over the list): the stage's height is no longer fixed, and the handle sits between the tool row and the list (frames 14 to 16).
+- T-7450 (pinch zoom): Fit follows the stage's size, so Expanded's Fit is 200% for a Small widget (frame 15).
+- T-7447 (the chosen size's layers): the folded line's note says to open the preview to choose Medium (frame 16).
+- T-7451 (Edit with AI at the bottom): it changes only if the Investors choose AI as a view (section 9).
+- **New, for the Operator to add:** `[build] Resize the Builder's preview with a handle: usual, expanded and folded` \| Idris with Maren, P1: the size handle and its three sizes, the folded line, and the adjustable element for VoiceOver, as section 9 and frames 14 to 16 draw them, after T-7449 and T-7450. Done when: seen: on the iPhone 17e Simulator the handle settles at each size, and VoiceOver steps through them.
+- The Layers \| Code \| AI views wait for the Investors' answer on #325 (T-7463).
 
 The first drawing of this line (fec27571e0) also put T-7454 to T-7459 on the board, and these cover the same work as T-7446 and T-7448 to T-7451. The Operator should keep one line of each pair. This doc doesn't change the board.
 {% endraw %}

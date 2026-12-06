@@ -181,6 +181,29 @@ touch is up to about 0.6 s less): J-20261205-0741-land-chk-a5ab71-1-34b039: cold
 1.61, 1.95, 1.58 s (scratch t7003-film-J-20261205-0741.txt); J-20261205-0722-land-chk-a5ab71-1-585f9d and
 J-20261205-0729-land-chk-a5ab71-1-303f8e also passed in the same 1.6-2.0 s warm and 3.6 s cold range. The picture
 changes once to the landed face; no tumble plays on the Simulator. T-7231 measures the tap time on its own line.
+
+## T-7003 (P1): seventh session, 12-05 night (personal/b)
+
+No commit for T-7003: plan check 4 not green. The <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> copy (refs/archive/parked/b3/20261205-194802-50586) held
+5d2f039f55 (the seen test testWDiceTapRollsCoinTapFlipsAndEachShowDraws, partial, never landed) and, in T-4183's
+handoff, Pernille's review fixes as a patch (M1, M2, L1, L2). Both applied clean here and are saved together, with two
+more test-helper changes, as one patch: scratch T-7003-idris/T-7003-seen-test-and-T-7442.patch (applies clean at
+fd5ad8ebaf's tree for these files; WidgetKitCheckTests.swift and the two docs pages only, no app code).
+- Host 6262/0 (3.9.6, 3.13.18). build-for-testing ran the whole unit target: 3780/0, 4 skipped
+  (J-20261205-2135-land-chk-a5ab71-1-226644), and 3780/0, 3 skipped with the gallery wait below
+  (J-20261205-2223-land-chk-a5ab71-2-56365d).
+- Check 4 red, J-20261205-2151-land-chk-a5ab71-1-209432 (55 run, 10 failed): every Home Screen test at addTreeWidget
+  ("no Python widget Small page"; the failure's tree shows the search list with the PyWidget cell and the keyboard
+  up: the detail sheet never opened, and "Add Widget" matched the Home Screen's own button). Fix in the patch
+  (T-7442): wait for a gallery page itself, else close the keyboard and tap the result again (3 tries).
+- With it, testE and testWDice alone (J-20261205-2239-land-chk-a5ab71-2-352676): both placed (the retry branch
+  never fired, so the detail opened at once that run), then both failed in setWidget: "0 listed but none inside the
+  list" after 9 swipes over a 5-page list of "Keep (<id>.widget)" rows. Suspect: review L2's whole-SpringBoard
+  snapshot (rows()), its error swallowed by try?. The patch now snapshots the list itself and prints/counts snapshot
+  errors in the failure message. NOT run: from 11:00 PM to 11:40 PM every ask was exit 75 (the clone's 2-job cap full).
+- Next: apply the patch, build-for-testing, run testE + testWDice alone; if green, plan check 4, then commit as
+  "T-7003 Idris: partial, ..." (no Plain/Evidence/ws: (1) and (2) still need a phone film). If setWidget still lists
+  0, go back to the live query for the match (L2 reopened with Pernille).
 {% endraw %}
 
 </div>

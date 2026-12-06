@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T07:19:01.469038+00:00",
+ "at": "2026-12-06T07:22:03.029945+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,28 @@
    "task": "[research] T-7483 Home Screen planner",
    "model": "fable",
    "started": "2026-12-06T07:10:42.598Z",
-   "seconds": 498,
+   "seconds": 680,
    "finished": null
   },
+  {
+   "name": "ines",
+   "task": "[review] T-7482",
+   "model": "opus",
+   "started": "2026-12-06T07:21:34.566Z",
+   "seconds": 28,
+   "finished": null
+  }
+ ],
+ "who": "Wrenna, Ines",
+ "recent": [
   {
    "name": "odalys",
    "task": "[ops] T-7481 T-7482 plugin and wording proposals",
    "model": "opus",
    "started": "2026-12-06T07:12:27.728Z",
-   "seconds": 393,
-   "finished": null
-  }
- ],
- "who": "Wrenna, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T07:19:55.376000+00:00"
+  },
   {
    "name": "maren",
    "task": "[build] T-7094 finish no-change reason",
@@ -97,7 +105,7 @@
   "week_pct": 2.61,
   "usage_pct": 100.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T07:19:00+00:00",
+  "read_at": "2026-12-06T07:22:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -131,7 +139,7 @@
   }
  ],
  "disk": {
-  "free_gb": 37,
+  "free_gb": 36,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -140,14 +148,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T02:15:00-05:00",
+   "at": "2026-12-06T02:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T02:19:00-05:00",
+  "at": "2026-12-06T02:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -172,11 +180,11 @@
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Ines",
    "state": "running",
-   "task": "[ops] T-7481 T-7482 plugin and wording proposals",
+   "task": "[review] T-7482",
    "model": "opus",
-   "since": "2026-12-06T07:12:27.728Z",
+   "since": "2026-12-06T07:21:34.566Z",
    "next": []
   },
   {
@@ -196,9 +204,9 @@
    "next": []
   },
   {
-   "name": "Ines",
+   "name": "Odalys",
    "state": "next",
-   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
+   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
    "model": null,
    "since": null,
    "next": []
@@ -224,13 +232,13 @@
     "task": "T-7483"
    },
    {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Turn on the plugins Evan approved",
+    "w": "Ines",
+    "k": "review",
+    "t": "Take out the AI-run disclosure Evan lifted",
     "m": "opus",
-    "at": "2026-12-06T07:12:27.728Z",
+    "at": "2026-12-06T07:21:34.566Z",
     "o": "c",
-    "task": "T-7481"
+    "task": "T-7482"
    }
   ],
   "src": "plan",
@@ -373,30 +381,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T07:18:55Z",
+  "at": "2026-12-06T07:21:48Z",
   "s": {
    "T-6761": [
     "mergeq",
     "1st to merge",
-    1796541415212
-   ],
-   "T-7453": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796541408148
    ]
   },
   "nm": {
-   "T-6761": "Fix the red supervisor test",
-   "T-7453": "Mix fixed words and data in a text layer"
+   "T-6761": "Fix the red supervisor test"
   },
   "wk": {
-   "T-6761": "Odalys",
-   "T-7453": "Pernille"
+   "T-6761": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-06T07:18:55Z",
+  "at": "2026-12-06T07:21:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -409,12 +410,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 3495,
+    "held": 3498,
     "retry": null,
-    "parked": 390
+    "parked": 393
    },
    "cur": [],
    "ld": [
@@ -424,8 +425,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T07:18:27Z",
-    "ld": 3.38,
+    "at": "2026-12-06T07:21:49Z",
+    "ld": 3.18,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -439,16 +440,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T07:13:54Z",
-    "ld": 9.46,
+    "at": "2026-12-06T07:20:31Z",
+    "ld": 21.51,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     374.3,
+     372.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -479,15 +481,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T07:19:01+00:00"
+   "at": "2026-12-06T07:22:03+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T07:18:49+00:00"
+   "at": "2026-12-06T07:22:03+00:00"
   }
  },
  "fw": {
-  "at": 1796541488,
+  "at": 1796541610,
   "s": [
    [
     "main",
@@ -766,14 +768,9 @@
    ]
   ],
   "t": [
-   "T-7453",
-   1796540408,
-   [
-    [
-     "T-7465",
-     1796540484
-    ]
-   ],
+   "T-7465",
+   1796541611,
+   [],
    null
   ],
   "m": [
@@ -806,13 +803,18 @@
     "T-4183",
     1796541412,
     0
+   ],
+   [
+    "T-7453",
+    1796541609,
+    971
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   10612,
-   7
+   10614,
+   6
   ]
  },
  "operators": [
@@ -823,7 +825,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-06T02:10:13-05:00"
+   "at": "2026-12-06T02:20:21-05:00"
   },
   {
    "w": "Operator",
@@ -836,8 +838,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-06T07:07:57Z",
-  "seconds": 135.0
+  "sent": "2026-12-06T07:18:59Z",
+  "seconds": 81.0
  },
  "inbox": [],
  "trimmed": [
@@ -854,10 +856,10 @@
   "main": 2,
   "lanes": 1,
   "total": 3,
-  "at": "2:19 AM",
+  "at": "2:22 AM",
   "why": "",
-  "at_iso": "2026-12-06T07:19:00+00:00",
+  "at_iso": "2026-12-06T07:22:00+00:00",
   "started": "2:02 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:02 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:19 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:02 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:22 AM ET</p></section>"
  }
 }

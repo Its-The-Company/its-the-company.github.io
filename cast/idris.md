@@ -52,6 +52,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7442/T-7422 12-06 11:45: a147487214+4edf432515 (testW J-...1136 1/0) and 9ad8a8cd49+c76976a82c (Settings J-...1101 15/0, first try). Open: Pernille review, land; T-7422 copy keeps main's T-7372 hunk uncommitted. Lesson: a retry loop of --local every 3 min got slots in 30 to 70 min.
 
+- T-7537/T-7538 12-06 13:45: b34492a2f5 + 918dfa7586 in scratch T-7537-idris/wt (bft green both; unit exit 75 x4). Open: unit run, review, Simulator seen, OpenProjectFileUITests. Lesson: a restore through importEntries keeps ADR-012's guard for free.
+
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 

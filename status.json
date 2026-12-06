@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T19:28:54.779116+00:00",
+ "at": "2026-12-06T19:29:49.241006+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7545 project version control",
    "model": "opus",
    "started": "2026-12-06T18:58:31.951Z",
-   "seconds": 1822,
+   "seconds": 1877,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[review] T-7530 full speed and Lock In",
    "model": "opus",
    "started": "2026-12-06T19:11:39.839Z",
-   "seconds": 1034,
+   "seconds": 1089,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[review] T-7531 second read",
    "model": "opus",
    "started": "2026-12-06T19:28:33.729Z",
-   "seconds": 21,
+   "seconds": 75,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 27.23,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T19:29:00+00:00",
+  "read_at": "2026-12-06T19:30:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T14:26:00-05:00",
+   "at": "2026-12-06T14:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T14:29:00-05:00",
+  "at": "2026-12-06T14:30:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -463,22 +463,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T19:27:52Z",
+  "at": "2026-12-06T19:29:34Z",
   "s": {
    "T-4477": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796585032804
+    1796585014862
    ],
    "T-6763": [
     "mergeq",
     "2nd to merge",
-    1796582152804
+    1796582134862
    ],
    "T-7441": [
     "mergeq",
     "3rd to merge",
-    1796582752804
+    1796582734862
+   ],
+   "T-6891": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-7545": [
     "testing",
@@ -496,6 +501,7 @@
    "T-4477": "People build a widget from blocks without code",
    "T-6763": "Fix the red swift strings catalog test",
    "T-7441": "Fit the premades and wording to the extra-large sizes",
+   "T-6891": "Build a board-game premade, tic-tac-toe then checkers",
    "T-7545": "Basic version control: view and restore earlier versions",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
@@ -503,6 +509,7 @@
    "T-4477": "Idris",
    "T-6763": "Pernille",
    "T-7441": "Idris",
+   "T-6891": "Idris",
    "T-7545": "Idris",
    "T-4183": "Idris",
    "T-7474": "Idris",
@@ -517,7 +524,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T19:27:52Z",
+  "at": "2026-12-06T19:29:34Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -529,13 +536,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 4,
-    "inline": 42,
+    "checking": 6,
+    "inline": 44,
     "conflicted": null,
-    "failed": 50,
-    "held": 2184,
+    "failed": 52,
+    "held": 2186,
     "retry": null,
-    "parked": 755
+    "parked": 757
    },
    "cur": [
     [
@@ -544,7 +551,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     4
+     6
     ]
    ],
    "ld": [
@@ -554,12 +561,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T19:27:21Z",
-    "ld": 3.27,
+    "at": "2026-12-06T19:29:13Z",
+    "ld": 3.75,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.9,
+     20.0,
      228.3
     ],
     "ss": [
@@ -569,8 +576,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T19:26:12Z",
-    "ld": 3.1,
+    "at": "2026-12-06T19:28:20Z",
+    "ld": 2.1,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -607,11 +614,11 @@
      "open": true
     }
    },
-   "at": "2026-12-06T19:28:54+00:00"
+   "at": "2026-12-06T19:29:49+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T19:27:52+00:00"
+   "at": "2026-12-06T19:29:34+00:00"
   }
  },
  "fw": {
@@ -1106,10 +1113,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "2:29 PM",
+  "at": "2:30 PM",
   "why": "",
-  "at_iso": "2026-12-06T19:29:00+00:00",
+  "at_iso": "2026-12-06T19:30:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:30 PM ET</p></section>"
  }
 }

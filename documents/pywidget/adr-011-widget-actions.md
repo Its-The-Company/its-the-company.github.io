@@ -128,11 +128,26 @@ Maren checked the caps against 44 x 44 pt targets with 12 pt between them on the
 The Investors' ruling (12-02, "proceed with all recommendations" of documents/app/widget-interactions.md, item 1 of its most powerful capabilities) adds one allowance above section 3's caps: a widget may declare a **board**, `ui.Board(action, rows, columns, *cells)`, so a game, a picker or a picture map can use the whole face.
 
 - **What it is in the tree.** A `Board` node (viewtree.schema.json) whose children are its cells, row by row: each a run `Button` of the board's one action, with args holding its `cell` (0 to rows x columns - 1), `row` and `column` (from 0), beside any args the author gave. A tap is therefore an ordinary Button tap: its link names the action and the cell's instance (section 6), and the handler reads which cell was tapped from its args. 1 to 10 rows and columns, so a board's cells stay within the 100 Buttons of one name a tree may hold (T-5934) and each keeps its own link.
-- **Outside the caps.** Section 3's count skips a board's cells (pywidget_ui `_tap_count`, Swift `TreeTapPlan`, one fixture case for both); Buttons beside a board count as before. A family whose cap is 0 (`accessoryInline`, `accessoryCircular`) still drops every cell.
+- **Outside the caps.** Section 3's count skips a board's cells (pywidget_ui `_tap_count`, Swift `TreeTapPlan`, one fixture case for both); Buttons beside a board count as before. A family whose cap is 0 (`accessoryInline`, `accessoryCircular`) still drops every cell. `accessoryRectangular` draws its cells as a picture with no tap regions (below, "Board in accessoryRectangular").
 - **No 44 pt floor for a cell** (Jeremy, 7:29 AM 12-03): a cell is its whole share of the board, so the board covers the space it is given with no gap but its `spacing`; an 8 x 8 board in Large is about 40 pt a cell on the smallest phone, between Apple's 28 pt minimum and 44 pt default [A8]. Ordinary labelled buttons keep section 3's 44 pt hit area.
 - **What VoiceOver reads.** A cell whose label has no text reads as the action's name, then its row and column counted from 1 ("move, row 2, column 3"), so a blank board needs no console line.
 - **A cell's label is a picture.** It holds no `Button`, `Toggle`, `Link` or `Board`: a tap region inside a tap region would be two targets for one touch.
 - **Not yet known:** whether iOS has a ceiling of its own on buttons in one widget, and memory at rest with 64 and 100 cells. Both need a phone (documents/app/widget-interactions.md, "The small tests").
+
+### Board in accessoryRectangular (T-7076; Maren, 12-06, from Pernille's review of T-4181, M2)
+
+**Ruling: the Lock Screen rectangle draws a board as a picture, with no cell a tap region.** Each cell is drawn as its label only, in the same equal share and clipped to it (T-7474, `TreeBoard`); no cell is a `Button`, carries a link or counts toward the rectangle's cap of 1. A tap anywhere on the board is the widget's own tap (section 2), which opens pywidget. A Button beside the board is still the rectangle's one Button, drawn as section 3 says. The board's place in the layout does not change, so a widget never shows a hole where its board was.
+
+Why not the other two choices:
+- **Every cell a tap region** breaks Apple's minimum. The rectangle is 153 x 68 pt on the smallest iOS 18 phone and 160 x 72 on a 390 pt phone [A4]; an 8 x 8 board gives cells of 19 x 8.5 and 20 x 9 pt, under the 28 pt minimum [A8] by a factor of three in height. Section 3's reasons for a cap of 1 hold for every cell: buttons are inactive until unlock [A3], and Apple asks for no app-like layouts there [A4].
+- **A smaller cap on the board's size** leaves almost nothing. The largest board whose cells reach 28 pt both ways in 153 x 68 pt is 2 rows by 5 columns, with no spacing; a 3 x 3 board already has cells 22.7 pt high. A cap that refuses noughts and crosses is a rule an author has to look up, for a board nobody would choose.
+
+What the picture shows and reads:
+- **Colour.** The rectangle renders in the vibrant style, which turns colour into levels of one shade [A4]. Cells that differ only by hue can look alike there; an author who needs them told apart draws a mark (a symbol or a letter), or uses a `When` on env "family". No lint line: the renderer cannot tell which hues collide.
+- **VoiceOver.** The board is one element, read as its action's name and its size ("move, board, 8 rows, 8 columns"); its cells are not read one by one, since none can be tapped. An `accessibilityLabel` the author sets on the `Board` replaces that reading.
+- **The circle is unchanged.** `accessoryCircular` still drops every cell (above). Whether it should draw the same picture is a separate question, not ruled here.
+
+For Idris (the code and its test follow this ruling): `TreeTapPlan` marks a board's cells in `accessoryRectangular` as not drawn as tap controls but drawn as pictures (a `#` key no tree can carry, as `#drawn` is), and the cell draws its label without its Button; `TreeBoardTests.testABoardsCellsAreOutsideTheCap` expects that for the rectangle, and the fixture's count for the board case is unchanged (3), because the cells still count nothing.
 
 ## 4. Which actions run where
 

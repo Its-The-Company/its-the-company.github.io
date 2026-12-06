@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/project_history_svg.py (Idris, T-7545 and T-7564, 2026-12-06). No generated image. -->
+<title id="t">A project's History: what makes a version, where it is kept, and Go Back</title>
+<desc id="d">On the left, four things make a version: the code editor's saves of one open file, joined until the file closes, the app goes to the background or five minutes pass; the Builder's Save, none at Discard; an Edit with AI request that changed files, named by the request, joined to the Builder's Save inside a draft; and Go Back. In the middle, versions are kept in the app's own data under the project's ID, each file's bytes once by their SHA-256, the latest 100 versions or 50 MB, a record set aside counted too, never in the project folder, so Files, an export and the backup carry none. On the right, History lists versions newest first with the time, what made each and the files changed with lines added and removed; a version opens read-only; Go Back to This Version saves every window, records the files as they are now, writes the version's files in one coordinated write, and records a Restored version, so it can be undone; while it runs, the Builder's Edit, Edit with AI and a second Go Back wait. The ID, the index and saved keys never change.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; } .g { font-size: 14px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="520.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">WHAT MAKES A VERSION</text>
+<text x="350.0" y="34.0" class="e">KEPT IN THE APP'S OWN DATA</text>
+<text x="660.0" y="34.0" class="e">HISTORY (PROJECT SCREEN, MORE)</text>
+<rect x="30.0" y="50.0" width="280.0" height="82.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">Code editor</text>
+<text x="44.0" y="94.0" class="s">saves of one open file join one version,</text>
+<text x="44.0" y="112.0" class="s">until it closes, the app leaves, or 5 min</text>
+<rect x="30.0" y="146.0" width="280.0" height="64.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="170.0" class="h">Builder</text>
+<text x="44.0" y="190.0" class="s">one at Save of a draft; none at Discard</text>
+<rect x="30.0" y="224.0" width="280.0" height="82.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="248.0" class="h">Edit with AI</text>
+<text x="44.0" y="268.0" class="s">one per request that changed files,</text>
+<text x="44.0" y="286.0" class="s">named by it; inside a draft, joins Save</text>
+<rect x="30.0" y="320.0" width="280.0" height="64.0" rx="10" fill="#eef8f1" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="44.0" y="344.0" class="g">Go Back</text>
+<text x="44.0" y="364.0" class="s">a Restored version, so it can be undone</text>
+<line x1="310.0" y1="91.0" x2="346.0" y2="100.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="310.0" y1="178.0" x2="346.0" y2="178.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="310.0" y1="265.0" x2="346.0" y2="240.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="310.0" y1="352.0" x2="346.0" y2="240.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="350.0" y="50.0" width="270.0" height="214.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="364.0" y="74.0" class="h">project-history/&lt;project id&gt;/</text>
+<text x="364.0" y="94.0" class="m">index.json: the versions</text>
+<text x="364.0" y="112.0" class="m">blobs/&lt;sha256&gt;: bytes, once</text>
+<text x="364.0" y="130.0" class="s"></text>
+<text x="364.0" y="148.0" class="s">every file in the folder, 8 deep:</text>
+<text x="364.0" y="166.0" class="s">pywidget.json, .py, blocks/, sources/,</text>
+<text x="364.0" y="184.0" class="s">samples/, frames/ take folders</text>
+<text x="364.0" y="202.0" class="s">not hidden, links, __pycache__, &gt; 8 MB</text>
+<text x="364.0" y="220.0" class="s">100 versions or 50 MB, set-aside too</text>
+<rect x="350.0" y="284.0" width="270.0" height="100.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="364.0" y="308.0" class="r">Never in the project folder</text>
+<text x="364.0" y="328.0" class="s">Files, a zip export and the backup</text>
+<text x="364.0" y="346.0" class="s">carry no version. Rename keeps it,</text>
+<text x="364.0" y="364.0" class="s">Delete removes it; outside code: none</text>
+<line x1="620.0" y1="150.0" x2="656.0" y2="150.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="660.0" y="50.0" width="270.0" height="136.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="674.0" y="74.0" class="h">Newest first</text>
+<text x="674.0" y="94.0" class="m">14:05  Restored   main.py +1 -2</text>
+<text x="674.0" y="112.0" class="m">14:02  Builder    widget.py +4 -4</text>
+<text x="674.0" y="130.0" class="m">13:58  Edit with AI  “Add rain”</text>
+<text x="674.0" y="148.0" class="m">13:50  Editor     main.py +3 -0</text>
+<text x="674.0" y="166.0" class="s">a tap: the version, read-only</text>
+<rect x="660.0" y="206.0" width="270.0" height="196.0" rx="10" fill="#eef8f1" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="674.0" y="230.0" class="g">Go Back to This Version</text>
+<text x="674.0" y="250.0" class="s">1  every window saves</text>
+<text x="674.0" y="268.0" class="s">2  the files now are kept first</text>
+<text x="674.0" y="286.0" class="s">3  one coordinated write puts</text>
+<text x="674.0" y="304.0" class="s">   the version's files back</text>
+<text x="674.0" y="322.0" class="s">4  a Restored version is kept</text>
+<text x="674.0" y="340.0" class="s">5  Builder settles; widgets sent</text>
+<text x="674.0" y="358.0" class="s">while it runs, Edit and AI wait</text>
+<text x="674.0" y="376.0" class="s">ID, index and keys never change</text>
+<line x1="795.0" y1="186.0" x2="795.0" y2="202.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<text x="30.0" y="430.0" class="s">Coarser than every Undo already in the app, which it replaces nowhere: the Builder's draft and Undo, and Edit with AI's Undo this change, stay as they are.</text>
+<text x="30.0" y="452.0" class="s">On a Builder project the version holds the design, its view and their fingerprints as one set, so after Go Back the Builder stays on.</text>
+<text x="30.0" y="474.0" class="s">Free, not Pro. Words DRAFT for Maren. Record: pywidget/docs/decisions/ADR-014-project-history.md.</text>
+</svg>

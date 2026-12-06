@@ -56,7 +56,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7545 12-06 15:05: ceacb4256b + review fixes 8f9d4844a0 (H1/M2/M3/L4/L5) in scratch T-7545-idris/wt; bft green x3; unit exit 75 x3, 27 tests never run. Open: unit run, Sim check + frames (UI test in ops/plans/T-7545-handoff.md), re-review. Lesson: a restore must refuse when its 'before' record isn't kept, or Go Back can't be undone.
 
-- T-7441 12-06 16:10: closed; wording landed b47023f0ea; rest is T-7550 (Gallery XL + progress patch), T-7551, T-7552. Lesson: a premade's new family reaches the Swift Gallery tests; grep Tests/ before sizing.
+- T-7564 12-06 16:55: c8bcd03ae6 in scratch T-7564-idris/wt: restore mark + set-aside count/Remove, 3 tests; host 6342/0, bft 0; unit exit 75 x2; no Sim slot (mini 23% idle). Open: unit run, Sim frames, review. Lesson: XCTAssert autoclosures can't hold an await.
 
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

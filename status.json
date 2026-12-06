@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T21:13:57.423715+00:00",
+ "at": "2026-12-06T21:17:01.764250+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7530 review fixes",
    "model": "opus",
    "started": "2026-12-06T20:03:45.050Z",
-   "seconds": 4212,
+   "seconds": 4396,
    "finished": null
   },
   {
@@ -30,20 +30,36 @@
    "task": "[build] T-5797 animation steps",
    "model": "opus",
    "started": "2026-12-06T20:50:00.656Z",
-   "seconds": 1436,
+   "seconds": 1621,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[build] T-7538 settle ADR-012 conflict",
+   "model": "sonnet",
+   "started": "2026-12-06T21:16:05.945Z",
+   "seconds": 55,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7564 history gaps",
+   "model": "opus",
+   "started": "2026-12-06T21:17:01.632Z",
+   "seconds": 0,
+   "finished": null
+  }
+ ],
+ "who": "Odalys, Idris x3",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-7538 privacy scope recheck",
    "model": "opus",
    "started": "2026-12-06T21:13:37.885Z",
-   "seconds": 19,
-   "finished": null
-  }
- ],
- "who": "Odalys, Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T21:14:51.440000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7538 privacy scope fix",
@@ -67,14 +83,6 @@
    "started": "2026-12-06T20:07:22.889Z",
    "seconds": null,
    "finished": "2026-12-06T20:46:49.938000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7531 third read",
-   "model": "opus",
-   "started": "2026-12-06T19:59:09.887Z",
-   "seconds": null,
-   "finished": "2026-12-06T20:22:47.581000+00:00"
   }
  ],
  "queue": {
@@ -129,7 +137,7 @@
   "week_pct": 39.33,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T21:14:00+00:00",
+  "read_at": "2026-12-06T21:17:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +235,7 @@
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T16:14:00-05:00",
+  "at": "2026-12-06T16:17:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -261,10 +269,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-7538 privacy scope recheck",
-   "model": "opus",
-   "since": "2026-12-06T21:13:37.885Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -313,13 +321,22 @@
     "task": "T-5797"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Open a shared project by tapping its file",
-    "m": "opus",
-    "at": "2026-12-06T21:13:37.885Z",
+    "m": "sonnet",
+    "at": "2026-12-06T21:16:05.945Z",
     "o": "c",
     "task": "T-7538"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Finish the small gaps in project history",
+    "m": "opus",
+    "at": "2026-12-06T21:17:01.632Z",
+    "o": "c",
+    "task": "T-7564"
    }
   ],
   "src": "plan",
@@ -487,7 +504,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T21:13:57Z",
+  "at": "2026-12-06T21:17:01Z",
   "s": {
    "T-7451": [
     "mergetest",
@@ -523,7 +540,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T21:13:57Z",
+  "at": "2026-12-06T21:17:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -539,9 +556,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2290,
+    "held": 2293,
     "retry": null,
-    "parked": 861
+    "parked": 864
    },
    "cur": [],
    "ld": [
@@ -551,12 +568,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T21:13:14Z",
-    "ld": 4.04,
+    "at": "2026-12-06T21:16:37Z",
+    "ld": 3.37,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.0,
+     22.2,
      228.3
     ],
     "ss": [
@@ -606,15 +623,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T21:13:57+00:00"
+   "at": "2026-12-06T21:17:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T21:13:57+00:00"
+   "at": "2026-12-06T21:17:01+00:00"
   }
  },
  "fw": {
-  "at": 1796591531,
+  "at": 1796591781,
   "s": [
    [
     "main",
@@ -753,7 +770,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -863,6 +880,44 @@
     0
    ],
    [
+    "main",
+    "T-4182",
+    "held",
+    1796591779,
+    [
+     [
+      "T-3291",
+      1,
+      1796591779,
+      1,
+      0
+     ],
+     [
+      "T-2232",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-5855",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6458",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
     "a",
     "T-4477/Idris",
     "building",
@@ -893,7 +948,7 @@
     1796591354,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -913,48 +968,6 @@
       1,
       1796587230,
       1,
-      0
-     ],
-     [
-      "T-7274",
-      1,
-      1796587230,
-      0,
-      0
-     ],
-     [
-      "T-7235",
-      1,
-      1796587230,
-      0,
-      0
-     ],
-     [
-      "T-7444",
-      1,
-      1796587230,
-      0,
-      0
-     ],
-     [
-      "T-7451",
-      1,
-      1796587230,
-      0,
-      1
-     ],
-     [
-      "T-6859",
-      1,
-      1796587230,
-      0,
-      0
-     ],
-     [
-      "T-7476",
-      1,
-      1796587230,
-      0,
       0
      ]
     ],
@@ -983,7 +996,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -997,18 +1010,22 @@
   ],
   "mh": [
    1,
-   1796591165,
+   1796591779,
    0
   ],
   "pr": 1,
   "q": [
    [
-    "T-4182",
+    "T-4183",
     [
-     "T-3291",
-     "T-2232",
-     "T-5855",
-     "T-6458"
+     "T-4468",
+     "T-6820",
+     "T-6822",
+     "T-6824",
+     "T-6826",
+     "T-7206",
+     "T-6823",
+     "T-6827"
     ],
     0,
     ""
@@ -1320,8 +1337,8 @@
   "x": [
    "held",
    "T-4188",
-   11446,
-   6
+   11450,
+   7
   ]
  },
  "operators": [
@@ -1340,8 +1357,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-06T16:13:55-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T15:49:01-05:00"
   },
   {
    "w": "Operator",
@@ -1399,13 +1416,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 5,
-  "total": 8,
-  "at": "4:14 PM",
+  "total": 9,
+  "at": "4:17 PM",
   "why": "",
-  "at_iso": "2026-12-06T21:14:00+00:00",
+  "at_iso": "2026-12-06T21:17:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:14 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:17 PM ET</p></section>"
  }
 }

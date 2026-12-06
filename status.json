@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T18:57:37.894855+00:00",
+ "at": "2026-12-06T19:00:42.351171+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 6212,
+   "seconds": 6396,
    "finished": null
   },
   {
@@ -30,20 +30,36 @@
    "task": "[build] T-7492 review fixes",
    "model": "opus",
    "started": "2026-12-06T18:39:49.463Z",
-   "seconds": 1068,
+   "seconds": 1252,
    "finished": null
   },
+  {
+   "name": "odalys",
+   "task": "[tools] T-7531 test Mac slots",
+   "model": "opus",
+   "started": "2026-12-06T17:14:17.322Z",
+   "seconds": 6385,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7545 project version control",
+   "model": "opus",
+   "started": "2026-12-06T18:58:31.951Z",
+   "seconds": 130,
+   "finished": null
+  }
+ ],
+ "who": "Odalys x2, Idris x2",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T18:50:31.035Z",
-   "seconds": 426,
-   "finished": null
-  }
- ],
- "who": "Odalys, Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-06T18:58:01.504000+00:00"
+  },
   {
    "name": "web-fetch",
    "task": "[research] Claude OAuth eligibility details",
@@ -51,14 +67,6 @@
    "started": "2026-12-06T18:49:14.392Z",
    "seconds": null,
    "finished": "2026-12-06T18:50:01.124Z"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-7531 test Mac slots",
-   "model": "opus",
-   "started": "2026-12-06T17:14:17.322Z",
-   "seconds": null,
-   "finished": "2026-12-06T18:49:42.944000+00:00"
   },
   {
    "name": "pernille",
@@ -80,25 +88,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 300,
+  "runnable_count": 301,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 23.0,
-   "resets_at": "2026-12-06T21:40:00.864765+00:00",
+   "pct": 25.0,
+   "resets_at": "2026-12-06T16:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T13:53:01.978768-05:00",
-   "source": "usage",
-   "left": 77.0,
+   "read_at": "2026-12-06T13:59:50.998713-05:00",
+   "source": "live",
+   "left": 75.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 10.0,
-   "resets_at": "2026-12-13T07:00:00.864800+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T13:53:01.978768-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T13:59:50.998713-05:00",
+   "source": "live",
    "left": 90.0,
    "left_words": "of your weekly allowance left"
   },
@@ -109,7 +117,7 @@
    "read_at": "2026-12-06T13:53:01.978768-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T13:53:01.978768-05:00"
+  "read_at": "2026-12-06T13:59:50.998713-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -129,7 +137,7 @@
   "week_pct": 27.23,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T18:57:00+00:00",
+  "read_at": "2026-12-06T19:00:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -196,14 +204,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T13:55:00-05:00",
+   "at": "2026-12-06T13:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T13:57:00-05:00",
+  "at": "2026-12-06T14:00:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -237,10 +245,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-7531 test Mac slots",
-   "model": "opus",
-   "since": "2026-12-06T18:50:31.035Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -280,6 +288,15 @@
     "task": "T-7530"
    },
    {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Share the test Mac's check slots fairly",
+    "m": "opus",
+    "at": "2026-12-06T17:14:17.322Z",
+    "o": "c",
+    "task": "T-7531"
+   },
+   {
     "w": "Idris",
     "k": "build",
     "t": "Draw a guide picture for each Home Screen page",
@@ -289,13 +306,13 @@
     "task": "T-7492"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Share the test Mac's check slots fairly",
+    "w": "Idris",
+    "k": "build",
+    "t": "Basic version control: view and restore earlier versions",
     "m": "opus",
-    "at": "2026-12-06T18:50:31.035Z",
+    "at": "2026-12-06T18:58:31.951Z",
     "o": "c",
-    "task": "T-7531"
+    "task": "T-7545"
    }
   ],
   "src": "plan",
@@ -389,7 +406,7 @@
    }
   ],
   "count": {
-   "next": 300,
+   "next": 301,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -463,22 +480,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T18:57:37Z",
+  "at": "2026-12-06T19:00:42Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796580877894
+    1796580882351
    ],
    "T-6763": [
     "mergeq",
     "2nd to merge",
-    1796582137894
+    1796582142351
    ],
    "T-7441": [
     "mergeq",
     "3rd to merge",
-    1796582737894
+    1796582742351
    ],
    "T-6891": [
     "mergetest",
@@ -517,7 +534,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T18:57:37Z",
+  "at": "2026-12-06T19:00:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -530,12 +547,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 15,
     "conflicted": null,
-    "failed": 20,
-    "held": 2154,
+    "failed": 23,
+    "held": 2157,
     "retry": null,
-    "parked": 725
+    "parked": 728
    },
    "cur": [],
    "ld": [
@@ -545,12 +562,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T18:56:54Z",
-    "ld": 3.54,
+    "at": "2026-12-06T19:00:43Z",
+    "ld": 2.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.5,
+     19.1,
      228.3
     ],
     "ss": [
@@ -600,15 +617,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T18:57:37+00:00"
+   "at": "2026-12-06T19:00:42+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T18:57:30+00:00"
+   "at": "2026-12-06T19:00:42+00:00"
   }
  },
  "fw": {
-  "at": 1796583357,
+  "at": 1796583604,
   "s": [
    [
     "main",
@@ -698,8 +715,8 @@
    [
     "main",
     "T-4181",
-    "merging",
-    1796581177,
+    "held",
+    1796583460,
     [
      [
       "T-0678",
@@ -758,7 +775,7 @@
       0
      ]
     ],
-    3,
+    4,
     0
    ],
    [
@@ -905,7 +922,7 @@
   ],
   "mh": [
    1,
-   1796581177,
+   1796583460,
    0
   ],
   "pr": 1,
@@ -1241,8 +1258,8 @@
   "x": [
    "held",
    "T-4188",
-   11310,
-   7
+   11314,
+   8
   ]
  },
  "operators": [
@@ -1302,13 +1319,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 3,
-  "total": 6,
-  "at": "1:57 PM",
+  "total": 7,
+  "at": "2:00 PM",
   "why": "",
-  "at_iso": "2026-12-06T18:57:00+00:00",
+  "at_iso": "2026-12-06T19:00:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:00 PM ET</p></section>"
  }
 }

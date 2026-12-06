@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-06T08:40:23.036803+00:00",
+ "at": "2026-12-06T08:43:28.976627+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-06T02:33:25-05:00",
+  "kind": "audit",
+  "started": "2026-12-06T03:00:18-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -31,34 +31,42 @@
  "who": "",
  "recent": [
   {
-   "name": "idris",
-   "task": "[test] T-7442 widget gallery step",
-   "model": "",
-   "started": "2026-12-06T07:41:48.856Z",
+   "name": "general-purpose",
+   "task": "[plan] [audit] audit reader 3 of 3",
+   "model": "opus",
+   "started": "2026-12-06T08:01:16.672Z",
    "seconds": null,
-   "finished": "2026-12-06T08:35:21.727000+00:00"
+   "finished": "2026-12-06T08:11:36.120000+00:00"
   },
   {
-   "name": "maren",
-   "task": "[build] T-7094 finish no-change reason",
-   "model": "",
-   "started": "2026-12-06T07:41:26.608Z",
+   "name": "general-purpose",
+   "task": "[plan] [audit] audit reader 2 of 3",
+   "model": "opus",
+   "started": "2026-12-06T08:01:09.819Z",
    "seconds": null,
-   "finished": "2026-12-06T08:33:14.117000+00:00"
+   "finished": "2026-12-06T08:10:32.792000+00:00"
   },
   {
-   "name": "idris",
-   "task": "[test] T-7422 isolate Settings purchases",
-   "model": "",
-   "started": "2026-12-06T07:41:38.500Z",
+   "name": "general-purpose",
+   "task": "[plan] [audit] audit reader 1 of 3",
+   "model": "opus",
+   "started": "2026-12-06T08:01:02.869Z",
    "seconds": null,
-   "finished": "2026-12-06T08:07:22.982000+00:00"
+   "finished": "2026-12-06T08:08:49.428000+00:00"
+  },
+  {
+   "name": "general-purpose",
+   "task": "[audit] audit reader 3 of 3",
+   "model": "opus",
+   "started": "2026-12-06T08:00:52.271Z",
+   "seconds": null,
+   "finished": "2026-12-06T08:00:52.322Z"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 313,
+  "runnable_count": 297,
   "blocked_count": 17
  },
  "meter": {
@@ -105,9 +113,9 @@
  "next_tick": null,
  "personal": {
   "week_pct": 2.79,
-  "usage_pct": 76.5,
+  "usage_pct": 64.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T08:40:00+00:00",
+  "read_at": "2026-12-06T08:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -201,7 +209,7 @@
   }
  ],
  "disk": {
-  "free_gb": 32,
+  "free_gb": 31,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -210,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T03:38:00-05:00",
+   "at": "2026-12-06T03:43:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T03:40:00-05:00",
+  "at": "2026-12-06T03:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -227,11 +235,7 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Double Spread: 97% of the week left, paced to last until Wed 14:00, the week's halfway point; the machine allows 8 (at its floor: load 12.3 a core is over 10)",
-  "n": 3,
-  "at": "2026-12-06T02:33:08.874770-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Idris",
@@ -284,7 +288,6 @@
  ],
  "tasks": {
   "run": [],
-  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -359,30 +362,55 @@
   ],
   "done": [
    {
-    "w": "Idris",
-    "t": "A test now proves that a widget link to a refused address (another app, a web page, a malformed",
-    "at": "2026-12-06T02:30:00-05:00"
+    "w": "Idris+operator",
+    "t": "Found already finished in the weekly backlog audit of 6 December and ticked by the Operator:...",
+    "at": "2026-12-06T03:42:00-05:00"
    },
    {
-    "w": "Idris",
-    "t": "The Site status settings page now refuses the web addresses the widget would call \"Invalid\",...",
-    "at": "2026-12-06T02:30:00-05:00"
+    "w": "Idris+operator",
+    "t": "Found already finished in the weekly backlog audit of 6 December and ticked by the Operator:...",
+    "at": "2026-12-06T03:42:00-05:00"
    },
    {
-    "w": "Pernille",
-    "t": "Two simulated iPhones played a game of tic-tac-toe against each other through widgets, each...",
-    "at": "2026-12-06T02:30:00-05:00"
+    "w": "Odalys+operator",
+    "t": "Found already finished in the weekly backlog audit of 6 December and ticked by the Operator:...",
+    "at": "2026-12-06T03:42:00-05:00"
    }
   ],
   "count": {
-   "next": 313,
+   "next": 297,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 7,
+   "rows": [
+    [
+     "T-2943",
+     "Send up the gate build and..."
+    ],
+    [
+     "T-6330",
+     "Smoother animation widgets..."
+    ],
+    [
+     "T-6482",
+     "Close feature records whose..."
+    ],
+    [
+     "T-6473",
+     "Bring the full MacBook test..."
+    ],
+    [
+     "T-4672",
+     "Plan the 1.0 showcase premades"
+    ],
+    [
+     "T-5276",
+     "Warm the send scan and pass..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -424,7 +452,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T08:40:12Z",
+  "at": "2026-12-06T08:43:08Z",
   "s": {
    "T-7465": [
     "mergetest",
@@ -452,11 +480,18 @@
   "wk": {
    "T-7465": "Maren",
    "T-4181": "Idris",
-   "T-4182": "Idris"
+   "T-4182": "Idris",
+   "T-2943": "Idris",
+   "T-6330": "Idris",
+   "T-6482": "Odalys",
+   "T-6473": "Odalys",
+   "T-4672": "Ines",
+   "T-5276": "Idris",
+   "T-7463": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-06T08:40:12Z",
+  "at": "2026-12-06T08:43:08Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -472,9 +507,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 3576,
+    "held": 3579,
     "retry": null,
-    "parked": 471
+    "parked": 474
    },
    "cur": [],
    "ld": [
@@ -484,12 +519,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T08:40:13Z",
-    "ld": 12.65,
+    "at": "2026-12-06T08:42:43Z",
+    "ld": 14.89,
     "c": 8,
     "sb": 1,
     "dk": [
-     31.5,
+     31.4,
      228.3
     ],
     "ss": [
@@ -541,15 +576,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T08:40:23+00:00"
+   "at": "2026-12-06T08:43:28+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T08:40:12+00:00"
+   "at": "2026-12-06T08:43:15+00:00"
   }
  },
  "fw": {
-  "at": 1796546350,
+  "at": 1796546474,
   "s": [
    [
     "main",
@@ -1012,7 +1047,7 @@
   "x": [
    "held",
    "T-4188",
-   10693,
+   10695,
    6
   ]
  },
@@ -1089,10 +1124,13 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1100,10 +1138,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "3:40 AM",
+  "at": "3:43 AM",
   "why": "",
-  "at_iso": "2026-12-06T08:40:00+00:00",
-  "started": "2:33 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:33 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:40 AM ET</p></section>"
+  "at_iso": "2026-12-06T08:43:00+00:00",
+  "started": "3:00 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:43 AM ET</p></section>"
  }
 }

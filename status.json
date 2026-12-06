@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T18:54:33.270167+00:00",
+ "at": "2026-12-06T18:57:37.894855+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7530 full speed pace",
    "model": "opus",
    "started": "2026-12-06T17:14:05.725Z",
-   "seconds": 6027,
+   "seconds": 6212,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-7492 review fixes",
    "model": "opus",
    "started": "2026-12-06T18:39:49.463Z",
-   "seconds": 883,
+   "seconds": 1068,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[review] T-7531 test Mac slots",
    "model": "opus",
    "started": "2026-12-06T18:50:31.035Z",
-   "seconds": 242,
+   "seconds": 426,
    "finished": null
   }
  ],
@@ -80,7 +80,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 303,
+  "runnable_count": 300,
   "blocked_count": 17
  },
  "meter": {
@@ -129,7 +129,7 @@
   "week_pct": 27.23,
   "usage_pct": 75.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T18:54:00+00:00",
+  "read_at": "2026-12-06T18:57:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T13:52:00-05:00",
+   "at": "2026-12-06T13:55:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 1,
-  "at": "2026-12-06T13:54:00-05:00",
+  "at": "2026-12-06T13:57:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -373,30 +373,42 @@
   ],
   "done": [
    {
-    "w": "Ines",
-    "t": "Five parts of the app have little work left to run; this lists ten features for them (backup,...",
-    "at": "2026-12-06T12:20:00-05:00"
-   },
-   {
     "w": "Idris",
-    "t": "After Get on a ready-made Home Screen layout, the Gallery now always says how many widgets it...",
-    "at": "2026-12-06T11:42:00-05:00"
+    "t": "A grid of tap squares on a widget now keeps every square the same size, even when one holds an...",
+    "at": "2026-12-06T13:57:00-05:00"
    },
    {
     "w": "Maren",
-    "t": "When Edit with AI changes nothing, the chat shows Claude's one-line reason under \"No file...",
-    "at": "2026-12-06T11:05:00-05:00"
+    "t": "On the Lock Screen a game board in a widget is too small to tap safely, so we decided it will...",
+    "at": "2026-12-06T13:57:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "On the Lock Screen a game board in a widget now shows as a picture of the board, and tapping it...",
+    "at": "2026-12-06T13:56:00-05:00"
    }
   ],
   "count": {
-   "next": 303,
+   "next": 300,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 6,
+   "n": 9,
    "rows": [
+    [
+     "T-7474",
+     "Keep a board's cells equal..."
+    ],
+    [
+     "T-7076",
+     "Decide how a board draws on..."
+    ],
+    [
+     "T-7536",
+     "Draw a board on the Lock..."
+    ],
     [
      "T-7532",
      "List features to add where..."
@@ -408,18 +420,6 @@
     [
      "T-7094",
      "Say why Edit with AI changed..."
-    ],
-    [
-     "T-7470",
-     "Finish the Builder and code..."
-    ],
-    [
-     "T-7415",
-     "Read the label on a part..."
-    ],
-    [
-     "T-7461",
-     "Find why new widgets can't..."
     ]
    ]
   }
@@ -463,24 +463,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T18:54:33Z",
+  "at": "2026-12-06T18:57:37Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796580933270
+    1796580877894
    ],
    "T-6763": [
     "mergeq",
     "2nd to merge",
-    1796582133270
+    1796582137894
    ],
    "T-7441": [
     "mergeq",
     "3rd to merge",
-    1796582733270
+    1796582737894
    ],
-   "T-7536": [
+   "T-6891": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -496,15 +496,18 @@
    "T-4477": "People build a widget from blocks without code",
    "T-6763": "Fix the red swift strings catalog test",
    "T-7441": "Fit the premades and wording to the extra-large sizes",
-   "T-7536": "Draw a board on the Lock Screen as one picture",
+   "T-6891": "Build a board-game premade, tic-tac-toe then checkers",
    "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4477": "Idris",
    "T-6763": "Pernille",
    "T-7441": "Idris",
-   "T-7536": "Idris",
+   "T-6891": "Idris",
    "T-4183": "Idris",
+   "T-7474": "Idris",
+   "T-7076": "Maren",
+   "T-7536": "Idris",
    "T-7532": "Ines",
    "T-7491": "Idris",
    "T-7094": "Idris",
@@ -514,7 +517,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T18:54:33Z",
+  "at": "2026-12-06T18:57:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -527,12 +530,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 12,
     "conflicted": null,
-    "failed": 17,
-    "held": 2151,
+    "failed": 20,
+    "held": 2154,
     "retry": null,
-    "parked": 722
+    "parked": 725
    },
    "cur": [],
    "ld": [
@@ -542,12 +545,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T18:53:59Z",
-    "ld": 4.12,
+    "at": "2026-12-06T18:56:54Z",
+    "ld": 3.54,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.6,
+     20.5,
      228.3
     ],
     "ss": [
@@ -557,16 +560,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T18:38:42Z",
-    "ld": 17.41,
+    "at": "2026-12-06T18:56:32Z",
+    "ld": 5.09,
     "c": 12,
     "sb": 1,
     "dk": [
-     410.2,
+     408.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -597,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T18:54:33+00:00"
+   "at": "2026-12-06T18:57:37+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T18:54:27+00:00"
+   "at": "2026-12-06T18:57:30+00:00"
   }
  },
  "fw": {
-  "at": 1796583112,
+  "at": 1796583357,
   "s": [
    [
     "main",
@@ -696,29 +699,8 @@
     "main",
     "T-4181",
     "merging",
-    1796582105,
+    1796581177,
     [
-     [
-      "T-7474",
-      4,
-      1796582105,
-      1,
-      0
-     ],
-     [
-      "T-7076",
-      4,
-      1796582105,
-      1,
-      0
-     ],
-     [
-      "T-7536",
-      4,
-      1796582105,
-      1,
-      1
-     ],
      [
       "T-0678",
       0,
@@ -753,9 +735,30 @@
       0,
       0,
       0
+     ],
+     [
+      "T-1033",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4433",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4435",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    4,
+    3,
     0
    ],
    [
@@ -968,13 +971,9 @@
    ]
   ],
   "t": [
-   "T-7536",
-   1796582105,
+   "T-4477",
+   1796583366,
    [
-    [
-     "T-4477",
-     1796582132
-    ],
     [
      "T-7538",
      1796582626
@@ -1232,13 +1231,18 @@
     "T-7519",
     1796579013,
     0
+   ],
+   [
+    "T-7536",
+    1796583363,
+    922
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11306,
-   8
+   11310,
+   7
   ]
  },
  "operators": [
@@ -1293,6 +1297,7 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1300,10 +1305,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "1:54 PM",
+  "at": "1:57 PM",
   "why": "",
-  "at_iso": "2026-12-06T18:54:00+00:00",
+  "at_iso": "2026-12-06T18:57:00+00:00",
   "started": "9:52 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:52 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:57 PM ET</p></section>"
  }
 }

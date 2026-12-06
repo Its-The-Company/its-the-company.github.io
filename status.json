@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-06T10:58:29.087472+00:00",
+ "at": "2026-12-06T11:01:31.278350+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -91,7 +91,7 @@
   "week_pct": 2.79,
   "usage_pct": 64.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-06T10:58:00+00:00",
+  "read_at": "2026-12-06T11:01:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -118,18 +118,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "b",
-    "task": "T-4188",
-    "w": "Idris",
-    "k": "build",
-    "t": "Location, steps and notifications work in scripts and widgets",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T03:18:36-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
     "lane": "b2",
     "task": "T-4184",
     "w": "Idris",
@@ -138,6 +126,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-06T05:08:22-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6902",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Run reports and the coordinator on whichever account has usage",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-06T06:00:09-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -177,7 +177,7 @@
  "lock_in": {
   "on": false,
   "pool": 3,
-  "at": "2026-12-06T05:58:00-05:00",
+  "at": "2026-12-06T06:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "double-spread",
@@ -392,22 +392,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-06T10:58:09Z",
+  "at": "2026-12-06T11:01:24Z",
   "s": {
    "T-4182": [
     "mergeq",
     "1st to merge",
-    1796553969568
+    1796553984424
    ],
-   "T-7446": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-4188": [
+    "mergeq",
+    "2nd to merge",
+    1796554824424
    ],
-   "T-7487": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+   "T-6902": [
+    "merged",
+    "on main 5:11 AM ET",
+    1796551862000,
+    "Pernille"
    ],
    "T-7461": [
     "merged",
@@ -424,15 +425,15 @@
   },
   "nm": {
    "T-4182": "A failing widget says so and can recover",
-   "T-7446": "Swap the Set Up and Edit tabs for one icon",
-   "T-7487": "Save and read a Home Screen layout file",
+   "T-4188": "Location, steps and notifications work in scripts and...",
+   "T-6902": "Run reports and the coordinator on whichever account has...",
    "T-7461": "Find why new widgets can't be chosen on the phone",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4182": "Idris",
-   "T-7446": "Idris",
-   "T-7487": "Idris",
+   "T-4188": "Idris",
+   "T-6902": "Odalys",
    "T-7461": "Idris",
    "T-4477": "Idris",
    "T-6887": "Idris",
@@ -441,11 +442,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-06T10:58:09Z",
+  "at": "2026-12-06T11:01:24Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -454,12 +455,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 3714,
+    "held": 3717,
     "retry": null,
-    "parked": 598
+    "parked": 602
    },
    "cur": [],
    "ld": [
@@ -469,12 +470,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-06T10:58:10Z",
-    "ld": 2.95,
+    "at": "2026-12-06T11:01:24Z",
+    "ld": 1.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.3,
+     25.4,
      228.3
     ],
     "ss": [
@@ -484,18 +485,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-06T10:42:18Z",
-    "ld": 29.44,
+    "at": "2026-12-06T11:01:15Z",
+    "ld": 8.58,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     369.9,
+     371.8,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -507,7 +505,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-06T10:48:51+00:00",
+   "counted": "2026-12-06T10:59:17+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -525,15 +523,15 @@
      "open": true
     }
    },
-   "at": "2026-12-06T10:58:29+00:00"
+   "at": "2026-12-06T11:01:31+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-06T10:58:23+00:00"
+   "at": "2026-12-06T11:01:24+00:00"
   }
  },
  "fw": {
-  "at": 1796554528,
+  "at": 1796554791,
   "s": [
    [
     "main",
@@ -728,23 +726,6 @@
     "building",
     1796553929,
     [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-4188/Idris",
-    "building",
-    1796545116,
-    [
-     [
-      "T-5850",
-      1,
-      1796545116,
-      1,
-      0
-     ]
-    ],
     0,
     0
    ],
@@ -967,7 +948,7 @@
   "x": [
    "held",
    "T-4188",
-   10829,
+   10834,
    7
   ]
  },
@@ -1002,8 +983,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-06T03:18:36-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-06T05:08:22-05:00"
   },
   {
    "w": "Operator",
@@ -1012,7 +993,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T05:08:22-05:00"
+   "at": "2026-12-06T06:00:09-05:00"
   }
  ],
  "reply": {
@@ -1035,10 +1016,10 @@
   "main": 0,
   "lanes": 4,
   "total": 4,
-  "at": "5:58 AM",
+  "at": "6:01 AM",
   "why": "",
-  "at_iso": "2026-12-06T10:58:00+00:00",
+  "at_iso": "2026-12-06T11:01:00+00:00",
   "started": "5:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:01 AM ET</p></section>"
  }
 }

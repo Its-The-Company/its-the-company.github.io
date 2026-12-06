@@ -151,6 +151,63 @@ T-5662, part of T-5797 too). Worked under `plan T-5797 <step>` and `check T-5797
 - **T-6330:** 5/30/60 setting on main (3c95b0b3a9). Left: the measured rates; the Simulator part of the limits page
   is finished (12-03), the iPhone part waits on #444 (deadline 12-08).
 - No Xcode run: nothing built, so the opening build-for-testing and the unit target were not spent.
+
+## Lane a3, 2026-12-05 night (Idris): T-6740's seen run, not run (exit 75 three times)
+
+- Nothing in the UI test or the app changed: the walk is on main (cbe23fe53b, buttons by label), so this was the run
+  with shots only. xcodegen, then build-for-testing exit 0 via --here (ops/runs/xcodebuild-20261205-211328.log; the
+  runner refused it first: "2 pre-merge checks of this clone already have a job", T-7194).
+- `-only-testing:PyWidgetUITests/BuilderFilesUITests/testABuilderFileIsMarkedItsFirstEditAsksAndUndoPutsItBack
+  test-without-building` with --here, at 21:2x and again 4 min later: exit 75 both times. The Mac mini had booted a
+  Simulator 4 and 8 min before (one boot per 45 min, T-5972), so it went to the runner, which was full (T-7194).
+  Nothing ran; no shots; the Cancel fix (opens += 1 in cancelBuilderEdit) is still unseen.
+- Next: the same command alone once the mini's 45 min has passed or the runner has room; the shots come out of the
+  .xcresult (keepAlways attachments t6694-1..8-<light\|dark>) into documents/app/t6740/, then builder-files.md's
+  status line and Tests section.
+
+## Lane a3, 2026-12-05 9:40 PM (Idris): T-6740's walk passed on the runner; no shots yet
+
+- xcodegen, then build-for-testing: the runner refused it ("2 pre-merge checks of this clone already have a job",
+  T-7194), so --here, exit 0 (ops/runs/xcodebuild-20261205-212419.log).
+- The one test, `-only-testing:PyWidgetUITests/BuilderFilesUITests/testABuilderFileIsMarkedItsFirstEditAsksAndUndoPutsItBack
+  test-without-building`, --here: the mini had booted a Simulator 12 min before (T-5972), so it ran on the MacBook as
+  J-20261205-2125-land-chk-a5ab71-1-0584b5 at 320a3c46: **passed, 1 executed, 0 failures, 344 s** (log in the main
+  checkout's ops/runs/macbook-jobs/J-20261205-2125-land-chk-a5ab71-1-0584b5/). The walk, Cancel included (the
+  opens += 1 fix in cancelBuilderEdit), now has a green run; all 18 shots were added (t6694-1..8, 5b, light and dark).
+- The shots did not come back: the runner exports attachments only for a run that did not pass (runner.py
+  export_failures, T-6473); the .xcresult stayed on the MacBook. No app or test code changed; nothing else committed.
+- A background wait until the mini's 45 min gate opened (about 9:58 PM) was refused by the classifier (Commandment 14:
+  stopped, not reworded).
+- Next: the same test-without-building with --here after the gate has passed (build-for-testing first if HEAD moved),
+  so the .xcresult is on this Mac; its keepAlways attachments into documents/app/t6740/, then builder-files.md's status
+  line and Tests section, citing this pass and the --here one. Or a runner option to send a passing job's attachments.
+
+## Lane a3, 2026-12-05 9:45 PM (Idris): T-6740's --here run, not run (exit 75 twice); doc draft kept in scratch
+
+- xcodegen, then build-for-testing --here at ebe47586: exit 0 (ops/runs/xcodebuild-20261205-213623.log).
+- The one test (`-only-testing:PyWidgetUITests/BuilderFilesUITests/testABuilderFileIsMarkedItsFirstEditAsksAndUndoPutsItBack
+  test-without-building`) --here at 9:37 PM and 21:38: exit 75 both times. The Mac mini had booted a Simulator 24 and
+  26 min before (one boot per 45 min, T-5972; the gate opens about 9:58 PM), and the runner refused it ("2 pre-merge
+  checks of this clone already have a job", T-7194). Nothing ran, no shots. No wait loop (refused twice before).
+- Ready for the next try, outside the worktree in /Volumes/SANDISK SSD/company-scratch/T-4182-idris/:
+  `T-6740-builder-files.patch` (status line, a "Seen on the Simulator" section with the 18 shots as
+  t6740/t6694-<step>-<light\|dark>.png, the Tests line; placeholders XCLOG_HERE and XXTIME to fill) and `shots.py`
+  (manifest.json of `xcrun xcresulttool export attachments` to documents/app/t6740/ at 585x1266, as t6819's). The
+  four Builder unit suites passed in J-20261205-2111-land-chk-a5ab71-2-001a4b (56/0, at 0a2579e2), cited in the draft.
+  The xcresult of a --here run is under ~/Library/Developer/Xcode/CompanyDerivedData/ios-257d283b/Logs/Test/.
+- Next: after 9:58 PM, the same test-without-building --here alone; then export, shots.py, check each shot by eye,
+  `git apply` the patch, fill the placeholders, plan, one commit "T-6740 Idris: ..." with Plain/Evidence/ws.
+
+## Lane a3, 2026-12-05 9:45 PM (Idris), second session: T-6740's --here run, not run (gate still shut at 9:44 PM)
+
+- Nothing in pywidget/ changed since ebe47586 (git diff is empty), so no new build-for-testing; xcodegen run again
+  (9:43 PM). The patch applies (`git apply --check` ok) and shots.py compiles; both still in
+  /Volumes/SANDISK SSD/company-scratch/T-4182-idris/.
+- The one test --here at 21:44: exit 75. xc.sh says the mini booted a Simulator 31 min before, so its gate (T-5972, 45
+  min) opens at about 9:57 PM; the runner also had its 2 pre-merge jobs (T-7194). Nothing ran, no shots. No wait loop.
+- Next: the same one test-without-building --here (destination "platform=iOS Simulator,name=iPhone 17e") alone, after
+  9:57 PM and with the runner free of this clone's 2 jobs; then as in the section above (export, shots.py, eye check,
+  git apply, fill XCLOG_HERE/XXTIME, plan, one commit).
 {% endraw %}
 
 </div>

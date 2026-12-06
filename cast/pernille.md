@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7412 12-05 (58230a3399, d5c1197c71 after Idris review): sandbox manifest C617.1 for NetFetch. Lesson: "reads every file a target compiles" must include SWIFT_OBJC_BRIDGING_HEADER and quoted #includes; check who calls a function before naming it in a manifest comment.
 - T-7274 slice 3 12-05 (f5292cd580): Idris's M1-M3 on 89d9a598. Lessons: 3.15 sends dir_fd -1 when absent; os.mkfifo/mknod raise no audit event; print(a, b, "") leaves a trailing space.
 - T-7274 slice 4 12-05 (928d105276, 7667d665fd; Idris: not OK, H1/M1/M2) fixed in a09b954d27 + 59a0e8d508: run_preview held by AIEditPreview.offered=false; question claims only the key + secrets; error text out of the red line; tests/ai_preview_drafts_test.py gates the drafts. Lessons: a consent sentence claims only what a test has shown, not what the design intends; untrusted text never gets the app's voice; the runner ignores -destination (fixed sim). Open: part 2 on device, then drafts/2.5.2, switch on, L4 screenshot.
+- T-6731 12-05 (9460fbfe10): only the seen proof is open (testY needs WK_LANE=1 via widgetkit_check.sh, not xc_run.sh). Lesson: a build-for-testing on the runner may run PyWidgetTests too; read result.json before running it again.
 {% endraw %}
 
 

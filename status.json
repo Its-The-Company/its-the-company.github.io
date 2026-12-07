@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T15:10:07.673473+00:00",
+ "at": "2026-12-07T15:13:12.167063+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,16 +12,6 @@
    "last_handoff": 1796594490
   },
   "flow": [
-   {
-    "t": "T-7591",
-    "name": "Keep preview runs off the network",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1796646805
-     }
-    ]
-   },
    {
     "t": "T-7465",
     "name": "Redesign the Projects page with previews, folders and filters",
@@ -76,7 +66,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 290,
+  "runnable_count": 289,
   "blocked_count": 17
  },
  "meter": {
@@ -125,7 +115,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T15:10:00+00:00",
+  "read_at": "2026-12-07T15:13:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -186,7 +176,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T10:10:00-05:00",
+  "at": "2026-12-07T10:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -325,6 +315,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "A preview can now be marked \"no network\", so a card drawn from saved samples can never reach the...",
+    "at": "2026-12-07T10:10:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Main passes its Xcode checks again: job J-20261207-0858-land-a2-04bc72 on the MacBook no longer...",
     "at": "2026-12-07T09:32:00-05:00"
@@ -333,22 +328,21 @@
     "w": "Pernille",
     "t": "In the Builder's Code view on iPhone, the widget above the code folds to one line while the...",
     "at": "2026-12-07T06:19:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "On the iPhone Simulator, in light and dark, a file the Builder made opened marked but editable;...",
-    "at": "2026-12-07T05:03:00-05:00"
    }
   ],
   "count": {
-   "next": 290,
+   "next": 289,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 21,
+   "n": 22,
    "rows": [
+    [
+     "T-7591",
+     "Keep preview runs off the..."
+    ],
     [
      "T-7469",
      "Fold the preview while..."
@@ -368,10 +362,6 @@
     [
      "T-2232",
      "Make the peak memory figure..."
-    ],
-    [
-     "T-5855",
-     "Pin the lift card's button..."
     ]
    ]
   }
@@ -415,27 +405,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T15:10:01Z",
+  "at": "2026-12-07T15:12:58Z",
   "s": {
    "T-4477": [
-    "mergeq",
-    "1st to merge",
-    1796656021217
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796656318449
    ],
    "T-7541": [
     "mergeq",
     "2nd to merge",
-    1796649541217
+    1796649538449
    ],
    "T-5795": [
-    "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796655121217
-   ],
-   "T-4187": [
     "mergeq",
-    "4th to merge",
-    1796655001217
+    "3rd to merge",
+    1796656258449
+   ],
+   "T-7469": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-7465": [
     "merged",
@@ -448,16 +438,16 @@
    "T-4477": "People build a widget from blocks without code",
    "T-7541": "Make your own editor theme",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery",
-   "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-7469": "Fold the preview while typing and run into the console",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
    "T-4477": "Idris",
    "T-7541": "Idris",
    "T-5795": "Pernille",
-   "T-4187": "Idris",
-   "T-7465": "Maren",
    "T-7469": "Idris",
+   "T-7465": "Maren",
+   "T-7591": "Idris",
    "T-6740": "Idris",
    "T-7468": "Idris",
    "T-6731": "Pernille",
@@ -467,39 +457,38 @@
    "T-4836": "Idris",
    "T-6888": "Idris",
    "T-7600": "Odalys",
-   "T-7539": "Pernille",
-   "T-7455": "Idris"
+   "T-7539": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-07T15:10:01Z",
+  "at": "2026-12-07T15:12:58Z",
   "mq": {
    "n": {
     "checking": 1,
     "inline": 1,
     "conflicted": 1,
-    "failed": 2,
+    "failed": 1,
     "held": 1,
     "retry": 0,
     "parked": 11
    },
    "m": {
-    "checking": 18,
-    "inline": 20,
-    "conflicted": 539,
-    "failed": 309,
-    "held": 5406,
+    "checking": 1,
+    "inline": 2,
+    "conflicted": 542,
+    "failed": 76,
+    "held": 5409,
     "retry": null,
-    "parked": 1118
+    "parked": 1121
    },
    "cur": [
     [
      [
-      "T-5795"
+      "T-4477"
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     1
     ]
    ],
    "ld": [
@@ -509,8 +498,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T15:10:01Z",
-    "ld": 1.0,
+    "at": "2026-12-07T15:12:59Z",
+    "ld": 0.99,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -526,17 +515,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T15:07:42Z",
-    "ld": 12.5,
+    "at": "2026-12-07T15:12:01Z",
+    "ld": 27.06,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     375.8,
+     374.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -567,15 +557,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T15:10:07+00:00"
+   "at": "2026-12-07T15:13:12+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T15:10:01+00:00"
+   "at": "2026-12-07T15:12:58+00:00"
   }
  },
  "fw": {
-  "at": 1796656130,
+  "at": 1796656256,
   "s": [
    [
     "main",
@@ -700,8 +690,8 @@
      ],
      [
       "T-7357",
-      0,
-      0,
+      5,
+      1796656214,
       0,
       0
      ],
@@ -1051,8 +1041,8 @@
    ]
   ],
   "t": [
-   "T-5795",
-   1796655016,
+   "T-4477",
+   1796656256,
    [],
    null
   ],
@@ -1156,12 +1146,17 @@
     "T-4184",
     1796653777,
     0
+   ],
+   [
+    "T-4187",
+    1796656237,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   12523,
+   12525,
    11
   ]
  },
@@ -1216,10 +1211,10 @@
   "main": 0,
   "lanes": 2,
   "total": 2,
-  "at": "10:10 AM",
+  "at": "10:13 AM",
   "why": "",
-  "at_iso": "2026-12-07T15:10:00+00:00",
+  "at_iso": "2026-12-07T15:13:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:10 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:13 AM ET</p></section>"
  }
 }

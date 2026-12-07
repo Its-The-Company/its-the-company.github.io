@@ -56,20 +56,22 @@ own: the system tints it). How it is built:
 
 ## 0. The 1.0 showcase set (T-4672, Ines, 2026-11-17)
 
-Dated line. From #278 (an Investor, 9:55 PM ET 11-16: the twelve built premades are not a limit and may not all ship;
+Dated line; brought up to date 2026-12-05 (T-4672, Ines) with the <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> and lines since. From #278 (an Investor, 9:55 PM ET 11-16: the twelve built premades are not a limit and may not all ship;
 1.0 ships many premades that show what Python and iOS widget features do together and demo what Pro unlocks) and the
-Pro widgets <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> on #41 (12:27 AM ET 11-17: every premade works for everyone; a premade that uses a Pro feature is
+Pro widgets ruling on #41 (12:27 AM ET 11-17: every premade works for everyone; a premade that uses a Pro feature is
 tagged Pro, its inputs stay settable, its design, layout and code need Pro). The plan, with each premade's data
 source, terms and Python and iOS features, is [`ops/plans/T-4672-showcase-premades.md`](../company/t-4672-showcase-premades.html).
 
 **The three Pro features (#278; T-5504, Ines, 2026-11-21).** In an Investor's #278 words (9:43 PM ET 11-16): "Pro
 should expand the use of "advanced" Python libraries, Buttons in widgets, and Python running within the widget." A
 premade that uses any of the three carries the Pro tag. #324 settled only the third, below; it did not redefine
-"Buttons in widgets". Whether a widget's refresh button is a Pro button waits on the Investors (<span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #340;
-plan s10 item 5); no premade draws one (s9.3).
+"Buttons in widgets". Whether a widget's refresh button is a Pro button: no, for anyone (#340 A, an Investor, 9:48 PM ET
+11-21, c7073137251): it only reruns the widget's own update, which #324 A made free; Pro buttons are those that run a
+widget's own handlers. Since 11-24 every premade draws a refresh button, top-right by default and movable to any
+corner (#325 c7141696226; T-5816), and it adds no tag. s9.3 counts handler buttons only, not this one.
 
 **Which runs count for the Pro tag: Python a widget button runs (A, #324; T-4796, Ines, 2026-11-20).** The Investors
-answered "A" on Urgent Request #324 (an Investor, 12:36 AM ET 11-18, c6970133683,
+answered "A" on <span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #324 (an Investor, 12:36 AM ET 11-18, c6970133683,
 (private) log/rulings.md, entry of
 12:36 AM ET 11-18). "Python running within the widget" in Pro (#278, 9:43 PM ET 11-16) is Python a button on the widget runs
 without opening PyWidget (ADR-011 s4). In the widget <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>, the lane's own runs (a widget's own updates, the timeline
@@ -81,23 +83,43 @@ carries the same passage, and the brackets below follow it.
 
 **The new set, in build order** (Pro tag in brackets, #324 A):
 
-1. **Day phases** (`day_phases.py`, new, T-4673; Pro once Today's three has Done buttons): morning trains, a day
-   view, evening trains, a night view, by time of day. Defaults: downtown B and D from 125 St, 6:00 to 10:00 AM;
-   uptown B and D from 34 St-Herald Sq, 5:00 to 9:00 PM. Its Page needs two new field kinds, `time` and `stop`
-   (plan s4.5); the MTA's terms are read before any fetch (plan s4.4).
-2. **Habit tracker** (kept; Pro): gains Done today (s9 below).
-3. **Focus timer** (new; Pro): start, pause and skip buttons that run Python in the widget.
+1. **Day phases** (`day_phases.py`, new, T-4673, open; Pro once Today's three has Done buttons, T-4712): morning
+   trains, a day view, evening trains, a night view, by time of day. Defaults: downtown B and D from 125 St, 6:00 to
+   10:00 AM; uptown B and D from 34 St-Herald Sq, 5:00 to 9:00 PM. Its settings need two new field kinds, `time` and
+   `stop` (plan s4.5; T-4704). The MTA's terms were read first (12-01): the app may not read the MTA's servers
+   directly, so the times come from a test relay on the Mac mini at an address the person sets (#420; plan s4).
+2. **Habit tracker** (kept; Pro): gains Done today (s9 below; T-4705, open).
+3. **Focus timer** (new, T-4706, open; Pro): start, pause and skip buttons that run Python in the widget.
 4. **Next 24 hours** (`weather.py`, new, built in T-4707, s3.8; no tag): a temperature and rain chart for a saved place, MET Norway data (L16).
 5. **Sky** (`sun.py`, rework of Sunrise and sunset, built in T-4708, s3.2; no tag): the sun's arc, twilight, moon phase, daylight gained.
 6. **Overlap clocks** (`clocks.py`, rework of World clocks, built in T-4709, s3.3; no tag): working hours across zones and the shared hours.
 7. **Site status** (`sites.py`, new, built in T-4710, s3.9; no tag): up or down, the response time and a 24-hour strip for up to four sites the person names.
-8. **Flashcards** (new; Pro): Show answer, Again and Got it buttons, Leitner boxes run in the widget.
-9. **GitHub repository** (kept, s3.6; no tag): adds a star-history line.
+8. **Flashcards** (new, T-4711, open; Pro): Show answer, Again and Got it buttons, Leitner boxes run in the widget.
+9. **GitHub repository** (kept, s3.6; no tag): adds a star-history line (built, T-4713).
 10. **Shortcuts launcher** (kept, s3.7; no tag).
 11. **Countdown** (kept, s3.1; no tag).
-12. **Pattern of the day** (new, last, conditional; Pro only if it uses an advanced library that ships in 1.0).
+12. **Pattern of the day** (new, last, conditional; Pro only if it uses an advanced library that ships in 1.0). No
+    line yet.
 
-**How Day phases refreshes (T-4793, Ines, 2026-11-21; plan s4.3).** The view changes at each phase start from
+**Joined since, from the Investors' own asks** (2026-12-05, T-4672; plan s2.1 has each with its ruling):
+13. **Dice and coin** (`dice.py`, built, T-6450; no tag; documents/app/premade-dice.md): dice and a coin that roll and
+    flip on a tap inside the widget, a plain toy with no betting and no scores (an Investor #325 c7286669180, 11-30).
+14. **A dot that moves where you tap** (T-7006), on a board of tap regions (T-6887).
+15. **A widget pet** (T-6890; Pro by its line), after the dot.
+16. **Board game**, tic-tac-toe then checkers (T-6891), and **chess against the computer** (T-7004).
+17. **A two-player game against a local server** on the Mac mini, a proof of <span title="One product idea inside a lane. C1 is the lane&#x27;s first idea.">concept</span> (T-6893).
+18. **TV show ratings with its own Page** (T-5434, not started): its licensed data source is the Investors' choice
+    first (gate 3).
+
+Under #325 c7091558334 (an Investor, 11:24 PM ET 11-22) the final list of premades that ship is the Investors', near
+release; until then every one of these is a proof of concept, not a finished product. Each, new or existing, must be
+buildable from scratch in the Builder and use the premade themes, built fast first and brought into the Builder's
+format after (#325 c7401494266, 11:39 PM ET 12-03).
+
+**How Day phases refreshes (T-4793, Ines, 2026-11-21; plan s4.3).** *(12-05: the fetch is now `pywidget.feed.get`
+from the test relay's address and the phases are `ui.Screens` (T-6712; T-6729, T-6731), so the binary `net.get` and
+the in-widget feed decode named below are dropped; the "Updated" and "No recent times" rules and the Gallery page's
+limits stand. The refresh tap exists on every premade now, above.)* The view changes at each phase start from
 timeline entries, with no run. The train times come from the widget lane first. When iOS reloads the widget, its
 script fetches and decodes the MTA feed inside the widget, at most once every 15 minutes, free for everyone (#324 A).
 That holds only if four things are true: the fetch plus decode fits 2.0 s at P <= 11 MB, measured in T-4673; the feed
@@ -109,8 +131,10 @@ is built and kept in 1.0. The widget always shows "Updated" with the time, and "
 update." after 30 minutes. Its Gallery page claims only what the build does, with no refresh figure and never "live"
 (ADR-007 s10).
 
-**Leaving the Gallery** (code and tests stay in the repo): Day progress (folds into Day phases), Steps and floors,
-Distance to a saved place (s3.4), Altitude, Storage, Quote of the day. Sections 3 and 9 below describe the built
+**Recommended to leave the Gallery** (code and tests stay in the repo): Day progress (folds into Day phases), Steps
+and floors, Distance to a saved place (s3.4), Altitude, Storage, Quote of the day. *(12-05: none has left. The final
+list is the Investors' near release (c7091558334), so this is the company's recommendation for it, and all six stay
+in the Gallery until then; plan s5 and s10 item 6.)* Sections 3 and 9 below describe the built
 premades as designed; the reworked ones get their Page fields in their own build lines. No Pro tag or offer is ever
 drawn on a placed widget (Apple 4.4); the tag lives on the Gallery tile and the premade's page.
 

@@ -41,6 +41,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4477 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a2 12-06 23:50: T-6740 004afd9c78 + T-6741 9beeb87084, review M1/L2 fixed (kept: '>' so a piece exactly as wide as the widget lands inside; BuilderLayerStyleTests 11/0, J-...2331-181d41). Open: Pernille re-review; whole unit target was narrowed (needs XC_WHOLE_TARGET=1). Lesson: a 2-3 min wait loop then xc_run got a slot after ~95 min.
 - Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
 - T-6891 12-07 03:40: checkers (Large, vs iPhone) + the tic-tac-toe seen UI test built, host 6488/0, bft green; never ran in Xcode (exit 75 all morning). Patch + plan: ops/plans/T-6891-handoff.{patch,md}. Open: unit run, the 2 UI tests (--here), whole unit, Pernille review. T-7515 not reached. Lesson: a 64-cell premade needs its seen run booked first; at load >100 the mini gives one Simulator boot per 45 min.
+- T-7540 12-07 05:35: seen test green, committed ace6089f0e (test + 4 PNGs + doc). Open: Pernille review. Lessons: grouped List headers read in <span title="A measured fact that holds a grade below a letter, however good the rest is.">CAPS</span> to XCUI; a Debug app's Developer group pushes Settings rows below a lazy fold; failed UI runs leave pwhello_* in the Simulator's App Support/pywidget/packages.
+- T-7591 12-07: b54e52e239, open: Pernille review. Mini's iPhone 17 is iOS 26.0 (say OS=26.0); a whole target needs run_in_background (a >10 min foreground call is killed).
 {% endraw %}
 
 

@@ -32,6 +32,12 @@ Scratch copy: `/Volumes/SANDISK SSD/company-scratch/T-7563-idris/wt` (on 12b6886
   From 5:21 PM to 6:26 PM, 23 tries all got exit 75: first the CPU was 0% idle, then the 45-minute boot gate, then another test run.
 - After green: look at the frames yourself (light/dark, AX XL clipping), commit the UI test and frames, then review
   (Pernille) and land:xc. The diagram on the docs page doesn't show the line, so it needs no redraw.
+
+## 2026-12-07 5:49 PM (Idris, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b3)
+- Latest work tree (look UI test + Swift edits, never compiled green) is stash 5510b8e4cf, "T-7563 item 2 Idris 12-07 17:49"; it supersedes the 2:45 PM and v2 stashes. Apply it by SHA, never pop.
+- The 5:28 PM look-test run passed the gates but was cut off by the worker's own 600 s foreground limit before any test finished: run it in the background with a long timeout and wait for it.
+- That run left PyWidget open in the iPhone 17e Simulator, so later runs exit 75 "Simulator in use" until someone closes the app there.
+- HomeScreenGuideTests / HomeScreenRowShelfTests and the whole unit target have not run on these edits (exit 75 four times, runner slots full).
 {% endraw %}
 
 </div>

@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7591 12-07: b54e52e239, open: Pernille review. Mini's iPhone 17 is iOS 26.0 (say OS=26.0); a whole target needs run_in_background (a >10 min foreground call is killed).
 - T-4184 12-07 06:50: a8e34f6d18 (T-0866 take-back fix) + handoff b8d45e8703, merge point. Open: Pernille review; target mark after a reverted id change; T-0510 waits on Maren. Lesson: XC_WHOLE_TARGET=1 build-for-testing runs the whole unit target in one slot, so the plan's unit line and the final whole run cost one job.
 - T-0510 12-07 08:00: 9a8c10bb65 finishes it (ProvidesDialog, script phrase, ScriptLibraryUpdates), MERGE POINT yes; copy review is Maren's T-7647. Open: Pernille review; her L1/L2 on a8e34f6d18. Lessons: a closure with XCTAssertThrowsError(try ..) counts as throwing (needs try at a rethrows call); board_tick add writes main's board, not the worktree's.
+- T-4187 12-07 07:15: T-7357 f9fb8af5bd on personal/a3 (iPad run green, merge point). T-0447: iPad prompts set ran (5:53 AM, shots in scratch t0447-ipad-1207); pick sheet missed its 20 s once in dark, unexplained. Left: Maren's pass, Pernille review. T-6718 waits on T-6733/T-6738.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T06:30:40.881340+00:00",
+ "at": "2026-12-07T06:33:46.820421+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7563 guide look on Simulator",
    "model": "opus",
    "started": "2026-12-07T05:42:27.635Z",
-   "seconds": 2893,
+   "seconds": 3079,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-4181 slips, looks, badge check",
    "model": "opus",
    "started": "2026-12-07T05:42:37.737Z",
-   "seconds": 2883,
+   "seconds": 3069,
    "finished": null
   }
  ],
@@ -83,7 +83,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 284,
+  "runnable_count": 283,
   "blocked_count": 17
  },
  "meter": {
@@ -132,7 +132,7 @@
   "week_pct": 28.09,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T06:30:00+00:00",
+  "read_at": "2026-12-07T06:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -199,14 +199,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T01:28:00-05:00",
+   "at": "2026-12-07T01:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T01:30:00-05:00",
+  "at": "2026-12-07T01:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -367,6 +367,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "A widget with four screens was shown on the iPhone Simulator changing to each screen at its set...",
+    "at": "2026-12-07T01:33:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "The memory figure shown for each widget run now counts only what that run used, the same way...",
     "at": "2026-12-07T00:41:00-05:00"
@@ -375,22 +380,21 @@
     "w": "Idris",
     "t": "When a widget that was moved into the app is offered a way back, its button now reads \"Try in...",
     "at": "2026-12-07T00:41:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A widget that runs slowly or uses too much memory once now stays in the widget; it moves to the...",
-    "at": "2026-12-07T00:25:00-05:00"
    }
   ],
   "count": {
-   "next": 284,
+   "next": 283,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 17,
+   "n": 18,
    "rows": [
+    [
+     "T-6731",
+     "Switch a widget's screen by..."
+    ],
     [
      "T-2232",
      "Make the peak memory figure..."
@@ -410,10 +414,6 @@
     [
      "T-6888",
      "Change a widget's state on a..."
-    ],
-    [
-     "T-7600",
-     "Let a Simulator boot when..."
     ]
    ]
   }
@@ -457,17 +457,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T06:30:40Z",
+  "at": "2026-12-07T06:33:46Z",
   "s": {
-   "T-4477": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796623900881
-   ],
    "T-7540": [
     "mergeq",
-    "2nd to merge",
-    1796613520881
+    "1st to merge",
+    1796613466820
    ],
    "T-7468": [
     "mergetest",
@@ -493,7 +488,6 @@
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
    "T-7540": "List the bundled packages in Settings",
    "T-7468": "Add a Code view beside Layers in the Builder",
    "T-7563": "Check the Home Screen guide on the Simulator",
@@ -501,12 +495,12 @@
    "T-4181": "Widgets refresh on their own and by a tap"
   },
   "wk": {
-   "T-4477": "Idris",
    "T-7540": "Idris",
    "T-7468": "Idris",
    "T-7563": "Idris",
    "T-4184": "Idris",
    "T-4181": "Idris",
+   "T-6731": "Pernille",
    "T-2232": "Idris",
    "T-5855": "Idris",
    "T-4632": "Idris",
@@ -517,15 +511,14 @@
    "T-7455": "Idris",
    "T-7578": "Odalys",
    "T-7493": "Idris",
-   "T-7537": "Idris",
-   "T-7538": "Idris"
+   "T-7537": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T06:30:40Z",
+  "at": "2026-12-07T06:33:46Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 1,
     "failed": 0,
@@ -534,24 +527,15 @@
     "parked": 12
    },
    "m": {
-    "checking": 19,
-    "inline": 192,
-    "conflicted": 20,
+    "checking": null,
+    "inline": 196,
+    "conflicted": 23,
     "failed": null,
-    "held": 4887,
+    "held": 4890,
     "retry": null,
-    "parked": 598
+    "parked": 601
    },
-   "cur": [
-    [
-     [
-      "T-4477"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     19
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -559,12 +543,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T06:30:42Z",
-    "ld": 4.1,
+    "at": "2026-12-07T06:33:11Z",
+    "ld": 5.22,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.0,
+     22.8,
      228.3
     ],
     "ss": [
@@ -617,15 +601,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T06:30:40+00:00"
+   "at": "2026-12-07T06:33:46+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T06:30:34+00:00"
+   "at": "2026-12-07T06:33:46+00:00"
   }
  },
  "fw": {
-  "at": 1796624960,
+  "at": 1796625082,
   "s": [
    [
     "main",
@@ -1060,8 +1044,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-4477",
+   1796625016,
    [],
    null
   ],
@@ -1105,8 +1089,8 @@
   "x": [
    "held",
    "T-4188",
-   12003,
-   9
+   12005,
+   10
   ]
  },
  "operators": [
@@ -1169,10 +1153,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "1:30 AM",
+  "at": "1:33 AM",
   "why": "",
-  "at_iso": "2026-12-07T06:30:00+00:00",
+  "at_iso": "2026-12-07T06:33:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:30 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:33 AM ET</p></section>"
  }
 }

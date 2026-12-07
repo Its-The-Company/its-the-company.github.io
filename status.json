@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T02:12:57.673996+00:00",
+ "at": "2026-12-07T02:16:01.674592+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 widget steps batch",
    "model": "opus",
    "started": "2026-12-06T22:31:50.442Z",
-   "seconds": 13267,
+   "seconds": 13451,
    "finished": null
   }
  ],
@@ -75,7 +75,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 290,
+  "runnable_count": 288,
   "blocked_count": 17
  },
  "meter": {
@@ -124,7 +124,7 @@
   "week_pct": 25.28,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T02:12:00+00:00",
+  "read_at": "2026-12-07T02:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -214,14 +214,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T21:12:00-05:00",
+   "at": "2026-12-06T21:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T21:12:00-05:00",
+  "at": "2026-12-06T21:16:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -232,7 +232,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 17.9 a core is over 10)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-06T17:05:11.719643-05:00"
  },
@@ -373,30 +373,38 @@
   ],
   "done": [
    {
+    "w": "Pernille+idris",
+    "t": "When a script imports a package PyWidget lacks, the error card now adds one sentence under the...",
+    "at": "2026-12-06T21:15:00-05:00"
+   },
+   {
+    "w": "Maren",
+    "t": "The Builder canvas page now names the run that checked Odalys's review fixes, and says what has...",
+    "at": "2026-12-06T21:13:00-05:00"
+   },
+   {
     "w": "Odalys+pernille",
     "t": "No account's work is held back for the 5-hour usage limit any more; only Claude Code's own...",
     "at": "2026-12-06T20:37:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "PyWidget now gives Shortcuts the next Home Screen guide picture, so a shortcut the person makes...",
-    "at": "2026-12-06T17:56:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Settings can now save all of a person's projects into one file they keep in Files, and bring...",
-    "at": "2026-12-06T17:40:00-05:00"
    }
   ],
   "count": {
-   "next": 290,
+   "next": 288,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 9,
+   "n": 11,
    "rows": [
+    [
+     "T-7539",
+     "Show a plain message when an..."
+    ],
+    [
+     "T-7455",
+     "Move the Builder's theme..."
+    ],
     [
      "T-7578",
      "Stop holding work for the..."
@@ -412,14 +420,6 @@
     [
      "T-7538",
      "Open a shared project by..."
-    ],
-    [
-     "T-6458",
-     "Open a run's line only in..."
-    ],
-    [
-     "T-6323",
-     "Show in the Builder where a..."
     ]
    ]
   }
@@ -463,9 +463,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T02:12:50Z",
+  "at": "2026-12-07T02:16:01Z",
   "s": {
-   "T-0866": [
+   "T-7468": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -478,12 +478,14 @@
    ]
   },
   "nm": {
-   "T-0866": "Tell people when a sibling file leaves widgets stale",
+   "T-7468": "Add a Code view beside Layers in the Builder",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
-   "T-0866": "Idris",
+   "T-7468": "Idris",
    "T-7465": "Maren",
+   "T-7539": "Pernille",
+   "T-7455": "Idris",
    "T-7578": "Odalys",
    "T-7493": "Idris",
    "T-7537": "Idris",
@@ -496,7 +498,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T02:12:50Z",
+  "at": "2026-12-07T02:16:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -505,16 +507,16 @@
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 11
+    "parked": 10
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2589,
+    "held": 2592,
     "retry": null,
-    "parked": 550
+    "parked": 953
    },
    "cur": [],
    "ld": [
@@ -524,8 +526,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T02:12:41Z",
-    "ld": 9.55,
+    "at": "2026-12-07T02:15:24Z",
+    "ld": 7.26,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -541,17 +543,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T01:56:09Z",
-    "ld": 23.03,
+    "at": "2026-12-07T02:13:29Z",
+    "ld": 5.01,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     395.0,
+     394.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -564,7 +565,7 @@
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T02:05:12+00:00",
+   "counted": "2026-12-07T02:15:52+00:00",
    "by": {
     "app": {
      "n": 8,
@@ -582,15 +583,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T02:12:57+00:00"
+   "at": "2026-12-07T02:16:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T02:12:44+00:00"
+   "at": "2026-12-07T02:16:01+00:00"
   }
  },
  "fw": {
-  "at": 1796609456,
+  "at": 1796609700,
   "s": [
    [
     "main",
@@ -702,16 +703,9 @@
       1796596280,
       1,
       0
-     ],
-     [
-      "T-5275",
-      1,
-      1796596280,
-      1,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -719,7 +713,15 @@
     "T-4187/Idris",
     "building",
     1796609428,
-    [],
+    [
+     [
+      "T-2629",
+      1,
+      1796609428,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -728,23 +730,8 @@
     "T-4477/Idris",
     "building",
     1796609337,
-    [
-     [
-      "T-6740",
-      1,
-      1796609337,
-      0,
-      0
-     ],
-     [
-      "T-6741",
-      1,
-      1796609337,
-      0,
-      0
-     ]
-    ],
-    0,
+    [],
+    3,
     0
    ],
    [
@@ -767,7 +754,7 @@
       1,
       1796602873,
       0,
-      0
+      1
      ],
      [
       "T-0510",
@@ -788,6 +775,15 @@
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-7539",
+    "building",
+    1796609672,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -798,8 +794,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "T-7455",
-   1796608547,
+   "",
+   0,
    [],
    null
   ],
@@ -1213,13 +1209,18 @@
     "T-7591",
     1796609346,
     0
+   ],
+   [
+    "T-7455",
+    1796609590,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11745,
-   9
+   11749,
+   8
   ]
  },
  "operators": [
@@ -1300,10 +1301,10 @@
   "main": 1,
   "lanes": 5,
   "total": 6,
-  "at": "9:12 PM",
+  "at": "9:16 PM",
   "why": "",
-  "at_iso": "2026-12-07T02:12:00+00:00",
+  "at_iso": "2026-12-07T02:16:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:16 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T21:21:43.423005+00:00",
+ "at": "2026-12-07T21:24:49.218067+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -116,7 +116,7 @@
   "week_pct": 42.58,
   "usage_pct": 63.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T21:21:00+00:00",
+  "read_at": "2026-12-07T21:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -153,6 +153,17 @@
     "at": "2026-12-07T15:48:52-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-7465",
+    "k": "design",
+    "t": "Redesign the Projects page with previews, folders and filters",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-07T16:24:12-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -183,14 +194,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T16:20:00-05:00",
+   "at": "2026-12-07T16:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T16:21:00-05:00",
+  "at": "2026-12-07T16:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -400,22 +411,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T21:21:36Z",
+  "at": "2026-12-07T21:24:31Z",
   "s": {
-   "T-4184": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796677536776
-   ],
-   "T-7683": [
-    "mergeq",
-    "2nd to merge",
-    1796677776776
-   ],
    "T-7541": [
     "mergeq",
-    "3rd to merge",
-    1796678436776
+    "1st to merge",
+    1796678431429
+   ],
+   "T-4184": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-7465": [
+    "merged",
+    "on main 12:03 PM ET",
+    1796663032000,
+    ""
    ],
    "T-4477": [
     "merged",
@@ -425,50 +437,41 @@
    ]
   },
   "nm": {
-   "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-7683": "Overlap clocks at extra large, once its timeline has room",
    "T-7541": "Make your own editor theme",
+   "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-4184": "Idris",
-   "T-7683": "Idris",
    "T-7541": "Idris",
+   "T-4184": "Idris",
+   "T-7465": "Maren",
    "T-4477": "Idris",
    "T-7550": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T21:21:36Z",
+  "at": "2026-12-07T21:24:31Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 0,
     "conflicted": 0,
     "failed": 1,
-    "held": 0,
+    "held": 1,
     "retry": 0,
     "parked": 10
    },
    "m": {
-    "checking": 16,
-    "inline": 12,
+    "checking": null,
+    "inline": null,
     "conflicted": null,
-    "failed": 191,
-    "held": null,
+    "failed": 193,
+    "held": 5781,
     "retry": null,
-    "parked": 1994
+    "parked": 1997
    },
-   "cur": [
-    [
-     [
-      "T-4184"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     16
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -476,8 +479,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T21:21:12Z",
-    "ld": 2.85,
+    "at": "2026-12-07T21:24:07Z",
+    "ld": 1.88,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -532,15 +535,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T21:21:43+00:00"
+   "at": "2026-12-07T21:24:49+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T21:21:43+00:00"
+   "at": "2026-12-07T21:24:43+00:00"
   }
  },
  "fw": {
-  "at": 1796678460,
+  "at": 1796678583,
   "s": [
    [
     "main",
@@ -1014,8 +1017,8 @@
    ]
   ],
   "t": [
-   "T-4184",
-   1796677475,
+   "",
+   0,
    [],
    null
   ],
@@ -1219,13 +1222,18 @@
     "T-7551",
     1796677413,
     0
+   ],
+   [
+    "T-4184",
+    1796678595,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   12895,
-   11
+   12897,
+   10
   ]
  },
  "operators": [
@@ -1264,6 +1272,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-07T15:48:52-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-07T16:24:12-05:00"
   }
  ],
  "reply": {
@@ -1284,12 +1301,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 3,
-  "total": 3,
-  "at": "4:21 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "4:24 PM",
   "why": "",
-  "at_iso": "2026-12-07T21:21:00+00:00",
+  "at_iso": "2026-12-07T21:24:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:24 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T03:35:40.563552+00:00",
+ "at": "2026-12-07T03:38:42.884371+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 review fixes T-6888",
    "model": "opus",
    "started": "2026-12-07T02:51:38.172Z",
-   "seconds": 2642,
+   "seconds": 2824,
    "finished": null
   },
   {
@@ -41,20 +41,20 @@
    "task": "[test] T-4182 run and commit steps",
    "model": "opus",
    "started": "2026-12-07T02:51:50.362Z",
-   "seconds": 2630,
+   "seconds": 2812,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-7600",
    "model": "opus",
    "started": "2026-12-07T03:34:56.607Z",
-   "seconds": 43,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-07T03:37:51.823000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[tools] T-7600 quiet boot rule",
@@ -78,14 +78,6 @@
    "started": "2026-12-07T02:42:08.318Z",
    "seconds": null,
    "finished": "2026-12-07T02:43:22.928000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-5275 Maren lane sentences",
-   "model": "opus",
-   "started": "2026-12-07T02:42:03.561Z",
-   "seconds": null,
-   "finished": "2026-12-07T02:42:35.113000+00:00"
   }
  ],
  "queue": {
@@ -140,7 +132,7 @@
   "week_pct": 26.68,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T03:35:00+00:00",
+  "read_at": "2026-12-07T03:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -207,14 +199,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T22:31:00-05:00",
+   "at": "2026-12-06T22:36:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T22:35:00-05:00",
+  "at": "2026-12-06T22:38:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -240,10 +232,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-7600",
-   "model": "opus",
-   "since": "2026-12-07T03:34:56.607Z",
+   "state": "next",
+   "task": "Pernille, P1, continuation of T-2609: after...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -298,15 +290,6 @@
     "at": "2026-12-07T02:51:50.362Z",
     "o": "c",
     "task": "T-4182"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Let a Simulator boot when the Mac mini is quiet",
-    "m": "opus",
-    "at": "2026-12-07T03:34:56.607Z",
-    "o": "i",
-    "task": "T-7600"
    }
   ],
   "src": "plan",
@@ -474,22 +457,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T03:35:28Z",
+  "at": "2026-12-07T03:38:29Z",
   "s": {
    "T-7465": [
     "mergeq",
     "1st to merge",
-    1796613928176
+    1796613929014
    ],
    "T-7540": [
     "mergeq",
     "2nd to merge",
-    1796613508176
+    1796613509014
    ],
    "T-7550": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796613508176
+    1796613509014
    ],
    "T-4182": [
     "merged",
@@ -523,7 +506,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T03:35:28Z",
+  "at": "2026-12-07T03:38:29Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -535,13 +518,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 17,
-    "inline": 13,
+    "checking": 20,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
-    "held": 2672,
+    "held": 2675,
     "retry": null,
-    "parked": 1509
+    "parked": 1512
    },
    "cur": [
     [
@@ -550,7 +533,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     20
     ]
    ],
    "ld": [
@@ -560,8 +543,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T03:34:43Z",
-    "ld": 1.35,
+    "at": "2026-12-07T03:38:29Z",
+    "ld": 1.44,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -577,12 +560,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T03:29:00Z",
-    "ld": 55.92,
+    "at": "2026-12-07T03:35:07Z",
+    "ld": 33.53,
     "c": 12,
     "sb": 2,
     "dk": [
-     387.6,
+     387.0,
      926.4
     ],
     "sn": [
@@ -618,15 +601,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T03:35:40+00:00"
+   "at": "2026-12-07T03:38:42+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T03:35:40+00:00"
+   "at": "2026-12-07T03:38:29+00:00"
   }
  },
  "fw": {
-  "at": 1796614458,
+  "at": 1796614584,
   "s": [
    [
     "main",
@@ -712,7 +695,7 @@
     1796583460,
     [],
     13,
-    0
+    1
    ],
    [
     "main",
@@ -748,7 +731,7 @@
     1796611898,
     [],
     3,
-    0
+    1
    ],
    [
     "a",
@@ -1254,7 +1237,7 @@
   "x": [
    "held",
    "T-4188",
-   11828,
+   11830,
    9
   ]
  },
@@ -1315,13 +1298,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 3,
-  "total": 6,
-  "at": "10:35 PM",
+  "total": 5,
+  "at": "10:38 PM",
   "why": "",
-  "at_iso": "2026-12-07T03:35:00+00:00",
+  "at_iso": "2026-12-07T03:38:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:38 PM ET</p></section>"
  }
 }

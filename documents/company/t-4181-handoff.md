@@ -1346,6 +1346,90 @@ This session resumed the 11-25 <span title="An idea that reaches B or better but
 - Tool: scratch slots_free.py prints land_xc's own live-slot count and the in-work cap (reads only, queues nothing);
   a 10 s poll before xc_run is what got a slot at all. Worth a tools/ script if a second session needs it.
 - MERGE POINT: yes at minute 121, after T-5843 (partial). One review by Pernille for the branch.
+
+## Session 2026-12-06 09:1x - 11:3x ET (Idris, lane a3, from main 06d279dcb7)
+
+- Once-first build-for-testing at 06d279dc ran the whole unit target: 4033 passed, 5 skipped, 0 failed,
+  J-20261206-0947-land-chk-a5ab71-3-410c8a (ProStoreTests failed twice on the first try, 30 s waits, and passed on
+  the runner's retry). Runner slots again the bottleneck: about 40 of the session's 120 minutes spent polling.
+- Committed: T-6888, partial (first slice), in the commit that holds this note (first committed as af1198739a,
+  then folded with this note so the step is one commit; same code): `ui.Op` (set, toggle, add with min/max, cycle, clear) and
+  `Widget.state_action(name, *ops)` (1 to 8 rules, `actions[name] = {"ops": [...]}`), `Widget.run_action` applying
+  them (so such a Button already works through today's Python path), and Swift's `Shared/WidgetStateOps.swift`
+  (read strictly, apply). Both halves read pywidget/tests/fixtures/state-ops-vectors.json (25 cases, 24 refusals,
+  written by hand). widget-interactions.md item 2 says what is built and what is left. Checks: host 6364/0; build with
+  the whole unit target 4037/0 J-20261206-1017-land-chk-a5ab71-1-44530b; unit 6 classes 236/0
+  J-20261206-1044-land-chk-a5ab71-1-381925; UI LaneWarmWindowTests 6/0 J-20261206-1110-land-chk-a5ab71-3-54195a.
+  Python mutants (6, planted by hand on a scratch copy via PYWIDGET_UI_PATH) each red. NOT yet done: a Swift mutant
+  red (e.g. `isTrue` without the bool-type check, which the toggle row "a non-bool is true" should catch).
+- Left for T-6888 (next slices, in order): (1) the tap: in WidgetButtonTap.resolve, an action with `ops` and no
+  `handler` resolves to its rules (today it resolves to `run` with the default timeout and goes to Python); apply
+  them under state.lock with a `(epoch, rev)` commit, in the extension on any iOS (no lane needed), and draw such a
+  Button with the in-extension intent whatever the lane; (2) `ui.Text.state(key, fallback)` and When `state.<key>`
+  drawn from state.json at draw time (TreeRules.textKind/whenHolds today draw the fallback/`held`); the provider
+  reads state.json once per timeline; (3) the counter test the Done-when names, timed against the Python path.
+- Not taken: T-4494, T-4632 (Ines's readings), T-4836, T-5275 (Maren's words), T-5820 (App Store Connect, the
+  Investors), unchanged. T-5843: its rest is a forced-lane Simulator run with a stuck lane run and the
+  mutants-t1852.json rerun with a bench file; the forced lane is pywidget/ios/scripts/widgetkit_check.sh's WK_LANE=1
+  (a Debug build with PYWIDGET_LANE_FORCED, on this Mac, behind its 45-min boot gate); not started. T-6889 not started.
+- Whole unit target at af1198739a, the same code (T-4181): 4037 passed, 5 skipped, 0 failed, J-20261206-1116-land-chk-a5ab71-1-1596a7.
+- MERGE POINT: yes at minute 122, after T-6888 (partial). One review by Pernille for the branch.
+
+## Session 2026-12-06 17:2x - 20:xx ET (Idris, recorded under Odalys, scratch T-4181-odalys, from main 60c827ad10)
+
+- Runner slots were the bottleneck again: the first build-for-testing was turned away (exit 75) six times before a
+  slot; from then on a read-only probe of land_xc's own slot and waiter rules (scratch my_turn.py: free slot under the
+  cap and no other account's fresh waiter ranking first, T-7531) was waited on before each ask, and every ask after it
+  was queued at once.
+- T-4836 (full, 064ec4d1a1): lane_import now reads "<name> can't be used in a widget that runs on its own, so this
+  widget updates when PyWidget runs it instead."; no pywidget.json edit asked. C2-device-api.md s1.7 quotes it.
+- T-5275 (partial, 68a3a862c9): ops/plans/T-5275-maren-words.md holds the send line and the new import line for
+  Maren to read as a pair (Pernille's T-5215 M2). Left: her answer on the T-5275 line, the Simulator sight, the
+  script-to-home-screen.md quote.
+- T-6888: the 11:37 AM partial (0f7d656958, parked) was cherry-picked and folded into this step's one commit with slice 2:
+  Shared/WidgetStateRules.swift (a rules tap applied in the extension under state.lock with a `(epoch, rev)` commit,
+  read again on a conflict; no run.lock, no Python), TreeButtonTap drawing a rules Button as the in-widget intent in
+  every form and lane, WidgetButtonIntent.perform applying rules before the lane's tap, `ui.Text.state` in Python and
+  WidgetStateText drawing it from state.json read once per draw (treeState). Timed on the runner's Simulator: rules tap
+  median 1.75 ms against 12.8 ms for the same action through the app's warm Python path
+  (J-20261206-1859-land-chk-a5ab71-2-0211dc), and 2.9 ms against 22.0 ms in the unit run at the final tree
+  (J-20261206-2027-land-chk-a5ab71-2-322e39). Four Swift mutants planted together, each killed by its own test
+  (toggle reads 1 as true; a conflict not read again; a rules Button kept as its link; a state number drawn as the
+  fallback): J-20261206-2008-land-chk-a5ab71-1-57cc38, 4 failing tests, 248 others green.
+- Tool gap for the Operator: a test-without-building with filters was answered from the build-for-testing job at the
+  same tree (land_xc T-5476) although that job had been narrowed to 4 touched classes (T-7531), so the plan's other
+  unit classes (ExtensionLaneTests and four more) had not run. The run was asked again at a tree that differs (the
+  intent's log line) and ran all 8 classes, 247/0.
+- Not taken, and why: T-4494 (an internal build and Ines's two readings), T-4632 (Ines's ruling on how many slow runs
+  move a widget, ADR-007 s3, not yet made), T-5820 (App Store Connect is behind the Investors' sign-in), T-5843 (a
+  Simulator run with a stuck lane run and the mutants-t1852.json rerun; neither fits a session whose every Xcode run
+  waits 30 to 60 minutes for a slot), T-6889 (a new When tapped choice with a Simulator sight; not started).
+- Open on T-6888's code: `When("state.<key>")` still draws `otherwise` (R2a), a rules tap writes no run-log row, and
+  no Simulator recording of the counter on the Home Screen yet.
+
+## 12-06 late: Pernille's review of the batch (T-4836, T-5275 passed; T-6888 3e404ef543 findings)
+
+- Correction to T-6888's commit body and the T-6888 entry above: the four Swift mutants were NOT each killed. In
+  J-20261206-2008-land-chk-a5ab71-1-57cc38 the "conflict not read again" mutant made
+  testTapsThatComeTogetherAreEachCounted fail once and pass on xc.sh's second try, so it survived: the race test meets a
+  conflict only by chance. Three of four were killed (toggle, link form, state fallback).
+- M1: WidgetStateRules.apply takes `between` (after each read, before its commit; the app passes nothing).
+  testATapWhoseStateMovedBeforeItsCommitReadsAgainAndCounts commits another tap there on the first try, so the conflict
+  comes every time. With the mutant planted it failed on both tries, notCommitted("conflict") for committed(rev: 2)
+  (J-20261206-2208-land-chk-a5ab71-1-116a9f); green without it in J-20261206-2234-land-chk-a5ab71-2-51e0e0 (89/0,
+  8 classes, runner slot 2; the timing test there: rules tap median 1.33 ms, Python path 9.51 ms).
+- M2: widget-interactions.md item 2 now says the timings ran on the runner's Simulator slot 2, an iPhone 18 Pro
+  (result.json `simulator.slot` 2; Pernille's review names the model), not the iPhone 17e.
+- L1: TreeButtonFiles.read's comment says tree.json is read in every form for the rules. L3: a TreeNodeView test draws
+  a `state` Text from `treeState`; TreeFamilyEntryView (Widget/PyWidget.swift) builds into the extension only, so its
+  one line that reads state.json into the environment has no test here. L4: LaneDevice's app-only fix says "This
+  widget updates when PyWidget runs it instead." (Maren has not read this one). Not pinned yet: the pin (print
+  `e["fix"]` after the loop in testLaneRouterThroughTheBridge, ExtensionRuntimeTests.swift, expected line "This widget
+  updates when PyWidget runs it instead.") sits in `extension BridgeTests`, a class the session's one run did not
+  include, so it was taken out rather than committed unrun. Next: add it and run PyWidgetTests/BridgeTests.
+- T-5275: Maren's final words in lane.py MESSAGES and every pin (test_lane, test_premade_v1, SendLaneTests,
+  GalleryGetTests, GalleryUITests unrun); script-to-home-screen.md has a box quoting the send line. Still partial:
+  the Simulator sight of the sent ssl script printing the line, on the iPhone 17e Simulator.
 {% endraw %}
 
 </div>

@@ -50,6 +50,33 @@ No feed was fetched.
    storage (dft:6); they bar the app from reading the MTA directly, which terms_guard cannot see. The rule s4.4
    item 2 asks for is written with the answer to item 2 above, so it encodes the chosen path (for (a), the relay
    host only; for (b) or (c), the feed hosts closed to every company tool), and goes to Odalys for review.
+
+## The licensing page (read once 2026-12-06, #420 c7327279928)
+
+Pernille, 2026-12-06 7:23 PM ET. https://www.mta.info/doing-business-with-us/licensing-program, the page the developers
+page links as "apply for a license" (research/inbound/mta/mta-developers.html line 753) and the only page dft:20 can
+mean. Saved as research/inbound/mta/mta-licensing-program.html, quoted by line from its text copy (`lic:N`).
+
+- The developers page, read 12-01 (line 753-754): "Our data feeds are free to use. But to use our logos, maps, symbols
+  or other intellectual property, you need to apply for a license." and "If an MTA-approved mobile application is
+  provided to the public free of charge, the MTA requires a license but will not charge a license fee for the use of
+  our intellectual property. Commercial and ad-sponsored applications may be charged a license fee."
+- lic:7 names as MTA IP "registered trademarks like the MTA symbol, the MetroCard and the NYC subway route symbols".
+  lic:8 lists the categories, among them "Station names (NYCT, MTA Bus, LIRR, MNR)", "Maps" and "NYCT subway route
+  indicators". lic:10 "The MTA charges a fee for the use of its intellectual property." lic:8 and lic:13: a licence is
+  asked for by email to the MTA or its licensing agent.
+
+What follows for Day phases:
+
+1. **The build draws no MTA symbol.** No route bullets (the coloured circles are "route indicators", lic:8), no MTA
+   colours, no map, no MTA logo. The line is plain text in our own type ("B", "D"), as the feed's `route_id` gives it.
+2. **Station names are listed as IP (lic:8).** A test build on the Mac mini and the Simulator shows "125 St" and
+   "34 St-Herald Sq", which is not distribution. Whether a shipped Day phases showing station names (or the person's
+   own label for a stop) needs an MTA licence, and whether PyWidget, a paid app, would be charged (developers page line
+   754), is a release-time question for the Investors (gate 3 money, and only they may contact the MTA: no outreach).
+   My reading, not a lawyer's: a person typing their own label for their stop is safer than a bundled station list.
+3. **Nothing here blocks the test relay**, which #420 c7327123218 already allows: it serves only the person's own
+   Simulator and Mac mini Wi-Fi, and nothing is published.
 {% endraw %}
 
 </div>

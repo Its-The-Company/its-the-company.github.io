@@ -154,7 +154,9 @@ return n ? 'All accounts, this week: ' + (all > 0 ? Math.round(100 * p / all) + 
 function meters(w) {
 var ms = ((S.status() || {}).personal || {}).meters, r = ms && ms[w.a.id];
 var none = !ms ? 'Waiting for the live status.' : 'no reading yet';
-meter(w.m5, '5-hour', r && r.five, none);
+var f = r && r.five, nof = !!(f && !f.resets_at && !(f.pct > 0));
+w.m5.box.hidden = nof; w.m5.box.style.display = nof ? 'none' : 'block';
+if (!nof) meter(w.m5, '5-hour', f, none);
 w.mw.box.hidden = !r; w.mw.box.style.display = r ? 'block' : 'none';
 if (r) meter(w.mw, 'Week', r.week, none);
 w.read.textContent = r ? 'Read ' + S.ago(r.at) + ' ago.' : '';

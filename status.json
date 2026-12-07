@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T01:06:08.055010+00:00",
+ "at": "2026-12-07T01:10:34.437135+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,20 +33,28 @@
    "task": "[build] T-4181 widget steps batch",
    "model": "opus",
    "started": "2026-12-06T22:31:50.442Z",
-   "seconds": 9257,
+   "seconds": 9523,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-7578",
+   "model": "opus",
+   "started": "2026-12-07T01:10:21.015Z",
+   "seconds": 13,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Pernille",
+ "recent": [
   {
    "name": "odalys",
    "task": "[tools] T-7578 drop the 5-hour hold",
    "model": "opus",
    "started": "2026-12-06T23:05:30.087Z",
-   "seconds": 7237,
-   "finished": null
-  }
- ],
- "who": "Idris, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-07T01:09:55.587000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4182 19 pt ring and commits",
@@ -70,14 +78,6 @@
    "started": "2026-12-06T23:51:04.090Z",
    "seconds": null,
    "finished": "2026-12-07T00:17:40.108000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7563 second read",
-   "model": "opus",
-   "started": "2026-12-06T23:31:27.831Z",
-   "seconds": null,
-   "finished": "2026-12-06T23:31:37.862000+00:00"
   }
  ],
  "queue": {
@@ -88,19 +88,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 23.0,
+   "pct": 24.0,
    "resets_at": "2026-12-06T21:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T20:03:08.784468-05:00",
+   "read_at": "2026-12-06T20:08:15.202917-05:00",
    "source": "live",
-   "left": 77.0,
+   "left": 76.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 17.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T20:03:08.784468-05:00",
+   "read_at": "2026-12-06T20:08:15.202917-05:00",
    "source": "live",
    "left": 83.0,
    "left_words": "of your weekly allowance left"
@@ -112,7 +112,7 @@
    "read_at": "2026-12-06T19:56:01.074250-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T20:03:08.784468-05:00"
+  "read_at": "2026-12-06T20:08:15.202917-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 23.88,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T01:07:00+00:00",
+  "read_at": "2026-12-07T01:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -224,7 +224,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -233,14 +233,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T20:03:00-05:00",
+   "at": "2026-12-06T20:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T20:07:00-05:00",
+  "at": "2026-12-06T20:10:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -251,7 +251,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Locked in for today by an Investor: full speed until midnight; the machine allows 8 (at its floor: load 11.5 a core is over 10)",
   "n": 8,
   "at": "2026-12-06T17:05:11.719643-05:00"
  },
@@ -265,17 +265,17 @@
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "running",
-   "task": "[tools] T-7578 drop the 5-hour hold",
+   "task": "[review] T-7578",
    "model": "opus",
-   "since": "2026-12-06T23:05:30.087Z",
+   "since": "2026-12-07T01:10:21.015Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P1, continuation of T-2609: after...",
+   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
    "model": null,
    "since": null,
    "next": []
@@ -317,11 +317,11 @@
     "task": "T-4181"
    },
    {
-    "w": "Odalys",
-    "k": "tools",
+    "w": "Pernille",
+    "k": "review",
     "t": "Stop holding work for the 5-hour limit",
     "m": "opus",
-    "at": "2026-12-06T23:05:30.087Z",
+    "at": "2026-12-07T01:10:21.015Z",
     "o": "i",
     "task": "T-7578"
    }
@@ -491,16 +491,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T01:06:08Z",
+  "at": "2026-12-07T01:10:34Z",
   "s": {
    "T-7550": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-7443": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -512,12 +507,10 @@
   },
   "nm": {
    "T-7550": "Show Day progress at extra large in the Gallery",
-   "T-7443": "Let Edit with AI connect a widget's data",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
    "T-7550": "Idris",
-   "T-7443": "Pernille",
    "T-7465": "Maren",
    "T-7493": "Idris",
    "T-7537": "Idris",
@@ -530,7 +523,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T01:06:08Z",
+  "at": "2026-12-07T01:10:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -546,9 +539,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2522,
+    "held": 2527,
     "retry": null,
-    "parked": 929
+    "parked": 933
    },
    "cur": [],
    "ld": [
@@ -558,29 +551,27 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T01:07:15Z",
-    "ld": 10.73,
+    "at": "2026-12-07T01:10:10Z",
+    "ld": 8.95,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     18.3,
+     15.9,
      228.3
     ],
     "ss": [
      60.6,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
-    "at": "2026-12-07T01:05:12Z",
-    "ld": 23.11,
+    "at": "2026-12-07T01:09:16Z",
+    "ld": 17.42,
     "c": 12,
     "sb": 1,
     "dk": [
-     397.5,
+     397.3,
      926.4
     ],
     "sn": [
@@ -615,15 +606,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T01:06:08+00:00"
+   "at": "2026-12-07T01:10:34+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T01:06:08+00:00"
+   "at": "2026-12-07T01:10:34+00:00"
   }
  },
  "fw": {
-  "at": 1796605501,
+  "at": 1796605785,
   "s": [
    [
     "main",
@@ -1256,7 +1247,7 @@
   "x": [
    "held",
    "T-4188",
-   11679,
+   11684,
    8
   ]
  },
@@ -1276,7 +1267,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-06T19:09:35-05:00"
   },
   {
@@ -1347,10 +1338,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "8:07 PM",
+  "at": "8:10 PM",
   "why": "",
-  "at_iso": "2026-12-07T01:07:00+00:00",
+  "at_iso": "2026-12-07T01:10:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:10 PM ET</p></section>"
  }
 }

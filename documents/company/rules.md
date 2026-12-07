@@ -857,6 +857,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-06 2:19 PM ET** (typed into a Claude session on the Mac mini (the BYOK and Previews session on Evan's account)): Expenses are kept up to date in log/ledger.md and shown on the site. Amounts as of 12-06: Claude $217.75 a month on the 21st (October and November paid), added to the ledger automatically each 21st; Mac mini $370.18; Company SSD $148.06 (removed if it is returned); SanDisk SSD $174.19; iPhone SE $71.71; keyboard, dummy plug and power adapter $35.
 - **2026-12-06 6:03 PM ET** ((private)): The 5-hour usage limit no longer holds back any account's work. An account whose Claude Code reading has no 5-hour window is never held for one. Main's own reading still names a 5-hour window (9% at 6:03 PM ET 12-06); why is looked into and reported on #325.
 - **2026-12-06 6:57 PM ET** (typed into a Claude session on the Mac mini (the BYOK and Previews session on Evan's account)): Both external drives stay in use for now. The move to the SanDisk alone (T-7558's tool change and the ssd-retire data move) is not done; the Company SSD stays on the ledger.
+- **2026-12-06 9:56 PM ET** ((private)): Option B of the Operator's c7470262094: the 45-minute boot gap holds only while the Mac mini is busy; inside it a boot goes ahead when the 5-minute load is under 10 and at least 60% of the CPU is idle; one test run at a time and the 40% idle line stay.
 {% endraw %}
 
 </div>

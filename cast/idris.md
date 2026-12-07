@@ -53,7 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7564 12-06 16:55: c8bcd03ae6 in scratch T-7564-idris/wt: restore mark + set-aside count/Remove, 3 tests; host 6342/0, bft 0; unit exit 75 x2; no Sim slot (mini 23% idle). Open: unit run, Sim frames, review. Lesson: XCTAssert autoclosures can't hold an await.
 
-- T-3291 12-06 19:20: host 6354/0, bft green (try 6); unit red: CardMarksTests ring absent on ray 10 (J-...1908-11be44), glyph sits ~0.12 pt up-left and reaches the 18 pt disc's edge. Needs Maren's 19 pt call (state-spec s11 open); stash 'T-3291 ring: bft green...', patch v3, ray-probe-macos.txt in scratch. T-2232/T-5855 stashes apply clean, unrun. Lesson: wait on the slot's result (until-loop) before re-asking; 4 tries went in 2 min.
+- T-4182 (T-3291/2232/5855) 12-06 22:48: 12 Xcode tries in all, every one exit 75; never ran. Copy clean at 11161655d3; combined patch + split-*.patch + 3 msg drafts in scratch T-3291-idris. Lesson: --here also yields to the MacBook unless the MacBook is over 1.25x slower (T-5865), so an idle mini isn't enough.
 
 - T-7563 12-06 18:30: 2b62b16eed in scratch T-7563-idris/wt: Display Zoom line plain (unit 33/0 runner). Open: HomeScreenGuideLookUITests (uncommitted, never run; 23 --here tries exit 75), frames, review; ops/plans/T-7563-handoff.md. Lesson: a UI test needs --here; start its retry loop first.
 

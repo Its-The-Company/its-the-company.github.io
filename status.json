@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T20:04:07.744073+00:00",
+ "at": "2026-12-07T20:07:10.388286+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -59,7 +59,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 277,
+  "runnable_count": 278,
   "blocked_count": 17
  },
  "meter": {
@@ -108,20 +108,8 @@
   "week_pct": 42.58,
   "usage_pct": 63.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T20:04:00+00:00",
+  "read_at": "2026-12-07T20:07:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4187",
-    "w": "Idris",
-    "k": "build",
-    "t": "Scripts run, ask questions and stop cleanly",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-07T14:44:39-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-7551",
@@ -178,7 +166,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -187,14 +175,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T15:02:00-05:00",
+   "at": "2026-12-07T15:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T15:04:00-05:00",
+  "at": "2026-12-07T15:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -350,7 +338,7 @@
    }
   ],
   "count": {
-   "next": 277,
+   "next": 278,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -404,22 +392,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T20:03:49Z",
+  "at": "2026-12-07T20:07:10Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796673769919
+    1796673790388
    ],
-   "T-4186": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796672929919
-   ],
-   "T-7551": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-4187": [
+    "mergeq",
+    "2nd to merge",
+    1796673910388
    ],
    "T-4477": [
     "merged",
@@ -430,49 +413,38 @@
   },
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-4186": "The editor completes code, shows errors and previews",
-   "T-7551": "Extra-large views for six more premades",
+   "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4184": "Idris",
-   "T-4186": "Idris",
-   "T-7551": "Idris",
+   "T-4187": "Idris",
    "T-4477": "Idris",
    "T-7550": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T20:03:49Z",
+  "at": "2026-12-07T20:07:10Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 12
+    "parked": 10
    },
    "m": {
-    "checking": 15,
-    "inline": 1,
+    "checking": null,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 833
+    "parked": 1920
    },
-   "cur": [
-    [
-     [
-      "T-4186"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     15
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -480,12 +452,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T20:03:04Z",
-    "ld": 2.64,
+    "at": "2026-12-07T20:06:48Z",
+    "ld": 2.15,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.8,
+     20.2,
      228.3
     ],
     "ss": [
@@ -495,32 +467,30 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-07T19:48:50Z",
-    "ld": 15.65,
+    "at": "2026-12-07T20:05:49Z",
+    "ld": 3.7,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     373.6,
+     374.1,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 7,
+   "n": 8,
    "limit": 20,
-   "in_line": 1,
-   "parked": 6,
+   "in_line": 3,
+   "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T19:55:44+00:00",
+   "counted": "2026-12-07T20:05:56+00:00",
    "by": {
     "app": {
-     "n": 7,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -535,15 +505,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T20:04:07+00:00"
+   "at": "2026-12-07T20:07:10+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T20:03:56+00:00"
+   "at": "2026-12-07T20:07:10+00:00"
   }
  },
  "fw": {
-  "at": 1796673761,
+  "at": 1796673884,
   "s": [
    [
     "main",
@@ -878,15 +848,6 @@
    ],
    [
     "a",
-    "T-4187/Idris",
-    "building",
-    1796672679,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-7551/Idris",
     "building",
     1796671453,
@@ -1199,7 +1160,7 @@
   "x": [
    "held",
    "T-4188",
-   12817,
+   12819,
    12
   ]
  },
@@ -1220,15 +1181,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-07T14:44:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-07T14:24:12-05:00"
   },
   {
@@ -1268,12 +1220,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 4,
-  "total": 4,
-  "at": "3:04 PM",
+  "lanes": 3,
+  "total": 3,
+  "at": "3:07 PM",
   "why": "",
-  "at_iso": "2026-12-07T20:04:00+00:00",
+  "at_iso": "2026-12-07T20:07:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:07 PM ET</p></section>"
  }
 }

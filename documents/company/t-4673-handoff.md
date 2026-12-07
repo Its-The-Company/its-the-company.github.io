@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-4673 hand-off: where the transit premade stands"
 section: "documents"
-description: "When it lands, documents/app/outside-data.md (the recipes part) gets its paragraph: second recipe, address &quot;person&quot;, refused mta.info (every host under it) and rrgtfsfeeds.s3.amazonaws.com in feed.get and NetFetch\u2026"
+description: "The four files came back unchanged from the private ref (main had not touched them since 2eedbc298a): nyc-subway.service.json (the recipe), test_service_recipes.py (test_nyc_subway_recipe), ServiceRecipeTests.swift\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4673-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4673-handoff.md</code></span></div><h1>T-4673 hand-off: where the transit premade stands</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -25,56 +25,22 @@ Board line T-4673 (Build the time-of-day transit premade), part of T-5795, shape
    research/inbound/mta/mta-licensing-program.html and .txt (cited lic:N), listed in research/inbound/mta/sources.md;
    the reading is in pywidget/docs/research/T-4673-mta-terms.md, "The licensing page". It cannot be read again.
 
-## Not committed: the NYC subway service recipe
+## Done 12-07: the NYC subway service recipe (landed from refs/wip/T-4673-nyc-subway = 0cb6037543)
 
-Written and read by the Python reader (feed.read_recipe accepts it; feed.refusal refuses api-endpoint.mta.info with
-its words), but **no Xcode build has tested it**: two build-for-testing tries ended exit 75 (the clone's two MacBook
-runner slots were taken). It was deleted from the working tree. Its plan (feature_session plan T-4477 T-4673):
-xcodegen generate, then the build-for-testing run, then PyWidgetTests (ServiceRecipeTests reads the bundle).
-Restore it at pywidget/ios/App/Runtime/services/nyc-subway.service.json exactly as below:
-
-```json
-{
-  "id": "nyc-subway",
-  "name": "NYC subway arrivals (through your server)",
-  "address": "person",
-  "path": "/arrivals",
-  "params": [
-    {"name": "stop", "label": "Stop ID", "type": "text", "max_length": 12, "default": ""},
-    {"name": "routes", "label": "Lines", "type": "picks", "choices": ["B", "D", "F", "M"], "max_picks": 4, "default": ["B", "D"]},
-    {"name": "limit", "label": "How many", "type": "number", "min": 1, "max": 6, "default": 3}
-  ],
-  "outputs": [
-    {"name": "fetched_at", "path": "fetched_at", "type": "date"},
-    {"name": "feed_at", "path": "feed_at", "type": "date"},
-    {"name": "arrivals", "path": "arrivals", "type": "list", "fields": [
-      {"name": "route", "path": "route", "type": "text"},
-      {"name": "at", "path": "at", "type": "date"}
-    ]}
-  ],
-  "refused_hosts": [
-    {"host": "mta.info", "why": "The MTA's feed terms allow its data in an app only from a server that is not the MTA's."},
-    {"host": "rrgtfsfeeds.s3.amazonaws.com", "why": "The MTA's static files are the MTA's own server too."}
-  ],
-  "notice": "These times may not be real time: your server's copy of the MTA's data can be more than a minute behind.",
-  "credit": "Data obtained from the MTA and served from your own server.",
-  "lag_note_seconds": 60,
-  "max_per_day": 144,
-  "max_per_run": 1,
-  "terms_row": "pywidget/docs/research/T-4673-mta-terms.md",
-  "status": "test"
-}
-```
-
-When it lands, documents/app/outside-data.md (the recipes part) gets its paragraph: second recipe, address
-"person", refused mta.info (every host under it) and rrgtfsfeeds.s3.amazonaws.com in feed.get and NetFetch, notice =
-the dft:14 lag line (lag_note_seconds 60), credit per dft:13 and 16 (never "provided by the MTA", dft:12), status test
-until the Investors choose the release-time server (#420). The stop ID default is empty until the IDs come from the
-MTA's static stop list.
+The four files came back unchanged from the private ref (main had not touched them since 2eedbc298a):
+nyc-subway.service.json (the recipe), test_service_recipes.py (test_nyc_subway_recipe), ServiceRecipeTests.swift
+(testTheAppBundlesTheNYCSubwayRecipe), documents/app/outside-data.md (the second-recipe paragraph). xcodegen
+generate, then, 2026-12-07 ET:
+- host_keep, both interpreters: 48 suites, 6430 tests, 0 failed.
+- build-for-testing + ServiceRecipeTests on the MacBook runner, J-20261207-0730-land-chk-a5ab71-3-1552c2: 10 tests,
+  0 failures; the new Swift test compiled and passed.
+- the whole PyWidgetTests target, J-20261207-0735-land-chk-a5ab71-1-33f47a (973 s): 4318 executed, 5 skipped,
+  0 failures; in it ServiceRecipeTests 10, PremadesTests 4, PremadeSnapshotTests 9, all passed.
+refs/wip/T-4673-nyc-subway can be deleted once this commit is on main.
 
 ## Left, in order
 
-1. The recipe above: restore, xcodegen, build-for-testing, PyWidgetTests, commit with the outside-data.md paragraph.
+1. ~~The recipe~~: done 12-07 (above).
 2. The test relay on the Mac mini (#420 c7327123218): downloads the subway feed politely, decodes it, serves
    GET /arrivals as JSON (shape in T-6712 s2.5) to the Simulator and the mini's own Wi-Fi only; nothing opened to the
    internet. Its feed reads get their own narrow terms_guard route (the feed hosts, from the relay only).

@@ -106,7 +106,8 @@ carries the same passage, and the brackets below follow it.
     flip on a tap inside the widget, a plain toy with no betting and no scores (an Investor #325 c7286669180, 11-30).
 14. **A dot that moves where you tap** (T-7006), on a board of tap regions (T-6887).
 15. **A widget pet** (T-6890; Pro by its line), after the dot.
-16. **Board game**, tic-tac-toe then checkers (T-6891), and **chess against the computer** (T-7004).
+16. **Board game**, tic-tac-toe then checkers (T-6891; `tictactoe.py` and `checkers.py`, built, s3.10 and s3.11), and
+    **chess against the computer** (T-7004).
 17. **A two-player game against a local server** on the Mac mini, a proof of <span title="One product idea inside a lane. C1 is the lane&#x27;s first idea.">concept</span> (T-6893).
 18. **TV show ratings with its own Page** (T-5434, not started): its licensed data source is the Investors' choice
     first (gate 3).
@@ -927,11 +928,70 @@ which the actions return and PyWidget keeps (ADR-011 s7).
 - **Refresh button**: Medium only, top right over the status column; not in Small, where it would lie over a square.
 - **In the widget**: the module imports nothing, so it passes the widget lane's scan and a tap runs inside the widget
   on iOS 18 to 26 with the lane flag on; on iOS 27 a tap runs in PyWidget in the background, as Dice and coin's do.
-- **Not yet**: a computer opponent (within the widget's 2 s and memory, per the line), checkers, and the seen check on
-  the iPhone 17e Simulator's Home Screen (a whole game on a Medium widget).
+- **Seen** (2026-12-07, iPhone 17e Simulator, iOS 27.0, `TicTacToeSeenTests.testZTicTacToeWholeGameOnAMediumWidget`,
+  shots in documents/app/t6891/): a whole game on a Medium widget on the Home Screen with the app closed. Placed, the
+  widget read "X to play" with no state in its tree yet (the fresh game; the first tap writes it). Five taps on the
+  squares, each found by the words VoiceOver reads, X on 0, 4, 8 and O on 1, 2: each tap one run (lane `app`, outcome
+  `ok`), the tree's board as the rules give, the widget reading "O to play" / "X to play" in turn and then "X wins"
+  with the diagonal in the accent colour; a tap on the won board started the next game, "O to play" on a clear board.
+  The app stayed in the background throughout (iOS 27 runs a tap in PyWidget in the background).
+- **Not yet**: a computer opponent (within the widget's 2 s and memory, per the line); the same game on iOS 18 to 26,
+  where a tap runs inside the widget.
 
 Tested by `tests/widgets/test_premade_tictactoe.py`: the rules, the drawn board, and two whole games played tap by tap
 through the real runner in the widget lane's config.
+
+### 3.11 Checkers (`checkers.py`; T-6891, Idris, 2026-12-07)
+
+The second board-game premade on the same line, free, on no Pro list, **Large only**: eight squares across Medium's
+126 pt board would be about 15 pt each, too small for a finger, and Large's 254 pt board gives about 31 pt. **No Page**:
+the game, and who plays it, is the widget's own state, `{"board", "turn", "sel", "jump", "vs", "quiet", "games",
+"last"}` (ADR-011 s7); `settings` is null and the premade has no file.
+
+- **The rules** are English draughts (American checkers), written from the rules, not from any program (Commandment
+  6): 12 pieces a side on the dark squares; a man moves one square diagonally forward, a king one square any diagonal
+  way; a capture must be taken when one is open, and a piece that can jump again must go on jumping; a man reaching the
+  far row is crowned and its move ends there; a side with no move left loses; 80 plies running with no capture and no
+  man moved (40 moves each) is a draw.
+- **The sides are told by shape**, so they read the same in every theme and with no colour: Discs (filled) start at
+  the bottom and open every game; Rings start at the top. A king has a second, smaller shape inside it.
+- **A move is two taps** on one `ui.Board("play", 8, 8, ...)` (T-6887): the piece, then its square. The picked piece
+  and its tile go to the accent colour and a dot marks each square it may land on; a tap on another piece of the side
+  to move that has a move picks that one; a tap anywhere else drops the pick. When a capture is open only a piece that
+  can capture is picked. A run of jumps is tapped landing by landing; part way through, only the next landing counts.
+  A tap on a finished game starts the next one.
+- **Against the iPhone** (the switch beside the board): the person plays Discs and the iPhone answers within the
+  person's own run, so one tap brings both moves. It searches the moves ahead one ply deeper each round, at most 6
+  plies and at most 1,500 positions (`SEARCH_NODES`), and plays the best of the last round it finished: pieces count
+  (a king more than a man), men further up the board and men kept on the back row count a little. On the Mac mini
+  the slowest answer of a whole game took 0.04 s, and up to 0.28 s with the Mac under a load of over 100 (12-07),
+  against the action's 1 s (the widget's 2 s, ADR-011, less the run before it); in the widget it has not been timed
+  yet (below). Its last move is outlined on the board.
+- **Beside the board**, under the refresh button's corner: the switch (an iPhone symbol, "Play against the iPhone";
+  two people, "Play two people") and New game (a fresh board, the same opponent). The status line over the board says
+  "Discs to play", "Discs: jump again", "Rings win", "Draw", or against the iPhone "Your move", "You win", "iPhone
+  wins", with "Two players" or "Against the iPhone" beside it.
+- **VoiceOver**: the widget reads "Checkers, Discs to play, two players"; each square its piece, row and column ("Disc
+  king, row 2, column 1", "Disc, picked, row 5, column 4", "Move here, row 3, column 2", "Empty, ...", "Light square,
+  ..."). All words are DRAFT for Maren.
+- **In the widget**: it imports nothing, so it passes the widget lane's scan; on iOS 27 a tap runs in PyWidget in the
+  background, as Tic-tac-toe's do.
+- **No bundled first render**: its first run's tree is about 25 KB (64 squares, each a tap region with its words), over
+  the extension's 16 KB a file (FirstRenderTests), so `scripts/first_renders.py` does not bundle it and Checkers chosen
+  before the app's first open shows the first-draw card until the app opens (the <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">generator</span> now refuses any render at or
+  over the budget, a host test before Xcode).
+- **Seen in part** (2026-12-07, iPhone 17e Simulator, iOS 27.0, `testZCheckersMoveAndTheIPhonesAnswerOnALargeWidget`):
+  on a Large widget with the app closed, the switch, New game, the disc on row 6, column 5 picked, and its move to row
+  5, column 4 were each one run (lane `app`, outcome `ok`; the move's run, the iPhone's answer included, took 41 ms),
+  and the tree's state then held the iPhone's answer (a Ring from square 8 to 13) with Discs to move; the app stayed in
+  the background. The shots are not kept: each showed the step before (WidgetKit drew the new tree after the test's 2 s
+  wait), so the test should wait for a square's VoiceOver words of the new drawing before each shot.
+- **Not yet**: that wait and the shots of the iPhone's answer; the answer timed on iOS 18 to 26, where it runs inside
+  the widget; and the memory of a 64-cell board in the widget (documents/app/widget-interactions.md: not measured).
+
+Tested by `tests/widgets/test_premade_checkers.py` (the rules, the taps, the iPhone's move and its count of positions, the
+drawn board, and four taps through the real runner in the widget lane's config) and `CheckersPremadeTests.swift` (the
+same four taps through the app's bridge).
 
 ## 4. The data shape (what Idris and Pernille build to)
 

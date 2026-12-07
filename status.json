@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T17:21:51.337037+00:00",
+ "at": "2026-12-07T17:24:54.241765+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,20 +33,28 @@
    "task": "[test] T-7563 look v2 run",
    "model": "opus",
    "started": "2026-12-07T16:06:33.513Z",
-   "seconds": 4517,
+   "seconds": 4700,
    "finished": null
   },
+  {
+   "name": "odalys",
+   "task": "[ops] MacBook slot use and T-7531 after",
+   "model": "opus",
+   "started": "2026-12-07T17:23:38.465Z",
+   "seconds": 75,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys",
+ "recent": [
   {
    "name": "wrenna",
    "task": "[research] budget iPad for iPadOS 27 tests",
    "model": "opus",
    "started": "2026-12-07T17:18:04.142Z",
-   "seconds": 227,
-   "finished": null
-  }
- ],
- "who": "Idris, Wrenna",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-07T17:21:58.760000+00:00"
+  },
   {
    "name": "idris",
    "task": "[plan] T-6663 iPhone SE device tests",
@@ -70,20 +78,12 @@
    "started": "2026-12-07T08:40:59.220Z",
    "seconds": null,
    "finished": "2026-12-07T14:03:57.487000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-7563 guide look on Simulator",
-   "model": "opus",
-   "started": "2026-12-07T05:42:27.635Z",
-   "seconds": null,
-   "finished": "2026-12-07T08:08:29.173000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 288,
+  "runnable_count": 285,
   "blocked_count": 17
  },
  "meter": {
@@ -91,7 +91,7 @@
    "pct": 10.0,
    "resets_at": "2026-12-07T12:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-07T12:19:05.600950-05:00",
+   "read_at": "2026-12-07T12:23:13.206119-05:00",
    "source": "live",
    "left": 90.0,
    "left_words": "of your 5-hour allowance left"
@@ -100,7 +100,7 @@
    "pct": 24.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-07T12:19:05.600950-05:00",
+   "read_at": "2026-12-07T12:23:13.206119-05:00",
    "source": "live",
    "left": 76.0,
    "left_words": "of your weekly allowance left"
@@ -112,7 +112,7 @@
    "read_at": "2026-12-07T11:58:34.000438-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-07T12:19:05.600950-05:00"
+  "read_at": "2026-12-07T12:23:13.206119-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T17:21:00+00:00",
+  "read_at": "2026-12-07T17:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -194,7 +194,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T12:21:00-05:00",
+  "at": "2026-12-07T12:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -219,11 +219,11 @@
    "next": []
   },
   {
-   "name": "Wrenna",
+   "name": "Odalys",
    "state": "running",
-   "task": "[research] budget iPad for iPadOS 27 tests",
+   "task": "[ops] MacBook slot use and T-7531 after",
    "model": "opus",
-   "since": "2026-12-07T17:18:04.142Z",
+   "since": "2026-12-07T17:23:38.465Z",
    "next": []
   },
   {
@@ -235,17 +235,17 @@
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Ines",
    "state": "next",
-   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
    "model": null,
    "since": null,
    "next": []
   },
   {
-   "name": "Ines",
+   "name": "Wrenna",
    "state": "next",
-   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
+   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
    "model": null,
    "since": null,
    "next": []
@@ -271,12 +271,13 @@
     "task": "T-7563"
    },
    {
-    "w": "Wrenna",
-    "k": "research",
-    "t": "Budget iPad for iPadOS 27 tests",
+    "w": "Odalys",
+    "k": "ops",
+    "t": "MacBook slot use and T-7531 after",
     "m": "opus",
-    "at": "2026-12-07T17:18:04.142Z",
-    "o": "i"
+    "at": "2026-12-07T17:23:38.465Z",
+    "o": "c",
+    "task": "T-7531"
    }
   ],
   "src": "plan",
@@ -367,7 +368,7 @@
    }
   ],
   "count": {
-   "next": 288,
+   "next": 285,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -441,27 +442,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T17:21:51Z",
+  "at": "2026-12-07T17:24:54Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796663511337
+    1796663514241
    ],
    "T-7541": [
     "mergeq",
     "2nd to merge",
-    1796649531337
+    1796649534241
    ],
    "T-4186": [
-    "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796663151337
+    "mergeq",
+    "3rd to merge",
+    1796663034241
    ],
    "T-4187": [
     "mergeq",
     "4th to merge",
-    1796663751337
+    1796663754241
    ],
    "T-7563": [
     "testing",
@@ -505,11 +506,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T17:21:51Z",
+  "at": "2026-12-07T17:24:54Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 2,
+    "checking": 0,
+    "inline": 3,
     "conflicted": 1,
     "failed": 1,
     "held": 0,
@@ -517,24 +518,15 @@
     "parked": 9
    },
    "m": {
-    "checking": 16,
-    "inline": 8,
-    "conflicted": 671,
-    "failed": 205,
+    "checking": null,
+    "inline": 13,
+    "conflicted": 674,
+    "failed": 208,
     "held": null,
     "retry": null,
-    "parked": 1249
+    "parked": 1253
    },
-   "cur": [
-    [
-     [
-      "T-4186"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     16
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -542,12 +534,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T17:21:08Z",
-    "ld": 1.43,
+    "at": "2026-12-07T17:24:11Z",
+    "ld": 1.65,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.3,
+     22.2,
      228.3
     ],
     "ss": [
@@ -578,11 +570,11 @@
   "wait": {
    "n": 11,
    "limit": 20,
-   "in_line": 3,
-   "parked": 8,
+   "in_line": 4,
+   "parked": 7,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T17:12:00+00:00",
+   "counted": "2026-12-07T17:22:37+00:00",
    "by": {
     "app": {
      "n": 11,
@@ -600,15 +592,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T17:21:51+00:00"
+   "at": "2026-12-07T17:24:54+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T17:21:43+00:00"
+   "at": "2026-12-07T17:24:54+00:00"
   }
  },
  "fw": {
-  "at": 1796663971,
+  "at": 1796664216,
   "s": [
    [
     "main",
@@ -969,7 +961,7 @@
       1,
       1796663755,
       0,
-      1
+      0
      ],
      [
       "T-7454",
@@ -1180,7 +1172,7 @@
   "x": [
    "held",
    "T-4188",
-   12653,
+   12657,
    11
   ]
  },
@@ -1192,7 +1184,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-07T12:18:17-05:00"
+   "at": "2026-12-07T12:23:06-05:00"
   },
   {
    "w": "Operator",
@@ -1214,8 +1206,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-07T17:17:18Z",
-  "seconds": 58.0
+  "sent": "2026-12-07T17:21:42Z",
+  "seconds": 28.0
  },
  "inbox": [],
  "trimmed": [
@@ -1235,10 +1227,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "12:21 PM",
+  "at": "12:25 PM",
   "why": "",
-  "at_iso": "2026-12-07T17:21:00+00:00",
+  "at_iso": "2026-12-07T17:25:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:25 PM ET</p></section>"
  }
 }

@@ -38,7 +38,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7252: waits on T-7442 (now committed); reapply patch from ops/plans/T-7252-handoff.md, then Pernille review.
 
-- T-6740 12-05 21:40: walk PASSED on runner 1/0 (J-...0584b5), handoff 2400362a8c. Open: --here run after the mini gate for shots, documents/app/t6740/, builder-files.md. Lesson: the runner sends attachments only for a failing job; shots need --here. A background time-wait and a commit --amend were both refused by the classifier.
 
 - T-7415 12-06 09:35: committed (T-7415 subject), held label taken by overlay-Button leaf / ignore-combine group (unit 7/0, PyWidgetTests 3984/0). Open: Pernille review. Lesson: a foreground until-loop on the job's result.json, then xc_run, wins a check slot.
 
@@ -60,6 +59,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-7591 12-06 20:30: preview no_network mark built, uncommitted; patch + handoff in scratch T-7591-idris (Python 2/0). Open: Xcode run (exit 75 x8), unit target, commit, Pernille review, contract s7 line.
 - T-7465 12-06 22:20: Lows L1-L3 in 01a35bf222 (targeted 38/0, unit J-...2200-429992 4241/0). Open: the swap + seen check wait on T-7462; step 8 on T-7591. Lesson: an in-work whole-unit ask is narrowed unless XC_WHOLE_TARGET=1.
+- T-7541 12-07 00:25: theme model slice written, never run (5 tries exit 75), in scratch T-7541-idris; handoff 925677ca7d. Open: run, commit, then screen/picker/editor/docs/Sim job. Gate decision (AIEditAccess road) needs Ines.
+- T-4477 <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a2 12-06 23:50: T-6740 004afd9c78 + T-6741 9beeb87084, review M1/L2 fixed (kept: '>' so a piece exactly as wide as the widget lands inside; BuilderLayerStyleTests 11/0, J-...2331-181d41). Open: Pernille re-review; whole unit target was narrowed (needs XC_WHOLE_TARGET=1). Lesson: a 2-3 min wait loop then xc_run got a slot after ~95 min.
 {% endraw %}
 
 

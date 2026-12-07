@@ -36,7 +36,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7563 12-07 03:10: item 2 uncommitted in stash@{0} 'T-7563 look UI test, unrun' (old stash@{2} superseded). Found: row not on Projects (ProjectBrowser unwired, T-7465); iOS 27 Settings has no Display & Brightness; dark Get 2.8:1, fixed with textOnAccent. Open: one green run, frames, commit. Lesson: stash^{/name} only sees stash@{0}'s chain; a fresh PW_PROJECTS_ROOT keeps a Get clear of other tests' copies.
 
 ## Lessons
-- T-7550 12-07 05:00: committed 02f858980d, whole unit 4306/0, host green. Open: Ines on dropping 'seen' (T-7598), Pernille re-review of the well fix. Lesson: xc_run may attach to a land-check job already running the same request; zsh does not word-split $var for git add.
+- T-7550 closed 12-07: code on main 940fca98a0, Pernille's well re-review passed; 'seen' is T-7598. Lesson: xc_run may attach to a running land-check job for the same request; zsh does not word-split $var for git add.
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
 - T-7540 12-07 05:35: seen test green, committed ace6089f0e (test + 4 PNGs + doc). Open: Pernille review. Lessons: grouped List headers read in <span title="A measured fact that holds a grade below a letter, however good the rest is.">CAPS</span> to XCUI; a Debug app's Developer group pushes Settings rows below a lazy fold; failed UI runs leave pwhello_* in the Simulator's App Support/pywidget/packages.

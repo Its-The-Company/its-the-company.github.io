@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T02:16:01.674592+00:00",
+ "at": "2026-12-07T02:19:14.363538+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 widget steps batch",
    "model": "opus",
    "started": "2026-12-06T22:31:50.442Z",
-   "seconds": 13451,
+   "seconds": 13643,
    "finished": null
   }
  ],
@@ -81,19 +81,19 @@
  "meter": {
   "five_hour": {
    "pct": 30.0,
-   "resets_at": "2026-12-07T02:40:00.383535+00:00",
+   "resets_at": "2026-12-06T21:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T21:06:38.259652-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T21:19:13.567349-05:00",
+   "source": "live",
    "left": 70.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 18.0,
-   "resets_at": "2026-12-13T07:00:00.383559+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T21:06:38.259652-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T21:19:13.567349-05:00",
+   "source": "live",
    "left": 82.0,
    "left_words": "of your weekly allowance left"
   },
@@ -104,7 +104,7 @@
    "read_at": "2026-12-06T21:06:38.259652-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T21:06:38.259652-05:00"
+  "read_at": "2026-12-06T21:19:13.567349-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -124,7 +124,7 @@
   "week_pct": 25.28,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T02:16:00+00:00",
+  "read_at": "2026-12-07T02:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -214,14 +214,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T21:13:00-05:00",
+   "at": "2026-12-06T21:17:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T21:16:00-05:00",
+  "at": "2026-12-06T21:19:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -463,11 +463,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T02:16:01Z",
+  "at": "2026-12-07T02:19:01Z",
   "s": {
    "T-7468": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4477": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-7465": [
@@ -479,10 +484,12 @@
   },
   "nm": {
    "T-7468": "Add a Code view beside Layers in the Builder",
+   "T-4477": "People build a widget from blocks without code",
    "T-7465": "Redesign the Projects page with previews, folders and..."
   },
   "wk": {
    "T-7468": "Idris",
+   "T-4477": "Idris",
    "T-7465": "Maren",
    "T-7539": "Pernille",
    "T-7455": "Idris",
@@ -498,7 +505,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T02:16:01Z",
+  "at": "2026-12-07T02:19:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -514,9 +521,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2592,
+    "held": 2595,
     "retry": null,
-    "parked": 953
+    "parked": 956
    },
    "cur": [],
    "ld": [
@@ -526,12 +533,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T02:15:24Z",
-    "ld": 7.26,
+    "at": "2026-12-07T02:19:02Z",
+    "ld": 3.96,
     "c": 8,
     "sb": 1,
     "dk": [
-     26.2,
+     26.1,
      228.3
     ],
     "ss": [
@@ -583,15 +590,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T02:16:01+00:00"
+   "at": "2026-12-07T02:19:14+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T02:16:01+00:00"
+   "at": "2026-12-07T02:19:08+00:00"
   }
  },
  "fw": {
-  "at": 1796609700,
+  "at": 1796609821,
   "s": [
    [
     "main",
@@ -772,15 +779,6 @@
     "T-7465",
     "building",
     1796609357,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-7539",
-    "building",
-    1796609672,
     [],
     0,
     0
@@ -1214,12 +1212,17 @@
     "T-7455",
     1796609590,
     0
+   ],
+   [
+    "T-7539",
+    1796609738,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11749,
+   11751,
    8
   ]
  },
@@ -1301,10 +1304,10 @@
   "main": 1,
   "lanes": 5,
   "total": 6,
-  "at": "9:16 PM",
+  "at": "9:19 PM",
   "why": "",
-  "at_iso": "2026-12-07T02:16:00+00:00",
+  "at_iso": "2026-12-07T02:19:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:16 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:19 PM ET</p></section>"
  }
 }

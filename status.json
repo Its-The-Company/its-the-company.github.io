@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T05:41:18.511489+00:00",
+ "at": "2026-12-07T05:44:16.618840+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,8 +27,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[test] T-7563 guide look on Simulator",
+   "model": "opus",
+   "started": "2026-12-07T05:42:27.635Z",
+   "seconds": 108,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-4181 slips, looks, badge check",
+   "model": "opus",
+   "started": "2026-12-07T05:42:37.737Z",
+   "seconds": 98,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2",
  "recent": [
   {
    "name": "pernille",
@@ -66,7 +83,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 286,
+  "runnable_count": 284,
   "blocked_count": 17
  },
  "meter": {
@@ -115,7 +132,7 @@
   "week_pct": 28.09,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T05:41:00+00:00",
+  "read_at": "2026-12-07T05:44:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -152,7 +169,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T00:41:00-05:00",
+  "at": "2026-12-07T00:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -170,10 +187,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[test] T-7563 guide look on Simulator",
+   "model": "opus",
+   "since": "2026-12-07T05:42:27.635Z",
    "next": []
   },
   {
@@ -218,7 +235,26 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Check the Home Screen guide on the Simulator",
+    "m": "opus",
+    "at": "2026-12-07T05:42:27.635Z",
+    "o": "c",
+    "task": "T-7563"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Widgets refresh on their own and by a tap",
+    "m": "opus",
+    "at": "2026-12-07T05:42:37.737Z",
+    "o": "c",
+    "task": "T-4181"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -295,29 +331,37 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The memory figure shown for each widget run now counts only what that run used, the same way...",
+    "at": "2026-12-07T00:41:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "When a widget that was moved into the app is offered a way back, its button now reads \"Try in...",
+    "at": "2026-12-07T00:41:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "A widget that runs slowly or uses too much memory once now stays in the widget; it moves to the...",
     "at": "2026-12-07T00:25:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "When a widget script uses something a widget can't run on its own, the message now says PyWidget...",
-    "at": "2026-12-06T23:09:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A widget button that only changes a number or a switch, like a counter's plus button, now...",
-    "at": "2026-12-06T23:09:00-05:00"
    }
   ],
   "count": {
-   "next": 286,
+   "next": 284,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 15,
+   "n": 17,
    "rows": [
+    [
+     "T-2232",
+     "Make the peak memory figure..."
+    ],
+    [
+     "T-5855",
+     "Pin the lift card's button..."
+    ],
     [
      "T-4632",
      "Decide how many slow runs..."
@@ -333,14 +377,6 @@
     [
      "T-7600",
      "Let a Simulator boot when..."
-    ],
-    [
-     "T-7539",
-     "Show a plain message when an..."
-    ],
-    [
-     "T-7455",
-     "Move the Builder's theme..."
     ]
    ]
   }
@@ -384,47 +420,79 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T05:41:18Z",
+  "at": "2026-12-07T05:44:16Z",
   "s": {
+   "T-4183": [
+    "mergeq",
+    "1st to merge",
+    1796622256618
+   ],
    "T-4477": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796622078511
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796622076618
    ],
    "T-7540": [
     "mergeq",
-    "2nd to merge",
-    1796613498511
+    "3rd to merge",
+    1796613496618
    ],
    "T-4187": [
     "mergeq",
-    "3rd to merge",
-    1796621658511
+    "4th to merge",
+    1796621656618
    ],
    "T-7541": [
     "mergeq",
-    "4th to merge",
-    1796620938511
+    "5th to merge",
+    1796620936618
    ],
    "T-7550": [
     "mergetest",
-    "Xcode checks on the MacBook, 5th to merge",
-    1796622078511
+    "Xcode checks on the MacBook, 6th to merge",
+    1796622076618
+   ],
+   "T-7449": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-4181": [
+    "merged",
+    "on main 11:08 PM ET",
+    1796616532000,
+    "Idris"
+   ],
+   "T-7563": [
+    "merged",
+    "on main 6:50 PM ET",
+    1796601035000,
+    "Idris"
    ]
   },
   "nm": {
+   "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4477": "People build a widget from blocks without code",
    "T-7540": "List the bundled packages in Settings",
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7541": "Make your own editor theme",
-   "T-7550": "Show Day progress at extra large in the Gallery"
+   "T-7550": "Show Day progress at extra large in the Gallery",
+   "T-7449": "Make the layer list clear under a fixed preview",
+   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-7563": "Check the Home Screen guide on the Simulator"
   },
   "wk": {
+   "T-4183": "Idris",
    "T-4477": "Idris",
    "T-7540": "Idris",
    "T-4187": "Idris",
    "T-7541": "Idris",
    "T-7550": "Idris",
+   "T-7449": "Idris",
+   "T-4181": "Idris",
+   "T-7563": "Idris",
+   "T-2232": "Idris",
+   "T-5855": "Idris",
    "T-4632": "Idris",
    "T-4836": "Idris",
    "T-6888": "Idris",
@@ -434,48 +502,46 @@
    "T-7578": "Odalys",
    "T-7493": "Idris",
    "T-7537": "Idris",
-   "T-7538": "Idris",
-   "T-6458": "Idris",
-   "T-6323": "Idris"
+   "T-7538": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T05:41:18Z",
+  "at": "2026-12-07T05:44:16Z",
   "mq": {
    "n": {
     "checking": 2,
     "inline": 3,
     "conflicted": 1,
-    "failed": 0,
+    "failed": 1,
     "held": 1,
     "retry": 0,
-    "parked": 10
+    "parked": 9
    },
    "m": {
-    "checking": 0,
-    "inline": 19,
-    "conflicted": 8,
-    "failed": null,
-    "held": 4837,
+    "checking": 3,
+    "inline": 22,
+    "conflicted": 11,
+    "failed": 73,
+    "held": 4840,
     "retry": null,
-    "parked": 1054
+    "parked": 552
    },
    "cur": [
     [
      [
       "T-4477"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     0
+     3
     ],
     [
      [
       "T-7550"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     0
+     3
     ]
    ],
    "ld": [
@@ -485,8 +551,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T05:41:11Z",
-    "ld": 0.78,
+    "at": "2026-12-07T05:43:52Z",
+    "ld": 1.16,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -502,12 +568,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T05:40:17Z",
-    "ld": 1.19,
+    "at": "2026-12-07T05:42:58Z",
+    "ld": 0.82,
     "c": 12,
     "sb": 0,
     "dk": [
-     394.9,
+     393.4,
      926.4
     ],
     "sn": []
@@ -522,7 +588,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T05:32:32+00:00",
+   "counted": "2026-12-07T05:42:32+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -540,15 +606,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T05:41:18+00:00"
+   "at": "2026-12-07T05:44:16+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T05:41:18+00:00"
+   "at": "2026-12-07T05:44:16+00:00"
   }
  },
  "fw": {
-  "at": 1796621980,
+  "at": 1796622227,
   "s": [
    [
     "main",
@@ -813,28 +879,28 @@
    [
     "main",
     "T-4182",
-    "waiting",
-    1796620455,
+    "held",
+    1796622097,
     [
      [
       "T-3291",
-      3,
-      1796620455,
-      1,
+      5,
+      1796622041,
+      0,
       0
      ],
      [
       "T-2232",
-      3,
-      1796620455,
-      1,
+      5,
+      1796622041,
+      0,
       0
      ],
      [
       "T-5855",
-      3,
-      1796620455,
-      1,
+      5,
+      1796622041,
+      0,
       0
      ]
     ],
@@ -853,8 +919,8 @@
    [
     "main",
     "T-4181/Odalys",
-    "held",
-    1796621139,
+    "building",
+    1796622136,
     [],
     0,
     0
@@ -862,7 +928,7 @@
   ],
   "mh": [
    1,
-   1796621139,
+   1796622136,
    0
   ],
   "pr": 1,
@@ -892,6 +958,21 @@
     ""
    ],
    [
+    "T-4186",
+    [
+     "T-6859",
+     "T-7476",
+     "T-7274",
+     "T-7235",
+     "T-7444",
+     "T-7479",
+     "T-7519",
+     "T-7520"
+    ],
+    0,
+    ""
+   ],
+   [
     "T-4477",
     [
      "T-6729",
@@ -908,12 +989,6 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-4186",
-    [],
-    0,
-    "T-4182"
    ],
    [
     "T-4189",
@@ -935,14 +1010,9 @@
    ]
   ],
   "t": [
-   "T-7465",
-   1796621103,
-   [
-    [
-     "T-4182",
-     1796620455
-    ]
-   ],
+   "T-4477",
+   1796622048,
+   [],
    null
   ],
   "m": [
@@ -955,13 +1025,23 @@
     "T-4181",
     1796621099,
     933
+   ],
+   [
+    "T-7465",
+    1796622044,
+    962
+   ],
+   [
+    "T-4182",
+    1796622047,
+    1592
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   11953,
-   11
+   11958,
+   10
   ]
  },
  "operators": [
@@ -994,13 +1074,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 0,
-  "total": 0,
-  "at": "12:41 AM",
-  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-07T05:41:00+00:00",
+  "total": 2,
+  "at": "12:44 AM",
+  "why": "",
+  "at_iso": "2026-12-07T05:44:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:41 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:44 AM ET</p></section>"
  }
 }

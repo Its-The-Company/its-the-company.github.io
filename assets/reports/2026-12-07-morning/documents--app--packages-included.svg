@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="780" viewBox="0 0 1120 780" role="img" aria-labelledby="t d">
+  <title id="t">Settings, Packages: what you added, and what comes with PyWidget</title>
+  <desc id="d">At build time install_packages.sh runs bundled_packages.py after the app_packages check: it reads the package manifest (each package's name, version, licence and one-line purpose, and the standard library's version and line) and the report of what this build staged, and writes bundled-packages.json into the app. A staged package with no purpose, another version or no Acknowledgements entry stops the build. Settings &gt; Packages shows the packages you added first, then Included with PyWidget: the standard library as one row and each bundled package with its version and its line. A tap opens its page: its licence, which opens the Acknowledgements page with the licence text as is, and its files, read-only. Python finds the standard library first, then the included packages, then your packages folder, so a module you added that an included package also provides is not used, and its row says which one runs. The footer says scripts that run in the app can import these without adding anything; a widget that runs on its own on the Home Screen can't use these packages, only a few standard modules.</desc>
+  <defs>
+  <marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker>
+  <marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker>
+  <marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker>
+  <marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker>
+  </defs>
+  <style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .t { font-size: 18px; font-weight: 600; } .h { font-size: 14px; font-weight: 600; } .b { font-size: 13px; } .r { font-size: 13px; } .c { font-size: 11px; fill: #5b616b; letter-spacing: 0.5px; } .s { font-size: 12px; fill: #5b616b; }</style>
+  <rect x="0" y="0" width="1120" height="780" fill="#ffffff"/>
+  <text x="30.0" y="40.0" class="t">Settings &gt; Packages: what you added, and what comes with PyWidget</text>
+  <text x="30.0" y="62.0" class="s">T-7540. Left: how the build writes the list. Right: the screen it draws.</text>
+  <rect x="30.0" y="90.0" width="400.0" height="112.0" rx="10" fill="#eef3fc" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="44.0" y="114.0" class="h">pywidget/packages/manifest.toml</text>
+  <text x="44.0" y="136.0" class="b">Each pinned package: name, version, licence, and</text>
+  <text x="44.0" y="154.0" class="b">purpose, one plain line on what it is for (Pernille's).</text>
+  <text x="44.0" y="172.0" class="b">python = 3.15.1 and stdlib_purpose for the standard</text>
+  <text x="44.0" y="190.0" class="b">library's one row.</text>
+  <rect x="30.0" y="222.0" width="400.0" height="76.0" rx="10" fill="#eef3fc" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="44.0" y="246.0" class="h">What this build staged</text>
+  <text x="44.0" y="268.0" class="b">pkg_stage.py's report: the 8 pure packages put in</text>
+  <text x="44.0" y="286.0" class="b">app_packages, and every file each one brought.</text>
+  <path d="M30,146 H16 V396 H26" fill="none" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+  <line x1="230.0" y1="298.0" x2="230.0" y2="338.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+  <rect x="30.0" y="340.0" width="400.0" height="112.0" rx="10" fill="#eef3fc" stroke="#2f6fdf" stroke-width="1.2"/>
+  <text x="44.0" y="364.0" class="h">install_packages.sh step 5: bundled_packages.py</text>
+  <text x="44.0" y="386.0" class="b">Runs after the app_packages check passes. A staged</text>
+  <text x="44.0" y="404.0" class="b">package with no purpose line, another version, or no</text>
+  <text x="44.0" y="422.0" class="b">Acknowledgements entry stops the build: no row is</text>
+  <text x="44.0" y="440.0" class="b">ever drawn without words or a licence.</text>
+  <line x1="230.0" y1="452.0" x2="230.0" y2="488.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+  <rect x="30.0" y="490.0" width="400.0" height="94.0" rx="10" fill="#eef3fc" stroke="#2f6fdf" stroke-width="1.2"/>
+  <text x="44.0" y="514.0" class="h">PyWidget.app/bundled-packages.json</text>
+  <text x="44.0" y="536.0" class="b">The standard library row, then each package: name,</text>
+  <text x="44.0" y="554.0" class="b">version, purpose, its Acknowledgements id, its files.</text>
+  <text x="44.0" y="572.0" class="b">Written fresh by every build, never by hand.</text>
+  <rect x="30.0" y="604.0" width="400.0" height="58.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="44.0" y="628.0" class="h">Acknowledgements.json (already in the app)</text>
+  <text x="44.0" y="650.0" class="b">Each licence's full text; a package page's Licence opens it.</text>
+  <rect x="500.0" y="90.0" width="300.0" height="668.0" rx="22" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+  <text x="650.0" y="118.0" class="h" text-anchor="middle">Packages</text>
+  <rect x="514.0" y="132.0" width="272.0" height="34.0" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="526" y="154" class="r" fill="#2f6fdf">+ Add a package from Files</text>
+  <text x="520.0" y="186.0" class="c">ADDED</text>
+  <rect x="514.0" y="192.0" width="272.0" height="132.0" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="526.0" y="212.0" class="r">pwhello</text>
+  <text x="526.0" y="229.0" class="s">1.0</text>
+  <text x="772.0" y="216.0" class="s">›</text>
+  <line x1="526" y1="236" x2="786" y2="236" stroke="#c9ccd2"/>
+  <text x="526.0" y="256.0" class="r">requests</text>
+  <text x="526.0" y="273.0" class="s">2.0</text>
+  <text x="526.0" y="288.0" class="s" fill="#b3261e">Not used: PyWidget's own requests</text>
+  <text x="772.0" y="260.0" class="s">›</text>
+  <text x="526" y="301" class="s" fill="#b3261e">2.32.5 runs instead.</text>
+  <text x="520.0" y="346.0" class="c">INCLUDED WITH PYWIDGET</text>
+  <rect x="514.0" y="352.0" width="272.0" height="236.0" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+  <text x="526.0" y="372.0" class="r">Python standard library</text>
+  <text x="526.0" y="389.0" class="s">3.15.1</text>
+  <text x="526.0" y="404.0" class="s">Python's own modules, such as json, math...</text>
+  <text x="772.0" y="376.0" class="s">›</text>
+  <line x1="526" y1="408" x2="786" y2="408" stroke="#c9ccd2"/>
+  <text x="526.0" y="428.0" class="r">certifi</text>
+  <text x="526.0" y="445.0" class="s">2026.10.23</text>
+  <text x="526.0" y="460.0" class="s">The list of trusted certificate authorities...</text>
+  <text x="772.0" y="432.0" class="s">›</text>
+  <line x1="526" y1="464" x2="786" y2="464" stroke="#c9ccd2"/>
+  <text x="526.0" y="484.0" class="r">charset-normalizer</text>
+  <text x="526.0" y="501.0" class="s">3.5.2</text>
+  <text x="526.0" y="516.0" class="s">Works out how a web page's text is encoded...</text>
+  <text x="772.0" y="488.0" class="s">›</text>
+  <line x1="526" y1="520" x2="786" y2="520" stroke="#c9ccd2"/>
+  <text x="526.0" y="540.0" class="s">idna, jedi, parso, pyflakes, requests,</text>
+  <text x="526.0" y="556.0" class="s">urllib3: one row each, in name order</text>
+  <text x="520.0" y="610.0" class="s">Scripts that run in the app can import</text>
+  <text x="520.0" y="626.0" class="s">these without adding anything, and a</text>
+  <text x="520.0" y="642.0" class="s">package you add can't replace one of</text>
+  <text x="520.0" y="658.0" class="s">them. A widget that runs on its own on</text>
+  <text x="520.0" y="674.0" class="s">the Home Screen can't use these</text>
+  <text x="520.0" y="690.0" class="s">packages, only a few standard modules</text>
+  <text x="520.0" y="706.0" class="s">such as json, math and datetime.</text>
+  <line x1="430.0" y1="537.0" x2="510.0" y2="400.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+  <text x="470.0" y="566.0" class="s" fill="#2f6fdf" text-anchor="middle">read once</text>
+  <rect x="866.0" y="90.0" width="224.0" height="222.0" rx="10" fill="#e9f5ec" stroke="#1e7a3c" stroke-width="1.2"/>
+  <text x="880.0" y="114.0" class="h">Which one runs</text>
+  <text x="880.0" y="136.0" class="b">Python looks in this order, and</text>
+  <text x="880.0" y="154.0" class="b">the first match wins:</text>
+  <text x="880.0" y="172.0" class="b">1  the standard library</text>
+  <text x="880.0" y="190.0" class="b">2  app_packages (included)</text>
+  <text x="880.0" y="208.0" class="b">3  your packages folder</text>
+  <text x="880.0" y="226.0" class="b"></text>
+  <text x="880.0" y="244.0" class="b">So a package you added never</text>
+  <text x="880.0" y="262.0" class="b">replaces an included one, and</text>
+  <text x="880.0" y="280.0" class="b">its row says which one runs.</text>
+  <line x1="786.0" y1="270.0" x2="862.0" y2="220.0" stroke="#b3261e" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ab3261e)"/>
+  <rect x="866.0" y="372.0" width="224.0" height="222.0" rx="10" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+  <text x="880.0" y="396.0" class="h">certifi 2026.10.23</text>
+  <text x="880.0" y="418.0" class="b">Its one line on what it is for.</text>
+  <text x="880.0" y="436.0" class="b"></text>
+  <text x="880.0" y="454.0" class="b">Licence: Mozilla Public License</text>
+  <text x="880.0" y="472.0" class="b">2.0  ›  opens the Acknowledgements</text>
+  <text x="880.0" y="490.0" class="b">page, its text as is.</text>
+  <text x="880.0" y="508.0" class="b"></text>
+  <text x="880.0" y="526.0" class="b">Files  ›  each one opens</text>
+  <text x="880.0" y="544.0" class="b">read-only.</text>
+  <line x1="786.0" y1="437.0" x2="862.0" y2="470.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+  <text x="826.0" y="444.0" class="s" fill="#5b616b" text-anchor="middle">tap</text>
+</svg>

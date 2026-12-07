@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/outside_data_call_svg.py (Pernille, T-6729, 2026-12-06). No generated image. -->
+<title id="t">One feed.get call: the steps it takes, and the answer it always gives instead of raising</title>
+<desc id="d">A widget calls feed.get with an https address. A programmer's mistake (an address that is not https, bad params or headers, a host a recipe refuses) raises ValueError or TypeError before anything is sent. Otherwise the call goes down four steps. First, only: when its tests do not hold now, no request is made and the answer is skipped. Second, in the app only, a kept answer younger than fresh_for is given back as ok with source cache. Third, the budget: at most 3 requests a run in the app and 1 in the widget, none after the first with under 0.5 s of the run left, and in the app 144 a day by default (at most 288); over it, the answer is budget and no request is made, and with no time left to send one it is timeout. Fourth, net.get, answered by NetFetch in Swift: a 2xx JSON answer is ok with source network, and the app keeps it. Any outside trouble (offline, timeout, refused, status, bad_json, too_big) gives an answer with ok false and that error; in the app, a kept answer no older than keep_for comes with it as data, with its age. The widget draws from the answer: the value, or its own failure display. In the widget extension nothing is kept or counted per day, net reads at most 256 KiB, and the 15-minute rerun floor bounds how often it asks.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; } .g { font-size: 14px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="720.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">ONE CALL</text>
+<text x="330.0" y="34.0" class="e">FOUR STEPS, IN ORDER</text>
+<text x="680.0" y="34.0" class="e">WHAT COMES BACK, NEVER AN EXCEPTION</text>
+<rect x="30.0" y="50.0" width="260.0" height="130.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">r = feed.get(url, ...)</text>
+<text x="44.0" y="96.0" class="m">params, headers, timeout</text>
+<text x="44.0" y="114.0" class="m">fresh_for, keep_for</text>
+<text x="44.0" y="132.0" class="m">only, lead, per_day</text>
+<rect x="30.0" y="230.0" width="260.0" height="140.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="44.0" y="254.0" class="r">The programmer's mistakes</text>
+<text x="44.0" y="276.0" class="s">not https://, a space in it</text>
+<text x="44.0" y="294.0" class="s">params not text or numbers</text>
+<text x="44.0" y="312.0" class="s">an only that is not tests</text>
+<text x="44.0" y="330.0" class="s">a host a recipe refuses</text>
+<text x="44.0" y="348.0" class="s">Raise at once: nothing sent.</text>
+<line x1="160.0" y1="180.0" x2="160.0" y2="226.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="170.0" y="208.0" class="s">ValueError, TypeError</text>
+<line x1="290.0" y1="115.0" x2="326.0" y2="90.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="330.0" y="60.0" width="300.0" height="68.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="84.0" class="h">1  only holds now?</text>
+<text x="344.0" y="106.0" class="s">no: nothing asked</text>
+<line x1="630.0" y1="90.0" x2="676.0" y2="90.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="690.0" y="94.0" class="r">skipped</text>
+<rect x="330.0" y="160.0" width="300.0" height="68.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="184.0" class="h">2  a kept answer, fresh?</text>
+<text x="344.0" y="206.0" class="s">in the app, under fresh_for</text>
+<line x1="630.0" y1="190.0" x2="676.0" y2="190.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<text x="690.0" y="194.0" class="g">ok, source cache</text>
+<rect x="330.0" y="260.0" width="300.0" height="104.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="284.0" class="h">3  inside the budget?</text>
+<text x="344.0" y="306.0" class="s">run: 3 in the app, 1 in the widget</text>
+<text x="344.0" y="324.0" class="s">day (app): 144, at most 288</text>
+<text x="344.0" y="342.0" class="s">no time left to send: timeout</text>
+<line x1="630.0" y1="290.0" x2="676.0" y2="290.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="690.0" y="294.0" class="r">budget</text>
+<rect x="330.0" y="380.0" width="300.0" height="86.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="344.0" y="404.0" class="h">4  net.get (NetFetch)</text>
+<text x="344.0" y="426.0" class="s">https only, ATS, the recipes</text>
+<text x="344.0" y="444.0" class="s">3 s unless the run has less</text>
+<line x1="480.0" y1="128.0" x2="480.0" y2="156.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="480.0" y1="228.0" x2="480.0" y2="256.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<line x1="480.0" y1="364.0" x2="480.0" y2="376.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="680.0" y="380.0" width="250.0" height="90.0" rx="10" fill="#eef7f0" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="694.0" y="404.0" class="g">2xx and JSON</text>
+<text x="694.0" y="426.0" class="s">ok, data, source network</text>
+<text x="694.0" y="444.0" class="s">the app keeps it (keep_for)</text>
+<rect x="680.0" y="490.0" width="250.0" height="110.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="694.0" y="514.0" class="r">Outside trouble</text>
+<text x="694.0" y="536.0" class="s">offline, timeout, refused</text>
+<text x="694.0" y="554.0" class="s">status, bad_json, too_big</text>
+<text x="694.0" y="572.0" class="s">ok False, error says which</text>
+<text x="694.0" y="590.0" class="s">app: kept data, with its age</text>
+<line x1="630.0" y1="410.0" x2="676.0" y2="420.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<line x1="630.0" y1="440.0" x2="676.0" y2="530.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<rect x="30.0" y="500.0" width="600.0" height="120.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="524.0" class="h">The widget extension and the app: one call, two homes</text>
+<text x="44.0" y="546.0" class="s">In the widget: nothing kept, no day count (it may not write the shared folder); net reads 256 KiB;</text>
+<text x="44.0" y="564.0" class="s">the 15-minute rerun floor bounds how often it asks. The answer is drawn, so the widget's last</text>
+<text x="44.0" y="582.0" class="s">drawing is its kept answer. In the app: the kept answer in the widget's shared folder, the day</text>
+<text x="44.0" y="600.0" class="s">count, 1 MiB.</text>
+<text x="30.0" y="660.0" class="s">The widget draws from the answer: r.data when there is some, or its own failure display from r.error.</text>
+<text x="30.0" y="680.0" class="s">Tested on the Mac with a stand-in for net.get; the Simulator check in the widget extension is still open.</text>
+</svg>

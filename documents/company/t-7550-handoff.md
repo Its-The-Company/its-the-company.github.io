@@ -46,6 +46,14 @@ includes Pernille's re-review fix (GalleryDetailFitTests.testWellsThatFitAPhoneS
    own "seen" clause can't be met before it lands. Ines to decide: drop "seen" from T-7550's done (T-7598 holds it)
    so T-7550 can finish and land, or land it as a partial by hand.
 3. Pernille re-review of 4a29aaef0f's GalleryDetailWell if not already recorded.
+
+## Update 12-07 5:00 AM (Idris)
+- Code committed: 02f858980d (34 files, from the patch, applied clean on 9f648e51ec).
+- Unit, whole PyWidgetTests (XC_WHOLE_TARGET=1): J-20261207-0437-land-chk-a5ab71-2-29496c, 4306 executed, 0 failures,
+  5 skipped; GalleryDetailFitTests 5/5 incl. testWellsThatFitAPhoneSheetStayAtFullSize. 1081 s of a 1200 s limit.
+- Host --both re-run on the patch: 3.9.6 3213, 3.13.18 3215, 0 failed suites.
+- Still open: item 2 (Ines: drop "seen" from T-7550's done, T-7598 holds it) and item 3 (no Pernille re-review of the
+  GalleryDetailWell fix is on record; it needs one before TestFlight, Commandment 13).
 {% endraw %}
 
 </div>

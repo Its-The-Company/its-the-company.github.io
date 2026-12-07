@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T18:08:23.093815+00:00",
+ "at": "2026-12-07T18:11:29.132314+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7563 look v2 run",
    "model": "opus",
    "started": "2026-12-07T16:06:33.513Z",
-   "seconds": 7309,
+   "seconds": 7495,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7671 merge unit-check time limit",
    "model": "opus",
    "started": "2026-12-07T17:28:50.922Z",
-   "seconds": 2372,
+   "seconds": 2558,
    "finished": null
   }
  ],
@@ -132,7 +132,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T18:08:00+00:00",
+  "read_at": "2026-12-07T18:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -217,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T13:08:00-05:00",
+  "at": "2026-12-07T13:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -465,26 +465,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T18:08:23Z",
+  "at": "2026-12-07T18:11:22Z",
   "s": {
-   "T-7550": [
-    "mergeq",
-    "1st to merge",
-    1796665943093
-   ],
-   "T-7541": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796665943093
-   ],
    "T-7449": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4477": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-4186": [
@@ -498,23 +483,25 @@
     "on main 12:03 PM ET",
     1796663032000,
     ""
+   ],
+   "T-4477": [
+    "merged",
+    "on main 10:49 AM ET",
+    1796658594000,
+    ""
    ]
   },
   "nm": {
-   "T-7550": "Show Day progress at extra large in the Gallery",
-   "T-7541": "Make your own editor theme",
    "T-7449": "Make the layer list clear under a fixed preview",
-   "T-4477": "People build a widget from blocks without code",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-7465": "Redesign the Projects page with previews, folders and..."
+   "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7550": "Idris",
-   "T-7541": "Idris",
    "T-7449": "Idris",
-   "T-4477": "Idris",
    "T-4186": "Idris",
    "T-7465": "Maren",
+   "T-4477": "Idris",
    "T-7540": "Idris",
    "T-7357": "Idris",
    "T-0510": "Idris",
@@ -530,36 +517,27 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T18:08:23Z",
+  "at": "2026-12-07T18:11:22Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 10
+    "parked": 11
    },
    "m": {
-    "checking": 16,
-    "inline": 16,
+    "checking": null,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 5584,
+    "held": 5587,
     "retry": null,
-    "parked": 1801
+    "parked": 1299
    },
-   "cur": [
-    [
-     [
-      "T-7541"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     16
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -567,12 +545,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T18:07:58Z",
-    "ld": 1.67,
+    "at": "2026-12-07T18:10:56Z",
+    "ld": 1.24,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.3,
+     21.4,
      228.3
     ],
     "ss": [
@@ -625,15 +603,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T18:08:23+00:00"
+   "at": "2026-12-07T18:11:29+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T18:08:10+00:00"
+   "at": "2026-12-07T18:11:16+00:00"
   }
  },
  "fw": {
-  "at": 1796666854,
+  "at": 1796666984,
   "s": [
    [
     "main",
@@ -1278,7 +1256,7 @@
   "x": [
    "held",
    "T-4188",
-   12701,
+   12704,
    11
   ]
  },
@@ -1351,10 +1329,10 @@
   "main": 2,
   "lanes": 4,
   "total": 6,
-  "at": "1:08 PM",
+  "at": "1:11 PM",
   "why": "",
-  "at_iso": "2026-12-07T18:08:00+00:00",
+  "at_iso": "2026-12-07T18:11:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:08 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:11 PM ET</p></section>"
  }
 }

@@ -860,6 +860,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-06 9:56 PM ET** ((private)): Option B of the Operator's c7470262094: the 45-minute boot gap holds only while the Mac mini is busy; inside it a boot goes ahead when the 5-minute load is under 10 and at least 60% of the CPU is idle; one test run at a time and the 40% idle line stay.
 - **2026-12-07 9:22 AM ET** ((private)): The BYOK lines from Evan's 12-05 test (T-7443, T-7444, T-7451, T-7452, T-7459) and the showcase premades (T-5795) go first in their sessions' order. Build 15 is made when all the work from T-7445's mockups has landed, not before.
 - **2026-12-07 9:34 AM ET** ((private)): All the work needed for the product to match the Builder mockups goes first: those lines are P0 and their features come first, ahead of the showcase premades (T-5795), which follow them.
+- **2026-12-07 12:26 PM ET** ((private)): Work as efficiently as possible: while test slots are full, sessions do other work that can be done; waste on failed tests and waiting is reduced wherever possible, starting with the merge checks' 1,200-second limit that the grown unit suite now overruns (raised; T-7671).
+- **2026-12-07 12:28 PM ET** ((private)): Option A of the Operator's c7490344171: raise the merge checks' unit-test limit from 1,200 to 1,800 seconds now (T-7671). B (splitting the unit suite) is not chosen; it was explained for later.
 {% endraw %}
 
 </div>

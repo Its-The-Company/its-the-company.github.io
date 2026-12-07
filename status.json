@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T12:38:37.252404+00:00",
+ "at": "2026-12-07T12:41:36.458075+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[test] T-7563 look and T-3291 badge",
    "model": "opus",
    "started": "2026-12-07T08:40:59.220Z",
-   "seconds": 14258,
+   "seconds": 14437,
    "finished": null
   }
  ],
@@ -90,12 +90,13 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
-   "resets_at": "2026-12-07T12:39:59.783890+00:00",
+   "pct": null,
+   "resets_at": null,
    "used_words": "of your 5-hour allowance used",
    "read_at": "2026-12-07T07:25:21.755020-05:00",
    "source": "usage",
-   "left": 91.0,
+   "last_reset": "2026-12-07T12:39:59.783890+00:00",
+   "left": null,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
@@ -134,7 +135,7 @@
   "week_pct": 32.18,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T12:38:00+00:00",
+  "read_at": "2026-12-07T12:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -181,6 +182,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-07T07:01:52-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-7465",
+    "k": "design",
+    "t": "Redesign the Projects page with previews, folders and filters",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-07T07:40:51-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -233,7 +245,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T07:38:00-05:00",
+  "at": "2026-12-07T07:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -475,7 +487,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T12:38:18Z",
+  "at": "2026-12-07T12:41:36Z",
   "s": {
    "T-7591": [
     "mergetest",
@@ -487,6 +499,12 @@
     "Mac Mini \u00b7 test",
     null
    ],
+   "T-7465": [
+    "merged",
+    "on main 4:34 AM ET",
+    1796636079000,
+    ""
+   ],
    "T-4184": [
     "merged",
     "on main 12:08 AM ET",
@@ -497,11 +515,13 @@
   "nm": {
    "T-7591": "Keep preview runs off the network",
    "T-7541": "Make your own editor theme",
+   "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-7591": "Idris",
    "T-7541": "Idris",
+   "T-7465": "Maren",
    "T-4184": "Idris",
    "T-7469": "Idris",
    "T-6740": "Idris",
@@ -518,7 +538,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T12:38:18Z",
+  "at": "2026-12-07T12:41:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -532,11 +552,11 @@
    "m": {
     "checking": null,
     "inline": null,
-    "conflicted": 388,
+    "conflicted": 391,
     "failed": null,
-    "held": 5254,
+    "held": 5258,
     "retry": null,
-    "parked": 517
+    "parked": 521
    },
    "cur": [],
    "ld": [
@@ -546,12 +566,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T12:37:50Z",
-    "ld": 5.7,
+    "at": "2026-12-07T12:41:01Z",
+    "ld": 6.92,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.1,
+     21.7,
      228.3
     ],
     "ss": [
@@ -580,16 +600,16 @@
  },
  "hc": {
   "wait": {
-   "n": 9,
+   "n": 8,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T12:25:38+00:00",
+   "counted": "2026-12-07T12:39:23+00:00",
    "by": {
     "app": {
-     "n": 9,
+     "n": 8,
      "limit": 20,
      "open": true
     },
@@ -604,15 +624,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T12:38:37+00:00"
+   "at": "2026-12-07T12:41:36+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T12:38:31+00:00"
+   "at": "2026-12-07T12:41:36+00:00"
   }
  },
  "fw": {
-  "at": 1796646981,
+  "at": 1796647231,
   "s": [
    [
     "main",
@@ -1205,7 +1225,7 @@
   "x": [
    "held",
    "T-4188",
-   12370,
+   12374,
    10
   ]
  },
@@ -1253,6 +1273,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-07T07:40:51-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-07T04:32:47-05:00"
   }
  ],
@@ -1276,12 +1305,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "7:38 AM",
+  "lanes": 6,
+  "total": 7,
+  "at": "7:41 AM",
   "why": "",
-  "at_iso": "2026-12-07T12:38:00+00:00",
+  "at_iso": "2026-12-07T12:41:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:41 AM ET</p></section>"
  }
 }

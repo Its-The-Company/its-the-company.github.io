@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T05:32:08.248607+00:00",
+ "at": "2026-12-07T05:35:12.648178+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -72,30 +72,30 @@
  "meter": {
   "five_hour": {
    "pct": 11.0,
-   "resets_at": "2026-12-07T02:40:00-05:00",
+   "resets_at": "2026-12-07T07:39:59.739860+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-07T00:15:37.046090-05:00",
-   "source": "live",
+   "read_at": "2026-12-07T00:32:11.661031-05:00",
+   "source": "usage",
    "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 20.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T06:59:59.739882+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-07T00:15:37.046090-05:00",
-   "source": "live",
+   "read_at": "2026-12-07T00:32:11.661031-05:00",
+   "source": "usage",
    "left": 80.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.339610+00:00",
+   "resets_at": "2026-12-13T06:59:59.740022+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-06T23:56:46.165784-05:00",
+   "read_at": "2026-12-07T00:32:11.661031-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-07T00:15:37.046090-05:00"
+  "read_at": "2026-12-07T00:32:11.661031-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -115,21 +115,8 @@
   "week_pct": 28.09,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T05:32:00+00:00",
-  "running": [
-   {
-    "lane": "a",
-    "task": "T-4187",
-    "w": "Idris",
-    "k": "build",
-    "t": "Scripts run, ask questions and stop cleanly",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T21:10:28-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   }
-  ]
+  "read_at": "2026-12-07T05:35:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -165,7 +152,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T00:32:00-05:00",
+  "at": "2026-12-07T00:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,32 +384,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T05:31:51Z",
+  "at": "2026-12-07T05:35:12Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796619111803
+    1796619132648
    ],
    "T-7540": [
     "mergeq",
     "2nd to merge",
-    1796613471803
+    1796613492648
    ],
    "T-7465": [
     "mergeq",
     "3rd to merge",
-    1796617731803
+    1796617692648
+   ],
+   "T-4187": [
+    "mergeq",
+    "4th to merge",
+    1796621652648
    ],
    "T-7541": [
     "mergeq",
-    "4th to merge",
-    1796620911803
+    "5th to merge",
+    1796620932648
    ],
    "T-7550": [
     "mergeq",
-    "5th to merge",
-    1796618991803
+    "6th to merge",
+    1796618952648
    ],
    "T-7449": [
     "mergetest",
@@ -434,6 +426,7 @@
    "T-4477": "People build a widget from blocks without code",
    "T-7540": "List the bundled packages in Settings",
    "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7541": "Make your own editor theme",
    "T-7550": "Show Day progress at extra large in the Gallery",
    "T-7449": "Make the layer list clear under a fixed preview"
@@ -442,6 +435,7 @@
    "T-4477": "Idris",
    "T-7540": "Idris",
    "T-7465": "Maren",
+   "T-4187": "Idris",
    "T-7541": "Idris",
    "T-7550": "Idris",
    "T-7449": "Idris",
@@ -460,25 +454,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T05:31:51Z",
+  "at": "2026-12-07T05:35:12Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
-    "conflicted": 0,
+    "inline": 4,
+    "conflicted": 1,
     "failed": 2,
     "held": 1,
     "retry": 0,
-    "parked": 7
+    "parked": 9
    },
    "m": {
     "checking": null,
-    "inline": 40,
-    "conflicted": null,
-    "failed": 51,
-    "held": 4828,
+    "inline": 28,
+    "conflicted": 2,
+    "failed": 54,
+    "held": 4831,
     "retry": null,
-    "parked": 1701
+    "parked": 1553
    },
    "cur": [],
    "ld": [
@@ -488,12 +482,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T05:31:28Z",
-    "ld": 1.68,
+    "at": "2026-12-07T05:34:27Z",
+    "ld": 1.26,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.9,
+     25.0,
      228.3
     ],
     "ss": [
@@ -527,7 +521,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T05:22:28+00:00",
+   "counted": "2026-12-07T05:32:32+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -545,15 +539,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T05:32:08+00:00"
+   "at": "2026-12-07T05:35:12+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T05:31:51+00:00"
+   "at": "2026-12-07T05:35:12+00:00"
   }
  },
  "fw": {
-  "at": 1796621489,
+  "at": 1796621614,
   "s": [
    [
     "main",
@@ -863,23 +857,6 @@
     [],
     0,
     0
-   ],
-   [
-    "a",
-    "T-4187/Idris",
-    "building",
-    1796609428,
-    [
-     [
-      "T-2629",
-      1,
-      1796609428,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -982,7 +959,7 @@
   "x": [
    "held",
    "T-4188",
-   11945,
+   11947,
    11
   ]
  },
@@ -995,15 +972,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-06T21:57:26-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-06T21:10:28-05:00"
   }
  ],
  "reply": {
@@ -1026,12 +994,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 1,
-  "total": 1,
-  "at": "12:32 AM",
-  "why": "",
-  "at_iso": "2026-12-07T05:32:00+00:00",
+  "lanes": 0,
+  "total": 0,
+  "at": "12:35 AM",
+  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
+  "at_iso": "2026-12-07T05:35:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:35 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

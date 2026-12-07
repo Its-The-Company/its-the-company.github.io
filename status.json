@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T20:22:18.138904+00:00",
+ "at": "2026-12-07T20:26:00.120059+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7554 T-5275 Xcode and commit",
    "model": "",
    "started": "2026-12-07T20:16:38.613Z",
-   "seconds": 339,
+   "seconds": 561,
    "finished": null
   }
  ],
@@ -117,7 +117,7 @@
   "week_pct": 42.58,
   "usage_pct": 63.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T20:23:00+00:00",
+  "read_at": "2026-12-07T20:26:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -163,7 +163,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -172,14 +172,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T15:19:00-05:00",
+   "at": "2026-12-07T15:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T15:23:00-05:00",
+  "at": "2026-12-07T15:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -398,31 +398,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T20:22:18Z",
+  "at": "2026-12-07T20:26:00Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796674338138
+    1796674320120
    ],
    "T-4184": [
-    "mergeq",
-    "2nd to merge",
-    1796673798138
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796675100120
    ],
    "T-4187": [
     "mergeq",
     "3rd to merge",
-    1796673918138
+    1796673960120
    ],
    "T-7551": [
-    "mergeq",
-    "4th to merge",
-    1796674698138
-   ],
-   "T-7449": [
     "mergetest",
-    "iPhone tests on the MacBook",
+    "Xcode checks on the MacBook, 4th to merge",
+    1796675100120
+   ],
+   "T-7541": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4477": [
@@ -437,7 +437,7 @@
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7551": "Extra-large views for six more premades",
-   "T-7449": "Make the layer list clear under a fixed preview",
+   "T-7541": "Make your own editor theme",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
@@ -445,17 +445,17 @@
    "T-4184": "Idris",
    "T-4187": "Idris",
    "T-7551": "Idris",
-   "T-7449": "Idris",
+   "T-7541": "Idris",
    "T-4477": "Idris",
    "T-7550": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T20:22:18Z",
+  "at": "2026-12-07T20:26:00Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 4,
+    "checking": 2,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -463,15 +463,32 @@
     "parked": 9
    },
    "m": {
-    "checking": null,
-    "inline": 13,
+    "checking": 1,
+    "inline": 17,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1430
+    "parked": 1434
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4184"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     1
+    ],
+    [
+     [
+      "T-7551"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     1
+    ]
+   ],
    "ld": [
     0,
     null
@@ -479,32 +496,32 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T20:22:00Z",
-    "ld": 1.21,
+    "at": "2026-12-07T20:25:18Z",
+    "ld": 8.36,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     17.7,
+     19.9,
      228.3
     ],
     "ss": [
      63.3,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-12-07T20:16:07Z",
-    "ld": 4.28,
+    "at": "2026-12-07T20:23:38Z",
+    "ld": 2.76,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     371.6,
+     373.5,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
@@ -534,15 +551,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T20:22:18+00:00"
+   "at": "2026-12-07T20:26:00+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T20:22:18+00:00"
+   "at": "2026-12-07T20:26:00+00:00"
   }
  },
  "fw": {
-  "at": 1796674868,
+  "at": 1796675109,
   "s": [
    [
     "main",
@@ -770,7 +787,7 @@
       0
      ]
     ],
-    16,
+    1,
     0
    ],
    [
@@ -882,16 +899,23 @@
     1796673510,
     [
      [
-      "T-7449",
-      1,
-      1796673510,
-      0,
-      1
-     ],
-     [
       "T-7454",
       1,
       1796673510,
+      0,
+      0
+     ],
+     [
+      "T-6718",
+      1,
+      1796673510,
+      0,
+      0
+     ],
+     [
+      "T-7449",
+      5,
+      1796675037,
       0,
       0
      ]
@@ -951,7 +975,7 @@
      "T-6823",
      "T-6827"
     ],
-    5,
+    0,
     ""
    ],
    [
@@ -989,14 +1013,9 @@
    ]
   ],
   "t": [
-   "T-7449",
-   1796673967,
-   [
-    [
-     "T-4184",
-     1796674086
-    ]
-   ],
+   "T-4184",
+   1796675042,
+   [],
    null
   ],
   "m": [
@@ -1179,13 +1198,18 @@
     "T-4186",
     1796673963,
     0
+   ],
+   [
+    "T-7449",
+    1796675042,
+    924
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   12835,
-   11
+   12839,
+   10
   ]
  },
  "operators": [
@@ -1237,10 +1261,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "3:23 PM",
+  "at": "3:26 PM",
   "why": "",
-  "at_iso": "2026-12-07T20:23:00+00:00",
+  "at_iso": "2026-12-07T20:26:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:26 PM ET</p></section>"
  }
 }

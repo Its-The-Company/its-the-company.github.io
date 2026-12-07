@@ -290,6 +290,8 @@ From Pernille's audit of Evan's BYOK Test widget (T-7453, `builder-gaps.md`). Th
 </div>
 
 
+The refresh button starts top right. When the widget's failure mark shows and the button is in that corner, the mark moves to the bottom right, so the two never share a corner (T-6757; screens.md, "The failure mark and the refresh button").
+
 Rules for the controls:
 
 - **Corners at any value**: a stepper in steps of 1 whose number can be typed, 0 to 64 pt, also when the layer has no background (it then rounds what the layer clips). This replaces today's steps of 2.

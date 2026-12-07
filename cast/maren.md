@@ -39,13 +39,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
-- 11-28 T-6068 (UI review, assembler): projects-2 and new-project screens in the picker (screens.NEW_SCREENS, HTML only, PNGs untouched); ui-review/README.md ranked; /app/looks/ui-review/ pages. Lesson: parallel copies editing screens.py collide on names (Ines's PROPOSED dict vs my list): pick a distinct name early and write merge notes in the README.
 - 12-01 T-6572: pro_card.$status APPROVED (inside voice item 8; state_words.py archive gate passes). Lesson: a PROPOSED row inside the guide blocks the store archive; approve it when the guide covers it.
 - 12-01 T-6307: site_t4109 red: titles "T-5047 at <hash>: ..." and "T-4914 handoff: ..." kept their ID. Fixed in tools/site/shorttitle.py (LEAD_ID_AT; REVIEW takes a bracket after the ID), no document edited. Lesson: fix the derivation, not the records; new review-record title shapes need a lead rule.
 - 12-03 T-5708: add-sheet steps checked on iPhone 17e Sim (iOS 27); home1/home2/lock2 corrected, approve card drafted (ops/requests/t5708-add-steps-card.md). Lessons: PyWidget's widget picker opens on Python location widget (no Gallery items), say "swipe to Python widget"; "TEST_RUNNER_X=" as an xc.sh arg is a build setting (never reaches the test) but keeps the run on the Mac mini.
 - 12-05 T-6617: site_home_replace_test red nightly = no Playwright on host; LiveRunning now skipTest (import and launch), run passes 9 tests, 1 skipped. Lesson: macOS has no `timeout`; use tools/with_timeout.py SECONDS LOG -- cmd. This suite builds the site first (~150-220 s).
 - 12-05 T-7445: Builder layout 2 mockups (pywidget/docs/design/builder-layout-2/, kit.py idiom, Swiss tokens); build lines T-7454..7459 wait for Investors on #325. Lessons: Playwright is only in /usr/bin/python3; board_tick add writes the main checkout's board, wants --by and no Base/By, titles <=10 words/64 chars, names <=48; kit's contrast check sees text under overlays, so check only overlay words there.
 - 12-07 T-0447: 2nd pass on 56 prompt pictures PASS (board note, this commit). Lesson: at AX5, UIAlertController scrolls title/Cancel out of view with a field and hyphenates; that is the system's, note it, don't fail it.
+- 12-07 T-6757: failure mark vs refresh button decided (screens.md box "The failure mark and the refresh button"; state-spec s2 note): button stays top right (Investor #325 c7141696226), the slot moves to bottom right; build line T-7686 (Idris). Lessons: a screens.md "## " box needs an anchor+fingerprint (how_it_works.py missing() fails otherwise); board_tick add wants a docs page in an app line's Done when.
 {% endraw %}
 
 

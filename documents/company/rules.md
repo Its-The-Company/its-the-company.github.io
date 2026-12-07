@@ -862,6 +862,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-07 9:34 AM ET** ((private)): All the work needed for the product to match the Builder mockups goes first: those lines are P0 and their features come first, ahead of the showcase premades (T-5795), which follow them.
 - **2026-12-07 12:26 PM ET** ((private)): Work as efficiently as possible: while test slots are full, sessions do other work that can be done; waste on failed tests and waiting is reduced wherever possible, starting with the merge checks' 1,200-second limit that the grown unit suite now overruns (raised; T-7671).
 - **2026-12-07 12:28 PM ET** ((private)): Option A of the Operator's c7490344171: raise the merge checks' unit-test limit from 1,200 to 1,800 seconds now (T-7671). B (splitting the unit suite) is not chosen; it was explained for later.
+- **2026-12-07 3:52 PM ET** ((private)): Option A of #479: the company may (1) read one page of api.mta.info once, signed out, for the subway real-time feed's address; (2) let the Mac mini test relay download the B and D trains' real-time feed at most once every 30 seconds, only while the relay runs for a test; (3) download the MTA's static subway stop list once (rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip). Each read through the fetch guard, robots.txt followed, saved with its address and date in research/inbound/mta/; a sign-in or account request stops it and goes back to #479. The relay serves only the Simulator and a phone on the Mac mini's Wi-Fi.
 {% endraw %}
 
 </div>

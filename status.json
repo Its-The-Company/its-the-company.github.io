@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T06:03:07.012261+00:00",
+ "at": "2026-12-07T06:06:11.115268+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7563 guide look on Simulator",
    "model": "opus",
    "started": "2026-12-07T05:42:27.635Z",
-   "seconds": 1239,
+   "seconds": 1423,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-4181 slips, looks, badge check",
    "model": "opus",
    "started": "2026-12-07T05:42:37.737Z",
-   "seconds": 1229,
+   "seconds": 1413,
    "finished": null
   }
  ],
@@ -88,31 +88,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 12.0,
-   "resets_at": "2026-12-07T02:40:00-05:00",
+   "pct": 13.0,
+   "resets_at": "2026-12-07T07:39:59.942544+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-07T00:50:53.686535-05:00",
-   "source": "live",
-   "left": 88.0,
+   "read_at": "2026-12-07T01:05:33.876688-05:00",
+   "source": "usage",
+   "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 20.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T06:59:59.942575+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-07T00:50:53.686535-05:00",
-   "source": "live",
+   "read_at": "2026-12-07T01:05:33.876688-05:00",
+   "source": "usage",
    "left": 80.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T06:59:59.740022+00:00",
+   "resets_at": "2026-12-13T06:59:59.942826+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-07T00:32:11.661031-05:00",
+   "read_at": "2026-12-07T01:05:33.876688-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-07T00:50:53.686535-05:00"
+  "read_at": "2026-12-07T01:05:33.876688-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 28.09,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T06:03:00+00:00",
+  "read_at": "2026-12-07T06:06:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -153,7 +153,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -162,14 +162,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T01:02:00-05:00",
+   "at": "2026-12-07T01:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T01:03:00-05:00",
+  "at": "2026-12-07T01:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -420,37 +420,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T06:02:57Z",
+  "at": "2026-12-07T06:05:47Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796622297769
+    1796622287189
    ],
    "T-4477": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796622057769
+    "mergeq",
+    "2nd to merge",
+    1796623187189
    ],
    "T-7540": [
     "mergeq",
     "3rd to merge",
-    1796613477769
+    1796613467189
    ],
    "T-7550": [
-    "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1796622117769
+    "mergeq",
+    "4th to merge",
+    1796618987189
    ],
    "T-4187": [
     "mergeq",
     "5th to merge",
-    1796621637769
+    1796621627189
    ],
    "T-7541": [
     "mergeq",
     "6th to merge",
-    1796620917769
+    1796620907189
    ],
    "T-7449": [
     "mergetest",
@@ -505,44 +505,27 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T06:02:57Z",
+  "at": "2026-12-07T06:05:47Z",
   "mq": {
    "n": {
-    "checking": 2,
+    "checking": 0,
     "inline": 3,
     "conflicted": 1,
-    "failed": 1,
+    "failed": 3,
     "held": 1,
     "retry": 0,
     "parked": 9
    },
    "m": {
-    "checking": 21,
-    "inline": 41,
-    "conflicted": 29,
-    "failed": 92,
-    "held": 4859,
+    "checking": null,
+    "inline": 44,
+    "conflicted": 32,
+    "failed": 2,
+    "held": 4862,
     "retry": null,
-    "parked": 571
+    "parked": 573
    },
-   "cur": [
-    [
-     [
-      "T-4477"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     22
-    ],
-    [
-     [
-      "T-7550"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     21
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -550,12 +533,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T06:02:55Z",
-    "ld": 3.08,
+    "at": "2026-12-07T06:05:48Z",
+    "ld": 3.39,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.0,
+     24.7,
      228.3
     ],
     "ss": [
@@ -587,7 +570,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T05:53:19+00:00",
+   "counted": "2026-12-07T06:03:26+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -605,15 +588,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T06:03:07+00:00"
+   "at": "2026-12-07T06:06:11+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T06:02:57+00:00"
+   "at": "2026-12-07T06:05:47+00:00"
   }
  },
  "fw": {
-  "at": 1796623212,
+  "at": 1796623456,
   "s": [
    [
     "main",
@@ -1039,7 +1022,7 @@
   "x": [
    "held",
    "T-4188",
-   11974,
+   11978,
    10
   ]
  },
@@ -1076,10 +1059,10 @@
   "main": 2,
   "lanes": 0,
   "total": 2,
-  "at": "1:03 AM",
+  "at": "1:06 AM",
   "why": "",
-  "at_iso": "2026-12-07T06:03:00+00:00",
+  "at_iso": "2026-12-07T06:06:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:06 AM ET</p></section>"
  }
 }

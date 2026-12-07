@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-03 T-5708: add-sheet steps checked on iPhone 17e Sim (iOS 27); home1/home2/lock2 corrected, approve card drafted (ops/requests/t5708-add-steps-card.md). Lessons: PyWidget's widget picker opens on Python location widget (no Gallery items), say "swipe to Python widget"; "TEST_RUNNER_X=" as an xc.sh arg is a build setting (never reaches the test) but keeps the run on the Mac mini.
 - 12-05 T-6617: site_home_replace_test red nightly = no Playwright on host; LiveRunning now skipTest (import and launch), run passes 9 tests, 1 skipped. Lesson: macOS has no `timeout`; use tools/with_timeout.py SECONDS LOG -- cmd. This suite builds the site first (~150-220 s).
 - 12-05 T-7445: Builder layout 2 mockups (pywidget/docs/design/builder-layout-2/, kit.py idiom, Swiss tokens); build lines T-7454..7459 wait for Investors on #325. Lessons: Playwright is only in /usr/bin/python3; board_tick add writes the main checkout's board, wants --by and no Base/By, titles <=10 words/64 chars, names <=48; kit's contrast check sees text under overlays, so check only overlay words there.
+- 12-07 T-0447: 2nd pass on 56 prompt pictures PASS (board note, this commit). Lesson: at AX5, UIAlertController scrolls title/Cancel out of view with a field and hyphenates; that is the system's, note it, don't fail it.
 {% endraw %}
 
 

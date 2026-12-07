@@ -50,6 +50,30 @@ refs/wip/T-4673-nyc-subway can be deleted once this commit is on main.
 5. catalog.json row; pywidget/docs/design/premade-inputs.md phases and inputs.
 6. Seen proof on the iPhone 17e Simulator: four views at their times, B and D times from the relay in both transit
    phases. Done-note names the lane, with P and T.
+
+## 12-07 session (T-5795, from main 5bc25456fd): no build commit; what stops items 2 to 6
+
+Checked before building, 2026-12-07 ET. Nothing fetched; tools/terms_guard.py unchanged (every MTA host still closed).
+- **T-6729** (feed.get) is on main (pywidget/ios/App/Runtime/pywidget/feed.py, merged 0afc3c97a0); its line stays
+  open only for its Simulator proof and diagram, so it does not hold the code. **T-6730** is no longer an open line.
+  **T-6731** (ui.Screens) is done.
+- **Item 2, the relay, needs the closed hosts.** #420 c7327123218 says the feed hosts open to the relay only, but no
+  route is built, and this session's dispatch counts opening it as needing a ruling, so I did not write one and then
+  fetch through it. Also: the real-time feed's address is not in any saved page. The developers page links
+  "Real-time feeds" to https://api.mta.info/ (mta-developers.html line 512), which no tool has read and the guard
+  closes; I will not take a feed address from memory. The ruling should say: (a) the relay may read the subway
+  real-time feed host(s) at a polite rate, (b) whether one page of api.mta.info may be read once to take the feed
+  address, saved under research/inbound/mta/. The decoder and the JSON server (shape T-6712 s2.5) need no fetch and
+  could be built and host-tested on a made-up feed first; I left them for the session that opens the route, so the
+  relay lands whole.
+- **Item 3, stop IDs, needs the same ruling plus the static bucket.** The stop list is in
+  https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip (mta-developers.html line 450), a static schedule file, not the
+  real-time feed c7327123218 names; the ruling should name it (one download, by the relay's route or by hand).
+- **Item 4, day_phases.py, waits on item 3 and on T-4704.** Its default stops (125 St downtown, 34 St-Herald Sq
+  uptown, plan T-4672 s4.1) are item 3's IDs, and its Settings section needs the time and stop field kinds of T-4704
+  (Idris, P2, open). The Today and Night views (s4.2) need neither and could be built ahead, but a premade with no
+  defaults and no Page fields would ship nothing a person can see, so I did not start it alone.
+- Items 5 and 6 follow item 4.
 {% endraw %}
 
 </div>

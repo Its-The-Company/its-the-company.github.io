@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-07T10:30:34.428670+00:00",
+ "at": "2026-12-07T10:33:37.561634+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-06T17:05:40-05:00",
+  "kind": "morning",
+  "started": "2026-12-07T05:31:26-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -27,49 +27,16 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
-  {
-   "name": "idris",
-   "task": "[test] T-7563 look and T-3291 badge",
-   "model": "opus",
-   "started": "2026-12-07T08:40:59.220Z",
-   "seconds": 6575,
-   "finished": null
-  }
- ],
- "who": "Idris",
+ "workers": [],
+ "who": "",
  "recent": [
   {
-   "name": "idris",
-   "task": "[test] T-7563 guide look on Simulator",
+   "name": "maren",
+   "task": "[report] morning \u2014 Maren writes the 6:00 AM report",
    "model": "opus",
-   "started": "2026-12-07T05:42:27.635Z",
+   "started": "2026-12-07T10:32:07.923Z",
    "seconds": null,
-   "finished": "2026-12-07T08:08:29.173000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-4181 slips, looks, badge check",
-   "model": "opus",
-   "started": "2026-12-07T05:42:37.737Z",
-   "seconds": null,
-   "finished": "2026-12-07T07:58:02.496000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-4182",
-   "model": "opus",
-   "started": "2026-12-07T05:12:02.397Z",
-   "seconds": null,
-   "finished": "2026-12-07T05:14:00.949000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-4182 combined run retry",
-   "model": "opus",
-   "started": "2026-12-07T04:09:57.125Z",
-   "seconds": null,
-   "finished": "2026-12-07T05:11:50.207000+00:00"
+   "finished": "2026-12-07T10:33:27.264000+00:00"
   }
  ],
  "queue": {
@@ -124,20 +91,8 @@
   "week_pct": 30.9,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T10:30:00+00:00",
+  "read_at": "2026-12-07T10:33:00+00:00",
   "running": [
-   {
-    "lane": "a2",
-    "task": "T-7591",
-    "w": "Idris",
-    "k": "build",
-    "t": "Keep preview runs off the network",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-07T05:04:50-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a3",
     "task": "T-4187",
@@ -206,7 +161,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -215,14 +170,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T05:26:00-05:00",
+   "at": "2026-12-07T05:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T05:30:00-05:00",
+  "at": "2026-12-07T05:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -232,18 +187,14 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-06T17:05:11.719643-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[test] T-7563 look and T-3291 badge",
-   "model": "opus",
-   "since": "2026-12-07T08:40:59.220Z",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -288,18 +239,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "test",
-    "t": "Check the Home Screen guide on the Simulator",
-    "m": "opus",
-    "at": "2026-12-07T08:40:59.220Z",
-    "o": "c",
-    "task": "T-7563"
-   }
-  ],
-  "src": "plan",
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -396,33 +336,8 @@
    "you": 6
   },
   "fin": {
-   "n": 20,
-   "rows": [
-    [
-     "T-6740",
-     "Show the Builder's..."
-    ],
-    [
-     "T-7468",
-     "Add a Code view beside..."
-    ],
-    [
-     "T-6731",
-     "Switch a widget's screen by..."
-    ],
-    [
-     "T-2232",
-     "Make the peak memory figure..."
-    ],
-    [
-     "T-5855",
-     "Pin the lift card's button..."
-    ],
-    [
-     "T-4632",
-     "Decide how many slow runs..."
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -464,12 +379,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T10:30:17Z",
+  "at": "2026-12-07T10:33:24Z",
   "s": {
    "T-7550": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796638817428
+    1796638824040
+   ],
+   "T-7591": [
+    "mergeq",
+    "2nd to merge",
+    1796639544040
    ],
    "T-7540": [
     "testing",
@@ -487,61 +407,43 @@
     "on main 12:08 AM ET",
     1796620091000,
     "Pernille"
-   ],
-   "T-7563": [
-    "merged",
-    "on main 6:50 PM ET",
-    1796601035000,
-    "Idris"
    ]
   },
   "nm": {
    "T-7550": "Show Day progress at extra large in the Gallery",
+   "T-7591": "Keep preview runs off the network",
    "T-7540": "List the bundled packages in Settings",
    "T-7541": "Make your own editor theme",
-   "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-7563": "Check the Home Screen guide on the Simulator"
+   "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-7550": "Idris",
+   "T-7591": "Idris",
    "T-7540": "Idris",
    "T-7541": "Idris",
-   "T-4184": "Idris",
-   "T-7563": "Idris",
-   "T-6740": "Idris",
-   "T-7468": "Idris",
-   "T-6731": "Pernille",
-   "T-2232": "Idris",
-   "T-5855": "Idris",
-   "T-4632": "Idris",
-   "T-4836": "Idris",
-   "T-6888": "Idris",
-   "T-7600": "Odalys",
-   "T-7539": "Pernille",
-   "T-7455": "Idris",
-   "T-7578": "Odalys"
+   "T-4184": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-07T10:30:17Z",
+  "at": "2026-12-07T10:33:24Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 1,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 11
+    "parked": 10
    },
    "m": {
-    "checking": 10,
-    "inline": null,
-    "conflicted": 260,
+    "checking": 13,
+    "inline": 1,
+    "conflicted": 263,
     "failed": null,
-    "held": 5126,
+    "held": 5129,
     "retry": null,
-    "parked": 838
+    "parked": 1346
    },
    "cur": [
     [
@@ -550,7 +452,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     13
     ]
    ],
    "ld": [
@@ -560,12 +462,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T10:30:18Z",
-    "ld": 1.78,
+    "at": "2026-12-07T10:33:24Z",
+    "ld": 1.44,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.0,
+     21.5,
      228.3
     ],
     "ss": [
@@ -577,15 +479,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T10:29:53Z",
-    "ld": 3.93,
+    "at": "2026-12-07T10:30:10Z",
+    "ld": 5.28,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     384.7,
+     386.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -595,11 +498,11 @@
   "wait": {
    "n": 10,
    "limit": 20,
-   "in_line": 0,
-   "parked": 10,
+   "in_line": 2,
+   "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-07T10:03:49+00:00",
+   "counted": "2026-12-07T10:31:58+00:00",
    "by": {
     "app": {
      "n": 10,
@@ -617,15 +520,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T10:30:34+00:00"
+   "at": "2026-12-07T10:33:37+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T10:30:17+00:00"
+   "at": "2026-12-07T10:33:37+00:00"
   }
  },
  "fw": {
-  "at": 1796639399,
+  "at": 1796639523,
   "s": [
    [
     "main",
@@ -946,15 +849,6 @@
    ],
    [
     "a",
-    "T-7591/Idris",
-    "building",
-    1796637890,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4187/Idris",
     "building",
     1796637457,
@@ -1171,28 +1065,16 @@
   "x": [
    "held",
    "T-4188",
-   12244,
+   12246,
    11
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-07T00:40:08-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-07T05:04:50-05:00"
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-12-07T05:31:26-05:00"
   },
   {
    "w": "Operator",
@@ -1239,24 +1121,21 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "5:30 AM",
+  "main": 0,
+  "lanes": 4,
+  "total": 4,
+  "at": "5:33 AM",
   "why": "",
-  "at_iso": "2026-12-07T10:30:00+00:00",
-  "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:30 AM ET</p></section>"
+  "at_iso": "2026-12-07T10:33:00+00:00",
+  "started": "5:31 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:33 AM ET</p></section>"
  }
 }

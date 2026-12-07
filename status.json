@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T00:42:22.287294+00:00",
+ "at": "2026-12-07T00:45:18.415977+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 widget steps batch",
    "model": "opus",
    "started": "2026-12-06T22:31:50.442Z",
-   "seconds": 7831,
+   "seconds": 8007,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7578 drop the 5-hour hold",
    "model": "opus",
    "started": "2026-12-06T23:05:30.087Z",
-   "seconds": 5812,
+   "seconds": 5988,
    "finished": null
   }
  ],
@@ -132,7 +132,7 @@
   "week_pct": 23.88,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T00:42:00+00:00",
+  "read_at": "2026-12-07T00:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -192,17 +192,6 @@
     "at": "2026-12-06T18:57:14-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7539",
-    "k": "build",
-    "t": "Show a plain message when an import fails",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-06T17:58:12-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -240,7 +229,7 @@
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T19:42:00-05:00",
+  "at": "2026-12-06T19:45:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -491,8 +480,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T00:42:03Z",
+  "at": "2026-12-07T00:45:10Z",
   "s": {
+   "T-7539": [
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796604250924
+   ],
    "T-7465": [
     "testing",
     "MacBook \u00b7 test",
@@ -506,10 +500,12 @@
    ]
   },
   "nm": {
+   "T-7539": "Show a plain message when an import fails",
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
+   "T-7539": "Pernille",
    "T-7465": "Maren",
    "T-4184": "Idris",
    "T-7493": "Idris",
@@ -523,10 +519,10 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T00:42:03Z",
+  "at": "2026-12-07T00:45:10Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 0,
     "conflicted": 0,
     "failed": 0,
@@ -535,15 +531,24 @@
     "parked": 10
    },
    "m": {
-    "checking": null,
+    "checking": 1,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 2498,
+    "held": 2501,
     "retry": null,
-    "parked": 905
+    "parked": 908
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-7539"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     1
+    ]
+   ],
    "ld": [
     0,
     null
@@ -551,12 +556,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T00:41:35Z",
-    "ld": 2.96,
+    "at": "2026-12-07T00:44:49Z",
+    "ld": 3.36,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.8,
+     18.7,
      228.3
     ],
     "ss": [
@@ -566,15 +571,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-07T00:35:40Z",
-    "ld": 2.36,
+    "at": "2026-12-07T00:43:52Z",
+    "ld": 16.91,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     400.4,
+     396.0,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
+    ]
    }
   }
  },
@@ -604,15 +612,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T00:42:22+00:00"
+   "at": "2026-12-07T00:45:18+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T00:42:03+00:00"
+   "at": "2026-12-07T00:45:18+00:00"
   }
  },
  "fw": {
-  "at": 1796604003,
+  "at": 1796604263,
   "s": [
    [
     "main",
@@ -714,8 +722,16 @@
     "T-4182",
     "building",
     1796602813,
-    [],
-    3,
+    [
+     [
+      "T-3291",
+      1,
+      1796602813,
+      0,
+      0
+     ]
+    ],
+    2,
     0
    ],
    [
@@ -833,15 +849,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-7539",
-    "building",
-    1796597892,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -852,8 +859,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "",
-   0,
+   "T-7539",
+   1796604198,
    [],
    null
   ],
@@ -1247,8 +1254,8 @@
   "x": [
    "held",
    "T-4188",
-   11654,
-   8
+   11658,
+   9
   ]
  },
  "operators": [
@@ -1305,15 +1312,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-06T18:57:14-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-06T17:58:12-05:00"
   }
  ],
  "reply": {
@@ -1336,12 +1334,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 6,
-  "total": 8,
-  "at": "7:42 PM",
+  "lanes": 5,
+  "total": 7,
+  "at": "7:45 PM",
   "why": "",
-  "at_iso": "2026-12-07T00:42:00+00:00",
+  "at_iso": "2026-12-07T00:45:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:45 PM ET</p></section>"
  }
 }

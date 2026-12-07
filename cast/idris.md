@@ -54,7 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7564 12-06 16:55: c8bcd03ae6 in scratch T-7564-idris/wt: restore mark + set-aside count/Remove, 3 tests; host 6342/0, bft 0; unit exit 75 x2; no Sim slot (mini 23% idle). Open: unit run, Sim frames, review. Lesson: XCTAssert autoclosures can't hold an await.
 
-- T-3291 12-06 18:30: ruled (Ines expired keeps badge with failing_since; Maren dark bg.sunken ring) and built, uncommitted in scratch T-3291-idris/wt (+ patch beside it); bft exit 75 x4. Open: plan steps 1-4, commit, review; T-2232 option A and T-5855 words not started. Lesson: CornerMark draws the ring only in Dark full colour.
+- T-3291 12-06 19:20: host 6354/0, bft green (try 6); unit red: CardMarksTests ring absent on ray 10 (J-...1908-11be44), glyph sits ~0.12 pt up-left and reaches the 18 pt disc's edge. Needs Maren's 19 pt call (state-spec s11 open); stash 'T-3291 ring: bft green...', patch v3, ray-probe-macos.txt in scratch. T-2232/T-5855 stashes apply clean, unrun. Lesson: wait on the slot's result (until-loop) before re-asking; 4 tries went in 2 min.
 
 - T-7563 12-06 18:30: 2b62b16eed in scratch T-7563-idris/wt: Display Zoom line plain (unit 33/0 runner). Open: HomeScreenGuideLookUITests (uncommitted, never run; 23 --here tries exit 75), frames, review; ops/plans/T-7563-handoff.md. Lesson: a UI test needs --here; start its retry loop first.
 

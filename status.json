@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T17:15:50.805883+00:00",
+ "at": "2026-12-07T17:18:51.202577+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,11 +33,19 @@
    "task": "[test] T-7563 look v2 run",
    "model": "opus",
    "started": "2026-12-07T16:06:33.513Z",
-   "seconds": 4157,
+   "seconds": 4337,
+   "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] budget iPad for iPadOS 27 tests",
+   "model": "opus",
+   "started": "2026-12-07T17:18:04.142Z",
+   "seconds": 47,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Wrenna",
  "recent": [
   {
    "name": "idris",
@@ -124,7 +132,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T17:15:00+00:00",
+  "read_at": "2026-12-07T17:18:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -135,6 +143,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-07T11:32:33-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-4477",
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-07T12:15:55-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -174,7 +194,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T12:15:00-05:00",
+  "at": "2026-12-07T12:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,6 +216,14 @@
    "task": "[test] T-7563 look v2 run",
    "model": "opus",
    "since": "2026-12-07T16:06:33.513Z",
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[research] budget iPad for iPadOS 27 tests",
+   "model": "opus",
+   "since": "2026-12-07T17:18:04.142Z",
    "next": []
   },
   {
@@ -223,14 +251,6 @@
    "next": []
   },
   {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
@@ -249,6 +269,14 @@
     "at": "2026-12-07T16:06:33.513Z",
     "o": "c",
     "task": "T-7563"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Budget iPad for iPadOS 27 tests",
+    "m": "opus",
+    "at": "2026-12-07T17:18:04.142Z",
+    "o": "i"
    }
   ],
   "src": "plan",
@@ -413,40 +441,55 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T17:15:43Z",
+  "at": "2026-12-07T17:18:51Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796663503476
+    1796663511202
    ],
    "T-7541": [
     "mergeq",
     "2nd to merge",
-    1796649523476
+    1796649531202
    ],
    "T-4186": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796663143476
+    1796663151202
    ],
    "T-4187": [
     "mergeq",
     "4th to merge",
-    1796663743476
+    1796663751202
+   ],
+   "T-7563": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-4477": [
+    "merged",
+    "on main 10:49 AM ET",
+    1796658594000,
+    ""
    ]
   },
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-7541": "Make your own editor theme",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-4187": "Scripts run, ask questions and stop cleanly"
+   "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-7563": "Check the Home Screen guide on the Simulator",
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4184": "Idris",
    "T-7541": "Idris",
    "T-4186": "Idris",
    "T-4187": "Idris",
+   "T-7563": "Idris",
+   "T-4477": "Idris",
    "T-6663": "Idris",
    "T-6717": "Idris",
    "T-7591": "Idris",
@@ -462,7 +505,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T17:15:43Z",
+  "at": "2026-12-07T17:18:51Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -474,13 +517,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 10,
-    "inline": 2,
-    "conflicted": 665,
-    "failed": 198,
+    "checking": 13,
+    "inline": 5,
+    "conflicted": 668,
+    "failed": 202,
     "held": null,
     "retry": null,
-    "parked": 1243
+    "parked": 1246
    },
    "cur": [
     [
@@ -489,7 +532,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     13
     ]
    ],
    "ld": [
@@ -499,8 +542,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T17:15:36Z",
-    "ld": 1.93,
+    "at": "2026-12-07T17:18:51Z",
+    "ld": 1.3,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -557,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T17:15:50+00:00"
+   "at": "2026-12-07T17:18:51+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T17:15:43+00:00"
+   "at": "2026-12-07T17:18:51+00:00"
   }
  },
  "fw": {
-  "at": 1796663725,
+  "at": 1796663847,
   "s": [
    [
     "main",
@@ -914,6 +957,30 @@
     ],
     0,
     0
+   ],
+   [
+    "a",
+    "T-4477/Idris",
+    "building",
+    1796663755,
+    [
+     [
+      "T-7449",
+      1,
+      1796663755,
+      0,
+      1
+     ],
+     [
+      "T-7454",
+      1,
+      1796663755,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -936,15 +1003,6 @@
      "T-7520"
     ],
     2,
-    ""
-   ],
-   [
-    "T-4477",
-    [
-     "T-7449",
-     "T-7454"
-    ],
-    0,
     ""
    ],
    [
@@ -1122,7 +1180,7 @@
   "x": [
    "held",
    "T-4188",
-   12649,
+   12651,
    11
   ]
  },
@@ -1134,7 +1192,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-07T12:08:47-05:00"
+   "at": "2026-12-07T12:18:17-05:00"
   },
   {
    "w": "Operator",
@@ -1144,11 +1202,20 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-07T11:32:33-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-07T12:15:55-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-07T17:07:46Z",
-  "seconds": 59.0
+  "sent": "2026-12-07T17:17:18Z",
+  "seconds": 58.0
  },
  "inbox": [],
  "trimmed": [
@@ -1165,13 +1232,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 1,
-  "total": 2,
-  "at": "12:15 PM",
+  "main": 2,
+  "lanes": 2,
+  "total": 4,
+  "at": "12:18 PM",
   "why": "",
-  "at_iso": "2026-12-07T17:15:00+00:00",
+  "at_iso": "2026-12-07T17:18:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 12:15 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:18 PM ET</p></section>"
  }
 }

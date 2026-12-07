@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T04:46:13.563527+00:00",
+ "at": "2026-12-07T04:49:19.167737+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 slow-run rule and taps",
    "model": "opus",
    "started": "2026-12-07T04:09:48.625Z",
-   "seconds": 2184,
+   "seconds": 2370,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-4182 combined run retry",
    "model": "opus",
    "started": "2026-12-07T04:09:57.125Z",
-   "seconds": 2176,
+   "seconds": 2362,
    "finished": null
   }
  ],
@@ -132,7 +132,7 @@
   "week_pct": 28.09,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T04:46:00+00:00",
+  "read_at": "2026-12-07T04:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -178,7 +178,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -187,14 +187,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T23:42:00-05:00",
+   "at": "2026-12-06T23:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T23:46:00-05:00",
+  "at": "2026-12-06T23:49:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -445,27 +445,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T04:46:01Z",
+  "at": "2026-12-07T04:49:04Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796615041842
+    1796615044925
    ],
    "T-7540": [
     "mergeq",
     "2nd to merge",
-    1796613481842
-   ],
-   "T-7550": [
-    "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796617741842
+    1796613484925
    ],
    "T-7465": [
     "mergeq",
-    "4th to merge",
-    1796617681842
+    "3rd to merge",
+    1796617684925
+   ],
+   "T-7550": [
+    "mergetest",
+    "Xcode checks on the MacBook, 4th to merge",
+    1796617744925
    ],
    "T-4181": [
     "merged",
@@ -483,16 +483,16 @@
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-7540": "List the bundled packages in Settings",
-   "T-7550": "Show Day progress at extra large in the Gallery",
    "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-7550": "Show Day progress at extra large in the Gallery",
    "T-4181": "Widgets refresh on their own and by a tap",
    "T-4182": "A failing widget says so and can recover"
   },
   "wk": {
    "T-4184": "Idris",
    "T-7540": "Idris",
-   "T-7550": "Idris",
    "T-7465": "Maren",
+   "T-7550": "Idris",
    "T-4181": "Idris",
    "T-4182": "Idris",
    "T-4836": "Idris",
@@ -510,7 +510,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T04:46:01Z",
+  "at": "2026-12-07T04:49:04Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -522,13 +522,13 @@
     "parked": 7
    },
    "m": {
-    "checking": 17,
-    "inline": 88,
+    "checking": 20,
+    "inline": 91,
     "conflicted": null,
-    "failed": 15,
+    "failed": 18,
     "held": null,
     "retry": null,
-    "parked": 1656
+    "parked": 1659
    },
    "cur": [
     [
@@ -537,7 +537,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     20
     ]
    ],
    "ld": [
@@ -547,12 +547,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T04:46:02Z",
-    "ld": 0.55,
+    "at": "2026-12-07T04:48:31Z",
+    "ld": 0.63,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.4,
+     22.9,
      228.3
     ],
     "ss": [
@@ -605,15 +605,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T04:46:13+00:00"
+   "at": "2026-12-07T04:49:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T04:46:13+00:00"
+   "at": "2026-12-07T04:49:19+00:00"
   }
  },
  "fw": {
-  "at": 1796618647,
+  "at": 1796618893,
   "s": [
    [
     "main",
@@ -673,7 +673,7 @@
     1796275477,
     [],
     5,
-    1
+    0
    ],
    [
     "main",
@@ -774,7 +774,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -1242,7 +1242,7 @@
   "x": [
    "held",
    "T-4188",
-   11898,
+   11902,
    9
   ]
  },
@@ -1297,10 +1297,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "11:46 PM",
+  "at": "11:49 PM",
   "why": "",
-  "at_iso": "2026-12-07T04:46:00+00:00",
+  "at_iso": "2026-12-07T04:49:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:49 PM ET</p></section>"
  }
 }

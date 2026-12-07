@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T03:20:27.085788+00:00",
+ "at": "2026-12-07T03:23:27.341299+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-4181 review fixes T-6888",
    "model": "opus",
    "started": "2026-12-07T02:51:38.172Z",
-   "seconds": 1728,
+   "seconds": 1909,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] T-4182 run and commit steps",
    "model": "opus",
    "started": "2026-12-07T02:51:50.362Z",
-   "seconds": 1716,
+   "seconds": 1896,
    "finished": null
   },
   {
@@ -49,7 +49,7 @@
    "task": "[tools] T-7600 quiet boot rule",
    "model": "opus",
    "started": "2026-12-07T02:57:21.345Z",
-   "seconds": 1385,
+   "seconds": 1565,
    "finished": null
   }
  ],
@@ -97,19 +97,19 @@
  "meter": {
   "five_hour": {
    "pct": 5.0,
-   "resets_at": "2026-12-07T07:40:00.476981+00:00",
+   "resets_at": "2026-12-07T02:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-06T22:14:43.193961-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T22:22:04.144048-05:00",
+   "source": "live",
    "left": 95.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 19.0,
-   "resets_at": "2026-12-13T07:00:00.477010+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-06T22:14:43.193961-05:00",
-   "source": "usage",
+   "read_at": "2026-12-06T22:22:04.144048-05:00",
+   "source": "live",
    "left": 81.0,
    "left_words": "of your weekly allowance left"
   },
@@ -120,7 +120,7 @@
    "read_at": "2026-12-06T22:14:43.193961-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-06T22:14:43.193961-05:00"
+  "read_at": "2026-12-06T22:22:04.144048-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -140,7 +140,7 @@
   "week_pct": 26.68,
   "usage_pct": 58.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T03:20:00+00:00",
+  "read_at": "2026-12-07T03:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -219,14 +219,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-06T22:16:00-05:00",
+   "at": "2026-12-06T22:22:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": true,
   "pool": 12,
-  "at": "2026-12-06T22:20:00-05:00",
+  "at": "2026-12-06T22:23:00-05:00",
   "mode": "midnight",
   "modes": {
    "main": "midnight",
@@ -486,17 +486,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T03:20:12Z",
+  "at": "2026-12-07T03:23:07Z",
   "s": {
    "T-7540": [
     "mergeq",
     "1st to merge",
-    1796613492150
+    1796613487568
    ],
    "T-7550": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796613492150
+    1796613547568
    ],
    "T-7465": [
     "merged",
@@ -536,7 +536,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T03:20:12Z",
+  "at": "2026-12-07T03:23:07Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -548,13 +548,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 2,
-    "inline": 2,
+    "checking": 4,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 2656,
+    "held": 2659,
     "retry": null,
-    "parked": 1418
+    "parked": 1421
    },
    "cur": [
     [
@@ -563,7 +563,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     4
     ]
    ],
    "ld": [
@@ -573,12 +573,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T03:20:13Z",
-    "ld": 1.92,
+    "at": "2026-12-07T03:22:41Z",
+    "ld": 2.95,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.5,
+     23.3,
      228.3
     ],
     "ss": [
@@ -628,15 +628,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T03:20:27+00:00"
+   "at": "2026-12-07T03:23:27+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T03:20:20+00:00"
+   "at": "2026-12-07T03:23:21+00:00"
   }
  },
  "fw": {
-  "at": 1796613566,
+  "at": 1796613696,
   "s": [
    [
     "main",
@@ -1266,7 +1266,7 @@
   "x": [
    "held",
    "T-4188",
-   11813,
+   11815,
    9
   ]
  },
@@ -1339,10 +1339,10 @@
   "main": 3,
   "lanes": 4,
   "total": 7,
-  "at": "10:20 PM",
+  "at": "10:23 PM",
   "why": "",
-  "at_iso": "2026-12-07T03:20:00+00:00",
+  "at_iso": "2026-12-07T03:23:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:23 PM ET</p></section>"
  }
 }

@@ -13,7 +13,48 @@ description: "&quot;Making a theme is Pro (the Pro flag file&#x27;s themes entit
 {% raw %}
 Board line: T-7541 (an Investor #325 c7461953169, from T-7532). Base 23b6cf71bf98. <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> personal/b.
 
-## Slice 1 (Idris, 12-07): the model, storage, contrast check and Pro gate -- WRITTEN, NEVER RUN, NOT COMMITTED
+## Done (Idris, 12-07 1:30 AM to 2:30 AM ET)
+
+- 77baf7b958: slice 1 (model, store, contrast, Pro gate; `ThemePalette` renamed `EditorPalette`, it clashed with
+  Shared/Theme's type) and slice 2's code: `EditorDrawnTheme` + `EditorThemeRule.drawn` (stored `custom:<uuid>`),
+  `EditorThemeStore.drawn/customThemes/save/rename/duplicate/delete` (delete of the chosen theme falls back to its
+  base), `EditorTheme.Key.custom` (colours, face, base size), ConsoleEditor / LintLabelsView / RunestoneEngine through
+  the one resolver, `ThemeMaker.swift` (sheet), the picker's own-themes group (New Theme, Edit Theme, Rename,
+  Duplicate, Delete; locked = Pro chip + ProPaywallView), Settings' row names a custom theme. 50 `set.mytheme.*`
+  strings in draw_settings.py SET_STR, exported (DRAFT <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, for Maren). CustomEditorThemeTests 23/0,
+  J-20261207-0157-land-chk-a5ab71-3-22da36.
+- 67ed5fe8ee: documents/app/editor-themes-custom.md + .svg + editor_themes_custom_svg.py (--check 0);
+  tests/run.sh site_documents_test.py report_assets_test.py passed.
+
+The gating decision recorded under slice 1 below stands (Ines may overrule).
+
+## Left (Idris, 12-07 3:45 PM ET)
+
+History: this lane's commits were <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at 1:10 PM (parked/b3/20261207-131055-35131) and are back on personal/b3 by
+cherry-pick, unchanged (tree equal to the parked tip), with the test fix below on top.
+
+Done since 02:30: whole PyWidgetTests target green, 4380 run, 5 skipped, 0 failed (J-20261207-1321-land-chk-a5ab71-2-
+360c74). Pernille's review passed at 12:51 PM (ops/reviews/71019dc5...md) on the 6:34 AM seen test.
+
+The 6:34 AM seen test passed for the wrong reason on the Mac mini (2:35 PM run, frames looked at): Cmd-A selects nothing
+in iOS 27's fields, so the name became "My ThemeEmber Mine" and the hex field kept Ember's 993608; the test still
+passed because an "Ember Mine" row left by an earlier run was in the Simulator's store, and the editor's default
+script has no keywords to show the colour. Fixed: a fresh name each run, fields cleared by delete keys, Return closes
+the keyboard before the colour row is tapped, the hex field pinned by place and checked to read 19C24A, the new row
+must be listed and chosen, and the editor launches with a script holding def and return. Green on the MacBook,
+iteration 1 (J-20261207-1531-land-chk-a5ab71-2-1035d1); that job keeps no screenshots.
+
+1. Frames: run it once on the Mac mini with a result bundle (a boot is allowed 45 min after the last, T-7600):
+   `tools/xc_run.sh T-7541 --here -- test -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'
+   -resultBundlePath /tmp/t7541-seen.xcresult -only-testing:PyWidgetUITests/EditorThemeMakerUITests`, then
+   `xcrun xcresulttool export attachments --path /tmp/t7541-seen.xcresult --output-path <dir>`; look at
+   thememaker-picker (hex 19C24A), thememaker-editor-light/-dark (green def/return, Menlo 18 pt); keep them in
+   documents/app/editor-themes-seen/.
+2. Review: the test edit changes the app change's key, so Pernille's 12:51 PM record no longer matches; she re-reads
+   (the change since her record is the one UI test file).
+3. The finishing commit "T-7541 Idris: ..." with Plain/Evidence/ws lines that git rm's this file.
+
+## Slice 1 (Idris, 12-07): the model, storage, contrast check and Pro gate -- committed in 77baf7b958 (history below)
 
 Every Xcode try (5, 12:15 AM to 12:25 AM ET 12-07) ended exit 75: the runner had 2 checks of this clone, and the Mac mini
 was 0% idle. Nothing compiled. The files are in the scratch folder `python3 tools/scratch.py new T-7541 --worker
@@ -44,7 +85,7 @@ on sale and not bought shows New Theme with the Pro chip (opens the Pro screen);
 untrusted file hides New Theme. The Pro screen does not mention theme making (its words are unchanged by order).
 A person's themes are kept if Pro lapses; the editor then draws the built-in theme each started from.
 
-## Slice 2 (next): the screen, the picker and the editor
+## Slice 2 plan (items 1-5 done in 77baf7b958 and 67ed5fe8ee; 6 is "Left" 2 above)
 
 1. Selection: `EditorThemeStore` keeps a custom theme as `custom:<uuid>`; `EditorTheme.Key` carries the custom
    theme (or its id) so `EditorTheme.resolve` and the font use it; `EditorSlot.drawn` callers

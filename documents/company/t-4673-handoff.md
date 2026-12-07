@@ -74,6 +74,30 @@ Checked before building, 2026-12-07 ET. Nothing fetched; tools/terms_guard.py un
   (Idris, P2, open). The Today and Night views (s4.2) need neither and could be built ahead, but a premade with no
   defaults and no Page fields would ship nothing a person can see, so I did not start it alone.
 - Items 5 and 6 follow item 4.
+
+## 12-07 afternoon session (T-5795): the wait is asked, the relay's core is built
+
+- **The ruling is asked: #479** (urgent, opened 2026-12-07 by tools/urgent.py; card
+  ops/requests/t4673-mta-feed-reads-card.md, kind security, reply approve or no, deadline 2026-12-14 6:00 PM ET). It
+  asks for all three reads at once: one api.mta.info page for the feed address, the relay's feed reads (at most once
+  every 30 s, only while a test runs), and one download of gtfs_subway.zip for the two stop ids. No newer ruling or
+  Investor answer on these hosts was found in log/rulings.md or on #420 (closed 12-01) before it was opened. The board
+  line is blocked on #479 (lane outbox; it reaches the board when this branch lands).
+- **Built: pywidget/relay/subway_relay.py** (item 2 without its network source). A pure-Python GTFS Realtime decoder
+  (field numbers checked against Google's gtfs-realtime.proto, read once and saved in research/inbound/gtfs-realtime/
+  with sources.md), the GET /arrivals JSON answer in T-6712 s2.5's shape, a held copy read at most every 30 s and served
+  up to 10 minutes after a failed read (then 503), listening only on loopback or a private address, refusing other
+  clients, and TLS by --cert/--key because feed.get asks only https://. Its one source today is a feed file on disk.
+  Tests: pywidget/tests/relay/test_subway_relay.py, made-up feed and stop ids (T01S), 22 tests on both interpreters,
+  the TLS one with an openssl-made certificate; one asserts the answer fits nyc-subway.service.json's outputs and
+  limit, one that the relay's source names no MTA host.
+- **Next, after #479 says approve:** read the api.mta.info page (saved under research/inbound/mta/), add a narrow
+  terms_guard route for the feed host from the relay only, add a network source to the relay beside FileSource
+  (the same Relay holding and 30 s floor), and read gtfs_subway.zip once for the two stop ids. Then the Simulator
+  needs to trust the relay's certificate (`xcrun simctl keychain <device> add-root-cert`, untested) before feed.get
+  can reach it. If #479 says no: day_phases.py is built against the relay on a made-up feed, labelled as made up,
+  and the line stays open.
+- **day_phases.py** still waits on T-4704 (time and stop Settings fields) and on the stop ids; not started.
 {% endraw %}
 
 </div>

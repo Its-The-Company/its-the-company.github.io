@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T16:05:03.416926+00:00",
+ "at": "2026-12-07T16:08:06.593350+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,8 +27,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[test] T-7563 look v2 run",
+   "model": "opus",
+   "started": "2026-12-07T16:06:33.513Z",
+   "seconds": 93,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-7554 T-5275 from patch",
+   "model": "opus",
+   "started": "2026-12-07T16:06:42.215Z",
+   "seconds": 84,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2",
  "recent": [
   {
    "name": "idris",
@@ -71,20 +88,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 6.0,
-   "resets_at": "2026-12-07T17:39:59.690596+00:00",
+   "pct": 7.0,
+   "resets_at": "2026-12-07T12:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-07T10:50:01.312924-05:00",
-   "source": "usage",
-   "left": 94.0,
+   "read_at": "2026-12-07T11:07:38.172930-05:00",
+   "source": "live",
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 24.0,
-   "resets_at": "2026-12-13T06:59:59.690622+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-07T10:50:01.312924-05:00",
-   "source": "usage",
+   "read_at": "2026-12-07T11:07:38.172930-05:00",
+   "source": "live",
    "left": 76.0,
    "left_words": "of your weekly allowance left"
   },
@@ -95,7 +112,7 @@
    "read_at": "2026-12-07T10:50:01.312924-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-07T10:50:01.312924-05:00"
+  "read_at": "2026-12-07T11:07:38.172930-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -115,7 +132,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T16:05:00+00:00",
+  "read_at": "2026-12-07T16:08:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -162,6 +179,7 @@
     "e": "high",
     "at": "2026-12-07T07:40:51-05:00",
     "n": "Jeremy",
+    "d": 1,
     "src": "plan-b"
    }
   ]
@@ -200,7 +218,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T11:05:00-05:00",
+  "at": "2026-12-07T11:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -211,17 +229,17 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-06T17:05:11.719643-05:00"
  },
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[test] T-7563 look v2 run",
+   "model": "opus",
+   "since": "2026-12-07T16:06:33.513Z",
    "next": []
   },
   {
@@ -266,7 +284,26 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Check the Home Screen guide on the Simulator",
+    "m": "opus",
+    "at": "2026-12-07T16:06:33.513Z",
+    "o": "c",
+    "task": "T-7563"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Correct two small slips in the board tests",
+    "m": "opus",
+    "at": "2026-12-07T16:06:42.215Z",
+    "o": "c",
+    "task": "T-7554"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -429,17 +466,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T16:05:03Z",
+  "at": "2026-12-07T16:08:06Z",
   "s": {
    "T-7541": [
     "mergeq",
     "1st to merge",
-    1796649483416
+    1796649486593
    ],
    "T-5795": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796658723416
+    1796658726593
    ],
    "T-4477": [
     "merged",
@@ -480,7 +517,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T16:05:03Z",
+  "at": "2026-12-07T16:08:06Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -492,22 +529,22 @@
     "parked": 11
    },
    "m": {
-    "checking": 13,
+    "checking": 16,
     "inline": null,
-    "conflicted": 594,
-    "failed": 128,
-    "held": 5461,
+    "conflicted": 597,
+    "failed": 131,
+    "held": 5464,
     "retry": null,
-    "parked": 1173
+    "parked": 1176
    },
    "cur": [
     [
      [
       "T-5795"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     13
+     16
     ]
    ],
    "ld": [
@@ -517,12 +554,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T16:05:02Z",
-    "ld": 1.09,
+    "at": "2026-12-07T16:07:42Z",
+    "ld": 1.16,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.6,
+     17.5,
      228.3
     ],
     "ss": [
@@ -534,8 +571,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-07T16:03:43Z",
-    "ld": 3.04,
+    "at": "2026-12-07T16:05:50Z",
+    "ld": 2.12,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -572,15 +609,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T16:05:03+00:00"
+   "at": "2026-12-07T16:08:06+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T16:04:56+00:00"
+   "at": "2026-12-07T16:07:55+00:00"
   }
  },
  "fw": {
-  "at": 1796659479,
+  "at": 1796659616,
   "s": [
    [
     "main",
@@ -900,8 +937,8 @@
    [
     "main",
     "T-4181/Odalys",
-    "held",
-    1796630329,
+    "building",
+    1796659603,
     [],
     0,
     0
@@ -933,7 +970,7 @@
       1,
       1796659408,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -1012,12 +1049,12 @@
     1796647251,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1796649082,
+   1796659603,
    0
   ],
   "pr": 1,
@@ -1200,8 +1237,8 @@
   "x": [
    "held",
    "T-4188",
-   12578,
-   11
+   12581,
+   10
   ]
  },
  "operators": [
@@ -1270,13 +1307,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 4,
-  "total": 4,
-  "at": "11:05 AM",
+  "total": 6,
+  "at": "11:08 AM",
   "why": "",
-  "at_iso": "2026-12-07T16:05:00+00:00",
+  "at_iso": "2026-12-07T16:08:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:08 AM ET</p></section>"
  }
 }

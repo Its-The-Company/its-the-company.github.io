@@ -255,7 +255,7 @@ reader can put each `runs-<id>.jsonl` beside what that rung was asked to do.
      within 30 s of the last one is skipped, so wait that long if the app was just open.
   2. Open Settings > Developer mode > Widget run logs > the rung's id (`pywidget.premade.ladder7`, for example). The
      section is compiled in this build because upload.sh `--internal` sets `PYWIDGET_TESTER_PRO` (DeveloperMode.swift).
-  3. The card "Runs in PyWidget for now" shows under the strip. Its button, "Try in the Widget", is there only once
+  3. The card "Runs in PyWidget for now" shows under the strip. Its button, "Try in the widget", is there only once
      the rung has an app-lane `ok` row dated after `.lane-demoted.json` was last written (`ActivityList.lift`,
      `LaneDemotions.proves`). Any later demotion rewrites the list, of this rung or another one, so the rung then
      needs one more app run (step 1) before the button comes back. A rung whose app run does not end `ok` keeps the

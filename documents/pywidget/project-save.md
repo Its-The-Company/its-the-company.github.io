@@ -73,7 +73,7 @@ What has to exist for this, none of it at HEAD:
 3. **Time to finish.** The refreshes run inside `beginBackgroundTask`. On expiry: stop, then one timeline reload so the clock draws. Apple's page exempts reloads only while the app is in the foreground, so this one counts against the budget; once per cut-off is the price of saying so (keeping-a-widget-up-to-date, research/inbound/apple).
 4. **The widget's own check.** State-spec s1 gains triggers, order unchanged:
    - Row 4, badge: `status.json` says the newest run failed. It reuses `e.badged`, which today means demoted only.
-   - Row 5, clock: as now, or `status.json` holds a refusal, or `tree.json` is older than `.sent.json`'s `sent_at`.
+   - Row 5, clock: as now, or `status.json` holds a refusal, or `tree.json` is older than `.sent.json`'s `sent_at`. *Built (T-0866, 12-06):* a refusal after the send knows the folder is its own writes `send_refused_at` (the first of a row) into each folder it would have changed that is there, under `state.lock` with a 0.1 s wait, never making a folder; every run outcome carries it; the next send that goes in clears it in the staged folder, so it leaves with the swap. `SentStale.clock` reads it beside `behind`; catch-up does not (a rerun would run the same old work). Not checked yet: a refused text the person takes back to exactly what was sent may send nothing (the editor skips text equal to its last send); then the clock stays until the next send that goes in.
    - The check lives in `getTimeline`, so it holds with the app gone.
 5. **Catch-up.** At the next active, any widget whose tree is older than its send runs once, outside `WidgetPasses.spacing`.
 

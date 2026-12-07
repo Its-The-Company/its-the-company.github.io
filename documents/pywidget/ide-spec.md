@@ -1115,8 +1115,9 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `lift.t` | Runs in [appname] for now | T-1643 card: under the strip while the widget is moved, and on the row that moved it | DRAFT |
    | `lift.b` | It ran without a problem in [appname]. If it fails in the widget again, it moves back. | T-1643 card body after an ok run in [appname] | DRAFT |
    | `lift.wait` | Once it runs without a problem here, you can try it in the widget again. | T-1643 card body before that ok run; no button | DRAFT |
-   | `lift.go` | Try in the Widget | T-1643 card button, secondary; the one say-so that lifts the move | DRAFT |
+   | `lift.go` | Try in the widget | T-1643 card button, secondary; the one say-so that lifts the move (sentence case, Maren 2026-12-06, T-5855 L4) | DRAFT |
    | `lift.done` | Back in the widget from the next update. | T-1643 card body after the tap; the button hides | DRAFT |
+   | `lift.no` | It could not move back to the widget. It still updates when [appname] opens. | T-3791 card body when the say-so is refused and nothing changed; the button stays. No retry is promised: an unreadable `.lane-demoted.json` refuses every tap (Maren 2026-12-06, T-5855 L2) | DRAFT |
 
 </div>
 

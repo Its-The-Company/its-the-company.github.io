@@ -221,6 +221,67 @@ fd5ad8ebaf's tree for these files; WidgetKitCheckTests.swift and the two docs pa
 - Next: Pernille's review of the branch, then the merge (feature_session.py landed T-4184 --since <main before>).
 - Runner note: the T-7194 cap (2 in-work jobs per clone) was full from 5:11 AM to 5:34 AM; scratch s1206/try_run.sh asks
   each time a slot frees (slot_free.sh watches origin/macbook-results).
+
+## Session 12-06 afternoon (Idris, personal/b2 from main 99c0e2f59b): T-6891 slice committed (MERGE POINT: yes)
+
+- 3f4940530e T-6891 (partial): Tic-tac-toe premade (tictactoe.py, free, Small and Medium), two people on one iPhone,
+  each square a cell of one ui.Board running `play`; New game in Medium; game in the widget's state, no Page; imports
+  nothing (widget lane). Registered in pro-flags, catalog, trees, first renders, lane lists, Swift/Python lists (16).
+  Docs premade-inputs.md s3.10, CATALOG.md. All words DRAFT for Maren.
+- Checks: host 6378/0 (3.9.6, 3.13.18); build J-20261206-1606-land-chk-a5ab71-3-082e39; whole unit target 4160/0, 5
+  skipped (J-20261206-1803-land-chk-a5ab71-2-1882bd, incl. BridgeTests.testAWholeTicTacToeGame...); UI Projects +
+  AddWidget 11/0, 1 skipped (J-20261206-1829-land-chk-a5ab71-2-5485b6). Note: a narrowed build-for-testing answered
+  the plan's test-without-building with exit 0 though it ran only the 4 touched classes (BridgeTests not among
+  them); XC_WHOLE_TARGET=1 was needed for a real run.
+- Not done, no commit: T-0866 (left: status.json refusal draws the clock, a slice of about 2 hours: WidgetStatus key
+  `send_refused_at` written by WidgetScriptSave's refused() under state.lock when the folder exists, cleared after a
+  committed send, read beside SentStale.behind in Widget/PyWidget.swift:163; plus st.main/con.refresh.fail copy, C51,
+  Maren). T-0510 (b) and (c) wait on Maren's words (C51). T-7003 waits on an Investor's (1) and a phone film; the
+  seen-test patch (scratch T-7003-idris) needs a WidgetKitCheckTests UI run. T-7004 (chess) not started.
+- Next on T-6891: checkers (a move as two taps), a computer opponent for tic-tac-toe within 2 s, and the seen check (a
+  whole game on a Medium widget, iPhone 17e Simulator Home Screen). Runner: a slot took 30 to 90 min per ask.
+- Memory updated with this session's thread (Idris MEMORY.md); the oldest open line (T-6745) moved to archive.md. Handoff and memory commit: 4079373cd8.
+
+## Pernille's review of 3f4940530e (12-06, PASS; record 605cfc3c74)
+
+Host widgets + bridge + pro_flags 1507/0 on 3.9.6 and 3.13.18. Two findings, not needed to merge; fold them into the next commit that touches these files:
+- Medium pywidget/tests/widgets/test_premade_tictactoe.py:91: the line test loops over the module's own `LINES`, so a missing or wrong line passes (swapping (2,4,6) for (0,4,8), or dropping (1,4,7), stayed green). List the eight lines in the test itself.
+- Low pywidget/widgets/premade/tictactoe.py:52-54: kept() accepts a board with a move after a win (`XXXOO.O..`); safe as drawn.
+
+## Session 12-06 evening (Idris, personal/b): T-0866 refusal clock committed; T-0510 waits on Maren
+
+- 761369ab68 T-0866 (partial): `send_refused_at` in status.json.
+  A send refused past the owner, held-id and same-key checks marks each folder it would have changed that is there
+  (the id's, and the old id's on an id change), under state.lock with a 0.1 s wait, never making a folder; every run
+  outcome carries it; the next send that goes in clears it in the staged folder (swaps out with the old folder).
+  The provider reads it through SentStale.clock beside SentStale.behind; catch-up does not. snapshot() and the
+  step-failure helper leave status.json out (s4 item 1). PreviewQueueTests lists WidgetScriptSave among the
+  status.json users and checks it never names the frame.
+- Checks: red J-20261206-1934-land-chk-a5ab71-1-015b13 (the 5 new tests); host 6390/0 (3.9.6, 3.13.18); build +
+  touched classes J-20261206-2035-land-chk-a5ab71-2-3301c0 368/0; UI Projects + AddWidget 11/0, 1 skipped
+  (J-20261206-2048-land-chk-a5ab71-3-270b5a); whole unit target 4217/0, 5 skipped
+  (J-20261206-2140-land-chk-a5ab71-3-58a028; the run before it, J-20261206-2113-land-chk-a5ab71-2-22808d, was red
+  only in PreviewQueueTests' status.json users list, fixed in the same commit).
+- feature_session.py check after it: MERGE POINT: no, one fault: e812c6bd4d (T-6891, the kept and reviewed
+  tic-tac-toe slice) has no step's ID of this session in its subject. The brief says leave it as it is (it lands
+  with T-5983), so the session stopped there; the Operator decides how it lands.
+- 761369ab68's author email is idris@thecompany (a typed --author), not the usual (email withheld); the
+  name is right. Not amended.
+- Left on T-0866: st.main and con.refresh.fail copy (DRAFT, C51, Maren); the failed-refresh badge is T-3291. Not
+  checked: a refused text taken back to exactly what was sent may send nothing, so the clock would stay until the
+  next send that goes in (project-save.md s4 row 5 note). Not seen on the Simulator yet (a refused send's clock).
+- T-0510: no commit. (a) is done (save path and traceback root, RuntimeConfig.app). (b) ProvidesDialog needs the
+  spoken words for empty output and errors, and the phrase with the script in it is new copy; (c) is copy (C51).
+  Both wait on Maren; updateAppShortcutParameters() only matters once a phrase takes the script.
+- Note: `swift test` in pywidget/ios/Core does not build on this branch (LaneGuard.swift needs LaneEntry, which lives in
+  ExtensionLane.swift, an `import os` file outside the package). Not this session's change; Core tests ran on the runner.
+- Not touched: tictactoe.py and its test (Pernille's Medium and Low on 3f4940530e still open).
+
+## Pernille's review of 761369ab68 (12-06, PASS; record dc6c532ed2)
+
+Checked: e812c6bd4d has 3f4940530e's patch-id, so that review stands. Two mutations of WidgetScriptSave.swift (clearRefusal removed; marks.append(id) before the owner checks) went red in J-20261206-2219-land-chk-a5ab71-2-0391e7 (testARefusedSendDrawsTheClockUntilASendGoesIn, testTwoOwnProjectsCantBothSendOneWidgetIDAndAMissingProjectKeepsItsKey), then reverted. Two findings, not needed to merge; fold them into the next commit that touches these files:
+- Medium pywidget/ios/App/PyWidgetApp.swift:889 (with widgetSave ~1121): the "not checked" case is real. After a refusal that left a mark (staging disk full, rename, mirror), text taken back to exactly what was last sent equals widgetText, so no boundary sends it, and sendProject retries only the refused text; the up-to-date widget keeps the clock until the next send that goes in. Clear the mark (or resend: isNew is false, so nothing is <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span>) when a boundary finds the text back at widgetText while widgetRefused holds other text; test refuse, take back, boundary.
+- Low pywidget/ios/App/Projects/WidgetScriptSave.swift:661-662: no test marks the `taken` folder or an existing target on an id change; an id change refused and then reverted leaves the target's mark until something sends to that id.
 {% endraw %}
 
 </div>

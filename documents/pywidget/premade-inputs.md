@@ -881,6 +881,34 @@ on a real iPhone: the threads, the 5-second run with four real servers and the R
 checks only. (6) An https address that redirects to http reads "down" ("failed"), since `pywidget.http` will not
 follow it; whether the widget should say so in other words, or count it otherwise, is DRAFT for Maren.
 
+### 3.10 Tic-tac-toe (`tictactoe.py`; T-6891, Idris, 2026-12-06)
+
+The first board-game premade (an Investor #325 c7366518537, item 6; documents/app/widget-interactions.md), free, on no
+Pro list. Two people play on one iPhone; checkers comes next on the same line. **No Page**: nothing is set, so
+`settings` is null and the premade has no file. The game is the widget's own state, `{"board", "first", "games"}`,
+which the actions return and PyWidget keeps (ADR-011 s7).
+
+- **The board** is one `ui.Board("play", 3, 3, ...)` (T-6887): each square is a cell of the `play` action, and the
+  handler reads the square from the cell's args. Board cells are outside the family's button cap and have no 44 pt
+  floor, so Small is the whole board (about 39 pt a square) and Medium a 126 pt board beside the status.
+- **A tap** on an empty square places the mark whose turn it is; on a taken square it changes nothing; on a finished
+  game (won or drawn) it starts the next game. **New game** (Medium only, a Button beside the board; Small has no room
+  that is not a square) starts the next game too, unless the board is still empty. The mark that did not open the
+  last game opens the next, so neither player always starts.
+- **What shows**: X as two strokes and O as a ring, drawn with shapes. The winning line's tiles and marks are in the
+  accent colour; once the game ends every other mark is grey. Medium says the state beside the board ("X to play",
+  "O wins", "Draw"); Small says it by the colours and to VoiceOver.
+- **VoiceOver**: the widget reads "Tic-tac-toe, X to play" (or the result); each square reads its mark or "Empty" with
+  its row and column ("O, row 1, column 3"). All of these words are DRAFT for Maren.
+- **Refresh button**: Medium only, top right over the status column; not in Small, where it would lie over a square.
+- **In the widget**: the module imports nothing, so it passes the widget lane's scan and a tap runs inside the widget
+  on iOS 18 to 26 with the lane flag on; on iOS 27 a tap runs in PyWidget in the background, as Dice and coin's do.
+- **Not yet**: a computer opponent (within the widget's 2 s and memory, per the line), checkers, and the seen check on
+  the iPhone 17e Simulator's Home Screen (a whole game on a Medium widget).
+
+Tested by `tests/widgets/test_premade_tictactoe.py`: the rules, the drawn board, and two whole games played tap by tap
+through the real runner in the widget lane's config.
+
 ## 4. The data shape (what Idris and Pernille build to)
 
 ### 4.1 The declaration each premade carries

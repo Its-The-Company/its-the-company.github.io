@@ -34,7 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 
 
-- T-7351 12-05 04:05: 616c2694e3 hud fix (iPhone 2/0, xcodebuild-20261205-032713); untested iPad choose test taken out in the follow-up (exit 75 again). Open: iPad Sim run (note on T-7351 board line), Pernille review. Lesson: never commit a test that hasn't run; take it out instead.
 
 
 - T-7252: waits on T-7442 (now committed); reapply patch from ops/plans/T-7252-handoff.md, then Pernille review.
@@ -60,6 +59,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-7591 12-06 20:30: preview no_network mark built, uncommitted; patch + handoff in scratch T-7591-idris (Python 2/0). Open: Xcode run (exit 75 x8), unit target, commit, Pernille review, contract s7 line.
+- T-7465 12-06 22:20: Lows L1-L3 in 01a35bf222 (targeted 38/0, unit J-...2200-429992 4241/0). Open: the swap + seen check wait on T-7462; step 8 on T-7591. Lesson: an in-work whole-unit ask is narrowed unless XC_WHOLE_TARGET=1.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-07T17:31:21.389167+00:00",
+ "at": "2026-12-07T17:34:26.719116+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7563 look v2 run",
    "model": "opus",
    "started": "2026-12-07T16:06:33.513Z",
-   "seconds": 5087,
+   "seconds": 5273,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[tools] T-7671 merge unit-check time limit",
    "model": "opus",
    "started": "2026-12-07T17:28:50.922Z",
-   "seconds": 150,
+   "seconds": 335,
    "finished": null
   }
  ],
@@ -88,31 +88,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 11.0,
-   "resets_at": "2026-12-07T12:40:00-05:00",
+   "pct": 12.0,
+   "resets_at": "2026-12-07T17:40:00.258053+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-07T12:28:16.090010-05:00",
-   "source": "live",
-   "left": 89.0,
+   "read_at": "2026-12-07T12:33:33.130385-05:00",
+   "source": "usage",
+   "left": 88.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 24.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T07:00:00.258078+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-07T12:28:16.090010-05:00",
-   "source": "live",
+   "read_at": "2026-12-07T12:33:33.130385-05:00",
+   "source": "usage",
    "left": 76.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.366987+00:00",
+   "resets_at": "2026-12-13T07:00:00.258243+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-07T11:58:34.000438-05:00",
+   "read_at": "2026-12-07T12:33:33.130385-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-07T12:28:16.090010-05:00"
+  "read_at": "2026-12-07T12:33:33.130385-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 33.58,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-07T17:31:00+00:00",
+  "read_at": "2026-12-07T17:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,14 +198,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T12:30:00-05:00",
+   "at": "2026-12-07T12:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T12:31:00-05:00",
+  "at": "2026-12-07T12:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -453,17 +453,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-07T17:31:07Z",
+  "at": "2026-12-07T17:34:26Z",
   "s": {
    "T-7541": [
     "mergeq",
     "1st to merge",
-    1796649487078
+    1796649506719
    ],
    "T-4187": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796664547078
+    1796664506719
+   ],
+   "T-7540": [
+    "mergeq",
+    "3rd to merge",
+    1796664866719
    ],
    "T-7449": [
     "mergetest",
@@ -491,6 +496,7 @@
   "nm": {
    "T-7541": "Make your own editor theme",
    "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-7540": "List the bundled packages in Settings",
    "T-7449": "Make the layer list clear under a fixed preview",
    "T-7563": "Check the Home Screen guide on the Simulator",
    "T-7465": "Redesign the Projects page with previews, folders and...",
@@ -499,6 +505,7 @@
   "wk": {
    "T-7541": "Idris",
    "T-4187": "Idris",
+   "T-7540": "Idris",
    "T-7449": "Idris",
    "T-7563": "Idris",
    "T-7465": "Maren",
@@ -518,11 +525,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-07T17:31:07Z",
+  "at": "2026-12-07T17:34:26Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 1,
     "failed": 1,
     "held": 1,
@@ -530,13 +537,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 2,
-    "inline": null,
-    "conflicted": 680,
-    "failed": 214,
-    "held": 5547,
+    "checking": 6,
+    "inline": 0,
+    "conflicted": 684,
+    "failed": 217,
+    "held": 5550,
     "retry": null,
-    "parked": 1764
+    "parked": 1767
    },
    "cur": [
     [
@@ -545,7 +552,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     6
     ]
    ],
    "ld": [
@@ -555,12 +562,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-07T17:30:46Z",
-    "ld": 2.69,
+    "at": "2026-12-07T17:34:27Z",
+    "ld": 2.78,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.0,
+     21.8,
      228.3
     ],
     "ss": [
@@ -613,15 +620,15 @@
      "open": true
     }
    },
-   "at": "2026-12-07T17:31:21+00:00"
+   "at": "2026-12-07T17:34:26+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-07T17:31:07+00:00"
+   "at": "2026-12-07T17:34:20+00:00"
   }
  },
  "fw": {
-  "at": 1796664586,
+  "at": 1796664841,
   "s": [
    [
     "main",
@@ -997,9 +1004,9 @@
    ],
    [
     "b",
-    "T-4190/Idris",
+    "T-7540",
     "building",
-    1796664480,
+    1796664767,
     [],
     0,
     0
@@ -1054,6 +1061,12 @@
     [],
     0,
     "T-4181"
+   ],
+   [
+    "T-4190",
+    [],
+    0,
+    ""
    ],
    [
     "T-4191",
@@ -1214,7 +1227,7 @@
   "x": [
    "held",
    "T-4188",
-   12664,
+   12668,
    10
   ]
  },
@@ -1278,10 +1291,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "12:31 PM",
+  "at": "12:34 PM",
   "why": "",
-  "at_iso": "2026-12-07T17:31:00+00:00",
+  "at_iso": "2026-12-07T17:34:00+00:00",
   "started": "5:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:31 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:34 PM ET</p></section>"
  }
 }

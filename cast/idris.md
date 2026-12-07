@@ -43,6 +43,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-6891 12-07 03:40: checkers (Large, vs iPhone) + the tic-tac-toe seen UI test built, host 6488/0, bft green; never ran in Xcode (exit 75 all morning). Patch + plan: ops/plans/T-6891-handoff.{patch,md}. Open: unit run, the 2 UI tests (--here), whole unit, Pernille review. T-7515 not reached. Lesson: a 64-cell premade needs its seen run booked first; at load >100 the mini gives one Simulator boot per 45 min.
 - T-7540 12-07 05:35: seen test green, committed ace6089f0e (test + 4 PNGs + doc). Open: Pernille review. Lessons: grouped List headers read in <span title="A measured fact that holds a grade below a letter, however good the rest is.">CAPS</span> to XCUI; a Debug app's Developer group pushes Settings rows below a lazy fold; failed UI runs leave pwhello_* in the Simulator's App Support/pywidget/packages.
 - T-7591 12-07: b54e52e239, open: Pernille review. Mini's iPhone 17 is iOS 26.0 (say OS=26.0); a whole target needs run_in_background (a >10 min foreground call is killed).
+- T-4184 12-07 06:50: a8e34f6d18 (T-0866 take-back fix) + handoff b8d45e8703, merge point. Open: Pernille review; target mark after a reverted id change; T-0510 waits on Maren. Lesson: XC_WHOLE_TARGET=1 build-for-testing runs the whole unit target in one slot, so the plan's unit line and the final whole run cost one job.
+- T-0510 12-07 08:00: 9a8c10bb65 finishes it (ProvidesDialog, script phrase, ScriptLibraryUpdates), MERGE POINT yes; copy review is Maren's T-7647. Open: Pernille review; her L1/L2 on a8e34f6d18. Lessons: a closure with XCTAssertThrowsError(try ..) counts as throwing (needs try at a rethrows call); board_tick add writes main's board, not the worktree's.
 {% endraw %}
 
 

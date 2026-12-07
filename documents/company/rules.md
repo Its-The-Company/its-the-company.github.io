@@ -858,6 +858,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-06 6:03 PM ET** ((private)): The 5-hour usage limit no longer holds back any account's work. An account whose Claude Code reading has no 5-hour window is never held for one. Main's own reading still names a 5-hour window (9% at 6:03 PM ET 12-06); why is looked into and reported on #325.
 - **2026-12-06 6:57 PM ET** (typed into a Claude session on the Mac mini (the BYOK and Previews session on Evan's account)): Both external drives stay in use for now. The move to the SanDisk alone (T-7558's tool change and the ssd-retire data move) is not done; the Company SSD stays on the ledger.
 - **2026-12-06 9:56 PM ET** ((private)): Option B of the Operator's c7470262094: the 45-minute boot gap holds only while the Mac mini is busy; inside it a boot goes ahead when the 5-minute load is under 10 and at least 60% of the CPU is idle; one test run at a time and the 40% idle line stay.
+- **2026-12-07 9:22 AM ET** ((private)): The BYOK lines from Evan's 12-05 test (T-7443, T-7444, T-7451, T-7452, T-7459) and the showcase premades (T-5795) go first in their sessions' order. Build 15 is made when all the work from T-7445's mockups has landed, not before.
+- **2026-12-07 9:34 AM ET** ((private)): All the work needed for the product to match the Builder mockups goes first: those lines are P0 and their features come first, ahead of the showcase premades (T-5795), which follow them.
 {% endraw %}
 
 </div>

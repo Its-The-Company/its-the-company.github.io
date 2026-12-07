@@ -282,6 +282,72 @@ Host widgets + bridge + pro_flags 1507/0 on 3.9.6 and 3.13.18. Two findings, not
 Checked: e812c6bd4d has 3f4940530e's patch-id, so that review stands. Two mutations of WidgetScriptSave.swift (clearRefusal removed; marks.append(id) before the owner checks) went red in J-20261206-2219-land-chk-a5ab71-2-0391e7 (testARefusedSendDrawsTheClockUntilASendGoesIn, testTwoOwnProjectsCantBothSendOneWidgetIDAndAMissingProjectKeepsItsKey), then reverted. Two findings, not needed to merge; fold them into the next commit that touches these files:
 - Medium pywidget/ios/App/PyWidgetApp.swift:889 (with widgetSave ~1121): the "not checked" case is real. After a refusal that left a mark (staging disk full, rename, mirror), text taken back to exactly what was last sent equals widgetText, so no boundary sends it, and sendProject retries only the refused text; the up-to-date widget keeps the clock until the next send that goes in. Clear the mark (or resend: isNew is false, so nothing is <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span>) when a boundary finds the text back at widgetText while widgetRefused holds other text; test refuse, take back, boundary.
 - Low pywidget/ios/App/Projects/WidgetScriptSave.swift:661-662: no test marks the `taken` folder or an existing target on an id change; an id change refused and then reverted leaves the target's mark until something sends to that id.
+
+## Session 12-07 early (Idris, personal/b from main edeb31d968): T-0866 take-back fix committed (MERGE POINT: yes)
+
+- a8e34f6d18 T-0866 (partial): Pernille's Medium on 761369ab68 fixed. A boundary that finds the text back at
+  widgetText while widgetRefused holds other text sends it once more (same text, nothing lifted), so the mark clears.
+  Her Low: testARefusedIDChangeMarksTheFolderItTakesAndTheOneItReplaces marks both folders; the target's mark after
+  the id is taken back stays until a send to that id goes in (pinned in the test; still open, needs the refused id
+  kept beside widgetRefused if it is to be cleared). L1/L2 of 10d7c2f4ef were already in bbfa137160.
+- Checks: red J-20261207-0510-land-chk-a5ab71-2-36b9da (both new tests, the Low's by removing the taken mark);
+  host 6428/0; whole unit target 4301/0, 5 skipped (J-20261207-0556-land-chk-a5ab71-1-55676d, XC_WHOLE_TARGET=1
+  build, which ran every class of the plan's unit line); UI Projects + AddWidget 11/0, 1 skipped
+  (J-20261207-0635-land-chk-a5ab71-1-27f1e5).
+- Left on T-0866: st.main and con.refresh.fail copy (C51, Maren); the refused send's clock not yet seen on the Simulator.
+- T-0510: not reached (merge point at minute 113); (b) and (c) still wait on Maren's words (C51), nothing else is open.
+- Runner: the cap (2 jobs per clone) gave a slot after 20 to 30 min of asks each time.
+- Next: Pernille's review of the branch, then the merge (feature_session.py landed T-4184 --since edeb31d968).
+
+## Pernille's review of a8e34f6d18 (12-07, PASS)
+
+Checked: PyWidgetApp.swift:899-905 sends text taken back after a refusal once more (same text, same id) and that send
+clears the clock; no send repeats. The green jobs ran a8e34f6d18's app code; the red job (fix and `taken` mark removed)
+failed both new tests (:1080, :1808). Not checked: no mutation of her own; host not re-run (no Python in the diff).
+Two Lows, not needed to merge; fold them into the next commit that touches these files:
+- L1 pywidget/ios/App/PyWidgetApp.swift:899-900 reads only this window's `widgetRefused`: a refusal in window A and a
+  take-back in window B leaves the clock.
+- L2 pywidget/ios/Tests/WidgetScriptSaveTests.swift:1814 pins the target's leftover mark as expected; flip it when the
+  reverted-id-change gap is fixed.
+
+## Session 12-07 morning (Idris, personal/b): T-0510 (b) committed, (c) on Maren's line T-7647 (MERGE POINT: yes)
+
+- 9a8c10bb65 T-0510 (finishes it, Plain/Evidence/ws): Run Script returns ProvidesDialog (ShortcutRun.spoken: first 3
+  non-blank lines, 200 characters, "…" when cut; nothingPrinted when empty; errors still throw with ShortcutRunError's
+  words). Two phrases name the script ("Run ${script} in/with ${applicationName}"). ScriptLibraryUpdates.changed()
+  (App/Intents) calls updateAppShortcutParameters(), one detached call per burst, from ProjectStore create, rename,
+  delete, renameFile, deleteFile, writeNew, a write that makes a .py; markOutside, makeMine; WidgetScriptSave's
+  sent() when a folder is made or an id changes; and PyWidgetApp's .active (Files or script changes). Tests count
+  calls through the @TaskLocal `tell`. All new words DRAFT (C51).
+- (c) is T-7647 (Maren, P2, review of the intents' DRAFT copy incl. the new dialog and phrases; board_tick placed it
+  part of T-4184). It does not hold this branch's merge.
+- Checks: red J-20261207-0716-land-chk-a5ab71-1-35aa69 (6 new/changed tests); host 6428/0; whole unit target
+  4323/0, 5 skipped (J-20261207-0727-land-chk-a5ab71-2-0591d9, XC_WHOLE_TARGET=1); UI Projects + AddWidget 11/0,
+  1 skipped (J-20261207-0744-land-chk-a5ab71-2-52214c). One wasted job: J-20261207-0711-...-389d6e failed to build
+  (a closure holding XCTAssertThrowsError(try ...) counts as throwing, so `told` needed `try`).
+- Not done: Pernille's L1/L2 on a8e34f6d18 (cross-window take-back; flip the pinned target mark) are still open;
+  PyWidgetApp.swift was touched only at the .active handler. Not seen: Siri speaking the dialog or the phrase on a
+  device (needs Siri, not in the Simulator tests).
+- Next: Pernille's review of the branch, then the merge (feature_session.py landed T-4184 --since <main before>).
+
+## Pernille's review of 9a8c10bb65 (12-07, PASS; record a84d9cf1a3)
+
+Checked: d9449912e9 is a8e34f6d18's patch unchanged. ScriptLibraryUpdates folds a burst into one detached
+updateAppShortcutParameters() (off the main thread; a call during a run queues one more, correct). Idris's green jobs
+(0727 4323/0, 0744 11/0) ran trees identical to HEAD under pywidget/. Mutants, J-20261207-0825-land-chk-a5ab71-3-10964f:
+deleteFile's changed() removed, red (:45); WidgetScriptSave's call made unconditional, red (:62); the dialog given the
+whole value, GREEN. Three Lows, not needed to merge:
+- L1 ProjectCardActions.swift:101 (Duplicate) and ProjectHistory.swift:519/523 (Go Back) add or remove listed .py files
+  and tell nothing; Siri learns them only at the next foreground, so ScriptLibraryUpdates.swift:7 "every change" and the
+  Plain line overstate. Call changed() in both (or also on `.background`), with a counted test each.
+- L2 AppIntentsTests.swift:100 checks only the result's type: RunScriptIntents.swift:407 could say anything and stay green.
+- L3 for T-7647: a project script's title is "Tips/main.py", which nobody says aloud; the phrase needs a sayable name.
+
+## Hand-in 12-07 (Operator, personal/b)
+
+Branch handed in for the land with T-0866 (d9449912e9) and T-0510 (9a8c10bb65), review record a84d9cf1a3. T-0510 (c),
+the intents' DRAFT copy, is Maren's T-7647 (L3 above goes with it). Open for the next session: Pernille's L1/L2 on
+9a8c10bb65 and L1/L2 on a8e34f6d18; Siri's spoken result and the script phrase not yet heard on a device.
 {% endraw %}
 
 </div>

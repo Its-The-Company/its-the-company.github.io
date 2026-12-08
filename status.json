@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T05:58:31.614208+00:00",
+ "at": "2026-12-08T06:01:33.519303+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[test] T-7199 shorten BridgeTests waits",
    "model": "",
    "started": "2026-12-08T05:45:44.826Z",
-   "seconds": 766,
+   "seconds": 948,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
   "week_pct": 47.53,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T05:58:00+00:00",
+  "read_at": "2026-12-08T06:01:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -202,14 +202,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T00:53:00-05:00",
+   "at": "2026-12-08T01:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T00:58:00-05:00",
+  "at": "2026-12-08T01:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -448,56 +448,55 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T05:58:11Z",
+  "at": "2026-12-08T06:01:25Z",
   "s": {
    "T-5795": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796709251032
+    1796709265641
    ],
    "T-4190": [
     "mergeq",
     "2nd to merge",
-    1796709431032
+    1796709445641
    ],
    "T-7450": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
+   "T-4477": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
    "T-7465": [
     "testq",
     "1st for a Simulator",
-    1796709191032
+    1796709205641
    ],
    "T-4186": [
     "merged",
     "on main 11:20 PM ET",
     1796703621000,
     "Idris"
-   ],
-   "T-4477": [
-    "merged",
-    "on main 8:34 PM ET",
-    1796693651000,
-    ""
    ]
   },
   "nm": {
    "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-4190": "Settings and Pro: buy, restore, themes",
    "T-7450": "Pinch to zoom the Builder preview",
+   "T-4477": "People build a widget from blocks without code",
    "T-7465": "Redesign the Projects page with previews, folders and...",
-   "T-4186": "The editor completes code, shows errors and previews",
-   "T-4477": "People build a widget from blocks without code"
+   "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-5795": "Pernille",
    "T-4190": "Idris",
    "T-7450": "Idris",
+   "T-4477": "Idris",
    "T-7465": "Maren",
    "T-4186": "Idris",
-   "T-4477": "Idris",
    "T-7676": "Idris",
    "T-7543": "Idris",
    "T-7452": "Pernille",
@@ -513,7 +512,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T05:58:11Z",
+  "at": "2026-12-08T06:01:25Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -525,13 +524,13 @@
     "parked": 5
    },
    "m": {
-    "checking": 4,
-    "inline": 1,
+    "checking": 7,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 6294,
+    "held": 6297,
     "retry": null,
-    "parked": 2307
+    "parked": 2310
    },
    "cur": [
     [
@@ -540,7 +539,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     4
+     7
     ]
    ],
    "ld": [
@@ -550,19 +549,21 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T05:58:12Z",
-    "ld": 1.69,
+    "at": "2026-12-08T06:01:26Z",
+    "ld": 7.09,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     14.2,
+     16.5,
      228.3
     ],
     "ss": [
      63.3,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
     "at": "2026-12-08T05:54:39Z",
@@ -606,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T05:58:31+00:00"
+   "at": "2026-12-08T06:01:33+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T05:58:11+00:00"
+   "at": "2026-12-08T06:01:19+00:00"
   }
  },
  "fw": {
-  "at": 1796709466,
+  "at": 1796709663,
   "s": [
    [
     "main",
@@ -1093,7 +1094,7 @@
   "x": [
    "held",
    "T-4188",
-   13412,
+   13415,
    11
   ]
  },
@@ -1166,10 +1167,10 @@
   "main": 1,
   "lanes": 4,
   "total": 5,
-  "at": "12:58 AM",
+  "at": "1:01 AM",
   "why": "",
-  "at_iso": "2026-12-08T05:58:00+00:00",
+  "at_iso": "2026-12-08T06:01:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:01 AM ET</p></section>"
  }
 }

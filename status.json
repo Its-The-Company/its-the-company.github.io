@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T18:07:34.203647+00:00",
+ "at": "2026-12-08T18:10:39.801960+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-4181 widget process steps",
    "model": "",
    "started": "2026-12-08T17:53:24.563Z",
-   "seconds": 849,
+   "seconds": 1035,
    "finished": null
   },
   {
@@ -30,20 +30,28 @@
    "task": "[build] T-5796 test widgets batch",
    "model": "",
    "started": "2026-12-08T17:53:36.427Z",
-   "seconds": 837,
+   "seconds": 1023,
    "finished": null
   },
   {
    "name": "idris",
-   "task": "[review] T-7331",
+   "task": "[test] T-7231 tap time then T-7406",
    "model": "",
-   "started": "2026-12-08T18:07:13.048Z",
-   "seconds": 21,
+   "started": "2026-12-08T18:09:23.332Z",
+   "seconds": 76,
    "finished": null
   }
  ],
  "who": "Idris x3",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-7331",
+   "model": "",
+   "started": "2026-12-08T18:07:13.048Z",
+   "seconds": null,
+   "finished": "2026-12-08T18:08:16.283000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-7331 room for Live Activities",
@@ -64,24 +72,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 295,
+  "runnable_count": 294,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 10.0,
+   "pct": 12.0,
    "resets_at": "2026-12-08T14:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T13:00:48.618032-05:00",
+   "read_at": "2026-12-08T13:07:49.449142-05:00",
    "source": "live",
-   "left": 90.0,
+   "left": 88.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 31.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T13:00:48.618032-05:00",
+   "read_at": "2026-12-08T13:07:49.449142-05:00",
    "source": "live",
    "left": 69.0,
    "left_words": "of your weekly allowance left"
@@ -93,7 +101,7 @@
    "read_at": "2026-12-08T12:41:21.511836-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T13:00:48.618032-05:00"
+  "read_at": "2026-12-08T13:07:49.449142-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,7 +121,7 @@
   "week_pct": 64.84,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T18:07:00+00:00",
+  "read_at": "2026-12-08T18:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -195,7 +203,7 @@
   }
  ],
  "disk": {
-  "free_gb": 31,
+  "free_gb": 29,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -204,14 +212,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T13:04:00-05:00",
+   "at": "2026-12-08T13:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T13:07:00-05:00",
+  "at": "2026-12-08T13:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -222,7 +230,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 10.8 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 12.3 a core is over 10)",
   "n": 8,
   "at": "2026-12-08T12:41:21.642651-05:00"
  },
@@ -296,11 +304,11 @@
    },
    {
     "w": "Idris",
-    "k": "review",
-    "t": "Make room for Live Activities and Controls in projects",
-    "at": "2026-12-08T18:07:13.048Z",
+    "k": "test",
+    "t": "Measure the widget tap time after the warm-up skip",
+    "at": "2026-12-08T18:09:23.332Z",
     "o": "c",
-    "task": "T-7331"
+    "task": "T-7231"
    }
   ],
   "src": "plan",
@@ -376,6 +384,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The project screen now has a planned place for Controls and Live Activities, after Widgets, each...",
+    "at": "2026-12-08T13:08:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "The MacBook's app tests now skip the new relay suite, which needs a local server the sandbox...",
     "at": "2026-12-08T12:37:00-05:00"
@@ -384,22 +397,22 @@
     "w": "Idris",
     "t": "People can now make their own editor theme in Settings (Pro): start from a built-in theme,...",
     "at": "2026-12-08T12:12:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The words Siri and Shortcuts say when a PyWidget script runs or fails now have a decision each,...",
-    "at": "2026-12-08T12:10:00-05:00"
    }
   ],
   "count": {
-   "next": 295,
+   "next": 294,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-7331",
+     "Make room for Live..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -441,7 +454,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T18:07:05Z",
+  "at": "2026-12-08T18:10:25Z",
   "s": {
    "T-7422": [
     "mergetest",
@@ -485,11 +498,12 @@
    "T-4186": "Idris",
    "T-7785": "Idris",
    "T-4477": "Idris",
-   "T-5795": "Pernille"
+   "T-5795": "Pernille",
+   "T-7331": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-08T18:07:05Z",
+  "at": "2026-12-08T18:10:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -505,9 +519,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7023,
+    "held": 7026,
     "retry": null,
-    "parked": 3036
+    "parked": 3039
    },
    "cur": [],
    "ld": [
@@ -517,12 +531,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T18:06:38Z",
-    "ld": 14.17,
+    "at": "2026-12-08T18:10:11Z",
+    "ld": 8.74,
     "c": 8,
     "sb": 2,
     "dk": [
-     30.5,
+     29.3,
      228.3
     ],
     "ss": [
@@ -535,12 +549,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T17:59:38Z",
-    "ld": 3.15,
+    "at": "2026-12-08T18:09:48Z",
+    "ld": 3.01,
     "c": 12,
     "sb": 1,
     "dk": [
-     395.7,
+     394.2,
      926.4
     ],
     "sn": [
@@ -575,15 +589,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T18:07:34+00:00"
+   "at": "2026-12-08T18:10:39+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T18:07:34+00:00"
+   "at": "2026-12-08T18:10:25+00:00"
   }
  },
  "fw": {
-  "at": 1796753118,
+  "at": 1796753380,
   "s": [
    [
     "main",
@@ -651,7 +665,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1264,12 +1278,17 @@
     "T-7781",
     1796752248,
     0
+   ],
+   [
+    "T-7331",
+    1796753310,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14139,
+   14143,
    8
   ]
  },
@@ -1338,6 +1357,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1348,10 +1368,10 @@
   "main": 3,
   "lanes": 5,
   "total": 8,
-  "at": "1:07 PM",
+  "at": "1:10 PM",
   "why": "",
-  "at_iso": "2026-12-08T18:07:00+00:00",
+  "at_iso": "2026-12-08T18:10:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:10 PM ET</p></section>"
  }
 }

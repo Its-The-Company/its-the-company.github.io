@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7686 12-07 23:30: failure mark moves bottom right under a top-right refresh button (CornerMark.corner); partial, Home Screen sight left on the board. Lesson: `ls | head -50` hid an existing documents/app/widget-buttons.md that I overwrote; check a "new page" path with `test -e` before writing. Pixel drawings in MacBook xcresults are not copied here, so "seen" needs a person or a local shot.
 - T-7465 12-07 23:50: Lows L1-L3 on 20019ca15e fixed 84622b42ca (sweepTemps by inode ctime, setDate seam), 34/0 J-...-2343-...-3509b2. Open: review. Lesson: --local exit 75 can hold 15 min; loop it in the background with --out.
 - T-7515 12-08: 6910fed125, Dice Medium reads label on 5 parts (headings, spacers, line), Small none; unit 4429/0. Open: Pernille review. Lesson: pgrep -f in a wait loop matches itself; wait on a sleep's output file.
+- T-7541 12-08: a87b0c8402 seen frames (editor-themes-seen/), landcheck green. Open: EditorThemeMakerUITests try 1 flaky (colour well tap opened no picker). Lesson: a "dark" seen frame shows only what the test set for dark; read the test before judging a frame.
 {% endraw %}
 
 

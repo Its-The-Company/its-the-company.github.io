@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T13:38:40.900963+00:00",
+ "at": "2026-12-08T13:48:10.811713+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -61,30 +61,30 @@
  "meter": {
   "five_hour": {
    "pct": 4.0,
-   "resets_at": "2026-12-08T14:40:00.836807+00:00",
+   "resets_at": "2026-12-08T14:40:00.375036+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T08:09:02.779382-05:00",
+   "read_at": "2026-12-08T08:43:15.150131-05:00",
    "source": "usage",
    "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 29.0,
-   "resets_at": "2026-12-13T07:00:00.836841+00:00",
+   "resets_at": "2026-12-13T07:00:00.375057+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T08:09:02.779382-05:00",
+   "read_at": "2026-12-08T08:43:15.150131-05:00",
    "source": "usage",
    "left": 71.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T06:59:59.837033+00:00",
+   "resets_at": "2026-12-13T07:00:00.375216+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-08T08:09:02.779382-05:00",
+   "read_at": "2026-12-08T08:43:15.150131-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T08:09:02.779382-05:00"
+  "read_at": "2026-12-08T08:43:15.150131-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -104,7 +104,7 @@
   "week_pct": 49.15,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T13:38:00+00:00",
+  "read_at": "2026-12-08T13:48:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -125,7 +125,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -134,14 +134,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T08:36:00-05:00",
+   "at": "2026-12-08T08:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T08:38:00-05:00",
+  "at": "2026-12-08T08:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -371,54 +371,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T13:38:28Z",
+  "at": "2026-12-08T13:47:53Z",
   "s": {
-   "T-4477": [
-    "mergeq",
-    "1st to merge",
-    1796733808067
+   "T-7711": [
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796737193001
    ],
    "T-4186": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796735548067
+    "mergeq",
+    "2nd to merge",
+    1796734793001
    ],
    "T-7723": [
     "mergeq",
     "3rd to merge",
-    1796735488067
+    1796735513001
    ],
    "T-7544": [
     "mergeq",
     "4th to merge",
-    1796736448067
+    1796736473001
    ],
-   "T-7711": [
-    "mergeq",
-    "5th to merge",
-    1796733988067
-   ],
-   "T-7734": [
-    "testing",
-    "Mac Mini \u00b7 test",
+   "T-7469": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
+   "T-7711": "Line up \"Day\" in the large-text prompt form",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7723": "Report a hard-stopped preview as stopped, not an error",
    "T-7544": "Show a widget's last runs on its project",
-   "T-7711": "Line up \"Day\" in the large-text prompt form",
-   "T-7734": "See a failed Builder widget's mark on the Home Screen"
+   "T-7469": "Fold the preview while typing and run into the console"
   },
   "wk": {
-   "T-4477": "Idris",
+   "T-7711": "Idris",
    "T-4186": "Idris",
    "T-7723": "Pernille",
    "T-7544": "Idris",
-   "T-7711": "Idris",
-   "T-7734": "Idris",
+   "T-7469": "Idris",
    "T-7782": "Odalys",
    "T-7515": "Idris",
    "T-7686": "Idris",
@@ -434,10 +427,10 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T13:38:28Z",
+  "at": "2026-12-08T13:47:53Z",
   "mq": {
    "n": {
-    "checking": 2,
+    "checking": 1,
     "inline": 3,
     "conflicted": 0,
     "failed": 0,
@@ -446,30 +439,22 @@
     "parked": 4
    },
    "m": {
-    "checking": 26,
-    "inline": 27,
+    "checking": 8,
+    "inline": 36,
     "conflicted": null,
     "failed": null,
-    "held": 6754,
+    "held": 6764,
     "retry": null,
-    "parked": 2616
+    "parked": 2626
    },
    "cur": [
-    [
-     [
-      "T-4186"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     26
-    ],
     [
      [
       "T-7711"
      ],
      "iPhone app tests",
      "MacBook",
-     26
+     8
     ]
    ],
    "ld": [
@@ -479,33 +464,30 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T13:38:01Z",
-    "ld": 1.07,
+    "at": "2026-12-08T13:47:27Z",
+    "ld": 10.4,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     17.9,
+     15.8,
      228.3
     ],
     "ss": [
      63.3,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
-    "at": "2026-12-08T13:35:17Z",
-    "ld": 11.79,
+    "at": "2026-12-08T13:43:28Z",
+    "ld": 34.52,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     396.5,
+     400.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
@@ -514,16 +496,16 @@
  },
  "hc": {
   "wait": {
-   "n": 6,
+   "n": 5,
    "limit": 20,
-   "in_line": 5,
+   "in_line": 4,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-08T13:34:02+00:00",
+   "counted": "2026-12-08T13:45:06+00:00",
    "by": {
     "app": {
-     "n": 6,
+     "n": 5,
      "limit": 20,
      "open": true
     },
@@ -538,15 +520,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T13:38:40+00:00"
+   "at": "2026-12-08T13:48:10+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T13:38:35+00:00"
+   "at": "2026-12-08T13:47:59+00:00"
   }
  },
  "fw": {
-  "at": 1796737065,
+  "at": 1796737599,
   "s": [
    [
     "main",
@@ -828,6 +810,23 @@
     [],
     0,
     0
+   ],
+   [
+    "a",
+    "T-4187/Idris",
+    "building",
+    1796737411,
+    [
+     [
+      "T-0518",
+      1,
+      1796737411,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -854,8 +853,8 @@
    [
     "T-4477",
     [
-     "T-7458",
-     "T-7459"
+     "T-4673",
+     "T-6718"
     ],
     0,
     ""
@@ -886,8 +885,8 @@
    [
     "T-5795",
     [
-     "T-4673",
-     "T-7003"
+     "T-7003",
+     "T-7004"
     ],
     0,
     ""
@@ -912,8 +911,8 @@
    ]
   ],
   "t": [
-   "T-4477",
-   1796736477,
+   "T-7711",
+   1796737165,
    [],
    null
   ],
@@ -1027,12 +1026,17 @@
     "T-7781",
     1796735527,
     0
+   ],
+   [
+    "T-4477",
+    1796737110,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   13872,
+   13880,
    11
   ]
  },
@@ -1044,7 +1048,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-08T07:40:28-05:00"
+   "at": "2026-12-08T08:44:26-05:00"
   },
   {
    "w": "Operator",
@@ -1057,8 +1061,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-08T12:39:46Z",
-  "seconds": 40.0
+  "sent": "2026-12-08T13:43:49Z",
+  "seconds": 34.0
  },
  "inbox": [],
  "trimmed": [
@@ -1078,10 +1082,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "8:38 AM",
+  "at": "8:48 AM",
   "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-08T13:38:00+00:00",
+  "at_iso": "2026-12-08T13:48:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:38 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:48 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

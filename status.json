@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T09:17:28.395488+00:00",
+ "at": "2026-12-08T09:20:31.927905+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -65,7 +65,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 281,
+  "runnable_count": 280,
   "blocked_count": 17
  },
  "meter": {
@@ -114,7 +114,7 @@
   "week_pct": 49.23,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T09:17:00+00:00",
+  "read_at": "2026-12-08T09:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -205,14 +205,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T04:15:00-05:00",
+   "at": "2026-12-08T04:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T04:17:00-05:00",
+  "at": "2026-12-08T04:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -318,13 +318,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Pinch to zoom the Builder preview",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Show each layer's type under a pinned preview",
     "s": "next",
     "o": "c"
@@ -348,9 +341,21 @@
     "t": "Draw the Builder mockups again with a...",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open Edit with AI as a chat over the Builder",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Idris",
+    "t": "In the Builder the Keep proportions lock no longer sits on a resize dot when the chosen piece is...",
+    "at": "2026-12-08T04:19:00-05:00"
+   },
    {
     "w": "Idris",
     "t": "At the largest text size, the answer \"Ada\" under \"Who paid\" in the question form now starts at...",
@@ -360,22 +365,21 @@
     "w": "Idris",
     "t": "Edit Widget now has a Parameter field, so one weather script placed twice can show Paris on one...",
     "at": "2026-12-08T00:34:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "The Edit with AI chat in the Builder now has a test on the iPhone Simulator showing it keeps its...",
-    "at": "2026-12-07T23:20:00-05:00"
    }
   ],
   "count": {
-   "next": 281,
+   "next": 280,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 14,
+   "n": 15,
    "rows": [
+    [
+     "T-7450",
+     "Pinch to zoom the Builder..."
+    ],
     [
      "T-7676",
      "Line up \"Ada\" in the..."
@@ -395,10 +399,6 @@
     [
      "T-6757",
      "Place the refresh button and..."
-    ],
-    [
-     "T-7449",
-     "Make the layer list clear..."
     ]
    ]
   }
@@ -442,17 +442,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T09:17:13Z",
+  "at": "2026-12-08T09:20:00Z",
   "s": {
-   "T-4673": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-4477": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    "merged",
+    "on main 8:34 PM ET",
+    1796693651000,
+    ""
    ],
    "T-5795": [
     "merged",
@@ -462,14 +458,13 @@
    ]
   },
   "nm": {
-   "T-4673": "Build the time-of-day transit premade",
    "T-4477": "People build a widget from blocks without code",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
-   "T-4673": "Pernille",
    "T-4477": "Idris",
    "T-5795": "Pernille",
+   "T-7450": "Idris",
    "T-7676": "Idris",
    "T-7543": "Idris",
    "T-7452": "Pernille",
@@ -480,12 +475,11 @@
    "T-4590": "Idris",
    "T-7475": "Idris",
    "T-5008": "Idris",
-   "T-5275": "Idris",
-   "T-7554": "Idris"
+   "T-5275": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-08T09:17:13Z",
+  "at": "2026-12-08T09:20:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -501,9 +495,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 6493,
+    "held": 6496,
     "retry": null,
-    "parked": 2506
+    "parked": 2508
    },
    "cur": [],
    "ld": [
@@ -513,8 +507,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T09:17:14Z",
-    "ld": 1.48,
+    "at": "2026-12-08T09:19:35Z",
+    "ld": 1.91,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -530,18 +524,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T08:59:56Z",
-    "ld": 18.37,
+    "at": "2026-12-08T09:18:51Z",
+    "ld": 2.14,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     337.1,
+     339.4,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -571,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T09:17:28+00:00"
+   "at": "2026-12-08T09:20:31+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T09:17:22+00:00"
+   "at": "2026-12-08T09:20:31+00:00"
   }
  },
  "fw": {
-  "at": 1796721407,
+  "at": 1796721533,
   "s": [
    [
     "main",
@@ -861,7 +852,7 @@
     1796720219,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -918,7 +909,7 @@
     1796715521,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1085,7 +1076,7 @@
   "x": [
    "held",
    "T-4188",
-   13611,
+   13613,
    11
   ]
  },
@@ -1132,7 +1123,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-08T02:38:41-05:00"
   },
   {
@@ -1167,10 +1158,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "4:17 AM",
+  "at": "4:20 AM",
   "why": "",
-  "at_iso": "2026-12-08T09:17:00+00:00",
+  "at_iso": "2026-12-08T09:20:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:17 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:20 AM ET</p></section>"
  }
 }

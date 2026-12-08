@@ -130,7 +130,7 @@ hand-in (3:55 AM ET); every earlier ask, 2:38 AM to 3:13 AM, was exit 75. The ne
 build-for-testing (an unchanged tree reads that job's result), then the unit target, and commits.
 
 Left, in order:
-1. Land the parked Day phases slice (above).
+1. ~~Land the parked Day phases slice~~: done 12-08 morning (below).
 2. The relay's network source: read the one api.mta.info page (saved under research/inbound/mta/) for the subway
    feed's address, add the relay's narrow terms_guard route (B/D feed only, at most every 30 s, only while a test
    runs), and a source beside FileSource.
@@ -142,6 +142,34 @@ Left, in order:
    out-of-order starts; a `choice` row for each phase's view. Maren: the look (no frames yet) and the DRAFT words; the
    credit is on Medium and Large only, not Small. The Screens timeline at 7:00 AM is 41 entries and 254 KB, near
    the 256 KiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (the Screens drop the farthest ticks past it).
+
+## 12-08 morning session (T-4477 step 1, from main 8b1c311dea): Day phases landed
+
+The parked slice came over as afc842b668's own changes (cherry-pick -n), not a diff against main. The relay, terms_guard
+and gtfs_subway.zip parts were already on main through 1e9e2f8176 and came over unchanged; sources.md now points at
+premade-inputs.md s3.13 for the stop-id reading. Idris's 12-08 low is fixed: test_subway_relay.py's two 9999 tests use the
+literal 253402300799 (LAST_SECOND), not sr.TIME_MAX, so on code without the limit they fail on iso(), not on a missing
+name. Checks, 2026-12-08 ET:
+- host_keep, both interpreters: 50 suites, 6,718 tests, 0 failed (relay 24 each).
+- build-for-testing, J-20261208-0924-land-chk-a5ab71-2-064f45: narrowed to the 6 touched classes, 188 executed, 0 failed.
+  The narrowing left out BridgeTests (FirstOpenPassTests.swift extends it with the free <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>, now with day_phases), so:
+- the whole PyWidgetTests target (XC_WHOLE_TARGET=1), J-20261208-0932-land-chk-a5ab71-2-350f28 (1,068 s): 4,473
+  executed, 5 skipped, 0 failures; the free-shelf, no-Pro guard and bundled-premades-in-the-app tests passed.
+gtfs_subway.zip stays in research/inbound/mta/ (committed in 1e9e2f8176): ruling #479 asks for each read to be saved
+there, it is the only source of the stop ids, and CLOSED_ONCE opens the URL again only if the copy is missing, so deleting
+it would reopen the host. research/inbound already keeps saved files of a similar size (Investor screenshots of 5-6 MB). It is not bundled in the app.
+Items 2 to 4 below are still open.
+
+## Idris's review of the Day phases slice (2026-12-08, pass, no High)
+
+For the next T-4673 session, before TestFlight:
+- Medium, day_phases.py:333: the lag notice the MTA terms ask for (dft:14) shows on Large only; Small, Medium and
+  Lock Screen show times without it.
+- Low, day_phases.py:435-437: with weekdays only on, Night's VoiceOver label on a Friday says "from 6:00 AM" while the
+  face says "No trains set for Saturday" (reproduced).
+- Low, day_phases.py:19: the docstring says "the Page's footer says why"; there is no footer.
+- Low, day_phases.py:165: a typed ".../arrivals" server becomes "/arrivals/arrivals".
+- Low, test_premade_day_phases.py:207: the refused-host test uses a fake; the real feed.refusal() is never called.
 {% endraw %}
 
 </div>

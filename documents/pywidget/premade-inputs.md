@@ -462,6 +462,8 @@ added for everyone.
   request, its User-Agent (which names PyWidget) and this iPhone's IP address. The addresses and 24 hours of their
   answers (up, slow or down, the time taken) stay in the premade's file; an address taken off the Page loses its
   history at the next run (s3.9).
+- Day phases sends one request a run, inside a transit phase, to the server the person typed and to no one else:
+  the stop id, the lines and a count. Never to the MTA (s3.13).
 - Nothing typed on a Page is logged or sent. If the Activity log records a save, it records "Settings saved" and the
   premade's name only.
 
@@ -1055,6 +1057,76 @@ Medium 0.5 s, Hard 0.9 s) and the search holds at most about 11 KB of Python obj
 T-7004): the widget's peak memory against its limit and the time of one tap on the iOS 26 and iOS 27 Simulators at each
 level, and a game seen on the iPhone 17e Simulator's Home Screen.
 
+### 3.13 Day phases (`day_phases.py`; T-4673, Pernille, 2026-12-08)
+
+The premade the Investors named (#278, an Investor 2026-11-16): a widget that changes through the day (plan
+[`ops/plans/T-4672-showcase-premades.md`](../company/t-4672-showcase-premades.html) s4; built on T-6712's `ui.Screens` and `feed.get`). Free, no tag: the Pro tag
+comes only when Today's three gains Done buttons (plan s4.6). No design frames yet: its own draw, DRAFT for Maren.
+
+**The four phases.** A phase runs from its start to the next phase's start, so the four always cover the day with no
+gap and no overlap.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 3.13 Day phases (day_phases.py; T-4673, Pernille, 2026-12-08), scrolls sideways" style="--tw:603px" markdown="1">
+
+| Phase | Default start | View | What it shows |
+|---|---|---|---|
+| Morning | 6:00 AM | Transit | The next B and D trains at **125 St, downtown** (stop `A15S`) |
+| Day | 10:00 AM | Today | Today's three, "Evening trains in ..." (counts by itself), and a bar from the day's start to the evening's that fills by itself |
+| Evening | 5:00 PM | Transit | The next B and D trains at **34 St-Herald Sq, uptown** (stop `D17N`) |
+| Night | 9:00 PM | Night | The next morning's weekday and date, and "Downtown B and D from 6:00 AM" |
+
+</div>
+
+
+The stop ids are the MTA's own, from its static stop list (`research/inbound/mta/gtfs_subway.zip`, downloaded once
+under #479 c7495780694, 2026-12-08): `stops.txt` names A15 and D17 "125 St" and "34 St-Herald Sq", and in
+`stop_times.txt` B and D trips call at A15S southbound (to Brighton Beach and Coney Island-Stillwell Av) and at D17N
+northbound (to Bedford <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">Park</span> Blvd and Norwood-205 St). `test_premade_day_phases.py` reads them from that file.
+
+**Transit view.** A header ("125 St, downtown"), then a row a line: the letter, the next arrivals as clock times
+("7:04 AM, 7:14 AM"), and the first as a count that moves by itself ("4 min"). A line with nothing in the answer reads
+"No B times right now", never a guess. Under them "Updated 7:30 AM" (the feed's own time, else the server's) and the
+recipe's credit, "Data obtained from the MTA and served from your own server." (Medium and Large); Large adds the
+recipe's notice that the times may not be real time. Times more than 30 minutes old: "No recent times. Open PyWidget to
+update." Lock Screen: the station and two times a line; inline: "B 7:04 AM, D 7:07 AM". Plain letters only: no route
+bullet, MTA colour, map or logo (the licence question in T-4673's hand-off).
+
+**No train times.** In a transit phase with no server set ("Add your server's address in Settings."), or a server
+that did not answer ("Your server did not answer (offline).") or an address `feed.get` refuses with words (an MTA
+host, a plain `http://` address): that view instead of the transit one, chosen by the Screens' `Failed` and `Is`
+rules. Today and Night need no server.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 3.13 Day phases (day_phases.py; T-4673, Pernille, 2026-12-08), scrolls sideways" style="--tw:960px" markdown="1">
+
+| Field | Kind | Limits and checks |
+|---|---|---|
+| Your Server | `text` → `server`, `max` 200 | the base address of the person's own server (the test one is `pywidget/relay/subway_relay.py`); `https://` in front when no scheme is given; `/arrivals` is added. Never an MTA host: `feed.get` refuses those with the recipe's words |
+| Morning Starts, Day Starts, Evening Starts, Night Starts | `time` → `morning`, `day`, `evening`, `night` | defaults 6:00 AM, 10:00 AM, 5:00 PM, 9:00 PM. Four different times that follow each other round the clock, morning first; anything else (two the same, out of order) and the widget uses the defaults. The Page does not yet refuse it on Save (T-4704) |
+| B Trains, D Trains | `toggle` → `line_b`, `line_d`, on | both off is read as both on (the Page should refuse it, T-4704) |
+| Weekdays Only | `toggle` → `weekdays_only`, off | on: Saturday and Sunday show Today in the transit hours, and no request is made then |
+| Today's Three | `list` → `today`, `max` 3, `order: manual`; item `text` → `text`, required, `max` 28 | Small shows two, the others three |
+
+</div>
+
+
+Station and direction stay the two defaults until T-4704's `stop` field lands (plan s4.5); each phase's view is its
+default until a `choice` row for it is added (plan s4.5 "Shows").
+
+**How it runs.** `read()` asks `feed.get` once a transit phase, each with `only=(ui.Between(start, end),)` and
+`lead=600`, so a request is made only inside that phase or in the 10 minutes before it; the other answers "skipped"
+and costs nothing. `fresh_for` 60 s and `keep_for` an hour in the app (the widget keeps no cache). `plan()` is the
+Screens' own timeline: an entry now, one at each phase start in the next 24 hours (the switch needs no run), and one
+every 5 minutes for an hour inside a transit phase so gone trains drop off; the reload ask is 15 minutes inside a
+transit phase, else 5 minutes before the next one. Measured on the host (2026-12-08): 41 entries and 254 KB of
+entries at 7:00 AM (the Screens drop the farthest ticks if a timeline would pass 256 KiB), 29 entries and 146 KB at
+1:00 PM, under 0.03 s. The file imports neither `pywidget.http` nor `urllib`: the widget lane runs it
+(`lane.premade_hits` is empty; `test_lane`).
+
+**Privacy.** The server the person types sees one request a run in a transit phase: the stop id, the lines and a
+count, and this iPhone's IP address. Nothing else leaves the phone; nothing is written to the premade's file.
+
 ## 4. The data shape (what Idris and Pernille build to)
 
 ### 4.1 The declaration each premade carries
@@ -1104,7 +1176,7 @@ Keys the Page owns; every other key is left as found. These are the keys each pr
 docstring), plus Countdown's `all_day` and the Habits `id` rule.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:585px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:755px" markdown="1">
 
 | Premade | Keys | Example |
 |---|---|---|
@@ -1117,6 +1189,7 @@ docstring), plus Countdown's `all_day` and the Habits `id` rule.
 | Shortcuts | `shortcuts` | `{"shortcuts": [{"name": "Morning run", "symbol": "figure.walk"}]}` |
 | Next 24 hours | `place`, `units` | `{"place": {"name": "Home", "lat": 59.9139, "lon": 10.7522}, "units": "metric"}` |
 | Site status | `sites` | `{"sites": [{"name": "example.com"}, {"name": "https://example.org/status"}]}` |
+| Day phases | `server`, `morning`, `day`, `evening`, `night`, `line_b`, `line_d`, `weekdays_only`, `today` | `{"server": "https://192.168.1.20:8787", "morning": "06:30", "weekdays_only": true, "today": [{"text": "Call the bank"}]}` |
 
 </div>
 
@@ -1129,7 +1202,7 @@ by the build (Idris, T-4468); each follows the voice rule (approved.md section 8
 mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can’t"); the table copies the Swift exactly.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
 
 | ID | String | Where |
 |---|---|---|
@@ -1223,7 +1296,7 @@ For Pernille (Python, small):
 ## 8. Frames and QA
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
 
 | # | Frame | Shows |
 |---|---|---|
@@ -1290,7 +1363,7 @@ other days are still set in the Page.
 taps; ADR-011 s7 item 2). Each drawn instance carries `args` of numbers only (ADR-011 s1):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
 
 | arg | value | why |
 |---|---|---|
@@ -1318,7 +1391,7 @@ before a change is N4 (ADR-011 s8), not a wrong mark.
 table, under "When the text grows". Pernille's render test and Idris's step-6 screenshots measure them.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
 
 | Family | Buttons / cap | Layout with buttons | <span title="Whether we may and can build it: our rules and banned areas, and a first version Idris can finish by Day 22. A subject off the Investors&#x27; list is noted, not dropped.">Fit</span> (usable 375 pt phone) |
 |---|---|---|---|
@@ -1355,7 +1428,7 @@ subheadline 15 / 21 / 49 pt at Large / xxxLarge / AX5; not measured: Idris check
 and screenshots at the largest text size measure):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Text size | Medium (116 pt tall, 289 wide) | Large (292 pt tall) | Small (116 pt tall) |
 |---|---|---|---|
@@ -1499,7 +1572,7 @@ different weeks in the widget and the Page.
 ### 9.3 The eleven without a button
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 23: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
 
 | Premade | Why not in 1.0 | What would change it |
 |---|---|---|
@@ -1524,7 +1597,7 @@ After ADR-011 steps 4, 5, 6a and 6 (the generic path: signing, the Python run, t
 here adds a Swift view; the habit button is an ordinary drawn `Button`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 22: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 24: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
 
 | Part | Who | Size | On the slot |
 |---|---|---|---|

@@ -44,6 +44,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-0866 12-08: Pernille's L1/L3 on 89b48b2b32 done, 8bbfb723f1 (held branches pinned; missed clear retried each boundary). Open: review, L2 board line, L4/L5 Maren's card. Lesson: a top-level main.py is never in a sibling's send (.out), so edit another file to make a part stale; break each branch alone for the red.
 - T-7519 12-08 (2nd): before 20.1% dropped (321 frames, 6.75 s) at 3b13f956a6; after not run (mini 0% idle, load 569); files still in scratch. Lesson: a session's 100 min go on waiting for the mini; check feature_session.py check early.
 - T-4187 12-08: T-6961 partial (commit "T-6961 Idris: partial, both limits ...": limits checked, ops/plans/T-6961-handoff.md); check then said MERGE POINT yes, the card no longer held T-7105..7108. T-7105's ADR s23.2 text is in scratch T-4187-idris/t7105-adr-paragraph.patch; the 4 seen tests still owe a --here run (mini boot gate, exit 75 x3). Lesson: run check after packet changes early; a --here boot waits 45 min after anyone's boot.
+- T-4184 12-08 (session 4): 95c0cbf327 T-0866 partial (L1-L3 of 9da25b5c6b); MERGE POINT yes at minute 101, so T-7758, T-7720, T-7685 stay built, tested and uncommitted (patch in scratch, see handoff). Lessons: xc_route snapshots the tree when the request starts, not when it queues, so edit freely after launch; the runner's 'failed:' list omits a crashed test, read the log; queue all new tests red in one run before any fix.
 {% endraw %}
 
 

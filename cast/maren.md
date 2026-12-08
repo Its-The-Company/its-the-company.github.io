@@ -46,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-05 T-7445: Builder layout 2 mockups (pywidget/docs/design/builder-layout-2/, kit.py idiom, Swiss tokens); build lines T-7454..7459 wait for Investors on #325. Lessons: Playwright is only in /usr/bin/python3; board_tick add writes the main checkout's board, wants --by and no Base/By, titles <=10 words/64 chars, names <=48; kit's contrast check sees text under overlays, so check only overlay words there.
 - 12-07 T-0447: 2nd pass on 56 prompt pictures PASS (board note, this commit). Lesson: at AX5, UIAlertController scrolls title/Cancel out of view with a field and hyphenates; that is the system's, note it, don't fail it.
 - 12-07 T-6757: failure mark vs refresh button decided (screens.md box "The failure mark and the refresh button"; state-spec s2 note): button stays top right (Investor #325 c7141696226), the slot moves to bottom right; build line T-7686 (Idris). Lessons: a screens.md "## " box needs an anchor+fingerprint (how_it_works.py missing() fails otherwise); board_tick add wants a docs page in an app line's Done when.
+- 12-07 T-7647: Siri/Shortcut words, copy-card T-0510 rows 26-39 (title: main.py = project name). Lesson: Apple leaves the app name out of responses; name PyWidget only where the next step is.
 {% endraw %}
 
 

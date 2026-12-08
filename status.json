@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T02:51:21.893544+00:00",
+ "at": "2026-12-08T02:54:28.893965+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[build] T-7543 widget Parameter field",
    "model": "",
    "started": "2026-12-08T00:33:43.066Z",
-   "seconds": 8258,
+   "seconds": 8445,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
   "week_pct": 45.83,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T02:51:00+00:00",
+  "read_at": "2026-12-08T02:54:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -189,14 +189,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T21:46:00-05:00",
+   "at": "2026-12-07T21:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T21:51:00-05:00",
+  "at": "2026-12-07T21:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -435,17 +435,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T02:51:21Z",
+  "at": "2026-12-08T02:54:13Z",
   "s": {
    "T-4187": [
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796698333675
+   ],
+   "T-7542": [
     "mergeq",
-    "1st to merge",
-    1796696481893
+    "2nd to merge",
+    1796698453675
    ],
    "T-7676": [
     "mergeq",
-    "2nd to merge",
-    1796697981893
+    "3rd to merge",
+    1796697973675
+   ],
+   "T-7450": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-4186": [
     "testing",
@@ -467,14 +477,18 @@
   },
   "nm": {
    "T-4187": "Scripts run, ask questions and stop cleanly",
+   "T-7542": "Add indent width and line-number settings",
    "T-7676": "Line up \"Ada\" in the large-text prompt form",
+   "T-7450": "Pinch to zoom the Builder preview",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
    "T-4187": "Idris",
+   "T-7542": "Idris",
    "T-7676": "Idris",
+   "T-7450": "Idris",
    "T-4186": "Idris",
    "T-7465": "Maren",
    "T-5795": "Pernille",
@@ -491,11 +505,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T02:51:21Z",
+  "at": "2026-12-08T02:54:13Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -503,22 +517,22 @@
     "parked": 7
    },
    "m": {
-    "checking": 24,
-    "inline": 30,
+    "checking": 2,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 6107,
+    "held": 6110,
     "retry": null,
-    "parked": 2120
+    "parked": 2123
    },
    "cur": [
     [
      [
-      "T-7676"
+      "T-4187"
      ],
      "iPhone app tests",
      "MacBook",
-     24
+     2
     ]
    ],
    "ld": [
@@ -528,12 +542,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T02:50:32Z",
-    "ld": 1.51,
+    "at": "2026-12-08T02:53:34Z",
+    "ld": 1.79,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.0,
+     17.9,
      228.3
     ],
     "ss": [
@@ -545,34 +559,33 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T02:46:59Z",
-    "ld": 27.76,
+    "at": "2026-12-08T02:52:04Z",
+    "ld": 36.36,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     349.8,
+     350.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 6,
+   "n": 5,
    "limit": 20,
-   "in_line": 3,
+   "in_line": 2,
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-08T02:42:20+00:00",
+   "counted": "2026-12-08T02:53:31+00:00",
    "by": {
     "app": {
-     "n": 6,
+     "n": 5,
      "limit": 20,
      "open": true
     },
@@ -587,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T02:51:21+00:00"
+   "at": "2026-12-08T02:54:28+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T02:51:21+00:00"
+   "at": "2026-12-08T02:54:28+00:00"
   }
  },
  "fw": {
-  "at": 1796698156,
+  "at": 1796698290,
   "s": [
    [
     "main",
@@ -694,13 +707,13 @@
    [
     "main",
     "T-4187",
-    "held",
-    1796275477,
+    "merging",
+    1796698294,
     [
      [
       "T-0447",
-      1,
-      1796275477,
+      4,
+      1796698294,
       1,
       0
      ],
@@ -741,7 +754,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -807,16 +820,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-4433",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    5,
+    6,
     0
    ],
    [
@@ -1022,8 +1028,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "T-4184",
-   1796697984,
+   "T-4187",
+   1796698294,
    [],
    null
   ],
@@ -1312,13 +1318,18 @@
     "T-7563",
     1796696765,
     0
+   ],
+   [
+    "T-4184",
+    1796698264,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   13223,
-   11
+   13225,
+   10
   ]
  },
  "operators": [
@@ -1381,10 +1392,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "9:51 PM",
+  "at": "9:54 PM",
   "why": "",
-  "at_iso": "2026-12-08T02:51:00+00:00",
+  "at_iso": "2026-12-08T02:54:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:54 PM ET</p></section>"
  }
 }

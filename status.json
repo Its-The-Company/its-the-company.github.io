@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T22:25:29.507448+00:00",
+ "at": "2026-12-08T22:28:30.477590+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 15366,
+   "seconds": 15547,
    "finished": null
   },
   {
@@ -30,11 +30,19 @@
    "task": "[build] T-4181 fix red unit test",
    "model": "",
    "started": "2026-12-08T21:56:37.528Z",
-   "seconds": 1731,
+   "seconds": 1912,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-7796 unit check halves",
+   "model": "",
+   "started": "2026-12-08T22:27:55.000Z",
+   "seconds": 35,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris x2, Odalys",
  "recent": [
   {
    "name": "pernille",
@@ -121,7 +129,7 @@
   "week_pct": 73.21,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T22:25:00+00:00",
+  "read_at": "2026-12-08T22:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -214,7 +222,7 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -223,14 +231,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T17:22:00-05:00",
+   "at": "2026-12-08T17:25:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T17:25:00-05:00",
+  "at": "2026-12-08T17:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -255,17 +263,17 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-7796 unit check halves",
    "model": null,
-   "since": null,
+   "since": "2026-12-08T22:27:55.000Z",
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "next",
-   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
+   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
    "model": null,
    "since": null,
    "next": []
@@ -312,6 +320,14 @@
     "at": "2026-12-08T21:56:37.528Z",
     "o": "c",
     "task": "T-4181"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Split the merge unit check in two halves",
+    "at": "2026-12-08T22:27:55.000Z",
+    "o": "c",
+    "task": "T-7796"
    }
   ],
   "src": "plan",
@@ -465,7 +481,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T22:25:23Z",
+  "at": "2026-12-08T22:28:10Z",
   "s": {
    "T-4181": [
     "mergetest",
@@ -507,7 +523,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T22:25:23Z",
+  "at": "2026-12-08T22:28:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -523,9 +539,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7281,
+    "held": 7284,
     "retry": null,
-    "parked": 2704
+    "parked": 2706
    },
    "cur": [],
    "ld": [
@@ -535,8 +551,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T22:24:36Z",
-    "ld": 3.0,
+    "at": "2026-12-08T22:27:21Z",
+    "ld": 2.3,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -592,15 +608,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T22:25:29+00:00"
+   "at": "2026-12-08T22:28:30+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T22:25:29+00:00"
+   "at": "2026-12-08T22:28:30+00:00"
   }
  },
  "fw": {
-  "at": 1796768631,
+  "at": 1796768878,
   "s": [
    [
     "main",
@@ -784,16 +800,9 @@
       1796766985,
       0,
       0
-     ],
-     [
-      "T-0956",
-      1,
-      1796766985,
-      0,
-      0
      ]
     ],
-    3,
+    4,
     1
    ],
    [
@@ -1295,12 +1304,17 @@
     "T-4183",
     1796766803,
     0
+   ],
+   [
+    "T-7795",
+    1796768807,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14398,
+   14402,
    9
   ]
  },
@@ -1387,13 +1401,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 6,
-  "total": 8,
-  "at": "5:25 PM",
+  "total": 9,
+  "at": "5:28 PM",
   "why": "",
-  "at_iso": "2026-12-08T22:25:00+00:00",
+  "at_iso": "2026-12-08T22:28:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:28 PM ET</p></section>"
  }
 }

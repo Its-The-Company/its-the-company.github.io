@@ -28,6 +28,18 @@ Board line: T-7541 (an Investor #325 c7461953169, from T-7532). Base 23b6cf71bf9
 
 The gating decision recorded under slice 1 below stands (Ines may overrule).
 
+## Left (Idris, 12-07 6:15 PM ET): frames still not taken
+
+The 18:1x try exited 75 before anything ran: xc.sh's Simulator gate read "1 Simulator(s) in use here (an app
+running in it)". The app is app.pywidget (pid 81421, started 5:46:37 PM) in iPhone 17e FCC3968B, left by my own T-7563
+--here run; no xcodebuild is running. It holds the gate until it is stopped (simctl terminate was refused before, so
+an Operator or a Simulator reset is needed). Then: in pywidget/ios `xcodegen generate`; from the worktree root
+`tools/xc_run.sh T-7541 --here -- test -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'
+-resultBundlePath "/Volumes/SANDISK SSD/company-scratch/T-7541-idris/t7541-seen.xcresult"
+-only-testing:PyWidgetUITests/EditorThemeMakerUITests` (foreground, long timeout), export attachments into the
+scratch folder, look at the three frames, keep them in documents/app/editor-themes-seen/, finishing commit.
+Code, docs page, seen test and Pernille's review are already on main (merge 5c9914bba5); nothing else is left.
+
 ## Left (Idris, 12-07 3:45 PM ET)
 
 History: this lane's commits were <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at 1:10 PM (parked/b3/20261207-131055-35131) and are back on personal/b3 by

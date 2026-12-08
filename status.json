@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T23:05:45.638443+00:00",
+ "at": "2026-12-08T23:08:46.677311+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 17782,
+   "seconds": 17963,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-5797 animation self-report",
    "model": "",
    "started": "2026-12-08T22:50:38.074Z",
-   "seconds": 907,
+   "seconds": 1088,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7718 layout title whole",
    "model": "",
    "started": "2026-12-08T23:01:46.245Z",
-   "seconds": 239,
+   "seconds": 420,
    "finished": null
   }
  ],
@@ -80,25 +80,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 293,
+  "runnable_count": 294,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 17.0,
-   "resets_at": "2026-12-09T00:39:59.603152+00:00",
+   "pct": 18.0,
+   "resets_at": "2026-12-08T19:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T17:57:58.472629-05:00",
-   "source": "usage",
-   "left": 83.0,
+   "read_at": "2026-12-08T18:08:12.820643-05:00",
+   "source": "live",
+   "left": 82.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 35.0,
-   "resets_at": "2026-12-13T06:59:59.603175+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T17:57:58.472629-05:00",
-   "source": "usage",
+   "read_at": "2026-12-08T18:08:12.820643-05:00",
+   "source": "live",
    "left": 65.0,
    "left_words": "of your weekly allowance left"
   },
@@ -109,7 +109,7 @@
    "read_at": "2026-12-08T17:57:58.472629-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T17:57:58.472629-05:00"
+  "read_at": "2026-12-08T18:08:12.820643-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -129,7 +129,7 @@
   "week_pct": 73.05,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T23:05:00+00:00",
+  "read_at": "2026-12-08T23:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -238,7 +238,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T18:05:00-05:00",
+  "at": "2026-12-08T18:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -419,7 +419,7 @@
    }
   ],
   "count": {
-   "next": 293,
+   "next": 294,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -481,13 +481,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T23:05:45Z",
+  "at": "2026-12-08T23:08:46Z",
   "s": {
-   "T-7823": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-7231": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -501,12 +496,10 @@
    ]
   },
   "nm": {
-   "T-7823": "Acknowledgements large-text test reaches its row in Settings",
    "T-7231": "Measure the widget tap time after the warm-up skip",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7823": "Idris",
    "T-7231": "Idris",
    "T-4477": "Idris",
    "T-6886": "Idris",
@@ -515,7 +508,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T23:05:45Z",
+  "at": "2026-12-08T23:08:46Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -531,9 +524,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7322,
+    "held": 7325,
     "retry": null,
-    "parked": 1353
+    "parked": 1356
    },
    "cur": [],
    "ld": [
@@ -543,8 +536,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T23:05:46Z",
-    "ld": 2.09,
+    "at": "2026-12-08T23:07:58Z",
+    "ld": 1.68,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -560,17 +553,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T23:04:07Z",
-    "ld": 1.62,
+    "at": "2026-12-08T23:07:40Z",
+    "ld": 2.82,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     392.9,
+     395.0,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -600,15 +591,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T23:05:45+00:00"
+   "at": "2026-12-08T23:08:46+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T23:05:45+00:00"
+   "at": "2026-12-08T23:08:46+00:00"
   }
  },
  "fw": {
-  "at": 1796771012,
+  "at": 1796771254,
   "s": [
    [
     "main",
@@ -854,7 +845,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1294,7 +1285,7 @@
   "x": [
    "held",
    "T-4188",
-   14437,
+   14441,
    9
   ]
  },
@@ -1384,10 +1375,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "6:05 PM",
+  "at": "6:09 PM",
   "why": "",
-  "at_iso": "2026-12-08T23:05:00+00:00",
+  "at_iso": "2026-12-08T23:09:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:09 PM ET</p></section>"
  }
 }

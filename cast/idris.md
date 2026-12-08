@@ -44,6 +44,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4187 a2 12-07 19:40: T-7004 chess 556bcd8ca3, T-7006 dot 57262234c3 settled on main (3e2ddc43c6), whole unit 4393/0. Open: chess/dot Simulator sights + memory/tap times (research/inbound/chess-limits.md has host figures), Pernille re-review. Lesson: the settle also needs the premades' corner block copied from countdown.py (XL sizes) and first_renders.py/premade_catalog.py re-run.
 - T-7686 12-07 23:30: failure mark moves bottom right under a top-right refresh button (CornerMark.corner); partial, Home Screen sight left on the board. Lesson: `ls | head -50` hid an existing documents/app/widget-buttons.md that I overwrote; check a "new page" path with `test -e` before writing. Pixel drawings in MacBook xcresults are not copied here, so "seen" needs a person or a local shot.
 - T-7465 12-07 23:50: Lows L1-L3 on 20019ca15e fixed 84622b42ca (sweepTemps by inode ctime, setDate seam), 34/0 J-...-2343-...-3509b2. Open: review. Lesson: --local exit 75 can hold 15 min; loop it in the background with --out.
+- T-7515 12-08: 6910fed125, Dice Medium reads label on 5 parts (headings, spacers, line), Small none; unit 4429/0. Open: Pernille review. Lesson: pgrep -f in a wait loop matches itself; wait on a sleep's output file.
 {% endraw %}
 
 

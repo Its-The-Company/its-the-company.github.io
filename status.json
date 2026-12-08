@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T03:52:34.575783+00:00",
+ "at": "2026-12-08T03:55:37.384334+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[build] T-7543 widget Parameter field",
    "model": "",
    "started": "2026-12-08T00:33:43.066Z",
-   "seconds": 11931,
+   "seconds": 12114,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
   "week_pct": 47.53,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T03:52:00+00:00",
+  "read_at": "2026-12-08T03:55:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -133,7 +133,7 @@
     "t": "The 1.0 showcase premades are built and in the Gallery",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-07T22:45:07-05:00",
+    "at": "2026-12-07T22:55:14-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -197,7 +197,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T22:52:00-05:00",
+  "at": "2026-12-07T22:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -436,26 +436,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T03:51:28Z",
+  "at": "2026-12-08T03:55:37Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796701348767
+    1796701357384
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796698708767
+    1796698717384
    ],
    "T-7465": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1796701168767
+    1796701177384
    ],
-   "T-7450": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+   "T-7543": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4477": [
@@ -475,7 +475,7 @@
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7465": "Redesign the Projects page with previews, folders and...",
-   "T-7450": "Pinch to zoom the Builder preview",
+   "T-7543": "One script, many widgets: a Parameter field",
    "T-4477": "People build a widget from blocks without code",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
@@ -483,7 +483,7 @@
    "T-4183": "Idris",
    "T-4186": "Idris",
    "T-7465": "Maren",
-   "T-7450": "Idris",
+   "T-7543": "Idris",
    "T-4477": "Idris",
    "T-5795": "Pernille",
    "T-7542": "Idris",
@@ -500,7 +500,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T03:51:28Z",
+  "at": "2026-12-08T03:55:37Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -512,13 +512,13 @@
     "parked": 4
    },
    "m": {
-    "checking": 12,
-    "inline": 31,
+    "checking": 16,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
-    "held": 6167,
+    "held": 6172,
     "retry": null,
-    "parked": 2384
+    "parked": 2388
    },
    "cur": [
     [
@@ -527,7 +527,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     12
+     16
     ]
    ],
    "ld": [
@@ -537,12 +537,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T03:51:28Z",
-    "ld": 1.04,
+    "at": "2026-12-08T03:55:38Z",
+    "ld": 9.51,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.1,
+     19.7,
      228.3
     ],
     "ss": [
@@ -550,21 +550,21 @@
      953.7
     ],
     "sn": [
-     "iPhone 17e"
+     "pywidget-wk-check"
     ]
    },
    "macbook": {
-    "at": "2026-12-08T03:44:31Z",
-    "ld": 22.0,
+    "at": "2026-12-08T03:54:07Z",
+    "ld": 6.1,
     "c": 12,
     "sb": 2,
     "dk": [
-     344.6,
+     344.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -595,15 +595,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T03:52:34+00:00"
+   "at": "2026-12-08T03:55:37+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T03:51:28+00:00"
+   "at": "2026-12-08T03:55:23+00:00"
   }
  },
  "fw": {
-  "at": 1796701781,
+  "at": 1796702069,
   "s": [
    [
     "main",
@@ -938,36 +938,12 @@
    ],
    [
     "a",
-    "T-5795/Pernille",
-    "building",
-    1796701507,
-    [
-     [
-      "T-4673",
-      1,
-      1796701507,
-      0,
-      0
-     ],
-     [
-      "T-7003",
-      1,
-      1796701507,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-7686/Idris",
     "building",
     1796701146,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1000,7 +976,22 @@
    0
   ],
   "pr": 1,
-  "q": [],
+  "q": [
+   [
+    "T-4186",
+    [
+     "T-6859",
+     "T-7274",
+     "T-7479",
+     "T-7519",
+     "T-7520",
+     "T-7522",
+     "T-7666"
+    ],
+    0,
+    ""
+   ]
+  ],
   "t": [
    "T-7465",
    1796701154,
@@ -1322,7 +1313,7 @@
   "x": [
    "held",
    "T-4188",
-   13284,
+   13288,
    11
   ]
  },
@@ -1343,7 +1334,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-07T22:45:07-05:00"
+   "at": "2026-12-07T22:55:14-05:00"
   },
   {
    "w": "Operator",
@@ -1386,10 +1377,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "10:52 PM",
+  "at": "10:55 PM",
   "why": "",
-  "at_iso": "2026-12-08T03:52:00+00:00",
+  "at_iso": "2026-12-08T03:55:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:55 PM ET</p></section>"
  }
 }

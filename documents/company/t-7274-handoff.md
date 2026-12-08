@@ -38,10 +38,15 @@ Run Edit with AI previews inside the preview sandbox. Parts 1, 3 and 4 are built
 3. Unchecked: install on iOS 18 (no iOS 18 runtime on the Mac mini or the runner: only 26.0 and 27.x).
 4. Separate lines from the 12-07 review: T-7723 (hard-stopped preview reports internal_error) and T-7724 (prove the
    guard refuses other monitoring callbacks).
-5. From Idris's review of 694bcd2568 (pywidget/docs/reviews/t4186-694bcd25-idris.md, OK to land): M1, a test that
-   sends a message near each size <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> over the XPC session (a project near 11 MB, a reply near 2 MB), before
-   `offered` turns on; L1, the app's side of the session has no handler for messages the sandbox sends unasked; L2,
-   the reply cap is checked only after one extra copy of the reply.
+5. Idris's review of 694bcd2568 (pywidget/docs/reviews/t4186-694bcd25-idris.md): M1, L1, L2 and the Info are
+   written but NOT built or tested, <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at refs/wip/T-7274-xpc-<span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> (d6be682b80; restore with
+   `git cherry-pick d6be682b80` or `git checkout d6be682b80 -- <files>`). What it holds: host session sets an
+   incoming-message handler that ends the session on any unasked message (L1); reply length checked before the Data
+   copy (L2); the extension answers an unreadable message with an empty body (Info); test-build-only `.fill` and
+   `.knock` calls; three new AIPreviewSandboxTests (project near projectMax hashed in the sandbox, reply at replyMax
+   and one byte over, unasked message ends the session); ai-edit.md paragraph. Session of 12-08 5:00-5:50 AM never got
+   a runner slot (exit 75 every try: the 2-job cap, account a ahead). Next: build-for-testing, the plan's runs, then
+   commit and ask Idris to review.
 {% endraw %}
 
 </div>

@@ -40,7 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-7671 12-07: a limit is also other budgets' floor (ui_budget max(CHECK_UNIT_S)); grep test pins for derived values. Shell suites run only via tests/run.sh.
 - T-7099 12-04: a redone step lands in other words (2 of 17 lines alike), so "adds nothing main lacks" by lines alone never fires; files redone by the task's after-<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">park</span> work, records left out, does. Limit: same-file partials read redone.
 - T-7194 12-04: before cutting slots, check what holds the queue's own <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>. Check slots were taken over while their job still ran (a dropped land ref stops only an unstarted job), so 24% of runner time served nobody. Cap in-work by in_work_cap(); verify with land_xc.jsonl "capped" rows. 12-04 (2): a cap in caller code binds only checkouts on a base that has it; split over-cap admissions by whether the queued commit descends from the fix (T-7226).
 - T-4956 11-18: ticked lines leave the board for log/board-archive.md; a claim release writes a new slot, whose mtime is the release time.
@@ -51,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7053 12-03 (2): attribute waiting.jsonl task-hours to each task's latest sent_back cause (ref stack via merge-base); refs' "tasks" field names only the tip task. Review reds were 25%: a check run after the session ends costs a whole park.
 - T-7053 12-03: littles_wait's L is real parked work: each merge-road red parks the lane's whole stack (many tasks). Read sent_back.jsonl + merge-road logs before blaming the count. xcodebuild "with N failures" counts assertions, not tests.
 - T-7185 rev 12-04: a list seam depends on every unrounded height above the card; one fixed head proves one size.
+- T-7795 12-08: find the serializer before building around it. Lanes take personal_tick.sh .merge-road before merge.sh, so lane runs never overlap there (max 1 in 24 h): groups and a second seat can only see copies. Also check runner_watch red episodes (main red 5:38-8:17 AM) before blaming the turn.
 {% endraw %}
 
 

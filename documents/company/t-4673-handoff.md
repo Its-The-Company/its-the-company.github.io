@@ -98,6 +98,50 @@ Checked before building, 2026-12-07 ET. Nothing fetched; tools/terms_guard.py un
   can reach it. If #479 says no: day_phases.py is built against the relay on a made-up feed, labelled as made up,
   and the line stays open.
 - **day_phases.py** still waits on T-4704 (time and stop Settings fields) and on the stop ids; not started.
+
+## 12-08 session (T-5795, lane-a3): review lows and stop ids committed; Day phases built, <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> untested on Xcode
+
+#479 was answered A (an Investor c7495780694, 2026-12-07 3:52 PM ET, log/rulings.md). **In this commit** (host-tested):
+- **Idris's four review lows on the relay** (13592d3fa7): a feed time before 1970 or past year 9999 is left out at
+  decode (`_time`, `TIME_MAX`), so `iso()` never raises and one bad row no longer drops every reply; stop and route ids
+  are matched with `fullmatch` (a trailing newline is refused); the TLS handshake moved out of `accept()` into the
+  request's own thread with a 10 s limit (`_Server.get_request`, `Handler.setup`; idle connections close after 30 s),
+  so a client that connects and stays silent no longer holds the relay; a test of the 403 for an outside client.
+  The three behaviour tests fail on the old code (checked in a scratch copy). Relay suite 24 tests, both interpreters.
+- **Stop ids from the MTA's list.** tools/terms_guard.py opens `https://rrgtfsfeeds.s3.amazonaws.com/gtfs_subway.zip`
+  only while its copy does not exist (CLOSED_ONCE, as the licensing page); tests/terms_guard_test.py 103/0. Downloaded
+  once through terms_guard.fetch, 2026-12-08 2:20 AM ET, HTTP 200, 5,606,305 bytes: research/inbound/mta/gtfs_subway.zip,
+  row in sources.md. From its stops.txt and stop_times.txt: **125 St downtown is A15S** (stop A15 "125 St"; B trips
+  to Brighton Beach and D trips to Coney Island-Stillwell Av call at A15S, direction 1) and **34 St-Herald Sq uptown
+  is D17N** (stop D17 "34 St-Herald Sq"; B to Bedford Park Blvd and 145 St, D to Norwood-205 St, direction 0). The
+  other 125 St stops (116, 225, 621) carry the 1, 2/3 and 4/5/6, and R17 (34 St-Herald Sq) the N/Q/R/W.
+  The ruling's other two reads (one api.mta.info page for the feed's address, the relay's feed reads) are not opened.
+
+**Built but not committed: Day phases** (`refs/wip/T-4673-day-phases` = afc842b668, the whole slice on top of this
+session's base; the same diff as a patch in the scratch folder T-4673-pernille). day_phases.py on `ui.Screens` and
+`feed.get` with `only` and `lead=600`; its Page (server, four `time` starts, B/D toggles, weekdays only, today's
+three); registered as free (pro-flags.json, catalog.json and its tree, the Python and Swift lists and counts 19 -> 20,
+widgetkit_check.sh's lane names; test_lane counts `feed` as answered in the extension); test_premade_day_phases.py
+(24); premade-inputs.md s3.13, s2.8, s4.2; CATALOG.md. host_keep on that tree: both interpreters, 50 suites, 6,714
+tests, 0 failed. **Not committed because no Xcode run came back:** the build-for-testing with its 6 touched Swift test
+classes was queued as J-20261208-0315-land-chk-a5ab71-1-199904 (tree d94ad4d7) and had 2 jobs ahead of it at the
+hand-in (3:55 AM ET); every earlier ask, 2:38 AM to 3:13 AM, was exit 75. The next session restores the ref
+(`git checkout refs/wip/T-4673-day-phases -- <its 28 paths>`), regenerates the project, asks the same xc_run
+build-for-testing (an unchanged tree reads that job's result), then the unit target, and commits.
+
+Left, in order:
+1. Land the parked Day phases slice (above).
+2. The relay's network source: read the one api.mta.info page (saved under research/inbound/mta/) for the subway
+   feed's address, add the relay's narrow terms_guard route (B/D feed only, at most every 30 s, only while a test
+   runs), and a source beside FileSource.
+3. The Simulator: trust the relay's certificate (`xcrun simctl keychain <device> add-root-cert`, untested), set the
+   Page's server to the relay, and see the four views at 7:00 AM, 1:00 PM, 6:00 PM and 11:00 PM with real B and D
+   times in both transit phases (the Done-when). A UI test that seeds the file, as PremadePageUITests does for Site
+   status.
+4. Night's sunrise (plan s4.2) is not drawn; T-4704's `stop` field and the Page's Save refusals for equal or
+   out-of-order starts; a `choice` row for each phase's view. Maren: the look (no frames yet) and the DRAFT words; the
+   credit is on Medium and Large only, not Small. The Screens timeline at 7:00 AM is 41 entries and 254 KB, near
+   the 256 KiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (the Screens drop the farthest ticks past it).
 {% endraw %}
 
 </div>

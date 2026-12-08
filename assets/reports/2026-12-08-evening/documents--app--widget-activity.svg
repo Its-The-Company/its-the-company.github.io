@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="836" viewBox="0 0 780 836" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/widget_activity_svg.py (Idris, T-6649 2026-12-01, T-7544 2026-12-08). No generated image. -->
+  <title id="t">How Widget run logs and Activity name a widget, what a missing file shows, and the ways into Activity</title>
+  <desc id="d">Top left: the name. A premade is named by its title. Otherwise, if the widget's last drawing names it, that name is used, with its ID in brackets when another widget has the same name. Otherwise the ID is shown. Top right: the Activity status. If the widget's code file is in a project, or the widget is a premade, the status is worked out from its runs. If an own widget's file is gone, the status is Failed in red, with File not found first. Bottom: three ways open a widget's Activity page, which lists every run of 14 days with its output and error: the editor's More menu, a failing widget's tap, and, new, the project screen's Last runs row. The row shows the widget's name and its latest three runs, newest first, for example Finished at 4:12 PM, Error at 3:52 PM with ValueError: no tide times for Brighton, Finished at 3:32 PM; a widget never run says No runs yet. The row and Activity both read the same run log, log/widgets/id/runs.jsonl. The row shows no Failing since, badge or durations, which are the failing card's.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .m { font-size: 12px; font-family: Menlo, "SF Mono", monospace; fill: #4a4f57; }
+    .ok { font-size: 13px; fill: #2f855a; font-weight: 600; }
+    .no { font-size: 13px; fill: #c53030; font-weight: 600; }
+    .q { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .name { fill: #eef3fb; stroke: #3b6db3; stroke-width: 2; }
+    .on { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .bad { fill: #fdecec; stroke: #c53030; stroke-width: 2; }
+    .old { fill: #fdecec; stroke: #c53030; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .new { fill: #f6f7f9; stroke: #3b6db3; stroke-width: 2; }
+    .row { fill: #ffffff; stroke: #c9ccd2; stroke-width: 1; }
+    .l { stroke: #4a4f57; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+  </style>
+  <text class="h" x="30" y="34">A widget's name, its Activity status when its file is gone, and the ways into Activity</text>
+  <text class="s" x="30" y="54">Top left: WidgetNames (the rule Edit Widget's list uses). Top right: ActivityStripView.parts. Bottom: ProjectLastRuns.</text>
+  <text class="b" x="30" y="86">The name, in Widget run logs and the Activity heading</text>
+  <rect class="q" x="30" y="100" width="210" height="46" rx="8"/>
+  <text class="b" x="44" y="128">Is it a premade?</text>
+  <path class="l" d="M240,123 L262,123"/>
+  <text class="s" x="244" y="115">yes</text>
+  <rect class="name" x="262" y="100" width="118" height="46" rx="8"/>
+  <text class="b" x="274" y="122">its title</text>
+  <text class="s" x="274" y="138">Countdown</text>
+  <path class="l" d="M135,146 L135,172"/>
+  <text class="s" x="141" y="164">no</text>
+  <rect class="q" x="30" y="172" width="210" height="46" rx="8"/>
+  <text class="b" x="44" y="192">Does its last drawing</text>
+  <text class="b" x="44" y="208">name it?</text>
+  <path class="l" d="M240,195 L262,195"/>
+  <text class="s" x="244" y="187">yes</text>
+  <rect class="name" x="262" y="172" width="118" height="62" rx="8"/>
+  <text class="b" x="274" y="192">that name</text>
+  <text class="s" x="274" y="208">Sites; a twin of</text>
+  <text class="s" x="274" y="224">a premade gets (id)</text>
+  <path class="l" d="M135,218 L135,252"/>
+  <text class="s" x="141" y="240">no</text>
+  <rect class="name" x="30" y="252" width="210" height="40" rx="8"/>
+  <text class="b" x="44" y="277">its ID, as before</text>
+  <text class="b" x="420" y="86">The Activity status</text>
+  <rect class="q" x="420" y="100" width="330" height="46" rx="8"/>
+  <text class="b" x="434" y="120">Is this an own widget whose code file</text>
+  <text class="b" x="434" y="136">is in no project on this phone?</text>
+  <path class="l" d="M500,146 L500,182"/>
+  <text class="s" x="506" y="168">no</text>
+  <path class="l" d="M670,146 L670,182"/>
+  <text class="s" x="676" y="168">yes</text>
+  <rect class="on" x="420" y="182" width="160" height="70" rx="8"/>
+  <text class="h" x="434" y="206">from its runs</text>
+  <text class="s" x="434" y="224">Working, Failing,</text>
+  <text class="s" x="434" y="240">Not run yet, ...</text>
+  <rect class="bad" x="596" y="182" width="154" height="110" rx="8"/>
+  <text class="h" x="610" y="206">Failed</text>
+  <text class="s" x="610" y="224">File not found ·</text>
+  <text class="s" x="610" y="240">Last run 11:02</text>
+  <text class="s" x="610" y="262">already failing: keeps</text>
+  <text class="s" x="610" y="278">its words, adds the error</text>
+  <rect class="old" x="30" y="310" width="720" height="76" rx="8"/>
+  <text class="b" x="46" y="332">Build 10 (issue #411, 3:08 to 3:22): Widget run logs listed folder IDs (pywidget.premade.ladder10,</text>
+  <text class="b" x="46" y="350">b6cc8adb-...sites); Activity had no heading; its status read Working, in green, beside File not</text>
+  <text class="b" x="46" y="368">found; and Run logs never passed the file to Activity. A premade never says File not found.</text>
+  <line x1="30" y1="410" x2="750" y2="410" stroke="#c9ccd2" stroke-width="1"/>
+  <text class="h" x="30" y="440">The ways into a widget's Activity (T-7544 adds the project's Last runs row)</text>
+  <text class="s" x="30" y="460">Every way opens the same page, which reads the one run log; the row reads that log too.</text>
+  <rect class="q" x="30" y="482" width="200" height="50" rx="8"/>
+  <text class="b" x="44" y="503">Editor, More menu</text>
+  <text class="s" x="44" y="521">Activity</text>
+  <path class="l" d="M230,507 C 420,507 440,536 548,536"/>
+  <rect class="q" x="30" y="544" width="200" height="50" rx="8"/>
+  <text class="b" x="44" y="565">A failing widget's tap</text>
+  <text class="s" x="44" y="583">the card, or its badge</text>
+  <path class="l" d="M230,569 C 420,569 440,560 548,560"/>
+  <rect class="new" x="30" y="606" width="200" height="50" rx="8"/>
+  <text class="b" x="44" y="627">Project screen</text>
+  <text class="s" x="44" y="645">a widget's Last runs row</text>
+  <path class="l" d="M230,631 C 420,631 440,584 548,584"/>
+  <rect class="on" x="548" y="520" width="202" height="80" rx="8"/>
+  <text class="h" x="562" y="544">Activity</text>
+  <text class="s" x="562" y="562">every run of 14 days,</text>
+  <text class="s" x="562" y="578">its output and its error</text>
+  <rect class="q" x="470" y="640" width="280" height="60" rx="8"/>
+  <text class="b" x="484" y="662">the widget's run log, read by both</text>
+  <text class="m" x="484" y="684">log/widgets/&lt;id&gt;/runs.jsonl</text>
+  <path class="l" d="M649,640 L649,600"/>
+  <path class="l" d="M130,656 L130,672"/>
+  <rect class="new" x="30" y="672" width="400" height="150" rx="8"/>
+  <text class="s" x="44" y="694">LAST RUNS</text>
+  <rect class="row" x="44" y="702" width="372" height="110" rx="10"/>
+  <text class="h" x="58" y="722">Next tide</text>
+  <circle cx="64" cy="738" r="7" fill="#2f855a"/>
+  <path d="M60,738 l3,3 l5,-6" stroke="#ffffff" stroke-width="1.8" fill="none"/>
+  <text class="b" x="78" y="742">Finished</text>
+  <text class="s" x="346" y="742">4:12 PM</text>
+  <circle cx="64" cy="758" r="7" fill="#c53030"/>
+  <path d="M61,755 l6,6 M67,755 l-6,6" stroke="#ffffff" stroke-width="1.8" fill="none"/>
+  <text class="b" x="78" y="762">Error</text>
+  <text class="s" x="346" y="762">3:52 PM</text>
+  <text class="s" x="78" y="779">ValueError: no tide times for Brighton</text>
+  <circle cx="64" cy="795" r="7" fill="#2f855a"/>
+  <path d="M60,795 l3,3 l5,-6" stroke="#ffffff" stroke-width="1.8" fill="none"/>
+  <text class="b" x="78" y="799">Finished</text>
+  <text class="s" x="346" y="799">3:32 PM</text>
+  <path d="M402,736 l5,5 l-5,5" stroke="#8a9099" stroke-width="1.6" fill="none"/>
+  <path class="l" d="M430,700 C 450,700 450,670 470,670"/>
+  <text class="s" x="470" y="726">The latest three runs, newest first:</text>
+  <text class="s" x="470" y="742">Finished, Stopped, or Error and its</text>
+  <text class="s" x="470" y="758">one line. Never run: No runs yet.</text>
+  <text class="s" x="470" y="774">A tap opens that widget's Activity.</text>
+  <text class="s" x="470" y="796">No Failing since, badge or durations:</text>
+  <text class="s" x="470" y="812">those are the failing card's (T-4182).</text>
+</svg>

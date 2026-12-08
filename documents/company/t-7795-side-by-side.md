@@ -67,7 +67,18 @@ at all, the next line is `merge.sh` (the leader waiting a few seconds for a ride
 `tests/merge_side_by_side_test.sh` (the personal-pool fixture: the real tick, a stand-in `merge.sh` that holds a lane's run so
 two overlap): off, in four forms (no file, false, the string "true", not JSON), the old wait; on, a second lane enters while
 the first is in `merge.sh`, a third waits, the first lands and the second after it; a lane's own lock, a lock with no lane, a
-busy mark, a live and a dead second seat; off again with a pair in; a red of the second; `road_held` and `road_check`.
+busy mark, a live and a dead second seat, a dead one swept with the switch off or the first lock free, a killed holder, a live seat past the 3-hour ceiling, a nested \"on\" key read as off; off again with a pair in; a red of the second; `road_held` and `road_check`.
+
+Known limit, written down (Pernille's review of e3b5bf2a18, finding 3): a takeover of a gone holder's lock, the second seat's
+and the first lock's alike, moves the lock aside with `mv`, reads its pid, and removes it only if it is still the holder it
+meant, else moves it back. Between the move-aside and the move-back no lock is there, so a third run's `mkdir` can win it;
+the mover's move-back then finds a directory in its place. It is one run's tick in a window of milliseconds, only when a
+lock changes hands in that same moment, and merge.sh's own ticket lock still lets one fast-forward of main happen at a
+time, so the cost is two lanes where one was meant (three runs at most) and never a double merge of one branch (the
+lane's `.busy` mark and `.landing` look stay). A fix that is the same for both locks is not small: it needs a guard
+directory every taker, plain `mkdir` ones too, honours, or a lock that is renamed to its new holder in one step. Not done
+here. `seat_sweep` (a dead second seat removed on every tick that reaches the lock, switch on or off) uses the same
+`seat_take`, so it has the same window and no new one.
 
 To turn on: one real pair watched through (two lane branches with different files; each lane's `merge-road-<lane>.log`; the
 rows in `ops/metrics/merge.jsonl` with `group` or `rode_with` if they were grouped, and their `turn_wait_s`), then the file.

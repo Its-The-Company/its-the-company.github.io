@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1005" height="1620" viewBox="0 0 1005 1620" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Maren for T-7331 (2026-12-08). No generated image, no outside asset. Same method and
+       tokens as project-screen.svg (T-6807): each frame is drawn once in <defs> with colour tokens (CSS custom
+       properties) and the row is placed twice, under .light and under .dark. Units inside a frame are iPhone points
+       (393 pt wide), placed at 0.75 px a point. Tokens are the Swiss editorial set (creative/approved.md item 10;
+       pywidget/docs/design/new-look/swiss.py INKS). Nothing new: no colour, type or shape beyond that set. -->
+  <title id="t">Where Live Activities and Controls go on the project screen: two more groups after Widgets, and each opens as a widget does. Light above, dark below.</title>
+  <desc id="d">Two rows of the same three frames, the top row in the light appearance and the bottom row in the dark one. Frame 1, the project screen for a project called Tide, with the line 5 parts, 1 shared file, and five groups in order: Widgets with two small cards, Next tide and Tide chart; Controls with one row, Refresh tides, Button, runs fetch_tides(); Live Activities with one row, Tide watch, Lock Screen and Dynamic Island; Pages with one row, Tide table; and Shared with tides.py, used by every part. A project with no Control or Live Activity shows neither heading. Frame 2, the Control Refresh tides opened on the Builder's Setup: a back button to Tide, its name, and a pencil that starts editing; the Control drawn at real size on a grey field with a Button and Toggle control under it; one Settings section in two parts, What it shows (Name: Refresh tides; Symbol: arrow.clockwise) and What it does (When tapped: Run fetch_tides); and a line saying the person adds it from Control Center, the Lock Screen or the Action button. Frame 3, the Live Activity Tide watch opened the same way: the Lock Screen banner at real size on a grey field with a Lock Screen and Dynamic Island control under it; one Settings section in two parts, What it shows (Title: Tide watch; Shows: Next high tide) and What starts and updates it (Started by: Run watch in tides.py; Ends: After 8 hours); and a line saying a script starts it and updates it while PyWidget runs.</desc>
+  <style>
+    svg, .light { --ground:#FFFFFF; --fill:#F1F1EF; --field:#F1F1EF; --line:#D6D6D3; --text:#111111; --text2:#595959; --accent:#C8281D; --rule:#111111; --seg:#FFFFFF; --band:#ECECE9; --bezel:#111111; }
+    .dark { --ground:#101010; --fill:#222222; --field:#1C1C1C; --line:#333333; --text:#F2F2F0; --text2:#A3A3A3; --accent:#FF6B5B; --rule:#F2F2F0; --seg:#3A3A3A; --band:#262626; --bezel:#6B6B6B; }
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: var(--text); font-size: 17px; }
+    .m { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 15px; }
+    .big { font-size: 52px; font-weight: 800; letter-spacing: -1.9px; }
+    .h { font-weight: 600; }
+    .s15 { font-size: 15px; }
+    .s13 { font-size: 13px; }
+    .s20 { font-size: 20px; font-weight: 600; }
+    .cap { font-size: 11px; font-weight: 600; letter-spacing: .6px; }
+    .x2 { fill: var(--text2); }
+    .ac { fill: var(--accent); }
+    .head { font-size: 28px; font-weight: 700; letter-spacing: -.4px; fill: #111111; }
+    .sub { font-size: 15px; fill: #595959; }
+    .band { font-size: 13px; font-weight: 600; letter-spacing: .8px; fill: var(--text2); }
+    .w1 { fill: #FFFFFF; } .w2 { fill: #9FD3F0; } .w3 { fill: #CFE6F3; }
+    .gr { fill: var(--ground); } .fl { fill: var(--fill); } .fd { fill: var(--field); } .ln { fill: var(--line); } .ru { fill: var(--rule); }
+    .bz { fill: var(--ground); stroke: var(--bezel); stroke-width: 5; }
+    .stk { fill: none; stroke: var(--text2); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .sta { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .stt { fill: none; stroke: var(--text); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  </style>
+  <defs>
+    <!-- The widgets of project-screen.svg, same drawing, small enough for a card. A widget keeps its own colours in both appearances. -->
+    <g id="wsmall">
+      <rect width="158" height="158" rx="22" fill="#0E4A6E"/>
+      <text x="16" y="30" class="w2" style="font-size:12px;font-weight:700;letter-spacing:.6px">HIGH TIDE</text>
+      <text x="16" y="82" class="w1" style="font-size:44px;font-weight:700;letter-spacing:-1px">4:12</text>
+      <text x="16" y="102" class="w1" style="font-size:15px;font-weight:600">PM</text>
+      <path d="M16 122 q15 -10 30 0 t30 0 t30 0 t30 0" fill="none" stroke="#5FB4E0" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="16" y="146" class="w3" style="font-size:12px">Brighton</text>
+    </g>
+    <g id="wmedium">
+      <rect width="338" height="158" rx="22" fill="#0E4A6E"/>
+      <text x="16" y="30" class="w2" style="font-size:13px;font-weight:700;letter-spacing:.6px">BRIGHTON, TODAY</text>
+      <path d="M16 100 C60 40 100 40 140 100 S220 160 264 100 S310 62 322 70" fill="none" stroke="#5FB4E0" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="140" cy="100" r="6" fill="#FFFFFF"/>
+      <text x="16" y="146" class="w1" style="font-size:13px;font-weight:600">High 4:12 PM</text>
+    </g>
+    <!-- The refresh arrow of the widget's refresh button, centred on 0,0 (as drawn in project-screen.svg, circle at 136,22). -->
+    <g id="refresh" transform="translate(-136 -22)">
+      <path d="M131.5 19.5 a5.5 5.5 0 1 0 6.5 -2.6" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M138.4 13.6 l0 4 l-3.8 .4" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- A Control (Control Center, 184 x 72 pt), in the person's own colours. -->
+    <g id="ctl">
+      <rect width="184" height="72" rx="24" fill="#0E4A6E"/>
+      <circle cx="36" cy="36" r="20" fill="#2F6A8E"/>
+      <use xlink:href="#refresh" href="#refresh" transform="translate(36 36) scale(1.5)"/>
+      <text x="68" y="34" class="w1" style="font-size:15px;font-weight:600">Refresh tides</text>
+      <text x="68" y="52" class="w3" style="font-size:12px">Tide</text>
+    </g>
+    <!-- A Live Activity on the Lock Screen (337 x 96 pt), in the person's own colours. -->
+    <g id="live">
+      <rect width="337" height="96" rx="24" fill="#0E4A6E"/>
+      <text x="18" y="28" class="w2" style="font-size:12px;font-weight:700;letter-spacing:.6px">TIDE WATCH</text>
+      <text x="319" y="28" class="w3" style="font-size:12px" text-anchor="end">in 1 h 20 min</text>
+      <text x="18" y="58" class="w1" style="font-size:22px;font-weight:700;letter-spacing:-.3px">High tide 4:12 PM</text>
+      <rect x="18" y="72" width="301" height="6" rx="3" fill="#2F6A8E"/>
+      <rect x="18" y="72" width="196" height="6" rx="3" fill="#5FB4E0"/>
+    </g>
+    <!-- Status bar and home indicator. -->
+    <g id="status">
+      <text x="44" y="36" class="s15 h">9:41</text>
+      <rect x="337" y="25" width="25" height="12" rx="3.5" class="stt" style="stroke-width:1.4"/>
+      <rect x="339.5" y="27.5" width="18" height="7" rx="1.5" class="ru" style="fill:var(--text)"/>
+      <rect x="131" y="784" width="131" height="5" rx="2.5" style="fill:var(--text)"/>
+    </g>
+    <!-- Row glyphs: a page, a function, a Control, a Live Activity; a chevron; the back and the edit (pencil) buttons. -->
+    <g id="chip-page"><rect width="36" height="36" class="fd"/><rect x="11" y="8" width="14" height="20" class="sta" style="stroke-width:2"/><path d="M14 14 h8 M14 18 h8 M14 22 h5" class="sta" style="stroke-width:1.6"/></g>
+    <g id="chip-fn"><rect width="36" height="36" class="fd"/><text x="18" y="24" text-anchor="middle" class="m ac" style="font-size:14px;font-weight:700">{ }</text></g>
+    <g id="chip-ctl"><rect width="36" height="36" class="fd"/><circle cx="18" cy="18" r="13" fill="#0E4A6E"/><use xlink:href="#refresh" href="#refresh" transform="translate(18 18) scale(.95)"/></g>
+    <g id="chip-live"><rect width="36" height="36" class="fd"/><rect x="3" y="10" width="30" height="16" rx="8" fill="#0E4A6E"/><rect x="8" y="15" width="12" height="2" rx="1" fill="#FFFFFF"/><rect x="8" y="20" width="20" height="2" rx="1" fill="#5FB4E0"/></g>
+    <path id="chev" d="M0 0 l7 7 l-7 7" class="stk"/>
+    <g id="back"><path d="M24 70 l-8 8 l8 8" class="sta"/></g>
+    <g id="pencil"><path d="M338 88 l-1 8 l8 -1 l17 -17 l-7 -7 z M349 71 l7 7" class="sta" style="stroke-width:2"/></g>
+
+    <!-- FRAME 1: the project screen with its two new groups. Widgets, Controls, Live Activities, Pages, Shared. -->
+    <g id="f1">
+      <rect width="393" height="800" rx="44" class="bz"/>
+      <use xlink:href="#status" href="#status"/>
+      <use xlink:href="#back" href="#back"/>
+      <text x="30" y="84" class="ac">Projects</text>
+      <text x="16" y="150" class="big">Tide</text>
+      <text x="16" y="178" class="s15 x2">5 parts, 1 shared file</text>
+
+      <rect x="16" y="198" width="361" height="2" class="ru"/>
+      <text x="16" y="224" class="h">Widgets</text>
+      <rect x="16" y="236" width="175.5" height="3" class="ru"/>
+      <rect x="16" y="239" width="175.5" height="85" class="fl"/>
+      <use xlink:href="#wsmall" href="#wsmall" transform="translate(64.25 242) scale(.5)"/>
+      <text x="16" y="344" class="s15 h">Next tide</text>
+      <text x="16" y="361" class="s13 x2">Small</text>
+      <rect x="201.5" y="236" width="175.5" height="3" class="ru"/>
+      <rect x="201.5" y="239" width="175.5" height="85" class="fl"/>
+      <use xlink:href="#wmedium" href="#wmedium" transform="translate(204.75 242) scale(.5)"/>
+      <text x="201.5" y="344" class="s15 h">Tide chart</text>
+      <text x="201.5" y="361" class="s13 x2">Medium</text>
+
+      <rect x="16" y="380" width="361" height="2" class="ru"/>
+      <text x="16" y="406" class="h">Controls</text>
+      <use xlink:href="#chip-ctl" href="#chip-ctl" x="16" y="418"/>
+      <text x="64" y="434">Refresh tides</text>
+      <text x="64" y="451" class="s13 x2">Button. Runs fetch_tides()</text>
+      <use xlink:href="#chev" href="#chev" x="366" y="429"/>
+      <rect x="64" y="466" width="313" height="1" class="ln"/>
+
+      <rect x="16" y="480" width="361" height="2" class="ru"/>
+      <text x="16" y="506" class="h">Live Activities</text>
+      <use xlink:href="#chip-live" href="#chip-live" x="16" y="518"/>
+      <text x="64" y="534">Tide watch</text>
+      <text x="64" y="551" class="s13 x2">Lock Screen and Dynamic Island</text>
+      <use xlink:href="#chev" href="#chev" x="366" y="529"/>
+      <rect x="64" y="566" width="313" height="1" class="ln"/>
+
+      <rect x="16" y="580" width="361" height="2" class="ru"/>
+      <text x="16" y="606" class="h">Pages</text>
+      <use xlink:href="#chip-page" href="#chip-page" x="16" y="618"/>
+      <text x="64" y="634">Tide table</text>
+      <text x="64" y="651" class="s13 x2">A page you open in the app</text>
+      <use xlink:href="#chev" href="#chev" x="366" y="629"/>
+      <rect x="64" y="666" width="313" height="1" class="ln"/>
+
+      <rect x="16" y="680" width="361" height="2" class="ru"/>
+      <text x="16" y="706" class="h">Shared</text>
+      <text x="377" y="706" class="s13 x2" text-anchor="end">Used by every part</text>
+      <use xlink:href="#chip-fn" href="#chip-fn" x="16" y="718"/>
+      <text x="64" y="734" class="m">tides.py</text>
+      <text x="64" y="751" class="s13 x2">Data function: fetch_tides()</text>
+      <use xlink:href="#chev" href="#chev" x="366" y="729"/>
+      <rect x="64" y="766" width="313" height="1" class="ln"/>
+
+      <text x="0" y="840" class="s20"><tspan class="ac">1</tspan>  Two groups, after Widgets</text>
+      <text x="0" y="866" class="s15 x2">Controls, then Live Activities, then Pages.</text>
+      <text x="0" y="886" class="s15 x2">A group with none has no heading, as today.</text>
+    </g>
+
+    <!-- FRAME 2: a Control opened on Setup, as a widget is. -->
+    <g id="f2">
+      <rect width="393" height="800" rx="44" class="bz"/>
+      <use xlink:href="#status" href="#status"/>
+      <use xlink:href="#back" href="#back"/>
+      <text x="30" y="84" class="ac">Tide</text>
+      <text x="196.5" y="84" class="h" text-anchor="middle">Refresh tides</text>
+      <use xlink:href="#pencil" href="#pencil" transform="translate(0 -4)"/>
+
+      <rect x="16" y="104" width="361" height="148" class="fl"/>
+      <use xlink:href="#ctl" href="#ctl" x="104.5" y="142"/>
+      <rect x="16" y="264" width="361" height="30" rx="15" class="fl"/>
+      <rect x="18" y="266" width="178.5" height="26" rx="13" style="fill:var(--seg)"/>
+      <text x="107.25" y="284" class="s13 h" text-anchor="middle">Button</text>
+      <text x="287.75" y="284" class="s13" text-anchor="middle">Toggle</text>
+
+      <rect x="16" y="318" width="361" height="2" class="ru"/>
+      <text x="16" y="344" class="h">Settings</text>
+      <rect x="16" y="356" width="361" height="186" class="fd"/>
+      <text x="28" y="378" class="cap x2">WHAT IT SHOWS</text>
+      <text x="28" y="408">Name</text>
+      <text x="352" y="408" class="x2" text-anchor="end">Refresh tides</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="396"/>
+      <rect x="28" y="422" width="349" height="1" class="ln"/>
+      <text x="28" y="452">Symbol</text>
+      <text x="352" y="452" class="x2 m" text-anchor="end" style="font-size:13px">arrow.clockwise</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="440"/>
+      <rect x="16" y="468" width="361" height="1" class="ln"/>
+      <text x="28" y="490" class="cap x2">WHAT IT DOES</text>
+      <text x="28" y="520">When tapped</text>
+      <text x="352" y="520" class="x2" text-anchor="end">Run fetch_tides</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="508"/>
+
+      <text x="20" y="580" class="s13 x2">The person adds it from Control Center, the</text>
+      <text x="20" y="598" class="s13 x2">Lock Screen or the Action button, as iOS</text>
+      <text x="20" y="616" class="s13 x2">places it; this screen sets what it is.</text>
+
+      <text x="0" y="840" class="s20"><tspan class="ac">2</tspan>  A Control opens on Setup</text>
+      <text x="0" y="866" class="s15 x2">Drawn at real size, then the one Settings</text>
+      <text x="0" y="886" class="s15 x2">section. The pencil starts Edit (T-7446).</text>
+    </g>
+
+    <!-- FRAME 3: a Live Activity opened on Setup, as a widget is. -->
+    <g id="f3">
+      <rect width="393" height="800" rx="44" class="bz"/>
+      <use xlink:href="#status" href="#status"/>
+      <use xlink:href="#back" href="#back"/>
+      <text x="30" y="84" class="ac">Tide</text>
+      <text x="196.5" y="84" class="h" text-anchor="middle">Tide watch</text>
+      <use xlink:href="#pencil" href="#pencil" transform="translate(0 -4)"/>
+
+      <rect x="16" y="104" width="361" height="148" class="fl"/>
+      <use xlink:href="#live" href="#live" x="28" y="130"/>
+      <rect x="16" y="264" width="361" height="30" rx="15" class="fl"/>
+      <rect x="18" y="266" width="178.5" height="26" rx="13" style="fill:var(--seg)"/>
+      <text x="107.25" y="284" class="s13 h" text-anchor="middle">Lock Screen</text>
+      <text x="287.75" y="284" class="s13" text-anchor="middle">Dynamic Island</text>
+
+      <rect x="16" y="318" width="361" height="2" class="ru"/>
+      <text x="16" y="344" class="h">Settings</text>
+      <rect x="16" y="356" width="361" height="238" class="fd"/>
+      <text x="28" y="378" class="cap x2">WHAT IT SHOWS</text>
+      <text x="28" y="408">Title</text>
+      <text x="352" y="408" class="x2" text-anchor="end">Tide watch</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="396"/>
+      <rect x="28" y="422" width="349" height="1" class="ln"/>
+      <text x="28" y="452">Shows</text>
+      <text x="352" y="452" class="x2" text-anchor="end">Next high tide</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="440"/>
+      <rect x="16" y="468" width="361" height="1" class="ln"/>
+      <text x="28" y="490" class="cap x2">WHAT STARTS AND UPDATES IT</text>
+      <text x="28" y="520">Started by</text>
+      <text x="352" y="520" class="x2" text-anchor="end">Run watch() in tides.py</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="508"/>
+      <rect x="28" y="534" width="349" height="1" class="ln"/>
+      <text x="28" y="564">Ends</text>
+      <text x="352" y="564" class="x2" text-anchor="end">After 8 hours</text>
+      <use xlink:href="#chev" href="#chev" x="360" y="552"/>
+
+      <text x="20" y="634" class="s13 x2">A script starts it and updates it while</text>
+      <text x="20" y="652" class="s13 x2">PyWidget runs. The Lock Screen and the</text>
+      <text x="20" y="670" class="s13 x2">Dynamic Island are two displays of one.</text>
+
+      <text x="0" y="840" class="s20"><tspan class="ac">3</tspan>  A Live Activity opens the same way</text>
+      <text x="0" y="866" class="s15 x2">The display, then Settings in two parts:</text>
+      <text x="0" y="886" class="s15 x2">what it shows, what starts and updates it.</text>
+    </g>
+
+    <!-- One row of the three frames, coloured by whichever appearance it is placed under. -->
+    <g id="row">
+      <rect width="1005" height="740" style="fill:var(--band)"/>
+      <use xlink:href="#f1" href="#f1" transform="translate(30 46) scale(.75)"/>
+      <use xlink:href="#f2" href="#f2" transform="translate(355 46) scale(.75)"/>
+      <use xlink:href="#f3" href="#f3" transform="translate(680 46) scale(.75)"/>
+    </g>
+  </defs>
+
+  <rect width="1005" height="1620" fill="#FFFFFF"/>
+  <text x="30" y="46" class="head">Where Live Activities and Controls sit on the project screen</text>
+  <text x="30" y="74" class="sub">T-7331, from #325 c7427559648. Not built: T-7148 and T-7149 are P3. Swiss look (creative/approved.md item 10). Light above, dark below.</text>
+
+  <g class="light">
+    <use xlink:href="#row" href="#row" y="96"/>
+    <text x="30" y="126" class="band">LIGHT</text>
+  </g>
+  <g class="dark">
+    <use xlink:href="#row" href="#row" y="846"/>
+    <text x="30" y="876" class="band">DARK: STUDIO'S BLACK AND GREYS</text>
+  </g>
+  <text x="30" y="1606" class="sub" style="font-size:13px">Drawn by hand as code. The Control and the Live Activity keep their own colours in both rows. The tab bar is not drawn. Notes: project-screen.md.</text>
+</svg>

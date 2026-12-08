@@ -24,6 +24,11 @@ and git checkout refs/wip/T-7479-maren^3 -- pywidget/docs/screenshots/t7479
 
 Her check 2 red (5 editor colour tests) was the runner's slot 0 keeping a custom theme; fixed by 38c26e1485, follow-up
 T-7785. Next: restore, run `python3 tools/feature_session.py plan T-4186 T-7479` and its checks, commit.
+
+## Update (Maren, 2026-12-08 12:25 PM ET)
+Restored and fitted; editor.md now says the word dims at 100% and the arrow keeps its colour. Checks green: host 25 suites
+both interpreters; unit filters and ConsoleToggle/ConsoleEditor/EditorGate UI run exit 0 on the MacBook runner (21 executed,
+4 EditorGateUITests <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">G3</span> skipped, 0 failures). Committed in one step; the merge ticks the line.
 {% endraw %}
 
 </div>

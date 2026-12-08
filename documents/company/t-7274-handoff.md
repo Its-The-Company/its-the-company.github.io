@@ -38,15 +38,12 @@ Run Edit with AI previews inside the preview sandbox. Parts 1, 3 and 4 are built
 3. Unchecked: install on iOS 18 (no iOS 18 runtime on the Mac mini or the runner: only 26.0 and 27.x).
 4. Separate lines from the 12-07 review: T-7723 (hard-stopped preview reports internal_error) and T-7724 (prove the
    guard refuses other monitoring callbacks).
-5. Idris's review of 694bcd2568 (pywidget/docs/reviews/t4186-694bcd25-idris.md): M1, L1, L2 and the Info are
-   written but NOT built or tested, <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> at refs/wip/T-7274-xpc-<span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> (d6be682b80; restore with
-   `git cherry-pick d6be682b80` or `git checkout d6be682b80 -- <files>`). What it holds: host session sets an
-   incoming-message handler that ends the session on any unasked message (L1); reply length checked before the Data
-   copy (L2); the extension answers an unreadable message with an empty body (Info); test-build-only `.fill` and
-   `.knock` calls; three new AIPreviewSandboxTests (project near projectMax hashed in the sandbox, reply at replyMax
-   and one byte over, unasked message ends the session); ai-edit.md paragraph. Session of 12-08 5:00-5:50 AM never got
-   a runner slot (exit 75 every try: the 2-job cap, account a ahead). Next: build-for-testing, the plan's runs, then
-   commit and ask Idris to review.
+5. Idris's review of 694bcd2568: M1, L1, L2 and the Info are landed in 1e4c0f0d0f (from refs/wip/T-7274-xpc-<span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>,
+   plus one fix: an unasked message that arrives before Session.init finishes now closes the process after init).
+   AIPreviewSandboxTests 11/11, J-20261208-1143-land-chk-a5ab71-2-539018 (near-cap project 8,388,605 bytes of files,
+   11,360,486 on the session, answered in 0.15 s; a reply at replyMax 2,031,616 bytes in 0.02 s). Next: Idris reviews
+   1e4c0f0d0f. The plan's Editor UI filters were not run: the runner narrowed to the touched class, and the change
+   does not touch the Editor. The whole target runs at merge.
 {% endraw %}
 
 </div>

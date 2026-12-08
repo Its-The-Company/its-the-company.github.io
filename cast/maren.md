@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-07 T-0447: 2nd pass on 56 prompt pictures PASS (board note, this commit). Lesson: at AX5, UIAlertController scrolls title/Cancel out of view with a field and hyphenates; that is the system's, note it, don't fail it.
 - 12-07 T-6757: failure mark vs refresh button decided (screens.md box "The failure mark and the refresh button"; state-spec s2 note): button stays top right (Investor #325 c7141696226), the slot moves to bottom right; build line T-7686 (Idris). Lessons: a screens.md "## " box needs an anchor+fingerprint (how_it_works.py missing() fails otherwise); board_tick add wants a docs page in an app line's Done when.
 - 12-07 T-7647: Siri/Shortcut words, copy-card T-0510 rows 26-39 (title: main.py = project name). Lesson: Apple leaves the app name out of responses; name PyWidget only where the next step is.
+- 12-08 T-7479: Code Size row seen light/dark, doc says the arrow does not dim at 100%. Lesson: xc_run exit 75 with "your turn is kept" = ask again; the UI run took ~12 min, so background it and wait with tools/with_timeout.py sleep.
 {% endraw %}
 
 

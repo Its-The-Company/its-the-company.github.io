@@ -1,0 +1,55 @@
+---
+layout: "default"
+title: "T-6961 handoff: the Invisible background"
+section: "documents"
+description: "Partial, research only. No code yet. Source: an Investor #325 c7372164600 (3:21 AM ET 12-03)."
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6961-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 48 · Tue Dec 8</span><span><code>ops/plans/T-6961-handoff.md</code></span></div><h1>T-6961 handoff: the Invisible background</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Partial, research only. No code yet. Source: an Investor #325 c7372164600 (3:21 AM ET 12-03).
+
+## The two limits, checked against Apple's pages
+
+1. **A widget can't learn where it sits on the Home Screen.** Apple's `TimelineProviderContext` page lists everything
+   WidgetKit tells a widget about how it appears: its family (Small, Medium and so on), its size in points, the
+   environments it might appear in, and whether it is a preview in the widget gallery. No place on the screen, no row,
+   no column, no page. Saved 2026-12-08 2:36 PM ET:
+   `research/inbound/apple/developer.apple.com/documentation_widgetkit_timelineprovidercontext.md-bdebc0a5.html`
+   (https://developer.apple.com/documentation/widgetkit/timelineprovidercontext.md). Neither page read offers the
+   wallpaper to an app; the line's own statement that no API gives it was not checked further this session.
+2. **Tinted and Clear replace a widget's own look.** The Human Interface Guidelines' Widgets page (saved 2026-11-04,
+   T-1443, `research/inbound/apple/developer.apple.com/design_human-interface-guidelines_widgets.md-d0d8b773.html`):
+   "people choose from different appearances for widgets: light, dark, clear, and tinted"; "In a clear appearance,
+   the system desaturates the widget and adds translucency, highlights, and the Liquid Glass material"; "In a tinted
+   appearance, the system desaturates the widget and its content, then applies a person's selected tint color." So an
+   Invisible background only lines up in the light and dark (full colour) appearances, and the app must say so.
+
+One fetch this session asked for a page that isn't there (a guessed name for "preparing widgets for additional
+contexts", 404); it was not retried under other names.
+
+## Evan's example picture
+
+`research/inbound/325/20261203T082137-IMG_7387.png`: 1179 by 2556 pixels (a 393 by 852 point iPhone at 3x), an
+empty Home Screen page in edit mode (the jiggle mode's two buttons at the top, page dots, the Dock with four apps),
+over a dark water wallpaper. It is the source the feature crops from. Whether an edit-mode screenshot draws the
+wallpaper at the same scale and place as the ordinary Home Screen is not known; it is measured before a crop is
+trusted.
+
+## Left, in order
+
+1. Measure the Home Screen grid per model and icon size (Small and Large icons): the top inset of row 1, the column
+   and row <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span>, the widget sizes, from Simulator screenshots with widgets placed at known places, per iPhone and
+   iPad the Simulator has; a table in `pywidget/python/pywidget_builder` with its source run named per row.
+2. The Builder's premade background "Invisible": pick a screenshot (Photos picker, kept in the app's container, never
+   sent), choose the size, row and column; the widget draws the crop.
+3. The app's warnings: a new wallpaper, a moved widget, Tinted or Clear, a dimmed dark wallpaper.
+4. Seen on the iPhone 17e Simulator: a Small and a Large widget placed where the person said, light and dark; docs
+   in `documents/app/builder-files.md`.
+{% endraw %}
+
+</div>

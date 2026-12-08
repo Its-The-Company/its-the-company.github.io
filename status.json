@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T18:39:11.318469+00:00",
+ "at": "2026-12-08T18:42:29.904459+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-4181 widget process steps",
    "model": "",
    "started": "2026-12-08T17:53:24.563Z",
-   "seconds": 2746,
+   "seconds": 2945,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-5796 test widgets batch",
    "model": "",
    "started": "2026-12-08T17:53:36.427Z",
-   "seconds": 2734,
+   "seconds": 2933,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 1787,
+   "seconds": 1986,
    "finished": null
   }
  ],
@@ -121,7 +121,7 @@
   "week_pct": 64.84,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T18:39:00+00:00",
+  "read_at": "2026-12-08T18:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -143,18 +143,6 @@
     "m": "sonnet",
     "e": "medium",
     "at": "2026-12-08T13:20:19-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-5795",
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T13:39:03-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -211,14 +199,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T13:37:00-05:00",
+   "at": "2026-12-08T13:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T13:39:00-05:00",
+  "at": "2026-12-08T13:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -457,7 +445,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T18:39:11Z",
+  "at": "2026-12-08T18:42:11Z",
   "s": {
    "T-7775": [
     "mergetest",
@@ -481,32 +469,24 @@
     "on main 8:27 AM ET",
     1796736477000,
     ""
-   ],
-   "T-5795": [
-    "merged",
-    "on main 5:04 AM ET",
-    1796724286000,
-    ""
    ]
   },
   "nm": {
    "T-7775": "Keep the large-text form's date button inside its card",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-4477": "People build a widget from blocks without code",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4184": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
-   "T-5795": "Pernille",
    "T-7563": "Idris",
    "T-7331": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-08T18:39:11Z",
+  "at": "2026-12-08T18:42:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -522,9 +502,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7055,
+    "held": 7058,
     "retry": null,
-    "parked": 2767
+    "parked": 2770
    },
    "cur": [],
    "ld": [
@@ -534,12 +514,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T18:38:45Z",
-    "ld": 25.28,
+    "at": "2026-12-08T18:42:11Z",
+    "ld": 13.93,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.8,
+     29.3,
      228.3
     ],
     "ss": [
@@ -589,15 +569,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T18:39:11+00:00"
+   "at": "2026-12-08T18:42:29+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T18:39:11+00:00"
+   "at": "2026-12-08T18:42:23+00:00"
   }
  },
  "fw": {
-  "at": 1796755023,
+  "at": 1796755270,
   "s": [
    [
     "main",
@@ -910,7 +890,7 @@
     1796754019,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1284,12 +1264,17 @@
     "T-4183",
     1796754905,
     0
+   ],
+   [
+    "T-5795",
+    1796755287,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14171,
+   14175,
    8
   ]
  },
@@ -1320,15 +1305,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-08T13:20:19-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T13:39:03-05:00"
   },
   {
    "w": "Operator",
@@ -1367,12 +1343,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "1:39 PM",
+  "lanes": 4,
+  "total": 7,
+  "at": "1:42 PM",
   "why": "",
-  "at_iso": "2026-12-08T18:39:00+00:00",
+  "at_iso": "2026-12-08T18:42:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:39 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:42 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T10:31:32.633932+00:00",
+ "at": "2026-12-08T10:34:36.367570+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -26,19 +26,18 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "pernille",
    "task": "[report] morning",
    "model": "opus",
    "started": "2026-12-08T10:31:29.184Z",
-   "seconds": 3,
-   "finished": null,
-   "effort": "medium"
+   "seconds": null,
+   "finished": "2026-12-08T10:32:59.904000+00:00"
   }
  ],
- "who": "Pernille",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -91,7 +90,7 @@
   "week_pct": 49.23,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T10:31:00+00:00",
+  "read_at": "2026-12-08T10:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -177,7 +176,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T05:31:00-05:00",
+  "at": "2026-12-08T05:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -190,18 +189,17 @@
  "pool": null,
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[report] morning",
-   "model": "opus",
-   "since": "2026-12-08T10:31:29.184Z",
-   "next": [],
-   "effort": "medium"
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
    "model": null,
    "since": null,
    "next": []
@@ -240,17 +238,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Pernille",
-    "k": "report",
-    "t": "Morning",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-08T10:31:29.184Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -388,17 +376,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T10:31:25Z",
+  "at": "2026-12-08T10:34:05Z",
   "s": {
    "T-7764": [
     "mergeq",
     "1st to merge",
-    1796725225770
+    1796725205208
    ],
    "T-7708": [
     "mergeq",
     "2nd to merge",
-    1796725765770
+    1796725745208
    ],
    "T-4477": [
     "merged",
@@ -419,11 +407,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T10:31:25Z",
+  "at": "2026-12-08T10:34:05Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 1,
+    "checking": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -431,24 +419,15 @@
     "parked": 5
    },
    "m": {
-    "checking": 22,
-    "inline": 11,
+    "checking": null,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
-    "held": 6567,
+    "held": 6570,
     "retry": null,
-    "parked": 2580
+    "parked": 2583
    },
-   "cur": [
-    [
-     [
-      "T-7708"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     22
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -456,12 +435,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T10:31:00Z",
-    "ld": 2.12,
+    "at": "2026-12-08T10:34:05Z",
+    "ld": 2.09,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.8,
+     16.6,
      228.3
     ],
     "ss": [
@@ -473,17 +452,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T10:26:39Z",
-    "ld": 26.54,
+    "at": "2026-12-08T10:31:52Z",
+    "ld": 20.91,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     342.1,
+     344.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -514,15 +492,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T10:31:32+00:00"
+   "at": "2026-12-08T10:34:36+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T10:31:19+00:00"
+   "at": "2026-12-08T10:34:36+00:00"
   }
  },
  "fw": {
-  "at": 1796725811,
+  "at": 1796725936,
   "s": [
    [
     "main",
@@ -845,7 +823,7 @@
     1796722418,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1036,7 +1014,7 @@
   "x": [
    "held",
    "T-4188",
-   13684,
+   13686,
    10
   ]
  },
@@ -1100,13 +1078,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 4,
-  "total": 5,
-  "at": "5:31 AM",
+  "total": 4,
+  "at": "5:34 AM",
   "why": "",
-  "at_iso": "2026-12-08T10:31:00+00:00",
+  "at_iso": "2026-12-08T10:34:00+00:00",
   "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:34 AM ET</p></section>"
  }
 }

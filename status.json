@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T02:24:02.519237+00:00",
+ "at": "2026-12-08T02:27:04.320994+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[build] T-7543 widget Parameter field",
    "model": "",
    "started": "2026-12-08T00:33:43.066Z",
-   "seconds": 6619,
+   "seconds": 6801,
    "finished": null
   }
  ],
@@ -123,7 +123,7 @@
   "week_pct": 45.83,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T02:24:00+00:00",
+  "read_at": "2026-12-08T02:27:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -169,7 +169,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -178,14 +178,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T21:21:00-05:00",
+   "at": "2026-12-07T21:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T21:24:00-05:00",
+  "at": "2026-12-07T21:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -424,27 +424,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T02:23:50Z",
+  "at": "2026-12-08T02:26:50Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796696570473
+    1796696570548
    ],
    "T-4187": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796695190473
-   ],
-   "T-7563": [
-    "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796695190473
+    "mergeq",
+    "2nd to merge",
+    1796696510548
    ],
    "T-7676": [
-    "mergeq",
-    "4th to merge",
-    1796695130473
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796696810548
    ],
    "T-5795": [
     "merged",
@@ -462,7 +457,6 @@
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4187": "Scripts run, ask questions and stop cleanly",
-   "T-7563": "Check the Home Screen guide on the Simulator",
    "T-7676": "Line up \"Ada\" in the large-text prompt form",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-4186": "The editor completes code, shows errors and previews"
@@ -470,7 +464,6 @@
   "wk": {
    "T-4184": "Idris",
    "T-4187": "Idris",
-   "T-7563": "Idris",
    "T-7676": "Idris",
    "T-5795": "Pernille",
    "T-4186": "Idris",
@@ -487,11 +480,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T02:23:50Z",
+  "at": "2026-12-08T02:26:50Z",
   "mq": {
    "n": {
     "checking": 2,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -499,13 +492,13 @@
     "parked": 7
    },
    "m": {
-    "checking": 24,
-    "inline": 13,
+    "checking": 13,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2092
+    "parked": 2095
    },
    "cur": [
     [
@@ -514,15 +507,15 @@
      ],
      "iPhone app tests",
      "MacBook",
-     24
+     27
     ],
     [
      [
-      "T-7563"
+      "T-7676"
      ],
-     "iPhone app tests",
+     "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     24
+     0
     ]
    ],
    "ld": [
@@ -532,12 +525,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T02:23:27Z",
-    "ld": 1.51,
+    "at": "2026-12-08T02:26:21Z",
+    "ld": 1.35,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.4,
+     18.3,
      228.3
     ],
     "ss": [
@@ -590,15 +583,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T02:24:02+00:00"
+   "at": "2026-12-08T02:27:04+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T02:24:02+00:00"
+   "at": "2026-12-08T02:26:50+00:00"
   }
  },
  "fw": {
-  "at": 1796696613,
+  "at": 1796696737,
   "s": [
    [
     "main",
@@ -1033,8 +1026,8 @@
    ]
   ],
   "t": [
-   "T-7563",
-   1796696477,
+   "",
+   0,
    [],
    null
   ],
@@ -1318,13 +1311,18 @@
     "T-4477",
     1796693951,
     0
+   ],
+   [
+    "T-7563",
+    1796696765,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   13197,
-   11
+   13199,
+   10
   ]
  },
  "operators": [
@@ -1378,10 +1376,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "9:24 PM",
+  "at": "9:27 PM",
   "why": "",
-  "at_iso": "2026-12-08T02:24:00+00:00",
+  "at_iso": "2026-12-08T02:27:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:24 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:27 PM ET</p></section>"
  }
 }

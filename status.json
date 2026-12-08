@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T15:54:16.498266+00:00",
+ "at": "2026-12-08T15:57:41.463355+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7781 tests ignore live switch",
    "model": "",
    "started": "2026-12-08T15:38:45.714Z",
-   "seconds": 930,
+   "seconds": 1135,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 290,
+  "runnable_count": 288,
   "blocked_count": 17
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 50.84,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T15:54:00+00:00",
+  "read_at": "2026-12-08T15:57:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -187,7 +187,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T10:54:00-05:00",
+  "at": "2026-12-08T10:57:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -300,22 +300,8 @@
     "o": "c"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Keep proportions on the resize handles;...",
-    "s": "next",
-    "o": "c"
-   },
-   {
     "k": "design",
     "t": "Draw the Builder mockups again with a...",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Open Edit with AI as a chat over the Builder",
     "s": "next",
     "o": "c"
    },
@@ -332,34 +318,56 @@
     "t": "Fix the MacBook test jobs that keep failing",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "s": "next",
+    "o": "c"
+   },
+   {
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix the failed MacBook job for...",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
    {
     "w": "Idris",
-    "t": "The tests for the link between the app and Python now wait for the real event instead of...",
-    "at": "2026-12-08T10:11:00-05:00"
-   },
-   {
-    "w": "Ines",
-    "t": "One checklist of 105 steps now covers every open iPhone check for build 15, tagged by whether...",
-    "at": "2026-12-08T09:21:00-05:00"
+    "t": "In the Builder, zoomed in on a widget, two fingers now slide it around as they zoom, and a...",
+    "at": "2026-12-08T10:56:00-05:00"
    },
    {
     "w": "Idris",
-    "t": "In the largest text size, the label \"Day\" in the question form now starts at the same left edge...",
-    "at": "2026-12-08T08:58:00-05:00"
+    "t": "On the iPhone Simulator, Edit with AI opens its chat over the Builder with the widget still in...",
+    "at": "2026-12-08T10:56:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "The tests for the link between the app and Python now wait for the real event instead of...",
+    "at": "2026-12-08T10:11:00-05:00"
    }
   ],
   "count": {
-   "next": 290,
+   "next": 288,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 23,
+   "n": 25,
    "rows": [
+    [
+     "T-7458",
+     "Keep proportions on the..."
+    ],
+    [
+     "T-7459",
+     "Open Edit with AI as a chat..."
+    ],
     [
      "T-7199",
      "Shorten the real-clock waits..."
@@ -375,14 +383,6 @@
     [
      "T-7782",
      "Probe the MacBook at six..."
-    ],
-    [
-     "T-7515",
-     "Say where Dice and coin..."
-    ],
-    [
-     "T-7686",
-     "Move the failure mark off..."
     ]
    ]
   }
@@ -426,49 +426,43 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T15:54:16Z",
+  "at": "2026-12-08T15:57:41Z",
   "s": {
-   "T-4477": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796744236498
-   ],
    "T-7723": [
     "mergeq",
-    "2nd to merge",
-    1796735476498
+    "1st to merge",
+    1796735501463
    ],
    "T-7544": [
-    "mergeq",
-    "3rd to merge",
-    1796743936498
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796745401463
+   ],
+   "T-5795": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-7781": [
     "merged",
     "on main 10:38 AM ET",
     1796744308000,
     "Operator"
-   ],
-   "T-5795": [
-    "merged",
-    "on main 5:04 AM ET",
-    1796724286000,
-    ""
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
    "T-7723": "Report a hard-stopped preview as stopped, not an error",
    "T-7544": "Show a widget's last runs on its project",
-   "T-7781": "Queue test runs in order instead of turning them away",
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery"
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
+   "T-7781": "Queue test runs in order instead of turning them away"
   },
   "wk": {
-   "T-4477": "Idris",
    "T-7723": "Pernille",
    "T-7544": "Idris",
-   "T-7781": "Odalys",
    "T-5795": "Pernille",
+   "T-7781": "Odalys",
+   "T-7458": "Idris",
+   "T-7459": "Idris",
    "T-7199": "Idris",
    "T-7792": "Ines",
    "T-7711": "Idris",
@@ -478,17 +472,15 @@
    "T-7456": "Idris",
    "T-7457": "Idris",
    "T-7450": "Idris",
-   "T-7676": "Idris",
-   "T-7543": "Idris",
-   "T-7452": "Pernille"
+   "T-7676": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-08T15:54:16Z",
+  "at": "2026-12-08T15:57:41Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -496,22 +488,22 @@
     "parked": 5
    },
    "m": {
-    "checking": 17,
-    "inline": 92,
+    "checking": 1,
+    "inline": 166,
     "conflicted": null,
     "failed": null,
-    "held": 6890,
+    "held": 6894,
     "retry": null,
-    "parked": 2903
+    "parked": 2906
    },
    "cur": [
     [
      [
-      "T-4477"
+      "T-7544"
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     1
     ]
    ],
    "ld": [
@@ -521,12 +513,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T15:54:07Z",
-    "ld": 3.52,
+    "at": "2026-12-08T15:57:20Z",
+    "ld": 4.81,
     "c": 8,
     "sb": 1,
     "dk": [
-     31.7,
+     31.9,
      228.3
     ],
     "ss": [
@@ -538,8 +530,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T15:53:17Z",
-    "ld": 4.8,
+    "at": "2026-12-08T15:56:51Z",
+    "ld": 6.45,
     "c": 12,
     "sb": 2,
     "dk": [
@@ -547,7 +539,7 @@
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -579,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T15:54:16+00:00"
+   "at": "2026-12-08T15:57:41+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T15:54:16+00:00"
+   "at": "2026-12-08T15:57:41+00:00"
   }
  },
  "fw": {
-  "at": 1796745143,
+  "at": 1796745278,
   "s": [
    [
     "main",
@@ -895,6 +887,15 @@
     1
    ],
    [
+    "a",
+    "T-4187/Idris",
+    "building",
+    1796745123,
+    [],
+    0,
+    0
+   ],
+   [
     "b",
     "T-4184/Idris",
     "building",
@@ -937,7 +938,7 @@
     "T-4477",
     [
      "T-6718",
-     "T-6856"
+     "T-6961"
     ],
     0,
     ""
@@ -1138,7 +1139,7 @@
   "x": [
    "held",
    "T-4188",
-   14006,
+   14008,
    11
   ]
  },
@@ -1202,10 +1203,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "10:54 AM",
+  "at": "10:57 AM",
   "why": "",
-  "at_iso": "2026-12-08T15:54:00+00:00",
+  "at_iso": "2026-12-08T15:57:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:57 AM ET</p></section>"
  }
 }

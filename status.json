@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T17:51:24.115712+00:00",
+ "at": "2026-12-08T17:54:29.699450+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,33 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-4181 widget process steps",
+   "model": "",
+   "started": "2026-12-08T17:53:24.563Z",
+   "seconds": 65,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-5796 test widgets batch",
+   "model": "",
+   "started": "2026-12-08T17:53:36.427Z",
+   "seconds": 53,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-7331 room for Live Activities",
+   "model": "",
+   "started": "2026-12-08T17:53:44.626Z",
+   "seconds": 45,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -80,7 +105,7 @@
   "week_pct": 64.84,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T17:51:00+00:00",
+  "read_at": "2026-12-08T17:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -171,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T12:47:00-05:00",
+   "at": "2026-12-08T12:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T12:51:00-05:00",
+  "at": "2026-12-08T12:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,10 +221,18 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[build] T-4181 widget process steps",
    "model": null,
-   "since": null,
+   "since": "2026-12-08T17:53:24.563Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-7331 room for Live Activities",
+   "model": null,
+   "since": "2026-12-08T17:53:44.626Z",
    "next": []
   },
   {
@@ -233,18 +266,35 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Widgets refresh on their own and by a tap",
+    "at": "2026-12-08T17:53:24.563Z",
+    "o": "c",
+    "task": "T-4181"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Internal TestFlight builds carry the test widgets",
+    "at": "2026-12-08T17:53:36.427Z",
+    "o": "c",
+    "task": "T-5796"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Make room for Live Activities and Controls in projects",
+    "at": "2026-12-08T17:53:44.626Z",
+    "o": "c",
+    "task": "T-7331"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -383,7 +433,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T17:51:17Z",
+  "at": "2026-12-08T17:54:29Z",
   "s": {
    "T-7800": [
     "mergetest",
@@ -437,7 +487,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T17:51:17Z",
+  "at": "2026-12-08T17:54:29Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -453,9 +503,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7007,
+    "held": 7010,
     "retry": null,
-    "parked": 3020
+    "parked": 3023
    },
    "cur": [],
    "ld": [
@@ -465,12 +515,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T17:51:18Z",
-    "ld": 1.38,
+    "at": "2026-12-08T17:54:30Z",
+    "ld": 1.37,
     "c": 8,
     "sb": 1,
     "dk": [
-     29.8,
+     31.6,
      228.3
     ],
     "ss": [
@@ -520,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T17:51:24+00:00"
+   "at": "2026-12-08T17:54:29+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T17:51:11+00:00"
+   "at": "2026-12-08T17:54:29+00:00"
   }
  },
  "fw": {
-  "at": 1796752254,
+  "at": 1796752391,
   "s": [
    [
     "main",
@@ -542,55 +592,55 @@
    [
     "main",
     "T-5796",
-    "held",
-    1796157257,
+    "building",
+    1796752343,
     [
      [
       "T-5659",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-5660",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-5663",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-5664",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-5665",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-6057",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-6886",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ]
@@ -668,62 +718,62 @@
    [
     "main",
     "T-4181",
-    "held",
-    1796583460,
+    "building",
+    1796752343,
     [
      [
       "T-0678",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-4280",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-1882",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-2021",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-0956",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-1033",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-4433",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ],
      [
       "T-4435",
-      0,
-      0,
+      1,
+      1796752343,
       0,
       0
      ]
@@ -811,15 +861,6 @@
     0
    ],
    [
-    "main",
-    "T-4181/Odalys",
-    "held",
-    1796689936,
-    [],
-    0,
-    0
-   ],
-   [
     "a",
     "T-4477/Idris",
     "building",
@@ -871,6 +912,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-7775",
+    "building",
+    1796752294,
+    [],
     0,
     0
    ],
@@ -969,7 +1019,7 @@
   ],
   "mh": [
    1,
-   1796751800,
+   1796752343,
    0
   ],
   "pr": 1,
@@ -1223,8 +1273,8 @@
   "x": [
    "held",
    "T-4188",
-   14125,
-   10
+   14127,
+   8
   ]
  },
  "operators": [
@@ -1299,13 +1349,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 3,
   "lanes": 5,
-  "total": 5,
-  "at": "12:51 PM",
+  "total": 8,
+  "at": "12:54 PM",
   "why": "",
-  "at_iso": "2026-12-08T17:51:00+00:00",
+  "at_iso": "2026-12-08T17:54:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:54 PM ET</p></section>"
  }
 }

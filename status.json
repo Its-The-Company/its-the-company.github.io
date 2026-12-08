@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T05:33:44.720226+00:00",
+ "at": "2026-12-08T05:37:04.792100+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -114,7 +114,7 @@
   "week_pct": 47.53,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T05:34:00+00:00",
+  "read_at": "2026-12-08T05:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -200,7 +200,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T00:34:00-05:00",
+  "at": "2026-12-08T00:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -340,6 +340,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Edit Widget now has a Parameter field, so one weather script placed twice can show Paris on one...",
+    "at": "2026-12-08T00:34:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "The Edit with AI chat in the Builder now has a test on the iPhone Simulator showing it keeps its...",
     "at": "2026-12-07T23:20:00-05:00"
@@ -348,11 +353,6 @@
     "w": "Idris+operator",
     "t": "In Settings you can now choose 2 or 4 spaces for indenting and turn line numbers off; every open...",
     "at": "2026-12-07T22:36:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "Decided where things go when a widget's run fails: its red warning mark will move to the bottom...",
-    "at": "2026-12-07T20:39:00-05:00"
    }
   ],
   "count": {
@@ -362,8 +362,12 @@
    "you": 6
   },
   "fin": {
-   "n": 12,
+   "n": 13,
    "rows": [
+    [
+     "T-7543",
+     "One script, many widgets: a..."
+    ],
     [
      "T-7452",
      "Make the Builder's own-key..."
@@ -383,10 +387,6 @@
     [
      "T-7454",
      "Replace the Builder's tabs..."
-    ],
-    [
-     "T-4590",
-     "Check widget sizes and label..."
     ]
    ]
   }
@@ -430,19 +430,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T05:33:44Z",
+  "at": "2026-12-08T05:37:04Z",
   "s": {
    "T-7465": [
-    "mergeq",
-    "1st to merge",
-    1796706944720
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796708104792
    ],
    "T-7676": [
     "mergeq",
     "2nd to merge",
-    1796707424720
+    1796707444792
    ],
-   "T-7543": [
+   "T-7515": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -469,7 +469,7 @@
   "nm": {
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-7676": "Line up \"Ada\" in the large-text prompt form",
-   "T-7543": "One script, many widgets: a Parameter field",
+   "T-7515": "Say where Dice and coin reads the widget's label",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4477": "People build a widget from blocks without code",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
@@ -477,10 +477,11 @@
   "wk": {
    "T-7465": "Maren",
    "T-7676": "Idris",
-   "T-7543": "Idris",
+   "T-7515": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
    "T-5795": "Pernille",
+   "T-7543": "Idris",
    "T-7452": "Pernille",
    "T-7542": "Idris",
    "T-6757": "Maren",
@@ -491,16 +492,15 @@
    "T-5008": "Idris",
    "T-5275": "Idris",
    "T-7554": "Idris",
-   "T-0447": "Idris",
-   "T-7550": "Idris"
+   "T-0447": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-08T05:33:44Z",
+  "at": "2026-12-08T05:37:04Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 2,
+    "checking": 1,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -508,15 +508,24 @@
     "parked": 4
    },
    "m": {
-    "checking": null,
-    "inline": 14,
+    "checking": 2,
+    "inline": 13,
     "conflicted": null,
     "failed": null,
-    "held": 6270,
+    "held": 6273,
     "retry": null,
-    "parked": 2562
+    "parked": 2566
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-7465"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -524,12 +533,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T05:33:46Z",
-    "ld": 1.99,
+    "at": "2026-12-08T05:37:05Z",
+    "ld": 2.28,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.6,
+     17.0,
      228.3
     ],
     "ss": [
@@ -539,16 +548,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-08T05:23:05Z",
-    "ld": 6.69,
+    "at": "2026-12-08T05:34:49Z",
+    "ld": 1.95,
     "c": 12,
     "sb": 1,
     "dk": [
-     344.7,
+     345.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -579,15 +588,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T05:33:44+00:00"
+   "at": "2026-12-08T05:37:04+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T05:33:44+00:00"
+   "at": "2026-12-08T05:36:53+00:00"
   }
  },
  "fw": {
-  "at": 1796707874,
+  "at": 1796708123,
   "s": [
    [
     "main",
@@ -787,7 +796,7 @@
       0
      ]
     ],
-    10,
+    0,
     0
    ],
    [
@@ -1005,7 +1014,7 @@
      "T-6823",
      "T-6827"
     ],
-    5,
+    0,
     ""
    ],
    [
@@ -1042,14 +1051,9 @@
    ]
   ],
   "t": [
-   "T-7543",
-   1796706925,
-   [
-    [
-     "T-7465",
-     1796707008
-    ]
-   ],
+   "T-7465",
+   1796708051,
+   [],
    null
   ],
   "m": [
@@ -1057,13 +1061,18 @@
     "T-7686",
     1796706922,
     0
+   ],
+   [
+    "T-7543",
+    1796708050,
+    569
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   13385,
-   12
+   13389,
+   11
   ]
  },
  "operators": [
@@ -1135,10 +1144,10 @@
   "main": 0,
   "lanes": 4,
   "total": 4,
-  "at": "12:34 AM",
+  "at": "12:37 AM",
   "why": "",
-  "at_iso": "2026-12-08T05:34:00+00:00",
+  "at_iso": "2026-12-08T05:37:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:37 AM ET</p></section>"
  }
 }

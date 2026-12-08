@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T23:51:36.784901+00:00",
+ "at": "2026-12-08T23:54:50.447006+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,8 +27,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-7006 dot first-render red",
+   "model": "",
+   "started": "2026-12-08T23:52:58.212Z",
+   "seconds": 112,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
  "recent": [
   {
    "name": "idris",
@@ -115,7 +124,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T23:51:00+00:00",
+  "read_at": "2026-12-08T23:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -181,14 +190,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T18:50:00-05:00",
+   "at": "2026-12-08T18:54:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T18:51:00-05:00",
+  "at": "2026-12-08T18:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -206,10 +215,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Investor an Investor c7524791426 (12:14 PM ET...",
+   "state": "running",
+   "task": "[build] T-7006 dot first-render red",
    "model": null,
-   "since": null,
+   "since": "2026-12-08T23:52:58.212Z",
    "next": []
   },
   {
@@ -254,7 +263,16 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Build a dot that moves where you tap",
+    "at": "2026-12-08T23:52:58.212Z",
+    "o": "c",
+    "task": "T-7006"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -406,27 +424,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T23:51:36Z",
+  "at": "2026-12-08T23:54:50Z",
   "s": {
    "T-5795": [
     "mergeq",
     "1st to merge",
-    1796773296784
+    1796773250447
    ],
    "T-7823": [
     "mergeq",
     "2nd to merge",
-    1796772216784
-   ],
-   "T-7718": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796772230447
    ],
    "T-7779": [
-    "testq",
-    "1st for a Simulator",
-    1796772816784
+    "testing",
+    "MacBook \u00b7 test",
+    null
    ],
    "T-4477": [
     "merged",
@@ -438,14 +451,12 @@
   "nm": {
    "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-7823": "Acknowledgements large-text test reaches its row in Settings",
-   "T-7718": "Keep the layout screen title whole",
    "T-7779": "Tidy the four small points from the Last runs review",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-5795": "Pernille",
    "T-7823": "Idris",
-   "T-7718": "Idris",
    "T-7779": "Idris",
    "T-4477": "Idris",
    "T-6886": "Idris",
@@ -454,7 +465,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T23:51:36Z",
+  "at": "2026-12-08T23:54:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -467,12 +478,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
-    "held": 7368,
+    "held": 7371,
     "retry": null,
-    "parked": 3079
+    "parked": 3082
    },
    "cur": [],
    "ld": [
@@ -482,8 +493,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T23:51:15Z",
-    "ld": 6.19,
+    "at": "2026-12-08T23:54:27Z",
+    "ld": 3.7,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -497,17 +508,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-08T23:42:24Z",
-    "ld": 3.33,
+    "at": "2026-12-08T23:53:42Z",
+    "ld": 6.02,
     "c": 12,
     "sb": 2,
     "dk": [
-     388.2,
+     391.0,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -538,15 +549,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T23:51:36+00:00"
+   "at": "2026-12-08T23:54:50+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T23:51:36+00:00"
+   "at": "2026-12-08T23:54:38+00:00"
   }
  },
  "fw": {
-  "at": 1796773777,
+  "at": 1796774042,
   "s": [
    [
     "main",
@@ -862,7 +873,7 @@
       1,
       1796770859,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -925,16 +936,21 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-5795",
+    [
+     "T-4673",
+     "T-7003"
+    ],
+    0,
+    ""
    ]
   ],
   "t": [
-   "T-2943",
-   1796772771,
+   "T-7823",
+   1796773838,
    [
-    [
-     "T-7823",
-     1796772833
-    ],
     [
      "T-5795",
      1796773239
@@ -1242,8 +1258,8 @@
   "x": [
    "held",
    "T-4188",
-   14483,
-   13
+   14488,
+   12
   ]
  },
  "operators": [
@@ -1254,7 +1270,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-08T18:16:38-05:00"
+   "at": "2026-12-08T18:52:30-05:00"
   },
   {
    "w": "Operator",
@@ -1285,8 +1301,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-08T23:15:16Z",
-  "seconds": 81.0
+  "sent": "2026-12-08T23:51:37Z",
+  "seconds": 52.0
  },
  "inbox": [],
  "trimmed": [
@@ -1302,13 +1318,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 3,
-  "total": 3,
-  "at": "6:51 PM",
+  "total": 4,
+  "at": "6:54 PM",
   "why": "",
-  "at_iso": "2026-12-08T23:51:00+00:00",
+  "at_iso": "2026-12-08T23:54:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:54 PM ET</p></section>"
  }
 }

@@ -144,7 +144,7 @@ The three scripts are in `pywidget/widgets/recipes/` (`next_event.py`, `reminder
 1. In Shortcuts, make a new shortcut called "Next event".
 2. Add **Get Upcoming Events**, set it to 1 event, from all calendars.
 3. Add **Text** and type four lines, putting each value in from the event (tap the event, then pick the detail): `Title:` then Title; `Starts:` then Start Date; `Ends:` then End Date; `Location:` then Location. For each date, tap it, choose **Date Format: ISO 8601**, and turn on **Include ISO 8601 Time**. The script refuses other date formats and says why, so the widget never shows a misread time.
-4. Add **Run Script with Input** (PyWidget). Script: next_event. Input: the Text.
+4. Add **Run Script with Input** (PyWidget). Script: next_event (once its widget has drawn, the list calls it Next event, the name Edit Widget gives it). Input: the Text.
 5. Add **Refresh Widgets** (PyWidget).
 6. Optional: in Automation, make a personal automation (for example, Time of Day, 7:00, daily) that runs "Next event". The widget shows "Updated" with the time of the last run, and marks itself out of date after 12 hours, because the calendar can change at any time.
 
@@ -155,7 +155,7 @@ With no upcoming event, the widget says "No upcoming events". An all-day event h
 1. Make a new shortcut called "Due today".
 2. Add **Find Reminders**. Filters: Is Completed is No, and Due Date is Today. Sort by Due Date.
 3. Add **Combine Text**: combine the Reminders with New Lines (one title per line).
-4. Add **Run Script with Input** (PyWidget). Script: reminders_today. Input: the Combined Text.
+4. Add **Run Script with Input** (PyWidget). Script: reminders_today (Due today once its widget has drawn). Input: the Combined Text.
 5. Add **Refresh Widgets** (PyWidget).
 6. Optional: a daily automation at 7:00, as in recipe 1.
 
@@ -165,12 +165,12 @@ A reminder whose title has a line break in it shows as two rows and counts twice
 
 1. Make a new shortcut called "Pinned". In its details, turn on **Show in Share Sheet**, and set it to receive Text and URLs.
 2. The shortcut starts with **Receive Text and URLs input from Share Sheet**; set "If there's no input" to Stop and Respond.
-3. Add **Run Script with Input** (PyWidget). Script: pinned_share. Input: Shortcut Input.
+3. Add **Run Script with Input** (PyWidget). Script: pinned_share (Pinned once its widget has drawn). Input: Shortcut Input.
 4. Add **Refresh Widgets** (PyWidget).
 
 An empty share is refused and the old pin stays. The pin keeps up to 1,000 characters. A link is shown, never opened or fetched, and drawn without anything after a ? or #, or a name and password before the site, since those can carry a sign-in token and a widget can be read on a locked screen.
 
-**Limits.** A run from Shortcuts has 20 seconds (bridge contract). If PyWidget is busy with another script, the Shortcut stops with "PyWidget is already running a script". When the iPhone has not been unlocked since it started, the script cannot open its folder and the Shortcut reports that. iOS decides when a widget redraws, so Refresh Widgets can take a moment.
+**Limits.** A run from Shortcuts has 20 seconds (bridge contract). If PyWidget is busy with another script, the Shortcut stops with "A script is already running. Try again when it finishes." Since T-7708 every line Siri and Shortcuts say from these actions is the approved wording in the copy card ([`docs/design/copy-card-pending.md`](copy-card-pending.html), rows 26 to 39), and a script is named the way a person says it: a widget by the name Edit Widget gives it, a project's main.py by the project's name ("Tips"), and its other files by the project's name and the file's ("Tips helper"), with the path under it in the list. A shortcut made before keeps working: what it stores did not change. When the iPhone has not been unlocked since it started, the script cannot open its folder and the Shortcut reports that. iOS decides when a widget redraws, so Refresh Widgets can take a moment.
 {% endraw %}
 
 </div>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/widget_parameter_svg.py (Idris, T-7543, 2026-12-07). No generated image. -->
+<title id="t">One script placed twice, each copy with its own Parameter, each drawing in a folder of its own</title>
+<desc id="d">On the left, two placed copies of one widget, Weather, whose Edit Widget screens have a Parameter field: one says Paris and the other Tokyo. In the middle, the widgets folder in the App Group: the widget's own folder holds the script, main.py, once; beside it each copy has a folder named from a hash of its Parameter, holding parameter.json with the text and the tree.json that copy drew. On the right, one run of the script for each copy: the script reads the copy's text as pywidget.context.parameter, draws, and the tree is written to that copy's folder, which the Home Screen widget reads. A copy with no Parameter is the widget's own folder, as before.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker></defs>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:13px;font-weight:600}.n{font-size:13px;font-weight:600}.s{font-size:12px;fill:#5b616b}.m{font-size:11.5px;font-family:Menlo,monospace}.c{font-size:12px;fill:#2f6fdf;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30.0" y="34.0" class="t">One script, many widgets: a Parameter field (T-7543)</text>
+<text x="30.0" y="54.0" class="s">Each placed copy draws on its own; the script reads its copy's text as pywidget.context.parameter.</text>
+<text x="30.0" y="96.0" class="c">Two copies on the Home Screen</text>
+<text x="330.0" y="96.0" class="c">widgets/ in the App Group</text>
+<text x="690.0" y="96.0" class="c">One run for each copy</text>
+<rect x="30.0" y="112.0" width="250.0" height="112.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="136.0" class="h">Edit Widget</text>
+<text x="44.0" y="164.0" class="s">Widget</text>
+<text x="266.0" y="164.0" class="n" text-anchor="end">Weather</text>
+<rect x="42.0" y="174.0" width="226.0" height="1.0" rx="0" fill="#c9ccd2" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="198.0" class="s">Parameter</text>
+<text x="266.0" y="198.0" class="n" text-anchor="end">Paris</text>
+<rect x="130.0" y="182.0" width="138.0" height="22.0" rx="5" fill="none" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="30.0" y="252.0" width="250.0" height="112.0" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="276.0" class="h">Edit Widget</text>
+<text x="44.0" y="304.0" class="s">Widget</text>
+<text x="266.0" y="304.0" class="n" text-anchor="end">Weather</text>
+<rect x="42.0" y="314.0" width="226.0" height="1.0" rx="0" fill="#c9ccd2" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="338.0" class="s">Parameter</text>
+<text x="266.0" y="338.0" class="n" text-anchor="end">Tokyo</text>
+<rect x="130.0" y="322.0" width="138.0" height="22.0" rx="5" fill="none" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="330.0" y="112.0" width="300.0" height="70.0" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="342.0" y="132.0" class="m">weather/</text>
+<text x="356.0" y="152.0" class="s">main.py   the script, once</text>
+<text x="356.0" y="170.0" class="s">(project.json, actions.json: its owner's)</text>
+<rect x="330.0" y="214.0" width="300.0" height="88.0" rx="8" fill="#eef6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="342.0" y="234.0" class="m">weather.p-5dd272b4/…</text>
+<text x="356.0" y="254.0" class="s">parameter.json   {"parameter": "Paris"}</text>
+<text x="356.0" y="272.0" class="s">tree.json   what this copy drew</text>
+<text x="356.0" y="290.0" class="s">status.json, state.json, run log: its own</text>
+<line x1="280.0" y1="168.0" x2="330.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="330.0" y="338.0" width="300.0" height="88.0" rx="8" fill="#eef6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="342.0" y="358.0" class="m">weather.p-ec2d1916/…</text>
+<text x="356.0" y="378.0" class="s">parameter.json   {"parameter": "Tokyo"}</text>
+<text x="356.0" y="396.0" class="s">tree.json   what this copy drew</text>
+<text x="356.0" y="414.0" class="s">status.json, state.json, run log: its own</text>
+<line x1="280.0" y1="308.0" x2="330.0" y2="378.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<rect x="690.0" y="214.0" width="240.0" height="94.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="704.0" y="236.0" class="h">run of weather/main.py</text>
+<text x="704.0" y="258.0" class="m">pywidget.context.parameter</text>
+<text x="704.0" y="276.0" class="m">== "Paris"</text>
+<text x="704.0" y="296.0" class="s">draws "Paris", written to its folder</text>
+<line x1="630.0" y1="261.0" x2="690.0" y2="261.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<rect x="690.0" y="338.0" width="240.0" height="94.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="704.0" y="360.0" class="h">run of weather/main.py</text>
+<text x="704.0" y="382.0" class="m">pywidget.context.parameter</text>
+<text x="704.0" y="400.0" class="m">== "Tokyo"</text>
+<text x="704.0" y="420.0" class="s">draws "Tokyo", written to its folder</text>
+<line x1="630.0" y1="385.0" x2="690.0" y2="385.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<text x="690.0" y="124.0" class="s">the same main.py runs for every copy,</text>
+<text x="690.0" y="140.0" class="s">each with its own text</text>
+<rect x="30.0" y="470.0" width="900.0" height="130.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="46.0" y="494.0" class="h">What stays the same</text>
+<text x="46.0" y="516.0" class="s">A copy with no Parameter is the widget's own folder and draws exactly as before; so does every widget already placed.</text>
+<text x="46.0" y="536.0" class="s">Two copies with the same text share one folder (the name comes from a hash of the text).</text>
+<text x="46.0" y="556.0" class="s">A refresh tap, a widget button and the refresh schedule each run with that copy's text.</text>
+<text x="46.0" y="576.0" class="s">Premades do not take a Parameter: their own settings come from their Page.</text>
+</svg>

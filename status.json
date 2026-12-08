@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T22:47:27.027249+00:00",
+ "at": "2026-12-08T22:50:31.731644+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 16683,
+   "seconds": 16868,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[tools] T-7796 unit check halves",
    "model": "",
    "started": "2026-12-08T22:27:55.000Z",
-   "seconds": 1172,
+   "seconds": 1356,
    "finished": null
   }
  ],
@@ -77,19 +77,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
+   "pct": 16.0,
    "resets_at": "2026-12-08T19:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T17:37:44.281271-05:00",
+   "read_at": "2026-12-08T17:48:03.544249-05:00",
    "source": "live",
-   "left": 85.0,
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 35.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T17:37:44.281271-05:00",
+   "read_at": "2026-12-08T17:48:03.544249-05:00",
    "source": "live",
    "left": 65.0,
    "left_words": "of your weekly allowance left"
@@ -101,7 +101,7 @@
    "read_at": "2026-12-08T17:23:03.222798-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T17:37:44.281271-05:00"
+  "read_at": "2026-12-08T17:48:03.544249-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -121,7 +121,7 @@
   "week_pct": 73.21,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T22:47:00+00:00",
+  "read_at": "2026-12-08T22:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -230,7 +230,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T17:47:00-05:00",
+  "at": "2026-12-08T17:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -465,7 +465,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T22:47:01Z",
+  "at": "2026-12-08T22:50:19Z",
   "s": {
    "T-4181": [
     "mergetest",
@@ -499,7 +499,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T22:47:01Z",
+  "at": "2026-12-08T22:50:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -515,9 +515,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7303,
+    "held": 7306,
     "retry": null,
-    "parked": 1334
+    "parked": 1338
    },
    "cur": [],
    "ld": [
@@ -527,8 +527,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T22:47:02Z",
-    "ld": 1.86,
+    "at": "2026-12-08T22:49:56Z",
+    "ld": 1.62,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -584,15 +584,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T22:47:27+00:00"
+   "at": "2026-12-08T22:50:31+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T22:47:01+00:00"
+   "at": "2026-12-08T22:50:25+00:00"
   }
  },
  "fw": {
-  "at": 1796769898,
+  "at": 1796770155,
   "s": [
    [
     "main",
@@ -894,7 +894,7 @@
       1,
       1796766634,
       0,
-      0
+      1
      ],
      [
       "T-7003",
@@ -1278,7 +1278,7 @@
   "x": [
    "held",
    "T-4188",
-   14419,
+   14423,
    10
   ]
  },
@@ -1290,7 +1290,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-08T12:42:02-05:00"
+   "at": "2026-12-08T17:48:59-05:00"
   },
   {
    "w": "Operator",
@@ -1348,28 +1348,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-08T22:29:30Z",
-  "seconds": 181.0
+  "sent": "2026-12-08T22:47:02Z",
+  "seconds": 116.0
  },
- "inbox": [
-  {
-   "id": "c7533705864",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Progress on T-7462 and T-7471? Are..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1380,10 +1368,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "5:47 PM",
+  "at": "5:50 PM",
   "why": "",
-  "at_iso": "2026-12-08T22:47:00+00:00",
+  "at_iso": "2026-12-08T22:50:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:47 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:50 PM ET</p></section>"
  }
 }

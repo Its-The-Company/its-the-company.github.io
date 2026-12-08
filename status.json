@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T00:10:43.932003+00:00",
+ "at": "2026-12-08T00:13:48.849016+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -36,18 +36,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-4181 T-4590",
+   "model": "",
+   "started": "2026-12-08T00:12:14.617Z",
+   "seconds": null,
+   "finished": "2026-12-08T00:12:42.429000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-4590 T-5500 widget checks",
    "model": "opus",
    "started": "2026-12-07T23:35:19.672Z",
-   "seconds": 2124,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-08T00:11:59.824000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-4181 T-5008 T-7475 T-5500",
@@ -63,22 +70,6 @@
    "started": "2026-12-07T23:10:33.782Z",
    "seconds": null,
    "finished": "2026-12-07T23:12:20.195000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4181 four widget fixes",
-   "model": "",
-   "started": "2026-12-07T22:20:25.874Z",
-   "seconds": null,
-   "finished": "2026-12-07T22:52:10.658000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7563 guide look run",
-   "model": "",
-   "started": "2026-12-07T21:56:59.434Z",
-   "seconds": null,
-   "finished": "2026-12-07T22:32:38.740000+00:00"
   }
  ],
  "queue": {
@@ -133,7 +124,7 @@
   "week_pct": 44.14,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T00:10:00+00:00",
+  "read_at": "2026-12-08T00:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -243,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T19:10:00-05:00",
+  "at": "2026-12-07T19:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -261,10 +252,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[build] T-4590 T-5500 widget checks",
-   "model": "opus",
-   "since": "2026-12-07T23:35:19.672Z",
+   "state": "next",
+   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -309,17 +300,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Check widget sizes and label line breaks more strictly",
-    "m": "opus",
-    "at": "2026-12-07T23:35:19.672Z",
-    "o": "c",
-    "task": "T-4590"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -483,13 +464,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T00:10:37Z",
+  "at": "2026-12-08T00:13:48Z",
   "s": {
-   "T-7469": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-4477": [
     "merged",
     "on main 5:43 PM ET",
@@ -510,13 +486,11 @@
    ]
   },
   "nm": {
-   "T-7469": "Fold the preview while typing and run into the console",
    "T-4477": "People build a widget from blocks without code",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
-   "T-7469": "Idris",
    "T-4477": "Idris",
    "T-4184": "Idris",
    "T-4186": "Idris",
@@ -529,7 +503,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T00:10:37Z",
+  "at": "2026-12-08T00:13:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -545,9 +519,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 5947,
+    "held": 5950,
     "retry": null,
-    "parked": 1959
+    "parked": 1962
    },
    "cur": [],
    "ld": [
@@ -557,12 +531,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T00:10:21Z",
-    "ld": 1.98,
+    "at": "2026-12-08T00:13:24Z",
+    "ld": 1.76,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.9,
+     17.4,
      228.3
     ],
     "ss": [
@@ -574,12 +548,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T00:06:26Z",
-    "ld": 8.83,
+    "at": "2026-12-08T00:11:41Z",
+    "ld": 17.55,
     "c": 12,
     "sb": 0,
     "dk": [
-     361.6,
+     361.3,
      926.4
     ],
     "sn": []
@@ -612,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T00:10:43+00:00"
+   "at": "2026-12-08T00:13:48+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T00:10:37+00:00"
+   "at": "2026-12-08T00:13:48+00:00"
   }
  },
  "fw": {
-  "at": 1796688565,
+  "at": 1796688691,
   "s": [
    [
     "main",
@@ -1329,7 +1303,7 @@
   "x": [
    "held",
    "T-4188",
-   13063,
+   13065,
    9
   ]
  },
@@ -1416,13 +1390,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "7:10 PM",
+  "total": 6,
+  "at": "7:13 PM",
   "why": "",
-  "at_iso": "2026-12-08T00:10:00+00:00",
+  "at_iso": "2026-12-08T00:13:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:10 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:13 PM ET</p></section>"
  }
 }

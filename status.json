@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T05:43:13.721185+00:00",
+ "at": "2026-12-08T05:46:16.632809+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -26,8 +26,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[test] T-7199 shorten BridgeTests waits",
+   "model": "",
+   "started": "2026-12-08T05:45:44.826Z",
+   "seconds": 31,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
  "recent": [
   {
    "name": "pernille",
@@ -114,7 +123,7 @@
   "week_pct": 47.53,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T05:43:00+00:00",
+  "read_at": "2026-12-08T05:46:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -200,7 +209,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T00:43:00-05:00",
+  "at": "2026-12-08T00:46:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -218,10 +227,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Refresh button intent in the extension lane...",
+   "state": "running",
+   "task": "[test] T-7199 shorten BridgeTests waits",
    "model": null,
-   "since": null,
+   "since": "2026-12-08T05:45:44.826Z",
    "next": []
   },
   {
@@ -266,7 +275,16 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Shorten the real-clock waits in BridgeTests",
+    "at": "2026-12-08T05:45:44.826Z",
+    "o": "c",
+    "task": "T-7199"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -430,22 +448,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T05:43:07Z",
+  "at": "2026-12-08T05:46:09Z",
   "s": {
    "T-7465": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796708107700
+    1796708109800
    ],
    "T-7676": [
     "mergeq",
     "2nd to merge",
-    1796707447700
-   ],
-   "T-7515": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796707449800
    ],
    "T-4186": [
     "merged",
@@ -469,7 +482,6 @@
   "nm": {
    "T-7465": "Redesign the Projects page with previews, folders and...",
    "T-7676": "Line up \"Ada\" in the large-text prompt form",
-   "T-7515": "Say where Dice and coin reads the widget's label",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4477": "People build a widget from blocks without code",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
@@ -477,7 +489,6 @@
   "wk": {
    "T-7465": "Maren",
    "T-7676": "Idris",
-   "T-7515": "Idris",
    "T-4186": "Idris",
    "T-4477": "Idris",
    "T-5795": "Pernille",
@@ -496,7 +507,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T05:43:07Z",
+  "at": "2026-12-08T05:46:09Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -508,13 +519,13 @@
     "parked": 4
    },
    "m": {
-    "checking": 8,
-    "inline": 19,
+    "checking": 11,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
-    "held": 6279,
+    "held": 6282,
     "retry": null,
-    "parked": 2572
+    "parked": 2575
    },
    "cur": [
     [
@@ -523,7 +534,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     8
+     11
     ]
    ],
    "ld": [
@@ -533,8 +544,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T05:42:35Z",
-    "ld": 1.45,
+    "at": "2026-12-08T05:45:45Z",
+    "ld": 1.36,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -548,12 +559,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-08T05:38:54Z",
-    "ld": 3.12,
+    "at": "2026-12-08T05:45:34Z",
+    "ld": 4.98,
     "c": 12,
     "sb": 2,
     "dk": [
-     342.8,
+     344.0,
      926.4
     ],
     "sn": [
@@ -589,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T05:43:13+00:00"
+   "at": "2026-12-08T05:46:16+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T05:43:02+00:00"
+   "at": "2026-12-08T05:46:09+00:00"
   }
  },
  "fw": {
-  "at": 1796708491,
+  "at": 1796708739,
   "s": [
    [
     "main",
@@ -941,7 +952,7 @@
     1796706552,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -961,7 +972,7 @@
       1,
       1796707514,
       0,
-      0
+      1
      ],
      [
       "T-7479",
@@ -1079,7 +1090,7 @@
   "x": [
    "held",
    "T-4188",
-   13395,
+   13399,
    11
   ]
  },
@@ -1149,13 +1160,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 4,
-  "total": 4,
-  "at": "12:43 AM",
+  "total": 5,
+  "at": "12:46 AM",
   "why": "",
-  "at_iso": "2026-12-08T05:43:00+00:00",
+  "at_iso": "2026-12-08T05:46:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:46 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T04:17:00.748770+00:00",
+ "at": "2026-12-08T04:20:01.612753+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[build] T-7543 widget Parameter field",
    "model": "",
    "started": "2026-12-08T00:33:43.066Z",
-   "seconds": 13397,
+   "seconds": 13578,
    "finished": null
   }
  ],
@@ -123,8 +123,20 @@
   "week_pct": 47.53,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T04:17:00+00:00",
+  "read_at": "2026-12-08T04:20:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-7676",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Line up \"Ada\" in the large-text prompt form",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-12-07T23:19:59-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-7686",
@@ -190,14 +202,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-07T23:16:00-05:00",
+   "at": "2026-12-07T23:17:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-07T23:17:00-05:00",
+  "at": "2026-12-07T23:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -436,22 +448,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T04:16:44Z",
+  "at": "2026-12-08T04:19:42Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796702564829
+    1796702562586
    ],
    "T-4186": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796702384829
-   ],
-   "T-7543": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    1796702382586
    ],
    "T-4477": [
     "merged",
@@ -469,14 +476,12 @@
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-7543": "One script, many widgets: a Parameter field",
    "T-4477": "People build a widget from blocks without code",
    "T-7541": "Make your own editor theme"
   },
   "wk": {
    "T-4184": "Idris",
    "T-4186": "Idris",
-   "T-7543": "Idris",
    "T-4477": "Idris",
    "T-7541": "Idris",
    "T-7542": "Idris",
@@ -493,7 +498,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T04:16:44Z",
+  "at": "2026-12-08T04:19:42Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -502,16 +507,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 5
+    "parked": 4
    },
    "m": {
-    "checking": 17,
-    "inline": 14,
+    "checking": 20,
+    "inline": 17,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2205
+    "parked": 2057
    },
    "cur": [
     [
@@ -520,7 +525,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     20
     ]
    ],
    "ld": [
@@ -530,8 +535,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T04:16:21Z",
-    "ld": 4.73,
+    "at": "2026-12-08T04:19:43Z",
+    "ld": 5.69,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -564,21 +569,21 @@
  },
  "hc": {
   "wait": {
-   "n": 4,
+   "n": 3,
    "limit": 20,
    "in_line": 2,
-   "parked": 2,
+   "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-08T04:07:31+00:00",
+   "counted": "2026-12-08T04:17:48+00:00",
    "by": {
     "app": {
-     "n": 4,
+     "n": 3,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 0,
      "limit": 20,
      "open": true
     },
@@ -588,15 +593,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T04:17:00+00:00"
+   "at": "2026-12-08T04:20:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T04:16:53+00:00"
+   "at": "2026-12-08T04:20:01+00:00"
   }
  },
  "fw": {
-  "at": 1796703300,
+  "at": 1796703544,
   "s": [
    [
     "main",
@@ -787,9 +792,44 @@
       0,
       0,
       0
+     ],
+     [
+      "T-2021",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0956",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-1033",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4433",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4435",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    19,
+    14,
     0
    ],
    [
@@ -891,30 +931,6 @@
     "held",
     1796689936,
     [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-5795/Pernille",
-    "building",
-    1796702114,
-    [
-     [
-      "T-4673",
-      1,
-      1796702114,
-      0,
-      0
-     ],
-     [
-      "T-7003",
-      1,
-      1796702114,
-      0,
-      0
-     ]
-    ],
     0,
     0
    ],
@@ -1299,7 +1315,7 @@
   "x": [
    "held",
    "T-4188",
-   13309,
+   13313,
    11
   ]
  },
@@ -1312,6 +1328,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-07T21:14:24-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-07T23:19:59-05:00"
   },
   {
    "w": "Operator",
@@ -1361,12 +1386,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 3,
-  "total": 4,
-  "at": "11:17 PM",
+  "lanes": 4,
+  "total": 5,
+  "at": "11:20 PM",
   "why": "",
-  "at_iso": "2026-12-08T04:17:00+00:00",
+  "at_iso": "2026-12-08T04:20:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:20 PM ET</p></section>"
  }
 }

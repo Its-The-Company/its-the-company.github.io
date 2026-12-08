@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T18:10:39.801960+00:00",
+ "at": "2026-12-08T18:12:51.253113+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-4181 widget process steps",
    "model": "",
    "started": "2026-12-08T17:53:24.563Z",
-   "seconds": 1035,
+   "seconds": 1166,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-5796 test widgets batch",
    "model": "",
    "started": "2026-12-08T17:53:36.427Z",
-   "seconds": 1023,
+   "seconds": 1154,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 76,
+   "seconds": 207,
    "finished": null
   }
  ],
@@ -72,7 +72,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 294,
+  "runnable_count": 293,
   "blocked_count": 17
  },
  "meter": {
@@ -121,32 +121,8 @@
   "week_pct": 64.84,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T18:10:00+00:00",
+  "read_at": "2026-12-08T18:16:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4477",
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T11:22:12-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-5795",
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T10:38:48-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "b",
     "task": "T-4186",
@@ -156,30 +132,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-08T11:21:09-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-7785",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Make the theme maker test put the default theme back",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T12:14:01-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7422",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Stop a restored purchase leaking into the next Settings test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T12:14:57-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -203,7 +155,7 @@
   }
  ],
  "disk": {
-  "free_gb": 29,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -212,14 +164,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T13:09:00-05:00",
+   "at": "2026-12-08T13:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T13:10:00-05:00",
+  "at": "2026-12-08T13:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -384,6 +336,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "A Settings test that sometimes failed on its first try now passes first time on main, twice in a...",
+    "at": "2026-12-08T13:11:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "The project screen now has a planned place for Controls and Live Activities, after Widgets, each...",
     "at": "2026-12-08T13:08:00-05:00"
@@ -392,15 +349,10 @@
     "w": "Odalys",
     "t": "The MacBook's app tests now skip the new relay suite, which needs a local server the sandbox...",
     "at": "2026-12-08T12:37:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "People can now make their own editor theme in Settings (Pro): start from a built-in theme,...",
-    "at": "2026-12-08T12:12:00-05:00"
    }
   ],
   "count": {
-   "next": 294,
+   "next": 293,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -454,9 +406,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T18:10:25Z",
+  "at": "2026-12-08T18:12:51Z",
   "s": {
-   "T-7422": [
+   "T-5796": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -487,14 +439,14 @@
    ]
   },
   "nm": {
-   "T-7422": "Stop a restored purchase leaking into the next Settings test",
+   "T-5796": "Internal TestFlight builds carry the test widgets",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7785": "Make the theme maker test put the default theme back",
    "T-4477": "People build a widget from blocks without code",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery"
   },
   "wk": {
-   "T-7422": "Idris",
+   "T-5796": "Idris",
    "T-4186": "Idris",
    "T-7785": "Idris",
    "T-4477": "Idris",
@@ -503,25 +455,15 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T18:10:25Z",
+  "at": "2026-12-08T18:12:51Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
-    "conflicted": 0,
-    "failed": 0,
-    "held": 1,
-    "retry": 0,
-    "parked": 5
+    "inline": 0
    },
    "m": {
     "checking": null,
-    "inline": null,
-    "conflicted": null,
-    "failed": null,
-    "held": 7026,
-    "retry": null,
-    "parked": 3039
+    "inline": null
    },
    "cur": [],
    "ld": [
@@ -531,12 +473,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T18:10:11Z",
-    "ld": 8.74,
+    "at": "2026-12-08T18:13:49Z",
+    "ld": 22.6,
     "c": 8,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     29.3,
+     28.5,
      228.3
     ],
     "ss": [
@@ -544,21 +486,22 @@
      953.7
     ],
     "sn": [
+     "t4774-iOS-27-0",
      "pywidget-wk-check-26",
      "iPhone 17e"
     ]
    },
    "macbook": {
-    "at": "2026-12-08T18:09:48Z",
-    "ld": 3.01,
+    "at": "2026-12-08T18:10:53Z",
+    "ld": 4.03,
     "c": 12,
     "sb": 1,
     "dk": [
-     394.2,
+     395.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -589,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T18:10:39+00:00"
+   "at": "2026-12-08T18:12:51+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T18:10:25+00:00"
+   "at": "2026-12-08T18:12:51+00:00"
   }
  },
  "fw": {
-  "at": 1796753380,
+  "at": 1796753518,
   "s": [
    [
     "main",
@@ -613,57 +556,7 @@
     "T-5796",
     "building",
     1796752343,
-    [
-     [
-      "T-5659",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-5660",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-5663",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-5664",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-5665",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-6057",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-6886",
-      1,
-      1796752343,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     1
    ],
@@ -722,15 +615,7 @@
     "T-4193",
     "held",
     1796312491,
-    [
-     [
-      "T-0556",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -739,109 +624,16 @@
     "T-4181",
     "building",
     1796752343,
-    [
-     [
-      "T-0678",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-4280",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-1882",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-2021",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-0956",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-1033",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-4433",
-      1,
-      1796752343,
-      0,
-      0
-     ],
-     [
-      "T-4435",
-      1,
-      1796752343,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-5797",
     "held",
     1796594484,
-    [
-     [
-      "T-5662",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5829",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5830",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7015",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7042",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -886,20 +678,6 @@
     1796746932,
     [
      [
-      "T-6718",
-      1,
-      1796746932,
-      0,
-      0
-     ],
-     [
-      "T-6961",
-      1,
-      1796746932,
-      0,
-      0
-     ],
-     [
       "T-7469",
       5,
       1796747564,
@@ -915,22 +693,7 @@
     "T-5795/Pernille",
     "building",
     1796744328,
-    [
-     [
-      "T-7003",
-      1,
-      1796744328,
-      0,
-      0
-     ],
-     [
-      "T-7004",
-      1,
-      1796744328,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -955,49 +718,14 @@
       0
      ],
      [
-      "T-6859",
-      1,
-      1796746869,
-      0,
-      0
-     ],
-     [
-      "T-7519",
-      1,
-      1796746869,
-      0,
-      0
-     ],
-     [
-      "T-7520",
-      1,
-      1796746869,
-      0,
-      0
-     ],
-     [
-      "T-7522",
-      1,
-      1796746869,
-      0,
-      0
-     ],
-     [
-      "T-7666",
-      1,
-      1796746869,
-      0,
-      0
-     ],
-     [
-      "T-7785",
-      1,
-      1796746869,
+      "T-7723",
+      5,
+      1796748656,
       0,
       0
      ]
     ],
-    1,
+    0,
     0
    ],
    [
@@ -1008,23 +736,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-7422/Idris",
-    "building",
-    1796750097,
-    [
-     [
-      "T-4673",
-      1,
-      1796750097,
-      1,
-      0
-     ]
-    ],
-    0,
-    1
    ]
   ],
   "mh": [
@@ -1033,60 +744,7 @@
    0
   ],
   "pr": 1,
-  "q": [
-   [
-    "T-4183",
-    [
-     "T-4468",
-     "T-6820",
-     "T-6822",
-     "T-6824",
-     "T-6826",
-     "T-7206",
-     "T-6823",
-     "T-6827"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866",
-     "T-7758",
-     "T-7720",
-     "T-7685"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4190",
-    [
-     "T-7422"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4189",
-    [],
-    0,
-    "T-4181"
-   ],
-   [
-    "T-4191",
-    [],
-    0,
-    ""
-   ],
-   [
-    "T-4192",
-    [],
-    0,
-    ""
-   ]
-  ],
+  "q": null,
   "t": [
    "",
    0,
@@ -1283,12 +941,17 @@
     "T-7331",
     1796753310,
     0
+   ],
+   [
+    "T-7422",
+    1796753496,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14143,
+   14146,
    8
   ]
  },
@@ -1304,48 +967,12 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T12:40:46-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T10:38:48-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-08T11:21:08-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T12:20:01-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T12:17:05-05:00"
   }
  ],
  "reply": {
@@ -1366,12 +993,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "1:10 PM",
+  "lanes": 1,
+  "total": 4,
+  "at": "1:16 PM",
   "why": "",
-  "at_iso": "2026-12-08T18:10:00+00:00",
+  "at_iso": "2026-12-08T18:16:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:10 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:16 PM ET</p></section>"
  }
 }

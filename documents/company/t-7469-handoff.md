@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-7469 handoff: what phase 2 of the Builder&#x27;s Code view needs, after T-7468"
 section: "documents"
-description: "pywidget/ios/UITests/BuilderCodeViewUITests.swift (the picker, a code widget on Code, Discard of a code edit), pywidget/ios/Tests/BuilderCodeFilesTests.swift, pywidget/ios/Tests/EditorPanelTests.swift. T-7469&#x27;s\u2026"
+description: "Built (Pernille, 12-07, commit 9e9d1ceedc, partial). The widget&#x27;s run reports through its Report, not live: BuilderWholeRun.Report now carries printed (stdout and stderr, in order), summary, card and errorLine, and\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7469-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-7469-handoff.md</code></span></div><h1>T-7469 handoff: what phase 2 of the Builder's Code view needs, after T-7468</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -61,6 +61,35 @@ Pernille, 2026-12-06, from T-7468's copy (commits f8ccfde91b step 1, 00f782d461 
   the line (`EditorPreview`'s rule, T-6750), also when the error is in another file of the widget.
 - VoiceOver announces "Drawn" or "Failed, line N". Keep ⌘R; the stage redraws on Run, never on typing.
 - T-7468's `.onChange(of: console.running)` redraw in `BuilderCodeBody` can go once Run the widget draws the stage.
+
+**Built (Pernille, 12-07, commit 9e9d1ceedc, partial).** The widget's run reports through its `Report`, not live:
+`BuilderWholeRun.Report` now carries `printed` (stdout and stderr, in order), `summary`, `card` and `errorLine`, and
+`ConsoleModel.runWidget(title:size:viewFile:run:)` writes "Widget: <title>, <size>", the printed lines, then
+"Drawn in N ms" or the failure's summary, sets the card (its `<editor:widget.py>` frames open `viewFile`), and
+announces "Drawn" or "Failed, line N". The console's Run and the widget's run wait for each other (`widgetRunning`).
+`BuilderWholeRun.run(_ target:)` runs a `BuilderPreviewModel.Target`. The menu is `EditorRunMenu` with
+`EditorRunChoice.preferred(open:widgetFiles:)` (App/Editor/EditorPanel.swift). Tests: `Tests/ConsoleWidgetRunTests.swift`.
+
+**Placement, after T-7449 lands (BuilderCodeView.swift and BuilderScreen.swift were held by it).**
+1. In `BuilderCodeFileBar`, replace the `if console.running != 0 { Stop } else { Run }` block with
+   `EditorRunMenu(console: console, choice: EditorRunChoice.preferred(open: open, widgetFiles: <the widget's view and
+   design paths>), canRunFile: open != nil, canRunWidget: <a target exists>) { Task { await model.runWidget() } }`.
+2. In `BuilderScreenModel`, `runWidget()`: build the target as `BuilderCanvasModel.previewTarget` does (the output's view
+   text, `BuilderProduct.widgetID`, `bound`), then `if let r = await console.runWidget(title: title, size:
+   BuilderMoves.Words.size(family), viewFile: <view URL>, run: { await BuilderWholeRun.run(target) })`, set `drawn` from
+   `r.tree` (a failure keeps the last drawing, dimmed, EditorPreview's rule) and `problem`; then drop the
+   `.onChange(of: console.running)` redraw.
+3. The UI test: Code, Run the widget, the console shows the view's printed line and "Drawn in".
+4. `documents/app/editor.md` (held by T-7449 at 9:54 AM): Run's menu and the widget's run, once placed.
+
+**Placed (Pernille, 12-07, after T-7449).** Steps 1 to 4 above are built: `EditorRunMenu` in `BuilderCodeFileBar`,
+`BuilderScreenModel.runWidget()` (target as `previewTarget` builds it, read after the console's save; the stage from
+the report, through `BuilderCanvasModel.showRun` on the shared stage; `runFailed` dims Code's own stage), the
+`.onChange(of: console.running)` redraw gone, ⌘R on a hidden button for the default, and Stop for the widget's run
+(`BuilderWholeRun.run(started:)`, `ConsoleModel.widgetRunID`). UI test:
+`testRunTheWidgetPrintsInTheConsoleAndAFailureShowsTheCard`. Left: dimming the shared stage after a failure (one
+`.opacity` in `BuilderCanvasView`'s `BuilderCanvasWell`, keyed on `BuilderScreenModel.runFailed` or a canvas flag;
+that file was left for the stage tools).
 
 ## 3. The slim Edit with AI bar (frames 21, 23)
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T17:43:17.717420+00:00",
+ "at": "2026-12-08T17:48:19.659637+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,7 +18,16 @@
  },
  "workers": [],
  "who": "",
- "recent": [],
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7781",
+   "model": "",
+   "started": "2026-12-08T17:46:00.838Z",
+   "seconds": null,
+   "finished": "2026-12-08T17:46:40.257000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -71,7 +80,7 @@
   "week_pct": 64.84,
   "usage_pct": 67.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T17:43:00+00:00",
+  "read_at": "2026-12-08T17:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -174,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T12:42:00-05:00",
+   "at": "2026-12-08T12:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T12:43:00-05:00",
+  "at": "2026-12-08T12:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -386,16 +395,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T17:43:00Z",
+  "at": "2026-12-08T17:48:07Z",
   "s": {
    "T-7800": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-5795": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-4186": [
@@ -416,6 +420,12 @@
     1796736477000,
     ""
    ],
+   "T-5795": [
+    "merged",
+    "on main 5:04 AM ET",
+    1796724286000,
+    ""
+   ],
    "T-7422": [
     "merged",
     "on main 4:07 AM ET",
@@ -424,22 +434,22 @@
    ]
   },
   "nm": {
-   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7785": "Make the theme maker test put the default theme back",
    "T-4477": "People build a widget from blocks without code",
+   "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-7422": "Stop a restored purchase leaking into the next Settings test"
   },
   "wk": {
-   "T-5795": "Pernille",
    "T-4186": "Idris",
    "T-7785": "Idris",
    "T-4477": "Idris",
+   "T-5795": "Pernille",
    "T-7422": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-08T17:43:00Z",
+  "at": "2026-12-08T17:48:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -455,9 +465,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 6999,
+    "held": 7004,
     "retry": null,
-    "parked": 3011
+    "parked": 3017
    },
    "cur": [],
    "ld": [
@@ -467,8 +477,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T17:42:54Z",
-    "ld": 1.12,
+    "at": "2026-12-08T17:48:08Z",
+    "ld": 0.95,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -522,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T17:43:17+00:00"
+   "at": "2026-12-08T17:48:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T17:43:06+00:00"
+   "at": "2026-12-08T17:48:07+00:00"
   }
  },
  "fw": {
-  "at": 1796751732,
+  "at": 1796751992,
   "s": [
    [
     "main",
@@ -941,14 +951,14 @@
       0
      ],
      [
-      "T-7723",
-      5,
-      1796748656,
+      "T-7785",
+      1,
+      1796746869,
       0,
       0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -980,7 +990,7 @@
   ],
   "mh": [
    1,
-   1796744474,
+   1796751800,
    0
   ],
   "pr": 1,
@@ -1003,7 +1013,18 @@
    [
     "T-4184",
     [
-     "T-0866"
+     "T-0866",
+     "T-7758",
+     "T-7720",
+     "T-7685"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4190",
+    [
+     "T-7422"
     ],
     0,
     ""
@@ -1013,12 +1034,6 @@
     [],
     0,
     "T-4181"
-   ],
-   [
-    "T-4190",
-    [],
-    0,
-    ""
    ],
    [
     "T-4191",
@@ -1219,7 +1234,7 @@
   "x": [
    "held",
    "T-4188",
-   14116,
+   14120,
    10
   ]
  },
@@ -1307,10 +1322,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "12:43 PM",
+  "at": "12:48 PM",
   "why": "",
-  "at_iso": "2026-12-08T17:43:00+00:00",
+  "at_iso": "2026-12-08T17:48:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:43 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:48 PM ET</p></section>"
  }
 }

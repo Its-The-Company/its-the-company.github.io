@@ -1,0 +1,52 @@
+---
+layout: "default"
+title: "T-7775 handoff"
+section: "documents"
+description: "Nothing for T-7775 is committed: no change has passed the AX5 test yet. The untested diff (both target files) is saved at /Volumes/SANDISK SSD/company-scratch/T-7775-idris/T-7775-wip.patch (git apply from the root). The\u2026"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7775-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 48 · Tue Dec 8</span><span><code>ops/plans/T-7775-handoff.md</code></span></div><h1>T-7775 handoff</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Nothing for T-7775 is committed: no change has passed the AX5 test yet. The untested diff (both target files) is saved
+at `/Volumes/SANDISK SSD/company-scratch/T-7775-idris/T-7775-wip.patch` (`git apply` from the root). The session also
+left it uncommitted in the worktree, so the tick's salvage keeps a copy too.
+
+## Why four sessions got nowhere
+
+The 1:59 PM, 2:20 PM and 2:28 PM runs passed no `-scheme` and stopped in 2 s with exit 64 ("-scheme, -testProductsPath, or
+-xctestrun is required"). Every <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> copy (d481e2dbfa and the three archived salvages) holds the same untested diff.
+The form that works, from the root, one call with nothing else in it:
+
+    tools/xc_run.sh T-7775 --here -- -scheme PyWidget -destination "platform=iOS Simulator,name=iPhone 17e" -resultBundlePath "<scratch>/ax5.xcresult" "-only-testing:PyWidgetUITests/AppPicturesUITests/testPromptsEachKindAtAX5" test
+
+## What the patch does
+
+- PromptDesk.swift: d481e2dbfa <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> the whole DatePicker at `...accessibility4`, which would shrink its built-in
+  "Day" label below What/Amount/Who paid. The patch splits the AX row instead: a full-size `Text(f.label)`, then the
+  picker with `.labelsHidden()`, `.accessibilityLabel(f.label)`, the cap and the minWidth-0 leading frame, in a
+  leading VStack. The comment is reworded plainly (L3).
+- AppPicturesUITests.swift: asserts exactly one "Day" static text (L2) and that the picker's maxX is within the Day
+  cell's maxX (L1), and swipes up (up to 4 times) until the Day picker is hittable.
+
+## Runs so far
+
+- ops/runs/xcodebuild-20261208-164637.log and -165343.log: red at AppPicturesUITests.swift:269, 0 date pickers named
+  "Day" (`day.count`). This was before the swipe was added. The AX5 shots stop above the Day row, so it was not on
+  screen, and T-7711's assertion only passed when it was. Check whether the split VStack pushed it below the fold, or
+  whether `.labelsHidden()` changes the element's label (try `app.datePickers.firstMatch` and print its label).
+- The run with the swipe never started: every `--here` try after 5:00 PM exited 75 (Simulator boot gate, then T-7231's
+  xcodebuild held the Mac mini's lock for over 20 min). The PyWidgetTests unit target was not run.
+
+## Next
+
+1. `git apply` the patch, run the AX5 test above, and read prompt-form-ax5-light/dark.png with the Day row in view
+   (scroll before the shot if needed, or take a second, lower shot).
+2. Then run the whole unit target (`-only-testing:PyWidgetTests`), commit the two files with Plain/Evidence/ws, and get
+   a review (`tools/merge.sh review --by <reviewer>`).
+{% endraw %}
+
+</div>

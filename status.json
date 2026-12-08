@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T22:42:16.149392+00:00",
+ "at": "2026-12-08T22:47:27.027249+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-7231 tap time then T-7406",
    "model": "",
    "started": "2026-12-08T18:09:23.332Z",
-   "seconds": 16372,
+   "seconds": 16683,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[tools] T-7796 unit check halves",
    "model": "",
    "started": "2026-12-08T22:27:55.000Z",
-   "seconds": 861,
+   "seconds": 1172,
    "finished": null
   }
  ],
@@ -121,7 +121,7 @@
   "week_pct": 73.21,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T22:42:00+00:00",
+  "read_at": "2026-12-08T22:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -223,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T17:42:00-05:00",
+   "at": "2026-12-08T17:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T17:42:00-05:00",
+  "at": "2026-12-08T17:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -465,11 +465,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T22:42:08Z",
+  "at": "2026-12-08T22:47:01Z",
   "s": {
-   "T-7779": [
+   "T-4181": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-7231": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-4477": [
@@ -480,11 +485,13 @@
    ]
   },
   "nm": {
-   "T-7779": "Tidy the four small points from the Last runs review",
+   "T-4181": "Widgets refresh on their own and by a tap",
+   "T-7231": "Measure the widget tap time after the warm-up skip",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7779": "Idris",
+   "T-4181": "Idris",
+   "T-7231": "Idris",
    "T-4477": "Idris",
    "T-6886": "Idris",
    "T-7563": "Idris",
@@ -492,7 +499,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-08T22:42:08Z",
+  "at": "2026-12-08T22:47:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -508,9 +515,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7298,
+    "held": 7303,
     "retry": null,
-    "parked": 1329
+    "parked": 1334
    },
    "cur": [],
    "ld": [
@@ -520,12 +527,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T22:41:20Z",
-    "ld": 2.76,
+    "at": "2026-12-08T22:47:02Z",
+    "ld": 1.86,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.4,
+     27.3,
      228.3
     ],
     "ss": [
@@ -537,17 +544,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-08T22:32:05Z",
-    "ld": 8.51,
+    "at": "2026-12-08T22:46:49Z",
+    "ld": 1.94,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     391.8,
+     393.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -578,15 +584,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T22:42:16+00:00"
+   "at": "2026-12-08T22:47:27+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T22:42:02+00:00"
+   "at": "2026-12-08T22:47:01+00:00"
   }
  },
  "fw": {
-  "at": 1796769633,
+  "at": 1796769898,
   "s": [
    [
     "main",
@@ -941,7 +947,7 @@
     1796762409,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1272,7 +1278,7 @@
   "x": [
    "held",
    "T-4188",
-   14414,
+   14419,
    10
   ]
  },
@@ -1345,13 +1351,25 @@
   "sent": "2026-12-08T22:29:30Z",
   "seconds": 181.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7533705864",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Progress on T-7462 and T-7471? Are..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1362,10 +1380,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "5:42 PM",
+  "at": "5:47 PM",
   "why": "",
-  "at_iso": "2026-12-08T22:42:00+00:00",
+  "at_iso": "2026-12-08T22:47:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:47 PM ET</p></section>"
  }
 }

@@ -993,6 +993,68 @@ Tested by `tests/widgets/test_premade_checkers.py` (the rules, the taps, the iPh
 drawn board, and four taps through the real runner in the widget lane's config) and `CheckersPremadeTests.swift` (the
 same four taps through the app's bridge).
 
+### 3.12 Chess (`chess.py`; T-7004, Idris, 2026-12-06)
+
+The chess premade an Investor asked for (#325 c7378076677): two people on one phone, or one person against the
+iPhone at a level they choose, on a Large widget. Free: it is on no Pro list (#324 A). It runs inside the widget on
+iOS 18 to 26 when the lane allows (it passes the widget lane's scan: `datetime` for the iPhone's clock and `os.urandom`
+for its choices, never `time` or `random`). Not designed by Maren: the look is the premades' parts (squares in
+`bg.surface` and `bg.sunken`, the picked square and the last move in `accent.soft`, New Game as Dice and coin's
+capsule), and every string is DRAFT for her. The pieces are the Unicode chess symbols set as text in the ink, White's
+in outline and Black's solid, so the sides differ by shape in light, dark, tinted and clear; each carries U+FE0E so
+the black pawn is never drawn as its emoji. No image, generated or otherwise.
+
+**The board.** 8 x 8 squares of 30 pt (a 240 pt `ui.Board`, between Apple's 28 pt minimum and the 44 pt default;
+sized so the 40 pt header, the 8 pt gap and the board fit iOS 18's smallest Large, the iPhone SE's 321 x 324 pt, 289 x
+292 inside its margins; Pernille's review of T-7004 found the first 272 pt board clipped there) under a header with whose move it is, a second line (the level, the iPhone's last move, or how the game ended) and New
+Game. A move is two taps: the first picks a piece (its square ringed in the accent, the squares it can reach dotted, a
+piece it can take ringed), the second the square it goes to. A tap on another of your pieces picks that one; any other
+tap lets go. Castling is the king's two-square move; en passant is offered on the one move it is legal; a pawn on the
+last rank always becomes a queen (a two-tap board has no place to choose), for the iPhone too: its search never weighs
+a rook, bishop or knight. The game ends at checkmate, stalemate, the
+fifty-move rule or too little material to mate; threefold repetition is not counted (it would keep every position in
+the widget's state), so New Game ends a game that goes round. A tap on a finished board starts the next game.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 3.12 Chess (chess.py; T-7004, Idris, 2026-12-06), scrolls sideways" style="--tw:676px" markdown="1">
+
+| Field | Kind | Values |
+|---|---|---|
+| Play Against | `choice` → `against`, default `friend` | Another Person (`friend`), iPhone, Easy (`easy`), iPhone, Medium (`medium`), iPhone, Hard (`hard`) |
+
+</div>
+
+
+**The iPhone.** Against the iPhone the person is White, and the iPhone's reply is made in the same run as the
+person's move, so one tap draws both. The search is chess.py's own: material and a bonus by square worked out by
+formula, alpha-beta to a fixed depth, then the captures that follow, and a mate seen on the last move searched. Each
+level is a depth and a budget read from the clock: Easy looks one move ahead and picks at random among moves up to a
+pawn and a half worse than its best; Medium looks two ahead; Hard deepens up to four while 0.9 s lasts and plays the
+best move of the last depth it finished; a level that finishes no depth in its budget plays the first move of its
+order (the best capture, else a queen), not one at random. The `move` handler declares `timeout=1.5`, so the in-widget run's 2.0 s
+leaves 0.5 s for the widget's render; `new_game` declares 0.5.
+
+Measured on the Mac mini's host Python 3.15 (`tests/widgets/test_premade_chess.py` checks the bound; these are one
+run of the handler, the person's move and the reply, not the redraw, and not on a phone): Easy at most 0.005 s, Medium
+at most 0.04 s, Hard 0.13 s from the start position, 0.42 s in an Italian game after 4. O-O, and its full 0.9 s budget
+in a crowded test position ("Kiwipete", 48 moves), where it finishes depth 3 of 4. Python's own peak allocation during
+a Hard reply is under 10 KB (tracemalloc); the widget's whole process is what the 11 MB estimate is about, and it is
+not measured yet.
+
+**State and VoiceOver.** The game is the widget's own state (ADR-011 s7): `{board, turn, castle, ep, half, sel, last,
+games}`; a state the premade did not write, or a position that could not stand in a game, is read as a new game. Each
+square reads its name and what is on it ("g1, White knight, picked"; "f3, Empty, can move here"), and the widget's label
+says the game's state ("Chess, White to move; Two players"; "Chess, Your move; iPhone played e7 to e5").
+
+**What is tested, and what is not.** `tests/widgets/test_premade_chess.py`: the rules by perft counts from the start
+position and four test positions (castling, en passant, promotion, pins), the ends of a game, the two-tap move, the
+iPhone at each level (a mate in one, a free queen, its budget with a stand-in clock that stops the search at once),
+the drawing and its labels, the theme tokens, and four taps run through the real runner in the widget lane against
+Hard. Measured on the Mac host only (research/inbound/chess-limits.md): a reply takes up to its budget (Easy 0.25 s,
+Medium 0.5 s, Hard 0.9 s) and the search holds at most about 11 KB of Python objects. Not yet measured (the rest of
+T-7004): the widget's peak memory against its limit and the time of one tap on the iOS 26 and iOS 27 Simulators at each
+level, and a game seen on the iPhone 17e Simulator's Home Screen.
+
 ## 4. The data shape (what Idris and Pernille build to)
 
 ### 4.1 The declaration each premade carries
@@ -1042,7 +1104,7 @@ Keys the Page owns; every other key is left as found. These are the keys each pr
 docstring), plus Countdown's `all_day` and the Habits `id` rule.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:585px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:585px" markdown="1">
 
 | Premade | Keys | Example |
 |---|---|---|
@@ -1067,7 +1129,7 @@ by the build (Idris, T-4468); each follows the voice rule (approved.md section 8
 mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can’t"); the table copies the Swift exactly.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
 
 | ID | String | Where |
 |---|---|---|
@@ -1161,7 +1223,7 @@ For Pernille (Python, small):
 ## 8. Frames and QA
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
 
 | # | Frame | Shows |
 |---|---|---|
@@ -1228,7 +1290,7 @@ other days are still set in the Page.
 taps; ADR-011 s7 item 2). Each drawn instance carries `args` of numbers only (ADR-011 s1):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
 
 | arg | value | why |
 |---|---|---|
@@ -1256,7 +1318,7 @@ before a change is N4 (ADR-011 s8), not a wrong mark.
 table, under "When the text grows". Pernille's render test and Idris's step-6 screenshots measure them.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
 
 | Family | Buttons / cap | Layout with buttons | <span title="Whether we may and can build it: our rules and banned areas, and a first version Idris can finish by Day 22. A subject off the Investors&#x27; list is noted, not dropped.">Fit</span> (usable 375 pt phone) |
 |---|---|---|---|
@@ -1293,7 +1355,7 @@ subheadline 15 / 21 / 49 pt at Large / xxxLarge / AX5; not measured: Idris check
 and screenshots at the largest text size measure):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Text size | Medium (116 pt tall, 289 wide) | Large (292 pt tall) | Small (116 pt tall) |
 |---|---|---|---|
@@ -1437,7 +1499,7 @@ different weeks in the widget and the Page.
 ### 9.3 The eleven without a button
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
 
 | Premade | Why not in 1.0 | What would change it |
 |---|---|---|
@@ -1462,7 +1524,7 @@ After ADR-011 steps 4, 5, 6a and 6 (the generic path: signing, the Python run, t
 here adds a Swift view; the habit button is an ordinary drawn `Button`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
 
 | Part | Who | Size | On the slot |
 |---|---|---|---|

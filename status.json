@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-08T16:13:01.775334+00:00",
+ "at": "2026-12-08T16:16:00.407897+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-7781 tests ignore live switch",
    "model": "",
    "started": "2026-12-08T15:38:45.714Z",
-   "seconds": 2056,
+   "seconds": 2234,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 288,
+  "runnable_count": 287,
   "blocked_count": 17
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 50.84,
   "usage_pct": 62.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-08T16:13:00+00:00",
+  "read_at": "2026-12-08T16:16:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -180,14 +180,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T11:10:00-05:00",
+   "at": "2026-12-08T11:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T11:13:00-05:00",
+  "at": "2026-12-08T11:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -337,6 +337,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The project screen's Last runs no longer slows the screen while it reads a widget's history, and...",
+    "at": "2026-12-08T11:15:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "In the Builder, zoomed in on a widget, two fingers now slide it around as they zoom, and a...",
     "at": "2026-12-08T10:56:00-05:00"
    },
@@ -344,22 +349,21 @@
     "w": "Idris",
     "t": "On the iPhone Simulator, Edit with AI opens its chat over the Builder with the widget still in...",
     "at": "2026-12-08T10:56:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The tests for the link between the app and Python now wait for the real event instead of...",
-    "at": "2026-12-08T10:11:00-05:00"
    }
   ],
   "count": {
-   "next": 288,
+   "next": 287,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 25,
+   "n": 26,
    "rows": [
+    [
+     "T-7544",
+     "Show a widget's last runs on..."
+    ],
     [
      "T-7458",
      "Keep proportions on the..."
@@ -379,10 +383,6 @@
     [
      "T-7711",
      "Line up \"Day\" in the..."
-    ],
-    [
-     "T-7782",
-     "Probe the MacBook at six..."
     ]
    ]
   }
@@ -426,17 +426,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-08T16:12:55Z",
+  "at": "2026-12-08T16:16:00Z",
   "s": {
    "T-7723": [
     "mergeq",
     "1st to merge",
-    1796735515489
+    1796735460407
    ],
    "T-7544": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796745415489
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-7781": [
     "merged",
@@ -472,15 +472,14 @@
    "T-7686": "Idris",
    "T-7456": "Idris",
    "T-7457": "Idris",
-   "T-7450": "Idris",
-   "T-7676": "Idris"
+   "T-7450": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-08T16:12:55Z",
+  "at": "2026-12-08T16:16:00Z",
   "mq": {
    "n": {
-    "checking": 1,
+    "checking": 0,
     "inline": 1,
     "conflicted": 0,
     "failed": 0,
@@ -489,24 +488,15 @@
     "parked": 5
    },
    "m": {
-    "checking": 16,
-    "inline": 181,
+    "checking": null,
+    "inline": 185,
     "conflicted": null,
     "failed": null,
-    "held": 6909,
+    "held": 6912,
     "retry": null,
-    "parked": 2921
+    "parked": 2924
    },
-   "cur": [
-    [
-     [
-      "T-7544"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     16
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -514,12 +504,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-08T16:12:55Z",
-    "ld": 1.54,
+    "at": "2026-12-08T16:15:12Z",
+    "ld": 1.3,
     "c": 8,
     "sb": 1,
     "dk": [
-     34.1,
+     34.3,
      228.3
     ],
     "ss": [
@@ -572,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-08T16:13:01+00:00"
+   "at": "2026-12-08T16:16:00+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-08T16:12:49+00:00"
+   "at": "2026-12-08T16:15:45+00:00"
   }
  },
  "fw": {
-  "at": 1796746313,
+  "at": 1796746435,
   "s": [
    [
     "main",
@@ -1150,7 +1140,7 @@
   "x": [
    "held",
    "T-4188",
-   14026,
+   14028,
    12
   ]
  },
@@ -1214,10 +1204,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "11:13 AM",
+  "at": "11:16 AM",
   "why": "",
-  "at_iso": "2026-12-08T16:13:00+00:00",
+  "at_iso": "2026-12-08T16:16:00+00:00",
   "started": "2:18 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:13 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 2:18 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:16 AM ET</p></section>"
  }
 }

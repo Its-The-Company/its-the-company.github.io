@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="700" viewBox="0 0 960 700" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_compiler_svg.py (Pernille, T-6669, 2026-12-01). No generated image. -->
+<title id="t">The Builder's compiler: a design to the widget's Python, in the app's own Python</title>
+<desc id="d">Top left, a design file and the widget's data links go into a compile run in the app's own Python, on the one run queue. It gives back three things: the design's canonical bytes, which the store writes unchanged; the widget's Python, widget.py, one statement per block under a comment naming it; and the line map from each line to its block. The same widget.py runs in the preview and on the Home Screen. Right, the rules that keep a design from ever becoming code: built from Python syntax trees, never pasted text; every value a constant written through repr; every name made up by the compiler; comments of printable characters only, at most 80; lines 1 and 2 fixed, so no title can set the file's coding; one import, pywidget_ui (and, for a Button that runs one of the person's functions, that function's file, at the tap); and k, the block's id, on every piece. Below, a design someone else shared: first checked to hold only Builder designs and pictures (any Python file and it is refused, never compiled), then compiled in memory with no data, then run sealed off: only the app's own modules on the import path, the app as its working folder, no network, and buttons that do nothing.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect width="960" height="700" fill="#ffffff"/>
+<text x="30" y="40" class="big">The Builder's compiler: a design to the widget's Python, on the phone</text>
+<text x="30" y="66" class="e">ONE COMPILE RUN, IN THE APP'S OWN PYTHON</text>
+<text x="620" y="66" class="e">WHY A DESIGN NEVER BECOMES CODE</text>
+<rect x="30" y="82" width="250" height="70" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="155" y="108" class="m" text-anchor="middle">blocks/widget.blocks.json</text>
+<text x="155" y="130" class="s" text-anchor="middle">pieces and settings, never code</text>
+<rect x="300" y="82" width="270" height="70" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="435" y="108" class="h" text-anchor="middle">the widget's data links (bind)</text>
+<text x="435" y="130" class="s" text-anchor="middle">names of its data functions' outputs</text>
+<rect x="30" y="186" width="540" height="64" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="212" class="h">Compile run: pywidget_builder, on the one run queue</text>
+<text x="44" y="234" class="s">reads the design strictly first; a refused design gives no file at all</text>
+<line x1="155" y1="154" x2="155" y2="184" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="435" y1="154" x2="435" y2="184" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="286" width="170" height="84" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="42" y="310" class="h">The design's bytes</text>
+<text x="42" y="332" class="s">canonical; the store</text>
+<text x="42" y="349" class="s">writes them unchanged</text>
+<line x1="115" y1="252" x2="115" y2="284" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="215" y="286" width="170" height="84" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="227" y="310" class="h">The widget's Python</text>
+<text x="227" y="332" class="s">widget.py: a statement</text>
+<text x="227" y="349" class="s">per block, under its name</text>
+<line x1="300" y1="252" x2="300" y2="284" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="400" y="286" width="170" height="84" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="412" y="310" class="h">The line map</text>
+<text x="412" y="332" class="s">each line → its block:</text>
+<text x="412" y="349" class="s">an error rings its block</text>
+<line x1="485" y1="252" x2="485" y2="284" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="215" y="400" width="355" height="54" rx="10" fill="#ffffff" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="229" y="422" class="g">The same widget.py runs in the preview</text>
+<text x="229" y="441" class="s">and on the Home Screen: no Builder-only format</text>
+<line x1="300" y1="372" x2="300" y2="398" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="620" y="82" width="310" height="200" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="634" y="110" class="s">Built from syntax trees, never pasted text</text>
+<text x="634" y="134" class="s">Every value a constant, written by repr</text>
+<text x="634" y="158" class="s">Every name made up by the compiler</text>
+<text x="634" y="182" class="s">Comments: printable, at most 80 characters</text>
+<text x="634" y="206" class="s">Lines 1 and 2 fixed: no coding from a title</text>
+<text x="634" y="230" class="s">One import: pywidget_ui (a run Button: its file)</text>
+<text x="634" y="254" class="s">k (the block's id) on every piece it draws</text>
+<text x="620" y="302" class="s">Checked by the hostile-value test, as</text>
+<text x="620" y="320" class="s">settings, titles and asset names, and</text>
+<text x="620" y="338" class="s">by random designs under two hash seeds.</text>
+<text x="30" y="500" class="e">A DESIGN SOMEONE ELSE SHARED, BEFORE MAKE IT MINE</text>
+<rect x="30" y="514" width="280" height="100" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="540" class="h">Blocks only?</text>
+<text x="44" y="562" class="s">manifest, designs, components,</text>
+<text x="44" y="579" class="s">PNG/JPEG pictures; any .py:</text>
+<text x="44" y="596" class="s">refused, never compiled</text>
+<line x1="312" y1="564" x2="338" y2="564" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="340" y="514" width="280" height="100" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="354" y="540" class="h">Compile in memory</text>
+<text x="354" y="562" class="s">no data, no bind; a value</text>
+<text x="354" y="579" class="s">shows a placeholder;</text>
+<text x="354" y="596" class="s">nothing is written</text>
+<line x1="622" y1="564" x2="648" y2="564" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="650" y="514" width="280" height="100" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="664" y="540" class="h">Run, sealed off</text>
+<text x="664" y="562" class="s">sys.path: the app's own</text>
+<text x="664" y="579" class="s">modules; cwd: the app;</text>
+<text x="664" y="596" class="s">no network; buttons inert</text>
+<text x="30" y="646" class="s">A pywidget_ui.py planted in the shared folder is refused by the first check; with that check taken away, the</text>
+<text x="30" y="664" class="s">sealed run still never imports it (the test plants one for every module the view and pywidget_ui import).</text>
+<text x="30" y="686" class="g">Drawn and labelled as the sender's sample; nothing is written into the project.</text>
+</svg>

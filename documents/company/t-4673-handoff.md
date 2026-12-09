@@ -264,6 +264,52 @@ not mine, so the Swift is not committed. Next: run the class on main's tree on t
 be repeated in B service hours (weekday daytime), same commands. Then the closing commit with Plain:, Evidence:, ws:.
 Still open from before: Night's sunrise, T-4704's `stop` field and Save refusals, a `choice` row per phase, Maren's
 look and words (the "10 min, 37 sec" count may be too busy), the 7:00 AM timeline near the 256 KiB cap.
+
+## 12-09 early session (T-5795 step 1, lane-a, 2:35 AM ET on): Idris's 12-08 night lows
+
+**Idris's three lows on 5ad5811360:**
+- research/inbound/mta/sources.md: every row is now in the one table at the top (four rows had sat after paragraphs,
+  outside it, among them the relay-reads row at :44); each source's note is its own heading below. The stale "No feed has
+  been read yet." is gone: the api.mta.info note now says the feed is read only by the relay, and the relay-reads note
+  counts its reads from reads.tsv rather than a fixed number.
+- .gitattributes: `*.pb binary` (tools/terms_guard.py relay_save keeps each read's ~75 KB of protobuf in
+  research/inbound/mta/relay-reads/; no text diff or merge of them). tests/union_merge_test.sh 64/0.
+- The 12-08 night whole-target record, plainly: ops/runs/xcodebuild-20261208-230225.log ends "Executed 4541 tests, with
+  5 tests skipped and 4 failures (0 unexpected)". The 4 failures are two assertions each in two tests on their first
+  try (-retry-tests-on-failure -test-iterations 2): BridgeTests/testT3364DistanceDrawsInTheGalleryAndAsAWidget and
+  BridgeTests/testT3364ProgressDrawsInTheGalleryAndAsAWidget ("the gallery tile's preview did not come back good", "no
+  tree"), log lines 28745-28790. Both passed on the second try. Neither is a Day phases file; neither was re-run alone.
+
+**Checks, 2026-12-09 ET:** host_keep both interpreters 50 suites, 6,838 tests, 0 failed (about 2:45 AM, on the
+sources.md and .gitattributes change; the 4:22 feed read, its reads.tsv row and this text came after it, and the
+re-run was still waiting for a host slot at the commit, 5:10 AM, so it is not counted here). The whole PyWidgetTests target
+(the session's build-for-testing, which land_xc ran as the whole target on the MacBook), J-20261209-0334-land-chk-a5ab71-3-00ba75
+at c6f00feb with the seen test's two Swift files in the tree (UITests only): 4,554 executed, 5 skipped, 0 failing tests.
+Its summary line again says "4 failures (0 unexpected)": the same two BridgeTests, testT3364Distance... and
+testT3364Progress..., failed their first try ("the gallery tile's preview did not come back good", "no tree") and
+passed their second. Two whole-target runs in a row, the same two first tries: a repeatable first-run flake in the
+T-3364 gallery preview tests, not Day phases'; worth its own line for whoever owns T-3364. The plan's own
+build-for-testing (XC_TASK T-4673) got exit 75: no queue place on the MacBook in 1,200 s, nothing ran.
+
+**(b) The seen test: still parked, not brought in.** It needs the relay on this Mac, so `--here`. xc.sh would not take
+--here: "the Mac mini is busy: 1 Simulator(s) in use here (an app running in it)" (tools/xc_route.py:1508): an
+app.pywidget process in the shared iPhone 17e, running since 1:40 AM ET with no xcodebuild on this Mac. Not mine; I did not
+stop it. xc.sh sent the run to the MacBook instead, where the relay cannot be reached and the test would only skip, so I
+stopped that run before it reached the runner. refs/wip/T-4673-seen-test is unchanged. One feed read was made while the
+relay was up for it (4:22 AM ET, 60,174 bytes, D only, no B), saved as #479 asks and committed with this
+(relay-reads/20261209-042215-gtfs-bdfm.pb and its reads.tsv row). The relay was stopped at once after.
+
+**(c) Live B times: not done.** B service had not started (4:22 AM feed: D trips only at 125 St downtown).
+
+**Left, for the next session (weekday daytime, B in service, the Mac mini's Simulator free):**
+1. Start the relay (`make_test_tls.sh` cert in the scratch folder is good until 2026-12-11 3:24 AM UTC; after that make a
+   new one and `simctl keychain <udid> add-root-cert ca.pem`), then restore the seen test (`git checkout
+   refs/wip/T-4673-seen-test -- pywidget/ios/UITests/DayPhasesSeenTests.swift pywidget/ios/UITests/WidgetKitCheckTests.swift`,
+   then xcodegen) and run it with `--here`. It passes on "at least one B or D time"; for the line's "live B and D times",
+   check the shots show a B time, or tighten the test to ask for both when the relay's answer holds both.
+2. The plan's UI check, the whole WidgetKitCheckTests class with the seen test in it: if testI/M/Q/R are red again, run
+   the class on main's tree on the same device to show whether the reds are the device's.
+3. The closing commit with Plain:, Evidence:, ws:.
 {% endraw %}
 
 </div>

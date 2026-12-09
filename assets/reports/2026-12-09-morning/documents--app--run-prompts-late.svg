@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/run_prompts_svg.py (Idris, T-7836, 2026-12-09). No generated image. -->
+<title id="t">What a question asked after its run has ended does</title>
+<desc id="d">A run starts a daemon thread and ends. After the end no run is live, so nobody can answer. The thread then asks twice. input("Late input?") writes no prompt and raises EOFError at once; no request is queued. prompts.text is refused before anything is sent and raises NotAvailableHere, saying the run that asked has ended. The person sees no alert, no field and no keyboard, and the console ends at the run's own last line, with none of the question's text. Only what the thread prints itself afterwards shows, under the label From a background thread.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="470.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">THE RUN AND ITS THREAD</text>
+<text x="700.0" y="34.0" class="e">WHAT SHOWS</text>
+<rect x="30.0" y="50.0" width="300.0" height="44.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="77.0" class="s">run: starts a daemon thread, ends</text>
+<rect x="330.0" y="50.0" width="340.0" height="44.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="77.0" class="s">between runs: no run is live, nobody to answer</text>
+<line x1="330" y1="44" x2="330" y2="436" stroke="#b3261e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="336.0" y="112.0" class="r">the run ends</text>
+<rect x="120.0" y="128.0" width="550.0" height="22.0" rx="11" fill="#ffffff" stroke="#5b616b" stroke-width="1.2"/>
+<text x="132.0" y="143.0" class="s">daemon thread: sleeps past the run's end, then asks</text>
+<line x1="400.0" y1="150.0" x2="400.0" y2="172.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="350.0" y="176.0" width="320.0" height="104.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="364.0" y="200.0" class="h">input("Late input?")</text>
+<text x="364.0" y="222.0" class="s">the prompt is not written to the console</text>
+<text x="364.0" y="240.0" class="s">no request is queued: EOFError at once</text>
+<text x="364.0" y="258.0" class="s">the thread goes on (the input lock is free)</text>
+<rect x="350.0" y="296.0" width="320.0" height="90.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="364.0" y="320.0" class="h">prompts.text("Name")</text>
+<text x="364.0" y="342.0" class="s">refused before anything is sent:</text>
+<text x="364.0" y="360.0" class="s">NotAvailableHere, the run that asked has ended</text>
+<path d="M342,150 L342,341 L346,341" fill="none" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="700.0" y="50.0" width="230.0" height="190.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="714.0" y="74.0" class="h">The console</text>
+<text x="714.0" y="100.0" class="m">Finished in 0.05 s</text>
+<text x="714.0" y="124.0" class="s">(nothing of the question)</text>
+<text x="714.0" y="176.0" class="s">Before T-7836 it went on:</text>
+<text x="714.0" y="196.0" class="m">From a background thread:</text>
+<text x="714.0" y="214.0" class="m">Late input?</text>
+<line x1="710" y1="192" x2="920" y2="210" stroke="#b3261e" stroke-width="1.4"/>
+<rect x="700.0" y="296.0" width="230.0" height="90.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="714.0" y="320.0" class="h">The screen</text>
+<text x="714.0" y="342.0" class="s">no alert, no field, no keyboard</text>
+<line x1="670.0" y1="220.0" x2="696.0" y2="220.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<line x1="670.0" y1="341.0" x2="696.0" y2="341.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<text x="700.0" y="406.0" class="g">Checked by BridgeTests</text>
+<text x="700.0" y="422.0" class="s">(testALateInputWritesNoPrompt-</text>
+<text x="700.0" y="437.0" class="s">ToTheConsole) on the Simulator.</text>
+<text x="30.0" y="460.0" class="s">What the thread prints itself after the EOFError is its own output, and shows under "From a background thread:" as any print does.</text>
+</svg>

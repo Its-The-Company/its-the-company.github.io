@@ -876,6 +876,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-09 9:05 AM ET** ((private)): A: T-7838 (every way of making a new widget opens on Layers) goes into T-7462's commit, and a new internal build is sent as soon as it is on main. B: the main session gives the Chess premade a Builder design now, touching only that premade's own files, for the same build, so Evan can test BYOK in the Builder.
 - **2026-12-09 9:14 AM ET** ((private)): T-7274 goes from P1 to P0, ahead of the editor session's other P1 lines, so the BYOK assistant can run and test its own code (run_preview) once a run on a real iPhone records what the preview sandbox keeps code away from (c7553799004).
 - **2026-12-09 9:54 AM ET** ((private)): A new internal build goes out as soon as the Builder works for new widgets (T-7462 with T-7838) and the preview/Home Screen bug (T-7895) are on main, with the new Projects page (T-7465) in it if it is ready by then, and whatever else is merged and reviewed.
+- **2026-12-09 10:18 AM ET** ((private)): Answering the Operator's 9:55 AM question (c7555109241): T-7878's switch is ON in the next internal TestFlight build, once it passes review, so the build is also the real-phone memory check; App Store builds keep it off.
 {% endraw %}
 
 </div>

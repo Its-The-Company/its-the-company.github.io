@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T20:32:38.710470+00:00",
+ "at": "2026-12-09T20:35:08.386399+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7928 Paper/Studio look pair",
    "model": "opus",
    "started": "2026-12-09T20:25:16.905Z",
-   "seconds": 441,
+   "seconds": 591,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7931 list block",
    "model": "opus",
    "started": "2026-12-09T20:25:27.033Z",
-   "seconds": 431,
+   "seconds": 581,
    "finished": null
   },
   {
@@ -68,7 +68,7 @@
    "task": "[build] T-7933 shape block",
    "model": "opus",
    "started": "2026-12-09T20:25:37.303Z",
-   "seconds": 421,
+   "seconds": 571,
    "finished": null
   },
   {
@@ -76,7 +76,7 @@
    "task": "[build] T-7916 Builder hang fix",
    "model": "opus",
    "started": "2026-12-09T20:27:37.995Z",
-   "seconds": 300,
+   "seconds": 450,
    "finished": null
   },
   {
@@ -84,7 +84,7 @@
    "task": "[tools] T-7946 widen the test queue",
    "model": "opus",
    "started": "2026-12-09T20:28:36.323Z",
-   "seconds": 242,
+   "seconds": 392,
    "finished": null
   }
  ],
@@ -175,7 +175,7 @@
   "week_pct": 115.99,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T20:32:00+00:00",
+  "read_at": "2026-12-09T20:35:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -212,7 +212,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T15:32:00-05:00",
+  "at": "2026-12-09T15:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -489,27 +489,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T20:32:32Z",
+  "at": "2026-12-09T20:35:08Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796843612286
+    1796843588386
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796836592286
+    1796836628386
    ],
    "T-4187": [
     "mergeq",
     "3rd to merge",
-    1796843612286
+    1796843588386
    ],
    "T-7939": [
     "mergeq",
     "4th to merge",
-    1796846912286
+    1796846888386
    ]
   },
   "nm": {
@@ -531,7 +531,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T20:32:32Z",
+  "at": "2026-12-09T20:35:08Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -544,12 +544,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 79,
+    "inline": 82,
     "conflicted": null,
-    "failed": 154,
+    "failed": 156,
     "held": null,
     "retry": null,
-    "parked": 1539
+    "parked": 1541
    },
    "cur": [],
    "ld": [
@@ -559,12 +559,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T20:32:20Z",
-    "ld": 4.89,
+    "at": "2026-12-09T20:34:41Z",
+    "ld": 3.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.6,
+     23.5,
      228.3
     ],
     "ss": [
@@ -596,7 +596,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T20:23:28+00:00",
+   "counted": "2026-12-09T20:34:35+00:00",
    "by": {
     "app": {
      "n": 7,
@@ -614,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T20:32:38+00:00"
+   "at": "2026-12-09T20:35:08+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T20:32:26+00:00"
+   "at": "2026-12-09T20:35:08+00:00"
   }
  },
  "fw": {
-  "at": 1796848253,
+  "at": 1796848403,
   "s": [
    [
     "main",
@@ -1316,7 +1316,7 @@
   "x": [
    "held",
    "T-4188",
-   15725,
+   15727,
    15
   ]
  },
@@ -1335,13 +1335,35 @@
   "sent": "2026-12-09T20:30:13Z",
   "seconds": 45.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7564903592",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "yes"
+  },
+  {
+   "id": "c7564922895",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "If categories as a whole should be..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1352,10 +1374,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "3:32 PM",
+  "at": "3:35 PM",
   "why": "",
-  "at_iso": "2026-12-09T20:32:00+00:00",
+  "at_iso": "2026-12-09T20:35:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:35 PM ET</p></section>"
  }
 }

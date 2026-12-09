@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T20:29:35.770800+00:00",
+ "at": "2026-12-09T20:32:38.710470+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7928 Paper/Studio look pair",
    "model": "opus",
    "started": "2026-12-09T20:25:16.905Z",
-   "seconds": 258,
+   "seconds": 441,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7931 list block",
    "model": "opus",
    "started": "2026-12-09T20:25:27.033Z",
-   "seconds": 248,
+   "seconds": 431,
    "finished": null
   },
   {
@@ -68,7 +68,7 @@
    "task": "[build] T-7933 shape block",
    "model": "opus",
    "started": "2026-12-09T20:25:37.303Z",
-   "seconds": 238,
+   "seconds": 421,
    "finished": null
   },
   {
@@ -76,7 +76,7 @@
    "task": "[build] T-7916 Builder hang fix",
    "model": "opus",
    "started": "2026-12-09T20:27:37.995Z",
-   "seconds": 117,
+   "seconds": 300,
    "finished": null
   },
   {
@@ -84,7 +84,7 @@
    "task": "[tools] T-7946 widen the test queue",
    "model": "opus",
    "started": "2026-12-09T20:28:36.323Z",
-   "seconds": 59,
+   "seconds": 242,
    "finished": null
   }
  ],
@@ -131,19 +131,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 54.0,
+   "pct": 57.0,
    "resets_at": "2026-12-09T15:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T15:26:28.250644-05:00",
+   "read_at": "2026-12-09T15:30:32.129351-05:00",
    "source": "live",
-   "left": 46.0,
+   "left": 43.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 55.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T15:26:28.250644-05:00",
+   "read_at": "2026-12-09T15:30:32.129351-05:00",
    "source": "live",
    "left": 45.0,
    "left_words": "of your weekly allowance left"
@@ -155,7 +155,7 @@
    "read_at": "2026-12-09T15:08:17.240380-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T15:26:28.250644-05:00"
+  "read_at": "2026-12-09T15:30:32.129351-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -175,7 +175,7 @@
   "week_pct": 115.99,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T20:29:00+00:00",
+  "read_at": "2026-12-09T20:32:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -205,14 +205,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T15:27:00-05:00",
+   "at": "2026-12-09T15:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T15:29:00-05:00",
+  "at": "2026-12-09T15:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -223,7 +223,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 14.2 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-09T01:54:06.942957-05:00"
  },
@@ -489,47 +489,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T20:29:29Z",
+  "at": "2026-12-09T20:32:32Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796843609492
+    1796843612286
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796836589492
+    1796836592286
    ],
    "T-4187": [
     "mergeq",
     "3rd to merge",
-    1796843609492
+    1796843612286
    ],
    "T-7939": [
     "mergeq",
     "4th to merge",
-    1796846909492
-   ],
-   "T-7878": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796846912286
    ]
   },
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-4187": "Scripts run, ask questions and stop cleanly",
-   "T-7939": "Make the Day phases widget match its frames",
-   "T-7878": "Run a small button's Python inside the widget"
+   "T-7939": "Make the Day phases widget match its frames"
   },
   "wk": {
    "T-4184": "Idris",
    "T-4186": "Idris",
    "T-4187": "Idris",
    "T-7939": "Pernille",
-   "T-7878": "Idris",
    "T-7895": "Idris",
    "T-7472": "Idris",
    "T-6937": "Maren",
@@ -538,7 +531,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T20:29:29Z",
+  "at": "2026-12-09T20:32:32Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -551,12 +544,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 76,
+    "inline": 79,
     "conflicted": null,
-    "failed": 150,
+    "failed": 154,
     "held": null,
     "retry": null,
-    "parked": 1536
+    "parked": 1539
    },
    "cur": [],
    "ld": [
@@ -566,12 +559,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T20:29:05Z",
-    "ld": 8.62,
+    "at": "2026-12-09T20:32:20Z",
+    "ld": 4.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.2,
+     23.6,
      228.3
     ],
     "ss": [
@@ -581,17 +574,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-09T20:13:44Z",
-    "ld": 5.34,
+    "at": "2026-12-09T20:29:03Z",
+    "ld": 2.14,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     415.5,
+     420.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -622,15 +614,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T20:29:35+00:00"
+   "at": "2026-12-09T20:32:38+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T20:29:35+00:00"
+   "at": "2026-12-09T20:32:26+00:00"
   }
  },
  "fw": {
-  "at": 1796848126,
+  "at": 1796848253,
   "s": [
    [
     "main",
@@ -1324,7 +1316,7 @@
   "x": [
    "held",
    "T-4188",
-   15723,
+   15725,
    15
   ]
  },
@@ -1336,12 +1328,12 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-09T15:28:42-05:00"
+   "at": "2026-12-09T15:30:59-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-09T20:27:01Z",
-  "seconds": 43.0
+  "sent": "2026-12-09T20:30:13Z",
+  "seconds": 45.0
  },
  "inbox": [],
  "trimmed": [
@@ -1360,10 +1352,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "3:29 PM",
+  "at": "3:32 PM",
   "why": "",
-  "at_iso": "2026-12-09T20:29:00+00:00",
+  "at_iso": "2026-12-09T20:32:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:32 PM ET</p></section>"
  }
 }

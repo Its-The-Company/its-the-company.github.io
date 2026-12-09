@@ -53,7 +53,7 @@ a warning mark and a word. Frame 23's three screens are drawn after `builder-lay
 | Failing | A card state, "Last run didn't finish" | **The Failing badge** on a card or Compact row, "n failing" on a folder row, and a sort key | 09 (redrawn), 11, 12 |
 | Views | Cards only (open question 4) | **Standard (cards) and Compact (rows)**, chosen with a two-segment toggle at the right of every list head | 11; the toggle is in every list frame |
 | Tapping a card | Opens the project's page, or its one part | A widget project opens **in the Builder, already editing**. A project with only a Page opens **on that Page**, and a project with only a script opens **in the code panel** | 23 |
-| The card's menu | Open, Move to Folder, Rename, Export, Delete | **Project Page, Move to Folder…, Rename, Duplicate, Export as Zip, Delete**, with the confirmation | 17, 18, 19 |
+| The card's menu | Open, Move to Folder, Rename, Export, Delete | **Project Page, Move to Folder…, Rename, Duplicate, Export Project…, Delete**, with the confirmation | 17, 18, 19 |
 | Several at once | "Select in More", not drawn | **Select mode** with Move… and Delete, and one confirmation that names the projects | 20, 21 |
 | After a move | Not drawn | **A note with Undo** | 22 |
 | Search | Projects only; in a folder, that folder only | Finds **folders too**. In a folder it covers that folder **and the folders inside it**. Each result names where it is | 24 |
@@ -229,7 +229,7 @@ Frames 02, 03, 05 and 08 had no conflict. The script wrote them again: 02 and 08
 ### A card's menu, Rename, Duplicate, Delete (frames 17, 18, 19)
 
 - **Touch and hold** <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> the card, or the Compact row, and gives: Project Page, Move to Folder…, Rename, Duplicate,
-  Export as Zip, then Delete in the accent. Each is also a VoiceOver action.
+  Export Project…, then Delete in the accent. Each is also a VoiceOver action.
 - **Rename** is today's alert ("Rename Project", Cancel, Rename), with the name in the field.
 - **Duplicate** copies the project under the first free name, "<name> 2", then 3, and so on, as Files does. The copy
   goes into the same app folder with a new project ID. Its widgets are new ones, so the original's Home Screen

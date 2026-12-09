@@ -1090,7 +1090,7 @@ northbound (to Bedford <span title="An idea that reaches B or better but is held
 lag notice the MTA's feed terms ask for wherever times show (dft:14), and the recipe's credit, "Data obtained from the
 MTA and served from your own server." (Medium and Large). The notice: Large, the recipe's whole words ("These times may
 not be real time: ..."); Small and Medium, "May not be real time" under the Updated line (Small gives its eyebrow's
-line to it, the place says which way); Lock Screen rectangular, in its title ("125 St, may not be real time"); inline,
+line to it, the place says which way); Lock Screen rectangular, first in its title ("May lag: 125 St, downtown"); inline,
 first so a cut line keeps it ("May lag: B 7:04 AM, D 7:07 AM"); VoiceOver ends "May not be real time." (Idris's 12-08
 review, Medium; the short words are DRAFT for Maren). Times more than 30 minutes old: "No recent times. Open PyWidget
 to update." Lock Screen: two times a line. Plain letters only: no route bullet, MTA colour, map or logo (the licence
@@ -1127,6 +1127,22 @@ transit phase, else 5 minutes before the next one. Measured on the host (2026-12
 entries at 7:00 AM (the Screens drop the farthest ticks if a timeline would pass 256 KiB), 29 entries and 146 KB at
 1:00 PM, under 0.03 s. The file imports neither `pywidget.http` nor `urllib`: the widget lane runs it
 (`lane.premade_hits` is empty; `test_lane`).
+
+**Seen on the iPhone 17e Simulator (2026-12-08, 10:58 AM to 11:01 PM ET).** UITests/DayPhasesSeenTests.swift (not on main yet: parked at refs/wip/T-4673-seen-test until the whole
+WidgetKitCheckTests class it extends passes on the shared Simulator; `testZDayPhasesFourViewsWithLiveTrainTimes`, run with `tools/xc_run.sh --here`, 1 test, 0 failures, log
+ops/runs/xcodebuild-20261208-225809.log) places a Medium Python widget set to Day phases on the Home Screen, with the
+server set to the company's test relay (`pywidget/relay/subway_relay.py --mta-bd`, TLS on 127.0.0.1:8787, its test CA
+trusted on that Simulator only) reading the MTA's B/D feed through `tools/terms_guard.py`'s relay route. The default
+starts at 10:58 PM gave Night ("Tomorrow, Wednesday, Dec 9, Downtown B and D from 6:00 AM"). Live times exist only
+now, so the other three phases were seen by moving their start to 30 minutes before the run (the Page's own `time`
+fields; the other phases 2 hours apart, in order): Morning (125 St, downtown: D 11:11 PM, 11:18 PM), Day (today's
+three and "Evening trains 1 hr, 28 min"), Evening (34 St-Herald Sq, uptown: D 11:14 PM, 11:24 PM). The test reads each
+face with Vision and checks that a time on it is one the relay gave at that moment. **No B times:** the B does not run
+late at night, and the feed read at 11:01 PM held no B trips at all (F, D, M and FS only), so both transit faces said
+"No B times right now", as they should. A B time on the widget still needs a run in B service hours. Which view the
+default times give at 7:00 AM, 1:00 PM, 6:00 PM and 11:00 PM is the host suite's (test_premade_day_phases.py). Shots:
+pywidget/docs/design/day-phases-seen/t4673-*.png. Every feed read the relay made is saved with its address and date in
+research/inbound/mta/relay-reads/ (reads.tsv and the raw bytes), as ruling #479 asks.
 
 **Privacy.** The server the person types sees one request a run in a transit phase: the stop id, the lines and a
 count, and this iPhone's IP address. Nothing else leaves the phone; nothing is written to the premade's file.

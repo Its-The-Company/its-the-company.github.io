@@ -92,7 +92,7 @@ Open pywidget. The editor is the first thing you work in: type or paste Python, 
 
 ### 12. Where are my scripts kept, and how do I move them to another device? (DRAFT, T-1760, C51)
 
-Your scripts live on your device, in the app's own Scripts folder, grouped in projects. Nothing is uploaded. To move a project: open **Projects**, touch and hold a project (or open it) and choose **Export as Zip**. That makes `name.zip` with your `.py` files inside, which you can send to your other device with the share sheet. On the other device, open **Projects**, choose **Import Project…** and pick the zip. Inside a project, **Import Files…** adds single `.py` files, and **Share…** sends one file. There is no iCloud sync: a move is a copy you make yourself. Deleting a project removes its files from the device and cannot be undone. [unverified on a phone]
+Your scripts live on your device, in the app's own Scripts folder, grouped in projects. Nothing is uploaded. To move a project: open **Projects**, touch and hold a project (or open it) and choose **Export Project…**. That makes `name.zip` with your `.py` files inside, which you can send to your other device with the share sheet. On the other device, open **Projects**, choose **Import Project…** and pick the zip. Inside a project, **Import Files…** adds single `.py` files, and **Share…** sends one file. There is no iCloud sync: a move is a copy you make yourself. Deleting a project removes its files from the device and cannot be undone. [unverified on a phone]
 
 
 

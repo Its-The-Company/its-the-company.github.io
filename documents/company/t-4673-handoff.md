@@ -230,6 +230,40 @@ Next to do, before anything else in the list below:
 3. Still open from before: Night's sunrise; T-4704's `stop` field and the Page's Save refusals for equal or
    out-of-order starts; a `choice` row for each phase's view; Maren's look and words (the new short notices too); the
    7:00 AM timeline near the 256 KiB cap; test_premade_trees_fixture checks only the 12 v1 trees.
+
+## 12-08 night session (T-5795, lane-a): review items fixed, the four views seen with live train times
+
+**Idris's review of 0236226712, all four items:** (Medium) tools/terms_guard.py `relay_save`: every relay read is saved,
+its raw bytes and a row (local time, epoch, task, address, outcome, bytes, sha256, file) in
+research/inbound/mta/relay-reads/reads.tsv; a failed read is a row with its error; a read that cannot be saved is not
+handed on. (Low) an `http.client.HTTPException` comes back as an OSError. (Low) a clock stepped back takes the 30 s slot
+from the new clock instead of freeing it. (Low) day_phases.py's rectangular title puts the notice first ("May lag: 125
+St, downtown"). tests/terms_guard_test.py 155/0.
+
+**Seen, iPhone 17e Simulator, 10:58 AM to 11:01 PM ET:** UITests/DayPhasesSeenTests.swift (an extension of
+WidgetKitCheckTests; skips unless the relay answers on 127.0.0.1:8787). How it was run: `make_test_tls.sh` into the
+scratch folder, `simctl boot` + `simctl keychain <udid> add-root-cert ca.pem`, then `PW_RELAY_TEST=T-4673 python3
+pywidget/relay/subway_relay.py --mta-bd --minutes 45 --cert leaf.pem --key leaf.key` in the background, then
+`tools/xc_run.sh T-4673 --here ... -only-testing:PyWidgetUITests/WidgetKitCheckTests/testZDayPhasesFourViewsWithLiveTrainTimes
+test` (--here: the relay is on this Mac's loopback, the MacBook runner cannot reach it). Pass: Night at the default
+starts; Morning, Day and Evening with their starts moved to now; live D times in both transit phases, matched against
+the relay's own answer. Shots in pywidget/docs/design/day-phases-seen/. Six feed reads, all saved. The decoder's first
+real feed decoded with no error (routes F, D, M, FS).
+The shared iPhone 17e lists 20 pages of own widgets left by other tests before the premades, so setWidget's 16 swipes
+never reached Day phases; the test's own chooser pages further (13 swipes). The Edit Widget sheet has no search field.
+
+**Not committed: the seen test.** UITests/DayPhasesSeenTests.swift and its one-line setUp exemption in
+WidgetKitCheckTests.swift are parked at refs/wip/T-4673-seen-test (restore with `git checkout refs/wip/T-4673-seen-test
+-- pywidget/ios/UITests/DayPhasesSeenTests.swift pywidget/ios/UITests/WidgetKitCheckTests.swift`, then xcodegen). The
+plan's UI check, the whole WidgetKitCheckTests class on the shared iPhone 17e (--here, ops/runs/xcodebuild-20261208-232017.log),
+went red on testI, testM, testQ and testR (no row in a 20-page choice list; a Home Screen placement that failed). My diff
+adds one name to setUp's list and one test; I could not show before the hand-in that those reds are the device's and
+not mine, so the Swift is not committed. Next: run the class on main's tree on the same device to compare.
+
+**Left:** a B time on the widget: the B does not run late at night (the 11:01 PM feed held no B trip), so the run must
+be repeated in B service hours (weekday daytime), same commands. Then the closing commit with Plain:, Evidence:, ws:.
+Still open from before: Night's sunrise, T-4704's `stop` field and Save refusals, a `choice` row per phase, Maren's
+look and words (the "10 min, 37 sec" count may be too busy), the 7:00 AM timeline near the 256 KiB cap.
 {% endraw %}
 
 </div>

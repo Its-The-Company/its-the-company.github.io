@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T01:45:55.051145+00:00",
+ "at": "2026-12-09T01:49:02.331013+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,18 +11,7 @@
    "restarts": 6,
    "last_handoff": 1796744518
   },
-  "flow": [
-   {
-    "t": "T-7779",
-    "name": "Tidy the four small points from the Last runs review",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1796772769
-     }
-    ]
-   }
-  ],
+  "flow": [],
   "done": [],
   "landed": 0,
   "failed": 0
@@ -66,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 295,
+  "runnable_count": 294,
   "blocked_count": 17
  },
  "meter": {
@@ -115,7 +104,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T01:45:00+00:00",
+  "read_at": "2026-12-09T01:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -136,7 +125,7 @@
     "t": "Keep the large-text form's date button inside its card",
     "m": "sonnet",
     "e": "medium",
-    "at": "2026-12-08T20:21:05-05:00",
+    "at": "2026-12-08T20:48:33-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -188,7 +177,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T20:45:00-05:00",
+  "at": "2026-12-08T20:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -329,6 +318,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "A project's Last runs list now stops a stale background read when the screen reloads, reads a...",
+    "at": "2026-12-08T20:47:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "One test widget now has a setting that turns it into tap experiments: a delay timer, boards of...",
     "at": "2026-12-08T14:56:00-05:00"
    },
@@ -336,22 +330,21 @@
     "w": "Idris",
     "t": "The Home Screen guide sheet and the Gallery's Layouts shelf were looked at on the iPhone 17e...",
     "at": "2026-12-08T13:21:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A Settings test that sometimes failed on its first try now passes first time on main, twice in a...",
-    "at": "2026-12-08T13:11:00-05:00"
    }
   ],
   "count": {
-   "next": 295,
+   "next": 294,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-7779",
+     "Tidy the four small points..."
+    ],
     [
      "T-6886",
      "Add a tap test widget to..."
@@ -406,12 +399,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T01:45:43Z",
+  "at": "2026-12-09T01:48:56Z",
   "s": {
    "T-7588": [
     "mergeq",
     "1st to merge",
-    1796779723663
+    1796779736246
    ],
    "T-4477": [
     "mergetest",
@@ -426,13 +419,14 @@
   "wk": {
    "T-7588": "Pernille",
    "T-4477": "Idris",
+   "T-7779": "Idris",
    "T-6886": "Idris",
    "T-7563": "Idris",
    "T-7331": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-09T01:45:43Z",
+  "at": "2026-12-09T01:48:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -445,12 +439,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 17,
+    "inline": 20,
     "conflicted": null,
     "failed": null,
-    "held": 7482,
+    "held": 7485,
     "retry": null,
-    "parked": 2904
+    "parked": 2907
    },
    "cur": [],
    "ld": [
@@ -460,8 +454,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T01:45:16Z",
-    "ld": 2.81,
+    "at": "2026-12-09T01:48:56Z",
+    "ld": 1.68,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -516,15 +510,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T01:45:55+00:00"
+   "at": "2026-12-09T01:49:02+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T01:45:55+00:00"
+   "at": "2026-12-09T01:48:50+00:00"
   }
  },
  "fw": {
-  "at": 1796780650,
+  "at": 1796780911,
   "s": [
    [
     "main",
@@ -832,15 +826,6 @@
    ],
    [
     "a",
-    "T-7775",
-    "building",
-    1796779265,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4477/Idris",
     "building",
     1796770859,
@@ -877,23 +862,7 @@
    0
   ],
   "pr": 1,
-  "q": [
-   [
-    "T-4186",
-    [
-     "T-6859",
-     "T-7274",
-     "T-7519",
-     "T-7520",
-     "T-7522",
-     "T-7666",
-     "T-7785",
-     "T-7724"
-    ],
-    0,
-    ""
-   ]
-  ],
+  "q": [],
   "t": [
    "T-7006",
    1796779918,
@@ -1225,12 +1194,22 @@
     "T-7471",
     1796779917,
     0
+   ],
+   [
+    "T-7775",
+    1796780852,
+    0
+   ],
+   [
+    "T-7779",
+    1796780873,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14598,
+   14602,
    12
   ]
  },
@@ -1260,7 +1239,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T20:21:05-05:00"
+   "at": "2026-12-08T20:48:33-05:00"
   },
   {
    "w": "Operator",
@@ -1293,10 +1272,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "8:45 PM",
+  "at": "8:49 PM",
   "why": "",
-  "at_iso": "2026-12-09T01:45:00+00:00",
+  "at_iso": "2026-12-09T01:49:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:49 PM ET</p></section>"
  }
 }

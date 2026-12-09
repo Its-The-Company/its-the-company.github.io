@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T14:01:05.942686+00:00",
+ "at": "2026-12-09T14:04:19.775521+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7877 frameworks load later",
    "model": "opus",
    "started": "2026-12-09T11:25:34.808Z",
-   "seconds": 9331,
+   "seconds": 9524,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7878 review fixes",
    "model": "opus",
    "started": "2026-12-09T13:51:06.211Z",
-   "seconds": 599,
+   "seconds": 793,
    "finished": null
   }
  ],
@@ -107,19 +107,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 29.0,
+   "pct": 30.0,
    "resets_at": "2026-12-09T10:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T08:58:29.475292-05:00",
+   "read_at": "2026-12-09T09:03:31.437362-05:00",
    "source": "live",
-   "left": 71.0,
+   "left": 70.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 44.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T08:58:29.475292-05:00",
+   "read_at": "2026-12-09T09:03:31.437362-05:00",
    "source": "live",
    "left": 56.0,
    "left_words": "of your weekly allowance left"
@@ -131,7 +131,7 @@
    "read_at": "2026-12-09T08:52:19.137689-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T08:58:29.475292-05:00"
+  "read_at": "2026-12-09T09:03:31.437362-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -151,7 +151,7 @@
   "week_pct": 92.79,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T14:01:00+00:00",
+  "read_at": "2026-12-09T14:04:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -209,7 +209,7 @@
     "t": "The editor completes code, shows errors and previews",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-09T07:16:25-05:00",
+    "at": "2026-12-09T09:04:00-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -242,14 +242,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T08:59:00-05:00",
+   "at": "2026-12-09T09:04:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T09:01:00-05:00",
+  "at": "2026-12-09T09:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -486,12 +486,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T14:01:05Z",
+  "at": "2026-12-09T14:04:19Z",
   "s": {
    "T-5795": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796824325942
+    1796824279775
    ],
    "T-7462": [
     "mergetest",
@@ -536,7 +536,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T14:01:05Z",
+  "at": "2026-12-09T14:04:19Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -548,13 +548,13 @@
     "parked": 7
    },
    "m": {
-    "checking": 9,
+    "checking": 13,
     "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3929
+    "parked": 3932
    },
    "cur": [
     [
@@ -563,7 +563,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     13
     ]
    ],
    "ld": [
@@ -573,8 +573,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T14:00:51Z",
-    "ld": 1.74,
+    "at": "2026-12-09T14:04:06Z",
+    "ld": 1.17,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -631,15 +631,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T14:01:05+00:00"
+   "at": "2026-12-09T14:04:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T14:01:05+00:00"
+   "at": "2026-12-09T14:04:07+00:00"
   }
  },
  "fw": {
-  "at": 1796824760,
+  "at": 1796825008,
   "s": [
    [
     "main",
@@ -1000,72 +1000,6 @@
     ],
     0,
     0
-   ],
-   [
-    "b",
-    "T-4186/Idris",
-    "building",
-    1796818585,
-    [
-     [
-      "T-6859",
-      1,
-      1796818585,
-      1,
-      0
-     ],
-     [
-      "T-7274",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-7519",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-7520",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-0518",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-7522",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-7666",
-      1,
-      1796818585,
-      0,
-      0
-     ],
-     [
-      "T-7785",
-      1,
-      1796818585,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1075,6 +1009,21 @@
   ],
   "pr": 1,
   "q": [
+   [
+    "T-4186",
+    [
+     "T-6859",
+     "T-7274",
+     "T-7519",
+     "T-7520",
+     "T-0518",
+     "T-7522",
+     "T-7666",
+     "T-7785"
+    ],
+    0,
+    ""
+   ],
    [
     "T-4183",
     [
@@ -1284,12 +1233,17 @@
     "T-4187",
     1796824505,
     0
+   ],
+   [
+    "T-4186",
+    1796824977,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   15333,
+   15337,
    11
   ]
  },
@@ -1346,7 +1300,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-09T07:16:25-05:00"
+   "at": "2026-12-09T09:04:00-05:00"
   }
  ],
  "reply": {
@@ -1370,10 +1324,10 @@
   "main": 2,
   "lanes": 5,
   "total": 7,
-  "at": "9:01 AM",
+  "at": "9:04 AM",
   "why": "",
-  "at_iso": "2026-12-09T14:01:00+00:00",
+  "at_iso": "2026-12-09T14:04:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:01 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:04 AM ET</p></section>"
  }
 }

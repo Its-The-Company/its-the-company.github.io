@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4477 12-09 (session 10): handoff only. Probe J-...0911-...46d708: any context menu on the new Projects page (folder too) holds XCTest 60 s; not the card onAppear or card drag. Lessons: --here tests go to the runner when the mini is busy; a --here build can wait 20+ min silently for the lock; queue place took 44 min.
 - T-7877 12-09 (review 2): 7d09b10cd5 in scratch wt, needs Pernille. Lessons: pre-commit lint (T-4753) refuses any test that reads source as text; test behavior instead. A Keychain item outlives clearTransactions and uninstall on the Simulator, so UI tests must reset app-kept state at launch.
 - T-7894 review: a test-build-only feature uses PYWIDGET_TESTER_PRO (Release never sets it); keep the gate in a one-symbol file so a host test can compile it with swiftc both ways.
+- T-7894 12-09: e914c841e8 cherry-picked (761e268b73). Get's design copy is T-7906 (open lines target App/Gallery); Builder gaps T-7907..7912; T-7894 needs T-7906. Lessons: the app bundles only premade *.py + catalog.json (project.yml), so a premade .blocks.json needs bundling; premade tests need no -I (premade_support by script dir).
 {% endraw %}
 
 

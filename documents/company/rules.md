@@ -879,6 +879,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-09 10:18 AM ET** ((private)): Answering the Operator's 9:55 AM question (c7555109241): T-7878's switch is ON in the next internal TestFlight build, once it passes review, so the build is also the real-phone memory check; App Store builds keep it off.
 - **2026-12-09 11:30 AM ET** ((private)): A: the next internal TestFlight build is made as the gate build (gate_session_build.sh --testflight), so T-7878's in-widget path is on in it; that build also turns on the existing widget-Python path for iOS 18 to 26 (test builds only) and adds the test premade that deliberately runs over its time. App Store builds stay off.
 - **2026-12-09 11:59 AM ET** ((private)): The next internal build waits for T-7916's fix: Edit must open his BYOK Test project without a crash.
+- **2026-12-09 1:36 PM ET** ((private)): Analyse every premade in parallel for what today's Builder can draw and what it lacks; report each on the main thread as it finishes; after all analyses, build the missing Builder features. Multiplayer and server connections (the multiplayer games, the MTA widget) use the Mac mini's server for now, built into the Builder; plan a paid hosted service for real users later (needs the Investors' approve before any spending).
+- **2026-12-09 1:50 PM ET** ((private)): All of the Builder features from the premade analysis (T-7926..T-7934) plus the playable board (T-7914) and the server connection (T-7923) are P0, worked on at top priority, in parallel where files allow.
 {% endraw %}
 
 </div>

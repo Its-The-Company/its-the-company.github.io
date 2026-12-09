@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T18:54:29.239753+00:00",
+ "at": "2026-12-09T18:56:17.027980+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7916 Edit crash on BYOK Test",
    "model": "opus",
    "started": "2026-12-09T17:01:03.066Z",
-   "seconds": 6806,
+   "seconds": 6913,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7877 merge red fixes",
    "model": "opus",
    "started": "2026-12-09T17:57:41.827Z",
-   "seconds": 3407,
+   "seconds": 3515,
    "finished": null
   },
   {
@@ -68,12 +68,20 @@
    "task": "[build] T-7935 compiler displays and sizes",
    "model": "opus",
    "started": "2026-12-09T18:53:19.788Z",
-   "seconds": 69,
+   "seconds": 177,
    "finished": null
   }
  ],
  "who": "Idris x3",
  "recent": [
+  {
+   "name": "ines",
+   "task": "[review] T-7839 analyses re-check",
+   "model": "opus",
+   "started": "2026-12-09T18:54:31.809Z",
+   "seconds": null,
+   "finished": "2026-12-09T18:54:48.377000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[design] T-7839 fix SF Symbols claim",
@@ -97,14 +105,6 @@
    "started": "2026-12-09T18:39:30.321Z",
    "seconds": null,
    "finished": "2026-12-09T18:47:08.490000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[research] T-7839 premades batch Maren",
-   "model": "opus",
-   "started": "2026-12-09T18:39:38.924Z",
-   "seconds": null,
-   "finished": "2026-12-09T18:46:17.229000+00:00"
   }
  ],
  "queue": {
@@ -115,19 +115,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 42.0,
+   "pct": 45.0,
    "resets_at": "2026-12-09T15:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T13:49:06.624319-05:00",
+   "read_at": "2026-12-09T13:55:45.547136-05:00",
    "source": "live",
-   "left": 58.0,
+   "left": 55.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 53.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T13:49:06.624319-05:00",
+   "read_at": "2026-12-09T13:55:45.547136-05:00",
    "source": "live",
    "left": 47.0,
    "left_words": "of your weekly allowance left"
@@ -139,7 +139,7 @@
    "read_at": "2026-12-09T13:28:37.199954-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T13:49:06.624319-05:00"
+  "read_at": "2026-12-09T13:55:45.547136-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,7 +159,7 @@
   "week_pct": 109.66,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T18:54:00+00:00",
+  "read_at": "2026-12-09T18:56:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -189,14 +189,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T13:51:00-05:00",
+   "at": "2026-12-09T13:56:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T13:54:00-05:00",
+  "at": "2026-12-09T13:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -451,32 +451,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T18:54:29Z",
+  "at": "2026-12-09T18:55:57Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796841329239
+    1796841297629
+   ],
+   "T-4477": [
+    "mergeq",
+    "2nd to merge",
+    1796842497629
    ],
    "T-4184": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796842409239
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796842377629
    ],
    "T-4187": [
     "mergeq",
-    "3rd to merge",
-    1796835029239
+    "4th to merge",
+    1796835057629
    ],
    "T-4186": [
     "mergeq",
-    "4th to merge",
-    1796836589239
+    "5th to merge",
+    1796836617629
    ],
    "T-7775": [
     "mergeq",
-    "5th to merge",
-    1796841269239
+    "6th to merge",
+    1796841237629
    ],
    "T-7916": [
     "mergetest",
@@ -486,6 +491,7 @@
   },
   "nm": {
    "T-4183": "The Gallery shows, previews and opens every premade",
+   "T-4477": "People build a widget from blocks without code",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-4186": "The editor completes code, shows errors and previews",
@@ -494,6 +500,7 @@
   },
   "wk": {
    "T-4183": "Idris",
+   "T-4477": "Idris",
    "T-4184": "Idris",
    "T-4187": "Idris",
    "T-4186": "Idris",
@@ -506,11 +513,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T18:54:29Z",
+  "at": "2026-12-09T18:55:57Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 3,
+    "inline": 4,
     "conflicted": 0,
     "failed": 1,
     "held": 0,
@@ -518,13 +525,13 @@
     "parked": 7
    },
    "m": {
-    "checking": 1,
-    "inline": 20,
+    "checking": 3,
+    "inline": 21,
     "conflicted": null,
-    "failed": 55,
+    "failed": 57,
     "held": null,
     "retry": null,
-    "parked": 1441
+    "parked": 1442
    },
    "cur": [
     [
@@ -533,7 +540,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     1
+     3
     ]
    ],
    "ld": [
@@ -543,8 +550,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T18:54:29Z",
-    "ld": 1.1,
+    "at": "2026-12-09T18:55:36Z",
+    "ld": 1.5,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -601,15 +608,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T18:54:29+00:00"
+   "at": "2026-12-09T18:56:17+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T18:54:29+00:00"
+   "at": "2026-12-09T18:56:11+00:00"
   }
  },
  "fw": {
-  "at": 1796842390,
+  "at": 1796842516,
   "s": [
    [
     "main",
@@ -897,37 +904,6 @@
     ],
     0,
     0
-   ],
-   [
-    "a",
-    "T-4477/Idris",
-    "building",
-    1796828967,
-    [
-     [
-      "T-7462",
-      1,
-      1796828967,
-      0,
-      0
-     ],
-     [
-      "T-7801",
-      1,
-      1796828967,
-      0,
-      0
-     ],
-     [
-      "T-7894",
-      5,
-      1796840850,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -948,6 +924,15 @@
      "T-7522",
      "T-7666",
      "T-7785"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4477",
+    [
+     "T-7462",
+     "T-7801"
     ],
     0,
     ""
@@ -1251,12 +1236,17 @@
     "T-7877",
     1796841110,
     0
+   ],
+   [
+    "T-7839",
+    1796842569,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   15627,
+   15629,
    13
   ]
  },
@@ -1292,10 +1282,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "1:54 PM",
+  "at": "1:56 PM",
   "why": "",
-  "at_iso": "2026-12-09T18:54:00+00:00",
+  "at_iso": "2026-12-09T18:56:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:56 PM ET</p></section>"
  }
 }

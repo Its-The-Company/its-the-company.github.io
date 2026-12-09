@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T21:56:17.965588+00:00",
+ "at": "2026-12-09T21:59:35.747887+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -49,31 +49,31 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-7928 Paper/Studio look pair",
-   "model": "opus",
-   "started": "2026-12-09T20:25:16.905Z",
-   "seconds": 5461,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-7931 list block",
    "model": "opus",
    "started": "2026-12-09T20:25:27.033Z",
-   "seconds": 5450,
+   "seconds": 5648,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-7933 shape block",
    "model": "opus",
    "started": "2026-12-09T20:25:37.303Z",
-   "seconds": 5440,
-   "finished": null
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-09T21:58:14.714000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7928 Paper/Studio look pair",
+   "model": "opus",
+   "started": "2026-12-09T20:25:16.905Z",
+   "seconds": null,
+   "finished": "2026-12-09T21:57:02.066000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[tools] T-7946 widen the test queue",
@@ -89,22 +89,6 @@
    "started": "2026-12-09T20:27:37.995Z",
    "seconds": null,
    "finished": "2026-12-09T21:40:27.938000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7916 Edit crash on BYOK Test",
-   "model": "opus",
-   "started": "2026-12-09T17:01:03.066Z",
-   "seconds": null,
-   "finished": "2026-12-09T20:27:18.603000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7877 merge-red fix",
-   "model": "opus",
-   "started": "2026-12-09T19:26:33.758Z",
-   "seconds": null,
-   "finished": "2026-12-09T19:39:25.428000+00:00"
   }
  ],
  "queue": {
@@ -115,20 +99,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 17.0,
-   "resets_at": "2026-12-10T01:39:59.628530+00:00",
+   "pct": 18.0,
+   "resets_at": "2026-12-09T20:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T16:53:43.951815-05:00",
-   "source": "usage",
-   "left": 83.0,
+   "read_at": "2026-12-09T16:57:03.257146-05:00",
+   "source": "live",
+   "left": 82.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 59.0,
-   "resets_at": "2026-12-13T06:59:59.628557+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T16:53:43.951815-05:00",
-   "source": "usage",
+   "read_at": "2026-12-09T16:57:03.257146-05:00",
+   "source": "live",
    "left": 41.0,
    "left_words": "of your weekly allowance left"
   },
@@ -139,7 +123,7 @@
    "read_at": "2026-12-09T16:53:43.951815-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T16:53:43.951815-05:00"
+  "read_at": "2026-12-09T16:57:03.257146-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,7 +143,7 @@
   "week_pct": 124.42,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T21:56:00+00:00",
+  "read_at": "2026-12-09T21:59:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -202,14 +186,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T16:53:00-05:00",
+   "at": "2026-12-09T16:57:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T16:56:00-05:00",
+  "at": "2026-12-09T16:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -228,9 +212,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-7928 Paper/Studio look pair",
+   "task": "[build] T-7931 list block",
    "model": "opus",
-   "since": "2026-12-09T20:25:16.905Z",
+   "since": "2026-12-09T20:25:27.033Z",
    "next": []
   },
   {
@@ -279,29 +263,11 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Add the Paper light and Studio dark look pair",
-    "m": "opus",
-    "at": "2026-12-09T20:25:16.905Z",
-    "o": "c",
-    "task": "T-7928"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Add a list block with one row per item",
     "m": "opus",
     "at": "2026-12-09T20:25:27.033Z",
     "o": "c",
     "task": "T-7931"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Add a shape block for drawn paths",
-    "m": "opus",
-    "at": "2026-12-09T20:25:37.303Z",
-    "o": "c",
-    "task": "T-7933"
    }
   ],
   "src": "plan",
@@ -466,32 +432,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T21:56:17Z",
+  "at": "2026-12-09T21:59:35Z",
   "s": {
    "T-4186": [
     "mergeq",
     "1st to merge",
-    1796836637965
+    1796836595747
    ],
    "T-4187": [
     "mergeq",
     "2nd to merge",
-    1796843597965
+    1796843615747
    ],
    "T-7939": [
     "mergeq",
     "3rd to merge",
-    1796846897965
+    1796846915747
    ],
    "T-7935": [
     "mergeq",
     "4th to merge",
-    1796849237965
+    1796849195747
    ],
    "T-7877": [
     "mergeq",
     "5th to merge",
-    1796850557965
+    1796850575747
    ],
    "T-4184": [
     "merged",
@@ -528,7 +494,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T21:56:17Z",
+  "at": "2026-12-09T21:59:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -541,12 +507,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 88,
+    "inline": 92,
     "conflicted": null,
-    "failed": 237,
+    "failed": 241,
     "held": null,
     "retry": null,
-    "parked": 3013
+    "parked": 3016
    },
    "cur": [],
    "ld": [
@@ -556,12 +522,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T21:56:17Z",
-    "ld": 3.21,
+    "at": "2026-12-09T21:59:12Z",
+    "ld": 2.35,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.2,
+     23.3,
      228.3
     ],
     "ss": [
@@ -611,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T21:56:17+00:00"
+   "at": "2026-12-09T21:59:35+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T21:56:17+00:00"
+   "at": "2026-12-09T21:59:24+00:00"
   }
  },
  "fw": {
-  "at": 1796853306,
+  "at": 1796853433,
   "s": [
    [
     "main",
@@ -1314,7 +1280,7 @@
   "x": [
    "held",
    "T-4188",
-   15809,
+   15811,
    12
   ]
  },
@@ -1357,13 +1323,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 1,
   "lanes": 1,
-  "total": 4,
-  "at": "4:56 PM",
+  "total": 2,
+  "at": "4:59 PM",
   "why": "",
-  "at_iso": "2026-12-09T21:56:00+00:00",
+  "at_iso": "2026-12-09T21:59:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:59 PM ET</p></section>"
  }
 }

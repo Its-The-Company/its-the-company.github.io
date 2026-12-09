@@ -77,6 +77,9 @@ The form that works, from the root, one call with nothing else in it:
 - The unit target (`-only-testing:PyWidgetTests`) did NOT run: about 15 tries over ~45 min all exited 75 (pid 70216 holding the mini, then
   boot gate "booted 8 min ago"). The Swift diff stays uncommitted in the worktree (copy: scratch T-7775-wip3.patch). Next: run the unit
   target, then commit the two Swift files plus `git rm` of this note.
+
+## Update 2026-12-08 night (Idris, session 5)
+wip3 patch (scratch T-7775-idris/T-7775-wip3.patch) passed the AX5 test a third time: ops/runs/xcodebuild-20261208-210528.log (1 executed, 0 failures). The whole PyWidgetTests unit run still never ran: 6 tries over ~50 min all exit 75 (45-min Simulator boot gate, the AX5 run's own boot held it). Nothing Swift committed; the Swift files are back to HEAD. Next: apply the patch, run the unit target first when the mini has been quiet 45 min, then commit per the task steps.
 {% endraw %}
 
 </div>

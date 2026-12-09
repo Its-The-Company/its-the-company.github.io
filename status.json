@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T13:21:14.523011+00:00",
+ "at": "2026-12-09T13:24:15.772154+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7877 frameworks load later",
    "model": "opus",
    "started": "2026-12-09T11:25:34.808Z",
-   "seconds": 6939,
+   "seconds": 7120,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7878 Python inside the widget",
    "model": "opus",
    "started": "2026-12-09T11:52:43.316Z",
-   "seconds": 5311,
+   "seconds": 5492,
    "finished": null
   }
  ],
@@ -102,7 +102,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 303,
+  "runnable_count": 302,
   "blocked_count": 17
  },
  "meter": {
@@ -151,7 +151,7 @@
   "week_pct": 90.68,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T13:21:00+00:00",
+  "read_at": "2026-12-09T13:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -162,6 +162,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-09T05:29:55-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-4477",
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-09T08:24:06-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -242,14 +254,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T08:18:00-05:00",
+   "at": "2026-12-09T08:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T08:21:00-05:00",
+  "at": "2026-12-09T08:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -409,6 +421,11 @@
   "done": [
    {
     "w": "Maren",
+    "t": "The app's questions now have one colour rule: only the answer that loses something is red, so in...",
+    "at": "2026-12-09T08:22:00-05:00"
+   },
+   {
+    "w": "Maren",
     "t": "When a script imports numpy or another package that needs compiled code, PyWidget now just says...",
     "at": "2026-12-09T05:23:00-05:00"
    },
@@ -416,22 +433,21 @@
     "w": "Operator",
     "t": "The test file known_red_test.py passes again on a clean copy of main (da55d4978) in the nightly...",
     "at": "2026-12-09T05:09:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The test file merge_group_test.sh passes again on a clean copy of main (da55d4978) in the...",
-    "at": "2026-12-09T05:09:00-05:00"
    }
   ],
   "count": {
-   "next": 303,
+   "next": 302,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-6937",
+     "Set alert button weight for..."
+    ],
     [
      "T-7843",
      "Decide if a compiled..."
@@ -482,17 +498,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T13:21:07Z",
+  "at": "2026-12-09T13:24:15Z",
   "s": {
-   "T-4477": [
-    "mergeq",
-    "1st to merge",
-    1796822467017
-   ],
    "T-7462": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-4477": [
+    "merged",
+    "on main 8:20 AM ET",
+    1796822433000,
+    "Idris"
    ],
    "T-4184": [
     "merged",
@@ -508,26 +525,27 @@
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
    "T-7462": "Open the Builder when a new widget is made",
+   "T-4477": "People build a widget from blocks without code",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
-   "T-4477": "Idris",
    "T-7462": "Idris",
+   "T-4477": "Idris",
    "T-4184": "Idris",
    "T-4187": "Idris",
+   "T-6937": "Maren",
    "T-7843": "Maren",
    "T-7829": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-09T13:21:07Z",
+  "at": "2026-12-09T13:24:15Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -536,12 +554,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2498
+    "parked": 2501
    },
    "cur": [],
    "ld": [
@@ -551,8 +569,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T13:21:07Z",
-    "ld": 2.22,
+    "at": "2026-12-09T13:23:45Z",
+    "ld": 2.54,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -588,7 +606,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T13:10:23+00:00",
+   "counted": "2026-12-09T13:22:36+00:00",
    "by": {
     "app": {
      "n": 3,
@@ -606,15 +624,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T13:21:14+00:00"
+   "at": "2026-12-09T13:24:15+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T13:21:14+00:00"
+   "at": "2026-12-09T13:24:15+00:00"
   }
  },
  "fw": {
-  "at": 1796822378,
+  "at": 1796822636,
   "s": [
    [
     "main",
@@ -915,37 +933,6 @@
    ],
    [
     "a",
-    "T-4477/Idris",
-    "building",
-    1796813289,
-    [
-     [
-      "T-7462",
-      1,
-      1796813289,
-      0,
-      0
-     ],
-     [
-      "T-7801",
-      1,
-      1796813289,
-      0,
-      0
-     ],
-     [
-      "T-7472",
-      5,
-      1796816233,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4187/Idris",
     "building",
     1796820718,
@@ -1017,7 +1004,7 @@
       "T-6859",
       1,
       1796818585,
-      0,
+      1,
       0
      ],
      [
@@ -1081,6 +1068,15 @@
   ],
   "pr": 1,
   "q": [
+   [
+    "T-4477",
+    [
+     "T-7462",
+     "T-7801"
+    ],
+    0,
+    ""
+   ],
    [
     "T-4183",
     [
@@ -1271,12 +1267,17 @@
     "T-4184",
     1796822004,
     0
+   ],
+   [
+    "T-4477",
+    1796822541,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   15293,
+   15298,
    10
   ]
  },
@@ -1298,6 +1299,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-09T05:29:55-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-09T08:24:06-05:00"
   },
   {
    "w": "Operator",
@@ -1340,13 +1350,25 @@
   "sent": "2026-12-09T13:19:54Z",
   "seconds": 37.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7552434265",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "in-widget eligible functions should..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1355,12 +1377,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "8:21 AM",
+  "lanes": 6,
+  "total": 8,
+  "at": "8:24 AM",
   "why": "",
-  "at_iso": "2026-12-09T13:21:00+00:00",
+  "at_iso": "2026-12-09T13:24:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:21 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:24 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T22:54:38.572729+00:00",
+ "at": "2026-12-09T22:57:36.938482+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -61,15 +61,7 @@
    "task": "[build] T-7933 shape block seen",
    "model": "opus",
    "started": "2026-12-09T22:47:57.554Z",
-   "seconds": 401,
-   "finished": null
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-7954 theme light dark",
-   "model": "opus",
-   "started": "2026-12-09T22:48:14.562Z",
-   "seconds": 384,
+   "seconds": 579,
    "finished": null
   },
   {
@@ -77,12 +69,28 @@
    "task": "[tools] T-7944 retire account areas",
    "model": "opus",
    "started": "2026-12-09T22:50:26.232Z",
-   "seconds": 252,
+   "seconds": 430,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7954 theme light dark",
+   "model": "opus",
+   "started": "2026-12-09T22:55:40.252Z",
+   "seconds": 116,
    "finished": null
   }
  ],
- "who": "Idris, Maren, Odalys",
+ "who": "Idris x2, Odalys",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-7954 theme light dark",
+   "model": "opus",
+   "started": "2026-12-09T22:48:14.562Z",
+   "seconds": null,
+   "finished": "2026-12-09T22:54:59.103000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7916",
@@ -95,7 +103,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 324,
+  "runnable_count": 326,
   "blocked_count": 17
  },
  "meter": {
@@ -144,7 +152,7 @@
   "week_pct": 96.32,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T22:54:00+00:00",
+  "read_at": "2026-12-09T22:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,7 +226,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T17:54:00-05:00",
+  "at": "2026-12-09T17:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -240,14 +248,6 @@
    "task": "[build] T-7933 shape block seen",
    "model": "opus",
    "since": "2026-12-09T22:47:57.554Z",
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-7954 theme light dark",
-   "model": "opus",
-   "since": "2026-12-09T22:48:14.562Z",
    "next": []
   },
   {
@@ -281,6 +281,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -295,15 +303,6 @@
     "task": "T-7933"
    },
    {
-    "w": "Maren",
-    "k": "design",
-    "t": "Give every theme a light and a dark mode",
-    "m": "opus",
-    "at": "2026-12-09T22:48:14.562Z",
-    "o": "c",
-    "task": "T-7954"
-   },
-   {
     "w": "Odalys",
     "k": "tools",
     "t": "Let every account take Builder work",
@@ -311,6 +310,15 @@
     "at": "2026-12-09T22:50:26.232Z",
     "o": "c",
     "task": "T-7944"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give every theme a light and a dark mode",
+    "m": "opus",
+    "at": "2026-12-09T22:55:40.252Z",
+    "o": "c",
+    "task": "T-7954"
    }
   ],
   "src": "plan",
@@ -401,7 +409,7 @@
    }
   ],
   "count": {
-   "next": 324,
+   "next": 326,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -455,17 +463,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T22:54:20Z",
+  "at": "2026-12-09T22:57:36Z",
   "s": {
    "T-4186": [
     "mergeq",
     "1st to merge",
-    1796836640821
+    1796836596938
    ],
    "T-4187": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796855780821
+    "mergeq",
+    "2nd to merge",
+    1796857056938
    ],
    "T-4184": [
     "merged",
@@ -495,7 +503,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T22:54:20Z",
+  "at": "2026-12-09T22:57:36Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -507,13 +515,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 18,
-    "inline": 337,
+    "checking": 21,
+    "inline": 341,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3071
+    "parked": 3074
    },
    "cur": [
     [
@@ -522,7 +530,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     21
     ]
    ],
    "ld": [
@@ -532,12 +540,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T22:54:22Z",
-    "ld": 3.57,
+    "at": "2026-12-09T22:56:52Z",
+    "ld": 3.16,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.4,
+     20.2,
      228.3
     ],
     "ss": [
@@ -564,16 +572,16 @@
  },
  "hc": {
   "wait": {
-   "n": 6,
+   "n": 5,
    "limit": 20,
-   "in_line": 3,
+   "in_line": 2,
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T22:43:19+00:00",
+   "counted": "2026-12-09T22:53:46+00:00",
    "by": {
     "app": {
-     "n": 6,
+     "n": 5,
      "limit": 20,
      "open": true
     },
@@ -588,15 +596,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T22:54:38+00:00"
+   "at": "2026-12-09T22:57:36+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T22:54:31+00:00"
+   "at": "2026-12-09T22:57:36+00:00"
   }
  },
  "fw": {
-  "at": 1796856814,
+  "at": 1796856957,
   "s": [
    [
     "main",
@@ -1284,7 +1292,7 @@
   "x": [
    "held",
    "T-4188",
-   15867,
+   15870,
    11
   ]
  },
@@ -1295,8 +1303,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 5:53 PM Message on GitHub",
-   "at": "2026-12-09T17:54:06-05:00"
+   "t": "Work session",
+   "at": "2026-12-09T17:57:13-05:00"
   },
   {
    "w": "Operator",
@@ -1327,21 +1335,10 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T22:51:50Z",
-  "seconds": 60.0
+  "sent": "2026-12-09T22:56:15Z",
+  "seconds": 56.0
  },
- "inbox": [
-  {
-   "id": "c7568561554",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Yes"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1357,10 +1354,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "5:54 PM",
+  "at": "5:58 PM",
   "why": "",
-  "at_iso": "2026-12-09T22:54:00+00:00",
+  "at_iso": "2026-12-09T22:58:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:58 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T15:07:14.416946+00:00",
+ "at": "2026-12-09T15:10:16.822420+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7877 frameworks load later",
    "model": "opus",
    "started": "2026-12-09T11:25:34.808Z",
-   "seconds": 13299,
+   "seconds": 13482,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[build] T-7895 preview and widget refresh",
    "model": "opus",
    "started": "2026-12-09T14:09:35.467Z",
-   "seconds": 3458,
+   "seconds": 3641,
    "finished": null
   },
   {
@@ -68,7 +68,7 @@
    "task": "[build] T-7894 Chess Builder design",
    "model": "opus",
    "started": "2026-12-09T14:07:09.943Z",
-   "seconds": 3604,
+   "seconds": 3786,
    "finished": null
   },
   {
@@ -76,7 +76,7 @@
    "task": "[build] T-7878 review fixes",
    "model": "opus",
    "started": "2026-12-09T13:51:06.211Z",
-   "seconds": 4568,
+   "seconds": 4750,
    "finished": null
   }
  ],
@@ -167,7 +167,7 @@
   "week_pct": 97.01,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T15:07:00+00:00",
+  "read_at": "2026-12-09T15:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -178,6 +178,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-09T09:11:32-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-4477",
+    "w": "Idris",
+    "k": "build",
+    "t": "People build a widget from blocks without code",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-09T10:09:27-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -237,7 +249,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -246,14 +258,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T10:07:00-05:00",
+   "at": "2026-12-09T10:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T10:07:00-05:00",
+  "at": "2026-12-09T10:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -512,12 +524,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T15:06:56Z",
+  "at": "2026-12-09T15:10:16Z",
   "s": {
    "T-7857": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796828036410
+    1796828056822
+   ],
+   "T-4477": [
+    "merged",
+    "on main 10:02 AM ET",
+    1796828523000,
+    "Idris"
    ],
    "T-4184": [
     "merged",
@@ -534,11 +552,13 @@
   },
   "nm": {
    "T-7857": "Make the launch warm-up test check the activation",
+   "T-4477": "People build a widget from blocks without code",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4187": "Scripts run, ask questions and stop cleanly"
   },
   "wk": {
    "T-7857": "Idris",
+   "T-4477": "Idris",
    "T-4184": "Idris",
    "T-4187": "Idris",
    "T-7472": "Idris",
@@ -548,7 +568,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T15:06:56Z",
+  "at": "2026-12-09T15:10:16Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -560,13 +580,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 13,
+    "checking": 16,
     "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2604
+    "parked": 2607
    },
    "cur": [
     [
@@ -575,7 +595,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     13
+     16
     ]
    ],
    "ld": [
@@ -585,12 +605,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T15:06:58Z",
-    "ld": 5.58,
+    "at": "2026-12-09T15:09:48Z",
+    "ld": 4.4,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.8,
+     18.3,
      228.3
     ],
     "ss": [
@@ -602,12 +622,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T15:02:27Z",
-    "ld": 18.42,
+    "at": "2026-12-09T15:07:30Z",
+    "ld": 16.52,
     "c": 12,
     "sb": 2,
     "dk": [
-     410.6,
+     409.6,
      926.4
     ],
     "sn": [
@@ -625,7 +645,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T14:51:28+00:00",
+   "counted": "2026-12-09T15:06:30+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -643,15 +663,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T15:07:14+00:00"
+   "at": "2026-12-09T15:10:16+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T15:07:06+00:00"
+   "at": "2026-12-09T15:10:16+00:00"
   }
  },
  "fw": {
-  "at": 1796828790,
+  "at": 1796828920,
   "s": [
    [
     "main",
@@ -1022,7 +1042,7 @@
       1,
       1796825040,
       0,
-      1
+      0
      ],
      [
       "T-7520",
@@ -1312,7 +1332,7 @@
   "x": [
    "held",
    "T-4188",
-   15400,
+   15402,
    12
   ]
  },
@@ -1334,6 +1354,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-09T09:11:32-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-09T10:09:27-05:00"
   },
   {
    "w": "Operator",
@@ -1382,12 +1411,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 4,
-  "total": 8,
-  "at": "10:07 AM",
+  "lanes": 5,
+  "total": 9,
+  "at": "10:10 AM",
   "why": "",
-  "at_iso": "2026-12-09T15:07:00+00:00",
+  "at_iso": "2026-12-09T15:10:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:10 AM ET</p></section>"
  }
 }

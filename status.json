@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T10:17:04.390584+00:00",
+ "at": "2026-12-09T10:23:44.072694+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,16 +12,6 @@
    "last_handoff": 1796797538
   },
   "flow": [
-   {
-    "t": "T-7843",
-    "name": "Decide if a compiled package's import message shows Packages",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1796810593
-     }
-    ]
-   },
    {
     "t": "T-4184",
     "name": "A person's own script becomes a Home Screen widget",
@@ -62,7 +52,7 @@
    "task": "[build] T-5796 test widget steps",
    "model": "opus",
    "started": "2026-12-09T09:03:30.165Z",
-   "seconds": 4414,
+   "seconds": 4813,
    "finished": null
   },
   {
@@ -70,7 +60,7 @@
    "task": "[build] T-7406 tap wait review fixes",
    "model": "opus",
    "started": "2026-12-09T07:00:54.660Z",
-   "seconds": 11769,
+   "seconds": 12169,
    "finished": null
   }
  ],
@@ -96,24 +86,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 301,
+  "runnable_count": 300,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 14.0,
+   "pct": 15.0,
    "resets_at": "2026-12-09T05:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T05:04:38.787164-05:00",
+   "read_at": "2026-12-09T05:21:25.634317-05:00",
    "source": "live",
-   "left": 86.0,
+   "left": 85.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 40.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T05:04:38.787164-05:00",
+   "read_at": "2026-12-09T05:21:25.634317-05:00",
    "source": "live",
    "left": 60.0,
    "left_words": "of your weekly allowance left"
@@ -125,7 +115,7 @@
    "read_at": "2026-12-09T04:49:31.023086-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T05:04:38.787164-05:00"
+  "read_at": "2026-12-09T05:21:25.634317-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +135,7 @@
   "week_pct": 84.46,
   "usage_pct": 67.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T10:17:00+00:00",
+  "read_at": "2026-12-09T10:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +217,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 19,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -236,14 +226,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T05:17:00-05:00",
+   "at": "2026-12-09T05:22:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T05:17:00-05:00",
+  "at": "2026-12-09T05:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -402,6 +392,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "When a script imports numpy or another package that needs compiled code, PyWidget now just says...",
+    "at": "2026-12-09T05:23:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "The test file known_red_test.py passes again on a clean copy of main (da55d4978) in the nightly...",
     "at": "2026-12-09T05:09:00-05:00"
@@ -410,22 +405,21 @@
     "w": "Operator",
     "t": "The test file merge_group_test.sh passes again on a clean copy of main (da55d4978) in the...",
     "at": "2026-12-09T05:09:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The test file site_swipe_test.py passes again on a clean copy of main (da55d4978) in the nightly...",
-    "at": "2026-12-09T05:09:00-05:00"
    }
   ],
   "count": {
-   "next": 301,
+   "next": 300,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-7843",
+     "Decide if a compiled..."
+    ],
     [
      "T-7829",
      "Make Make it mine one..."
@@ -472,9 +466,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T10:17:04Z",
+  "at": "2026-12-09T10:23:44Z",
   "s": {
-   "T-7836": [
+   "T-5796": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -482,7 +476,7 @@
    "T-7843": [
     "testq",
     "1st for a Simulator",
-    1796810644390
+    1796810624072
    ],
    "T-4184": [
     "merged",
@@ -510,7 +504,7 @@
    ]
   },
   "nm": {
-   "T-7836": "Hide late questions from the console",
+   "T-5796": "Internal TestFlight builds carry the test widgets",
    "T-7843": "Decide if a compiled package's import message shows Packages",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
@@ -518,7 +512,7 @@
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7836": "Idris",
+   "T-5796": "Idris",
    "T-7843": "Maren",
    "T-4184": "Idris",
    "T-7406": "Idris",
@@ -528,7 +522,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T10:17:04Z",
+  "at": "2026-12-09T10:23:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -546,7 +540,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3705
+    "parked": 3711
    },
    "cur": [],
    "ld": [
@@ -556,12 +550,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T10:17:04Z",
-    "ld": 3.1,
+    "at": "2026-12-09T10:23:18Z",
+    "ld": 3.49,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.5,
+     18.9,
      228.3
     ],
     "ss": [
@@ -573,16 +567,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T10:10:29Z",
-    "ld": 2.02,
+    "at": "2026-12-09T10:17:30Z",
+    "ld": 1.8,
     "c": 12,
     "sb": 1,
     "dk": [
-     411.6,
+     411.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -595,7 +589,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T10:05:39+00:00",
+   "counted": "2026-12-09T10:19:51+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -613,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T10:17:04+00:00"
+   "at": "2026-12-09T10:23:44+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T10:17:04+00:00"
+   "at": "2026-12-09T10:23:44+00:00"
   }
  },
  "fw": {
-  "at": 1796811321,
+  "at": 1796811698,
   "s": [
    [
     "main",
@@ -643,7 +637,7 @@
       1,
       1796806975,
       0,
-      0
+      1
      ],
      [
       "T-5660",
@@ -682,7 +676,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1169,7 +1163,7 @@
   "x": [
    "held",
    "T-4188",
-   15109,
+   15115,
    9
   ]
  },
@@ -1249,10 +1243,10 @@
   "main": 2,
   "lanes": 5,
   "total": 7,
-  "at": "5:17 AM",
+  "at": "5:23 AM",
   "why": "",
-  "at_iso": "2026-12-09T10:17:00+00:00",
+  "at_iso": "2026-12-09T10:23:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:17 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:23 AM ET</p></section>"
  }
 }

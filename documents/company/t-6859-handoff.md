@@ -46,6 +46,17 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
   Simulator had an app running; this scheme can't go to the runner). Nothing ran, so there is no result. Next session:
   run the command in item 2 with the Bash tool's background option and retry while it exits 75; its screenshots
   (aiedit-*) are the Release half of the seen check.
+
+## 12-09 second attempt (Pernille, T-4186 feature session)
+
+- Not run again. Six tries of the item 2 command between about 7:40 AM and 8:20 AM ET, each a few minutes or more
+  apart (two in the foreground, four with the Bash tool's background option), all exited 75: five with "the Mac mini
+  is busy: 1 other xcodebuild test run(s) going here" (three different pids from other sessions), the last with "1
+  Simulator(s) in use here (an app running in it)". Nothing ran, so there is still no result and no aiedit-*
+  screenshots.
+- The mini is shared, and nothing here can book it. The next try needs a window when no other session holds it, or
+  a runner command for the EditorBench scheme (today only PyWidget has one, so this run can never go to the
+  MacBook runner). That second option is a tools change for Odalys, not this step.
 {% endraw %}
 
 </div>

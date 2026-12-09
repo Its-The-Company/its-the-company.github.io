@@ -1,11 +1,11 @@
 ---
 layout: "default"
-title: "T-7836 handoff (lane a3, rewritten 12-09 7:50 AM ET; the 6:00, 4:55 and 3:20 AM notes are folded in)"
+title: "T-7836 handoff (lane a3, rewritten 12-09 7:50 AM ET, third session added 9:47 AM; earlier notes folded in)"
 section: "documents"
 description: "Done and on main (517bced00d/4b8ee0888c): runner._input writes the prompt only while a run is live, pinned by BridgeTests/testALateInputWritesNoPromptToTheConsole; page documents/app/run-prompts.md with\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7836-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 49 · Wed Dec 9</span><span><code>ops/plans/T-7836-handoff.md</code></span></div><h1>T-7836 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, rewritten 12-09 7:50 AM ET; the 6:00, 4:55 and 3:20 AM notes are folded in)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 49 · Wed Dec 9</span><span><code>ops/plans/T-7836-handoff.md</code></span></div><h1>T-7836 handoff (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, rewritten 12-09 7:50 AM ET, third session added 9:47 AM; earlier notes folded in)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -37,11 +37,22 @@ What ran (12-09 6:36-7:49 AM ET, the patch on 544f5f8b8f, `git apply` clean, xco
   nothing run: 6:39 AM "--here not taken: the MacBook's 1112 s is not over 1.25 x the Mac mini's 900 s"; 6:59 and
   7:29 AM "the Mac mini is busy: 1 Simulator(s) in use here (an app running in it)". Each went to the MacBook queue
   (3-5 ahead, 2-3 jobs of this clone already there) and got no place in 1200 s.
+Second session (12-09 7:52-9:10 AM ET, patch on 30475f3d60, `git apply` clean, xcodegen regenerated): host_keep.py run
+exit 0 (50 suites, 6840 tests, 0 failed); `xc_run.sh T-7836 --local ... build-for-testing` exit 0. The unit check (same 5
+filters) ran twice with --local and both times exit 75 with nothing run: the MacBook queue, 4-5 ahead each time, no place
+after 1203 s and 1184 s (in the first it reached 0 ahead, 259 s short). The UI check and PyWidgetTests whole target did
+not start. The patch was reverted from the tree after (the copy below and in the scratch folder is the whole of it).
+Third session (12-09 8:59-9:46 AM ET, patch on 673c254c4d, `git apply` clean, xcodegen regenerated): host_keep.py run
+exit 0 (50 suites, all kept on this content). `xc_run.sh T-7836 --local ... build-for-testing` was itself sent to the
+MacBook queue as a whole-PyWidgetTests check (T-7531) and exit 75 twice with nothing run: 9:19 AM (6 ahead, reached 0
+ahead, no place in 1191 s) and 9:46 AM (6 ahead, 3 ahead at the end, no place in 1202 s). Another session's --here run
+(T-7878) held this Mac's Simulator meanwhile. No unit, UI or whole-target run started. Patch reverted from the tree again.
 What ran nothing: the UI check (ExamplesUITests/testT4187SeenATipSplitterAsksWithNativePrompts,
 testT4187SeenStopEndsALoopForeverAndTheNextRunStarts, testT4187SeenNoPromptAfterItsRunHasEnded, InputHoldUITests) and
 the whole -only-testing:PyWidgetTests, not started since the unit check never ran.
 Next: apply the patch, rebuild (the build is not kept), then the unit check, the UI check and -only-testing:PyWidgetTests
-once, at an hour when the MacBook queue is short or no other session's Simulator is in use here. Green: commit with
+once, at an hour when the MacBook queue is short or no other session's Simulator is in use here. Three sessions have now
+gone without an Xcode test run; the Operator should give this a runner hour before a fourth. Green: commit with
 Plain:, Evidence:, ws:, delete this note, and run `feature_session.py check T-4187 --worker Idris`.
 
 ```diff

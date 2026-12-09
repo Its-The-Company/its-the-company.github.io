@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7839 12-09: Builder gap notes for 5 premades, 7fd37249b7 (scratch copy); Operator merges README.
 - T-7895 12-09: aebaf9ca16 + 5b16c95ad7 (Idris's M + 2 Lows fixed: project page/card read currentTree, BOM-safe isBehind, no send while AI works), 370/370 on MacBook J-20261209-1124. Needs re-review before TestFlight. Lessons: a nested type (WidgetFacts) needs its outer name outside its struct; an `await` inside XCTUnwrap does not compile.
 - T-7877 review of ffe05a2616 12-09 pm (merge red fix): pass. Probed on a copy: UserDefaults/timestamp/uptime/C statfs in either DeferredKit target fail the privacy test; a manifest named in yml with None in TARGETS fails too. Host --both 6864/0 (bridge thread test passed on 2nd run, load 51.6). Lesson: run unittest discover -s <dir>, not a path, in a scratch copy.
+- T-7939 12-09: ad0520de90 Day phases to its frames (clock times, no count-down, Night sunrise via a repeated H249 sun_altitude); 30/30 + widgets 1020 green; Simulator seen left. Lessons: premade ws id is `widgets` (ops/workstreams.json); bridge suite has 4 reds on host 3.15.0 that fail on HEAD too (lazy import, ai_guard, stdlib root).
 {% endraw %}
 
 

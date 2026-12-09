@@ -885,6 +885,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-09 3:27 PM ET** ((private)): Go: measure today's wait for app test places and widen the queue (more MacBook test places, a fairer queue, a second runner or the Mac mini as a second place), as a tools change the company makes and reports; no spending without approve.
 - **2026-12-09 3:32 PM ET** ((private)): Any account with a free session place may take a Builder step whose files no running session is touching; areas no longer stop it. Built as T-7944 (Odalys), after T-7946.
 - **2026-12-09 3:33 PM ET** ((private)): Account areas are retired as a lock for all work: any account with a free place takes the next board line whose files don't overlap a running session's; board order and P0s still decide what comes first. Built as T-7944 (Odalys).
+- **2026-12-09 5:38 PM ET** ((private)): Every theme, premade or user-made, is one theme with a light and a dark mode; Paper and Studio combine into one; a person can pick one theme for both modes or mix themes per mode, and edit one mode or both; a theme with no difference shows one set of settings; settings stay simple. A new widget starts on the combined theme. Built as T-7954 (Maren draws, Idris builds).
 {% endraw %}
 
 </div>

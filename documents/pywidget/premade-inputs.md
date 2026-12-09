@@ -1061,7 +1061,9 @@ level, and a game seen on the iPhone 17e Simulator's Home Screen.
 
 The premade the Investors named (#278, an Investor 2026-11-16): a widget that changes through the day (plan
 [`ops/plans/T-4672-showcase-premades.md`](../company/t-4672-showcase-premades.html) s4; built on T-6712's `ui.Screens` and `feed.get`). Free, no tag: the Pro tag
-comes only when Today's three gains Done buttons (plan s4.6). No design frames yet: its own draw, DRAFT for Maren.
+comes only when Today's three gains Done buttons (plan s4.6). Frames: Maren's sheets 01 to 04
+([`pywidget/docs/design/widgets/showcase.md`](showcase.html), "Day phases"); T-7939 brought the build to them (her review, "Pernille's
+render, reviewed against these frames").
 
 **The four phases.** A phase runs from its start to the next phase's start, so the four always cover the day with no
 gap and no overlap.
@@ -1072,9 +1074,9 @@ gap and no overlap.
 | Phase | Default start | View | What it shows |
 |---|---|---|---|
 | Morning | 6:00 AM | Transit | The next B and D trains at **125 St, downtown** (stop `A15S`) |
-| Day | 10:00 AM | Today | Today's three, "Evening trains in ..." (counts by itself), and a bar from the day's start to the evening's that fills by itself |
+| Day | 10:00 AM | Today | Today's three, "Evening trains in 2 hr, 54 min" (counts by itself), and a bar from the day's start to the evening's that fills by itself |
 | Evening | 5:00 PM | Transit | The next B and D trains at **34 St-Herald Sq, uptown** (stop `D17N`) |
-| Night | 9:00 PM | Night | The next morning's weekday and date, and "Downtown B and D from 6:00 AM" |
+| Night | 9:00 PM | Night | The next morning's weekday and date, that morning's sunrise at 125 St, and "Downtown B and D from 6:00 AM" |
 
 </div>
 
@@ -1084,17 +1086,51 @@ under #479 c7495780694, 2026-12-08): `stops.txt` names A15 and D17 "125 St" and 
 `stop_times.txt` B and D trips call at A15S southbound (to Brighton Beach and Coney Island-Stillwell Av) and at D17N
 northbound (to Bedford <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">Park</span> Blvd and Norwood-205 St). `test_premade_day_phases.py` reads them from that file.
 
-**Transit view.** A header ("125 St, downtown"), then a row a line: the letter, the next arrivals as clock times
-("7:04 AM, 7:14 AM"), and the first as a count that moves by itself ("4 min"). A line with nothing in the answer reads
-"No B times right now", never a guess. Under them "Updated 7:30 AM" (the feed's own time, else the server's), the
-lag notice the MTA's feed terms ask for wherever times show (dft:14), and the recipe's credit, "Data obtained from the
-MTA and served from your own server." (Medium and Large). The notice: Large, the recipe's whole words ("These times may
-not be real time: ..."); Small and Medium, "May not be real time" under the Updated line (Small gives its eyebrow's
-line to it, the place says which way); Lock Screen rectangular, first in its title ("May lag: 125 St, downtown"); inline,
-first so a cut line keeps it ("May lag: B 7:04 AM, D 7:07 AM"); VoiceOver ends "May not be real time." (Idris's 12-08
-review, Medium; the short words are DRAFT for Maren). Times more than 30 minutes old: "No recent times. Open PyWidget
-to update." Lock Screen: two times a line. Plain letters only: no route bullet, MTA colour, map or logo (the licence
-question in T-4673's hand-off).
+**Transit view** (T-7939). Arrivals are clock times with no AM or PM ("7:04"; a train is minutes away, so the half of
+the day is never in doubt) and **no count-down** in any family: relative text counts up once the train has gone, timer
+text holds "0:00" for it, and entries are about 5 minutes apart, so either would be false between them (frames T-5000).
+A row is the line letter (plain bold, in primary, `.widgetAccentable()`, no circle or route colour), then the times,
+the first semibold in primary and the rest in secondary, all one text style and with no minimum scale factor, so the B
+and D rows are set alike. A line with nothing in the answer reads "No B times right now" (Medium, Large) or "No times
+now" (Small, Lock Screen), never a guess. Under the rows "Updated 7:30 AM" (the feed's own time, else the server's;
+"Last read" in the warning colour once stale), the lag notice the MTA's feed terms ask for wherever times show
+(dft:14), and the recipe's credit, "Data obtained from the MTA and served from your own server." (Medium and Large).
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 3.13 Day phases (day_phases.py; T-4673, Pernille, 2026-12-08), scrolls sideways" style="--tw:1143px" markdown="1">
+
+| Family | Header | Arrivals a line | Foot |
+|---|---|---|---|
+| Small | short name in footnote semibold, direction in caption2 ("125 St downtown") | 2, subheadline | Updated, "May not be real time" |
+| Medium | eyebrow ("MORNING TRAINS"), "125 St, downtown" in headline | 3, subheadline (all three whole on the 17e) | Updated, "May not be real time", credit |
+| Large | as Medium | 3, title3 | Updated, the recipe's whole notice, credit |
+| Lock Screen rectangular | "May lag: 125 St, downtown" (the notice first, so a cut title keeps it) | 2, footnote | none |
+| Inline | tram glyph, "May lag: B 7:04, D 7:07" | 1 | none |
+
+</div>
+
+
+VoiceOver keeps AM and PM: "Day phases, 125 St, downtown: B trains at 7:04 AM, 7:14 AM; ... May not be real time."
+Times more than 30 minutes old: the header, "No recent times." and "Open PyWidget to update.", and the Updated line
+stays, so the face says how old the times are; never fetched (no answer ever), the same words with no Updated line.
+Plain letters only: no route bullet, MTA colour, map or logo (the licence question in T-4673's hand-off).
+
+**Today view** (Day). Today's three as rows, each with a 6 pt accent dot (`.widgetAccentable()`), not an empty
+circle, which read as a checkbox that does nothing until the Done buttons of plan s4.6. None set: "Add today's three
+on the Page." Then "Evening trains in 2 hr, 54 min" (relative text: it stays true because the Evening entry replaces
+the view at 5:00 PM), and the workday bar, from the day's start to the evening's, filling by itself. Small keeps two
+rows and says only a tram glyph and "in 2 hr, 54 min" (the whole words do not fit 126 pt). Weekdays only on a weekend:
+"No trains set for Saturday" instead of the count. Lock Screen rectangular: "Today" and two rows; inline: the first
+item.
+
+**Night view.** The next morning's date, then its sunrise at the morning station (125 St, from the stop's own
+`stops.txt` latitude and longitude) in the display face, then "Downtown B and D from 6:00 AM". The sunrise is worked
+out on the phone, no network, with Sky's almanac (`sun.py`'s port of the company's H249, Meeus), repeated in
+`day_phases.py` because a Gallery copy cannot import a sibling; the test holds the two to the same minute (Dec 9, 2026:
+7:08 AM). Small: the date ("Wed, Dec 9") as its eyebrow, which stays right after midnight, "Sunrise" and the time at
+32 pt; Medium: "TOMORROW" (or "THIS MORNING" after midnight), the weekday and date, the time at 34 pt with "sunrise"
+beside it; Large: the same with the time at 56 pt. Lock Screen rectangular: the date, a sunrise glyph and time, and "B
+and D from 6:00 AM"; inline: "Downtown B and D from 6:00 AM". VoiceOver ends "Sunrise 7:08 AM".
 
 **No train times.** In a transit phase with no server set ("Add your server's address in Settings."), or a server
 that did not answer ("Your server did not answer (offline).") or an address `feed.get` refuses with words (an MTA
@@ -1102,7 +1138,7 @@ host, a plain `http://` address): that view instead of the transit one, chosen b
 rules. Today and Night need no server.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 3.13 Day phases (day_phases.py; T-4673, Pernille, 2026-12-08), scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 3.13 Day phases (day_phases.py; T-4673, Pernille, 2026-12-08), scrolls sideways" style="--tw:960px" markdown="1">
 
 | Field | Kind | Limits and checks |
 |---|---|---|
@@ -1196,7 +1232,7 @@ Keys the Page owns; every other key is left as found. These are the keys each pr
 docstring), plus Countdown's `all_day` and the Habits `id` rule.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:755px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 4.2 What each Page writes to premade.json, scrolls sideways" style="--tw:755px" markdown="1">
 
 | Premade | Keys | Example |
 |---|---|---|
@@ -1222,7 +1258,7 @@ by the build (Idris, T-4468); each follows the voice rule (approved.md section 8
 mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can’t"); the table copies the Swift exactly.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 5. Strings (DRAFT; no copy guide is approved), scrolls sideways" style="--tw:790px" markdown="1">
 
 | ID | String | Where |
 |---|---|---|
@@ -1316,7 +1352,7 @@ For Pernille (Python, small):
 ## 8. Frames and QA
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 8. Frames and QA, scrolls sideways" data-n="1" style="--tw:559px" markdown="1">
 
 | # | Frame | Shows |
 |---|---|---|
@@ -1383,7 +1419,7 @@ other days are still set in the Page.
 taps; ADR-011 s7 item 2). Each drawn instance carries `args` of numbers only (ADR-011 s1):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 20: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:724px" markdown="1">
 
 | arg | value | why |
 |---|---|---|
@@ -1411,7 +1447,7 @@ before a change is N4 (ADR-011 s8), not a wrong mark.
 table, under "When the text grows". Pernille's render test and Idris's step-6 screenshots measure them.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 21: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:898px" markdown="1">
 
 | Family | Buttons / cap | Layout with buttons | <span title="Whether we may and can build it: our rules and banned areas, and a first version Idris can finish by Day 22. A subject off the Investors&#x27; list is noted, not dropped.">Fit</span> (usable 375 pt phone) |
 |---|---|---|---|
@@ -1448,7 +1484,7 @@ subheadline 15 / 21 / 49 pt at Large / xxxLarge / AX5; not measured: Idris check
 and screenshots at the largest text size measure):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 22: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 23: 9.2 Habit tracker: Done today, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Text size | Medium (116 pt tall, 289 wide) | Large (292 pt tall) | Small (116 pt tall) |
 |---|---|---|---|
@@ -1592,7 +1628,7 @@ different weeks in the widget and the Page.
 ### 9.3 The eleven without a button
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 23: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 24: 9.3 The eleven without a button, scrolls sideways" style="--tw:958px" markdown="1">
 
 | Premade | Why not in 1.0 | What would change it |
 |---|---|---|
@@ -1617,7 +1653,7 @@ After ADR-011 steps 4, 5, 6a and 6 (the generic path: signing, the Python run, t
 here adds a Swift view; the habit button is an ordinary drawn `Button`.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 24: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 25: 9.4 Build cost, for Idris (Commandment 13 reviewer), scrolls sideways" style="--tw:1044px" markdown="1">
 
 | Part | Who | Size | On the slot |
 |---|---|---|---|

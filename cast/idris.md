@@ -37,7 +37,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
-- T-4187/T-7836 12-09: seen evidence bb9d1971b0; T-7836 fixed the late input() prompt (5f1fa9b0cb, needs review). Lessons: the T4187 tests are ExamplesUITests methods (filter by class ExamplesUITests); a test run rewrites ~100 ops/site-checks PNGs, restore before staging; simctl recordVideo cannot write to the SANDISK volume (code 513), record to the internal disk then move; xc.sh's second try repeats a scenario, so a recorder keyed to mark counts stops early; avconvert presets are big for portrait UI, re-encode HEVC at 350 kbit/s (scratch shrink.swift).
 - T-7836 12-09 (session 2): handoff only (18b6a27860); L2 fix + host test (red without, 67 ok) + seen-test patch inside it. T-7859 holds L1/I1. Lessons: --local build-for-testing became a whole-target MacBook check that sat 2400 s twice (3 ahead); a re-run joins the queued job; past ~30 min of 75s, hand off, don't wait.
 - T-7894 12-09: 715716612a (Chess layers via Get); review fix cf27764228 (M1/L1/L2, needs Pernille's second look). Lessons: a plain ProjectStore(root:) in tests writes no pywidget.json; use an indexed store for anything format 2. A green runner job returns no screenshots; seen evidence needs a local run (xc.sh refuses --here under 40% idle).
 - T-4184 12-09 (sessions 8-9): no runner place in ~4.5 h (13 asks, all exit 75); T-7758/7720/7685/7830 still patches in scratch, handoff only. Lessons: one seat per checkout; a waiter at "0 ahead" whose 1800 s bound ends drops to the back (told Odalys via the note); two empty sessions in a row, so ask the Operator for a runner hour first.
@@ -48,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7935 12-09: 7c38a27fbc, needs review; Swift half is T-7926's. Lesson: same-rule fixtures hide mutants; test each kind.
 - T-7916 12-09: beebe23f9a (needs review). Edit hang = onGeometryChange size fed back into the measured view's own frame (+1/3 pt per pass at 393 wide). Lesson: a temporary print in every geometry action, one runner run, finds the cycler faster than reading.
 - T-7933: 45c7412a10 needs review, seen owed; 3.9 unparse parenthesizes tuple for-targets.
+- T-7939 review 12-09: pass (Pernille 9ada05bcac). Lesson: tests/run.sh runs the kit's suites only; a pywidget host test runs as python3 <file> or pywidget/tests/run_host.py widgets (~155 s).
 {% endraw %}
 
 

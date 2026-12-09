@@ -62,6 +62,14 @@ The form that works, from the root, one call with nothing else in it:
   The unit target did not run either.
 
 - 7:06 PM retry (ax5-7): exit 75 again, boot gate "a Simulator was booted 11 min ago" (one boot per 45 min while busy), although load was 2.6. Swift diff still untested and uncommitted.
+
+## Update 2026-12-08 night (Idris, session 3)
+
+- wip2.patch applied; AX5 test PASSED (1 executed, 0 failures): ops/runs/xcodebuild-20261208-194429.log. The picker's label is now
+  "Day", so the one-"Day"-text and right-edge-inside-card asserts hold. The AX5 shot still stops at the "Day" label (picker below the fold).
+- The unit target (`-only-testing:PyWidgetTests`) did NOT run: about 20 tries over 30 min all exited 75 (boot gate "booted 4/13 min
+  ago", then another xcodebuild, pid 70216, holding the mini). Swift stays uncommitted: tested diff in scratch T-7775-wip3.patch
+  (apply to a clean tree). Next: run the unit target, then commit the two files + `git rm` this note.
 {% endraw %}
 
 </div>

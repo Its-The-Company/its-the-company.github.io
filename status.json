@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T01:58:12.107023+00:00",
+ "at": "2026-12-09T02:01:16.736008+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,16 +28,25 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
    "name": "idris",
    "task": "[build] T-7490 Release build fix",
    "model": "",
    "started": "2026-12-09T01:54:49.002Z",
+   "seconds": 387,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7490 Release fix",
+   "model": "",
+   "started": "2026-12-09T01:58:50.205Z",
    "seconds": null,
-   "finished": "2026-12-09T01:58:06.367000+00:00"
+   "finished": "2026-12-09T01:59:58.043000+00:00"
   },
   {
    "name": "pernille",
@@ -116,7 +125,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T01:58:00+00:00",
+  "read_at": "2026-12-09T02:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -176,6 +185,18 @@
     "at": "2026-12-08T20:55:45-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-7823",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Acknowledgements large-text test reaches its row in Settings",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-12-08T21:00:48-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -206,14 +227,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T20:57:00-05:00",
+   "at": "2026-12-08T21:01:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T20:58:00-05:00",
+  "at": "2026-12-08T21:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -231,10 +252,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, Investor an Investor c7524791426 (12:14 PM ET...",
+   "state": "running",
+   "task": "[build] T-7490 Release build fix",
    "model": null,
-   "since": null,
+   "since": "2026-12-09T01:54:49.002Z",
    "next": []
   },
   {
@@ -279,7 +300,16 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "T-7490 Release build fix",
+    "at": "2026-12-09T01:54:49.002Z",
+    "o": "c",
+    "task": "T-7490"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -435,17 +465,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T01:57:10Z",
+  "at": "2026-12-09T02:01:16Z",
   "s": {
    "T-4477": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-7490": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+   "T-7588": [
+    "testq",
+    "1st for a Simulator",
+    1796781076736
+   ],
+   "T-7823": [
+    "merged",
+    "on main 7:53 PM ET",
+    1796777580000,
+    "Idris"
    ],
    "T-4184": [
     "merged",
@@ -456,12 +492,14 @@
   },
   "nm": {
    "T-4477": "People build a widget from blocks without code",
-   "T-7490": "Walk the person through placing a layout, step by step",
+   "T-7588": "Tidy the import-hint Packages button",
+   "T-7823": "Acknowledgements large-text test reaches its row in Settings",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-4477": "Idris",
-   "T-7490": "Idris",
+   "T-7588": "Pernille",
+   "T-7823": "Idris",
    "T-4184": "Idris",
    "T-7779": "Idris",
    "T-6886": "Idris",
@@ -470,7 +508,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T01:57:10Z",
+  "at": "2026-12-09T02:01:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -486,9 +524,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7493,
+    "held": 7497,
     "retry": null,
-    "parked": 2915
+    "parked": 2920
    },
    "cur": [],
    "ld": [
@@ -498,12 +536,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T01:57:11Z",
-    "ld": 1.74,
+    "at": "2026-12-09T02:01:17Z",
+    "ld": 1.5,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.1,
+     24.9,
      228.3
     ],
     "ss": [
@@ -513,12 +551,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-09T01:32:30Z",
-    "ld": 3.51,
+    "at": "2026-12-09T02:00:56Z",
+    "ld": 2.27,
     "c": 12,
     "sb": 2,
     "dk": [
-     399.9,
+     398.6,
      926.4
     ],
     "sn": [
@@ -554,15 +592,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T01:58:12+00:00"
+   "at": "2026-12-09T02:01:16+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T01:58:12+00:00"
+   "at": "2026-12-09T02:01:10+00:00"
   }
  },
  "fw": {
-  "at": 1796781473,
+  "at": 1796781596,
   "s": [
    [
     "main",
@@ -1243,7 +1281,7 @@
   "x": [
    "held",
    "T-4188",
-   14612,
+   14614,
    10
   ]
  },
@@ -1301,6 +1339,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-08T20:55:45-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-08T21:00:48-05:00"
   }
  ],
  "reply": {
@@ -1321,13 +1368,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "8:58 PM",
+  "main": 1,
+  "lanes": 6,
+  "total": 7,
+  "at": "9:01 PM",
   "why": "",
-  "at_iso": "2026-12-09T01:58:00+00:00",
+  "at_iso": "2026-12-09T02:01:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:01 PM ET</p></section>"
  }
 }

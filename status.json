@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T03:20:47.809233+00:00",
+ "at": "2026-12-09T03:23:52.090943+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -31,18 +31,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-7490 Release build fix",
-   "model": "",
-   "started": "2026-12-09T01:54:49.002Z",
-   "seconds": 5158,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[test] T-7042 Xcode checks",
    "model": "",
    "started": "2026-12-09T02:29:28.552Z",
-   "seconds": 3079,
+   "seconds": 3263,
    "finished": null
   },
   {
@@ -50,12 +42,20 @@
    "task": "[test] T-7718 title UI run",
    "model": "",
    "started": "2026-12-09T02:29:35.403Z",
-   "seconds": 3072,
+   "seconds": 3256,
    "finished": null
   }
  ],
- "who": "Idris x3",
+ "who": "Idris x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-7490 Release build fix",
+   "model": "",
+   "started": "2026-12-09T01:54:49.002Z",
+   "seconds": null,
+   "finished": "2026-12-09T03:22:58.098000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-2943 build 16 fix",
@@ -79,14 +79,6 @@
    "started": "2026-12-09T01:58:50.205Z",
    "seconds": null,
    "finished": "2026-12-09T01:59:58.043000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7006 fix and build number",
-   "model": "",
-   "started": "2026-12-09T01:23:20.211Z",
-   "seconds": null,
-   "finished": "2026-12-09T01:24:19.622000+00:00"
   }
  ],
  "queue": {
@@ -141,7 +133,7 @@
   "week_pct": 77.23,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T03:20:00+00:00",
+  "read_at": "2026-12-09T03:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -231,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T22:19:00-05:00",
+   "at": "2026-12-08T22:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T22:20:00-05:00",
+  "at": "2026-12-08T22:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -257,9 +249,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-7490 Release build fix",
+   "task": "[test] T-7042 Xcode checks",
    "model": null,
-   "since": "2026-12-09T01:54:49.002Z",
+   "since": "2026-12-09T02:29:28.552Z",
    "next": []
   },
   {
@@ -305,14 +297,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "T-7490 Release build fix",
-    "at": "2026-12-09T01:54:49.002Z",
-    "o": "c",
-    "task": "T-7490"
-   },
    {
     "w": "Idris",
     "k": "test",
@@ -489,7 +473,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T03:20:41Z",
+  "at": "2026-12-09T03:23:35Z",
   "s": {
    "T-7006": [
     "mergetest",
@@ -502,12 +486,6 @@
     1796784221000,
     "Idris"
    ],
-   "T-7490": [
-    "merged",
-    "on main 9:19 PM ET",
-    1796782746000,
-    "Idris"
-   ],
    "T-4184": [
     "merged",
     "on main 3:38 PM ET",
@@ -518,13 +496,11 @@
   "nm": {
    "T-7006": "Build a dot that moves where you tap",
    "T-4477": "People build a widget from blocks without code",
-   "T-7490": "Walk the person through placing a layout, step by step",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-7006": "Idris",
    "T-4477": "Idris",
-   "T-7490": "Idris",
    "T-4184": "Idris",
    "T-7823": "Idris",
    "T-7779": "Idris",
@@ -534,7 +510,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T03:20:41Z",
+  "at": "2026-12-09T03:23:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -550,9 +526,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7577,
+    "held": 7580,
     "retry": null,
-    "parked": 2999
+    "parked": 3002
    },
    "cur": [],
    "ld": [
@@ -562,8 +538,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T03:20:17Z",
-    "ld": 1.0,
+    "at": "2026-12-09T03:23:22Z",
+    "ld": 0.76,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -577,12 +553,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-09T03:19:10Z",
-    "ld": 3.98,
+    "at": "2026-12-09T03:22:44Z",
+    "ld": 3.44,
     "c": 12,
     "sb": 1,
     "dk": [
-     400.8,
+     400.5,
      926.4
     ],
     "sn": [
@@ -617,15 +593,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T03:20:47+00:00"
+   "at": "2026-12-09T03:23:52+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T03:20:47+00:00"
+   "at": "2026-12-09T03:23:35+00:00"
   }
  },
  "fw": {
-  "at": 1796786369,
+  "at": 1796786498,
   "s": [
    [
     "main",
@@ -1276,7 +1252,7 @@
   "x": [
    "held",
    "T-4188",
-   14693,
+   14695,
    9
   ]
  },
@@ -1354,13 +1330,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 5,
-  "total": 8,
-  "at": "10:20 PM",
+  "total": 7,
+  "at": "10:23 PM",
   "why": "",
-  "at_iso": "2026-12-09T03:20:00+00:00",
+  "at_iso": "2026-12-09T03:23:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:23 PM ET</p></section>"
  }
 }

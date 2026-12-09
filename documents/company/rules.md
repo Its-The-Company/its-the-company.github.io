@@ -872,6 +872,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-08 11:28 PM ET** ((private)): Shortening the wait between a widget button tap and its function running goes to the very top of the board as P0, beside the other active lines: as close to instant as possible, a universal fix where one exists; progress updates on the main thread through the night until it is done.
 - **2026-12-09 6:22 AM ET** ((private)): Jeremy accepts every tap-wait change put to him: the Operator's 11:30 PM 'do it' ask (a small button's Python runs inside the widget on iOS 27, built behind a switch, its memory and speed measured on the Simulator and brought to the Investors before it goes into a TestFlight build) and loading StoreKit and PhotosUI later without waiting for a phone figure. Both go ahead under T-7406, P0.
 - **2026-12-09 6:35 AM ET** ((private)): Jeremy approves the Operator quitting that one app itself (xcrun simctl terminate FCC3968B-7D31-43EB-9C8B-98696CD4957F app.pywidget), so the Mac mini's Simulator checks can run again; the Simulator itself stays on.
+- **2026-12-09 8:19 AM ET** ((private)): Every widget function that can run inside the widget runs there, not only small buttons: the fit rule is what the widget's own memory and time limits allow, with a fall-back to the app for the rest. Jeremy's 6:22 AM acceptance (c7549361475) still holds: built behind a switch, speed and memory measured on the Simulator and posted to the Investors before it goes into a TestFlight build.
 {% endraw %}
 
 </div>

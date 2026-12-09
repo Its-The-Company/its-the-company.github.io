@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T13:45:57.169323+00:00",
+ "at": "2026-12-09T13:47:51.590313+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,11 +52,19 @@
    "task": "[build] T-7877 frameworks load later",
    "model": "opus",
    "started": "2026-12-09T11:25:34.808Z",
-   "seconds": 8422,
+   "seconds": 8536,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7878",
+   "model": "opus",
+   "started": "2026-12-09T13:46:14.725Z",
+   "seconds": 96,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Pernille",
  "recent": [
   {
    "name": "idris",
@@ -94,7 +102,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 302,
+  "runnable_count": 303,
   "blocked_count": 17
  },
  "meter": {
@@ -143,7 +151,7 @@
   "week_pct": 90.68,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T13:45:00+00:00",
+  "read_at": "2026-12-09T13:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -253,7 +261,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T08:45:00-05:00",
+  "at": "2026-12-09T08:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -279,10 +287,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-7878",
+   "model": "opus",
+   "since": "2026-12-09T13:46:14.725Z",
    "next": []
   },
   {
@@ -328,6 +336,15 @@
     "at": "2026-12-09T11:25:34.808Z",
     "o": "c",
     "task": "T-7877"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Run a small button's Python inside the widget",
+    "m": "opus",
+    "at": "2026-12-09T13:46:14.725Z",
+    "o": "c",
+    "task": "T-7878"
    }
   ],
   "src": "plan",
@@ -350,6 +367,13 @@
     "w": "Idris",
     "k": "build",
     "t": "Run a small button's Python inside the widget",
+    "s": "next",
+    "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Badge Builder buttons that run in the widget",
     "s": "next",
     "o": "c"
    },
@@ -392,13 +416,6 @@
     "t": "Show the folded preview's last run and lines...",
     "s": "next",
     "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Fix the five Lows from the line marks review",
-    "s": "next",
-    "o": "c"
    }
   ],
   "done": [
@@ -419,7 +436,7 @@
    }
   ],
   "count": {
-   "next": 302,
+   "next": 303,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -481,7 +498,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T13:45:57Z",
+  "at": "2026-12-09T13:47:15Z",
   "s": {
    "T-7462": [
     "mergetest",
@@ -524,7 +541,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T13:45:57Z",
+  "at": "2026-12-09T13:47:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -542,7 +559,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2523
+    "parked": 2524
    },
    "cur": [],
    "ld": [
@@ -552,8 +569,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T13:45:57Z",
-    "ld": 0.9,
+    "at": "2026-12-09T13:47:13Z",
+    "ld": 1.13,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -607,15 +624,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T13:45:57+00:00"
+   "at": "2026-12-09T13:47:51+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T13:45:57+00:00"
+   "at": "2026-12-09T13:47:51+00:00"
   }
  },
  "fw": {
-  "at": 1796823905,
+  "at": 1796824030,
   "s": [
    [
     "main",
@@ -1275,7 +1292,7 @@
   "x": [
    "held",
    "T-4188",
-   15319,
+   15321,
    10
   ]
  },
@@ -1286,8 +1303,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 8:23 AM Message on GitHub",
-   "at": "2026-12-09T08:45:57-05:00"
+   "t": "Work session",
+   "at": "2026-12-09T08:46:51-05:00"
   },
   {
    "w": "Operator",
@@ -1345,28 +1362,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T13:19:54Z",
-  "seconds": 37.0
+  "sent": "2026-12-09T13:23:34Z",
+  "seconds": 1396.0
  },
- "inbox": [
-  {
-   "id": "c7552434265",
-   "state": "waiting",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "in-widget eligible functions should..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1374,13 +1379,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 6,
-  "total": 7,
-  "at": "8:45 AM",
+  "total": 8,
+  "at": "8:47 AM",
   "why": "",
-  "at_iso": "2026-12-09T13:45:00+00:00",
+  "at_iso": "2026-12-09T13:47:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:45 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:47 AM ET</p></section>"
  }
 }

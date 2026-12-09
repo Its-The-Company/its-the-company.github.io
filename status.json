@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T04:29:42.819491+00:00",
+ "at": "2026-12-09T04:33:19.645127+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,11 +34,19 @@
    "task": "[test] T-7718 title UI run",
    "model": "",
    "started": "2026-12-09T02:29:35.403Z",
-   "seconds": 7207,
+   "seconds": 7424,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7406 tap wait P0 overnight",
+   "model": "",
+   "started": "2026-12-09T04:31:49.856Z",
+   "seconds": 89,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris x2",
  "recent": [
   {
    "name": "pernille",
@@ -84,7 +92,7 @@
    "pct": 7.0,
    "resets_at": "2026-12-09T00:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T23:26:25.586398-05:00",
+   "read_at": "2026-12-08T23:31:28.539400-05:00",
    "source": "live",
    "left": 93.0,
    "left_words": "of your 5-hour allowance left"
@@ -93,7 +101,7 @@
    "pct": 37.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T23:26:25.586398-05:00",
+   "read_at": "2026-12-08T23:31:28.539400-05:00",
    "source": "live",
    "left": 63.0,
    "left_words": "of your weekly allowance left"
@@ -105,7 +113,7 @@
    "read_at": "2026-12-08T23:07:14.258966-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T23:26:25.586398-05:00"
+  "read_at": "2026-12-08T23:31:28.539400-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -125,7 +133,7 @@
   "week_pct": 77.23,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T04:30:00+00:00",
+  "read_at": "2026-12-09T04:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -223,7 +231,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T23:30:00-05:00",
+  "at": "2026-12-08T23:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -297,10 +305,25 @@
     "at": "2026-12-09T02:29:35.403Z",
     "o": "c",
     "task": "T-7718"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Shorten the wait after a widget tap on iOS 27",
+    "at": "2026-12-09T04:31:49.856Z",
+    "o": "c",
+    "task": "T-7406"
    }
   ],
   "src": "plan",
   "open": [
+   {
+    "w": "Idris",
+    "k": "fix",
+    "t": "Shorten the wait after a widget tap on iOS 27",
+    "s": "next",
+    "o": "c"
+   },
    {
     "k": "build",
     "t": "Connect a data file in the Builder",
@@ -359,13 +382,6 @@
     "w": "Idris",
     "k": "build",
     "t": "Set container alignment and spacing in the...",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Add the Builder's look rows",
     "s": "next",
     "o": "c"
    }
@@ -458,12 +474,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T04:29:42Z",
+  "at": "2026-12-09T04:33:00Z",
   "s": {
    "T-4184": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796790282819
+    1796790300453
    ],
    "T-7462": [
     "mergetest",
@@ -502,7 +518,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T04:29:42Z",
+  "at": "2026-12-09T04:33:00Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -514,13 +530,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 5,
+    "checking": 8,
     "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3068
+    "parked": 3071
    },
    "cur": [
     [
@@ -529,7 +545,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     5
+     8
     ]
    ],
    "ld": [
@@ -539,12 +555,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T04:29:32Z",
-    "ld": 3.48,
+    "at": "2026-12-09T04:33:01Z",
+    "ld": 2.85,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.1,
+     20.7,
      228.3
     ],
     "ss": [
@@ -556,12 +572,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T04:28:21Z",
-    "ld": 6.17,
+    "at": "2026-12-09T04:30:53Z",
+    "ld": 6.16,
     "c": 12,
     "sb": 2,
     "dk": [
-     415.0,
+     414.8,
      926.4
     ],
     "sn": [
@@ -597,15 +613,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T04:29:42+00:00"
+   "at": "2026-12-09T04:33:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T04:29:42+00:00"
+   "at": "2026-12-09T04:33:13+00:00"
   }
  },
  "fw": {
-  "at": 1796790492,
+  "at": 1796790740,
   "s": [
    [
     "main",
@@ -809,7 +825,7 @@
       1,
       1796784286,
       0,
-      1
+      0
      ]
     ],
     0,
@@ -1247,7 +1263,7 @@
   "x": [
    "held",
    "T-4188",
-   14762,
+   14766,
    11
   ]
  },
@@ -1308,28 +1324,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T02:31:45Z",
-  "seconds": 37.0
+  "sent": "2026-12-09T04:28:59Z",
+  "seconds": 72.0
  },
- "inbox": [
-  {
-   "id": "c7540360285",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Alongside the other active lines,..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1337,13 +1341,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 5,
-  "total": 6,
-  "at": "11:30 PM",
+  "total": 7,
+  "at": "11:33 PM",
   "why": "",
-  "at_iso": "2026-12-09T04:30:00+00:00",
+  "at_iso": "2026-12-09T04:33:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:33 PM ET</p></section>"
  }
 }

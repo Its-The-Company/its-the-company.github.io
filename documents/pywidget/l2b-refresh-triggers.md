@@ -361,15 +361,73 @@ Tap time, before and after T-7136:
 | | Touch to run row, cold tap, iOS 27.0 Simulator |
 |---|---|
 | Before (T-4774, 2026-11-29, 4 cold taps) | 2735-3511 ms, median 2944 ms [measure bench/t4774-tap-cost/2026-11-29/] |
-| After (T-7136) | **not measured yet.** In the T-7136 session (2026-12-04, 5:45 AM to 6:30 AM ET) the Mac mini was 12% CPU idle (load 15 to 22) and the MacBook runner's slots were full, so no Simulator run of `scripts/tap_cost.sh` could be made, and figures from a loaded Mac would not compare with the 11-29 ones. To measure: `scripts/tap_cost.sh` on the 27.0 runtime, before (f012f91466, the parent of fbd7921029) and after it (fbd7921029), on the same idle Mac, back to back. |
+| After (T-7136) | **Measured 2026-12-08 (T-7231): no gain the Simulator can show.** Cold taps, touch to run row, iOS 27.0 Simulator, 4 per run. **Quiet pair (the one to read)**, back to back on one Simulator, 11 minutes apart: before (f012f91466) **2549-3365 ms, median 2901** [measure bench/t7231-tap-cost/2026-12-08/before-run2/], Mac mini load (1 min) 13.7 at the start and 5.8 to 13.7 during, CPU 37.8% idle at the start; after (0f5e6e4a0b, T-7136's last code commit) **2676-3045 ms, median 2927.5** [measure bench/t7231-tap-cost/2026-12-08/after-run2/], load 9.8 at the start and 9.2 to 23.8 during, CPU 47.7% idle at the start. The ranges overlap and the medians differ by 26 ms. Warm taps (8 each): median 466 ms before, 440.5 ms after. **Loaded pair (do not compare)**: before 3301-4297 ms, median 4034 [measure bench/t7231-tap-cost/2026-12-08/before/], load 15.3 at the build's start and 53.7 when the run ended (no sampler ran, so the load during its taps is unknown, between those); after 3133-3440 ms, median 3232.5 [measure bench/t7231-tap-cost/2026-12-08/after/], load 27.9 at the start and 55 to 80 during its taps (CPU 0% idle). That pair's 20% "gain" is the Mac's load, not T-7136. The 11-29 figure (median 2944 ms) agrees with the quiet pair. "After" is 0f5e6e4a0b, 23 commits past f012f91466: T-7136's two code commits and others that touch screens (T-6323, T-5830, T-7105), none the launch path. |
 
 </div>
 
 
-**Fixes, ranked** (expected gain first; the editor warm-ups part of fix 1 is built, T-7136 above; the rest is not started):
+How T-7231's runs were made, since the Mac mini is rarely quiet: a fresh Simulator's own boot <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> the load from under 20 to 150-500 for 8 to 15 minutes (seen on every try, 12-08 1:11 PM to 3:02 PM), and xc.sh refuses a Simulator run at load 40 or more, under 40% idle CPU, or a second boot inside 45 minutes (T-5865, T-5972). So the pair used one private iPhone 17e Simulator on iOS 27.0, booted once, kept up, and each run started only after load (1 min) was under 30 and CPU at least 50% idle; the tap_cost.sh steps were unchanged (its poller, the one test, tap_cost_summary.py), each worktree (f012f91466, 0f5e6e4a0b) with its own derived data. The quiet pair's runs also sampled the load every 10 s (load.log in each folder). A run that failed on the Home Screen's "Add Widget" step or the gate left no figures and is not counted.
+
+**T-7406 (2026-12-08): where a cold tap's time goes, and the part of fix 1 the app's own files can reach.** `LaunchTimeline` [code App/WidgetTapRouting.swift] writes one notice line per launch step (subsystem app.pywidget, category launch-timeline) with the milliseconds since the kernel created the process. Four cold taps at HEAD 4f90c2a69a with the T-7136 skip and only these marks [measure bench/t7406-tap-wait/2026-12-08/before/, Mac mini load 6.8 to 12.9, 66% idle at the start]:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:818px" markdown="1">
+
+| Step (iOS 27.0 Simulator, Debug, cold tap) | ms, 4 taps | Ours to change? |
+|---|---|---|
+| Process created to the first line of `PyWidgetApp.init` | 1801-2784, median 2036 | no: before any PyWidget code runs |
+| `init` begins to the console's boot beginning | 291-421 | yes: the system's launch work and the main thread's first turn |
+| Boot begins to Python started | 262-348 | the start itself is needed; where it begins is ours |
+| Python started to the run row | 85-160 | the tap's run, 39-71 ms of it the script |
+
+</div>
+
+
+So 63 to 70% of a cold tap's 2.5 to 3.5 s on this Simulator passes before PyWidget's first line. A plain `simctl launch` (no tap) shows the same 1.7 to 1.9 s (first launch after install 3.1 s), and so does a Debug build without the 76 MB `PyWidget.debug.dylib` (`ENABLE_DEBUG_DYLIB=NO`; bench/t7406-tap-wait/2026-12-08/launchtimes-result.txt). What it is was not found that day (found 12-09, next paragraph): the app links Python.framework and 60 system libraries [measure otool -L], and the 11-29 bench already saw iOS 26.0 start the same app 1.7 s faster (T-4774 "Open"). A Release build for the Simulator was refused by the build's own legal-links check (T-0485), so whether a phone's Release build pays it is **unchecked**; M1 on a phone and an Instruments "App Launch" trace on this Simulator would tell. None of it is in PyWidgetApp.swift or WidgetTapRouting.swift.
+
+**What the 1.8 s is (T-7406, 2026-12-08 11:35 PM to 12:02 AM ET, found).** It is the iOS 27.0 Simulator's dynamic loader loading about 1,100 more system images because the app links **StoreKit** and **PhotosUI**. A `sample` of PyWidget's launch (1 ms) puts all 906 samples inside `dyld_sim` (`JustInTimeLoader::loadDependents`, mostly reading load commands) [measure bench/t7406-tap-wait/2026-12-08/dyld-probe/sample-pywidget-launch.txt]. To find the link, one-file UIKit apps (the same log line as `LaunchTimeline`) were linked with one framework at a time and launched cold on the same Simulator, interleaved [measure dyld-probe/results.txt; Mac mini load 15 to 300 throughout, so the pattern is the figure, not any one number]:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:790px" markdown="1">
+
+| App linked with | "app init begins", ms (launches) | Images dyld loaded |
+|---|---|---|
+| UIKit only | 245-630 (typically 280-400) | 552 |
+| SwiftUI, AVFoundation, Photos, WidgetKit, CoreLocation, CoreMotion, Network, CryptoKit, WebKit, AppIntents (each alone) | 250-530 (a few single launches 870-2470 while the load climbed; repeats 265-400) | 552-641 |
+| Python.framework, embedded as the app does | 283, 292, 322 | not counted |
+| **StoreKit** alone | 1838-4652 (5 launches) | 1,640 |
+| **PhotosUI** alone | 1711, 1881 | 1,648 |
+| The app's other 22 system frameworks and Python, no StoreKit, no PhotosUI | 417, 423, 514 | not counted |
+| Those plus StoreKit | 2136, 3497, 3666 | not counted |
+| Those plus PhotosUI | 2047, 2072, 2143 | not counted |
+| Those plus both (the app's own set) | 2003, 2060, 2108 | not counted |
+
+</div>
+
+
+So without those two frameworks the app's own set starts in about 0.42 to 0.51 s on this Simulator, and with either it takes 2.0 s or more. Python.framework costs nothing at launch. On the **iOS 26.0 Simulator** the same app set, both frameworks included, starts in 295 and 362 ms (StoreKit alone 298, 304; PhotosUI alone 244, 269; the rest 254, 265; UIKit only 245, 247), though the Mac's load was 180 to 300. That is the 1.7 s the 11-29 bench (T-4774) could not explain: it is the iOS 27.0 Simulator runtime's loader, not anything in pywidget's code, and not Python. What no run here can say is whether a **phone** pays any of it: on a phone those images come from the shared cache with prebuilt loaders, and the only phone figure in the files (Evan's iPhone 15, iOS 27.2.1) is a whole-tap 1 to 2 s, not a launch breakdown. Not done, on purpose: splitting StoreKit (Pro's purchase, `ProStore`, `ProPaywallView`, `ProEntitlement`, `TesterPro`, `RatingPrompt`) and PhotosUI (`AnimationInspector`'s two pickers) into a framework loaded on first use. StoreKit 2's types are Swift-only, so that is an embedded framework behind an Objective-C protocol, a rewrite of the purchase path; it would remove a cost that exists on one Simulator runtime and is not shown on any phone. The cheaper, honest next step is the phone figure: `LaunchTimeline`'s first line already prints milliseconds since process creation, so one TestFlight launch read from the device's console (Console.app, the phone's log) says it. If a phone shows more than about 0.3 s before `PyWidgetApp.init`, the split is worth its risk.
+
+**Fix 1, built: Python starts first** [code App/PyWidgetApp.swift `init`]. A detached task asks for `PyBridge.start()` at the top of a normal launch, before ProStore, the sweeps and the console's model; the console's boot and a tap's intent ask again and get the first start's result (`PyBridge.start` returns it to every caller, T-4641's gate holds work that must run before it; [code Tests/EarlyPythonStartTests.swift] starts three at once and compares the results). Python's start now returns 204 to 289 ms after `init` begins in 11 of 12 taps (the twelfth, 669 ms, is the 1335 ms tap below); before, Python was up 553 to 769 ms after `init` began, when the console's boot began it. The row now comes 493 to 651 ms after `init` begins in the same 11 taps, 290 to 370 ms after Python is up, so the tap's run waits for something else; what, not found (the system's hand-over of the intent is the guess).
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:1052px" markdown="1">
+
+| | Cold tap, touch to run row | `init` begins to run row | Warm tap |
+|---|---|---|---|
+| Before (T-7406; HEAD 4f90c2a69a, timeline marks only; 4 taps) [measure bench/t7406-tap-wait/2026-12-08/before/] | 2885-3883, median 3210 | 638-930, median 697 | 394-512, median 444.5 (8) |
+| After (T-7406) (fix 1; 3 runs, 12 taps) [measure bench/t7406-tap-wait/2026-12-08/early-python-run1/, -run2/, -run3/] | 2618-4482, median 3064 | 493-1335, median 570 (the 1335 is one tap; the other 11 are 493-651) | 381-554, median 470.5 (24) |
+
+</div>
+
+
+Same Simulator (kept up since 3:48 PM, rebooted once at 5:14 PM), each run begun at 1-min load 9.5 / 10.1 / 7.7 (12-08 4:29 PM, 5:20 PM, 5:25 PM) after the gate's checks; during the runs load went 6.3-13.7, 7.4-26.2 and 5.8-14.2 [load.log in each folder]. Reading: the part after the app's own start fell by about 127 ms (697 to 570, 18%), a cold tap by about 146 ms in the median (3210 to 3064, 4.5%), and the spread between taps (the pre-`init` second, 1.8 to 2.8 s) is bigger than either, so the whole-tap figure alone does not show it. Warm taps did not change, as expected (their median moves 26 ms, inside the noise). The before has one run of 4 taps; a second would narrow it. **Checks still to run (T-7406 is a partial):** the whole PyWidgetTests target ran once on the private Simulator at 12-08 5:45 PM (ops/runs/xcodebuild-20261208-174531.log): 4521 run, 5 skipped, EarlyPythonStartTests and LaunchWarmupsTests passed, and 12 ProStoreTests failed twice each with "StoreKit did not answer within 30.0 s" (the StoreKit test daemon on that Simulator; the change does not run in the unit-test host, which has no early start). Their rerun on the shared Simulator got exit 75 (load) and was not made; a second "before" run and the phone figure (M1) are also still to run.
+
+Fixes 2 to 7 of the table below, as T-7406 met them: **2** (instant feedback in the widget) needs the widget extension's and Shared files (`Widget/`, `Shared/`), which T-4181's session holds; not started here. **3** needs the Investors' lane decision (Python in the extension on iOS 27, ADR-007 and ADR-011): written as a request card in T-7406's reply, not built. **4** is Shared's intent files, T-4181's; not started. **5** (keep the app awake) is the 2.5.4 risk and was left. **6** (faster Python start) is the runtime's, at most 0.26 to 0.35 s of start that fix 1 now overlaps with the system's own launch work; not started. **7** is iOS's step.
+
+**Fixes, ranked** (expected gain first; the editor warm-ups part of fix 1 is built, T-7136 above, and the Python-first part, T-7406 above; the rest is not started):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
 
 | # | Fix | Expected gain | Cost and risk |
 |---|---|---|---|
@@ -399,7 +457,7 @@ iOS 27 our buttons always run in the app; the SDK allows pinning a button to the
 ### 6a.1 Can a button's function run inside the widget, iOS 18 to 27?
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:1044px" markdown="1">
 
 | iOS | What happens today | Can it run in the widget? | Evidence |
 |---|---|---|---|
@@ -421,7 +479,7 @@ Two switches decide it, both ours:
 **Limits inside the widget** (what ADR-007 s3 and s5 and ADR-011 s4 and s7 already enforce):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:776px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:776px" markdown="1">
 
 | Limit | Value | Source |
 |---|---|---|
@@ -442,7 +500,7 @@ so the next tap runs in pywidget (ADR-011 s4, ADR-007 s5).
 ### 6a.2 How much faster
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6a.2 How much faster, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 6a.2 How much faster, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Path | Tap to result | Source |
 |---|---|---|
@@ -546,7 +604,7 @@ Each on an Investor's iPhone with a TestFlight build that logs one line per step
 read from Settings > Export measurements or a sysdiagnose. None needs the Simulator.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
 
 | # | Measurement | How |
 |---|---|---|
@@ -570,7 +628,7 @@ Apple pages, saved under research/inbound/apple/developer.apple.com/ (index.tsv)
 fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
 
 | Tag | Page | Saved |
 |---|---|---|

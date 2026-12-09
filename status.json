@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T05:45:46.739644+00:00",
+ "at": "2026-12-09T05:49:19.396246+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,11 +34,19 @@
    "task": "[build] T-7406 tap wait P0 overnight",
    "model": "",
    "started": "2026-12-09T04:31:49.856Z",
-   "seconds": 4436,
+   "seconds": 4649,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7406 fix 1 and findings",
+   "model": "",
+   "started": "2026-12-09T05:48:59.589Z",
+   "seconds": 19,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Pernille",
  "recent": [
   {
    "name": "pernille",
@@ -76,7 +84,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 294,
+  "runnable_count": 295,
   "blocked_count": 17
  },
  "meter": {
@@ -125,7 +133,7 @@
   "week_pct": 77.23,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T05:46:00+00:00",
+  "read_at": "2026-12-09T05:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,19 +206,19 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 63
+   "free_gb": 62
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T00:44:00-05:00",
+   "at": "2026-12-09T00:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T00:46:00-05:00",
+  "at": "2026-12-09T00:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -236,10 +244,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "state": "running",
+   "task": "[review] T-7406 fix 1 and findings",
    "model": null,
-   "since": null,
+   "since": "2026-12-09T05:48:59.589Z",
    "next": []
   },
   {
@@ -282,6 +290,14 @@
     "k": "build",
     "t": "Shorten the wait after a widget tap on iOS 27",
     "at": "2026-12-09T04:31:49.856Z",
+    "o": "c",
+    "task": "T-7406"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Shorten the wait after a widget tap on iOS 27",
+    "at": "2026-12-09T05:48:59.589Z",
     "o": "c",
     "task": "T-7406"
    }
@@ -359,6 +375,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The Pro-locked-actions diagram and its table now use the app's new button name, Export Project\u2026,...",
+    "at": "2026-12-09T00:47:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "Settings and the Pro screen are checked on the iPhone 17e Simulator with the StoreKit test file:...",
     "at": "2026-12-09T00:28:00-05:00"
@@ -367,22 +388,21 @@
     "w": "Idris",
     "t": "the two large-text Acknowledgements screenshots now come from a passing run of all 5...",
     "at": "2026-12-08T23:49:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "the Acknowledgements test at the largest text size now swipes Settings until its row can be...",
-    "at": "2026-12-08T21:01:00-05:00"
    }
   ],
   "count": {
-   "next": 294,
+   "next": 295,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
+    [
+     "T-7573",
+     "Rename the Export as Zip button"
+    ],
     [
      "T-4190",
      "Settings and Pro: buy,..."
@@ -402,10 +422,6 @@
     [
      "T-6886",
      "Add a tap test widget to..."
-    ],
-    [
-     "T-7563",
-     "Check the Home Screen guide..."
     ]
    ]
   }
@@ -449,21 +465,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T05:45:46Z",
+  "at": "2026-12-09T05:48:59Z",
   "s": {
    "T-4187": [
-    "mergeq",
-    "1st to merge",
-    1796794186739
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796795339176
    ],
    "T-7462": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-7406": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-4184": [
@@ -476,14 +487,13 @@
   "nm": {
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-7462": "Open the Builder when a new widget is made",
-   "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-4187": "Idris",
    "T-7462": "Idris",
-   "T-7406": "Idris",
    "T-4184": "Idris",
+   "T-7573": "Maren",
    "T-4190": "Idris",
    "T-7828": "Idris",
    "T-7823": "Idris",
@@ -494,11 +504,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T05:45:46Z",
+  "at": "2026-12-09T05:48:59Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 1,
+    "checking": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -506,15 +516,24 @@
     "parked": 8
    },
    "m": {
-    "checking": null,
-    "inline": 16,
+    "checking": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 63,
+    "held": 66,
     "retry": null,
-    "parked": 652
+    "parked": 655
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4187"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     0
+    ]
+   ],
    "ld": [
     0,
     null
@@ -522,12 +541,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T05:45:47Z",
-    "ld": 1.06,
+    "at": "2026-12-09T05:48:59Z",
+    "ld": 1.23,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.3,
+     21.4,
      228.3
     ],
     "ss": [
@@ -539,12 +558,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T05:29:41Z",
-    "ld": 3.13,
+    "at": "2026-12-09T05:48:15Z",
+    "ld": 2.44,
     "c": 12,
     "sb": 2,
     "dk": [
-     415.5,
+     416.1,
      926.4
     ],
     "sn": [
@@ -580,15 +599,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T05:45:46+00:00"
+   "at": "2026-12-09T05:49:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T05:45:46+00:00"
+   "at": "2026-12-09T05:49:13+00:00"
   }
  },
  "fw": {
-  "at": 1796795141,
+  "at": 1796795266,
   "s": [
    [
     "main",
@@ -715,13 +734,13 @@
    [
     "main",
     "T-4187",
-    "waiting",
-    1796794355,
+    "merging",
+    1796795277,
     [
      [
       "T-0447",
-      3,
-      1796794355,
+      4,
+      1796795277,
       1,
       0
      ]
@@ -816,15 +835,8 @@
     "main",
     "T-5797",
     "merging",
-    1796794068,
+    1796793816,
     [
-     [
-      "T-7042",
-      4,
-      1796794068,
-      1,
-      0
-     ],
      [
       "T-5662",
       0,
@@ -852,10 +864,17 @@
       0,
       0,
       0
+     ],
+     [
+      "T-7042",
+      5,
+      1796795273,
+      0,
+      0
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -882,7 +901,7 @@
     1796794318,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1024,14 +1043,9 @@
    ]
   ],
   "t": [
-   "T-5797",
-   1796794068,
-   [
-    [
-     "T-4187",
-     1796794355
-    ]
-   ],
+   "T-4187",
+   1796795277,
+   [],
    null
   ],
   "m": [
@@ -1059,13 +1073,18 @@
     "T-7573",
     1796795100,
     0
+   ],
+   [
+    "T-5797",
+    1796795276,
+    247
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14840,
-   10
+   14842,
+   9
   ]
  },
  "operators": [
@@ -1093,8 +1112,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 12:45 AM Message on GitHub",
-   "at": "2026-12-09T00:45:53-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-09T00:47:19-05:00"
   },
   {
    "w": "Operator",
@@ -1116,8 +1135,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T05:38:47Z",
-  "seconds": 77.0
+  "sent": "2026-12-09T05:45:40Z",
+  "seconds": 98.0
  },
  "inbox": [],
  "trimmed": [
@@ -1134,13 +1153,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 4,
-  "total": 5,
-  "at": "12:46 AM",
+  "total": 6,
+  "at": "12:49 AM",
   "why": "",
-  "at_iso": "2026-12-09T05:46:00+00:00",
+  "at_iso": "2026-12-09T05:49:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:49 AM ET</p></section>"
  }
 }

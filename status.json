@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T02:01:16.736008+00:00",
+ "at": "2026-12-09T02:04:19.751485+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-7490 Release build fix",
    "model": "",
    "started": "2026-12-09T01:54:49.002Z",
-   "seconds": 387,
+   "seconds": 570,
    "finished": null
   }
  ],
@@ -76,7 +76,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 294,
+  "runnable_count": 293,
   "blocked_count": 17
  },
  "meter": {
@@ -125,7 +125,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T02:01:00+00:00",
+  "read_at": "2026-12-09T02:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -185,18 +185,6 @@
     "at": "2026-12-08T20:55:45-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7823",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Acknowledgements large-text test reaches its row in Settings",
-    "m": "sonnet",
-    "e": "medium",
-    "at": "2026-12-08T21:00:48-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -227,14 +215,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T21:01:00-05:00",
+   "at": "2026-12-08T21:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T21:01:00-05:00",
+  "at": "2026-12-08T21:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -384,6 +372,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "the Acknowledgements test at the largest text size now swipes Settings until its row can be...",
+    "at": "2026-12-08T21:01:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "A project's Last runs list now stops a stale background read when the screen reloads, reads a...",
     "at": "2026-12-08T20:47:00-05:00"
    },
@@ -391,22 +384,21 @@
     "w": "Idris",
     "t": "One test widget now has a setting that turns it into tap experiments: a delay timer, boards of...",
     "at": "2026-12-08T14:56:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Home Screen guide sheet and the Gallery's Layouts shelf were looked at on the iPhone 17e...",
-    "at": "2026-12-08T13:21:00-05:00"
    }
   ],
   "count": {
-   "next": 294,
+   "next": 293,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-7823",
+     "Acknowledgements large-text..."
+    ],
     [
      "T-7779",
      "Tidy the four small points..."
@@ -465,7 +457,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T02:01:16Z",
+  "at": "2026-12-09T02:03:49Z",
   "s": {
    "T-4477": [
     "mergetest",
@@ -475,13 +467,7 @@
    "T-7588": [
     "testq",
     "1st for a Simulator",
-    1796781076736
-   ],
-   "T-7823": [
-    "merged",
-    "on main 7:53 PM ET",
-    1796777580000,
-    "Idris"
+    1796781109692
    ],
    "T-4184": [
     "merged",
@@ -493,14 +479,13 @@
   "nm": {
    "T-4477": "People build a widget from blocks without code",
    "T-7588": "Tidy the import-hint Packages button",
-   "T-7823": "Acknowledgements large-text test reaches its row in Settings",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-4477": "Idris",
    "T-7588": "Pernille",
-   "T-7823": "Idris",
    "T-4184": "Idris",
+   "T-7823": "Idris",
    "T-7779": "Idris",
    "T-6886": "Idris",
    "T-7563": "Idris",
@@ -508,7 +493,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T02:01:16Z",
+  "at": "2026-12-09T02:03:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -524,9 +509,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7497,
+    "held": 7500,
     "retry": null,
-    "parked": 2920
+    "parked": 2922
    },
    "cur": [],
    "ld": [
@@ -536,8 +521,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T02:01:17Z",
-    "ld": 1.5,
+    "at": "2026-12-09T02:03:26Z",
+    "ld": 1.39,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -574,7 +559,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T01:51:21+00:00",
+   "counted": "2026-12-09T02:01:50+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -592,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T02:01:16+00:00"
+   "at": "2026-12-09T02:04:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T02:01:10+00:00"
+   "at": "2026-12-09T02:04:19+00:00"
   }
  },
  "fw": {
-  "at": 1796781596,
+  "at": 1796781848,
   "s": [
    [
     "main",
@@ -630,23 +615,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-5664",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5665",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    3,
+    5,
     0
    ],
    [
@@ -911,7 +882,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -931,8 +902,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "",
-   0,
+   "T-7490",
+   1796781626,
    [],
    null
   ],
@@ -1276,13 +1247,18 @@
     "T-7588",
     1796781069,
     1375
+   ],
+   [
+    "T-7823",
+    1796781699,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14614,
-   10
+   14618,
+   11
   ]
  },
  "operators": [
@@ -1339,15 +1315,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-08T20:55:45-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T21:00:48-05:00"
   }
  ],
  "reply": {
@@ -1369,12 +1336,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "9:01 PM",
+  "lanes": 5,
+  "total": 6,
+  "at": "9:04 PM",
   "why": "",
-  "at_iso": "2026-12-09T02:01:00+00:00",
+  "at_iso": "2026-12-09T02:04:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:04 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T02:31:59.987706+00:00",
+ "at": "2026-12-09T02:34:49.994938+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,15 +34,7 @@
    "task": "[build] T-7490 Release build fix",
    "model": "",
    "started": "2026-12-09T01:54:49.002Z",
-   "seconds": 2230,
-   "finished": null
-  },
-  {
-   "name": "ines",
-   "task": "[plan] T-7792 trim checklist for build 15",
-   "model": "",
-   "started": "2026-12-09T02:29:15.476Z",
-   "seconds": 164,
+   "seconds": 2400,
    "finished": null
   },
   {
@@ -50,7 +42,7 @@
    "task": "[test] T-7042 Xcode checks",
    "model": "",
    "started": "2026-12-09T02:29:28.552Z",
-   "seconds": 151,
+   "seconds": 321,
    "finished": null
   },
   {
@@ -58,12 +50,28 @@
    "task": "[test] T-7718 title UI run",
    "model": "",
    "started": "2026-12-09T02:29:35.403Z",
-   "seconds": 144,
+   "seconds": 314,
    "finished": null
   }
  ],
- "who": "Idris x3, Ines",
+ "who": "Idris x3",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-2943 build 16 fix",
+   "model": "",
+   "started": "2026-12-09T02:33:17.898Z",
+   "seconds": null,
+   "finished": "2026-12-09T02:34:35.022000+00:00"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-7792 trim checklist for build 15",
+   "model": "",
+   "started": "2026-12-09T02:29:15.476Z",
+   "seconds": null,
+   "finished": "2026-12-09T02:33:01.672000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7490 Release fix",
@@ -79,22 +87,6 @@
    "started": "2026-12-09T01:23:20.211Z",
    "seconds": null,
    "finished": "2026-12-09T01:24:19.622000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7006 dot first-render red",
-   "model": "",
-   "started": "2026-12-08T23:52:58.212Z",
-   "seconds": null,
-   "finished": "2026-12-09T01:22:54.709000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-7231 tap time then T-7406",
-   "model": "",
-   "started": "2026-12-08T18:09:23.332Z",
-   "seconds": null,
-   "finished": "2026-12-08T23:22:50.846000+00:00"
   }
  ],
  "queue": {
@@ -149,7 +141,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T02:32:00+00:00",
+  "read_at": "2026-12-09T02:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -239,14 +231,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T21:31:00-05:00",
+   "at": "2026-12-08T21:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T21:32:00-05:00",
+  "at": "2026-12-08T21:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -271,14 +263,6 @@
    "next": []
   },
   {
-   "name": "Ines",
-   "state": "running",
-   "task": "[plan] T-7792 trim checklist for build 15",
-   "model": null,
-   "since": "2026-12-09T02:29:15.476Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
@@ -290,6 +274,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
    "model": null,
    "since": null,
    "next": []
@@ -320,14 +312,6 @@
     "at": "2026-12-09T01:54:49.002Z",
     "o": "c",
     "task": "T-7490"
-   },
-   {
-    "w": "Ines",
-    "k": "plan",
-    "t": "T-7792 trim checklist for build 15",
-    "at": "2026-12-09T02:29:15.476Z",
-    "o": "i",
-    "task": "T-7792"
    },
    {
     "w": "Idris",
@@ -505,7 +489,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T02:31:51Z",
+  "at": "2026-12-09T02:34:49Z",
   "s": {
    "T-4477": [
     "mergetest",
@@ -542,7 +526,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T02:31:51Z",
+  "at": "2026-12-09T02:34:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -558,9 +542,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7528,
+    "held": 7531,
     "retry": null,
-    "parked": 2950
+    "parked": 2953
    },
    "cur": [],
    "ld": [
@@ -570,12 +554,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T02:31:25Z",
-    "ld": 1.31,
+    "at": "2026-12-09T02:34:51Z",
+    "ld": 1.97,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.8,
+     24.2,
      228.3
     ],
     "ss": [
@@ -625,15 +609,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T02:31:59+00:00"
+   "at": "2026-12-09T02:34:49+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T02:31:59+00:00"
+   "at": "2026-12-09T02:34:49+00:00"
   }
  },
  "fw": {
-  "at": 1796783425,
+  "at": 1796783671,
   "s": [
    [
     "main",
@@ -762,23 +746,9 @@
       1796783376,
       0,
       0
-     ],
-     [
-      "T-5830",
-      1,
-      1796783376,
-      0,
-      0
-     ],
-     [
-      "T-7015",
-      1,
-      1796783376,
-      0,
-      0
      ]
     ],
-    0,
+    2,
     0
    ],
    [
@@ -935,8 +905,8 @@
   "pr": 1,
   "q": [],
   "t": [
-   "",
-   0,
+   "T-2943",
+   1796783680,
    [],
    null
   ],
@@ -1290,13 +1260,18 @@
     "T-7490",
     1796782749,
     0
+   ],
+   [
+    "T-7792",
+    1796783608,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14644,
-   9
+   14648,
+   10
   ]
  },
  "operators": [
@@ -1306,8 +1281,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 9:31 PM Message on GitHub",
-   "at": "2026-12-08T21:31:52-05:00"
+   "t": "Work session",
+   "at": "2026-12-08T21:32:24-05:00"
   },
   {
    "w": "Operator",
@@ -1356,28 +1331,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T01:36:43Z",
-  "seconds": 68.0
+  "sent": "2026-12-09T02:31:45Z",
+  "seconds": 37.0
  },
- "inbox": [
-  {
-   "id": "c7538260899",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Hello, We noticed one or more issues..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1385,13 +1348,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 5,
-  "total": 9,
-  "at": "9:32 PM",
+  "total": 8,
+  "at": "9:35 PM",
   "why": "",
-  "at_iso": "2026-12-09T02:32:00+00:00",
+  "at_iso": "2026-12-09T02:35:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:35 PM ET</p></section>"
  }
 }

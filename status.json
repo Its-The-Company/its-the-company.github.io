@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T06:29:17.590168+00:00",
+ "at": "2026-12-09T06:32:19.134337+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-7406 tap wait P0 overnight",
    "model": "",
    "started": "2026-12-09T04:31:49.856Z",
-   "seconds": 7047,
+   "seconds": 7229,
    "finished": null
   }
  ],
@@ -81,31 +81,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 2.0,
-   "resets_at": "2026-12-09T05:40:00-05:00",
+   "pct": 3.0,
+   "resets_at": "2026-12-09T10:40:00.344149+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T01:27:27.692786-05:00",
-   "source": "live",
-   "left": 98.0,
+   "read_at": "2026-12-09T01:29:30.123461-05:00",
+   "source": "usage",
+   "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 38.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T07:00:00.344168+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T01:27:27.692786-05:00",
-   "source": "live",
+   "read_at": "2026-12-09T01:29:30.123461-05:00",
+   "source": "usage",
    "left": 62.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.375608+00:00",
+   "resets_at": "2026-12-13T07:00:00.344318+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-09T00:55:04.433818-05:00",
+   "read_at": "2026-12-09T01:29:30.123461-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T01:27:27.692786-05:00"
+  "read_at": "2026-12-09T01:29:30.123461-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -125,7 +125,7 @@
   "week_pct": 79.31,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T06:29:00+00:00",
+  "read_at": "2026-12-09T06:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -215,14 +215,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T01:25:00-05:00",
+   "at": "2026-12-09T01:30:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T01:29:00-05:00",
+  "at": "2026-12-09T01:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -461,7 +461,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T06:28:56Z",
+  "at": "2026-12-09T06:32:06Z",
   "s": {
    "T-7462": [
     "mergetest",
@@ -517,7 +517,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T06:28:56Z",
+  "at": "2026-12-09T06:32:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -533,9 +533,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 106,
+    "held": 109,
     "retry": null,
-    "parked": 2086
+    "parked": 2089
    },
    "cur": [],
    "ld": [
@@ -545,12 +545,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T06:28:57Z",
-    "ld": 1.05,
+    "at": "2026-12-09T06:32:06Z",
+    "ld": 1.07,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.1,
+     21.0,
      228.3
     ],
     "ss": [
@@ -562,8 +562,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T06:26:27Z",
-    "ld": 2.94,
+    "at": "2026-12-09T06:30:29Z",
+    "ld": 3.05,
     "c": 12,
     "sb": 1,
     "dk": [
@@ -602,15 +602,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T06:29:17+00:00"
+   "at": "2026-12-09T06:32:19+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T06:29:11+00:00"
+   "at": "2026-12-09T06:32:06+00:00"
   }
  },
  "fw": {
-  "at": 1796797712,
+  "at": 1796797834,
   "s": [
    [
     "main",
@@ -908,30 +908,6 @@
    ],
    [
     "a",
-    "T-5795/Pernille",
-    "building",
-    1796797692,
-    [
-     [
-      "T-4673",
-      1,
-      1796797692,
-      0,
-      0
-     ],
-     [
-      "T-7004",
-      1,
-      1796797692,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-7836/Idris",
     "building",
     1796794400,
@@ -1001,7 +977,7 @@
     1796796427,
     [],
     0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1046,6 +1022,15 @@
      "T-7206",
      "T-6823",
      "T-6827"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-5795",
+    [
+     "T-4673",
+     "T-7004"
     ],
     0,
     ""
@@ -1125,7 +1110,7 @@
   "x": [
    "held",
    "T-4188",
-   14882,
+   14884,
    10
   ]
  },
@@ -1207,10 +1192,10 @@
   "main": 1,
   "lanes": 5,
   "total": 6,
-  "at": "1:29 AM",
+  "at": "1:32 AM",
   "why": "",
-  "at_iso": "2026-12-09T06:29:00+00:00",
+  "at_iso": "2026-12-09T06:32:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:32 AM ET</p></section>"
  }
 }

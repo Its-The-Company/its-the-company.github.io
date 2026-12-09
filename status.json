@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T01:49:02.331013+00:00",
+ "at": "2026-12-09T01:52:03.244963+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,7 +11,19 @@
    "restarts": 6,
    "last_handoff": 1796744518
   },
-  "flow": [],
+  "flow": [
+   {
+    "t": "T-7588",
+    "name": "Tidy the import-hint Packages button",
+    "w": "Pernille",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1796781070
+     }
+    ]
+   }
+  ],
   "done": [],
   "landed": 0,
   "failed": 0
@@ -60,31 +72,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 2.0,
-   "resets_at": "2026-12-09T00:40:00-05:00",
+   "pct": 3.0,
+   "resets_at": "2026-12-09T05:40:00.425887+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-08T20:23:14.374722-05:00",
-   "source": "live",
-   "left": 98.0,
+   "read_at": "2026-12-08T20:50:11.970129-05:00",
+   "source": "usage",
+   "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 36.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T07:00:00.425906+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-08T20:23:14.374722-05:00",
-   "source": "live",
+   "read_at": "2026-12-08T20:50:11.970129-05:00",
+   "source": "usage",
    "left": 64.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.134109+00:00",
+   "resets_at": "2026-12-13T07:00:00.426064+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-08T20:16:03.904270-05:00",
+   "read_at": "2026-12-08T20:50:11.970129-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-08T20:23:14.374722-05:00"
+  "read_at": "2026-12-08T20:50:11.970129-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -104,7 +116,7 @@
   "week_pct": 75.14,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T01:49:00+00:00",
+  "read_at": "2026-12-09T01:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -170,14 +182,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T20:44:00-05:00",
+   "at": "2026-12-08T20:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T20:49:00-05:00",
+  "at": "2026-12-08T20:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -399,13 +411,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T01:48:56Z",
+  "at": "2026-12-09T01:51:46Z",
   "s": {
-   "T-7588": [
-    "mergeq",
-    "1st to merge",
-    1796779736246
-   ],
    "T-4477": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -413,11 +420,9 @@
    ]
   },
   "nm": {
-   "T-7588": "Tidy the import-hint Packages button",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7588": "Pernille",
    "T-4477": "Idris",
    "T-7779": "Idris",
    "T-6886": "Idris",
@@ -426,11 +431,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T01:48:56Z",
+  "at": "2026-12-09T01:51:46Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -439,12 +444,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7485,
+    "held": 7488,
     "retry": null,
-    "parked": 2907
+    "parked": 2910
    },
    "cur": [],
    "ld": [
@@ -454,8 +459,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T01:48:56Z",
-    "ld": 1.68,
+    "at": "2026-12-09T01:51:27Z",
+    "ld": 1.15,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -486,16 +491,16 @@
  },
  "hc": {
   "wait": {
-   "n": 5,
+   "n": 4,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T01:41:02+00:00",
+   "counted": "2026-12-09T01:51:21+00:00",
    "by": {
     "app": {
-     "n": 5,
+     "n": 4,
      "limit": 20,
      "open": true
     },
@@ -510,15 +515,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T01:49:02+00:00"
+   "at": "2026-12-09T01:52:03+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T01:48:50+00:00"
+   "at": "2026-12-09T01:51:46+00:00"
   }
  },
  "fw": {
-  "at": 1796780911,
+  "at": 1796781040,
   "s": [
    [
     "main",
@@ -821,6 +826,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-7775",
+    "building",
+    1796780913,
+    [],
     0,
     0
    ],
@@ -1209,7 +1223,7 @@
   "x": [
    "held",
    "T-4188",
-   14602,
+   14604,
    12
   ]
  },
@@ -1272,10 +1286,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "8:49 PM",
+  "at": "8:52 PM",
   "why": "",
-  "at_iso": "2026-12-09T01:49:00+00:00",
+  "at_iso": "2026-12-09T01:52:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:49 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:52 PM ET</p></section>"
  }
 }

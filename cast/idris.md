@@ -44,6 +44,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4187/T-7836 12-09: seen evidence bb9d1971b0; T-7836 fixed the late input() prompt (5f1fa9b0cb, needs review). Lessons: the T4187 tests are ExamplesUITests methods (filter by class ExamplesUITests); a test run rewrites ~100 ops/site-checks PNGs, restore before staging; simctl recordVideo cannot write to the SANDISK volume (code 513), record to the internal disk then move; xc.sh's second try repeats a scenario, so a recorder keyed to mark counts stops early; avconvert presets are big for portrait UI, re-encode HEVC at 350 kbit/s (scratch shrink.swift).
 - T-7836 12-09 (session 2): handoff only (18b6a27860); L2 fix + host test (red without, 67 ok) + seen-test patch inside it. T-7859 holds L1/I1. Lessons: --local build-for-testing became a whole-target MacBook check that sat 2400 s twice (3 ahead); a re-run joins the queued job; past ~30 min of 75s, hand off, don't wait.
 - T-4184 12-09 (session 8): no MacBook runner place in ~2.5 h (10 asks, all exit 75); T-7758/7720/7685 and new T-7830 are patches in scratch, tree clean, handoff only. Lessons: waiting.json keeps one seat per checkout, so ask one xc run at a time; a timed-out ask loses its place; LAND_XC_QUEUE_WAIT_S goes up to 1800.
+- T-4186 12-09 06:10: bef5250ed6 (Pernille, T-6859 handoff: rest waits on card #442 key) + b69702170b handoffs. Runner no place twice (1182 s, 1799 s, exit 75), mini 2-29% idle: T-7519/7785 still in scratch, unrun. Lesson: LAND_XC_QUEUE_WAIT_S above 1200 only adds wait.
 {% endraw %}
 
 

@@ -31,6 +31,10 @@ Items 2-4 need the iPhone 17e Simulator's seen frames, which today only the MacB
 idle; Xcode runs exited 75 most of the morning). Suggested order for the next session: ask Maren for the C5 review
 and the strip's words, ask Pernille whether an evaluator is in scope for 1.0, then items 2-4 with one UI test that
 keeps their frames, and item 1 last or split to its own line.
+
+## 2026-12-09 (Idris, 6:10-7:15 AM ET)
+
+Not started: no REPL evaluator yet, and no Simulator run possible (runner gave no place for 50 minutes, the mini 2-29% idle).
 {% endraw %}
 
 </div>

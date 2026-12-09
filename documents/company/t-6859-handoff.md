@@ -1,0 +1,51 @@
+---
+layout: "default"
+title: "T-6859 handoff: Offer Edit with AI with your own key in Pro"
+section: "documents"
+description: "The offer itself: key setting, model choice and the Edit with AI button in every build behind Pro; Pro tag and the"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6859-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 49 · Wed Dec 9</span><span><code>ops/plans/T-6859-handoff.md</code></span></div><h1>T-6859 handoff: Offer Edit with AI with your own key in Pro</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-09 listed items that were already done.
+
+## Done and on main (checked 12-09 against personal/b3 at 666a2571ce)
+
+- The offer itself: key setting, model choice and the Edit with AI button in every build behind Pro; Pro tag and the
+  Pro screen without Pro; key in the Keychain, this device only (b98268d61b, review fixes bd1fa0d525, c21bec0158).
+- Docs page `documents/app/edit-with-ai.md` with its code-drawn diagram (`edit-with-ai.svg` from
+  `edit_with_ai_svg.py`), 26ba49e89c. The 12-03 update of `documents/app/ai-edit.md` that a guard refused stays stopped (a refusal
+  stops the item); edit-with-ai.md carries this step's docs and links to ai-edit.md for the session itself.
+- Idris's two Lows (Keychain read on every redraw; empty Editor header after Remove): 2d96b5b2c1. The Editor group now
+  always shows anyway, since Indent Width and Line Numbers joined it (T-7542).
+- Idris's M1 (removing the last key can leave the Editor group): 211aebed05, the confirmed Remove action calls
+  `onKeySaved` itself, `testRemovingTheLastKeyTellsSettingsFromTheAction`. Idris reviewed it PASS in
+  [`pywidget/docs/reviews/t4186-534ec1e6-idris.md`](../pywidget/t4186-534ec1e6-idris.html).
+
+## Left, and why no worker can close it
+
+1. **The seen check's edit with a pasted key.** The card asks to see a Release build with Pro edit a file with a
+   pasted key on the iPhone 17e Simulator. An edit needs a real Anthropic key; the fake answer (`AIEditFakeAnswer`) is
+   compiled in Debug only, so a Release build can only call Anthropic. The company has no key it may use. Getting one
+   costs money: Investors' "approve", decision card #442 (open, unanswered on 12-09). Do not paste or ask for a
+   personal key; when #442 is answered, an Investor-provided key is pasted by a person, never committed or logged.
+2. **The Release half without a real key** (Pro tag without Pro, Pro opens Edit with AI, a made-up key saved and
+   removed): `AIEditSettingsUITests` runs it against a Release app through the EditorBench scheme (config Release):
+   `tools/xc_run.sh T-4186 -- -scheme EditorBench -destination 'platform=iOS Simulator,name=iPhone 17e' test
+   -only-testing:PyWidgetUITests/AIEditSettingsUITests`. Only the PyWidget scheme has a runner command, so this runs
+   on the Mac mini only and exits 75 while any app runs in its Simulator. Result of the 12-09 attempt: see below.
+3. **A key for App Review**: the same card #442.
+
+## 12-09 attempt
+
+- EditorBench run of AIEditSettingsUITests: not run. Two tries five minutes apart both exited 75 (the Mac mini's
+  Simulator had an app running; this scheme can't go to the runner). Nothing ran, so there is no result. Next session:
+  run the command in item 2 with the Bash tool's background option and retry while it exits 75; its screenshots
+  (aiedit-*) are the Release half of the seen check.
+{% endraw %}
+
+</div>

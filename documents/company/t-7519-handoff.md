@@ -48,6 +48,14 @@ ConsoleIntakeTests.swift. With them in the tree: host suites green (6838 tests, 
 here (ops/runs/xcodebuild-20261209-024342.log). No test ran: three unit runs ended 75 (the runner queue full at 4-5
 ahead, 1200 s; the mini busy with another <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s booted Simulator, then 0% idle). No after-number yet; nothing committed.
 Next: apply the three files, run the unit filters, then the flood before/after pair as above.
+
+## 2026-12-09 (Idris, T-4186 session, 6:10-7:15 AM ET)
+
+Applied the three scratch files to 666a2571ce cleanly (`git apply` and copies), xcodegen, host suites green (6838
+tests, 2 interpreters, 1 bridge test passed on its 2nd run at load 26). No Xcode result: the session's first
+build-for-testing (T-4186) and this step's (T-7519, LAND_XC_QUEUE_WAIT_S=2400) both ended 75 with no place on the
+MacBook runner (1182 s, then 1799 s; 1-6 ahead), and the mini was 2-29% idle, under the flood run's 40%. The change is
+out of the tree again; the scratch files are unchanged. Next as above.
 {% endraw %}
 
 </div>

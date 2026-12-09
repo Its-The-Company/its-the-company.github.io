@@ -21,6 +21,11 @@ the picker's on main. It compiled in this session's build-for-testing (ops/runs/
 
 To finish: apply the patch; run EditorThemeMakerUITests, then the whole PyWidgetTests on the same Simulator (the
 done-when), both green; then commit with Plain:, Evidence: and ws: lines.
+
+## 2026-12-09 (Idris, 6:10-7:15 AM ET)
+
+`git apply --check` of putback-20261209.patch still clean at 666a2571ce. Not run: the runner gave no place to two
+runs in 50 minutes (exit 75) and the mini was 2-29% idle. Nothing committed.
 {% endraw %}
 
 </div>

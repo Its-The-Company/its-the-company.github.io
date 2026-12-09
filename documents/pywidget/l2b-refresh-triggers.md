@@ -407,10 +407,41 @@ So 63 to 70% of a cold tap's 2.5 to 3.5 s on this Simulator passes before PyWidg
 
 So without those two frameworks the app's own set starts in about 0.42 to 0.51 s on this Simulator, and with either it takes 2.0 s or more. Python.framework costs nothing at launch. On the **iOS 26.0 Simulator** the same app set, both frameworks included, starts in 295 and 362 ms (StoreKit alone 298, 304; PhotosUI alone 244, 269; the rest 254, 265; UIKit only 245, 247), though the Mac's load was 180 to 300. That is the 1.7 s the 11-29 bench (T-4774) could not explain: it is the iOS 27.0 Simulator runtime's loader, not anything in pywidget's code, and not Python. What no run here can say is whether a **phone** pays any of it: on a phone those images come from the shared cache with prebuilt loaders, and the only phone figure in the files (Evan's iPhone 15, iOS 27.2.1) is a whole-tap 1 to 2 s, not a launch breakdown. Not done, on purpose: splitting StoreKit (Pro's purchase, `ProStore`, `ProPaywallView`, `ProEntitlement`, `TesterPro`, `RatingPrompt`) and PhotosUI (`AnimationInspector`'s two pickers) into a framework loaded on first use. StoreKit 2's types are Swift-only, so that is an embedded framework behind an Objective-C protocol, a rewrite of the purchase path; it would remove a cost that exists on one Simulator runtime and is not shown on any phone. The cheaper, honest next step is the phone figure: `LaunchTimeline`'s first line already prints milliseconds since process creation, so one TestFlight launch read from the device's console (Console.app, the phone's log) says it. If a phone shows more than about 0.3 s before `PyWidgetApp.init`, the split is worth its risk.
 
+**Where a cold tap's last 0.3 s goes inside the app, and the cut (T-7406, 2026-12-09, 12:37 AM to 1:00 AM ET).** The tap-cost test taps the refresh button, so what runs is `RefreshWidgetIntent` in the app (`WidgetWriter.refreshButton`); this part is the same on every iOS 27 phone and does not depend on the Simulator's loader. New `LaunchTimeline` lines mark each step [code App/Bridge/WidgetWriter.swift `run`, App/Bridge/LaunchRunLog.swift; Shared/WidgetButtonRun.swift and App/Bridge/WidgetHandlerRun.swift carry the same marks for a Button's run]. From the moment iOS hands the tap to the app (`perform()`) to the row, before the cut, 8 cold taps (4 in each of two runs, at 1-min load 3.8 to 20) [measure bench/t7406-tap-wait/2026-12-09/before-run1/, before-run2/]:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Step after `perform()` reaches the app | ms (typical of 8 cold taps) |
+|---|---|
+| Waiting for the run log's launch pass (`LaunchRunLog.afterStart`: the recovery, then the **prune of the whole run log**) | about 160 to 185 (the pass is 244 to 320 ms from its start; the recovery in it is 37 ms and taking its background-task assertion 18 ms; **the prune is 210 to 290 ms**) |
+| The run in Python | 38 to 41 |
+| Tree and row written | 57 to 68 |
+| `perform()` to done, total | 277, 278, 289, 297, 304, 333, 347, 388; median 300.5 |
+
+</div>
+
+
+The prune is the launch pass's last step. The recovery has to land before this launch's first run writes its widget's outcome (a `killed` row; LaunchRunLog's own doc), so the tap waits for it, but nothing waits on the prune, and a fresh process always prunes (`claimPrune` is per process), so every cold tap paid it. **The cut:** the pass returns after the recovery and the render faults, and the prune starts right after on its own, in its own background-task assertion (`pruneHoldName`, as an activation's prune has) [code App/Bridge/LaunchRunLog.swift `afterStart`, `prunesSettled`]. Same rule as before for the daily spacing; the prune still runs once per process per day; `LaunchReport.pruneStarted` says the pass claimed and started it (`pruned` keeps its meaning: a prune made inside the pass removed something). Pernille's review (M1) found that this held for one ordering only: a tap whose `perform()` reaches the app before the console's boot makes the pass claims the prune itself at the top of `WidgetWriter.run`, and that road still awaited it. Since the fix the road only starts it (`pruneSoonWhenDue`), whichever side claims it, and waits for no more than its assertion being taken, so an early return still leaves it its background time [code App/Bridge/LaunchRunLog.swift `pruneSoonWhenDue`; test Tests/WidgetWriterTests.swift `testT7406ATapThatClaimsThePruneDoesNotWaitForIt`]. In all 12 cold taps measured for this change the pass claimed first, so the numbers here are that ordering's. After, 8 cold taps (two runs, load 3.3 to 24) [measure after-run1/, after-run2/]:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:853px" markdown="1">
+
+| | Before | After |
+|---|---|---|
+| `perform()` to done, cold tap, 8 taps | 277-388, median 300.5 ms | 103, 106, 108, 116, 117, 134, 138, 141; median 112 ms |
+| Touch to run row, cold tap, iOS 27.0 Simulator (tap_cost.sh, 8 taps) | 2718-3553, median 3211.5 ms | 2636-3424, median 2917.5 ms |
+| Warm tap, touch to run row (16 taps) | 456-581, median 523 ms | 403-568, median 455 ms |
+
+</div>
+
+
+Reading: inside the app a cold tap now waits about **190 ms less** (300 to 112, 63%); that is the figure to trust, since it comes from the app's own lines. The whole-tap median fell 294 ms, more than the 190: the touch-to-launch part, which this change cannot touch, was 468 ms before and 412 ms after, so about 60 ms of the 294 is the harness. Warm taps (no pass, no prune: the app was running) moved 68 ms with no code path changed, which is the size of the noise. On a phone the prune's cost depends on the log's size (the test log is small: a handful of widgets), so a person with many widgets and a long log paid more; the figure on a phone is not measured. The first `applog.txt` in each folder also holds the lines of the run before it (the Simulator's log was read for the last 6 to 12 minutes). The other part, the 0.37 to 0.44 s between `init` and `perform()`, was timed with two more lines (the app delegate's `didFinishLaunching`) in 4 cold taps [measure bench/t7406-tap-wait/2026-12-09/marks2-run1/applog.txt]: `init` ends 25 to 36 ms in; **our delegate's `didFinishLaunching` begins 264 to 329 ms in**, so about 240 to 290 ms pass between the end of `PyWidgetApp.init` and the first line of our own code after it, in UIKit's and SwiftUI's own start of the app (no window's content ever runs in a tap's launch); the console's boot begins 10 ms after it, and `perform()` reaches the app 90 to 140 ms after that (372 to 443 ms from `init`). Nothing there is in a file of ours; what it is inside the system was not found (a `sample` of the launch sees only the loader, the paragraph above), and a Release build, which the legal-links check refused, may pay far less of it.
+
 **Fix 1, built: Python starts first** [code App/PyWidgetApp.swift `init`]. A detached task asks for `PyBridge.start()` at the top of a normal launch, before ProStore, the sweeps and the console's model; the console's boot and a tap's intent ask again and get the first start's result (`PyBridge.start` returns it to every caller, T-4641's gate holds work that must run before it; [code Tests/EarlyPythonStartTests.swift] starts three at once and compares the results). Python's start now returns 204 to 289 ms after `init` begins in 11 of 12 taps (the twelfth, 669 ms, is the 1335 ms tap below); before, Python was up 553 to 769 ms after `init` began, when the console's boot began it. The row now comes 493 to 651 ms after `init` begins in the same 11 taps, 290 to 370 ms after Python is up, so the tap's run waits for something else; what, not found (the system's hand-over of the intent is the guess).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:1052px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:1052px" markdown="1">
 
 | | Cold tap, touch to run row | `init` begins to run row | Warm tap |
 |---|---|---|---|
@@ -424,10 +455,12 @@ Same Simulator (kept up since 3:48 PM, rebooted once at 5:14 PM), each run begun
 
 Fixes 2 to 7 of the table below, as T-7406 met them: **2** (instant feedback in the widget) needs the widget extension's and Shared files (`Widget/`, `Shared/`), which T-4181's session holds; not started here. **3** needs the Investors' lane decision (Python in the extension on iOS 27, ADR-007 and ADR-011): written as a request card in T-7406's reply, not built. **4** is Shared's intent files, T-4181's; not started. **5** (keep the app awake) is the 2.5.4 risk and was left. **6** (faster Python start) is the runtime's, at most 0.26 to 0.35 s of start that fix 1 now overlaps with the system's own launch work; not started. **7** is iOS's step.
 
+**Fixes 2 to 6 on 12-09 (T-7406, second session).** **6** (faster Python start) now buys nothing on a cold tap here: Python's early start returns 215 to 250 ms after `init` begins and iOS hands the tap to the app (`perform()`) 385 to 445 ms after it, so the start is finished before the tap arrives (after-run1 and -run2 applog.txt: "early Python start returned" against "refresh button reached the app"); it would matter only on a phone where the hand-over comes sooner, which no figure shows. **5** (keep the app awake) was not built: the app already stays alive 5.6 to 8.7 s after a tap, a longer hold is Guideline 2.5.4's question, and it is the Investors' call, not an engineering one. **2** (instant feedback) and **4** (iOS 26 background intent) were not started: 2 has its two halves already (rules-only functions draw as the in-widget intent on every iOS, T-6888; `invalidatableContent` on the refresh age line and bound fields, state-spec s10 b), and what is left is choosing which nodes a given Button's run replaces, a design question for Maren; 4 needs a Button intent that runs in the app on iOS 26 without `allowedExecutionTargets` (an iOS 27 API), and where the system would put it when both the app and the extension carry the type is exactly what the 26.0 Simulator has to show first, with a tap that must not fall silent if it picks the extension (`WidgetButtonTap.run` runs nothing there). What is built and measured this session: the part inside the app (300 to 112 ms) and the finding that the 1.8 s before `init` is the iOS 27.0 Simulator's loader.
+
 **Fixes, ranked** (expected gain first; the editor warm-ups part of fix 1 is built, T-7136 above, and the Python-first part, T-7406 above; the rest is not started):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
 
 | # | Fix | Expected gain | Cost and risk |
 |---|---|---|---|
@@ -457,7 +490,7 @@ iOS 27 our buttons always run in the app; the SDK allows pinning a button to the
 ### 6a.1 Can a button's function run inside the widget, iOS 18 to 27?
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:1044px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:1044px" markdown="1">
 
 | iOS | What happens today | Can it run in the widget? | Evidence |
 |---|---|---|---|
@@ -479,7 +512,7 @@ Two switches decide it, both ours:
 **Limits inside the widget** (what ADR-007 s3 and s5 and ADR-011 s4 and s7 already enforce):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:776px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 6a.1 Can a button&#x27;s function run inside the widget, iOS 18 to 27?, scrolls sideways" style="--tw:776px" markdown="1">
 
 | Limit | Value | Source |
 |---|---|---|
@@ -500,7 +533,7 @@ so the next tap runs in pywidget (ADR-011 s4, ADR-007 s5).
 ### 6a.2 How much faster
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 6a.2 How much faster, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 6a.2 How much faster, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Path | Tap to result | Source |
 |---|---|---|
@@ -604,7 +637,7 @@ Each on an Investor's iPhone with a TestFlight build that logs one line per step
 read from Settings > Export measurements or a sysdiagnose. None needs the Simulator.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: 7. What only a phone can tell: measurements to run, scrolls sideways" data-n="1" style="--tw:685px" markdown="1">
 
 | # | Measurement | How |
 |---|---|---|
@@ -628,7 +661,7 @@ Apple pages, saved under research/inbound/apple/developer.apple.com/ (index.tsv)
 fetched on 12-03 for T-7073, at 9:48:12, 9:48:22, 9:48:27 and 9:48:34 PM ET.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 16: 8. Sources, scrolls sideways" data-n="1" style="--tw:571px" markdown="1">
 
 | Tag | Page | Saved |
 |---|---|---|

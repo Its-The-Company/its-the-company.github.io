@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7588 12-09: ticked (9312f482bd, 18/18 on 17e, J-20261209-0130-land-chk-a5ab71-2-1436ae); native-name Packages + DRAFT words to Maren as T-7843. Lessons: xc_run needs -scheme PyWidget -destination ... test (bare test exits 64); ws ids are editor/packages/... not app; board_tick add writes the main board at once, a tick queues in the outbox.
 - T-7836 review 12-09 (4b8ee0888c, late input() prompt gated on run_id): pass, L1 check-then-write race (Python reads run_id, C stamps at flush), L2 preset stdin never cleared at run end. Lesson: a Python-side "is the run live" check before a buffered write is not atomic with br_write's stamp; gate in C under one GIL hold.
 - T-4673 12-09 early: lows fixed (sources.md one table, *.pb binary, retries named); seen test still parked: --here refused while any app runs in the Mac mini's Simulator (xc_route.py:1508). Lessons: run xc_run with run_in_background + long timeout (fg 600 s, bg 10 min <span title="A test written in advance. If it fires, we drop the idea.">kill</span> a queue wait); build-for-testing runs the whole target there; BridgeTests T3364 Distance/Progress fail their first try every whole run.
+- T-6859 12-09: bef5250ed6 handoff only; M1/Lows/docs were already on main (brief was stale: check git log --grep first). Open: seen check needs a real key (#442); EditorBench (Release UI tests) runs only on the mini, exit 75 while its Simulator is busy.
 {% endraw %}
 
 

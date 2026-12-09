@@ -29,6 +29,10 @@ editor.svg.
 
 Open for Maren, unchanged: at AX XXXL the system's menu on the quote key shows two of its three rows and scrolls to
 F-string (pywidget/docs/screenshots/t0630/quote-menu-ax-xxxl.png). Does that stand?
+
+## 2026-12-09 (Idris, 6:10-7:15 AM ET)
+
+Not started: no 11-inch iPad Simulator run and no Simulator run possible (runner gave no place for 50 minutes, the mini 2-29% idle).
 {% endraw %}
 
 </div>

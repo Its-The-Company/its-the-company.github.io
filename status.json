@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T18:42:27.234091+00:00",
+ "at": "2026-12-09T18:45:28.711874+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7916 Edit crash on BYOK Test",
    "model": "opus",
    "started": "2026-12-09T17:01:03.066Z",
-   "seconds": 6084,
+   "seconds": 6265,
    "finished": null
   },
   {
@@ -60,15 +60,7 @@
    "task": "[build] T-7877 merge red fixes",
    "model": "opus",
    "started": "2026-12-09T17:57:41.827Z",
-   "seconds": 2685,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[research] T-7839 premades batch Idris",
-   "model": "opus",
-   "started": "2026-12-09T18:39:22.314Z",
-   "seconds": 184,
+   "seconds": 2866,
    "finished": null
   },
   {
@@ -76,7 +68,7 @@
    "task": "[research] T-7839 premades batch Pernille",
    "model": "opus",
    "started": "2026-12-09T18:39:30.321Z",
-   "seconds": 176,
+   "seconds": 358,
    "finished": null
   },
   {
@@ -84,20 +76,28 @@
    "task": "[research] T-7839 premades batch Maren",
    "model": "opus",
    "started": "2026-12-09T18:39:38.924Z",
-   "seconds": 168,
+   "seconds": 349,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris x2, Pernille, Maren",
+ "recent": [
   {
    "name": "wrenna",
    "task": "[research] T-7839 premades batch Wrenna",
    "model": "opus",
    "started": "2026-12-09T18:39:48.185Z",
-   "seconds": 159,
-   "finished": null
-  }
- ],
- "who": "Idris x3, Pernille, Maren, Wrenna",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-09T18:44:53.193000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[research] T-7839 premades batch Idris",
+   "model": "opus",
+   "started": "2026-12-09T18:39:22.314Z",
+   "seconds": null,
+   "finished": "2026-12-09T18:44:29.661000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7894 re-review",
@@ -113,22 +113,6 @@
    "started": "2026-12-09T16:44:17.781Z",
    "seconds": null,
    "finished": "2026-12-09T17:07:40.651000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7878 final look",
-   "model": "opus",
-   "started": "2026-12-09T16:50:15.457Z",
-   "seconds": null,
-   "finished": "2026-12-09T16:51:28.811000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7878 settle and doc fix",
-   "model": "opus",
-   "started": "2026-12-09T16:45:16.097Z",
-   "seconds": null,
-   "finished": "2026-12-09T16:49:16.334000+00:00"
   }
  ],
  "queue": {
@@ -183,7 +167,7 @@
   "week_pct": 109.66,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T18:42:00+00:00",
+  "read_at": "2026-12-09T18:45:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -233,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T13:42:00-05:00",
+  "at": "2026-12-09T13:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -274,14 +258,6 @@
    "next": []
   },
   {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[research] T-7839 premades batch Wrenna",
-   "model": "opus",
-   "since": "2026-12-09T18:39:48.185Z",
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
@@ -293,6 +269,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
    "model": null,
    "since": null,
    "next": []
@@ -319,15 +303,6 @@
     "task": "T-7877"
    },
    {
-    "w": "Idris",
-    "k": "research",
-    "t": "Open every premade on Layers in the Builder",
-    "m": "opus",
-    "at": "2026-12-09T18:39:22.314Z",
-    "o": "c",
-    "task": "T-7839"
-   },
-   {
     "w": "Pernille",
     "k": "research",
     "t": "Open every premade on Layers in the Builder",
@@ -342,15 +317,6 @@
     "t": "Open every premade on Layers in the Builder",
     "m": "opus",
     "at": "2026-12-09T18:39:38.924Z",
-    "o": "c",
-    "task": "T-7839"
-   },
-   {
-    "w": "Wrenna",
-    "k": "research",
-    "t": "Open every premade on Layers in the Builder",
-    "m": "opus",
-    "at": "2026-12-09T18:39:48.185Z",
     "o": "c",
     "task": "T-7839"
    }
@@ -514,32 +480,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T18:42:20Z",
+  "at": "2026-12-09T18:45:21Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1796841320856
+    1796841321572
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1796838320856
+    1796838321572
    ],
    "T-4187": [
     "mergeq",
     "3rd to merge",
-    1796835080856
+    1796835081572
    ],
    "T-4186": [
     "mergeq",
     "4th to merge",
-    1796836640856
+    1796836641572
    ],
    "T-7775": [
     "mergeq",
     "5th to merge",
-    1796841260856
+    1796841261572
    ],
    "T-7877": [
     "mergetest",
@@ -577,7 +543,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T18:42:20Z",
+  "at": "2026-12-09T18:45:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -590,12 +556,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 8,
+    "inline": 11,
     "conflicted": null,
-    "failed": 43,
+    "failed": 46,
     "held": null,
     "retry": null,
-    "parked": 1429
+    "parked": 1432
    },
    "cur": [],
    "ld": [
@@ -605,12 +571,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T18:42:21Z",
-    "ld": 1.31,
+    "at": "2026-12-09T18:44:56Z",
+    "ld": 1.04,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.6,
+     18.5,
      228.3
     ],
     "ss": [
@@ -622,16 +588,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T18:14:39Z",
-    "ld": 57.18,
+    "at": "2026-12-09T18:44:34Z",
+    "ld": 26.29,
     "c": 12,
     "sb": 3,
     "dk": [
-     417.9,
+     417.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
@@ -664,15 +630,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T18:42:27+00:00"
+   "at": "2026-12-09T18:45:28+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T18:42:27+00:00"
+   "at": "2026-12-09T18:45:15+00:00"
   }
  },
  "fw": {
-  "at": 1796841655,
+  "at": 1796841903,
   "s": [
    [
     "main",
@@ -1305,7 +1271,7 @@
   "x": [
    "held",
    "T-4188",
-   15615,
+   15619,
    13
   ]
  },
@@ -1347,13 +1313,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 4,
   "lanes": 1,
-  "total": 7,
-  "at": "1:42 PM",
+  "total": 5,
+  "at": "1:45 PM",
   "why": "",
-  "at_iso": "2026-12-09T18:42:00+00:00",
+  "at_iso": "2026-12-09T18:45:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:45 PM ET</p></section>"
  }
 }

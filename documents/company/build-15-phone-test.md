@@ -15,10 +15,30 @@ Ines, Tue 2026-12-08, 9:15 AM ET. Card: board T-7792 (an Investor, #325 c7519346
 requests, can we move these to test on build 15 instead as one test? If possible, we'd like to automate this test on the
 iPhone SE when it arrives"). Written from main at 8b1c311dea. Plan only; nothing here changes a board line.
 
+## Build 15 as uploaded (9:28 PM ET 12-08): what to run
+
+Ines, Tue 2026-12-08, 9:35 PM ET. This list was written at 9:15 AM for build 15 as "main plus T-7447, T-7448 and T-7462".
+Build 15 went out earlier than that plan, at the Investors' request (Jeremy, #325, 5:29 PM and 6:15 PM ET), and the
+upload (0.1 (15), 9:28 PM ET) is from main at edc2f7197e. I checked each step's "Settles:" lines against
+`git log edc2f7197e` and the board. Two steps name a line that edc2f7197e does not hold, and one line, T-7471, is in
+the build with no step, so:
+
+- **105 steps to run** (103 of the original 105, and two new ones, 106 and 107, for T-7471).
+- **2 steps not in this build:** 12 (T-7462, opening the Builder when a widget is made: no commit on main, board line open) and 16
+  (T-7447, the layer list by size: no commit on main, board line open). Their text stays below, marked, so nothing is lost; do not run them.
+- **55 SE-auto and 50 person** among the 105 to run (before: 54 and 51; the two marked steps were both person, the two new steps
+  are one person and one SE-auto).
+- **Step 17 (T-7448) stays in.** The line is still open on the board, but its partial e33aa5673a (picking a theme applies it
+  fully, Custom, one Undo) and the Theme icon from T-7455 (354e45585a) are both on main at edc2f7197e, so a person can run it.
+- **T-7471 (a Builder Button that runs one of your functions) is in build 15** (0a6e6978ec, 3:01 PM ET 12-08). New steps 106
+  and 107 are at the end, so no other number changed.
+- None of T-7801 to T-7812 is on main at edc2f7197e (no commit names one); no step settles them, so nothing else changed.
+- Everything below that says "build 15 is main plus T-7447, T-7448 and T-7462" is the 9:15 AM plan; read it as above.
+
 ## In short
 
-1. **One list for build 15, 105 steps, grouped by screen.** Build 15 is main as of this morning plus the Builder lines
-   T-7447, T-7448 and T-7462, which are still to merge. The Investors' 12-07 9:22 AM <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (#325 c7484973766) makes build 15
+1. **One list for build 15, 105 steps, grouped by screen (9:15 AM plan; see the block above for what to run).** Build 15 was to be main as of this morning plus the Builder lines
+   T-7447, T-7448 and T-7462, which were still to merge; they did not make the 9:28 PM upload except T-7448's partial. The Investors' 12-07 9:22 AM <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (#325 c7484973766) makes build 15
    when the work from the mockups has landed.
 2. **I checked every open line that waits on a real iPhone: 60 looked at.** 35 wait on this checklist, 19 are
    not carried by build 15 (each with its reason), 1 has its phone side already met, and 5 turned out not to be phone checks.
@@ -73,13 +93,13 @@ Files is another app, so these are done by hand.
 
 ### Builder
 
-Build 15 carries the Builder as of main plus the layer list by size (T-7447), the Theme icon (T-7448) and a new widget opening in the Builder (T-7462). Those three have their own Simulator proof; the steps below give them a look on the phone for free.
+Build 15 carries the Builder as of main at edc2f7197e: the Theme icon with theme picking (T-7448's partial, T-7455) and Button functions (T-7471, steps 106 and 107). It does not carry the layer list by size (T-7447) or a new widget opening in the Builder (T-7462); steps 12 and 16 are marked.
 
-12. **person.** Projects, +, Widget, Create. See: the new widget opens in the Builder, not in the code editor. *Settles: T-7462, T-4477.*
+12. **not in this build (T-7462); was person.** Do not run. Projects, +, Widget, Create. See: the new widget opens in the Builder, not in the code editor. *Settles: T-7462, T-4477.*
 13. **SE-auto.** From a project's page tap the widget's card. See: the Builder opens on Setup with no tabs, a pencil at the top right, the tab bar hidden, and the widget at the top with its size control. *Settles: T-4477, T-4468.*
 14. **SE-auto.** Tap the pencil, add a Text, tap Discard. See: it asks "You made 1 change"; Keep Editing returns, Discard Changes drops it. Add the Text again and tap Save. See: "Saved: 1 change kept". *Settles: T-4477.*
 15. **person.** While editing, add ten or more layers. See: the widget and its tool row stay put while the list scrolls under them; each row says what it is; tapping a layer opens its settings in its own row; Advanced options sets an exact width and the widget redraws. *Settles: T-4477.*
-16. **person.** Switch the size control from Small to Medium. See: the list shows only the chosen size's layers. *Settles: T-7447, T-4477.*
+16. **not in this build (T-7447); was person.** Do not run. Switch the size control from Small to Medium. See: the list shows only the chosen size's layers. *Settles: T-7447, T-4477.*
 17. **person.** Tap the Theme icon and pick a named theme. Change one colour by hand. See: the hand change marks the theme Custom; picking a theme restyles the whole widget; Undo brings the changes back. *Settles: T-7448, T-4477.*
 18. **person.** Drag a piece, resize it by a corner, pinch the preview with two fingers. See: moves feel right on this screen and pieces land where you put them. *Settles: T-4477.*
 19. **SE-auto.** Make a widget from a starter using blocks only, never opening the code view. Save, then on the Home Screen add PyWidget, Edit Widget, choose it. See: it draws. *Settles: T-4477, T-6669, #422 D17.*
@@ -208,10 +228,17 @@ Needs iOS 27 and an iPhone with the same screen size as the 17e (17e, 16e, 14, 1
 104. **person.** Make the two shortcuts as the card says: Next page and Put my wallpaper back. See: each action is found under the name given. *Settles: #474.*
 105. **person.** Run Next page, then the Home Screen, then Next page again, then Put my wallpaper back. See: Page 1, then Page 2, then your own wallpaper untouched. *Settles: #474.*
 
+### Builder Button that runs a function
+
+Added 9:35 PM ET 12-08 for T-7471, which build 15 holds (0a6e6978ec). Numbered after the rest so no other step moved. Needs Pro to run without opening PyWidget on iOS 27 and later (Developer mode, Unlock Pro, or a sandbox purchase); on iOS 18 to 26 it is free and the tap opens PyWidget.
+
+106. **person.** In a widget's project, New File, name it `words`, and type `def bump(state, args):` and under it `return None`. Go to the widget's Builder, Edit, add a Button (or open the refresh Button's row), and open its row. See: When pressed lists the ready-made actions first, then Your functions with "in words.py" and `bump()`, and a line saying whether it runs without opening PyWidget (iOS 27 and later) or opens the app to run it; without Pro on iOS 27 or later the row carries a Pro tag and opens the Pro screen. Tap `bump()`. See: it is checked, Undo takes it back, Save keeps it, and the widget's age line moves. *Settles: T-7471.*
+107. **SE-auto.** Place that widget on the Home Screen (Edit Widget, choose it) and tap the Button. See: the function runs once (Activity, Developer mode, has one new row for the tap) and the widget draws again; write the iOS version and whether PyWidget came to the front. Then rename `bump` to `bumped` in words.py and open the Builder. See: the Button's layer row is marked and its row says `bump()` is not in this project's code any more. *Settles: T-7471.*
+
 ## Which steps settle which line
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Which steps settle which line, scrolls sideways" style="--tw:255px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Which steps settle which line, scrolls sideways" style="--tw:262px" markdown="1">
 
 | Line | Steps |
 |---|---|
@@ -250,9 +277,10 @@ Needs iOS 27 and an iPhone with the same screen size as the 17e (17e, 16e, 14, 1
 | T-5912 | 3-4, 6-8, 10-11 |
 | T-6669 | 19, 21 |
 | T-7015 | 96 |
-| T-7447 | 16 |
+| T-7447 | 16 (not in this build) |
 | T-7448 | 17 |
-| T-7462 | 12 |
+| T-7462 | 12 (not in this build) |
+| T-7471 | 106-107 |
 | #422 A1 | 1 |
 | #422 A2 | 59 |
 | #422 A3 | 39 |
@@ -347,7 +375,7 @@ board at 8b1c311dea, not assumed.
 - T-4670 (the letter to Apple) waits for a build in the Investors' hands, but asks nothing of a phone.
 - T-4281 (where a widget runs) and T-5708 (the add-to-home steps, waiting on #462) are proved on the Simulator.
 - 84 other open lines name "the iPhone 17e Simulator" or the iOS 27 Simulator in their Done-when. They are Simulator proofs; no
-  phone is needed, and build 15 settles none of them (T-7447, T-7448 and T-7462 get a free look above).
+  phone is needed, and build 15 settles none of them (T-7448's partial gets a free look above, step 17).
 
 ## Sources
 

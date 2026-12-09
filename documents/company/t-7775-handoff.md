@@ -70,6 +70,13 @@ The form that works, from the root, one call with nothing else in it:
 - The unit target (`-only-testing:PyWidgetTests`) did NOT run: about 20 tries over 30 min all exited 75 (boot gate "booted 4/13 min
   ago", then another xcodebuild, pid 70216, holding the mini). Swift stays uncommitted: tested diff in scratch T-7775-wip3.patch
   (apply to a clean tree). Next: run the unit target, then commit the two files + `git rm` this note.
+
+## Update 2026-12-08 8:50 PM (Idris, session 4)
+
+- wip3.patch applied; AX5 test PASSED again (1 executed, 0 failures): ops/runs/xcodebuild-20261208-203554.log.
+- The unit target (`-only-testing:PyWidgetTests`) did NOT run: about 15 tries over ~45 min all exited 75 (pid 70216 holding the mini, then
+  boot gate "booted 8 min ago"). The Swift diff stays uncommitted in the worktree (copy: scratch T-7775-wip3.patch). Next: run the unit
+  target, then commit the two Swift files plus `git rm` of this note.
 {% endraw %}
 
 </div>

@@ -310,6 +310,52 @@ relay was up for it (4:22 AM ET, 60,174 bytes, D only, no B), saved as #479 asks
 2. The plan's UI check, the whole WidgetKitCheckTests class with the seen test in it: if testI/M/Q/R are red again, run
    the class on main's tree on the same device to show whether the reds are the device's.
 3. The closing commit with Plain:, Evidence:, ws:.
+
+## 12-09 day session (T-5795 step 1, lane-a, 9:13 AM ET on): seen with live B and D times; the line's check is done
+
+**Seen, iPhone 17e Simulator (FCC3968B), 9:16 to 9:21 AM ET, B in service:** the seen test, restored from
+refs/wip/T-4673-seen-test and tightened: for each of B and D the relay's answer holds at that moment, at least one of that
+line's clock times must be on the widget (a line the relay has no trip for, the B late at night, is not asked for; the run
+prints which were). Pass, ops/runs/xcodebuild-20261209-091635.log, 1 executed, 0 failures. Morning (default starts, 125 St
+downtown): relay B 9:26, 9:37 and D 9:23, 9:27, 9:34, 9:40; read off the widget B 9:26, 9:37 and D 9:23, 9:27, 9:34.
+Evening (starts moved, 34 St-Herald Sq uptown): relay B 9:29, 9:37, 9:43 and D 9:22, 9:33, 9:36; all six read off the
+widget. Day and Night (starts moved) read their words. Shots: pywidget/docs/design/day-phases-seen/ (the morning view is
+now the default-starts one and the night view the moved one; last night's morning-starts-moved and night-default-starts
+shots, D only, are replaced). Three feed reads (9:18:30 AM, 9:20:23 AM, 9:21:01 AM ET), each saved by relay_save with its
+reads.tsv row; the relay was stopped at 9:22.
+How it was run: the relay as before (`PW_RELAY_TEST=T-4673 ... --mta-bd --minutes 45`, the scratch cert), and xc_run.sh
+--here with the destination by id (the test CA is in that Simulator's keychain, the relay on this Mac's loopback; by name,
+xc.sh's gate sends a --here run to the MacBook, where it can only skip). A wait loop (scratch seen_wait2.sh) held the try
+until the Mac mini's CPU was 45% idle; the first try at 9:15 got exit 75 (27% idle), nothing ran.
+
+**The plan's UI check, the whole WidgetKitCheckTests class with the seen test in it,** same device, --here:
+ops/runs/xcodebuild-20261209-093246.log, 52 executed, 29 skipped, 11 failing tests: E, F, I, M, Q, R, T, W (Dice, Refresh
+button), Z (Checkers, TicTacToe); the seen test skipped (relay stopped). Every I/M/Q/R red is "no <name> row in the
+widget's choices after ~44 s (11 cells drawn, 16 swipes)". **Main's tree on the same device** (my two Swift files set
+aside, xcodegen, the four tests alone): ops/runs/xcodebuild-20261209-102520.log, 8 executed, 8 failures, the same words.
+So the reds are the device's (the shared 17e's 20 pages of own widgets ahead of the premades; setWidget's 16 swipes), not
+this change. Worth its own line: setWidget should page as far as chooseDayPhases does, or the shared 17e be cleared.
+
+**Checks (feature_session plan T-5795 T-4673):** host_keep both interpreters, 50 suites, 6,838 tests, 0 failed. xcodegen.
+build-for-testing (land_xc ran it as the whole PyWidgetTests target on the MacBook, J-20261209-0940-land-chk-a5ab71-1-1702a5):
+4,562 executed, 6 skipped, 1 failing test, LaunchRunLogTests/testT4198AShortcutWhosePythonFailsThrowsWithNoPass (expects
+only "pywidget.launch-run-log", gets "pywidget.run-log-prune" too). Not this change (UITests and docs only); the same test
+is red in J-20261209-0725-land-b, J-20261209-0851-land-a and J-20261209-0924-land-chk-a5ab71-3, after T-7406's 6:47 AM
+LaunchRunLog change on main. xc.sh's verdict for the check was exit 0. The plan's unit filters (PremadesTests,
+PremadeSnapshotTests) ran inside that whole target.
+
+**Left, not this line's check (follow-ups):** Night's sunrise; T-4704's `stop` field and Save refusals; a `choice` row
+per phase; Maren's look and words: the Medium row cuts a line's third time ("9:23 AM, 9:27 AM, 9:34...") and the "5 min,
+36 sec" count may be too busy; the 7:00 AM timeline near the 256 KiB cap; test_premade_trees_fixture checks only the 12
+v1 trees; the T-3364 first-try flake and the T4198 red above for their owners.
+
+**Idris's review of fa88618c75 (2026-12-09, PASS WITH NOTES, no High):** the test skips cleanly without the relay
+(0.27 s in 093246.log); the setUp exemption names only this test; every wait has a limit; the three feed reads each
+have a reads.tsv row with matching hashes; Plain:, Evidence: and ws: agree with the three logs; testI/M/Q/R are red on
+main's tree too (102520.log, 8 of 8); T4198 is fixed on main by T-7857 (ebcdc540b2). Lows for the next session:
+DayPhasesSeenTests.swift:154 matches a time anywhere on the widget, not on its B or D row (the "Updated" time or the
+other line could satisfy it); :30 limit=6 counts both lines together, so six early D trains leave B unchecked
+silently; :150 Night skips the failure-word check.
 {% endraw %}
 
 </div>

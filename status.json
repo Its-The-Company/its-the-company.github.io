@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T11:22:32.997240+00:00",
+ "at": "2026-12-09T11:25:48.110853+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-5796 test widget steps",
    "model": "opus",
    "started": "2026-12-09T09:03:30.165Z",
-   "seconds": 8342,
+   "seconds": 8537,
    "finished": null
   },
   {
@@ -60,11 +60,19 @@
    "task": "[build] T-7406 tap wait review fixes",
    "model": "opus",
    "started": "2026-12-09T07:00:54.660Z",
-   "seconds": 15698,
+   "seconds": 15893,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7877 frameworks load later",
+   "model": "opus",
+   "started": "2026-12-09T11:25:34.808Z",
+   "seconds": 13,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris x3",
  "recent": [
   {
    "name": "idris",
@@ -86,7 +94,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 301,
+  "runnable_count": 303,
   "blocked_count": 17
  },
  "meter": {
@@ -135,7 +143,7 @@
   "week_pct": 84.35,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T11:22:00+00:00",
+  "read_at": "2026-12-09T11:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -245,7 +253,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T06:22:00-05:00",
+  "at": "2026-12-09T06:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -329,6 +337,15 @@
     "at": "2026-12-09T09:03:30.165Z",
     "o": "c",
     "task": "T-5796"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Load purchase and photo frameworks later",
+    "m": "opus",
+    "at": "2026-12-09T11:25:34.808Z",
+    "o": "c",
+    "task": "T-7877"
    }
   ],
   "src": "plan",
@@ -337,6 +354,20 @@
     "w": "Idris",
     "k": "fix",
     "t": "Shorten the wait after a widget tap on iOS 27",
+    "s": "next",
+    "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "fix",
+    "t": "Load purchase and photo frameworks later",
+    "s": "next",
+    "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Run a small button's Python inside the widget",
     "s": "next",
     "o": "c"
    },
@@ -386,20 +417,6 @@
     "t": "Fix the five Lows from the line marks review",
     "s": "next",
     "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Rename a layer in the Builder",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Set container alignment and spacing in the...",
-    "s": "next",
-    "o": "c"
    }
   ],
   "done": [
@@ -420,7 +437,7 @@
    }
   ],
   "count": {
-   "next": 301,
+   "next": 303,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -478,7 +495,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T11:22:32Z",
+  "at": "2026-12-09T11:25:32Z",
   "s": {
    "T-4477": [
     "merged",
@@ -521,7 +538,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T11:22:32Z",
+  "at": "2026-12-09T11:25:32Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -539,7 +556,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3770
+    "parked": 3773
    },
    "cur": [],
    "ld": [
@@ -549,12 +566,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T11:22:09Z",
-    "ld": 1.63,
+    "at": "2026-12-09T11:25:33Z",
+    "ld": 1.62,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.0,
+     21.1,
      228.3
     ],
     "ss": [
@@ -604,15 +621,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T11:22:32+00:00"
+   "at": "2026-12-09T11:25:48+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T11:22:32+00:00"
+   "at": "2026-12-09T11:25:48+00:00"
   }
  },
  "fw": {
-  "at": 1796815233,
+  "at": 1796815486,
   "s": [
    [
     "main",
@@ -1235,7 +1252,7 @@
   "x": [
    "held",
    "T-4188",
-   15174,
+   15179,
    10
   ]
  },
@@ -1247,7 +1264,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-09T01:54:41-05:00"
+   "at": "2026-12-09T06:23:40-05:00"
   },
   {
    "w": "Operator",
@@ -1305,8 +1322,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-09T05:45:40Z",
-  "seconds": 98.0
+  "sent": "2026-12-09T11:22:28Z",
+  "seconds": 71.0
  },
  "inbox": [],
  "trimmed": [
@@ -1321,13 +1338,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 6,
-  "total": 8,
-  "at": "6:22 AM",
+  "total": 9,
+  "at": "6:25 AM",
   "why": "",
-  "at_iso": "2026-12-09T11:22:00+00:00",
+  "at_iso": "2026-12-09T11:25:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:22 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:25 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T07:51:14.601690+00:00",
+ "at": "2026-12-09T07:54:16.977589+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-4181 widget refresh steps",
    "model": "opus",
    "started": "2026-12-09T07:00:41.610Z",
-   "seconds": 3032,
+   "seconds": 3215,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[build] T-7406 tap wait review fixes",
    "model": "opus",
    "started": "2026-12-09T07:00:54.660Z",
-   "seconds": 3019,
+   "seconds": 3202,
    "finished": null
   }
  ],
@@ -117,7 +117,7 @@
   "week_pct": 80.24,
   "usage_pct": 67.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T07:51:00+00:00",
+  "read_at": "2026-12-09T07:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,6 +154,18 @@
     "at": "2026-12-09T00:33:20-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-7843",
+    "w": "Maren",
+    "k": "design",
+    "t": "Decide if a compiled package's import message shows Packages",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-09T02:51:57-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -215,7 +227,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T02:51:00-05:00",
+  "at": "2026-12-09T02:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -439,7 +451,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T07:50:53Z",
+  "at": "2026-12-09T07:53:54Z",
   "s": {
    "T-7406": [
     "merged",
@@ -480,7 +492,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T07:50:53Z",
+  "at": "2026-12-09T07:53:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -489,16 +501,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 8
+    "parked": 7
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 188,
+    "held": 191,
     "retry": null,
-    "parked": 2168
+    "parked": 3562
    },
    "cur": [],
    "ld": [
@@ -508,12 +520,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T07:50:54Z",
-    "ld": 1.36,
+    "at": "2026-12-09T07:53:30Z",
+    "ld": 1.08,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.7,
+     20.8,
      228.3
     ],
     "ss": [
@@ -566,15 +578,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T07:51:14+00:00"
+   "at": "2026-12-09T07:54:16+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T07:51:14+00:00"
+   "at": "2026-12-09T07:53:54+00:00"
   }
  },
  "fw": {
-  "at": 1796802579,
+  "at": 1796802846,
   "s": [
    [
     "main",
@@ -768,7 +780,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -900,6 +912,15 @@
    ],
    [
     "b",
+    "T-7843/Maren",
+    "building",
+    1796802717,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
     "T-4184/Idris",
     "building",
     1796794251,
@@ -916,7 +937,7 @@
       1,
       1796794251,
       0,
-      1
+      0
      ],
      [
       "T-7720",
@@ -933,16 +954,23 @@
       0
      ],
      [
-      "T-7829",
-      1,
-      1796794251,
-      0,
-      1
-     ],
-     [
       "T-7830",
       1,
       1796794251,
+      0,
+      0
+     ],
+     [
+      "T-0866",
+      5,
+      1796802603,
+      0,
+      0
+     ],
+     [
+      "T-7829",
+      5,
+      1796802603,
       0,
       0
      ]
@@ -1059,8 +1087,8 @@
    ]
   ],
   "t": [
-   "T-7829",
-   1796801477,
+   "",
+   0,
    [],
    null
   ],
@@ -1129,13 +1157,18 @@
     "T-7775",
     1796801472,
     942
+   ],
+   [
+    "T-7829",
+    1796802605,
+    211
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   14963,
-   10
+   14968,
+   9
   ]
  },
  "operators": [
@@ -1182,6 +1215,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-09T02:51:57-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-09T00:30:51-05:00"
   },
   {
@@ -1211,12 +1253,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 5,
-  "total": 7,
-  "at": "2:51 AM",
+  "lanes": 6,
+  "total": 8,
+  "at": "2:54 AM",
   "why": "",
-  "at_iso": "2026-12-09T07:51:00+00:00",
+  "at_iso": "2026-12-09T07:54:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:54 AM ET</p></section>"
  }
 }

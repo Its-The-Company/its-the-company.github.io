@@ -336,7 +336,7 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - **Targets:** `pywidget/ios/App/Editor`, `pywidget/ios/Shared/RunLog/TracebackFold.swift`, `pywidget/ios/App/Runtime/pywidget`.
 - **Test classes for a step:** EditorToolingTests, EditorGateTests, EditorCaptureMapTests, ConsoleEditorOpenTests, ConsoleEditorUITests, EditorGateUITests.
 - **Base:** `a42f0cc866`. **By:** Ines, T-4116 (Investor an Investor #41 c6814024711; an Investor #41 c6814286499).
-- **Checklist:** 19 lines, 3 of them held.
+- **Checklist:** 20 lines, 3 of them held.
 
 - T-0656 [build] Idris, P1, open: Add completions and inline errors to the editor
 - T-2261 [build] Idris, P1, open: Build and test the editor completion changes
@@ -358,6 +358,7 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - T-0863 [test] Idris, P2, held: Fix a 2,000-line file picture test failing palette check
 - T-4048 [review] Pernille, P1, open: Check finished work before it ships
 - T-6807 [plan] and T-6808 [build], Idris, P1, added 12-02: the three-part project screen and Edit Widget (section 12)
+- T-0518 [build] Idris, P3, open: Draw the idle console input bar when ready
 
 ### 2.8 T-4187: Scripts run, ask questions and stop cleanly
 
@@ -368,7 +369,7 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - **Targets:** `pywidget/ios/Shared/Bridge/PyBridge.swift`, `pywidget/ios/Shared/Bridge/pwbridge.c`, `pywidget/ios/App/Device/PromptDesk.swift`, `pywidget/ios/App/PromptsCodec.swift`, `pywidget/ios/App/ReplBar.swift`, `pywidget/tests/bridge`, `pywidget/examples/tip_splitter.py`.
 - **Test classes for a step:** BridgeTests, BridgeFixtureTests, PromptDeskTests, PromptPlacementTests, ConsoleModelsTests, InputHoldUITests.
 - **Base:** `a42f0cc866`. **By:** Ines, T-4116 (Investor an Investor #41 c6814024711; an Investor #41 c6814286499).
-- **Checklist:** 12 lines, 1 of them held.
+- **Checklist:** 11 lines, 1 of them held.
 
 - T-0447 [build] Idris, P1, open: Show native prompts when a script asks the user
 - T-0458 [build] Pernille, P2, open: Make the tip splitter use native prompts
@@ -379,7 +380,6 @@ area. A session takes a feature's open steps P0 first, then in the order listed.
 - T-2487 [fix] Idris, P3, open: Bridge test hooks and forged finished
 - T-2266 [test] Idris, P1, open: Run the stuck-signal tests on the MacBook
 - T-2717 [fix] Idris, P3, open: Close two small Restart races around the stuck mark
-- T-0518 [build] Idris, P3, open: Draw the idle console input bar when ready
 - T-0392 [build] Pernille, P3, held: Move test sources into fixture files
 - T-2629 [review] Pernille, P1, open: Finish the prompt alert checks once the suite is green
 

@@ -80,6 +80,16 @@ The form that works, from the root, one call with nothing else in it:
 
 ## Update 2026-12-08 night (Idris, session 5)
 wip3 patch (scratch T-7775-idris/T-7775-wip3.patch) passed the AX5 test a third time: ops/runs/xcodebuild-20261208-210528.log (1 executed, 0 failures). The whole PyWidgetTests unit run still never ran: 6 tries over ~50 min all exit 75 (45-min Simulator boot gate, the AX5 run's own boot held it). Nothing Swift committed; the Swift files are back to HEAD. Next: apply the patch, run the unit target first when the mini has been quiet 45 min, then commit per the task steps.
+
+## Update 2026-12-08 late night (Idris, session 4)
+
+- wip3.patch applied and read (comment plain, one "Day" text, picker maxX within the card). The unit run with the whole-target ask
+  was narrowed by land_xc to PromptDeskTests (the class PromptDesk.swift touches) and PASSED on the MacBook runner: 49 executed,
+  0 failures (ops/runs/xcodebuild-20261208-221129.log, job J-20261208-2210-land-chk-a5ab71-3-50ec5d). It is not the whole target.
+- Two XC_WHOLE_TARGET=1 runs (10:15 PM and 10:36 PM) both gave exit 75: no place in the MacBook queue after 1200 s. So the whole
+  PyWidgetTests target never ran; no Swift is committed. The tested diff stays at scratch T-7775-wip3.patch (git apply from the root).
+- Next: apply the patch, run `XC_WHOLE_TARGET=1 tools/xc_run.sh T-7775 --here -- -scheme PyWidget -destination "platform=iOS Simulator,name=iPhone 17e" "-only-testing:PyWidgetTests" test`
+  when the runner queue is short, then commit the two files by path with Plain/Evidence/ws and `git rm` this note.
 {% endraw %}
 
 </div>

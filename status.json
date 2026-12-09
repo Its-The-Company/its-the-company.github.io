@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-09T10:33:13.362352+00:00",
+ "at": "2026-12-09T10:36:18.475250+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-09T05:30:32-05:00",
+  "kind": "coord",
+  "started": "2026-12-09T01:54:41-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -46,16 +46,41 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-5796 test widget steps",
+   "model": "opus",
+   "started": "2026-12-09T09:03:30.165Z",
+   "seconds": 5568,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7406 tap wait review fixes",
+   "model": "opus",
+   "started": "2026-12-09T07:00:54.660Z",
+   "seconds": 12923,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2",
  "recent": [
   {
    "name": "idris",
-   "task": "[report] morning report, Day 49",
+   "task": "[build] T-4181 widget refresh steps",
    "model": "opus",
-   "started": "2026-12-09T10:30:58.655Z",
+   "started": "2026-12-09T07:00:41.610Z",
    "seconds": null,
-   "finished": "2026-12-09T10:32:18.653000+00:00"
+   "finished": "2026-12-09T09:11:41.813000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7406",
+   "model": "opus",
+   "started": "2026-12-09T06:57:00.780Z",
+   "seconds": null,
+   "finished": "2026-12-09T06:58:38.839000+00:00"
   }
  ],
  "queue": {
@@ -66,20 +91,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
-   "resets_at": "2026-12-09T10:40:00.656029+00:00",
+   "pct": 16.0,
+   "resets_at": "2026-12-09T05:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T05:26:17.594231-05:00",
-   "source": "usage",
-   "left": 85.0,
+   "read_at": "2026-12-09T05:33:15.592066-05:00",
+   "source": "live",
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 40.0,
-   "resets_at": "2026-12-13T07:00:00.656050+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T05:26:17.594231-05:00",
-   "source": "usage",
+   "read_at": "2026-12-09T05:33:15.592066-05:00",
+   "source": "live",
    "left": 60.0,
    "left_words": "of your weekly allowance left"
   },
@@ -90,7 +115,7 @@
    "read_at": "2026-12-09T05:26:17.594231-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T05:26:17.594231-05:00"
+  "read_at": "2026-12-09T05:33:15.592066-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -110,7 +135,7 @@
   "week_pct": 84.46,
   "usage_pct": 67.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T10:33:00+00:00",
+  "read_at": "2026-12-09T10:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -196,7 +221,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T05:33:00-05:00",
+  "at": "2026-12-09T05:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -206,14 +231,18 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-09T01:54:06.942957-05:00"
+ },
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-7406 tap wait review fixes",
+   "model": "opus",
+   "since": "2026-12-09T07:00:54.660Z",
    "next": []
   },
   {
@@ -258,7 +287,27 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Shorten the wait after a widget tap on iOS 27",
+    "m": "opus",
+    "at": "2026-12-09T07:00:54.660Z",
+    "o": "c",
+    "task": "T-7406"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Internal TestFlight builds carry the test widgets",
+    "m": "opus",
+    "at": "2026-12-09T09:03:30.165Z",
+    "o": "c",
+    "task": "T-5796"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -353,8 +402,17 @@
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 2,
+   "rows": [
+    [
+     "T-7843",
+     "Decide if a compiled..."
+    ],
+    [
+     "T-7829",
+     "Make Make it mine one..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -396,18 +454,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T10:33:06Z",
+  "at": "2026-12-09T10:35:38Z",
   "s": {
-   "T-7843": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-4184": [
     "merged",
     "on main 4:05 AM ET",
     1796807100000,
     "Operator"
+   ],
+   "T-7406": [
+    "merged",
+    "on main 1:24 AM ET",
+    1796797481000,
+    "Idris"
    ],
    "T-4187": [
     "merged",
@@ -423,20 +482,22 @@
    ]
   },
   "nm": {
-   "T-7843": "Decide if a compiled package's import message shows Packages",
    "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-4187": "Scripts run, ask questions and stop cleanly",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7843": "Maren",
    "T-4184": "Idris",
+   "T-7406": "Idris",
    "T-4187": "Idris",
-   "T-4477": "Idris"
+   "T-4477": "Idris",
+   "T-7843": "Maren",
+   "T-7829": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-09T10:33:06Z",
+  "at": "2026-12-09T10:35:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -454,7 +515,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3721
+    "parked": 3723
    },
    "cur": [],
    "ld": [
@@ -464,8 +525,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T10:33:07Z",
-    "ld": 1.38,
+    "at": "2026-12-09T10:35:39Z",
+    "ld": 1.97,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -481,16 +542,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T10:27:23Z",
-    "ld": 1.4,
+    "at": "2026-12-09T10:34:12Z",
+    "ld": 1.68,
     "c": 12,
     "sb": 1,
     "dk": [
-     411.2,
+     411.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -503,7 +564,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T10:19:51+00:00",
+   "counted": "2026-12-09T10:34:37+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -521,15 +582,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T10:33:13+00:00"
+   "at": "2026-12-09T10:36:18+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T10:33:06+00:00"
+   "at": "2026-12-09T10:36:18+00:00"
   }
  },
  "fw": {
-  "at": 1796812310,
+  "at": 1796812459,
   "s": [
    [
     "main",
@@ -1078,16 +1139,19 @@
   "x": [
    "held",
    "T-4188",
-   15126,
+   15128,
    9
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-09T05:30:32-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-09T01:54:41-05:00"
   },
   {
    "w": "Operator",
@@ -1135,6 +1199,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1142,13 +1207,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 4,
-  "total": 4,
-  "at": "5:33 AM",
+  "total": 6,
+  "at": "5:36 AM",
   "why": "",
-  "at_iso": "2026-12-09T10:33:00+00:00",
-  "started": "5:30 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:33 AM ET</p></section>"
+  "at_iso": "2026-12-09T10:36:00+00:00",
+  "started": "1:54 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:36 AM ET</p></section>"
  }
 }

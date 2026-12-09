@@ -39,6 +39,15 @@ pywidget/ios -- -project PyWidget.xcodeproj -scheme PyWidget -destination 'platf
 -only-testing:PyWidgetUITests/AddWidgetTests/testFloodFrameReport test`. If the load moved a lot between them, run the
 before again too (HEAD without the files) back to back with the after. Write both numbers on the board line and in
 documents/app/editor.md and its editor.svg.
+
+## 2026-12-09 (Idris, T-4186 session, 2:10-3:30 AM ET)
+
+The three files, brought up to date with main at f6caf260ac (the old app.patch no longer applied; the same change was
+made by hand at the new lines), are in scratch T-7519-idris as app-20261209.patch, ConsoleIntake.swift and
+ConsoleIntakeTests.swift. With them in the tree: host suites green (6838 tests, 2 interpreters), build-for-testing green
+here (ops/runs/xcodebuild-20261209-024342.log). No test ran: three unit runs ended 75 (the runner queue full at 4-5
+ahead, 1200 s; the mini busy with another <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s booted Simulator, then 0% idle). No after-number yet; nothing committed.
+Next: apply the three files, run the unit filters, then the flood before/after pair as above.
 {% endraw %}
 
 </div>

@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4187 review 12-09 (bb9d1971b0, seen tests): pass with Lows. Lessons: a deleted plan file can still be cited by board notes (grep ops/board_notes before passing a delete); an XCUI field's value falls back to its placeholder, so check the placeholder before trusting a value assert.
 - 11-15..11-17 threads (T-4468, T-4542, T-4550, T-3970, T-4701, T-4601, T-4602, T-0289, T-4604) T-4807/T-4612/T-4759 and reviews T-4831, T-5469 are in archive.md; so are T-1766 and T-7318 (12-04/05). Still open: my T-4612 view on the 26.0 handoff awaits Ines; T-4673's relay feed reads wait on <span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #479 (deadline 12-14, see archive 12-07 pm).
 - T-7588 12-09: ticked (9312f482bd, 18/18 on 17e, J-20261209-0130-land-chk-a5ab71-2-1436ae); native-name Packages + DRAFT words to Maren as T-7843. Lessons: xc_run needs -scheme PyWidget -destination ... test (bare test exits 64); ws ids are editor/packages/... not app; board_tick add writes the main board at once, a tick queues in the outbox.
+- T-7836 review 12-09 (4b8ee0888c, late input() prompt gated on run_id): pass, L1 check-then-write race (Python reads run_id, C stamps at flush), L2 preset stdin never cleared at run end. Lesson: a Python-side "is the run live" check before a buffered write is not atomic with br_write's stamp; gate in C under one GIL hold.
 {% endraw %}
 
 

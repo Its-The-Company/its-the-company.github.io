@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T04:55:47.633585+00:00",
+ "at": "2026-12-09T04:58:50.838277+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-7406 tap wait P0 overnight",
    "model": "",
    "started": "2026-12-09T04:31:49.856Z",
-   "seconds": 1437,
+   "seconds": 1620,
    "finished": null
   }
  ],
@@ -125,20 +125,8 @@
   "week_pct": 77.23,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T04:55:00+00:00",
+  "read_at": "2026-12-09T04:59:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-5795",
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T22:06:26-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-4187",
@@ -162,18 +150,6 @@
     "at": "2026-12-08T21:44:46-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b2",
-    "task": "T-7573",
-    "w": "Maren",
-    "k": "design",
-    "t": "Rename the Export as Zip button",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-08T20:55:45-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -207,7 +183,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -216,14 +192,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-08T23:54:00-05:00",
+   "at": "2026-12-08T23:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-08T23:55:00-05:00",
+  "at": "2026-12-08T23:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -234,7 +210,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 19.1 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 23.2 a core is over 10)",
   "n": 8,
   "at": "2026-12-08T12:41:21.642651-05:00"
  },
@@ -462,63 +438,219 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T04:55:32Z",
+  "at": "2026-12-09T04:58:50Z",
   "s": {
+   "T-5795": [
+    "mergeq",
+    "",
+    1796792330838
+   ],
+   "T-7573": [
+    "mergeq",
+    "",
+    1796792270838
+   ],
    "T-7462": [
     "mergetest",
-    "iPhone tests on the MacBook",
+    "",
     null
    ],
-   "T-4477": [
-    "merged",
-    "on main 9:43 PM ET",
-    1796784221000,
-    "Idris"
+   "T-0304": [
+    "testq",
+    "",
+    1793064890838
    ],
-   "T-4186": [
-    "merged",
-    "on main 2:05 PM ET",
-    1796756704000,
-    "Idris"
+   "T-1201": [
+    "testq",
+    "",
+    1793754950838
+   ],
+   "T-1927": [
+    "testq",
+    "",
+    1793778110838
+   ],
+   "T-1851": [
+    "testq",
+    "",
+    1793780570838
+   ],
+   "T-2020": [
+    "testq",
+    "",
+    1793781770838
+   ],
+   "T-2039": [
+    "testq",
+    "",
+    1793790470838
+   ],
+   "T-2176": [
+    "testq",
+    "",
+    1793818970838
+   ],
+   "T-2221": [
+    "testq",
+    "",
+    1793831570838
+   ],
+   "T-2211": [
+    "testq",
+    "",
+    1793832050838
+   ],
+   "T-2228": [
+    "testq",
+    "",
+    1793834630838
+   ],
+   "T-2417": [
+    "testq",
+    "",
+    1793853710838
+   ],
+   "T-2266": [
+    "testq",
+    "",
+    1793861570838
+   ],
+   "T-2585": [
+    "testq",
+    "",
+    1793874590838
+   ],
+   "T-2041": [
+    "testq",
+    "",
+    1793874890838
+   ],
+   "T-2605": [
+    "testq",
+    "",
+    1793883830838
+   ],
+   "T-2603": [
+    "testq",
+    "",
+    1793885450838
+   ],
+   "T-2625": [
+    "testq",
+    "",
+    1793887370838
+   ],
+   "T-2626": [
+    "testq",
+    "",
+    1793893910838
+   ],
+   "T-2028": [
+    "testq",
+    "",
+    1793894030838
+   ],
+   "T-2456": [
+    "testq",
+    "",
+    1793903750838
+   ],
+   "T-1440": [
+    "testq",
+    "",
+    1793904530838
+   ],
+   "T-2661": [
+    "testq",
+    "",
+    1793904530838
+   ],
+   "T-1140": [
+    "testq",
+    "",
+    1793905250838
    ]
   },
   "nm": {
-   "T-7462": "Open the Builder when a new widget is made",
-   "T-4477": "People build a widget from blocks without code",
-   "T-4186": "The editor completes code, shows errors and previews"
+   "T-5795": "The 1.0 showcase premades...",
+   "T-7573": "Rename the Export as Zip button",
+   "T-7462": "Open the Builder when a new...",
+   "T-0304": "Odalys + Pernille, P0,...",
+   "T-1201": "The Investors' MacBook ran...",
+   "T-1927": "The app's notification test...",
+   "T-1851": "When several Python widgets...",
+   "T-2020": "Two app checks that had gone...",
+   "T-2039": "The stop test that failed...",
+   "T-2176": "Run the extension tests...",
+   "T-2221": "The MacBook test runner now...",
+   "T-2211": "Run the extension tests...",
+   "T-2228": "Stop a stuck widget run...",
+   "T-2417": "The two tests that blocked...",
+   "T-2266": "Run the stuck-signal tests...",
+   "T-2585": "Check the prompt alert fix...",
+   "T-2041": "Fix a test that passes when...",
+   "T-2605": "Finish the prompt alert test...",
+   "T-2603": "A withdrawn prompt alert...",
+   "T-2625": "A widget safety test still...",
+   "T-2626": "The premade check fails on...",
+   "T-2028": "A device-module test now...",
+   "T-2456": "Last checks before the first...",
+   "T-1440": "Add a refresh control and...",
+   "T-2661": "Keep the memory verdict on a...",
+   "T-1140": "Record each widget run in..."
   },
   "wk": {
+   "T-5795": "Pernille",
+   "T-7573": "Maren",
    "T-7462": "Idris",
-   "T-4477": "Idris",
-   "T-4186": "Idris",
+   "T-0304": "Odalys",
+   "T-1201": "Odalys",
+   "T-1927": "Idris",
+   "T-1851": "Idris",
+   "T-2176": "Idris",
+   "T-2221": "Odalys",
+   "T-2211": "Idris",
+   "T-2228": "Idris",
+   "T-2417": "Idris",
+   "T-2266": "Idris",
+   "T-2585": "Pernille",
+   "T-2041": "Idris",
+   "T-2605": "Pernille",
+   "T-2603": "Idris",
+   "T-2625": "Idris",
+   "T-2626": "Idris",
+   "T-2028": "Idris",
+   "T-2456": "Idris",
+   "T-1440": "Idris",
+   "T-2661": "Idris",
+   "T-1140": "Idris",
    "T-7828": "Idris",
    "T-7823": "Idris",
-   "T-7779": "Idris",
    "T-6886": "Idris",
    "T-7563": "Idris",
    "T-7331": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-09T04:55:32Z",
+  "at": "2026-12-09T04:58:50Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 9
+    "parked": 8
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 12,
+    "held": 16,
     "retry": null,
-    "parked": 2805
+    "parked": 3097
    },
    "cur": [],
    "ld": [
@@ -528,12 +660,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T04:55:32Z",
-    "ld": 23.24,
+    "at": "2026-12-09T04:58:54Z",
+    "ld": 23.68,
     "c": 8,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     16.5,
+     21.0,
      228.3
     ],
     "ss": [
@@ -541,6 +673,7 @@
      953.7
     ],
     "sn": [
+     "t7406-probe26",
      "iPhone 17e"
     ]
    },
@@ -568,7 +701,7 @@
    "parked": 6,
    "open": true,
    "mq": false,
-   "counted": "2026-12-09T04:42:58+00:00",
+   "counted": "2026-12-09T04:55:29+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -586,15 +719,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T04:55:47+00:00"
+   "at": "2026-12-09T04:58:50+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T04:55:32+00:00"
+   "at": "2026-12-09T04:58:50+00:00"
   }
  },
  "fw": {
-  "at": 1796792007,
+  "at": 1796792255,
   "s": [
    [
     "main",
@@ -702,8 +835,16 @@
     "T-5797",
     "merging",
     1796791362,
-    [],
-    5,
+    [
+     [
+      "T-7042",
+      4,
+      1796791362,
+      1,
+      0
+     ]
+    ],
+    4,
     1
    ],
    [
@@ -806,15 +947,6 @@
    ],
    [
     "b",
-    "T-7573/Maren",
-    "building",
-    1796781345,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-4186/Idris",
     "building",
     1796788289,
@@ -833,7 +965,12 @@
   "t": [
    "T-5797",
    1796791362,
-   [],
+   [
+    [
+     "T-7573",
+     1796792263
+    ]
+   ],
    null
   ],
   "m": [
@@ -1236,8 +1373,8 @@
   "x": [
    "held",
    "T-4188",
-   14787,
-   10
+   14791,
+   11
   ]
  },
  "operators": [
@@ -1257,15 +1394,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-08T22:06:26-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-08T23:23:54-05:00"
   },
   {
@@ -1276,15 +1404,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-08T21:44:46-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-08T20:55:45-05:00"
   },
   {
    "w": "Operator",
@@ -1315,12 +1434,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "11:55 PM",
+  "lanes": 3,
+  "total": 4,
+  "at": "11:59 PM",
   "why": "",
-  "at_iso": "2026-12-09T04:55:00+00:00",
+  "at_iso": "2026-12-09T04:59:00+00:00",
   "started": "12:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 12:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:59 PM ET</p></section>"
  }
 }

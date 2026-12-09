@@ -881,6 +881,10 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-09 11:59 AM ET** ((private)): The next internal build waits for T-7916's fix: Edit must open his BYOK Test project without a crash.
 - **2026-12-09 1:36 PM ET** ((private)): Analyse every premade in parallel for what today's Builder can draw and what it lacks; report each on the main thread as it finishes; after all analyses, build the missing Builder features. Multiplayer and server connections (the multiplayer games, the MTA widget) use the Mac mini's server for now, built into the Builder; plan a paid hosted service for real users later (needs the Investors' approve before any spending).
 - **2026-12-09 1:50 PM ET** ((private)): All of the Builder features from the premade analysis (T-7926..T-7934) plus the playable board (T-7914) and the server connection (T-7923) are P0, worked on at top priority, in parallel where files allow.
+- **2026-12-09 3:18 PM ET** ((private)): Build the Builder features immediately, in parallel: several sessions (and several copies of the same worker) may work on one feature at once unless there is a functional reason not to (two changes to the same lines of a file, or a machine limit).
+- **2026-12-09 3:27 PM ET** ((private)): Go: measure today's wait for app test places and widen the queue (more MacBook test places, a fairer queue, a second runner or the Mac mini as a second place), as a tools change the company makes and reports; no spending without approve.
+- **2026-12-09 3:32 PM ET** ((private)): Any account with a free session place may take a Builder step whose files no running session is touching; areas no longer stop it. Built as T-7944 (Odalys), after T-7946.
+- **2026-12-09 3:33 PM ET** ((private)): Account areas are retired as a lock for all work: any account with a free place takes the next board line whose files don't overlap a running session's; board order and P0s still decide what comes first. Built as T-7944 (Odalys).
 {% endraw %}
 
 </div>

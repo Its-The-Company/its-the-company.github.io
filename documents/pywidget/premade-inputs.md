@@ -1086,11 +1086,15 @@ northbound (to Bedford <span title="An idea that reaches B or better but is held
 
 **Transit view.** A header ("125 St, downtown"), then a row a line: the letter, the next arrivals as clock times
 ("7:04 AM, 7:14 AM"), and the first as a count that moves by itself ("4 min"). A line with nothing in the answer reads
-"No B times right now", never a guess. Under them "Updated 7:30 AM" (the feed's own time, else the server's) and the
-recipe's credit, "Data obtained from the MTA and served from your own server." (Medium and Large); Large adds the
-recipe's notice that the times may not be real time. Times more than 30 minutes old: "No recent times. Open PyWidget to
-update." Lock Screen: the station and two times a line; inline: "B 7:04 AM, D 7:07 AM". Plain letters only: no route
-bullet, MTA colour, map or logo (the licence question in T-4673's hand-off).
+"No B times right now", never a guess. Under them "Updated 7:30 AM" (the feed's own time, else the server's), the
+lag notice the MTA's feed terms ask for wherever times show (dft:14), and the recipe's credit, "Data obtained from the
+MTA and served from your own server." (Medium and Large). The notice: Large, the recipe's whole words ("These times may
+not be real time: ..."); Small and Medium, "May not be real time" under the Updated line (Small gives its eyebrow's
+line to it, the place says which way); Lock Screen rectangular, in its title ("125 St, may not be real time"); inline,
+first so a cut line keeps it ("May lag: B 7:04 AM, D 7:07 AM"); VoiceOver ends "May not be real time." (Idris's 12-08
+review, Medium; the short words are DRAFT for Maren). Times more than 30 minutes old: "No recent times. Open PyWidget
+to update." Lock Screen: two times a line. Plain letters only: no route bullet, MTA colour, map or logo (the licence
+question in T-4673's hand-off).
 
 **No train times.** In a transit phase with no server set ("Add your server's address in Settings."), or a server
 that did not answer ("Your server did not answer (offline).") or an address `feed.get` refuses with words (an MTA
@@ -1102,7 +1106,7 @@ rules. Today and Night need no server.
 
 | Field | Kind | Limits and checks |
 |---|---|---|
-| Your Server | `text` → `server`, `max` 200 | the base address of the person's own server (the test one is `pywidget/relay/subway_relay.py`); `https://` in front when no scheme is given; `/arrivals` is added. Never an MTA host: `feed.get` refuses those with the recipe's words |
+| Your Server | `text` → `server`, `max` 200 | the base address of the person's own server (the test one is `pywidget/relay/subway_relay.py`); `https://` in front when no scheme is given; `/arrivals` is added, unless the typed address already ends with it. Never an MTA host: `feed.get` refuses those with the recipe's words |
 | Morning Starts, Day Starts, Evening Starts, Night Starts | `time` → `morning`, `day`, `evening`, `night` | defaults 6:00 AM, 10:00 AM, 5:00 PM, 9:00 PM. Four different times that follow each other round the clock, morning first; anything else (two the same, out of order) and the widget uses the defaults. The Page does not yet refuse it on Save (T-4704) |
 | B Trains, D Trains | `toggle` → `line_b`, `line_d`, on | both off is read as both on (the Page should refuse it, T-4704) |
 | Weekdays Only | `toggle` → `weekdays_only`, off | on: Saturday and Sunday show Today in the transit hours, and no request is made then |

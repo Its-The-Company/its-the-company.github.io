@@ -47,6 +47,21 @@ The form that works, from the root, one call with nothing else in it:
    (scroll before the shot if needed, or take a second, lower shot).
 2. Then run the whole unit target (`-only-testing:PyWidgetTests`), commit the two files with Plain/Evidence/ws, and get
    a review (`tools/merge.sh review --by <reviewer>`).
+
+## Update 2026-12-08 evening (Idris, session 2)
+
+- The AX5 test ran twice (ops/runs/xcodebuild-20261208-184610.log, -185455.log), red both times at the "one date picker
+  named Day" assert, with the swipe in. A debug print showed why: the picker's label is "Day, Day", not "Day", because
+  `.accessibilityLabel(f.label)` is added to the picker's own "Day" label. The picker sits at y 704.7, width 300.7, x 32
+  (inside the screen; the Day text is at y 609). So the row is on screen after the swipe; only the name was wrong.
+- Fix made after that, NOT yet run: `.accessibilityLabel(f.label)` removed from the picker in PromptDesk.swift (comment
+  updated). The new diff is at `/Volumes/SANDISK SSD/company-scratch/T-7775-idris/T-7775-wip2.patch` (it replaces
+  wip.patch; apply it to a clean tree). If the picker's label is then not "Day", match it by identifier
+  "pwPrompt.field.day" instead.
+- Four later `--here` tries exited 75: a Simulator boot by another session "3 min ago" every time, load 44/58/45.
+  The unit target did not run either.
+
+- 7:06 PM retry (ax5-7): exit 75 again, boot gate "a Simulator was booted 11 min ago" (one boot per 45 min while busy), although load was 2.6. Swift diff still untested and uncommitted.
 {% endraw %}
 
 </div>

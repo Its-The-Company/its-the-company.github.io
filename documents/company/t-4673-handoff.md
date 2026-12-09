@@ -170,6 +170,66 @@ For the next T-4673 session, before TestFlight:
 - Low, day_phases.py:19: the docstring says "the Page's footer says why"; there is no footer.
 - Low, day_phases.py:165: a typed ".../arrivals" server becomes "/arrivals/arrivals".
 - Low, test_premade_day_phases.py:207: the refused-host test uses a fake; the real feed.refusal() is never called.
+
+## 12-08 evening session (T-5795 step 1, lane-a2): Idris's review fixed, api.mta.info read, the relay's feed route built
+
+Ruling #482 (an Investor c7524838979, 2026-12-08 12:16 PM ET) widened #479 A: any MTA page, file or feed the premade needs,
+through the guard, saved under research/inbound/mta/; #479's relay limits stand. **In this commit:**
+- **Idris's review of Day phases.** Medium: the lag notice (dft:14) now shows on every face with times: Large the
+  recipe's whole NOTICE; Small and Medium "May not be real time" under the Updated line (Small drops its eyebrow for the
+  room; Medium's credit is one line, scale 0.7); rectangular in its title ("125 St, may not be real time"); inline first
+  ("May lag: B 7:04 AM, D 7:07 AM"); VoiceOver ends "May not be real time." The short words are DRAFT for Maren.
+  Lows: Night's VoiceOver says the face's "No trains set for Saturday" (night_words, one source for both); the
+  docstring no longer claims a Page footer; a typed ".../arrivals" (or with a trailing /) is not doubled; the
+  refused-host test now asks the real feed.refusal() (in a child, the app's pywidget package on the path) about the
+  address the premade builds from "api.mta.info" and draws its words. test_premade_day_phases 25 tests; the premade
+  fixture tree day_phases.json regenerated (make_premade_trees.py --check was DIFFERS: its host test checks only the
+  first 12 premades, not the showcase ones; not fixed here).
+- **api.mta.info read once each** (terms_guard CLOSED_ONCE, 4:58 PM ET): the front page (a script shell) and its script
+  static/js/main.bc5d42b5.js (2.7 MB), saved with rows in research/inbound/mta/sources.md. The B/D feed address is
+  https://api-endpoint.mta.info/Dataservice/mtagtfsfeeds/nyct%2Fgtfs-bdfm (script byte 2,577,760); no key or account
+  ("Accounts and API keys are no longer required"). api-endpoint.mta.info/robots.txt answers 403 (no rules).
+- **The relay's route, tools/terms_guard.py relay_feed()**: MTA_BD_FEED only (exact string; no other feed, query,
+  case or redirect), only with PW_RELAY_TEST=T-NNNN set (the test run), at most once every 30 s across processes
+  (flock ledger in the temp dir, RELAY_RATE_FILE), robots.txt followed, 8 MiB cap. fetch() and every other tool still
+  get MTA_MESSAGE for it. tests/terms_guard_test.py section 7; 147/0.
+- **The relay's network source, GuardSource** (pywidget/relay/subway_relay.py): `PW_RELAY_TEST=T-4673 python3
+  pywidget/relay/subway_relay.py --mta-bd --minutes 30 --cert C --key K`; reads stop at the window's end and the server
+  shuts down 10 minutes after; a refusal or failed read keeps the held copy (as a missing file). The address comes from
+  terms_guard, so the relay names no MTA host. Relay suite 29 tests, both interpreters (fake guard; no feed read).
+
+Checks, 2026-12-08 ET: host_keep both interpreters 50 suites, 6,766 tests, 0 failed (relay 29 each, day_phases 25);
+tests/terms_guard_test.py 147/0, robots_live 58/0, crawl_delay 187/0, robots_rules 99/0, arxiv_pages 137/0. Xcode: the
+build-for-testing ran the whole PyWidgetTests target (no test class matched a Python-only change),
+J-20261208-1746-land-chk-a5ab71-2-35c6f7 (972 s): 4,522 executed, 5 skipped, 1 test red,
+BridgeTests/testT3560EveryOtherShelfPremadeDraws, on **Dot** only ("dot entry 0 systemSmall: the app's first run differs
+from the bundled render": a 10 by 10 first run against a 4 by 4 bundled tree). Not this diff (no Dot file touched):
+other lanes' jobs J-20261208-1722-land-chk-a5ab71-2-179fe2 and J-20261208-1803-land-chk-a5ab71-3-3634cd fail the same
+test on Dot. Day phases passes in the same loop. The narrowed PremadesTests/PremadeSnapshotTests re-ask got exit 75
+(queue) and was not re-run: both classes ran green inside the whole-target job.
+
+## Idris's review of the feed route, 0236226712 (2026-12-08, pass, no High)
+
+Next to do, before anything else in the list below:
+- Medium, fix before the first real feed read: tools/terms_guard.py:722 relay_feed leaves only a last-time/count ledger
+  in the temp dir; ruling #479 asks that each read be saved with its address and date in research/inbound/mta/.
+- Low, day_phases.py:331: the notice comes last in the one-line title, so a cut drops it (and the handoff's quoted
+  title above leaves out the direction).
+- Low: relay_feed lets a non-OSError http.client.HTTPException escape, and Relay.snapshot catches only OSError.
+- Low: a clock stepped back frees the 30 s slot (the `0 <=` check).
+
+**Left, in order:**
+0. The four review items just above (the Medium first: no real feed read until each read is saved).
+1. The seen proof (the Done-when): run the relay with --mta-bd on the Mac mini, a certificate the Simulator trusts
+   (`xcrun simctl keychain <device> add-root-cert`, untested), the Page's server set to it, and see the four views on
+   the iPhone 17e Simulator at 7:00 AM, 1:00 PM, 6:00 PM and 11:00 PM with real B and D times in both transit phases.
+   The first real feed read is also the decoder's first real feed: check its answer against the made-up one. A long
+   Simulator/UI run goes to the MacBook runner (`python3 tools/jobs.py create`); the relay must run where the
+   Simulator can reach it, so a runner job needs the relay started in the same job.
+2. Then the closing commit with Plain:, Evidence: and ws: lines (done-note names the lane, P and T).
+3. Still open from before: Night's sunrise; T-4704's `stop` field and the Page's Save refusals for equal or
+   out-of-order starts; a `choice` row for each phase's view; Maren's look and words (the new short notices too); the
+   7:00 AM timeline near the 256 KiB cap; test_premade_trees_fixture checks only the 12 v1 trees.
 {% endraw %}
 
 </div>

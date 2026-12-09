@@ -46,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4673 12-08 am (T-4477 step 1): Day phases landed 3297b6f7e4, whole target 4473/0. Lessons: land_xc narrows by file name, so a Swift extension file (FirstOpenPassTests -> BridgeTests) is left out: XC_WHOLE_TARGET=1; Bash background caps at 600 s, a re-ask reads the running job; name scratch files per task.
 - T-7723 12-08: b0d2536dd0, then review fix: exempt only <frozen>, the relative compiled stdlib root and the stdlib's <string> shapes (dataclasses, namedtuple), never every relative name (user __str__ hung). Lessons: run_host --both is 3.9+3.13, run 3.15 by hand; xc_run refuses dirty runtime paths (exit 2), commit first. Open: _kind calls those frames user.
 - T-7274 12-08 pm: Idris's 694bcd2568 fixes landed 1e4c0f0d0f (11/11); needs his review. Lessons: a handler set before init (XPC incoming) can fire before `self` exists, so check state after init; a retry loop in background Bash (sleep 240, exit 75) got a slot in 8 min.
+- T-4673 12-08 eve: 0236226712, Idris's review + api.mta.info read once (#482) + terms_guard relay_feed + GuardSource. Seen proof open. Lessons: a Python-only change runs the whole unit target (no class matches); a narrowed re-ask queues anew, not reads; fold an event commit into the step (one step, one commit); main's Dot T3560 test was red 12-08.
 {% endraw %}
 
 

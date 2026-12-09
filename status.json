@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-09T15:52:55.078515+00:00",
+ "at": "2026-12-09T15:56:07.575828+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -48,19 +48,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-7895 preview and widget refresh",
-   "model": "opus",
-   "started": "2026-12-09T14:09:35.467Z",
-   "seconds": 6199,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-7894 Chess Builder design",
    "model": "opus",
    "started": "2026-12-09T14:07:09.943Z",
-   "seconds": 6345,
+   "seconds": 6537,
    "finished": null
   },
   {
@@ -68,7 +60,7 @@
    "task": "[build] T-7878 review fixes",
    "model": "opus",
    "started": "2026-12-09T13:51:06.211Z",
-   "seconds": 7308,
+   "seconds": 7501,
    "finished": null
   },
   {
@@ -76,12 +68,28 @@
    "task": "[build] T-7877 review fixes",
    "model": "opus",
    "started": "2026-12-09T15:25:59.941Z",
-   "seconds": 1615,
+   "seconds": 1807,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-7895",
+   "model": "opus",
+   "started": "2026-12-09T15:53:27.283Z",
+   "seconds": 160,
    "finished": null
   }
  ],
- "who": "Pernille, Idris x3",
+ "who": "Idris x4",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-7895 preview and widget refresh",
+   "model": "opus",
+   "started": "2026-12-09T14:09:35.467Z",
+   "seconds": null,
+   "finished": "2026-12-09T15:53:12.628000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7877",
@@ -105,14 +113,6 @@
    "started": "2026-12-09T13:48:31.111Z",
    "seconds": null,
    "finished": "2026-12-09T13:51:02.075000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7878",
-   "model": "opus",
-   "started": "2026-12-09T13:46:14.725Z",
-   "seconds": null,
-   "finished": "2026-12-09T13:50:35.503000+00:00"
   }
  ],
  "queue": {
@@ -123,19 +123,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 5.0,
+   "pct": 7.0,
    "resets_at": "2026-12-09T15:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T10:49:24.169722-05:00",
+   "read_at": "2026-12-09T10:54:26.079666-05:00",
    "source": "live",
-   "left": 95.0,
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 48.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T10:49:24.169722-05:00",
+   "read_at": "2026-12-09T10:54:26.079666-05:00",
    "source": "live",
    "left": 52.0,
    "left_words": "of your weekly allowance left"
@@ -147,7 +147,7 @@
    "read_at": "2026-12-09T10:31:00.156984-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T10:49:24.169722-05:00"
+  "read_at": "2026-12-09T10:54:26.079666-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -167,7 +167,7 @@
   "week_pct": 99.12,
   "usage_pct": 67.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-09T15:52:00+00:00",
+  "read_at": "2026-12-09T15:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -265,7 +265,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T10:52:00-05:00",
+  "at": "2026-12-09T10:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -291,10 +291,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-7895 preview and widget refresh",
-   "model": "opus",
-   "since": "2026-12-09T14:09:35.467Z",
+   "state": "next",
+   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -351,15 +351,6 @@
     "task": "T-7894"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Show every edit in preview and Home Screen",
-    "m": "opus",
-    "at": "2026-12-09T14:09:35.467Z",
-    "o": "c",
-    "task": "T-7895"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Load purchase and photo frameworks later",
@@ -367,6 +358,15 @@
     "at": "2026-12-09T15:25:59.941Z",
     "o": "c",
     "task": "T-7877"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Show every edit in preview and Home Screen",
+    "m": "opus",
+    "at": "2026-12-09T15:53:27.283Z",
+    "o": "c",
+    "task": "T-7895"
    }
   ],
   "src": "plan",
@@ -524,7 +524,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-09T15:52:35Z",
+  "at": "2026-12-09T15:56:07Z",
   "s": {
    "T-4184": [
     "mergetest",
@@ -560,7 +560,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-09T15:52:35Z",
+  "at": "2026-12-09T15:56:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -578,7 +578,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1259
+    "parked": 1262
    },
    "cur": [],
    "ld": [
@@ -588,12 +588,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-09T15:52:05Z",
-    "ld": 1.61,
+    "at": "2026-12-09T15:56:08Z",
+    "ld": 1.42,
     "c": 8,
     "sb": 1,
     "dk": [
-     11.7,
+     11.6,
      228.3
     ],
     "ss": [
@@ -605,12 +605,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-09T15:48:56Z",
-    "ld": 9.0,
+    "at": "2026-12-09T15:52:30Z",
+    "ld": 8.28,
     "c": 12,
     "sb": 1,
     "dk": [
-     410.4,
+     410.1,
      926.4
     ],
     "sn": [
@@ -645,15 +645,15 @@
      "open": true
     }
    },
-   "at": "2026-12-09T15:52:55+00:00"
+   "at": "2026-12-09T15:56:07+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-09T15:52:49+00:00"
+   "at": "2026-12-09T15:56:07+00:00"
   }
  },
  "fw": {
-  "at": 1796831543,
+  "at": 1796831666,
   "s": [
    [
     "main",
@@ -1351,7 +1351,7 @@
   "x": [
    "held",
    "T-4188",
-   15446,
+   15448,
    10
   ]
  },
@@ -1432,10 +1432,10 @@
   "main": 4,
   "lanes": 5,
   "total": 9,
-  "at": "10:52 AM",
+  "at": "10:56 AM",
   "why": "",
-  "at_iso": "2026-12-09T15:52:00+00:00",
+  "at_iso": "2026-12-09T15:56:00+00:00",
   "started": "1:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:52 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:56 AM ET</p></section>"
  }
 }

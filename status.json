@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T11:38:33.143030+00:00",
+ "at": "2026-12-10T11:42:07.965522+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[review] T-8006 retire areas",
    "model": "",
    "started": "2026-12-10T10:44:00.599Z",
-   "seconds": 3272,
+   "seconds": 3487,
    "finished": null
   },
   {
@@ -30,11 +30,19 @@
    "task": "[build] T-7989 function place finish",
    "model": "",
    "started": "2026-12-10T10:44:21.593Z",
-   "seconds": 3251,
+   "seconds": 3466,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-7996 CloudKit shared data",
+   "model": "",
+   "started": "2026-12-10T11:40:42.508Z",
+   "seconds": 85,
    "finished": null
   }
  ],
- "who": "Pernille, Idris",
+ "who": "Pernille x2, Idris",
  "recent": [
   {
    "name": "pernille",
@@ -61,31 +69,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 33.0,
-   "resets_at": "2026-12-10T06:40:00-05:00",
+   "pct": 0.0,
+   "resets_at": "2026-12-10T16:39:59.586574+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T06:17:24.370579-05:00",
-   "source": "live",
-   "left": 67.0,
+   "read_at": "2026-12-10T06:40:43.621427-05:00",
+   "source": "usage",
+   "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 75.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T06:59:59.586602+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T06:17:24.370579-05:00",
-   "source": "live",
+   "read_at": "2026-12-10T06:40:43.621427-05:00",
+   "source": "usage",
    "left": 25.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.092341+00:00",
+   "resets_at": "2026-12-13T06:59:59.586801+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-10T06:08:43.355270-05:00",
+   "read_at": "2026-12-10T06:40:43.621427-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T06:17:24.370579-05:00"
+  "read_at": "2026-12-10T06:40:43.621427-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -105,7 +113,7 @@
   "week_pct": 103.27,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T11:39:00+00:00",
+  "read_at": "2026-12-10T11:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -187,7 +195,7 @@
   }
  ],
  "disk": {
-  "free_gb": 20,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -196,14 +204,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T06:34:00-05:00",
+   "at": "2026-12-10T06:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T06:39:00-05:00",
+  "at": "2026-12-10T06:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -285,6 +293,14 @@
     "at": "2026-12-10T10:44:21.593Z",
     "o": "c",
     "task": "T-7989"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Share widget data between people with CloudKit",
+    "at": "2026-12-10T11:40:42.508Z",
+    "o": "c",
+    "task": "T-7996"
    }
   ],
   "src": "plan",
@@ -358,6 +374,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Two phones can now play any turn-based game, a person's own included, because each phone checks...",
+    "at": "2026-12-10T06:40:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "An idle account can now pick up the main account's next free step, not only a whole feature, and...",
     "at": "2026-12-10T06:28:00-05:00"
@@ -366,11 +387,6 @@
     "w": "Odalys",
     "t": "Measured what kept work sessions idle since 11-28 (mostly finished branches waiting to land,...",
     "at": "2026-12-10T06:10:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Widgets now refresh in the background while PyWidget is closed, through the iOS background...",
-    "at": "2026-12-10T05:44:00-05:00"
    }
   ],
   "count": {
@@ -380,8 +396,12 @@
    "you": 5
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-7992",
+     "Play two-player premades..."
+    ],
     [
      "T-5982",
      "Idle accounts take steps..."
@@ -401,10 +421,6 @@
     [
      "T-7140",
      "State when the app-peak..."
-    ],
-    [
-     "T-6971",
-     "Close the Lows of the..."
     ]
    ]
   }
@@ -448,13 +464,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T11:38:33Z",
+  "at": "2026-12-10T11:41:57Z",
   "s": {
-   "T-4840": [
-    "mergeq",
-    "1st to merge",
-    1796902533143
-   ],
    "T-7992": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -468,12 +479,10 @@
    ]
   },
   "nm": {
-   "T-4840": "Read the sensor rows from the gate build's export",
    "T-7992": "Play two-player premades over the Mac mini",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
-   "T-4840": "Idris",
    "T-7992": "Idris",
    "T-4184": "Idris",
    "T-5982": "Odalys",
@@ -490,11 +499,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T11:38:33Z",
+  "at": "2026-12-10T11:41:57Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -503,12 +512,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 327,
+    "held": 330,
     "retry": null,
-    "parked": 2445
+    "parked": 2448
    },
    "cur": [],
    "ld": [
@@ -518,12 +527,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T11:38:34Z",
-    "ld": 5.47,
+    "at": "2026-12-10T11:41:59Z",
+    "ld": 4.54,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.7,
+     23.1,
      228.3
     ],
     "ss": [
@@ -533,16 +542,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T11:36:03Z",
-    "ld": 14.22,
+    "at": "2026-12-10T11:39:03Z",
+    "ld": 14.08,
     "c": 12,
     "sb": 2,
     "dk": [
-     422.2,
+     421.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -574,15 +583,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T11:38:33+00:00"
+   "at": "2026-12-10T11:42:07+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-10T11:38:33+00:00"
+   "at": "2026-12-10T11:42:07+00:00"
   }
  },
  "fw": {
-  "at": 1796902618,
+  "at": 1796902742,
   "s": [
    [
     "main",
@@ -1247,7 +1256,7 @@
   "x": [
    "held",
    "T-4188",
-   16631,
+   16633,
    11
   ]
  },
@@ -1267,8 +1276,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T06:38:32-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T06:03:04-05:00"
   },
   {
    "w": "Operator",
@@ -1325,13 +1334,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 5,
-  "total": 7,
-  "at": "6:39 AM",
+  "total": 8,
+  "at": "6:42 AM",
   "why": "",
-  "at_iso": "2026-12-10T11:39:00+00:00",
+  "at_iso": "2026-12-10T11:42:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:39 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:42 AM ET</p></section>"
  }
 }

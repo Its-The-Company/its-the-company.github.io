@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T15:48:01.375728+00:00",
+ "at": "2026-12-10T15:51:09.740418+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 13829,
+   "seconds": 14017,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T15:48:00+00:00",
+  "read_at": "2026-12-10T15:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -151,6 +151,18 @@
     "src": "plan-a"
    },
    {
+    "lane": "b",
+    "task": "T-8076",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Let a spare branch land on the merge road",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T10:49:06-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b2",
     "task": "T-8100",
     "w": "Idris",
@@ -159,6 +171,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T10:33:15-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-5919",
+    "w": "Maren",
+    "k": "site",
+    "t": "Show the three-session system on Home",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T10:50:15-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -191,14 +215,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T10:48:00-05:00",
+   "at": "2026-12-10T10:51:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T10:48:00-05:00",
+  "at": "2026-12-10T10:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -434,7 +458,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T15:48:01Z",
+  "at": "2026-12-10T15:51:09Z",
   "s": {
    "T-7926": [
     "mergetest",
@@ -449,26 +473,34 @@
    "T-8100": [
     "testq",
     "1st for a Simulator",
-    1796917681375
+    1796917689740
    ],
    "T-4477": [
     "merged",
     "on main 10:27 AM ET",
     1796916474000,
     "Idris"
+   ],
+   "T-8076": [
+    "merged",
+    "on main 10:08 AM ET",
+    1796915334000,
+    ""
    ]
   },
   "nm": {
    "T-7926": "Compile several displays and every widget size",
    "T-8104": "Keep the picked Home Screen screenshot on the device",
    "T-8100": "Settle which frame a wallpaper piece must fill",
-   "T-4477": "People build a widget from blocks without code"
+   "T-4477": "People build a widget from blocks without code",
+   "T-8076": "Let a spare branch land on the merge road"
   },
   "wk": {
    "T-7926": "Idris",
    "T-8104": "Idris",
    "T-8100": "Idris",
    "T-4477": "Idris",
+   "T-8076": "Odalys",
    "T-6104": "Maren",
    "T-6962": "Ines",
    "T-7930": "Idris",
@@ -484,7 +516,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T15:48:01Z",
+  "at": "2026-12-10T15:51:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -493,7 +525,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 11
+    "parked": 9
    },
    "m": {
     "checking": null,
@@ -502,7 +534,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1537
+    "parked": 2698
    },
    "cur": [],
    "ld": [
@@ -512,12 +544,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T15:47:37Z",
-    "ld": 4.51,
+    "at": "2026-12-10T15:50:47Z",
+    "ld": 3.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.5,
+     21.9,
      228.3
     ],
     "ss": [
@@ -567,15 +599,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T15:48:01+00:00"
+   "at": "2026-12-10T15:51:09+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T15:47:54+00:00"
+   "at": "2026-12-10T15:51:09+00:00"
   }
  },
  "fw": {
-  "at": 1796917635,
+  "at": 1796917769,
   "s": [
    [
     "main",
@@ -1280,7 +1312,7 @@
   "x": [
    "held",
    "T-4188",
-   16881,
+   16883,
    10
   ]
  },
@@ -1328,7 +1360,25 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T10:49:06-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-10T10:38:49-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T10:50:14-05:00"
   }
  ],
  "reply": {
@@ -1351,12 +1401,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 4,
-  "total": 5,
-  "at": "10:48 AM",
+  "lanes": 6,
+  "total": 7,
+  "at": "10:51 AM",
   "why": "",
-  "at_iso": "2026-12-10T15:48:00+00:00",
+  "at_iso": "2026-12-10T15:51:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:48 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:51 AM ET</p></section>"
  }
 }

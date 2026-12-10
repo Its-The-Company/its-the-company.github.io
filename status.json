@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T15:11:23.595245+00:00",
+ "at": "2026-12-10T15:14:29.271023+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 11631,
+   "seconds": 11817,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T15:11:00+00:00",
+  "read_at": "2026-12-10T15:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -124,18 +124,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T07:31:21-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-6936",
-    "w": "Odalys",
-    "k": "site",
-    "t": "Keep the task graph current with account moves",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T10:09:24-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -199,7 +187,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T10:11:00-05:00",
+  "at": "2026-12-10T10:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -435,27 +423,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T15:11:23Z",
+  "at": "2026-12-10T15:13:55Z",
   "s": {
    "T-7462": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-6936": [
-    "merged",
-    "on main 9:24 AM ET",
-    1796912676000,
-    "Odalys"
    ]
   },
   "nm": {
-   "T-7462": "Open the Builder when a new widget is made",
-   "T-6936": "Keep the task graph current with account moves"
+   "T-7462": "Open the Builder when a new widget is made"
   },
   "wk": {
    "T-7462": "Idris",
-   "T-6936": "Odalys",
    "T-5892": "Maren",
    "T-0012": "Wrenna",
    "T-7530": "Odalys",
@@ -471,7 +451,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T15:11:23Z",
+  "at": "2026-12-10T15:13:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -489,7 +469,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2658
+    "parked": 2660
    },
    "cur": [],
    "ld": [
@@ -499,8 +479,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T15:11:00Z",
-    "ld": 4.35,
+    "at": "2026-12-10T15:13:30Z",
+    "ld": 4.26,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -530,13 +510,13 @@
  },
  "hc": {
   "wait": {
-   "n": 5,
+   "n": 4,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T14:59:19+00:00",
+   "counted": "2026-12-10T15:09:22+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -544,25 +524,25 @@
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 1,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-10T15:11:23+00:00"
+   "at": "2026-12-10T15:14:29+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T15:11:23+00:00"
+   "at": "2026-12-10T15:13:55+00:00"
   }
  },
  "fw": {
-  "at": 1796915434,
+  "at": 1796915556,
   "s": [
    [
     "main",
@@ -906,15 +886,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-6936/Odalys",
-    "building",
-    1796915364,
-    [],
     0,
     0
    ],
@@ -1278,7 +1249,7 @@
   "x": [
    "held",
    "T-4188",
-   16844,
+   16846,
    10
   ]
  },
@@ -1300,15 +1271,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T09:36:43-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T10:09:24-05:00"
   },
   {
    "w": "Operator",
@@ -1349,12 +1311,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 4,
-  "total": 5,
-  "at": "10:11 AM",
+  "lanes": 3,
+  "total": 4,
+  "at": "10:14 AM",
   "why": "",
-  "at_iso": "2026-12-10T15:11:00+00:00",
+  "at_iso": "2026-12-10T15:14:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:14 AM ET</p></section>"
  }
 }

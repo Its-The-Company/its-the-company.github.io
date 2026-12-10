@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T05:02:18.616263+00:00",
+ "at": "2026-12-10T05:07:48.204329+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7934 review fixes",
    "model": "opus",
    "started": "2026-12-10T03:58:02.717Z",
-   "seconds": 3855,
+   "seconds": 4185,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[build] T-7992 premade multiplayer lobby",
    "model": "opus",
    "started": "2026-12-10T04:44:25.977Z",
-   "seconds": 1072,
+   "seconds": 1402,
    "finished": null
   },
   {
@@ -58,11 +58,19 @@
    "task": "[build] T-7996 CloudKit shared data",
    "model": "opus",
    "started": "2026-12-10T04:57:11.464Z",
-   "seconds": 307,
+   "seconds": 636,
+   "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] CloudKit and Game Center setup steps",
+   "model": "opus",
+   "started": "2026-12-10T05:03:55.609Z",
+   "seconds": 232,
    "finished": null
   }
  ],
- "who": "Odalys, Idris, Pernille",
+ "who": "Odalys, Idris, Pernille, Wrenna",
  "recent": [
   {
    "name": "pernille",
@@ -105,19 +113,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 28.0,
+   "pct": 29.0,
    "resets_at": "2026-12-10T01:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T00:00:50.313473-05:00",
+   "read_at": "2026-12-10T00:05:52.478516-05:00",
    "source": "live",
-   "left": 72.0,
+   "left": 71.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 68.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T00:00:50.313473-05:00",
+   "read_at": "2026-12-10T00:05:52.478516-05:00",
    "source": "live",
    "left": 32.0,
    "left_words": "of your weekly allowance left"
@@ -129,7 +137,7 @@
    "read_at": "2026-12-09T23:59:25.405527-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T00:00:50.313473-05:00"
+  "read_at": "2026-12-10T00:05:52.478516-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -149,20 +157,8 @@
   "week_pct": 103.3,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T05:02:00+00:00",
+  "read_at": "2026-12-10T05:08:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4477",
-    "w": "Idris",
-    "k": "build",
-    "t": "People build a widget from blocks without code",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-09T20:33:00-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-4187",
@@ -216,14 +212,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T23:59:00-05:00",
+   "at": "2026-12-10T00:06:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T00:02:00-05:00",
+  "at": "2026-12-10T00:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -264,17 +260,17 @@
    "next": []
   },
   {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
-   "model": null,
-   "since": null,
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[research] CloudKit and Game Center setup steps",
+   "model": "opus",
+   "since": "2026-12-10T05:03:55.609Z",
    "next": []
   },
   {
-   "name": "Wrenna",
+   "name": "Ines",
    "state": "next",
-   "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
+   "task": "Ines with Idris, Pernille and Maren, P1, from Investor...",
    "model": null,
    "since": null,
    "next": []
@@ -316,6 +312,14 @@
     "at": "2026-12-10T04:57:11.464Z",
     "o": "c",
     "task": "T-7996"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "CloudKit and Game Center setup steps",
+    "m": "opus",
+    "at": "2026-12-10T05:03:55.609Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -479,22 +483,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T05:01:59Z",
+  "at": "2026-12-10T05:07:48Z",
   "s": {
    "T-7813": [
-    "mergeq",
-    "1st to merge",
-    1796875439436
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796879148204
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1796878259436
+    1796878248204
    ],
    "T-7894": [
-    "mergeq",
-    "3rd to merge",
-    1796877899436
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796879148204
    ]
   },
   "nm": {
@@ -517,11 +521,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T05:01:59Z",
+  "at": "2026-12-10T05:07:48Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 3,
+    "checking": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -529,15 +533,32 @@
     "parked": 10
    },
    "m": {
-    "checking": null,
+    "checking": 2,
     "inline": 17,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1469
+    "parked": 1475
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-7813"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ],
+    [
+     [
+      "T-7894"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -545,12 +566,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T05:02:00Z",
-    "ld": 1.37,
+    "at": "2026-12-10T05:07:26Z",
+    "ld": 3.62,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.2,
+     18.5,
      228.3
     ],
     "ss": [
@@ -560,15 +581,19 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T04:43:40Z",
-    "ld": 27.06,
+    "at": "2026-12-10T05:05:22Z",
+    "ld": 34.21,
     "c": 12,
-    "sb": 0,
+    "sb": 3,
     "dk": [
-     426.8,
+     429.5,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -598,15 +623,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T05:02:18+00:00"
+   "at": "2026-12-10T05:07:48+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T05:02:12+00:00"
+   "at": "2026-12-10T05:07:48+00:00"
   }
  },
  "fw": {
-  "at": 1796878896,
+  "at": 1796879168,
   "s": [
    [
     "main",
@@ -874,44 +899,6 @@
    ],
    [
     "a",
-    "T-4477/Idris",
-    "building",
-    1796866380,
-    [
-     [
-      "T-7954",
-      1,
-      1796866380,
-      1,
-      0
-     ],
-     [
-      "T-7930",
-      1,
-      1796866380,
-      1,
-      0
-     ],
-     [
-      "T-7462",
-      1,
-      1796866380,
-      0,
-      1
-     ],
-     [
-      "T-7801",
-      1,
-      1796866380,
-      0,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4187/Idris",
     "building",
     1796868357,
@@ -940,6 +927,13 @@
     "building",
     1796868733,
     [
+     [
+      "T-7666",
+      1,
+      1796868733,
+      1,
+      0
+     ],
      [
       "T-7274",
       1,
@@ -983,13 +977,6 @@
       0
      ],
      [
-      "T-7666",
-      1,
-      1796868733,
-      0,
-      1
-     ],
-     [
       "T-7785",
       1,
       1796868733,
@@ -1008,6 +995,15 @@
   ],
   "pr": 1,
   "q": [
+   [
+    "T-4477",
+    [
+     "T-7462",
+     "T-7801"
+    ],
+    0,
+    ""
+   ],
    [
     "T-4183",
     [
@@ -1086,7 +1082,7 @@
   "x": [
    "held",
    "T-4188",
-   16235,
+   16240,
    15
   ]
  },
@@ -1098,16 +1094,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-09T23:56:40-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-09T20:33:00-05:00"
+   "at": "2026-12-10T00:03:59-05:00"
   },
   {
    "w": "Operator",
@@ -1116,7 +1103,16 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-09T21:05:57-05:00"
+   "at": "2026-12-09T20:33:00-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Inbox \u2013 Evan's 12:06 AM Message on GitHub",
+   "at": "2026-12-10T00:06:34-05:00"
   },
   {
    "w": "Operator",
@@ -1124,21 +1120,33 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-09T21:12:13-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-10T04:55:25Z",
-  "seconds": 74.0
+  "sent": "2026-12-10T05:03:03Z",
+  "seconds": 55.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7575714657",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "This is great, and a massive..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1147,13 +1155,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
-  "lanes": 3,
+  "main": 4,
+  "lanes": 2,
   "total": 6,
-  "at": "12:02 AM",
+  "at": "12:08 AM",
   "why": "",
-  "at_iso": "2026-12-10T05:02:00+00:00",
+  "at_iso": "2026-12-10T05:08:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 12:08 AM ET</p></section>"
  }
 }

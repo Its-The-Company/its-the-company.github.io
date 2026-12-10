@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T20:25:33.658675+00:00",
+ "at": "2026-12-10T20:28:40.819359+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7934 chart replay",
    "model": "",
    "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 8565,
+   "seconds": 8752,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 4970,
+   "seconds": 5157,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[test] T-8102 edit-mode screenshot fix",
    "model": "opus",
    "started": "2026-12-10T20:23:12.292Z",
-   "seconds": 141,
+   "seconds": 328,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 118.32,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T20:25:00+00:00",
+  "read_at": "2026-12-10T20:28:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -191,7 +191,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T15:25:00-05:00",
+  "at": "2026-12-10T15:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -445,27 +445,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T20:25:33Z",
+  "at": "2026-12-10T20:28:23Z",
   "s": {
    "T-8104": [
     "mergeq",
     "1st to merge",
-    1796930253658
+    1796930303646
    ],
    "T-5795": [
     "mergeq",
     "2nd to merge",
-    1796933373658
+    1796933363646
    ],
    "T-7255": [
     "mergeq",
     "3rd to merge",
-    1796933973658
+    1796933963646
    ],
    "T-7407": [
     "mergeq",
     "4th to merge",
-    1796932713658
+    1796932703646
    ],
    "T-4184": [
     "merged",
@@ -502,7 +502,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T20:25:33Z",
+  "at": "2026-12-10T20:28:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -515,12 +515,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 21,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
-    "held": 13,
+    "held": 15,
     "retry": null,
-    "parked": 3444
+    "parked": 3447
    },
    "cur": [],
    "ld": [
@@ -530,12 +530,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T20:25:06Z",
-    "ld": 1.76,
+    "at": "2026-12-10T20:28:00Z",
+    "ld": 2.16,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.7,
+     23.1,
      228.3
     ],
     "ss": [
@@ -567,7 +567,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T20:14:21+00:00",
+   "counted": "2026-12-10T20:25:48+00:00",
    "by": {
     "app": {
      "n": 5,
@@ -585,15 +585,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T20:25:33+00:00"
+   "at": "2026-12-10T20:28:40+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T20:25:33+00:00"
+   "at": "2026-12-10T20:28:23+00:00"
   }
  },
  "fw": {
-  "at": 1796934175,
+  "at": 1796934300,
   "s": [
    [
     "main",
@@ -653,8 +653,23 @@
     "T-4193",
     "held",
     1796312491,
-    [],
-    2,
+    [
+     [
+      "T-0556",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-2943",
+      5,
+      1796898152,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -721,15 +736,6 @@
    ],
    [
     "main",
-    "T-6728",
-    "building",
-    1796933907,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-7838",
     "held",
     1796933998,
@@ -740,8 +746,8 @@
    [
     "main",
     "T-8102",
-    "held",
-    1796933998,
+    "building",
+    1796934200,
     [],
     0,
     0
@@ -775,7 +781,7 @@
   ],
   "mh": [
    1,
-   1796933998,
+   1796934200,
    0
   ],
   "pr": 1,
@@ -1225,8 +1231,8 @@
   "x": [
    "held",
    "T-4188",
-   17157,
-   15
+   17159,
+   14
   ]
  },
  "operators": [
@@ -1280,10 +1286,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "3:25 PM",
+  "at": "3:28 PM",
   "why": "",
-  "at_iso": "2026-12-10T20:25:00+00:00",
+  "at_iso": "2026-12-10T20:28:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:28 PM ET</p></section>"
  }
 }

@@ -23,20 +23,19 @@ Updated Thu Dec 10 by Odalys (T-7481). The paragraph under "As read on Dec 6" is
 - **Which are on.** Four, all from Anthropic's official directory (`claude-plugins-official`): swift-lsp,
   pr-review-toolkit, claude-code-setup and frontend-design (the last for the site). Evan approved every plugin this
   review recommends, the UI-design ones included (#325 c7453318051, 1:56 AM ET Sun Dec 6, log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md).
-  - **On in the main account's user settings** (`~/.claude/settings.json` on the Mac mini), since Sun Dec 6 about
-    10:12 AM ET, when Evan put them there himself (#471). Read again Dec 10: all four `true`. A session on the main
-    account loads them; the other accounts don't read that file.
-  - **Not yet in the repository's `.claude/settings.json`.** Evan typed the same four lines into it from a Mac mini
-    session at 10:20 AM ET Dec 6 (commit 376e1aa5f1), and `rules/file-guard.sh` put the file back at 5:02 PM ET
-    (9eff1b362a, "restore Investor-owned files a session changed"): the guard can't tell an Investor's edit typed
-    into a session from the session's own. That fault is T-8038 on the board.
-  - **Proposal #488** ((private) posted Dec 10) adds the same
-    four lines to the repository file through the applier. Since #472 (T-7507) the applier may add `enabledPlugins`
-    entries. The settings are on the applier's never-automatic list, so #488 needed Evan's own **approve**: he wrote
-    it at 7:06 AM ET Thu Dec 10 ((private)).
-    The applier's dry run at about 8:19 AM ET says "#488: applied as (dry run) (approved by an Investor)": it applies
-    on the applier's next run between sessions. Until then the repository file has no `enabledPlugins`. Once it
-    applies, every account's sessions load the four.
+  - **On in the repository's `.claude/settings.json`**, so every session here, on any account, is set to load them.
+    Proposal #488 ((private)) added the four `enabledPlugins` lines
+    through the applier; since #472 (T-7507) the applier may add `enabledPlugins` entries. The settings are on its
+    never-automatic list, so #488 needed Evan's own **approve**: he wrote it at 7:06 AM ET Thu Dec 10
+    ((private)). The applier applied it
+    between sessions at 12:05 PM ET Thu Dec 10, as commit 081e34b3b6, and said so on #488. Read again Dec 10: all four
+    `true` in the file. To undo: `git revert 081e34b3b6`.
+  - **Also on in the main account's user settings** (`~/.claude/settings.json` on the Mac mini), since Sun Dec 6
+    about 10:12 AM ET, when Evan put them there himself (#471). Read again Dec 10: all four `true`.
+  - Before #488: Evan typed the same four lines into the repository file from a Mac mini session at 10:20 AM ET
+    Dec 6 (commit 376e1aa5f1), and `rules/file-guard.sh` put the file back at 5:02 PM ET (9eff1b362a, "restore
+    Investor-owned files a session changed"): the guard can't tell an Investor's edit typed into a session from the
+    session's own. That fault is T-8038 on the board.
 - **Still out:** Apple's xcode plugin and the UI Unslop, each waiting on a reading (below, "Which are on"), each to
   come as its own proposal.
 
@@ -225,13 +224,14 @@ Model, the UI Unslop, security-guidance, pyright-lsp, superpowers, frontend-desi
 **On:** swift-lsp, pr-review-toolkit, claude-code-setup and frontend-design. Evan's standing approval
 (#325 c7453318051) moved frontend-design up from "later" to join the first three, for the site. None of the four
 spends money; each is prompts only, except swift-lsp, which starts Apple's `sourcekit-lsp`, already on the Mac mini.
-Where each is on, and proposal #488 for the repository file, is in "Where we stand today" above.
+All four are in the repository's `.claude/settings.json` (proposal #488, applied as 081e34b3b6 at 12:05 PM ET
+Thu Dec 10), so every session here, on any account, is set to load them; the details are in "Where we stand today" above.
 
 How it got here: on Dec 6 at about 2:20 AM ET the applier refused any settings diff that added a new top-level key,
 `enabledPlugins` included, even with an approve, so no proposal was posted then (copy T-7481-odalys, e8adf0c465).
 Evan then chose "A today and B after" (#325 c7457664614): A, he turned them on by hand (the user settings, and the
 repository file the guard later put back); B, the applier learned to add plugins (T-7507, proposal #472, applied as
-a2116ea1cb). #488 is the first plugin proposal on that road.
+a2116ea1cb). #488 was the first plugin proposal on that road, and it applied.
 
 **Still to read, xcode (Apple), T-8039.** Its tool list. The names come from Xcode's own MCP service at run time
 (`xcrun mcpbridge`, a `tools/list` call), which needs a running Xcode app and may raise Xcode's permission prompt (a

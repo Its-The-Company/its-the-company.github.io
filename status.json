@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T13:16:06.873777+00:00",
+ "at": "2026-12-10T13:19:09.620070+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,20 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 4714,
+   "seconds": 4897,
    "finished": null
-  },
+  }
+ ],
+ "who": "Odalys",
+ "recent": [
   {
    "name": "odalys",
    "task": "[build] T-7934 replay and finish",
    "model": "",
    "started": "2026-12-10T11:57:42.992Z",
-   "seconds": 4703,
-   "finished": null
-  }
- ],
- "who": "Odalys x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-10T13:18:43.322000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-7996 CloudKit shared data",
@@ -59,21 +59,13 @@
    "started": "2026-12-10T11:57:12.388Z",
    "seconds": null,
    "finished": "2026-12-10T11:59:21.495000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7989 function place finish",
-   "model": "",
-   "started": "2026-12-10T10:44:21.593Z",
-   "seconds": null,
-   "finished": "2026-12-10T11:56:08.590000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 350,
-  "blocked_count": 10
+  "runnable_count": 351,
+  "blocked_count": 9
  },
  "meter": {
   "five_hour": {
@@ -121,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T13:16:00+00:00",
+  "read_at": "2026-12-10T13:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -132,6 +124,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T07:31:21-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-7481",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Turn on the plugins Evan approved",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T08:18:31-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -168,7 +172,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -177,14 +181,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T08:15:00-05:00",
+   "at": "2026-12-10T08:19:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T08:16:00-05:00",
+  "at": "2026-12-10T08:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -195,7 +199,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 11.6 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-10T05:36:05.930546-05:00"
  },
@@ -258,14 +262,6 @@
     "at": "2026-12-10T11:57:32.010Z",
     "o": "i",
     "task": "T-8006"
-   },
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Add a chart block for bars, lines and rings",
-    "at": "2026-12-10T11:57:42.992Z",
-    "o": "c",
-    "task": "T-7934"
    }
   ],
   "src": "plan",
@@ -355,10 +351,10 @@
    }
   ],
   "count": {
-   "next": 350,
+   "next": 351,
    "wait": 1,
-   "blocked": 9,
-   "you": 4
+   "blocked": 8,
+   "you": 3
   },
   "fin": {
    "n": 13,
@@ -429,33 +425,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T13:15:58Z",
+  "at": "2026-12-10T13:19:09Z",
   "s": {
    "T-8059": [
     "mergeq",
     "1st to merge",
-    1796906698375
+    1796906709620
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1796906038375
+    1796906049620
    ],
-   "T-8048": [
-    "mergeq",
-    "3rd to merge",
-    1796906938375
+   "T-7481": [
+    "merged",
+    "on main 3:08 AM ET",
+    1796890093000,
+    "Odalys"
    ]
   },
   "nm": {
    "T-8059": "Bring the Mac mini load back down",
    "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-8048": "Keep the main account's three places full"
+   "T-7481": "Turn on the plugins Evan approved"
   },
   "wk": {
    "T-8059": "Odalys",
    "T-4184": "Idris",
-   "T-8048": "Odalys",
+   "T-7481": "Odalys",
    "T-6253": "Ines",
    "T-7992": "Idris",
    "T-5982": "Odalys",
@@ -471,11 +468,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T13:15:58Z",
+  "at": "2026-12-10T13:19:09Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -484,12 +481,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 39,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2542
+    "parked": 2546
    },
    "cur": [],
    "ld": [
@@ -499,12 +496,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T13:15:37Z",
-    "ld": 10.57,
+    "at": "2026-12-10T13:18:43Z",
+    "ld": 8.0,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.6,
+     22.5,
      228.3
     ],
     "ss": [
@@ -536,15 +533,15 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T13:06:28+00:00",
+   "counted": "2026-12-10T13:17:12+00:00",
    "by": {
     "app": {
-     "n": 6,
+     "n": 7,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 3,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -554,15 +551,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T13:16:06+00:00"
+   "at": "2026-12-10T13:19:09+00:00"
   },
   "bl": {
-   "n": 10,
-   "at": "2026-12-10T13:15:58+00:00"
+   "n": 9,
+   "at": "2026-12-10T13:19:09+00:00"
   }
  },
  "fw": {
-  "at": 1796908394,
+  "at": 1796908645,
   "s": [
    [
     "main",
@@ -957,12 +954,17 @@
     "T-4477",
     1796907854,
     669
+   ],
+   [
+    "T-8048",
+    1796908718,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   16727,
+   16731,
    12
   ]
  },
@@ -982,8 +984,17 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Inbox \u2013 Evan's 8:18 AM Message on GitHub",
+   "at": "2026-12-10T08:19:12-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T07:44:54-05:00"
+   "at": "2026-12-10T08:18:31-05:00"
   },
   {
    "w": "Operator",
@@ -999,13 +1010,25 @@
   "sent": "2026-12-10T12:51:59Z",
   "seconds": 108.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7587321932",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "We approve running inside the widget..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1014,13 +1037,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
-  "lanes": 2,
+  "main": 1,
+  "lanes": 3,
   "total": 4,
-  "at": "8:16 AM",
+  "at": "8:19 AM",
   "why": "",
-  "at_iso": "2026-12-10T13:16:00+00:00",
+  "at_iso": "2026-12-10T13:19:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:16 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:19 AM ET</p></section>"
  }
 }

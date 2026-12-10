@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T18:26:36.415280+00:00",
+ "at": "2026-12-10T18:29:11.155557+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay on main",
    "model": "",
    "started": "2026-12-10T17:29:07.201Z",
-   "seconds": 3449,
+   "seconds": 3603,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-7934 chart replay",
    "model": "",
    "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 1428,
+   "seconds": 1583,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7989 reload path fix",
    "model": "",
    "started": "2026-12-10T17:17:01.433Z",
-   "seconds": 4174,
+   "seconds": 4329,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 358,
+  "runnable_count": 355,
   "blocked_count": 10
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 115.33,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T18:26:00+00:00",
+  "read_at": "2026-12-10T18:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -149,18 +149,6 @@
     "at": "2026-12-10T10:37:18-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-5795",
-    "w": "Pernille",
-    "k": "build",
-    "t": "The 1.0 showcase premades are built and in the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T12:22:32-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -203,14 +191,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T13:25:00-05:00",
+   "at": "2026-12-10T13:27:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T13:26:00-05:00",
+  "at": "2026-12-10T13:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -372,30 +360,42 @@
   ],
   "done": [
    {
-    "w": "Odalys",
-    "t": "The app tasks graph now shows when one account is working another account's area (and which...",
-    "at": "2026-12-10T12:56:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "a branch handed to a spare no longer waits for one of the account's three sessions to end before...",
-    "at": "2026-12-10T12:29:00-05:00"
+    "w": "Idris",
+    "t": "A Small and a Large dot widget on the iPhone 17e Simulator each moved the dot to every square...",
+    "at": "2026-12-10T13:27:00-05:00"
    },
    {
     "w": "Pernille",
-    "t": "When you send an Edit with AI request and switch to another app, the request now keeps running...",
-    "at": "2026-12-10T12:29:00-05:00"
+    "t": "The time-of-day transit widget was watched on the test iPhone showing all four of its views, and...",
+    "at": "2026-12-10T13:27:00-05:00"
+   },
+   {
+    "w": "Maren",
+    "t": "The designer checked the built time-of-day transit widget against its drawings and found that it...",
+    "at": "2026-12-10T13:27:00-05:00"
    }
   ],
   "count": {
-   "next": 358,
+   "next": 355,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 3,
+   "n": 6,
    "rows": [
+    [
+     "T-7006",
+     "Build a dot that moves where..."
+    ],
+    [
+     "T-4673",
+     "Build the time-of-day..."
+    ],
+    [
+     "T-4766",
+     "Draw the frames for the..."
+    ],
     [
      "T-6936",
      "Keep the task graph current..."
@@ -450,7 +450,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T18:26:27Z",
+  "at": "2026-12-10T18:29:11Z",
   "s": {
    "T-8102": [
     "mergetest",
@@ -479,13 +479,16 @@
    "T-8102": "Idris",
    "T-7481": "Odalys",
    "T-4477": "Idris",
+   "T-7006": "Idris",
+   "T-4673": "Pernille",
+   "T-4766": "Maren",
    "T-6936": "Odalys",
    "T-8085": "Odalys",
    "T-8093": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T18:26:27Z",
+  "at": "2026-12-10T18:29:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -494,7 +497,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 10
+    "parked": 9
    },
    "m": {
     "checking": null,
@@ -503,7 +506,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2274
+    "parked": 2856
    },
    "cur": [],
    "ld": [
@@ -513,12 +516,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T18:26:28Z",
-    "ld": 10.06,
+    "at": "2026-12-10T18:28:23Z",
+    "ld": 8.28,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.3,
+     16.2,
      228.3
     ],
     "ss": [
@@ -568,15 +571,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T18:26:36+00:00"
+   "at": "2026-12-10T18:29:11+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T18:26:36+00:00"
+   "at": "2026-12-10T18:29:11+00:00"
   }
  },
  "fw": {
-  "at": 1796927139,
+  "at": 1796927260,
   "s": [
    [
     "main",
@@ -689,8 +692,30 @@
     "T-4181",
     "held",
     1796824275,
-    [],
-    8,
+    [
+     [
+      "T-0678",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-4280",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-1882",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    5,
     0
    ],
    [
@@ -698,8 +723,44 @@
     "T-5797",
     "held",
     1796795280,
-    [],
-    5,
+    [
+     [
+      "T-5662",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-5829",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-5830",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7015",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7042",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -789,39 +850,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-5795/Pernille",
-    "building",
-    1796923352,
-    [
-     [
-      "T-6890",
-      1,
-      1796923352,
-      1,
-      0
-     ],
-     [
-      "T-7004",
-      1,
-      1796923352,
-      1,
-      1
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-4840/Idris",
-    "building",
-    1796927122,
-    [],
     0,
     0
    ],
@@ -1223,12 +1251,17 @@
     "T-7481",
     1796925530,
     0
+   ],
+   [
+    "T-5795",
+    1796927261,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   17039,
+   17041,
    10
   ]
  },
@@ -1276,15 +1309,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T12:22:32-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-10T13:00:32-05:00"
   }
  ],
@@ -1306,12 +1330,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "1:26 PM",
+  "lanes": 4,
+  "total": 7,
+  "at": "1:30 PM",
   "why": "",
-  "at_iso": "2026-12-10T18:26:00+00:00",
+  "at_iso": "2026-12-10T18:30:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:30 PM ET</p></section>"
  }
 }

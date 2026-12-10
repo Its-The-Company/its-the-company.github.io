@@ -1,11 +1,11 @@
 ---
 layout: "default"
-title: "T-7004 handoff (Idris, lane b, 2026-12-10 1:30 PM ET)"
+title: "T-7004 handoff (Idris, lane b, 2026-12-10 3:00 PM ET; first written 1:30 PM)"
 section: "documents"
 description: "No figures were taken in this session. Nothing in the product changed. Read this before the next session on T-7004."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7004-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/T-7004-handoff.md</code></span></div><h1>T-7004 handoff (Idris, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b, 2026-12-10 1:30 PM ET)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/T-7004-handoff.md</code></span></div><h1>T-7004 handoff (Idris, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b, 2026-12-10 3:00 PM ET; first written 1:30 PM)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -41,7 +41,21 @@ The T-5865 gate refused the iOS 26 run with `tools/xc_run.sh --here` twice, both
 
 The runner can't carry an id= run on iOS 26 either, because it has no iOS 26 device.
 
-## Next session, in order
+## 3:00 PM session (T-5795 session 3): refused again, no figures
+- A local build-for-testing of this copy (with the pet patch) for the 17e is green:
+  ops/runs/xcodebuild-20261210-134752.log. It is what the next `--here` run tests without building.
+- One boot was to carry the 17e seen run (chess, the pet's three sizes, PremadesTests, PremadeSnapshotTests), with
+  the host poller started first on FCC3968B (scratch T-5795-idris/t7004-17e/; it read nothing, no Simulator booted,
+  and was stopped). The T-5865 gate refused it twice with `--here`, exit 75, so nothing ran:
+  - 1:59 PM: CPU 0% idle, load 42.3 1-min, 34.6 5-min, no Simulator up.
+  - 2:48 PM: CPU 0% idle, load 47.6 / 49.6, no Simulator up.
+  A watch of the CPU every ~28 s from 2:00 to 2:56 PM never read idle over 50% (0% at the end, load5 31-50). The load
+  was other work on the Mac mini, not this lane's (no xcodebuild or Simulator of ours was running).
+- So the iOS 26 run on the 16e (62D4ADA0) was not tried either: it needs the same gate and a second boot. The device
+  is kept for the next session (still never booted); delete it when the step ends.
+- Nothing in chess-limits.md or premade-inputs.md s3.12 changed: there is no new figure to put in.
+
+## Next session, in order (unchanged; start when the Mac mini reads 40% idle or more)
 1. Start the poller with the Bash background option:
    `python3 -I pywidget/ios/scripts/tap_cost_poll.py 62D4ADA0-... <out>/poll.jsonl --stop <out>/stop`
 2. Run in the foreground:

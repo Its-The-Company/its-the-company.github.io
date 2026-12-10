@@ -70,7 +70,7 @@ Read from ops/v1_scope.json (its stamp is 2026-10-29, so a state may be newer on
 </div>
 
 
-**Cut to 1.1 per the scope file:** (the preview pane was cut here on the first scope file and is back in 1.0 since plan.md 11-04, and the Investors ruled on 12-01, T-6711, that previews always run) install from a file, share extension, and native packages (T-1085). I searched this draft for each; none appears in any claim or post draft, and numpy, Pillow and matplotlib appear only as things 1.0 lacks, with no date. **No refresh number appears anywhere.**
+**Cut to 1.1 per the scope file:** (the preview pane was cut here on the first scope file and is back in 1.0 since plan.md 11-04, and the Investors ruled on 12-01, T-6711, that previews always run) share extension and native packages (T-1085); install from a file was on this list and is in 1.0 since 2026-12-10 (T-8098, shipped by T-4192, chair's line T-6422), so it is no longer cut. I searched this draft for each; none appears in any claim or post draft, and numpy, Pillow and matplotlib appear only as things 1.0 lacks, with no date. **No refresh number appears anywhere.**
 
 Fills: NAME (#90) and [App Store link]. Pro's name is **NAME Pro**, the approved Pro screen's eyebrow with #90's name in it.
 

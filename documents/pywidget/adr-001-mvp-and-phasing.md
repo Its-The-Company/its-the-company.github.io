@@ -118,7 +118,7 @@ Decisions 4, 5, 6, 8, 9, 10 and 15 to 28 were still open when this was written (
 - **The IDE gets no widget-driven limits.** Scripts in the app use the full runtime (r1 s6; ADR-007).
 - **Words.** A person's Projects are not "apps" or "mini apps" in any store text, review note or interface (r1 10-27 ruling, item 5). The manifest file is `pywidget.json` (r1 10-29 line). A widget shows its script's last run and is never called live (ADR-007 s10).
 - **Storage, not battery,** among the premades; weather only as a Shortcut recipe, with no third-party weather source by default (r1 10-25 9:16 PM rulings).
-- **Online pip** has no date until the reads in ADR-006 s10 and s12; install from file is not in 1.0 (plan 11-04).
+- **Online pip** has no date until the reads in ADR-006 s10 and s12; ~~install from file is not in 1.0 (plan 11-04)~~ (struck 2026-12-10, Ines: install from file is in 1.0, shipped by T-4192; chair's dated line in plan.md, T-6422, which supersedes the 11-04 line).
 - **Every 1.0 part has a row in the App Review readiness matrix** before submission (r1 s6).
 
 ### 3.3 Not in 1.0

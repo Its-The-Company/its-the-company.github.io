@@ -25,7 +25,8 @@ and waits inside the call, up to a bound, then runs.
   merge of main.
 - Bound: `LAND_XC_QUEUE_WAIT_S` (seconds; the file's `wait_s`; default 1200, at most 1800; 0 turns the queue off for
   that call). The job's own wait (`seconds`, up to LIMIT_S 1800) comes after, so wait plus run stays under an agent's
-  3,600 s background call. When the bound runs out the call exits 75 as today, one `capped` row, one `queue_wait`
+  3,600 s background call. (Wrong, found 12-10: xc_route.py's wait is the check's limit plus 600 s or XC_CHECK_WAIT; three
+  calls ran past 3,600 s, two of them on their own budget. See After.) When the bound runs out the call exits 75 as today, one `capped` row, one `queue_wait`
   row (outcome `bound`).
 - Place: the caller is written to `<git common>/xc-check/waiting.json` with its arrival time kept, its pid and a
   heartbeat at every poll (POLL_S, 20 s). It holds no lock between polls: the admission lock (T-7194 (2)) is taken
@@ -74,10 +75,83 @@ nothing and had to be repeated.
 
 ## After
 
-(The Operator fills this a day after the switch is on: the same table for the 24 hours after the flip, with the flip's
-time, from the same two files. Wanted: `capped` rows and `check waiting` answers down to the bound-outs only;
-`queue_wait` rows by outcome (place / bound / gone) and their median `waited_s`; checks run and results read per
-hour against the day before; any `queue_wait` outcome `bound` with its task, and anything a waiter held up.)
+Measured 12-10 from the main checkout's ops/metrics/land_xc.jsonl and xc_route.jsonl (all rows by `at`), with the
+same counts as Before (re-run on the Before day, they give its figures exactly). The switch went on for all at
+12:51:14 PM ET 12-08 (dbaff66096) and stayed on, so the window is 12-08 12:51 PM to 12-09 12:51 PM ET (24 h). The
+code that ran in it was 815f93a03f's: T-7946's change (4:39 PM ET 12-09) came after the window; T-7795's and T-7796's
+(12-08) sit behind switches that were off.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: After, scrolls sideways" style="--tw:960px" markdown="1">
+
+| 24 hours | Before: 12-07 7:00 AM to 12-08 7:00 AM ET | After: 12-08 12:51 PM to 12-09 12:51 PM ET |
+|---|---|---|
+| `capped` rows (turn-aways) | 925 (worker 892, unknown 33; 185 name a waiter ahead) | 183 (worker 181, unknown 2): 170 bound-outs, 13 on the old path |
+| per hour | 38.5 | 7.6 |
+| xc_route answers `check waiting` | 934 | 194 |
+| `queue_wait` rows: place / bound / gone | none (no queue) | 125 / 170 / 0 |
+| median `waited_s`: place / bound | - | 1,406.6 s (job's run included, see below) / 1,193.2 s |
+| in-work checks queued (`queued`, why `check`, who worker) | 162 (6.75 an hour) | 149 (6.21 an hour) |
+| pre-merge check results read (`result`, id chk-*) | 173 (7.21 an hour): 118 passed, 49 failed, 6 timed out | 158 (6.58 an hour): 98 passed, 53 failed, 7 timed out |
+| xc_route answers `checked` / `ran` | 173 / 69 | 138 / 62 |
+| `waited_out` rows (job queued, its caller's wait ran out) | 30 (9 of them chk-*) | 15 (11 of them chk-*) |
+| distinct tasks turned away | 43 | 36 |
+| merge.sh's checks queued; queued to start, median (max), over those with a result | 8; 27 s (101 s), 8 of 8 | 22; 18 s (235 s), 19 of 22 |
+| pre-merge check run (`result` `seconds`), median | 493.9 s | 396.5 s |
+
+</div>
+
+
+The two turn-away counts agree: `check waiting` is the `capped` rows plus the chk-* `waited_out` rows in both
+windows (934 = 925 + 9; 194 = 183 + 11; the xc_route rows that carry a job id are exactly the 9 and the 11).
+
+The 13 old-path rows (no `outcome`) all fall 12:52 PM to 1:38 PM ET 12-08, the first 47 minutes, from four tasks
+(T-7800 7, T-7775 4, T-7422 1, T-7519 1): copies that had not yet merged main and still read the switch off, the
+known limit above. From 1:38 PM ET 12-08 to the window's end every `capped` row is a bound-out.
+
+Bound-outs (`queue_wait` outcome `bound`, each with its own `capped` row; same tasks and counts in both): 170 rows
+from 34 tasks. T-7472 26; T-7462 16; T-7406 13; T-7836 11; T-7758 10; T-4184 9; T-7877 8; T-4477 6; T-7857 6;
+T-7471 5; T-4673 5; T-7878 5; T-4186 4; T-7588 3; T-7573 3; T-7490 3; T-0866 3; T-7718 3; T-7042 3; T-7775 3;
+T-7519 3; T-7666 3; T-7894 3; T-7779 2; T-7785 2; T-6937 2; T-7004 2; T-7889 2; T-7006 1; T-5797 1; T-7829 1;
+T-7843 1; T-4187 1; T-7895 1. 162 ran out near the 1,200 s bound, 8 near 1,790 s (callers that set a longer bound).
+At the bound-out 159 had nobody queued ahead of them (`queue_ahead` 0): they lost to the places, not to the line. In
+40 of the 170 one place was held by a note with no account (`held` "None"); 19 of those 40, and 35 of all 170, read 3
+live against the cap of 2. 39 of the 40 (and 39 of all 170) fell while one of merge.sh's checks was running (its
+`result` row's `started` to its `at`). Merge.sh's checks queued went from 8 to 22. T-7946 found on 12-09 that land_xc
+counted merge.sh's check jobs against the in-work cap and changed that; its effect is not in these figures. The other
+131 bound-outs fell with no merge.sh check running (130 with every holder an account).
+
+What `waited_s` means on a `place` row: it runs from the call's start until the call returns, and the call returns
+after the job has run and its result is read (116 of 123 place rows joined to their job have the result before the
+row). So the 1,406.6 s median is the wait plus the run. The wait alone, from arrival to the job's `queued` row (same
+task and account, the first one inside the row's span; 123 of 125 rows join): median 817 s, p90 1,172 s, max 1,492 s.
+
+What a waiter held up: nothing found. No waiter left as `gone`; merge.sh's checks, which never wait here, started a
+median 18 s after queueing (27 s the day before). But three calls that got a place ran past the 3,600 s an agent's
+background call allows, all UI-class checks (`only_testing` of 6 to 12 PyWidgetUITests classes): T-4477 (a3; queued
+7:41 PM ET 12-08 after 400 s in line; no result row; its caller's job wait, 6,000 s, ran out at 9:21 PM ET; `waited_s`
+6,391.8) and T-7462 twice (a2; jobs queued 6:37 AM and 7:22 AM ET 12-09 after about 1,170 s and 1,040 s in line, both
+timed out, after 3,291 s and 3,076 s; the callers' job waits, 3,890 s and 3,441 s, ran out; `waited_s` 5,054.9 and
+4,473.8). The `waited_out` row's `seconds` is the job wait the caller set, not time measured. Two of the three (6,000 s
+and 3,890 s) were over an hour on their own check budget, with no queue; the queue pushed the third over (1,040 s in
+line plus 3,441 s). "What changed" above says the job's own wait is at most LIMIT_S 1,800 s, so wait plus run stays
+under 3,600 s. That was wrong: tools/xc_route.py waits the check's limit plus 600 s (2,400 s for a unit check; a UI
+class's own budget, T-5872, for a UI check) or XC_CHECK_WAIT, and nothing in the queue shortens it by the time spent
+in line. A board line, T-8125, takes both this and the `waited_s` meaning (tools/land_xc.py is not changed here).
+
+The first on-spell, 8:42 AM to 10:38 AM ET 12-08, lies outside both windows and left no `capped` and no `queue_wait`
+rows. In the off-spell after it (10:38 AM to 12:51 PM ET) there were 53 old-path `capped` rows and 3 `place` rows from
+copies that still had the switch on.
+
+Was the wanted result met? In form, yes after the first 47 minutes: from 1:38 PM ET 12-08 every turn-away was a
+bound-out, and no caller was turned away before its bound ran out. Over the full 24 hours, no: 13 turn-aways
+were not bound-outs. In effect, only partly: turn-aways fell from 925 to 183 and `check waiting` from 934 to 194 (about
+one turn-away for each check read, against 5.3 the day before), but 170 bound-outs remain, each after about 20 minutes
+of waiting, and distinct tasks turned away fell only from 43 to 36. No more checks finished an hour: queued 6.75 to 6.21,
+results 7.21 to 6.58 (the median run itself was shorter, 494 s to 397 s). The queue changed who waits and how, not how
+many places there are. 39 of the 170 bound-outs fell while a merge.sh check held a place, which T-7946 stopped counting
+after this window; the other 131 fell with no merge.sh check running, which that change does not touch. Whether bound-outs fall
+is T-7784's measurement.
 
 Flip steps: one real job through it first (the file set to `{"on": true}` in one checkout only), read its `queue_wait`
 row and that waiting.json lost its entry, then on for all.

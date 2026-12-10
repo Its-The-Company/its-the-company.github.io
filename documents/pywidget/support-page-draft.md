@@ -61,9 +61,9 @@ Source: `runtime/pro-flags.json` (premades free or pro by id; `themes.on` false;
 
 ### 7. Which Python packages come with pywidget 1.0, and which wait for 1.1?
 
-pywidget 1.0 includes these pure-Python packages: requests, urllib3, idna, certifi, charset-normalizer, jedi, parso and pyflakes. NumPy, Pillow and matplotlib are not in 1.0; they come in 1.1. 1.0 has no online package install: you cannot download a package inside the app. Install from a file is a stretch goal that moves to 1.1 if it misses its date.
+pywidget 1.0 includes these pure-Python packages: requests, urllib3, idna, certifi, charset-normalizer, jedi, parso and pyflakes. NumPy, Pillow and matplotlib are not in 1.0; they come in 1.1. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
 
-Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest.toml` (native tier entries are not staged); ADR-003 S1 trigger of 2026-10-29 ("numpy, Pillow and matplotlib ... are 1.1") and its table row on install in v1.0; ADR-006 s3. Whether `numpy` and the others fail cleanly on a phone is [unverified]. Whether install from a file ships is open as of this commit.
+Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest.toml` (native tier entries are not staged); ADR-003 S1 trigger of 2026-10-29 ("numpy, Pillow and matplotlib ... are 1.1") and its table row on install in v1.0; ADR-006 s3. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the chair's dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether `numpy` and the others fail cleanly on a phone is [unverified].
 
 ### 8. Which version of Python is it?
 

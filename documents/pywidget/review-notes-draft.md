@@ -25,14 +25,14 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or a Files folder)], and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor to read and edit first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends project files and the request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
+Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or Files)], or packages picked in Files, and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends project files and the request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
 
 RUNTIME
-CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. No compiled packages (such as numpy) and no package installer in this version. Native modules are signed frameworks in the bundle.
+CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
 [T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. The ctypes module and the Objective-C runtime bridge are removed from the build, so scripts cannot call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for the user's secrets. Location, motion and notifications are asked the first time a script needs them (purpose strings, system prompt); the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. No HealthKit, contacts, photos or calendar access.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for secrets. Location, motion and notifications are asked the first time a script needs them (purpose strings, system prompt); the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. No HealthKit, contacts, photos or calendar access.
 
 WIDGETS [G5: delete this section if widgets are cut]
 A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh only updates the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; no account needed; an optional token stays in the Keychain. [T-5829: Animated widgets (Pro) show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
@@ -83,7 +83,7 @@ DEMO (no account needed)
 </div>
 
 
-G3 (packages), G4 (Control Center) and G10 (install from file) are decided for 1.0: not in this version, and their sentences are gone (store page draft, section 7 rows 5, 24, 25).
+G3 (packages) and G4 (Control Center) are decided for 1.0: not in this version, and their sentences are gone (store page draft, section 7 rows 5, 24, 25). G10 (install from file) is in 1.0, so its sentence stays (2026-12-10, T-8098; ops/v1_scope.json "install-from-file"); the table rows below that call it failed are the 2026-10-30 reading.
 
 ## Animation (T-5831, Idris, 2026-12-01; draft)
 
@@ -161,7 +161,7 @@ Method as in store-page-draft.md section 7: **Confirmed** means I read the code 
 |---|---|---|
 | G3 numpy, Pillow, matplotlib bundled | `packages/manifest.toml`: all "pending T-0243", not pinned, so `pkg_stage.py` skips them; store page row 5 | **Failed.** Replaced by "not in this version" |
 | G4 Control Center control | No `ControlWidget` anywhere in App, Shared, Widget | **Failed.** Sentence and gate deleted |
-| G10 install from file | No installer in App; T-0212 dated 1.1 | **Failed** for the shipped form. "No package installer" stays, the other bracket is gone |
+| G10 install from file | No installer in App; T-0212 dated 1.1 | **Failed** for the shipped form at that HEAD (T-0212 landed later, 03a2225a3e; the RUNTIME sentence now says users add pure-Python packages from Files) |
 | "Each permission is asked ... with a purpose string" | Purpose strings only for location (When In Use) and motion in `App/Info.plist`; notifications use `requestAuthorization`; files use the picker; clipboard and Keychain have no prompt | **Failed.** Reworded per permission. Refusal handling confirmed in `LocationCall`, `NotificationsCall`, `PedometerCall` (PermissionDenied) |
 | "Settings > [Pro]" and Restore Purchases | No Settings screen (T-0657 open). The Pro screen is under More > "pywidget Pro" (`PyWidgetApp.swift`), shown only if `gates.sellsPro`; its link reads "Restore purchase" (`pro-strings.json`) | **Failed.** Now says More > pywidget Pro; Settings carries T-0657 |
 | "Examples > [Tip Splitter] > Run" | No Examples screen. iPad only: More > Open in New Window lists the 10 examples (`SceneFile.all`). iPhone has no entry (T-0811) | **Failed on iPhone.** iPad path stated; iPhone path carries T-0811 |
@@ -219,7 +219,7 @@ Recount 2026-12-02 (T-6859, Pernille), tools/store_copy_check.py --notes, every 
 its leading space. Cut to make room, no claim removed: "development environment" to "IDE"; "The app runs code from" to
 "Code comes from"; "Users write and run their own Python scripts, and" to "Users write and run their own Python;"; "in the app"
 after the bundled standard library; the numpy sentence to "No compiled packages (such as numpy) and no package installer
-in this version."; "inside" to "in" for native modules; "the user's own secrets" to "the user's secrets"; the permission
+in this version." (replaced 2026-12-10, see the recount below); "inside" to "in" for native modules; "the user's own secrets" to "the user's secrets"; the permission
 sentence to "Location, motion and notifications are asked the first time a script needs them (purpose strings, system
 prompt)"; "There is no HealthKit" to "No HealthKit"; "ship in the build" to "ship"; the GitHub token clause to "no account
 needed; an optional token stays in the Keychain."; "complete for writing and running your own Python" to "complete for the
@@ -233,6 +233,10 @@ Cut to make room, no claim removed: "to read and edit before running" to "to rea
 used only to update the user's widgets." to "Background refresh only updates the user's widgets."; "changes show as a diff,
 saved only on Keep" to "edits show as a diff, kept only on Keep" in the [T-6859] bracket. Four characters of headroom.
 
+Recount 2026-12-10 (T-8098, Ines), tools/store_copy_check.py --notes, every bracket in: 3998 characters, 3998 bytes, of 4,000 (3994 before). Install from a file is in 1.0 (ops/v1_scope.json "install-from-file"), so RUNTIME's "No compiled packages (such as numpy) and no package installer in this version." (78 characters) became "Users add pure-Python packages from Files; none downloaded; compiled ones refused." (82). Two characters of headroom.
+
+Recount 2026-12-10 (T-8098, Ines, after Pernille's review): the "Code comes from only two sources" sentence now names the packages picked in Files (", or packages picked in Files"), because user-added packages are code from the user's files and only the T-0355 bracket covered them. To pay for it: "(app storage or a Files folder)" became "(app storage or Files)", "Examples open in the editor to read and edit first." became "Examples open in the editor first.", and "the Keychain for the user's secrets" became "the Keychain for secrets". Same check, every bracket in: 3990 characters, 3990 bytes, of 4,000. Ten characters of headroom.
+
 T-7102 (Pernille, 2026-12-03): the [T-6859] bracket's "sends one file and the user's request" became "sends project
 files and the request" (Edit with AI now sends the files Claude reads in the chosen project). Recount, same check:
 3994 characters, 3994 bytes, of 4,000. Six characters of headroom.
@@ -242,13 +246,13 @@ files and the request" (Edit with AI now sends the files Claude reads in the cho
 Form as store-page-draft.md section 10. Scope is the B-staged re-plan (#142; ops/plans/pywidget/plan.md chair note 2026-11-04, Ines T-2354; ops/v1_scope.json as_of 2026-11-04T22:03). "Open line" is from `grep "^- \[.\]" ops/board.md` at 10:10 PM ET; "done" means the row is done and no line is needed, with the path. Source read at HEAD 858c96cfe, no build run. Where HEAD and a row disagree, HEAD is written here and the row goes to Ines (T-2381, T-2396). Freeze is 2026-11-30. A bracket whose line misses is deleted whole, never softened. This replaces the 2026-11-03 table, which was read against the old scope.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Scope map (T-1762, Wrenna, 2026-11-04 22:10 ET): each claim and demo step…, scrolls sideways" style="--tw:1869px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Scope map (T-1762, Wrenna, 2026-11-04 22:10 ET): each claim and demo step…, scrolls sideways" style="--tw:1920px" markdown="1">
 
 | Notes claim or demo step | v1_scope row | Row state | HEAD 858c96cfe | Open line that finishes it, or done path | At risk for 11-30 |
 |---|---|---|---|---|---|
 | Intro and RUNTIME: write and run Python; CPython and stdlib bundled | runtime | done | as row | done: ops/site-checks/alpha-rehearsal-2026-10-29/423fbf49/INDEX.md row A1 | no |
 | Bundled packages: requests, jedi, pyflakes | pure-packages | done | as row | done: same INDEX.md row A9 | no |
-| "Compiled packages such as numpy are not in this version, and there is no package installer" | native-packages, install-from-file | cut to 1.2 (B-staged); cut to 1.1 | none staged | done: stated as absent, which is true; no date for 1.2 goes in the notes | no |
+| "Compiled packages such as numpy are not in this version, and there is no package installer" | native-packages, install-from-file | cut to 1.2 (B-staged); cut to 1.1 (install-from-file is now in 1.0, 2026-12-10, T-8098: the sentence says users add pure-Python packages from Files) | none staged | done: compiled packages are stated as refused and pure-Python files as user-added (2026-12-10, T-8098: the old cell read "stated as absent, which is true"; install from file is shipped, T-4192, T-6422); no date for 1.2 goes in the notes | no |
 | T-0043 Simulator run + G8: ctypes and the ObjC bridge removed; Swift-only reach | bundle-strip | in progress | denylist is a build rule; no Release archive checked (ruling R2) | T-0043 (strip, Simulator escape run), G8, and T-2320 (b) puts the sentence behind that bracket | **yes**: out of the notes until T-0043 and G8 pass |
 | HOW CODE RUNS: types or pastes; examples open in the editor | editor, examples | done; done | as rows | done: App/PyWidgetApp.swift:584, :632 | no |
 | T-0355 bracket: "opens from their own files" | projects | in progress (stale) | ProjectsView with Import Files and Import Project ships (App/Projects/ProjectsView.swift; More > Projects, App/PyWidgetApp.swift:1028) | T-2381 (Ines marks the row); the bracket may stay on HEAD's evidence | no, on HEAD |
@@ -276,7 +280,7 @@ Form as store-page-draft.md section 10. Scope is the B-staged re-plan (#142; ops
 | Demo 4 follow-on: open its source | gallery | not started | no Open source action found | T-0901, T-2268 | **yes**: T-0191 bracket |
 | Demo 5: More > pywidget Pro, see and test the purchase | pro | done | as IN-APP PURCHASE row | done; G7 (human) | no |
 | In 1.0 now, not in the notes: preview pane and Run as widget; internet examples; Shortcut recipes; small website | preview-pane, internet-draw, shortcut-recipes, website-premades | in 1.0 (B-staged); not started (x3) | not built | T-0192, T-0048; T-2375; T-2376; T-0050. A notes sentence or demo step for any of them is added only after its line is on main | no: the notes claim none |
-| Moved out of 1.0: Builder, own AI keys, web projects, widget buttons, advanced libraries, Control Center, install from file, share extension | (versions 1.1, 1.2) | 1.1 or 1.2 | not in the build | none for 1.0 (T-2377, T-2378 hold them). The notes name only numpy as absent; **no demo step uses any of them**, so none is flagged (the T-0449 bracket is deleted, T-2320 (c)) | no |
+| Moved out of 1.0: Builder, own AI keys, web projects, widget buttons, advanced libraries, Control Center, share extension | (versions 1.1, 1.2) | 1.1 or 1.2 | not in the build | none for 1.0 (T-2377, T-2378 hold them). The notes say compiled packages are refused, and install from file is in 1.0 (2026-12-10, T-8098; T-6422); **no demo step uses any of them**, so none is flagged (the T-0449 bracket is deleted, T-2320 (c)) | no |
 | Not in the notes, by design: themes, traceback taps, completion, rating, a11y, tour | themes, traceback-taps, completion-lint, rating, a11y, tour | not started or in progress | not checked here | T-0272, T-0389, T-0656, T-0273, T-0025, T-0193 | no |
 
 </div>

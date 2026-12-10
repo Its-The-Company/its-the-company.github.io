@@ -38,7 +38,7 @@ Status is taken from the task board on 2026-10-28; the dates were re-checked on 
 | Editor themes (free, not Pro) | Designs approved (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, 2026-10-28). #87 (2026-10-30) put them in Pro; #410 option C (2026-11-30) made every editor theme free to everyone, so Pro does not include them. The picker is in Settings for every user and the Pro screen names no theme; the flag file's themes row stays off for 1.0 | T-0272, T-2987, T-2988, T-2989 | Freeze (Day 21) |
 | First-run tour | Not built | T-0193 | Freeze (Day 21) |
 | App-rating request after a real success | Rule written; screen not built | T-0273, T-0346 | Not dated |
-| Install from a file | Stretch goal; 1.1 if not done | T-0212 | Version 1.1 |
+| Install from a file | In 1.0, shipped by the Python-in-the-app feature (chair's dated line of 2026-12-10, T-6422; this row said stretch goal, 1.1 if not done). Built (03a2225a3e); Release build seen on the iPhone 17e Simulator (T-6393) | T-0212, T-4192 | Version 1.0 |
 | Pictures not yet taken | iPad two-window view, premade widgets on the Home Screen, permission prompts, and every screen above | T-0556 | Not dated |
 | Pro's real price in the build and the store | Decided: $14.99 once (#87). The test price list still says $0.99; the price in App Store Connect is set by the Investors' side | T-0769 | After the alpha commit (2026-10-31 12:00 PM) |
 | Verdict on the alpha | A written pass or fail per check | T-0361 | 2026-10-31, 11:59 PM |

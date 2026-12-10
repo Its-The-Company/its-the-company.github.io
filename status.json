@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T09:40:57.888097+00:00",
+ "at": "2026-12-10T09:45:15.531516+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[review] T-8006 retire account areas",
    "model": "opus",
    "started": "2026-12-10T08:32:40.640Z",
-   "seconds": 4097,
+   "seconds": 4354,
    "finished": null
   },
   {
@@ -40,7 +40,7 @@
    "task": "[build] T-7996 CloudKit shared data",
    "model": "opus",
    "started": "2026-12-10T08:34:02.832Z",
-   "seconds": 4015,
+   "seconds": 4272,
    "finished": null
   },
   {
@@ -48,7 +48,7 @@
    "task": "[build] T-7934 chart block finish",
    "model": "opus",
    "started": "2026-12-10T08:34:15.928Z",
-   "seconds": 4001,
+   "seconds": 4259,
    "finished": null
   },
   {
@@ -56,7 +56,7 @@
    "task": "[build] T-7989 where functions run",
    "model": "opus",
    "started": "2026-12-10T08:34:33.881Z",
-   "seconds": 3984,
+   "seconds": 4241,
    "finished": null
   },
   {
@@ -64,7 +64,7 @@
    "task": "[build] T-7992 review fixes",
    "model": "opus",
    "started": "2026-12-10T09:05:36.273Z",
-   "seconds": 2121,
+   "seconds": 2379,
    "finished": null
   }
  ],
@@ -90,24 +90,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 351,
+  "runnable_count": 350,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 21.0,
+   "pct": 23.0,
    "resets_at": "2026-12-10T06:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T04:36:21.628136-05:00",
+   "read_at": "2026-12-10T04:41:23.940663-05:00",
    "source": "live",
-   "left": 79.0,
+   "left": 77.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 73.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T04:36:21.628136-05:00",
+   "read_at": "2026-12-10T04:41:23.940663-05:00",
    "source": "live",
    "left": 27.0,
    "left_words": "of your weekly allowance left"
@@ -119,7 +119,7 @@
    "read_at": "2026-12-10T04:34:16.763782-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T04:36:21.628136-05:00"
+  "read_at": "2026-12-10T04:41:23.940663-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -139,7 +139,7 @@
   "week_pct": 102.08,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T09:42:00+00:00",
+  "read_at": "2026-12-10T09:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -188,6 +188,18 @@
     "at": "2026-12-10T02:46:44-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-5982",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Idle accounts take steps from the main area",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T04:42:45-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -209,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 19,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -218,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T04:40:00-05:00",
+   "at": "2026-12-10T04:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T04:42:00-05:00",
+  "at": "2026-12-10T04:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -410,6 +422,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "When the company needs the Investors to answer or do something, it now opens a separate GitHub...",
+    "at": "2026-12-10T04:42:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Account a takes work again: the dispatcher no longer counts another account's slot that only...",
     "at": "2026-12-10T04:39:00-05:00"
    },
@@ -417,22 +434,21 @@
     "w": "Odalys",
     "t": "The trial that turns the advisor off for some sessions is set up and starts once the advisor...",
     "at": "2026-12-10T04:30:00-05:00"
-   },
-   {
-    "w": "Ines",
-    "t": "Work no longer waits for someone to test on a real iPhone: each feature is finished on its tests...",
-    "at": "2026-12-10T03:55:00-05:00"
    }
   ],
   "count": {
-   "next": 351,
+   "next": 350,
    "wait": 1,
    "blocked": 10,
    "you": 5
   },
   "fin": {
-   "n": 5,
+   "n": 6,
    "rows": [
+    [
+     "T-7039",
+     "Every request for Investor..."
+    ],
     [
      "T-7961",
      "Find why account a took no work"
@@ -495,8 +511,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T09:40:57Z",
+  "at": "2026-12-10T09:45:15Z",
   "s": {
+   "T-6835": [
+    "merged",
+    "on main 3:20 AM ET",
+    1796890810000,
+    "Odalys"
+   ],
    "T-4184": [
     "merged",
     "on main 1:09 AM ET",
@@ -505,10 +527,13 @@
    ]
   },
   "nm": {
+   "T-6835": "Propose the permission rule for one-command Xcode test runs",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
+   "T-6835": "Odalys",
    "T-4184": "Idris",
+   "T-7039": "Odalys",
    "T-7961": "Odalys",
    "T-8044": "Odalys",
    "T-6256": "Ines",
@@ -517,7 +542,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T09:40:57Z",
+  "at": "2026-12-10T09:45:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -533,9 +558,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 209,
+    "held": 214,
     "retry": null,
-    "parked": 2327
+    "parked": 2332
    },
    "cur": [],
    "ld": [
@@ -545,12 +570,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T09:40:42Z",
-    "ld": 7.41,
+    "at": "2026-12-10T09:44:47Z",
+    "ld": 5.46,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.9,
+     21.4,
      228.3
     ],
     "ss": [
@@ -600,15 +625,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T09:40:57+00:00"
+   "at": "2026-12-10T09:45:15+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-10T09:40:57+00:00"
+   "at": "2026-12-10T09:45:15+00:00"
   }
  },
  "fw": {
-  "at": 1796895634,
+  "at": 1796895879,
   "s": [
    [
     "main",
@@ -776,9 +801,18 @@
    ],
    [
     "b",
-    "T-7961/Odalys",
+    "T-5982/Odalys",
     "building",
-    1796894944,
+    1796895765,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-6835/Odalys",
+    "building",
+    1796895865,
     [],
     0,
     0
@@ -793,7 +827,7 @@
   "q": null,
   "t": [
    "T-2943",
-   1796891994,
+   1796895895,
    [],
    null
   ],
@@ -942,12 +976,17 @@
     "T-7961",
     1796895575,
     0
+   ],
+   [
+    "T-7039",
+    1796895747,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   16514,
+   16518,
    11
   ]
  },
@@ -996,6 +1035,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T02:46:44-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T04:42:45-05:00"
   }
  ],
  "reply": {
@@ -1016,12 +1064,12 @@
  ],
  "agents_now": {
   "main": 5,
-  "lanes": 4,
-  "total": 9,
-  "at": "4:42 AM",
+  "lanes": 5,
+  "total": 10,
+  "at": "4:47 AM",
   "why": "",
-  "at_iso": "2026-12-10T09:42:00+00:00",
+  "at_iso": "2026-12-10T09:47:00+00:00",
   "started": "3:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:42 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:47 AM ET</p></section>"
  }
 }

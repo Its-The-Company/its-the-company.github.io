@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T15:41:26.770923+00:00",
+ "at": "2026-12-10T15:44:34.063822+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 13434,
+   "seconds": 13622,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T15:41:00+00:00",
+  "read_at": "2026-12-10T15:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -149,18 +149,6 @@
     "at": "2026-12-10T10:37:18-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-6104",
-    "w": "Maren",
-    "k": "site",
-    "t": "Filter Home's tasks by status, group by worker",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T10:16:33-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -210,7 +198,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T10:41:00-05:00",
+  "at": "2026-12-10T10:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -446,12 +434,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T15:41:08Z",
+  "at": "2026-12-10T15:44:34Z",
   "s": {
    "T-5984": [
     "mergeq",
     "1st to merge",
-    1796916848028
+    1796916874063
    ],
    "T-7926": [
     "mergetest",
@@ -462,6 +450,11 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-8104": [
+    "testq",
+    "1st for a Simulator",
+    1796917354063
    ],
    "T-4477": [
     "merged",
@@ -474,12 +467,14 @@
    "T-5984": "Apply settings proposals at a session's end",
    "T-7926": "Compile several displays and every widget size",
    "T-8100": "Settle which frame a wallpaper piece must fill",
+   "T-8104": "Keep the picked Home Screen screenshot on the device",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-5984": "Odalys",
    "T-7926": "Idris",
    "T-8100": "Idris",
+   "T-8104": "Idris",
    "T-4477": "Idris",
    "T-6962": "Ines",
    "T-7930": "Idris",
@@ -496,7 +491,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T15:41:08Z",
+  "at": "2026-12-10T15:44:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -509,12 +504,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": 10,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2108
+    "parked": 2112
    },
    "cur": [],
    "ld": [
@@ -524,12 +519,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T15:41:09Z",
-    "ld": 5.94,
+    "at": "2026-12-10T15:44:09Z",
+    "ld": 5.59,
     "c": 8,
     "sb": 0,
     "dk": [
-     24.6,
+     24.3,
      228.3
     ],
     "ss": [
@@ -579,15 +574,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T15:41:26+00:00"
+   "at": "2026-12-10T15:44:34+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T15:41:18+00:00"
+   "at": "2026-12-10T15:44:34+00:00"
   }
  },
  "fw": {
-  "at": 1796917115,
+  "at": 1796917373,
   "s": [
    [
     "main",
@@ -937,7 +932,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1291,7 +1286,7 @@
   "x": [
    "held",
    "T-4188",
-   16872,
+   16877,
    10
   ]
  },
@@ -1339,15 +1334,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T10:36:55-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-10T10:38:49-05:00"
   }
  ],
@@ -1371,12 +1357,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "10:41 AM",
+  "lanes": 4,
+  "total": 5,
+  "at": "10:45 AM",
   "why": "",
-  "at_iso": "2026-12-10T15:41:00+00:00",
+  "at_iso": "2026-12-10T15:45:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:41 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:45 AM ET</p></section>"
  }
 }

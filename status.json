@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T19:56:15.141590+00:00",
+ "at": "2026-12-10T19:59:50.227770+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7934 chart replay",
    "model": "",
    "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 6807,
+   "seconds": 7022,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 3211,
+   "seconds": 3427,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7718 layout title run",
    "model": "opus",
    "started": "2026-12-10T19:28:39.264Z",
-   "seconds": 1655,
+   "seconds": 1870,
    "finished": null
   }
  ],
@@ -85,31 +85,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 13.0,
-   "resets_at": "2026-12-10T16:40:00-05:00",
+   "pct": 14.0,
+   "resets_at": "2026-12-10T21:40:00.178139+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T14:42:10.282584-05:00",
-   "source": "live",
-   "left": 87.0,
+   "read_at": "2026-12-10T14:59:20.555401-05:00",
+   "source": "usage",
+   "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 78.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "pct": 79.0,
+   "resets_at": "2026-12-13T07:00:00.178156+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T14:42:10.282584-05:00",
-   "source": "live",
-   "left": 22.0,
+   "read_at": "2026-12-10T14:59:20.555401-05:00",
+   "source": "usage",
+   "left": 21.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.440265+00:00",
+   "resets_at": "2026-12-13T07:00:00.178290+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-10T14:24:17.286026-05:00",
+   "read_at": "2026-12-10T14:59:20.555401-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T14:42:10.282584-05:00"
+  "read_at": "2026-12-10T14:59:20.555401-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -126,10 +126,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 116.83,
+  "week_pct": 118.32,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T19:56:00+00:00",
+  "read_at": "2026-12-10T19:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -166,18 +166,6 @@
     "at": "2026-12-10T14:35:35-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7407",
-    "w": "Odalys",
-    "k": "process",
-    "t": "Use Ultracode where a task calls for it",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T14:53:48-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -208,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T14:54:00-05:00",
+   "at": "2026-12-10T14:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T14:56:00-05:00",
+  "at": "2026-12-10T14:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -469,33 +457,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T19:56:15Z",
+  "at": "2026-12-10T19:59:41Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796929935141
+    1796929901634
    ],
    "T-7255": [
     "mergeq",
     "2nd to merge",
-    1796931135141
+    1796931101634
+   ],
+   "T-7407": [
+    "mergeq",
+    "3rd to merge",
+    1796932721634
    ],
    "T-8104": [
     "mergeq",
-    "3rd to merge",
-    1796930295141
+    "4th to merge",
+    1796930261634
    ],
    "T-7718": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-7407": [
-    "merged",
-    "on main 2:42 PM ET",
-    1796931769000,
-    "Odalys"
    ],
    "T-7481": [
     "merged",
@@ -513,18 +500,18 @@
   "nm": {
    "T-4477": "People build a widget from blocks without code",
    "T-7255": "Jeremy's account fills in when Evan's hits its 5-hour limit",
+   "T-7407": "Use Ultracode where a task calls for it",
    "T-8104": "Keep the picked Home Screen screenshot on the device",
    "T-7718": "Keep the layout screen title whole",
-   "T-7407": "Use Ultracode where a task calls for it",
    "T-7481": "Turn on the plugins Evan approved",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-4477": "Idris",
    "T-7255": "Odalys",
+   "T-7407": "Odalys",
    "T-8104": "Idris",
    "T-7718": "Idris",
-   "T-7407": "Odalys",
    "T-7481": "Odalys",
    "T-4184": "Idris",
    "T-7442": "Idris",
@@ -541,11 +528,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T19:56:15Z",
+  "at": "2026-12-10T19:59:41Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -554,12 +541,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 38,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5724
+    "parked": 5727
    },
    "cur": [],
    "ld": [
@@ -569,12 +556,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T19:56:16Z",
-    "ld": 3.98,
+    "at": "2026-12-10T19:59:17Z",
+    "ld": 3.81,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.1,
+     20.3,
      228.3
     ],
     "ss": [
@@ -624,15 +611,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T19:56:15+00:00"
+   "at": "2026-12-10T19:59:50+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T19:56:15+00:00"
+   "at": "2026-12-10T19:59:41+00:00"
   }
  },
  "fw": {
-  "at": 1796932479,
+  "at": 1796932608,
   "s": [
    [
     "main",
@@ -811,7 +798,7 @@
       "T-7004",
       1,
       1796927430,
-      0,
+      1,
       1
      ]
     ],
@@ -1277,7 +1264,7 @@
   "x": [
    "held",
    "T-4188",
-   17128,
+   17131,
    13
   ]
  },
@@ -1317,15 +1304,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T14:35:35-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T14:53:48-05:00"
   }
  ],
  "reply": {
@@ -1348,12 +1326,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 4,
-  "total": 7,
-  "at": "2:56 PM",
+  "lanes": 3,
+  "total": 6,
+  "at": "2:59 PM",
   "why": "",
-  "at_iso": "2026-12-10T19:56:00+00:00",
+  "at_iso": "2026-12-10T19:59:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 2:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:59 PM ET</p></section>"
  }
 }

@@ -507,6 +507,7 @@ function body(fw){var at=fw.at,o=['<p class="ss-asof">Read '+e(clk(at))+'.</p>',
 AC.forEach(function(a){var ss=(fw.s||[]).filter(function(x){return x[0]==a[0]}),nt='';
 if(a[0]=='main'&&!mh[0])nt='Its record of features in hand could not be read.';else if(a[0]=='main'&&mh[2])nt=mh[1]?'Its record of features in hand was last written '+dtd(mh[1])+', more than 6 hours ago.':'Its record of features in hand is not dated.';
 else if(a[0]!='main'&&!fw.pr)nt='Who is at work on it could not be read.';
+if(a[0]=='main'){var co=fw.co||[0,0,0],cw2=!co[0]?"Its kept-running session's record could not be read.":co[1]?(co[2]?'Its kept-running session is running, for '+sp(mn(at,co[2]))+'.':'Its kept-running session is running.'):'Its kept-running session is not running.';nt=nt?cw2+' '+nt:cw2}
 o.push('<div class="ss-acc" data-acct="'+a[0]+'"><h3>'+e(a[1])+'<small>'+e(cw(ss))+'</small></h3>'+(nt?'<p class="meta">'+e(nt)+'</p>':'')+ss.map(function(x){return sess(x,at)}).join('')+'</div>')});
 var q=fw.q,qs;if(q==null)qs='<p class="meta">The queue could not be read.</p>';else if(!q.length)qs='<p class="meta">No feature is queued.</p>';
 else qs=q.map(function(x,k){var f=(NM.f||{})[x[0]],ac='';AC.forEach(function(a){if(f&&f[2]==a[0])ac=a[1]});var rs=x[1].map(qrow).join('')+more(x[2]);
@@ -541,17 +542,16 @@ return p.replace(core,function(){return nw})}
 function ti(s){var w=String(s||'').split(' '),o=[];w.forEach(function(x,k){var f=k==0||k==w.length-1||(o.length>0&&/[:?!]$/.test(o[o.length-1]));
 o.push(x.split('-').map(function(p,j){return one(p,f||j>0)}).join('-'))});return o.join(' ')}
 function clk(s){return new Date(s*1e3).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(/[  ]/g,' ')+' ET'}
-function body(fw){var now=fw.at||P.at||0,N=P.n||{},F=P.f||{},W=P.w||{},A=P.a||{},LIM=P.lim||{},CATS=P.c||[],CAT={},K=P.k,JOB={},stars={},lcat={},
-sess=[],seen={},CK={},SESS={},Q={},IN={},LOOSE={},LK=[];
-(P.s||[]).forEach(function(t){stars[t]=1});CATS.forEach(function(c){CAT[c[0]]=c});
+function body(fw){var now=fw.at||P.at||0,N=P.n||{},F=P.f||{},W=P.w||{},A=P.a||{},LIM=P.lim||{},K=P.k,JOB={},stars={},
+CO=(fw.co&&fw.co.length==3)?fw.co:[0,0,0],sess=[],seen={},CK={},SESS={},Q={},IN={},LOOSE=[];
+(P.s||[]).forEach(function(t){stars[t]=1});
 ((K||{}).jobs||[]).forEach(function(j){if(!(j[0] in JOB))JOB[j[0]]=j});
-(P.l||[]).forEach(function(x){lcat[x[0]]=x[4]});
 (fw.s||[]).forEach(function(r){var acct=r[0],key=r[1],st=r[2];if(seen[acct+' '+key]||!STATE[st])return;seen[acct+' '+key]=1;
-var i=key.indexOf('/'),fid=i<0?key:key.slice(0,i),wk=i<0?'':key.slice(i+1),f=F[fid];
-sess.push({acct:acct,fid:fid,worker:wk,st:STATE[st],since:r[3]||0,steps:r[4]||[],tests:r[6]||0,cat:f?f[3]:(lcat[fid]||'')})});
+var i=key.indexOf('/'),fid=i<0?key:key.slice(0,i),wk=i<0?'':key.slice(i+1);
+sess.push({acct:acct,fid:fid,worker:wk,st:STATE[st],since:r[3]||0,steps:r[4]||[],tests:r[6]||0})});
 sess.forEach(function(s){if(s.tests)CK[s.fid]=1;s.steps.forEach(function(t){if(t[4])CK[t[0]]=1});(SESS[s.fid]=SESS[s.fid]||[]).push(s)});
 (fw.q||[]).forEach(function(q,k){if(!(q[0] in Q))Q[q[0]]={n:k+1,steps:q[1],waits:q[3]}});
-(P.l||[]).forEach(function(x){if(x[5]&&F[x[5]])(IN[x[5]]=IN[x[5]]||[]).push(x);else if(!F[x[0]]){var k=x[3]+'|'+x[4];if(!LOOSE[k]){LOOSE[k]=[];LK.push([x[3],x[4],k])}LOOSE[k].push(x)}});
+(P.l||[]).forEach(function(x){if(x[3]&&F[x[3]])(IN[x[3]]=IN[x[3]]||[]).push(x);else if(!F[x[0]])LOOSE.push(x)});
 function dur(t,at){if(!t)return '';var m=Math.max(0,Math.floor(((at||now)-t)/60));if(m<1)return 'under 1 min';if(m<60)return m+' min';
 if(m<1440)return Math.floor(m/60)+' h'+(m%60?' '+(m%60)+' min':'');var h=Math.floor(m%1440/60);return Math.floor(m/1440)+' d'+(h?' '+h+' h':'')}
 function name(t){return N[t]||(LN[t]?ti(LN[t]):'')||'Name Not Recorded'}
@@ -590,17 +590,15 @@ function working(fid){return (SESS[fid]||[]).some(function(s){return has(WORKING
 function lrows(xs,singles){var rows=[],waiting=[];singles.forEach(function(s){rows.push(trow(s.fid,s.st,s.since))});
 xs.forEach(function(x){if(x[2]&&!W[x[0]])rows.push(trow(x[0],'next',null,x[1]));else waiting.push(x[0])});
 if(waiting.length)rows.push(more('<span class="p wait">'+waiting.length+' Waiting</span>','',waiting.map(wrow).join('')));return rows}
-function chtml(acct,key,own){var c=key===null?null:CAT[key],cn=c?c[1]:'No Category',fids=(c?c[3]:[]).filter(function(f){return F[f]}),shown;
-function mine(f,yes){return (SESS[f]||[]).some(function(s){return yes?s.acct==acct:s.acct!=acct})}
-if(own)shown=fids.filter(function(f){return (F[f][4]&&!mine(f,false))||mine(f,true)});else shown=fids.filter(function(f){return mine(f,true)});
-shown=shown.filter(function(f){return !working(f)});
-var singles=sess.filter(function(s){return s.acct==acct&&!F[s.fid]&&(s.cat||null)===key&&!has(WORKING,s.st)}),loose=own?(LOOSE[acct+'|'+(key||'')]||[]):[];
-if(acct=='main'&&own&&key===null){loose=[];LK.forEach(function(k){if(!k[1])loose=loose.concat(LOOSE[k[2]])})}
-shown.sort(function(a,b){return (RANK[fstate(a)[0]]==null?6:RANK[fstate(a)[0]])-(RANK[fstate(b)[0]]==null?6:RANK[fstate(b)[0]])||(+a.slice(2))-(+b.slice(2))});
-var st=[];shown.forEach(function(f){st=st.concat(fstages(f))});singles.forEach(function(s){st.push(chk(s.fid,s.st))});loose.forEach(function(x){st.push(x[2]&&!W[x[0]]?'next':'wait')});
-var bd=shown.map(fhtml).join(''),lr=lrows(loose,singles);if(lr.length)bd+='<ul class="tl loose">'+lr.join('')+'</ul>';if(!bd)bd='<p class="none">No Open Feature</p>';
-var tag=own||!c?'':'<span class="tag">'+e(A[c[2]]||c[2])+"'s</span>";
-return ['<details class="ct"><summary><span class="sl">'+e(cn)+tag+'</span><span class="sm">'+(counts(st)||'<span class="c idle">Idle</span>')+'</span></summary>'+bd+'</details>',st]}
+function frank(f){var r=RANK[fstate(f)[0]];return r==null?6:r}
+function fsort(a,b){return frank(a)-frank(b)||(+a.slice(2))-(+b.slice(2))}
+function hhtml(acct){var fids=[];sess.forEach(function(s){if(s.acct==acct&&F[s.fid]&&!working(s.fid)&&!has(fids,s.fid))fids.push(s.fid)});fids.sort(fsort);
+var singles=sess.filter(function(s){return s.acct==acct&&!F[s.fid]&&!has(WORKING,s.st)}),st=[];fids.forEach(function(f){st=st.concat(fstages(f))});singles.forEach(function(s){st.push(chk(s.fid,s.st))});
+var bd=fids.map(fhtml).join(''),lr=lrows([],singles);if(lr.length)bd+='<ul class="tl loose">'+lr.join('')+'</ul>';return [bd,st]}
+function qhtml(){var fids=Object.keys(F).filter(function(f){return F[f][2]&&!SESS[f]}).sort(fsort),st=[];fids.forEach(function(f){st=st.concat(fstages(f))});
+var lo=LOOSE.filter(function(x){return !SESS[x[0]]});lo.forEach(function(x){st.push(x[2]&&!W[x[0]]?'next':'wait')});var bd=fids.map(fhtml).join(''),lr=lrows(lo,[]);if(lr.length)bd+='<ul class="tl loose">'+lr.join('')+'</ul>';
+return '<details class="ac" id="ac-next"><summary><span class="sl"><b>Up Next</b><small>Any Account Takes the Next</small></span><span class="sm"><span class="cnt">'+(counts(st)||'<span class="c idle">Idle</span>')+'</span></span></summary><div class="cts">'+(bd||'<p class="none">No Open Feature</p>')+'</div></details>'}
+function cwords(){if(!CO[0])return 'Coordinator Not Read';if(!CO[1])return 'Coordinator Not Running';return 'Coordinator Running'+(CO[2]?' '+dur(CO[2]):'')}
 function batch(x){return x.steps.filter(function(t){return t[1]>=1&&t[1]<=4})}
 function whtml(s){var fid=s.fid,f=F[fid],who=s.worker?'<span class="tag">'+e(s.worker)+'</span>':'',
 hd=pill(s.st,dur(s.since))+(CK[fid]&&JOB[fid]?'<span class="w">'+e(where(JOB[fid]))+'</span>':'');
@@ -612,17 +610,13 @@ mo=more(cnt,'<span class="w">Not in This Batch</span>',rest.map(function(t){retu
 return '<li class="wk"><div class="wh"><span class="sl"><b class="id">'+e(f[0])+'</b> '+e(f[1])+star(fid)+who+'<small>'+b.length+' in This Batch</small></span><span class="sm">'+hd+'</span></div><ul class="tl">'+(rows||'<li class="none">No Task in Hand Yet</li>')+mo+'</ul></li>'}
 function workers(acct){var rk={merging:0,turn:1,review:2,build:3};return sess.filter(function(x){return x.acct==acct&&has(WORKING,x.st)}).sort(function(a,b){return rk[a.st]-rk[b.st]||(a.since||0)-(b.since||0)})}
 function dots(busy,lim){var n=Math.max(lim,busy),o='';for(var k=0;k<n;k++)o+='<i class="'+(k<busy?'on':'')+'"></i>';return '<span class="dots" role="img" aria-label="'+busy+' of '+lim+' workers busy">'+o+'</span>'}
-function ahtml(acct){var own=CATS.filter(function(c){return c[2]==acct}).map(function(c){return c[0]}),ws=workers(acct),lim=LIM[acct],isn=typeof lim=='number',
+function ahtml(acct){var ws=workers(acct),lim=LIM[acct],isn=typeof lim=='number',
 free=isn?Math.max(0,lim-ws.length):0,wr=ws.map(whtml).join(''),st=[];for(var k=0;k<free;k++)wr+='<li class="wk free"><div class="wh"><span class="sl">Worker Free</span></div></li>';
-var parts=[(wr?'<ul class="wks">'+wr+'</ul>':'')+'<h4>Nobody Working</h4>'];
 ws.forEach(function(x){var b=batch(x),bs=b.map(function(t){return chk(t[0],FROM[t[1]])});st=st.concat(bs.length?bs:[chk(x.fid,x.st)]);
 if(F[x.fid]){var tw=ftasks(x.fid),inb=b.map(function(t){return t[0]});tw[0].forEach(function(t){if(t[1]!='merged'&&!has(inb,t[0]))st.push(chk(t[0],t[1]))});tw[1].forEach(function(){st.push('wait')})}});
-own.forEach(function(k){var h=chtml(acct,k,true);parts.push(h[0]);st=st.concat(h[1])});
-var order=CATS.map(function(c){return c[0]}),vis=[];sess.forEach(function(s){if(s.acct==acct&&CAT[s.cat]&&CAT[s.cat][2]!=acct&&!has(vis,s.cat))vis.push(s.cat)});
-vis.sort(function(a,b){return order.indexOf(a)-order.indexOf(b)}).forEach(function(k){var h=chtml(acct,k,false);parts.push(h[0]);st=st.concat(h[1])});
-if(acct=='main'&&(LK.some(function(k){return !k[1]})||sess.some(function(s){return !F[s.fid]&&!s.cat&&!has(WORKING,s.st)&&s.acct=='main'}))){var h=chtml(acct,null,true);parts.push(h[0]);st=st.concat(h[1])}
-var n=own.length,lead=isn?'<span class="wn">Workers '+ws.length+' of '+lim+'</span>'+dots(ws.length,lim):'<span class="wn">Workers '+ws.length+'</span>'+dots(ws.length,ws.length);
-return '<details class="ac" id="ac-'+acct+'"><summary><span class="sl"><b>'+e(A[acct]||acct)+'</b><small>'+n+' '+(n==1?'Category':'Categories')+'</small></span><span class="sm">'+lead+'<span class="cnt">'+counts(st)+'</span></span></summary><div class="cts">'+parts.join('')+'</div></details>'}
+var h=hhtml(acct);st=st.concat(h[1]);var parts=(wr?'<ul class="wks">'+wr+'</ul>':'')+(h[0]?'<h4>Nobody Working</h4>'+h[0]:'');
+var lead=isn?'<span class="wn">Workers '+ws.length+' of '+lim+'</span>'+dots(ws.length,lim):'<span class="wn">Workers '+ws.length+'</span>'+dots(ws.length,ws.length),co=acct=='main'?'<span class="w co">'+e(cwords())+'</span>':'';
+return '<details class="ac" id="ac-'+acct+'"><summary><span class="sl"><b>'+e(A[acct]||acct)+'</b></span><span class="sm">'+co+lead+'<span class="cnt">'+counts(st)+'</span></span></summary><div class="cts">'+parts+'</div></details>'}
 function turn(){var t=fw.t,rows=[],sm;if(t==null)sm='<span class="p idle">Not Read</span>';else{var h=t[0],w=t[2]||[],lk=t[3];
 if(h){sm=pill('merging',dur(t[1]));if(h!='?')rows.push(trow(h,'merging',t[1]))}else if(lk){sm=pill('merging',dur(lk[1]));if(lk[0]!='?')rows.push(trow(lk[0],'merging',lk[1]))}else sm='<span class="p idle">Free</span>';
 w.forEach(function(x){if(x[0]!='?')rows.push(trow(x[0],'turn',x[1]))});if(w.length)sm+='<span class="p c turn" title="Waiting">'+w.length+'</span>'}
@@ -637,13 +631,8 @@ return '<details class="st"><summary><span class="sl"><b>Checks</b></span><span 
 +(wt.length?'<h4>Waiting for a Machine</h4><ul class="tl">'+wt.map(function(j){return trow(j[0],'checks')}).join('')+'</ul>':'')+'</details>'}
 function merged(){var ms=(fw.m||[]).filter(function(m){return m[1]}),rows=ms.slice().reverse().map(function(m){return '<li class="t" data-s="merged"><b class="id">'+e(m[0])+'</b><span class="tn">'+e(name(m[0]))+star(m[0])+'</span><span class="tm"><span class="when">'+e(clk(m[1]))+'</span></span></li>'}).join('');
 return '<details class="st"><summary><span class="sl"><b>Merged Today</b></span><span class="sm"><span class="p c merged" title="Merged">'+ms.length+'</span></span></summary><ul class="tl">'+(rows||'<li class="none">None Yet</li>')+'</ul></details>'}
-function lent(){var L=P.ln||{},rs=(L.r||[]).filter(function(x){return Array.isArray(x)&&x.length==7});if(!rs.length)return '';
-var li=rs.map(function(x){var who=x[3]?'<small class="why">'+e(A[x[3]]||x[3])+(x[4]?': '+e(x[4]):'')+'</small>':'';
-return '<li class="t"><b class="id">'+e(x[0])+'</b><span class="tn">'+e(name(x[0]))+star(x[0])+'</span><span class="tm"><span class="w">To '+e(A[x[1]]||x[1])+'</span><span class="w lw">From '+e(x[2])+'</span><span class="when">'+e(x[6])+'</span></span>'+who+'</li>'}).join('');
-var n=(typeof L.n=='number'&&L.n%1===0)?L.n:rs.length;
-return '<details class="st"><summary><span class="sl"><b>Lent to Another Account</b></span><span class="sm"><span class="w">'+n+' in 24 h</span></span></summary><p class="asof">Each Line an Idle Account Took from Another Area</p><ul class="tl">'+li+'</ul></details>'}
 var key=STG.map(function(x){return pill(x[0])}).join('')+'<span class="w key-h"><i class="dot"></i> Uses a Worker</span>';
-return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+ARROW+turn()+checks()+merged()+lent()}
+return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+qhtml()+ARROW+turn()+checks()+merged()}
 // keep what the reader opened: each open dropdown by its account and its own title line, put back after the redraw
 function dk(d){var k=[],x=d;while(x&&x!==box){if(x.matches('details,li.wk')){var s=x.querySelector(':scope>summary .sl,:scope>.wh .sl'),f=x.querySelector(':scope>summary>span:last-child');
 k.push((x.id||x.className)+':'+(s?s.textContent:(f?f.textContent:'')))}x=x.parentElement}return k.join('|')}

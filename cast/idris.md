@@ -32,7 +32,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine)
-
+- T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
@@ -45,6 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7985 12-09: 0ef86ff0e9+deb69129fa in scratch wt, needs review. A Builder action importing a project module (importlib) is never a widget-<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> view; run the file by path, and scan that file at send. Lesson: the lane finder judges by the importer's frame file, so exec'd user files stay checked.
 - T-4184 12-09 (session 12): T-7963 ed00be2191, T-7964 ef8309d34a, both red first; MERGE POINT, needs Pernille. Lessons: an xc_run in the foreground that times out goes to background with a 10 min cap and is killed, start long runs with run_in_background; exit 75 after 20 min in the queue is common at night, ask again within the hour to keep the place.
 - T-6988 12-10: 8106d45c16 (runner_watch re-ticks a green red's open line) + the outbox tick commit after it. Lesson: main's ops/runs/jobs-out.log has every job's output by time, faster than board history; done-note Plain 40-280 chars, Evidence a repo path.
+- T-8104 lessons: PhotosPicker cells are not in the app's XCUI tree (tap by place; newest first); simctl can't write to the SSD; UI tests may not set XCUIDevice.appearance (scan test); --local carries the uncommitted tree to the runner.
 {% endraw %}
 
 

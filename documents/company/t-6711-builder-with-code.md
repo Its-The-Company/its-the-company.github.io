@@ -88,6 +88,7 @@ Each place I read for the editor, the Builder and previews, and what changed. "C
 | [`ops/plans/T-4672-showcase-premades.md`](t-4672-showcase-premades.html), [`T-4770-reestimate.md`](t-4770-reestimate.html), `T-4266-release-range.py` | No change. Day phases (s4) is the multi-phase widget the displays line must handle; the re-estimate waits on new lines 5 and 8. |
 | [`handbook/rules.md`](rules.html), [`handbook/HANDBOOK.md`](handbook.html), `log/rulings.md` | No change: the ruling is already recorded at 7:48 PM ET; HANDBOOK's "features not yet listed" is about decision 17. |
 | `ops/v1_scope.json` | No change by me, and out of date: its 1.1 row still holds the "drag-and-drop Builder" and its 1.0 release reads 2026-12-15, both from before #270 A (11-13) put the Builder in 1.0. That is not this ruling's contradiction and the file is the scope owner's; I name it here so it is not lost. |
+| `ops/milestones.json` (phase-d; row added 2026-12-10, T-6728, from Pernille's review) | No change here: its "what" still says the Builder's files are "locked in the code editor, with 'Edit by hand' and Undo", which the ruling replaces. ADR-008 section 22 does not move the milestones file, so its words change in a commit of their own, not in this plan; I name it here so it is not lost. |
 
 </div>
 
@@ -129,6 +130,9 @@ By: an Investor #325 c7330984689.
    when replace `seen: on the iPhone 17e Simulator, a locked Builder file, Edit by hand and Undo;` with `seen: on the
    iPhone 17e Simulator, a Builder file opened marked and not locked, its first edit's warning with Cancel, then the
    Builder off and Undo; a data function edited with no warning;`. Targets and the docs page `builder-files.md` stay.
+   *Note of 2026-12-10 (T-6728): the warning's words are "This edit turns off the Builder for this project. Undo puts the Builder's version back.", as the app shows them
+   (`BuilderKeep.swift`, `Words.warning`) and ADR-008 section 22.2 quotes them; "Editing turns off" above was this
+   plan's draft.*
 2. **T-4477** (umbrella). In its Steps sentence replace `the code view and "Edit as code";` with `the code beside the
    blocks, one project for both tools;`. After `ADR-008 (the Builder) is written before any Builder code.` add `The
    Builder and the code editor work on one project together (an Investor #325 c7330984689): a new Widget or Page project

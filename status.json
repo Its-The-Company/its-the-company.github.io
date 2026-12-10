@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T14:20:18.980928+00:00",
+ "at": "2026-12-10T14:23:52.283476+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 8566,
+   "seconds": 8780,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 353,
+  "runnable_count": 352,
   "blocked_count": 10
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T14:20:00+00:00",
+  "read_at": "2026-12-10T14:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -151,6 +151,18 @@
     "at": "2026-12-10T08:39:53-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-0012",
+    "w": "Wrenna",
+    "k": "browser",
+    "t": "Read Apple's widget update pages and confirm notes",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T09:22:06-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -181,14 +193,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T09:20:00-05:00",
+   "at": "2026-12-10T09:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T09:20:00-05:00",
+  "at": "2026-12-10T09:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -334,6 +346,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "Every account now runs at full speed every day until its weekly limit; Spread and Double Spread...",
+    "at": "2026-12-10T09:22:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A test now checks that after Undo in the Builder, every open window lets go of the Builder's...",
     "at": "2026-12-10T09:18:00-05:00"
@@ -342,22 +359,21 @@
     "w": "Odalys",
     "t": "The Mac mini was running three or four copies of the app's host tests at once, most of them...",
     "at": "2026-12-10T09:00:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The Builder has a new Board block: a grid of squares where each tap runs one of your own",
-    "at": "2026-12-10T08:23:00-05:00"
    }
   ],
   "count": {
-   "next": 353,
+   "next": 352,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-7530",
+     "Run every account at full..."
+    ],
     [
      "T-7995",
      "Test Builder Undo closing..."
@@ -377,10 +393,6 @@
     [
      "T-7992",
      "Play two-player premades..."
-    ],
-    [
-     "T-5982",
-     "Idle accounts take steps..."
     ]
    ]
   }
@@ -424,12 +436,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T14:20:18Z",
+  "at": "2026-12-10T14:23:36Z",
   "s": {
    "T-6936": [
     "mergeq",
     "1st to merge",
-    1796912058980
+    1796912076328
    ],
    "T-7462": [
     "mergetest",
@@ -444,6 +456,7 @@
   "wk": {
    "T-6936": "Odalys",
    "T-7462": "Idris",
+   "T-7530": "Odalys",
    "T-7995": "Idris",
    "T-8059": "Odalys",
    "T-7914": "Idris",
@@ -454,12 +467,11 @@
    "T-0793": "Idris",
    "T-3401": "Idris",
    "T-7140": "Idris",
-   "T-6971": "Maren",
-   "T-7963": "Idris"
+   "T-6971": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-10T14:20:18Z",
+  "at": "2026-12-10T14:23:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -472,12 +484,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 6,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2607
+    "parked": 2610
    },
    "cur": [],
    "ld": [
@@ -487,12 +499,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T14:19:57Z",
-    "ld": 3.47,
+    "at": "2026-12-10T14:23:14Z",
+    "ld": 2.96,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.0,
+     25.1,
      228.3
     ],
     "ss": [
@@ -542,15 +554,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T14:20:18+00:00"
+   "at": "2026-12-10T14:23:52+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T14:20:18+00:00"
+   "at": "2026-12-10T14:23:36+00:00"
   }
  },
  "fw": {
-  "at": 1796912330,
+  "at": 1796912573,
   "s": [
    [
     "main",
@@ -895,7 +907,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -927,6 +939,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-0012/Wrenna",
+    "building",
+    1796912526,
+    [],
     0,
     0
    ]
@@ -1252,12 +1273,17 @@
     "T-4184",
     1796912327,
     0
+   ],
+   [
+    "T-7530",
+    1796912528,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   16793,
+   16797,
    10
   ]
  },
@@ -1297,6 +1323,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T08:39:53-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T09:22:06-05:00"
   }
  ],
  "reply": {
@@ -1319,12 +1354,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 3,
-  "total": 4,
-  "at": "9:20 AM",
+  "lanes": 4,
+  "total": 5,
+  "at": "9:23 AM",
   "why": "",
-  "at_iso": "2026-12-10T14:20:00+00:00",
+  "at_iso": "2026-12-10T14:23:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:23 AM ET</p></section>"
  }
 }

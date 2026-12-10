@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T13:29:29.284664+00:00",
+ "at": "2026-12-10T13:32:06.832914+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 5517,
+   "seconds": 5674,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 353,
+  "runnable_count": 355,
   "blocked_count": 9
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T13:29:00+00:00",
+  "read_at": "2026-12-10T13:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -184,7 +184,7 @@
   }
  ],
  "disk": {
-  "free_gb": 20,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -193,14 +193,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T08:27:00-05:00",
+   "at": "2026-12-10T08:30:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T08:29:00-05:00",
+  "at": "2026-12-10T08:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -362,7 +362,7 @@
    }
   ],
   "count": {
-   "next": 353,
+   "next": 355,
    "wait": 1,
    "blocked": 8,
    "you": 3
@@ -436,17 +436,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T13:29:29Z",
+  "at": "2026-12-10T13:32:06Z",
   "s": {
    "T-8059": [
     "mergeq",
     "1st to merge",
-    1796906729284
+    1796906706832
    ],
    "T-5948": [
     "mergeq",
     "2nd to merge",
-    1796909309284
+    1796909286832
    ],
    "T-7481": [
     "merged",
@@ -479,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T13:29:29Z",
+  "at": "2026-12-10T13:32:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -492,12 +492,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 22,
+    "inline": 25,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2556
+    "parked": 2558
    },
    "cur": [],
    "ld": [
@@ -507,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T13:29:02Z",
-    "ld": 5.26,
+    "at": "2026-12-10T13:32:08Z",
+    "ld": 4.68,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.0,
+     20.4,
      228.3
     ],
     "ss": [
@@ -560,15 +560,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T13:29:29+00:00"
+   "at": "2026-12-10T13:32:06+00:00"
   },
   "bl": {
    "n": 9,
-   "at": "2026-12-10T13:29:29+00:00"
+   "at": "2026-12-10T13:32:06+00:00"
   }
  },
  "fw": {
-  "at": 1796909182,
+  "at": 1796909453,
   "s": [
    [
     "main",
@@ -725,19 +725,19 @@
     0
    ],
    [
-    "b",
-    "T-8076/Odalys",
+    "a",
+    "T-8085/Odalys",
     "building",
-    1796904791,
+    1796909250,
     [],
     0,
     0
    ],
    [
     "b",
-    "T-5948/Odalys",
+    "T-8076/Odalys",
     "building",
-    1796909005,
+    1796904791,
     [],
     0,
     0
@@ -996,7 +996,7 @@
   "x": [
    "held",
    "T-4188",
-   16740,
+   16745,
    10
   ]
  },
@@ -1034,8 +1034,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T08:27:30-05:00"
+   "t": "Inbox \u2013 Evan's 8:31 AM Message on GitHub",
+   "at": "2026-12-10T08:31:43-05:00"
   },
   {
    "w": "Operator",
@@ -1051,13 +1051,25 @@
   "sent": "2026-12-10T13:22:42Z",
   "seconds": 58.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7587663220",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "New bugs/requests: 1. clicking a..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1069,10 +1081,10 @@
   "main": 1,
   "lanes": 4,
   "total": 5,
-  "at": "8:29 AM",
+  "at": "8:32 AM",
   "why": "",
-  "at_iso": "2026-12-10T13:29:00+00:00",
+  "at_iso": "2026-12-10T13:32:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:32 AM ET</p></section>"
  }
 }

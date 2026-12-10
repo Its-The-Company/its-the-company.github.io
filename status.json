@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T04:55:38.428859+00:00",
+ "at": "2026-12-10T04:58:44.476158+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7934 review fixes",
    "model": "opus",
    "started": "2026-12-10T03:58:02.717Z",
-   "seconds": 3455,
+   "seconds": 3641,
    "finished": null
   },
   {
@@ -50,11 +50,19 @@
    "task": "[build] T-7992 premade multiplayer lobby",
    "model": "opus",
    "started": "2026-12-10T04:44:25.977Z",
-   "seconds": 672,
+   "seconds": 858,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-7996 CloudKit shared data",
+   "model": "opus",
+   "started": "2026-12-10T04:57:11.464Z",
+   "seconds": 93,
    "finished": null
   }
  ],
- "who": "Odalys, Idris",
+ "who": "Odalys, Idris, Pernille",
  "recent": [
   {
    "name": "pernille",
@@ -92,24 +100,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 334,
+  "runnable_count": 337,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 26.0,
+   "pct": 27.0,
    "resets_at": "2026-12-10T01:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T23:50:46.042099-05:00",
+   "read_at": "2026-12-09T23:55:48.453775-05:00",
    "source": "live",
-   "left": 74.0,
+   "left": 73.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 67.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T23:50:46.042099-05:00",
+   "read_at": "2026-12-09T23:55:48.453775-05:00",
    "source": "live",
    "left": 33.0,
    "left_words": "of your weekly allowance left"
@@ -121,7 +129,7 @@
    "read_at": "2026-12-09T23:27:24.971928-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T23:50:46.042099-05:00"
+  "read_at": "2026-12-09T23:55:48.453775-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -141,7 +149,7 @@
   "week_pct": 101.78,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T04:55:00+00:00",
+  "read_at": "2026-12-10T04:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -215,7 +223,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T23:55:00-05:00",
+  "at": "2026-12-09T23:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -249,10 +257,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-7996 CloudKit shared data",
+   "model": "opus",
+   "since": "2026-12-10T04:57:11.464Z",
    "next": []
   },
   {
@@ -299,6 +307,15 @@
     "at": "2026-12-10T04:44:25.977Z",
     "o": "i",
     "task": "T-7992"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Share widget data between people with CloudKit",
+    "m": "opus",
+    "at": "2026-12-10T04:57:11.464Z",
+    "o": "c",
+    "task": "T-7996"
    }
   ],
   "src": "plan",
@@ -388,7 +405,7 @@
    }
   ],
   "count": {
-   "next": 334,
+   "next": 337,
    "wait": 1,
    "blocked": 16,
    "you": 6
@@ -462,22 +479,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T04:55:38Z",
+  "at": "2026-12-10T04:58:44Z",
   "s": {
    "T-7813": [
     "mergeq",
     "1st to merge",
-    1796875418428
+    1796875424476
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1796878238428
+    1796878244476
    ],
    "T-7894": [
     "mergeq",
     "3rd to merge",
-    1796877878428
+    1796877884476
    ]
   },
   "nm": {
@@ -500,7 +517,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T04:55:38Z",
+  "at": "2026-12-10T04:58:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -513,12 +530,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 14,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1463
+    "parked": 1466
    },
    "cur": [],
    "ld": [
@@ -528,12 +545,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T04:55:14Z",
-    "ld": 2.06,
+    "at": "2026-12-10T04:58:44Z",
+    "ld": 1.51,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.3,
+     21.2,
      228.3
     ],
     "ss": [
@@ -581,15 +598,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T04:55:38+00:00"
+   "at": "2026-12-10T04:58:44+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T04:55:26+00:00"
+   "at": "2026-12-10T04:58:38+00:00"
   }
  },
  "fw": {
-  "at": 1796878491,
+  "at": 1796878628,
   "s": [
    [
     "main",
@@ -654,16 +671,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-7904",
-      5,
-      1796862136,
-      0,
-      0
      ]
     ],
-    1,
+    2,
     0
    ],
    [
@@ -741,7 +751,7 @@
     "building",
     1796866380,
     [],
-    9,
+    10,
     0
    ],
    [
@@ -1228,7 +1238,7 @@
   "x": [
    "held",
    "T-4188",
-   16229,
+   16231,
    15
   ]
  },
@@ -1240,7 +1250,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-09T23:46:22-05:00"
+   "at": "2026-12-09T23:56:40-05:00"
   },
   {
    "w": "Operator",
@@ -1271,8 +1281,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-10T04:45:42Z",
-  "seconds": 38.0
+  "sent": "2026-12-10T04:55:25Z",
+  "seconds": 74.0
  },
  "inbox": [],
  "trimmed": [
@@ -1289,13 +1299,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 3,
-  "total": 5,
-  "at": "11:55 PM",
+  "total": 6,
+  "at": "11:58 PM",
   "why": "",
-  "at_iso": "2026-12-10T04:55:00+00:00",
+  "at_iso": "2026-12-10T04:58:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 11:58 PM ET</p></section>"
  }
 }

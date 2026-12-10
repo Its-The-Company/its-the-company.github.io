@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T06:32:17.428459+00:00",
+ "at": "2026-12-10T06:36:01.945494+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[tools] T-8006 retire account areas completely",
    "model": "opus",
    "started": "2026-12-10T05:30:54.079Z",
-   "seconds": 3683,
+   "seconds": 3907,
    "finished": null
   }
  ],
@@ -84,24 +84,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 334,
+  "runnable_count": 333,
   "blocked_count": 17
  },
  "meter": {
   "five_hour": {
-   "pct": 38.0,
+   "pct": 40.0,
    "resets_at": "2026-12-10T01:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T01:16:20.225567-05:00",
+   "read_at": "2026-12-10T01:34:59.836510-05:00",
    "source": "live",
-   "left": 62.0,
+   "left": 60.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 69.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T01:16:20.225567-05:00",
+   "read_at": "2026-12-10T01:34:59.836510-05:00",
    "source": "live",
    "left": 31.0,
    "left_words": "of your weekly allowance left"
@@ -113,7 +113,7 @@
    "read_at": "2026-12-10T01:05:58.395435-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T01:16:20.225567-05:00"
+  "read_at": "2026-12-10T01:34:59.836510-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -133,7 +133,7 @@
   "week_pct": 104.82,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T06:33:00+00:00",
+  "read_at": "2026-12-10T06:36:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -163,14 +163,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T01:32:00-05:00",
+   "at": "2026-12-10T01:34:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T01:33:00-05:00",
+  "at": "2026-12-10T01:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -318,6 +318,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "When a git run leaves its lock file behind in the main folder, the Mac mini now removes it after...",
+    "at": "2026-12-10T01:35:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "When Edit with AI's Undo removes a file whose change a widget had refused, the widget's \"behind\"...",
     "at": "2026-12-10T01:10:00-05:00"
@@ -326,22 +331,21 @@
     "w": "Idris",
     "t": "A project you duplicate, or a script History's Go Back brings back or removes, now shows up in...",
     "at": "2026-12-10T01:10:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Saving all open windows before Undo in the Builder, a project's screen, Back Up, Share or...",
-    "at": "2026-12-10T01:10:00-05:00"
    }
   ],
   "count": {
-   "next": 334,
+   "next": 333,
    "wait": 1,
    "blocked": 16,
    "you": 6
   },
   "fin": {
-   "n": 12,
+   "n": 13,
    "rows": [
+    [
+     "T-7397",
+     "Clear a stale git lock in..."
+    ],
     [
      "T-7720",
      "Clear a deleted file's..."
@@ -361,10 +365,6 @@
     [
      "T-7933",
      "Add a shape block for drawn..."
-    ],
-    [
-     "T-7944",
-     "Let every account take..."
     ]
    ]
   }
@@ -408,61 +408,48 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T06:32:17Z",
+  "at": "2026-12-10T06:35:43Z",
   "s": {
-   "T-7397": [
+   "T-6988": [
     "mergeq",
     "1st to merge",
-    1796883317428
+    1796883823129
    ],
    "T-7813": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796883257428
-   ],
-   "T-6988": [
-    "mergeq",
-    "3rd to merge",
-    1796883857428
+    1796883223129
    ],
    "T-4186": [
     "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1796883257428
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796883283129
    ],
    "T-7894": [
     "mergetest",
-    "Xcode checks on the MacBook, 5th to merge",
-    1796883257428
+    "Xcode checks on the MacBook, 4th to merge",
+    1796883283129
    ],
    "T-3107": [
     "mergeq",
-    "6th to merge",
-    1796883737428
-   ],
-   "T-5262": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
+    "5th to merge",
+    1796883763129
    ]
   },
   "nm": {
-   "T-7397": "Clear a stale git lock in the main folder",
-   "T-7813": "Bring the Mac mini load back down",
    "T-6988": "Make main pass its Xcode checks again",
+   "T-7813": "Bring the Mac mini load back down",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7894": "Give the Chess premade a Builder design",
-   "T-3107": "Read the phones' real numbers from the gate build",
-   "T-5262": "Trim step 9, merge checks agree on every run"
+   "T-3107": "Read the phones' real numbers from the gate build"
   },
   "wk": {
-   "T-7397": "Odalys",
-   "T-7813": "Odalys",
    "T-6988": "Operator",
+   "T-7813": "Odalys",
    "T-4186": "Idris",
    "T-7894": "Idris",
    "T-3107": "Pernille",
-   "T-5262": "Odalys",
+   "T-7397": "Odalys",
    "T-7720": "Idris",
    "T-7685": "Idris",
    "T-7830": "Idris",
@@ -473,16 +460,15 @@
    "T-7928": "Idris",
    "T-7877": "Idris",
    "T-7836": "Idris",
-   "T-7916": "Idris",
-   "T-7935": "Idris"
+   "T-7916": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T06:32:17Z",
+  "at": "2026-12-10T06:35:43Z",
   "mq": {
    "n": {
     "checking": 3,
-    "inline": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -490,13 +476,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 18,
-    "inline": 10,
+    "checking": 21,
+    "inline": 12,
     "conflicted": null,
     "failed": null,
-    "held": 21,
+    "held": 24,
     "retry": null,
-    "parked": 1560
+    "parked": 1563
    },
    "cur": [
     [
@@ -505,7 +491,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     22
     ],
     [
      [
@@ -513,7 +499,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     21
     ],
     [
      [
@@ -521,7 +507,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     18
+     21
     ]
    ],
    "ld": [
@@ -531,12 +517,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T06:32:03Z",
+    "at": "2026-12-10T06:35:44Z",
     "ld": 2.23,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.5,
+     20.9,
      228.3
     ],
     "ss": [
@@ -546,16 +532,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T06:19:47Z",
-    "ld": 33.22,
+    "at": "2026-12-10T06:33:16Z",
+    "ld": 18.31,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     429.6,
+     427.0,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -587,15 +574,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T06:32:17+00:00"
+   "at": "2026-12-10T06:36:01+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T06:32:17+00:00"
+   "at": "2026-12-10T06:35:54+00:00"
   }
  },
  "fw": {
-  "at": 1796884257,
+  "at": 1796884382,
   "s": [
    [
     "main",
@@ -993,7 +980,7 @@
   "x": [
    "held",
    "T-4188",
-   16325,
+   16327,
    12
   ]
  },
@@ -1030,10 +1017,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "1:33 AM",
+  "at": "1:36 AM",
   "why": "",
-  "at_iso": "2026-12-10T06:33:00+00:00",
+  "at_iso": "2026-12-10T06:36:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:36 AM ET</p></section>"
  }
 }

@@ -40,8 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-6837 12-02: a runner bump moves macbook_runner_test's VERSION pin (~line 531) too. config.json merges into DEFAULT_CONFIG, so "set in the file" needs Runner.config_set, not the value.
-- T-6953 12-03: a "waiting" reading is only as true as the pass that archives drafts; the tick's settle (step 1d1) is starved by a long coordinator tick, and the jobs loop's merge_reset job skipped on a dirty board, settle with it (jobs.log 12-02 10:36 PM..03:36). Settle now runs on a dirty board too. Watcher/count fixes: f77330889c, ad30439602. Direct `python3 tests/<file>` when run.sh sits queued.
 - T-7071 12-03: split a timeout by phase before blaming the suite. 25 of 44 that day were the runner's warm step (fresh device, every StoreKit case stalls 30 s x2) and each stop deleted the Simulator, so the slot re-warmed: a cascade. result.json "warm" with seconds 0 + timed_out = stopped in warm.
 - T-7071 12-04: bin run time by measured overlap (other jobs' started/finished over the run), not result "parallel" (count at start). Every xc job builds the whole app, so a <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> on whole-unit jobs alone protects nothing: slots are the knob. Slots 4 = FIT_SLOTS, tripwire in land_xc_test. Verified 12-04 06:20: 0 of 5 whole-unit timed out after (755-995 s) vs 31 of 100 before; near_limit (NEAR_S 1080) flags growth. Check rows from <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> on old code lack "parallel": read result.json.
 - T-7053 12-03 (2): attribute waiting.jsonl task-hours to each task's latest sent_back cause (ref stack via merge-base); refs' "tasks" field names only the tip task. Review reds were 25%: a check run after the session ends costs a whole <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">park</span>.
@@ -50,6 +48,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7946 12-09: before raising a cap, check what its count counts. land_xc's in-work cap of 2 counted merge.sh's own check jobs (the runner never does): 28% of the day's waiting time had free in-work places shut by it. Measure with tools/test_queue_measure.py; the MacBook had a free slot 89% of the waiting time.
 - T-7944 12-09: areas lock off ("lock": false); file check counts sessions (InUse: held only when 2 hold a file), folder Targets narrowed to a copy's real files. dispatch_tick_test red on base (fixture lacks can_start.py).
 - T-7397 12-09: a refusal reason must name the lock it read: idle_slots called a stale .git/index.lock "lock" (tick lock). Match paths by realpath (/var vs /private/var).
+- T-7813 12-09: a load spike: read machine.jsonl's procs/sim_runnable jump first (boot = +250 procs), then xc_route.jsonl gate rows by checkout. Scripts that boot before `xc_route.py pass` loop boot-refuse-delete; tools/sim_boot_check.py guards it.
+- T-7961 12-10: a freeze board line's "still out" is fixed text, not a usage finding; read the idle line's "nothing lent" reason. lend_pick said "b has a free session" while b's slot 3 waited to land; landing slots now cap it (T-7961 commit).
 {% endraw %}
 
 

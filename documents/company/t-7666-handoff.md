@@ -49,6 +49,20 @@ could start, so nothing is built or tested yet, and a step gets no half-made com
   ("no place in the queue"). Never compiled, so expect to fix compile errors first.
 - Next: `python3 tools/feature_session.py plan T-4186 T-7666` and every check it prints, then the whole
   `-only-testing:PyWidgetTests` once, then one commit by path with Plain:, Evidence: and ws: lines.
+
+## 12-09 evening (Pernille, T-4186 feature session, about 9:15 PM to 12:05 AM ET): built, tested, committed
+
+- The 9:05 AM patch no longer applied (AIEditSession.swift had moved with T-7895); `git apply --3way` took it cleanly.
+  Saved as applied in scratch (`T-7666-uncommitted-rebased-20261209.patch`). Host 6948/0 on both interpreters.
+- Build and AIEditTests: J-20261209-2218-land-chk-a5ab71-2-42e6af, 39/0. The plan's six unit classes, run as `test`
+  (see below): J-20261209-2312-land-chk-a5ab71-2-4740e3, 99/0, `testTheSessionCapIsKept` and
+  `testASetBindWhoseOldBindsCantGoBackKeepsItsCardAndUndo` among them. UI (ConsoleEditorUITests,
+  EditorGateUITests): J-20261209-2339-land-chk-a5ab71-4-3184c3, 19 run, 4 skipped, 0 failures. Five asks exited 75
+  at the 1,200 s queue bound first; nothing ran in those.
+- False green in the tools (event queued for Odalys): the narrowed build job is kept in split-pair.json as
+  only=[PyWidgetTests], so the plan's `test-without-building` with six classes was answered exit 0 from a job that
+  ran AIEditTests alone. Not used as evidence; the six classes ran in their own job.
+- Not run: the whole PyWidgetTests target (the session's time ran out in the runner queue). The merge runs it.
 {% endraw %}
 
 </div>

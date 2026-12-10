@@ -2,10 +2,10 @@
 layout: "default"
 title: "Claude Code plugins: what would help, and what not (T-7480)"
 section: "documents"
-description: "1. Claude Code Setup (claude-code-setup@claude-plugins-official)"
+description: "Updated Thu Dec 10 by Odalys (T-7481). The paragraph under &quot;As read on Dec 6&quot; is the review&#x27;s first reading."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/claude-code-plugins.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -18,9 +18,31 @@ Unslop, Elephant-Goldfish Model, Agent Reach, Claude Code Setup). Researched by 
 
 ## Where we stand today
 
-- The company uses **no plugins**: `.claude/settings.json` has no `enabledPlugins`, and there is no `.mcp.json`.
+Updated Thu Dec 10 by Odalys (T-7481). The paragraph under "As read on Dec 6" is the review's first reading.
+
+- **Which are on.** Four, all from Anthropic's official directory (`claude-plugins-official`): swift-lsp,
+  pr-review-toolkit, claude-code-setup and frontend-design (the last for the site). Evan approved every plugin this
+  review recommends, the UI-design ones included (#325 c7453318051, 1:56 AM ET Sun Dec 6, log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md).
+  - **On in the main account's user settings** (`~/.claude/settings.json` on the Mac mini), since Sun Dec 6 about
+    10:12 AM ET, when Evan put them there himself (#471). Read again Dec 10: all four `true`. A session on the main
+    account loads them; the other accounts don't read that file.
+  - **Not yet in the repository's `.claude/settings.json`.** Evan typed the same four lines into it from a Mac mini
+    session at 10:20 AM ET Dec 6 (commit 376e1aa5f1), and `rules/file-guard.sh` put the file back at 5:02 PM ET
+    (9eff1b362a, "restore Investor-owned files a session changed"): the guard can't tell an Investor's edit typed
+    into a session from the session's own. That fault is T-8038 on the board.
+  - **Proposal #488** ((private) posted Dec 10) adds the same
+    four lines to the repository file through the applier. Since #472 (T-7507) the applier may add `enabledPlugins`
+    entries; a dry run of the approve path on #488 says it would apply. It still needs Evan's **approve** on #488
+    itself: the settings are on the applier's never-automatic list, and the applier reads no standing approval for
+    settings. Once it applies, every account's sessions load the four.
+- **Still out:** Apple's xcode plugin and the UI Unslop, each waiting on a reading (below, "Which are on"), each to
+  come as its own proposal.
+
+As read on Dec 6 (T-7480):
+
+- The company used **no plugins**: `.claude/settings.json` had no `enabledPlugins`, and there is no `.mcp.json`.
   Claude Code here is 2.1.307. Anthropic's official directory (`claude-plugins-official`) is already registered on
-  the Mac mini as a known marketplace (a local copy from Oct 22), but nothing from it is enabled.
+  the Mac mini as a known marketplace (a local copy from Oct 22), but nothing from it was enabled.
 - Turning a plugin on is a change to the Claude Code settings, which the Investors own: it goes through the applier
   as a proposal (`tools/apply_proposal.py`). During a company session `rules/hooks/config-guard.py` blocks any
   settings change, so a plugin can't be turned on from inside a session anyway.
@@ -130,7 +152,7 @@ ones are reported)
 - Risks: (a) its build and test tools would bypass `tools/xc.sh`, the wrapper that holds the machine's build
   lock, picks the simulator, keeps the log under `ops/runs/` and decides "green"; two lanes building at once is what
   that lock prevents. (b) As MCP tools, none of our guards see them. (c) Its documentation search reaches Apple; the
-  standing <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> lets us read Apple's developer pages one page at a time, and a search tool needs checking against
+  standing ruling lets us read Apple's developer pages one page at a time, and a search tool needs checking against
   that. Its exact tool list was not read: listing it means running the `xcrun` command, which writes the plugin out.
 - **Verdict: recommend, as a trial on one lane first**: read its tool list, then turn it on with its build/test
   tools denied (we keep `tools/xc.sh`) and its previews, diagnostics and log reading allowed. SwiftUI previews and
@@ -196,6 +218,41 @@ None of the four spends money. All are settings changes, so each goes through th
 (they conflict with the bans), Ponytail (third-party hooks on every prompt for little we lack). Later: Elephant-Goldfish
 Model, the UI Unslop, security-guidance, pyright-lsp, superpowers, frontend-design, figma, playwright.
 
+## Which are on (T-7481, Thu Dec 10)
+
+**On:** swift-lsp, pr-review-toolkit, claude-code-setup and frontend-design. Evan's standing approval
+(#325 c7453318051) moved frontend-design up from "later" to join the first three, for the site. None of the four
+spends money; each is prompts only, except swift-lsp, which starts Apple's `sourcekit-lsp`, already on the Mac mini.
+Where each is on, and proposal #488 for the repository file, is in "Where we stand today" above.
+
+How it got here: on Dec 6 at about 2:20 AM ET the applier refused any settings diff that added a new top-level key,
+`enabledPlugins` included, even with an approve, so no proposal was posted then (copy T-7481-odalys, e8adf0c465).
+Evan then chose "A today and B after" (#325 c7457664614): A, he turned them on by hand (the user settings, and the
+repository file the guard later put back); B, the applier learned to add plugins (T-7507, proposal #472, applied as
+a2116ea1cb). #488 is the first plugin proposal on that road.
+
+**Still to read, xcode (Apple), T-8039.** Its tool list. The names come from Xcode's own MCP service at run time
+(`xcrun mcpbridge`, a `tools/list` call), which needs a running Xcode app and may raise Xcode's permission prompt (a
+human check: it stays with a person, Commandment 7); `xcrun mcpbridge run-agent plugin path` only writes the
+plugin's files out. Read it on one lane while no `tools/xc.sh` run holds the build lock, then write `permissions.deny`
+lines for its build, run and test tools, so Xcode runs keep going through `tools/xc.sh`. The Mac mini's copy of the
+official directory (Oct 22) doesn't list `xcode` yet; it needs `claude plugin marketplace update` first. Then its own
+proposal: `"xcode@claude-plugins-official": true` plus those deny lines.
+
+**Still to read, the UI Unslop, T-8040** (`unslop@unslop`, 0design/unslop-skill). Read Dec 6 through the GitHub API
+at 12a35cc5f003 (`.mcp.json`, `skills/audit/SKILL.md`, `skills/audit/scripts/lib/canon-routed-core.mjs`): its
+server at `https://oleg.design/unslop/mcp`, hosted by its author, offers resources only, no tools. Our side sends the
+MCP handshake (the client's name and version; the server also sees the Mac mini's IP address) and reads of its rule
+canon by URI (`unslop://canon-index/latest` and the topic files of one version). Which topics to ask for is worked out
+on the Mac mini by matching our file paths against the index's globs; the client code sends no file, path or code.
+What is still to read before a proposal: (1) the commit to pin, read again then, since a github marketplace follows
+the repository and later commits would arrive unreviewed; (2) the MCP SDK its routing helper installs from npm (a
+network download the skill asks consent for), and whether the skill works without it; (3) that the canon text it
+returns is information for a session, never instruction (Commandment 58), and nothing in it asks a session to send
+more. Its rules are written for web code (CSS, JSX), so it fits the site, not the SwiftUI app. The applier can now take
+its marketplace (`extraKnownMarketplaces`, a github repo only, since T-7507), so the settings side is no longer the
+block.
+
 ## Sources
 
 - Official directory: https://github.com/anthropics/claude-plugins-official (`.claude-plugin/marketplace.json`, commit 669039194fe2)
@@ -206,6 +263,8 @@ Model, the UI Unslop, security-guidance, pyright-lsp, superpowers, frontend-desi
 - Agent Reach: https://github.com/Panniantong/Agent-Reach (`README.md`)
 - Superpowers: https://github.com/obra/superpowers (`hooks/hooks.json`)
 - Xcode: `xcrun agent --help` and `xcrun mcpbridge --help` on the Mac mini (Xcode 27.1)
+- Unslop (UI), Dec 6: https://github.com/0design/unslop-skill at 12a35cc5f003 (`.mcp.json`, `.claude-plugin/marketplace.json`, `skills/audit/SKILL.md`, `skills/audit/scripts/lib/canon-routed-core.mjs`)
+- Plugins on in the main account: `~/.claude/settings.json` on the Mac mini, its `enabledPlugins` key only, read Dec 10
 {% endraw %}
 
 </div>

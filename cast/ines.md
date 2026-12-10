@@ -44,12 +44,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - feature grouping T-4228 — done 11-14; both switches off, mine to switch; 17, 18 open; code-written slots are not the author's words
 - T-4796 done 11-20 (d73d09ed5f): #324 A ruled: Pro = Python a widget button runs; lane's own runs free. 06-decisions item 9 left on T-4998. A done-when phrase must sit on one line (greppable).
 - Release line (11-19, T-4871 landed): likely Thu 2027-07-15 (04-04 to 12-01) in milestones.json and T-4266-release-range.py; T-4770's 07-27 checked line predates T-4871. Ratios 0.57/0.50 are two points, 0.50 retracted. Packets quoting an older date are stale: run the tool first.
-- T-5341 (11-20): Controls date effects posted on #325 c7042285567 (A +20 d, B +17 d, C none); I recommended C, Idris A. Waiting on the Investors' letter and the Action-button phone answer; no C0 to C5 board line before it.
-- T-3402 (11-19): OpenSSL removal stays in 1.0 (T-3401 started); cut-off freeze 11-30 11:59 PM, else 1.0.1. A check whose answer can't flip back is ruled when the evidence lands, not on its date.
 - #340 (T-5504, 11-21): is a widget refresh button Pro? Rec A (not Pro); mine to write in (plan s1, s10.5; premade-inputs s0; 06-dec 9); T-4692, T-0678 wait. Lane rule: Builder/Pages step above T-4673.
 - Review lesson (T-5449, 11-21): a prompt that points to work.md brings in each step it names; check each one against the new mode (run_loop_failing's 'fix', the retired report session).
 - T-5644 (11-23): a slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
+- T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it). #325 c7582977397.
 {% endraw %}
 
 

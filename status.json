@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-10T10:50:07.397620+00:00",
+ "at": "2026-12-10T10:52:10.130017+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-10T05:31:19-05:00",
+  "kind": "coord",
+  "started": "2026-12-10T05:37:13-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -16,18 +16,34 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
-   "name": "maren",
-   "task": "[report] morning",
-   "model": "opus",
-   "started": "2026-12-10T10:31:42.282Z",
-   "seconds": null,
-   "finished": "2026-12-10T10:33:31.511Z"
+   "name": "pernille",
+   "task": "[review] T-8006 retire areas",
+   "model": "",
+   "started": "2026-12-10T10:44:00.599Z",
+   "seconds": 489,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7992 match review fixes",
+   "model": "",
+   "started": "2026-12-10T10:44:12.149Z",
+   "seconds": 477,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7989 function place finish",
+   "model": "",
+   "started": "2026-12-10T10:44:21.593Z",
+   "seconds": 468,
+   "finished": null
   }
  ],
+ "who": "Pernille, Idris x2",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -80,7 +96,7 @@
   "week_pct": 103.34,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T10:51:00+00:00",
+  "read_at": "2026-12-10T10:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -159,14 +175,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T05:49:00-05:00",
+   "at": "2026-12-10T05:51:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T05:51:00-05:00",
+  "at": "2026-12-10T05:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -183,19 +199,19 @@
  },
  "lanes": [
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-8006 retire areas",
    "model": null,
-   "since": null,
+   "since": "2026-12-10T10:44:00.599Z",
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-7992 match review fixes",
    "model": null,
-   "since": null,
+   "since": "2026-12-10T10:44:12.149Z",
    "next": []
   },
   {
@@ -232,7 +248,33 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Retire account areas completely",
+    "at": "2026-12-10T10:44:00.599Z",
+    "o": "c",
+    "task": "T-8006"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Play two-player premades over the Mac mini",
+    "at": "2026-12-10T10:44:12.149Z",
+    "o": "c",
+    "task": "T-7992"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Show and choose where a button's function runs",
+    "at": "2026-12-10T10:44:21.593Z",
+    "o": "c",
+    "task": "T-7989"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -393,22 +435,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T10:50:07Z",
+  "at": "2026-12-10T10:51:54Z",
   "s": {
    "T-7161": [
     "mergeq",
     "1st to merge",
-    1796897407397
+    1796897394303
    ],
    "T-5982": [
     "mergeq",
     "2nd to merge",
-    1796899447397
-   ],
-   "T-7989": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796899434303
    ],
    "T-4184": [
     "merged",
@@ -420,13 +457,11 @@
   "nm": {
    "T-7161": "Turn on Claude Code's Opus advisor and measure it",
    "T-5982": "Idle accounts take steps from the main area",
-   "T-7989": "Show and choose where a button's function runs",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-7161": "Odalys",
    "T-5982": "Odalys",
-   "T-7989": "Maren",
    "T-4184": "Idris",
    "T-0793": "Idris",
    "T-3401": "Idris",
@@ -440,7 +475,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T10:50:07Z",
+  "at": "2026-12-10T10:51:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -453,12 +488,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 23,
+    "inline": 25,
     "conflicted": null,
     "failed": null,
-    "held": 279,
+    "held": 280,
     "retry": null,
-    "parked": 2396
+    "parked": 2398
    },
    "cur": [],
    "ld": [
@@ -468,8 +503,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T10:50:09Z",
-    "ld": 5.44,
+    "at": "2026-12-10T10:51:30Z",
+    "ld": 5.13,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -483,12 +518,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T10:48:16Z",
-    "ld": 9.0,
+    "at": "2026-12-10T10:51:19Z",
+    "ld": 6.81,
     "c": 12,
     "sb": 0,
     "dk": [
-     426.7,
+     428.6,
      926.4
     ],
     "sn": []
@@ -521,11 +556,11 @@
      "open": true
     }
    },
-   "at": "2026-12-10T10:50:07+00:00"
+   "at": "2026-12-10T10:52:10+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-10T10:50:07+00:00"
+   "at": "2026-12-10T10:52:03+00:00"
   }
  },
  "fw": {
@@ -1152,9 +1187,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-10T05:31:19-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-10T05:37:13-05:00"
   },
   {
    "w": "Operator",
@@ -1211,13 +1249,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 3,
   "lanes": 4,
-  "total": 4,
-  "at": "5:51 AM",
+  "total": 7,
+  "at": "5:53 AM",
   "why": "",
-  "at_iso": "2026-12-10T10:51:00+00:00",
-  "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:51 AM ET</p></section>"
+  "at_iso": "2026-12-10T10:53:00+00:00",
+  "started": "5:37 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:53 AM ET</p></section>"
  }
 }

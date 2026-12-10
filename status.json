@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T14:11:22.818326+00:00",
+ "at": "2026-12-10T14:14:03.656124+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 8030,
+   "seconds": 8191,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T14:11:00+00:00",
+  "read_at": "2026-12-10T14:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -128,14 +128,14 @@
     "src": "plan-a"
    },
    {
-    "lane": "a2",
-    "task": "T-6936",
-    "w": "Odalys",
-    "k": "site",
-    "t": "Keep the task graph current with account moves",
+    "lane": "a3",
+    "task": "T-4184",
+    "w": "Idris",
+    "k": "build",
+    "t": "A person's own script becomes a Home Screen widget",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-10T08:46:23-05:00",
+    "at": "2026-12-10T09:13:53-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -161,18 +161,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T08:39:53-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7481",
-    "w": "Odalys",
-    "k": "process",
-    "t": "Turn on the plugins Evan approved",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T09:09:59-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -212,7 +200,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T09:11:00-05:00",
+  "at": "2026-12-10T09:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -448,27 +436,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T14:11:13Z",
+  "at": "2026-12-10T14:14:03Z",
   "s": {
+   "T-6936": [
+    "mergeq",
+    "1st to merge",
+    1796912043656
+   ],
    "T-7926": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-7481": [
+   "T-4184": [
     "merged",
-    "on main 8:37 AM ET",
-    1796909863000,
-    "Odalys"
+    "on main 8:23 AM ET",
+    1796908999000,
+    "Idris"
    ]
   },
   "nm": {
+   "T-6936": "Keep the task graph current with account moves",
    "T-7926": "Compile several displays and every widget size",
-   "T-7481": "Turn on the plugins Evan approved"
+   "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
+   "T-6936": "Odalys",
    "T-7926": "Idris",
-   "T-7481": "Odalys",
+   "T-4184": "Idris",
    "T-8059": "Odalys",
    "T-7914": "Idris",
    "T-6253": "Ines",
@@ -484,11 +479,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T14:11:13Z",
+  "at": "2026-12-10T14:14:03Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -497,12 +492,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2598
+    "parked": 2600
    },
    "cur": [],
    "ld": [
@@ -512,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T14:11:04Z",
-    "ld": 5.1,
+    "at": "2026-12-10T14:14:04Z",
+    "ld": 4.55,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.9,
+     25.4,
      228.3
     ],
     "ss": [
@@ -549,7 +544,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T14:00:33+00:00",
+   "counted": "2026-12-10T14:10:44+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -567,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T14:11:22+00:00"
+   "at": "2026-12-10T14:14:03+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T14:11:22+00:00"
+   "at": "2026-12-10T14:14:03+00:00"
   }
  },
  "fw": {
-  "at": 1796911827,
+  "at": 1796911952,
   "s": [
    [
     "main",
@@ -932,15 +927,6 @@
     0
    ],
    [
-    "a",
-    "T-8085/Odalys",
-    "building",
-    1796909250,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-8076/Odalys",
     "building",
@@ -970,6 +956,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-7481/Odalys",
+    "building",
+    1796911799,
+    [],
     0,
     0
    ]
@@ -1295,7 +1290,7 @@
   "x": [
    "held",
    "T-4188",
-   16784,
+   16786,
    10
   ]
  },
@@ -1324,8 +1319,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T08:46:23-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T09:13:53-05:00"
   },
   {
    "w": "Operator",
@@ -1344,15 +1339,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T08:39:53-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T09:09:58-05:00"
   }
  ],
  "reply": {
@@ -1375,12 +1361,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "9:11 AM",
+  "lanes": 4,
+  "total": 5,
+  "at": "9:14 AM",
   "why": "",
-  "at_iso": "2026-12-10T14:11:00+00:00",
+  "at_iso": "2026-12-10T14:14:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 9:14 AM ET</p></section>"
  }
 }

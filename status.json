@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T00:40:08.070809+00:00",
+ "at": "2026-12-10T00:43:09.146818+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[tools] T-7944 review fixes",
    "model": "opus",
    "started": "2026-12-10T00:13:10.843Z",
-   "seconds": 1617,
+   "seconds": 1798,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[review] T-7933 fixes",
    "model": "opus",
    "started": "2026-12-10T00:36:13.352Z",
-   "seconds": 234,
+   "seconds": 415,
    "finished": null
   }
  ],
@@ -151,7 +151,7 @@
   "week_pct": 95.71,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T00:40:00+00:00",
+  "read_at": "2026-12-10T00:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -221,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -230,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T19:37:00-05:00",
+   "at": "2026-12-09T19:42:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T19:40:00-05:00",
+  "at": "2026-12-09T19:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -475,22 +475,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T00:40:08Z",
+  "at": "2026-12-10T00:42:55Z",
   "s": {
    "T-4184": [
-    "mergeq",
-    "1st to merge",
-    1796860748070
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1796863255132
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796836628070
-   ],
-   "T-4188": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1796836615132
    ],
    "T-7894": [
     "testing",
@@ -507,14 +502,12 @@
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-4188": "Location, steps and notifications work in scripts and...",
    "T-7894": "Give the Chess premade a Builder design",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
    "T-4184": "Idris",
    "T-4186": "Idris",
-   "T-4188": "Idris",
    "T-7894": "Idris",
    "T-4477": "Idris",
    "T-7877": "Idris",
@@ -524,11 +517,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T00:40:08Z",
+  "at": "2026-12-10T00:42:55Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 2,
+    "checking": 1,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -536,15 +529,24 @@
     "parked": 6
    },
    "m": {
-    "checking": null,
-    "inline": 242,
+    "checking": 2,
+    "inline": 446,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3177
+    "parked": 3180
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4184"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -552,12 +554,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T00:39:45Z",
-    "ld": 4.07,
+    "at": "2026-12-10T00:42:30Z",
+    "ld": 4.12,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.1,
+     19.5,
      228.3
     ],
     "ss": [
@@ -567,17 +569,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T00:23:07Z",
-    "ld": 1.49,
+    "at": "2026-12-10T00:42:16Z",
+    "ld": 0.48,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     410.6,
+     412.7,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
@@ -607,15 +607,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T00:40:08+00:00"
+   "at": "2026-12-10T00:43:09+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T00:40:08+00:00"
+   "at": "2026-12-10T00:42:55+00:00"
   }
  },
  "fw": {
-  "at": 1796863033,
+  "at": 1796863160,
   "s": [
    [
     "main",
@@ -638,23 +638,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-5660",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5663",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    3,
+    5,
     0
    ],
    [
@@ -892,6 +878,15 @@
     "T-7894/Idris",
     "building",
     1796862300,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-7963/Idris",
+    "building",
+    1796863113,
     [],
     0,
     0
@@ -1285,7 +1280,7 @@
   "x": [
    "held",
    "T-4188",
-   15971,
+   15973,
    12
   ]
  },
@@ -1357,10 +1352,10 @@
   "main": 2,
   "lanes": 4,
   "total": 6,
-  "at": "7:40 PM",
+  "at": "7:43 PM",
   "why": "",
-  "at_iso": "2026-12-10T00:40:00+00:00",
+  "at_iso": "2026-12-10T00:43:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:40 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:43 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T04:45:37.831515+00:00",
+ "at": "2026-12-10T04:49:21.969506+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,15 +42,7 @@
    "task": "[build] T-7934 review fixes",
    "model": "opus",
    "started": "2026-12-10T03:58:02.717Z",
-   "seconds": 2855,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7985 security of in-widget Builder buttons",
-   "model": "opus",
-   "started": "2026-12-10T04:40:35.895Z",
-   "seconds": 301,
+   "seconds": 3079,
    "finished": null
   },
   {
@@ -58,12 +50,20 @@
    "task": "[build] T-7992 premade multiplayer lobby",
    "model": "opus",
    "started": "2026-12-10T04:44:25.977Z",
-   "seconds": 71,
+   "seconds": 295,
    "finished": null
   }
  ],
- "who": "Odalys, Pernille, Idris",
+ "who": "Odalys, Idris",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7985 security of in-widget Builder buttons",
+   "model": "opus",
+   "started": "2026-12-10T04:40:35.895Z",
+   "seconds": null,
+   "finished": "2026-12-10T04:47:23.005000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7985 Builder buttons in widget",
@@ -87,14 +87,6 @@
    "started": "2026-12-10T04:30:19.573Z",
    "seconds": null,
    "finished": "2026-12-10T04:35:52.958000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7956 block list version clashes",
-   "model": "opus",
-   "started": "2026-12-10T03:41:17.182Z",
-   "seconds": null,
-   "finished": "2026-12-10T04:35:11.429000+00:00"
   }
  ],
  "queue": {
@@ -149,7 +141,7 @@
   "week_pct": 101.78,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T04:46:00+00:00",
+  "read_at": "2026-12-10T04:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -228,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T23:44:00-05:00",
+   "at": "2026-12-09T23:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T23:46:00-05:00",
+  "at": "2026-12-09T23:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -260,19 +252,19 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-7985 security of in-widget Builder buttons",
-   "model": "opus",
-   "since": "2026-12-10T04:40:35.895Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-7992 premade multiplayer lobby",
    "model": "opus",
    "since": "2026-12-10T04:44:25.977Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -310,15 +302,6 @@
     "at": "2026-12-10T03:58:02.717Z",
     "o": "c",
     "task": "T-7934"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Let Builder buttons run inside the widget",
-    "m": "opus",
-    "at": "2026-12-10T04:40:35.895Z",
-    "o": "c",
-    "task": "T-7985"
    },
    {
     "w": "Idris",
@@ -491,17 +474,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T04:45:37Z",
+  "at": "2026-12-10T04:49:14Z",
   "s": {
    "T-7813": [
     "mergeq",
     "1st to merge",
-    1796875417831
+    1796875454197
    ],
    "T-7894": [
     "mergeq",
     "2nd to merge",
-    1796877877831
+    1796877914197
    ],
    "T-4184": [
     "merged",
@@ -530,7 +513,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T04:45:37Z",
+  "at": "2026-12-10T04:49:14Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -543,12 +526,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 21,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3422
+    "parked": 3426
    },
    "cur": [],
    "ld": [
@@ -558,12 +541,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T04:45:13Z",
-    "ld": 5.96,
+    "at": "2026-12-10T04:48:38Z",
+    "ld": 4.7,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.4,
+     16.3,
      228.3
     ],
     "ss": [
@@ -611,15 +594,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T04:45:37+00:00"
+   "at": "2026-12-10T04:49:21+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T04:45:37+00:00"
+   "at": "2026-12-10T04:49:07+00:00"
   }
  },
  "fw": {
-  "at": 1796877850,
+  "at": 1796878107,
   "s": [
    [
     "main",
@@ -636,7 +619,7 @@
     "held",
     1796815973,
     [],
-    0,
+    6,
     0
    ],
    [
@@ -671,7 +654,7 @@
     "held",
     1796275477,
     [],
-    3,
+    4,
     0
    ],
    [
@@ -679,7 +662,15 @@
     "T-4193",
     "held",
     1796312491,
-    [],
+    [
+     [
+      "T-0556",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -689,7 +680,7 @@
     "held",
     1796824275,
     [],
-    0,
+    8,
     0
    ],
    [
@@ -697,16 +688,8 @@
     "T-5797",
     "held",
     1796795280,
-    [
-     [
-      "T-7042",
-      5,
-      1796795273,
-      0,
-      0
-     ]
-    ],
-    0,
+    [],
+    5,
     0
    ],
    [
@@ -749,7 +732,7 @@
     "building",
     1796866380,
     [],
-    7,
+    9,
     0
    ],
    [
@@ -788,16 +771,9 @@
       1796865599,
       1,
       0
-     ],
-     [
-      "T-7964",
-      1,
-      1796865599,
-      1,
-      0
      ]
     ],
-    0,
+    2,
     0
    ],
    [
@@ -806,7 +782,7 @@
     "building",
     1796868733,
     [],
-    0,
+    8,
     0
    ]
   ],
@@ -816,7 +792,7 @@
    0
   ],
   "pr": 1,
-  "q": null,
+  "q": [],
   "t": [
    "T-7813",
    1796877114,
@@ -828,6 +804,10 @@
     [
      "T-7956",
      1796877588
+    ],
+    [
+     "T-7985",
+     1796878052
     ]
    ],
    null
@@ -1252,8 +1232,8 @@
   "x": [
    "held",
    "T-4188",
-   16218,
-   13
+   16222,
+   14
   ]
  },
  "operators": [
@@ -1263,8 +1243,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 11:45 PM Message on GitHub",
-   "at": "2026-12-09T23:45:55-05:00"
+   "t": "Work session",
+   "at": "2026-12-09T23:46:22-05:00"
   },
   {
    "w": "Operator",
@@ -1304,8 +1284,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-10T04:41:40Z",
-  "seconds": 92.0
+  "sent": "2026-12-10T04:45:42Z",
+  "seconds": 38.0
  },
  "inbox": [],
  "trimmed": [
@@ -1322,13 +1302,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 4,
-  "total": 7,
-  "at": "11:46 PM",
+  "total": 6,
+  "at": "11:49 PM",
   "why": "",
-  "at_iso": "2026-12-10T04:46:00+00:00",
+  "at_iso": "2026-12-10T04:49:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:49 PM ET</p></section>"
  }
 }

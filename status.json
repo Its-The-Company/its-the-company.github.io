@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T07:54:52.165641+00:00",
+ "at": "2026-12-10T08:01:20.351586+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -36,18 +36,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "odalys",
    "task": "[tools] T-8006 retire account areas completely",
    "model": "opus",
    "started": "2026-12-10T05:30:54.079Z",
-   "seconds": 8638,
-   "finished": null
-  }
- ],
- "who": "Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-10T08:00:19.860000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7992 premade multiplayer lobby",
@@ -71,14 +70,6 @@
    "started": "2026-12-10T04:57:11.464Z",
    "seconds": null,
    "finished": "2026-12-10T05:27:56.932000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] CloudKit and Game Center setup steps",
-   "model": "opus",
-   "started": "2026-12-10T05:03:55.609Z",
-   "seconds": null,
-   "finished": "2026-12-10T05:08:35.231000+00:00"
   }
  ],
  "queue": {
@@ -133,7 +124,7 @@
   "week_pct": 107.86,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T07:58:00+00:00",
+  "read_at": "2026-12-10T08:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -144,18 +135,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T01:54:10-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-7961",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Find why account a took no work",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T02:40:12-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -231,7 +210,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T02:58:00-05:00",
+  "at": "2026-12-10T03:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -248,14 +227,6 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-8006 retire account areas completely",
-   "model": "opus",
-   "since": "2026-12-10T05:30:54.079Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
@@ -267,6 +238,14 @@
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
    "model": null,
    "since": null,
    "next": []
@@ -297,17 +276,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Retire account areas completely",
-    "m": "opus",
-    "at": "2026-12-10T05:30:54.079Z",
-    "o": "c",
-    "task": "T-8006"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -468,9 +437,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T07:54:52Z",
-  "s": {},
+  "at": "2026-12-10T08:01:20Z",
+  "s": {
+   "T-7961": [
+    "mergeq",
+    "1st to merge",
+    1796889680351
+   ],
+   "T-7481": [
+    "mergeq",
+    "2nd to merge",
+    1796889380351
+   ]
+  },
+  "nm": {
+   "T-7961": "Find why account a took no work",
+   "T-7481": "Turn on the plugins Evan approved"
+  },
   "wk": {
+   "T-7961": "Odalys",
+   "T-7481": "Odalys",
    "T-7117": "Odalys",
    "T-7158": "Ines",
    "T-6988": "Operator",
@@ -486,11 +472,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T07:54:52Z",
+  "at": "2026-12-10T08:01:20Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -499,12 +485,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 103,
+    "held": 110,
     "retry": null,
-    "parked": 2221
+    "parked": 2228
    },
    "cur": [],
    "ld": [
@@ -514,12 +500,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T07:55:00Z",
-    "ld": 4.15,
+    "at": "2026-12-10T08:01:23Z",
+    "ld": 8.55,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.6,
+     18.7,
      228.3
     ],
     "ss": [
@@ -571,15 +557,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T07:54:52+00:00"
+   "at": "2026-12-10T08:01:20+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-10T07:54:52+00:00"
+   "at": "2026-12-10T08:01:20+00:00"
   }
  },
  "fw": {
-  "at": 1796889191,
+  "at": 1796889517,
   "s": [
    [
     "main",
@@ -595,50 +581,7 @@
     "T-5796",
     "held",
     1796815973,
-    [
-     [
-      "T-5659",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5660",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5663",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5664",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5665",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-6057",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -704,15 +647,7 @@
     "T-4193",
     "held",
     1796312491,
-    [
-     [
-      "T-0556",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -721,64 +656,7 @@
     "T-4181",
     "held",
     1796824275,
-    [
-     [
-      "T-0678",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4280",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-1882",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-2021",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0956",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-1033",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4433",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4435",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -787,43 +665,7 @@
     "T-5797",
     "held",
     1796795280,
-    [
-     [
-      "T-5662",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5829",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5830",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7015",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7042",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -832,15 +674,7 @@
     "T-4182",
     "held",
     1796622097,
-    [
-     [
-      "T-7827",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -858,22 +692,7 @@
     "T-5795/Pernille",
     "building",
     1796885650,
-    [
-     [
-      "T-6890",
-      1,
-      1796885650,
-      0,
-      0
-     ],
-     [
-      "T-7004",
-      1,
-      1796885650,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -912,6 +731,15 @@
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-6341/Odalys",
+    "building",
+    1796889190,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -920,73 +748,7 @@
    0
   ],
   "pr": 1,
-  "q": [
-   [
-    "T-4186",
-    [
-     "T-7274",
-     "T-6859",
-     "T-7519",
-     "T-7520",
-     "T-0518",
-     "T-7522",
-     "T-7785",
-     "T-7724"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4477",
-    [
-     "T-7462",
-     "T-7801"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-4468",
-     "T-6820",
-     "T-6822",
-     "T-6824",
-     "T-6826",
-     "T-7206",
-     "T-6823",
-     "T-6827"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4189",
-    [],
-    0,
-    "T-4181"
-   ],
-   [
-    "T-4191",
-    [],
-    0,
-    ""
-   ],
-   [
-    "T-4192",
-    [],
-    0,
-    ""
-   ]
-  ],
+  "q": null,
   "t": [
    "",
    0,
@@ -1083,7 +845,7 @@
   "x": [
    "held",
    "T-4188",
-   16407,
+   16412,
    10
   ]
  },
@@ -1105,15 +867,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T01:54:10-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T02:40:12-05:00"
   },
   {
    "w": "Operator",
@@ -1162,13 +915,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 5,
-  "total": 6,
-  "at": "2:58 AM",
+  "main": 0,
+  "lanes": 4,
+  "total": 4,
+  "at": "3:02 AM",
   "why": "",
-  "at_iso": "2026-12-10T07:58:00+00:00",
+  "at_iso": "2026-12-10T08:02:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:02 AM ET</p></section>"
  }
 }

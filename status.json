@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T18:33:41.576019+00:00",
+ "at": "2026-12-10T18:42:36.003496+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay on main",
    "model": "",
    "started": "2026-12-10T17:29:07.201Z",
-   "seconds": 3874,
+   "seconds": 4408,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-7934 chart replay",
    "model": "",
    "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 1853,
+   "seconds": 2387,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7989 reload path fix",
    "model": "",
    "started": "2026-12-10T17:17:01.433Z",
-   "seconds": 4600,
+   "seconds": 5134,
    "finished": null
   }
  ],
@@ -64,25 +64,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 355,
+  "runnable_count": 353,
   "blocked_count": 10
  },
  "meter": {
   "five_hour": {
-   "pct": 6.0,
-   "resets_at": "2026-12-10T21:40:00.471049+00:00",
+   "pct": 7.0,
+   "resets_at": "2026-12-10T16:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T13:16:50.273665-05:00",
-   "source": "usage",
-   "left": 94.0,
+   "read_at": "2026-12-10T13:41:00.975952-05:00",
+   "source": "live",
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 77.0,
-   "resets_at": "2026-12-13T07:00:00.471073+00:00",
+   "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T13:16:50.273665-05:00",
-   "source": "usage",
+   "read_at": "2026-12-10T13:41:00.975952-05:00",
+   "source": "live",
    "left": 23.0,
    "left_words": "of your weekly allowance left"
   },
@@ -93,7 +93,7 @@
    "read_at": "2026-12-10T13:16:50.273665-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T13:16:50.273665-05:00"
+  "read_at": "2026-12-10T13:41:00.975952-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,7 +113,7 @@
   "week_pct": 115.33,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T18:33:00+00:00",
+  "read_at": "2026-12-10T18:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -163,6 +163,18 @@
     "src": "plan-b"
    },
    {
+    "lane": "b2",
+    "task": "T-5984",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Apply settings proposals at a session's end",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T13:41:48-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b3",
     "task": "T-7407",
     "w": "Odalys",
@@ -194,7 +206,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -203,14 +215,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T13:33:00-05:00",
+   "at": "2026-12-10T13:43:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T13:33:00-05:00",
+  "at": "2026-12-10T13:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -373,29 +385,37 @@
   "done": [
    {
     "w": "Idris",
+    "t": "One page in the site's Documents tab now lists every Builder menu, button and option, what each...",
+    "at": "2026-12-10T13:39:00-05:00"
+   },
+   {
+    "w": "Odalys",
+    "t": "The animation catalogue's status colours now come from the task board on their own, and the tool...",
+    "at": "2026-12-10T13:34:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "A Small and a Large dot widget on the iPhone 17e Simulator each moved the dot to every square...",
-    "at": "2026-12-10T13:27:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "The time-of-day transit widget was watched on the test iPhone showing all four of its views, and...",
-    "at": "2026-12-10T13:27:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The designer checked the built time-of-day transit widget against its drawings and found that it...",
     "at": "2026-12-10T13:27:00-05:00"
    }
   ],
   "count": {
-   "next": 355,
+   "next": 353,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 6,
+   "n": 8,
    "rows": [
+    [
+     "T-6454",
+     "Write the Builder catalogue"
+    ],
+    [
+     "T-6453",
+     "Colour catalogue entries..."
+    ],
     [
      "T-7006",
      "Build a dot that moves where..."
@@ -411,14 +431,6 @@
     [
      "T-6936",
      "Keep the task graph current..."
-    ],
-    [
-     "T-8085",
-     "Land a spare's branch while..."
-    ],
-    [
-     "T-8093",
-     "Keep BYOK requests running..."
     ]
    ]
   }
@@ -462,35 +474,44 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T18:33:23Z",
+  "at": "2026-12-10T18:42:36Z",
   "s": {
+   "T-7929": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-7481": [
     "merged",
     "on main 12:58 PM ET",
     1796925523000,
     "Odalys"
    ],
+   "T-5984": [
+    "merged",
+    "on main 10:47 AM ET",
+    1796917665000,
+    "Title"
+   ],
    "T-4477": [
     "merged",
     "on main 10:27 AM ET",
     1796916474000,
     "Idris"
-   ],
-   "T-6453": [
-    "merged",
-    "on main 9:39 AM ET",
-    1796913598000,
-    "Odalys"
    ]
   },
   "nm": {
+   "T-7929": "Let designs read settings and bind looks to data",
    "T-7481": "Turn on the plugins Evan approved",
-   "T-4477": "People build a widget from blocks without code",
-   "T-6453": "Colour catalogue entries from the board"
+   "T-5984": "Apply settings proposals at a session's end",
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
+   "T-7929": "Idris",
    "T-7481": "Odalys",
+   "T-5984": "Odalys",
    "T-4477": "Idris",
+   "T-6454": "Idris",
    "T-6453": "Odalys",
    "T-7006": "Idris",
    "T-4673": "Pernille",
@@ -501,7 +522,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T18:33:23Z",
+  "at": "2026-12-10T18:42:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -519,7 +540,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3671
+    "parked": 3680
    },
    "cur": [],
    "ld": [
@@ -529,12 +550,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T18:32:34Z",
-    "ld": 5.51,
+    "at": "2026-12-10T18:42:36Z",
+    "ld": 4.84,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.5,
+     20.0,
      228.3
     ],
     "ss": [
@@ -544,35 +565,37 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T18:31:20Z",
-    "ld": 4.7,
+    "at": "2026-12-10T18:39:05Z",
+    "ld": 6.57,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     414.2,
+     411.5,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 5,
+   "n": 3,
    "limit": 20,
    "in_line": 0,
-   "parked": 5,
+   "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T18:21:55+00:00",
+   "counted": "2026-12-10T18:34:19+00:00",
    "by": {
     "app": {
-     "n": 4,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -582,15 +605,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T18:33:41+00:00"
+   "at": "2026-12-10T18:42:36+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T18:33:33+00:00"
+   "at": "2026-12-10T18:42:36+00:00"
   }
  },
  "fw": {
-  "at": 1796927529,
+  "at": 1796928065,
   "s": [
    [
     "main",
@@ -662,16 +685,9 @@
       1796882998,
       0,
       0
-     ],
-     [
-      "T-7904",
-      5,
-      1796882998,
-      0,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -712,23 +728,8 @@
     "T-5797",
     "held",
     1796795280,
-    [
-     [
-      "T-5662",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5829",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    3,
+    [],
+    5,
     0
    ],
    [
@@ -857,7 +858,7 @@
   ],
   "mh": [
    1,
-   1796922816,
+   1796927992,
    0
   ],
   "pr": 1,
@@ -1248,12 +1249,22 @@
     "T-5795",
     1796927261,
     0
+   ],
+   [
+    "T-6453",
+    1796927641,
+    0
+   ],
+   [
+    "T-6454",
+    1796927971,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   17046,
+   17055,
    10
   ]
  },
@@ -1309,8 +1320,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T13:32:31-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T13:41:48-05:00"
   },
   {
    "w": "Operator",
@@ -1335,17 +1346,18 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "1:33 PM",
+  "lanes": 6,
+  "total": 9,
+  "at": "1:43 PM",
   "why": "",
-  "at_iso": "2026-12-10T18:33:00+00:00",
+  "at_iso": "2026-12-10T18:43:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:33 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:43 PM ET</p></section>"
  }
 }

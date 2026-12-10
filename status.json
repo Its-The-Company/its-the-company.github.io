@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T08:32:11.033607+00:00",
+ "at": "2026-12-10T08:35:59.262076+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -39,15 +39,56 @@
  "workers": [
   {
    "name": "pernille",
-   "task": "[review] T-2943 build 17 number",
+   "task": "[review] T-8006 retire account areas",
    "model": "opus",
-   "started": "2026-12-10T08:32:02.169Z",
-   "seconds": 8,
+   "started": "2026-12-10T08:32:40.640Z",
+   "seconds": 198,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-7996 CloudKit shared data",
+   "model": "opus",
+   "started": "2026-12-10T08:34:02.832Z",
+   "seconds": 116,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-7934 chart block finish",
+   "model": "opus",
+   "started": "2026-12-10T08:34:15.928Z",
+   "seconds": 103,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7992 match call set",
+   "model": "opus",
+   "started": "2026-12-10T08:34:23.733Z",
+   "seconds": 95,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7989 where functions run",
+   "model": "opus",
+   "started": "2026-12-10T08:34:33.881Z",
+   "seconds": 85,
    "finished": null
   }
  ],
- "who": "Pernille",
- "recent": [],
+ "who": "Pernille x3, Odalys, Idris",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-2943 build 17 number",
+   "model": "opus",
+   "started": "2026-12-10T08:32:02.169Z",
+   "seconds": null,
+   "finished": "2026-12-10T08:32:18.412000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -56,19 +97,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 8.0,
+   "pct": 9.0,
    "resets_at": "2026-12-10T06:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T03:25:42.950042-05:00",
+   "read_at": "2026-12-10T03:35:47.883014-05:00",
    "source": "live",
-   "left": 92.0,
+   "left": 91.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 71.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T03:25:42.950042-05:00",
+   "read_at": "2026-12-10T03:35:47.883014-05:00",
    "source": "live",
    "left": 29.0,
    "left_words": "of your weekly allowance left"
@@ -80,7 +121,7 @@
    "read_at": "2026-12-10T03:20:54.916553-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T03:25:42.950042-05:00"
+  "read_at": "2026-12-10T03:35:47.883014-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -100,7 +141,7 @@
   "week_pct": 99.28,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T08:33:00+00:00",
+  "read_at": "2026-12-10T08:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -194,7 +235,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 19,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -203,14 +244,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T03:30:00-05:00",
+   "at": "2026-12-10T03:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T03:33:00-05:00",
+  "at": "2026-12-10T03:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -229,25 +270,25 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-2943 build 17 number",
+   "task": "[review] T-8006 retire account areas",
    "model": "opus",
-   "since": "2026-12-10T08:32:02.169Z",
-   "next": []
-  },
-  {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
+   "since": "2026-12-10T08:32:40.640Z",
    "next": []
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-7934 chart block finish",
+   "model": "opus",
+   "since": "2026-12-10T08:34:15.928Z",
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-7989 where functions run",
+   "model": "opus",
+   "since": "2026-12-10T08:34:33.881Z",
    "next": []
   },
   {
@@ -280,11 +321,47 @@
    {
     "w": "Pernille",
     "k": "review",
-    "t": "T-2943 build 17 number",
+    "t": "Retire account areas completely",
     "m": "opus",
-    "at": "2026-12-10T08:32:02.169Z",
+    "at": "2026-12-10T08:32:40.640Z",
+    "o": "i",
+    "task": "T-8006"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Share widget data between people with CloudKit",
+    "m": "opus",
+    "at": "2026-12-10T08:34:02.832Z",
     "o": "c",
-    "task": "T-2943"
+    "task": "T-7996"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Add a chart block for bars, lines and rings",
+    "m": "opus",
+    "at": "2026-12-10T08:34:15.928Z",
+    "o": "c",
+    "task": "T-7934"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Play two-player premades over the Mac mini",
+    "m": "opus",
+    "at": "2026-12-10T08:34:23.733Z",
+    "o": "c",
+    "task": "T-7992"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Show and choose where a button's function runs",
+    "m": "opus",
+    "at": "2026-12-10T08:34:33.881Z",
+    "o": "c",
+    "task": "T-7989"
    }
   ],
   "src": "plan",
@@ -422,7 +499,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T08:32:11Z",
+  "at": "2026-12-10T08:35:59Z",
   "s": {
    "T-7932": [
     "mergetest",
@@ -438,7 +515,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T08:32:11Z",
+  "at": "2026-12-10T08:35:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -454,9 +531,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 141,
+    "held": 144,
     "retry": null,
-    "parked": 2259
+    "parked": 2262
    },
    "cur": [],
    "ld": [
@@ -466,12 +543,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T08:31:24Z",
-    "ld": 5.63,
+    "at": "2026-12-10T08:36:01Z",
+    "ld": 4.41,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.8,
+     18.4,
      228.3
     ],
     "ss": [
@@ -522,15 +599,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T08:32:11+00:00"
+   "at": "2026-12-10T08:35:59+00:00"
   },
   "bl": {
    "n": 19,
-   "at": "2026-12-10T08:32:11+00:00"
+   "at": "2026-12-10T08:35:59+00:00"
   }
  },
  "fw": {
-  "at": 1796891434,
+  "at": 1796891582,
   "s": [
    [
     "main",
@@ -630,6 +707,13 @@
       1,
       1796275477,
       1,
+      0
+     ],
+     [
+      "T-7991",
+      0,
+      0,
+      0,
       0
      ],
      [
@@ -876,7 +960,7 @@
   ],
   "mh": [
    1,
-   1796886132,
+   1796891566,
    0
   ],
   "pr": 1,
@@ -923,7 +1007,8 @@
    [
     "T-4184",
     [
-     "T-0866"
+     "T-0866",
+     "T-7995"
     ],
     0,
     ""
@@ -950,7 +1035,12 @@
   "t": [
    "T-7932",
    1796890857,
-   [],
+   [
+    [
+     "T-2943",
+     1796891551
+    ]
+   ],
    null
   ],
   "m": [
@@ -1068,8 +1158,8 @@
   "x": [
    "held",
    "T-4188",
-   16444,
-   11
+   16447,
+   12
   ]
  },
  "operators": [
@@ -1153,13 +1243,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 5,
   "lanes": 6,
-  "total": 7,
-  "at": "3:33 AM",
+  "total": 11,
+  "at": "3:36 AM",
   "why": "",
-  "at_iso": "2026-12-10T08:33:00+00:00",
+  "at_iso": "2026-12-10T08:36:00+00:00",
   "started": "3:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:36 AM ET</p></section>"
  }
 }

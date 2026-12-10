@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T11:25:42.694010+00:00",
+ "at": "2026-12-10T11:29:03.665799+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[review] T-8006 retire areas",
    "model": "",
    "started": "2026-12-10T10:44:00.599Z",
-   "seconds": 2502,
+   "seconds": 2703,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-7989 function place finish",
    "model": "",
    "started": "2026-12-10T10:44:21.593Z",
-   "seconds": 2481,
+   "seconds": 2682,
    "finished": null
   }
  ],
@@ -56,7 +56,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 343,
+  "runnable_count": 342,
   "blocked_count": 11
  },
  "meter": {
@@ -105,7 +105,7 @@
   "week_pct": 103.27,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T11:26:00+00:00",
+  "read_at": "2026-12-10T11:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -142,6 +142,18 @@
     "at": "2026-12-10T05:31:43-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-8048",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Keep the main account's three places full",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T06:27:14-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b3",
@@ -191,7 +203,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T06:26:00-05:00",
+  "at": "2026-12-10T06:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -347,6 +359,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "An idle account can now pick up the main account's next free step, not only a whole feature, and...",
+    "at": "2026-12-10T06:28:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Measured what kept work sessions idle since 11-28 (mostly finished branches waiting to land,...",
     "at": "2026-12-10T06:10:00-05:00"
    },
@@ -354,22 +371,21 @@
     "w": "Idris",
     "t": "Widgets now refresh in the background while PyWidget is closed, through the iOS background...",
     "at": "2026-12-10T05:44:00-05:00"
-   },
-   {
-    "w": "Idris+pernille",
-    "t": "Scripts can now make any kind of web request through iOS, large bodies go through a file, and...",
-    "at": "2026-12-10T05:44:00-05:00"
    }
   ],
   "count": {
-   "next": 343,
+   "next": 342,
    "wait": 1,
    "blocked": 10,
    "you": 5
   },
   "fin": {
-   "n": 10,
+   "n": 11,
    "rows": [
+    [
+     "T-5982",
+     "Idle accounts take steps..."
+    ],
     [
      "T-6165",
      "Keep ten or more workers..."
@@ -389,10 +405,6 @@
     [
      "T-6971",
      "Close the Lows of the..."
-    ],
-    [
-     "T-7963",
-     "Clear widget clocks when the..."
     ]
    ]
   }
@@ -436,13 +448,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T11:25:42Z",
+  "at": "2026-12-10T11:28:53Z",
   "s": {
-   "T-7161": [
-    "mergeq",
-    "1st to merge",
-    1796900262694
-   ],
    "T-6890": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -456,14 +463,13 @@
    ]
   },
   "nm": {
-   "T-7161": "Turn on Claude Code's Opus advisor and measure it",
    "T-6890": "Build a widget pet premade",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
-   "T-7161": "Odalys",
    "T-6890": "Idris",
    "T-4184": "Idris",
+   "T-5982": "Odalys",
    "T-6165": "Odalys",
    "T-0793": "Idris",
    "T-3401": "Idris",
@@ -477,25 +483,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T11:25:42Z",
+  "at": "2026-12-10T11:28:53Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 10
+    "parked": 9
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 314,
+    "held": 317,
     "retry": null,
-    "parked": 1853
+    "parked": 2435
    },
    "cur": [],
    "ld": [
@@ -505,12 +511,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T11:25:43Z",
-    "ld": 2.64,
+    "at": "2026-12-10T11:28:33Z",
+    "ld": 2.29,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.7,
+     20.6,
      228.3
     ],
     "ss": [
@@ -561,15 +567,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T11:25:42+00:00"
+   "at": "2026-12-10T11:29:03+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-10T11:25:42+00:00"
+   "at": "2026-12-10T11:29:03+00:00"
   }
  },
  "fw": {
-  "at": 1796901852,
+  "at": 1796901976,
   "s": [
    [
     "main",
@@ -960,15 +966,6 @@
    ],
    [
     "b",
-    "T-8047/Odalys",
-    "building",
-    1796901432,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-8059/Odalys",
     "building",
     1796897073,
@@ -1229,7 +1226,7 @@
   "x": [
    "held",
    "T-4188",
-   16618,
+   16620,
    11
   ]
  },
@@ -1276,6 +1273,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T06:27:14-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session",
    "at": "2026-12-10T05:04:33-05:00"
   }
@@ -1299,12 +1305,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 4,
-  "total": 6,
-  "at": "6:26 AM",
+  "lanes": 5,
+  "total": 7,
+  "at": "6:29 AM",
   "why": "",
-  "at_iso": "2026-12-10T11:26:00+00:00",
+  "at_iso": "2026-12-10T11:29:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:26 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:29 AM ET</p></section>"
  }
 }

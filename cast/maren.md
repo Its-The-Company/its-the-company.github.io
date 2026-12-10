@@ -46,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-08 T-7573: Export Project… label (39e4ad0fc3). Lesson: --local narrows a unit run to touched classes (T-7531) and its UI pictures stay on the runner; queue waits ran ~20-25 min each, so keep asking.
 - 12-09 T-7843: import hint words settled (import-errors.md "Maren's words"): no Packages button for a native name (offersPackages), "from Files" matches the Packages row. Lesson: xc_run needs -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'; uncommitted app code needs --here, which may fall back to the runner queue.
 - 12-09 T-6937: question rule in pywidget/docs/design/alerts.md (only destructive red, rest label colour, fill only #C8281D on prompts); build line T-7848. Own miss: my T-0447 pass passed dark Save at 2.80:1. Lesson: sample shot colours with a pure-Python PNG reader (no PIL here); exit 75 = ask again.
+- 12-09 T-4766: Day phases build reviewed in showcase.md; fixes T-7939 (Pernille): count-down still drawn, AM/PM cuts Medium, Night lacks sunrise. Lessons: a frame change (T-5000) must reach the plan too, or the build copies the plan; board_tick add writes the main checkout's board; render a premade's own trees via premade_support + render.widget_box.
 {% endraw %}
 
 

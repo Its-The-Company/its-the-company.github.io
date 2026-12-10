@@ -2,7 +2,7 @@
 layout: "default"
 title: "The 1.0 showcase premades: frames (T-4703)"
 section: "documents"
-description: "Drawn: all eight on the board line, in its order: Day phases (all four views), Focus timer, Next 24 hours, Sky, Overlap clocks, Site status, Flashcards, and GitHub&#x27;s star-history line. Not done: the review of Pernille&#x27;s\u2026"
+description: "Drawn: all eight on the board line, in its order: Day phases (all four views), Focus timer, Next 24 hours, Sky, Overlap clocks, Site status, Flashcards, and GitHub&#x27;s star-history line. Reviewed: Pernille&#x27;s Day phases\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/pywidget/showcase.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 27 · Tue Nov 17</span><span><code>pywidget/docs/design/widgets/showcase.md</code></span></div><h1>The 1.0 showcase premades: frames (T-4703)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
@@ -15,7 +15,7 @@ Maren, 2026-11-17, 1:05 PM to 1:40 PM ET, and 2026-11-18 from 2:50 AM ET (sheets
 
 **Status.** These frames are drawn inside approved items 2 and 9 (`creative/approved.md`): Paper in light, Studio in black and dark grey in dark, with the existing tokens, faces and widget vocabulary. Nothing in them adds a colour, face, icon or arrangement outside the guide. Ideas that would add one are listed under "Proposals (not used)" and are not drawn. The samples are made up for layout: the arrivals are not MTA data, the forecast is not MET Norway data, and the to-do items, places, sites, deck and star counts are invented.
 
-**Drawn:** all eight on the board line, in its order: Day phases (all four views), Focus timer, Next 24 hours, Sky, Overlap clocks, Site status, Flashcards, and GitHub's star-history line. **Not done:** the review of Pernille's Day phases render, because it does not exist yet (see "Pernille's render").
+**Drawn:** all eight on the board line, in its order: Day phases (all four views), Focus timer, Next 24 hours, Sky, Overlap clocks, Site status, Flashcards, and GitHub's star-history line. **Reviewed:** Pernille's Day phases build, on 2026-12-09 (see "Pernille's render"); its fixes are board line T-7939, landed in 9d9132b394 (host tests green; the Simulator seen check was not run there).
 
 **Builder defaults (T-6713).** Paper and Studio, as these frames draw them, are the Builder's default themes. an Investor, #325 c7331458864 (2026-12-01 8:13 PM ET): "the themes included here look good and should be stored as default theming options for the Builder when we implement this". Their tokens are in `pywidget/docs/design/themes-pro/themes.json`, under `builder_defaults`. Each theme there has `builder_default: true`, and holds the catalog's 24 colour roles with their Increase Contrast twins and its display face. Paper is drawn for light, with New York, and Studio for dark, with SF Pro Rounded. The values come from the renderer's own palettes for `--set showcase` (Paper is `color.A.light`; Studio is `color.B.dark` greyed, as in "Studio grey" below), so they are what the sheets show. No colour or face is new. Nothing reads them yet: theming comes after the functional work (same message), and the Builder's theme mechanism is T-7108. Paper in dark and Studio in light are not drawn here, so they have no set. The per-part kits and open questions are in [`pywidget/docs/design/themes.md`](themes.html) (T-7123, proof of <span title="One product idea inside a lane. C1 is the lane&#x27;s first idea.">concept</span>).
 
@@ -74,7 +74,9 @@ Plan s4. Families: systemSmall, systemMedium, systemLarge, accessoryRectangular,
 
 ### Pernille's render, reviewed against these frames
 
-**There is nothing to review yet.** As of 1:35 PM ET on 11-17, and again at 3:32 AM ET on 11-18, T-4673 is open on the board, and `pywidget/widgets/premade/day_phases.py` exists on no branch (`git log --all` for the path is empty) and in no worktree. When it lands, check these points against the frames:
+Maren, 2026-12-09, written by 2:30 PM ET, by `date` (T-4766). Reviewed: `pywidget/widgets/premade/day_phases.py` as merged in a19461dc2a (T-4673), the four phone shots in `pywidget/docs/design/day-phases-seen/` (medium, light, iPhone 17e), and every family of the build's own trees drawn by this renderer at the frames' times (7:38 AM, 2:05 PM, 10:20 PM, 8:12 AM with 41-minute-old data, and a morning with no B times; made-up arrivals from the test's fake feed; scratch script, not kept). Line numbers are `day_phases.py`'s as merged in a19461dc2a; the file has moved since (see "After T-7939" below). The fixes are board line **T-7939** (Pernille). T-6738 compiles a blocks version that must equal this file's trees, so it takes the fixes by following the file.
+
+The points written for this review on 2026-11-17, before the build existed:
 
 1. Route letters are plain letters in a token colour, with no circles.
 2. Arrivals are clock times, with no count-down: no relative text (it counts up once the train has gone) and no timer text (it holds "0:00" for a gone train), in every family. The VoiceOver label has clock times only. Inline is "B 7:42, D 7:44". (T-5000, from T-4927 H1.)
@@ -85,6 +87,49 @@ Plan s4. Families: systemSmall, systemMedium, systemLarge, accessoryRectangular,
 7. Night has no network.
 8. The Simulator check (Idris) decides clear and vibrant on a light wallpaper. Those modes fail contrast here for the same reason as the 12 premades (README "Re-render").
 
+**What matches.**
+
+- Route letters are plain bold letters in `text.primary`, with no circle, disc or route colour (:318, :322). Point 1.
+- VoiceOver reads clock times only ("B trains at 7:42 AM, 7:49 AM, 7:58 AM", :448-452). Point 2, in part.
+- "Updated" is in the footer, never the top row; the credit line comes after it (:335-349). Point 4. The footer is three lines, not the frames' one, because the MTA's terms ask for the lag notice wherever times show (dft:14). On the 17e it fits (shot `t4673-morning-default-starts.png`); this renderer, which sets type a little wider than iOS, pushes the credit past the bottom of a 338 x 158 medium, so the Simulator shot is the check there.
+- "No B times right now" per line, nothing guessed (:318-319). Point 5.
+- Times older than 30 minutes read "No recent times. Open PyWidget to update." (:74, :293, :313-314). The view sets no `widgetURL`, so a tap opens PyWidget, as iOS does by default. A server that never answered has no `updated` (:180), so no Updated line, with no clock filling it in. Point 6.
+- Night spends no request: each transit stop is asked only inside its own phase and the 10 minutes before (`only`, `lead`, :169-173), and the Night view reads no feed. Point 7.
+- Gap 10 is settled in the build: after midnight the eyebrow reads "This morning", not "Tomorrow" (:401). Gap 4 in part: with Weekdays only on, Today and Night say "No trains set for Saturday" (:374-375, :386-387). A phase given another view waits for the Page's "Shows" choice, which the file does not have yet.
+- Large shows four arrivals a line (`COUNT`, :301). Gap 1 allowed it.
+- The draft words are accepted as written: "May not be real time" (:79), "May lag" (:80) and the About text (:51-52).
+
+**Differences, and which need a fix (T-7939).** As of a19461dc2a; the "After T-7939" note below says what has since changed.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Pernille&#x27;s render, reviewed against these frames, scrolls sideways" data-n="1" style="--tw:1248px" markdown="1">
+
+| # | Where | The build | The frames | Fix |
+|---|---|---|---|---|
+| 1 | :325-328 | The first arrival is also a relative count-down in Small, Medium and Large ("5 min, 36 sec" on the 17e), in accent, carrying `.widgetAccentable()` | No count-down in any family (T-5000): it counts up once the train has gone | **Yes, high.** Drop it; the letter carries `.widgetAccentable()` |
+| 2 | :311, :321 (`_premade.py:154-157`) | Clock times keep AM/PM ("9:26 AM, 9:37 AM") | "7:42", no AM/PM | **Yes, high.** Medium cuts the third time on the 17e ("9:34…", "9:43…", "9:36…"); Small, with the count-down beside it, shows only "7". Point 3 fails |
+| 3 | :322-324 | Every time in one style, `subheadline` primary, scaling down to 0.7 alone, so the B and D rows end up different sizes on the 17e | First time semibold primary, the rest secondary, one size | **Yes**, with 2 |
+| 4 | :392-407 | Night is the date in `title2` semibold and the first-train line; no sunrise; Large is two lines in an empty card | Plan s4.2: tomorrow's sunrise from the almanac, in the display face at 32, 34 or 56 pt | **Yes, medium.** A plan item, not only a frame |
+| 5 | :364 | Today's rows start with an empty `circle` symbol | A 6 pt accent dot, because the rows do nothing until the Done buttons (s4.6) | **Yes, medium.** An empty ring reads as a checkbox that does nothing when tapped |
+| 6 | :368-369 | "Evening trains 2 hr, 54 min"; Small cuts it to "Evening t…" beside "2 hr, 54 min" on two lines | "Evening trains in 2 hr, 54 min"; Small a tram glyph and "in 2 hr, 54 min" | **Yes, medium** |
+| 7 | :366 | No items: "Nothing set for today" | "Add today's three on the Page." (says where) | **Yes, low** |
+| 8 | :350 | Small's header is "125 St, downtown" in `headline`, cut to "125 St, d…" | Short name in footnote semibold, direction in caption2 | **Yes, low** |
+| 9 | :319 | Small says "No B times right now", cut to "No B times ri…" | "No times now" in Small | **Yes, low** |
+| 10 | :313-314 | No recent times drops the Updated line | Keeps it, so the person sees how old | **Yes, low** |
+| 11 | :377 | Today's bar is under the next-phase line | Bar above it | No: the bar is last so it may lie under the refresh button where a text may not (:376) |
+| 12 | :377 | Today's Large has no bar ends, Divider or evening-stop line | Large adds them | No for now; folds into the blocks rebuild (T-6738) |
+
+</div>
+
+
+**After T-7939.** Pernille's 9d9132b394 (2026-12-09, 2:58 PM ET, after this review) changes the build for rows 1 to 10: no count-down in any transit family, clock times without AM/PM (first semibold primary, the rest secondary, one size a row), tomorrow's sunrise in Night, a 6 pt accent dot in Today's rows, "Evening trains in ...", Small's tram glyph, "Add today's three on the Page.", the short-name Small header, "No times now" in Small, and the Updated line kept under No recent times. Rows 11 and 12 stay as written. Not yet checked by this designer: the faces on the 17e Simulator, which is the check that each time reads whole; the line numbers in the table no longer match the file.
+\| 13 \| :343-345 \| Large has no next-phase start \| Plan s4.2 "and the next phase's start" \| No for now; the footer's notice takes the room. Noted for T-6738 \|
+\| 14 \| :476-479 \| The refresh button sits top right \| The corner slot was for the stale clock \| No: the Investors' <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (#325 c7141696226) \|
+
+Point 8 (clear and vibrant on a light wallpaper) is still open: T-4673's shots are full colour, light, medium only.
+
+**The plan still asks for the count-down.** Plan s4.2 (`ops/plans/T-4672-showcase-premades.md:257-259` and `:270`, "in 4 min" and "B 4 min, D 7 min") and s2 row 1 (:132, "ticking 'in 4 min'") were never changed after T-5000, which is likely why the build has it. For Ines: change them to clock times, so the blocks rebuild does not copy it back.
+
 ### Gaps in the plan found while drawing (for Pernille and Ines)
 
 1. **Large, "adds a third arrival".** s4.2 gives medium three arrivals already, so large cannot add a third. I drew large with three arrivals, each with its own count-down, plus the next phase's start. If a fourth arrival was meant, it fits.
@@ -93,9 +138,9 @@ Plan s4. Families: systemSmall, systemMedium, systemLarge, accessoryRectangular,
 4. **"Evening trains in ..." assumes Evening is a Transit phase.** If a person gives Evening the Today or Night view, or if Weekdays only is on and it is a Saturday, the line should name the next phase in plain words ("Night view at 9:00 PM") or drop. The plan does not say which.
 5. **The credit line's wording and length** wait for the terms (s4.4). Medium has room for one caption2 line beside "Updated".
 6. **StandBy.** s4.2 asks Night to read in StandBy. These frames cannot show that (see "Not drawn"), so the Simulator check covers it.
-7. **Next 24 hours on the Lock Screen.** L16's condition is the credit line "on the widget". The rectangular widget has three lines and no room for it. Wrenna or Ines should say whether the Lock Screen families need it (and so need to drop a line), or whether the credit on the system families and in PyWidget is enough.
-8. **The driest window when several tie** (for example, a dry day with one shower). The frames pick the sooner. The plan does not say.
-9. **Site status "down" thresholds.** The frames show a single "Down" (no answer, or an error). A "slow" state (the build line tests it) has no mark in the strip yet. If the build wants one, it would be a third bar height, not a new colour.
+7. **Next 24 hours on the Lock Screen.** L16's condition is the credit line "on the widget". The rectangular widget has three lines and no room for it. Wrenna or Ines should say whether the Lock Screen families need it (and so need to drop a line), or whether the credit on the system families and in PyWidget is enough. *Still open on 2026-12-09:* the Next 24 hours build leaves the Lock Screen families without it and asks the same question (`pywidget/docs/design/premade-inputs.md:733`, Open item 2).
+8. **The driest window when several tie** (for example, a dry day with one shower). The frames pick the sooner. The plan does not say. *Settled in the build on 2026-12-09:* ties go to the sooner (`pywidget/widgets/premade/weather.py:126-127`, T-4707).
+9. **Site status "down" thresholds.** The frames show a single "Down" (no answer, or an error). A "slow" state (the build line tests it) has no mark in the strip yet. If the build wants one, it would be a third bar height, not a new colour. *Settled in the build on 2026-12-09:* slow is a `line.strong` bar of a third height (`pywidget/widgets/premade/sites.py:322`, T-4710).
 10. **Night after midnight.** Night runs from 9:00 PM to 6:00 AM, and the frame at 10:20 PM says "Tomorrow, Wednesday October 28". From 12:00 PM to 6:00 AM that is wrong: the sunrise is this morning's. The plan does not say what the words are then ("This morning", or the date alone). Pernille takes it in the Day phases build (T-4927 L3 a).
 11. **Focus timer's task name has no input.** Medium and large show a task name ("Draft the notes"), and plan s2 row 3 has none. Either the plan adds it as a Page field, or the frames drop the line (and medium and large each gain a line of room). For Ines (T-4927 L3 b).
 
@@ -183,7 +228,7 @@ Plan s2 row 9, free, and T-4713. Families: systemSmall, systemMedium, accessoryR
 Each sheet's own check: truncation, text or graphics outside the widget, text in the 16 pt margin, text over text, and text under 11 pt. The card page measures marks at 3:1 and text contrast in light, dark, lightHC and darkHC.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: QA (showcase/qa.json), scrolls sideways" data-n="2" style="--tw:1128px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: QA (showcase/qa.json), scrolls sideways" data-n="2" style="--tw:1128px" markdown="1">
 
 | Sheet | Widget renders | Layout faults | Full colour text, worst (light / dark) | Marks on the card, worst (light / dark) |
 |---|---|---|---|---|
@@ -228,7 +273,7 @@ Accented, clear and vibrant numbers are in `qa.json` for each mode. They are thi
 
 ## Left
 
-- When T-4673 lands, review Pernille's render against the points listed under "Pernille's render". That is the only part of T-4703 still open.
+- The Day phases review is written (2026-12-09, T-4766); its fixes are T-7939 (Pernille), and plan s4.2's count-down wording is Ines's to change.
 - T-4766 (the other six) is the same work as sheets 06 to 11. It can close as done by this commit.
 {% endraw %}
 

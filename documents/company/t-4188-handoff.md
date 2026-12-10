@@ -1,16 +1,36 @@
 ---
 layout: "default"
-title: "T-4188 handoff (Idris, updated 2026-12-06)"
+title: "T-4188 handoff (Idris, updated 2026-12-09)"
 section: "documents"
 description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20261126-0346-land-chk-a5ab71-3-428d99, whole PyWidgetTests, 2456 run, 0 failures, 2 skipped (GalleryModesSnapshotTests, as before)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4188-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 46 · Sun Dec 6</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-06)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 49 · Wed Dec 9</span><span><code>ops/plans/T-4188-handoff.md</code></span></div><h1>T-4188 handoff (Idris, updated 2026-12-09)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 2026-12-09 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a2): T-7004 partial (cf42b1390c), T-7006 finished (87c744115e); MERGE POINT: yes
+
+- One-time `xcodegen generate`; build-for-testing `--local` went to the MacBook runner and ran the whole PyWidgetTests:
+  J-20261209-1913-land-chk-a5ab71-1-4192a0, 4623 executed, 5 skipped, 0 failures (no app code changed, only UITests,
+  scripts and docs). Host suites: every suite kept, OK on python 3.13.
+- T-7004, cf42b1390c, a partial slice (no Plain/Evidence/ws): ChessSeenTests, chess_cost.sh, chess_cost_summary.py,
+  tap_cost_poll.py --reset-ext and the chess-limits.md re-run, from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> eac0e899f4. Chess passed on the iPhone 17e
+  Simulator (iOS 27.2) at every level, J-20261209-1945-land-chk-a5ab71-1-0278f4: replies 0.64-0.75 s after the tap.
+  STILL OPEN, the step stays open: (1) the iOS 26 run: a destination with OS=26.0 on the runner still ran iOS 27.2
+  (J-20261209-1953-land-chk-a5ab71-1-158e9f), and the Mac mini has the iOS 26.0 runtime but no iOS 26 device; (2) peak
+  memory: the app-lane run rows carry no peak_mb, and chess_cost.sh (host poller beside the Simulator) needs the Mac
+  mini above 40 % idle, which it never was (2-3 % idle, load 32). Do both on a quiet mini with an iOS 26 device made
+  by its owner; no level is left out, none was shown not to fit. The commit also carries the Dot skip line in
+  WidgetKitCheckTests (a sed to hold it back failed), harmless.
+- T-7006, 87c744115e, finishing commit: DotSeenTests with the fixed tap-count assert passed,
+  J-20261209-2004-land-chk-a5ab71-1-15d819 (all squares at 4 x 4, corners and two middle squares at 6/8/10, smallest
+  12.7 pt Small and 31.3 x 32.7 pt Large); widget-interactions.md has the table. A finger's aim (28 pt floor) is
+  still not measured: it needs a person on a phone.
+
+
 ## Session 2026-12-06 (b), from main 13fe492967: T-5850 finished (1c9f4e4b9e); T-6891 built and seen but NOT committed (merge point)
 
 - One-time: `xcodegen generate`; build-for-testing `--here` 3:46 AM, exit 0 (ops/runs/xcodebuild-20261206-034612.log).
@@ -27,7 +47,7 @@ description: "Baseline, the session&#x27;s build-for-testing at a57dd2807b: J-20
   the classifier, so it was left in place); a copy is the patch in scratch T-4188-idris/t6891-boardgames.patch (31
   files, with shots). What it is: a free premade "Board games" (boardgames.py, Medium and Large), Game choice
   Tic-tac-toe or Checkers, every square a ui.Board cell running `play`, New game button; registered as dice was
-  (pro-flags free, catalog + tree, first render, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> lists incl. widgetkit_check.sh's WK_LANE_NAMES, Swift/Python
+  (pro-flags free, catalog + tree, first render, lane lists incl. widgetkit_check.sh's WK_LANE_NAMES, Swift/Python
   premade lists, 16 bundled); premade-inputs.md s10, CATALOG.md. Tests: test_premade_boardgames.py 27/0 (rules, a
   5-tap game through the real runner in the widget lane); BoardGamesPremadeTests passed in the whole-target job above;
   seen: WidgetKitCheckTests.testWBoardGamesTicTacToeIsPlayedToAWinOnAMediumWidget passed 5:34 AM (5 taps, each in the

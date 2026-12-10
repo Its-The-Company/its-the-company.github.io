@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T08:38:53.452148+00:00",
+ "at": "2026-12-10T08:43:19.503261+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[review] T-8006 retire account areas",
    "model": "opus",
    "started": "2026-12-10T08:32:40.640Z",
-   "seconds": 372,
+   "seconds": 638,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[build] T-7996 CloudKit shared data",
    "model": "opus",
    "started": "2026-12-10T08:34:02.832Z",
-   "seconds": 290,
+   "seconds": 556,
    "finished": null
   },
   {
@@ -58,7 +58,7 @@
    "task": "[build] T-7934 chart block finish",
    "model": "opus",
    "started": "2026-12-10T08:34:15.928Z",
-   "seconds": 277,
+   "seconds": 543,
    "finished": null
   },
   {
@@ -66,7 +66,7 @@
    "task": "[review] T-7992 match call set",
    "model": "opus",
    "started": "2026-12-10T08:34:23.733Z",
-   "seconds": 269,
+   "seconds": 535,
    "finished": null
   },
   {
@@ -74,7 +74,7 @@
    "task": "[build] T-7989 where functions run",
    "model": "opus",
    "started": "2026-12-10T08:34:33.881Z",
-   "seconds": 259,
+   "seconds": 525,
    "finished": null
   }
  ],
@@ -92,7 +92,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 343,
+  "runnable_count": 344,
   "blocked_count": 19
  },
  "meter": {
@@ -141,7 +141,7 @@
   "week_pct": 99.28,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T08:40:00+00:00",
+  "read_at": "2026-12-10T08:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -235,7 +235,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 13,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -244,14 +244,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T03:38:00-05:00",
+   "at": "2026-12-10T03:43:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T03:40:00-05:00",
+  "at": "2026-12-10T03:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -292,6 +292,14 @@
    "next": []
   },
   {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines, P2, from T-8044 (Odalys). OPT-058 (the Bash output...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Read developer.apple.com \"Keeping a widget up to date\",...",
@@ -303,14 +311,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, from T-4183's review of 341c10cf78 (the...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P2, from T-6711 (Pernille's review, all Low): (1)...",
    "model": null,
    "since": null,
    "next": []
@@ -421,18 +421,24 @@
    },
    {
     "k": "build",
-    "t": "Bind Builder values to the widget's saved state",
+    "t": "Add a chart block for bars, lines and rings",
     "s": "next",
     "o": "c"
    },
    {
+    "w": "Idris",
     "k": "build",
-    "t": "Add a chart block for bars, lines and rings",
+    "t": "Let the Builder draw a playable Chess board",
     "s": "next",
     "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Idris",
+    "t": "a Value in the Builder can now show a number or words that the widget's own button",
+    "at": "2026-12-10T03:39:00-05:00"
+   },
    {
     "w": "Odalys",
     "t": "Measured first, as the line asked: copies' before-merge tests already run on the MacBook and the...",
@@ -442,22 +448,22 @@
     "w": "Odalys",
     "t": "Freed 39.6 GB on the Company SSD by removing month-old build files and four old code copies...",
     "at": "2026-12-10T02:41:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Finished work that is only missing its review now stays ready in place while a worker who did...",
-    "at": "2026-12-10T02:33:00-05:00"
    }
   ],
   "count": {
-   "next": 343,
+   "next": 344,
    "wait": 1,
    "blocked": 18,
    "you": 8
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-7932",
+     "Bind Builder values to the..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -499,7 +505,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T08:38:53Z",
+  "at": "2026-12-10T08:43:19Z",
   "s": {
    "T-7932": [
     "mergetest",
@@ -515,7 +521,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T08:38:53Z",
+  "at": "2026-12-10T08:43:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -531,9 +537,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 147,
+    "held": 152,
     "retry": null,
-    "parked": 2265
+    "parked": 2270
    },
    "cur": [],
    "ld": [
@@ -543,12 +549,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T08:38:16Z",
-    "ld": 4.32,
+    "at": "2026-12-10T08:43:18Z",
+    "ld": 4.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.9,
+     13.5,
      228.3
     ],
     "ss": [
@@ -599,15 +605,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T08:38:53+00:00"
+   "at": "2026-12-10T08:43:19+00:00"
   },
   "bl": {
    "n": 19,
-   "at": "2026-12-10T08:38:53+00:00"
+   "at": "2026-12-10T08:43:19+00:00"
   }
  },
  "fw": {
-  "at": 1796891852,
+  "at": 1796892180,
   "s": [
    [
     "main",
@@ -792,14 +798,9 @@
   "pr": 1,
   "q": null,
   "t": [
-   "T-7932",
-   1796890857,
-   [
-    [
-     "T-2943",
-     1796891551
-    ]
-   ],
+   "T-2943",
+   1796891994,
+   [],
    null
   ],
   "m": [
@@ -912,13 +913,18 @@
     "T-6835",
     1796890816,
     0
+   ],
+   [
+    "T-7932",
+    1796891994,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   16451,
-   12
+   16457,
+   11
   ]
  },
  "operators": [
@@ -995,6 +1001,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1005,10 +1012,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "3:40 AM",
+  "at": "3:45 AM",
   "why": "",
-  "at_iso": "2026-12-10T08:40:00+00:00",
+  "at_iso": "2026-12-10T08:45:00+00:00",
   "started": "3:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:45 AM ET</p></section>"
  }
 }

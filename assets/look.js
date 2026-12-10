@@ -637,8 +637,13 @@ return '<details class="st"><summary><span class="sl"><b>Checks</b></span><span 
 +(wt.length?'<h4>Waiting for a Machine</h4><ul class="tl">'+wt.map(function(j){return trow(j[0],'checks')}).join('')+'</ul>':'')+'</details>'}
 function merged(){var ms=(fw.m||[]).filter(function(m){return m[1]}),rows=ms.slice().reverse().map(function(m){return '<li class="t" data-s="merged"><b class="id">'+e(m[0])+'</b><span class="tn">'+e(name(m[0]))+star(m[0])+'</span><span class="tm"><span class="when">'+e(clk(m[1]))+'</span></span></li>'}).join('');
 return '<details class="st"><summary><span class="sl"><b>Merged Today</b></span><span class="sm"><span class="p c merged" title="Merged">'+ms.length+'</span></span></summary><ul class="tl">'+(rows||'<li class="none">None Yet</li>')+'</ul></details>'}
+function lent(){var L=P.ln||{},rs=(L.r||[]).filter(function(x){return Array.isArray(x)&&x.length==7});if(!rs.length)return '';
+var li=rs.map(function(x){var who=x[3]?'<small class="why">'+e(A[x[3]]||x[3])+(x[4]?': '+e(x[4]):'')+'</small>':'';
+return '<li class="t"><b class="id">'+e(x[0])+'</b><span class="tn">'+e(name(x[0]))+star(x[0])+'</span><span class="tm"><span class="w">To '+e(A[x[1]]||x[1])+'</span><span class="w lw">From '+e(x[2])+'</span><span class="when">'+e(x[6])+'</span></span>'+who+'</li>'}).join('');
+var n=(typeof L.n=='number'&&L.n%1===0)?L.n:rs.length;
+return '<details class="st"><summary><span class="sl"><b>Lent to Another Account</b></span><span class="sm"><span class="w">'+n+' in 24 h</span></span></summary><p class="asof">Each Line an Idle Account Took from Another Area</p><ul class="tl">'+li+'</ul></details>'}
 var key=STG.map(function(x){return pill(x[0])}).join('')+'<span class="w key-h"><i class="dot"></i> Uses a Worker</span>';
-return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+ARROW+turn()+checks()+merged()}
+return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+ARROW+turn()+checks()+merged()+lent()}
 // keep what the reader opened: each open dropdown by its account and its own title line, put back after the redraw
 function dk(d){var k=[],x=d;while(x&&x!==box){if(x.matches('details,li.wk')){var s=x.querySelector(':scope>summary .sl,:scope>.wh .sl'),f=x.querySelector(':scope>summary>span:last-child');
 k.push((x.id||x.className)+':'+(s?s.textContent:(f?f.textContent:'')))}x=x.parentElement}return k.join('|')}

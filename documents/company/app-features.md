@@ -1168,6 +1168,94 @@ Drawing: `documents/app/project-screen.md` (Maren, 54127455c9).
 - T-6829 dropped by the 2:14 PM ruling (#325 c7355832862): no per-placed-copy choices
 - T-6830 [build] Change a setting from Edit Widget in a UI test
 - T-6831 [build] Bring the project screen's docs page and app guide in line
+
+## 13. Invisible background
+
+T-6962 (Ines, 10:3x AM ET 12-10). Asked: an Investor #325 c7372164600 (3:21 AM ET 12-03), one premade background choice
+in the Builder, "Invisible": the person's screenshot of an empty Home Screen page, cut at the place the widget sits, so
+what draws on top looks like part of the Home Screen (an app launcher at the largest size is the first use); and
+c7372241928 (3:25 AM ET 12-03): "Add this to the board as another feature I am excited for". Builder step until today:
+T-6961. Idris's research so far: [`ops/plans/T-6961-handoff.md`](t-6961-handoff.html) (12-08).
+
+- **The umbrella is T-6961, not a new ID.** Evan starred T-6961 on Home (`investors/favorites.json`, commit
+  97019c8a61). `tools/fav_notice.py` posts on #325 when a starred line is ticked on main, and an umbrella's tick is
+  refused while any of its steps is open, so his star now means "tell me when the whole feature is done". A new
+  umbrella would leave his star on a line that closes early and ask him to star again. T-6961's title and Done when
+  already describe the whole feature. Its line carries a note saying so (queued from lane a3; it reaches the board
+  when this branch lands).
+- **Where it sits: inside the Builder, beside its steps.** T-6961 has been a listed step of T-4477 in
+  `ops/plans/app-features.json` since 12-03, and the record (`ops/plans/features.json`) has it in F-16, the Builder.
+  The twelve steps say "part of T-6961, T-4477", the form T-6808's steps use (section 12), so the add placed each of
+  them in F-16 and `app-features-sync.py` lists them under T-4477 (its dry run, 12-10). They change the Builder's own
+  files, so the session rule (3.2, item 11) would not run them beside the Builder anyway. What this costs: T-4477
+  can't be ticked until the Invisible background is done. If the Builder should close without it, T-6961 becomes its
+  own entry in the features list. That is a follow-up line, not done here: `feature_record.py` has no move, and a
+  rebuild gives every feature after it a new F-number.
+- **Owner:** Idris, with Maren on the look. **Reviewer (Commandment 13, once per merge):** Pernille, for the Swift and
+  the Python; Maren checks the look. **Priority:** P2, as T-6961 had it, behind the Builder's P0 steps. Evan can raise
+  it with a word on #325.
+- **Done when:** `seen:` on the iPhone 17e Simulator, a Small and a Large widget with the Invisible background placed
+  where the person said, their edges lining up with the wallpaper around them, light and dark; docs page
+  `documents/app/builder-files.md` says how to set it up (T-6961's words; T-8110 writes the page
+  `documents/app/invisible-background.md` and points to it from there).
+- **Seen on:** the iPhone 17e Simulator (iOS 27). No phone proof gates it (#325 c7266537020). Evan's picture comes from a
+  393 x 852 point screen, so what to try on a phone, including whether the wallpaper's motion moves it under a still
+  widget, which no Simulator shows, goes on the Investors' TestFlight list (#422).
+- **Evidence:** T-8109's Home Screen screenshots, light and dark, with their edge check, in `ops/evidence/T-6961/`;
+  the land:xc runs of the steps; the docs page with its code-drawn diagram.
+- **Targets:** `pywidget/ios/App/Invisible` (new), `pywidget/ios/App/Builder`, `pywidget/ios/Widget`,
+  `pywidget/ios/App/Layouts/HomeScreenGridTable.swift`, `pywidget/python/pywidget_builder`,
+  `documents/app/invisible-background.md` (new), `documents/app/home-screen-layouts.md`,
+  `documents/app/builder-files.md`.
+- **Test classes for a step:** HomeScreenGridUITests, HomeScreenGuideTests, BuilderCanvasUITests,
+  BuilderLayerStyleTests, BuilderAppearanceUITests, InvisiblePieceTests (new), InvisibleStoreTests (new),
+  InvisibleBackgroundUITests (new); in Python, `pywidget/tests/builder/test_theme.py` and `test_invisible.py` (new).
+- **Open before building:**
+  1. *A widget can't learn its place on the screen.* Checked 12-08 (Idris) against Apple's TimelineProviderContext
+     page, saved under `research/inbound/apple/`: WidgetKit tells a widget its family, its size, the places it may
+     appear and whether it is a gallery preview, and nothing about where it sits. So the person names the place.
+  2. *A widget can't read the wallpaper.* Stated on T-6961, not yet checked against Apple's pages: T-8099 reads them.
+     Until then the card says it is expected, not shown. The screenshot is the source either way.
+  3. *Tinted and Clear.* Apple's Widgets HIG page (saved 11-04): in the clear look the system desaturates the widget
+     and adds translucency and the Liquid Glass material; in the tinted look it desaturates the widget and applies
+     the person's tint. So the picture can line up only in the full-colour looks, light and dark. T-8108 says so in
+     the app and checks whether WidgetKit's rendering mode lets the widget draw a plain background there instead.
+  4. *The grid is measured, not guessed.* T-7492's table (`HomeScreenGridTable.swift`) has one size measured:
+     390 x 844 points (iPhone 17e, 16e, 14, 13 Pro, 13, 12 Pro, 12), iOS 27, standard icons, read from earlier
+     Simulator logs. Every other iPhone size, the iPad, Large icons and Display Zoom are unmeasured. Its re-check,
+     HomeScreenGridUITests, has never run. Evan's picture is 1179 x 2556 pixels, a 393 x 852 point screen, which is
+     unmeasured: T-8101 measures it. Each further size is one run, added as a step when someone takes it. Until a
+     size is measured the app refuses it with a reason, as the Home Screen guide does. The iPad (portrait and
+     landscape) is not in this card.
+  5. *Which edge.* For the 17e's Small widget the company has two numbers: 162 x 162 points, the frame the widget
+     draws in (`documents/app/widget-sizes.md`), and 166 x 166, SpringBoard's frame (the icons' span and 4 points each
+     side, the table). The piece must fill the first. T-8100 settles it on the Simulator.
+  6. *The screenshot.* Evan's is an empty page in edit mode, where SpringBoard draws the icon grid smaller. Whether
+     the wallpaper also moves or scales there is not known. T-8102 measures it, and whether Dark mode's dimming
+     changes a dark wallpaper.
+  7. *Memory.* The app cuts the piece, so the widget never decodes the whole screenshot. T-8107 measures the widget's
+     memory with a Large piece loaded; nothing on this page claims a number before then.
+- **Promises and privacy (Commandment 6).** The screenshot stays on the device, in the app group container the widget
+  reads; it is never uploaded and never written into a design file that can be shared (a shared file carries the
+  choice and the place only). The system Photos picker needs no Photos access; T-8104 checks that no new purpose
+  string or App Privacy answer is needed. The app never says it always matches: it says when it won't (a new
+  wallpaper, a moved widget, Large icons, Tinted or Clear, a dimmed dark wallpaper, an unmeasured size).
+- **Date effect:** not yet estimated. Twelve steps of about 45 minutes is about nine hours of step work before review
+  and merges. It is not turned into a date and not in `ops/milestones.json`. Whether it is in 1.0 is not decided.
+- **Steps (each about 45 minutes, P2, part of T-6961 and T-4477), in order; the "needs" are on the lines:**
+
+- T-8099 [research] Check that no iOS API gives an app the wallpaper (Idris)
+- T-8100 [test] Settle which frame a wallpaper piece must fill (Idris)
+- T-8101 [test] Measure the Home Screen grid of the iPhone 16 size, 393 x 852 points (Idris)
+- T-8102 [test] Check an edit-mode screenshot shows the wallpaper unmoved (Idris)
+- T-8103 [build] Add Invisible to the theme's background choices (Idris with Pernille; needs T-7108)
+- T-8104 [build] Keep the picked Home Screen screenshot on the device (Idris with Maren)
+- T-8105 [build] Work out a widget's piece of the screenshot (Idris; needs T-8100)
+- T-8106 [build] Choose the widget's place for an Invisible background (Idris with Maren; needs T-8105, T-8103, T-8104)
+- T-8107 [build] Draw the cut piece as the widget's background (Idris; needs T-8106)
+- T-8108 [build] Say when an Invisible background won't line up (Idris with Maren; needs T-8107, T-8102)
+- T-8109 [test] Show Small and Large Invisible widgets lining up (Idris; needs T-8108)
+- T-8110 [docs] Write the Invisible background's page and diagram (Idris with Maren; needs T-8109)
 {% endraw %}
 
 </div>

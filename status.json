@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T06:23:34.589438+00:00",
+ "at": "2026-12-10T06:26:08.418130+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[tools] T-8006 retire account areas completely",
    "model": "opus",
    "started": "2026-12-10T05:30:54.079Z",
-   "seconds": 3160,
+   "seconds": 3314,
    "finished": null
   }
  ],
@@ -133,7 +133,7 @@
   "week_pct": 104.82,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T06:23:00+00:00",
+  "read_at": "2026-12-10T06:26:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -170,7 +170,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T01:23:00-05:00",
+  "at": "2026-12-10T01:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -408,32 +408,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T06:23:21Z",
+  "at": "2026-12-10T06:26:08Z",
   "s": {
    "T-7397": [
     "mergeq",
     "1st to merge",
-    1796883321324
+    1796883308418
+   ],
+   "T-6988": [
+    "mergeq",
+    "2nd to merge",
+    1796883848418
    ],
    "T-7813": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1796883261324
+    "Xcode checks on the MacBook, 3rd to merge",
+    1796883248418
    ],
    "T-4186": [
     "mergetest",
-    "Xcode checks on the MacBook, 3rd to merge",
-    1796883261324
+    "Xcode checks on the MacBook, 4th to merge",
+    1796883248418
    ],
    "T-7894": [
     "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1796883261324
+    "Xcode checks on the MacBook, 5th to merge",
+    1796883248418
    ],
    "T-3107": [
     "mergeq",
-    "5th to merge",
-    1796883741324
+    "6th to merge",
+    1796883788418
    ],
    "T-5262": [
     "testing",
@@ -443,6 +448,7 @@
   },
   "nm": {
    "T-7397": "Clear a stale git lock in the main folder",
+   "T-6988": "Make main pass its Xcode checks again",
    "T-7813": "Bring the Mac mini load back down",
    "T-4186": "The editor completes code, shows errors and previews",
    "T-7894": "Give the Chess premade a Builder design",
@@ -451,6 +457,7 @@
   },
   "wk": {
    "T-7397": "Odalys",
+   "T-6988": "Operator",
    "T-7813": "Odalys",
    "T-4186": "Idris",
    "T-7894": "Idris",
@@ -471,11 +478,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T06:23:21Z",
+  "at": "2026-12-10T06:26:08Z",
   "mq": {
    "n": {
     "checking": 3,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -483,13 +490,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 9,
-    "inline": 4,
+    "checking": 12,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 12,
+    "held": 15,
     "retry": null,
-    "parked": 1551
+    "parked": 1553
    },
    "cur": [
     [
@@ -498,7 +505,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     12
     ],
     [
      [
@@ -506,7 +513,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     12
     ],
     [
      [
@@ -514,7 +521,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     12
     ]
    ],
    "ld": [
@@ -524,12 +531,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T06:22:55Z",
-    "ld": 2.33,
+    "at": "2026-12-10T06:25:39Z",
+    "ld": 2.46,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.3,
+     23.7,
      228.3
     ],
     "ss": [
@@ -580,15 +587,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T06:23:34+00:00"
+   "at": "2026-12-10T06:26:08+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T06:23:21+00:00"
+   "at": "2026-12-10T06:26:08+00:00"
   }
  },
  "fw": {
-  "at": 1796883752,
+  "at": 1796883873,
   "s": [
    [
     "main",
@@ -604,50 +611,7 @@
     "T-5796",
     "held",
     1796815973,
-    [
-     [
-      "T-5659",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5660",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5663",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5664",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5665",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-6057",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -713,15 +677,7 @@
     "T-4193",
     "held",
     1796312491,
-    [
-     [
-      "T-0556",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -730,64 +686,7 @@
     "T-4181",
     "held",
     1796824275,
-    [
-     [
-      "T-0678",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4280",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-1882",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-2021",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0956",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-1033",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4433",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-4435",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -796,43 +695,7 @@
     "T-5797",
     "held",
     1796795280,
-    [
-     [
-      "T-5662",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5829",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-5830",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7015",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-7042",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -841,15 +704,7 @@
     "T-4182",
     "held",
     1796622097,
-    [
-     [
-      "T-7827",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -861,15 +716,6 @@
     [],
     0,
     0
-   ],
-   [
-    "a",
-    "T-6988/Operator",
-    "building",
-    1796883227,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -878,82 +724,7 @@
    0
   ],
   "pr": 1,
-  "q": [
-   [
-    "T-4186",
-    [
-     "T-7274",
-     "T-6859",
-     "T-7519",
-     "T-7520",
-     "T-0518",
-     "T-7522",
-     "T-7666",
-     "T-7785"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4477",
-    [
-     "T-7462",
-     "T-7801"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-4468",
-     "T-6820",
-     "T-6822",
-     "T-6824",
-     "T-6826",
-     "T-7206",
-     "T-6823",
-     "T-6827"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-5795",
-    [
-     "T-6890",
-     "T-7004"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4189",
-    [],
-    0,
-    "T-4181"
-   ],
-   [
-    "T-4191",
-    [],
-    0,
-    ""
-   ],
-   [
-    "T-4192",
-    [],
-    0,
-    ""
-   ]
-  ],
+  "q": null,
   "t": [
    "T-7813",
    1796883120,
@@ -995,7 +766,7 @@
   "x": [
    "held",
    "T-4188",
-   16316,
+   16318,
    12
   ]
  },
@@ -1032,10 +803,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "1:23 AM",
+  "at": "1:26 AM",
   "why": "",
-  "at_iso": "2026-12-10T06:23:00+00:00",
+  "at_iso": "2026-12-10T06:26:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:23 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:26 AM ET</p></section>"
  }
 }

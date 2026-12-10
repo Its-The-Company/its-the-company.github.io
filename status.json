@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T17:54:51.614242+00:00",
+ "at": "2026-12-10T17:59:05.247174+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7989 reload path fix",
    "model": "",
    "started": "2026-12-10T17:17:01.433Z",
-   "seconds": 2270,
+   "seconds": 2523,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[review] T-7934",
    "model": "",
    "started": "2026-12-10T17:17:16.723Z",
-   "seconds": 2254,
+   "seconds": 2508,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[tools] T-8006 replay on main",
    "model": "",
    "started": "2026-12-10T17:29:07.201Z",
-   "seconds": 1544,
+   "seconds": 1798,
    "finished": null
   }
  ],
@@ -56,7 +56,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 359,
+  "runnable_count": 358,
   "blocked_count": 10
  },
  "meter": {
@@ -105,20 +105,8 @@
   "week_pct": 115.33,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T17:56:00+00:00",
+  "read_at": "2026-12-10T17:59:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-7481",
-    "w": "Odalys",
-    "k": "process",
-    "t": "Turn on the plugins Evan approved",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T12:22:44-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-8104",
@@ -165,18 +153,6 @@
     "at": "2026-12-10T10:33:15-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6936",
-    "w": "Odalys",
-    "k": "site",
-    "t": "Keep the task graph current with account moves",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T12:53:38-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -198,7 +174,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -207,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T12:53:00-05:00",
+   "at": "2026-12-10T12:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T12:56:00-05:00",
+  "at": "2026-12-10T12:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -377,6 +353,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "The app tasks graph now shows when one account is working another account's area (and which...",
+    "at": "2026-12-10T12:56:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "a branch handed to a spare no longer waits for one of the account's three sessions to end before...",
     "at": "2026-12-10T12:29:00-05:00"
    },
@@ -384,22 +365,21 @@
     "w": "Pernille",
     "t": "When you send an Edit with AI request and switch to another app, the request now keeps running...",
     "at": "2026-12-10T12:29:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "Home and This Session now use the names for how work runs today, such as \"Waiting to merge\" and...",
-    "at": "2026-12-10T11:20:00-05:00"
    }
   ],
   "count": {
-   "next": 359,
+   "next": 358,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-6936",
+     "Keep the task graph current..."
+    ],
     [
      "T-8085",
      "Land a spare's branch while..."
@@ -450,9 +430,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T17:54:51Z",
+  "at": "2026-12-10T17:59:05Z",
   "s": {
-   "T-7004": [
+   "T-8104": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -462,37 +442,22 @@
     "on main 10:27 AM ET",
     1796916474000,
     "Idris"
-   ],
-   "T-6936": [
-    "merged",
-    "on main 9:24 AM ET",
-    1796912676000,
-    "Odalys"
-   ],
-   "T-7481": [
-    "merged",
-    "on main 8:37 AM ET",
-    1796909863000,
-    "Odalys"
    ]
   },
   "nm": {
-   "T-7004": "Add chess against the computer, with levels",
-   "T-4477": "People build a widget from blocks without code",
-   "T-6936": "Keep the task graph current with account moves",
-   "T-7481": "Turn on the plugins Evan approved"
+   "T-8104": "Keep the picked Home Screen screenshot on the device",
+   "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
-   "T-7004": "Idris",
+   "T-8104": "Idris",
    "T-4477": "Idris",
    "T-6936": "Odalys",
-   "T-7481": "Odalys",
    "T-8085": "Odalys",
    "T-8093": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T17:54:51Z",
+  "at": "2026-12-10T17:59:05Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -510,7 +475,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2242
+    "parked": 2246
    },
    "cur": [],
    "ld": [
@@ -520,12 +485,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T17:54:12Z",
-    "ld": 5.15,
+    "at": "2026-12-10T17:58:39Z",
+    "ld": 4.39,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.5,
+     19.9,
      228.3
     ],
     "ss": [
@@ -535,16 +500,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T17:49:36Z",
-    "ld": 2.95,
+    "at": "2026-12-10T17:55:43Z",
+    "ld": 1.87,
     "c": 12,
     "sb": 1,
     "dk": [
-     413.5,
+     413.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -557,7 +522,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-10T17:46:23+00:00",
+   "counted": "2026-12-10T17:57:05+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -575,15 +540,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T17:54:51+00:00"
+   "at": "2026-12-10T17:59:05+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T17:54:51+00:00"
+   "at": "2026-12-10T17:59:05+00:00"
   }
  },
  "fw": {
-  "at": 1796925273,
+  "at": 1796925521,
   "s": [
    [
     "main",
@@ -784,15 +749,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-7481/Odalys",
-    "building",
-    1796923364,
-    [],
     0,
     0
    ],
@@ -1255,12 +1211,22 @@
     "T-4184",
     1796924461,
     0
+   ],
+   [
+    "T-6936",
+    1796925413,
+    0
+   ],
+   [
+    "T-7481",
+    1796925530,
+    0
    ]
   ],
   "x": [
    "held",
    "T-4188",
-   17008,
+   17013,
    10
   ]
  },
@@ -1273,15 +1239,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-10T12:09:37-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T12:22:44-05:00"
   },
   {
    "w": "Operator",
@@ -1318,15 +1275,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T10:38:49-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T12:53:37-05:00"
   }
  ],
  "reply": {
@@ -1347,12 +1295,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 6,
-  "total": 9,
-  "at": "12:56 PM",
+  "lanes": 4,
+  "total": 7,
+  "at": "12:59 PM",
   "why": "",
-  "at_iso": "2026-12-10T17:56:00+00:00",
+  "at_iso": "2026-12-10T17:59:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:59 PM ET</p></section>"
  }
 }

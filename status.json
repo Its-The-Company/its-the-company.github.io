@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T19:20:05.675925+00:00",
+ "at": "2026-12-10T19:22:45.624524+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7934 chart replay",
    "model": "",
    "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 4637,
+   "seconds": 4797,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 1042,
+   "seconds": 1202,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7252 gallery predicate",
    "model": "opus",
    "started": "2026-12-10T19:18:04.519Z",
-   "seconds": 121,
+   "seconds": 281,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 115.33,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T19:20:00+00:00",
+  "read_at": "2026-12-10T19:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -203,7 +203,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T14:20:00-05:00",
+  "at": "2026-12-10T14:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -457,17 +457,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T19:19:55Z",
+  "at": "2026-12-10T19:22:45Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1796929915854
+    1796929905624
+   ],
+   "T-7407": [
+    "mergeq",
+    "2nd to merge",
+    1796930445624
    ],
    "T-8104": [
     "mergeq",
-    "2nd to merge",
-    1796930275854
+    "3rd to merge",
+    1796930265624
    ],
    "T-7989": [
     "mergetest",
@@ -483,12 +488,14 @@
   },
   "nm": {
    "T-4477": "People build a widget from blocks without code",
+   "T-7407": "Use Ultracode where a task calls for it",
    "T-8104": "Keep the picked Home Screen screenshot on the device",
    "T-7989": "Show and choose where a button's function runs",
    "T-7481": "Turn on the plugins Evan approved"
   },
   "wk": {
    "T-4477": "Idris",
+   "T-7407": "Odalys",
    "T-8104": "Idris",
    "T-7989": "Maren",
    "T-7481": "Odalys",
@@ -506,11 +513,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T19:19:55Z",
+  "at": "2026-12-10T19:22:45Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -524,7 +531,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3718
+    "parked": 3721
    },
    "cur": [],
    "ld": [
@@ -534,12 +541,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T19:19:09Z",
-    "ld": 4.61,
+    "at": "2026-12-10T19:22:20Z",
+    "ld": 3.82,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.7,
+     20.7,
      228.3
     ],
     "ss": [
@@ -549,17 +556,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T19:14:44Z",
-    "ld": 8.1,
+    "at": "2026-12-10T19:20:23Z",
+    "ld": 8.48,
     "c": 12,
     "sb": 2,
     "dk": [
-     408.2,
+     407.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -590,15 +597,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T19:20:05+00:00"
+   "at": "2026-12-10T19:22:45+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T19:19:55+00:00"
+   "at": "2026-12-10T19:22:45+00:00"
   }
  },
  "fw": {
-  "at": 1796930354,
+  "at": 1796930476,
   "s": [
    [
     "main",
@@ -711,8 +718,16 @@
     "T-4181",
     "held",
     1796824275,
-    [],
-    8,
+    [
+     [
+      "T-0678",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    7,
     0
    ],
    [
@@ -741,9 +756,23 @@
       0,
       0,
       0
+     ],
+     [
+      "T-7015",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7042",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    2,
+    0,
     0
    ],
    [
@@ -818,15 +847,6 @@
     "T-7255/Odalys",
     "building",
     1796929169,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-7407/Odalys",
-    "building",
-    1796925632,
     [],
     0,
     0
@@ -1255,7 +1275,7 @@
   "x": [
    "held",
    "T-4188",
-   17093,
+   17095,
    12
   ]
  },
@@ -1319,10 +1339,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "2:20 PM",
+  "at": "2:23 PM",
   "why": "",
-  "at_iso": "2026-12-10T19:20:00+00:00",
+  "at_iso": "2026-12-10T19:23:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:23 PM ET</p></section>"
  }
 }

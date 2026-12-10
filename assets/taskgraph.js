@@ -1,4 +1,4 @@
-// The app task graph (T-6494, T-6643; tools/site/task_graph.py): Home's star on each feature and task, the edges, links that open their cell, Being built only.
+// The app task graph (T-6494, T-6643; tools/site/task_graph.py): Home's star on each feature and task, the edges, links that open their cell, Being built only, and (T-6936) the live file's sessions and hand-overs.
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,R=document.querySelector('.tg-root');if(!R)return;
 var G=R.querySelector('.tg-g'),B=document.getElementById('tg-built'),D=document.getElementById('tg-done'),NS='http://www.w3.org/2000/svg',ours=[],q=0;
 function stars(){if(!S||!S.lk||!S.lk.star)return;var a=document.activeElement,f=a&&a.closest&&a.closest('.tg-star'),k=f?f.getAttribute('data-star'):'';
@@ -30,4 +30,17 @@ function built(){if(B.checked){[].forEach.call(G.querySelectorAll('.tg-cell.is-b
 R.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#tg-"]');if(a)reveal(document.getElementById(a.getAttribute('href').slice(1)))});
 function hash(){if(/^#tg-/.test(location.hash)){var el=document.getElementById(location.hash.slice(1));if(el){reveal(el);setTimeout(function(){el.scrollIntoView({block:'center'})},0)}}}
 window.addEventListener('hashchange',hash);B.addEventListener('change',built);D.addEventListener('change',later);
-G.addEventListener('toggle',later,true);window.addEventListener('resize',later);hash();later()});
+G.addEventListener('toggle',later,true);window.addEventListener('resize',later);hash();later();
+// T-6936: the sessions, hand-overs and counts, read again from the live file every minute (as Home reads status.json)
+var LV=R.getAttribute('data-live'),seen=R.getAttribute('data-at')||'';
+function own(h){var d=document.createElement('div');d.innerHTML=h;[].forEach.call(d.querySelectorAll('a[href^="#tg-"]'),function(a){
+if(!document.getElementById(a.getAttribute('href').slice(1))){var s=document.createElement('span');s.className=a.className;s.innerHTML=a.innerHTML;a.replaceWith(s)}});return d.innerHTML}
+function apply(j){if(!j||!j.at||!(Date.parse(j.at)>(Date.parse(seen)||0)))return;seen=j.at;
+Object.keys(j.heads||{}).forEach(function(k){var h=R.querySelector('.tg-acc[data-acc="'+k+'"]>.tg-ah');if(h)h.innerHTML=own(j.heads[k])});
+var e=document.getElementById('tg-hand');if(e&&typeof j.hand==='string')e.innerHTML=own(j.hand);e=document.getElementById('tg-tiles');if(e&&j.tiles)e.innerHTML=j.tiles;
+[].forEach.call(R.querySelectorAll('.tg-cat[data-cat]'),function(c){var k=c.getAttribute('data-cat'),to=(j.cats||{})[k],a=c.closest('.tg-acc'),n=c.querySelector(':scope>.tg-mvl'),
+mv=!!(to&&a&&a.getAttribute('data-acc')!==to);if(mv&&!n){n=document.createElement('p');n.className='tg-mv tg-mvl';c.insertBefore(n,c.children[1]||null)}
+if(n){if(mv)n.textContent='Moved to '+((j.names||{})[to]||to)+' since this drawing: drawn there within 15 minutes';else n.remove()}});
+var t=document.getElementById('tg-live');if(t)t.textContent='; sessions read '+j.clock;stars();later()}
+function poll(){if(!LV||document.hidden)return;fetch(LV,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(apply).catch(function(){})}
+if(LV){poll();setInterval(poll,60000);document.addEventListener('visibilitychange',poll)}});

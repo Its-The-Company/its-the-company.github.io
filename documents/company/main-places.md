@@ -2,7 +2,7 @@
 layout: "default"
 title: "Keep the main account&#x27;s three places full (T-8048)"
 section: "documents"
-description: "Odalys, 12-10. Board line T-8048, from T-6165 (Investor an Investor #325 c7255160286). Target: main at work in 2.4 or more of its 3 places on average, measured by tools/capacity_slots.py --main-check 2.4 over the 3 days\u2026"
+description: "Odalys, 12-10. Board line T-8048, from T-6165 (Investor an Investor #325 c7255160286). Target: main at work in four-fifths of its 3 places (80%) on average, measured by tools/capacity_slots.py --main-check over the 3\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/main-places.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/main-places.md</code></span></div><h1>Keep the main account's three places full (T-8048)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
@@ -11,9 +11,9 @@ description: "Odalys, 12-10. Board line T-8048, from T-6165 (Investor an Investo
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Odalys, 12-10. Board line T-8048, from T-6165 (Investor an Investor #325 c7255160286). Target: **main at work in 2.4 or
-more of its 3 places on average**, measured by `tools/capacity_slots.py --main-check 2.4` over the 3 days after the fix
-lands.
+Odalys, 12-10. Board line T-8048, from T-6165 (Investor an Investor #325 c7255160286). Target: **main at work in four-fifths
+of its 3 places (80%) on average**, measured by `tools/capacity_slots.py --main-check` over the 3 days after the fix
+lands. The exact command is on T-8075's board line; T-8075 runs it and writes the result here.
 
 ## What was measured
 
@@ -36,7 +36,9 @@ a new run, as in T-6165's count.
 Command (read-only, run from this copy against the main checkout's records):
 
     python3 tools/capacity_slots.py --root [local folder] \
-      --since "2026-12-07 14:18" --until "2026-12-10 03:00" --main-check 2.4
+      --since "2026-12-07 14:18" --until "2026-12-10 03:00" --main-check 0
+
+(Run on 12-10 with the target itself; the target changes only the met or not-met words, never the table.)
 
 Result, 12-07 2:18 PM to 12-10 3:00 AM ET (60.7 h, 3 places, 182.1 place-hours):
 
@@ -115,20 +117,22 @@ What this does not fix: the test slots themselves. With more agents building, mo
 slots, so the waits move from the coordinator into the agents. The measure counts an agent waiting for a slot as at
 work, so the quality number goes beside it.
 
-## How the 2.4 target is checked
+## How the four-fifths target is checked
 
 The fix is a prompt change, so it starts at the first coordinator session that starts after it lands on main. Let L be
 that session's start (the first `ops/runs/*-coord.jsonl` stamped after the landing commit). Three days later, from the
 main checkout:
 
-    python3 tools/capacity_slots.py --main-check 2.4 --since "<L>" --until "<L + 3 days>"
+    python3 tools/capacity_slots.py --main-check <the target, four-fifths of 3> --since "<L>" --until "<L + 3 days>"
 
-Met when it prints "target 2.4: met" (exit 0). Beside it, the quality number: app steps ticked on main in the same 3
+(T-8075's board line carries it with the number.) Met when it exits 0 and its first line ends in "met", not "not
+met". Beside it, the quality number: app steps ticked on main in the same 3
 days against the 3 days before L (`python3 tools/capacity_slots.py --main-check 0 --since "<L - 3 days>" --until
 "<L>"` for the helper count before, and the board's ticked app lines by their tick dates). A rise in helpers with no
 rise in ticked steps means the agents are waiting on test slots, not working, and the next fix is the slots.
 
-The check waits on its own board line (T-8048 stays open until it is run).
+The check waits on its own board line, T-8075 (T-8048 stays open, linked "needs T-8075", until it is run). This plan
+holds no result yet: the result section is T-8075's to add.
 {% endraw %}
 
 </div>

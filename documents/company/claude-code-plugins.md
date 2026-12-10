@@ -32,9 +32,11 @@ Updated Thu Dec 10 by Odalys (T-7481). The paragraph under "As read on Dec 6" is
     into a session from the session's own. That fault is T-8038 on the board.
   - **Proposal #488** ((private) posted Dec 10) adds the same
     four lines to the repository file through the applier. Since #472 (T-7507) the applier may add `enabledPlugins`
-    entries; a dry run of the approve path on #488 says it would apply. It still needs Evan's **approve** on #488
-    itself: the settings are on the applier's never-automatic list, and the applier reads no standing approval for
-    settings. Once it applies, every account's sessions load the four.
+    entries. The settings are on the applier's never-automatic list, so #488 needed Evan's own **approve**: he wrote
+    it at 7:06 AM ET Thu Dec 10 ((private)).
+    The applier's dry run at about 8:19 AM ET says "#488: applied as (dry run) (approved by an Investor)": it applies
+    on the applier's next run between sessions. Until then the repository file has no `enabledPlugins`. Once it
+    applies, every account's sessions load the four.
 - **Still out:** Apple's xcode plugin and the UI Unslop, each waiting on a reading (below, "Which are on"), each to
   come as its own proposal.
 

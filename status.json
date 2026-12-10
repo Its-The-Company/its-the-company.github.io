@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T20:31:45.020307+00:00",
+ "at": "2026-12-10T20:35:14.587283+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[build] T-7934 chart replay",
-   "model": "",
-   "started": "2026-12-10T18:02:48.098Z",
-   "seconds": 8936,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 5341,
+   "seconds": 5551,
    "finished": null
   },
   {
@@ -38,12 +30,28 @@
    "task": "[test] T-8102 edit-mode screenshot fix",
    "model": "opus",
    "started": "2026-12-10T20:23:12.292Z",
-   "seconds": 512,
+   "seconds": 722,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7934 re-pass",
+   "model": "",
+   "started": "2026-12-10T20:34:17.265Z",
+   "seconds": 57,
    "finished": null
   }
  ],
- "who": "Odalys, Idris x2",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-7934 chart replay",
+   "model": "",
+   "started": "2026-12-10T18:02:48.098Z",
+   "seconds": null,
+   "finished": "2026-12-10T20:33:58.421000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-6728",
@@ -67,49 +75,41 @@
    "started": "2026-12-10T20:11:17.669Z",
    "seconds": null,
    "finished": "2026-12-10T20:12:22.265000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[design] T-8098 review fixes",
-   "model": "",
-   "started": "2026-12-10T20:08:44.281Z",
-   "seconds": null,
-   "finished": "2026-12-10T20:11:11.054000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 349,
+  "runnable_count": 348,
   "blocked_count": 10
  },
  "meter": {
   "five_hour": {
-   "pct": 18.0,
-   "resets_at": "2026-12-10T16:40:00-05:00",
+   "pct": 19.0,
+   "resets_at": "2026-12-10T21:40:00.357930+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T15:22:50.111592-05:00",
-   "source": "live",
-   "left": 82.0,
+   "read_at": "2026-12-10T15:32:00.358111-05:00",
+   "source": "usage",
+   "left": 81.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 79.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T07:00:00.357950+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T15:22:50.111592-05:00",
-   "source": "live",
+   "read_at": "2026-12-10T15:32:00.358111-05:00",
+   "source": "usage",
    "left": 21.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.178290+00:00",
+   "resets_at": "2026-12-13T07:00:00.358125+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-10T14:59:20.555401-05:00",
+   "read_at": "2026-12-10T15:32:00.358111-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T15:22:50.111592-05:00"
+  "read_at": "2026-12-10T15:32:00.358111-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -129,7 +129,7 @@
   "week_pct": 118.32,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T20:32:00+00:00",
+  "read_at": "2026-12-10T20:35:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -191,7 +191,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T15:32:00-05:00",
+  "at": "2026-12-10T15:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -208,14 +208,6 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-7934 chart replay",
-   "model": null,
-   "since": "2026-12-10T18:02:48.098Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-8088 dice in widget",
@@ -225,8 +217,16 @@
   },
   {
    "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-7934 re-pass",
+   "model": null,
+   "since": "2026-12-10T20:34:17.265Z",
+   "next": []
+  },
+  {
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "task": "Odalys, P2, from Investor an Investor c7440583700 (10:37...",
    "model": null,
    "since": null,
    "next": []
@@ -259,14 +259,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Add a chart block for bars, lines and rings",
-    "at": "2026-12-10T18:02:48.098Z",
-    "o": "c",
-    "task": "T-7934"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Run the dice taps in the widget on iOS 27",
@@ -283,6 +275,14 @@
     "at": "2026-12-10T20:23:12.292Z",
     "o": "c",
     "task": "T-8102"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add a chart block for bars, lines and rings",
+    "at": "2026-12-10T20:34:17.265Z",
+    "o": "c",
+    "task": "T-7934"
    }
   ],
   "src": "plan",
@@ -355,6 +355,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "The automatic check that places a widget on the Home Screen now looks for the widget's name only...",
+    "at": "2026-12-10T15:34:00-05:00"
+   },
+   {
     "w": "Ines",
     "t": "The editor and Builder documents now agree with each other and with the app: one wording for the...",
     "at": "2026-12-10T15:23:00-05:00"
@@ -363,22 +368,21 @@
     "w": "Odalys",
     "t": "Work is no longer split into areas of the app by account; every account, and the main session...",
     "at": "2026-12-10T15:16:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "After you choose where a button's function runs, the placed widgets are redrawn through the...",
-    "at": "2026-12-10T15:02:00-05:00"
    }
   ],
   "count": {
-   "next": 349,
+   "next": 348,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 14,
+   "n": 15,
    "rows": [
+    [
+     "T-7252",
+     "Keep the choices search off..."
+    ],
     [
      "T-6728",
      "Tidy the six review notes on..."
@@ -398,10 +402,6 @@
     [
      "T-8095",
      "Clear the two stale-widget..."
-    ],
-    [
-     "T-5984",
-     "Apply settings proposals at..."
     ]
    ]
   }
@@ -445,27 +445,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T20:31:45Z",
+  "at": "2026-12-10T20:35:14Z",
   "s": {
-   "T-8104": [
-    "mergeq",
-    "1st to merge",
-    1796930265020
-   ],
    "T-5795": [
     "mergeq",
-    "2nd to merge",
-    1796933385020
+    "1st to merge",
+    1796933354587
    ],
    "T-7255": [
     "mergeq",
-    "3rd to merge",
-    1796933985020
+    "2nd to merge",
+    1796933954587
    ],
    "T-7407": [
     "mergeq",
-    "4th to merge",
-    1796932725020
+    "3rd to merge",
+    1796932754587
    ],
    "T-4184": [
     "mergetest",
@@ -474,18 +469,17 @@
    ]
   },
   "nm": {
-   "T-8104": "Keep the picked Home Screen screenshot on the device",
    "T-5795": "The 1.0 showcase premades are built and in the Gallery",
    "T-7255": "Jeremy's account fills in when Evan's hits its 5-hour limit",
    "T-7407": "Use Ultracode where a task calls for it",
    "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
-   "T-8104": "Idris",
    "T-5795": "Pernille",
    "T-7255": "Odalys",
    "T-7407": "Odalys",
    "T-4184": "Idris",
+   "T-7252": "Idris",
    "T-6728": "Ines",
    "T-8006": "Odalys",
    "T-7989": "Maren",
@@ -496,16 +490,15 @@
    "T-6453": "Odalys",
    "T-7006": "Idris",
    "T-4673": "Pernille",
-   "T-4766": "Maren",
-   "T-6936": "Odalys"
+   "T-4766": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-10T20:31:45Z",
+  "at": "2026-12-10T20:35:14Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 4,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -514,12 +507,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 27,
+    "inline": 26,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5759
+    "parked": 5763
    },
    "cur": [],
    "ld": [
@@ -529,12 +522,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T20:31:18Z",
-    "ld": 1.81,
+    "at": "2026-12-10T20:34:51Z",
+    "ld": 1.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.5,
+     23.1,
      228.3
     ],
     "ss": [
@@ -584,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T20:31:45+00:00"
+   "at": "2026-12-10T20:35:14+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T20:31:45+00:00"
+   "at": "2026-12-10T20:35:14+00:00"
   }
  },
  "fw": {
-  "at": 1796934675,
+  "at": 1796934800,
   "s": [
    [
     "main",
@@ -770,12 +763,12 @@
       "T-0866",
       1,
       1796931335,
-      0,
+      1,
       0
      ]
     ],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -1230,7 +1223,7 @@
   "x": [
    "held",
    "T-4188",
-   17165,
+   17167,
    14
   ]
  },
@@ -1285,10 +1278,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "3:32 PM",
+  "at": "3:35 PM",
   "why": "",
-  "at_iso": "2026-12-10T20:32:00+00:00",
+  "at_iso": "2026-12-10T20:35:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:35 PM ET</p></section>"
  }
 }

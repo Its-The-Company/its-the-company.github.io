@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T01:56:00.157653+00:00",
+ "at": "2026-12-10T01:59:07.974981+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7933 unit test red",
    "model": "opus",
    "started": "2026-12-10T01:43:09.243Z",
-   "seconds": 770,
+   "seconds": 958,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[tools] T-7944 second review fixes",
    "model": "opus",
    "started": "2026-12-10T01:49:01.758Z",
-   "seconds": 418,
+   "seconds": 606,
    "finished": null
   }
  ],
@@ -141,7 +141,7 @@
   "week_pct": 95.71,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T01:56:00+00:00",
+  "read_at": "2026-12-10T01:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -152,18 +152,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-09T20:33:00-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-7894",
-    "w": "Idris",
-    "k": "build",
-    "t": "Give the Chess premade a Builder design",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-09T19:47:56-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -215,7 +203,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T20:56:00-05:00",
+  "at": "2026-12-09T20:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -453,24 +441,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T01:56:00Z",
+  "at": "2026-12-10T01:58:49Z",
   "s": {
+   "T-7894": [
+    "mergeq",
+    "1st to merge",
+    1796867929153
+   ],
    "T-4188": [
     "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1796867040157
+    "Xcode checks on the MacBook, 2nd to merge",
+    1796867029153
    ],
    "T-4184": [
     "merged",
     "on main 8:00 PM ET",
     1796864437000,
     "Pernille"
-   ],
-   "T-7894": [
-    "merged",
-    "on main 3:43 PM ET",
-    1796848992000,
-    "Idris"
    ],
    "T-4477": [
     "merged",
@@ -480,15 +467,15 @@
    ]
   },
   "nm": {
+   "T-7894": "Give the Chess premade a Builder design",
    "T-4188": "Location, steps and notifications work in scripts and...",
    "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-7894": "Give the Chess premade a Builder design",
    "T-4477": "People build a widget from blocks without code"
   },
   "wk": {
+   "T-7894": "Idris",
    "T-4188": "Idris",
    "T-4184": "Idris",
-   "T-7894": "Idris",
    "T-4477": "Idris",
    "T-7877": "Idris",
    "T-7836": "Idris",
@@ -497,11 +484,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T01:56:00Z",
+  "at": "2026-12-10T01:58:49Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -509,13 +496,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 12,
-    "inline": null,
+    "checking": 15,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3253
+    "parked": 3255
    },
    "cur": [
     [
@@ -524,7 +511,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     12
+     15
     ]
    ],
    "ld": [
@@ -534,12 +521,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T01:56:01Z",
-    "ld": 3.86,
+    "at": "2026-12-10T01:58:23Z",
+    "ld": 3.19,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.3,
+     21.8,
      228.3
     ],
     "ss": [
@@ -590,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T01:56:00+00:00"
+   "at": "2026-12-10T01:59:07+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T01:55:52+00:00"
+   "at": "2026-12-10T01:59:07+00:00"
   }
  },
  "fw": {
-  "at": 1796867626,
+  "at": 1796867872,
   "s": [
    [
     "main",
@@ -621,9 +608,16 @@
       0,
       0,
       0
+     ],
+     [
+      "T-5660",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    5,
+    4,
     0
    ],
    [
@@ -834,15 +828,6 @@
     0
    ],
    [
-    "a",
-    "T-7894/Idris",
-    "building",
-    1796863676,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-4184/Idris",
     "building",
@@ -862,7 +847,7 @@
   ],
   "mh": [
    1,
-   1796862464,
+   1796867872,
    0
   ],
   "pr": 1,
@@ -874,6 +859,10 @@
     [
      "T-7954",
      1796867383
+    ],
+    [
+     "T-7894",
+     1796867872
     ]
    ],
    null
@@ -1263,8 +1252,8 @@
   "x": [
    "held",
    "T-4476",
-   12191,
-   11
+   12195,
+   12
   ]
  },
  "operators": [
@@ -1285,15 +1274,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-09T20:33:00-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-09T19:47:56-05:00"
   },
   {
    "w": "Operator",
@@ -1324,12 +1304,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 3,
-  "total": 5,
-  "at": "8:56 PM",
+  "lanes": 2,
+  "total": 4,
+  "at": "8:59 PM",
   "why": "",
-  "at_iso": "2026-12-10T01:56:00+00:00",
+  "at_iso": "2026-12-10T01:59:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:59 PM ET</p></section>"
  }
 }

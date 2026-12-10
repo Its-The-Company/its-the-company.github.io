@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7795 12-08: find the serializer before building around it. Lanes take personal_tick.sh .merge-road before merge.sh, so lane runs never overlap there (max 1 in 24 h): groups and a second seat can only see copies. Also check runner_watch red episodes (main red 5:38-8:17 AM) before blaming the turn.
 - T-7946 12-09: before raising a cap, check what its count counts. land_xc's in-work cap of 2 counted merge.sh's own check jobs (the runner never does): 28% of the day's waiting time had free in-work places shut by it. Measure with tools/test_queue_measure.py; the MacBook had a free slot 89% of the waiting time.
 - T-7944 12-09: areas lock off ("lock": false); file check counts sessions (InUse: held only when 2 hold a file), folder Targets narrowed to a copy's real files. dispatch_tick_test red on base (fixture lacks can_start.py).
+- T-7397 12-09: a refusal reason must name the lock it read: idle_slots called a stale .git/index.lock "lock" (tick lock). Match paths by realpath (/var vs /private/var).
 {% endraw %}
 
 

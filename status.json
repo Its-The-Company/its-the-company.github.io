@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T03:59:30.256705+00:00",
+ "at": "2026-12-10T04:00:58.222860+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -38,19 +38,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-7955 premade catalog split",
-   "model": "opus",
-   "started": "2026-12-10T02:32:15.158Z",
-   "seconds": 5235,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-7956 block list version clashes",
    "model": "opus",
    "started": "2026-12-10T03:41:17.182Z",
-   "seconds": 1093,
+   "seconds": 1181,
    "finished": null
   },
   {
@@ -58,12 +50,36 @@
    "task": "[build] T-7934 review fixes",
    "model": "opus",
    "started": "2026-12-10T03:58:02.717Z",
-   "seconds": 87,
+   "seconds": 175,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[test] T-7878 Builder button runs in widget",
+   "model": "opus",
+   "started": "2026-12-10T04:00:17.174Z",
+   "seconds": 41,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-7955",
+   "model": "opus",
+   "started": "2026-12-10T04:00:40.299Z",
+   "seconds": 17,
    "finished": null
   }
  ],
- "who": "Pernille, Idris, Odalys",
+ "who": "Idris x2, Odalys, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-7955 premade catalog split",
+   "model": "opus",
+   "started": "2026-12-10T02:32:15.158Z",
+   "seconds": null,
+   "finished": "2026-12-10T04:00:06.539000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7934",
@@ -87,14 +103,6 @@
    "started": "2026-12-10T03:12:18.837Z",
    "seconds": null,
    "finished": "2026-12-10T03:14:16.750000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7933 renumber onto themes",
-   "model": "opus",
-   "started": "2026-12-10T02:26:10.413Z",
-   "seconds": null,
-   "finished": "2026-12-10T03:12:09.347000+00:00"
   }
  ],
  "queue": {
@@ -105,19 +113,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 16.0,
+   "pct": 17.0,
    "resets_at": "2026-12-10T01:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-09T22:58:03.535170-05:00",
+   "read_at": "2026-12-09T23:00:19.777489-05:00",
    "source": "live",
-   "left": 84.0,
+   "left": 83.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 66.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-09T22:58:03.535170-05:00",
+   "read_at": "2026-12-09T23:00:19.777489-05:00",
    "source": "live",
    "left": 34.0,
    "left_words": "of your weekly allowance left"
@@ -129,7 +137,7 @@
    "read_at": "2026-12-09T22:51:24.277935-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-09T22:58:03.535170-05:00"
+  "read_at": "2026-12-09T23:00:19.777489-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -149,7 +157,7 @@
   "week_pct": 100.26,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T03:59:00+00:00",
+  "read_at": "2026-12-10T04:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -228,14 +236,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T22:58:00-05:00",
+   "at": "2026-12-09T23:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T22:59:00-05:00",
+  "at": "2026-12-09T23:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -252,14 +260,6 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-7955 premade catalog split",
-   "model": "opus",
-   "since": "2026-12-10T02:32:15.158Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-7956 block list version clashes",
@@ -273,6 +273,14 @@
    "task": "[build] T-7934 review fixes",
    "model": "opus",
    "since": "2026-12-10T03:58:02.717Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[test] T-7878 Builder button runs in widget",
+   "model": "opus",
+   "since": "2026-12-10T04:00:17.174Z",
    "next": []
   },
   {
@@ -303,15 +311,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Give each premade its own catalog file",
-    "m": "opus",
-    "at": "2026-12-10T02:32:15.158Z",
-    "o": "c",
-    "task": "T-7955"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Stop block list version clashes between steps",
@@ -328,6 +327,24 @@
     "at": "2026-12-10T03:58:02.717Z",
     "o": "c",
     "task": "T-7934"
+   },
+   {
+    "w": "Pernille",
+    "k": "test",
+    "t": "T-7878 Builder button runs in widget",
+    "m": "opus",
+    "at": "2026-12-10T04:00:17.174Z",
+    "o": "c",
+    "task": "T-7878"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Give each premade its own catalog file",
+    "m": "opus",
+    "at": "2026-12-10T04:00:40.299Z",
+    "o": "c",
+    "task": "T-7955"
    }
   ],
   "src": "plan",
@@ -491,17 +508,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T03:59:03Z",
+  "at": "2026-12-10T04:00:37Z",
   "s": {
    "T-7813": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1796874123195
+    1796874157564
    ],
    "T-7894": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1796874123195
+    1796874157564
    ],
    "T-7462": [
     "mergetest",
@@ -513,19 +530,27 @@
     "on main 8:00 PM ET",
     1796864437000,
     "Pernille"
+   ],
+   "T-7878": [
+    "merged",
+    "on main 4:38 PM ET",
+    1796852292000,
+    "Idris"
    ]
   },
   "nm": {
    "T-7813": "Bring the Mac mini load back down",
    "T-7894": "Give the Chess premade a Builder design",
    "T-7462": "Open the Builder when a new widget is made",
-   "T-4184": "A person's own script becomes a Home Screen widget"
+   "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-7878": "Run a small button's Python inside the widget"
   },
   "wk": {
    "T-7813": "Odalys",
    "T-7894": "Idris",
    "T-7462": "Idris",
    "T-4184": "Idris",
+   "T-7878": "Idris",
    "T-7933": "Idris",
    "T-7944": "Odalys",
    "T-7954": "Idris",
@@ -537,7 +562,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T03:59:03Z",
+  "at": "2026-12-10T04:00:37Z",
   "mq": {
    "n": {
     "checking": 2,
@@ -549,13 +574,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 17,
+    "checking": 18,
     "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3376
+    "parked": 3377
    },
    "cur": [
     [
@@ -564,7 +589,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     18
     ],
     [
      [
@@ -572,7 +597,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     17
+     18
     ]
    ],
    "ld": [
@@ -582,8 +607,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T03:59:04Z",
-    "ld": 1.87,
+    "at": "2026-12-10T03:59:50Z",
+    "ld": 1.83,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -639,15 +664,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T03:59:30+00:00"
+   "at": "2026-12-10T04:00:58+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T03:59:03+00:00"
+   "at": "2026-12-10T04:00:44+00:00"
   }
  },
  "fw": {
-  "at": 1796875049,
+  "at": 1796875170,
   "s": [
    [
     "main",
@@ -1288,7 +1313,7 @@
   "x": [
    "held",
    "T-4188",
-   16171,
+   16173,
    11
   ]
  },
@@ -1299,8 +1324,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 10:58 PM Message on GitHub",
-   "at": "2026-12-09T22:59:20-05:00"
+   "t": "Inbox \u2013 Evan's 11:00 PM Message on GitHub",
+   "at": "2026-12-09T23:00:42-05:00"
   },
   {
    "w": "Operator",
@@ -1340,19 +1365,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-10T03:58:05Z",
-  "seconds": 34.0
+  "sent": "2026-12-10T03:58:35Z",
+  "seconds": 4.0
  },
  "inbox": [
   {
-   "id": "c7574494900",
+   "id": "c7574528548",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "plan to have a build ready on..."
+   "title": "What is a \"gate build\"? Can all..."
   }
  ],
  "trimmed": [
@@ -1370,13 +1395,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 4,
-  "total": 7,
-  "at": "10:59 PM",
+  "total": 8,
+  "at": "11:01 PM",
   "why": "",
-  "at_iso": "2026-12-10T03:59:00+00:00",
+  "at_iso": "2026-12-10T04:01:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:01 PM ET</p></section>"
  }
 }

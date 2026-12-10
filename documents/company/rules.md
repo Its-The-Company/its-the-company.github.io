@@ -890,6 +890,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-09 5:53 PM ET** ((private)): Do B for two files, as app work after T-7944: split the premade catalog into one file per premade, and keep the Builder block list's version number out of the files each step edits, so parallel steps stop clashing there. Built as T-7955 (premade catalog) and T-7956 (block list version).
 - **2026-12-09 9:23 PM ET** ((private)): Option A: no settings or guard change; workers never change directory and then use a relative path: they write the full path (quoted) or use git -C <copy>, so the permission check can see where each command reads; every packet says so. T-7934 continues this way.
 - **2026-12-09 9:30 PM ET** ((private)): Top priority: the process fixes that let every account do Builder work at once (T-7944, then T-7955 and T-7956) go first and merge as fast as possible; T-7955 starts now beside T-7944, T-7956 as soon as the catalog blocks in flight have merged.
+- **2026-12-09 10:58 PM ET** ((private)): The next internal build is on TestFlight by 5:30 AM ET 12-10: the gate build (gate_session_build.sh --testflight) is cut from main at 3:30 AM ET with whatever has merged by then, including T-7462 with T-7838 if on main; uploaded by 4:30 AM so processing ends before 5:30 AM.
+- **2026-12-09 11:00 PM ET** ((private)): Every internal TestFlight build from now on is made as the gate build, so running a small button's function inside the widget (T-7878) is on in all of them; App Store builds keep it off until the Investors decide after the real-phone memory numbers (charter: a widget has about 30 MB).
 {% endraw %}
 
 </div>

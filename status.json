@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T08:43:19.503261+00:00",
+ "at": "2026-12-10T08:48:15.627247+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[review] T-8006 retire account areas",
    "model": "opus",
    "started": "2026-12-10T08:32:40.640Z",
-   "seconds": 638,
+   "seconds": 934,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[build] T-7996 CloudKit shared data",
    "model": "opus",
    "started": "2026-12-10T08:34:02.832Z",
-   "seconds": 556,
+   "seconds": 852,
    "finished": null
   },
   {
@@ -58,7 +58,7 @@
    "task": "[build] T-7934 chart block finish",
    "model": "opus",
    "started": "2026-12-10T08:34:15.928Z",
-   "seconds": 543,
+   "seconds": 839,
    "finished": null
   },
   {
@@ -66,7 +66,7 @@
    "task": "[review] T-7992 match call set",
    "model": "opus",
    "started": "2026-12-10T08:34:23.733Z",
-   "seconds": 535,
+   "seconds": 831,
    "finished": null
   },
   {
@@ -74,7 +74,7 @@
    "task": "[build] T-7989 where functions run",
    "model": "opus",
    "started": "2026-12-10T08:34:33.881Z",
-   "seconds": 525,
+   "seconds": 821,
    "finished": null
   }
  ],
@@ -97,19 +97,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 10.0,
+   "pct": 11.0,
    "resets_at": "2026-12-10T06:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T03:38:13.075196-05:00",
+   "read_at": "2026-12-10T03:45:53.715963-05:00",
    "source": "live",
-   "left": 90.0,
+   "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 71.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T03:38:13.075196-05:00",
+   "read_at": "2026-12-10T03:45:53.715963-05:00",
    "source": "live",
    "left": 29.0,
    "left_words": "of your weekly allowance left"
@@ -121,7 +121,7 @@
    "read_at": "2026-12-10T03:20:54.916553-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T03:38:13.075196-05:00"
+  "read_at": "2026-12-10T03:45:53.715963-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -141,7 +141,7 @@
   "week_pct": 99.28,
   "usage_pct": 58.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T08:45:00+00:00",
+  "read_at": "2026-12-10T08:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -168,18 +168,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a3",
-    "task": "T-7249",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Flag five-hour usage limits in Chat, not issues",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T03:18:09-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b",
     "task": "T-7161",
     "w": "Odalys",
@@ -188,18 +176,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-10T02:46:44-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-6256",
-    "w": "Ines",
-    "k": "ops",
-    "t": "Take phone proofs out of the gates",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-10T03:12:53-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -235,7 +211,7 @@
   }
  ],
  "disk": {
-  "free_gb": 13,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -244,14 +220,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T03:43:00-05:00",
+   "at": "2026-12-10T03:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T03:45:00-05:00",
+  "at": "2026-12-10T03:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -505,27 +481,28 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T08:43:19Z",
+  "at": "2026-12-10T08:48:15Z",
   "s": {
-   "T-7932": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-7249": [
+    "mergeq",
+    "1st to merge",
+    1796892495627
    ]
   },
   "nm": {
-   "T-7932": "Bind Builder values to the widget's saved state"
+   "T-7249": "Flag five-hour usage limits in Chat, not issues"
   },
   "wk": {
+   "T-7249": "Odalys",
    "T-7932": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T08:43:19Z",
+  "at": "2026-12-10T08:48:15Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -534,12 +511,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 152,
+    "held": 157,
     "retry": null,
-    "parked": 2270
+    "parked": 2275
    },
    "cur": [],
    "ld": [
@@ -549,12 +526,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T08:43:18Z",
-    "ld": 4.89,
+    "at": "2026-12-10T08:48:18Z",
+    "ld": 5.72,
     "c": 8,
     "sb": 0,
     "dk": [
-     13.5,
+     16.0,
      228.3
     ],
     "ss": [
@@ -564,17 +541,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T08:29:58Z",
-    "ld": 7.65,
+    "at": "2026-12-10T08:47:09Z",
+    "ld": 1.34,
     "c": 12,
     "sb": 2,
     "dk": [
-     429.3,
+     427.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -605,15 +582,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T08:43:19+00:00"
+   "at": "2026-12-10T08:48:15+00:00"
   },
   "bl": {
    "n": 19,
-   "at": "2026-12-10T08:43:19+00:00"
+   "at": "2026-12-10T08:48:15+00:00"
   }
  },
  "fw": {
-  "at": 1796892180,
+  "at": 1796892478,
   "s": [
    [
     "main",
@@ -923,7 +900,7 @@
   "x": [
    "held",
    "T-4188",
-   16457,
+   16462,
    11
   ]
  },
@@ -957,30 +934,12 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T03:18:09-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-10T02:46:44-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T03:12:53-05:00"
   },
   {
    "w": "Operator",
@@ -1010,12 +969,12 @@
  ],
  "agents_now": {
   "main": 5,
-  "lanes": 6,
-  "total": 11,
-  "at": "3:45 AM",
+  "lanes": 4,
+  "total": 9,
+  "at": "3:50 AM",
   "why": "",
-  "at_iso": "2026-12-10T08:45:00+00:00",
+  "at_iso": "2026-12-10T08:50:00+00:00",
   "started": "3:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:45 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:50 AM ET</p></section>"
  }
 }

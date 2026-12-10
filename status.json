@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T21:47:58.881956+00:00",
+ "at": "2026-12-10T21:51:40.195105+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 9915,
+   "seconds": 10137,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[test] T-8101 iPhone 16 grid",
    "model": "opus",
    "started": "2026-12-10T20:38:52.984Z",
-   "seconds": 4145,
+   "seconds": 4367,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7838 Builder opens on Layers",
    "model": "opus",
    "started": "2026-12-10T21:08:59.399Z",
-   "seconds": 2339,
+   "seconds": 2560,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 121.32,
   "usage_pct": 60.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T21:48:00+00:00",
+  "read_at": "2026-12-10T21:51:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -175,7 +175,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -184,14 +184,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T16:48:00-05:00",
+   "at": "2026-12-10T16:49:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T16:48:00-05:00",
+  "at": "2026-12-10T16:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -358,6 +358,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "Home's flowchart got a station showing work lent to idle accounts, then T-8006 (retiring account...",
+    "at": "2026-12-10T16:48:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "A task can now be marked on its own board line to run as a multi-agent workflow; only that...",
     "at": "2026-12-10T16:44:00-05:00"
    },
@@ -365,11 +370,6 @@
     "w": "Odalys",
     "t": "The Chart block now sits beside the new Board block on today's main, and its page no longer...",
     "at": "2026-12-10T16:04:00-05:00"
-   },
-   {
-    "w": "Ines",
-    "t": "Three more release drafts no longer say install from a file is cut to 1.1 or absent; it is in...",
-    "at": "2026-12-10T15:44:00-05:00"
    }
   ],
   "count": {
@@ -379,8 +379,12 @@
    "you": 4
   },
   "fin": {
-   "n": 18,
+   "n": 19,
    "rows": [
+    [
+     "T-8063",
+     "Show lent work on Home's..."
+    ],
     [
      "T-7407",
      "Use Ultracode where a task..."
@@ -400,10 +404,6 @@
     [
      "T-6728",
      "Tidy the six review notes on..."
-    ],
-    [
-     "T-8006",
-     "Retire account areas completely"
     ]
    ]
   }
@@ -447,7 +447,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T21:47:58Z",
+  "at": "2026-12-10T21:50:31Z",
   "s": {
    "T-7462": [
     "mergetest",
@@ -458,18 +458,11 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-8063": [
-    "merged",
-    "on main 9:55 AM ET",
-    1796914514000,
-    "Odalys"
    ]
   },
   "nm": {
    "T-7462": "Open the Builder when a new widget is made",
-   "T-8088": "Run the dice taps in the widget on iOS 27",
-   "T-8063": "Show lent work on Home's flowchart"
+   "T-8088": "Run the dice taps in the widget on iOS 27"
   },
   "wk": {
    "T-7462": "Idris",
@@ -485,12 +478,11 @@
    "T-7442": "Idris",
    "T-8095": "Maren",
    "T-5984": "Odalys",
-   "T-6454": "Idris",
-   "T-6453": "Odalys"
+   "T-6454": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T21:47:58Z",
+  "at": "2026-12-10T21:50:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -506,9 +498,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 52,
+    "held": 55,
     "retry": null,
-    "parked": 1897
+    "parked": 1899
    },
    "cur": [],
    "ld": [
@@ -518,12 +510,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T21:48:07Z",
-    "ld": 6.34,
+    "at": "2026-12-10T21:49:54Z",
+    "ld": 8.86,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.2,
+     21.9,
      228.3
     ],
     "ss": [
@@ -575,11 +567,11 @@
      "open": true
     }
    },
-   "at": "2026-12-10T21:47:58+00:00"
+   "at": "2026-12-10T21:51:40+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T21:47:58+00:00"
+   "at": "2026-12-10T21:50:31+00:00"
   }
  },
  "operators": [
@@ -633,10 +625,10 @@
   "main": 3,
   "lanes": 2,
   "total": 5,
-  "at": "4:48 PM",
+  "at": "4:51 PM",
   "why": "",
-  "at_iso": "2026-12-10T21:48:00+00:00",
+  "at_iso": "2026-12-10T21:51:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:51 PM ET</p></section>"
  }
 }

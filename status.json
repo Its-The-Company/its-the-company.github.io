@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T00:29:48.991694+00:00",
+ "at": "2026-12-10T00:33:50.774541+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -52,7 +52,7 @@
    "task": "[build] T-7933 review fixes",
    "model": "opus",
    "started": "2026-12-10T00:12:53.519Z",
-   "seconds": 1015,
+   "seconds": 1257,
    "finished": null
   },
   {
@@ -60,7 +60,7 @@
    "task": "[tools] T-7944 review fixes",
    "model": "opus",
    "started": "2026-12-10T00:13:10.843Z",
-   "seconds": 998,
+   "seconds": 1239,
    "finished": null
   }
  ],
@@ -151,7 +151,7 @@
   "week_pct": 94.19,
   "usage_pct": 60.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T00:30:00+00:00",
+  "read_at": "2026-12-10T00:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -209,7 +209,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -218,14 +218,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-09T19:26:00-05:00",
+   "at": "2026-12-09T19:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-09T19:30:00-05:00",
+  "at": "2026-12-09T19:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -322,13 +322,6 @@
    },
    {
     "w": "Idris",
-    "k": "fix",
-    "t": "Load purchase and photo frameworks later",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
     "k": "build",
     "t": "Badge Builder buttons that run in the widget",
     "s": "next",
@@ -378,9 +371,20 @@
     "t": "Let designs read settings and bind looks to data",
     "s": "next",
     "o": "c"
+   },
+   {
+    "k": "build",
+    "t": "Keep Builder widgets current between runs",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Idris+pernille",
+    "t": "A widget tap no longer waits for the app to load its purchase and photo-picker code at launch;...",
+    "at": "2026-12-09T19:29:00-05:00"
+   },
    {
     "w": "Idris",
     "t": "When a script's background thread asks a question after its run has ended, the app now ignores...",
@@ -390,11 +394,6 @@
     "w": "Idris",
     "t": "Tapping Edit on a Builder widget froze the app on an iPhone 15 until iOS closed it: the preview...",
     "at": "2026-12-09T18:18:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Builder's compiler can now turn a widget with several screens, and the rules that pick one...",
-    "at": "2026-12-09T17:49:00-05:00"
    }
   ],
   "count": {
@@ -404,8 +403,12 @@
    "you": 6
   },
   "fin": {
-   "n": 3,
+   "n": 4,
    "rows": [
+    [
+     "T-7877",
+     "Load purchase and photo..."
+    ],
     [
      "T-7836",
      "Hide late questions from the..."
@@ -460,17 +463,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T00:29:48Z",
+  "at": "2026-12-10T00:33:50Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1796860728991
+    1796860730774
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796836608991
+    1796836610774
    ],
    "T-4188": [
     "mergetest",
@@ -502,13 +505,14 @@
    "T-4188": "Idris",
    "T-7894": "Idris",
    "T-4477": "Idris",
+   "T-7877": "Idris",
    "T-7836": "Idris",
    "T-7916": "Idris",
    "T-7935": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-10T00:29:48Z",
+  "at": "2026-12-10T00:33:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -521,12 +525,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 232,
+    "inline": 236,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3166
+    "parked": 3170
    },
    "cur": [],
    "ld": [
@@ -536,12 +540,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T00:29:54Z",
-    "ld": 3.38,
+    "at": "2026-12-10T00:33:27Z",
+    "ld": 4.1,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.3,
+     17.8,
      228.3
     ],
     "ss": [
@@ -591,15 +595,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T00:29:48+00:00"
+   "at": "2026-12-10T00:33:50+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-10T00:29:48+00:00"
+   "at": "2026-12-10T00:33:50+00:00"
   }
  },
  "fw": {
-  "at": 1796862532,
+  "at": 1796862652,
   "s": [
    [
     "main",
@@ -643,7 +647,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -790,22 +794,13 @@
     1796861322,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
     "T-7894/Idris",
     "building",
     1796862300,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-7877/Idris",
-    "building",
-    1796862454,
     [],
     0,
     0
@@ -1199,7 +1194,7 @@
   "x": [
    "held",
    "T-4188",
-   15963,
+   15965,
    12
   ]
  },
@@ -1262,10 +1257,10 @@
   "main": 2,
   "lanes": 3,
   "total": 5,
-  "at": "7:30 PM",
+  "at": "7:33 PM",
   "why": "",
-  "at_iso": "2026-12-10T00:30:00+00:00",
+  "at_iso": "2026-12-10T00:33:00+00:00",
   "started": "5:42 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:42 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:33 PM ET</p></section>"
  }
 }

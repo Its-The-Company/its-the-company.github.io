@@ -53,6 +53,14 @@ script, so the two are comparable with each other, not with T-7053's figure.
 
 Board line T-7626: the same script over the 7 days after this merges; the review share should fall toward 0, with
 the review sessions' count and how many recorded a review beside it (tick logs: "review-only session").
+
+## Re-check, 2026-12-10
+
+The work reached main at 4:06 AM ET 12-07 (75289b085f, 5347c19ba3), but the board line stayed open. Checked again on
+main at 0f42b6ca6e, after T-7944's changes to the same files: tools/review_hold.py is unchanged (cap HOLD_S 6 h,
+TRIES 2), and tests/merge_turn_test.sh passes 33, tests/personal_pool_requeue_test.sh 199, tests/personal_pool_test.sh
+65, tests/dispatch_test.py 157, and the own_first, merge_mode and hold dispatch tests pass. The after-measure is still T-7626
+(not before 12-15), using the same script.
 {% endraw %}
 
 </div>

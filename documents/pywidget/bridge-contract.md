@@ -102,7 +102,8 @@ A C extension module in the one C file of section 2 (S3), written by the Swift h
 ```c
 /* _pwbridge, version 1. Every function: GIL held on entry and on exit. */
 write(stream: int, data: bytes-like) -> int              /* 1 stdout, 2 stderr; returns len(data) */
-request_line(prompt: str) -> str | None                  /* None = end of input */
+write_for(run_id: int, stream: int, data: bytes-like) -> int   /* v5.32: write, as run run_id's only; 0 = refused (run_id 0, or not the live run) */
+request_line(prompt: str, run_id: int = <live>) -> str | None   /* None = end of input; v5.32: also None when run_id is given and is not the live run */
 call(module: str, method: str, payload: bytes, timeout: float) -> bytes   /* JSON in, JSON out */
 stop_requested() -> bool
 run_id() -> int                                          /* 0 when no run is active */
@@ -148,7 +149,7 @@ How a woken wait raises, inside the C function after `Py_END_ALLOW_THREADS`:
 </div>
 
 
-**`input()` and stdin (Python half).** Bootstrap replaces `builtins.input` and `sys.stdin`. `input(prompt)` flushes stdout and stderr, writes `prompt` to stdout (so it is in the transcript, sequenced before the sheet), then calls `request_line(prompt)`. Modes:
+**`input()` and stdin (Python half).** Bootstrap replaces `builtins.input` and `sys.stdin`. `input(prompt)` flushes stdout and stderr, writes `prompt` to stdout (so it is in the transcript, sequenced before the sheet), then calls `request_line(prompt)`. v5.32 (T-7859): it reads `run_id()` first, and the prompt's bytes and the request are that run's only: the prompt reaches C through `write_for` (the thread's writes are pinned to the id while `input()` writes it), and `request_line` gets the id too, so a run that ends while the question is being written sends nothing of it to the console, and a question started in no run (0) or an ended one is not asked in the next run. `getpass.getpass()` is the runtime's in the app lane: at run 0 it raises `EOFError` before it writes anything; in a run it is CPython's with the same pin. Modes:
 
 - `.interactive` (console): every line comes from the Swift sheet.
 - `.preset(text)` (Run Script with Input, L9): lines come from `text`, split on `\n`, `\r\n`, `\r`; when they run out, end of input. No sheet, ever.
@@ -585,6 +586,7 @@ ADR-007 s8.3 (proposed, 8:12 PM) wrote its bridge names before v1 of this page l
 | v5.29 | 2026-12-07 | s7 "Parameter" (T-7543): `RunRequest.widget.parameter`, the text of Edit Widget's Parameter field for a placed copy (1 to 200 characters), read as `pywidget.context.parameter`; refused before user code when empty, over 200 or not text. Additive: no `parameter`, no change; bootstrap `contract: 5`. Swift: `WidgetRequest.parameter`, `WidgetParameter` | this commit; for Pernille |
 | v5.30 | 2026-12-08 | s3 run row, s5 "Stuck" and s7 `busy` row (T-7708): a Shortcut's `busy` and `stuck` lines are the copy card's rows 29 and 30 ([`copy-card-pending.md`](copy-card-pending.html), Run intents); the console's stuck banner is unchanged. Words only; no wire or record change | this commit; Idris |
 | v5.31 | 2026-12-08 | s7 "Builder run" (T-7471): a `compile` may carry `functions`, `{name: module}`, the project's own functions a Button may run; the compiler declares ADR-011's run action for each one a Button runs, and refuses a bad map as `bad_functions`. Additive; bootstrap `contract: 5` | this commit; Idris |
+| v5.32 | 2026-12-09 | s4 (T-7859, Pernille's L1 and I1 on T-7836): `write_for(run_id, stream, data)`, new, and `request_line`'s optional `run_id`; `input()` decides and writes its prompt in C under one GIL hold; `getpass.getpass()` at run 0 raises `EOFError` and writes nothing. No record or Swift change |
 
 </div>
 

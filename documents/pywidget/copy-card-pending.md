@@ -197,6 +197,31 @@ Source: `pywidget/ios/App/Intents/RunScriptIntents.swift` at b22bc1bec9, the str
 
 **For Idris, with the code.** Three docs quote row 29's old words and change with it: [`pywidget/docs/design/bridge-contract.md`](bridge-contract.html) (the `run` row's `busy` cell and the `busy` record row) and [`pywidget/app-guide-09-what-you-can-build.md`](app-guide-09-what-you-can-build.html) ("Limits."). The bridge contract's stuck banner (s5) is the console's text and stays. Pernille's L2 (the dialog's words are untested, T-7685) is the place to assert rows 35 and 36.
 
+## T-0866: the two stale-widget lines, row and console: approved (T-8095, Maren, 2026-12-10)
+
+Source: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s11.13 (`st.main`) and [`pywidget/docs/design/ide/project-save.md`](project-save.html) s1 case 4 and the strings table at the end of s3 (`con.refresh.fail`; line 77 above calls that table "s5"). Both are built with DRAFT marks: `con.refresh.fail` is `ConsoleModel.refreshFailedLine` (`pywidget/ios/App/PyWidgetApp.swift`), and `st.main` reaches the console through `sayMainImport` there, with Idris's interim words, after `WidgetScriptSave.mainImport` finds the import (`pywidget/ios/App/Projects/WidgetScriptSave.swift`, case 4). The row's `st.main` is not built yet. I read both against the voice rule (`creative/approved.md` entry 8). Each line below follows it, so none needs an Investor card. Idris swaps the words in; until he does, the Swift keeps its DRAFT marks and `documents/app/project-save.md` stays as it is.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: T-0866: the two stale-widget lines, row and console: approved (T-8095, Maren…, scrolls sideways" style="--tw:1500px" markdown="1">
+
+| Key | Where | Draft | Decision | Words now | Reason |
+|---|---|---|---|---|---|
+| `st.main` | Widget row, warning; a tap opens the file at the import | A widget can’t import main.py; move that code to another file | approve | (as drafted) | It says what happened, then what to do, in plain words and sentence case. The semicolon and no full stop are the row's form, as in `st.clash`. The tap goes to the import, so the row doesn't need to name the file. Left as drafted, so `draw_projects.py`'s sheets need no redraw. |
+| `st.main` | Console form, once per widget file while the import stands | Idris's interim words: [path], line [n], imports main. On the Home Screen, main is this widget's own script, [file], so that import can't reach main.py and the widget won't refresh. Import it from a file with another name. | rewrite | [path], line [n], imports main. A widget can’t import main.py, so [file]'s widget keeps its last picture. Move the code it uses from main.py to another file, and import that file instead. | The console can't be tapped, so it names the file and line, and keeps Idris's first sentence. While this line stands, `con.refresh.fail` is held back (Pernille's L1, 12-06), so this line is the only one that tells the person the widget didn't update; it says so. The row's own reason comes next. "Import it from a file with another name" could be read as renaming main.py, and did not say what moves where. "On the Home Screen, main is this widget's own script" is true, but it explains the runner rather than what to do, so I left it out to keep the sentences short. [file] is the widget's own file, so when helper.py is shared, each widget's line is different. |
+| `con.refresh.fail` | Console, once per widget file until a refresh works | [file] reached its widget [id], but the widget's refresh failed: [Error] in [path], line [n]. The widget keeps its last picture until a refresh works. | rewrite | [file] reached its widget, but the refresh failed: [Error] in [path], line [n]. The widget keeps its last picture. Fix the error, then run or close the file to try again. | The draft said what happened and stopped, but there is something to do. Run and closing the file are both boundaries (spec s11.7 item 1), so after a fix either one sends the project and refreshes the widget. Saving at a pause in typing is not a boundary, so the line doesn't say "save". [id] came out. [file] is the widget's own file, and a file is one widget's, so [file] already says which widget. A project widget's id can be the long "[project ID].[output]" key, which is not plain words (row 39's reason). "until a refresh works" said the same thing as "keeps its last picture". |
+
+</div>
+
+
+**`con.refresh.fail`, its variants.** The Swift builds the line from status.json's `error_type`, `file` and `line`, and calls it for the outcomes `error` and `timeout` only.
+
+- **No line:** "... but the refresh failed: [Error]. The widget keeps ..." (the rest as above).
+- **No type:** "[file] reached its widget, but the refresh failed in [path], line [n]." or, with no line either, "... but the refresh failed." Never "An error" (the Swift's stand-in today, which puts a capital after the colon) and never a bare status word (row 32's reason).
+- **`InternalError`** (ADR-007 am. 4: `start_failed`, so the script never ran; `WidgetBadge.couldNotRun`): "[file] reached its widget, but the refresh didn't start. The widget keeps its last picture." It stops there. Nothing in the person's code caused it, so "Fix the error" would be untrue, as with row 32's `internal_error`.
+- **`timeout`:** as the main line, with [Error] "TimeoutError" and the line the run was in when it was stopped (`WidgetStatus.timeout`).
+
+**For Idris, with the code.** In `WidgetScriptSaveTests.swift`, the assertions at lines 811 and 842 quote the old `con.refresh.fail` words, and line 743 quotes the old `st.main` console words. The prefix checks at 738, 862, 883 and 887 ("imports main.") still hold. Once the words are in, `documents/app/project-save.md` changes with them. I heard no line read aloud and ran nothing: this is a reading of the docs and the Swift at bd18d6edc6.
+
 ## Held (not cleared, not breaking)
 
 - `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.

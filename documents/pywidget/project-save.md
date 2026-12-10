@@ -11,7 +11,7 @@ description: "The rule. A project saves as one thing. At a boundary, if anything
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, 2026-11-01. For Idris to build. Strings DRAFT <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>. Layout and colour stay in the approved tokens. Read at HEAD 1ba3b63c, by reading only; nothing here was run.
+Maren, 2026-11-01. For Idris to build. Strings DRAFT <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> except those the copy card ([`pywidget/docs/design/copy-card-pending.md`](copy-card-pending.html)) clears: `st.name`, `vo.stale.sent` and s7 (2026-11-16), `st.main` and `con.refresh.fail` (T-8095, 12-10). Layout and colour stay in the approved tokens. Read at HEAD 1ba3b63c, by reading only; nothing here was run.
 
 This builds spec.md s5.11.7, my rule of 2026-10-31 (b72f6458), and wins where the two differ. Reading the code again found three things that rule missed:
 
@@ -77,17 +77,18 @@ What has to exist for this, none of it at HEAD:
    - The check lives in `getTimeline`, so it holds with the app gone.
 5. **Catch-up.** At the next active, any widget whose tree is older than its send runs once, outside `WidgetPasses.spacing`.
 
-New strings, DRAFT C51, not yet on the sheets. 0 hits for "app".
+New strings, not yet on the sheets. 0 hits for "app". `st.name` and `vo.stale.sent` approved 2026-11-16; `con.refresh.fail` rewritten and approved, and `st.main`'s console form written out, T-8095 (Maren, 12-10; copy-card-pending.md has the variants and reasons); `con.part.notsent` is still DRAFT C51, not yet reviewed.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 3. The word when it goes wrong, scrolls sideways" style="--tw:776px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 3. The word when it goes wrong, scrolls sideways" style="--tw:811px" markdown="1">
 
 | Key | Text | Where |
 |---|---|---|
 | `st.name` | [file] is a name a widget keeps for itself; rename it | the [reason] for s2 item 4 |
 | `vo.stale.sent` | {widget}. Last updated {good_time}. | VoiceOver for the new clock triggers; the current string needs a `stale_after` |
 | `con.part.notsent` | [file] didn't reach its widget [id] with its project's changes. [reason] | console, once per file and reason: a Widget part other than the open file refused at a boundary (T-1905), or a refused part retried (T-5634); added by Idris 11-23, not yet reviewed |
-| `con.refresh.fail` | [file] reached its widget [id], but the widget's refresh failed: [Error] in [path], line [n]. The widget keeps its last picture until a refresh works. | console, once per widget file until a refresh works, after a boundary's refresh that raised or timed out (s3 item 2); [path] is the file under the project, the widget's own file by its name; not said while that file's `st.main` line stands, and said once that line clears if the failure stays (Pernille's L1, 12-06); added by Idris 12-04 (T-0866), not yet reviewed |
+| `con.refresh.fail` | [file] reached its widget, but the refresh failed: [Error] in [path], line [n]. The widget keeps its last picture. Fix the error, then run or close the file to try again. | console, once per widget file until a refresh works, after a boundary's refresh that raised or timed out (s3 item 2); [path] is the file under the project, the widget's own file by its name; not said while that file's `st.main` line stands, and said once that line clears if the failure stays (Pernille's L1, 12-06); added by Idris 12-04 (T-0866); rewritten and approved T-8095 (Maren, 12-10): no [id], a next step, and three variants (no line, no type, `InternalError`) on the copy card |
+| `st.main`, console form | [path], line [n], imports main. A widget can’t import main.py, so [file]'s widget keeps its last picture. Move the code it uses from main.py to another file, and import that file instead. | console, once per widget file while the import stands (s1 case 4); [path] is the importing file under the project, [file] the widget's own file by its name. Replaces Idris's interim words in `sayMainImport`; the row keeps spec s11.13's `st.main` as drafted. Approved T-8095 (Maren, 12-10) |
 
 </div>
 

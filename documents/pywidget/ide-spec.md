@@ -129,7 +129,7 @@ Maren, 2026-11-17, T-4671. This is the style guide's part on words; until today 
 
 **Not approved by #141.** "A sentence that breaks the rule (a joke, a slogan, a new tone) comes back on its own card; the name (#90; "PyWidget" in the rule stands for whatever name is chosen); the Home Screen setup walkthrough; the App Store page and screenshots."
 
-**Where each string stands.** [`pywidget/docs/design/copy-card-pending.md`](copy-card-pending.html) is the record: what is cleared (marked "approved 2026-11-16"), what breaks the rule (T-4746), and what is held. The C51 column in s3.3, s9.11 and s12.12 below is printed by `draw_complete.py`, `draw_gallery.py` and `draw_activity.py` and still reads DRAFT; where it disagrees with the copy card, the copy card wins.
+**Where each string stands.** [`pywidget/docs/design/copy-card-pending.md`](copy-card-pending.html) is the record: what is cleared (marked "approved 2026-11-16"), what breaks the rule (T-4746), and what is held. The C51 column in s3.3, s9.11, s11.13 and s12.12 below is printed by `draw_complete.py`, `draw_gallery.py`, `draw_projects.py` and `draw_activity.py` and still reads DRAFT (s11.13's `st.main` row is marked by hand, T-8095, so a rerun of `--strings` prints DRAFT there again); where it disagrees with the copy card, the copy card wins.
 
 ## 3. Components
 
@@ -675,7 +675,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    **10.8 C51.** The layout is inside approved item 2; the copy is not, so the strings go to the Investors with these sheets (ops/questions.md, For the next report). *Open:* (a) review-notes-draft and store-page-draft say "Restore Purchases"; the app says `link.restore` "Restore purchase". The notes must quote the app, so they change when the string is approved. (b) There is no row that opens the app's page in iOS Settings, where location, motion and notifications are turned back on. The device-module `.fix` texts (C2-device-api) point there by words. A row would be cheap, but no build line asks for one, so Ines rules on it before I draw it.
 
-11. **Projects as containers.** **Strings DRAFT C51.** Maren, 2026-10-31 (T-0843, an Investor on #41 c6536766504 and c6538547501; T-0887; the save rule of T-0866 is 11.7). Replaces s5.1's filter, type tiles, Pinned section and New menu, and s5.8's Library list. Layout and colour stay inside the approved tokens (creative/approved.md item 2); only the words wait on C51. Sheets: `A-parts-phone.png` (A Paper, light, 21 frames), `B-parts-phone.png` (B Studio, dark, the same 21), `A-parts-ipad.png`, `B-parts-ipad.png` (8 frames each), drawn by `draw_projects.py`, which imports draw_ide.py's frames and QA. **QA** (`qa-projects.json`, redrawn 2026-12-05 for T-6720): 58 frames, 0 clipped, 0 truncated, 0 text over text, 0 under 11 pt, 0 contrast fails; 2,236 text nodes checked, lowest 4.86:1, 34 skipped on B's glass. Bytes 293,453 / 289,047 / 295,232 / 286,715 (A phone, A iPad, B phone, B iPad), each under 300 KB; the phone sheets are written at 0.71x to stay under it. Word check over 72 strings: 0 hits for "app".
+11. **Projects as containers.** **Strings DRAFT C51** (except `st.main`, 11.13, T-8095). Maren, 2026-10-31 (T-0843, an Investor on #41 c6536766504 and c6538547501; T-0887; the save rule of T-0866 is 11.7). Replaces s5.1's filter, type tiles, Pinned section and New menu, and s5.8's Library list. Layout and colour stay inside the approved tokens (creative/approved.md item 2); only the words wait on C51. Sheets: `A-parts-phone.png` (A Paper, light, 21 frames), `B-parts-phone.png` (B Studio, dark, the same 21), `A-parts-ipad.png`, `B-parts-ipad.png` (8 frames each), drawn by `draw_projects.py`, which imports draw_ide.py's frames and QA. **QA** (`qa-projects.json`, redrawn 2026-12-05 for T-6720): 58 frames, 0 clipped, 0 truncated, 0 text over text, 0 under 11 pt, 0 contrast fails; 2,236 text nodes checked, lowest 4.86:1, 34 skipped on B's glass. Bytes 293,453 / 289,047 / 295,232 / 286,715 (A phone, A iPad, B phone, B iPad), each under 300 KB; the phone sheets are written at 0.71x to stay under it. Word check over 72 strings: 0 hits for "app".
 
    **11.1 The model.** A project is a folder, as T-0355 built it (`Documents/Scripts/<project>/`). Its files are its parts. There is no new record on disk: the code is the record, so Files, zip export and a rename stay as they are. A small reader, `ProjectParts`, sorts the files each time a list loads, using T-0748's Python scan. First match wins:
 
@@ -790,10 +790,10 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    Not counted: T-0790 and T-0449, which have their own lines, and the Builder, which has its own record (ADR-008). **Date effect: Day 60 (2026-12-20) does not move.** The 5.0 new days go on the Nov 6-10 list; the working freeze (Day 21) and submit (Day 25) stand until Ines redraws the plan, and that redraw places them.
 
-   **11.13 Strings** (`draw_projects.py --strings`). Every one is DRAFT C51. `menu.setup`, `menu.edit` and `menu.home` are home-setup.md's.
+   **11.13 Strings** (`draw_projects.py --strings`). Every one is DRAFT C51 except `st.main`, approved T-8095 (copy-card-pending.md). `menu.setup`, `menu.edit` and `menu.home` are home-setup.md's.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 22: import shared, scrolls sideways" style="--tw:867px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: import shared, scrolls sideways" style="--tw:926px" markdown="1">
 
    | ID | String (DRAFT) | Where | C51 |
    |---|---|---|---|
@@ -845,7 +845,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `st.notsent` | Not sent: [reason] | Widget row, warning; the widget keeps what it had | DRAFT |
    | `st.big` | Over the 32 MB a widget can carry: [file] | the [reason] when the project is over budget | DRAFT |
    | `st.clash` | Same id as [file] in [project]; the later save wins | Widget row, warning | DRAFT |
-   | `st.main` | A widget can’t import main.py; move that code to another file | Widget row and console line, warning | DRAFT |
+   | `st.main` | A widget can’t import main.py; move that code to another file | Widget row and console line, warning | approved (T-8095) |
    | `empty.scripts` | No scripts yet | Scripts view, empty | DRAFT |
    | `empty.widgets` | No widgets yet | Widgets view, empty | DRAFT |
    | `empty.lock` | No Lock Screen widgets yet | Lock Screen view, empty | DRAFT |

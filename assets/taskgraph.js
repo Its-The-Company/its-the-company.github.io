@@ -38,9 +38,6 @@ if(!document.getElementById(a.getAttribute('href').slice(1))){var s=document.cre
 function apply(j){if(!j||!j.at||!(Date.parse(j.at)>(Date.parse(seen)||0)))return;seen=j.at;
 Object.keys(j.heads||{}).forEach(function(k){var h=R.querySelector('.tg-acc[data-acc="'+k+'"]>.tg-ah');if(h)h.innerHTML=own(j.heads[k])});
 var e=document.getElementById('tg-hand');if(e&&typeof j.hand==='string')e.innerHTML=own(j.hand);e=document.getElementById('tg-tiles');if(e&&j.tiles)e.innerHTML=j.tiles;
-[].forEach.call(R.querySelectorAll('.tg-cat[data-cat]'),function(c){var k=c.getAttribute('data-cat'),to=(j.cats||{})[k],a=c.closest('.tg-acc'),n=c.querySelector(':scope>.tg-mvl'),
-mv=!!(to&&a&&a.getAttribute('data-acc')!==to);if(mv&&!n){n=document.createElement('p');n.className='tg-mv tg-mvl';c.insertBefore(n,c.children[1]||null)}
-if(n){if(mv)n.textContent='Moved to '+((j.names||{})[to]||to)+' since this drawing: drawn there within 15 minutes';else n.remove()}});
 var t=document.getElementById('tg-live');if(t)t.textContent='; sessions read '+j.clock;stars();later()}
 function poll(){if(!LV||document.hidden)return;fetch(LV,{cache:'no-store'}).then(function(r){if(!r.ok)throw r.status;return r.json()}).then(apply).catch(function(){})}
 if(LV){poll();setInterval(poll,60000);document.addEventListener('visibilitychange',poll)}});

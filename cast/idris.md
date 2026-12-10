@@ -34,6 +34,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 - T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
+- T-8101 12-10: iPhone 16 (393x852) grid not measured; gate held 6 --here tries 3:39-5:33 PM. Retry at night; sim T8101 2AF529A1.
+
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4184 12-10 (session 13): T-0866 red 7c8607c992, T-7995 03000c3fc1, MERGE POINT, test-only. Lessons: the runner snapshots the tree at queue (a check ref), so revert a mutant once "queued J-..." prints; one red job can carry two steps' mutants; Bash background default <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> is 10 min, give xc_run timeout 7200000.

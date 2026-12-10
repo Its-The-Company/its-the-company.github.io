@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T22:38:53.641582+00:00",
+ "at": "2026-12-10T22:41:10.924847+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-8088 dice in widget",
    "model": "opus",
    "started": "2026-12-10T19:02:43.187Z",
-   "seconds": 12970,
+   "seconds": 13107,
    "finished": null
   },
   {
@@ -30,20 +30,28 @@
    "task": "[build] T-7838 Builder opens on Layers",
    "model": "opus",
    "started": "2026-12-10T21:08:59.399Z",
-   "seconds": 5394,
+   "seconds": 5531,
    "finished": null
   },
+  {
+   "name": "pernille",
+   "task": "[review] T-8102 replay",
+   "model": "",
+   "started": "2026-12-10T22:40:37.934Z",
+   "seconds": 32,
+   "finished": null
+  }
+ ],
+ "who": "Idris x2, Pernille",
+ "recent": [
   {
    "name": "idris",
    "task": "[test] T-8102 replay onto T-8104 page",
    "model": "opus",
    "started": "2026-12-10T22:34:22.263Z",
-   "seconds": 271,
-   "finished": null
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-10T22:40:28.804000+00:00"
+  },
   {
    "name": "idris",
    "task": "[test] T-8101 iPhone 16 grid",
@@ -67,20 +75,12 @@
    "started": "2026-12-10T21:06:49.928Z",
    "seconds": null,
    "finished": "2026-12-10T21:08:08.186000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-8102 edit-mode screenshot fix",
-   "model": "opus",
-   "started": "2026-12-10T20:23:12.292Z",
-   "seconds": null,
-   "finished": "2026-12-10T21:06:37.704000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 347,
+  "runnable_count": 348,
   "blocked_count": 10
  },
  "meter": {
@@ -127,9 +127,9 @@
  "next_tick": null,
  "personal": {
   "week_pct": 121.32,
-  "usage_pct": 60.0,
+  "usage_pct": 59.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T22:38:00+00:00",
+  "read_at": "2026-12-10T22:41:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T17:38:00-05:00",
+   "at": "2026-12-10T17:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T17:38:00-05:00",
+  "at": "2026-12-10T17:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -229,10 +229,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "state": "running",
+   "task": "[review] T-8102 replay",
    "model": null,
-   "since": null,
+   "since": "2026-12-10T22:40:37.934Z",
    "next": []
   },
   {
@@ -289,11 +289,10 @@
     "task": "T-7838"
    },
    {
-    "w": "Idris",
-    "k": "test",
+    "w": "Pernille",
+    "k": "review",
     "t": "Check an edit-mode screenshot shows the wallpaper unmoved",
-    "m": "opus",
-    "at": "2026-12-10T22:34:22.263Z",
+    "at": "2026-12-10T22:40:37.934Z",
     "o": "c",
     "task": "T-8102"
    }
@@ -385,7 +384,7 @@
    }
   ],
   "count": {
-   "next": 347,
+   "next": 348,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -459,7 +458,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T22:38:39Z",
+  "at": "2026-12-10T22:40:50Z",
   "s": {
    "T-7929": [
     "mergetest",
@@ -487,7 +486,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-10T22:38:39Z",
+  "at": "2026-12-10T22:40:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -503,9 +502,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 103,
+    "held": 105,
     "retry": null,
-    "parked": 1947
+    "parked": 1950
    },
    "cur": [],
    "ld": [
@@ -515,12 +514,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T22:38:15Z",
-    "ld": 1.27,
+    "at": "2026-12-10T22:40:21Z",
+    "ld": 1.28,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.1,
+     23.2,
      228.3
     ],
     "ss": [
@@ -530,12 +529,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-10T22:30:11Z",
-    "ld": 4.23,
+    "at": "2026-12-10T22:38:49Z",
+    "ld": 2.18,
     "c": 12,
     "sb": 1,
     "dk": [
-     405.1,
+     404.7,
      926.4
     ],
     "sn": [
@@ -570,15 +569,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T22:38:53+00:00"
+   "at": "2026-12-10T22:41:10+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T22:38:39+00:00"
+   "at": "2026-12-10T22:40:57+00:00"
   }
  },
  "fw": {
-  "at": 1796942271,
+  "at": 1796942402,
   "s": [
    [
     "main",
@@ -1209,7 +1208,7 @@
   "x": [
    "held",
    "T-4188",
-   17292,
+   17294,
    3
   ]
  },
@@ -1273,10 +1272,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "5:38 PM",
+  "at": "5:41 PM",
   "why": "",
-  "at_iso": "2026-12-10T22:38:00+00:00",
+  "at_iso": "2026-12-10T22:41:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:41 PM ET</p></section>"
  }
 }

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="468" viewBox="0 0 820 468">
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:13px;font-weight:600}.n{font-size:11px;font-weight:600}.s{font-size:10px;fill:#5b616b}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d1f23"/></marker><marker id="as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c2352b"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="30.0" class="t">Invisible background: keeping the Home Screen screenshot (T-8104)</text>
+<text x="24.0" y="50.0" class="s">One screenshot, picked from Photos, checked against this iPhone's screen and kept in the app's own container.</text>
+<text x="24.0" y="66.0" class="s">Nothing about it leaves the iPhone, so no new purpose string and no new App Privacy answer.</text>
+<rect x="24.0" y="96.0" width="190.0" height="92.0" rx="10.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="36.0" y="116.0" class="n">Photos picker (the system's)</text>
+<text x="36.0" y="133.0" class="s">runs outside PyWidget</text>
+<text x="36.0" y="147.0" class="s">hands over only the one</text>
+<text x="36.0" y="161.0" class="s">picture you choose; no</text>
+<text x="36.0" y="175.0" class="s">Photos access asked</text>
+<line x1="214.0" y1="142.0" x2="262.0" y2="142.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="264.0" y="96.0" width="220.0" height="92.0" rx="10.0" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.4"/>
+<text x="276.0" y="116.0" class="n">Is it this iPhone's screen?</text>
+<text x="276.0" y="133.0" class="s">its pixels, upright, against the</text>
+<text x="276.0" y="147.0" class="s">screen's (UIScreen.nativeBounds,</text>
+<text x="276.0" y="161.0" class="s">always portrait): 1170 x 2532</text>
+<text x="276.0" y="175.0" class="s">on the iPhone 17e</text>
+<line x1="374.0" y1="188.0" x2="374.0" y2="236.0" stroke="#c2352b" stroke-width="1.6" marker-end="url(#as)"/>
+<text x="382.0" y="218.0" class="s">no</text>
+<rect x="264.0" y="238.0" width="220.0" height="106.0" rx="10.0" fill="#ffffff" stroke="#c2352b" stroke-width="1.4"/>
+<text x="276.0" y="258.0" class="n">Refused, with the reason</text>
+<text x="276.0" y="275.0" class="s">1179 x 2556 is another iPhone's,</text>
+<text x="276.0" y="289.0" class="s">on its side is "sideways",</text>
+<text x="276.0" y="303.0" class="s">not a picture is "can't be read".</text>
+<text x="276.0" y="317.0" class="s">The screenshot kept before</text>
+<text x="276.0" y="331.0" class="s">stays exactly as it was.</text>
+<line x1="484.0" y1="142.0" x2="532.0" y2="142.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="496.0" y="134.0" class="s">yes</text>
+<rect x="534.0" y="96.0" width="236.0" height="92.0" rx="10.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="546.0" y="116.0" class="n">Kept on this iPhone</text>
+<text x="546.0" y="133.0" class="s">App Group container (the widget's):</text>
+<text x="546.0" y="147.0" class="s">invisible/home-screen.png</text>
+<text x="546.0" y="161.0" class="s">a new PNG of its pixels: no date,</text>
+<text x="546.0" y="175.0" class="s">place or device metadata</text>
+<line x1="652.0" y1="188.0" x2="652.0" y2="236.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="534.0" y="238.0" width="236.0" height="74.0" rx="10.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.4"/>
+<text x="546.0" y="258.0" class="n">Replace, Remove</text>
+<text x="546.0" y="275.0" class="s">Replace: a new pick, the same check;</text>
+<text x="546.0" y="289.0" class="s">the old file goes only when the new</text>
+<text x="546.0" y="303.0" class="s">one is written. Remove: deleted.</text>
+<text x="534.0" y="332.0" class="s">Later lines read it: the cut piece</text>
+<text x="534.0" y="346.0" class="s">(T-8105) and the widget (T-8107).</text>
+<text x="24.0" y="372.0" class="h">Never</text>
+<rect x="24.0" y="386.0" width="230.0" height="58.0" rx="10.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="36.0" y="406.0" class="n">Uploaded</text>
+<text x="36.0" y="423.0" class="s">PyWidget has no server; the</text>
+<text x="36.0" y="437.0" class="s">picture is sent nowhere</text>
+<line x1="231.0" y1="395.0" x2="245.0" y2="409.0" stroke="#c2352b" stroke-width="2.4"/>
+<line x1="231.0" y1="409.0" x2="245.0" y2="395.0" stroke="#c2352b" stroke-width="2.4"/>
+<rect x="274.0" y="386.0" width="230.0" height="58.0" rx="10.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="286.0" y="406.0" class="n">In a shared design file</text>
+<text x="286.0" y="423.0" class="s">a design names a place on</text>
+<text x="286.0" y="437.0" class="s">the grid, never the picture</text>
+<line x1="481.0" y1="395.0" x2="495.0" y2="409.0" stroke="#c2352b" stroke-width="2.4"/>
+<line x1="481.0" y1="409.0" x2="495.0" y2="395.0" stroke="#c2352b" stroke-width="2.4"/>
+<rect x="524.0" y="386.0" width="230.0" height="58.0" rx="10.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="536.0" y="406.0" class="n">In a log</text>
+<text x="536.0" y="423.0" class="s">no path, size or pixel of it</text>
+<text x="536.0" y="437.0" class="s">is written to any log</text>
+<line x1="731.0" y1="395.0" x2="745.0" y2="409.0" stroke="#c2352b" stroke-width="2.4"/>
+<line x1="731.0" y1="409.0" x2="745.0" y2="395.0" stroke="#c2352b" stroke-width="2.4"/>
+</svg>

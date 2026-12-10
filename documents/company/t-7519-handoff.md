@@ -56,6 +56,38 @@ tests, 2 interpreters, 1 bridge test passed on its 2nd run at load 26). No Xcode
 build-for-testing (T-4186) and this step's (T-7519, LAND_XC_QUEUE_WAIT_S=2400) both ended 75 with no place on the
 MacBook runner (1182 s, then 1799 s; 1-6 ahead), and the mini was 2-29% idle, under the flood run's 40%. The change is
 out of the tree again; the scratch files are unchanged. Next as above.
+
+## 2026-12-09 (Idris, T-4186 session, 09:44 AM-12:20 PM ET): measured, and the change is worse
+
+With the three scratch files applied to ce1df15c20, every check of `feature_session.py plan T-4186 T-7519` was green:
+host suites (6838 tests, 2 interpreters, 1 bridge test passed on its 2nd run at load 56), build-for-testing on the
+MacBook (J-20261209-1002-...-1723c8, 14 tests), the unit classes (J-20261209-1035-...-11d222: ConsoleIntakeTests,
+ConsoleModelsTests, EditorToolingTests, EditorGateTests, EditorCaptureMapTests, ConsoleEditorOpenTests, 92 tests, 0
+failures) and the UI classes (J-20261209-1056-...-00dbfc: ConsoleEditorUITests, EditorGateUITests, 19 run, 4 skipped,
+0 failures).
+
+The flood pair, TEST_RUNNER_FLOOD=1 on the Mac mini (the runner can't carry it: ops/runner_options.json is off),
+back to back at load 9-12, 50%+ idle when each started:
+
+- before, HEAD without the files: `frames 398, dropped 17 (4.1%), longest 62 ms, 6.92 s; flushes 279, longest 1 ms,
+  total 0.09 s` (ops/runs/xcodebuild-20261209-120156.log)
+- after, with ConsoleIntake: `frames 15, dropped 42 (73.7%), longest 163 ms, 0.95 s; flushes 14, longest 17 ms,
+  total 0.07 s` (ops/runs/xcodebuild-20261209-120953.log)
+- an earlier after at 11:32 AM, the mini going to load 90 during it: `frames 21, dropped 43 (67.2%), longest 256 ms`.
+
+So the change gets the 200,000 lines through about 7 times sooner, but the console is less smooth: more frames
+dropped (42 against 17) in a far shorter run, and a longer worst frame. Why: one batch a frame has no size limit, so
+the flood arrives as 14 edits of about 14,000 lines each instead of 279 small ones, and the cost is in the text
+view taking each big edit (ProjectConsole.flush times only `transcript.apply`; the viewers' update after it is not
+timed). Nothing committed; the scratch files are unchanged.
+
+Second finding: quiet HEAD already drops 4.1%, under the 27-31% (T-0114) and the 20.1% of 12-08. Those were taken on
+a loaded Mac mini, so the "drops 27-31%" this line starts from was mostly load, not the console.
+
+Next, for whoever decides (Ines with Pernille): either close T-7519 on the quiet number (HEAD is smooth; nothing to
+fix), or try a bounded batch (ConsoleIntake hands over at most a few hundred lines a frame and keeps the rest, so
+decoding stays off the main actor with HEAD's pacing) and measure it the same way, back to back. I would not ship
+the unbounded version.
 {% endraw %}
 
 </div>

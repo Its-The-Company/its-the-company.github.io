@@ -57,6 +57,22 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
 - The mini is shared, and nothing here can book it. The next try needs a window when no other session holds it, or
   a runner command for the EditorBench scheme (today only PyWidget has one, so this run can never go to the
   MacBook runner). That second option is a tools change for Odalys, not this step.
+
+
+## 12-09 third attempt (Pernille, T-4186 feature session, about 9:05 AM to 9:43 AM ET)
+
+- EditorBench run of AIEditSettingsUITests (item 2): four tries, all exit 75, so nothing ran and there are still no
+  aiedit-* screenshots. Reasons given by xc.sh: CPU 0% idle (load 9.0), CPU 10% idle (load 10.2), then twice "1 other
+  xcodebuild test run(s) going here (pid 42256)".
+- Card #442 (an Anthropic key for App Review and the seen check): still open with no comments at 9:00 AM ET, so items 1
+  and 3 stay with the Investors.
+- The session's opening build-for-testing went to the MacBook runner as a whole-target run of 1c3ea69e
+  (J-20261209-0924-land-chk-a5ab71-3-49a25d): 4562 run, 5 skipped, 1 test failing,
+  `LaunchRunLogTests/testT4198AShortcutWhosePythonFailsThrowsWithNoPass` (expects only `pywidget.launch-run-log`,
+  also gets `pywidget.run-log-prune`). It is in the run-log code, not this step's; noted so whoever owns T-4198 and
+  the prune sees it.
+- No code is left to write for this step. What closes it: one EditorBench run in a quiet window on the Mac mini (or
+  a runner command for that scheme, a tools change for Odalys), then the pasted-key edit once #442 is answered.
 {% endraw %}
 
 </div>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T15:31:33.260445+00:00",
+ "at": "2026-12-10T15:35:15.482108+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8006 replay onto main",
    "model": "",
    "started": "2026-12-10T11:57:32.010Z",
-   "seconds": 12841,
+   "seconds": 13063,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 363,
+  "runnable_count": 362,
   "blocked_count": 10
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 104.65,
   "usage_pct": 57.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T15:32:00+00:00",
+  "read_at": "2026-12-10T15:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -128,13 +128,13 @@
     "src": "plan-a"
    },
    {
-    "lane": "a3",
-    "task": "T-6962",
-    "k": "plan",
-    "t": "Make the Invisible background its own feature",
+    "lane": "a2",
+    "task": "T-8104",
+    "k": "build",
+    "t": "Keep the picked Home Screen screenshot on the device",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-10T10:18:07-05:00",
+    "at": "2026-12-10T10:32:13-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -151,14 +151,14 @@
     "src": "plan-b"
    },
    {
-    "lane": "b3",
-    "task": "T-5984",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Apply settings proposals at a session's end",
+    "lane": "b2",
+    "task": "T-8100",
+    "w": "Idris",
+    "k": "test",
+    "t": "Settle which frame a wallpaper piece must fill",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-10T09:29:24-05:00",
+    "at": "2026-12-10T10:33:15-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -191,14 +191,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T10:31:00-05:00",
+   "at": "2026-12-10T10:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T10:32:00-05:00",
+  "at": "2026-12-10T10:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -344,6 +344,11 @@
   ],
   "done": [
    {
+    "w": "Ines",
+    "t": "Evan's Invisible background is now a feature of its own, with a checklist of twelve short steps,...",
+    "at": "2026-12-10T10:34:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A widget made with blocks now keeps itself current between runs: a countdown timer ticks, the...",
     "at": "2026-12-10T10:28:00-05:00"
@@ -352,22 +357,21 @@
     "w": "Idris",
     "t": "The notes inside the Builder's code now match how a button made with blocks runs its function:...",
     "at": "2026-12-10T10:28:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "Two corrections to the Home timeline drawing, so it matches the records: the main session ran...",
-    "at": "2026-12-10T10:09:00-05:00"
    }
   ],
   "count": {
-   "next": 363,
+   "next": 362,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 21,
+   "n": 22,
    "rows": [
+    [
+     "T-6962",
+     "Make the Invisible..."
+    ],
     [
      "T-7930",
      "Keep Builder widgets current..."
@@ -387,10 +391,6 @@
     [
      "T-7530",
      "Run every account at full..."
-    ],
-    [
-     "T-7995",
-     "Test Builder Undo closing..."
     ]
    ]
   }
@@ -434,8 +434,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T15:31:33Z",
+  "at": "2026-12-10T15:34:57Z",
   "s": {
+   "T-5984": [
+    "mergeq",
+    "1st to merge",
+    1796916897192
+   ],
    "T-7926": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -443,10 +448,13 @@
    ]
   },
   "nm": {
+   "T-5984": "Apply settings proposals at a session's end",
    "T-7926": "Compile several displays and every widget size"
   },
   "wk": {
+   "T-5984": "Odalys",
    "T-7926": "Idris",
+   "T-6962": "Ines",
    "T-7930": "Idris",
    "T-7985": "Idris",
    "T-5892": "Maren",
@@ -457,16 +465,15 @@
    "T-7914": "Idris",
    "T-6253": "Ines",
    "T-7992": "Idris",
-   "T-5982": "Odalys",
-   "T-6165": "Odalys"
+   "T-5982": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-10T15:31:33Z",
+  "at": "2026-12-10T15:34:57Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -475,12 +482,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2678
+    "parked": 2681
    },
    "cur": [],
    "ld": [
@@ -490,12 +497,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T15:31:17Z",
-    "ld": 4.76,
+    "at": "2026-12-10T15:34:59Z",
+    "ld": 3.41,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.6,
+     25.1,
      228.3
     ],
     "ss": [
@@ -543,15 +550,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T15:31:33+00:00"
+   "at": "2026-12-10T15:35:15+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T15:31:33+00:00"
+   "at": "2026-12-10T15:35:07+00:00"
   }
  },
  "fw": {
-  "at": 1796916623,
+  "at": 1796916745,
   "s": [
    [
     "main",
@@ -741,16 +748,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-4435",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -895,6 +895,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8104",
+    "building",
+    1796916733,
+    [],
     0,
     0
    ],
@@ -1262,7 +1271,7 @@
   "x": [
    "held",
    "T-4188",
-   16864,
+   16866,
    10
   ]
  },
@@ -1292,7 +1301,16 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T10:18:06-05:00"
+   "at": "2026-12-10T10:32:13-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Inbox \u2013 Evan's 10:33 AM Message on GitHub",
+   "at": "2026-12-10T10:33:53-05:00"
   },
   {
    "w": "Operator",
@@ -1301,23 +1319,25 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-10T10:16:33-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T09:45:27-05:00"
+   "at": "2026-12-10T10:33:15-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-10T14:44:34Z",
   "seconds": 52.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7591253569",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Update?"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1335,10 +1355,10 @@
   "main": 1,
   "lanes": 4,
   "total": 5,
-  "at": "10:32 AM",
+  "at": "10:35 AM",
   "why": "",
-  "at_iso": "2026-12-10T15:32:00+00:00",
+  "at_iso": "2026-12-10T15:35:00+00:00",
   "started": "5:37 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:37 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:35 AM ET</p></section>"
  }
 }

@@ -513,7 +513,7 @@ var q=fw.q,qs;if(q==null)qs='<p class="meta">The queue could not be read.</p>';e
 else qs=q.map(function(x,k){var f=(NM.f||{})[x[0]],ac='';AC.forEach(function(a){if(f&&f[2]==a[0])ac=a[1]});var rs=x[1].map(qrow).join('')+more(x[2]);
 return '<div class="ss-f ss-qf"><p class="ss-fh"><span class="ss-qn">'+(k+1)+'</span><b>'+e(fn(x[0]))+'</b>'+(ac?'<span class="ss-wk">'+e(ac)+'</span>':'')+(x[3]?'<span class="ss-st">waits for '+e(fn(x[3]))+' to finish</span>':'')+'</p>'+(rs?'<ol class="ss-steps">'+rs+'</ol>':'')+'</div>'}).join('');
 o.push('<div class="ss-acc ss-q"><h3>Queued next<small>in the order they start</small></h3>'+qs+'</div>');
-var ms=fw.m||[];if(ms.length)o.push('<div class="ss-acc ss-m"><h3>Merged today<small>'+pl(ms.length,'merge')+'</small></h3><ol class="ss-ml">'+ms.filter(function(x){return x[1]}).map(function(x){return '<li><span class="ss-mt">'+e(clk(x[1]))+'</span><span>'+e(fn(x[0]))+(x[2]>=60?'<small> waited '+e(sp(Math.floor(x[2]/60)))+' for the turn</small>':'')+'</span></li>'}).join('')+'</ol></div>');
+var ms=fw.m||[];if(ms.length)o.push('<div class="ss-acc ss-m"><h3>Merged today<small>'+pl(Math.max(fw.mn||0,ms.length),'merge')+'</small></h3><ol class="ss-ml">'+ms.filter(function(x){return x[1]}).map(function(x){return '<li><span class="ss-mt">'+e(clk(x[1]))+'</span><span>'+e(fn(x[0]))+(x[2]>=60?'<small> waited '+e(sp(Math.floor(x[2]/60)))+' for the turn</small>':'')+'</span></li>'}).join('')+'</ol></div>');
 else o.push('<div class="ss-acc ss-m"><h3>Merged today<small>none yet</small></h3></div>');return o.join('')}
 function hfig(){var x=document.getElementById('ss-holdfig');return x}
 // the Team row's count of workers at work, which the old In flight list kept (home_look's build rule: each worker once,
@@ -630,7 +630,7 @@ sm='<span class="w">MacBook '+used+' of '+n+'</span><span class="w">Mac mini '+(
 return '<details class="st"><summary><span class="sl"><b>Checks</b></span><span class="sm">'+sm+'</span></summary><p class="asof">Machines Read '+e(clk(c.at))+'</p><h4>MacBook</h4><div class="slots">'+sl+'</div><h4>Mac mini</h4><ul class="tl">'+mr+'</ul>'
 +(wt.length?'<h4>Waiting for a Machine</h4><ul class="tl">'+wt.map(function(j){return trow(j[0],'checks')}).join('')+'</ul>':'')+'</details>'}
 function merged(){var ms=(fw.m||[]).filter(function(m){return m[1]}),rows=ms.slice().reverse().map(function(m){return '<li class="t" data-s="merged"><b class="id">'+e(m[0])+'</b><span class="tn">'+e(name(m[0]))+star(m[0])+'</span><span class="tm"><span class="when">'+e(clk(m[1]))+'</span></span></li>'}).join('');
-return '<details class="st"><summary><span class="sl"><b>Merged Today</b></span><span class="sm"><span class="p c merged" title="Merged">'+ms.length+'</span></span></summary><ul class="tl">'+(rows||'<li class="none">None Yet</li>')+'</ul></details>'}
+return '<details class="st"><summary><span class="sl"><b>Merged Today</b></span><span class="sm"><span class="p c merged" title="Merged">'+Math.max(fw.mn||0,ms.length)+'</span></span></summary><ul class="tl">'+(rows||'<li class="none">None Yet</li>')+'</ul></details>'}
 var key=STG.map(function(x){return pill(x[0])}).join('')+'<span class="w key-h"><i class="dot"></i> Uses a Worker</span>';
 return '<p class="asof">Read '+e(clk(now))+'</p><div class="key" aria-label="Stages">'+key+'</div>'+ACC.map(ahtml).join('')+qhtml()+ARROW+turn()+checks()+merged()}
 // keep what the reader opened: each open dropdown by its account and its own title line, put back after the redraw

@@ -90,6 +90,18 @@ T-7838 must ride in T-7462's one commit (<span title="The worker who reads both 
 - This clone's two runner places are shared by every lane of it; a 5-class group with ScrollSmoothness, Transfer and
   RunLog took 1507 s on the runner. A foreground wait over 10 minutes is moved to the background and killed at 10 more:
   start host_keep and every runner wait with run_in_background.
+
+## lane-a3, 12-10 10:2x to 16:0x ET: T-8102 fixed after review, T-8101 not done
+
+- **T-8102** is on branch T-8102-idris: 4ef480e9c0 (be78d32a32 cherry-picked; this supersedes personal/a3's
+  be78d32a32 and 7bdc7a415e) plus e470769305 and the docs commit after it. Pernille's review of be78d32a32
+  FAILED (Medium: the 95 % self-check passed on a plain wallpaper, because the scaled copy filled the edge with black
+  and carried the icons onto the wallpaper). Fixed: the copy holds wallpaper only, the check uses the moved rule and a
+  floor of points, and a drawn-picture test proves it fails on plain (red in target: J-20261210-1558-land-chk-a5ab71-3-21ff2e). Lows fixed too: the dark check compares the wallpaper, and the scan's exemption is worded right and tested.
+  Rerun `J-20261210-1541-land-chk-a5ab71-3-520252`: 6/6 green, rest against edit 0 in light and dark, check 9.37 and
+  6.56 found at 0.95. **Needs a fresh review** (not Pernille's earlier verdict).
+- **T-8101** is not done. The Mac mini's Simulator gate refused its 6 local tries from 10:57 AM to 1:05 PM (xc_route.jsonl).
+  Simulator "T8101 iPhone 16" (2AF529A1-03C5-4E58-888C-0DFFC8749F8F) is left unbooted for it.
 {% endraw %}
 
 </div>

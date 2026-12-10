@@ -40,6 +40,29 @@ over a dark water wallpaper. It is the source the feature crops from. Whether an
 wallpaper at the same scale and place as the ordinary Home Screen is not known; it is measured before a crop is
 trusted.
 
+## Edit-mode screenshot, measured (T-8102, Idris, 2026-12-10)
+
+The wallpaper in an edit-mode screenshot is where it is at rest, at the same size: 0 apart at every point compared
+(one sample a point at 3x), away from everything SpringBoard draws (95,276 of 351,348 points), in light and in dark
+(dark drawn: the wallpaper itself 69.77 apart from light), with two screenshots at rest also 0 apart. The comparison's
+self-check, wallpaper against wallpaper only, saw a 95 % copy as moved (9.37 light, 6.56 dark) and found it at 0.95
+with no shift, and failed on the same screenshot with its wallpaper made plain. So either screenshot will do: an empty
+page, at rest or in edit mode, in the look the widget will be seen in. Page: `documents/app/invisible-background.md`,
+with its code-drawn diagram.
+
+- **Where:** `HomeScreenEditModeUITests` (new, `pywidget/ios/UITests/`), run on the MacBook runner as
+  `J-20261210-1541-land-chk-a5ab71-3-520252` at e470769305, on the runner's own Simulator (F19FF1A8, model iPhone19,2,
+  402 x 874 pt, iOS 27.2), not the iPhone 17e the line names: the Mac mini's Simulator gate held every local run from
+  10:57 AM to 1:05 PM and at 3:41 PM (`ops/metrics/xc_route.jsonl`), and the runner ignores a run's own destination while
+  `ops/runner_options.json` is off. Lines: `ops/evidence/T-6961/`. No screenshots kept (the runner returns none).
+- **The first runs' self-check did not hold** (Pernille's review of be78d32a32): its 95 % copy filled the screen's
+  edge with black and carried the icons onto the wallpaper, so a screenshot with its wallpaper made plain passed it
+  too (red run J-20261210-1558-land-chk-a5ab71-3-21ff2e: 12.06, found at 0.95). Fixed in e470769305. Those runs'
+  reads stay in `t8102-wallpaper.jsonl`, marked superseded.
+- **Dimming not measured:** the Simulator's iOS 27.2 Settings has no Wallpaper row, and Appearance and Home Screen &
+  App Library have no dimming switch. A phone check for the TestFlight list (#422), with the wallpaper's motion.
+- **Not measured on an empty page:** the run cut the icons out of a full first page.
+
 ## Left, in order
 
 1. Measure the Home Screen grid per model and icon size (Small and Large icons): the top inset of row 1, the column

@@ -1,0 +1,145 @@
+---
+layout: "default"
+title: "T-6165: what kept session places idle, and what changed"
+section: "documents"
+description: "Odalys, 12-10. Investor an Investor #325 c7255160286 (6:30 AM ET 11-29): &quot;all accounts should always have all workers busy at all times ... we should support 10+&quot;. Builds on T-6162 (ops/plans/T-6162-b-idle.md: b&#x27;s 11-29\u2026"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6165-capacity.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 38 · Sat Nov 28</span><span><code>ops/plans/T-6165-capacity.md</code></span></div><h1>T-6165: what kept session places idle, and what changed</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Odalys, 12-10. Investor an Investor #325 c7255160286 (6:30 AM ET 11-29): "all accounts should always have all workers
+busy at all times ... we should support 10+". Builds on T-6162 (ops/plans/T-6162-b-idle.md: b's 11-29 stop was a
+sign-out, now named in the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> log) and ops/plans/t3875-merge-capacity.md (the merge road).
+
+## Method
+
+`python3 tools/capacity_slots.py --since "2026-11-28 00:00" --until "2026-12-10 03:00" --tsv ops/plans/T-6165-hourly.tsv`
+(run in the main checkout's records). Read-only. All times ET.
+
+- Evan's account (a) and Jeremy's (b): each session place (a, a2, a3, b, b2, b3) is in one state at a time, read from
+  its own lines in ops/runs/personal-tick-{a,b}.log: **work** (session on to session ended), **land** (its branch waits
+  to land: its own merge-road checks, waiting behind another lane, or red), **between** (a session ended or a branch
+  landed, until the next line), **no task** (the dispatcher ticked and dealt it nothing; split by that tick's block in
+  ops/runs/dispatch.log: machine limit, a line held by the file check or main's hand, a stale hand-out (below), or
+  empty), **usage** (no usable reading, a 5-hour or weekly window), **no loop** (no line and no dispatcher tick for over
+  an hour: sign-out, Mac asleep). A place counts only while ops/areas.json gave its account that many sessions (by
+  its git history: a 2 and b 2 to 12-03 9:44 AM, a 3 from then, b 3 from 12-06 12:01 PM).
+- Main account: its kept-running session's helpers, task_started to task_notification in the coordinator streams
+  ops/runs/*-coord.jsonl. Those streams are kept from 12-07 2:18 PM only, so main is measured from then.
+- Cross-check: ops/metrics/machine.jsonl's "sessions" count (top-level sessions on the Mac mini), sampled each minute.
+
+Per account and per hour: **ops/plans/T-6165-hourly.tsv** (640 rows: hour, account, places, then place-hours in each
+state). Per day, average sessions at work (work place-hours / 24):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Method, scrolls sideways" data-n="2 3" style="--tw:296px" markdown="1">
+
+| Day | a | b | main |
+|---|---|---|---|
+| 11-28 | 1.09 | 0.30 | not recorded |
+| 11-29 | 0.73 | 0.15 | not recorded |
+| 11-30 | 1.17 | 0.67 | not recorded |
+| 12-01 | 1.21 | 0.59 | not recorded |
+| 12-02 | 1.50 | 1.19 | not recorded |
+| 12-03 | 1.22 | 1.37 | not recorded |
+| 12-04 | 1.21 | 1.14 | not recorded |
+| 12-05 | 1.55 | 1.28 | not recorded |
+| 12-06 | 2.03 | 1.69 | not recorded |
+| 12-07 | 1.94 | 1.72 | from 2:18 PM |
+| 12-08 | 2.12 | 1.87 | 1.07 |
+| 12-09 | 1.95 | 1.63 | 1.69 |
+
+</div>
+
+
+All three accounts together, 12-07 3 PM to 12-10 3 AM (60 hours): a median of 4.8 workers at once, at most 8.3 in an
+hour, 6 or more in 19 of 60 hours. machine.jsonl agrees: since 12-06 the Mac mini averaged 4.6 to 5.0 top-level
+sessions a day, at most 8, and never 10. The setting itself allows 9 (3 + 3 + 3 since 12-06 12:11 PM).
+
+## Where the places went
+
+Since 12-06 noon, when every account has had 3 places (a and b: 522 place-hours):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Where the places went, scrolls sideways" style="--tw:774px" markdown="1">
+
+| State | a | b | Share |
+|---|---|---|---|
+| work | 173.0 h | 150.3 h | 61.9% |
+| land: its branch waits to land | 65.2 h | 62.3 h | 24.4% |
+| (of it: own merge-road checks / waiting / red / behind another lane) | 29.6 / 31.4 / 3.7 / 0.6 | 30.8 / 28.2 / 2.8 / 0.5 | |
+| between: after a session or a land, before the next start | 20.2 h | 28.0 h | 9.2% |
+| no task: empty / stale hand-out / held | 1.9 / 0 / 0.6 h | 15.1 / 2.4 / 0.5 h | 3.9% |
+| no loop (signed out, asleep) | 0 | 2.4 h | 0.5% |
+| usage, machine limit, tick lock | 0.1 h | 0.1 h | 0.0% |
+
+</div>
+
+
+Main, 12-07 2:18 PM to 12-10 3 AM: 79.3 helper-hours in 60.7 hours, 1.3 of its 3 places on average.
+
+Whole window, 11-28 to 12-10 3 AM (1,412 place-hours, a and b): work 54%, land 19.5%, no task 9.9% (empty 69 h, held by
+the file check or main's hand 43 h, machine limit 15 h, stale hand-out 13 h), between 9.5%, usage 4.7% (11-29 b's
+stop of T-6162 and a's week on 12-04 and 12-05), no loop 2.7%.
+
+## Causes, ranked (now: since 12-06 noon)
+
+1. **A branch waiting to land holds a session place: 24% of a's and b's places, 1.5 places on average.** Each account
+   has 3 slots and 3 sessions, so a slot whose branch is on the merge road (433 merge-road runs since 12-06 noon, 8 minutes
+   each on average, or waiting for its turn) is a place no session can use. Not fixed here: a fourth slot per account needs the Claude
+   settings' deny lists to name worktrees a4 and b4 (Investor-owned, Commandment 59) and the slot <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> in
+   tools/personal_tick.sh. On the board as a new line.
+2. **The gap between sessions: 9%.** Half of it is a few minutes of ask-and-start (median 2.7 minutes from a session
+   ending or a branch landing to the next start, n = 863 since 11-28). The rest is a long tail (a quarter over 17 minutes); its largest cause found is a
+   **stale hand-out**: the dispatcher counted a hand-out as a running session until its slot claimed it or 20 minutes
+   passed, so a slot whose session had already ended was "running" and dealt nothing. Seen at 2:28 to 2:50 PM 12-09:
+   b's slot 1 landed T-7877, then b had no session at all for 22 minutes ("b runs 1 of its 3 sessions (slot 1); no slot
+   takes new work"). Measured on the dispatcher's own ticks: 46 place-hours since 11-28 (a 15, b 31), 20 since 12-06.
+   **Fixed** (below).
+3. **No task Jeremy's account could take: 3% (b 15 h since 12-06).** These ticks are from before 6:13 PM 12-09, when
+   the areas were still a lock (b's three categories ran thin). T-7944 retired the lock that evening (any account takes
+   the next line whose files are free), so no new categories are needed: the categories no longer limit what an account
+   takes. Read again after 3 days on tools/capacity_slots.py.
+4. **Main's places: 1.3 of 3 in use.** Main's kept-running session starts helpers by its own steps
+   (ops/prompts/coordinator.md); nothing before 12-07 records them. On the board as a new line.
+5. Small now: no loop 0.5% (earlier: b's sign-out 11-29, T-6162), usage 0% (earlier 4.7%), the file check 0.2%, machine
+   limits 0.0% as a reason for not starting.
+
+The Xcode limit and Mac mini load do not keep places idle: they slow sessions that are at work. Load per machine.jsonl
+since 12-06: median 12 to 20, 90th percentile 49 to 78 (8 cores) with about 5 sessions. The test Mac was free 89% of
+the time checks waited on 12-09 (T-7946), whose in-work cap fix and T-7071's 4 slots are in.
+
+## What changed (this task)
+
+- tools/dispatch.py `area_slots`: a hand-out whose slot the asking loop lists free counts for nothing (the loop lists a
+  slot free only when no tick runs there, so that hand-out's tick has ended). Its line stays out of the menu until it
+  is claimed or 20 minutes pass, as before, so it is never dealt twice.
+- tools/dispatch.py `running_sessions` (the machine and room count): such a hand-out counts while its slot's tick runs,
+  or for 120 s after it was made (PEND_GRACE_S), not 20 minutes.
+- tests/dispatch_areas_test.py: the three cases that read a hand-out on a free slot as a live session now give its slot
+  as running (free "2 3"), and one more case each shows the ended hand-out deals the slot again.
+- tools/capacity_slots.py (new): the measurement above, to read again after each change.
+- tests/capacity_slots_test.py (new): the 12-09 2:30 PM case replayed, the machine count, and the measurement on
+  made-up logs.
+
+Expected: about 35 place-hours a week back on a and b (20 in the 3.6 days of 12-06 noon to 12-10 3 AM), about 4% of
+their places.
+Check: `python3 tools/capacity_slots.py --since <the land time>` should show no "notask-stale" and less "between".
+
+## What is left
+
+- **Board line: a spare slot per account** so a landing branch holds no session place (cause 1, 24%). Needs a
+  proposal through the applier for the settings' deny lists, then the slot cap. With it, 4 sessions each would make 12
+  places, which is when 10+ at once becomes possible (`areas.py sessions <account> 4 --write`; the Investors asked for 6
+  each "only if beneficial", #325 c7461367102).
+- **Board line: main's places** (cause 4).
+- **No money is asked for now.** The first limit is a setting, not a machine. If after the spare slot the Mac mini runs
+  8 or more sessions and its 90th-percentile load stays over 80, a second Mac to build on would be the request, with
+  those numbers; not before.
+{% endraw %}
+
+</div>

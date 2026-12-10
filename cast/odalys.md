@@ -49,7 +49,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7944 12-09: areas lock off ("lock": false); file check counts sessions (InUse: held only when 2 hold a file), folder Targets narrowed to a copy's real files. dispatch_tick_test red on base (fixture lacks can_start.py).
 - T-7397 12-09: a refusal reason must name the lock it read: idle_slots called a stale .git/index.lock "lock" (tick lock). Match paths by realpath (/var vs /private/var).
 - T-7813 12-09: a load spike: read machine.jsonl's procs/sim_runnable jump first (boot = +250 procs), then xc_route.jsonl gate rows by checkout. Scripts that boot before `xc_route.py pass` loop boot-refuse-delete; tools/sim_boot_check.py guards it.
-- T-7961 12-10: a freeze board line's "still out" is fixed text, not a usage finding; read the idle line's "nothing lent" reason. lend_pick said "b has a free session" while b's slot 3 waited to land; landing slots now cap it (T-7961 commit).
+- T-7961 12-10: a freeze line's "still out" is fixed text; read the idle line's "nothing lent" reason. No tool ticks a seen: line (the freeze step closes only its issue, T-8056): tick it myself once the log shows it.
+- T-8044 12-10: a session may not read the lane profile (~/.claude-personal; the guard refuses): lane stream cost reads run from a tick. A switchback for unlanded code waits on --requires its launch lines.
 {% endraw %}
 
 

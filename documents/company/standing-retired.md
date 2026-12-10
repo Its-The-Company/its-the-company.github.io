@@ -145,6 +145,7 @@ Investors' words stay in log/<span title="The worker who reads both graders and 
 - (private) \| 2026-11-20 9:40 AM ET \| update \| by Odalys \| the time in the heading was written from memory, not from the clock; the words and effect are unchanged
 - (private) \| 2026-11-27 11:46 PM ET \| update \| by (private) \| rewritten by the 2026-11-27 11:51 PM ET ruling
 - (private) \| 2026-12-07 12:26 PM ET \| update \| by (private) \| rewritten by the 2026-12-07 12:26 PM ET ruling
+- (private) \| 2026-12-09 11:00 PM ET \| update \| by operator \| the 30 MB figure comes from documents/app/widget-python.md (one measured iPhone 15), not the charter
 {% endraw %}
 
 </div>

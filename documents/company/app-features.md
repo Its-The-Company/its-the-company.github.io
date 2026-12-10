@@ -42,6 +42,14 @@ and its ledger row say so), and T-3675 in T-4185 (from T-3664; its ledger row ow
 be a tick). The reasons are in the JSON under "placed". Only those lines of sections 1 and 2 changed; the rest
 is still the 12:5x AM output. The list holds 250 steps and the check shows no fault.
 
+**Dated line, 3:19 AM ET 12-10 (Ines, T-6256): no phone proof gates a feature.** an Investor, #325 c7266537020
+(8:54 PM ET 11-29, recorded in `log/rulings.md`): the Investors install and test each new TestFlight build, so
+no formal phone test blocks work. Where this page says a feature's done condition is seen "on the iPhone", or a
+merge point carries "one iPhone run", read: on its tests and the iPhone 17e Simulator. What is worth trying on a
+phone goes on the Investors' TestFlight list (#422), which holds nothing up. The "where" of ten features in
+ops/plans/app-features.json says so (T-4181, T-4185, T-4188, T-4191, T-4193, T-4476, T-4477, T-4478, T-5796,
+T-5797), and `tools/feature_session.py packet` prints the done condition that way.
+
 ## 0. In five lines
 
 1. **The open app lines are now 14 features.** 206 of the 300 open app lines sit inside a feature as its steps.

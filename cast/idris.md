@@ -37,7 +37,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
-- T-7836 12-09 (session 2): handoff only (18b6a27860); L2 fix + host test (red without, 67 ok) + seen-test patch inside it. T-7859 holds L1/I1. Lessons: --local build-for-testing became a whole-target MacBook check that sat 2400 s twice (3 ahead); a re-run joins the queued job; past ~30 min of 75s, hand off, don't wait.
 - T-7894 12-09: 715716612a (Chess layers via Get); review fix cf27764228 (M1/L1/L2, needs Pernille's second look). Lessons: a plain ProjectStore(root:) in tests writes no pywidget.json; use an indexed store for anything format 2. A green runner job returns no screenshots; seen evidence needs a local run (xc.sh refuses --here under 40% idle).
 - T-4184 12-09 (sessions 8-9): no runner place in ~4.5 h (13 asks, all exit 75); T-7758/7720/7685/7830 still patches in scratch, handoff only. Lessons: one seat per checkout; a waiter at "0 ahead" whose 1800 s bound ends drops to the back (told Odalys via the note); two empty sessions in a row, so ask the Operator for a runner hour first.
 - T-4477 12-09 (session 10): handoff only. Probe J-...0911-...46d708: any context menu on the new Projects page (folder too) holds XCTest 60 s; not the card onAppear or card drag. Lessons: --here tests go to the runner when the mini is busy; a --here build can wait 20+ min silently for the lock; queue place took 44 min.
@@ -46,8 +45,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7894 12-09: e914c841e8 cherry-picked (761e268b73). Get's design copy is T-7906 (open lines target App/Gallery); Builder gaps T-7907..7912; T-7894 needs T-7906. Lessons: the app bundles only premade *.py + catalog.json (project.yml), so a premade .blocks.json needs bundling; premade tests need no -I (premade_support by script dir).
 - T-7935 12-09: 7c38a27fbc, needs review; Swift half is T-7926's. Lesson: same-rule fixtures hide mutants; test each kind.
 - T-7916 12-09: beebe23f9a (needs review). Edit hang = onGeometryChange size fed back into the measured view's own frame (+1/3 pt per pass at 393 wide). Lesson: a temporary print in every geometry action, one runner run, finds the cycler faster than reading.
-- T-7933: 45c7412a10 needs review, seen owed; 3.9 unparse parenthesizes tuple for-targets.
-- T-7939 review 12-09: pass (Pernille 9ada05bcac). Lesson: tests/run.sh runs the kit's suites only; a pywidget host test runs as python3 <file> or pywidget/tests/run_host.py widgets (~155 s).
+- T-7933: copy at bcfed4594b (main merged in, Sky seed, Row+UI tests green); needs review (Pernille) and a local run for the pictures. Lesson: a copy cut before a hang fix hangs in its UI tests too; merge main first. XCUI swipes in Edit must start under the pinned stage.
+- T-7963 12-09: not done, no commit; line now "needs T-7720" (T-7720 is 2759ae808b on personal/b, not yet on main at 4c696b4500). Fix is then one line: console?.aiEditClosed() in BuilderScreenModel.aiEditClosed. Lesson: check a fix's base holds the code it calls.
+- T-7954 12-09: 6293c44fa3 in scratch wt (theme modes), needs review. Lessons: iOS 27's colour picker hex field has no label or id (match the six-hex value) and its close button is "close"; raising catalog MINOR breaks exact pins in test_button_functions, test_text_parts and BuilderButtonFunctionsTests (pin once, in test_theme).
 {% endraw %}
 
 

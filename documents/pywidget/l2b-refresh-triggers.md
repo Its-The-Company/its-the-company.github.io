@@ -690,6 +690,152 @@ UIKit UIApplication.h:443-446; CloudKit CKSubscription.h; GameKit GKTurnBasedMat
 Apple page requests today: 4, all saved. Left unread on purpose: Apple's Shortcuts guide (support.apple.com, outside the
 ruling; M8 checks on a phone instead), CloudKit pricing and web services, Game Center's terms (each named "unchecked"
 above).
+
+## T-7877. StoreKit and PhotosUI loaded on first use
+
+Idris, 2026-12-09, T-7877 (P0; an Investor accepted it on #325, c7549361475, 6:22 AM ET 12-09). From T-7406's finding
+above: on the iOS 27.0 Simulator, about 1.8 s of a cold widget tap passed before `PyWidgetApp.init`, while dyld loaded
+StoreKit, PhotosUI and about 1,100 images they depend on.
+
+**What was built.** The app's own binary no longer links StoreKit or PhotosUI. All of its code that needs them is in
+a new framework, **DeferredKit** [code pywidget/ios/DeferredKit/Kit/DeferredKitStore.swift], which the app embeds but
+does not link; `Deferred.store()` [code App/Store/Deferred.swift] loads it off the main thread the first time anything
+asks, and every later caller gets the same load. The two sides talk through **DeferredKitAPI**
+[code DeferredKit/API/DeferredKitAPI.swift], a small framework the app does link, which holds plain values only
+(a transaction's id, product id, verified, revoked; a product's id and display price; the purchase result). What asks,
+and so loads it: ProStore's `Transaction.updates` listener and unfinished drain, which now start when the app's first
+scene becomes active instead of in `init` [code App/PyWidgetApp.swift]; the Pro screen's product, purchase and restore;
+a Pro premade's gate read (`ProEntitlement.gates()`, only for a premade the bundled flag file locks); the tester
+switch's AppTransaction read; the rating request [code App/RatingPrompt.swift]; and the Animation inspector's two
+Photos pickers [code App/Builder/AnimationInspector.swift], which show dimmed until DeferredKit answers. Every rule
+that decides Pro is where it was (ProStore, EntitlementEvidence); only the calls into StoreKit moved. The widget
+extensions read StoreKit themselves as before (`#if !PYWIDGET_DEFERRED_STORE` in Shared/ProEntitlement.swift and
+Shared/TesterPro.swift; the app is built with that flag).
+
+Why this way (the options the task named, each tried on a probe first, bench/t7877-deferred/2026-12-09/probe/results.txt):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:1206px" markdown="1">
+
+| Option | At launch | Launch, ms (3 rounds, interleaved) | Verdict |
+|---|---|---|---|
+| Linked as before ("eager") | StoreKit and PhotosUI loaded, 819 images | 1924, 2620, 1942 | the cost |
+| ld's `-delay_framework` (delay-init) | not in the image list (542 images) | 1816, 1953, 1871 | **no gain**: dyld still walks their dependents at launch |
+| Weak linking | loaded when present | not tried | weak only lets a library be missing |
+| A cached entitlement read without StoreKit | StoreKit still linked | not tried | removes nothing: Swift links what a file imports, and the widget's gate must not trust a cache any script could write (CONTRACT.md s2) |
+| **A framework embedded, not linked, loaded on first use** | **not loaded (505 images)** | **276, 274, 287** | built; the load moves to first use: 1.9 to 2.4 s on this Simulator |
+| (UIKit only, for scale) | 504 images | 344, 280, 262 | |
+
+</div>
+
+
+**Purchases are not missed (Guideline 3.1.1).** The listener starts at the first active scene, which is at launch for
+every launch a person sees; a launch only to run a widget's button never shows a scene and does not start it. StoreKit
+keeps every transaction until a listener finishes it, and the drain of `Transaction.unfinished` at the next scene's
+start picks up anything that arrived meanwhile (Ask to Buy, another device, a refund). The Pro gates a background
+launch needs still read StoreKit directly, through DeferredKit (`ProEntitlement.gates()`). The app's own gates
+(`ProStore.gates`), which a widget tap's routing reads at once, take the last launch's answer until the first read: as
+first built they did not, and a buyer's cold tap was routed as locked (Pernille's M1, fixed below).
+
+**Guards.** A build phase, "Deferred links check" [code scripts/check_deferred_links.py], fails any build whose app,
+debug dylib or a framework they link at launch links StoreKit, PhotosUI, their SwiftUI overlays or DeferredKit itself
+(one `import StoreKit` in App/ would bring the cost back silently); its tests are pywidget/tests/test_check_deferred_links.py.
+`DeferredKitTests` reads the running app's own load commands for the same thing, and loads DeferredKit and draws the
+Photos rows. `LaunchTimeline` now writes, right after "app init begins", how many images dyld has loaded and whether
+StoreKit or PhotosUI is among them, so a phone's console shows it too.
+
+**Before and after, the same tap_cost.sh method as T-7406's** (T-7406's `TAP_COST_DEVICE` version of the script, dfe99459b3,
+pointed at each copy: bench/t7877-deferred/2026-12-09/tap_cost_t7406.sh). iPhone 17e iOS 27.0 Simulator (FCC3968B), kept
+booted, Debug builds; "before" is main at 5062963a1c, "after" is this change; two runs of 4 cold and 8 warm taps on each
+side, run in the order before, after, before, after (12-09 6:51 AM, 7:08 AM, 8:07 AM, 8:12 AM ET), each begun with the Mac mini's
+1-min load 5.6 to 16.8 and no other Xcode run on it [measure bench/t7877-deferred/2026-12-09/before-run1/, after-run1/,
+before-run2/, after-run2/; summary.txt, taps.jsonl and the app's LaunchTimeline lines in applog.txt]:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:960px" markdown="1">
+
+| Cold tap, 8 taps a side | Before (main) | After (T-7877) |
+|---|---|---|
+| **Touch to run row** | 2965-4739, **median 3322.5 ms** (runs: 3497.5, 3106.5) | 2908-3793, **median 3068.5 ms** (runs: 3111, 2962.5) |
+| Process created to `app init begins` | 1788-3518, median 2096.5 | **368-402, median 393.5** |
+| Process created to "early Python start returned" | 2018-3775, median 2358 | 1979-2762, median 2097 |
+| Launch to run row | median 2865.5 | median 2620 |
+| Touch to launch (the harness's own part) | median 456 | median 456 |
+| Warm tap, touch to row (16 a side) | 506.5, 520.5 (two runs) | 521.5, 548 |
+
+</div>
+
+
+T-7406's 2918 ms (their run log prune cut, not on main yet) is the same measure on their copy; this table's before is
+main without that cut, so the two changes add, but no run here has both.
+
+**Reading.** dyld no longer makes the app wait before its first line: `init` begins about 1.7 s sooner (2096.5 to
+393.5 ms, every tap under 0.41 s), and the image count there is 599 with StoreKit and PhotosUI not loaded. But a whole
+cold tap is only about **254 ms** faster in the median (3322.5 to 3068.5, 8%), because in this harness most of that
+dyld work comes back right after `init`: Python's start, which used to return 0.2 to 0.3 s after `init`, now returns
+1.6 to 2.3 s after it, at the same moment as before (median 2358 against 2097 ms from the process's start). A
+diagnostic build (not committed) listed the images loaded between `init` and that moment, 423 of them
+[measure bench/t7877-deferred/2026-12-09/diag-run1/applog.txt]: the first is the system's
+`AccessibilitySettingsLoader.bundle`, then AccessibilityUtilities, Siri text-to-speech, VoiceOver, MapKit, WebKit,
+HealthKit, RealityKit and, among them, StoreKit itself. That is iOS's accessibility support being loaded into the app,
+very likely because the UI test drives it through accessibility (XCUITest); the same system framework graph StoreKit
+pulled in at launch, it now pulls in instead, and Python's start waits on dyld's lock meanwhile. The probe app, launched
+without XCUITest, loaded no such images in its first 2.4 s and kept the whole gain (274 to 287 ms against 1924 to
+2620, above). So: in the tap_cost harness the change is worth about a quarter of a second; for a person who does not
+use an accessibility feature that loads those bundles it should be worth most of the 1.5 to 2 s, which **no run here
+measures** (it needs a tap without XCUITest: a phone, or the Simulator tapped by hand, reading LaunchTimeline's lines).
+A person who does use one pays the graph either way. Whether a phone pays any of this at all is still T-7406's open
+question (M1).
+
+**Tests.** The links check passed in every after build ("deferred links: StoreKit and PhotosUI are not in the
+launch set") and the built app's `otool -L` shows it [measure bench/t7877-deferred/2026-12-09/links.txt]; every tap-cost
+run built the whole PyWidgetTests and PyWidgetUITests targets. Python: test_check_deferred_links (7), test_rating_request_sites
+(2), test_tester_pro_flag (36), tools' acknowledgements_test (106 checks) pass. Xcode: six asks of the MacBook runner,
+6:46 AM to 9:05 AM ET, found no place (exit 75); the seventh, J-20261209-0946-land-chk-a5ab71-2-5165e1 at f23251d38b, ran
+172 tests of DeferredKitTests, ProStoreTests, ProStoreCatchUpTests, ProStoreCatchUpForeignIDTests, ProPaywallTests,
+StoreKitConfigTests, TesterProTests, RatingPromptTests, AnimationFramesTests, EditorThemeCatalogTests, FirstOpenPassTests,
+ShortcutProGateTests and the UI tests ProPaywallUITests and RatingRequestUITests: 171 green, 1 red, DeferredKitTests'
+own launch-link test (it read only images under the .app, and a test run loads the frameworks from the build products
+folder). cdd1dd2036 fixed that filter; J-20261209-1010-land-chk-a5ab71-1-48d6e4 ran DeferredKitTests green.
+
+**Review fixes (Pernille, on f23251d38b).** M1: the Pro entitlement read starts at the first active scene (about 3.6 s
+after `init` in the bench), but a widget tap's routes read `ProStore.shared.gates` the moment the link arrives
+(WidgetTapRouting's Pro copy Page, ConsoleModel.openProjectFile's Pro copy lock), so a buyer's cold tap was routed as
+locked. Now every answer a read gives is kept in one Keychain item of its own service, `app.pywidget.pro-grant`
+(`ProGrantCache` [code App/Store/ProStore.swift]), and until this process's first read the gates take it; the first
+read replaces it (a refund since the last launch locks then, and the widgets reload). Not on the launch or tap path:
+one Keychain read, no StoreKit. Not UserDefaults or the App Group, which user Python can write (CONTRACT.md s2), and
+the Python keychain module reaches only its own service (`pywidget.secrets`). The Pro row, the Pro screen and Restore
+still read the read's own answer, never the cache. L2: a read that cannot reach StoreKit (DeferredKit did not load)
+was "no Pro"; it is now unknown and changes nothing (ProStore keeps what the gates had; `ProEntitlement.current` in the
+app answers the cached one); the listener tries DeferredKit twice, 1 s apart, then is cleared so the next active scene
+tries again; the Photos rows try twice and then say under the dimmed rows that photos cannot be opened right now
+(words marked DRAFT for Maren). Tests: Tests/ProColdStartTests.swift (a cached buyer's gates open before any read; a
+cold tap's file open of a Pro copy opens for a buyer and asks for Pro otherwise; the first read replaces the cache;
+unknown changes nothing; the listener's two tries and the next start's; the retry; the Keychain item).
+J-20261209-1052-land-chk-a5ab71-3-1516d0 at cdf4c62d with these fixes: 179 tests of the classes above plus
+ProColdStartTests (7), ProPremadeCopyTests, ProThemeSwatchTests and ProEditLockTests, 0 failures (the two UI test
+classes were not in this run). The mutants named at the top of ProColdStartTests were not run.
+
+**Second review fixes (Pernille, on 83e25410a8).** M: the Keychain item outlives `clearTransactions()` and an uninstall on
+the Simulator, and no test can reach it, so a UI test that bought Pro left the next test's app unlocked until its first
+StoreKit read. Every UI test launch (`XCUIApplication.pywidget`, `forgetPro` on by default) now sets PW_PRO_GRANT_RESET=1,
+and a Debug app deletes the item in `PyWidgetApp.init` before anything reads the gates (`ProGrantReset` [code
+App/Store/ProGrantReset.swift]). A Release build has neither the key nor the delete: pywidget/tests/test_pro_grant_reset.py
+compiles that file both ways and runs each with the variable set (5 tests; with `#if DEBUG` turned to `#if true`, 2 fail).
+L: a Keychain read that fails (locked since start) was read as "not bought" and kept, and the first StoreKit read then
+wrote that over the buyer's item. Now it is unknown: the gates say no for that moment but keep nothing, the next ask reads
+the item again, only StoreKit's own answer is ever written, and `launchGrant` follows the item only when a write took.
+L: the Photos rows' "can't be opened" line and its two tries have a hosted-view test (DeferredKitTests).
+J-20261209-1117-land-chk-a5ab71-2-4085bc at 8c48af65: 121 tests, 1 skipped (ProPaywallUITests' review screenshots), 0
+failures, including ProColdStartTests (13), DeferredKitTests (7), ProStoreTests, ProPaywallTests, TesterProTests,
+UITestLaunchScanTests and the four Pro and rating UI test classes. The Swift mutants named in ProColdStartTests were not run.
+
+**Open.** Pernille's look at the second fixes before TestFlight (Commandment 13). The phone figure (M1). The widget extensions still link StoreKit for their own Pro gate; their cold start on
+the iOS 27.0 Simulator pays the same dyld cost when iOS redraws a widget after a tap (step 7 of the table above), not
+measured here. The rating request and a first Pro screen now wait for DeferredKit's load the first time (1.9 to 2.4 s on
+this Simulator, in the background; the listener's start at the first active scene usually has it loaded before a person
+gets there).
 {% endraw %}
 
 </div>

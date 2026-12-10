@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-10T23:03:41.286780+00:00",
+ "at": "2026-12-10T23:06:16.653547+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-7838 Builder opens on Layers",
    "model": "opus",
    "started": "2026-12-10T21:08:59.399Z",
-   "seconds": 6881,
+   "seconds": 7037,
    "finished": null
   },
   {
@@ -30,20 +30,28 @@
    "task": "[build] T-8089 buttons that fit",
    "model": "opus",
    "started": "2026-12-10T22:43:06.048Z",
-   "seconds": 1235,
+   "seconds": 1390,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[build] T-8088 replay on main",
+   "model": "opus",
+   "started": "2026-12-10T23:03:57.980Z",
+   "seconds": 138,
+   "finished": null
+  }
+ ],
+ "who": "Idris x3",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-8088 tap fix",
    "model": "",
    "started": "2026-12-10T23:00:36.783Z",
-   "seconds": 184,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-10T23:03:44.608000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-8088 dice in widget",
@@ -67,20 +75,12 @@
    "started": "2026-12-10T22:40:37.934Z",
    "seconds": null,
    "finished": "2026-12-10T22:41:37.482000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-8102 replay onto T-8104 page",
-   "model": "opus",
-   "started": "2026-12-10T22:34:22.263Z",
-   "seconds": null,
-   "finished": "2026-12-10T22:40:28.804000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 349,
+  "runnable_count": 348,
   "blocked_count": 10
  },
  "meter": {
@@ -129,7 +129,7 @@
   "week_pct": 124.19,
   "usage_pct": 59.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-10T23:03:00+00:00",
+  "read_at": "2026-12-10T23:06:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -196,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T18:01:00-05:00",
+   "at": "2026-12-10T18:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T18:03:00-05:00",
+  "at": "2026-12-10T18:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -229,10 +229,10 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-8088 tap fix",
+   "state": "next",
+   "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
    "model": null,
-   "since": "2026-12-10T23:00:36.783Z",
+   "since": null,
    "next": []
   },
   {
@@ -289,10 +289,11 @@
     "task": "T-8089"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Run the dice taps in the widget on iOS 27",
-    "at": "2026-12-10T23:00:36.783Z",
+    "m": "opus",
+    "at": "2026-12-10T23:03:57.980Z",
     "o": "c",
     "task": "T-8088"
    }
@@ -368,6 +369,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "The Invisible background page now says which Home Screen screenshot to take: edit mode leaves...",
+    "at": "2026-12-10T18:05:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Home's live session counts froze on busy days because a long merge list crowded them out; now...",
     "at": "2026-12-10T17:54:00-05:00"
@@ -376,22 +382,21 @@
     "w": "Odalys",
     "t": "When Evan's account hits its 5-hour limit, Jeremy's account already picks up the next work in...",
     "at": "2026-12-10T17:50:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Four official Claude Code plugins (Swift code help, pull request review, setup advice, site...",
-    "at": "2026-12-10T17:26:00-05:00"
    }
   ],
   "count": {
-   "next": 349,
+   "next": 348,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 23,
+   "n": 24,
    "rows": [
+    [
+     "T-8102",
+     "Check an edit-mode..."
+    ],
     [
      "T-8130",
      "Keep Home's session counts..."
@@ -411,10 +416,6 @@
     [
      "T-8063",
      "Show lent work on Home's..."
-    ],
-    [
-     "T-7407",
-     "Use Ultracode where a task..."
     ]
    ]
   }
@@ -458,7 +459,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-10T23:03:22Z",
+  "at": "2026-12-10T23:06:16Z",
   "s": {
    "T-8102": [
     "mergetest",
@@ -481,12 +482,11 @@
    "T-8098": "Ines",
    "T-7252": "Idris",
    "T-6728": "Ines",
-   "T-8006": "Odalys",
-   "T-7989": "Maren"
+   "T-8006": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-10T23:03:22Z",
+  "at": "2026-12-10T23:06:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -502,9 +502,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 128,
+    "held": 130,
     "retry": null,
-    "parked": 3941
+    "parked": 3944
    },
    "cur": [],
    "ld": [
@@ -514,12 +514,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-10T23:02:33Z",
-    "ld": 1.36,
+    "at": "2026-12-10T23:05:34Z",
+    "ld": 1.39,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.8,
+     23.3,
      228.3
     ],
     "ss": [
@@ -570,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-10T23:03:41+00:00"
+   "at": "2026-12-10T23:06:16+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-10T23:03:41+00:00"
+   "at": "2026-12-10T23:06:16+00:00"
   }
  },
  "fw": {
-  "at": 1796943754,
+  "at": 1796943877,
   "s": [
    [
     "main",
@@ -605,7 +605,7 @@
     1796942505,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1219,7 +1219,7 @@
   "x": [
    "held",
    "T-8101",
-   28,
+   30,
    3
   ],
   "mn": 100
@@ -1284,10 +1284,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "6:03 PM",
+  "at": "6:06 PM",
   "why": "",
-  "at_iso": "2026-12-10T23:03:00+00:00",
+  "at_iso": "2026-12-10T23:06:00+00:00",
   "started": "12:09 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:03 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:09 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:06 PM ET</p></section>"
  }
 }

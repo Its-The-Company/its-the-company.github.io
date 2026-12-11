@@ -32,7 +32,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine)
-- T-7931 12-10 late: replay STOPPED by security-guard (a heredoc python + awk '$0' command misread as touching the personal profile). Copy left mid cherry-pick of 2130fcc57f on main be55c534ec (old head 7fef9fc283): catalog.py, compiler.py settled, block_list.py new (since 15, no <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>, runtime row sizes); design.py + 19 files unsettled. Lesson: one edit per command; use Edit for conflict settling.
+- T-8025 12-11: copy T-8025-idris head 771f2e62f4 (panel rows + canvas live draw) UNBUILT: disk gate (mini 9.6 GB). Owed: unit run, 17e seen run (sim FCC3968B), review.
 - T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
 - T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
@@ -45,12 +45,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7406 12-11: fix 4 (iOS 26 bg intent) partial 38ade58071 in copy T-7406-idris; owed: WK_OS=26 whole-tap check, TAP_COST_BUTTON before/after (../tapcost-link-lookup.txt). No merge before.
 
-- T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo caps rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
+- T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
 
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
 - T-8111 12-11: copy T-4183-idris head 5e6dc0d2d4 (review L3: Setup + EditorPreview say Words.size); ProjectSetupUITests green J-...1706-...094f9a (6). Needs re-review. Open for Maren: Gallery/Project card keep "Circular" (GalleryPager.name). 17e shot owed.
+- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; 17e green J-...1833-...04065b (43). Owed: PNGs (local gate), review, land; gauge row + Add = new step.
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

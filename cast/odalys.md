@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8133 12-10: a draw test needs room for the effect it measures: an unfitted title beside other blocks can't wrap, and a piece alone fills the widget so its frame never grows. Measure the ink, not the frame.
 - T-8126 12-10: to keep one line on one account across accounts, take that lane's own tick lock (state/<x>/tick[-k].lock) with my pid and read the condition again under it. grep -c on a missing file prints nothing, not 0: touch the file a row counts.
 - T-8127 12-11: a shared file the dispatcher reads account-blind (.git/task-cooling) can't carry a per-account wait; one account's local hold there loops deal-refuse (T-5862). A meter copy is pre-session at a session's end: read the stream's own rate_limit_event.
+- T-8188 12-11: a tool run as a command finds its records from its own checkout (git common dir), never the fixture's: a test claimed live T-9700/T-9701 that way. Call the library with the fixture's folder, and install tests/real_write_guard.py. Narrow Targets don't split the Builder: compiler.py and catalog.py join 45 steps.
 {% endraw %}
 
 

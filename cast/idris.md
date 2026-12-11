@@ -43,14 +43,16 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8146 12-10: copy T-8146-idris head 00faf7d5c8 (PyBridge.h guard + testing.md before figures); local cache build red at base, green with guard, warm rebuild 374 s vs 708 s cold. runner_cas.json stays off: runner reads main only; needs review, merge, then switch on + 3 after-measures.
 
+- T-7406 12-11: fix 4 (iOS 26 bg intent) partial 38ade58071 in copy T-7406-idris; owed: WK_OS=26 whole-tap check, TAP_COST_BUTTON before/after (../tapcost-link-lookup.txt). No merge before.
+
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-8104 lessons: PhotosPicker cells are not in the app's XCUI tree (tap by place; newest first); simctl can't write to the SSD; UI tests may not set XCUIDevice.appearance (scan test); --local carries the uncommitted tree to the runner.
 - T-8088 12-10: copy T-8088-idris, 5 commits (e9d2377042..fd671ca87c), gate seen-check still to run. Lessons: a Swift string naming PYWIDGET_LANE_GATE fails test_lane_gate_flag's scan; WidgetKitCheckTests skip unless on setUp's list; gate runs need --here (idle>=40%, one Simulator boot per 45 min).
 - T-4186 12-10 eve: T-7519 (needs Ines/Pernille: close on quiet 4.1% or bounded batch), T-7520 (Maren C5, Pernille evaluator), T-7522 (iPad sim on mini; runner_options off) no commit, mini 0% idle. T-7785 ran red: theme.delete.confirm matches 2 on the sheet; firstMatch fix in scratch, untested (handoff). Runner queue 20-35 min a try.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-4468 12-11 late: 6/7 Setup shots from the 17e committed; GitHub proven (cpython before, swiftlang/swift after); its 12-10 red still unexplained (diagnostic in test); Distance owed. Plan: ops/plans/T-4183-handoff.md.
-- Lesson: in-app Setup runs are foreground (readsLive), so location.sample asks for a LIVE fix; seeding the cached fix does nothing. Warm CoreLocation first (max_age 120).
+- T-4468 12-11 AM: aa3f203535 (partial) fixes Distance: a 2 s preview sent timeout 0, LocationCall said no_fix before max_age. 17e shot owed; T-8111 patch at scratch t8111-wip.patch (Maren's words). Handoff ops/plans/T-4183-handoff.md.
+- Lesson: a narrowed build job is kept as whole-target (xc_route pair_keep), so the next test-without-building at that tree answers exit 0 unrun. Run the unit step before the build at a new tree.
 {% endraw %}
 
 

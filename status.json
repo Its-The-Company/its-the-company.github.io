@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-11T06:40:16.509904+00:00",
+ "at": "2026-12-11T06:43:20.020463+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-8148 touched tests only",
    "model": "opus",
    "started": "2026-12-11T05:40:15.794Z",
-   "seconds": 3600,
+   "seconds": 3784,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 133.26,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-11T06:40:00+00:00",
+  "read_at": "2026-12-11T06:43:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -179,14 +179,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-11T01:39:00-05:00",
+   "at": "2026-12-11T01:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-11T01:40:00-05:00",
+  "at": "2026-12-11T01:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -424,7 +424,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-11T06:39:57Z",
+  "at": "2026-12-11T06:43:13Z",
   "s": {
    "T-8146": [
     "mergetest",
@@ -457,7 +457,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-11T06:39:57Z",
+  "at": "2026-12-11T06:43:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -473,9 +473,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 584,
+    "held": 587,
     "retry": null,
-    "parked": 1750
+    "parked": 1753
    },
    "cur": [],
    "ld": [
@@ -485,8 +485,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-11T06:39:58Z",
-    "ld": 1.4,
+    "at": "2026-12-11T06:42:49Z",
+    "ld": 1.29,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -500,16 +500,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-11T06:38:42Z",
-    "ld": 6.09,
+    "at": "2026-12-11T06:40:46Z",
+    "ld": 12.24,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     389.1,
+     387.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -540,15 +542,15 @@
      "open": true
     }
    },
-   "at": "2026-12-11T06:40:16+00:00"
+   "at": "2026-12-11T06:43:20+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-11T06:40:04+00:00"
+   "at": "2026-12-11T06:43:20+00:00"
   }
  },
  "fw": {
-  "at": 1796971161,
+  "at": 1796971301,
   "s": [
    [
     "main",
@@ -589,26 +591,18 @@
    [
     "main",
     "T-8032/Pernille",
-    "waiting",
-    1796966714,
+    "merging",
+    1796971218,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-8146",
-    "merging",
-    1796970225,
-    [
-     [
-      "T-8032",
-      4,
-      1796970225,
-      1,
-      0
-     ]
-    ],
+    "held",
+    1796971231,
+    [],
     0,
     1
    ],
@@ -774,7 +768,7 @@
   ],
   "mh": [
    1,
-   1796970423,
+   1796971231,
    0
   ],
   "pr": 1,
@@ -856,14 +850,9 @@
    ]
   ],
   "t": [
-   "T-8146",
-   1796970225,
-   [
-    [
-     "T-8032",
-     1796966714
-    ]
-   ],
+   "T-8032",
+   1796971218,
+   [],
    null
   ],
   "m": [
@@ -891,7 +880,7 @@
   "x": [
    "held",
    "T-8101",
-   399,
+   402,
    6
   ]
  },
@@ -955,10 +944,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "1:40 AM",
+  "at": "1:43 AM",
   "why": "",
-  "at_iso": "2026-12-11T06:40:00+00:00",
+  "at_iso": "2026-12-11T06:43:00+00:00",
   "started": "8:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 1:43 AM ET</p></section>"
  }
 }

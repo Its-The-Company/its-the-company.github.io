@@ -2,18 +2,20 @@
 layout: "default"
 title: "T-7795: merge app changes side by side when their files differ"
 section: "documents"
-description: "Changed from the board&#x27;s &quot;tools/merge.sh&quot;: tools/personal_tick.sh (the road lock), tools/land_xc.py (road_held also reads the second seat), tools/personal_land.sh (road_check names it), tests/merge_side_by_side_test.sh\u2026"
+description: "Keep it on. It does what it was built for, safely: the lanes&#x27; road waits fell by more than half, lanes reach the turn queue, and two lane pairs merged as one group, with no double merge, no stuck seat and main never\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7795-side-by-side.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 48 · Tue Dec 8</span><span><code>ops/plans/T-7795-side-by-side.md</code></span></div><h1>T-7795: merge app changes side by side when their files differ</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-7795-side-by-side.md</code></span></div><h1>T-7795: merge app changes side by side when their files differ</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Owner: Odalys. From an Investor #325 c7520061857 (12-08, 9:27 AM ET, "Proceed with your recommendations"). Status: partial.
-The change is a second seat on the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>' merge road, behind a switch that is off; its suite is in; no real pair has gone
-through; "After" is empty. The first design, a second seat inside `tools/merge.sh` (commit fabb01d438), is not merged: it is
+Owner: Odalys. From an Investor #325 c7520061857 (12-08, 9:27 AM ET, "Proceed with your recommendations"). Status: done, the switch kept on.
+The change is a second seat on the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>' merge road, behind a switch. It merged 12-08 (c97afd4d23, follow-ups 610b3a1f28),
+the switch went on at 5:27 PM ET 12-08 (e95bfdf7d8), and the first real pair went through that evening. "Before and after"
+below has the merge turn's waits the day before and the days after: no double merge, no stuck seat, main never red; the
+lanes' road waits fell, the turn's waits rose, and the turn, mostly the MacBook's unit-test job, is now the limit. The first design, a second seat inside `tools/merge.sh` (commit fabb01d438), is not merged: it is
 kept on `parked/T-7795-second-seat`, because the 10:12 AM finding under "Before" showed the gap was in front of `merge.sh`.
 
 ## Targets (the line's, in the words of what changed)
@@ -65,9 +67,9 @@ at all, the next line is `merge.sh` (the leader waiting a few seconds for a ride
 
 `ops/merge_road_two.json`: `{"on": true}` to turn on; delete the file or `{"on": false}` to turn off. The suite is
 `tests/merge_side_by_side_test.sh` (the personal-pool fixture: the real tick, a stand-in `merge.sh` that holds a lane's run so
-two overlap): off, in four forms (no file, false, the string "true", not JSON), the old wait; on, a second lane enters while
+two overlap): off, in five forms (no file, false, the string "true", not JSON, a nested "on" key), the old wait; on, a second lane enters while
 the first is in `merge.sh`, a third waits, the first lands and the second after it; a lane's own lock, a lock with no lane, a
-busy mark, a live and a dead second seat, a dead one swept with the switch off or the first lock free, a killed holder, a live seat past the 3-hour ceiling, a nested \"on\" key read as off; off again with a pair in; a red of the second; `road_held` and `road_check`.
+busy mark, a live and a dead second seat, a dead one swept with the switch off or the first lock free, a killed holder, a live seat past the 3-hour ceiling; off again with a pair in; a red of the second; `road_held` and `road_check`.
 
 Known limit, written down (Pernille's review of e3b5bf2a18, finding 3): a takeover of a gone holder's lock, the second seat's
 and the first lock's alike, moves the lock aside with `mv`, reads its pid, and removes it only if it is still the holder it
@@ -148,10 +150,111 @@ print(len(r), len(tw), sorted(tw), S.median(tw), sum(tw))
 E
 ```
 
-## After
+## Before and after
 
-(empty: filled after the switch is on, from the same query over the 24 hours after, with the rows that carry
-`side_by_side` counted: how many pairs, the second's wait for the first, how many were redone, and the turn waits.)
+Measured 12:35 PM ET 12-11 by Odalys from the main checkout's live records. The switch went on at 5:27 PM ET 12-08, so
+"day one" is the 24 hours to 5:27 PM ET 12-09 and "day two" the 24 hours to 5:27 PM ET 12-10; "Before" is the 24 hours to
+9:33 AM ET 12-08 above. `merge.sh` writes no `side_by_side` field (it is untouched), so pairs are counted from the lanes'
+own records: the tick's "starts on the merge road['s second seat beside personal/X]" lines in `ops/runs/personal-tick-a.log`
+and `-b.log`, each matched to the next "tools/merge.sh ended with exit N" line in that lane's `ops/runs/merge-road-<lane>.log`,
+and to its row in `ops/metrics/merge.jsonl`.
+
+### The merge turn's waits (the Before query, end moved)
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The merge turn&#x27;s waits (the Before query, end moved), scrolls sideways" data-n="2 3 4 8" style="--tw:718px" markdown="1">
+
+| 24 hours to | app rows | merged | rows with a turn wait | median | total | longest | arrived behind a waiter (`turn_queue` > 0) |
+|---|---|---|---|---|---|---|---|
+| Before: 9:33 AM ET 12-08 | 123 | 41 | 10 | 747 s | 6,017 s | 1,177 s | 0 |
+| Day one: 5:27 PM ET 12-09 | 66 | 31 | 34 | 1,049 s | 66,748 s | 5,989 s | 18 |
+| Day two: 5:27 PM ET 12-10 | 119 | 31 | 32 | 1,260.5 s | 50,388 s | 5,110 s | 15 |
+
+</div>
+
+
+The waits at the lanes' road lock, read from the tick logs (a lane's first "waits: another lane's checks hold the merge
+road" line for a task to its next "starts on the merge road" line):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The merge turn&#x27;s waits (the Before query, end moved), scrolls sideways" data-n="2 3" style="--tw:460px" markdown="1">
+
+| 24 hours to | lane starts on the road | of them, waited at the road lock first | road wait in all |
+|---|---|---|---|
+| Before: 9:33 AM ET 12-08 | 148 | 52 | 36,682 s |
+| Day one | 97 | 9 | 15,916 s |
+| Day two | 179 | 12 | 22,230 s |
+
+</div>
+
+
+So the wait moved, as the plan said it would ("it moves the lane waits from the road lock to the turn queue"): road waits
+fell by 57% on day one, turn waits rose elevenfold, and road plus turn together rose (42,699 s before, 82,664 s on day one,
+72,618 s on day two). Runs now arrive behind a waiter in `merge.sh` (`turn_queue` above 0 on 18 and 15 rows; 0 on the Before day).
+
+### Pairs
+
+From 5:27 PM ET 12-08 to 12:35 PM ET 12-11 (67 hours):
+
+- **102 lane runs of `merge.sh` started on the second seat** (34 on day one), every one beside a live run of another lane.
+  Retries of one lane and task beside one first lane and task folded together, that is **59 pairs** (24 on day one); 16 of
+  them were two app changes. The most lane runs of 60 s or more in `merge.sh` at once: **2** (Before, the same count: 1).
+  One lane in both seats at once: never.
+- **The second's wait for the first.** Without the seat, the second would have waited at the road until the first's run
+  ended: median 809 s over the 59 pairs (1,603 s over the 16 app pairs). On the seat, the app second waited in the turn
+  instead: median 1,625 s (0 to 5,791 s). An app second gains only when it rides with the first: it takes the turn about
+  when it would have taken the road.
+- **Grouped lane pairs: 3** (the Before day: none; a lane could not be a second waiter). b2 T-7573 with a T-5795 (12:27 AM 12-09) and b T-4184 with
+  a2 T-4187 (1:10 AM 12-10) merged together, checked once. b3 T-7823 with a2 T-5795 (the first pair, 6:40 PM 12-08) went red
+  at the unit tests as a group; `merge.sh` split it and each merged alone (T-5795 7:34 PM, T-7823 8:11 PM).
+- **Redone: that one group,** checked a second time each alone. Two second-seat runs ended "main moved" (a3 T-4187,
+  5:56 PM 12-09; b40 T-7255, 3:19 PM 12-10), each when main moved in files its checks read, by a commit that was not its
+  pair's first (the Operator's records round 5:52 PM and a board commit 5:55 PM; T-8006's merge 3:16 PM): the old
+  backstop, as it would have run alone.
+- **Double merge: none.** Eight heads appear twice among the 249 merged rows; all eight are a group's leader and riders
+  sharing one tip (the same pattern: 13 in 12-01 to 5:27 PM 12-08).
+- **Stuck seat: none.** No "second seat was left by a run that is gone" line in either tick log, and no `.merge-road.2`
+  at 12:35 PM 12-11.
+- **Red: none from the seat.** Main was not red once since the switch went on (`runner_watch.json`: no episode after the
+  one that ended 8:16 AM 12-08). Second-seat runs: 56 app ones ended 11 merged, 34 red at review, 8 refused "main folder
+  dirty", 2 waiting on the unit tests, 1 main moved; 46 others ended 45 merged, 1 main moved. All 34 review reds are
+  one branch, a3 T-7894, on the evening of 12-09 (32 of them from 10:39 AM to 11:50 PM, 1 to 5 s each), asking again every tick: with the seat free it re-ran where
+  it used to wait at the road. "Main folder dirty" refusals: 24 of 398 rows after, 67 of 1,183 from 11-24 to the switch
+  (6.0% and 5.7%).
+
+### Why the turn's waits grew: the MacBook's unit-test job
+
+The turn was held 17.3 hours of the Before day (as measured above), 15.9 of day one and 15.0 of day two, and each merged app change held it a
+median 1,105 s, 1,134 s and 1,218 s, most of it the unit-test check: median 811 s Before, 1,067 s day one, 1,129 s day two.
+App merges a day fell from 41 to 31 and 31. The seat does not lengthen that check: after the switch, unit-test checks that
+ran while another app run was in `merge.sh` took a median 1,113.5 s (54), and those alone 1,175 s (28). The check grew for
+reasons outside this line (more tests, the MacBook's own load).
+
+### Conclusion
+
+**Keep it on.** It does what it was built for, safely: the lanes' road waits fell by more than half, lanes reach the turn
+queue, and two lane pairs merged as one group, with no double merge, no stuck seat and main never red. It did not make
+merging faster: the limit is the app turn, and the turn is mostly the MacBook's unit-test job. The next line is there:
+T-8146 ("Let merge test builds use the compile cache", Idris, P1), not this one. Found here and put on the board: two
+second-seat runs waited 4,466 s (a2 T-7939, 12-09) and 5,791 s (b2 T-4186, 12-10) for the turn and were then refused for a
+dirty main folder, so the whole wait was lost; that is `merge.sh`'s order, not the seat.
+
+How to read it again:
+
+```
+END=2026-12-09T17:27:00-05:00 python3 - <<'E'
+import json, os, datetime as D, statistics as S
+rows = [json.loads(l) for l in open("ops/metrics/merge.jsonl") if l.strip()]
+P = lambda s: D.datetime.fromisoformat(s if s[-3] == ":" else s[:-2] + ":" + s[-2:])
+end = P(os.environ["END"]); r = [x for x in rows if end - D.timedelta(days=1) <= P(x["at"]) <= end and x["app"] and not x["say_only"]]
+tw = [x["turn_wait_s"] for x in r if x["turn_wait_s"] > 0]
+print(len(r), sum(x["result"] == "merged" for x in r), len(tw), S.median(tw), sum(tw), max(tw), sum(x["turn_queue"] > 0 for x in r))
+E
+```
+
+(`END=2026-12-08T09:33:11-05:00` gives the Before row: the last row when it was measured.) The pairs:
+`grep -h "starts on the merge road's second seat" ops/runs/personal-tick-*.log`, each matched to its lane's
+`ops/runs/merge-road-<lane>.log` "ended with exit" line and its `merge.jsonl` row by branch, task and time.
 {% endraw %}
 
 </div>

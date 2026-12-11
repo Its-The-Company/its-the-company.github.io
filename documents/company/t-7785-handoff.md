@@ -26,6 +26,24 @@ done-when), both green; then commit with Plain:, Evidence: and ws: lines.
 
 `git apply --check` of putback-20261209.patch still clean at 666a2571ce. Not run: the runner gave no place to two
 runs in 50 minutes (exit 75) and the mini was 2-29% idle. Nothing committed.
+
+## 2026-12-10 (Idris, T-4186 session, 6:55-8:25 PM ET): ran, red in the put-back itself
+
+putback-20261209.patch applied to 7d42f7c4f3. Host suites green (2 interpreters, 50 suites, 7358 tests).
+build-for-testing green on the MacBook (J-20261210-1942-land-chk-a5ab71-1-0494e9, after one exit 75 at 1200 s).
+UI classes red (J-20261210-2003-land-chk-a5ab71-2-29cf10, 21 run, 4 skipped, 1 test failed on both tries): the test
+itself got through to its teardown, then putBack's `tapWhenThere(app, confirm, ...)` failed with "Multiple matching
+elements found" for `theme.delete.confirm`: the Delete confirmation sheet ("Delete "Ember 51760"?") exposes two
+elements with that id. So the run's theme was not deleted, and whether the original row was chosen again was not
+reached. ConsoleEditorUITests and EditorGateUITests green.
+
+The fix, untested so not committed: `app.buttons["theme.delete.confirm"].firstMatch` (one line), saved as
+scratch T-7785-idris/putback-20261210.patch (the whole change, against HEAD). The tree is back to HEAD.
+
+To finish: apply putback-20261210.patch; build-for-testing, the plan's unit and UI checks; then the done-when (whole
+PyWidgetTests on the same runner slot after EditorThemeMakerUITests: the scheme runs PyWidgetTests before
+PyWidgetUITests in one invocation, so it takes two runs; check both logs name the same device). The runner slot may
+now hold leftover "Ember 5xxxx" themes from these two tries; the test names its own each run, so they don't block it.
 {% endraw %}
 
 </div>

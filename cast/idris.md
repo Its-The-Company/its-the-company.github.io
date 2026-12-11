@@ -45,12 +45,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
 - T-8104 lessons: PhotosPicker cells are not in the app's XCUI tree (tap by place; newest first); simctl can't write to the SSD; UI tests may not set XCUIDevice.appearance (scan test); --local carries the uncommitted tree to the runner.
 - T-8088 12-10: copy T-8088-idris, 5 commits (e9d2377042..fd671ca87c), gate seen-check still to run. Lessons: a Swift string naming PYWIDGET_LANE_GATE fails test_lane_gate_flag's scan; WidgetKitCheckTests skip unless on setUp's list; gate runs need --here (idle>=40%, one Simulator boot per 45 min).
 - T-4468 12-10: d22fd84e9e + 26e3bbfe80 (review fix, Pernille re-reads). UI proof red on GitHub only (6/7 passed, uncommitted); draft in scratch T-4183-idris; see ops/plans/T-4183-handoff.md.
 - T-7933/7956/7985 (12-09 scratch-wt copies needing review): moved to archive.md 12-10.
 - T-4468 12-10: runner jobs return no PNGs; pictures need --here + -resultBundlePath (mini gate). Commit-by-path partial first; a new commit for a review fix makes feature_session FAULT (one step, one commit).
+- T-4186 12-10 eve: T-7519 (needs Ines/Pernille: close on quiet 4.1% or bounded batch), T-7520 (Maren C5, Pernille evaluator), T-7522 (iPad sim on mini; runner_options off) no commit, mini 0% idle. T-7785 ran red: theme.delete.confirm matches 2 on the sheet; firstMatch fix in scratch, untested (handoff). Runner queue 20-35 min a try.
 {% endraw %}
 
 

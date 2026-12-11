@@ -40,8 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-7397 12-09: a refusal reason must name the lock it read: idle_slots called a stale .git/index.lock "lock" (tick lock). Match paths by realpath (/var vs /private/var).
-- T-7813 12-09: a load spike: read machine.jsonl's procs/sim_runnable jump first (boot = +250 procs), then xc_route.jsonl gate rows by checkout. Scripts that boot before `xc_route.py pass` loop boot-refuse-delete; tools/sim_boot_check.py guards it.
 - T-7961 12-10: a freeze line's "still out" is fixed text; read the idle line's "nothing lent" reason. No tool ticks a seen: line (the freeze step closes only its issue, T-8056): tick it myself once the log shows it.
 - T-8044 12-10: a session may not read the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> profile (~/.claude-personal; the guard refuses): lane stream cost reads run from a tick. A switchback for unlanded code waits on --requires its launch lines.
 - T-6705 12-10: board.py archive-open is lane-<span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span>: in a lane it edits the lane's ops/board.md, which never lands (personal_land.sh NOISE_PATHS). Dry-run in the lane, hand the --apply to main. board_tick note/tick queue fine; check main's board first (T-3401 was ticked there).
@@ -51,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8085 12-10: a child a loop restarts on a timer keeps the loop alive for ever; gate restarts on a live slot. A running bash loop keeps its old file: loop changes go live at its next start.
 - T-8133 12-10: a draw test needs room for the effect it measures: an unfitted title beside other blocks can't wrap, and a piece alone fills the widget so its frame never grows. Measure the ink, not the frame.
 - T-8126 12-10: to keep one line on one account across accounts, take that lane's own tick lock (state/<x>/tick[-k].lock) with my pid and read the condition again under it. grep -c on a missing file prints nothing, not 0: touch the file a row counts.
+- T-8127 12-11: a shared file the dispatcher reads account-blind (.git/task-cooling) can't carry a per-account wait; one account's local hold there loops deal-refuse (T-5862). A meter copy is pre-session at a session's end: read the stream's own rate_limit_event.
 {% endraw %}
 
 

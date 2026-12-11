@@ -73,6 +73,12 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
   the prune sees it.
 - No code is left to write for this step. What closes it: one EditorBench run in a quiet window on the Mac mini (or
   a runner command for that scheme, a tools change for Odalys), then the pasted-key edit once #442 is answered.
+
+## 12-10 attempt (Pernille, T-4186 feature session, about 7:00 PM ET)
+
+- EditorBench run of AIEditSettingsUITests (item 2), one try with `--local`: exit 75, "the Mac mini's CPU is 1% idle
+  (load 10.2)". Nothing ran; no aiedit-* screenshots. Card #442 still open with no comments (last update 12-03).
+  No code left for this step; it still needs a quiet window on the mini, or a runner command for EditorBench (Odalys).
 {% endraw %}
 
 </div>

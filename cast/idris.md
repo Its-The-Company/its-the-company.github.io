@@ -48,11 +48,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo caps rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
 
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
+- T-8084 12-11: branch T-8084-idris 30add9895a (copy T-8084-idris); unit J-...1336 8/8, UI J-...1342 2/2; seen PNGs owed (--here gate held 1:50 PM); review Pernille; Release compile not run. AIEditView (Settings) rows still .textSelection: follow-up.
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-8111 12-11: size names + BuilderSizePicker in copy T-4183-idris, partial, head 8d618f6923; unit green J-...1120. Sectioned menu in a List row hung Setup typing 30 s; Divider fixed it. ProjectSetup UI still red (J-...1227): Setup's/card's widget never shows the added event, different line each try; base aa3f203535 (T-4468) unruled. Owed: that, full filters, reviewer, 17e shot.
 - Lesson: a narrowed build job is kept as whole-target (xc_route pair_keep), so the next test-without-building at that tree answers exit 0 unrun. Run the unit step before the build at a new tree.
 - T-7465 12-11 10:00 AM (b2): Tide undrawn = seed has no bind (step 8 skips; by design). Test fix 9468b8ff01 opens Tide page first; seen run NOT run (CPU gate). L1/L2 open.
 {% endraw %}

@@ -911,6 +911,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-11 8:18 AM ET** ((private)): Card #504 A: after the classifier refused the board add (T-0848), add T-8187 (build 19, internal TestFlight, with the new Projects page; P0) and T-8188 (a free session on any account takes a Builder step that shares no file with steps other sessions hold; P1) as written on the card.
 - **2026-12-11 8:23 AM ET** ((private)): Every account's sessions share features (the Builder first): a session claims a bundle of a feature's steps (ready steps, or a ready step and the steps that depend on it), other sessions claim other ready bundles, so up to 6 sessions work on one feature at once without holding ready steps they don't take. Built immediately (T-8188, P0).
 - **2026-12-11 8:35 AM ET** ((private)): Card #502 A: Idris runs the compile cache trial (runner_profile_compare.py --cas --only-testing PyWidgetTests) once more, from a temporary copy of his branch and a scratch folder both on the Mac mini's internal disk, then deletes both; pass: cache on, reviewed, merged, before/after after three merge jobs; fail: cache stays off, error posted.
+- **2026-12-11 1:42 PM ET** ((private)): Answering the disk keeper's refusals on #503: the company may clear whatever isn't needed (merged copies with no unmerged commits, leftover temporary folders of finished tasks, build caches no running job uses); copies holding unmerged work and folders a running build or test uses stay.
 {% endraw %}
 
 </div>

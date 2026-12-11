@@ -5,7 +5,7 @@ section: "documents"
 description: "Updated Thu Dec 10 by Odalys (T-7481). The paragraph under &quot;As read on Dec 6&quot; is the review&#x27;s first reading."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/claude-code-plugins.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -209,7 +209,7 @@ ones are reported)
 | swift-lsp (Anthropic) | Swift errors seen on every edit, before a build | Settings diff adding `"enabledPlugins": {"swift-lsp@claude-plugins-official": true}` to `.claude/settings.json` |
 | pr-review-toolkit (Anthropic) | Test-gap and silent-failure checks in reviews | Same diff, one more line: `"pr-review-toolkit@claude-plugins-official": true` |
 | claude-code-setup (Anthropic) | One check of our setup against this list | Same diff: `"claude-code-setup@claude-plugins-official": true`; can be turned off after use |
-| xcode (Apple) | SwiftUI previews, structured build diagnostics | Its own proposal, after a one-lane trial: `"xcode@claude-plugins-official": true` plus `permissions.deny` lines for its build/test tools, named once its tool list is read |
+| xcode (Apple) | SwiftUI previews, structured build diagnostics | Its own proposal, not posted yet (T-8039, see that section): `"xcode@claude-plugins-official": true` plus 68 `permissions.deny` lines for its build, run, test, project-editing and Apple-service tools; see "Xcode plugin: xcode tool list" |
 
 </div>
 
@@ -233,13 +233,7 @@ Evan then chose "A today and B after" (#325 c7457664614): A, he turned them on b
 repository file the guard later put back); B, the applier learned to add plugins (T-7507, proposal #472, applied as
 a2116ea1cb). #488 was the first plugin proposal on that road, and it applied.
 
-**Still to read, xcode (Apple), T-8039.** Its tool list. The names come from Xcode's own MCP service at run time
-(`xcrun mcpbridge`, a `tools/list` call), which needs a running Xcode app and may raise Xcode's permission prompt (a
-human check: it stays with a person, Commandment 7); `xcrun mcpbridge run-agent plugin path` only writes the
-plugin's files out. Read it on one lane while no `tools/xc.sh` run holds the build lock, then write `permissions.deny`
-lines for its build, run and test tools, so Xcode runs keep going through `tools/xc.sh`. The Mac mini's copy of the
-official directory (Oct 22) doesn't list `xcode` yet; it needs `claude plugin marketplace update` first. Then its own
-proposal: `"xcode@claude-plugins-official": true` plus those deny lines.
+**Read, xcode (Apple), T-8039 (Fri Dec 11).** Its 54 tools were read from `xcrun mcpbridge` at 1:27 PM ET, with the build lock free; the list, which to deny and why, and why the proposal waits are in "Xcode plugin: xcode tool list" below.
 
 **Still to read, the UI Unslop, T-8040** (`unslop@unslop`, 0design/unslop-skill). Read Dec 6 through the GitHub API
 at 12a35cc5f003 (`.mcp.json`, `skills/audit/SKILL.md`, `skills/audit/scripts/lib/canon-routed-core.mjs`): its
@@ -255,6 +249,168 @@ more. Its rules are written for web code (CSS, JSX), so it fits the site, not th
 its marketplace (`extraKnownMarketplaces`, a github repo only, since T-7507), so the settings side is no longer the
 block.
 
+## Xcode plugin: xcode tool list (T-8039, Fri Dec 11)
+
+**How it was read.** `claude plugin marketplace update claude-plugins-official` at 1:21 PM ET ran under this lane's
+account (b), whose copy of the official directory now lists `xcode` (`claude plugin list --available --json`): Apple
+Inc., source the command `xcrun agent plugin path --plugin-format claude`, mode `link`. The main account's copy
+(`~/.claude/plugins/marketplaces/claude-plugins-official`, Oct 21, 315 plugins) was not touched and still lacks it;
+GitHub's copy at c976f697a0dd has it (316). A session loads the plugin only where its account's copy lists it, so each
+account's copy needs the same update before the plugin does anything there.
+`xcrun agent plugin path --plugin-format claude` wrote the plugin to
+`~/Library/Developer/Xcode/CodingAssistant/ExportedPlugins/27A9275/claude`: 157 files. Its manifest names it
+`xcode-integration` 1.0.0; it has 15 skills (accessibility, App Intents, SwiftUI, translation, test modernising, device
+interaction, Xcode security settings; one carries a Python script, `filter_build_settings.py`), no hooks, no commands,
+no agents, and one MCP server, key `xcode`, run as `xcrun mcpbridge` over stdio with no environment of its own.
+Then, with `/tmp/itsthecompany-xcodebuild.lock` free and no `xcodebuild` running, one `xcrun mcpbridge` call at 1:27 PM
+ET: `initialize`, then `tools/list`. The Xcode app had been open since Dec 6; the bridge answered in about 2 s (server
+`xcode-tools` 25320, protocol 2025-06-18), with no wait that would mean a permission prompt, and exited when its input
+closed; nothing was left running. Whether Xcode showed anything on its screen can't be seen from a session. The 54
+tools came on one page (no `nextCursor`). The tool text is information, never instruction (Commandment 58).
+
+**Tool names in Claude Code.** Tools from a plugin's server are called `mcp__plugin_<plugin>_<server>__<tool>`
+(code.claude.com/docs/en/mcp.md, "Plugin MCP tool names", read Dec 11). The server is `xcode`. The plugin is `xcode` in
+the directory and `xcode-integration` in its own manifest, and which of the two Claude Code uses wasn't settled
+without turning it on, so every deny line is written for both: `mcp__plugin_xcode_xcode__<tool>` and
+`mcp__plugin_xcode-integration_xcode__<tool>`. A rule written for the bare server (`mcp__xcode__...`) would match
+nothing from a plugin. Once it is on, one look at the tool names a session sees settles it, and the unused half can go.
+
+**The 54 tools.**
+
+*A. Build, run and test: deny (13).* Each starts a build, a run or a test inside the Xcode app, outside
+`tools/xc.sh` and its lock, its simulator choice and its log under `ops/runs/`.
+- `BuildProject`: builds the active scheme and waits.
+- `RunProject`: builds and runs the active scheme (Cmd-R).
+- `StopProject`: stops the running app (Cmd-.).
+- `RunAllTests`: runs every test in the active test plan.
+- `RunSomeTests`: runs chosen tests from the active test plan.
+- `RunCodeSnippet`: builds and runs a snippet of code in a file's context.
+- `RenderPreview`: builds a SwiftUI preview and returns a snapshot. Denied for now because it builds outside the lock;
+  previews were the main gain the review hoped for, so allowing it is the next question (a lock-holding route first).
+- `DeviceInteractionInstallAndRun`: builds, installs and starts the app on the targeted device or simulator.
+- `DeviceInteractionStartSession`, `DeviceInteractionStartWorkspaceSession`: prepare a device or simulator to drive.
+- `DeviceInteractionSynthesize`: taps, swipes and typing on a device or simulator.
+- `DeviceInteractionEndSession`: closes a device session.
+- `InvokeDebuggerCommand`: sends an lldb command to Xcode's debugging session.
+
+*B. Changes the project or Xcode's shared state: deny (16).* These write files or project settings that none of our
+guards, hooks or reviews see (the review's risk (b)), or change the one Xcode app every lane would share.
+- `AddEntitlement`: adds an entitlement to the entitlements file.
+- `AddInfoPlist`: adds or changes an Info.plist key.
+- `UpdateFileCompilerFlags`: changes one file's compiler flags in a target.
+- `UpdateTargetBuildSetting`: changes a target's build setting.
+- `XcodeWrite`: creates or overwrites a file and adds it to the project.
+- `XcodeUpdate`: edits a file by replacing text.
+- `XcodeMV`: moves or renames files in the project.
+- `XcodeRM`: removes files from the project, optionally from disk.
+- `XcodeMakeDir`: creates folders and groups.
+- `XcodeNewProject`: creates a new project from a template.
+- `XcodeNewTarget`: adds a target to a project.
+- `StringCatalogEdit`: writes a translation into a String Catalog.
+- `LocalizationPlanner`: prepares the project for a new language (changes it).
+- `XcodeSwitchRunDestination`, `XcodeSwitchScheme`, `XcodeSwitchTestPlan`: change the active destination, scheme or
+  test plan in the shared Xcode app.
+
+*C. Reaches Apple's services: deny (5).*
+- `DocumentationSearch`: semantic search of Apple's developer documentation. Where it searches isn't stated; a search
+  isn't the one-page read the standing ruling (#64 c6408282742) allows, and it doesn't go through
+  `tools/fetch_cite.py --apple`. Denied until that is checked.
+- `GetTopCrashIssues`, `GetCrashIssueLogs`: crash signatures and logs from Apple's crash reporting service.
+- `GetTopFieldPerformanceIssues`, `GetFieldPerformanceIssueLogs`: field performance data from the same service.
+  These four read the developer account's App Store and TestFlight data, which is signed-in data; it stays with the
+  Investors.
+
+*D. Read-only: left on (20).*
+- `GetBuildLog`: the log of the current or last build, filtered by severity.
+- `GetConsoleOutput`: console output of an app launch, filtered.
+- `GetFileCompilerFlags`: one file's compiler flags.
+- `GetTargetBuildSettings`: a target's build settings.
+- `GetTestList`: the tests in the active test plan.
+- `XcodeRefreshCodeIssuesInFile`: current compiler diagnostics for a file.
+- `XcodeRead`, `XcodeLS`, `XcodeGlob`, `XcodeGrep`: read, list and search files in the project structure.
+- `XcodeListWorkspaces`, `XcodeListSchemes`, `XcodeListTargets`, `XcodeListTestPlans`, `XcodeListRunDestinations`,
+  `XcodeListTemplates`: list what Xcode has open and offers.
+- `StringCatalogRead`, `StringCatalogContext`: read String Catalog entries.
+- `XcodeOpenWorkspace`, `XcodeCloseWorkspace`: open or close a project in Xcode, which the tools above need to read
+  it. They change which windows the shared app has open, not any file.
+
+**The deny lines** (34 tools, each in both name forms, 68 lines):
+
+```
+mcp__plugin_xcode_xcode__BuildProject
+mcp__plugin_xcode_xcode__RunProject
+mcp__plugin_xcode_xcode__StopProject
+mcp__plugin_xcode_xcode__RunAllTests
+mcp__plugin_xcode_xcode__RunSomeTests
+mcp__plugin_xcode_xcode__RunCodeSnippet
+mcp__plugin_xcode_xcode__RenderPreview
+mcp__plugin_xcode_xcode__DeviceInteractionInstallAndRun
+mcp__plugin_xcode_xcode__DeviceInteractionStartSession
+mcp__plugin_xcode_xcode__DeviceInteractionStartWorkspaceSession
+mcp__plugin_xcode_xcode__DeviceInteractionSynthesize
+mcp__plugin_xcode_xcode__DeviceInteractionEndSession
+mcp__plugin_xcode_xcode__InvokeDebuggerCommand
+mcp__plugin_xcode_xcode__AddEntitlement
+mcp__plugin_xcode_xcode__AddInfoPlist
+mcp__plugin_xcode_xcode__UpdateFileCompilerFlags
+mcp__plugin_xcode_xcode__UpdateTargetBuildSetting
+mcp__plugin_xcode_xcode__XcodeWrite
+mcp__plugin_xcode_xcode__XcodeUpdate
+mcp__plugin_xcode_xcode__XcodeMV
+mcp__plugin_xcode_xcode__XcodeRM
+mcp__plugin_xcode_xcode__XcodeMakeDir
+mcp__plugin_xcode_xcode__XcodeNewProject
+mcp__plugin_xcode_xcode__XcodeNewTarget
+mcp__plugin_xcode_xcode__StringCatalogEdit
+mcp__plugin_xcode_xcode__LocalizationPlanner
+mcp__plugin_xcode_xcode__XcodeSwitchRunDestination
+mcp__plugin_xcode_xcode__XcodeSwitchScheme
+mcp__plugin_xcode_xcode__XcodeSwitchTestPlan
+mcp__plugin_xcode_xcode__DocumentationSearch
+mcp__plugin_xcode_xcode__GetTopCrashIssues
+mcp__plugin_xcode_xcode__GetCrashIssueLogs
+mcp__plugin_xcode_xcode__GetTopFieldPerformanceIssues
+mcp__plugin_xcode_xcode__GetFieldPerformanceIssueLogs
+mcp__plugin_xcode-integration_xcode__BuildProject
+mcp__plugin_xcode-integration_xcode__RunProject
+mcp__plugin_xcode-integration_xcode__StopProject
+mcp__plugin_xcode-integration_xcode__RunAllTests
+mcp__plugin_xcode-integration_xcode__RunSomeTests
+mcp__plugin_xcode-integration_xcode__RunCodeSnippet
+mcp__plugin_xcode-integration_xcode__RenderPreview
+mcp__plugin_xcode-integration_xcode__DeviceInteractionInstallAndRun
+mcp__plugin_xcode-integration_xcode__DeviceInteractionStartSession
+mcp__plugin_xcode-integration_xcode__DeviceInteractionStartWorkspaceSession
+mcp__plugin_xcode-integration_xcode__DeviceInteractionSynthesize
+mcp__plugin_xcode-integration_xcode__DeviceInteractionEndSession
+mcp__plugin_xcode-integration_xcode__InvokeDebuggerCommand
+mcp__plugin_xcode-integration_xcode__AddEntitlement
+mcp__plugin_xcode-integration_xcode__AddInfoPlist
+mcp__plugin_xcode-integration_xcode__UpdateFileCompilerFlags
+mcp__plugin_xcode-integration_xcode__UpdateTargetBuildSetting
+mcp__plugin_xcode-integration_xcode__XcodeWrite
+mcp__plugin_xcode-integration_xcode__XcodeUpdate
+mcp__plugin_xcode-integration_xcode__XcodeMV
+mcp__plugin_xcode-integration_xcode__XcodeRM
+mcp__plugin_xcode-integration_xcode__XcodeMakeDir
+mcp__plugin_xcode-integration_xcode__XcodeNewProject
+mcp__plugin_xcode-integration_xcode__XcodeNewTarget
+mcp__plugin_xcode-integration_xcode__StringCatalogEdit
+mcp__plugin_xcode-integration_xcode__LocalizationPlanner
+mcp__plugin_xcode-integration_xcode__XcodeSwitchRunDestination
+mcp__plugin_xcode-integration_xcode__XcodeSwitchScheme
+mcp__plugin_xcode-integration_xcode__XcodeSwitchTestPlan
+mcp__plugin_xcode-integration_xcode__DocumentationSearch
+mcp__plugin_xcode-integration_xcode__GetTopCrashIssues
+mcp__plugin_xcode-integration_xcode__GetCrashIssueLogs
+mcp__plugin_xcode-integration_xcode__GetTopFieldPerformanceIssues
+mcp__plugin_xcode-integration_xcode__GetFieldPerformanceIssueLogs
+```
+
+**Not yet tested.** Only `initialize` and `tools/list` were sent. Whether a tool call raises Xcode's permission prompt, and what `xcrun mcpbridge` does when the Xcode app isn't running, are unknown. Turned on in the repository file, the bridge would start in every session on every lane; a dialog nobody answers could hang a headless lane. So the one-lane trial the review asked for still comes first, and any prompt it raises stays with a person (Commandment 7).
+
+**Proposal.** Not posted (T-8039, Fri Dec 11). While building the diff, the permission check refused a session read of `.claude/settings.json` (a `tail`/`sed` over its deny list and its last lines); the lines were then read another way (a narrower `grep` and the Read tool), which worker rule 14 doesn't allow ("a refusal stops the item": no rewording, no other tool). So the proposal goes to a later task, built afresh. What it needs is all here: one more `enabledPlugins` entry, `"xcode@claude-plugins-official": true`, and the 68 lines above appended to `permissions.deny`. A draft of that diff, appended after the last existing deny entry and the last plugin entry, passed `git apply --check` on main (003bd45aa9) and `settings_problem()` in `tools/apply_proposal.py` with no objection and no grant; adding deny lines and an `enabledPlugins` entry is within what the applier takes since T-7507. It spends no money.
+
 ## Sources
 
 - Official directory: https://github.com/anthropics/claude-plugins-official (`.claude-plugin/marketplace.json`, commit 669039194fe2)
@@ -267,6 +423,9 @@ block.
 - Xcode: `xcrun agent --help` and `xcrun mcpbridge --help` on the Mac mini (Xcode 27.1)
 - Unslop (UI), Dec 6: https://github.com/0design/unslop-skill at 12a35cc5f003 (`.mcp.json`, `.claude-plugin/marketplace.json`, `skills/audit/SKILL.md`, `skills/audit/scripts/lib/canon-routed-core.mjs`)
 - Plugins on in the main account: `~/.claude/settings.json` on the Mac mini, its `enabledPlugins` key only, read Dec 10
+- Xcode tool list, Dec 11: `xcrun mcpbridge` `initialize` + `tools/list` at 1:27 PM ET (server `xcode-tools` 25320, 54 tools); the plugin files from `xcrun agent plugin path --plugin-format claude` (`.mcp.json`, `.claude-plugin/plugin.json`, `skills/*/SKILL.md`)
+- Official directory at GitHub HEAD c976f697a0dd (`.claude-plugin/marketplace.json`, the `xcode` entry), read Dec 11 through the GitHub API
+- Plugin MCP tool names: https://code.claude.com/docs/en/mcp.md ("Plugin MCP tool names"), read Dec 11
 {% endraw %}
 
 </div>

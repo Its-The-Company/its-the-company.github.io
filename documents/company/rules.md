@@ -899,6 +899,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-10 12:16 AM ET** ((private)): Areas are fully retired, not only as a lock: no account, coordinator or page sorts work by area; main's coordinator and spare places take the next board line whose files are free like any account; ops/areas.json and tools/areas.py are removed once nothing reads them. Built as T-8006.
 - **2026-12-10 8:18 AM ET** ((private)): Functions run inside the widget on iOS 27 in every build the Investors test (every internal TestFlight build, not only the next one): T-7878's in-widget switch is on in them, and whatever that needs is approved; App Store builds stay as the 12-09 11:27 PM plan (T-7989) says
 - **2026-12-10 5:52 PM ET** ((private)): The remaining process lines are P0 until done, so the company can return fully to app work; the tap delay work (near-instant taps, especially with Python running in the widget) follows close behind and goes into a build as soon as it is ready
+- **2026-12-10 6:58 PM ET** ((private)): VoiceOver and accessibility features wait until closer to launch: they are not started now, and an accessibility-only part of a line's Done-when (an Accessibility XL look, a VoiceOver check) no longer holds that line's merge; they are picked up again before launch
+- **2026-12-10 7:27 PM ET** ((private)): Text fitting (line limits, shrink-to-fit, text style rows) is not accessibility work and does not wait for launch: it is split out of T-7927 into its own P0 line and finished now; only VoiceOver and accessibility features wait
 {% endraw %}
 
 </div>

@@ -1,16 +1,70 @@
 ---
 layout: "default"
-title: "T-4477 handoff (personal/b2, session of 2026-12-10 08:4x to 10:3x ET; before it lane-a 12-09 20:2x to 00:18, lane-a2 12-09)"
+title: "T-4477 handoff (personal/b2)"
 section: "documents"
 description: "No step was committed this session. The worktree is left clean; T-7462&#x27;s work is in scratch /Volumes/SANDISK SSD/company-scratch/T-4477-idris, patch t7462-worktree-at-054219fe26.patch (the final state, saved 12-10\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4477-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 50 · Thu Dec 10</span><span><code>ops/plans/T-4477-handoff.md</code></span></div><h1>T-4477 handoff (personal/b2, session of 2026-12-10 08:4x to 10:3x ET; before it <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-a 12-09 20:2x to 12:18 AM, lane-a2 12-09)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-4477-handoff.md</code></span></div><h1>T-4477 handoff (personal/b2)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session of 2026-12-11 8:51 AM to 10:4x ET: T-7801 written to Maren's frames 33 to 39, NOT compiled, NOT committed
+
+- **State**: the code, tests and docs are written in this worktree but never compiled, so nothing is committed. Patch
+  of the whole tree: `/Volumes/SANDISK SSD/company-scratch/T-4477-idris/t7801-worktree-at-8398c99407.patch` (from
+  `git diff HEAD --binary` with the new UI test file added -N; applies to 8398c99407).
+- **What it holds**: the connect sheet as three steps (file; function with read() the default and functions needing a
+  value named; values named with use box, red ring and one line), nothing written until Connect n Values
+  (`BuilderConnect.make/test/write`, `nameProblem`; hostile file or function names refused before any run), a made
+  file through the steps and removed if the sheet closes unconnected (kept once connected), the data menu's groups
+  headed by file, the 2-second Connected note (`builder.data.connected`), VoiceOver per frame 38. Seed
+  `PW_SEED_CONNECT` (Progress with progress.py and broken.py). Tests: BuilderAddConnectTests testT7801* (4, and the
+  T-7800 tests moved to read()); BuilderConnectStepsUITests (new, the seen check); BuilderAddConnectUITests through
+  the steps.
+- **Results**: host suites 2 interpreters, 50 suites, 7550 tests, 0 failed (host_keep, T-7801). Xcode: no slot. The
+  build (XC_TASK T-7801) asked 9:02 AM and 09:22: both exit 75 after the 1200 s queue bound, no job ID (a queue wait,
+  not the disk line); the third ask ran as J-20261211-0951-land-chk-a5ab71-1-414e3d: exit 65 in 98 s, one compile
+  error (BuilderCanvasModel.swift:580 still called `BuilderConnect.probe`, renamed `test`), fixed in the tree and the
+  patch. A fourth ask (9:55 AM) waited 2 behind at 10:04 AM and was stopped. On the coordinator's word (the MERGE POINT
+  was false) asks went on as XC_TASK T-4477: 10:05 AM exit 75 after 1182 s in the queue; 10:25 AM still 4 ahead at 10:35 AM,
+  stopped (no run starts after 10:35 AM). The fix is not compiled. The worktree was put back to HEAD at 10:3x; the
+  work lives only in the patch (apply with `git apply --3way`, then `git add` the new UI test file).
+- **Written ahead of results, check before any commit**: builder-blocks.md's new section and its Tests bullet, and
+  builder-canvas.md's pointer. The catalogue entry ("A Value's data menu and Connect a data file") is not updated yet.
+- **Next, in order**: apply the patch if the tree is gone; `(cd pywidget/ios && xcodegen generate)`; build;
+  BuilderAddConnectTests; BuilderAddConnectUITests + BuilderConnectStepsUITests (keep the `t7801-*` shots); the whole
+  PyWidgetTests target (the `test` action with XC_WHOLE_TARGET=1); the catalogue entry's Status and Evidence; then the
+  one finishing commit (Plain/Evidence/ws). Pernille reviews the Swift.
+- Deviations to tell Maren: frame 36's "It stopped at line 11" is not its own line (the error carries it); the use box
+  is hidden from VoiceOver because it is the name field's action (frame 38); the diagram is referenced in her folder.
+- Tool fault for Odalys: `feature_session.py check` said MERGE POINT: yes at 9:42 AM because Maren's design partial
+  (8398c99407) counts as a T-7801 step, before this session's build step had a commit or a run.
+
+## Sessions of 2026-12-11 5:06 AM to 06:5x and 7:23 AM to 08:3x ET: T-7802 done (one commit), T-7801 waits on Maren
+
+- **T-7801**: still no drawing names it (checked 12-11 08:1x on this branch and on main: nothing in creative/ or
+  pywidget/docs/design). No commit; its notes below still hold. It is the next session's first step once Maren's
+  screens exist.
+- **T-7802**: one commit on personal/b, "T-7802 Idris: ..." with Plain/Evidence/ws (the 5:06 AM session's partial,
+  folded with its review fix). Pernille's review of the partial (FAIL, High: a word unit lost its 8th letter, as
+  " calorie") is fixed: the design file keeps the unit as typed (8 letters), and the compiler's `unit_gap` puts the
+  space before a word at the draw (test_compiler `ValueUnitGap`; goldens updated). The Swift needs Pernille's review
+  again before the merge.
+- Results at this tree: host 2 interpreters, 50 suites, 7550 tests green; build + BuilderValueUnitTests 4/0
+  J-20261211-0733-land-chk-a5ab71-4-49c362; whole PyWidgetTests 4750/0 (4 skipped) J-20261211-0750-land-chk-a5ab71-1-309d67;
+  BuilderValueFormatUITests 1/0 J-20261211-0800-land-chk-a5ab71-3-295319 (the runner's iPhone 17e Simulator).
+- Not done: the `t7802-*` keepAlways shots were not taken out (the runner keeps only failing tests' attachments; two
+  `--here` tries at 08:0x and 08:1x were rerouted: a boot 40 min before, then the mini at 0% idle). When the mini is
+  quiet: run the class with `--here`, then `python3 tools/xcresult_shots.py <bundle.xcresult> <out> --match t7802`.
+- Tool fault for Odalys: `xc_route.pair_kept` answered a whole-target `test-without-building` ask
+  (XC_WHOLE_TARGET=1) from the build job, which land_xc had narrowed to one class (4 tests), and said exit 0. The
+  `test` action with XC_WHOLE_TARGET=1 ran the real whole target.
+
+# Earlier: session of 2026-12-10 08:4x to 10:3x ET; before it <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-a 12-09 20:2x to 12:18 AM, lane-a2 12-09
+
 No step was committed this session. The worktree is left clean; T-7462's work is in scratch
 `/Volumes/SANDISK SSD/company-scratch/T-4477-idris`, patch `t7462-worktree-at-054219fe26.patch` (the final state,
 saved 12-10 10:4x; applies to 054219fe26 with `git apply --3way`, includes the new

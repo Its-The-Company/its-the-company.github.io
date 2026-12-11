@@ -35,12 +35,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Round records: story/hiring/2026-10-23-designer/decision.md, story/hiring/2026-10-23-designer/interview-idris-maren.md, story/hiring/2026-10-23-designer/interview-ines-maren.md
 
 ## Open
-- Kept from 12-03..12-07: macOS has no `timeout` (tools/with_timeout.py); Playwright only in /usr/bin/python3; AX5 alerts are the system's.
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
-- 12-07 T-6757: failure mark vs refresh button decided (screens.md box "The failure mark and the refresh button"; state-spec s2 note): button stays top right (Investor #325 c7141696226), the slot moves to bottom right; build line T-7686 (Idris). Lessons: a screens.md "## " box needs an anchor+fingerprint (how_it_works.py missing() fails otherwise); board_tick add wants a docs page in an app line's Done when.
 - 12-07 T-7647: Siri/Shortcut words, copy-card T-0510 rows 26-39 (title: main.py = project name). Lesson: Apple leaves the app name out of responses; name PyWidget only where the next step is.
 - 12-08 T-7479: Code Size row seen light/dark, doc says the arrow does not dim at 100%. Lesson: xc_run exit 75 with "your turn is kept" = ask again; the UI run took ~12 min, so background it and wait with tools/with_timeout.py sleep.
 - 12-08 T-7573: Export Project… label (39e4ad0fc3). Lesson: --local narrows a unit run to touched classes (T-7531) and its UI pictures stay on the runner; queue waits ran ~20-25 min each, so keep asking.
@@ -48,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-09 T-6937: question rule in pywidget/docs/design/alerts.md (only destructive red, rest label colour, fill only #C8281D on prompts); build line T-7848. Own miss: my T-0447 pass passed dark Save at 2.80:1. Lesson: sample shot colours with a pure-Python PNG reader (no PIL here); exit 75 = ask again.
 - 12-09 T-4766: Day phases build reviewed in showcase.md; fixes T-7939 (Pernille): count-down still drawn, AM/PM cuts Medium, Night lacks sunrise. Lessons: a frame change (T-5000) must reach the plan too, or the build copies the plan; board_tick add writes the main checkout's board; render a premade's own trees via premade_support + render.widget_box.
 - 12-10 T-5892: Home session timeline mock-up (ops/plans/home-timeline-mockup.md), one row per session from handout/flow/merge records; gaps: main's feature seats unrecorded. Lessons: handout/flow records live in the main checkout only; a session event can be a mid-session summary, not a close.
+- 12-11 T-7319: Live Activity frames + DRAFT strings in design/live-activities/; remainder T-8205 (docs page at L5, Simulator check). Lessons: the island is black in both looks, so draw it in Studio roles (Paper ink 1.22:1 on black); HIG .md pages fetch through fetch_cite.py --apple; board_tick add wants a title of 3-10 words/64 chars, 'Links: part of T-X; needs T-Y', no By: (pass --by), '(new)' on new Targets.
 {% endraw %}
 
 

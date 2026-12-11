@@ -155,6 +155,76 @@ is T-7784's measurement.
 
 Flip steps: one real job through it first (the file set to `{"on": true}` in one checkout only), read its `queue_wait`
 row and that waiting.json lost its entry, then on for all.
+
+## Savings (T-7784)
+
+Odalys, 2026-12-11. Each fix's saving on its own, a day before against a day after, for an Investor #325 c7517133540.
+Windows as in After: before 12-07 7:00 AM to 12-08 7:00 AM ET, after 12-08 12:51 PM to 12-09 12:51 PM ET. The first
+on-spell (8:42 AM to 10:38 AM ET 12-08) is in neither. Records: the main checkout's ops/metrics/land_xc.jsonl and the
+<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> tick logs ops/runs/personal-tick-a.log and -b.log. Scripts: scratch T-7784-odalys (usage.py, waits.py).
+
+T-7782 (six at once) saved nothing: it was not kept (see its Result), so there is no after.
+
+Turn-aways (from After, not re-derived): 925 to 183 `capped` rows, 742 fewer agent calls that came back empty. By
+checkout: lanes 725 to 102, the main checkout's worktrees (`wt`) 200 to 81.
+
+Usage. The records can't tie tokens to single calls. ops/usage.json does not exist; ops/metrics/xc.jsonl holds host
+Xcode runs only (no rows in either window, in main or any lane copy), not the MacBook checks; tools/test_queue_measure.py
+reads no tokens. Cost is kept per session (the tick's `cost:` line, the session's own `total_cost_usd` estimate, not
+the bill), and the per-reply streams are in the lane profile, which a session can't read. Main's sessions are not in
+the tick logs. What the lane sessions that ended in each window show:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Savings (T-7784), scrolls sideways" style="--tw:387px" markdown="1">
+
+| | Before | After |
+|---|---|---|
+| lane sessions / replies | 106 / 9,597 | 114 / 8,824 |
+| estimated spend | $466.46 | $435.64 |
+| per reply, mean | $0.0486 | $0.0494 |
+
+</div>
+
+
+As arithmetic only, not a bound either way: if each turn-away cost one average reply, about $45 a day before
+(925 x $0.0486) and $9 after (183 x $0.0494), about $36 a day less; the `wt` ones take the lanes' rate as a stand-in.
+The lane totals' own fall ($31, 773 replies) is not read as a saving: different work, and a session is booked at its end.
+
+Waits and whole times per request (new here; waits.py). A request is one task's asks from one checkout, turn-aways
+joined to the next ask within an hour, ending at its job's `queued` row. Its first ask is a `capped` row's time
+(before) or a `queue_wait` row's `at` less `waited_s` (after); its place is the job's `queued` row, never a `place`
+row's `at`, which comes after the run (T-8125). Its result is the job's `result` row. Counts by this join (893 and
+180 turn-aways, worker rows only) sit a little under the plan's 925 and 183.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Savings (T-7784), scrolls sideways" style="--tw:725px" markdown="1">
+
+| per request | Before | After |
+|---|---|---|
+| requests / got a job / no job by the window's end + 6 h | 202 / 164 / 38 | 173 / 148 / 24 |
+| turned away at least once | 153 | 71 |
+| first ask to a place: median, p90, max | 410 s, 1,980 s, 5,177 s | 900 s, 4,665 s, 18,175 s |
+| placed at once | 49 of 164 | 18 of 148 |
+| first ask to result: median, p90, max | 1,254 s, 2,858 s, 8,401 s | 1,624 s, 5,467 s, 19,507 s |
+| job start to result, median | 488 s | 386 s |
+
+</div>
+
+
+The first-ask-to-place figure counts every second without a place: time in line, bound-outs, and gaps before a re-ask.
+Time in line alone on `place` rows is After's median 817 s; the 1,406.6 s `waited_s` median includes the run (T-8125).
+tools/test_queue_measure.py's before-day output is not used: it reads no `capped` rows, so it shows no turn-aways.
+
+So the queue cut empty calls, not test time. Whole times rose on the same day that places were held longer: in-work
+runs p90 1,271 s to 1,827 s (time-outs 7 to 13, UI-class checks), and merge.sh's checks counted against the cap,
+8 to 22 queued (slot hours 2.4 to 6.5; T-7946 stopped counting them after this window). The queue's own share of the
+rise can't be separated from these.
+
+Costs. 170 waits ended with no place (bound-outs, 34 tasks), holding calls for 57.7 hours in all (sum of their
+`waited_s`). Three calls ran past the agent's 3,600 s (6,392 s, 5,055 s, 4,474 s; see After; T-8125). Requests with
+no job: 38 before, 24 after.
+
+Posted to #325 (12-11): (private)
 {% endraw %}
 
 </div>

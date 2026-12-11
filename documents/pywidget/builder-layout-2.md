@@ -15,7 +15,7 @@ Maren, 2026-12-05, redrawn from 10:55 PM ET (by `date`); finished for the build 
 
 **What this answers.** an Investor wrote a comment on #325 (c7450315202, 9:56 PM ET on 12-05). Its items 2 to 8 change the Builder, and item 2 says "Make mockups before implementing." Each frame below names the item it answers. Item 1 (Claude's edits apply without a Keep step, T-7444) has no screen of its own. The chat frames are drawn with it already in place.
 
-**How the frames are made.** There are 33 SVG frames in `builder-layout-2/`: 29 iPhone frames at 390 x 844 pt (the iPhone 17e's class of screen), three tall iPhone frames 390 pt wide that show an open row at its full length (26, 28 and 29; on the phone the list scrolls), and one 11-inch iPad frame in landscape (1180 x 820 pt). `builder-layout-2/draw.py` writes them in plain Python, as geometry and text. No image model was used, nothing was downloaded or traced, and the type uses system font names only (SF Pro, New York, SF Mono). The icons are stand-in paths. The build uses the SF Symbol named in the decisions below. Evan's three screenshots (`research/inbound/325/20261206T025557-*.png`) were read only to see today's Builder.
+**How the frames are made.** There are 40 SVG frames in `builder-layout-2/`: 35 iPhone frames at 390 x 844 pt (the iPhone 17e's class of screen), four tall iPhone frames 390 pt wide that show an open row at its full length (26, 28, 29 and 37; on the phone the list scrolls), and one 11-inch iPad frame in landscape (1180 x 820 pt); and one diagram for `documents/app/builder-blocks.md` (section 11). `builder-layout-2/draw.py` writes them in plain Python, as geometry and text. No image model was used, nothing was downloaded or traced, and the type uses system font names only (SF Pro, New York, SF Mono). The icons are stand-in paths. The build uses the SF Symbol named in the decisions below. Evan's three screenshots (`research/inbound/325/20261206T025557-*.png`) were read only to see today's Builder.
 
 - `python3 draw.py` writes the frames.
 - `python3 draw.py --check` exits 1 unless every frame meets all of these:
@@ -358,6 +358,7 @@ The popover opens under the palette button in the tool row and covers the list, 
 | T-7465 | the Projects page | not in this section (see below) |
 | T-7468 | the Code view beside Layers | 20, 22 to 24; `builder-code-view` 01, 02, 04, 05, 07 |
 | T-7469 | the fold and Run into the console | `builder-code-view` 03, 23 |
+| T-7801 | connect a data file (ADR-008 s10) | 28's row; 33 to 39 (section 11) |
 
 </div>
 
@@ -366,18 +367,74 @@ There is no T-7467 on the board.
 
 ### Still open
 
-- **Lines the gap list needs, for the Operator to add** (none is on the board yet; this doc doesn't change the board): (1) add a Value and choose its data, format and unit (frames 27, 28); (2) connect a data file in the Builder, ADR-008 s10's "Use this file as a block" (only its menu row is drawn, frame 28; its own screens are a later drawing); (3) rename a layer (07, 28); (4) the containers' settings: Layers align, Row and Column align and spacing, a Space's least length (29); (5) the look rows: background, corners in steps of 1, padding, opacity (19, 26, 29); (6) the theme's wells (04, 30), or folded into T-7455. Section 9's resize handle line is also still to be added.
+- **Lines the gap list needs, for the Operator to add** (none is on the board yet; this doc doesn't change the board): (1) add a Value and choose its data, format and unit (frames 27, 28); (2) connect a data file in the Builder, ADR-008 s10's "Use this file as a block" (its menu row is frame 28; its own screens are frames 33 to 39, section 11; on the board as T-7801); (3) rename a layer (07, 28); (4) the containers' settings: Layers align, Row and Column align and spacing, a Space's least length (29); (5) the look rows: background, corners in steps of 1, padding, opacity (19, 26, 29); (6) the theme's wells (04, 30), or folded into T-7455. Section 9's resize handle line is also still to be added.
 - **Open question 1 above** (a Button running the person's own function) is still open; frame 10 still draws it.
 - **Undo in Code**: the tool row's Undo takes back Claude's changes and layer edits; typing in the editor keeps the editor's own undo. Whether one history should hold both is Idris's call at build time.
 - **The Projects page** (T-7465's flows, and Evan's answers on #325 c7452105643) was asked of this pass too. It isn't drawn here: the claim on `documents/app/projects-page.md` was refused, because T-7465 (Pernille) holds it.
 - The frames are to be posted on #325 (the line's second check); this commit doesn't post them.
+
+## 11. Connect a data file (T-7801, frames 33 to 39)
+
+Maren, 2026-12-11 from 8:44 AM ET (by `date`). Part of T-4477. ADR-008 s10's "Use this file as a block", drawn as its own screens: frame 28 drew only its menu row, and T-7800 built the least sheet that does the job (`BuilderConnectSheet`, `documents/app/builder-canvas.md`, "Connect a data file"). These frames redraw that sheet as four steps. What T-7800 built is kept where it already fits: the entry row, the sheet's two ways in, the `sources/` file rule, the one Test run, the bind names, the sample, and Undo and Discard.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 17: 11. Connect a data file (T-7801, frames 33 to 39), scrolls sideways" data-n="1 2 3 4" style="--tw:271px" markdown="1">
+
+| 33 The file | 34 Its function | 35 Name its values | 36 Refused |
+|---|---|---|---|
+|  |  |  |  |
+
+</div>
+
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 18: 11. Connect a data file (T-7801, frames 33 to 39), scrolls sideways" data-n="1 2 3" style="--tw:212px" markdown="1">
+
+| 37 The Value fed | 38 VoiceOver, no drag | 39 Step 3 in light |
+|---|---|---|
+|  |  |  |
+
+</div>
+
+
+**The flow.** It opens from the data menu's last row, **Connect another data file…** (frame 28), or from Add's Value when the widget has no data (T-7800). One sheet at a medium height, so the stage stays seen above it and the person sees the Value fed the moment the sheet closes. Each step pushes inside the sheet with a back button; Cancel on the first step connects nothing.
+
+1. **The file (33).** In this project: each `.py` in `sources/` that defines a data function and isn't connected yet, with its functions named. A connected file is named in one line under them, not listed. A new data file: a name in a field between "sources/" and ".py", and **Make Data File**, which writes the starter (a `read()` returning `{"message": "Hello"}`, never over a file) and goes on to step 2 with it chosen. T-7800's "Make and connect" connected at once; now a made file takes the same steps as a picked one, so the person sees its value named before it is connected.
+2. **Its function (34).** The file's functions with no parameters, **read() chosen by default** (ADR-008 s10); with no `read`, the one named for the file, else the first. A function with parameters is named under the list with why it can't be chosen. The file's lines show read-only, so the person sees what will run. **Run Test** runs it once, as Code's Test does (T-6081, `DataTestRun`). While it runs, the button reads T-7800's words, "Running read() once to read its values…", dimmed, and VoiceOver hears them.
+3. **Name its values (35).** One row per key of the first good answer, in the order the file first names them: a use box (on), the name as a field, prefilled by T-7800's rule (its own name when free, else `<file>_<key>`, with a note saying whose name it is), and its value now. A name keeps a bind name's shape; a name that breaks it, or is taken, rings the field in red with one line under it, and Connect waits. The line above Connect says which value the Value will show (the first one used). **Connect n Values** writes through ADR-012's checks in one step: `sources.<file>`, the binds, and the sample (T-7800's steps 2 and 3). If the Test reports its time, the status line gives it; else it reads "Test passed."
+4. **Refused (36).** A function that raises, returns no dict, or has no key that can be a value's name: the sheet stays on this step and says why in one line, with the error under it. Nothing is written, and a file the sheet made is removed again. **Open in Code** closes the sheet and opens the file at the line; **Run Test Again** runs it again.
+5. **The Value fed (37).** The sheet closes; the Value shows the chosen value on the stage at once (from the sample). Its row's Data names the file, and the data menu lists the new file's values under it. With read() the default, two files' groups would both read "read()", so each group is headed by its file, with its function at the right (a change to T-7800's heading). Frame 37 replaces frame 28 for where `learned` comes from. A note, "Connected progress.py: 4 values", shows for 2 seconds as the Saved note does (frame 25), and VoiceOver hears it. **Undo** takes back the Value's change; the data function stays connected (T-7800). **Discard** puts back what was there at Edit (T-7800).
+
+**VoiceOver (38).** Every step is taps; nothing needs a drag. The reading order on step 3: back, the title, the Test line, then each value as one element ("Name for goal. Text field. goal. Now 20."), with the use box as its action ("Don't use this value" or "Use this value"), then Connect. On step 2 each function reads "read(), the default, selected"; on step 1 each file reads its name and its functions.
+
+**Dark and light.** Dark is drawn for every step, as the other frames are; step 3 is also drawn in light (39), as frame 02 is.
+
+**The diagram for `documents/app/builder-blocks.md`.** `builder-layout-2/builder-blocks-connect.svg` (drawn by the same `draw.py`, Swiss light, 1040 x 520): the file, its Test, the names, then the one write (pywidget.json's source and binds, the saved sample, the design file's Value with `{"block": "value", "set": {"bind": …}}`), and the refusal that writes nothing. Idris writes the page and may move the file beside it.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: 11. Connect a data file (T-7801, frames 33 to 39), scrolls sideways" style="--tw:975px" markdown="1">
+
+| Control | Identifier | Symbol | States |
+|---|---|---|---|
+| The sheet | `builder.data.connectSheet` (kept) | | medium height; steps File, Function, Values; Cancel on the first |
+| A file | `builder.data.connect.file.<path>` (kept) | `doc` | not connected yet; a connected file is only named |
+| New file name, Make | `builder.data.connect.name`, `.make` (kept; the button now reads Make Data File) | | Make dimmed while the name is empty or the file exists |
+| A function | `builder.data.connect.function.<name>` *new* | `function`, `checkmark` | chosen, not chosen; read() chosen first |
+| Run Test | `builder.data.connect.test` *new* | `play.fill` | ready; running (dimmed, T-7800's words); Run Test Again after a refusal |
+| A value's use and name | `builder.data.connect.value.<key>.use`, `.name` *new* | `checkmark` | used, not used; a name that breaks the shape or is taken: red ring and one line |
+| Connect | `builder.data.connect.done` *new* | | "Connect n Values"; dimmed with no value used or a name wrong |
+| Open in Code | `builder.data.connect.openCode` *new* | | after a refusal |
+| Connected note | `builder.data.connected` *new* | `checkmark` | 2 seconds; VoiceOver hears it |
+
+</div>
+
 
 ## Decisions for the builders
 
 Identifiers marked *new* are proposals. The others exist today and keep their names. SF Symbols are Maren's picks, and Idris confirms each one at build time.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 17: Decisions for the builders, scrolls sideways" style="--tw:1549px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: Decisions for the builders, scrolls sideways" style="--tw:1549px" markdown="1">
 
 | Control | Identifier | Symbol | States |
 |---|---|---|---|
@@ -415,7 +472,7 @@ Identifiers marked *new* are proposals. The others exist today and keep their na
 | Layer name | `builder.layer.name` *new* | `pencil` | the open row's head; a tap edits it in place (frames 07, 28); also Rename in the row's context menu; empty goes back to the type word |
 | Open row's head | (the row) | `chevron.up` | sticks under the views while its settings scroll (frame 19) |
 | Value's data, format, unit | `builder.value.data`, `.format`, `.unit` *new* | `curlybraces` | Data opens the data menu (frame 28); Format: Text, Number, Date, Timer (`VALUE_FORMATS`); Unit: up to 8 letters, after the value |
-| Connect another data file | `builder.data.connect` *new* | `plus` | the data menu's last row; ADR-008 s10's "Use this file as a block"; its own line (section 10) |
+| Connect another data file | `builder.data.connect` *new* | `plus` | the data menu's last row; ADR-008 s10's "Use this file as a block"; its own line, T-7801 (section 11) |
 | Container settings | `builder.style.align`, `.spacing`, `.minLength` *new* | the align symbols | Layers: a 3 x 3 grid of the nine places; Column: left, centre, right; Row: a menu of Top, Centre, Bottom, First text baseline, Last text baseline; spacing 0 to 64 pt; a Space's least length 0 to 400 pt (frame 29) |
 | Look rows | `builder.style.background`, `.corners`, `.padding`, `.opacity` *new* | | under Advanced; corners and padding any whole point 0 to 64 (steps of 1, the number typed too); opacity 0 to 100% in steps of 5, typed to 1%; a Line's opacity sits in its row (frames 19, 26, 29) |
 | Save and Discard while Claude works | `builder.save`, `builder.discard` | | dimmed until Claude is done or stopped; the composer's Send becomes Stop (frame 21) |

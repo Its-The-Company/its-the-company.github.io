@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8188 review 12-11 9:29 AM (986f5c8a93): FINDINGS M1/M2. Re-review 10:1x (66072dc6a9): PASS, 17 rows red on old tools; dispatch_tick 10 reds are main's own. Tools-only, so no merge.sh record. Lessons: probe in a temp repo with the copy's tools; compare red row names in git-archive copies, never run suites in a wt (its .git is main's).
 - T-4184 review 12-11 07:5x (f3f233148f, Idris, T-0866 copy swap): PASS, record f8792cdcf1 in his copy. Lesson: merge.sh review commits as git's user (Idris); set GIT_AUTHOR_NAME/GIT_COMMITTER_NAME=Pernille.
 - T-8199 review 12-11 10:4x (5bf9ec7968, Odalys, board_tick targets): PASS. Real T-8188 mapping dry-runs in-process: 34 change, 0 refused. Lesson: dry-run a tool's real input via its plan_* in-process.
+- T-4477 review 12-11 07:3x (441f12503a, Idris, T-7802 unit space): FAIL, High: word unit capped at 7 letters vs frame 28's 8 ("calories" saved " calorie"). Python writer/compiler keep the leading space (checked). Lesson: check a limit change against the design doc's own words.
 {% endraw %}
 
 

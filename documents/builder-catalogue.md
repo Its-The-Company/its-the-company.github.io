@@ -402,8 +402,12 @@ until close to release. Every Builder status below therefore stops at the Simula
 - **Solutions considered:** L17's palette sheet; a flat menu (the first build); the grouped popover (chosen, frame 27).
   L17 also listed recipe blocks (Ring, Sparkline, Bars) through a public recipe module; ADR-008 section 5 keeps them out
   until such a module exists, and the chart block (below) is the line that took the need.
-- **Status:** **works in the Simulator.** BuilderAddConnectUITests passed on the MacBook runner's Simulator (12-08).
-- **Evidence:** documents/app/builder-canvas.md, "Add, in groups"; ADR-008 section 5.
+- **Status:** **works in the Simulator.** BuilderAddConnectUITests passed on the MacBook runner's Simulator (12-08),
+  a layer added from each group; BuilderValueFormatUITests (T-7802) passed there on 12-11
+  (J-20261211-0800-land-chk-a5ab71-3-295319): Add's Value, set to Number with a unit, drawn by the widget in Setup.
+  Its screenshots were not looked at (the runner keeps only a failing test's).
+- **Evidence:** documents/app/builder-canvas.md, "Add, in groups"; documents/app/builder-blocks.md, "A Value's data,
+  format and unit"; ADR-008 section 5.
 - **Board lines:** T-7800 (merged; its review Lows closed by T-7889), T-7802, T-7109.
 
 ## The canvas
@@ -507,7 +511,8 @@ until close to release. Every Builder status below therefore stops at the Simula
 - **Status:** **works in the Simulator.** Seen on the iPhone 17e Simulator on 12-07: a Text's row open in place with
   Name, Words and + Data.
 - **Evidence:** documents/app/builder-canvas.md, "The editing screen"; documents/app/builder-layers-seen/.
-- **Board lines:** T-7457 (done), T-7107, T-7453, T-7810.
+- **Board lines:** T-7457 (done), T-7107, T-7453, T-7810, T-7802 (a Value's Format and Unit, with a Shows line;
+  BuilderValueUnitTests and BuilderValueFormatUITests green 12-11).
 
 ### Advanced options
 

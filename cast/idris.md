@@ -45,11 +45,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7406 12-11: fix 4 (iOS 26 bg intent) partial 38ade58071 in copy T-7406-idris; owed: WK_OS=26 whole-tap check, TAP_COST_BUTTON before/after (../tapcost-link-lookup.txt). No merge before.
 
+- T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo caps rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
+
+- T-8204 12-11: copy T-8204-idris, first measure + ButtonRoutes export; needs review. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
+
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
-- T-8088 12-10: copy T-8088-idris, 5 commits (e9d2377042..fd671ca87c), gate seen-check still to run. Lessons: a Swift string naming PYWIDGET_LANE_GATE fails test_lane_gate_flag's scan; WidgetKitCheckTests skip unless on setUp's list; gate runs need --here (idle>=40%, one Simulator boot per 45 min).
-- T-8088 12-11: build 18 Dice "still 2 s": no commit (copy at 801c802d69, 216 behind; scratch.py won't renew). Ranked: rule a (no widget-<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> render row, LaneRerunRule 15-min floor) > in-widget still ~1.8 s to screen > <span title="A test written in advance. If it fires, we drop the idea.">kill</span>/size moves. Export lacks the drawing's whyNot. Seen test held exit 75 x4.
-- T-4186 12-10 eve: T-7519 (needs Ines/Pernille: close on quiet 4.1% or bounded batch), T-7520 (Maren C5, Pernille evaluator), T-7522 (iPad sim on mini; runner_options off) no commit, mini 0% idle. T-7785 ran red: theme.delete.confirm matches 2 on the sheet; firstMatch fix in scratch, untested (handoff). Runner queue 20-35 min a try.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
 - T-4468 12-11 AM: aa3f203535 (partial) fixes Distance: a 2 s preview sent timeout 0, LocationCall said no_fix before max_age. 17e shot owed; T-8111 patch at scratch t8111-wip.patch (Maren's words). Handoff ops/plans/T-4183-handoff.md.
 - Lesson: a narrowed build job is kept as whole-target (xc_route pair_keep), so the next test-without-building at that tree answers exit 0 unrun. Run the unit step before the build at a new tree.

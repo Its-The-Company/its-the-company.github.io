@@ -64,6 +64,8 @@ T-5797), and `tools/feature_session.py packet` prints the done condition that wa
    build lines (T-4194, T-4195, T-4196) make it run. Until T-4194 is on, by 11-18, steps run one at a time as
    today. Idris read the proposal against the build tools and corrected four points; they are marked in 3.2.
 
+Order within the Builder and premade lines (T-8134, an Investor #325 c7606012828 and c7606721944, 12-10): every open feature line is P0, most-needed first; the counts and order are in ops/plans/premades-builder.md, "Order: widgets that need it".
+
 ## 1. The 14 features
 
 

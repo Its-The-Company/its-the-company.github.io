@@ -97,6 +97,41 @@ New lines (from T-7158, added 2026-12-10 by `tools/board_tick.py add`, one per B
 
 Every other gap in the 19 analyses already has a line, listed in the table.
 
+## Order: widgets that need it (T-8134)
+
+an Investor #325 c7606012828 (8:02 PM ET 12-10) and c7606721944 (8:38 PM ET): every open app feature is top priority, ordered by how many widgets need it, most first. The counts are the premades (rows of the table above, 24 rows) whose Board lines cell names the line, done lines left out. The Operator set the board to this order at 8:41 PM ET 12-10 (`board_tick.py move --prio 0`), every line P0, placed after the tap-delay lines T-7406 and T-7890.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Order: widgets that need it (T-8134), scrolls sideways" data-n="1 4" style="--tw:536px" markdown="1">
+
+| Place | Line | What it adds | Widgets that need it |
+|---|---|---|---|
+| 1 | T-8133 | Text fitting (split from T-7927) | 18 |
+| 2 | T-7931 | List block | 9 |
+| 3 | T-8032 | A data function's kept file | 5 |
+| 4 | T-8025 | Animation started by a tap | 4 |
+| 5 | T-7993 | Game Center play anywhere | 3 |
+| 6 | T-7910 | Outline a layer | 3 |
+| 7 | T-8031 | A value inside a gauge | 3 |
+| 8 | T-8030 | Padding on one edge | 3 |
+| 9 | T-8033 | A fetch on a service's terms | 3 |
+| 10 | T-8027 | A link on any layer | 2 |
+| 11 | T-8029 | A time in another time zone | 2 |
+| 12 | T-7005 | Chess move animation (still only if T-7003's result fits the limits) | 2 |
+| 13 | T-8026 | A button around a group of layers | 1 |
+| 14 | T-7003 | Dice and coin animation at the tap | 1 |
+| 15 | T-6890 | Widget pet | 1 |
+| 16 | T-8028 | A rotation from data | 1 |
+| 17 | T-7923 | The Mac mini server | 1 |
+| 18 | T-8034 | The launcher analysis | 1 |
+| 19 | T-7448 | Theme picker | 1 |
+| 20 | T-7123 | Theme kits | 1 |
+
+</div>
+
+
+Left out: T-7927's spoken labels and T-7909 (VoiceOver words) wait for launch (an Investor 6:58 PM ET 12-10 ruling). T-7907, T-7908 and T-7911 were built today by their "same work" twins T-7914, T-7929 and T-7932 (done), so they get no new place.
+
 ## Release estimates
 
 **Asked by:** an Investor #325 c7427493752 (6:47 PM ET 12-04): "specific time estimates for their release assuming we target using the full usage limits".
@@ -133,7 +168,7 @@ Every other gap in the 19 analyses already has a line, listed in the table.
   - A "likely build" date is the first build after the work merges, assuming that cadence holds.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Release estimates, scrolls sideways" style="--tw:1648px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Release estimates, scrolls sideways" style="--tw:1648px" markdown="1">
 
 | Premade (line) | Left to do | Slot hours (its own) | Waits on | Likely TestFlight build | Range |
 |---|---|---|---|---|---|

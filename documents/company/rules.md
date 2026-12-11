@@ -901,6 +901,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-10 5:52 PM ET** ((private)): The remaining process lines are P0 until done, so the company can return fully to app work; the tap delay work (near-instant taps, especially with Python running in the widget) follows close behind and goes into a build as soon as it is ready
 - **2026-12-10 6:58 PM ET** ((private)): VoiceOver and accessibility features wait until closer to launch: they are not started now, and an accessibility-only part of a line's Done-when (an Accessibility XL look, a VoiceOver check) no longer holds that line's merge; they are picked up again before launch
 - **2026-12-10 7:27 PM ET** ((private)): Text fitting (line limits, shrink-to-fit, text style rows) is not accessibility work and does not wait for launch: it is split out of T-7927 into its own P0 line and finished now; only VoiceOver and accessibility features wait
+- **2026-12-10 8:02 PM ET** ((private)): The refresh button runs inside the widget, not the app (T-0678, P0). Every open app feature is top priority, ordered by how many widgets (premades) need it, most first; the count comes from ops/plans/premades-builder.md (T-8134).
+- **2026-12-10 8:47 PM ET** ((private)): Each time one of those feature lines merges, the Operator posts one line on #325 naming it and how many feature lines remain before every premade can be built in the Builder (20 at 8:47 PM ET 12-10)
 {% endraw %}
 
 </div>

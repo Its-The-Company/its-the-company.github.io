@@ -47,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7274 12-10: Idris's L1/L2 on 1e4c0f0d0f fixed (near-cap bound = margin + budget; DEBUG cancelledForTest shows the unasked-message handler closed the session). AIPreviewSandboxTests 11/0 J-20261210-1836-land-chk-a5ab71-1-06c4c1; host 2152+3680/0. Red-without-fix not run. Part 2 still needs an iPhone; T-6859 still needs #442. Lesson: a build-for-testing from this <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> becomes a narrowed test job on the runner. 12-11 03:4x: no commit, only part 2 left (SE not connected; paired iPhone 15 00008120... is the Investors' own, never use it unasked).
 - T-6859 12-11 03:23: EditorBench AIEditSettingsUITests try (--here) exit 75, mini 4% idle load 24.9; #442 open, 0 comments. No commit; still needs a quiet mini or an EditorBench runner command (Odalys).
 - T-7724 12-11 04:2x: Idris's M1/L2-L4 on 534ec1e6 done. Red (L4 reverted) J-...0410-...-298839: only lookalike+lambda "let". Green unit 107/0 J-...0401-...-413533, UI 19/0 J-...0351-...-32b961, host 7486/0. Lesson: land_xc snapshots before the queue wait, so restore after the queue line; a 75 re-ask re-snapshots.
+- T-4184 review 12-11 07:5x (f3f233148f, Idris, T-0866 copy swap): PASS, record f8792cdcf1 in his copy. Lesson: merge.sh review commits as git's user (Idris); set GIT_AUTHOR_NAME/GIT_COMMITTER_NAME=Pernille.
 {% endraw %}
 
 

@@ -1031,10 +1031,11 @@ the widget's state), so New Game ends a game that goes round. A tap on a finishe
 person's move, so one tap draws both. The search is chess.py's own: material and a bonus by square worked out by
 formula, alpha-beta to a fixed depth, then the captures that follow, and a mate seen on the last move searched. Each
 level is a depth and a budget read from the clock: Easy looks one move ahead and picks at random among moves up to a
-pawn and a half worse than its best; Medium looks two ahead; Hard deepens up to four while 0.9 s lasts and plays the
+pawn and a half worse than its best; Medium looks two ahead; Hard deepens up to four while 0.5 s lasts (0.9 s until T-8081) and plays the
 best move of the last depth it finished; a level that finishes no depth in its budget plays the first move of its
-order (the best capture, else a queen), not one at random. The `move` handler declares `timeout=1.5`, so the in-widget run's 2.0 s
-leaves 0.5 s for the widget's render; `new_game` declares 0.5.
+order (the best capture, else a queen), not one at random. The `move` handler declares `timeout=1.0` (1.5 until T-8081), so its first
+tap on a square fits the widget's 2.0 s with up to 1.0 s for the widget's own run, and a measured Hard reply stays
+under half of it (documents/app/widget-buttons.md, "The fast path"); `new_game` declares 0.5.
 
 Measured on the Mac mini's host Python 3.15 (`tests/widgets/test_premade_chess.py` checks the bound; these are one
 run of the handler, the person's move and the reply, not the redraw, and not on a phone): Easy at most 0.005 s, Medium
@@ -1053,7 +1054,7 @@ position and four test positions (castling, en passant, promotion, pins), the en
 iPhone at each level (a mate in one, a free queen, its budget with a stand-in clock that stops the search at once),
 the drawing and its labels, the theme tokens, and four taps run through the real runner in the widget lane against
 Hard. Measured on the Mac host only (research/inbound/chess-limits.md): a reply takes up to its budget (Easy 0.25 s,
-Medium 0.5 s, Hard 0.9 s) and the search holds at most about 11 KB of Python objects. Not yet measured (the rest of
+Medium 0.5 s, Hard 0.9 s then; 0.5 s since T-8081) and the search holds at most about 11 KB of Python objects. Not yet measured (the rest of
 T-7004): the widget's peak memory against its limit and the time of one tap on the iOS 26 and iOS 27 Simulators at each
 level, and a game seen on the iPhone 17e Simulator's Home Screen.
 

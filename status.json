@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-11T03:45:40.231601+00:00",
+ "at": "2026-12-11T03:47:50.753972+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[build] T-8089 drop button caps",
-   "model": "opus",
-   "started": "2026-12-11T02:23:45.214Z",
-   "seconds": 4915,
-   "finished": null
-  },
-  {
    "name": "pernille",
    "task": "[build] T-8032 kept file",
    "model": "opus",
    "started": "2026-12-11T02:44:12.762Z",
-   "seconds": 3687,
+   "seconds": 3817,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-7838 replay onto main",
    "model": "opus",
    "started": "2026-12-11T02:50:38.484Z",
-   "seconds": 3301,
+   "seconds": 3432,
    "finished": null
   },
   {
@@ -46,12 +38,36 @@
    "task": "[tools] T-8145 start while merging",
    "model": "opus",
    "started": "2026-12-11T03:44:34.714Z",
-   "seconds": 65,
+   "seconds": 196,
+   "finished": null
+  },
+  {
+   "name": "Explore",
+   "task": "[ops] main vs lanes practices",
+   "model": "",
+   "started": "2026-12-11T03:45:59.704Z",
+   "seconds": 111,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[review] T-8089",
+   "model": "opus",
+   "started": "2026-12-11T03:46:16.802Z",
+   "seconds": 93,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille, Odalys",
+ "who": "Pernille, Idris, Odalys, Explore, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-8089 drop button caps",
+   "model": "opus",
+   "started": "2026-12-11T02:23:45.214Z",
+   "seconds": null,
+   "finished": "2026-12-11T03:45:53.065000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7838 settle onto main",
@@ -75,37 +91,29 @@
    "started": "2026-12-11T02:42:55.586Z",
    "seconds": null,
    "finished": "2026-12-11T02:48:41.638000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-7931",
-   "model": "opus",
-   "started": "2026-12-11T02:26:43.962Z",
-   "seconds": null,
-   "finished": "2026-12-11T02:39:29.028000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 352,
+  "runnable_count": 351,
   "blocked_count": 10
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
+   "pct": 11.0,
    "resets_at": "2026-12-11T02:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T22:41:13.254704-05:00",
+   "read_at": "2026-12-10T22:46:15.500388-05:00",
    "source": "live",
-   "left": 91.0,
+   "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 89.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T22:41:13.254704-05:00",
+   "read_at": "2026-12-10T22:46:15.500388-05:00",
    "source": "live",
    "left": 11.0,
    "left_words": "of your weekly allowance left"
@@ -117,7 +125,7 @@
    "read_at": "2026-12-10T22:21:41.722679-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T22:41:13.254704-05:00"
+  "read_at": "2026-12-10T22:46:15.500388-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -137,7 +145,7 @@
   "week_pct": 126.17,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-11T03:46:00+00:00",
+  "read_at": "2026-12-11T03:48:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -171,7 +179,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -180,14 +188,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T22:44:00-05:00",
+   "at": "2026-12-10T22:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T22:46:00-05:00",
+  "at": "2026-12-10T22:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -204,14 +212,6 @@
  },
  "lanes": [
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-8089 drop button caps",
-   "model": "opus",
-   "since": "2026-12-11T02:23:45.214Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "running",
    "task": "[build] T-8032 kept file",
@@ -220,11 +220,35 @@
    "next": []
   },
   {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-7838 replay onto main",
+   "model": "opus",
+   "since": "2026-12-11T02:50:38.484Z",
+   "next": []
+  },
+  {
    "name": "Odalys",
    "state": "running",
    "task": "[tools] T-8145 start while merging",
    "model": "opus",
    "since": "2026-12-11T03:44:34.714Z",
+   "next": []
+  },
+  {
+   "name": "Explore",
+   "state": "running",
+   "task": "[ops] main vs lanes practices",
+   "model": null,
+   "since": "2026-12-11T03:45:59.704Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[review] T-8089",
+   "model": "opus",
+   "since": "2026-12-11T03:46:16.802Z",
    "next": []
   },
   {
@@ -242,27 +266,10 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, from T-7148 (an Investor...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Let a widget have as many buttons as fit",
-    "m": "opus",
-    "at": "2026-12-11T02:23:45.214Z",
-    "o": "c",
-    "task": "T-8089"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -289,6 +296,22 @@
     "at": "2026-12-11T03:44:34.714Z",
     "o": "c",
     "task": "T-8145"
+   },
+   {
+    "w": "Explore",
+    "k": "ops",
+    "t": "Main vs lanes practices",
+    "at": "2026-12-11T03:45:59.704Z",
+    "o": "c"
+   },
+   {
+    "w": "Maren",
+    "k": "review",
+    "t": "Let a widget have as many buttons as fit",
+    "m": "opus",
+    "at": "2026-12-11T03:46:16.802Z",
+    "o": "c",
+    "task": "T-8089"
    }
   ],
   "src": "plan",
@@ -379,7 +402,7 @@
    }
   ],
   "count": {
-   "next": 352,
+   "next": 351,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -433,17 +456,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-11T03:45:40Z",
+  "at": "2026-12-11T03:47:50Z",
   "s": {
    "T-4186": [
     "mergeq",
     "1st to merge",
-    1796956360231
+    1796956370753
    ],
    "T-4193": [
     "mergeq",
     "2nd to merge",
-    1796959060231
+    1796959070753
    ],
    "T-8089": [
     "mergetest",
@@ -464,7 +487,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-11T03:45:40Z",
+  "at": "2026-12-11T03:47:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -477,12 +500,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 50,
+    "inline": 52,
     "conflicted": null,
     "failed": null,
-    "held": 410,
+    "held": 412,
     "retry": null,
-    "parked": 1915
+    "parked": 1917
    },
    "cur": [],
    "ld": [
@@ -492,12 +515,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-11T03:45:41Z",
-    "ld": 1.5,
+    "at": "2026-12-11T03:47:51Z",
+    "ld": 1.79,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.3,
+     16.6,
      228.3
     ],
     "ss": [
@@ -547,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-11T03:45:40+00:00"
+   "at": "2026-12-11T03:47:50+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-11T03:45:40+00:00"
+   "at": "2026-12-11T03:47:50+00:00"
   }
  },
  "fw": {
-  "at": 1796960676,
+  "at": 1796960803,
   "s": [
    [
     "main",
@@ -612,11 +635,11 @@
    [
     "main",
     "T-8089",
-    "building",
-    1796955807,
+    "review",
+    1796960777,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -675,7 +698,7 @@
   ],
   "mh": [
    1,
-   1796960662,
+   1796960777,
    0
   ],
   "pr": 1,
@@ -1180,7 +1203,7 @@
   "x": [
    "held",
    "T-8101",
-   225,
+   227,
    7
   ],
   "mn": 105
@@ -1193,7 +1216,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-10T22:42:52-05:00"
+   "at": "2026-12-10T22:47:30-05:00"
   },
   {
    "w": "Operator",
@@ -1206,8 +1229,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-11T03:42:01Z",
-  "seconds": 49.0
+  "sent": "2026-12-11T03:47:05Z",
+  "seconds": 22.0
  },
  "inbox": [],
  "trimmed": [
@@ -1223,13 +1246,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 5,
   "lanes": 1,
-  "total": 5,
-  "at": "10:46 PM",
+  "total": 6,
+  "at": "10:48 PM",
   "why": "",
-  "at_iso": "2026-12-11T03:46:00+00:00",
+  "at_iso": "2026-12-11T03:48:00+00:00",
   "started": "8:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 10:48 PM ET</p></section>"
  }
 }

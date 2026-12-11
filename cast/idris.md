@@ -34,7 +34,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine)
 - T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
-- T-8089 12-10: fit rule (44 pt, 12 gap, 16 margin; S4 M10 L25 XL50), Board calendar in AI rules; scratch wt commits fc34403499..2696525d59; needs review (Pernille), Maren to confirm 44/12, seen check needs a real Claude key.
+- T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
 
 - T-8101 12-10: iPhone 16 (393x852) grid not measured; gate held 8 --here tries 10:57 AM-6:59 PM (idle 0-25%). Copy wt at main bb4548cd08, project regenerated, ../T-8101-svg-script.patch applies. Retry after midnight; sim 2AF529A1.
 

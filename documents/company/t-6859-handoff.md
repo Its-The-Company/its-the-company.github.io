@@ -79,6 +79,12 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
 - EditorBench run of AIEditSettingsUITests (item 2), one try with `--local`: exit 75, "the Mac mini's CPU is 1% idle
   (load 10.2)". Nothing ran; no aiedit-* screenshots. Card #442 still open with no comments (last update 12-03).
   No code left for this step; it still needs a quiet window on the mini, or a runner command for EditorBench (Odalys).
+
+## 12-11 attempt (Pernille, T-4186 feature session, 12:10 PM ET)
+
+- EditorBench run of AIEditSettingsUITests (item 2), one try: exit 75, "the Mac mini's CPU is 1% idle, under 40% (load 15.6 1-min, 14.3 5-min; 0 Simulator daemons)". Nothing ran; no aiedit-* screenshots.
+- Card #442: still OPEN, 0 comments, last update 12-03 (checked 12:09 PM ET), so items 1 and 3 stay with the Investors.
+- No code left for this step; it still needs a quiet mini or an EditorBench runner command (Odalys, T-5865).
 {% endraw %}
 
 </div>

@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-5644 (11-23): a slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it). #325 c7582977397.
+- T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
 {% endraw %}
 
 

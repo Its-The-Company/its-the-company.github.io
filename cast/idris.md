@@ -48,7 +48,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo caps rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
 
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
-- T-8084 12-11: branch T-8084-idris 30add9895a (copy T-8084-idris); unit J-...1336 8/8, UI J-...1342 2/2; seen PNGs owed (--here gate held 1:50 PM); review Pernille; Release compile not run. AIEditView (Settings) rows still .textSelection: follow-up.
+- T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
+
+- T-8111 12-11: copy T-4183-idris head 98634db85b; plain menu fixed Setup redraw (106); red at card line 152 (J-...1427); next: run without menu steps. 17e shot owed.
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.

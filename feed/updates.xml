@@ -4,8 +4,15 @@
 <link href="https://its-the-company.github.io/feed/updates.xml" rel="self"/>
 <link href="https://its-the-company.github.io/"/>
 <id>https://its-the-company.github.io/feed/updates.xml</id>
-<updated>2026-12-10T10:31:48-05:00</updated>
+<updated>2026-12-10T23:38:11-05:00</updated>
 <author><name>The Company</name></author>
+<entry>
+<title>Milestone: T-8146: PyBridge.h include guard; the test target now builds with Xcode&#x27;s compile cache fo</title>
+<link href="https://its-the-company.github.io/"/>
+<id>tag:its-the-company.github.io,2026-12-10:event/2026-12-10t23-38-11-05-00-milestone-t-8146-pybridge-h-include-guard-the-te</id>
+<updated>2026-12-10T23:38:11-05:00</updated>
+<summary type="text">T-8146: PyBridge.h include guard; the test target now builds with Xcode&#x27;s compile cache forced on (red at base, green with guard, locally); MacBook switch stays off pending main</summary>
+</entry>
 <entry>
 <title>Decision: T-6962: the Invisible background is its own feature under T-6961 (kept as the umbrella bec</title>
 <link href="https://its-the-company.github.io/"/>
@@ -348,12 +355,5 @@
 <id>tag:its-the-company.github.io,2026-11-28:event/2026-11-28t13-19-17-05-00-decision-t-5983-stopped-not-merged-the-pre-comm</id>
 <updated>2026-11-28T13:19:17-05:00</updated>
 <summary type="text">T-5983 stopped, not merged: the pre-commit test-health hook refused a drift test reading personal_tick.sh as text (T-0848, no reword). Odalys&#x27;s corrected bound (step up to 67 min + tail 99 under the 225 min limit) means a second piece never fits after the 100 min hand-in, so the change would do noth</summary>
-</entry>
-<entry>
-<title>Decision: T-5984 guard refusal (T-0848): Odalys&#x27;s first command (grep -rl across ops/, tools/, tests</title>
-<link href="https://its-the-company.github.io/"/>
-<id>tag:its-the-company.github.io,2026-11-28:event/2026-11-28t12-59-57-05-00-decision-t-5984-guard-refusal-t-0848-odalys-s</id>
-<updated>2026-11-28T12:59:57-05:00</updated>
-<summary type="text">T-5984 guard refusal (T-0848): Odalys&#x27;s first command (grep -rl across ops/, tools/, tests/ plus board grep, git log, uptime) was refused by security-guard as reading a protected secret. Restart once with the effect dropped: no recursive search or read of ops/; named files only; grep only tools/ and</summary>
 </entry>
 </feed>

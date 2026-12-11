@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8076 12-10: personal_land.sh ready rewrites a marker from task/tip/tests/MARK_EXTRA only; any other line (a spare's "slot") must ride MARK_EXTRA or the first wait drops it. Mutate before trusting a green row. A finishing subject must match queue_check LANDED_SUBJ ('T-N Name:') or landed_done never ticks the line (88ef295b46 didn't).
 - T-8085 12-10: a child a loop restarts on a timer keeps the loop alive for ever; gate restarts on a live slot. A running bash loop keeps its old file: loop changes go live at its next start.
 - T-8133 12-10: a draw test needs room for the effect it measures: an unfitted title beside other blocks can't wrap, and a piece alone fills the widget so its frame never grows. Measure the ink, not the frame.
+- T-8126 12-10: to keep one line on one account across accounts, take that lane's own tick lock (state/<x>/tick[-k].lock) with my pid and read the condition again under it. grep -c on a missing file prints nothing, not 0: touch the file a row counts.
 {% endraw %}
 
 

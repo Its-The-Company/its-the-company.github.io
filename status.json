@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-11T02:37:13.043825+00:00",
+ "at": "2026-12-11T02:41:22.734921+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,31 +19,31 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-7838 fix Layers red",
-   "model": "opus",
-   "started": "2026-12-11T01:13:24.591Z",
-   "seconds": 5028,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-8089 drop button caps",
    "model": "opus",
    "started": "2026-12-11T02:23:45.214Z",
-   "seconds": 807,
+   "seconds": 1057,
    "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-7838 fix Layers red",
+   "model": "opus",
+   "started": "2026-12-11T01:13:24.591Z",
+   "seconds": null,
+   "finished": "2026-12-11T02:41:00.833000+00:00"
   },
   {
    "name": "odalys",
    "task": "[review] T-7931",
    "model": "opus",
    "started": "2026-12-11T02:26:43.962Z",
-   "seconds": 629,
-   "finished": null
-  }
- ],
- "who": "Idris x2, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-11T02:39:29.028000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-8081 review fixes",
@@ -59,22 +59,6 @@
    "started": "2026-12-11T02:23:06.188Z",
    "seconds": null,
    "finished": "2026-12-11T02:26:09.945000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-8133",
-   "model": "opus",
-   "started": "2026-12-11T01:13:36.187Z",
-   "seconds": null,
-   "finished": "2026-12-11T02:25:01.553000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[review] T-8081 re-review",
-   "model": "opus",
-   "started": "2026-12-11T02:22:40.855Z",
-   "seconds": null,
-   "finished": "2026-12-11T02:23:11.643000+00:00"
   }
  ],
  "queue": {
@@ -85,21 +69,21 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 45.0,
-   "resets_at": "2026-12-10T21:40:00-05:00",
+   "pct": 0.0,
+   "resets_at": "2026-12-11T02:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T21:35:46.759766-05:00",
+   "read_at": "2026-12-10T21:40:48.629339-05:00",
    "source": "live",
-   "left": 55.0,
+   "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 87.0,
+   "pct": 88.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T21:35:46.759766-05:00",
+   "read_at": "2026-12-10T21:40:48.629339-05:00",
    "source": "live",
-   "left": 13.0,
+   "left": 12.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -109,7 +93,7 @@
    "read_at": "2026-12-10T21:11:47.844315-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T21:35:46.759766-05:00"
+  "read_at": "2026-12-10T21:40:48.629339-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -129,8 +113,20 @@
   "week_pct": 123.34,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-11T02:38:00+00:00",
+  "read_at": "2026-12-11T02:41:00+00:00",
   "running": [
+   {
+    "lane": "b",
+    "task": "T-8126",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Jeremy's account runs reviews Evan's limit holds",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-10T21:38:44-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
    {
     "lane": "b3",
     "task": "T-4193",
@@ -179,7 +175,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T21:38:00-05:00",
+  "at": "2026-12-10T21:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -198,23 +194,23 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-7838 fix Layers red",
+   "task": "[build] T-8089 drop button caps",
    "model": "opus",
-   "since": "2026-12-11T01:13:24.591Z",
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[review] T-7931",
-   "model": "opus",
-   "since": "2026-12-11T02:26:43.962Z",
+   "since": "2026-12-11T02:23:45.214Z",
    "next": []
   },
   {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, from T-2851 and T-0680 (an Investor...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P2, from T-7481: rules/file-guard.sh put back...",
    "model": null,
    "since": null,
    "next": []
@@ -249,29 +245,11 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Open new widgets on Layers in the Builder",
-    "m": "opus",
-    "at": "2026-12-11T01:13:24.591Z",
-    "o": "i",
-    "task": "T-7838"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Let a widget have as many buttons as fit",
     "m": "opus",
     "at": "2026-12-11T02:23:45.214Z",
     "o": "c",
     "task": "T-8089"
-   },
-   {
-    "w": "Odalys",
-    "k": "review",
-    "t": "Add a list block with one row per item",
-    "m": "opus",
-    "at": "2026-12-11T02:26:43.962Z",
-    "o": "c",
-    "task": "T-7931"
    }
   ],
   "src": "plan",
@@ -416,14 +394,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-11T02:37:13Z",
+  "at": "2026-12-11T02:41:22Z",
   "s": {
    "T-4186": [
     "mergeq",
     "1st to merge",
-    1796956333043
+    1796956342734
    ],
-   "T-7838": [
+   "T-8081": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -431,16 +409,16 @@
   },
   "nm": {
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-7838": "Open new widgets on Layers in the Builder"
+   "T-8081": "Cut the wait after every premade tap"
   },
   "wk": {
    "T-4186": "Idris",
-   "T-7838": "Idris",
+   "T-8081": "Idris",
    "T-8134": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-11T02:37:13Z",
+  "at": "2026-12-11T02:41:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -453,12 +431,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
-    "held": 341,
+    "held": 346,
     "retry": null,
-    "parked": 1846
+    "parked": 1851
    },
    "cur": [],
    "ld": [
@@ -468,12 +446,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-11T02:36:49Z",
-    "ld": 4.61,
+    "at": "2026-12-11T02:40:58Z",
+    "ld": 3.94,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.8,
+     16.0,
      228.3
     ],
     "ss": [
@@ -483,17 +461,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-11T02:34:22Z",
-    "ld": 2.1,
+    "at": "2026-12-11T02:39:40Z",
+    "ld": 19.25,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     395.3,
+     396.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -524,15 +501,15 @@
      "open": true
     }
    },
-   "at": "2026-12-11T02:37:13+00:00"
+   "at": "2026-12-11T02:41:22+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-11T02:37:13+00:00"
+   "at": "2026-12-11T02:41:22+00:00"
   }
  },
  "fw": {
-  "at": 1796956602,
+  "at": 1796956725,
   "s": [
    [
     "main",
@@ -558,7 +535,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -598,7 +575,7 @@
       4,
       1796956381,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -611,7 +588,7 @@
     1796955987,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -620,7 +597,7 @@
     1796955988,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1159,7 +1136,7 @@
   "x": [
    "held",
    "T-8101",
-   157,
+   159,
    6
   ],
   "mn": 105
@@ -1173,6 +1150,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-10T21:18:52-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T21:38:44-05:00"
   },
   {
    "w": "Operator",
@@ -1202,13 +1188,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
-  "lanes": 1,
-  "total": 4,
-  "at": "9:38 PM",
+  "main": 1,
+  "lanes": 2,
+  "total": 3,
+  "at": "9:41 PM",
   "why": "",
-  "at_iso": "2026-12-11T02:38:00+00:00",
+  "at_iso": "2026-12-11T02:41:00+00:00",
   "started": "8:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:41 PM ET</p></section>"
  }
 }

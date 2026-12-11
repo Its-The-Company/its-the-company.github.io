@@ -11,6 +11,28 @@ description: "The 12-10 7:45 PM note is replaced. Since then both T-4468 Page sl
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 12-11 3:55-5:50 AM: Pernille's M fixed, Distance still open, the other steps not built
+
+- T-4468 (partial): Pernille's M (record 402d9f1a4b) fixed: the GitHub test waits for the file inline, so an unsaved Return
+  now keeps t4468-github-unsaved and fails with the file's text, the field and the Page's digest. Checks of the committed
+  tree: host 7486/0 (both interpreters); runner build + whole unit target J-20261211-0422-land-chk-a5ab71-3-22dc7f
+  4740 executed, 0 failures; UI PremadePageUITests/GalleryUITests/ExamplesUITests J-20261211-0451-land-chk-a5ab71-1-18e915
+  55 executed, 4 failures, all in GalleryUITests testADotTurnsThePage and testFamilyPagerSwipesAndRemembers (known, T-7754,
+  T-7866; untouched here); PremadePageUITests green, GitHub's diagnostic did not fire.
+- Distance: still not proven. Code read: xc.sh grants location and sets 53.27,-9.05 for every Simulator test run, so the
+  Simulator has a fix; Setup's run is app foreground (DeviceContext.readsLive), location.sample() waits min(10, budget left -
+  2 s) and the run's budget is short; a late fix is dropped (the waiter ended as no_fix) and the picker's fix never reaches
+  SystemLocation.store, so the words stay "no location yet". Not tested: whether a second Setup run would be served by
+  CLLocationManager.location (max_age 120). Next: attach the widget's words after a second draw, or ask whether Distance's
+  Setup should show a distance at all (product question for Ines).
+- Not built, by the recorded decisions (rule 9): T-6820 (Evan's pick A, #325 c7360113379), T-6822/T-6823/T-6824 (T-7105
+  retired WidgetScreen.swift; notes 12-03, 12-04), T-6826/T-6827 (spike T-6825 said no), T-7206 (overtaken by T-7105), T-8111
+  (BuilderMoves.Words.size is DRAFT, not in creative/approved.md), T-5708 (blocked on the Investors' approve card #462).
+  The Operator's brief asked to start T-6822/T-6824 from 82cbc3f3f6 and 2f0debd7f3; those were <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> and the notes say do
+  not restore them, so they were not cherry-picked.
+
+## Earlier handoff (12-11 ~2:50 AM ET, personal/b3)
+
 ## Session 12-11 1:10-3:10 AM: T-4468 still partial (see "This session" below for what holds)
 
 - Shots run on the iPhone 17e (--here, ops/runs/xcodebuild-20261211-014622.log, bundle ops/runs/t4468-shots.xcresult,

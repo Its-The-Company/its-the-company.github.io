@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1000" viewBox="0 0 960 1000" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/widget_python_svg.py (Idris, T-7878, 2026-12-09; T-8088, 2026-12-10). No generated image. -->
+<title id="t">A tap on a widget button on iOS 27: in the widget when the switch is on and the function fits the widget's measured limits, otherwise in pywidget in the background</title>
+<desc id="d">A person taps a button on a pywidget widget on iOS 27. If the switch is off, which is the default and the only setting in App Store builds, iOS wakes pywidget in the background without showing it; pywidget runs the button's Python, writes the new picture, and the widget redraws. If the switch is on, the widget checks three things, by what its own runs measured, when it is drawn: it already runs its own Python in the widget, inside the widget's memory limit; twice its measured tap time is at most 2 seconds (before any tap is measured, its declared time plus its drawing time); and there is enough free memory now, twice what the widget last used. When all three hold, the function runs inside the widget's own small process, which writes the new picture itself. When any fails, the button takes the pywidget path. If memory runs short at the tap itself, the run is refused, the widget shows its badge, and its next drawing uses the pywidget path. iOS stops a widget that goes over its memory limit, about 30 MB on the phone measured. Build 17 on a phone: the memory check made when the widget is drawn asked for twice the widget's whole last run, 18 MB, while the drawing follows that run in the same process, so Python was already loaded and about 15 MB was free; every phone drawing chose pywidget. The check now asks what the tap's own check asks, twice what the run still has to add, about 2 MB, and in the internal build it only records, as the tap's does. Measured, from the touch to the new count in the widget's file: Switch on: in the widget: median 135 ms over 12 taps; Switch off, pywidget closed (cold): median 2441 ms over 6 taps; Switch off, pywidget awake (warm): median 144 ms over 6 taps.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; } .g { font-size: 14px; font-weight: 600; fill: #1e7a3c; } .b { font-size: 14px; font-weight: 600; fill: #2f6fdf; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="1000.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">A TAP ON A WIDGET BUTTON, iOS 27</text>
+<rect x="30.0" y="50.0" width="250.0" height="92.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">A person taps “Add”</text>
+<text x="44.0" y="96.0" class="s">on a pywidget widget</text>
+<text x="44.0" y="114.0" class="s">on the Home Screen</text>
+<line x1="280.0" y1="96.0" x2="326.0" y2="96.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="330.0" y="50.0" width="600.0" height="164.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="344.0" y="74.0" class="h">Is the switch on, and does the function fit the widget?</text>
+<text x="344.0" y="96.0" class="s">Switch: on in every internal TestFlight build (made as the gate build); never the App Store.</text>
+<text x="344.0" y="114.0" class="s">Fits, by what the widget's own runs measured, checked each time it is drawn:</text>
+<text x="344.0" y="132.0" class="s">  1  memory: it already runs in the widget, inside the widget's memory limit</text>
+<text x="344.0" y="150.0" class="s">  2  time: twice its measured tap is at most 2.0 s (before one: declared time + drawing)</text>
+<text x="344.0" y="168.0" class="s">  3  enough free memory now: what the tap's own check asks, 2 x (last run - already loaded)</text>
+<text x="344.0" y="186.0" class="s">                       (internal build: only recorded, as at the tap; Simulator: unknown, passes)</text>
+<line x1="480.0" y1="214.0" x2="250.0" y2="266.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<text x="300.0" y="246.0" class="g">all yes</text>
+<line x1="780.0" y1="214.0" x2="720.0" y2="266.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<text x="770.0" y="246.0" class="b">any no, or switch off</text>
+<rect x="30.0" y="270.0" width="440.0" height="196.0" rx="10" fill="#eef7f0" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="44.0" y="294.0" class="g">In the widget (switch on, it fits)</text>
+<text x="44.0" y="316.0" class="s">The widget's own small process runs the Python:</text>
+<text x="44.0" y="334.0" class="s">the same 2.0 s budget, the same lock, the same allowed modules</text>
+<text x="44.0" y="352.0" class="s">as on iOS 18 to 26 with the lane on.</text>
+<text x="44.0" y="370.0" class="s">It writes the new count and picture, and the widget redraws.</text>
+<text x="44.0" y="388.0" class="s">No app to start, so no app start-up time.</text>
+<text x="44.0" y="406.0" class="s">Memory limit: about 30 MB for the whole widget (one phone),</text>
+<text x="44.0" y="424.0" class="s">so only what fits runs there.</text>
+<rect x="490.0" y="270.0" width="440.0" height="196.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="504.0" y="294.0" class="b">In pywidget, in the background (today)</text>
+<text x="504.0" y="316.0" class="s">iOS starts pywidget, or wakes it if it is still awake,</text>
+<text x="504.0" y="334.0" class="s">without showing it on screen.</text>
+<text x="504.0" y="352.0" class="s">pywidget runs the Python with the app's full memory,</text>
+<text x="504.0" y="370.0" class="s">writes the new count and picture, and the widget redraws.</text>
+<text x="504.0" y="388.0" class="s">A cold start costs the app's start-up time first;</text>
+<text x="504.0" y="406.0" class="s">a tap soon after another finds it awake and is quicker.</text>
+<rect x="30.0" y="490.0" width="900.0" height="92.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="44.0" y="514.0" class="r">If memory runs short at the tap itself</text>
+<text x="44.0" y="536.0" class="s">The widget checks again before running. If there is not enough, nothing runs: the widget shows its badge (“Didn't run”),</text>
+<text x="44.0" y="554.0" class="s">and its next drawing uses the pywidget path. If iOS stops the widget mid-run, the widget is moved to pywidget for good,</text>
+<text x="44.0" y="572.0" class="s">until its script is edited. Nothing a person saved is lost either way.</text>
+<text x="30.0" y="614.0" class="e">BUILD 17 ON A PHONE: WHY DICE AND COIN STILL WENT THROUGH PYWIDGET (T-8088)</text>
+<text x="30.0" y="650.0" class="s">Free when the widget is drawn</text>
+<rect x="250" y="636.0" width="187.5" height="20" rx="4" fill="#5b616b"/>
+<text x="490.0" y="650.0" class="s">15 MB: 23 at rest, less 8 Python still holds from the run just before</text>
+<text x="30.0" y="690.0" class="s">Build 17 asked for</text>
+<rect x="250" y="676.0" width="225.0" height="20" rx="4" fill="#b3261e"/>
+<text x="490.0" y="690.0" class="s">18 MB: 2 x the whole last run (9): short, so pywidget</text>
+<text x="30.0" y="730.0" class="s">The tap's own check asks</text>
+<rect x="250" y="716.0" width="25.0" height="20" rx="4" fill="#1e7a3c"/>
+<text x="490.0" y="730.0" class="s">2 MB: 2 x what the run still adds (9 - 8): fits, so the widget</text>
+<line x1="437.5" y1="630.0" x2="437.5" y2="752.0" stroke="#5b616b" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="30.0" y="776.0" class="s">Worked from the phone figures on file (ADR-007 s3: iPhone 15 at rest, a 9 MB run); the 8 MB still held is an example, not a build 17 reading.</text>
+<text x="30.0" y="794.0" class="s">The Simulator reads its free memory as 0 (unknown) and passes either way, so only a phone could show it.</text>
+<text x="30.0" y="836.0" class="e">MEASURED: FROM THE TOUCH TO THE NEW COUNT IN THE WIDGET'S FILE (MEDIAN, RANGE)</text>
+<text x="30.0" y="873.0" class="s">Switch on: in the widget</text>
+<rect x="300" y="859.0" width="14.5" height="20" rx="4" fill="#1e7a3c"/>
+<line x1="313.2" y1="869.0" x2="325.0" y2="869.0" stroke="#1d1f23" stroke-width="2"/>
+<text x="333.0" y="873.0" class="s">135 ms (123 to 233, 12 taps)</text>
+<text x="30.0" y="903.0" class="s">Switch off, pywidget closed (cold)</text>
+<rect x="300" y="889.0" width="261.4" height="20" rx="4" fill="#2f6fdf"/>
+<line x1="540.3" y1="899.0" x2="700.0" y2="899.0" stroke="#1d1f23" stroke-width="2"/>
+<text x="708.0" y="903.0" class="s">2441 ms (2244 to 3735, 6 taps)</text>
+<text x="30.0" y="933.0" class="s">Switch off, pywidget awake (warm)</text>
+<rect x="300" y="919.0" width="15.4" height="20" rx="4" fill="#2f6fdf"/>
+<line x1="314.1" y1="929.0" x2="324.2" y2="929.0" stroke="#1d1f23" stroke-width="2"/>
+<text x="332.2" y="933.0" class="s">144 ms (132 to 226, 6 taps)</text>
+<text x="30.0" y="960.0" class="s">iPhone 17e Simulator, iOS 27.0, Mac mini, Debug build with the lane compiled in; two runs, 12-09 about 8:00 and 8:36 AM ET, load 5.8 to 11.</text>
+<text x="30.0" y="978.0" class="s">Touch: when XCTest began the synthesized tap.</text>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_button_function_svg.py (Idris, T-7471, 2026-12-08). No generated image. -->
+<title id="t">A Builder Button that runs one of your own functions</title>
+<desc id="d">Left, a Button's open row in the Builder, frame 10: under When pressed, the ready-made actions Refresh (runs in the widget) and Open PyWidget (opens the app), then Your functions in words.py: next_word() and mark_learned(), each saying it runs in PyWidget without opening it, next_word() checked. Middle, words.py, the person's own file beside the widget: next_word and mark_learned are top-level functions taking state and args, so they are listed; shout takes one word, so it is not. Right, what the compiler writes into widget.py for the choice: an action named next_word that calls next_word in words.py, read again at every tap, and a Button that runs it, its face the words Next word. Below, a function renamed or removed: the Button draws its face with no tap, and the Builder marks its layer with a warning sign and says the function is not in the project any more.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 13.5px; font-weight: 600; } .s { font-size: 11.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .m { font-size: 11.5px; font-family: Menlo, monospace; white-space: pre; } .sym { font-size: 16px; fill: #2f6fdf; } .ok { font-size: 15px; font-weight: 700; fill: #2f6fdf; } .g { font-size: 12px; font-weight: 600; fill: #1e7a3c; } .w { font-size: 12px; font-weight: 600; fill: #9a5b00; }</style>
+<rect width="1000" height="640" fill="#ffffff"/>
+<text x="30" y="40" class="big">A Builder Button that runs one of your own functions</text>
+<text x="30" y="68" class="e">THE BUTTON'S ROW, FRAME 10</text>
+<text x="370" y="68" class="e">YOUR FILE, BESIDE THE WIDGET</text>
+<text x="660" y="68" class="e">WHAT THE COMPILER WRITES</text>
+<rect x="30" y="80" width="310" height="392" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="106" class="h">Button: Next</text>
+<text x="44" y="134" class="h">When pressed</text>
+<rect x="40" y="144" width="290" height="44" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="56" y="171" class="sym">↻</text>
+<text x="80" y="163" class="h">Refresh</text>
+<text x="80" y="180" class="s">Runs in the widget: its data is fetched again.</text>
+<rect x="40" y="194" width="290" height="44" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="56" y="221" class="sym">↗</text>
+<text x="80" y="213" class="h">Open PyWidget</text>
+<text x="80" y="230" class="s">Opens the app.</text>
+<text x="44" y="262" class="h">Your functions</text>
+<text x="44" y="280" class="s">in words.py</text>
+<rect x="40" y="288" width="290" height="44" rx="8" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="56" y="315" class="sym">ƒ</text>
+<text x="80" y="307" class="h">next_word()</text>
+<text x="80" y="324" class="s">Runs in PyWidget without opening it.</text>
+<text x="314" y="315" class="ok" text-anchor="end">✓</text>
+<rect x="40" y="338" width="290" height="44" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="56" y="365" class="sym">ƒ</text>
+<text x="80" y="357" class="h">mark_learned()</text>
+<text x="80" y="374" class="s">Runs in PyWidget without opening it.</text>
+<text x="44" y="402" class="s">A widget with one of these buttons is run by</text>
+<text x="44" y="418" class="s">PyWidget, so it updates when PyWidget runs it.</text>
+<text x="44" y="440" class="s">Without Pro (iOS 27): a Pro tag, and the Pro screen.</text>
+<rect x="370" y="80" width="260" height="232" rx="10" fill="#ffffff" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="382" y="102" class="h">words.py</text>
+<text x="382" y="124" class="m" xml:space="preserve">WORDS = ["petrichor", ...]</text>
+<text x="382" y="141" class="m" xml:space="preserve"></text>
+<text x="382" y="158" class="m" xml:space="preserve">def next_word(state, args):</text>
+<text x="382" y="175" class="m" xml:space="preserve">    state["n"] = state.get("n", 0) + 1</text>
+<text x="382" y="192" class="m" xml:space="preserve">    return state</text>
+<text x="382" y="209" class="m" xml:space="preserve"></text>
+<text x="382" y="226" class="m" xml:space="preserve">def mark_learned(state, args):</text>
+<text x="382" y="243" class="m" xml:space="preserve">    ...</text>
+<text x="382" y="260" class="m" xml:space="preserve"></text>
+<text x="382" y="277" class="m" xml:space="preserve">def shout(word):  # not listed:</text>
+<text x="382" y="294" class="m" xml:space="preserve">    ...           # no (state, args)</text>
+<rect x="370" y="326" width="260" height="146" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="382" y="348" class="g">Listed: a top-level</text>
+<text x="382" y="368" class="m" xml:space="preserve">def name(state, args):</text>
+<text x="382" y="390" class="s">in a .py directly in the project's</text>
+<text x="382" y="408" class="s">folder (not widget.py, not sources/);</text>
+<text x="382" y="426" class="s">name: a-z, 0-9 and _, a letter first;</text>
+<text x="382" y="444" class="s">each name once, first file by name.</text>
+<line x1="366" y1="300" x2="344" y2="300" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="660" y="80" width="310" height="300" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="672" y="102" class="h">widget.py (made by the Builder)</text>
+<text x="672" y="124" class="m" xml:space="preserve"># Runs next_word() in words.py</text>
+<text x="672" y="140" class="m" xml:space="preserve">@widget.action('next_word', timeout=1.0)</text>
+<text x="672" y="156" class="m" xml:space="preserve">def run_1(state, args):</text>
+<text x="672" y="172" class="m" xml:space="preserve">    import os</text>
+<text x="672" y="188" class="m" xml:space="preserve">    path = os.path.join(os.path.dirname(</text>
+<text x="672" y="204" class="m" xml:space="preserve">        __file__), 'words.py')</text>
+<text x="672" y="220" class="m" xml:space="preserve">    module = {'__name__': 'words',</text>
+<text x="672" y="236" class="m" xml:space="preserve">              '__file__': path}</text>
+<text x="672" y="252" class="m" xml:space="preserve">    with open(path, 'rb') as source:</text>
+<text x="672" y="268" class="m" xml:space="preserve">        exec(compile(source.read(), path,</text>
+<text x="672" y="284" class="m" xml:space="preserve">                     'exec'), module)</text>
+<text x="672" y="300" class="m" xml:space="preserve">    return module['next_word'](state, args)</text>
+<text x="672" y="316" class="m" xml:space="preserve"></text>
+<text x="672" y="332" class="m" xml:space="preserve">@widget.render</text>
+<text x="672" y="348" class="m" xml:space="preserve">def render(ctx):</text>
+<text x="672" y="364" class="m" xml:space="preserve">    button_1 = ui.Button('next_word', ...)</text>
+<line x1="634" y1="180" x2="656" y2="180" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="660" y="402" class="s">The name and the module go in as constants:</text>
+<text x="660" y="420" class="s">the design holds only the name; the app</text>
+<text x="660" y="438" class="s">gives the compiler {name: module}.</text>
+<text x="660" y="456" class="s">words.py runs fresh at every tap; the view</text>
+<text x="660" y="474" class="s">imports only os, so the tap can run in the widget.</text>
+<text x="30" y="500" class="e">A FUNCTION RENAMED OR REMOVED</text>
+<rect x="30" y="512" width="400" height="50" rx="10" fill="#ffffff" stroke="#9a5b00" stroke-width="1.2"/>
+<text x="46" y="543" class="w">⚠</text>
+<text x="68" y="534" class="h">Button: Next   ·   Runs next_word()</text>
+<text x="68" y="552" class="s">its layer marked; VoiceOver says the function is gone</text>
+<rect x="450" y="512" width="520" height="50" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="464" y="534" class="w">next_word() isn't in this project's code any more.</text>
+<text x="464" y="552" class="s">The Button draws its face with no tap; nothing is declared.</text>
+<text x="30" y="596" class="s">Checked by tests/builder/test_button_functions.py, BuilderButtonFunctionsTests and BuilderButtonFunctionUITests.</text>
+</svg>

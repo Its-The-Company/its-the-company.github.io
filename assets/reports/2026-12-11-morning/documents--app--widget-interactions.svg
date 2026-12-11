@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/widget_interactions_svg.py (Idris, T-6860, 2026-12-02). No generated image. -->
+<title id="t">A widget's four kinds of tap area, what a tap on each sets off, and when tap areas can change</title>
+<desc id="d">On the left, one widget holding six buttons, a toggle, a link and its background, with a key: a button runs code while PyWidget stays shut; a toggle flips at once and then runs code; a link opens PyWidget at one place; the background is one link for the whole widget. In the middle, what a tap sets off. A button or toggle tap: iOS runs that button's action, saying which button and never where, and never a swipe, drag or long press; the widget's code runs, on iOS 18 to 26 inside the widget in 2 seconds and about 11 MB or else PyWidget opens, on iOS 27 in PyWidget out of sight; then iOS draws the widget again, always, not counted in the day's budget, and the new drawing can move tap areas. A link or background tap: PyWidget opens and goes to the page, site or app the link names. On the right, three small widgets in a row, at 9:00, at 9:05 as planned, and after a tap, each with its button in a different place: every drawing has its own tap areas, and a new drawing comes at a time the widget planned ahead or right after a tap. Between drawings a loop can move what you see but not what you can tap. iOS gives a widget none of these: swipe, drag, pinch, long press; where inside a button the finger was; typing, scrolling, sliders; setting brightness, volume or dark mode. At the foot: PyWidget sets no number of buttons and no size; the one-line Lock Screen widget has none, Apple's one limit; Apple's pages name no number and no largest size; buttons and toggles do nothing while the phone is locked; Apple asks for about 5 minutes or more between planned drawings.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="ad08a2c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d08a2c"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="650.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">ONE WIDGET, FOUR KINDS OF TAP AREA</text>
+<text x="340.0" y="34.0" class="e">WHAT A TAP SETS OFF</text>
+<text x="660.0" y="34.0" class="e">WHEN TAP AREAS CAN CHANGE</text>
+<rect x="30.0" y="50.0" width="270.0" height="270.0" rx="30" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<rect x="48.0" y="68.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="102.0" y="68.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="156.0" y="68.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="48.0" y="122.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="102.0" y="122.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="156.0" y="122.0" width="48.0" height="48.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="214.0" y="100.0" class="s">6 buttons,</text>
+<text x="214.0" y="118.0" class="s">any shape</text>
+<rect x="48.0" y="186.0" width="234.0" height="40.0" rx="12" fill="#eaf6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="62.0" y="211.0" class="h">Toggle</text>
+<rect x="232" y="196" width="38" height="20" rx="10" fill="#1e7a3c"/>
+<circle cx="260" cy="206" r="8" fill="#ffffff"/>
+<rect x="48.0" y="240.0" width="110.0" height="62.0" rx="12" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="60.0" y="266.0" class="h">Link</text>
+<text x="60.0" y="286.0" class="s">opens PyWidget</text>
+<text x="170.0" y="264.0" class="s">anywhere else:</text>
+<text x="170.0" y="282.0" class="s">the widget's tap</text>
+<rect x="30.0" y="345.0" width="14.0" height="14.0" rx="4" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="54.0" y="357.0" class="h">Button</text>
+<text x="54.0" y="375.0" class="s">runs code; PyWidget stays shut</text>
+<rect x="30.0" y="391.0" width="14.0" height="14.0" rx="4" fill="#eaf6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="54.0" y="403.0" class="h">Toggle</text>
+<text x="54.0" y="421.0" class="s">flips at once, then runs code</text>
+<rect x="30.0" y="437.0" width="14.0" height="14.0" rx="4" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="54.0" y="449.0" class="h">Link</text>
+<text x="54.0" y="467.0" class="s">opens PyWidget at one place</text>
+<rect x="30.0" y="483.0" width="14.0" height="14.0" rx="4" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<text x="54.0" y="495.0" class="h">Background</text>
+<text x="54.0" y="513.0" class="s">one link for the whole widget</text>
+<rect x="340.0" y="50.0" width="290.0" height="96.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="354.0" y="74.0" class="h">Button or toggle tapped</text>
+<text x="354.0" y="96.0" class="s">iOS runs that button's action.</text>
+<text x="354.0" y="114.0" class="s">It says which button, never where,</text>
+<text x="354.0" y="132.0" class="s">and never a swipe, drag or long press.</text>
+<line x1="485.0" y1="146.0" x2="485.0" y2="170.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="340.0" y="174.0" width="290.0" height="124.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="354.0" y="198.0" class="h">The widget's code runs</text>
+<text x="354.0" y="220.0" class="s">iOS 18 to 26: inside the widget,</text>
+<text x="354.0" y="238.0" class="s">  2 seconds and about 11 MB;</text>
+<text x="354.0" y="256.0" class="s">  if it won't fit, PyWidget opens.</text>
+<text x="354.0" y="274.0" class="s">iOS 27: in PyWidget, out of sight.</text>
+<line x1="485.0" y1="298.0" x2="485.0" y2="322.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="340.0" y="326.0" width="290.0" height="96.0" rx="10" fill="#eaf6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="354.0" y="350.0" class="h">iOS draws the widget again</text>
+<text x="354.0" y="372.0" class="s">Always, after a button or toggle tap,</text>
+<text x="354.0" y="390.0" class="s">and not counted in the day's budget.</text>
+<text x="354.0" y="408.0" class="s">The new drawing can move tap areas.</text>
+<rect x="340.0" y="452.0" width="290.0" height="78.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="354.0" y="476.0" class="h">Link or background tapped</text>
+<text x="354.0" y="498.0" class="s">PyWidget opens, and goes to the page,</text>
+<text x="354.0" y="516.0" class="s">site or app the link names.</text>
+<line x1="300.0" y1="110.0" x2="336.0" y2="98.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<line x1="300.0" y1="280.0" x2="336.0" y2="490.0" stroke="#d08a2c" stroke-width="1.6" marker-end="url(#ad08a2c)"/>
+<rect x="660.0" y="50.0" width="78.0" height="78.0" rx="16" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<rect x="668.0" y="58.0" width="26.0" height="26.0" rx="7" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="699.0" y="146.0" class="s" text-anchor="middle">9:00</text>
+<rect x="756.0" y="50.0" width="78.0" height="78.0" rx="16" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<rect x="800.0" y="94.0" width="26.0" height="26.0" rx="7" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="795.0" y="146.0" class="s" text-anchor="middle">9:05, as planned</text>
+<line x1="740.0" y1="89.0" x2="753.0" y2="89.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="852.0" y="50.0" width="78.0" height="78.0" rx="16" fill="#ffffff" stroke="#1d1f23" stroke-width="1.2"/>
+<rect x="860.0" y="94.0" width="26.0" height="26.0" rx="7" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="896.0" y="58.0" width="26.0" height="26.0" rx="7" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="891.0" y="146.0" class="s" text-anchor="middle">after a tap</text>
+<line x1="836.0" y1="89.0" x2="849.0" y2="89.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<text x="660.0" y="176.0" class="s">Every drawing has its own tap areas.</text>
+<text x="660.0" y="194.0" class="s">A new drawing comes at a time the widget</text>
+<text x="660.0" y="212.0" class="s">planned ahead, or right after a tap.</text>
+<rect x="660.0" y="236.0" width="270.0" height="96.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="674.0" y="260.0" class="h">Between drawings</text>
+<text x="674.0" y="282.0" class="s">A loop can move what you see,</text>
+<text x="674.0" y="300.0" class="s">but not what you can tap: the</text>
+<text x="674.0" y="318.0" class="s">tap areas stay where they were drawn.</text>
+<rect x="660.0" y="356.0" width="270.0" height="146.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="674.0" y="380.0" class="r">iOS gives a widget none of these</text>
+<text x="674.0" y="402.0" class="s">Swipe, drag, pinch, long press</text>
+<text x="674.0" y="420.0" class="s">Where inside a button the finger was</text>
+<text x="674.0" y="438.0" class="s">Typing, scrolling, sliders</text>
+<text x="674.0" y="456.0" class="s">Setting brightness, volume, dark mode</text>
+<text x="674.0" y="474.0" class="s">Some have a way round: see the page.</text>
+<text x="30.0" y="572.0" class="s">PyWidget sets no number of buttons and no size (T-8089); the one-line Lock Screen widget has none, Apple's one limit.</text>
+<text x="30.0" y="592.0" class="s">Apple's pages name no number and no largest size: a button is any shape the layout draws, up to the whole widget.</text>
+<text x="30.0" y="612.0" class="s">Buttons and toggles do nothing while the phone is locked. Planned drawings: Apple asks for about 5 minutes or more between them.</text>
+</svg>

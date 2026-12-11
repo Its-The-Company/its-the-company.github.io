@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="698" height="960" viewBox="0 0 698 960" role="img">
+  <!-- Drawn as code by documents/app/widget_buttons_fast_svg.py (Pernille, T-8081, 2026-12-10). No generated image. -->
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:12px;font-weight:600}.n{font-size:11px;font-weight:600}.r{font-size:10px}.s{font-size:9px;fill:#5b616b}.c{font-size:9px;fill:#2f6fdf}.l{font-size:11px;font-weight:700;fill:#2f6fdf}.e{font-size:9.5px;font-weight:600;fill:#c0362c}.bad{font-size:10.5px;font-weight:600;fill:#c0362c}.ok{font-size:11px;font-weight:600;fill:#2e7d4f}.okb{font-size:9.5px;fill:#2e7d4f}.bb{font-size:9.5px;fill:#2f6fdf}.g{font-size:8px;fill:#5b616b}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="32.0" class="t">The fast path: a tap that runs inside the widget (iOS 27)</text>
+<text x="24.0" y="52.0" class="s">WidgetPython.whyNot's checks, in order. Rules a, m and b are FunctionPlace.miss, which the Builder's Where It Runs line reads too.</text>
+<text x="24.0" y="68.0" class="s">documents/app/widget-buttons.md, “The fast path”. Checked on the host by pywidget/tests/widgets/test_fast_taps.py.</text>
+<rect x="24.0" y="96.0" width="410.0" height="30.0" rx="15.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="229.0" y="115.0" class="n" text-anchor="middle">A tap on a Button that runs a function</text>
+<line x1="229.0" y1="126.0" x2="229.0" y2="142.0" stroke="#5b616b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="144.0" width="410.0" height="46.0" rx="8.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="54.0" y="163.0" class="r">Not set to “Always run in PyWidget”</text>
+<text x="54.0" y="180.0" class="s">the person's own choice</text>
+<line x1="434.0" y1="167.0" x2="502.0" y2="167.0" stroke="#c0362c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="444.0" y="162.0" class="e">no</text>
+<line x1="229.0" y1="190.0" x2="229.0" y2="206.0" stroke="#5b616b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="208.0" width="410.0" height="46.0" rx="8.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="36.0" y="227.0" class="l">a</text>
+<text x="54.0" y="227.0" class="r">In the widget lane: imports only what a widget may load, its run measured</text>
+<text x="54.0" y="244.0" class="c">PyWidget's code sets: the imports</text>
+<line x1="434.0" y1="231.0" x2="502.0" y2="231.0" stroke="#c0362c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="444.0" y="226.0" class="e">no</text>
+<line x1="229.0" y1="254.0" x2="229.0" y2="270.0" stroke="#5b616b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="272.0" width="410.0" height="46.0" rx="8.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="36.0" y="291.0" class="l">m</text>
+<text x="54.0" y="291.0" class="r">No tap of it ended timeout, stuck or killed since its code changed</text>
+<text x="54.0" y="308.0" class="c">PyWidget's code sets: how long the tap's work takes</text>
+<line x1="434.0" y1="295.0" x2="502.0" y2="295.0" stroke="#c0362c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="444.0" y="290.0" class="e">no</text>
+<line x1="229.0" y1="318.0" x2="229.0" y2="334.0" stroke="#5b616b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="336.0" width="410.0" height="46.0" rx="8.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="36.0" y="355.0" class="l">b</text>
+<text x="54.0" y="355.0" class="r">First tap: declared timeout + T ≤ 2.0 s. Then: 2 × its measured tap ≤ 2.0 s</text>
+<text x="54.0" y="372.0" class="c">PyWidget's code sets: the timeout, the tap's work</text>
+<line x1="434.0" y1="359.0" x2="502.0" y2="359.0" stroke="#c0362c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="444.0" y="354.0" class="e">no</text>
+<line x1="229.0" y1="382.0" x2="229.0" y2="398.0" stroke="#5b616b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="400.0" width="410.0" height="46.0" rx="8.0" fill="#f4f2ee" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="36.0" y="419.0" class="l">c</text>
+<text x="54.0" y="419.0" class="r">Memory now: free at least what the tap's own guard asks (T-8088)</text>
+<text x="54.0" y="436.0" class="c">PyWidget's code sets: the run's memory</text>
+<line x1="434.0" y1="423.0" x2="502.0" y2="423.0" stroke="#c0362c" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="444.0" y="418.0" class="e">no</text>
+<line x1="229.0" y1="446.0" x2="229.0" y2="462.0" stroke="#2e7d4f" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="24.0" y="464.0" width="410.0" height="50.0" rx="10.0" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="1.6"/>
+<text x="38.0" y="484.0" class="ok">Runs inside the widget</text>
+<text x="38.0" y="501.0" class="s">Dice and coin on the Simulator: about 0.6 s from the touch to the new drawing</text>
+<rect x="504.0" y="140.0" width="170.0" height="310.0" rx="10.0" fill="#fbeceb" stroke="#c0362c" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="516.0" y="166.0" class="bad">Wakes PyWidget in</text>
+<text x="516.0" y="182.0" class="bad">the background, runs</text>
+<text x="516.0" y="198.0" class="bad">it there, and the</text>
+<text x="516.0" y="214.0" class="bad">widget draws again.</text>
+<text x="516.0" y="230.0" class="s"></text>
+<text x="516.0" y="246.0" class="s">A cold start was 2.4</text>
+<text x="516.0" y="262.0" class="s">to 3.0 s of a 2.7 to</text>
+<text x="516.0" y="278.0" class="s">3.5 s tap on the</text>
+<text x="516.0" y="294.0" class="s">Simulator (T-7073).</text>
+<text x="24.0" y="558.0" class="h">Before a function's first measured tap: its timeout + T must fit 2.0 s</text>
+<text x="24.0" y="574.0" class="s">T is the widget's own measured run (no tap): milliseconds on the Mac, more on a phone</text>
+<text x="24.0" y="612.0" class="r">A new Builder widget (T-8081)</text>
+<rect x="234.0" y="598.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="598.0" width="150.0" height="20.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="240.0" y="612.0" class="bb">timeout 1.0 s (was 2.0)</text>
+<text x="390.0" y="612.0" class="okb">T up to 1.0 s</text>
+<text x="24.0" y="652.0" class="r">Edit with AI's rule and example</text>
+<rect x="234.0" y="638.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="638.0" width="75.0" height="20.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="240.0" y="652.0" class="bb">timeout 0.5 s</text>
+<text x="315.0" y="652.0" class="okb">T up to 1.5 s</text>
+<text x="24.0" y="692.0" class="r">Dice, Dot, Tic-tac-toe</text>
+<rect x="234.0" y="678.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="678.0" width="75.0" height="20.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="240.0" y="692.0" class="bb">timeout 0.5 s</text>
+<text x="315.0" y="692.0" class="okb">T up to 1.5 s</text>
+<text x="24.0" y="732.0" class="r">Checkers</text>
+<rect x="234.0" y="718.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="718.0" width="150.0" height="20.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="240.0" y="732.0" class="bb">timeout 1.0 s</text>
+<text x="390.0" y="732.0" class="okb">T up to 1.0 s</text>
+<text x="24.0" y="772.0" class="r">Chess move (T-8081)</text>
+<text x="24.0" y="786.0" class="s">Hard's reply 0.5 s, was 0.9</text>
+<rect x="234.0" y="758.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="758.0" width="150.0" height="20.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="240.0" y="772.0" class="bb">timeout 1.0 s (was 1.5)</text>
+<text x="390.0" y="772.0" class="okb">T up to 1.0 s</text>
+<text x="24.0" y="812.0" class="r">Online taps (match_*)</text>
+<text x="24.0" y="826.0" class="s">they wait on the network</text>
+<rect x="234.0" y="798.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="798.0" width="300.0" height="20.0" rx="4.0" fill="#fbeceb" stroke="#c0362c" stroke-width="1.2"/>
+<text x="240.0" y="812.0" class="e">timeout 5.0 s</text>
+<text x="542.0" y="812.0" class="e">no room</text>
+<text x="24.0" y="852.0" class="r">@widget.action default</text>
+<text x="24.0" y="866.0" class="s">first tap always in PyWidget</text>
+<rect x="234.0" y="838.0" width="300.0" height="20.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="234.0" y="838.0" width="300.0" height="20.0" rx="4.0" fill="#fbeceb" stroke="#c0362c" stroke-width="1.2"/>
+<text x="240.0" y="852.0" class="e">timeout 2.0 s</text>
+<text x="542.0" y="852.0" class="e">no room</text>
+<line x1="234.0" y1="880.0" x2="534.0" y2="880.0" stroke="#5b616b" stroke-width="1"/>
+<text x="234.0" y="894.0" class="g" text-anchor="middle">0.0 s</text>
+<text x="309.0" y="894.0" class="g" text-anchor="middle">0.5 s</text>
+<text x="384.0" y="894.0" class="g" text-anchor="middle">1.0 s</text>
+<text x="459.0" y="894.0" class="g" text-anchor="middle">1.5 s</text>
+<text x="534.0" y="894.0" class="g" text-anchor="middle">2.0 s</text>
+<text x="24.0" y="916.0" class="s">After it: twice the tap's measured run must fit 2.0 s, so a tap whose run takes over 1.0 s goes to PyWidget.</text>
+<text x="24.0" y="930.0" class="s">A Hard chess reply ran up to 0.93 to 1.0 s on the Mac before T-8081, 0.55 to 0.60 s after.</text>
+</svg>

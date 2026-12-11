@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="994" height="476" viewBox="0 0 994 476" role="img">
+  <!-- Drawn as code by documents/app/widget_buttons_instant_svg.py (Maren, T-7406, 2026-12-11). No generated image. -->
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.r{font-size:10px}.s{font-size:9px;fill:#5b616b}.e{font-size:9.5px;font-weight:600;fill:#c0362c}.bad{font-size:10.5px;font-weight:600;fill:#c0362c}.okb{font-size:9.5px;fill:#2e7d4f}.bb{font-size:9.5px;fill:#1d1f23}.g{font-size:8px;fill:#5b616b}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="32.0" class="t">Instant feedback: what a tap shows before its code has run</text>
+<text x="24.0" y="52.0" class="s">One row per kind of tap, from the touch (0) to the new drawing. Grey: the view the widget marked, in iOS's own pending look (not yet seen</text>
+<text x="24.0" y="66.0" class="s">on a Home Screen; build list step 1). Green: the new drawing. Blue: a switch iOS has already flipped. documents/app/widget-buttons.md, “Instant feedback (T-7406 fix 2)”.</text>
+<text x="24.0" y="114.0" class="r">A rules tap: Add 1, On and off, Next</text>
+<text x="24.0" y="128.0" class="s">expected, not yet seen: rules 1.7 to 2.9 ms (T-6888 test); a</text>
+<text x="24.0" y="140.0" class="s">Python tap's perform() to drawing in the widget 74 and 85 ms</text>
+<text x="24.0" y="152.0" class="s">(L2b)</text>
+<rect x="324.0" y="100.0" width="460.0" height="26.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="324.0" y="100.0" width="11.2" height="26.0" rx="4.0" fill="#e8f4ec" stroke="#2e7d4f" stroke-width="1.2"/>
+<text x="345.2" y="117.0" class="okb">new drawing: the new value itself, about 0.1 s (expected)</text>
+<line x1="324.0" y1="96.0" x2="324.0" y2="130.0" stroke="#1d1f23" stroke-width="2.0"/>
+<text x="24.0" y="176.0" class="r">Python inside the widget (fast path)</text>
+<text x="24.0" y="190.0" class="s">Dice and coin, Simulator: about 0.6 s touch to drawing</text>
+<text x="24.0" y="202.0" class="s">(T-8081)</text>
+<rect x="324.0" y="162.0" width="460.0" height="26.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="324.0" y="162.0" width="78.9" height="26.0" rx="4.0" fill="#e3e5e9" stroke="#5b616b" stroke-width="1.2"/>
+<text x="412.9" y="179.0" class="bb">the marked view in iOS's pending look</text>
+<line x1="402.9" y1="159.0" x2="402.9" y2="191.0" stroke="#2e7d4f" stroke-width="2.2"/>
+<text x="398.9" y="202.0" class="okb" text-anchor="end">new drawing</text>
+<line x1="324.0" y1="158.0" x2="324.0" y2="192.0" stroke="#1d1f23" stroke-width="2.0"/>
+<text x="24.0" y="238.0" class="r">Python in PyWidget, woken in the background</text>
+<text x="24.0" y="252.0" class="s">the refresh glyph, first and online taps; cold tap 2.7 to 3.5</text>
+<text x="24.0" y="264.0" class="s">s, 27.0 Simulator (T-7073)</text>
+<rect x="324.0" y="224.0" width="460.0" height="26.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="324.0" y="224.0" width="354.9" height="26.0" rx="4.0" fill="#e3e5e9" stroke="#5b616b" stroke-width="1.2"/>
+<rect x="678.9" y="224.0" width="105.1" height="26.0" rx="0.0" fill="#e3e5e9" stroke="#5b616b" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="332.0" y="241.0" class="bb">the marked view in iOS's pending look</text>
+<line x1="784.0" y1="221.0" x2="784.0" y2="253.0" stroke="#2e7d4f" stroke-width="2.2"/>
+<text x="780.0" y="264.0" class="okb" text-anchor="end">new drawing</text>
+<line x1="324.0" y1="220.0" x2="324.0" y2="254.0" stroke="#1d1f23" stroke-width="2.0"/>
+<text x="24.0" y="300.0" class="r">A Toggle (proposal: needs ADR-011 s7 changed)</text>
+<text x="24.0" y="314.0" class="s">iOS flips the switch at the touch (Apple); the redraw draws</text>
+<text x="24.0" y="326.0" class="s">state.json's value</text>
+<rect x="324.0" y="286.0" width="460.0" height="26.0" rx="4.0" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="324.0" y="286.0" width="9.7" height="26.0" rx="4.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.2"/>
+<rect x="333.7" y="286.0" width="450.3" height="26.0" rx="0.0" fill="#dfe8fa" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="332.0" y="303.0" class="bb">the switch already flipped, until the redraw: 0.1 s for a rules toggle, up to 3.5 s for a Python one</text>
+<text x="324.0" y="326.0" class="e">At the redraw: the state changed, it stays; the state did not change, it flips back, with the red mark.</text>
+<line x1="324.0" y1="282.0" x2="324.0" y2="316.0" stroke="#1d1f23" stroke-width="2.0"/>
+<line x1="324.0" y1="340.0" x2="784.0" y2="340.0" stroke="#5b616b" stroke-width="1.0"/>
+<line x1="324.0" y1="340.0" x2="324.0" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="324.0" y="355.0" class="g" text-anchor="middle">0.0 s</text>
+<line x1="389.7" y1="340.0" x2="389.7" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="389.7" y="355.0" class="g" text-anchor="middle">0.5 s</text>
+<line x1="455.4" y1="340.0" x2="455.4" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="455.4" y="355.0" class="g" text-anchor="middle">1.0 s</text>
+<line x1="521.1" y1="340.0" x2="521.1" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="521.1" y="355.0" class="g" text-anchor="middle">1.5 s</text>
+<line x1="586.9" y1="340.0" x2="586.9" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="586.9" y="355.0" class="g" text-anchor="middle">2.0 s</text>
+<line x1="652.6" y1="340.0" x2="652.6" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="652.6" y="355.0" class="g" text-anchor="middle">2.5 s</text>
+<line x1="718.3" y1="340.0" x2="718.3" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="718.3" y="355.0" class="g" text-anchor="middle">3.0 s</text>
+<line x1="784.0" y1="340.0" x2="784.0" y2="344.0" stroke="#5b616b" stroke-width="1.0"/>
+<text x="784.0" y="355.0" class="g" text-anchor="middle">3.5 s</text>
+<text x="324.0" y="368.0" class="s">0 = the touch. At the touch, every button also gets iOS's own brief press response (Apple: it does not stay pressed).</text>
+<rect x="24.0" y="390.0" width="946.0" height="62.0" rx="8.0" fill="#fbeceb" stroke="#c0362c" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="36.0" y="408.0" class="bad">When the run fails, is turned away, or changes something else</text>
+<text x="36.0" y="424.0" class="r">The pending look ends at the redraw, which draws what state.json and the run say: the last good drawing and the widget's red mark,</text>
+<text x="36.0" y="439.0" class="r">VoiceOver “Didn't run. Try again, or open PyWidget.” Nothing new is drawn for this: the mark and its words are the ones a turned-away tap has today.</text>
+</svg>

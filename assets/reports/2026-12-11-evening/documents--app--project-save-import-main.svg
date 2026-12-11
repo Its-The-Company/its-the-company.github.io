@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-6764 (2026-12-02); console words T-0866 (2026-12-11, T-8095 copy). No generated image. -->
+  <title id="t">When a project file imports main: a helper in the project, the widget's folder on the Home Screen, and the console line</title>
+  <desc id="d">Left: a project with weather.py, the widget's script, and helper.py, which says from main import word. In the project, main is the project's own main.py. Middle: the widget's folder on the Home Screen. A send puts weather.py there under the name main.py and helper.py beside it, so main there is the widget's own script, not the project's main.py. Right: after a send that wrote the widget, the app reads the python files left in the folder, skips comments and strings, finds the first import main with its file and line, and the console says it once until it changes. The send itself stands; the widget keeps its last picture. A widget whose own file is main.py says nothing.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .c { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .q { font-size: 11px; fill: #4a4f57; }
+    .box { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .file { fill: #f2f4f7; stroke: #c3c8cf; stroke-width: 1; }
+    .bad { fill: #fdecec; stroke: #c53030; stroke-width: 2; }
+    .say { fill: #fff6e0; stroke: #b7791f; stroke-width: 2; }
+    .ok { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect x="0" y="0" width="760" height="420" fill="#f7f7f8"/>
+
+  <!-- the project -->
+  <text class="h" x="110" y="30" text-anchor="middle">In the project</text>
+  <text class="s" x="110" y="48" text-anchor="middle">main means main.py</text>
+  <rect class="box" x="16" y="62" width="188" height="200" rx="12"/>
+  <rect class="file" x="28" y="76" width="164" height="38" rx="8"/>
+  <text class="c" x="40" y="99">main.py</text>
+  <rect class="file" x="28" y="122" width="164" height="38" rx="8"/>
+  <text class="c" x="40" y="145">weather.py</text>
+  <text class="q" x="120" y="145">the widget</text>
+  <rect class="bad" x="28" y="168" width="164" height="78" rx="8"/>
+  <text class="c" x="40" y="190">helper.py</text>
+  <text class="c" x="40" y="212" style="font-weight:400">from main import word</text>
+  <text class="q" x="40" y="232">line 2, as the editor shows it</text>
+
+  <!-- send -->
+  <path class="line" d="M206,160 H262" marker-end="url(#a)"/>
+  <text class="q" x="234" y="150" text-anchor="middle">send</text>
+
+  <!-- the widget's folder -->
+  <text class="h" x="360" y="30" text-anchor="middle">On the Home Screen</text>
+  <text class="s" x="360" y="48" text-anchor="middle">main means the widget's script</text>
+  <rect class="box" x="266" y="62" width="188" height="200" rx="12"/>
+  <text class="s" x="278" y="84">widgets/weather/</text>
+  <rect class="ok" x="278" y="94" width="164" height="38" rx="8"/>
+  <text class="c" x="290" y="117">main.py</text>
+  <text class="q" x="368" y="117">= weather.py</text>
+  <rect class="bad" x="278" y="168" width="164" height="78" rx="8"/>
+  <text class="c" x="290" y="190">helper.py</text>
+  <text class="c" x="290" y="212" style="font-weight:400">from main import word</text>
+  <text class="q" x="290" y="232">gets weather.py back</text>
+
+  <!-- scan -->
+  <path class="line" d="M456,160 H512" marker-end="url(#a)"/>
+  <text class="q" x="484" y="150" text-anchor="middle">scan</text>
+
+  <!-- the scan -->
+  <text class="h" x="632" y="30" text-anchor="middle">Right after the send</text>
+  <text class="s" x="632" y="48" text-anchor="middle">only if it wrote the widget</text>
+  <rect class="box" x="516" y="62" width="232" height="200" rx="12"/>
+  <text class="b" x="528" y="86">Reads the .py files left there:</text>
+  <text class="s" x="528" y="108">- in path order, first hit wins</text>
+  <text class="s" x="528" y="126">- comments and strings skipped</text>
+  <text class="s" x="528" y="144">- not hidden names, __pycache__</text>
+  <text class="s" x="528" y="162">- not a file over the send's limit</text>
+  <text class="s" x="528" y="186">Hits: import main, import a, main,</text>
+  <text class="s" x="528" y="204">from main import x, import main.x</text>
+  <text class="s" x="528" y="226">Not: from x import main,</text>
+  <text class="s" x="528" y="244">from . import main, yield from main</text>
+
+  <!-- console -->
+  <path class="line" d="M632,264 V300" marker-end="url(#a)"/>
+  <rect class="say" x="296" y="304" width="452" height="84" rx="10"/>
+  <text class="h" x="312" y="326">Console, once until it changes</text>
+  <text class="b" x="312" y="346">helper.py, line 2, imports main. A widget can’t import main.py,</text>
+  <text class="b" x="312" y="362">so weather.py's widget keeps its last picture. Move the code it</text>
+  <text class="b" x="312" y="378">uses from main.py to another file, and import that file instead.</text>
+
+  <rect class="ok" x="16" y="304" width="252" height="72" rx="10"/>
+  <text class="h" x="32" y="326">The send stands</text>
+  <text class="s" x="32" y="346">Both files still go; the widget keeps its</text>
+  <text class="s" x="32" y="362">last picture. Own file main.py: no line.</text>
+  <text class="q" x="16" y="408">A dynamic import (importlib, __import__) is not seen.</text>
+</svg>

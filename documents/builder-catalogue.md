@@ -536,15 +536,21 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ### A Value's data menu and Connect a data file
 
-- **What it holds:** a Value's data menu lists the values grouped under the data function that gives them, each with
-  its saved sample beside it, then **Connect another data file…**, which opens a sheet: the project's data files not
-  yet connected, or a new data file by name (**Make and connect**). Connecting runs the function once to learn its
-  values and keep a sample, so the canvas draws at once with no network.
-- **Solutions considered:** ADR-008 section 10's "Use this file as a block" on a `.py` file; the connect sheet from the
-  Value (chosen, frame 28, the least that does the job until Maren redraws it). Every data function also has a **Test**
-  button and a saved sample (T-6081).
-- **Status:** **works in the Simulator.** BuilderAddConnectUITests passed (12-08).
-- **Evidence:** documents/app/builder-canvas.md, "Connect a data file"; ADR-008 section 10.
+- **What it holds:** a Value's data menu lists the values in groups headed by their data file (the function at the
+  right), each with its saved sample beside it, then **Connect another data file…**, which opens a sheet of three
+  steps: the file (a project's data file not yet connected, or a new one by name with **Make Data File**); its
+  function, `read()` chosen by default, with **Run Test**, which writes nothing; and its values, each named or left
+  out. **Connect n Values** writes the sample, the project file's source and the binds in one step, and the Value
+  shows the first used value at once with no network; a function that raises is refused and nothing is written.
+- **Solutions considered:** ADR-008 section 10's "Use this file as a block" on a `.py` file; one connect sheet from the
+  Value that connected at once (T-7800, frame 28, the least that did the job); Maren's three steps (frames 33 to 39,
+  chosen and built by T-7801). Every data function also has a **Test** button and a saved sample (T-6081).
+- **Status:** **works in the Simulator.** BuilderAddConnectUITests passed (12-08); T-7801's three steps on 12-11:
+  BuilderConnectStepsUITests (broken.py refused, read() chosen first, streak left out, Connect 3 Values, the Value
+  showing learned 12 under progress.py's heading), BuilderAddConnectUITests and BuilderAddConnectTests, 17 tests green
+  (J-20261211-1616-land-chk-a5ab71-3-5909aa). The 2-second Connected note is not seen by a UI test yet.
+- **Evidence:** documents/app/builder-blocks.md, "A data file as a block: Connect a data file";
+  documents/app/builder-canvas.md, "Connect a data file"; ADR-008 section 10.
 - **Board lines:** T-7800, T-7801, T-6081.
 
 ### Ready-made data and built-in components

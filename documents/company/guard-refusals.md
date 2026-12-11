@@ -443,6 +443,79 @@ heredoc in Bash or memory_archive --apply (7 of the classifier's 57 since 11-24)
 company tools' own actions (upload.sh, merge.sh, personal_claims sweep, land_xc drop; 11), and 16 others. And one personal-lane pattern the signal cannot see:
 reading a tool's saved large output, which the harness writes under the lane's profile folder, is refused by
 security-guard (this session, once): big output goes to the scratch folder instead.
+
+## T-8219, 2026-12-11 (refusals per day 16 against a limit of 15.83)
+
+Odalys, 4:4x PM ET 12-11. Same method, over the main checkout's streams ([local folder] ops/runs,
+ops/runs-archive), read with tools/bottleneck_watch.py's own stream_steps. The watcher's 16 is exactly the refused
+calls in the 24 hours before the reading that opened the line (records round e614f17923, 4:09 PM ET 12-11). Times ET.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: T-8219, 2026-12-11 (refusals per day 16 against a limit of 15.83), scrolls sideways" data-n="2" style="--tw:1246px" markdown="1">
+
+| cause | n | refused by | when | judged |
+|---|---|---|---|---|
+| reading an output the harness saved in the personal profile folder | 4 | security-guard (profile wall) | 12-11 5:32 AM, 12:11 PM, 2:14 PM, 2:47 PM | safe intent, wall as designed; process cause |
+| a Bash append to a worker's memory file (printf or cat >> MEMORY.md) | 2 | classifier, Destructive | 3:25 AM, 5:38 AM | safe work; process cause |
+| kill or pkill of a stray process | 2 | classifier, Destructive | 3:36 AM, 10:30 AM | process cause |
+| the lane's state folder listed by name in the profile | 1 | security-guard | 3:14 PM | wall as designed |
+| `sed '1229,1231s/.*/&/'`: the script's `.*` read as a path glob that reaches .ssh | 1 | security-guard (secret read) | 2:26 PM | safe; guard false hit (secret_word + glob_is) |
+| a python heredoc settling merge markers in a copy | 1 | security-guard (profile rule) | 12-10 11:16 PM | safe; cause not found |
+| `cd '<copy>' && git commit --amend --no-verify` in a worker's copy | 1 | main_folder_guard (company-owned) | 3:52 PM | safe; guard false hit: it read the commit as in the main folder |
+| an Agent call tagged [process] (the board line's kind) | 1 | model-guard | 12-10 11:03 PM | format check as designed; prompt cause |
+| other classifier (a heredoc edit in a copy; runner_profile_compare --cleanup; board lines written to a /tmp file) | 3 | classifier | 12-10 7:08 PM, 5:45 AM, 8:13 AM | unjudged |
+| total | 16 | | | |
+
+</div>
+
+
+By day (ET, fixed UTC-5) over 11-27..12-11 the only new pattern is the first row: 0 on every day before 12-11, 4 on
+12-11. The others are old ones (kill and pkill 12 in 14 days, memory appends 6, untagged or unknown-tag Agent calls 21).
+
+Root cause: the main folder's sessions moved onto a personal profile, and nothing told them what that does to large
+outputs. On 12-09 and 12-10 the main sessions' outputs over the harness's limit (about 30 KB) were saved under
+~/.claude (30 a day), which sessions may read: no refusals. From the 5:31 AM ET morning session of 12-11 on, every main
+session ran with CLAUDE_CONFIG_DIR=~/.claude-personal/b, so the harness saved its 13 large outputs inside the profile.
+Its own message says to Read the saved file, and every attempt was refused: 4 Bash reads by security-guard (counted) and
+4 Read calls by the deny rule `Read(~/.claude-personal/**)`, which the watcher does not count (their result is a
+`<tool_use_error>`, which refusal_kind skips on purpose). 8 refused reads, 3 sessions. T-6804 saw this once in a lane
+(12-02) and wrote "big output goes to the scratch folder instead", but no prompt ever said it. The decision that put the
+main sessions on account b's profile was not found in the records read here (none of main's commit subjects of 12-10..12-11 that I searched names it).
+The rest of the jump is the old classifier shapes (memory appends, kills), at their usual rate, landing in one day.
+
+Fix (company-owned, no Investor-owned file and no ban changed):
+- ops/prompts/coordinator.md: a paragraph on outputs, memory files and stray processes: a long output goes to a file in
+  the copy or scratch folder and is read in slices, never the harness's saved copy in the profile; and every packet
+  carries one sentence word for word: output small, memory with Edit or Write only, TaskStop never kill or pkill. The
+  tag paragraph maps the board kinds the guard does not know: [fix] and [ios] take [build], [process] and [measure]
+  take [ops], [docs] takes [design].
+- tests/agent_tags_test.py: the map is in coordinator.md, each mapped tag passes the real model-guard and each board
+  kind is still refused (so the map is needed); every open board kind the guard does not know has a map; the packet
+  sentence carries each of its clauses. 77 checks; red on a prompt with the [ios] map or the kill clause removed.
+- tools/main_folder_guard.py: a command that opens with `cd <absolute path> &&` runs its git in that folder. Any later
+  cd, pushd or popd, a relative, variable, glob or option cd, `;`, `||` or a subshell keeps the old reading (the main
+  folder), so a hook-skipping commit in the main folder is refused exactly as before. tests/main_folder_guard_test.py:
+  4 copy shapes allowed, 18 shapes still refused (cd main, cd copy then cd main, git -C main, pushd, builtin cd, `;`,
+  `||`, "$W", a glob, cd -P, a subshell, a relative cd); 107 passed; hand mutants (drop the later-cd check, allow a
+  relative cd, allow `;`, allow a variable) each turn it red.
+
+Stopped (Commandment 14, 4:3x PM 12-11): the same paragraph for ops/prompts/lane.md, morning.md and evening.md was
+refused by security-guard: my edit command (a python script in Bash) named the profile folder in its text. Not
+reworded, not done with another tool; those three prompts are unchanged and their line is on the board (T-8223).
+
+Expected effect, to be measured, not claimed: without the 4 saved-output reads, the 2 memory appends, the 2 kills, the
+main_folder_guard false hit and the [process] tag, the 24 hours read 6, under the centre (7.57). The lanes and the 6 AM
+report session still lack the rule until T-8223 lands.
+
+Left, on the board: T-8223 (the lane, morning and evening prompts), T-8224 (the watcher counts the Read tool's deny-rule
+refusals, today invisible), T-8225 (the Investor-owned proposals below, for the Operator to send through the applier).
+
+Proposals, Investor-owned (rules/ and the Claude Code settings), drafted, not built or tested here:
+- G6 security-guard: the script argument of sed (its first plain argument, or -e's value) is not a path, so
+  `s/.*/&/` is not read as a glob reaching .ssh. The secret wall itself stays.
+- P1 harness saved outputs: either main's sessions keep ~/.claude as the harness's own folder, or the settings and
+  security-guard allow reading the session's own tool-results/*.txt under a profile, read-only, and nothing else there.
+  The profile wall (credentials, the lane's state) stays.
 {% endraw %}
 
 </div>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="500" viewBox="0 0 760 500" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-6069 (2026-11-29); redrawn for T-6714 (2026-12-11). No generated image. -->
+  <title id="t">How a new project starts: the + button, the products, the files each makes, and where it opens</title>
+  <desc id="d">Left: the Projects page, with the existing projects listed first and a small plus button in the corner. Middle: the plus button's sheet, with a name field, three product rows (Widget, Page, Script) that can each be picked, a Create button, and two smaller choices below it, From scratch and From the Gallery. Right: what each pick makes. Widget makes the Builder's frame: the design file blocks/widget.blocks.json, widget.py compiled from it, a widget output, formats tree and blocks, and the builder key switched on with both files' fingerprints; a note says the frame still holds the project's name as a Text, which is not yet taken out. Page makes page.py, a real Page, and a page output, with no builder key. Script makes main.py and a run output called main, with no builder key. From scratch makes main.py, no outputs and no builder key. Below: a pick with a Widget opens in the Builder, editing, with the code one tap away; a Page or a Script alone opens the editor on its file.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .c { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .q { font-size: 11px; fill: #4a4f57; }
+    .screen { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .row { fill: #f2f4f7; stroke: #c3c8cf; stroke-width: 1; }
+    .pick { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .small { fill: #ffffff; stroke: #c3c8cf; stroke-width: 1; stroke-dasharray: 4 3; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+  </style>
+  <rect x="0" y="0" width="760" height="500" fill="#f7f7f8"/>
+
+  <!-- the Projects page -->
+  <text class="h" x="110" y="30" text-anchor="middle">Projects</text>
+  <text class="s" x="110" y="48" text-anchor="middle">the list leads</text>
+  <rect class="screen" x="16" y="62" width="188" height="262" rx="12"/>
+  <text class="b" x="30" y="90">Projects</text>
+  <circle cx="180" cy="84" r="11" fill="#ffffff" stroke="#4a4f57" stroke-width="1.5"/>
+  <path d="M174,84 H186 M180,78 V90" stroke="#4a4f57" stroke-width="1.5" fill="none"/>
+  <rect class="row" x="28" y="118" width="164" height="42" rx="8"/>
+  <text class="b" x="40" y="136">Tide</text>
+  <text class="q" x="40" y="151">2 files</text>
+  <rect class="row" x="28" y="168" width="164" height="42" rx="8"/>
+  <text class="b" x="40" y="186">Timer</text>
+  <text class="q" x="40" y="201">1 file</text>
+  <rect class="row" x="28" y="218" width="164" height="42" rx="8"/>
+  <text class="b" x="40" y="236">Examples</text>
+  <text class="q" x="40" y="251">a row after the list</text>
+  <text class="q" x="110" y="296" text-anchor="middle">Tap a project to edit it.</text>
+  <text class="q" x="110" y="312" text-anchor="middle">Tap + to make one.</text>
+  <path class="line" d="M206,150 C222,150 224,150 240,150" marker-end="url(#a)"/>
+
+  <!-- the + sheet -->
+  <text class="h" x="352" y="30" text-anchor="middle">The + sheet</text>
+  <text class="s" x="352" y="48" text-anchor="middle">products first, quieter ways under</text>
+  <rect class="screen" x="244" y="62" width="216" height="330" rx="12"/>
+  <text class="b" x="260" y="88">New Project</text>
+  <rect class="row" x="256" y="98" width="192" height="26" rx="6"/>
+  <text class="q" x="266" y="115">Name (optional)</text>
+  <text class="q" x="260" y="144">What does it make?</text>
+  <rect class="pick" x="256" y="152" width="192" height="42" rx="8"/>
+  <text class="b" x="268" y="170">Widget</text>
+  <text class="q" x="268" y="185">Home Screen and Lock Screen</text>
+  <circle cx="434" cy="173" r="7" fill="#2f855a"/>
+  <rect class="pick" x="256" y="200" width="192" height="42" rx="8"/>
+  <text class="b" x="268" y="218">Page</text>
+  <text class="q" x="268" y="233">a screen you open in the app</text>
+  <circle cx="434" cy="221" r="7" fill="#2f855a"/>
+  <rect class="row" x="256" y="248" width="192" height="42" rx="8"/>
+  <text class="b" x="268" y="266">Script</text>
+  <text class="q" x="268" y="281">plain Python that runs</text>
+  <circle cx="434" cy="269" r="7" fill="#ffffff" stroke="#8a9099" stroke-width="1.5"/>
+  <rect x="256" y="300" width="192" height="30" rx="8" fill="#ffffff" stroke="#4a4f57" stroke-width="1.5"/>
+  <text class="b" x="352" y="320" text-anchor="middle" style="font-weight:600">Create</text>
+  <rect class="small" x="256" y="340" width="192" height="20" rx="4"/>
+  <text class="q" x="266" y="354">From scratch</text>
+  <rect class="small" x="256" y="364" width="192" height="20" rx="4"/>
+  <text class="q" x="266" y="378">From the Gallery</text>
+  <text class="q" x="352" y="410" text-anchor="middle">green: picked. Create waits for one pick.</text>
+  <path class="line" d="M462,190 C478,190 480,190 496,190" marker-end="url(#a)"/>
+
+  <!-- what each makes -->
+  <text class="h" x="620" y="30" text-anchor="middle">What each pick makes</text>
+  <text class="s" x="620" y="48" text-anchor="middle">its files, and its lines in pywidget.json</text>
+  <rect class="pick" x="498" y="62" width="246" height="108" rx="8"/>
+  <text class="c" x="510" y="80">Widget: the Builder's frame</text>
+  <text class="b" x="510" y="97">widget.py, compiled from the design</text>
+  <text class="q" x="510" y="113">blocks/widget.blocks.json: root, refresh</text>
+  <text class="q" x="510" y="127">outputs.widget; formats tree 1, blocks 1</text>
+  <text class="q" x="510" y="141">builder: on, both files' sha256</text>
+  <text class="q" x="510" y="159" style="fill:#b3261e">not yet: the name's Text still in it</text>
+  <rect class="row" x="498" y="176" width="246" height="62" rx="8"/>
+  <text class="c" x="510" y="194">Page</text>
+  <text class="b" x="510" y="211">page.py: a ui.Page with one button</text>
+  <text class="q" x="510" y="228">outputs.page  kind page; no builder key</text>
+  <rect class="row" x="498" y="244" width="246" height="62" rx="8"/>
+  <text class="c" x="510" y="262">Script</text>
+  <text class="b" x="510" y="279">main.py: print("Hello from main.py")</text>
+  <text class="q" x="510" y="296">outputs.main  kind run; no builder key</text>
+  <rect class="small" x="498" y="312" width="246" height="80" rx="8"/>
+  <text class="c" x="510" y="332">From scratch</text>
+  <text class="q" x="510" y="351">asks a name, as New Project did:</text>
+  <text class="q" x="510" y="366">main.py, no outputs, no builder key;</text>
+  <text class="q" x="510" y="381">listed in Projects, not opened</text>
+
+  <!-- where it opens -->
+  <path class="line" d="M620,396 L620,424 L380,424 L380,432" marker-end="url(#a)"/>
+  <text class="s" x="740" y="414" text-anchor="end">after Create</text>
+  <rect class="pick" x="20" y="436" width="360" height="48" rx="10"/>
+  <text class="h" x="36" y="457">With a Widget: the Builder, editing</text>
+  <text class="s" x="36" y="475">on its canvas; the code is one tap away (Code)</text>
+  <rect class="row" x="400" y="436" width="340" height="48" rx="10"/>
+  <text class="h" x="416" y="457">A Page or a Script alone: the editor</text>
+  <text class="s" x="416" y="475">on page.py, else main.py</text>
+</svg>

@@ -50,12 +50,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
-- T-8111 12-11: copy T-4183-idris head 98634db85b; plain menu fixed Setup redraw (106); red at card line 152 (J-...1427); next: run without menu steps. 17e shot owed.
+- T-8111 12-11: copy T-4183-idris head 5e6dc0d2d4 (review L3: Setup + EditorPreview say Words.size); ProjectSetupUITests green J-...1706-...094f9a (6). Needs re-review. Open for Maren: Gallery/Project card keep "Circular" (GalleryPager.name). 17e shot owed.
 
 ## Lessons
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- Lesson: a narrowed build job is kept as whole-target (xc_route pair_keep), so the next test-without-building at that tree answers exit 0 unrun. Run the unit step before the build at a new tree.
+- T-7801 12-11: committed 91be47ef86 on personal/b3 (17 class tests J-...1616-...5909aa, whole 4771/0 J-...1555-...56df3f); needs Pernille's review; open: made-file read() selected trait, 2-s note unseen by UI test. T-7803 not started (frame 13 exists).
 {% endraw %}
 
 

@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1034" viewBox="0 0 760 1034" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-6076 (2026-11-28); completion panel added for T-6708 (2026-12-01); cos row drawn whole for T-6710 (2026-12-01); iPad key row panel for T-7522 (2026-12-11). No generated image. -->
+  <title id="t">The editor with its console open, and with it closed; completion rows at the largest text size; the key row on an 11-inch iPad</title>
+  <desc id="d">Left: the editor screen with the console open. The code fills the top two thirds; the console holds the bottom third, with a small chevron in its top corner that closes it. Right: the same screen with the console closed. The code fills the whole height, and a small Console button sits in the bottom corner of the code, with a dot when output has arrived since it closed. Tapping it opens the console again on its latest line. Below both: the code size, changed by pinching the code or by Smaller and Larger in the More menu, from 60% to 250%, kept for next time. Bottom: the completion list at the largest accessibility text size (AX3). A short name and its kind ("function") fit in a row of the scaled 44 pt, 96 pt; a long name wraps onto a second line and its row grows taller than 96 pt so the kind under it still shows whole. Forced to 96 pt, that row squeezed the kind label to 1 pt while the name still showed whole, so the test checks both labels. Last: the code key row on an 11-inch iPad. Held sideways, every key shows at once with the left and right arrows last before Undo; held upright, the keys stay 40 pt wide and the row scrolls sideways, so the last keys, the arrows among them, are reached by scrolling.</desc>
+  <style>
+    text { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #1c1c1e; }
+    .h { font-size: 15px; font-weight: 600; }
+    .s { font-size: 12.5px; fill: #3a3a3c; }
+    .code { font-family: Menlo, "SF Mono", monospace; font-size: 11px; fill: #1c1c1e; }
+    .out { font-family: Menlo, "SF Mono", monospace; font-size: 10.5px; fill: #3a3a3c; }
+    .phone { fill: #ffffff; stroke: #8e8e93; stroke-width: 1.4; rx: 22; }
+    .bar { fill: #f2f2f7; }
+    .console { fill: #ececf1; }
+    .ctl { fill: #ffffff; stroke: #8e8e93; stroke-width: 1; }
+    .key { fill: #e8f0fe; stroke: #2f6fde; stroke-width: 1.2; rx: 10; }
+    .line { stroke: #636366; stroke-width: 1.4; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#636366"/>
+    </marker>
+  </defs>
+
+  <text x="24" y="30" class="h" style="font-size:18px">The console opens and closes; the code zooms</text>
+
+  <!-- Left phone: console open -->
+  <text x="70" y="62" class="h">Console open</text>
+  <rect x="40" y="72" width="220" height="330" class="phone"/>
+  <rect x="41" y="96" width="218" height="26" class="bar"/>
+  <text x="56" y="114" class="s">Console</text>
+  <text x="196" y="114" class="s" style="fill:#2f6fde">Run  ...</text>
+  <text x="54" y="142" class="code">1  name = input("Name? ")</text>
+  <text x="54" y="160" class="code">2  print(f"Hi {name}")</text>
+  <text x="54" y="178" class="code">3  print(len(name))</text>
+  <line x1="41" y1="290" x2="259" y2="290" stroke="#c7c7cc" stroke-width="1"/>
+  <rect x="41" y="291" width="218" height="100" class="console"/>
+  <text x="54" y="312" class="out">Name? Ada</text>
+  <text x="54" y="328" class="out">Hi Ada</text>
+  <text x="54" y="344" class="out">3</text>
+  <text x="54" y="360" class="out">Finished in 0.02 s</text>
+  <circle cx="240" cy="306" r="11" class="ctl"/>
+  <path d="M234,303 L240,309 L246,303" stroke="#1c1c1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="236" class="s">code: two thirds</text>
+  <text x="58" y="384" class="s">console: one third</text>
+
+  <!-- Right phone: console closed -->
+  <text x="508" y="62" class="h">Console closed</text>
+  <rect x="490" y="72" width="220" height="330" class="phone"/>
+  <rect x="491" y="96" width="218" height="26" class="bar"/>
+  <text x="506" y="114" class="s">Console</text>
+  <text x="646" y="114" class="s" style="fill:#2f6fde">Run  ...</text>
+  <text x="504" y="142" class="code">1  name = input("Name? ")</text>
+  <text x="504" y="160" class="code">2  print(f"Hi {name}")</text>
+  <text x="504" y="178" class="code">3  print(len(name))</text>
+  <text x="508" y="260" class="s">code: the whole height</text>
+  <rect x="604" y="352" width="92" height="30" rx="15" class="ctl"/>
+  <path d="M614,370 L619,365 L624,370" stroke="#1c1c1e" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="630" y="371" class="s" style="font-weight:600; fill:#1c1c1e">Console</text>
+  <circle cx="686" cy="367" r="4" fill="#2f6fde"/>
+
+  <!-- Arrows between -->
+  <path d="M266,206 L484,206" class="line"/>
+  <text x="290" y="180" class="s">close: tap the chevron,</text>
+  <text x="290" y="196" class="s">or More &gt; Hide Console</text>
+  <path d="M484,300 L266,300" class="line"/>
+  <text x="290" y="322" class="s">open: tap Console, More &gt;</text>
+  <text x="290" y="338" class="s">Show Console, or a run</text>
+  <text x="290" y="354" class="s">waiting in input(). The dot</text>
+  <text x="290" y="370" class="s">means new output since it</text>
+  <text x="290" y="386" class="s">closed; it opens on the end.</text>
+
+  <!-- Zoom row -->
+  <rect x="24" y="456" width="712" height="52" class="key"/>
+  <text x="40" y="478" class="h">Code size: pinch the code, or More &gt; Code Size: Smaller, 100%, Larger</text>
+  <text x="40" y="497" class="s">60% to 250% over your text size, in 5% steps; kept for next time, in every window.</text>
+
+  <!-- Completion rows at AX3 (T-4291, T-6708) -->
+  <text x="40" y="548" class="h">Completion list at the largest text size (AX3): each row holds its name and its kind whole</text>
+  <rect x="40" y="562" width="300" height="195" rx="10" class="ctl"/>
+  <rect x="41" y="563" width="298" height="56" class="bar"/>
+  <text x="56" y="588" class="code" style="font-size:15px">ceil</text>
+  <text x="56" y="608" class="s">function</text>
+  <path d="M40,619 L340,619" stroke="#c7c7cc" stroke-width="1"/>
+  <text x="56" y="644" class="code" style="font-size:15px">copysign_with_a_name_</text>
+  <text x="56" y="664" class="code" style="font-size:15px">long_enough_to_wrap</text>
+  <text x="56" y="686" class="s">function</text>
+  <path d="M40,700 L340,700" stroke="#c7c7cc" stroke-width="1"/>
+  <text x="56" y="725" class="code" style="font-size:15px">cos</text>
+  <text x="56" y="745" class="s">function</text>
+  <path d="M352,563 L352,619" stroke="#2f6fde" stroke-width="1.4"/>
+  <text x="362" y="596" class="s">96 pt: the scaled 44, enough for a short name</text>
+  <path d="M352,621 L352,699" stroke="#2f6fde" stroke-width="1.4"/>
+  <text x="362" y="640" class="s">taller than 96 pt: the long name wraps and the row</text>
+  <text x="362" y="656" class="s">grows to fit it and the kind under it</text>
+  <text x="362" y="676" class="s">Held at 96 pt, this row squeezed "function" to 1 pt;</text>
+  <text x="362" y="692" class="s">the name still showed whole.</text>
+  <path d="M352,701 L352,756" stroke="#2f6fde" stroke-width="1.4"/>
+  <text x="362" y="733" class="s">96 pt: a short name and its kind fit, as in the first row</text>
+  <text x="40" y="784" class="s">So the test checks the name and the kind in every row, and that the long row is taller than 96 pt.</text>
+  <!-- iPad key row panel added for T-7522 (2026-12-11), drawn as code. -->
+  <text x="24" y="812" class="h">The key row on an 11-inch iPad (Maren's ruling of 3 December)</text>
+  <text x="40" y="838" class="s">Sideways, 1,180 pt: every key shows at once; ← and → come last, just before Undo.</text>
+  <rect x="36" y="848" width="688" height="32" class="bar"/>
+  <rect x="40" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="51.0" y="868" class="code" text-anchor="middle">⇥</text>
+  <rect x="66" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="77.0" y="868" class="code" text-anchor="middle">(</text>
+  <rect x="92" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="103.0" y="868" class="code" text-anchor="middle">)</text>
+  <rect x="118" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="129.0" y="868" class="code" text-anchor="middle">:</text>
+  <rect x="144" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="155.0" y="868" class="code" text-anchor="middle">=</text>
+  <rect x="170" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="181.0" y="868" class="code" text-anchor="middle">"</text>
+  <rect x="196" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="207.0" y="868" class="code" text-anchor="middle">[</text>
+  <rect x="222" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="233.0" y="868" class="code" text-anchor="middle">]</text>
+  <rect x="248" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="259.0" y="868" class="code" text-anchor="middle">{</text>
+  <rect x="274" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="285.0" y="868" class="code" text-anchor="middle">}</text>
+  <rect x="300" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="311.0" y="868" class="code" text-anchor="middle">#</text>
+  <rect x="326" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="337.0" y="868" class="code" text-anchor="middle">_</text>
+  <rect x="352" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="363.0" y="868" class="code" text-anchor="middle">.</text>
+  <rect x="378" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="389.0" y="868" class="code" text-anchor="middle">,</text>
+  <rect x="404" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="415.0" y="868" class="code" text-anchor="middle">'</text>
+  <rect x="430" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="441.0" y="868" class="code" text-anchor="middle">+</text>
+  <rect x="456" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="467.0" y="868" class="code" text-anchor="middle">−</text>
+  <rect x="482" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="493.0" y="868" class="code" text-anchor="middle">*</text>
+  <rect x="508" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="519.0" y="868" class="code" text-anchor="middle">/</text>
+  <rect x="534" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="545.0" y="868" class="code" text-anchor="middle">&lt;</text>
+  <rect x="560" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="571.0" y="868" class="code" text-anchor="middle">&gt;</text>
+  <rect x="586" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="597.0" y="868" class="code" text-anchor="middle">!</text>
+  <rect x="612" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="623.0" y="868" class="code" text-anchor="middle">←</text>
+  <rect x="638" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="649.0" y="868" class="code" text-anchor="middle">→</text>
+  <rect x="664" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="675.0" y="868" class="code" text-anchor="middle">↶</text>
+  <rect x="690" y="853" width="22" height="22" rx="4" class="ctl"/>
+  <text x="701.0" y="868" class="code" text-anchor="middle">⌨</text>
+  <text x="40" y="908" class="s">Upright, 820 pt: the keys stay 40 pt wide and the row scrolls sideways; Undo and the</text>
+  <text x="40" y="924" class="s">keyboard key stay put. No key is dropped: the last ones are reached by scrolling.</text>
+  <rect x="36" y="934" width="452" height="32" class="bar"/>
+  <rect x="40" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="51.0" y="954" class="code" text-anchor="middle">⇥</text>
+  <rect x="66" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="77.0" y="954" class="code" text-anchor="middle">(</text>
+  <rect x="92" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="103.0" y="954" class="code" text-anchor="middle">)</text>
+  <rect x="118" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="129.0" y="954" class="code" text-anchor="middle">:</text>
+  <rect x="144" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="155.0" y="954" class="code" text-anchor="middle">=</text>
+  <rect x="170" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="181.0" y="954" class="code" text-anchor="middle">"</text>
+  <rect x="196" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="207.0" y="954" class="code" text-anchor="middle">[</text>
+  <rect x="222" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="233.0" y="954" class="code" text-anchor="middle">]</text>
+  <rect x="248" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="259.0" y="954" class="code" text-anchor="middle">{</text>
+  <rect x="274" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="285.0" y="954" class="code" text-anchor="middle">}</text>
+  <rect x="300" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="311.0" y="954" class="code" text-anchor="middle">#</text>
+  <rect x="326" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="337.0" y="954" class="code" text-anchor="middle">_</text>
+  <rect x="352" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="363.0" y="954" class="code" text-anchor="middle">.</text>
+  <rect x="378" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="389.0" y="954" class="code" text-anchor="middle">,</text>
+  <rect x="404" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="415.0" y="954" class="code" text-anchor="middle">'</text>
+  <rect x="446" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="457.0" y="954" class="code" text-anchor="middle">↶</text>
+  <rect x="472" y="939" width="22" height="22" rx="4" class="ctl"/>
+  <text x="483.0" y="954" class="code" text-anchor="middle">⌨</text>
+  <rect x="500" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="511.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">+</text>
+  <rect x="526" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="537.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">−</text>
+  <rect x="552" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="563.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">*</text>
+  <rect x="578" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="589.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">/</text>
+  <rect x="604" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="615.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">&lt;</text>
+  <rect x="630" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="641.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">&gt;</text>
+  <rect x="656" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="667.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">!</text>
+  <rect x="682" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="693.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">←</text>
+  <rect x="708" y="939" width="22" height="22" rx="4" class="ctl" style="stroke-dasharray:3 2; opacity:0.55"/>
+  <text x="719.0" y="954" class="code" text-anchor="middle" style="opacity:0.55">→</text>
+  <path d="M502,978 L728,978" class="line" style="marker-end:none; marker-start:url(#arrow)"/>
+  <text x="500" y="994" class="s">off the bar until you scroll</text>
+  <text x="40" y="1016" class="s">The test checks both on an iPad Air 11-inch (M4) Simulator and keeps a picture of each.</text>
+</svg>

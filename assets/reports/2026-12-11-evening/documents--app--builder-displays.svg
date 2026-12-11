@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/builder_displays_svg.py (Pernille, T-6732, 2026-12-11). No generated image. -->
+<title id="t">Design file version 2: displays, and the rules that choose one</title>
+<desc id="d">Top left, a version 1 design file, its one root of blocks, read as one display named Main whose id is made from the root id, and never rewritten by reading. Top middle, a version 2 design: up to 8 displays, each with an id, a name, an optional tick and refresh and its own root of blocks, and a switch of 1 to 16 rules. The rules are read in order and the first whose conditions all hold shows its display; each rule but the last has none or 1 to 4 tests, and the last has none, so a display always shows. In the example, rule 1 shows Morning trains from 06:00 to 09:30 on weekdays, rule 2 shows Evening from 18:00 to 23:00, and rule 3 shows Day. Right, the seven tests: time, above, below, is, empty, failed and stale, with their fields. Bottom, built today: the Python and Swift readers of versions 1 and 2, held to a table of 157 test documents (20 read, 137 refused), 30 goldens of the old files as version 2, and the canvas, which holds up to 8 displays and makes a design version 2 when it gets its second. Not yet, drawn dashed: every design written as version 2 on its next save, the editor for the rules, and the app naming the rule that holds a bound name. A design with one display stays version 1.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 12.5px; font-weight: 600; fill: #b3261e; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect width="960" height="640" fill="#ffffff"/>
+<text x="30" y="40" class="big">Design file version 2: displays, and the rules that choose one</text>
+<text x="30" y="70" class="e">A VERSION 1 FILE</text>
+<rect x="30" y="82" width="200" height="74" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44" y="106" class="m">"version": 1</text>
+<text x="44" y="126" class="m">"root": { blocks }</text>
+<text x="44" y="146" class="s">never rewritten by a read</text>
+<line x1="130" y1="158" x2="130" y2="190" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="192" width="200" height="74" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="216" class="h">reads as one display</text>
+<text x="44" y="236" class="s">named “Main”, its id the</text>
+<text x="44" y="254" class="s">UUID 5 of the root's id</text>
+<text x="260" y="70" class="e">A VERSION 2 FILE</text>
+<rect x="260" y="82" width="330" height="400" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="276" y="106" class="m">"displays": 1 to 8</text>
+<rect x="276" y="118" width="298" height="42" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="136" class="h">Morning trains</text>
+<text x="290" y="153" class="s">tick 300 s, refresh 600 s</text>
+<rect x="276" y="168" width="298" height="42" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="186" class="h">Day</text>
+<text x="290" y="203" class="s">its own root of blocks</text>
+<rect x="276" y="218" width="298" height="42" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="236" class="h">Evening</text>
+<text x="290" y="253" class="s">its own root of blocks</text>
+<text x="276" y="290" class="m">"switch": {"rules": 1 to 16}</text>
+<rect x="276" y="302" width="298" height="46" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="321" class="h">Rule 1 shows “Morning trains”</text>
+<text x="290" y="339" class="s">time 06:00 to 09:30 on weekdays</text>
+<rect x="276" y="356" width="298" height="46" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="375" class="h">Rule 2 shows “Evening”</text>
+<text x="290" y="393" class="s">time 18:00 to 23:00</text>
+<rect x="276" y="410" width="298" height="46" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="290" y="429" class="h">Rule 3 shows “Day”</text>
+<text x="290" y="447" class="s">no tests: the last rule never has any</text>
+<text x="276" y="474" class="s">first rule whose tests all hold wins</text>
+<line x1="232" y1="228" x2="258" y2="228" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="620" y="70" class="e">THE SEVEN TESTS (AT MOST 4 IN A RULE)</text>
+<rect x="620" y="82" width="310" height="252" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="636" y="108" class="m">time</text>
+<text x="696" y="108" class="s">from, until (HH:MM or a bind), days</text>
+<text x="636" y="140" class="m">above</text>
+<text x="696" y="140" class="s">bind, line (a number)</text>
+<text x="636" y="172" class="m">below</text>
+<text x="696" y="172" class="s">bind, line (a number)</text>
+<text x="636" y="204" class="m">is</text>
+<text x="696" y="204" class="s">bind, value (words, bool, number)</text>
+<text x="636" y="236" class="m">empty</text>
+<text x="696" y="236" class="s">bind</text>
+<text x="636" y="268" class="m">failed</text>
+<text x="696" y="268" class="s">bind (a feed's state)</text>
+<text x="636" y="300" class="m">stale</text>
+<text x="696" y="300" class="s">bind (a feed's state)</text>
+<text x="620" y="362" class="r">Refused, naming the rule or display:</text>
+<text x="620" y="380" class="s">an unknown test, a time not HH:MM,</text>
+<text x="620" y="398" class="s">a rule showing no display, two displays</text>
+<text x="620" y="416" class="s">with one name, a last rule with tests,</text>
+<text x="620" y="434" class="s">true as a line, a cap passed.</text>
+<line x1="592" y1="330" x2="618" y2="300" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="30" y="512" class="e">BUILT TODAY</text>
+<rect x="30" y="522" width="430" height="96" rx="10" fill="#f6f7f9" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="44" y="544" class="s">Python and Swift readers, version 1 and 2</text>
+<text x="44" y="564" class="s">157-case table: 20 read, 137 refused, in both</text>
+<text x="44" y="584" class="s">30 goldens: each old file as version 2</text>
+<text x="44" y="604" class="s">canvas: up to 8 displays; version 2 from the 2nd</text>
+<text x="490" y="512" class="e">NOT YET</text>
+<rect x="490" y="522" width="440" height="96" rx="10" fill="#ffffff" stroke="#5b616b" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="504" y="544" class="s">every design written as version 2 on its next save</text>
+<text x="504" y="564" class="s">the rules' editor (What shows when, T-6736)</text>
+<text x="504" y="584" class="s">the app naming a rule when a bound name is held</text>
+<text x="504" y="604" class="r">A one-display design stays version 1.</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_value_format_svg.py (Idris, T-7802, 2026-12-11). No generated image. -->
+<title id="t">A Value's data, format and unit, from the row to the widget</title>
+<desc id="d">Left, a Value's open row in the Builder, frame 28: Data is temp from forecast(), its saved sample 20 beside it and checked; Format lists Text, Number (checked), Date and Timer; Unit holds the word degrees, and the line under it says Shows: 20 degrees. Middle, what the design file holds for the Value: block value, bind temp, format number and unit degrees, never code. Right, what the compiler writes into widget.py, a horizontal stack of the value and the unit with no gap, and the widget drawing 20 degrees. Below, the unit's rule: the unit is saved as typed; the compiler draws a word after one space, so it reads apart from the number, and a sign such as a degree or a percent sign against the number.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text{font-family:-apple-system,'SF Pro Text','Helvetica Neue',Arial,sans-serif;fill:#1d1f23}.t{font-size:20px;font-weight:600}.h{font-size:14px;font-weight:600}.b{font-size:13px}.s{font-size:12px;fill:#5b616b}.m{font-family:'SF Mono',Menlo,monospace;font-size:12px}.ok{font-size:15px;fill:#2f6fdf;font-weight:600}.big{font-size:30px;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30" y="40" class="t">A Value's data, format and unit (T-7802, frame 28)</text>
+<rect x="30" y="70" width="330" height="400" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="46" y="98" class="h">Value: the open row</text>
+<text x="46" y="126" class="s">Data</text>
+<rect x="46" y="134" width="298" height="44" rx="8" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="60" y="153" class="h">temp</text>
+<text x="60" y="169" class="s">forecast()</text>
+<text x="300" y="161" class="b" text-anchor="end">20</text>
+<text x="330" y="161" class="ok" text-anchor="end">✓</text>
+<text x="46" y="206" class="s">Format</text>
+<rect x="46" y="214" width="298" height="36" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="60" y="237" class="b">Text</text>
+<text x="300" y="237" class="s" text-anchor="end">20</text>
+<rect x="46" y="254" width="298" height="36" rx="8" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="60" y="277" class="h">Number</text>
+<text x="300" y="277" class="s" text-anchor="end">20</text>
+<text x="330" y="277" class="ok" text-anchor="end">✓</text>
+<rect x="46" y="294" width="298" height="36" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="60" y="317" class="b">Date</text>
+<text x="300" y="317" class="s" text-anchor="end">for a date or time</text>
+<rect x="46" y="334" width="298" height="36" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="60" y="357" class="b">Timer</text>
+<text x="300" y="357" class="s" text-anchor="end">counts from a time</text>
+<text x="46" y="386" class="s">Unit</text>
+<rect x="46" y="394" width="298" height="36" rx="8" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="60" y="417" class="b">degrees</text>
+<text x="46" y="452" class="s">Shows: 20 degrees</text>
+<rect x="400" y="150" width="250" height="196" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="416" y="178" class="h">blocks/widget.blocks.json</text>
+<text x="416" y="206" class="m" xml:space="preserve">{"block": "value",</text>
+<text x="416" y="224" class="m" xml:space="preserve"> "set": {</text>
+<text x="416" y="242" class="m" xml:space="preserve">   "bind": "temp",</text>
+<text x="416" y="260" class="m" xml:space="preserve">   "format": "number",</text>
+<text x="416" y="278" class="m" xml:space="preserve">   "unit": "degrees"</text>
+<text x="416" y="296" class="m" xml:space="preserve"> }}</text>
+<text x="416" y="330" class="s">names and settings only, never code</text>
+<line x1="364" y1="260" x2="394" y2="240" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="690" y="110" width="280" height="130" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="706" y="138" class="h">widget.py (the compiler's)</text>
+<text x="706" y="164" class="m" xml:space="preserve">ui.HStack(</text>
+<text x="706" y="182" class="m" xml:space="preserve">    ui.Text(data['temp'], ...),</text>
+<text x="706" y="200" class="m" xml:space="preserve">    ui.Text(' degrees', ...),</text>
+<text x="706" y="218" class="m" xml:space="preserve">    spacing=0, ...)</text>
+<line x1="654" y1="220" x2="684" y2="180" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="740" y="280" width="180" height="150" rx="26" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="830" y="362" class="big" text-anchor="middle">20 degrees</text>
+<text x="830" y="452" class="s" text-anchor="middle">the widget draws</text>
+<line x1="830" y1="244" x2="830" y2="274" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="500" width="940" height="80" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="46" y="526" class="h">The unit's rule: saved as typed (up to 8 characters); a word is drawn after a space, a sign against the number</text>
+<text x="46" y="552" class="b">"degrees" is a word:</text>
+<text x="46" y="570" class="s">saved "degrees", draws 20 degrees</text>
+<text x="356" y="552" class="b">"°" is a sign:</text>
+<text x="356" y="570" class="s">saved "°", draws 20°</text>
+<text x="666" y="552" class="b">"%" is a sign:</text>
+<text x="666" y="570" class="s">saved "%", draws 20%</text>
+</svg>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-11T04:09:33.471232+00:00",
+ "at": "2026-12-11T04:14:38.308107+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-8032 kept file",
-   "model": "opus",
-   "started": "2026-12-11T02:44:12.762Z",
-   "seconds": 5120,
-   "finished": null
-  },
-  {
    "name": "odalys",
    "task": "[tools] T-8145 start while merging",
    "model": "opus",
    "started": "2026-12-11T03:44:34.714Z",
-   "seconds": 1498,
+   "seconds": 1803,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-8089 fix and replay",
    "model": "opus",
    "started": "2026-12-11T03:49:29.515Z",
-   "seconds": 1203,
+   "seconds": 1508,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[build] T-8146 compile cache",
    "model": "opus",
    "started": "2026-12-11T04:03:29.663Z",
-   "seconds": 363,
+   "seconds": 668,
    "finished": null
   },
   {
@@ -54,12 +46,44 @@
    "task": "[ops] T-8149 lane exit 75 rule",
    "model": "opus",
    "started": "2026-12-11T04:03:46.362Z",
-   "seconds": 347,
+   "seconds": 651,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7931 replay onto main",
+   "model": "opus",
+   "started": "2026-12-11T04:10:38.338Z",
+   "seconds": 239,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-8032 privacy fix",
+   "model": "opus",
+   "started": "2026-12-11T04:12:10.794Z",
+   "seconds": 147,
    "finished": null
   }
  ],
- "who": "Pernille, Odalys x2, Idris x2",
+ "who": "Odalys x2, Idris x3, Pernille",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[review] T-8032",
+   "model": "opus",
+   "started": "2026-12-11T04:11:07.643Z",
+   "seconds": null,
+   "finished": "2026-12-11T04:11:56.545000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-8032 kept file",
+   "model": "opus",
+   "started": "2026-12-11T02:44:12.762Z",
+   "seconds": null,
+   "finished": "2026-12-11T04:10:49.292000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[process] T-8149 lane exit 75 rule",
@@ -75,45 +99,29 @@
    "started": "2026-12-11T04:01:06.576Z",
    "seconds": null,
    "finished": "2026-12-11T04:01:54.275000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7838 replay onto main",
-   "model": "opus",
-   "started": "2026-12-11T02:50:38.484Z",
-   "seconds": null,
-   "finished": "2026-12-11T03:59:47.531000+00:00"
-  },
-  {
-   "name": "Explore",
-   "task": "[ops] main vs lanes practices",
-   "model": "",
-   "started": "2026-12-11T03:45:59.704Z",
-   "seconds": null,
-   "finished": "2026-12-11T03:48:58.242000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 356,
+  "runnable_count": 357,
   "blocked_count": 10
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
+   "pct": 16.0,
    "resets_at": "2026-12-11T02:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-10T23:06:23.243529-05:00",
+   "read_at": "2026-12-10T23:11:25.520148-05:00",
    "source": "live",
-   "left": 85.0,
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 90.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-10T23:06:23.243529-05:00",
+   "read_at": "2026-12-10T23:11:25.520148-05:00",
    "source": "live",
    "left": 10.0,
    "left_words": "of your weekly allowance left"
@@ -125,7 +133,7 @@
    "read_at": "2026-12-10T22:59:55.720880-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-10T23:06:23.243529-05:00"
+  "read_at": "2026-12-10T23:11:25.520148-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,17 +153,17 @@
   "week_pct": 127.59,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-11T04:12:00+00:00",
+  "read_at": "2026-12-11T04:16:00+00:00",
   "running": [
    {
-    "lane": "b",
-    "task": "T-8126",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Jeremy's account runs reviews Evan's limit holds",
+    "lane": "b2",
+    "task": "T-4183",
+    "w": "Idris",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-10T21:38:44-05:00",
+    "at": "2026-12-10T23:13:44-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -188,14 +196,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T23:08:00-05:00",
+   "at": "2026-12-10T23:14:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T23:12:00-05:00",
+  "at": "2026-12-10T23:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -212,14 +220,6 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-8032 kept file",
-   "model": "opus",
-   "since": "2026-12-11T02:44:12.762Z",
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "running",
    "task": "[tools] T-8145 start while merging",
@@ -233,6 +233,14 @@
    "task": "[build] T-8089 fix and replay",
    "model": "opus",
    "since": "2026-12-11T03:49:29.515Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-8032 privacy fix",
+   "model": "opus",
+   "since": "2026-12-11T04:12:10.794Z",
    "next": []
   },
   {
@@ -262,15 +270,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Let a Builder data function keep a file between runs",
-    "m": "opus",
-    "at": "2026-12-11T02:44:12.762Z",
-    "o": "c",
-    "task": "T-8032"
-   },
    {
     "w": "Odalys",
     "k": "tools",
@@ -306,6 +305,24 @@
     "at": "2026-12-11T04:03:46.362Z",
     "o": "c",
     "task": "T-8149"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Add a list block with one row per item",
+    "m": "opus",
+    "at": "2026-12-11T04:10:38.338Z",
+    "o": "c",
+    "task": "T-7931"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Let a Builder data function keep a file between runs",
+    "m": "opus",
+    "at": "2026-12-11T04:12:10.794Z",
+    "o": "c",
+    "task": "T-8032"
    }
   ],
   "src": "plan",
@@ -395,7 +412,7 @@
    }
   ],
   "count": {
-   "next": 356,
+   "next": 357,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -457,43 +474,59 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-11T04:09:33Z",
+  "at": "2026-12-11T04:14:38Z",
   "s": {
    "T-4193": [
     "mergeq",
     "1st to merge",
-    1796959053471
+    1796959058308
    ],
    "T-4186": [
     "mergeq",
     "2nd to merge",
-    1796962113471
+    1796962298308
    ],
-   "T-8133": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+   "T-8126": [
+    "mergeq",
+    "3rd to merge",
+    1796962418308
+   ],
+   "T-8146": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
+   ],
+   "T-4183": [
+    "merged",
+    "on main 9:32 PM ET",
+    1796956379000,
+    "Idris"
    ]
   },
   "nm": {
    "T-4193": "TestFlight builds and the App Store page are ready",
    "T-4186": "The editor completes code, shows errors and previews",
-   "T-8133": "Fit text in Builder blocks for the premades"
+   "T-8126": "Jeremy's account runs reviews Evan's limit holds",
+   "T-8146": "Let merge test builds use the compile cache",
+   "T-4183": "The Gallery shows, previews and opens every premade"
   },
   "wk": {
    "T-4193": "Idris",
    "T-4186": "Idris",
+   "T-8126": "Odalys",
+   "T-8146": "Idris",
+   "T-4183": "Idris",
    "T-8133": "Idris",
    "T-8081": "Idris",
    "T-8134": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-11T04:09:33Z",
+  "at": "2026-12-11T04:14:38Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -502,12 +535,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 26,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 434,
+    "held": 439,
     "retry": null,
-    "parked": 1939
+    "parked": 1944
    },
    "cur": [],
    "ld": [
@@ -517,12 +550,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-11T04:09:07Z",
-    "ld": 3.25,
+    "at": "2026-12-11T04:14:42Z",
+    "ld": 4.61,
     "c": 8,
     "sb": 0,
     "dk": [
-     13.3,
+     15.3,
      228.3
     ],
     "ss": [
@@ -532,18 +565,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-11T04:06:07Z",
-    "ld": 3.38,
+    "at": "2026-12-11T04:10:56Z",
+    "ld": 12.07,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     392.4,
+     395.7,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -573,15 +603,15 @@
      "open": true
     }
    },
-   "at": "2026-12-11T04:09:33+00:00"
+   "at": "2026-12-11T04:14:38+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-11T04:09:33+00:00"
+   "at": "2026-12-11T04:14:38+00:00"
   }
  },
  "fw": {
-  "at": 1796962116,
+  "at": 1796962458,
   "s": [
    [
     "main",
@@ -642,22 +672,13 @@
     1796960955,
     [],
     0,
-    1
-   ],
-   [
-    "main",
-    "T-8133",
-    "merging",
-    1796955979,
-    [],
-    0,
     0
    ],
    [
     "main",
     "T-7931",
-    "held",
-    1796956780,
+    "building",
+    1796962218,
     [],
     0,
     0
@@ -666,10 +687,10 @@
     "main",
     "T-8032/Pernille",
     "building",
-    1796957039,
+    1796962367,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -710,7 +731,7 @@
   ],
   "mh": [
    1,
-   1796961794,
+   1796962367,
    0
   ],
   "pr": 1,
@@ -723,10 +744,20 @@
   "t": [
    "T-7838",
    1796962113,
-   [],
+   [
+    [
+     "T-4186",
+     1796962439
+    ]
+   ],
    null
   ],
   "m": [
+   [
+    "T-6603",
+    1796886721,
+    0
+   ],
    [
     "T-7813",
     1796887720,
@@ -1201,7 +1232,7 @@
   "x": [
    "held",
    "T-8101",
-   249,
+   254,
    4
   ],
   "mn": 107
@@ -1222,8 +1253,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-10T21:38:44-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-10T23:13:43-05:00"
   }
  ],
  "reply": {
@@ -1244,13 +1275,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 1,
-  "total": 6,
-  "at": "11:12 PM",
+  "total": 7,
+  "at": "11:16 PM",
   "why": "",
-  "at_iso": "2026-12-11T04:12:00+00:00",
+  "at_iso": "2026-12-11T04:16:00+00:00",
   "started": "8:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:16 PM ET</p></section>"
  }
 }

@@ -56,7 +56,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
 - Lesson: a narrowed build job is kept as whole-target (xc_route pair_keep), so the next test-without-building at that tree answers exit 0 unrun. Run the unit step before the build at a new tree.
-- T-7465 12-11 10:00 AM (b2): Tide undrawn = seed has no bind (step 8 skips; by design). Test fix 9468b8ff01 opens Tide page first; seen run NOT run (CPU gate). L1/L2 open.
 {% endraw %}
 
 

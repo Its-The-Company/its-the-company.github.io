@@ -5,7 +5,7 @@ section: "documents"
 description: "Not yet. MacBook proof waits; this section takes the merge check times before and after."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7796-halves.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 48 · Tue Dec 8</span><span><code>ops/plans/T-7796-halves.md</code></span></div><h1>T-7796: the merge's unit check in two halves</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-7796-halves.md</code></span></div><h1>T-7796: the merge's unit check in two halves</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -14,8 +14,10 @@ description: "Not yet. MacBook proof waits; this section takes the merge check t
 Odalys, 12-08. Line: an Investor #325 c7520061857 (9:27 AM ET 12-08, B "may begin" if it does not slow the Builder work),
 after the Operator's c7519193564 (two parts, not six: each part pays about 5 minutes of set-up).
 
-Status: built and tested on the Mac mini with stand-ins. Not proven on the MacBook (that waits until the Builder batch
-for build 15 has merged; no MacBook job and no Xcode run was started for this). The switch ships off.
+Status (12-11): built and tested on the Mac mini with stand-ins, and the runner's blocker is cleared in the code: runner
+52 takes 400 filters a job (was 20). Pernille's two Lows and her test_classes finding are fixed. The Builder batch for
+build 15 has merged, so the MacBook proof may run; it has not run. No MacBook job and no Xcode run was started for this.
+The switch still ships off.
 
 ## Before
 
@@ -92,7 +94,7 @@ What two halves should do, from these figures (expected, not yet measured on the
   (outcome, first and final codes, classes per half, seconds), and a `halves` / `not_used` row when it was on and
   could not run.
 
-## Blocker found: the runner takes 20 filters
+## Blocker found: the runner takes 20 filters (cleared in the code 12-11, runner 52)
 
 The runner's `ONLY_TESTING_MAX` is 20 (`tools/macbook-runner/runner.py`, runner 51) and it accepts no
 `-skip-testing`. A half is about 220 classes. With the switch on today, `halves_plan` finds the <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> too low, says so, and
@@ -103,16 +105,47 @@ follows. Open questions for that proof: does xcodebuild take 220 `-only-testing`
 `BuilderKeepCase`, which runs no test, stay out of the list as `no_tests` says, and does `xc.sh` keep its complete-run verdict
 ("executed", "complete") for a filtered run.
 
+What changed, 12-11 (second slice):
+
+- `tools/macbook-runner/runner.py`: `ONLY_TESTING_MAX` 400, `VERSION` 52 (job sandbox and kinds unchanged). The runner
+  installs a higher main `VERSION` by itself between jobs (SETUP.md "Updates"), so nobody installs it by hand; the
+  proof starts once its check-in says `runner_version` 52. With the real cap and the real split list, `halves_plan`
+  now gives a plan (halves of 230 and 125 classes at HEAD; 356 classes in the suite, `BuilderKeepCase` left out).
+- Until the MacBook checks in as 52, a job of more than 20 filters is refused there; `result_code` reads a refusal as
+  OFFLINE, so the Mac mini runs it, never a red. The same raise lets an in-work check narrow to 21..400 touched
+  classes where it used to run the whole target (`narrow_in_work`).
+- `halves_verdict`: a red in one half beside no result yet (75) in the other is that red; it no longer hides behind the
+  75 (Pernille's L1). A 143 beside a 75 stays the wait.
+- `run_halves`: a half that comes back 3 sets a stop, and the other half's child is sent SIGTERM; a half's child turns
+  that into `HalfStopped`, so `_premerge_once`'s existing `release()` withdraws its job (the `dropped` row, its land/
+  ref deleted, which keeps a job that has not started off the runner, and its note), and the answer is 3 (Pernille's
+  L2). A job the runner has already started is not stopped by a deleted ref; it runs to its end for nobody, as any
+  dropped job does.
+- `test_classes` (which `touched_classes` reads) now shares `suite_classes`' read and closure (`class_decls`,
+  `test_case_names`): at HEAD it finds all 356 classes; before, 327 (29 subclasses of `BuilderKeepCase` and the like
+  missed, so an in-work check never picked them when their files changed).
+
 ## Not covered
 
 - A lane's own land check (`land_xc.py check <id>`) still runs the whole target as one job.
 - The split list ages: new classes are balanced by the median recorded time as they arrive, so after a while rerun
   `tools/halves_measure.py --split` (it only reads the kept records).
 - A real red now costs one more half (about 12 min) before it is reported, where today it is reported at once.
+- Withdrawing a half after a 3 deletes its land/ ref; a job the runner has already started runs to its end. The stop
+  is kept (`HALF_STOP`) and a second SIGTERM ignored, and the half's wait reads it at each pass, so a raise that a
+  helper's `except Exception` swallowed (`overdue`, `waited_out`, a fetch) still withdraws the job (tested).
+- A red beside a 75 is reported at once, but the 75 half's job stays queued on its slot: the merge does not ask for
+  that tree again, so it runs for nobody unless a later check takes the slot over. Not withdrawn in this slice.
+- The runner's mutant files (`tests/macbook_runner_mutants.json`, `tests/macbook_runner_update_mutants.json`) run in
+  the nightly job, not here (a full pass is about 120 runs of a 5-minute suite). This slice checked that none of their
+  `find` strings went missing and ran its one new mutant (the cap back to 20). Nine `find` strings were already
+  missing at the earlier commit, unchanged by this slice.
+- `tests/land_xc_cap_test.py`'s check "two copies named wt ... each its full path" fails on this Mac mini at the
+  earlier commit too (a `/private/var` path); not this line's.
 
 ## Proof, when the Builder batch for build 15 has merged
 
-Turn the switch on for one merge at a time, the runner's cap raised and installed; compare the result rows' `seconds`
+Left (12-11): confirm the MacBook's check-in says `runner_version` 52, then turn the switch on for one merge at a time; compare the result rows' `seconds`
 (set-up, tests, tail from `tools/halves_measure.py`) for the pair against the Before table, with the jobs at once beside
 them. A quality number beside the time: every merge check green or red the same as the single run would have been on
 that commit (no test dropped: the two halves' executed counts add up to the suite's).

@@ -40,7 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-8047 12-10: before reviving an old path, check the road still drives it. Handoff stopped 11-22 because the merge road (personal_land.sh road_refuse) refuses handoff/<span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lift</span>/retry-spare and only a slot's own tick runs merge.sh; T-5808's '-' (11-24) only hid it. Spares a4..a99 exist but have no lander. Build: T-8076.
 - T-8076 12-10: personal_land.sh ready rewrites a marker from task/tip/tests/MARK_EXTRA only; any other line (a spare's "slot") must ride MARK_EXTRA or the first wait drops it. Mutate before trusting a green row. A finishing subject must match queue_check LANDED_SUBJ ('T-N Name:') or landed_done never ticks the line (88ef295b46 didn't).
 - T-8085 12-10: a child a loop restarts on a timer keeps the loop alive for ever; gate restarts on a live slot. A running bash loop keeps its old file: loop changes go live at its next start.
 - T-8133 12-10: a draw test needs room for the effect it measures: an unfitted title beside other blocks can't wrap, and a piece alone fills the widget so its frame never grows. Measure the ink, not the frame.
@@ -50,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7784 12-11: test_queue_measure.py reads no `capped` rows, so its pre-queue day shows no turn-aways; join <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> rows myself. Session cost is per session only: never tie dollars to single calls, give arithmetic labelled as such.
 - T-7795 12-11: a switch that moves a wait must be judged on the sum, not the part it shrinks: road waits fell 57%, turn waits rose 11x, the sum rose. Collapse retry runs into pairs (102 runs, 59 pairs). Fix a Before rerun's end to the recorded last row, or two Befores disagree. A lane's board add names in main; never commit ops/task-names.tsv from a lane.
 - T-7338 12-11: removing one date doesn't remove what it implies: final-report "moves with the release" kept the frozen 08-19 on the line; my first commit shipped that though my own lesson named the row. Render the live data and grep the old date before calling it gone.
+- T-7796 12-11: a raised cap ripples: grep every reader and every test pinning cap+1; main's copy says the new cap before the MacBook installs it, so check what the old runner does over the cap (refused -> OFFLINE). A 5-min suite's mutants can't run in-session: check finds match once, run the new one alone (mutants.py --also the files it reads).
 {% endraw %}
 
 

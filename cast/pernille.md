@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8211 3rd read 12-11 15:1x (4ab640141c): PASS on M1 (20/20 = packet) and L1 (1.14-1.46 s vs 1.18-1.93 s); merge.sh refused it as tools-only (no record). Lesson: 300/1 T-6507 means personnel/registry.json is missing in the archive copy.
 - T-4477 review 12-11 07:3x (441f12503a, Idris, T-7802 unit space): FAIL, High: word unit capped at 7 letters vs frame 28's 8 ("calories" saved " calorie"). Python writer/compiler keep the leading space (checked). Lesson: check a limit change against the design doc's own words.
 - T-8084 review 12-11 14:2x (30add9895a, Idris, chat Copy/Select Text/Copy Conversation): FINDINGS M1 export code in Release bytes, M2 17e seen claim vs iPhone19,2 run. Lesson: a worktree needs `xcodegen generate` before xc_run; a Release sim build needs PW_EDITOR_BENCH=YES (legal-links check).
+- T-8111+T-4468 review 12-11 16:xx (addd4e0b47): FINDINGS M1 trailers close card w/o 17e, M2 no test sets a size via BuilderSizePicker. Lesson: Plain/Evidence/ws trailers close a step on land.
 - T-7406 fix 2 review 12-11 14:3x (98dafa1972, Idris/Maren replay after T-8193): PASS, record 79059cfd8c. Lesson: prove a replayed digest rewrite with old-tree snapshot = new fixture, and changed inputs = changed digests.
 {% endraw %}
 

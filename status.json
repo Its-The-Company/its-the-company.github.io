@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-11T04:07:02.660819+00:00",
+ "at": "2026-12-11T04:09:33.471232+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-8032 kept file",
    "model": "opus",
    "started": "2026-12-11T02:44:12.762Z",
-   "seconds": 4969,
+   "seconds": 5120,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[tools] T-8145 start while merging",
    "model": "opus",
    "started": "2026-12-11T03:44:34.714Z",
-   "seconds": 1347,
+   "seconds": 1498,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-8089 fix and replay",
    "model": "opus",
    "started": "2026-12-11T03:49:29.515Z",
-   "seconds": 1053,
+   "seconds": 1203,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-8146 compile cache",
    "model": "opus",
    "started": "2026-12-11T04:03:29.663Z",
-   "seconds": 212,
+   "seconds": 363,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[ops] T-8149 lane exit 75 rule",
    "model": "opus",
    "started": "2026-12-11T04:03:46.362Z",
-   "seconds": 196,
+   "seconds": 347,
    "finished": null
   }
  ],
@@ -96,7 +96,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 357,
+  "runnable_count": 356,
   "blocked_count": 10
  },
  "meter": {
@@ -145,7 +145,7 @@
   "week_pct": 127.59,
   "usage_pct": 58.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-11T04:07:00+00:00",
+  "read_at": "2026-12-11T04:12:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -179,7 +179,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -188,14 +188,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-10T23:03:00-05:00",
+   "at": "2026-12-10T23:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-10T23:07:00-05:00",
+  "at": "2026-12-10T23:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -327,13 +327,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Fit text in Builder blocks for the premades",
-    "s": "next",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Add a list block with one row per item",
     "s": "next",
     "o": "c"
@@ -376,9 +369,20 @@
     "t": "Pad one edge of a Builder layer",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Fetch on a service's terms from a Builder...",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "Builder text can now be held to a set number of lines and shrink to fit its block, as most of...",
+    "at": "2026-12-10T23:08:00-05:00"
+   },
    {
     "w": "Pernille",
     "t": "The guide that Edit with AI follows now asks every button to finish within one second, so taps...",
@@ -388,22 +392,21 @@
     "w": "Operator",
     "t": "Every open Builder feature is now top priority on the board, ordered by how many premade widgets...",
     "at": "2026-12-10T20:42:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A widget made in the Builder can now have its own settings (text, a switch, a choice or a...",
-    "at": "2026-12-10T18:28:00-05:00"
    }
   ],
   "count": {
-   "next": 357,
+   "next": 356,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-8133",
+     "Fit text in Builder blocks..."
+    ],
     [
      "T-8081",
      "Cut the wait after every..."
@@ -454,17 +457,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-11T04:06:41Z",
+  "at": "2026-12-11T04:09:33Z",
   "s": {
-   "T-4186": [
-    "mergeq",
-    "1st to merge",
-    1796956361272
-   ],
    "T-4193": [
     "mergeq",
+    "1st to merge",
+    1796959053471
+   ],
+   "T-4186": [
+    "mergeq",
     "2nd to merge",
-    1796959061272
+    1796962113471
    ],
    "T-8133": [
     "mergetest",
@@ -473,20 +476,20 @@
    ]
   },
   "nm": {
-   "T-4186": "The editor completes code, shows errors and previews",
    "T-4193": "TestFlight builds and the App Store page are ready",
+   "T-4186": "The editor completes code, shows errors and previews",
    "T-8133": "Fit text in Builder blocks for the premades"
   },
   "wk": {
-   "T-4186": "Idris",
    "T-4193": "Idris",
+   "T-4186": "Idris",
    "T-8133": "Idris",
    "T-8081": "Idris",
    "T-8134": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-11T04:06:41Z",
+  "at": "2026-12-11T04:09:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -499,12 +502,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 71,
+    "inline": 26,
     "conflicted": null,
     "failed": null,
-    "held": 431,
+    "held": 434,
     "retry": null,
-    "parked": 1936
+    "parked": 1939
    },
    "cur": [],
    "ld": [
@@ -514,12 +517,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-11T04:06:44Z",
-    "ld": 3.52,
+    "at": "2026-12-11T04:09:07Z",
+    "ld": 3.25,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.1,
+     13.3,
      228.3
     ],
     "ss": [
@@ -552,7 +555,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-11T03:58:44+00:00",
+   "counted": "2026-12-11T04:08:49+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -570,15 +573,15 @@
      "open": true
     }
    },
-   "at": "2026-12-11T04:07:02+00:00"
+   "at": "2026-12-11T04:09:33+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-11T04:06:53+00:00"
+   "at": "2026-12-11T04:09:33+00:00"
   }
  },
  "fw": {
-  "at": 1796961864,
+  "at": 1796962116,
   "s": [
    [
     "main",
@@ -592,13 +595,13 @@
    [
     "main",
     "T-7838",
-    "waiting",
-    1796961730,
+    "merging",
+    1796962113,
     [
      [
       "T-7462",
-      3,
-      1796961730,
+      4,
+      1796962113,
       1,
       0
      ]
@@ -618,13 +621,13 @@
    [
     "main",
     "T-7462",
-    "waiting",
-    1796961730,
+    "merging",
+    1796962113,
     [
      [
       "T-7838",
-      3,
-      1796961730,
+      4,
+      1796962113,
       1,
       0
      ]
@@ -645,10 +648,10 @@
     "main",
     "T-8133",
     "merging",
-    1796960899,
+    1796955979,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -718,21 +721,17 @@
   ],
   "q": null,
   "t": [
-   "T-8133",
-   1796960899,
-   [
-    [
-     "T-4186",
-     1796956317
-    ],
-    [
-     "T-7838",
-     1796961730
-    ]
-   ],
+   "T-7838",
+   1796962113,
+   [],
    null
   ],
   "m": [
+   [
+    "T-7813",
+    1796887720,
+    0
+   ],
    [
     "T-7117",
     1796888009,
@@ -1192,15 +1191,20 @@
     "T-8081",
     1796960894,
     577
+   ],
+   [
+    "T-8133",
+    1796962107,
+    4912
    ]
   ],
   "x": [
    "held",
    "T-8101",
-   244,
-   6
+   249,
+   4
   ],
-  "mn": 106
+  "mn": 107
  },
  "operators": [
   {
@@ -1243,10 +1247,10 @@
   "main": 5,
   "lanes": 1,
   "total": 6,
-  "at": "11:07 PM",
+  "at": "11:12 PM",
   "why": "",
-  "at_iso": "2026-12-11T04:07:00+00:00",
+  "at_iso": "2026-12-11T04:12:00+00:00",
   "started": "8:05 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 8:05 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:12 PM ET</p></section>"
  }
 }

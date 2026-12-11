@@ -38,15 +38,19 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8101 12-10: iPhone 16 (393x852) grid not measured; gate held 8 --here tries 10:57 AM-6:59 PM (idle 0-25%). Copy wt at main bb4548cd08, project regenerated, ../T-8101-svg-script.patch applies. Retry after midnight; sim 2AF529A1.
 
+- T-7838/T-7462 12-10: copy T-7838-idris aee1e6272a (layout fixes, 29/29 J-...2119-...38993a); needs review; Simulator shot owed (mini gate 0% idle).
+
 ## Lessons
+- T-7838: print() in a UI test lands in the runner's xcodebuild log (grep a tag): one trace run beat four guesses. A frame(maxHeight: .infinity) without minHeight: 0 can grow past the screen.
 - Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
 - Open threads of 12-06/07 (T-7252, 7415, 7491, 7442/7422, 7537/7538, 7545, 7564, 4182, 7563, 7591, 7465, 7541): moved whole to archive.md on 12-07 by memory_archive.py (--limit did not limit); read them there.
-- T-7954 12-09: 6293c44fa3 in scratch wt (theme modes), needs review. Lessons: iOS 27's colour picker hex field has no label or id (match the six-hex value) and its close button is "close"; raising catalog MINOR breaks exact pins in test_button_functions, test_text_parts and BuilderButtonFunctionsTests (pin once, in test_theme).
-- T-4184 12-09 (session 11): T-7720 3da56f7cd6, T-7685 910aea43ea, T-7830 a9445ccc3b, whole target green; MERGE POINT. Lessons: a local async func in a test is @concurrent in Swift 6, mark it @MainActor; a patch never built can fail its red at compile, so expect two red asks; a waiter grep for "75" matches T-7531, wait on "^exit N;".
 - T-4184 12-09 (session 12): T-7963 ed00be2191, T-7964 ef8309d34a, both red first; MERGE POINT, needs Pernille. Lessons: an xc_run in the foreground that times out goes to background with a 10 min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> and is killed, start long runs with run_in_background; exit 75 after 20 min in the queue is common at night, ask again within the hour to keep the place.
 - T-6988 12-10: 8106d45c16 (runner_watch re-ticks a green red's open line) + the outbox tick commit after it. Lesson: main's ops/runs/jobs-out.log has every job's output by time, faster than board history; done-note Plain 40-280 chars, Evidence a repo path.
 - T-8104 lessons: PhotosPicker cells are not in the app's XCUI tree (tap by place; newest first); simctl can't write to the SSD; UI tests may not set XCUIDevice.appearance (scan test); --local carries the uncommitted tree to the runner.
 - T-8088 12-10: copy T-8088-idris, 5 commits (e9d2377042..fd671ca87c), gate seen-check still to run. Lessons: a Swift string naming PYWIDGET_LANE_GATE fails test_lane_gate_flag's scan; WidgetKitCheckTests skip unless on setUp's list; gate runs need --here (idle>=40%, one Simulator boot per 45 min).
+- T-4468 12-10: d22fd84e9e + 26e3bbfe80 (review fix, Pernille re-reads). UI proof red on GitHub only (6/7 passed, uncommitted); draft in scratch T-4183-idris; see ops/plans/T-4183-handoff.md.
+- T-7933/7956/7985 (12-09 scratch-wt copies needing review): moved to archive.md 12-10.
+- T-4468 12-10: runner jobs return no PNGs; pictures need --here + -resultBundlePath (mini gate). Commit-by-path partial first; a new commit for a review fix makes feature_session FAULT (one step, one commit).
 {% endraw %}
 
 

@@ -903,6 +903,8 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-10 7:27 PM ET** ((private)): Text fitting (line limits, shrink-to-fit, text style rows) is not accessibility work and does not wait for launch: it is split out of T-7927 into its own P0 line and finished now; only VoiceOver and accessibility features wait
 - **2026-12-10 8:02 PM ET** ((private)): The refresh button runs inside the widget, not the app (T-0678, P0). Every open app feature is top priority, ordered by how many widgets (premades) need it, most first; the count comes from ops/plans/premades-builder.md (T-8134).
 - **2026-12-10 8:47 PM ET** ((private)): Each time one of those feature lines merges, the Operator posts one line on #325 naming it and how many feature lines remain before every premade can be built in the Builder (20 at 8:47 PM ET 12-10)
+- **2026-12-10 8:53 PM ET** ((private)): A widget's button count is not capped by PyWidget and buttons are not held to a set size, unless Apple enforces a limit; T-8089's count-by-44-point-room caps (Small 4, Medium 10, Large 25, Extra Large 50) are dropped before it merges, keeping only limits Apple itself enforces
+- **2026-12-10 9:04 PM ET** ((private)): The Builder supports as much as possible so people can make widgets creatively without restriction: every limit that is not an actual technical requirement (iOS, WidgetKit, memory, time) or an App Review concern is removed, and no new one is added; each limit kept names its requirement and source
 {% endraw %}
 
 </div>

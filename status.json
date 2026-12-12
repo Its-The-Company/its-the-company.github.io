@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T19:51:29.900748+00:00",
+ "at": "2026-12-12T19:58:07.868710+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 385,
+  "runnable_count": 386,
   "blocked_count": 10
  },
  "meter": {
@@ -71,32 +71,8 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T19:52:00+00:00",
+  "read_at": "2026-12-12T19:59:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-8038",
-    "w": "Odalys",
-    "k": "process",
-    "t": "Keep an Investor's settings edit made in a session",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T14:35:18-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-8252",
-    "w": "Odalys",
-    "k": "site",
-    "t": "Stop the Chat badge counting the old main thread",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T13:48:05-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "b",
     "task": "T-8357",
@@ -106,18 +82,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-12T14:27:26-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-8362",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Stop the disk sweep naming refused folders to the Investors",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T14:24:13-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -153,7 +117,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -162,14 +126,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T14:51:00-05:00",
+   "at": "2026-12-12T14:58:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T14:52:00-05:00",
+  "at": "2026-12-12T14:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -325,7 +289,7 @@
    }
   ],
   "count": {
-   "next": 385,
+   "next": 386,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -395,18 +359,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T19:51:14Z",
+  "at": "2026-12-12T19:58:07Z",
   "s": {
-   "T-4186": [
+   "T-8362": [
     "mergeq",
     "1st to merge",
-    1797104954292
+    1797105307868
+   ],
+   "T-8252": [
+    "mergeq",
+    "2nd to merge",
+    1797105367868
+   ],
+   "T-4186": [
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1797105367868
    ]
   },
   "nm": {
+   "T-8362": "Stop the disk sweep naming refused folders to the Investors",
+   "T-8252": "Stop the Chat badge counting the old main thread",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
+   "T-8362": "Odalys",
+   "T-8252": "Odalys",
    "T-4186": "Idris",
    "T-8217": "Idris",
    "T-7796": "Odalys",
@@ -416,11 +394,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T19:51:14Z",
+  "at": "2026-12-12T19:58:07Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 1,
+    "checking": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -428,15 +406,24 @@
     "parked": 7
    },
    "m": {
-    "checking": null,
+    "checking": 2,
     "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 7515,
+    "held": 7522,
     "retry": null,
-    "parked": 8599
+    "parked": 8606
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-4186"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -444,12 +431,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T19:50:48Z",
-    "ld": 2.65,
+    "at": "2026-12-12T19:57:18Z",
+    "ld": 2.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.5,
+     22.3,
      228.3
     ],
     "ss": [
@@ -461,8 +448,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-12T19:48:18Z",
-    "ld": 0.24,
+    "at": "2026-12-12T19:56:29Z",
+    "ld": 0.18,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -475,21 +462,21 @@
  },
  "hc": {
   "wait": {
-   "n": 2,
+   "n": 5,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 3,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-12T19:42:29+00:00",
+   "counted": "2026-12-12T19:55:26+00:00",
    "by": {
     "app": {
-     "n": 2,
+     "n": 4,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 0,
+     "n": 1,
      "limit": 20,
      "open": true
     },
@@ -499,15 +486,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T19:51:29+00:00"
+   "at": "2026-12-12T19:58:07+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T19:51:29+00:00"
+   "at": "2026-12-12T19:58:07+00:00"
   }
  },
  "fw": {
-  "at": 1797105027,
+  "at": 1797105416,
   "s": [
    [
     "main",
@@ -745,24 +732,6 @@
     0
    ],
    [
-    "a",
-    "T-8038/Odalys",
-    "building",
-    1797104118,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-8252/Odalys",
-    "building",
-    1797101285,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-8357/Maren",
     "building",
@@ -773,10 +742,18 @@
    ],
    [
     "b",
-    "T-8362/Odalys",
+    "T-8364/Odalys",
     "building",
-    1797103453,
-    [],
+    1797105001,
+    [
+     [
+      "T-8362",
+      1,
+      1797105001,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ]
@@ -965,12 +942,17 @@
     "T-8131",
     1797103747,
     0
+   ],
+   [
+    "T-8038",
+    1797105361,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8101",
-   2630,
+   2637,
    15
   ]
  },
@@ -986,39 +968,12 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T14:35:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T13:48:05-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T14:27:26-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-12T14:24:13-05:00"
+   "at": "2026-12-12T14:27:26-05:00"
   },
   {
    "w": "Operator",
@@ -1048,12 +1003,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "2:52 PM",
+  "lanes": 2,
+  "total": 2,
+  "at": "2:59 PM",
   "why": "",
-  "at_iso": "2026-12-12T19:52:00+00:00",
+  "at_iso": "2026-12-12T19:59:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:59 PM ET</p></section>"
  }
 }

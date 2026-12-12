@@ -55,6 +55,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7990 12-12: re-review FAIL on doc only (code judged right); doc test record fixed; Lows on T-8358. Needs Pernille's OK, then land. Lesson: cite a J- run only from its result.json (slot, times) and joblogs/ log if kept; slots differ, retries inflate "executed".
 - T-4186 12-12 (a2): T-4281 M1/L1 040425d817 (seed ledger + OCR of drawn strip; light/dark PNGs owed; needs Pernille re-review). T-7519 7367931b0f done: flood 2.2/4.0% -> 0.2/0.0% dropped, +1.2 s. T-7785: theme.new scrolled to (leftover themes hid it); same-Sim whole-unit pair waits on the mini's idle gate.
 - A cherry-picked handoff commit + the step commit = check FAULT (one step, one commit): fold with reset --soft and recommit by path. Runner narrows "whole PyWidgetTests" to changed classes: a true whole run is local only.
+- T-4286 12-12: 2ffe1f9329 passed Pernille's re-review (2 Lows, fixed in the next T-4286 doc commit: log line once per process, editor route untried not absent). #300 c7659867268 overstates 'no way yet': correct it. Needs landing.
+- T-6229 12-12: ce9bcbc117 docs: trap proven (runs 160814/162301). Needs review. Lesson: a manual simctl boot counts in the 45-min boot gap.
 {% endraw %}
 
 

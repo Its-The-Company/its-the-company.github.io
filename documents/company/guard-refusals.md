@@ -516,6 +516,38 @@ Proposals, Investor-owned (rules/ and the Claude Code settings), drafted, not bu
 - P1 harness saved outputs: either main's sessions keep ~/.claude as the harness's own folder, or the settings and
   security-guard allow reading the session's own tool-results/*.txt under a profile, read-only, and nothing else there.
   The profile wall (credentials, the lane's state) stays.
+
+### T-8225, 12-12 (Odalys): the two proposals, built and tested in a scratch copy
+
+Route (ops/proposals/README.md, tools/request_card.py): both change `rules/hooks/security-guard.py`, a guard, and
+`tests/guard_test.sh`, so each is a card with `Kind: security` and one ```diff block, which the Operator posts with
+`gh issue create ... --label proposal`. The 11-08 6:42 PM ET standing ruling (#41 c6728815352) would let G6, a process
+improvement, apply with no approve; both ask for one on the more cautious reading (Commandments 57, 59), because G6
+loosens a guard and P1 grants access. Posted by the Operator 12-12 (lane b3): G6 is #513, P1 is #514.
+
+- **G6 proposed**: `ops/requests/t8225-g6-sed-script-card.md`. For sed (and gsed, now a reader too) the script is not
+  glob-walked as a path; a script naming `.ssh`, `private_keys` or `secrets.local` in its text, `-f`/`--file` values and
+  every file operand stay refused. Found on the way: `sed -n '1r /x/.ssh/id' f` passed the old guard (the script has a
+  space, so it was skipped as code); the new text check refuses it. Scratch copy of origin/main with the diff:
+  `tests/guard_test.sh` 535 passed, 0 failed (18 new cases); three deliberate breaks each turn it red (4, 6 and 9 fail).
+- **P1 proposed (needs an approve: new access)**: `ops/requests/t8225-p1-own-tool-results-card.md`. Picked the guard-only
+  form of the second option: a plain read (cat, head, tail, wc, nl, grep, sed) of the calling session's own
+  `tool-results/NAME.txt`, found from the hook's own session_id and transcript_path, and nothing else under the profile.
+  Not the settings: Claude Code checks deny rules before allow rules (documentation, untested here), so allowing it there means replacing the blanket `Read(profile/**)`
+  deny with a list of narrower denies, a weaker wall. Not "main keeps ~/.claude": no repository file sets main's profile
+  (`git grep CONFIG_DIR`), and it would not help the lanes. Scratch copy: 562 passed, 0 failed (45 new cases); five
+  deliberate breaks each turn it red. Both diffs apply together (580 passed). Unknowns, said on the card: whether the
+  Read-tool deny also stops Bash readers (a second, settings card if so), the transcript layout and a subagent's session id
+  (both fail closed).
+- Stopped (Commandment 14), two refusals, both named in the event log: (1) the security guard refused a Bash step of mine,
+  a python heredoc that removed a test line holding a secret-path example; not reworded and not done another way (the
+  line stays, and the guard now passes it by reading gsed as a reader). (2) A deny rule refused one compound Bash call
+  (mutate the scratch copy, run the tests, restore with `cp` into rules/hooks), reading the restore `cp` as a write to this
+  worktree's rules/hooks. That call did not run; this worktree's rules/hooks never changed (git status clean). I then
+  ran the same break in a separate scratch copy, with no write into rules/hooks of this worktree. Both are for the
+  Operator to judge.
+- Posted 12-12 by the Operator (lane b3), label proposal: G6 (private)
+  P1 (private) card words pinned in ops/issue-cards.json. The test ids in P1's diff are made-up values, not a real session's.
 {% endraw %}
 
 </div>

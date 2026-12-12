@@ -546,5 +546,14 @@ while(box.childNodes.length>1)box.removeChild(box.lastChild);
 if(who){p=el(box,'p');el(p,'b',null,who=='?'?'A merge run':who);p.appendChild(document.createTextNode(' holds the turn'+(sn?' · '+mins(sn,fw.at):'')))}else el(box,'p',null,'The turn is free.');
 var ws=w.filter(function(x){return x&&x[0]!='?'});
 if(ws.length){var ol=el(box,'ol','wg-qs');ws.forEach(function(x,i){var li=el(ol,'li');el(li,'span','wg-no',String(i+1));el(li,'b',null,x[0]);el(li,'span',null,x[1]?mins(x[1],fw.at):'')})}else el(box,'p','wg-none','Nobody waits.')}
-if(S&&S.onStatus){S.onStatus.push(queue);if(S.status&&S.status())queue(S.status())}
+// T-8135 (friesevan #496, option A): the check slots, as home_graph.stations_html draws them, from the live status's ck
+// ({at, n: slots, j: [[task, where 0 waiting|1 Mac mini|2 MacBook, slot, since]], wn: how many wait}); a reading older
+// than the one on the page (data-at) is skipped
+var kb=sec.querySelector('#wg-k'),kl=kb?(+kb.getAttribute('data-at')||0):0;
+function checks(st){var k=st&&st.ck;if(!kb||!k||!k.at||k.at<kl||!Array.isArray(k.j))return;kl=k.at;var by={},mi=[],wt=[],i,li;
+k.j.forEach(function(j){if(j[1]==2){if(!by.hasOwnProperty(j[2]))by[j[2]]=j}else if(j[1]==1)mi.push(j[0]);else wt.push(j[0])});
+while(kb.childNodes.length>1)kb.removeChild(kb.lastChild);var ul=el(kb,'ul','wg-slots');
+for(i=0;i<(k.n|0);i++){li=el(ul,'li');el(li,'b',null,'Slot '+i);if(by.hasOwnProperty(i)){li.className='used';el(li,'span',null,by[i][0]);el(li,'small',null,mins(by[i][3],k.at))}else el(li,'small',null,'Free')}
+var wn=Math.max(k.wn|0,wt.length);el(kb,'p',null,'Mac mini: '+(mi.length?mi.join(', '):'free')+(wn?' · '+wn+' waiting for a machine'+(wt.length?': '+wt.slice(0,4).join(', '):''):''))}
+if(S&&S.onStatus){S.onStatus.push(queue);S.onStatus.push(checks);if(S.status&&S.status()){queue(S.status());checks(S.status())}}
 window.wgMatch=wgm});

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T19:18:37.205711+00:00",
+ "at": "2026-12-12T19:22:30.632213+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T19:19:00+00:00",
+  "read_at": "2026-12-12T19:22:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -117,7 +117,7 @@
   }
  ],
  "disk": {
-  "free_gb": 22,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -126,14 +126,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T14:14:00-05:00",
+   "at": "2026-12-12T14:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T14:19:00-05:00",
+  "at": "2026-12-12T14:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -351,40 +351,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T19:18:37Z",
+  "at": "2026-12-12T19:22:22Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041077205
+    1797041062639
    ],
    "T-8131": [
     "mergeq",
     "2nd to merge",
-    1797102937205
-   ],
-   "T-7785": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1797102922639
    ]
   },
   "nm": {
    "T-7796": "Split the merge unit check in two halves",
-   "T-8131": "Stop the disk sweep asking git inside orphaned scratch...",
-   "T-7785": "Make the theme maker test put the default theme back"
+   "T-8131": "Stop the disk sweep asking git inside orphaned scratch..."
   },
   "wk": {
    "T-7796": "Odalys",
    "T-8131": "Odalys",
-   "T-7785": "Idris",
    "T-8079": "Odalys",
    "T-8204": "Idris",
    "T-8214": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-12T19:18:37Z",
+  "at": "2026-12-12T19:22:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -397,12 +390,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 518,
+    "inline": 522,
     "conflicted": null,
     "failed": null,
-    "held": 7483,
+    "held": 7486,
     "retry": null,
-    "parked": 8716
+    "parked": 8720
    },
    "cur": [],
    "ld": [
@@ -412,12 +405,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T19:18:10Z",
-    "ld": 1.3,
+    "at": "2026-12-12T19:21:54Z",
+    "ld": 1.63,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.1,
+     24.7,
      228.3
     ],
     "ss": [
@@ -429,12 +422,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-12T19:05:35Z",
-    "ld": 0.56,
+    "at": "2026-12-12T19:17:48Z",
+    "ld": 2.42,
     "c": 12,
     "sb": 0,
     "dk": [
-     393.7,
+     393.4,
      926.4
     ],
     "sn": []
@@ -467,15 +460,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T19:18:37+00:00"
+   "at": "2026-12-12T19:22:30+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T19:18:37+00:00"
+   "at": "2026-12-12T19:22:22+00:00"
   }
  },
  "fw": {
-  "at": 1797103019,
+  "at": 1797103287,
   "s": [
    [
     "main",
@@ -765,7 +758,7 @@
       1,
       1797096865,
       0,
-      1
+      0
      ]
     ],
     0,
@@ -776,6 +769,24 @@
     "T-8252/Odalys",
     "building",
     1797101285,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-4185/Idris",
+    "building",
+    1797103211,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-4840/Idris",
+    "building",
+    1797103213,
     [],
     0,
     0
@@ -827,12 +838,6 @@
     "T-4186"
    ],
    [
-    "T-4185",
-    [],
-    0,
-    ""
-   ],
-   [
     "T-4187",
     [],
     0,
@@ -852,6 +857,12 @@
    ],
    [
     "T-4191",
+    [],
+    0,
+    ""
+   ],
+   [
+    "T-4192",
     [],
     0,
     ""
@@ -948,7 +959,7 @@
   "x": [
    "held",
    "T-8101",
-   2597,
+   2601,
    14
   ]
  },
@@ -1001,10 +1012,10 @@
   "main": 0,
   "lanes": 2,
   "total": 2,
-  "at": "2:19 PM",
+  "at": "2:22 PM",
   "why": "",
-  "at_iso": "2026-12-12T19:19:00+00:00",
+  "at_iso": "2026-12-12T19:22:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:19 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:22 PM ET</p></section>"
  }
 }

@@ -547,13 +547,11 @@ nav.subtabs.hometabs .num{font-weight:400}
 .cv-rxp button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:none;font-size:1.4rem;line-height:1;cursor:pointer}
 .cv-rxp button:hover,.cv-rxp button:focus-visible{background:var(--line)}
 @media (hover:hover){.cv-copy{opacity:0}.cv-msg:hover .cv-copy,.cv-sys:hover .cv-copy,.cv-copy:focus-visible,.cv-copy.on{opacity:1}}
-/* T-8282 (JeremyFries #503 c7642807086): Reply and the long-press menu (assets/reply.js). No new colour or face. Copy and Reply share
-   a row; Reply shows on hover on a desktop and is clipped on a touch screen (the long press opens it there; the keyboard and
-   screen readers still reach it). While a finger is down on a bubble its text cannot be selected and iOS shows no callout. */
+/* T-8282, T-8357 (JeremyFries #503 c7642807086, c7652082268): Reply and the double-tap menu (assets/reply.js). No new colour or face.
+   Copy and Reply share a row; Reply shows on hover on a desktop and is clipped on a touch screen (the double tap opens it there;
+   the keyboard and screen readers still reach it). Bubble text stays selectable: a long press or a drag selects it to copy. */
 .cv-acts{display:flex;justify-content:flex-end;gap:var(--s1)}
 @media (hover:none){.cv-rp:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
-.cv-press{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
-.cv-press .cv-body{transform:scale(.985);transition:transform .3s ease-out .15s}
 .cv-menu{display:grid;gap:var(--s1);justify-self:start;animation:cv-pop .12s ease-out}
 .cv-menu:focus{outline:0}
 .cv-msg.cv-inv .cv-menu{justify-self:end}

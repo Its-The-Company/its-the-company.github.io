@@ -42,20 +42,19 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7406 12-11: fix 4 (iOS 26 bg intent) partial 38ade58071 in copy T-7406-idris; owed: WK_OS=26 whole-tap check, TAP_COST_BUTTON before/after (../tapcost-link-lookup.txt). No merge before.
 
-- T-8196 12-11: branch T-8196-idris (89df55a84d, from main 76574049c6) green J-...1105-...199599; needs review + land. Lesson: Gallery scrollTo <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> rot as the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> grows; log frames per drag.
 
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
 - T-8111 12-11: copy T-4183-idris head 5e6dc0d2d4 (review L3: Setup + EditorPreview say Words.size); ProjectSetupUITests green J-...1706-...094f9a (6). Needs re-review. Open for Maren: Gallery/Project card keep "Circular" (GalleryPager.name). 17e shot owed.
 - T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; runner (iPhone19,2, iPhone 18 Pro) green J-...1833-...04065b (43); 17e run 7:10-7:18 PM showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
-- T-8214 12-12: a074e87c4f on personal/a3 (Settings' Edit with AI gets the chat's Copy/Select Text via shared .aiEditLineMenu); UI J-...1011-...2850f0, unit J-...1039-...03bb1f, Settings UI J-...1101-...15e5ac green. Needs review; 17e look not done.
 
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-7801 12-11: committed 91be47ef86 on personal/b3 (17 class tests J-...1616-...5909aa, whole 4771/0 J-...1555-...56df3f); needs Pernille's review; open: made-file read() selected trait, 2-s note unseen by UI test. T-7803 not started (frame 13 exists).
 - T-7990 12-12: re-review FAIL on doc only (code judged right); doc test record fixed; Lows on T-8358. Needs Pernille's OK, then land. Lesson: cite a J- run only from its result.json (slot, times) and joblogs/ log if kept; slots differ, retries inflate "executed".
+- T-4186 12-12 (a2): T-4281 M1/L1 040425d817 (seed ledger + OCR of drawn strip; light/dark PNGs owed; needs Pernille re-review). T-7519 7367931b0f done: flood 2.2/4.0% -> 0.2/0.0% dropped, +1.2 s. T-7785: theme.new scrolled to (leftover themes hid it); same-Sim whole-unit pair waits on the mini's idle gate.
+- A cherry-picked handoff commit + the step commit = check FAULT (one step, one commit): fold with reset --soft and recommit by path. Runner narrows "whole PyWidgetTests" to changed classes: a true whole run is local only.
 {% endraw %}
 
 

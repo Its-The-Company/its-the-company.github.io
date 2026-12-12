@@ -145,7 +145,7 @@ var FIRST = { friesevan: 'Evan', jeremyfries: 'Jeremy' };
 function asker(l) { return (FIRST[l] || 'You') + ' asked'; }
 function issue(n) { for (var k = 0; k < issues.length; k++) if (issues[k].number === n) return issues[k]; return extra[n] || null; }
 function ttl(i) { return labelsOf(i).indexOf('main') >= 0 ? 'Chat' : i.title; }
-function mainN() { var i = issues.concat(flat(extra)).filter((x) => x.state === 'open' && labelsOf(x).indexOf('main') >= 0)[0]; return i ? i.number : 0; }
+function mainN() { return issues.concat(flat(extra)).reduce((m, x) => x.state === 'open' && labelsOf(x).indexOf('main') >= 0 && x.number > m ? x.number : m, 0); }
 function byAt(a, b) { return a.created_at < b.created_at ? -1 : a.created_at > b.created_at ? 1 : 0; }
 function msgsOf(n) { return threads[n] || comments.filter((c) => numOf(c) === n).sort(byAt); }
 function allComments() { var by = {}; comments.concat(flat(threads)).forEach((c) => { by[c.id] = c; }); return Object.keys(by).map((k) => by[k]); }

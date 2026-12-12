@@ -40,7 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-8127 12-11: a shared file the dispatcher reads account-<span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> (.git/task-cooling) can't carry a per-account wait; one account's local hold there loops deal-refuse (T-5862). A meter copy is pre-session at a session's end: read the stream's own rate_limit_event.
 - T-8188 12-11: a tool run as a command finds its records from its own checkout (git common dir), never the fixture's: a test claimed live T-9700/T-9701 that way. Call the library with the fixture's folder, and install tests/real_write_guard.py. Narrow Targets don't split the Builder: compiler.py and catalog.py join 45 steps.
 - T-7784 12-11: test_queue_measure.py reads no `capped` rows, so its pre-queue day shows no turn-aways; join <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> rows myself. Session cost is per session only: never tie dollars to single calls, give arithmetic labelled as such.
 - T-7795 12-11: a switch that moves a wait must be judged on the sum, not the part it shrinks: road waits fell 57%, turn waits rose 11x, the sum rose. Collapse retry runs into pairs (102 runs, 59 pairs). Fix a Before rerun's end to the recorded last row, or two Befores disagree. A <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s board add names in main; never commit ops/task-names.tsv from a lane.
@@ -49,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7796 12-11: a raised cap ripples: grep every reader and every test pinning cap+1; main's copy says the new cap before the MacBook installs it, so check what the old runner does over the cap (refused -> OFFLINE). A 5-min suite's mutants can't run in-session: check finds match once, run the new one alone (mutants.py --also the files it reads).
 - T-7948 12-11: a tool that imports a __main__ tool gets a second module copy (own probe cache): alias sys.modules. Keep a check's stderr off a won claim: dispatch reads the last line of stdout+stderr. A record written before its copy (coordinator's line in no feature) is the start's own: check every documented order, not just mine.
 - T-8131 12-12: a linked copy's .git can name an entry another tree now owns; git -C there judges and touches that tree. Read the gitdir files, hash blobs, test against what refs reach (rev-list --objects --all), not what exists: an added blob gc drops. Spy on subprocess.run.
+- T-8362 12-12: rev-list --all counts every worktree's HEAD, so a copy's own detached HEAD vouches for its files; when the copy goes with them, read refs alone (for-each-ref | rev-list --stdin). The sweep posts nothing now: on-record refusal = ban row, any failure = retry row.
 {% endraw %}
 
 

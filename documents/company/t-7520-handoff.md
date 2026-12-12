@@ -35,6 +35,23 @@ keeps their frames, and item 1 last or split to its own line.
 ## 2026-12-09 (Idris, 6:10-7:15 AM ET)
 
 Not started: no REPL evaluator yet, and no Simulator run possible (runner gave no place for 50 minutes, the mini 2-29% idle).
+
+## 2026-12-11 (Idris, T-4186 session, about 6:20 AM ET)
+
+No app change. Still no REPL evaluator in the runtime and no C5 review from Maren in pywidget/docs/reviews/ (nor any
+commit naming one since 12-09), so the step's done-when can't close in an engineer's session. What this session
+found, so the next one starts further on:
+
+- Item 2's words are already Maren's: spec.md s4 "Run states" gives the waiting row (keyboard icon, accent, "Waiting
+  for input", detail "input() on line N"). But the editor has no status strip at all to put it in: no view draws
+  "Not run yet", "Running" or "Finished" for a script (the only "Not run yet" is the widget Activity screen's). So
+  item 2 is the whole strip (s4's six states), not one more state; it wants its own line and frames.
+- Item 4: the More menu already has "Activity" (T-0048), but only for a file that declares a widget, and it opens that
+  widget's activity. The spec's Runs log (s4: "⋯ → Runs", one row per run, kept 14 days) is for every script run, and
+  s3's console sheet header puts it in the console's own ⋯ (Runs log, Restart, Copy All, End Input). Items 3 and 4
+  go together: the console sheet first, then its ⋯ with Runs.
+- Suggested split for the board: (a) console sheet with detents and its ⋯ menu, (b) the s4 status strip with all six
+  states, (c) the idle ">>>" bar after Pernille's evaluator, (d) Maren's C5 review of the traceback card pictures.
 {% endraw %}
 
 </div>

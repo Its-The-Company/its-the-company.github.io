@@ -88,6 +88,54 @@ Next, for whoever decides (Ines with Pernille): either close T-7519 on the quiet
 fix), or try a bounded batch (ConsoleIntake hands over at most a few hundred lines a frame and keeps the rest, so
 decoding stays off the main actor with HEAD's pacing) and measure it the same way, back to back. I would not ship
 the unbounded version.
+
+## 2026-12-11 (Idris, T-4186 session, 6:12-6:25 AM ET): the bounded batch, written and host-checked, not measured
+
+No recorded decision since 12-09 (closing on the quiet 4.1% stays Ines's and Pernille's), so this session built the
+second option, in scratch T-7519-idris (nothing of it on the branch):
+
+- ConsoleIntake-bounded.swift: `ConsoleIntakeBuffer.maxPieces = 1024`. Back-to-back output still joins, but an item
+  stops at 1,024 pieces and starts a new one; `take()` hands over the oldest items up to 1,024 pieces (a record counts
+  one; the first item always goes) and keeps the rest. `ConsoleIntake.drain()` hands one such batch a frame and keeps
+  going while anything waits; the take that empties the buffer ends the drain, so the next record starts the only
+  other. Decoding and ConsoleFilter stay off the main actor; the pace is HEAD's (about 700 lines a flush there, 512
+  here).
+- ConsoleIntakeTests-bounded.swift: the 7 tests plus `testATakeHoldsAtMostMaxPiecesAndTheRestWaitsInOrder`.
+- app-20261209.patch is unchanged and still applies at 8a9a17f275.
+- harness/ (stubs + main.swift): a host check compiled with swiftc -swift-version 6 against the app's ConsoleFilter
+  and UTF8StreamDecoder: the bound holds, 3,000 lines come out whole and in order in 6 takes, and a 200,000-line
+  flood through ConsoleIntake arrives whole and in order in 391 batches of at most 1,024 pieces. ALL PASS.
+
+Not run: no Xcode run of it (this session's runner places went to T-7785's ordered proof, and the tree had to stay at
+HEAD for those --local runs), and no flood pair: the Mac mini was 0% idle at 6:12 AM (load 14-24), under the 40% the
+flood run needs. Next, when the mini is at 40%+: apply the app patch and the two -bounded files (as ConsoleIntake.swift
+and ConsoleIntakeTests.swift), xcodegen, ConsoleIntakeTests and ConsoleModelsTests, then the before/after flood pair
+back to back as on 12-09. Ship it only if its after drops fewer frames than the before taken next to it.
+
+## 2026-12-12 (Idris, T-4186 session, 1:12-1:40 PM ET): measured on a quiet Mac mini, and the bounded batch is smoother
+
+The Mac mini was 78% idle at 1:12 PM, so the flood pair ran (TEST_RUNNER_FLOOD=1, `--here`, iPhone 17e, each against a
+build-for-testing of its own tree, ENABLE_DEBUG_DYLIB=NO), in the order before, after, after, before:
+
+- before 1, HEAD 926984f2a6, load 4-6: `frames 400, dropped 9 (2.2%), longest 52 ms, 6.85 s` (ops/runs/xcodebuild-20261212-131249.log)
+- after 1, with the bounded files, load 7: `frames 479, dropped 1 (0.2%), longest 34 ms, 8.03 s` (xcodebuild-20261212-131558.log)
+- after 2, load 5: `frames 479, dropped 0 (0.0%), longest 19 ms, 8.04 s` (xcodebuild-20261212-131734.log)
+- before 2, HEAD, load 16 at its start: `frames 380, dropped 16 (4.0%), longest 47 ms, 6.64 s` (xcodebuild-20261212-132202.log)
+
+So the after drops fewer frames than each before beside it, the rule this handoff set. The cost: the whole flood takes
+about 1.2 s longer to arrive (8.0 s against 6.6-6.9 s), since at most 1,024 pieces go in a frame. The change is
+ConsoleIntake-bounded.swift as App/Editor/ConsoleIntake.swift, ConsoleIntakeTests-bounded.swift as
+Tests/ConsoleIntakeTests.swift, and app-20261212.patch (the same edit as app-20261209.patch) on PyWidgetApp.swift.
+documents/app/editor.md and editor.svg say what was measured. Note: the scratch folder's ConsoleIntake.swift and
+ConsoleIntakeTests.swift are now the bounded copies too (the unbounded ones were overwritten by a move; they were
+measured worse on 12-09 and are not wanted).
+
+## 2026-12-12 (lane a2, the Operator after Pernille's review)
+
+T-7519's step is done in 7367931b0f; Pernille's review (pywidget/docs/reviews/t4186-4c2fe728-pernille.md, PASS with
+notes) found M1 (a drain already scheduled still delivers after close(), so a buffered `finished` can log a second
+runs-log row), M2 (the batch <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> bounds each frame, not the buffer), M3 (the commit's test count: 7 of 8) and L1-L4.
+They are T-8363 on the board, part of T-4186.
 {% endraw %}
 
 </div>

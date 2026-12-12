@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 var S = window.CompanySite; if (!S) return;
-var el = S.el, on = S.on, later = S.later, stop = S.stop, W = window, D = document, rxDone = {}, openM = null, live = null;
+var el = S.el, on = S.on, later = S.later, W = window, D = document, rxDone = {}, openM = null;
 function mk(p, tag, cls, text) { return p.appendChild(el(tag, cls, text)); }
 function btn(p, cls, text, label) { var b = mk(p, 'button', cls, text); b.type = 'button'; if (label) b.setAttribute('aria-label', label); return b; }
 var COMMENT = /<!--[\s\S]*?(?:-->|$)/g;
@@ -61,9 +61,8 @@ RXS.forEach((r) => { var n = x.rx && x.rx[r[1]]; if (n > 0) mk(row, 'span', 'cv-
 row.hidden = !row.firstChild;
 }
 on(D, 'pointerdown', (ev) => { if (openM && !openM.m.contains(ev.target)) openM.shut(); });
-on(W, 'scroll', () => { if (live) live(); });
 function react(m, x, c) {
-var num = typeof x.id === 'number', row = null, rb = null, menu = null, t0 = 0, fired = 0, held = 0, tm = 0, sx = 0, sy = 0;
+var num = typeof x.id === 'number', row = null, rb = null, menu = null, t0 = 0;
 m.setAttribute('data-mid', mid(x.id));
 var cp = m.querySelector('.cv-copy'), acts = el('div', 'cv-acts'), rp = btn(acts, 'cv-copy cv-rp', 'Reply', 'Reply to this message');
 if (cp) { m.insertBefore(acts, cp); acts.appendChild(cp); } else m.appendChild(acts);
@@ -73,8 +72,8 @@ if (!menu) return;
 var f = k && menu.contains(D.activeElement); menu.remove(); menu = null; openM = null;
 if (f && rb) rb.focus();
 }
-function show(rep) {
-if (menu) return rep ? 0 : shut();
+function show(kb) {
+if (menu) return shut();
 if (openM) openM.shut();
 var first = null;
 menu = mk(m, 'div', 'cv-menu'); openM = { m: menu, shut: shut };
@@ -93,41 +92,23 @@ rxRow(row, x);
 });
 first = pick.firstChild;
 }
-if (rep) { var rr = btn(menu, 'cv-rpb', 'Reply'); rr.onclick = () => { shut(); c.reply(x); }; }
-if (rep) { menu.tabIndex = -1; menu.focus(); } else first.focus();
+var rr = btn(menu, 'cv-rpb', 'Reply'); rr.onclick = () => { shut(); c.reply(x); };
+if (kb && first) first.focus(); else { menu.tabIndex = -1; menu.focus(); }
 }
 if (num) {
 row = mk(m, 'div', 'cv-rx'); rxRow(row, x);
 rb = el('button', 'vh', 'React to this message'); rb.type = 'button';
 rb.onfocus = () => { rb.className = 'cv-copy'; }; rb.onblur = () => { rb.className = 'vh'; };
-rb.onclick = () => { show(); };
+rb.onclick = () => { show(1); };
 m.insertBefore(rb, row.nextSibling);
 }
+function sel() { var g = W.getSelection && W.getSelection(); return g && !g.isCollapsed && m.contains(g.anchorNode) ? g : null; }
+on(m, 'mousedown', (ev) => { if (ev.detail === 2 && t0 && !(ev.target.closest && ev.target.closest('a,button,.cv-menu'))) ev.preventDefault(); });
 on(m, 'click', (ev) => {
-if (ev.target.closest && ev.target.closest('a,button')) return;
-if (Date.now() - held < 400) return;  // the click that ends a long press
-var t = Date.now(); if (t - t0 > 400) { t0 = t; return; }
-t0 = 0; var g = W.getSelection && W.getSelection(); if (g) g.removeAllRanges(); if (num) show();
-});
-function cancel() { stop(tm); tm = 0; m.classList.remove('cv-press'); if (live === cancel) live = null; }
-on(m, 'touchstart', (ev) => {
-cancel(); fired = 0;
-if (ev.touches.length !== 1 || (ev.target.closest && ev.target.closest('a,button'))) return;
-sx = ev.touches[0].clientX; sy = ev.touches[0].clientY; live = cancel; m.classList.add('cv-press');
-tm = later(() => { tm = 0; fired = 1; show(1); }, 450);
-});
-on(m, 'touchmove', (ev) => {
-var t = ev.touches[0];
-if (tm && t && Math.max(Math.abs(t.clientX - sx), Math.abs(t.clientY - sy)) > 10) cancel();
-});
-function end(ev) { cancel(); if (fired) { held = Date.now(); fired = 0; if (ev.cancelable) ev.preventDefault(); } }
-on(m, 'touchend', end); on(m, 'touchcancel', end);
-on(m, 'selectstart', (ev) => { if (tm || fired) ev.preventDefault(); });
-on(m, 'contextmenu', (ev) => {
-if (ev.target.closest && ev.target.closest('a,button')) return;
-var g = W.getSelection && W.getSelection();
-if (g && !g.isCollapsed && m.contains(g.anchorNode)) return;
-ev.preventDefault(); show(1);
+if (ev.target.closest && ev.target.closest('a,button,.cv-menu')) return;
+var t = Date.now(), g = sel();
+if (t - t0 > 400) { t0 = g ? 0 : t; return; }
+t0 = 0; if (g) g.removeAllRanges(); show();
 });
 on(m, 'keydown', (ev) => { if (ev.key === 'Escape') shut(1); });
 }

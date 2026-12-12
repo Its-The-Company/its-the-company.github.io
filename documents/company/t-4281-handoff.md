@@ -99,6 +99,40 @@ Estimated in the app, 2 runs"). The runner keeps no PNGs, so the t4281-* screens
 - L1: the test checks the strip's VoiceOver label, which is built from the same `Words`, not the text drawn on
   screen; and nothing checks the dark look while the t4281-* PNGs are owed. Next session: assert the visible lines'
   text (the `editor.lane*` labels' values), and take the light and dark PNGs from a local run and look at them.
+
+## 2026-12-12 afternoon (Idris, T-4186 session, from 12:36 PM ET): M1 and L1
+
+- M1 fixed in code: the 12-12 entry above was wrong where it said each case "takes back what an earlier launch left"
+  and that "the Simulator is left clean". Now `LaneReadoutSeed` keeps a ledger of every key it seeds under
+  (`.t4281-lane-seed-keys.json` at the App Group's root). Each seeded launch first takes back every key in the ledger
+  plus its own (<span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> the demotion, clears `lane-moved`, removes `widgets/<key>/` and `log/widgets/<key>/`, rows
+  included), empties the ledger, then records its own key (for `none` too, since a run the Builder makes can write
+  under it) and seeds its case. So between walks at most one seeded key is left, the last launch's, and the next seeded
+  launch takes it back. The comments in LaneReadoutSeed.swift and LaneReadoutUITests.swift say this.
+  `LaneReadoutTests.testTheSeedTakesBackEveryKeyAnEarlierLaunchLeft` holds it on a made container (two earlier keys
+  and this launch's taken back; a key the seed did not write stays on the demotion list).
+- L1 half met: each case is now also read off the strip's pixels (Vision text recognition on the screenshot cropped
+  to the strip's frame, no language correction), in light and dark, and must draw the same words as the label. Still
+  owed: the t4281-* light and dark PNGs from a local run, looked at by a person (the runner keeps no PNGs; this
+  session's `--here` runs were sent to the runner by the Simulator gate, T-5865).
+
+Runs (MacBook runner, HEAD d9518b97 plus these files): build-for-testing green here (ops/runs/xcodebuild-20261212-124533.log);
+unit classes J-20261212-1250-land-chk-a5ab71-4-4654a6 (67, 0 failures, the new test among them); UI classes
+J-20261212-1254-land-chk-a5ab71-4-57ee14 (20 run, 4 skipped, 0 failures). What the strip drew, as read off its pixels,
+light and dark the same, e.g. app: "Runs in the app Needs 32 MB, the widget has 23 free Peak 16 MB of 23 MB free •
+0.9 s of 2.0 s • Estimated in the app, 2 runs".
+
+Finding for Maren's words: in the `none` case the strip draws "Not measured yet" twice (the reason and the source line
+are both "Not measured yet"; VoiceOver says it once). Her copy should give the reason line its own words there, or the
+second line should go when nothing is measured.
+
+Left: Maren's words (item 1, still DRAFT); the PNGs above; the stand-alone editor shows no strip; items 3 and 5. The
+change needs Pernille's review again (app code).
+
+## 2026-12-12 (Pernille, review of 684ff99289..4c2fe7283e)
+
+My earlier M1 is closed (the seed takes back every key it wrote). L1 is half closed: the strip's drawn text is checked
+in light and dark, but the light and dark PNGs are still unviewed. Review: pywidget/docs/reviews/t4186-4c2fe728-pernille.md.
 {% endraw %}
 
 </div>

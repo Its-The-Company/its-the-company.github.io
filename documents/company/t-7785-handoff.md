@@ -51,6 +51,24 @@ The put-back is on main (87bf9fbe39). EditorThemeMakerUITests passed alone (J-20
 runner slot 2, 1 run, 0 failures); the whole PyWidgetTests after it passed too (J-20261211-1838-land-chk-a5ab71-4-42d5dd,
 4788 run, 4 skipped, 0 failures), but on slot 4, so the done-when's "same Simulator" order is still not shown. The
 runner cannot be asked for a slot; the next try is both runs `--here` on the Mac mini's iPhone 17e when it is quiet.
+
+## 2026-12-12 (Idris, T-4186 session, 1:45-2:15 PM ET): on the Mac mini's iPhone 17e, red for a new reason, fixed
+
+The same-Simulator pair was tried `--here` on the Mac mini's iPhone 17e by id (FCC3968B-7D31-43EB-9C8B-98696CD4957F).
+EditorThemeMakerUITests went red at its start (ops/runs/xcodebuild-20261212-134723.log): "no New Theme row with Pro
+on". That Simulator holds four themes earlier runs left ("My ThemeEmber Mine", "Ember Mine" twice, "Ember 15192"),
+which push New Theme past the fold, where the List has not made its row, and the test only waited for it. The
+put-back passed in both tries' teardowns. Fix (EditorThemeMakerUITests.swift): New Theme is scrolled to with the
+test's own `reach`, as the put-back's rows are. With it, EditorThemeMakerUITests passed on FCC3968B
+(ops/runs/xcodebuild-20261212-135119.log, 1 test, 0 failures).
+
+Checks: host suites green; unit classes J-20261212-1404-...-37bff3 (56, 0 failures); UI classes with it J-20261212-1404-...-40c9e7 (20, 4 skipped, 0 failures).
+
+Left: the whole PyWidgetTests on FCC3968B right after it. Four times refused by the Simulator gate (exit 75: the mini 0-33%
+idle, under 40%); the runner's "whole target" ask is narrowed to the changed classes (26 tests), so it is
+not the done-when's run. Next: when the mini is 40%+ idle, `tools/xc_run.sh T-7785 --here -- ... -destination
+'platform=iOS Simulator,id=FCC3968B-7D31-43EB-9C8B-98696CD4957F' ENABLE_DEBUG_DYLIB=NO -only-testing:PyWidgetTests
+test-without-building`, after EditorThemeMakerUITests on the same id.
 {% endraw %}
 
 </div>

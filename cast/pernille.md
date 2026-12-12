@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7910 review 12-11 20:xx (2450e34734, Idris, layer outline): FINDINGS M1 Picker blank on a token outside its 5 tags, L1 root line square inside margins. Lesson: a Picker over a subset of what the reader takes needs a tag for the rest. Re-review 21:xx (e4614a7221): PASS, record d0e9eb4799; L1 documented, root footnote is honest.
 - T-8031 review 12-11 19:xx (7aa6f7e184, Idris, gauge value): FINDINGS M1 17e vs iPhone19,2 (thinning config in xcodebuild log), M2 cites the older job. T-8025 merge trial: same since=17 fine; fixture --write needed; merged property doc 29 reds (checks._point_names misses item.get in a List). Lesson: trial-merge two catalog steps and run the whole builder suite.
 - T-7990 3rd read 12-12 13:0x (684b26e610): PASS; every figure matches result.json, 3 joblogs, 1207 xcresult (slot 0 = iPhone 18 Pro), class size per commit; host 70 OK. Lows queued on T-8358. Lesson: TARGET_DEVICE_MODEL is escaped as \= in logs.
+- T-4186 review 12-12 15:xx (4c2fe7283e, Idris, ConsoleIntake + T-4281 fixes): PASS with notes, record 45fd037ab6. M1 drain outlives close(), M2 unbounded backlog, M3 7/0 vs 8 tests. Lesson: an off-actor pipeline needs cancellation reaching every hop.
 {% endraw %}
 
 

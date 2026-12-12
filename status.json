@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T02:56:45.473999+00:00",
+ "at": "2026-12-12T03:06:09.949469+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,19 +28,11 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[build] T-8257 review fixes",
-   "model": "",
-   "started": "2026-12-12T02:26:14.300Z",
-   "seconds": 1831,
-   "finished": null
-  },
-  {
    "name": "maren",
    "task": "[design] T-7808 Builder screenshots",
    "model": "",
    "started": "2026-12-12T02:30:59.618Z",
-   "seconds": 1545,
+   "seconds": 2110,
    "finished": null
   },
   {
@@ -48,7 +40,7 @@
    "task": "[ops] T-8278 main thread is",
    "model": "",
    "started": "2026-12-12T02:33:30.953Z",
-   "seconds": 1394,
+   "seconds": 1958,
    "finished": null
   },
   {
@@ -56,7 +48,7 @@
    "task": "[build] T-8033 service-terms fetch helper",
    "model": "",
    "started": "2026-12-12T02:51:25.268Z",
-   "seconds": 320,
+   "seconds": 884,
    "finished": null
   },
   {
@@ -64,7 +56,7 @@
    "task": "[site] T-8281 task graph mockup",
    "model": "",
    "started": "2026-12-12T02:53:52.481Z",
-   "seconds": 172,
+   "seconds": 737,
    "finished": null
   },
   {
@@ -72,12 +64,36 @@
    "task": "[site] T-8282 Chat long-press Reply",
    "model": "",
    "started": "2026-12-12T02:55:56.101Z",
-   "seconds": 49,
+   "seconds": 613,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8257 second-read fixes",
+   "model": "",
+   "started": "2026-12-12T03:03:37.448Z",
+   "seconds": 152,
    "finished": null
   }
  ],
- "who": "Idris, Maren x3, Odalys, Pernille",
+ "who": "Maren x3, Odalys, Pernille, Idris",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8257 second read",
+   "model": "",
+   "started": "2026-12-12T03:01:24.335Z",
+   "seconds": null,
+   "finished": "2026-12-12T03:03:06.797000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8257 review fixes",
+   "model": "",
+   "started": "2026-12-12T02:26:14.300Z",
+   "seconds": null,
+   "finished": "2026-12-12T03:00:58.122000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-8025",
@@ -93,22 +109,6 @@
    "started": "2026-12-12T02:19:13.907Z",
    "seconds": null,
    "finished": "2026-12-12T02:37:14.563000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-4477 Builder shots and mockups",
-   "model": "",
-   "started": "2026-12-12T02:19:26.154Z",
-   "seconds": null,
-   "finished": "2026-12-12T02:30:03.533000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-8257",
-   "model": "",
-   "started": "2026-12-12T02:14:55.039Z",
-   "seconds": null,
-   "finished": "2026-12-12T02:25:23.010000+00:00"
   }
  ],
  "queue": {
@@ -119,19 +119,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 4.0,
+   "pct": 7.0,
    "resets_at": "2026-12-12T02:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-11T21:48:24.374143-05:00",
+   "read_at": "2026-12-11T22:06:03.046797-05:00",
    "source": "live",
-   "left": 96.0,
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 95.0,
    "resets_at": "2026-12-13T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-11T21:48:24.374143-05:00",
+   "read_at": "2026-12-11T22:06:03.046797-05:00",
    "source": "live",
    "left": 5.0,
    "left_words": "of your weekly allowance left"
@@ -143,7 +143,7 @@
    "read_at": "2026-12-11T21:42:29.239399-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-11T21:48:24.374143-05:00"
+  "read_at": "2026-12-11T22:06:03.046797-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -163,7 +163,7 @@
   "week_pct": 169.97,
   "usage_pct": 64.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T02:57:00+00:00",
+  "read_at": "2026-12-12T03:06:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -184,7 +184,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 12,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -193,14 +193,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-11T21:57:00-05:00",
+   "at": "2026-12-11T22:06:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-11T21:57:00-05:00",
+  "at": "2026-12-11T22:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -216,14 +216,6 @@
   "at": "2026-12-11T21:06:04.424884-05:00"
  },
  "lanes": [
-  {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-8257 review fixes",
-   "model": null,
-   "since": "2026-12-12T02:26:14.300Z",
-   "next": []
-  },
   {
    "name": "Maren",
    "state": "running",
@@ -249,6 +241,14 @@
    "next": []
   },
   {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-8257 second-read fixes",
+   "model": null,
+   "since": "2026-12-12T03:03:37.448Z",
+   "next": []
+  },
+  {
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-8044 (Odalys). OPT-058 (the Bash output...",
@@ -267,14 +267,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Remove the lag when resizing a Builder layer",
-    "at": "2026-12-12T02:26:14.300Z",
-    "o": "c",
-    "task": "T-8257"
-   },
    {
     "w": "Maren",
     "k": "design",
@@ -314,6 +306,14 @@
     "at": "2026-12-12T02:55:56.101Z",
     "o": "i",
     "task": "T-8282"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Remove the lag when resizing a Builder layer",
+    "at": "2026-12-12T03:03:37.448Z",
+    "o": "c",
+    "task": "T-8257"
    }
   ],
   "src": "plan",
@@ -459,12 +459,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T02:56:30Z",
+  "at": "2026-12-12T03:06:09Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041070124
+    1797041049949
    ],
    "T-8257": [
     "mergetest",
@@ -490,7 +490,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T02:56:30Z",
+  "at": "2026-12-12T03:06:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -503,12 +503,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 52,
+    "inline": 62,
     "conflicted": null,
     "failed": null,
-    "held": 1801,
+    "held": 1810,
     "retry": null,
-    "parked": 7584
+    "parked": 7594
    },
    "cur": [],
    "ld": [
@@ -518,12 +518,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T02:56:07Z",
-    "ld": 5.62,
+    "at": "2026-12-12T03:06:10Z",
+    "ld": 3.93,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.2,
+     11.8,
      228.3
     ],
     "ss": [
@@ -557,7 +557,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-12T02:37:25+00:00",
+   "counted": "2026-12-12T02:55:15+00:00",
    "by": {
     "app": {
      "n": 3,
@@ -575,15 +575,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T02:56:45+00:00"
+   "at": "2026-12-12T03:06:09+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T02:56:30+00:00"
+   "at": "2026-12-12T03:06:09+00:00"
   }
  },
  "fw": {
-  "at": 1797044147,
+  "at": 1797044719,
   "s": [
    [
     "main",
@@ -857,10 +857,10 @@
     "main",
     "T-8257",
     "building",
-    1797042360,
+    1797044595,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -876,7 +876,15 @@
     "T-4477/Pernille",
     "building",
     1797043868,
-    [],
+    [
+     [
+      "T-8033",
+      1,
+      1797043868,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -901,7 +909,7 @@
   ],
   "mh": [
    1,
-   1797044140,
+   1797044595,
    0
   ],
   "pr": 1,
@@ -918,11 +926,6 @@
    null
   ],
   "m": [
-   [
-    "T-4186",
-    1796967608,
-    2102
-   ],
    [
     "T-8145",
     1796967829,
@@ -1242,7 +1245,7 @@
   "x": [
    "held",
    "T-8101",
-   1616,
+   1625,
    12
   ],
   "mn": 66
@@ -1266,6 +1269,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1278,10 +1282,10 @@
   "main": 6,
   "lanes": 0,
   "total": 6,
-  "at": "9:57 PM",
+  "at": "10:06 PM",
   "why": "",
-  "at_iso": "2026-12-12T02:57:00+00:00",
+  "at_iso": "2026-12-12T03:06:00+00:00",
   "started": "9:08 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:06 PM ET</p></section>"
  }
 }

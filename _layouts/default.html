@@ -547,6 +547,36 @@ nav.subtabs.hometabs .num{font-weight:400}
 .cv-rxp button{min-width:44px;min-height:44px;border:0;border-radius:999px;background:none;font-size:1.4rem;line-height:1;cursor:pointer}
 .cv-rxp button:hover,.cv-rxp button:focus-visible{background:var(--line)}
 @media (hover:hover){.cv-copy{opacity:0}.cv-msg:hover .cv-copy,.cv-sys:hover .cv-copy,.cv-copy:focus-visible,.cv-copy.on{opacity:1}}
+/* T-8282 (JeremyFries #503 c7642807086): Reply and the long-press menu (assets/reply.js). No new colour or face. Copy and Reply share
+   a row; Reply shows on hover on a desktop and is clipped on a touch screen (the long press opens it there; the keyboard and
+   screen readers still reach it). While a finger is down on a bubble its text cannot be selected and iOS shows no callout. */
+.cv-acts{display:flex;justify-content:flex-end;gap:var(--s1)}
+@media (hover:none){.cv-rp:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+.cv-press{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cv-press .cv-body{transform:scale(.985);transition:transform .3s ease-out .15s}
+.cv-menu{display:grid;gap:var(--s1);justify-self:start;animation:cv-pop .12s ease-out}
+.cv-menu:focus{outline:0}
+.cv-msg.cv-inv .cv-menu{justify-self:end}
+@keyframes cv-pop{from{opacity:0}}
+.cv-menu .cv-rxp{justify-self:stretch;box-shadow:0 6px 20px rgba(20,24,40,.12)}
+.cv-rpb{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);min-height:44px;padding:0 var(--s4);border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg);color:var(--ink);font:inherit;font-size:var(--fs-1);font-weight:600;cursor:pointer;box-shadow:0 6px 20px rgba(20,24,40,.12)}
+.cv-rpb::after{content:"\21A9\FE0E";color:var(--muted)}
+.cv-rpb:hover,.cv-rpb:focus-visible{background:var(--line)}
+/* The quote inside a bubble: one line of the original, muted, a tap scrolls to it and lights it for a moment. */
+.cv-q{display:block;width:100%;margin:0 0 var(--s2);padding:var(--s1) var(--s2);border:0;border-left:2px solid currentColor;border-radius:var(--r-s);background:var(--soft-2);color:inherit;font:inherit;font-size:var(--fs-0);line-height:1.35;text-align:left;cursor:pointer}
+.cv-inv .cv-q{background:var(--inv-code)}
+.cv-q b{display:block;font-weight:600}
+.cv-q span{display:block;max-width:36ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted)}
+.cv-inv .cv-q span{color:inherit}
+.cv-msg.cv-hit .cv-body{outline:2px solid var(--accent);outline-offset:2px}
+/* The strip above the box while a reply is being written; on a phone it takes the row between To and the text box. */
+.cv-rpl{display:flex;align-items:center;gap:var(--s2);min-width:0;margin:0 0 var(--s2);padding:var(--s1) var(--s1) var(--s1) var(--s3);border-left:2px solid var(--accent);border-radius:var(--r-s);background:var(--soft);font-size:var(--fs-0)}
+.cv-rpt{flex:1;min-width:0;display:flex;gap:var(--s2);white-space:nowrap}
+.cv-rpt b{flex:none;max-width:50%;overflow:hidden;text-overflow:ellipsis}
+.cv-rpt span{min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.cv-rpx{flex:none;position:relative;width:32px;height:32px;border:0;background:none;color:var(--muted);font:inherit;font-size:var(--fs-3);line-height:1;cursor:pointer}
+.cv-rpx::after{content:"";position:absolute;inset:-6px}
+.cv-rpx:hover,.cv-rpx:focus-visible{color:var(--ink)}
 .cv-body p,.cv-body ul,.cv-body ol{margin:0 0 var(--s2)}.cv-body>:last-child{margin-bottom:0}
 .cv-body ul,.cv-body ol{padding-left:1.25em}
 .cv-body b.cv-h{display:block;margin:var(--s2) 0 var(--s1)}
@@ -791,6 +821,10 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
   .cv-dock .cv-send{width:40px;height:40px}.cv-bar .cv-fake{min-height:40px;font-size:max(16px,var(--fs-2))}
 }
 @media (max-width:879px) and (pointer:coarse){.cv-dock:focus-within{padding-bottom:var(--s2)}}
+@media (max-width:879px){
+  .cv-dock.cv-rep:has(>textarea){grid-template-areas:"grip grip grip grip" "to pmb hide hide" "rpl rpl rpl rpl" "ta ta ta send" "hint hint hint hint" "out out out out"}
+  .cv-dock>.cv-rpl{grid-area:rpl;margin:0}
+}
 /* T-3670: Chat's files (attach.js). The list sits under the box: a small picture for an image, the name and size, Remove;
    a page-wide drag of a file outlines the box. On a phone, Attach is a round + left of the text box, as in Messages,
    so the To row keeps its room. */
@@ -805,6 +839,7 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
   .cv-dock .cv-att{grid-area:att;align-self:end;justify-content:center;width:40px;height:40px;padding:0;font-size:0}
   .cv-dock .cv-att::before{content:"+";font-size:24px;font-weight:400;line-height:1}.cv-dock>.cv-files{grid-area:files;margin:0}
 }
+@media (max-width:879px){.cv-dock.cv-rep:has(>textarea):has(.cv-att){grid-template-areas:"grip grip grip grip grip" "to to pmb hide hide" "rpl rpl rpl rpl rpl" "att ta ta ta send" "files files files files files" "hint hint hint hint hint" "out out out out out"}}
 .iq-fold{justify-self:center;margin:var(--s1) 0}
 .cv-log.iq-f>.cv-msg:not(:last-child),.cv-log.iq-f>.cv-day:not(:nth-last-child(2)){display:none}
 {% endraw %}

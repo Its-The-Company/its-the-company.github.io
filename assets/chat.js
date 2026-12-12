@@ -170,7 +170,9 @@ chip.title = l; return chip;
 function msgEl(x, clamp) {
 var inv = isInv(x.l), pm = isPlan(x.body), m = el('div', 'cv-msg' + (inv ? ' cv-inv' : '') + (pm ? ' cv-plan' : '')), from = mk(m, 'div', 'cv-from');
 put(from, sender(x.l, x.body)); if (pm) mk(from, 'span', 'cv-pm', 'Plan mode'); mk(from, 'span', null, clock(x.at));
-var b = mk(m, 'div', 'cv-body'), parts = splitQuote(x.body), inner = mk(b, 'div');
+var b = mk(m, 'div', 'cv-body'), rq = R.parse(x.body);
+if (rq) R.draw(b, rq);
+var parts = splitQuote(rq ? rq.text : x.body), inner = mk(b, 'div');
 md(parts[0], inner);
 clamp = clamp && long(parts[0]);
 if (parts[1] || clamp) {
@@ -179,50 +181,16 @@ var more = mk(b, 'button', 'cv-quoted', 'Show the whole message');
 more.type = 'button';
 more.onclick = () => { inner.className = ''; if (parts[1]) md(parts[1], inner); more.hidden = true; };
 }
-copyBtn(m, x.body); reactions(m, x);
+copyBtn(m, x.body); R.react(m, x, RC);
 if (!inv && String(x.body || '').indexOf('<!-- plan-questions v1 -->') >= 0) {
 if (S.plan) S.plan(m, b, x);
 else { (S.planQ = S.planQ || []).push([m, b, x]); if (!S.planL && D('plan')) { S.planL = 1; (document.head || root).appendChild(Object.assign(el('script'), { src: D('plan') })); } }
 }
 return m;
 }
-var RX = [['\u2764\uFE0F', 'heart', 'Heart'], ['\uD83D\uDC4D', '+1', 'Thumbs up'], ['\uD83D\uDC4E', '-1', 'Thumbs down'], ['\uD83D\uDD25', 'hooray', 'Fire'], ['\u2753', 'confused', 'Question']],
-RXS = RX.concat([['\uD83D\uDE02', 'laugh', 'Haha']]), rxDone = {};
-function rxRow(row, x) {
-row.textContent = '';
-RXS.forEach((r) => { var n = x.rx && x.rx[r[1]]; if (n > 0) mk(row, 'span', 'cv-rx1', r[0] + (n > 1 ? ' ' + n : '')).title = r[2]; });
-row.hidden = !row.firstChild;
-}
-function reactions(m, x) {
-if (typeof x.id !== 'number') return;
-var row = mk(m, 'div', 'cv-rx'), pick = null, rb = el('button', 'vh', 'React to this message'), t0 = 0;
-rb.type = 'button'; rxRow(row, x);
-rb.onfocus = () => { rb.className = 'cv-copy'; }; rb.onblur = () => { rb.className = 'vh'; };
-function shut(k) { if (pick) { var f = k && pick.contains(document.activeElement); pick.remove(); pick = null; if (f) rb.focus(); } }
-function open() {
-if (pick) return shut();
-pick = put(m, el('div', 'cv-rxp')); attr(pick, 'role', 'group'); attr(pick, 'aria-label', 'React to this message');
-RX.forEach((r) => {
-var q = mk(pick, 'button', null, r[0]); q.type = 'button'; attr(q, 'aria-label', r[2]);
-q.onclick = () => {
-shut();
-post('/repos/' + repo + '/issues/comments/' + x.id + '/reactions', { content: r[1] }).then(() => {
-if (rxDone[x.id + r[1]]) return; rxDone[x.id + r[1]] = 1;
-var c = allComments().filter((k) => k.id === x.id)[0]; if (c) x.rx = c.reactions = Object.assign({}, c.reactions, { [r[1]]: ((c.reactions || {})[r[1]] || 0) + 1 });
-rxRow(row, x);
-}, () => {});
-};
-});
-pick.firstChild.focus();
-}
-on(m, 'click', (ev) => {
-if (ev.target.closest && ev.target.closest('a,button')) return;
-var t = Date.now(); if (t - t0 > 400) { t0 = t; return; }
-t0 = 0; var g = W.getSelection && W.getSelection(); if (g) g.removeAllRanges(); open();
-});
-rb.onclick = open; m.insertBefore(rb, row.nextSibling);
-on(m, 'keydown', (ev) => { if (ev.key === 'Escape') shut(1); });
-}
+var R = S.reply, RB = R.bar(() => { C.open = true; drawDock(); ta.focus(); });
+var RC = { post: (id, c) => post('/repos/' + repo + '/issues/comments/' + id + '/reactions', { content: c }),
+find: (id) => allComments().filter((k) => k.id === id)[0], reply: (x) => { RB.set(x, sender(x.l, x.body).textContent, target()); } };
 function copyText(t) {
 var nav = W.navigator, fb = () => {
 var a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
@@ -288,7 +256,7 @@ markSeen(cur); drawTabs();
 if (pinObs) pinObs.disconnect();
 if (!anchor || !W.IntersectionObserver) return;
 var a = anchor, x = items(cur).filter((m) => isInv(m.l)).pop();
-pin.textContent = ''; mk(pin, 'b', null, asker(x.l) + ', ' + clock(x.at)); mk(pin, 'span', null, summary(x.body).slice(0, 80));
+pin.textContent = ''; mk(pin, 'b', null, asker(x.l) + ', ' + clock(x.at)); mk(pin, 'span', null, summary((R.parse(x.body) || x).text || x.body).slice(0, 80));
 pin.onclick = () => { toMsg(a); };
 pinObs = new W.IntersectionObserver((es) => {
 var e = es[es.length - 1]; pin.hidden = e.isIntersecting || e.boundingClientRect.top > (e.rootBounds ? e.rootBounds.top : 0);
@@ -351,7 +319,7 @@ function toText() { var n = target(), i = issue(n); return isMain(n) ? 'Chat' : 
 var F = S.attach && S.attach(dock, { say: (k, t, ms) => C.state(k, t, ms), dis: () => C.dis(), ok: () => composerOn && !S.rejected(),
 open: () => { if (!C.open) { C.open = true; drawDock(); } } });
 var C = S.compose(dock, { key: draftKey, keep: () => cur !== null, open: isDesk, ph: 'Handled as if typed into Claude Code.',
-tools: [pmb].concat(F ? F.tools : []), after: [hint].concat(F ? F.after : []), cls: () => pOn() ? ' cv-plan' : '', on: () => composerOn, send: () => { doSend(); },
+tools: [pmb].concat(F ? F.tools : []), after: [hint].concat(F ? F.after : []), cls: () => (pOn() ? ' cv-plan' : '') + (RB.on(target()) ? ' cv-rep' : ''), on: () => composerOn, send: () => { doSend(); },
 drawn: (o) => { if (main) main.className = 'cv-desk' + (o ? ' cv-open' : ''); },
 bar: () => isMain(target()) ? 'Message the company...' : 'Reply to ' + toText() + '...',
 to: (to) => {
@@ -361,7 +329,9 @@ if (p) { put(to, txt(' ')); mk(to, 'span', 'cv-pm', 'Plan mode'); }
 if (nm) mk(to, 'span', null, '· as ' + nm);
 attr(pmb, 'aria-pressed', p ? 'true' : 'false'); hint.hidden = !p;
 } });
+var draw0 = C.draw; C.draw = () => { draw0(); if (RB.on(target()) && C.open && C.ta.parentNode === dock) dock.insertBefore(RB.el, C.ta); };
 var ta = C.ta, drawDock = C.draw, saveDraft = C.save, state = C.state;
+on(dock, 'keydown', (ev) => { if (ev.key === 'Escape') RB.esc(target()); });
 if (F) C.can = ((f) => () => f() || (F.n() > 0 && !C.busy && !S.rejected()))(C.can);
 pmb.onclick = () => { var k = draftKey() + '.plan'; if (pOn()) LS.removeItem(k); else LS.setItem(k, '1'); drawDock(); };
 function post(path, body) {
@@ -380,9 +350,9 @@ var w0 = Promise.resolve();
 var who = n === 'main' ? get(RI + '?labels=main').then((l) => { if (l && l[0]) extra[n = l[0].number] = l[0]; return w0; }) : w0;
 who.then(() => {
 if (typeof n !== 'number') { if (F && F.n()) throw new Error('Chat opens with a first message; send it without files'); return post(RI, { title: 'Chat', body: stamp(text, name, p), labels: ['chat', 'main'] }); }
-return (F ? F.up(repo, n) : w0).then((fl) => post(RI + '/' + n + '/comments', { body: stamp(text + (fl || ''), name, p) }));
+return (F ? F.up(repo, n) : w0).then((fl) => post(RI + '/' + n + '/comments', { body: RB.wrap(n, stamp(text + (fl || ''), name, p)) }));
 }).then((r) => {
-LS.removeItem(dk); LS.removeItem(dk + '.plan'); ta.value = ''; if (F) F.done();
+LS.removeItem(dk); LS.removeItem(dk + '.plan'); ta.value = ''; RB.clear(); if (F) F.done();
 var made = typeof n !== 'number' && r.number;
 state('sent', 'Sent' + (made ? ' as #' + r.number : '') + '. A receipt follows within a tick.', 8000);
 etags = {}; C.busy = false;

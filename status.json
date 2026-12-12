@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T10:32:25.370802+00:00",
+ "at": "2026-12-12T10:34:33.240586+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -26,19 +26,18 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "idris",
    "task": "[report] morning",
    "model": "opus",
    "started": "2026-12-12T10:31:31.297Z",
-   "seconds": 54,
-   "finished": null,
-   "effort": "medium"
+   "seconds": null,
+   "finished": "2026-12-12T10:33:20.173Z"
   }
  ],
- "who": "Idris",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -91,7 +90,7 @@
   "week_pct": 169.79,
   "usage_pct": 63.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T10:32:00+00:00",
+  "read_at": "2026-12-12T10:35:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -121,14 +120,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T05:26:00-05:00",
+   "at": "2026-12-12T05:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T05:32:00-05:00",
+  "at": "2026-12-12T05:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -142,12 +141,11 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[report] morning",
-   "model": "opus",
-   "since": "2026-12-12T10:31:31.297Z",
-   "next": [],
-   "effort": "medium"
+   "state": "next",
+   "task": "Idris, P0, from Investor an Investor c7623584076 (9:27 AM...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Odalys",
@@ -191,17 +189,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "report",
-    "t": "Morning",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-12T10:31:31.297Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "open": [
    {
     "w": "Idris",
@@ -339,12 +327,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T10:32:07Z",
+  "at": "2026-12-12T10:34:33Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041047552
+    1797041073240
    ]
   },
   "nm": {
@@ -355,7 +343,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T10:32:07Z",
+  "at": "2026-12-12T10:34:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -368,12 +356,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 508,
+    "inline": 510,
     "conflicted": null,
     "failed": null,
-    "held": 2256,
+    "held": 2259,
     "retry": null,
-    "parked": 8040
+    "parked": 8042
    },
    "cur": [],
    "ld": [
@@ -383,12 +371,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T10:32:07Z",
-    "ld": 0.7,
+    "at": "2026-12-12T10:34:34Z",
+    "ld": 0.68,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.3,
+     20.2,
      228.3
     ],
     "ss": [
@@ -438,15 +426,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T10:32:25+00:00"
+   "at": "2026-12-12T10:34:33+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T10:32:19+00:00"
+   "at": "2026-12-12T10:34:33+00:00"
   }
  },
  "fw": {
-  "at": 1797071449,
+  "at": 1797071577,
   "s": [
    [
     "main",
@@ -788,7 +776,7 @@
   "x": [
    "held",
    "T-8101",
-   2071,
+   2073,
    14
   ]
  },
@@ -816,13 +804,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 0,
-  "total": 1,
-  "at": "5:32 AM",
-  "why": "",
-  "at_iso": "2026-12-12T10:32:00+00:00",
+  "total": 0,
+  "at": "5:35 AM",
+  "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
+  "at_iso": "2026-12-12T10:35:00+00:00",
   "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:35 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

@@ -32,7 +32,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine)
-- T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
 - T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
 
@@ -56,6 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
 - T-7801 12-11: committed 91be47ef86 on personal/b3 (17 class tests J-...1616-...5909aa, whole 4771/0 J-...1555-...56df3f); needs Pernille's review; open: made-file read() selected trait, 2-s note unseen by UI test. T-7803 not started (frame 13 exists).
+- T-7990 12-12: re-review FAIL on doc only (code judged right); doc test record fixed; Lows on T-8358. Needs Pernille's OK, then land. Lesson: cite a J- run only from its result.json (slot, times) and joblogs/ log if kept; slots differ, retries inflate "executed".
 {% endraw %}
 
 

@@ -39,8 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 
 - 11-15..11-17 threads (T-4468, T-4542, T-4550, T-3970, T-4701, T-4601, T-4602, T-0289, T-4604) T-4807/T-4612/T-4759 and reviews T-4831, T-5469 are in archive.md; so are T-1766 and T-7318 (12-04/05). Still open: my T-4612 view on the 26.0 handoff awaits Ines; T-4673's relay feed reads wait on <span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #479 (deadline 12-14, see archive 12-07 pm).
-- T-4184 review 12-11 07:5x (f3f233148f, Idris, T-0866 copy swap): PASS, record f8792cdcf1 in his copy. Lesson: merge.sh review commits as git's user (Idris); set GIT_AUTHOR_NAME/GIT_COMMITTER_NAME=Pernille.
-- T-8199 review 12-11 10:4x (5bf9ec7968, Odalys, board_tick targets): PASS. Real T-8188 mapping dry-runs in-process: 34 change, 0 refused. Lesson: dry-run a tool's real input via its plan_* in-process.
 - T-8211 3rd read 12-11 15:1x (4ab640141c): PASS on M1 (20/20 = packet) and L1 (1.14-1.46 s vs 1.18-1.93 s); merge.sh refused it as tools-only (no record). Lesson: 300/1 T-6507 means personnel/registry.json is missing in the archive copy.
 - T-4477 review 12-11 07:3x (441f12503a, Idris, T-7802 unit space): FAIL, High: word unit <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> at 7 letters vs frame 28's 8 ("calories" saved " calorie"). Python writer/compiler keep the leading space (checked). Lesson: check a limit change against the design doc's own words.
 - T-8084 review 12-11 14:2x (30add9895a, Idris, chat Copy/Select Text/Copy Conversation): FINDINGS M1 export code in Release bytes, M2 17e seen claim vs iPhone19,2 run. Lesson: a worktree needs `xcodegen generate` before xc_run; a Release sim build needs PW_EDITOR_BENCH=YES (legal-links check).
@@ -50,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8216 review 12-11 17:4x (d13cb34ef6, Idris, launcher in internal TF): FINDINGS L1-L3 (stale comments LauncherPremadeSlots.swift:8-9, _launch.py:8-11; page says 3:20 PM with 4:20 checks). Code path sound: 8/8 launcher mutants caught, upload_test 195/0. Lesson: mutant loop of 75 s runs needs no 10-min wrapper; run under 600 s chunks.
 - T-7910 review 12-11 20:xx (2450e34734, Idris, layer outline): FINDINGS M1 Picker blank on a token outside its 5 tags, L1 root line square inside margins. Lesson: a Picker over a subset of what the reader takes needs a tag for the rest. Re-review 21:xx (e4614a7221): PASS, record d0e9eb4799; L1 documented, root footnote is honest.
 - T-8031 review 12-11 19:xx (7aa6f7e184, Idris, gauge value): FINDINGS M1 17e vs iPhone19,2 (thinning config in xcodebuild log), M2 cites the older job. T-8025 merge trial: same since=17 fine; fixture --write needed; merged property doc 29 reds (checks._point_names misses item.get in a List). Lesson: trial-merge two catalog steps and run the whole builder suite.
+- T-7990 3rd read 12-12 13:0x (684b26e610): PASS; every figure matches result.json, 3 joblogs, 1207 xcresult (slot 0 = iPhone 18 Pro), class size per commit; host 70 OK. Lows queued on T-8358. Lesson: TARGET_DEVICE_MODEL is escaped as \= in logs.
 {% endraw %}
 
 

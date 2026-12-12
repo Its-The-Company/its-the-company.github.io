@@ -836,6 +836,122 @@ the iOS 27.0 Simulator pays the same dyld cost when iOS redraws a widget after a
 measured here. The rating request and a first Pro screen now wait for DeferredKit's load the first time (1.9 to 2.4 s on
 this Simulator, in the background; the listener's start at the first active scene usually has it loaded before a person
 gets there).
+
+## Random pick in the widget
+
+Idris, 2026-12-12, from 1:10 PM ET, T-8217. From Evan's build 18 export files on #505 (c7630382638, 1:19 PM ET
+12-11). The question is the one our correction on #505 (c7632945589, 3:02 PM ET 12-11) promised to check: can a roll
+of the dice or a flip of the coin be a `state_action` rule that the widget applies in Swift, as count, flip and next
+item have been since T-7406 fix 2? No
+app code was changed and no Simulator was run for this section. Every figure comes from a file named beside it.
+
+**Short answer: no, not as a state rule.** Drawing a random face in Swift is easy. The problem is the picture.
+Python bakes the Dice and Coin look into tree.json, and nothing in the renderer redraws a die or a coin from
+state.json. On Evan's phone a premade Dice tap already runs in the widget in about 75 ms, so the most a Swift rule
+could save there is about 70 ms of the roughly 2 s he feels. It would cost about 3 to 4 working days, and the
+Dice and Coin look would have to give somewhere. The next step is reading build 20's export (T-8212), not this build.
+
+**1. Where a Dice tap's time goes today (build 18, Evan's iPhone 15).** Premade Dice's runs file
+[measure research/inbound/505/20261211T181908-runs-pywidget.premade.dice.jsonl]: on 12-11 from 9:26 to 9:29 AM ET,
+16 taps ran in the widget (`lane` widget, `trigger` widget_action) in 60 to 79 ms, median 75 ms. One more ran in a
+freshly started widget process in 167 ms. A rules tap took a median of 1.7 and 2.9 ms in T-6888's two runs
+(documents/app/widget-buttons.md, "Instant feedback"). Swapping the run for a rule therefore saves about 70 ms on a
+warm tap and about 165 ms on a cold one. Everything else in the 2 s happens either before `perform()`'s first line
+or after the run ends [code Widget/WidgetButtonExtensionIntent.swift:62-77]. The rules path and the Python path return
+at the same point, and WidgetKit reloads after both. That reload does not run Python again for Dice:
+`LaneRerunRule` reruns only when the tree's own ask has come [code Widget/PyWidget.swift:99-105], and Dice asks for no
+reload (`ReloadPolicy.never`, widgets/premade/dice.py:417-419). Which part of the remaining time is iOS's
+(touch to `perform()`, the wait before WidgetKit asks, timeline to screen) and which is our provider (`timeline_ms`,
+which includes reading the 76 KB tree) is exactly what T-8212's `taps-<id>.jsonl` splits. That timing is in build 20
+(internal TestFlight, 8:42 PM ET 12-11). No build 20 export has arrived: `research/inbound/505/` holds only the three
+build 18 files. **If the split puts the time in iOS's stretches, a Swift rule cannot reach it.**
+
+One more part of the 2 s is ours, and on purpose. The tumble and the flip each play for 0.6 s
+(`TUMBLE_SECONDS`, `FLIP_SECONDS`, dice.py:177-178), counted from the moment the new timeline entry reaches the
+screen [code Shared/Animation/TapFlipbook.swift:33]. The result face shows only at the end of that animation. If
+"touch to the new face" means the landed face, 0.6 s of Evan's 2 s is the animation itself. This is not checked: it
+needs Evan to say whether he sees the tumble.
+
+**2. The random draw in Swift: easy, and the tests can stay seeded.**
+- The rule set has five ops: set, toggle, add, cycle and clear [code Shared/WidgetStateOps.swift:22-29]. None of
+  them picks at random.
+- A roll would need a new op, for example `roll(key, count, sides)`, that writes a list of `count` faces from 1 to
+  `sides`. A flip would need `pick(key, from)`, plus a way to copy `coin` into `coin_was` first, as the handler does
+  (dice.py:139-144).
+- Each new op has to go into Swift (`read` and `apply`, WidgetStateOps.swift:44-135), into Python's mirror
+  (`_op_problem`, `_apply_ops`, `ui.Op`, python/pywidget_ui/__init__.py:3195, 3254, 3288), and into the shared
+  vectors in tests/fixtures/state-ops-vectors.json.
+- Deterministic tests: `apply` would take an injected `RandomNumberGenerator`, which is the system generator in the
+  widget and a scripted one in tests. The faces would be drawn by the same rejection step dice.py already uses
+  (`_Urandom.randint`, dice.py:67-77), on 32-bit draws, rather than `Int.random(in:using:)`. Then one list of draws in
+  the vectors file gives the same faces in both readers. Python's host tests keep their existing hook (`RANDOM`,
+  dice.py:64; test_premade_dice.py:78-109).
+- `count` and `sides` come from the Page's settings file (dice.py:131-136). They would be written into the rule when
+  the tree is drawn. The app already redraws when the Page changes, so that part holds.
+
+**3. Keeping the look: this is the cost.**
+- What Dice and Coin show is drawn by Python into tree.json at the run:
+  - every die's pips or outline;
+  - 14 tumble frames, whose passing faces come from a hash of the press count (`_mix`, `tumble_values`,
+    dice.py:182-195);
+  - 15 coin frames, whose faces and widths depend on the face before the flip and the face after it (`flip_pose`,
+    dice.py:216-229);
+  - "Total 8", "Heads", and the VoiceOver line (`describe`, dice.py:402, 718).
+- Each flipbook replays when its `play` value changes, and Python writes the press count into that value
+  (dice.py:286, 319).
+- The only view that reads state.json when the widget draws is a `state` Text [code Shared/WidgetStateRules.swift:137-163;
+  Widget/PyWidget.swift:260-261].
+- So after a Swift roll, state.json would hold the new faces, but the widget would draw the old tree: the same dice,
+  no tumble, the old total. Keeping the look needs all four of these, none of which exists:
+  1. A tree node that chooses its child by a state value, with every possible face drawn into the tree ahead of the
+     tap.
+  2. A flipbook whose `play` comes from a state key.
+  3. A total and a VoiceOver line read from state.
+  4. Tumble frames that no longer depend on the result. This changes the look: every roll would tumble through the
+     same faces.
+- The coin is worse. Its frames depend on both the old face and the new one, which gives six flipbooks of 15 frames
+  instead of one.
+- The size check rules out drawing it all ahead. The largest Dice tree is 127,889 B (T-6575's worst case, worked by hand) against the 128 KB test
+  (test_premade_dice.py:430-460). The test's own comment says the frame counts give way until the extension's memory
+  with this tree is measured (T-5795).
+- The alternative is to move the tumble and flip math into Swift and draw Dice natively. That is a second renderer for
+  one premade, which the design avoids (one tree, one renderer).
+- Both routes are new viewtree schema kinds and renderer work. That is far more than a new op.
+
+**4. Where it would matter: the App Store build, not build 18.** The internal builds are all gate builds with the
+Python lane on (T-8088), so Dice already runs in the widget there. In a build with the lane off, which today is every
+build that can reach the App Store (6a.1), the Dice button works differently. On iOS 18 to 26 it is a link that opens
+pywidget. On iOS 27 it starts the app in the background: 0.4 to 3.5 s on the Simulator (section 6). A rules tap runs
+in the widget on every iOS from 18, lane or not [code Shared/TreeActionButton.swift:196-198], so in that build a Swift
+roll would remove the app from the tap entirely. That is the only case where this build pays off, and it waits on the
+Investors' lane decision for the store build (6a.5).
+
+**5. What it would cost, if built anyway** (one engineer; each step is app code, reviewed before TestFlight):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 19: Random pick in the widget, scrolls sideways" data-n="1" style="--tw:683px" markdown="1">
+
+| Step | Work | Hours |
+|---|---|---|
+| 1 | `roll`, `pick` and a copy op in WidgetStateOps and pywidget_ui, the injected generator, vectors in both readers | 4 to 5 |
+| 2 | A state-chosen node and a flipbook `play` read from state: viewtree.schema.json, pywidget_ui and its .pyi and API.md, TreeView, Builder preview, tests | 8 to 10 |
+| 3 | Total and VoiceOver line from state (a `state` Text with a prefix, an accessibility label from state) | 2 to 4 |
+| 4 | dice.py redrawn in the new form, under 128 KB (fewer frames, or a simpler coin flip, with Maren's eye on the look), its 551-line host test, DicePremadeTests, DiceFlipbookTests, DiceTapFreshInstallTests, the seen UI test | 8 to 12 |
+| 5 | Simulator seen run (tap to landed face), screenshots, review and fixes | 3 to 4, plus queue waits |
+| | **Total** | **about 25 to 35 hours, 3 to 4 working days** |
+
+</div>
+
+
+**Recommendation.** Do not build it now.
+1. Read build 20's export first (T-8212), so we know whether the remaining time is in iOS's stretches or in our
+   provider.
+2. If `timeline_ms` is large, the cheaper levers are a smaller Dice tree (fewer frames) or a shorter tumble.
+   This is an option for Maren, not a finding.
+3. If the Investors keep the lane off for the App Store build, this build is the way to keep Dice off the app there.
+   It becomes worth its 3 to 4 days then, and only then.
+
+No board line was added. The trigger for one is either of the two decisions in the recommendation.
 {% endraw %}
 
 </div>

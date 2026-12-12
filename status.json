@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T23:41:20.357697+00:00",
+ "at": "2026-12-12T23:45:15.732861+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T23:42:00+00:00",
+  "read_at": "2026-12-12T23:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -82,18 +82,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-12T18:28:12-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-4185",
-    "w": "Idris",
-    "k": "build",
-    "t": "Launcher widgets open the apps a person chose",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T18:42:03-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -169,7 +157,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T18:42:00-05:00",
+  "at": "2026-12-12T18:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -399,12 +387,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T23:41:20Z",
+  "at": "2026-12-12T23:45:00Z",
   "s": {
    "T-8088": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797118700357
+    1797118740530
    ],
    "T-4186": [
     "mergetest",
@@ -434,7 +422,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T23:41:20Z",
+  "at": "2026-12-12T23:45:00Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -446,13 +434,13 @@
     "parked": 7
    },
    "m": {
-    "checking": 3,
+    "checking": 6,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 12445,
+    "held": 12449,
     "retry": null,
-    "parked": 9130
+    "parked": 9133
    },
    "cur": [
     [
@@ -461,7 +449,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     6
     ]
    ],
    "ld": [
@@ -471,8 +459,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T23:41:21Z",
-    "ld": 1.94,
+    "at": "2026-12-12T23:45:01Z",
+    "ld": 1.76,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -486,16 +474,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-12T23:40:15Z",
-    "ld": 7.21,
+    "at": "2026-12-12T23:44:17Z",
+    "ld": 15.89,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     385.8,
+     382.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner"
     ]
    }
@@ -527,15 +516,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T23:41:20+00:00"
+   "at": "2026-12-12T23:45:15+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-12T23:41:20+00:00"
+   "at": "2026-12-12T23:45:09+00:00"
   }
  },
  "fw": {
-  "at": 1797118807,
+  "at": 1797119075,
   "s": [
    [
     "main",
@@ -1007,12 +996,22 @@
     "T-7137",
     1797118787,
     0
+   ],
+   [
+    "T-8370",
+    1797118824,
+    0
+   ],
+   [
+    "T-4185",
+    1797119056,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8129",
-   2110,
+   2115,
    3
   ]
  },
@@ -1034,15 +1033,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T18:28:12-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T18:42:03-05:00"
   },
   {
    "w": "Operator",
@@ -1091,12 +1081,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "6:42 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "6:45 PM",
   "why": "",
-  "at_iso": "2026-12-12T23:42:00+00:00",
+  "at_iso": "2026-12-12T23:45:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:45 PM ET</p></section>"
  }
 }

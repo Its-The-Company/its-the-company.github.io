@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7338 12-11: removing one date doesn't remove what it implies: final-report "moves with the release" kept the frozen 08-19 on the line; my first commit shipped that though my own lesson named the row. Render the live data and grep the old date before calling it gone.
 - T-8219 12-11: a jump in refusals can be one environment change, not worse work: main moved to a personal profile, so harness-saved outputs sat behind the profile wall. Read the stream's own paths per day first. Never name the profile folder in a Bash command (even an edit script): edit prompts with Edit.
 - T-7796 12-11: a raised cap ripples: grep every reader and every test pinning cap+1; main's copy says the new cap before the MacBook installs it, so check what the old runner does over the cap (refused -> OFFLINE). A 5-min suite's mutants can't run in-session: check finds match once, run the new one alone (mutants.py --also the files it reads).
+- T-7948 12-11: a tool that imports a __main__ tool gets a second module copy (own probe cache): alias sys.modules. Keep a check's stderr off a won claim: dispatch reads the last line of stdout+stderr. A record written before its copy (coordinator's line in no feature) is the start's own: check every documented order, not just mine.
 {% endraw %}
 
 

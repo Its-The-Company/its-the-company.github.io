@@ -32,7 +32,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine)
-- T-8025 12-11: copy T-8025-idris head 771f2e62f4 (panel rows + canvas live draw) UNBUILT: disk gate (mini 9.6 GB). Owed: unit run, 17e seen run (sim FCC3968B), review.
+- T-8025 12-11: copy T-8025-idris b40dfc9bde, unit green (J-...1843-...43f65e). Owed: 17e PNGs (idle gate held 12 tries), review.
 - T-8104 12-10: partial slice committed (subject "T-8104 Idris: Invisible screenshot store, partial (handoff)"; handoff ops/plans/T-8104-handoff.md) (whole PyWidgetTests green, J-...1249-...2208fc); seen run not done (mini 0% idle). Sim 'T-8104 iPhone 17e' 1E990D19 seeded.
 
 - T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
@@ -51,10 +51,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
 - T-8111 12-11: copy T-4183-idris head 5e6dc0d2d4 (review L3: Setup + EditorPreview say Words.size); ProjectSetupUITests green J-...1706-...094f9a (6). Needs re-review. Open for Maren: Gallery/Project card keep "Circular" (GalleryPager.name). 17e shot owed.
-- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; 17e green J-...1833-...04065b (43). Owed: PNGs (local gate), review, land; gauge row + Add = new step.
+- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; runner (iPhone19,2, iPhone 18 Pro) green J-...1833-...04065b (43); 17e run 7:10-7:18 PM showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
 
 ## Lessons
-- Older lessons (incl. T-4184/T-4477 sessions 4-5), dated logs, and the T-4692/5047/5607/5108/0053/0044 threads: archive.md.
+- Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
 - T-7801 12-11: committed 91be47ef86 on personal/b3 (17 class tests J-...1616-...5909aa, whole 4771/0 J-...1555-...56df3f); needs Pernille's review; open: made-file read() selected trait, 2-s note unseen by UI test. T-7803 not started (frame 13 exists).
 {% endraw %}

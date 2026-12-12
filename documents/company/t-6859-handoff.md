@@ -85,6 +85,27 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
 - EditorBench run of AIEditSettingsUITests (item 2), one try: exit 75, "the Mac mini's CPU is 1% idle, under 40% (load 15.6 1-min, 14.3 5-min; 0 Simulator daemons)". Nothing ran; no aiedit-* screenshots.
 - Card #442: still OPEN, 0 comments, last update 12-03 (checked 12:09 PM ET), so items 1 and 3 stay with the Investors.
 - No code left for this step; it still needs a quiet mini or an EditorBench runner command (Odalys, T-5865).
+
+## 12-11 second attempt (Pernille, T-4186 feature session, 5:21 PM ET onward)
+
+- EditorBench run of AIEditSettingsUITests (item 2) with `--local`: first try 5:21 PM ET, exit 75, "the Mac mini's CPU
+  is 0% idle, under 40% (load 11.0 1-min, 11.5 5-min; 0 Simulator daemons)".
+- Try 2, 17:27: exit 75, CPU 39% idle (load 9.7 / 10.3).
+- Try 3, 17:32: got past the gate and built, then exit 65 at 5:40 PM with no test run: "legal links:
+  LegalLinks.privacyPolicy has no https URL; a Release build needs the in-app privacy policy link"
+  (`ops/runs/xcodebuild-20261211-173300.log`, line 15285). **The command in item 2 is wrong:** a Release build that
+  is not an archive needs the bench switch, as `scripts/editor_bench.sh` passes. The command that works is
+  `tools/xc_run.sh T-4186 --local -- -scheme EditorBench -configuration Release -destination 'platform=iOS
+  Simulator,name=iPhone 17e' PW_EDITOR_BENCH=YES test -only-testing:PyWidgetUITests/AIEditSettingsUITests`. With
+  `PW_EDITOR_BENCH=YES` the check only warns, and the app is still a Release build without the Debug fake answer.
+- Try 4 (corrected command), 17:41: exit 75, CPU 0% idle (load 91.5 / 64.6, 31 Simulator daemons). Retries of the
+  corrected command ran five minutes apart, with no new start after 6:25 PM.
+- Tries 5 to 12 (corrected command), 5:46 PM to 18:21: all exit 75, so nothing ran. Six were stopped by CPU load (0 to
+  21% idle, 1-min load 9.2 to 19.8) and two (5:51 PM, 5:56 PM) by "1 other xcodebuild test run(s) going here (pid 97645)".
+  There are no aiedit-* screenshots, and no Release test result yet.
+- Still open: one run of the corrected command in a quiet window on the mini, or an EditorBench runner command
+  (Odalys, T-5865). Item 2 above should use the corrected command. Card #442 was still OPEN with 0 comments at 6:26 PM ET.
+- Card #442: still OPEN (label approval), 0 comments at 5:21 PM ET, so items 1 and 3 stay with the Investors.
 {% endraw %}
 
 </div>

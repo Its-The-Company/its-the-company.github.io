@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
-- 12-07 T-7647: Siri/Shortcut words, copy-card T-0510 rows 26-39 (title: main.py = project name). Lesson: Apple leaves the app name out of responses; name PyWidget only where the next step is.
 - 12-08 T-7479: Code Size row seen light/dark, doc says the arrow does not dim at 100%. Lesson: xc_run exit 75 with "your turn is kept" = ask again; the UI run took ~12 min, so background it and wait with tools/with_timeout.py sleep.
 - 12-08 T-7573: Export Project… label (39e4ad0fc3). Lesson: --local narrows a unit run to touched classes (T-7531) and its UI pictures stay on the runner; queue waits ran ~20-25 min each, so keep asking.
 - 12-09 T-7843: import hint words settled (import-errors.md "Maren's words"): no Packages button for a native name (offersPackages), "from Files" matches the Packages row. Lesson: xc_run needs -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e'; uncommitted app code needs --here, which may fall back to the runner queue.
@@ -47,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-09 T-4766: Day phases build reviewed in showcase.md; fixes T-7939 (Pernille): count-down still drawn, AM/PM cuts Medium, Night lacks sunrise. Lessons: a frame change (T-5000) must reach the plan too, or the build copies the plan; board_tick add writes the main checkout's board; render a premade's own trees via premade_support + render.widget_box.
 - 12-10 T-5892: Home session timeline mock-up (ops/plans/home-timeline-mockup.md), one row per session from handout/flow/merge records; gaps: main's feature seats unrecorded. Lessons: handout/flow records live in the main checkout only; a session event can be a mid-session summary, not a close.
 - 12-11 T-7319: Live Activity frames + DRAFT strings in design/live-activities/; remainder T-8205 (docs page at L5, Simulator check). Lessons: the island is black in both looks, so draw it in Studio roles (Paper ink 1.22:1 on black); HIG .md pages fetch through fetch_cite.py --apple; board_tick add wants a title of 3-10 words/64 chars, 'Links: part of T-X; needs T-Y', no By: (pass --by), '(new)' on new Targets.
+- 12-11 T-8247: fine-tune pad frames (builder-fine-tune-pad/, draw.py loads builder-layout-2's draw.py by path); posting is T-8256. Lesson: a pad readout must use the row's own numbers (Place from layout = 0), or it draws two models; qlmanage -t renders SVG previews here.
 {% endraw %}
 
 

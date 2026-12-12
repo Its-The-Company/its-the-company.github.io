@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-4281 handoff: show where a widget runs, its memory and time"
 section: "documents"
-description: "pywidget/ios/App/Editor/LaneReadout.swift: LaneReadout.make(id:moved:rows:) turns what the lane already keeps"
+description: "Left: Maren&#x27;s words (item 1 above, still DRAFT); the stand-alone editor (EditorPanel in PyWidgetApp) shows no strip, since it does not know which widget a file belongs to; a seen UI test needs a way to seed a widget&#x27;s\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4281-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-4281-handoff.md</code></span></div><h1>T-4281 handoff: show where a widget runs, its memory and time</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -48,6 +48,25 @@ Pernille's review of 71a485879a (lane b3, 12-11, pass; non-blocking, for the nex
   not 23. Fix the words with Maren's copy.
 - LaneReadout.swift:39: needMb is the whole-MB peak doubled with no residue taken off; it can disagree with
   LaneChoice.judge near the edge. Take it from the same rule the lane uses.
+
+## 2026-12-11 evening (Idris, T-4186 session, second slice): the strip in the Builder's Code view
+
+- Pernille's two non-blocking notes on 71a485879a are in: `.refused` no longer says "the widget has 23 free" (a
+  refusal is judged against the memory free at that moment, which no row keeps; DRAFT words say the widget twice had
+  too little free to start it), and `needMb` is `LaneMargin.need` itself, applied with no residue, since the row keeps
+  neither the residue nor the bytes (`testTheNeedIsTheLanesRule` holds the readout and `LaneChoice.judge` together
+  at 11, 12 and 13 MB).
+- `LaneReadout.read(key:container:)`: the readout from the App Group (the `lane-moved` reason only while the demotion
+  list names the widget, as BuilderFunctionPlace.facts reads it; the rows from RunLogStore). Tested on a made
+  container (`testReadTakesTheMoveAndTheRowsFromTheAppGroup`).
+- `App/Editor/LaneReadoutStrip.swift`: two lines (lane and reason; memory, time and source), one VoiceOver element,
+  identifiers `editor.lane*`. BuilderCodeBody shows it under the file bar while the open file is the widget's view
+  (its entry script), read off the main actor when the file opens and again when a widget run ends.
+
+Left: Maren's words (item 1 above, still DRAFT); the stand-alone editor (EditorPanel in PyWidgetApp) shows no strip,
+since it does not know which widget a file belongs to; a seen UI test needs a way to seed a widget's run log and
+`lane-moved` in the App Group from a UI test (none exists for the Builder), then the light/dark screenshots for both
+lanes and all three sources (item 4); items 3 and 5 unchanged.
 {% endraw %}
 
 </div>

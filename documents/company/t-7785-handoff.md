@@ -44,6 +44,13 @@ To finish: apply putback-20261210.patch; build-for-testing, the plan's unit and 
 PyWidgetTests on the same runner slot after EditorThemeMakerUITests: the scheme runs PyWidgetTests before
 PyWidgetUITests in one invocation, so it takes two runs; check both logs name the same device). The runner slot may
 now hold leftover "Ember 5xxxx" themes from these two tries; the test names its own each run, so they don't block it.
+
+## 2026-12-11 evening (Idris, T-4186 session, 6:20-6:59 PM ET)
+
+The put-back is on main (87bf9fbe39). EditorThemeMakerUITests passed alone (J-20261211-1820-land-chk-a5ab71-2-08fe87,
+runner slot 2, 1 run, 0 failures); the whole PyWidgetTests after it passed too (J-20261211-1838-land-chk-a5ab71-4-42d5dd,
+4788 run, 4 skipped, 0 failures), but on slot 4, so the done-when's "same Simulator" order is still not shown. The
+runner cannot be asked for a slot; the next try is both runs `--here` on the Mac mini's iPhone 17e when it is quiet.
 {% endraw %}
 
 </div>

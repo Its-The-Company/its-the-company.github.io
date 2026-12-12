@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-7796: the merge&#x27;s unit check in two halves"
 section: "documents"
-description: "Not yet. MacBook proof waits; this section takes the merge check times before and after."
+description: "Pending: the switch went on 12-11 7:10 PM ET; no merge has run as halves yet (a lane cannot run one), so there are no After times. This section takes the merge check times before (above) and after once the merges that\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7796-halves.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-7796-halves.md</code></span></div><h1>T-7796: the merge's unit check in two halves</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
@@ -17,7 +17,7 @@ after the Operator's c7519193564 (two parts, not six: each part pays about 5 min
 Status (12-11): built and tested on the Mac mini with stand-ins, and the runner's blocker is cleared in the code: runner
 52 takes 400 filters a job (was 20). Pernille's two Lows and her test_classes finding are fixed. The Builder batch for
 build 15 has merged, so the MacBook proof may run; it has not run. No MacBook job and no Xcode run was started for this.
-The switch still ships off.
+The switch was turned on 12-11 7:10 PM ET (see Proof).
 
 ## Before
 
@@ -145,14 +145,35 @@ What changed, 12-11 (second slice):
 
 ## Proof, when the Builder batch for build 15 has merged
 
-Left (12-11): confirm the MacBook's check-in says `runner_version` 52, then turn the switch on for one merge at a time; compare the result rows' `seconds`
-(set-up, tests, tail from `tools/halves_measure.py`) for the pair against the Before table, with the jobs at once beside
-them. A quality number beside the time: every merge check green or red the same as the single run would have been on
-that commit (no test dropped: the two halves' executed counts add up to the suite's).
+Gates checked 12-11 (Odalys, 7:10 PM ET), and both are open:
+
+- The Builder batch for build 15 has merged: build 15 was uploaded 12-08 (refused ITMS-90626) and builds 16, 17 and 18
+  uploaded by 12-10 7:48 PM (log/events.jsonl, session rows of 1:25 AM 12-09, 12:52 AM and 7:48 PM 12-10); the board has no
+  open build-15 line. The old note "no MacBook job until the build 15 Builder batch merges" is met.
+- The MacBook runner is on 52: `origin/macbook-results:runner/checkin.json` (what `land_xc.py` ~line 271 reads through
+  `xc_route.checkin_state`, and `machines.py` through its `checkin` read) says `runner_version` "52", `at`
+  2026-12-11T19:07:50-5:00 AM, status busy (a land check, J-20261211-1906-land-chk-a5ab71-2-1429cf); fetched 7:09 PM, the
+  branch's last commit 7:09:56 PM. `ops/machines.json` ("34", `at` 2026-11-22T21:29:47) is a stale file from 11-22, not a
+  live read; nothing reads it for this gate.
+
+Switch turned on 12-11 7:10 PM ET (`ops/land_xc_halves.json` `"on": true`). The next merges after this branch lands
+run as halves. A lane cannot run a merge, so no halves run exists yet: the Before table is measured, the After waits for
+merges after landing. No kept job record of a halves run exists (0 `halves` rows in main's
+`ops/metrics/land_xc.jsonl`; the 200 kept jobs are whole runs), so `tools/halves_measure.py` has nothing to read for
+the After.
+
+What will be measured, per merge check once it runs as halves: the `halves` row (outcome, first and final codes, classes
+per half, seconds) and the two jobs' set-up, tests and tail from their `result.json` and logs, against the Before table
+(set-up median 266 s, tests 841 s, a half expected 691 to 800 s); the jobs at once beside them (does a pair at
+`FIT_SLOTS` 4 lift the set-up); and the quality number: every merge check the same colour as the single run would have
+given, the two halves' executed counts adding up to the suite's 356 classes. If a half comes back 3 (a refused list)
+or the pair slows the other merges, set the switch to false (read at each use; today's single run).
 
 ## Result
 
-Not yet. MacBook proof waits; this section takes the merge check times before and after.
+Pending: the switch went on 12-11 7:10 PM ET; no merge has run as halves yet (a lane cannot run one), so there are no
+After times. This section takes the merge check times before (above) and after once the merges that follow landing have
+run; the measurement is board line T-8251 (added 12-11), and T-7796 stays open until Result holds real times.
 {% endraw %}
 
 </div>

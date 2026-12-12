@@ -916,6 +916,7 @@ The Effect lines of the amendments.md entries the charter retired (2026-11-04 12
 - **2026-12-11 3:05 PM ET** ((private)): Standing: the company clears whatever isn't needed on the Mac mini and the SanDisk without asking; the disk keeper posts no more 'yours by hand' notices to the Investors; a refused delete is retried and cleared by the company. Copies holding unmerged work and folders a running build or test uses are needed and stay.
 - **2026-12-11 5:23 PM ET** ((private)): Card #507 approved in its narrowed form (the company's 5:20 PM comment): a task opened by a company watch goes ahead of app work only when it unblocks work (nothing can merge, tests cannot run, the disk is nearly full); otherwise it waits behind app work, the Builder first (T-8231). And: the safety checks are updated so false refusals stop: false alarms are fixed through the applier (this message is the instruction), agents are briefed so correct refusals stop recurring, and refusals that enforce a ban stay (T-8219).
 - **2026-12-11 6:08 PM ET** ((private)): Until the Investors say otherwise, the tap-time lines (T-8212 tap timing in Export measurements; T-8217 Dice and Coin without Python) rank with the Builder improvements: a free place takes them alongside Builder features.
+- **2026-12-11 7:14 PM ET** ((private)): Card #509 A: build 20 goes up tonight with what is on main (launcher widgets and the tap fixes); the Builder features and premade redesigns follow in builds 21 and on, each uploaded when a batch has merged (about daily).
 {% endraw %}
 
 </div>

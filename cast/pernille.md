@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 
 - 11-15..11-17 threads (T-4468, T-4542, T-4550, T-3970, T-4701, T-4601, T-4602, T-0289, T-4604) T-4807/T-4612/T-4759 and reviews T-4831, T-5469 are in archive.md; so are T-1766 and T-7318 (12-04/05). Still open: my T-4612 view on the 26.0 handoff awaits Ines; T-4673's relay feed reads wait on <span title="A GitHub issue asking the Investors for something that is blocking work.">Urgent Request</span> #479 (deadline 12-14, see archive 12-07 pm).
-- T-7724 12-11 04:2x: Idris's M1/L2-L4 on 534ec1e6 done. Red (L4 reverted) J-...0410-...-298839: only lookalike+lambda "let". Green unit 107/0 J-...0401-...-413533, UI 19/0 J-...0351-...-32b961, host 7486/0. Lesson: land_xc snapshots before the queue wait, so restore after the queue line; a 75 re-ask re-snapshots.
 - T-8188 review 12-11 9:29 AM (986f5c8a93): FINDINGS M1/M2. Re-review 10:1x (66072dc6a9): PASS, 17 rows red on old tools; dispatch_tick 10 reds are main's own. Tools-only, so no merge.sh record. Lessons: probe in a temp repo with the copy's tools; compare red row names in git-archive copies, never run suites in a wt (its .git is main's).
 - T-4184 review 12-11 07:5x (f3f233148f, Idris, T-0866 copy swap): PASS, record f8792cdcf1 in his copy. Lesson: merge.sh review commits as git's user (Idris); set GIT_AUTHOR_NAME/GIT_COMMITTER_NAME=Pernille.
 - T-8199 review 12-11 10:4x (5bf9ec7968, Odalys, board_tick targets): PASS. Real T-8188 mapping dry-runs in-process: 34 change, 0 refused. Lesson: dry-run a tool's real input via its plan_* in-process.
@@ -50,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7406 fix 2 review 12-11 14:3x (98dafa1972, Idris/Maren replay after T-8193): PASS, record 79059cfd8c. Lesson: prove a replayed digest rewrite with old-tree snapshot = new fixture, and changed inputs = changed digests.
 - T-7801 review 12-11 16:3x (91be47ef86, Idris, connect sheet): PASS, Mediums: made file kept when another connects (onDisappear's !connected), frame 38 action on a disabled field. Lesson: a guard duplicated at the call site can undo the callee's own guard.
 - T-8216 review 12-11 17:4x (d13cb34ef6, Idris, launcher in internal TF): FINDINGS L1-L3 (stale comments LauncherPremadeSlots.swift:8-9, _launch.py:8-11; page says 3:20 PM with 4:20 checks). Code path sound: 8/8 launcher mutants caught, upload_test 195/0. Lesson: mutant loop of 75 s runs needs no 10-min wrapper; run under 600 s chunks.
+- T-8031 review 12-11 19:xx (7aa6f7e184, Idris, gauge value): FINDINGS M1 17e vs iPhone19,2 (thinning config in xcodebuild log), M2 cites the older job. T-8025 merge trial: same since=17 fine; fixture --write needed; merged property doc 29 reds (checks._point_names misses item.get in a List). Lesson: trial-merge two catalog steps and run the whole builder suite.
 {% endraw %}
 
 

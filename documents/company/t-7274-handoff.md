@@ -44,6 +44,17 @@ Run Edit with AI previews inside the preview sandbox. Parts 1, 3 and 4 are built
    11,360,486 on the session, answered in 0.15 s; a reply at replyMax 2,031,616 bytes in 0.02 s). Next: Idris reviews
    1e4c0f0d0f. The plan's Editor UI filters were not run: the runner narrowed to the touched class, and the change
    does not touch the Editor. The whole target runs at merge.
+
+## 2026-12-11 17:2x (Pernille, T-4186 step 1): no code, state brought up to date
+
+- Item 5 is closed: Idris reviewed 1e4c0f0d0f (2dd6e6d423, OK to land, 2 Low, 3 Info); both Lows landed in 0b4fd6293a
+  (AIPreviewSandboxTests 11/0, J-20261210-1836-land-chk-a5ab71-1-06c4c1; red-without-fix not run). The three Infos are
+  notes that ask for no change.
+- Item 4 is closed: T-7723 landed in 06a94a1c99 + 53f0b8e85e, T-7724 in ffd22c7a3e.
+- Items 1-3 are unchanged and still blocked. No iPhone the company may use is connected; the only paired physical
+  device is the Investors' own iPhone 15, which stays untouched unless they offer it. The simulator runtimes are
+  still only iOS 26.0 and 27.0. Part 2 needs a company test iPhone (or the Investors' say-so) and a person at it for
+  the Local Network prompt; the drafts, `offered = true` and slice-4 L4 follow that run.
 {% endraw %}
 
 </div>

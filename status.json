@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T23:10:28.389904+00:00",
+ "at": "2026-12-12T23:14:37.219928+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -27,32 +27,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": null,
+   "pct": 0.0,
    "resets_at": null,
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-12T17:40:58.040611-05:00",
+   "read_at": "2026-12-12T18:12:26.001445-05:00",
    "source": "usage",
-   "last_reset": "2026-12-12T23:00:00.484604+00:00",
-   "left": null,
+   "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 99.0,
-   "resets_at": "2026-12-13T07:00:00.484624+00:00",
+   "resets_at": "2026-12-13T07:00:00.038246+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-12T17:40:58.040611-05:00",
+   "read_at": "2026-12-12T18:12:26.001445-05:00",
    "source": "usage",
    "left": 1.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T07:00:00.484775+00:00",
+   "resets_at": "2026-12-13T07:00:00.038428+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-12T17:40:58.040611-05:00",
+   "read_at": "2026-12-12T18:12:26.001445-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-12T17:40:58.040611-05:00"
+  "read_at": "2026-12-12T18:12:26.001445-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -72,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T23:11:00+00:00",
+  "read_at": "2026-12-12T23:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,7 +153,7 @@
   }
  ],
  "disk": {
-  "free_gb": 20,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -163,14 +162,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T18:03:00-05:00",
+   "at": "2026-12-12T18:12:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T18:11:00-05:00",
+  "at": "2026-12-12T18:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -181,7 +180,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 12.0 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (at its floor: load 13.0 a core is over 10)",
   "n": 8,
   "at": "2026-12-12T09:56:51.897879-05:00"
  },
@@ -400,7 +399,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T23:10:28Z",
+  "at": "2026-12-12T23:14:37Z",
   "s": {
    "T-7803": [
     "mergetest",
@@ -412,15 +411,23 @@
     "on main 3:15 PM ET",
     1797106512000,
     "Pernille"
+   ],
+   "T-4185": [
+    "merged",
+    "on main 12:27 PM ET",
+    1797096438000,
+    "Operator"
    ]
   },
   "nm": {
    "T-7803": "Lay the Builder out in two columns on iPad",
-   "T-4186": "The editor completes code, shows errors and previews"
+   "T-4186": "The editor completes code, shows errors and previews",
+   "T-4185": "Launcher widgets open the apps a person chose"
   },
   "wk": {
    "T-7803": "Idris",
    "T-4186": "Idris",
+   "T-4185": "Idris",
    "T-7519": "Idris",
    "T-8136": "Odalys",
    "T-6229": "Idris",
@@ -436,7 +443,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T23:10:28Z",
+  "at": "2026-12-12T23:14:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -452,9 +459,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 12414,
+    "held": 12419,
     "retry": null,
-    "parked": 9099
+    "parked": 9103
    },
    "cur": [],
    "ld": [
@@ -464,21 +471,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T23:09:44Z",
-    "ld": 12.91,
+    "at": "2026-12-12T23:13:54Z",
+    "ld": 11.4,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     16.9,
+     17.7,
      228.3
     ],
     "ss": [
      100.2,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-12T23:07:10Z",
@@ -497,39 +502,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 1,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 0,
+   "parked": 1,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-12T23:08:10+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 0,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-12T23:10:28+00:00"
+   "at": "2026-12-12T23:14:37+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T23:10:28+00:00"
+   "at": "2026-12-12T23:14:37+00:00"
   }
  },
  "fw": {
-  "at": 1797117000,
+  "at": 1797117257,
   "s": [
    [
     "main",
@@ -1006,7 +1011,7 @@
   "x": [
    "held",
    "T-8129",
-   2080,
+   2084,
    2
   ]
  },
@@ -1087,10 +1092,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "6:11 PM",
+  "at": "6:15 PM",
   "why": "",
-  "at_iso": "2026-12-12T23:11:00+00:00",
+  "at_iso": "2026-12-12T23:15:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:11 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:15 PM ET</p></section>"
  }
 }

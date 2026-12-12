@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T03:55:09.067871+00:00",
+ "at": "2026-12-12T03:57:10.600240+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,7 +32,7 @@
    "task": "[design] T-7808 Builder screenshots",
    "model": "",
    "started": "2026-12-12T02:30:59.618Z",
-   "seconds": 5049,
+   "seconds": 5170,
    "finished": null
   },
   {
@@ -40,7 +40,7 @@
    "task": "[site] T-8282 Chat long-press Reply",
    "model": "",
    "started": "2026-12-12T02:55:56.101Z",
-   "seconds": 3552,
+   "seconds": 3674,
    "finished": null
   },
   {
@@ -48,7 +48,7 @@
    "task": "[ops] T-8284 share features across accounts",
    "model": "",
    "started": "2026-12-12T03:09:36.427Z",
-   "seconds": 2732,
+   "seconds": 2854,
    "finished": null
   },
   {
@@ -56,7 +56,7 @@
    "task": "[site] T-8289 task graph on Home",
    "model": "",
    "started": "2026-12-12T03:39:31.050Z",
-   "seconds": 938,
+   "seconds": 1059,
    "finished": null
   },
   {
@@ -64,15 +64,7 @@
    "task": "[site] T-8290 Work panel counts",
    "model": "",
    "started": "2026-12-12T03:39:43.460Z",
-   "seconds": 925,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-8257 third read",
-   "model": "",
-   "started": "2026-12-12T03:46:58.504Z",
-   "seconds": 490,
+   "seconds": 1047,
    "finished": null
   },
   {
@@ -80,12 +72,20 @@
    "task": "[build] T-8033 review fixes",
    "model": "",
    "started": "2026-12-12T03:52:52.312Z",
-   "seconds": 136,
+   "seconds": 258,
    "finished": null
   }
  ],
- "who": "Maren x3, Odalys x2, Pernille x2",
+ "who": "Maren x3, Odalys x2, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8257 third read",
+   "model": "",
+   "started": "2026-12-12T03:46:58.504Z",
+   "seconds": null,
+   "finished": "2026-12-12T03:56:59.116000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-8033",
@@ -109,14 +109,6 @@
    "started": "2026-12-12T03:03:37.448Z",
    "seconds": null,
    "finished": "2026-12-12T03:46:44.975000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-8278 main thread is",
-   "model": "",
-   "started": "2026-12-12T02:33:30.953Z",
-   "seconds": null,
-   "finished": "2026-12-12T03:35:09.485000+00:00"
   }
  ],
  "queue": {
@@ -171,7 +163,7 @@
   "week_pct": 173.55,
   "usage_pct": 64.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T03:56:00+00:00",
+  "read_at": "2026-12-12T03:58:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -208,7 +200,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-11T22:56:00-05:00",
+  "at": "2026-12-11T22:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -243,9 +235,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-8257 third read",
+   "task": "[build] T-8033 review fixes",
    "model": null,
-   "since": "2026-12-12T03:46:58.504Z",
+   "since": "2026-12-12T03:52:52.312Z",
    "next": []
   },
   {
@@ -314,14 +306,6 @@
     "at": "2026-12-12T03:39:43.460Z",
     "o": "c",
     "task": "T-8290"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Remove the lag when resizing a Builder layer",
-    "at": "2026-12-12T03:46:58.504Z",
-    "o": "c",
-    "task": "T-8257"
    },
    {
     "w": "Pernille",
@@ -484,12 +468,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T03:55:09Z",
+  "at": "2026-12-12T03:56:47Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041049067
+    1797041027415
    ]
   },
   "nm": {
@@ -503,7 +487,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T03:55:09Z",
+  "at": "2026-12-12T03:56:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -516,12 +500,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 111,
+    "inline": 113,
     "conflicted": null,
     "failed": null,
-    "held": 1859,
+    "held": 1861,
     "retry": null,
-    "parked": 7643
+    "parked": 7644
    },
    "cur": [],
    "ld": [
@@ -531,8 +515,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T03:55:09Z",
-    "ld": 2.07,
+    "at": "2026-12-12T03:56:15Z",
+    "ld": 2.11,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -584,15 +568,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T03:55:09+00:00"
+   "at": "2026-12-12T03:57:10+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T03:55:09+00:00"
+   "at": "2026-12-12T03:56:57+00:00"
   }
  },
  "fw": {
-  "at": 1797047637,
+  "at": 1797047760,
   "s": [
    [
     "main",
@@ -789,7 +773,7 @@
       1,
       1797041932,
       1,
-      0
+      1
      ],
      [
       "T-8258",
@@ -1258,7 +1242,7 @@
   "x": [
    "held",
    "T-8101",
-   1674,
+   1676,
    12
   ],
   "mn": 69
@@ -1292,13 +1276,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 0,
-  "total": 7,
-  "at": "10:56 PM",
+  "total": 6,
+  "at": "10:58 PM",
   "why": "",
-  "at_iso": "2026-12-12T03:56:00+00:00",
+  "at_iso": "2026-12-12T03:58:00+00:00",
   "started": "9:08 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:58 PM ET</p></section>"
  }
 }

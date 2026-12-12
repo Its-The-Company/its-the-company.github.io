@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T23:27:34.456650+00:00",
+ "at": "2026-12-12T23:31:20.755989+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 378,
+  "runnable_count": 379,
   "blocked_count": 10
  },
  "meter": {
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T23:28:00+00:00",
+  "read_at": "2026-12-12T23:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -86,14 +86,14 @@
     "src": "plan-a"
    },
    {
-    "lane": "b2",
-    "task": "T-8370",
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Tell the Investors Home's Checks list is live",
+    "lane": "b",
+    "task": "T-4183",
+    "w": "Idris",
+    "k": "build",
+    "t": "The Gallery shows, previews and opens every premade",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-12T18:24:56-05:00",
+    "at": "2026-12-12T18:29:59-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -145,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T18:28:00-05:00",
+  "at": "2026-12-12T18:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -301,7 +301,7 @@
    }
   ],
   "count": {
-   "next": 378,
+   "next": 379,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -375,22 +375,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T23:27:34Z",
+  "at": "2026-12-12T23:31:06Z",
   "s": {
    "T-4184": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797117454456
+    1797117486780
    ],
    "T-8088": [
     "mergeq",
     "2nd to merge",
-    1797117814456
+    1797117786780
    ],
    "T-7137": [
     "mergeq",
     "3rd to merge",
-    1797117994456
+    1797118026780
+   ],
+   "T-8370": [
+    "mergeq",
+    "4th to merge",
+    1797118206780
    ],
    "T-4186": [
     "mergetest",
@@ -402,12 +407,14 @@
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-7137": "Measure widget refresh routes on a real iPhone",
+   "T-8370": "Tell the Investors Home's Checks list is live",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-4184": "Idris",
    "T-8088": "Idris",
    "T-7137": "Idris",
+   "T-8370": "Odalys",
    "T-4186": "Idris",
    "T-7519": "Idris",
    "T-8136": "Odalys",
@@ -424,11 +431,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T23:27:34Z",
+  "at": "2026-12-12T23:31:06Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -436,13 +443,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 10,
-    "inline": 2,
+    "checking": 13,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 12431,
+    "held": 12435,
     "retry": null,
-    "parked": 8965
+    "parked": 8969
    },
    "cur": [
     [
@@ -451,7 +458,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     13
     ]
    ],
    "ld": [
@@ -461,8 +468,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T23:27:34Z",
-    "ld": 2.25,
+    "at": "2026-12-12T23:30:41Z",
+    "ld": 1.65,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -516,15 +523,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T23:27:34+00:00"
+   "at": "2026-12-12T23:31:20+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T23:27:34+00:00"
+   "at": "2026-12-12T23:31:14+00:00"
   }
  },
  "fw": {
-  "at": 1797118004,
+  "at": 1797118248,
   "s": [
    [
     "main",
@@ -548,120 +555,111 @@
     "a",
     "T-4186/Idris",
     "building",
-    1797114608,
+    1797118092,
     [
      [
       "T-7785",
       1,
-      1797114608,
+      1797118092,
       1,
       0
      ],
      [
       "T-7274",
       1,
-      1797114608,
+      1797118092,
       0,
       0
      ],
      [
       "T-6859",
       1,
-      1797114608,
+      1797118092,
       0,
       0
      ],
      [
       "T-7520",
       1,
-      1797114608,
+      1797118092,
       0,
       0
      ],
      [
       "T-0518",
       1,
-      1797114608,
+      1797118092,
       0,
       0
      ]
     ],
     0,
-    1
+    2
    ],
    [
     "b",
     "T-4183/Idris",
     "building",
-    1797111257,
+    1797118199,
     [
      [
       "T-8111",
       1,
-      1797111257,
+      1797118199,
       1,
       0
      ],
      [
       "T-4468",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-6820",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-6822",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-6824",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-6826",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-7206",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ],
      [
       "T-6823",
       1,
-      1797111257,
+      1797118199,
       0,
       0
      ]
     ],
     6,
-    0
-   ],
-   [
-    "b",
-    "T-8370/Odalys",
-    "building",
-    1797117896,
-    [],
-    0,
     0
    ],
    [
@@ -996,7 +994,7 @@
   "x": [
    "held",
    "T-8129",
-   2097,
+   2101,
    4
   ]
  },
@@ -1012,12 +1010,21 @@
   },
   {
    "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-12T18:28:12-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T18:24:55-05:00"
+   "at": "2026-12-12T18:29:59-05:00"
   },
   {
    "w": "Operator",
@@ -1050,10 +1057,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "6:28 PM",
+  "at": "6:31 PM",
   "why": "",
-  "at_iso": "2026-12-12T23:28:00+00:00",
+  "at_iso": "2026-12-12T23:31:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:31 PM ET</p></section>"
  }
 }

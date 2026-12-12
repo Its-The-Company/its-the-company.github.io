@@ -146,6 +146,7 @@ Investors' words stay in log/<span title="The worker who reads both graders and 
 - (private) \| 2026-11-27 11:46 PM ET \| update \| by (private) \| rewritten by the 2026-11-27 11:51 PM ET ruling
 - (private) \| 2026-12-07 12:26 PM ET \| update \| by (private) \| rewritten by the 2026-12-07 12:26 PM ET ruling
 - (private) \| 2026-12-09 11:00 PM ET \| update \| by operator \| the 30 MB figure comes from documents/app/widget-python.md (one measured iPhone 15), not the charter
+- (private) \| 2026-12-01 7:48 PM ET \| update \| by (private) \| rewritten by the 2026-12-11 8:33 PM ET ruling
 {% endraw %}
 
 </div>

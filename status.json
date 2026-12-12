@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T17:37:50.371796+00:00",
+ "at": "2026-12-12T17:40:53.874328+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T17:37:00+00:00",
+  "read_at": "2026-12-12T17:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -144,7 +144,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T12:37:00-05:00",
+  "at": "2026-12-12T12:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -155,7 +155,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-12T09:56:51.897879-05:00"
  },
@@ -354,24 +354,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T17:37:32Z",
+  "at": "2026-12-12T17:40:04Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041072707
+    1797041044409
+   ],
+   "T-4186": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-7796": "Split the merge unit check in two halves"
+   "T-7796": "Split the merge unit check in two halves",
+   "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-7796": "Odalys",
+   "T-4186": "Idris",
    "T-8214": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-12T17:37:32Z",
+  "at": "2026-12-12T17:40:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -384,12 +391,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 933,
+    "inline": 936,
     "conflicted": null,
     "failed": null,
-    "held": 2682,
+    "held": 2684,
     "retry": null,
-    "parked": 8615
+    "parked": 8618
    },
    "cur": [],
    "ld": [
@@ -399,8 +406,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T17:37:07Z",
-    "ld": 1.27,
+    "at": "2026-12-12T17:40:04Z",
+    "ld": 1.05,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -416,8 +423,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-12T17:30:15Z",
-    "ld": 0.51,
+    "at": "2026-12-12T17:38:28Z",
+    "ld": 0.22,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -454,15 +461,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T17:37:50+00:00"
+   "at": "2026-12-12T17:40:53+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T17:37:44+00:00"
+   "at": "2026-12-12T17:40:04+00:00"
   }
  },
  "fw": {
-  "at": 1797097007,
+  "at": 1797097131,
   "s": [
    [
     "main",
@@ -758,7 +765,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -897,7 +904,7 @@
   "x": [
    "held",
    "T-8101",
-   2497,
+   2499,
    14
   ]
  },
@@ -959,10 +966,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "12:37 PM",
+  "at": "12:40 PM",
   "why": "",
-  "at_iso": "2026-12-12T17:37:00+00:00",
+  "at_iso": "2026-12-12T17:40:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 12:40 PM ET</p></section>"
  }
 }

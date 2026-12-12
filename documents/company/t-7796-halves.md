@@ -2,10 +2,10 @@
 layout: "default"
 title: "T-7796: the merge&#x27;s unit check in two halves"
 section: "documents"
-description: "Pending: the switch went on 12-11 7:10 PM ET; no merge has run as halves yet (a lane cannot run one), so there are no After times. This section takes the merge check times before (above) and after once the merges that\u2026"
+description: "One merge ran as halves: T-7910&#x27;s check, 12-11, asked 8:39:54 PM ET, answered 8:58:25 PM (the halves row of main&#x27;s ops/metrics/land_xc.jsonl: outcome green, first and final codes 0 and 0, classes 231 and 126, seconds\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-7796-halves.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-7796-halves.md</code></span></div><h1>T-7796: the merge's unit check in two halves</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 52 · Sat Dec 12</span><span><code>ops/plans/T-7796-halves.md</code></span></div><h1>T-7796: the merge's unit check in two halves</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -14,10 +14,9 @@ description: "Pending: the switch went on 12-11 7:10 PM ET; no merge has run as 
 Odalys, 12-08. Line: an Investor #325 c7520061857 (9:27 AM ET 12-08, B "may begin" if it does not slow the Builder work),
 after the Operator's c7519193564 (two parts, not six: each part pays about 5 minutes of set-up).
 
-Status (12-11): built and tested on the Mac mini with stand-ins, and the runner's blocker is cleared in the code: runner
-52 takes 400 filters a job (was 20). Pernille's two Lows and her test_classes finding are fixed. The Builder batch for
-build 15 has merged, so the MacBook proof may run; it has not run. No MacBook job and no Xcode run was started for this.
-The switch was turned on 12-11 7:10 PM ET (see Proof).
+Status (12-11, 9:05 PM ET): built, tested, switched on (7:10 PM; on main 7:35 PM), and measured on one real merge
+(T-7910's, 8:40 PM): green, answered in 1,111 s against 1,192 s for the last whole merge check (1,162 s for a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s whole land check), at about 63%
+more MacBook time. See Result. The runner's blocker is cleared (runner 52, 400 filters a job).
 
 ## Before
 
@@ -66,7 +65,7 @@ What two halves should do, from these figures (expected, not yet measured on the
 ## What was built
 
 - `tools/land_xc.py`: `premerge --who merge.sh` (the merge's check from a worker copy) runs the halves when the switch is
-  on and they can run; otherwise exactly today's single run. A <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s `check` (the `land/<id>` route) is not changed.
+  on and they can run; otherwise exactly today's single run. A lane's `check` (the `land/<id>` route) is not changed.
 - Switch: `ops/land_xc_halves.json`, `{"on": false}` as shipped. Read at each use (`halves_on`); absent, unreadable, or
   anything but `"on": true` is today's single run, with nothing said. `LAND_XC_HALVES_FILE` names another file (tests).
 - Split list: `ops/land_xc_halves_split.json` (`LAND_XC_HALVES_SPLIT_FILE` for a test), read by the tool: `a` and `b`
@@ -148,7 +147,7 @@ What changed, 12-11 (second slice):
 Gates checked 12-11 (Odalys, 7:10 PM ET), and both are open:
 
 - The Builder batch for build 15 has merged: build 15 was uploaded 12-08 (refused ITMS-90626) and builds 16, 17 and 18
-  uploaded by 12-10 7:48 PM (log/events.jsonl, session rows of 1:25 AM 12-09, 12:52 AM and 7:48 PM 12-10); the board has no
+  uploaded by 12-10 7:48 PM (log/events.jsonl, session rows of 1:25 AM 12-09, 12:52 AM and 7:48 PM 12-10, ET); the board has no
   open build-15 line. The old note "no MacBook job until the build 15 Builder batch merges" is met.
 - The MacBook runner is on 52: `origin/macbook-results:runner/checkin.json` (what `land_xc.py` ~line 271 reads through
   `xc_route.checkin_state`, and `machines.py` through its `checkin` read) says `runner_version` "52", `at`
@@ -162,6 +161,14 @@ merges after landing. No kept job record of a halves run exists (0 `halves` rows
 `ops/metrics/land_xc.jsonl`; the 200 kept jobs are whole runs), so `tools/halves_measure.py` has nothing to read for
 the After.
 
+Checked 12-11 8:25 PM ET (Odalys): still 0 `halves` rows; no merge check (`who` merge.sh) has run since the switch
+reached main (commit 2eb202bff7, 7:35 PM). The last two whole unit runs (b40 a lane's land check, `why` "at land"; chk-a5ab71-2 a merge check), both before it and both on runner 52,
+measured with `halves_measure.read_log`: J-20261211-1911-land-b40-50d589 set-up 142 s, tests 901 s, tail 6 s, 1,034 s;
+J-20261211-1935-land-chk-a5ab71-2-41ec5f (2 at once) set-up 171 s, tests 901 s, tail 6 s, 1,055 s; each 4,799 tests
+executed, `complete` true. That log's 357 classes are exactly `halves_lists` at this branch's HEAD (231 + 126, none
+missing, none extra), so the quality count for the After is 357 classes, not 356. Runner 52's whole run reads tests
+901 s against the Before's 841 s median: the After compares against both.
+
 What will be measured, per merge check once it runs as halves: the `halves` row (outcome, first and final codes, classes
 per half, seconds) and the two jobs' set-up, tests and tail from their `result.json` and logs, against the Before table
 (set-up median 266 s, tests 841 s, a half expected 691 to 800 s); the jobs at once beside them (does a pair at
@@ -171,9 +178,49 @@ or the pair slows the other merges, set the switch to false (read at each use; t
 
 ## Result
 
-Pending: the switch went on 12-11 7:10 PM ET; no merge has run as halves yet (a lane cannot run one), so there are no
-After times. This section takes the merge check times before (above) and after once the merges that follow landing have
-run; the measurement is board line T-8251 (added 12-11), and T-7796 stays open until Result holds real times.
+One merge ran as halves: T-7910's check, 12-11, asked 8:39:54 PM ET, answered 8:58:25 PM (the `halves` row of main's
+`ops/metrics/land_xc.jsonl`: outcome green, first and final codes 0 and 0, classes 231 and 126, seconds 1,110.8).
+Measured with `halves_measure`'s own parse (set-up, tests, tail; the filtered run's top suite is `Selected tests`, not
+`All tests`, so the parse takes either), against the last two whole unit runs, both runner 52, before the switch (b40 is a lane's land check on the same
+whole target, `why` "at land"; the 7:35 PM job is the only merge check of the two):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Result, scrolls sideways" style="--tw:1275px" markdown="1">
+
+| | whole, lane land b40 7:11 PM | whole, merge check 7:35 PM | half b, 126 classes | half a, 231 classes |
+|---|---|---|---|---|
+| job | J-20261211-1911-land-b40-50d589 | J-20261211-1935-land-chk-a5ab71-2-41ec5f | J-20261211-2039-land-chk-a5ab71-2-589434 | J-20261211-2040-land-chk-a5ab71-3-01c619 |
+| jobs at once | (not recorded) | 2 | 4 | 4 |
+| set-up s | 142 | 171 | 413 | 409 |
+| tests s | 901 | 901 | 465 | 510 |
+| tail s | 6 | 6 | 13 | 10 |
+| runner `seconds` | 1,034 | 1,055 | 835 | 873 |
+| tests executed | 4,799 | 4,799 | 1,909 | 2,892 |
+
+</div>
+
+
+- The merge's wait, ask to answer: 1,111 s as halves against 1,192 s (queued to result) for the 7:35 PM whole merge
+  check, 81 s or 7% sooner; against the lane land b40's 1,162 s, 51 s or 4%. The halves also sat 146 s in the queue before starting (the whole runs 88 to 92 s).
+- MacBook time: 835 + 873 = 1,708 s against 1,034 to 1,055 s, about 63% more, where the plan expected about 24% more.
+- Why: the tests split as planned (the longer half 510 s against 901 s, 43% less), but each half's set-up was 409 to
+  413 s at 4 jobs at once (two worker checks ran beside the pair: J-20261211-2041-land-chk-a5ab71-4-079ae0 and
+  J-20261211-2047-land-chk-a5ab71-1-0818d3), against 142 to 171 s for the whole runs at 2 at once and the Before's
+  346 s median at 4 at once. The set-up took back most of what the split saved. The two halves' set-ups were within 4 s
+  of each other with 126 and 231 filters, so the long filter list does not look like the cost (one pair; inferred).
+- Quality: green, no half run again. The two logs ran 357 classes, each once, and their union is exactly the whole
+  run's 357 classes (7:35 PM log); 1,909 + 2,892 = 4,801 tests executed (the whole runs had 4,799, at an earlier commit,
+  55366f4657); skipped 2 + 2, as the whole runs' 4. `xc.sh` kept `complete` true and its executed count for a filtered
+  run (an open question above: answered). Two `BridgeTests` cases (`testT3364DistanceDrawsInTheGalleryAndAsAWidget`,
+  `testT3364ProgressDrawsInTheGalleryAndAsAWidget`) failed on the first try in half a and passed on xcodebuild's own
+  retry; they do the same in all 52 kept whole unit runs (the oldest kept is 1:08 AM 12-11; older records are gone, so
+  when it began is not known), so this is not the halves; xcodebuild's retry hides a first-try red there. No whole run
+  exists on the merged commit (96738cff06), so "the same colour as the single run" is inferred from the above, not seen.
+- Verdict on one merge: the halves gave a correct green 4 to 7% sooner and cost about 63% more MacBook time. That does
+  not pay yet. The switch stays on for more merges, because one pair at 4 at once is one sample of the runner's load;
+  T-8251 measures the next merges the same way: `tools/halves_measure.read_log` now takes `Selected tests` as a top
+  suite too (a whole run reads as before; `measure` still keeps only whole-unit jobs). If the next merges show the same,
+  set `ops/land_xc_halves.json` to false.
 {% endraw %}
 
 </div>

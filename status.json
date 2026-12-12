@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T22:25:42.714455+00:00",
+ "at": "2026-12-12T22:28:48.168842+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 378,
+  "runnable_count": 377,
   "blocked_count": 10
  },
  "meter": {
@@ -71,20 +71,8 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T22:25:00+00:00",
+  "read_at": "2026-12-12T22:29:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4186",
-    "w": "Idris",
-    "k": "build",
-    "t": "The editor completes code, shows errors and previews",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T15:38:56-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-7465",
@@ -168,7 +156,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T17:25:00-05:00",
+  "at": "2026-12-12T17:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -179,7 +167,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-12T09:56:51.897879-05:00"
  },
@@ -308,6 +296,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "A script that prints a flood of lines no longer makes the console stutter (0-1 dropped frames...",
+    "at": "2026-12-12T17:28:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "This line was a duplicate entry for the same job as another task, T-8135 (making Home's Checks...",
     "at": "2026-12-12T17:07:00-05:00"
@@ -316,22 +309,21 @@
     "w": "Idris",
     "t": "The Motion permission test now has proof that it catches the crash it was written for: without...",
     "at": "2026-12-12T16:47:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Two fixes for the safety guard are written up as cards with their tests: one stops it refusing a...",
-    "at": "2026-12-12T16:47:00-05:00"
    }
   ],
   "count": {
-   "next": 378,
+   "next": 377,
    "wait": 1,
    "blocked": 9,
    "you": 4
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-7519",
+     "Keep the console smooth when..."
+    ],
     [
      "T-8136",
      "Show Home's checks list live"
@@ -351,10 +343,6 @@
     [
      "T-8135",
      "Make Home's Checks list live"
-    ],
-    [
-     "T-8364",
-     "Clear the SSD copies git..."
     ]
    ]
   }
@@ -398,20 +386,10 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T22:25:42Z",
-  "s": {
-   "T-4186": [
-    "merged",
-    "on main 3:15 PM ET",
-    1797106512000,
-    "Pernille"
-   ]
-  },
-  "nm": {
-   "T-4186": "The editor completes code, shows errors and previews"
-  },
+  "at": "2026-12-12T22:28:48Z",
+  "s": {},
   "wk": {
-   "T-4186": "Idris",
+   "T-7519": "Idris",
    "T-8136": "Odalys",
    "T-6229": "Idris",
    "T-8225": "Odalys",
@@ -422,12 +400,11 @@
    "T-8357": "Maren",
    "T-8252": "Odalys",
    "T-8131": "Odalys",
-   "T-8362": "Odalys",
-   "T-8217": "Idris"
+   "T-8362": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-12T22:25:42Z",
+  "at": "2026-12-12T22:28:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -443,9 +420,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 12370,
+    "held": 12373,
     "retry": null,
-    "parked": 8903
+    "parked": 8906
    },
    "cur": [],
    "ld": [
@@ -455,12 +432,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T22:25:43Z",
-    "ld": 1.47,
+    "at": "2026-12-12T22:28:49Z",
+    "ld": 1.71,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.0,
+     18.8,
      228.3
     ],
     "ss": [
@@ -490,7 +467,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-12T22:12:03+00:00",
+   "counted": "2026-12-12T22:23:23+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -508,15 +485,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T22:25:42+00:00"
+   "at": "2026-12-12T22:28:48+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T22:25:42+00:00"
+   "at": "2026-12-12T22:28:48+00:00"
   }
  },
  "fw": {
-  "at": 1797114322,
+  "at": 1797114459,
   "s": [
    [
     "main",
@@ -733,15 +710,15 @@
     "T-4181",
     [
      "T-0678",
+     "T-4280",
      "T-1882",
      "T-2021",
      "T-0956",
      "T-1033",
      "T-4433",
-     "T-4435",
-     "T-4494"
+     "T-4435"
     ],
-    9,
+    10,
     ""
    ],
    [
@@ -1005,7 +982,7 @@
   "x": [
    "held",
    "T-8148",
-   2326,
+   2329,
    5
   ]
  },
@@ -1018,15 +995,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-12T16:19:38-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T15:38:56-05:00"
   },
   {
    "w": "Operator",
@@ -1084,12 +1052,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "5:25 PM",
+  "lanes": 4,
+  "total": 4,
+  "at": "5:29 PM",
   "why": "",
-  "at_iso": "2026-12-12T22:25:00+00:00",
+  "at_iso": "2026-12-12T22:29:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:29 PM ET</p></section>"
  }
 }

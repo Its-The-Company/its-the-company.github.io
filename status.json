@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T21:26:45.828184+00:00",
+ "at": "2026-12-12T21:29:18.173703+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,30 +28,30 @@
  "meter": {
   "five_hour": {
    "pct": 1.0,
-   "resets_at": "2026-12-12T18:00:00-05:00",
+   "resets_at": "2026-12-12T22:59:59.666997+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-12T16:15:28.840175-05:00",
-   "source": "live",
+   "read_at": "2026-12-12T16:26:55.890730-05:00",
+   "source": "usage",
    "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 99.0,
-   "resets_at": "2026-12-13T02:00:00-05:00",
+   "resets_at": "2026-12-13T06:59:59.667023+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-12T16:15:28.840175-05:00",
-   "source": "live",
+   "read_at": "2026-12-12T16:26:55.890730-05:00",
+   "source": "usage",
    "left": 1.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 2.0,
-   "resets_at": "2026-12-13T06:59:59.740493+00:00",
+   "resets_at": "2026-12-13T06:59:59.667178+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-12T15:50:34.408773-05:00",
+   "read_at": "2026-12-12T16:26:55.890730-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-12T16:15:28.840175-05:00"
+  "read_at": "2026-12-12T16:26:55.890730-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T21:26:00+00:00",
+  "read_at": "2026-12-12T21:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -107,18 +107,6 @@
     "at": "2026-12-12T16:24:49-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-6229",
-    "w": "Idris",
-    "k": "test",
-    "t": "Prove the Motion crash test fails without its fix",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T15:13:00-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -180,7 +168,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T16:26:00-05:00",
+  "at": "2026-12-12T16:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -410,12 +398,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T21:26:45Z",
+  "at": "2026-12-12T21:29:18Z",
   "s": {
    "T-4286": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797110685828
+    1797110718173
+   ],
+   "T-8088": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4186": [
     "merged",
@@ -426,10 +419,12 @@
   },
   "nm": {
    "T-4286": "Check an imported font draws in a widget",
+   "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-4286": "Idris",
+   "T-8088": "Idris",
    "T-4186": "Idris",
    "T-8135": "Odalys",
    "T-8364": "Odalys",
@@ -446,7 +441,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T21:26:45Z",
+  "at": "2026-12-12T21:29:18Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -458,13 +453,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 2,
+    "checking": 4,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 7611,
+    "held": 7613,
     "retry": null,
-    "parked": 8844
+    "parked": 8847
    },
    "cur": [
     [
@@ -473,7 +468,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     4
     ]
    ],
    "ld": [
@@ -483,12 +478,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T21:26:14Z",
-    "ld": 4.74,
+    "at": "2026-12-12T21:28:35Z",
+    "ld": 5.73,
     "c": 8,
     "sb": 0,
     "dk": [
-     21.1,
+     20.4,
      228.3
     ],
     "ss": [
@@ -536,15 +531,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T21:26:45+00:00"
+   "at": "2026-12-12T21:29:18+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T21:26:45+00:00"
+   "at": "2026-12-12T21:29:18+00:00"
   }
  },
  "fw": {
-  "at": 1797110753,
+  "at": 1797110893,
   "s": [
    [
     "main",
@@ -665,6 +660,23 @@
    ],
    [
     "b",
+    "T-4184/Idris",
+    "building",
+    1797110724,
+    [
+     [
+      "T-0866",
+      1,
+      1797110724,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "b",
     "T-8225/Odalys",
     "building",
     1797106381,
@@ -725,14 +737,6 @@
     ""
    ],
    [
-    "T-4184",
-    [
-     "T-0866"
-    ],
-    0,
-    ""
-   ],
-   [
     "T-4193",
     [
      "T-0556",
@@ -764,6 +768,12 @@
     [],
     0,
     ""
+   ],
+   [
+    "T-4187",
+    [],
+    0,
+    "T-4183"
    ]
   ],
   "t": [
@@ -942,7 +952,7 @@
   "x": [
    "held",
    "T-8148",
-   2267,
+   2269,
    6
   ]
  },
@@ -990,15 +1000,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T15:13:00-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-12T16:25:24-05:00"
   },
   {
@@ -1030,12 +1031,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "4:26 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "4:30 PM",
   "why": "",
-  "at_iso": "2026-12-12T21:26:00+00:00",
+  "at_iso": "2026-12-12T21:30:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:30 PM ET</p></section>"
  }
 }

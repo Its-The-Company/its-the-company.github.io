@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-0678 handoff"
 section: "documents"
-description: "No code committed for this step: the Done test now runs, and it fails for a product reason that needs a person&#x27;s answer."
+description: "No commit again: nothing below has changed. Done needs a tap test on an iOS 18 runtime (Xcode 27.1 offers none), and the iOS 26.0 run put the tap in the app. log/decisions.md &quot;T-4415&quot; settled only the button&#x27;s look (A\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-0678-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 26 · Mon Nov 16</span><span><code>ops/plans/T-0678-handoff.md</code></span></div><h1>T-0678 handoff</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,12 +11,21 @@ description: "No code committed for this step: the Done test now runs, and it fa
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Still blocked (Idris, 2026-12-11 ~3:30 AM ET, T-4184 session from main ee96a27a6e)
+
+No commit again: nothing below has changed. Done needs a tap test on an iOS 18 runtime (Xcode 27.1 offers none), and
+the iOS 26.0 run put the tap in the app. log/decisions.md "T-4415" settled only the button's look (A, drawn live);
+whether an app-side tap on iOS 18-26 counts (RefreshTapRule's premise and Done) still has no <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> from Ines, and
+T-5522 (rerun the 26.0 tap with an ok run; one <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-off tap on a phone) is unmeasured. The test patch below stays
+uncommitted: on 26.0 it is red for that product reason, and it runs only on the mini's gate (--here). T-1882's B5
+wiring waits on this line too, and nothing in Swift writes or reads fields.json yet.
+
 No code committed for this step: the Done test now runs, and it fails for a product reason that needs a person's answer.
 
 ## What ran
 
 An iOS 26.0 runtime (23A343) is now on the Mac mini, so testQRefreshTapRunsInTheExtension ran for the first time, on a
-private Simulator (iPhone 16e, iOS 26.0; iPhone 17e cannot be made on 26.0), forced <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> build
+private Simulator (iPhone 16e, iOS 26.0; iPhone 17e cannot be made on 26.0), forced lane build
 (SWIFT_ACTIVE_COMPILATION_CONDITIONS PYWIDGET_LANE_FORCED, Debug), four runs 10:18-11:04 PM ET:
 
 1. The extension placed and drew the lane script (tree.json written, app not running). The tap failed in the test:
@@ -39,7 +48,7 @@ iOS 26.0 Simulator: the system runs RefreshWidgetIntent in the app process, laun
 tap therefore costs an app launch (memory, the cold-launch cost Pernille's review left unmeasured), as on 27. Choices:
 accept app-side taps on 26 (the button works there, as it does on 27, if the app writer runs that widget; RefreshTapRule
 and its doc change), or find what makes WidgetKit run it in the extension (intent only in the extension target on
-18-26 is not possible with one binary; needs Apple's documented rule, read under the #64 <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>). iOS 18 itself is still
+18-26 is not possible with one binary; needs Apple's documented rule, read under the #64 ruling). iOS 18 itself is still
 unmeasured: Xcode 27.1 offers no iOS 18 runtime.
 
 ## The test changes (not committed; apply with git apply)

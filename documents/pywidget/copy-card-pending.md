@@ -201,6 +201,8 @@ Source: `pywidget/ios/App/Intents/RunScriptIntents.swift` at b22bc1bec9, the str
 
 Source: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s11.13 (`st.main`) and [`pywidget/docs/design/ide/project-save.md`](project-save.html) s1 case 4 and the strings table at the end of s3 (`con.refresh.fail`; line 77 above calls that table "s5"). Both are built with DRAFT marks: `con.refresh.fail` is `ConsoleModel.refreshFailedLine` (`pywidget/ios/App/PyWidgetApp.swift`), and `st.main` reaches the console through `sayMainImport` there, with Idris's interim words, after `WidgetScriptSave.mainImport` finds the import (`pywidget/ios/App/Projects/WidgetScriptSave.swift`, case 4). The row's `st.main` is not built yet. I read both against the voice rule (`creative/approved.md` entry 8). Each line below follows it, so none needs an Investor card. Idris swaps the words in; until he does, the Swift keeps its DRAFT marks and `documents/app/project-save.md` stays as it is.
 
+*Status (Idris, 2026-12-12; Pernille's L2 on the T-0866 slice):* the words below are in. Since 1f4adb8de5 (main, 2026-12-11) `refreshFailedLine` and `mainImportLine` say them with no DRAFT mark, and `documents/app/project-save.md` carries them. The row's `st.main` is not built yet.
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 5: T-0866: the two stale-widget lines, row and console: approved (T-8095, Maren…, scrolls sideways" style="--tw:1500px" markdown="1">
 
@@ -220,7 +222,7 @@ Source: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s11.13 (`st.main`) a
 - **`InternalError`** (ADR-007 am. 4: `start_failed`, so the script never ran; `WidgetBadge.couldNotRun`): "[file] reached its widget, but the refresh didn't start. The widget keeps its last picture." It stops there. Nothing in the person's code caused it, so "Fix the error" would be untrue, as with row 32's `internal_error`.
 - **`timeout`:** as the main line, with [Error] "TimeoutError" and the line the run was in when it was stopped (`WidgetStatus.timeout`).
 
-**For Idris, with the code.** In `WidgetScriptSaveTests.swift`, the assertions at lines 811 and 842 quote the old `con.refresh.fail` words, and line 743 quotes the old `st.main` console words. The prefix checks at 738, 862, 883 and 887 ("imports main.") still hold. Once the words are in, `documents/app/project-save.md` changes with them. I heard no line read aloud and ran nothing: this is a reading of the docs and the Swift at bd18d6edc6.
+**For Idris, with the code.** Done in 1f4adb8de5. In `WidgetScriptSaveTests.swift`, `testAFailedRefreshAtABoundaryIsSaidOnceUntilARefreshWorks` and `testTheRefreshFailedLineNamesTheFileAndOnlyAScriptsFailure` (which pins the four variants) quote the new `con.refresh.fail` words, and `testASiblingThatImportsMainIsSaidOnce` quotes the new `st.main` console words. The "imports main." prefix checks still hold. `documents/app/project-save.md` changed with them. (This paragraph first gave the old assertions' line numbers at bd18d6edc6; those lines have moved.) I heard no line read aloud and ran nothing: this is a reading of the docs and the Swift at bd18d6edc6.
 
 ## Held (not cleared, not breaking)
 

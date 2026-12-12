@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T18:04:09.419384+00:00",
+ "at": "2026-12-12T18:07:13.201367+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T18:04:00+00:00",
+  "read_at": "2026-12-12T18:07:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -82,18 +82,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-12T12:34:25-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-8204",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Measure a widget's function in the widget before routing taps",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T13:01:54-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -133,7 +121,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T13:04:00-05:00",
+  "at": "2026-12-12T13:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -150,17 +138,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
+   "name": "Odalys",
    "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7623584076 (9:27 AM...",
+   "task": "Odalys, P0, from Investor an Investor c7643056026 (10:07...",
    "model": null,
    "since": null,
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Idris",
    "state": "next",
-   "task": "Odalys, P0, from Investor an Investor c7643056026 (10:07...",
+   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
    "model": null,
    "since": null,
    "next": []
@@ -202,13 +190,6 @@
   "run": [],
   "src": "plan",
   "open": [
-   {
-    "w": "Idris",
-    "k": "fix",
-    "t": "Measure a widget's function in the widget...",
-    "s": "next",
-    "o": "c"
-   },
    {
     "w": "Odalys",
     "k": "ops",
@@ -269,9 +250,21 @@
     "t": "Play multiplayer games anywhere through Game...",
     "s": "next",
     "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let people set a gauge's value in the Builder",
+    "s": "next",
+    "o": "c"
    }
   ],
   "done": [
+   {
+    "w": "Idris+pernille",
+    "t": "A widget's Python now runs inside the widget once at its next refresh, so its buttons can be...",
+    "at": "2026-12-12T13:06:00-05:00"
+   },
    {
     "w": "Idris",
     "t": "In Settings' Edit with AI, a long press on any message now offers Copy and Select Text, so a...",
@@ -280,11 +273,6 @@
    {
     "w": "Operator",
     "t": "The test file land_xc_queue_test.py passes again on a clean copy of main (567616b2e) in the...",
-    "at": "2026-12-12T04:53:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The test file xc_hang_test.py passes again on a clean copy of main (567616b2e) in the nightly...",
     "at": "2026-12-12T04:53:00-05:00"
    }
   ],
@@ -295,8 +283,12 @@
    "you": 4
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-8204",
+     "Measure a widget's function..."
+    ],
     [
      "T-8214",
      "Copy part of an Edit with AI..."
@@ -343,17 +335,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T18:03:49Z",
+  "at": "2026-12-12T18:07:06Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041029970
+    1797041046806
    ],
    "T-7990": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797098569970
+    1797098586806
    ],
    "T-4281": [
     "mergetest",
@@ -370,11 +362,12 @@
    "T-7796": "Odalys",
    "T-7990": "Idris",
    "T-4281": "Idris",
+   "T-8204": "Idris",
    "T-8214": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-12T18:03:49Z",
+  "at": "2026-12-12T18:07:06Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -386,13 +379,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 1,
-    "inline": 960,
+    "checking": 4,
+    "inline": 963,
     "conflicted": null,
     "failed": null,
-    "held": 2708,
+    "held": 2711,
     "retry": null,
-    "parked": 8641
+    "parked": 8645
    },
    "cur": [
     [
@@ -401,7 +394,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     1
+     4
     ]
    ],
    "ld": [
@@ -411,8 +404,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T18:03:50Z",
-    "ld": 1.17,
+    "at": "2026-12-12T18:06:42Z",
+    "ld": 1.07,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -468,15 +461,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T18:04:09+00:00"
+   "at": "2026-12-12T18:07:13+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T18:04:03+00:00"
+   "at": "2026-12-12T18:07:06+00:00"
   }
  },
  "fw": {
-  "at": 1797098605,
+  "at": 1797098749,
   "s": [
    [
     "main",
@@ -912,7 +905,7 @@
   "x": [
    "held",
    "T-8101",
-   2523,
+   2526,
    15
   ]
  },
@@ -934,15 +927,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T12:34:25-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T13:01:54-05:00"
   }
  ],
  "reply": {
@@ -963,12 +947,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "1:04 PM",
+  "lanes": 1,
+  "total": 1,
+  "at": "1:07 PM",
   "why": "",
-  "at_iso": "2026-12-12T18:04:00+00:00",
+  "at_iso": "2026-12-12T18:07:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 1:07 PM ET</p></section>"
  }
 }

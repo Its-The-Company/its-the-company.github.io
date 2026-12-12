@@ -74,11 +74,10 @@ b.onclick = () => { all[k] = 1; sig = ''; place(); };
 function tasks(st) {
 var t = st.tasks || {}, op = t.open || [], c = t.count || {};
 sec.textContent = '';
-mk(mk(sec, 'h2', 'cv-sec', 'Tasks '), 'span', 'cv-count', String((c.next || 0) + (c.wait || 0) + (c.blocked || 0)));
+mk(mk(sec, 'h2', 'cv-sec', 'Tasks '), 'span', 'cv-count', String(c.next || 0));
 if (!st.tasks) { mk(sec, 'p', 'muted', 'The task list arrives with the next status.'); return; }
 group('n', 'Next up', op.filter(r => r.s === 'next'), 5, 0, c.next);
 group('d', 'Done', t.done || [], 3);
-group('w', 'Blocked / waiting', op.filter(r => r.s !== 'next'), 3, 0, (c.wait || 0) + (c.blocked || 0));
 }
 function place() {
 var st = stt(), col = Q('.cv-col'), gs = QA('.cv-glance'), g, home, tab, z;

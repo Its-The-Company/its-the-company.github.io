@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T02:21:13.931161+00:00",
+ "at": "2026-12-12T02:25:26.380217+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,19 +28,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[review] T-8257",
-   "model": "",
-   "started": "2026-12-12T02:14:55.039Z",
-   "seconds": 378,
-   "finished": null
-  },
-  {
    "name": "maren",
    "task": "[design] T-4477 Builder shots and mockups",
    "model": "",
    "started": "2026-12-12T02:19:26.154Z",
-   "seconds": 107,
+   "seconds": 360,
    "finished": null
   },
   {
@@ -48,12 +40,21 @@
    "task": "[build] T-8025 finish drawn animation",
    "model": "",
    "started": "2026-12-12T02:19:13.907Z",
-   "seconds": 120,
+   "seconds": 372,
    "finished": null
   }
  ],
- "who": "Pernille, Maren, Idris",
- "recent": [],
+ "who": "Maren, Idris",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8257",
+   "model": "",
+   "started": "2026-12-12T02:14:55.039Z",
+   "seconds": null,
+   "finished": "2026-12-12T02:25:23.010000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -106,7 +107,7 @@
   "week_pct": 168.18,
   "usage_pct": 64.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T02:22:00+00:00",
+  "read_at": "2026-12-12T02:25:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -143,7 +144,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-11T21:22:00-05:00",
+  "at": "2026-12-11T21:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -159,14 +160,6 @@
   "at": "2026-12-11T21:06:04.424884-05:00"
  },
  "lanes": [
-  {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-8257",
-   "model": null,
-   "since": "2026-12-12T02:14:55.039Z",
-   "next": []
-  },
   {
    "name": "Idris",
    "state": "running",
@@ -192,6 +185,14 @@
    "next": []
   },
   {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, from Investor an Investor plan mode...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-8044 (Odalys). OPT-058 (the Bash output...",
@@ -210,14 +211,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Remove the lag when resizing a Builder layer",
-    "at": "2026-12-12T02:14:55.039Z",
-    "o": "c",
-    "task": "T-8257"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -309,6 +302,11 @@
   "done": [
    {
     "w": "Operator",
+    "t": "Replaced by T-8277 (the AI's findings report for the developers), which Evan's word opened to...",
+    "at": "2026-12-11T21:25:00-05:00"
+   },
+   {
+    "w": "Operator",
     "t": "Combined into T-8258 (the Builder's code and parts mockups) on Evan's word, because the two sets...",
     "at": "2026-12-11T21:11:00-05:00"
    },
@@ -316,11 +314,6 @@
     "w": "Idris",
     "t": "The outline colour menu no longer shows an empty label for colours it doesn't list, and the docs...",
     "at": "2026-12-11T20:58:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Build 20, uploaded to internal TestFlight at 8:42 PM ET on 12-11, is the first test build with...",
-    "at": "2026-12-11T20:43:00-05:00"
    }
   ],
   "count": {
@@ -373,12 +366,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T02:21:13Z",
+  "at": "2026-12-12T02:25:12Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041053931
+    1797041052933
    ],
    "T-4477": [
     "merged",
@@ -397,7 +390,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T02:21:13Z",
+  "at": "2026-12-12T02:25:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -410,12 +403,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 17,
+    "inline": 21,
     "conflicted": null,
     "failed": null,
-    "held": 1765,
+    "held": 1769,
     "retry": null,
-    "parked": 7549
+    "parked": 7553
    },
    "cur": [],
    "ld": [
@@ -425,8 +418,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T02:21:16Z",
-    "ld": 1.25,
+    "at": "2026-12-12T02:24:24Z",
+    "ld": 1.16,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -478,15 +471,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T02:21:13+00:00"
+   "at": "2026-12-12T02:25:26+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T02:21:13+00:00"
+   "at": "2026-12-12T02:25:12+00:00"
   }
  },
  "fw": {
-  "at": 1797041980,
+  "at": 1797042265,
   "s": [
    [
     "main",
@@ -1143,7 +1136,7 @@
   "x": [
    "held",
    "T-8101",
-   1580,
+   1584,
    11
   ]
  },
@@ -1154,19 +1147,31 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-11T21:13:08-05:00"
+   "t": "Inbox \u2013 Evan's 9:24 PM Message on GitHub",
+   "at": "2026-12-11T21:24:34-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-12T02:11:01Z",
   "seconds": 15.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7642298437",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Lmk if T-8275 is necessary, or if..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1174,13 +1179,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 0,
-  "total": 3,
-  "at": "9:22 PM",
+  "total": 2,
+  "at": "9:25 PM",
   "why": "",
-  "at_iso": "2026-12-12T02:22:00+00:00",
+  "at_iso": "2026-12-12T02:25:00+00:00",
   "started": "9:08 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:08 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:25 PM ET</p></section>"
  }
 }

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-12T14:57:05.099718+00:00",
+ "at": "2026-12-12T15:00:40.924044+00:00",
  "session": {
-  "active": false,
-  "kind": "",
-  "started": null,
+  "active": true,
+  "kind": "coord",
+  "started": "2026-12-12T09:57:05-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -66,12 +66,12 @@
   "show_coverage": false,
   "words": "of this week's allowance"
  },
- "next_tick": "2026-12-12T10:11:51-05:00",
+ "next_tick": null,
  "personal": {
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T14:57:00+00:00",
+  "read_at": "2026-12-12T15:00:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -108,7 +108,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T09:57:00-05:00",
+  "at": "2026-12-12T10:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -116,9 +116,13 @@
    "b": "full"
   }
  },
- "next_tick_why": "last_tick",
+ "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-12T09:56:51.897879-05:00"
+ },
  "lanes": [
   {
    "name": "Idris",
@@ -171,6 +175,7 @@
  ],
  "tasks": {
   "run": [],
+  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -263,6 +268,10 @@
    "wait": 1,
    "blocked": 9,
    "you": 4
+  },
+  "fin": {
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -304,12 +313,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T14:57:05Z",
+  "at": "2026-12-12T15:00:23Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041045099
+    1797041063370
    ]
   },
   "nm": {
@@ -320,7 +329,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T14:57:05Z",
+  "at": "2026-12-12T15:00:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -333,12 +342,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 773,
+    "inline": 776,
     "conflicted": null,
     "failed": null,
-    "held": 2521,
+    "held": 2525,
     "retry": null,
-    "parked": 8455
+    "parked": 8458
    },
    "cur": [],
    "ld": [
@@ -348,8 +357,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T14:57:05Z",
-    "ld": 0.63,
+    "at": "2026-12-12T15:00:23Z",
+    "ld": 0.64,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -401,12 +410,359 @@
      "open": true
     }
    },
-   "at": "2026-12-12T14:57:05+00:00"
+   "at": "2026-12-12T15:00:40+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T14:57:05+00:00"
+   "at": "2026-12-12T15:00:29+00:00"
   }
+ },
+ "fw": {
+  "at": 1797087583,
+  "s": [
+   [
+    "main",
+    "T-8088",
+    "held",
+    1797013477,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8101",
+    "held",
+    1796947170,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8146",
+    "held",
+    1797013147,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8148",
+    "held",
+    1796974703,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8151",
+    "held",
+    1796985522,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4184",
+    "held",
+    1796994945,
+    [
+     [
+      "T-0866",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8129",
+    "held",
+    1796992173,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7406",
+    "held",
+    1797019302,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4183",
+    "held",
+    1797033973,
+    [
+     [
+      "T-4468",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6820",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6822",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6824",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6826",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7206",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8111",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-6823",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    6,
+    0
+   ],
+   [
+    "main",
+    "T-4193",
+    "held",
+    1797005737,
+    [
+     [
+      "T-0556",
+      1,
+      1797005737,
+      1,
+      0
+     ],
+     [
+      "T-8196",
+      1,
+      1797005737,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4477/Maren",
+    "held",
+    1797048596,
+    [
+     [
+      "T-7808",
+      1,
+      1797048596,
+      1,
+      0
+     ],
+     [
+      "T-8258",
+      1,
+      1797048596,
+      1,
+      0
+     ],
+     [
+      "T-7803",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7804",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8025",
+    "held",
+    1797045747,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8031",
+    "held",
+    1797034853,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8284",
+    "held",
+    1797052371,
+    [],
+    0,
+    0
+   ]
+  ],
+  "mh": [
+   1,
+   1797087435,
+   0
+  ],
+  "pr": 1,
+  "co": [
+   1,
+   1,
+   1796285079
+  ],
+  "q": [
+   [
+    "T-4181",
+    [
+     "T-0678",
+     "T-4280",
+     "T-1882",
+     "T-2021",
+     "T-0956",
+     "T-1033",
+     "T-4433",
+     "T-4435"
+    ],
+    10,
+    ""
+   ],
+   [
+    "T-4186",
+    [
+     "T-7274",
+     "T-6859",
+     "T-7519",
+     "T-7520",
+     "T-0518",
+     "T-7785"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-5662",
+     "T-5829",
+     "T-5830",
+     "T-7015",
+     "T-7042"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4182",
+    [],
+    0,
+    "T-4186"
+   ],
+   [
+    "T-4185",
+    [],
+    0,
+    ""
+   ],
+   [
+    "T-4187",
+    [],
+    0,
+    "T-4183"
+   ],
+   [
+    "T-4188",
+    [],
+    0,
+    "T-4186"
+   ],
+   [
+    "T-4189",
+    [],
+    0,
+    "T-4181"
+   ]
+  ],
+  "t": [
+   "",
+   0,
+   [],
+   null
+  ],
+  "m": [
+   [
+    "T-8282",
+    1797053809,
+    0
+   ],
+   [
+    "T-8289",
+    1797056319,
+    0
+   ]
+  ],
+  "x": [
+   "held",
+   "T-8101",
+   2340,
+   14
+  ]
  },
  "operators": [
   {
@@ -438,10 +794,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "9:57 AM",
+  "at": "10:00 AM",
   "why": "A session is running, but no worker agent is at work in it (it is starting or closing).",
-  "at_iso": "2026-12-12T14:57:00+00:00",
-  "started": "",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:57 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
+  "at_iso": "2026-12-12T15:00:00+00:00",
+  "started": "9:57 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:00 AM ET</p><p class=\"an-why\">A session is running, but no worker agent is at work in it (it is starting or closing).</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T22:05:15.358702+00:00",
+ "at": "2026-12-12T22:08:07.809917+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T22:05:00+00:00",
+  "read_at": "2026-12-12T22:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -131,18 +131,6 @@
     "at": "2026-12-12T16:25:24-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-8136",
-    "w": "Odalys",
-    "k": "site",
-    "t": "Show Home's checks list live",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T17:03:01-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -180,7 +168,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T17:05:00-05:00",
+  "at": "2026-12-12T17:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -320,6 +308,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "This line was a duplicate entry for the same job as another task, T-8135 (making Home's Checks...",
+    "at": "2026-12-12T17:07:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "The Motion permission test now has proof that it catches the crash it was written for: without...",
     "at": "2026-12-12T16:47:00-05:00"
@@ -328,11 +321,6 @@
     "w": "Odalys",
     "t": "Two fixes for the safety guard are written up as cards with their tests: one stops it refusing a...",
     "at": "2026-12-12T16:47:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The font test note now tells the Investors exactly when the memory reading appears on a Mac, and...",
-    "at": "2026-12-12T16:43:00-05:00"
    }
   ],
   "count": {
@@ -342,8 +330,12 @@
    "you": 4
   },
   "fin": {
-   "n": 15,
+   "n": 16,
    "rows": [
+    [
+     "T-8136",
+     "Show Home's checks list live"
+    ],
     [
      "T-6229",
      "Prove the Motion crash test..."
@@ -363,10 +355,6 @@
     [
      "T-8364",
      "Clear the SSD copies git..."
-    ],
-    [
-     "T-7990",
-     "Run small functions in the..."
     ]
    ]
   }
@@ -410,7 +398,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T22:04:56Z",
+  "at": "2026-12-12T22:08:07Z",
   "s": {
    "T-4186": [
     "merged",
@@ -424,6 +412,7 @@
   },
   "wk": {
    "T-4186": "Idris",
+   "T-8136": "Odalys",
    "T-6229": "Idris",
    "T-8225": "Odalys",
    "T-4286": "Idris",
@@ -434,12 +423,11 @@
    "T-8252": "Odalys",
    "T-8131": "Odalys",
    "T-8362": "Odalys",
-   "T-8217": "Idris",
-   "T-7796": "Odalys"
+   "T-8217": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-12T22:04:56Z",
+  "at": "2026-12-12T22:08:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -455,9 +443,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 12349,
+    "held": 12352,
     "retry": null,
-    "parked": 8883
+    "parked": 8886
    },
    "cur": [],
    "ld": [
@@ -467,12 +455,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T22:04:33Z",
-    "ld": 3.38,
+    "at": "2026-12-12T22:07:41Z",
+    "ld": 2.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.7,
+     19.0,
      228.3
     ],
     "ss": [
@@ -520,15 +508,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T22:05:15+00:00"
+   "at": "2026-12-12T22:08:07+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T22:05:03+00:00"
+   "at": "2026-12-12T22:08:07+00:00"
   }
  },
  "fw": {
-  "at": 1797113103,
+  "at": 1797113228,
   "s": [
    [
     "main",
@@ -581,6 +569,13 @@
     "building",
     1797107936,
     [
+     [
+      "T-4281",
+      1,
+      1797107936,
+      1,
+      0
+     ],
      [
       "T-7274",
       1,
@@ -718,15 +713,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-8136/Odalys",
-    "building",
-    1797112981,
-    [],
     0,
     0
    ]
@@ -1009,7 +995,7 @@
   "x": [
    "held",
    "T-8148",
-   2306,
+   2308,
    5
   ]
  },
@@ -1067,15 +1053,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T16:25:24-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-12T17:03:01-05:00"
   }
  ],
  "reply": {
@@ -1097,12 +1074,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "5:05 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "5:09 PM",
   "why": "",
-  "at_iso": "2026-12-12T22:05:00+00:00",
+  "at_iso": "2026-12-12T22:09:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:09 PM ET</p></section>"
  }
 }

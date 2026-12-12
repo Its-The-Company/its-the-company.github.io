@@ -69,6 +69,17 @@ idle, under 40%); the runner's "whole target" ask is narrowed to the changed cla
 not the done-when's run. Next: when the mini is 40%+ idle, `tools/xc_run.sh T-7785 --here -- ... -destination
 'platform=iOS Simulator,id=FCC3968B-7D31-43EB-9C8B-98696CD4957F' ENABLE_DEBUG_DYLIB=NO -only-testing:PyWidgetTests
 test-without-building`, after EditorThemeMakerUITests on the same id.
+
+## 2026-12-12 (Idris, T-4186 session, 4:52-5:25 PM ET): the first half on FCC3968B; the whole target refused a boot
+
+EditorThemeMakerUITests passed on the Mac mini's iPhone 17e FCC3968B (`--here`, ops/runs/xcodebuild-20261212-165156.log,
+with LaneReadoutUITests: 3 executed, 0 failures), but only on its second try: the first missed the colour picker's
+Sliders tab in 15 s (EditorThemeMakerUITests.swift:17). The whole PyWidgetTests on the same id was asked right after
+(5:04 PM) and refused: xc.sh shuts the Simulator after a run, and the boot gate lets one boot every 45 min while the
+mini is busy (T-7600); the quiet way through (load5 under 10, 60% idle) did not come by 5:28 PM. Earlier the same day
+the whole target passed on the runner at HEAD (J-20261212-1545-land-chk-a5ab71-3-15ae0d, 4834, 0 failures), not on
+the same Simulator. Next: start the pair 75 minutes before a session's last run, or ask Odalys whether xc.sh can keep
+the Simulator booted between two runs of one task.
 {% endraw %}
 
 </div>

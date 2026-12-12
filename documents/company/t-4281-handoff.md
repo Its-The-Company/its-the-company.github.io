@@ -133,6 +133,28 @@ change needs Pernille's review again (app code).
 
 My earlier M1 is closed (the seed takes back every key it wrote). L1 is half closed: the strip's drawn text is checked
 in light and dark, but the light and dark PNGs are still unviewed. Review: pywidget/docs/reviews/t4186-4c2fe728-pernille.md.
+
+## 2026-12-12 late afternoon (Idris, T-4186 session, from 3:44 PM ET): item 5 checked; the PNGs
+
+- Item 5 holds by construction, no change: the lane judges only its own runs. `LaneChoice.judge` is called in the
+  extension on a widget-lane run that came back (`Shared/ExtensionLane.swift`, the T-4280 block before the marker
+  is cleared); no path reads an app-lane row to move a widget. The app's own use of `judge` is the Builder's
+  statement of where a widget would run (`BuilderWholeRun`, `BuilderPlace.after`), which moves nothing; it applies
+  the lane's rule (2 x the need over W), so an app estimate is said to move a widget only when twice it is over W.
+- Item 3, read, not changed: the run detail (WidgetActivityView, "Took", "Ran in", "Memory peak") shows the row's
+  figures, but not its `lane_reason` in the readout's words. That waits on Maren's copy (item 1), then one more fact
+  row and its UI check.
+- The light and dark PNGs are taken and looked at: `ops/evidence/T-4281/t4281-{1-app,2-widget,3-none}-{light,dark}.png`
+  (iPhone 17e Simulator FCC3968B on the Mac mini, `--here` with a result bundle, ops/runs/xcodebuild-20261212-165156.log:
+  LaneReadoutUITests and EditorThemeMakerUITests, 3 executed, 0 failures; the theme test passed on its second try,
+  its first missed the colour picker's Sliders tab in 15 s). Every case draws its two lines, readable in both styles.
+  What a person sees in them, for Maren with her words:
+  1. The app lane's glyph (`app`, LaneReadoutStrip.swift:20) draws as an empty rounded square beside "Runs in the
+     app", which reads as an unticked checkbox, a control that is not there. Another symbol, or none.
+  2. `none` draws "Not measured yet" twice (reason and source), as found before.
+  3. Not the strip's: in light, the Builder's Small preview of "Coded" draws no card edge (white on the white page);
+     in dark the card shows.
+  Still owed: Maren's words (item 1), then the shots again with them; item 3's fact row.
 {% endraw %}
 
 </div>

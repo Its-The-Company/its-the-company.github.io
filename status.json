@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T23:21:04.811983+00:00",
+ "at": "2026-12-12T23:25:14.285235+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 377,
+  "runnable_count": 378,
   "blocked_count": 10
  },
  "meter": {
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T23:22:00+00:00",
+  "read_at": "2026-12-12T23:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -86,18 +86,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a3",
-    "task": "T-8088",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Run the dice taps in the widget on iOS 27",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T16:24:49-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b",
     "task": "T-4183",
     "w": "Idris",
@@ -106,6 +94,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-12T16:34:17-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-8370",
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Tell the Investors Home's Checks list is live",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-12T18:24:56-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -157,7 +157,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T18:22:00-05:00",
+  "at": "2026-12-12T18:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -313,7 +313,7 @@
    }
   ],
   "count": {
-   "next": 377,
+   "next": 378,
    "wait": 1,
    "blocked": 9,
    "you": 4
@@ -387,12 +387,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T23:21:04Z",
+  "at": "2026-12-12T23:25:00Z",
   "s": {
    "T-4184": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797117484811
+    1797117480578
+   ],
+   "T-8088": [
+    "mergeq",
+    "2nd to merge",
+    1797117780578
    ],
    "T-4186": [
     "mergetest",
@@ -402,10 +407,12 @@
   },
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-4184": "Idris",
+   "T-8088": "Idris",
    "T-4186": "Idris",
    "T-7519": "Idris",
    "T-8136": "Odalys",
@@ -422,11 +429,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T23:21:04Z",
+  "at": "2026-12-12T23:25:00Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -434,13 +441,13 @@
     "parked": 8
    },
    "m": {
-    "checking": 3,
-    "inline": null,
+    "checking": 7,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 12425,
+    "held": 12429,
     "retry": null,
-    "parked": 8959
+    "parked": 8963
    },
    "cur": [
     [
@@ -449,7 +456,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     7
     ]
    ],
    "ld": [
@@ -459,12 +466,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T23:20:16Z",
-    "ld": 4.96,
+    "at": "2026-12-12T23:24:35Z",
+    "ld": 3.29,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.3,
+     22.9,
      228.3
     ],
     "ss": [
@@ -490,16 +497,16 @@
  },
  "hc": {
   "wait": {
-   "n": 1,
+   "n": 2,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-12T23:08:10+00:00",
+   "counted": "2026-12-12T23:20:27+00:00",
    "by": {
     "app": {
-     "n": 1,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -514,15 +521,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T23:21:04+00:00"
+   "at": "2026-12-12T23:25:14+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T23:21:04+00:00"
+   "at": "2026-12-12T23:25:08+00:00"
   }
  },
  "fw": {
-  "at": 1797117623,
+  "at": 1797117877,
   "s": [
    [
     "main",
@@ -588,20 +595,18 @@
     2
    ],
    [
-    "a",
-    "T-8088/Idris",
-    "building",
-    1797110689,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-4183/Idris",
     "building",
     1797111257,
     [
+     [
+      "T-8111",
+      1,
+      1797111257,
+      1,
+      0
+     ],
      [
       "T-4468",
       1,
@@ -639,13 +644,6 @@
      ],
      [
       "T-7206",
-      1,
-      1797111257,
-      0,
-      0
-     ],
-     [
-      "T-8111",
       1,
       1797111257,
       0,
@@ -771,7 +769,12 @@
   "t": [
    "T-4184",
    1797117434,
-   [],
+   [
+    [
+     "T-8088",
+     1797117821
+    ]
+   ],
    null
   ],
   "m": [
@@ -989,8 +992,8 @@
   "x": [
    "held",
    "T-8129",
-   2090,
-   3
+   2095,
+   4
   ]
  },
  "operators": [
@@ -1014,12 +1017,12 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
+   "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T16:24:48-05:00"
+   "t": "Work session",
+   "at": "2026-12-12T16:34:17-05:00"
   },
   {
    "w": "Operator",
@@ -1027,8 +1030,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-12T16:34:17-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-12T18:24:55-05:00"
   },
   {
    "w": "Operator",
@@ -1061,10 +1064,10 @@
   "main": 0,
   "lanes": 4,
   "total": 4,
-  "at": "6:22 PM",
+  "at": "6:25 PM",
   "why": "",
-  "at_iso": "2026-12-12T23:22:00+00:00",
+  "at_iso": "2026-12-12T23:25:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:25 PM ET</p></section>"
  }
 }

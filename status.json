@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-12T22:32:42.691035+00:00",
+ "at": "2026-12-12T22:35:17.219545+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-12T09:57:05-05:00",
+  "kind": "evening",
+  "started": "2026-12-12T17:30:57-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -18,7 +18,16 @@
  },
  "workers": [],
  "who": "",
- "recent": [],
+ "recent": [
+  {
+   "name": "ines",
+   "task": "[report] evening",
+   "model": "opus",
+   "started": "2026-12-12T22:31:17.965Z",
+   "seconds": null,
+   "finished": "2026-12-12T22:33:02.162000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -71,7 +80,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T22:32:00+00:00",
+  "read_at": "2026-12-12T22:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -168,7 +177,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T17:32:00-05:00",
+  "at": "2026-12-12T17:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -178,11 +187,7 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit (no fresh plan meter reading: the recorded spend stands in); the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
-  "n": 8,
-  "at": "2026-12-12T09:56:51.897879-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Odalys",
@@ -235,7 +240,6 @@
  ],
  "tasks": {
   "run": [],
-  "src": "plan",
   "open": [
    {
     "w": "Odalys",
@@ -330,33 +334,8 @@
    "you": 4
   },
   "fin": {
-   "n": 17,
-   "rows": [
-    [
-     "T-7519",
-     "Keep the console smooth when..."
-    ],
-    [
-     "T-8136",
-     "Show Home's checks list live"
-    ],
-    [
-     "T-6229",
-     "Prove the Motion crash test..."
-    ],
-    [
-     "T-8225",
-     "Propose two guard fixes for..."
-    ],
-    [
-     "T-4286",
-     "Check an imported font draws..."
-    ],
-    [
-     "T-8135",
-     "Make Home's Checks list live"
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -398,36 +377,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T22:32:42Z",
+  "at": "2026-12-12T22:35:17Z",
   "s": {
    "T-4186": [
-    "merged",
-    "on main 3:15 PM ET",
-    1797106512000,
-    "Pernille"
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
    "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
-   "T-4186": "Idris",
-   "T-7519": "Idris",
-   "T-8136": "Odalys",
-   "T-6229": "Idris",
-   "T-8225": "Odalys",
-   "T-4286": "Idris",
-   "T-8135": "Odalys",
-   "T-8364": "Odalys",
-   "T-7990": "Idris",
-   "T-8357": "Maren",
-   "T-8252": "Odalys",
-   "T-8131": "Odalys",
-   "T-8362": "Odalys"
+   "T-4186": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-12T22:32:42Z",
+  "at": "2026-12-12T22:35:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -443,9 +409,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 12377,
+    "held": 12379,
     "retry": null,
-    "parked": 8910
+    "parked": 8913
    },
    "cur": [],
    "ld": [
@@ -455,12 +421,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T22:32:15Z",
-    "ld": 1.78,
+    "at": "2026-12-12T22:35:17Z",
+    "ld": 1.73,
     "c": 8,
     "sb": 0,
     "dk": [
-     18.9,
+     18.7,
      228.3
     ],
     "ss": [
@@ -470,8 +436,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-12T22:14:41Z",
-    "ld": 1.8,
+    "at": "2026-12-12T22:33:02Z",
+    "ld": 0.26,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -508,15 +474,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T22:32:42+00:00"
+   "at": "2026-12-12T22:35:17+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T22:32:35+00:00"
+   "at": "2026-12-12T22:35:17+00:00"
   }
  },
  "fw": {
-  "at": 1797114715,
+  "at": 1797114844,
   "s": [
    [
     "main",
@@ -606,7 +572,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1008,19 +974,16 @@
   "x": [
    "held",
    "T-8148",
-   2333,
+   2335,
    5
   ]
  },
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Inbox \u2013 Evan's 5:30 PM Message on GitHub",
-   "at": "2026-12-12T17:30:27-05:00"
+   "a": "Main",
+   "t": "Evening report",
+   "at": "2026-12-12T17:30:57-05:00"
   },
   {
    "w": "Operator",
@@ -1069,31 +1032,17 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-12T21:11:55Z",
-  "seconds": 196.0
+  "sent": "2026-12-12T22:30:06Z",
+  "seconds": 192.0
  },
- "inbox": [
-  {
-   "id": "c7661167603",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Unblock the Builder immediately and..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
-  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1101,10 +1050,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "5:32 PM",
+  "at": "5:36 PM",
   "why": "",
-  "at_iso": "2026-12-12T22:32:00+00:00",
-  "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:32 PM ET</p></section>"
+  "at_iso": "2026-12-12T22:36:00+00:00",
+  "started": "5:30 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:30 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:36 PM ET</p></section>"
  }
 }

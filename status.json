@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T15:13:54.659323+00:00",
+ "at": "2026-12-12T15:16:42.035691+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,8 +71,19 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T15:13:00+00:00",
+  "read_at": "2026-12-12T15:17:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-7990",
+    "k": "build",
+    "t": "Run small functions in the widget in App Store builds",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-12T10:15:00-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-4186",
@@ -117,7 +128,7 @@
   }
  ],
  "disk": {
-  "free_gb": 29,
+  "free_gb": 30,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -126,14 +137,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T10:08:00-05:00",
+   "at": "2026-12-12T10:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T10:13:00-05:00",
+  "at": "2026-12-12T10:17:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -338,12 +349,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T15:13:41Z",
+  "at": "2026-12-12T15:16:42Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041021627
+    1797041022035
    ],
    "T-4186": [
     "mergetest",
@@ -361,7 +372,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T15:13:41Z",
+  "at": "2026-12-12T15:16:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -374,12 +385,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 790,
+    "inline": 793,
     "conflicted": null,
     "failed": null,
-    "held": 2538,
+    "held": 2541,
     "retry": null,
-    "parked": 8471
+    "parked": 8474
    },
    "cur": [],
    "ld": [
@@ -389,8 +400,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T15:13:15Z",
-    "ld": 0.86,
+    "at": "2026-12-12T15:16:42Z",
+    "ld": 0.87,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -444,15 +455,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T15:13:54+00:00"
+   "at": "2026-12-12T15:16:42+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T15:13:48+00:00"
+   "at": "2026-12-12T15:16:42+00:00"
   }
  },
  "fw": {
-  "at": 1797088371,
+  "at": 1797088507,
   "s": [
    [
     "main",
@@ -691,15 +702,6 @@
    ],
    [
     "a",
-    "T-6705/Odalys",
-    "building",
-    1797088265,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-4186/Idris",
     "building",
     1797088040,
@@ -852,12 +854,17 @@
     "T-8289",
     1797056319,
     0
+   ],
+   [
+    "T-6705",
+    1797088398,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8101",
-   2353,
+   2355,
    14
   ]
  },
@@ -870,6 +877,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-12T09:57:05-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-12T10:15:00-05:00"
   },
   {
    "w": "Operator",
@@ -907,12 +923,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "10:13 AM",
+  "lanes": 3,
+  "total": 3,
+  "at": "10:17 AM",
   "why": "",
-  "at_iso": "2026-12-12T15:13:00+00:00",
+  "at_iso": "2026-12-12T15:17:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 10:13 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:17 AM ET</p></section>"
  }
 }

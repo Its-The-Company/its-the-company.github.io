@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-12T19:22:30.632213+00:00",
+ "at": "2026-12-12T19:25:05.143160+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-12T19:22:00+00:00",
+  "read_at": "2026-12-12T19:26:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -96,6 +96,18 @@
     "at": "2026-12-12T13:48:05-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-8362",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Stop the disk sweep naming refused folders to the Investors",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-12T14:24:13-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -133,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T14:22:00-05:00",
+  "at": "2026-12-12T14:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -351,25 +363,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-12T19:22:22Z",
+  "at": "2026-12-12T19:25:05Z",
   "s": {
    "T-7796": [
     "mergeq",
     "1st to merge",
-    1797041062639
+    1797041045143
+   ],
+   "T-8217": [
+    "mergeq",
+    "2nd to merge",
+    1797103505143
    ],
    "T-8131": [
     "mergeq",
-    "2nd to merge",
-    1797102922639
+    "3rd to merge",
+    1797102905143
    ]
   },
   "nm": {
    "T-7796": "Split the merge unit check in two halves",
+   "T-8217": "Roll Dice and flip Coin without Python",
    "T-8131": "Stop the disk sweep asking git inside orphaned scratch..."
   },
   "wk": {
    "T-7796": "Odalys",
+   "T-8217": "Idris",
    "T-8131": "Odalys",
    "T-8079": "Odalys",
    "T-8204": "Idris",
@@ -377,11 +396,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-12T19:22:22Z",
+  "at": "2026-12-12T19:25:05Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 2,
@@ -390,12 +409,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 522,
+    "inline": 10,
     "conflicted": null,
     "failed": null,
-    "held": 7486,
+    "held": 7489,
     "retry": null,
-    "parked": 8720
+    "parked": 8723
    },
    "cur": [],
    "ld": [
@@ -405,12 +424,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-12T19:21:54Z",
-    "ld": 1.63,
+    "at": "2026-12-12T19:24:38Z",
+    "ld": 1.66,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.7,
+     25.0,
      228.3
     ],
     "ss": [
@@ -460,15 +479,15 @@
      "open": true
     }
    },
-   "at": "2026-12-12T19:22:30+00:00"
+   "at": "2026-12-12T19:25:05+00:00"
   },
   "bl": {
    "n": 10,
-   "at": "2026-12-12T19:22:22+00:00"
+   "at": "2026-12-12T19:25:05+00:00"
   }
  },
  "fw": {
-  "at": 1797103287,
+  "at": 1797103424,
   "s": [
    [
     "main",
@@ -772,24 +791,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-4185/Idris",
-    "building",
-    1797103211,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-4840/Idris",
-    "building",
-    1797103213,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -838,6 +839,12 @@
     "T-4186"
    ],
    [
+    "T-4185",
+    [],
+    0,
+    ""
+   ],
+   [
     "T-4187",
     [],
     0,
@@ -857,12 +864,6 @@
    ],
    [
     "T-4191",
-    [],
-    0,
-    ""
-   ],
-   [
-    "T-4192",
     [],
     0,
     ""
@@ -959,7 +960,7 @@
   "x": [
    "held",
    "T-8101",
-   2601,
+   2604,
    14
   ]
  },
@@ -990,6 +991,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T13:48:05-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-12T14:24:13-05:00"
   }
  ],
  "reply": {
@@ -1010,12 +1020,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "2:22 PM",
+  "lanes": 3,
+  "total": 3,
+  "at": "2:26 PM",
   "why": "",
-  "at_iso": "2026-12-12T19:22:00+00:00",
+  "at_iso": "2026-12-12T19:26:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 2:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 2:26 PM ET</p></section>"
  }
 }

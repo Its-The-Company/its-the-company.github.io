@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1018" height="443" viewBox="0 0 1018 443" role="img">
+  <!-- Drawn as code by documents/app/widget_buttons_tap_clock_svg.py (Idris, T-8212, 2026-12-11). No generated image. -->
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:12px;font-weight:600}.s{font-size:9.5px;fill:#5b616b}.c{font-size:9.5px;font-weight:600;fill:#2f6fdf}.f{font-size:10px;font-family:Menlo,monospace;fill:#1d1f23}.m{font-size:10px;font-family:Menlo,monospace;font-weight:600;fill:#2f6fdf}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="32.0" class="t">One widget tap, timed up to its new drawing (T-8212)</text>
+<text x="24.0" y="52.0" class="s">Blue: our code, timed to the millisecond on the wall clock in the gate build. Grey: iOS's own, which no app can time. Not to scale.</text>
+<text x="24.0" y="68.0" class="s">The tap's line (routes.jsonl, ButtonRoutes) and the provider's timeline line meet in Export measurements' taps-&lt;id&gt;.jsonl (MeasurementExport.taps).</text>
+<rect x="24.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#f1f1f3" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="34.0" y="162.0" class="h">Finger to our code</text>
+<text x="34.0" y="180.0" class="s">iOS</text>
+<text x="34.0" y="198.0" class="s">the touch, the extension woken</text>
+<text x="34.0" y="222.0" class="s">not timed</text>
+<rect x="188.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#e9f0fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="198.0" y="162.0" class="h">Before the run</text>
+<text x="198.0" y="180.0" class="c">Ours: timed</text>
+<text x="198.0" y="198.0" class="s">a log line, the tap in memory</text>
+<text x="198.0" y="210.0" class="s">link: + opening its screen</text>
+<text x="198.0" y="222.0" class="f">before_run_ms</text>
+<rect x="352.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#e9f0fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="362.0" y="162.0" class="h">The run</text>
+<text x="362.0" y="180.0" class="c">Ours: timed</text>
+<text x="362.0" y="198.0" class="s">the rules, or check and Python</text>
+<text x="362.0" y="222.0" class="f">run_ms</text>
+<rect x="516.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#f1f1f3" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="526.0" y="162.0" class="h">Until WidgetKit asks</text>
+<text x="526.0" y="180.0" class="s">iOS</text>
+<text x="526.0" y="198.0" class="s">it reloads after perform()</text>
+<text x="526.0" y="222.0" class="f">run_to_asked_ms</text>
+<rect x="680.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#e9f0fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="690.0" y="162.0" class="h">Making the timeline</text>
+<text x="690.0" y="180.0" class="c">Ours: timed</text>
+<text x="690.0" y="198.0" class="s">the provider reads and draws</text>
+<text x="690.0" y="222.0" class="f">timeline_ms</text>
+<rect x="844.0" y="140.0" width="150.0" height="96.0" rx="8" fill="#f1f1f3" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="854.0" y="162.0" class="h">Timeline to screen</text>
+<text x="854.0" y="180.0" class="s">iOS</text>
+<text x="854.0" y="198.0" class="s">the view rendered, shown</text>
+<text x="854.0" y="222.0" class="s">not timed</text>
+<line x1="181.0" y1="122.0" x2="181.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.8"/>
+<line x1="181.0" y1="254.0" x2="181.0" y2="260.0" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="181.0" y="272.0" class="m" text-anchor="middle">arrival_ms</text>
+<text x="181.0" y="285.0" class="s" text-anchor="middle">perform() or the link read</text>
+<line x1="345.0" y1="122.0" x2="345.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.8"/>
+<line x1="345.0" y1="254.0" x2="345.0" y2="290.0" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="345.0" y="302.0" class="m" text-anchor="middle">run_start_ms</text>
+<text x="345.0" y="315.0" class="s" text-anchor="middle">before the rules' state read</text>
+<line x1="509.0" y1="122.0" x2="509.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.8"/>
+<line x1="509.0" y1="254.0" x2="509.0" y2="260.0" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="509.0" y="272.0" class="m" text-anchor="middle">run_end_ms</text>
+<text x="509.0" y="285.0" class="s" text-anchor="middle">the run returned</text>
+<line x1="673.0" y1="122.0" x2="673.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.8"/>
+<line x1="673.0" y1="254.0" x2="673.0" y2="290.0" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="673.0" y="302.0" class="m" text-anchor="middle">next_timeline_asked_ms</text>
+<text x="673.0" y="315.0" class="s" text-anchor="middle">timeline(for:) starts</text>
+<line x1="837.0" y1="122.0" x2="837.0" y2="254.0" stroke="#2f6fdf" stroke-width="1.8"/>
+<line x1="837.0" y1="254.0" x2="837.0" y2="260.0" stroke="#2f6fdf" stroke-width="1.0" stroke-dasharray="4 3"/>
+<text x="837.0" y="272.0" class="m" text-anchor="middle">next_timeline_made_ms</text>
+<text x="837.0" y="285.0" class="s" text-anchor="middle">timeline returned</text>
+<line x1="24.0" y1="110.0" x2="994.0" y2="110.0" stroke="#1d1f23" stroke-width="1.2"/>
+<text x="24.0" y="102.0" class="s">the touch</text>
+<text x="994.0" y="102.0" class="s" text-anchor="end">the new drawing on screen</text>
+<text x="509.0" y="102.0" class="s" text-anchor="middle">what the person waits for (T-8088: about 2 s on the Dice, build 18)</text>
+<text x="24.0" y="344.0" class="h">In the export's taps-&lt;id&gt;.jsonl, one row per tap; the unit test's example row (not a phone reading):</text>
+<text x="34.0" y="366.0" class="f">before_run_ms 3</text>
+<text x="334.0" y="366.0" class="f">run_ms 75</text>
+<text x="634.0" y="366.0" class="f">run_to_asked_ms 1622</text>
+<text x="34.0" y="384.0" class="f">timeline_ms 60</text>
+<text x="334.0" y="384.0" class="f">tap_to_timeline_ms 1760</text>
+<text x="24.0" y="408.0" class="s">A row with next_timeline_made_ms null had no timeline asked for after its run ended and before the next tap arrived, in that record.</text>
+<text x="24.0" y="423.0" class="s">process_age_ms tells a process started for the tap from a warm one; the manifest's app_build and each row's build name the build.</text>
+</svg>

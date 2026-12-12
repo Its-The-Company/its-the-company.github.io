@@ -36,7 +36,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
 
-- T-8101 12-10: iPhone 16 (393x852) grid not measured; gate held 8 --here tries 10:57 AM-6:59 PM (idle 0-25%). Copy wt at main bb4548cd08, project regenerated, ../T-8101-svg-script.patch applies. Retry after midnight; sim 2AF529A1.
 
 - T-7838/T-7462 12-10 late: settled in copy T-7838-idris on main 222433d94c, head 04f6ae18ae (5 picks/fixes + docs); runs 2154-30aee6 (LayerData red), 2252-234f8e green; picture look still owed (runner no PNGs). New test fixes after Maren's review need a reviewer.
 

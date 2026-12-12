@@ -67,6 +67,38 @@ Left: Maren's words (item 1 above, still DRAFT); the stand-alone editor (EditorP
 since it does not know which widget a file belongs to; a seen UI test needs a way to seed a widget's run log and
 `lane-moved` in the App Group from a UI test (none exists for the Builder), then the light/dark screenshots for both
 lanes and all three sources (item 4); items 3 and 5 unchanged.
+
+## 2026-12-12 (Idris, T-4186 session, 10:10-11:40 AM ET): a seen UI test for the strip
+
+- `App/Editor/LaneReadoutSeed.swift` (Debug): PW_SEED_LANE=widget\|app\|none, with PW_SEED_CODE_DISPLAY=1, writes what
+  the lane keeps for BuilderCodeDisplaySeed's "Coded" widget under the key the Builder reads (the send key, as
+  ProjectSetupFacts.pendingKey): widget-lane rows (measured in the widget, 3 runs); app-lane rows plus `lane-moved`
+  memory and the demotion (runs in the app, estimated in the app, 2 runs); or nothing (not measured yet). Each case
+  first takes back what an earlier launch left for the key (rows, `lane-moved`, the demotion), since the App Group
+  outlives the projects folder; `none` runs last, so the Simulator is left clean. Called from ProjectsView's seeds.
+- `UITests/LaneReadoutUITests.swift`: light and dark x app, widget, none: Edit on Coded opens its view in Code, the
+  strip's VoiceOver label must hold each line's DRAFT words, screenshots `t4281-<n>-<case>-<style>`.
+
+Left: Maren's words (item 1, still DRAFT); the stand-alone editor shows no strip; items 3 and 5 unchanged. The
+screenshots are the seen check once Maren's words land (taken again then).
+
+Runs (all on the MacBook runner, the tree at HEAD plus these files): build-for-testing J-20261212-1017-...-3663d3 green;
+unit classes J-20261212-1106-...-285188 (56, 0 failures); UI classes J-20261212-1106-...-0032ed (LaneReadoutUITests,
+ConsoleEditorUITests, EditorGateUITests: 20 run, 4 skipped, 0 failures; LaneReadoutUITests passed, its six labels as
+expected, e.g. "Runs in the app. Needs 32 MB, the widget has 23 free. Peak 16 MB of 23 MB free. 0.9 s of 2.0 s.
+Estimated in the app, 2 runs"). The runner keeps no PNGs, so the t4281-* screenshots are still owed from a local run.
+
+## 2026-12-12 (Idris): Pernille's review of 86451f1876 (pass; two findings, non-blocking, work for the next session)
+
+- M1: each `app` launch makes a new UUID project, so the seed's cleanup clears a key that is already empty, and
+  nothing is taken back. Every `app` launch leaves a demotion, a `lane-moved` and rows in the App Group. The comments at
+  `App/Editor/LaneReadoutSeed.swift:11-12` and `UITests/LaneReadoutUITests.swift:7-8`, and the 12-12 entry above
+  ("each case first takes back what an earlier launch left", "the Simulator is left clean"), say otherwise and are
+  wrong. Next session: clear what the seed leaves (by a stable key, or by every key the seed has written), then make
+  the comments and this note say what the code does. App code, so it needs review again.
+- L1: the test checks the strip's VoiceOver label, which is built from the same `Words`, not the text drawn on
+  screen; and nothing checks the dark look while the t4281-* PNGs are owed. Next session: assert the visible lines'
+  text (the `editor.lane*` labels' values), and take the light and dark PNGs from a local run and look at them.
 {% endraw %}
 
 </div>

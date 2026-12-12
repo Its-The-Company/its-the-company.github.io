@@ -106,6 +106,38 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
 - Still open: one run of the corrected command in a quiet window on the mini, or an EditorBench runner command
   (Odalys, T-5865). Item 2 above should use the corrected command. Card #442 was still OPEN with 0 comments at 6:26 PM ET.
 - Card #442: still OPEN (label approval), 0 comments at 5:21 PM ET, so items 1 and 3 stay with the Investors.
+
+## 12-12 attempt (Pernille, T-4186 feature session, 10:19 AM to 11:0x ET)
+
+- Corrected EditorBench command (item 2) ran at last, `--local`: tries at 10:19 AM to 10:39 AM exited 75 (a whole-suite
+  PyWidget run, pid 16613, held the mini until about 10:38 AM; then CPU 1% idle, load 17), the try at 10:43 AM got through.
+  Result, exit 65 (`ops/runs/xcodebuild-20261212-104331.log`, Release build, EditorBench scheme, PW_EDITOR_BENCH=YES,
+  iPhone 17e): 2 of 3 tests ran and passed, 1 failed.
+  - PASS `testWithoutProTheRowIsTaggedAndOpensTheProScreen` (21.7 s): the Pro-tagged row opens the Pro screen.
+  - PASS `testWithProTheRowOpensEditWithAI` (17.8 s): with Pro bought the tag is gone and the row opens Edit with AI
+    (key field, model, project, Send; no Pro screen).
+  - FAIL `testAKeySavedWithProCanBeRemovedWithoutPro` (31.9 s), AIEditSettingsUITests.swift:49, "Settings never drew
+    its rows": the first test in a cold Simulator launched the app, tapped Settings at 15.6 s and `settings.theme`
+    never appeared in 15 s, so the test stopped before it typed a key. That is the cold launch, not the Remove path;
+    the other two tests, same `aiRow`, passed on the same build. The save-then-remove-without-Pro path is therefore
+    NOT shown by this run; see the rerun below.
+- Screenshots of the Release app (from the result bundle, kept in `ops/evidence/T-6859/`): `aiedit-settings-without-pro.png`
+  (Edit with AI row with the lock and "Pro" tag, PyWidget Pro "Not purchased"), `aiedit-pro-screen-from-row.png`
+  (Pro screen with "Edit with AI, using your own Anthropic key"), `aiedit-settings-with-pro.png` (Pro "Active", row
+  without the tag), `aiedit-screen-with-pro.png` (Your key: "No key saved", Model Claude Sonnet 5.5, Project, the
+  where-the-key-goes text). Nothing in them is a real key. - Card #442 (an Anthropic key for App Review and the seen check): still OPEN, 0 comments, last update 12-03 (checked
+  10:19 AM ET). Items 1 and 3 stay with the Investors. No app code changed in this session; no code is left to write.
+- Rerun of the failed test alone, 11:00 AM ET (two exit-75 tries before it, CPU 38% idle against the 40% gate), same
+  command with `-only-testing:PyWidgetUITests/AIEditSettingsUITests/testAKeySavedWithProCanBeRemovedWithoutPro`:
+  exit 0, `** TEST SUCCEEDED **`, 1 executed, 0 failures, 45.8 s (`ops/runs/xcodebuild-20261212-110035.log`). It saved
+  a made-up key with Pro, dropped the purchase while the app ran, relaunched: the row carried the Pro tag, "Remove
+  Edit with AI key" was there, and it removed the key after the confirmation. Screenshot
+  `ops/evidence/T-6859/aiedit-settings-remove-without-pro.png` (Pro "Not purchased", row tagged Pro, Remove row below).
+- Together: all 3 AIEditSettingsUITests pass in a Release EditorBench build (two in one run, the third alone after its
+  cold-launch miss); that is item 2 done. The first run's miss was the first launch in a cold Simulator, so a
+  whole-suite run after a quiet mini can still hit it once. Still open and not ours: items 1 and 3 (a real key, card
+  #442, an Investor); the step stays open until a pasted key is tried. This commit is a partial slice, no Plain:,
+  Evidence: or ws: lines.
 {% endraw %}
 
 </div>

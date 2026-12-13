@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T01:23:38.846054+00:00",
+ "at": "2026-12-13T01:26:10.656926+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T01:23:00+00:00",
+  "read_at": "2026-12-13T01:27:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -107,30 +107,6 @@
     "at": "2026-12-12T20:21:46-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-6756",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for BuilderCanvasUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T20:22:16-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-6754",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for AppPicturesMoreUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T20:12:09-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -161,14 +137,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T20:19:00-05:00",
+   "at": "2026-12-12T20:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T20:23:00-05:00",
+  "at": "2026-12-12T20:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -398,37 +374,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T01:23:23Z",
+  "at": "2026-12-13T01:26:10Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797122603632
+    1797122650656
    ],
    "T-4477": [
     "mergeq",
     "2nd to merge",
-    1797124463632
+    1797124450656
    ],
    "T-4186": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1797124463632
+    1797124450656
    ],
    "T-8038": [
     "mergeq",
     "4th to merge",
-    1797124523632
+    1797124570656
    ],
    "T-6747": [
     "mergeq",
     "5th to merge",
-    1797124703632
+    1797124690656
+   ],
+   "T-6756": [
+    "mergeq",
+    "6th to merge",
+    1797125170656
    ],
    "T-6753": [
     "mergetest",
-    "Xcode checks on the MacBook, 6th to merge",
-    1797124463632
+    "Xcode checks on the MacBook, 7th to merge",
+    1797124510656
    ],
    "T-8088": [
     "testing",
@@ -448,6 +429,7 @@
    "T-4186": "The editor completes code, shows errors and previews",
    "T-8038": "Keep an Investor's settings edit made in a session",
    "T-6747": "Fix the failed MacBook job for AppPicturesMoreUITests",
+   "T-6756": "Fix the failed MacBook job for BuilderCanvasUITests",
    "T-6753": "Fix the failed MacBook job for CompletionUITests",
    "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-4184": "A person's own script becomes a Home Screen widget"
@@ -458,6 +440,7 @@
    "T-4186": "Idris",
    "T-8038": "Odalys",
    "T-6747": "Operator",
+   "T-6756": "Operator",
    "T-6753": "Operator",
    "T-8088": "Idris",
    "T-4184": "Idris",
@@ -476,11 +459,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T01:23:23Z",
+  "at": "2026-12-13T01:26:10Z",
   "mq": {
    "n": {
     "checking": 2,
-    "inline": 4,
+    "inline": 5,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -488,13 +471,13 @@
     "parked": 9
    },
    "m": {
-    "checking": 9,
-    "inline": 8,
+    "checking": 11,
+    "inline": 10,
     "conflicted": null,
     "failed": null,
-    "held": 6,
+    "held": 9,
     "retry": null,
-    "parked": 4992
+    "parked": 4995
    },
    "cur": [
     [
@@ -503,7 +486,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     12
     ],
     [
      [
@@ -511,7 +494,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     9
+     11
     ]
    ],
    "ld": [
@@ -521,12 +504,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T01:23:28Z",
-    "ld": 7.53,
+    "at": "2026-12-13T01:26:11Z",
+    "ld": 9.16,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.4,
+     21.0,
      228.3
     ],
     "ss": [
@@ -579,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T01:23:38+00:00"
+   "at": "2026-12-13T01:26:10+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-13T01:23:23+00:00"
+   "at": "2026-12-13T01:26:10+00:00"
   }
  },
  "fw": {
-  "at": 1797124956,
+  "at": 1797125094,
   "s": [
    [
     "main",
@@ -658,7 +641,7 @@
     1797124329,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -1029,7 +1012,7 @@
   "x": [
    "held",
    "T-8129",
-   2213,
+   2215,
    4
   ]
  },
@@ -1069,24 +1052,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T20:21:46-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T20:22:16-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-12T20:12:08-05:00"
   }
  ],
  "reply": {
@@ -1108,12 +1073,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "8:23 PM",
+  "lanes": 3,
+  "total": 3,
+  "at": "8:27 PM",
   "why": "",
-  "at_iso": "2026-12-13T01:23:00+00:00",
+  "at_iso": "2026-12-13T01:27:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:27 PM ET</p></section>"
  }
 }

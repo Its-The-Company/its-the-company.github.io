@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T00:48:17.046677+00:00",
+ "at": "2026-12-13T00:52:49.787131+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 381,
+  "runnable_count": 380,
   "blocked_count": 11
  },
  "meter": {
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T00:48:00+00:00",
+  "read_at": "2026-12-13T00:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -164,7 +164,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -173,14 +173,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-12T19:42:00-05:00",
+   "at": "2026-12-12T19:49:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T19:48:00-05:00",
+  "at": "2026-12-12T19:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -321,6 +321,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The test that checks a widget tap opens the Gallery now expects the premade's sheet, which is...",
+    "at": "2026-12-12T19:50:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "A script that prints a flood of lines no longer makes the console stutter (0-1 dropped frames...",
     "at": "2026-12-12T17:28:00-05:00"
    },
@@ -328,22 +333,21 @@
     "w": "Odalys",
     "t": "This line was a duplicate entry for the same job as another task, T-8135 (making Home's Checks...",
     "at": "2026-12-12T17:07:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Motion permission test now has proof that it catches the crash it was written for: without...",
-    "at": "2026-12-12T16:47:00-05:00"
    }
   ],
   "count": {
-   "next": 381,
+   "next": 380,
    "wait": 1,
    "blocked": 10,
    "you": 5
   },
   "fin": {
-   "n": 17,
+   "n": 18,
    "rows": [
+    [
+     "T-6596",
+     "Fix the failed MacBook job..."
+    ],
     [
      "T-7519",
      "Keep the console smooth when..."
@@ -363,10 +367,6 @@
     [
      "T-4286",
      "Check an imported font draws..."
-    ],
-    [
-     "T-8135",
-     "Make Home's Checks list live"
     ]
    ]
   }
@@ -410,27 +410,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T00:47:58Z",
+  "at": "2026-12-13T00:52:49Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797122638225
+    1797122629787
    ],
    "T-4477": [
-    "mergeq",
-    "2nd to merge",
-    1797122038225
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1797123169787
    ],
    "T-4185": [
     "mergeq",
     "3rd to merge",
-    1797122098225
+    1797122089787
    ],
    "T-6596": [
     "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1797121618225
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-8088": [
     "merged",
@@ -478,16 +478,15 @@
    "T-7990": "Idris",
    "T-8357": "Maren",
    "T-8252": "Odalys",
-   "T-8131": "Odalys",
-   "T-8362": "Odalys"
+   "T-8131": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-13T00:47:58Z",
+  "at": "2026-12-13T00:52:49Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -495,22 +494,22 @@
     "parked": 9
    },
    "m": {
-    "checking": 21,
+    "checking": 0,
     "inline": 13,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8896
+    "parked": 8900
    },
    "cur": [
     [
      [
-      "T-6596"
+      "T-4477"
      ],
      "iPhone app tests",
      "MacBook",
-     21
+     0
     ]
    ],
    "ld": [
@@ -520,12 +519,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T00:47:32Z",
-    "ld": 2.0,
+    "at": "2026-12-13T00:52:23Z",
+    "ld": 1.49,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.2,
+     18.7,
      228.3
     ],
     "ss": [
@@ -535,15 +534,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T00:45:51Z",
-    "ld": 8.38,
+    "at": "2026-12-13T00:50:25Z",
+    "ld": 12.14,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     385.4,
+     380.9,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner"
     ]
    }
@@ -575,15 +576,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T00:48:17+00:00"
+   "at": "2026-12-13T00:52:49+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-13T00:48:17+00:00"
+   "at": "2026-12-13T00:52:49+00:00"
   }
  },
  "fw": {
-  "at": 1797122826,
+  "at": 1797123069,
   "s": [
    [
     "main",
@@ -697,7 +698,16 @@
     1797122747,
     [],
     0,
-    0
+    1
+   ],
+   [
+    "b",
+    "T-6753/Operator",
+    "building",
+    1797122783,
+    [],
+    0,
+    1
    ]
   ],
   "mh": [
@@ -792,8 +802,8 @@
    ]
   ],
   "t": [
-   "T-6596",
-   1797121572,
+   "",
+   0,
    [],
    null
   ],
@@ -1042,13 +1052,18 @@
     "T-4183",
     1797121217,
     0
+   ],
+   [
+    "T-6596",
+    1797123045,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8129",
-   2177,
-   3
+   2181,
+   2
   ]
  },
  "operators": [
@@ -1137,10 +1152,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "7:48 PM",
+  "at": "7:53 PM",
   "why": "",
-  "at_iso": "2026-12-13T00:48:00+00:00",
+  "at_iso": "2026-12-13T00:53:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:53 PM ET</p></section>"
  }
 }

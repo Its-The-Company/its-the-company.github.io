@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T16:53:58.656989+00:00",
+ "at": "2026-12-13T16:59:56.678530+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -39,19 +39,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-7718 replay layout title fix",
-   "model": "opus",
-   "started": "2026-12-13T14:54:15.581Z",
-   "seconds": 7183,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[test] T-7845 large-text test order",
    "model": "sonnet",
    "started": "2026-12-13T16:32:24.388Z",
-   "seconds": 1294,
+   "seconds": 1652,
    "finished": null,
    "effort": "medium"
   },
@@ -60,7 +51,16 @@
    "task": "[build] T-7748 Home Screen grid table",
    "model": "opus",
    "started": "2026-12-13T16:37:30.244Z",
-   "seconds": 988,
+   "seconds": 1346,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7718 replay layout title fix",
+   "model": "opus",
+   "started": "2026-12-13T14:54:15.581Z",
+   "seconds": 7541,
    "finished": null,
    "effort": "high"
   }
@@ -152,7 +152,7 @@
   "week_pct": 10.42,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T16:59:00+00:00",
+  "read_at": "2026-12-13T17:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -191,18 +191,6 @@
     "src": "plan-b"
    },
    {
-    "lane": "b2",
-    "task": "T-7749",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for AIEditApplyUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T11:46:39-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
     "lane": "b3",
     "task": "T-8368",
     "w": "Odalys",
@@ -234,7 +222,7 @@
   }
  ],
  "disk": {
-  "free_gb": 46,
+  "free_gb": 47,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -243,14 +231,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-13T11:50:00-05:00",
+   "at": "2026-12-13T12:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T11:59:00-05:00",
+  "at": "2026-12-13T12:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -508,160 +496,94 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T16:53:58Z",
+  "at": "2026-12-13T16:59:56Z",
   "s": {
    "T-4183": [
     "mergeq",
-    "",
-    1797173518656
+    "1st to merge",
+    1797173516678
    ],
    "T-4184": [
     "mergeq",
-    "",
-    1797179758656
+    "2nd to merge",
+    1797179756678
    ],
    "T-8424": [
     "mergeq",
-    "",
-    1797160198656
+    "3rd to merge",
+    1797160196678
    ],
    "T-4185": [
     "mergeq",
-    "",
-    1797163858656
+    "4th to merge",
+    1797163856678
    ],
    "T-6869": [
     "mergeq",
-    "",
-    1797165538656
+    "5th to merge",
+    1797165536678
    ],
    "T-8227": [
     "mergeq",
-    "",
-    1797168298656
+    "6th to merge",
+    1797168296678
    ],
    "T-8148": [
     "mergeq",
-    "",
-    1797168538656
+    "7th to merge",
+    1797168536678
    ],
    "T-8151": [
     "mergeq",
-    "",
-    1797169078656
+    "8th to merge",
+    1797169076678
    ],
    "T-8002": [
     "mergeq",
-    "",
-    1797173818656
+    "9th to merge",
+    1797173816678
    ],
    "T-7698": [
     "mergeq",
-    "",
-    1797175378656
+    "10th to merge",
+    1797175436678
    ],
    "T-8434": [
     "mergeq",
-    "",
-    1797175738656
+    "11th to merge",
+    1797175736678
    ],
    "T-8284": [
     "mergeq",
-    "",
-    1797180718656
+    "12th to merge",
+    1797180716678
    ],
    "T-7623": [
     "mergeq",
-    "",
-    1797177658656
+    "13th to merge",
+    1797177656678
    ],
-   "T-7998": [
+   "T-8431": [
     "mergetest",
-    "",
+    "iPhone tests on the MacBook",
     null
-   ],
-   "T-0304": [
-    "testq",
-    "",
-    1793064898656
-   ],
-   "T-1201": [
-    "testq",
-    "",
-    1793754898656
-   ],
-   "T-1927": [
-    "testq",
-    "",
-    1793778058656
-   ],
-   "T-1851": [
-    "testq",
-    "",
-    1793780578656
-   ],
-   "T-2020": [
-    "testq",
-    "",
-    1793781778656
-   ],
-   "T-2039": [
-    "testq",
-    "",
-    1793790418656
-   ],
-   "T-2176": [
-    "testq",
-    "",
-    1793818918656
-   ],
-   "T-2221": [
-    "testq",
-    "",
-    1793831518656
-   ],
-   "T-2211": [
-    "testq",
-    "",
-    1793832058656
-   ],
-   "T-2228": [
-    "testq",
-    "",
-    1793834578656
-   ],
-   "T-2417": [
-    "testq",
-    "",
-    1793853658656
    ]
   },
   "nm": {
-   "T-4183": "The Gallery shows, previews...",
-   "T-4184": "A person's own script...",
-   "T-8424": "Let one timeline entry...",
-   "T-4185": "Launcher widgets open the...",
-   "T-6869": "Rule how long a forged...",
-   "T-8227": "Sort the tap rows in Export...",
-   "T-8148": "Run only the touched app...",
-   "T-8151": "Merge up to three small...",
-   "T-8002": "Show main's session; give...",
-   "T-7698": "Decide how Overlap clocks...",
-   "T-8434": "Speak Overlap clocks in one...",
-   "T-8284": "Let every account work on...",
-   "T-7623": "Fix the failed MacBook job...",
-   "T-7998": "Add premades that probe Game...",
-   "T-0304": "Odalys + Pernille, P0,...",
-   "T-1201": "The Investors' MacBook ran...",
-   "T-1927": "The app's notification test...",
-   "T-1851": "When several Python widgets...",
-   "T-2020": "Two app checks that had gone...",
-   "T-2039": "The stop test that failed...",
-   "T-2176": "Run the extension tests...",
-   "T-2221": "The MacBook test runner now...",
-   "T-2211": "Run the extension tests...",
-   "T-2228": "Stop a stuck widget run...",
-   "T-2417": "The two tests that blocked..."
+   "T-4183": "The Gallery shows, previews and opens every premade",
+   "T-4184": "A person's own script becomes a Home Screen widget",
+   "T-8424": "Let one timeline entry repeat each minute for Overlap clocks",
+   "T-4185": "Launcher widgets open the apps a person chose",
+   "T-6869": "Rule how long a forged since-time may last",
+   "T-8227": "Sort the tap rows in Export measurements by arrival",
+   "T-8148": "Run only the touched app tests at merge",
+   "T-8151": "Merge up to three small account lines together",
+   "T-8002": "Show main's session; give spare places to the Builder",
+   "T-7698": "Decide how Overlap clocks makes room for extra large",
+   "T-8434": "Speak Overlap clocks in one 12- or 24-hour format",
+   "T-8284": "Let every account work on one feature at once",
+   "T-7623": "Fix the failed MacBook job for AddWidgetTests",
+   "T-8431": "Let a premade use the service-terms helper"
   },
   "wk": {
    "T-4183": "Idris",
@@ -677,18 +599,11 @@
    "T-8434": "Pernille",
    "T-8284": "Odalys",
    "T-7623": "Operator",
-   "T-7998": "Pernille",
-   "T-0304": "Odalys",
-   "T-1201": "Odalys",
-   "T-1927": "Idris",
-   "T-1851": "Idris",
-   "T-2176": "Idris",
-   "T-2221": "Odalys",
-   "T-2211": "Idris",
-   "T-2228": "Idris",
-   "T-2417": "Idris",
+   "T-8431": "Pernille",
+   "T-7465": "Maren",
    "T-8260": "Idris",
    "T-8261": "Idris",
+   "T-8121": "Idris",
    "T-8376": "Maren",
    "T-7189": "Operator",
    "T-8399": "Idris",
@@ -697,7 +612,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T16:53:58Z",
+  "at": "2026-12-13T16:59:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -710,12 +625,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 119,
+    "inline": 125,
     "conflicted": null,
-    "failed": 255,
-    "held": 11774,
+    "failed": 261,
+    "held": 11780,
     "retry": null,
-    "parked": 5923
+    "parked": 5929
    },
    "cur": [],
    "ld": [
@@ -725,12 +640,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T16:54:16Z",
-    "ld": 8.06,
+    "at": "2026-12-13T17:00:07Z",
+    "ld": 9.08,
     "c": 8,
     "sb": 0,
     "dk": [
-     47.9,
+     46.5,
      228.3
     ],
     "ss": [
@@ -740,16 +655,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T16:48:00Z",
-    "ld": 14.3,
+    "at": "2026-12-13T16:56:19Z",
+    "ld": 48.0,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     402.1,
+     401.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
@@ -782,15 +696,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T16:53:58+00:00"
+   "at": "2026-12-13T16:59:56+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T16:53:58+00:00"
+   "at": "2026-12-13T16:59:56+00:00"
   }
  },
  "fw": {
-  "at": 1797180813,
+  "at": 1797181185,
   "s": [
    [
     "main",
@@ -1015,15 +929,6 @@
     0
    ],
    [
-    "a",
-    "T-8284/Odalys",
-    "building",
-    1797178130,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-4193/Idris",
     "building",
@@ -1041,7 +946,7 @@
       1,
       1797176054,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -1068,7 +973,7 @@
   ],
   "mh": [
    1,
-   1797179827,
+   1797180949,
    0
   ],
   "pr": 1,
@@ -1338,12 +1243,12 @@
   "x": [
    "held",
    "T-8146",
-   2794,
+   2800,
    12
   ]
  },
  "ck": {
-  "at": 1797180838,
+  "at": 1797181196,
   "n": 4,
   "j": [
    [
@@ -1422,15 +1327,6 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-13T11:46:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-13T11:17:51-05:00"
   }
@@ -1455,12 +1351,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "11:59 AM",
+  "lanes": 4,
+  "total": 7,
+  "at": "12:04 PM",
   "why": "",
-  "at_iso": "2026-12-13T16:59:00+00:00",
+  "at_iso": "2026-12-13T17:04:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:04 PM ET</p></section>"
  }
 }

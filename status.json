@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T20:18:51.568565+00:00",
+ "at": "2026-12-13T20:24:09.201548+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-8636 tiled waves widgets",
    "model": "opus",
    "started": "2026-12-13T19:18:35.907Z",
-   "seconds": 3615,
+   "seconds": 3933,
    "finished": null,
    "effort": "high"
   },
@@ -51,22 +51,38 @@
    "task": "[build] T-8677 prompt field read once",
    "model": "opus",
    "started": "2026-12-13T19:42:15.672Z",
-   "seconds": 2195,
+   "seconds": 2513,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "idris",
-   "task": "[test] T-7641 Packages test leftovers",
+   "task": "[test] T-7641 review fixes",
    "model": "opus",
-   "started": "2026-12-13T18:25:36.714Z",
-   "seconds": 6794,
+   "started": "2026-12-13T20:21:22.829Z",
+   "seconds": 166,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Idris x3",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-7641",
+   "model": "opus",
+   "started": "2026-12-13T20:19:12.475Z",
+   "seconds": null,
+   "finished": "2026-12-13T20:21:04.601000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-7641 Packages test leftovers",
+   "model": "opus",
+   "started": "2026-12-13T18:25:36.714Z",
+   "seconds": null,
+   "finished": "2026-12-13T20:18:56.736000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-7732 docs check and record",
@@ -82,22 +98,6 @@
    "started": "2026-12-13T19:52:56.831Z",
    "seconds": null,
    "finished": "2026-12-13T19:53:13.253000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-7732 second read",
-   "model": "opus",
-   "started": "2026-12-13T19:49:16.945Z",
-   "seconds": null,
-   "finished": "2026-12-13T19:52:42.257000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-7732 review fixes",
-   "model": "opus",
-   "started": "2026-12-13T19:19:21.914Z",
-   "seconds": null,
-   "finished": "2026-12-13T19:49:00.497000+00:00"
   }
  ],
  "queue": {
@@ -108,19 +108,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
+   "pct": 16.0,
    "resets_at": "2026-12-13T17:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T15:14:48.176750-05:00",
+   "read_at": "2026-12-13T15:19:50.690633-05:00",
    "source": "live",
-   "left": 85.0,
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 10.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T15:14:48.176750-05:00",
+   "read_at": "2026-12-13T15:19:50.690633-05:00",
    "source": "live",
    "left": 90.0,
    "left_words": "of your weekly allowance left"
@@ -132,7 +132,7 @@
    "read_at": "2026-12-13T14:57:36.578323-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T15:14:48.176750-05:00"
+  "read_at": "2026-12-13T15:19:50.690633-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -152,20 +152,8 @@
   "week_pct": 18.24,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T20:21:00+00:00",
+  "read_at": "2026-12-13T20:25:00+00:00",
   "running": [
-   {
-    "lane": "a3",
-    "task": "T-8652",
-    "w": "Maren",
-    "k": "design",
-    "t": "Draw the Home Screen Designer's screens",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T14:22:48-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "b",
     "task": "T-7761",
@@ -175,6 +163,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-13T12:31:10-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-8202",
+    "w": "Maren",
+    "k": "design",
+    "t": "Write the Controls setting section of the how-it-works page",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T15:23:35-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -226,7 +226,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T15:21:00-05:00",
+  "at": "2026-12-13T15:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -241,9 +241,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[test] T-7641 Packages test leftovers",
+   "task": "[build] T-8636 tiled waves widgets",
    "model": "opus",
-   "since": "2026-12-13T18:25:36.714Z",
+   "since": "2026-12-13T19:18:35.907Z",
    "next": [],
    "effort": "high"
   },
@@ -292,16 +292,6 @@
   "run": [
    {
     "w": "Idris",
-    "k": "test",
-    "t": "Clear leftover test packages before the Packages UI tests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T18:25:36.714Z",
-    "o": "c",
-    "task": "T-7641"
-   },
-   {
-    "w": "Idris",
     "k": "build",
     "t": "Daily widgets that share one animated background",
     "m": "opus",
@@ -319,6 +309,16 @@
     "at": "2026-12-13T19:42:15.672Z",
     "o": "c",
     "task": "T-8677"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Clear leftover test packages before the Packages UI tests",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T20:21:22.829Z",
+    "o": "c",
+    "task": "T-7641"
    }
   ],
   "src": "plan",
@@ -483,112 +483,117 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T20:18:51Z",
+  "at": "2026-12-13T20:24:09Z",
   "s": {
    "T-4183": [
     "mergeq",
     "",
-    1797173511568
+    1797173529201
    ],
    "T-4185": [
     "mergeq",
     "",
-    1797163851568
+    1797163869201
    ],
    "T-6869": [
     "mergeq",
     "",
-    1797165531568
+    1797165549201
    ],
    "T-8227": [
     "mergeq",
     "",
-    1797168291568
+    1797168309201
    ],
    "T-8148": [
     "mergeq",
     "",
-    1797168591568
+    1797168549201
    ],
    "T-8151": [
     "mergeq",
     "",
-    1797169071568
+    1797169089201
    ],
    "T-8002": [
     "mergeq",
     "",
-    1797173871568
+    1797173829201
    ],
    "T-7698": [
     "mergeq",
     "",
-    1797175431568
+    1797175389201
    ],
    "T-8434": [
     "mergeq",
     "",
-    1797175731568
+    1797175749201
    ],
    "T-7623": [
     "mergeq",
     "",
-    1797177651568
+    1797177609201
    ],
    "T-7749": [
     "mergeq",
     "",
-    1797181371568
+    1797181389201
    ],
    "T-4193": [
     "mergeq",
     "",
-    1797182391568
+    1797182349201
    ],
    "T-8368": [
     "mergeq",
     "",
-    1797182931568
+    1797182949201
    ],
    "T-8607": [
     "mergeq",
     "",
-    1797184191568
+    1797184209201
    ],
    "T-7754": [
     "mergeq",
     "",
-    1797188691568
+    1797188649201
    ],
    "T-8201": [
     "mergeq",
     "",
-    1797188871568
-   ],
-   "T-7406": [
-    "mergeq",
-    "",
-    1797192411568
-   ],
-   "T-4840": [
-    "mergeq",
-    "",
-    1797190311568
-   ],
-   "T-8086": [
-    "mergeq",
-    "",
-    1797189891568
-   ],
-   "T-7696": [
-    "mergeq",
-    "",
-    1797189651568
+    1797188889201
    ],
    "T-7500": [
     "mergeq",
     "",
-    1797189651568
+    1797189669201
+   ],
+   "T-7696": [
+    "mergeq",
+    "",
+    1797189669201
+   ],
+   "T-8086": [
+    "mergeq",
+    "",
+    1797189849201
+   ],
+   "T-7406": [
+    "mergeq",
+    "",
+    1797192369201
+   ],
+   "T-4840": [
+    "mergeq",
+    "",
+    1797190329201
+   ],
+   "T-8652": [
+    "mergeq",
+    "",
+    1797193449201
    ],
    "T-8264": [
     "mergetest",
@@ -613,11 +618,12 @@
    "T-8607": "Start check frees what an...",
    "T-7754": "Fix the failed MacBook job...",
    "T-8201": "Draw the Controls setting on...",
+   "T-7500": "Keep the marked Page tree...",
+   "T-7696": "Test the editor settings...",
+   "T-8086": "Read the land share 3 days...",
    "T-7406": "Shorten the wait after a...",
    "T-4840": "Read the sensor rows from...",
-   "T-8086": "Read the land share 3 days...",
-   "T-7696": "Test the editor settings...",
-   "T-7500": "Keep the marked Page tree...",
+   "T-8652": "Draw the Home Screen...",
    "T-8264": "Pick a widget or Page atop..."
   },
   "wk": {
@@ -637,11 +643,12 @@
    "T-8607": "Odalys",
    "T-7754": "Operator",
    "T-8201": "Maren",
+   "T-7500": "Idris",
+   "T-7696": "Idris",
+   "T-8086": "Odalys",
    "T-7406": "Idris",
    "T-4840": "Idris",
-   "T-8086": "Odalys",
-   "T-7696": "Idris",
-   "T-7500": "Idris",
+   "T-8652": "Maren",
    "T-8264": "Idris",
    "T-8635": "Maren",
    "T-8402": "Odalys",
@@ -658,11 +665,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T20:18:51Z",
+  "at": "2026-12-13T20:24:09Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 21,
+    "inline": 22,
     "conflicted": 0,
     "failed": 0,
     "held": 3,
@@ -671,12 +678,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 196,
+    "inline": 193,
     "conflicted": null,
     "failed": null,
-    "held": 10276,
+    "held": 10281,
     "retry": null,
-    "parked": 8097
+    "parked": 8102
    },
    "cur": [],
    "ld": [
@@ -686,8 +693,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T20:18:55Z",
-    "ld": 9.52,
+    "at": "2026-12-13T20:23:40Z",
+    "ld": 8.42,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -701,18 +708,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T20:15:05Z",
-    "ld": 38.49,
+    "at": "2026-12-13T20:21:15Z",
+    "ld": 39.9,
     "c": 12,
     "sb": 3,
     "dk": [
-     394.3,
+     393.7,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -743,15 +750,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T20:18:51+00:00"
+   "at": "2026-12-13T20:24:09+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T20:18:51+00:00"
+   "at": "2026-12-13T20:24:09+00:00"
   }
  },
  "fw": {
-  "at": 1797193111,
+  "at": 1797193424,
   "s": [
    [
     "main",
@@ -948,7 +955,7 @@
     "main",
     "T-7641",
     "building",
-    1797186114,
+    1797193323,
     [],
     0,
     0
@@ -997,19 +1004,19 @@
     0
    ],
    [
-    "a",
-    "T-8652/Maren",
+    "b",
+    "T-7761/Operator",
     "building",
-    1797189768,
+    1797183070,
     [],
     0,
     0
    ],
    [
     "b",
-    "T-7761/Operator",
+    "T-8202/Maren",
     "building",
-    1797183070,
+    1797193415,
     [],
     0,
     0
@@ -1026,7 +1033,7 @@
   ],
   "mh": [
    1,
-   1797191663,
+   1797193323,
    0
   ],
   "pr": 1,
@@ -1336,12 +1343,12 @@
   "x": [
    "held",
    "T-8146",
-   2999,
+   3004,
    19
   ]
  },
  "ck": {
-  "at": 1797193131,
+  "at": 1797193449,
   "n": 4,
   "j": [
    [
@@ -1364,12 +1371,12 @@
    ],
    [
     "T-8267",
-    0,
-    null,
-    1797193257
+    2,
+    3,
+    1797193275
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1383,12 +1390,12 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
+   "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-13T14:22:47-05:00"
+   "at": "2026-12-13T12:31:10-05:00"
   },
   {
    "w": "Operator",
@@ -1396,8 +1403,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-13T12:31:10-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-13T15:23:35-05:00"
   },
   {
    "w": "Operator",
@@ -1431,10 +1438,10 @@
   "main": 3,
   "lanes": 3,
   "total": 6,
-  "at": "3:21 PM",
+  "at": "3:25 PM",
   "why": "",
-  "at_iso": "2026-12-13T20:21:00+00:00",
+  "at_iso": "2026-12-13T20:25:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:25 PM ET</p></section>"
  }
 }

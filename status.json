@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T11:41:58.157498+00:00",
+ "at": "2026-12-13T11:46:31.585298+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-7460 refresh name test",
    "model": "opus",
    "started": "2026-12-13T11:28:24.457Z",
-   "seconds": 813,
+   "seconds": 1087,
    "finished": null,
    "effort": "high"
   },
@@ -42,12 +42,21 @@
    "task": "[build] T-8129 app open counts",
    "model": "opus",
    "started": "2026-12-13T11:40:29.455Z",
-   "seconds": 88,
+   "seconds": 362,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8440 review fixes",
+   "model": "opus",
+   "started": "2026-12-13T11:42:24.426Z",
+   "seconds": 247,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille, Idris",
+ "who": "Pernille, Idris x2",
  "recent": [
   {
    "name": "pernille",
@@ -134,7 +143,7 @@
   "week_pct": 4.5,
   "usage_pct": 85.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T11:43:00+00:00",
+  "read_at": "2026-12-13T11:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -171,17 +180,6 @@
     "at": "2026-12-13T05:08:07-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-8462",
-    "k": "build",
-    "t": "Close what the review of repeated timeline entries left open",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T05:51:07-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -244,7 +242,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T06:43:00-05:00",
+  "at": "2026-12-13T06:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -332,6 +330,16 @@
     "at": "2026-12-13T11:40:29.455Z",
     "o": "c",
     "task": "T-8129"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Stop a unit test leaving run logs on Simulators",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T11:42:24.426Z",
+    "o": "c",
+    "task": "T-8440"
    }
   ],
   "src": "plan",
@@ -497,62 +505,62 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T11:41:58Z",
+  "at": "2026-12-13T11:46:31Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797154678157
+    1797154651585
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797159598157
+    1797159571585
    ],
    "T-7354": [
     "mergeq",
     "3rd to merge",
-    1797136978157
+    1797137011585
    ],
    "T-7197": [
     "mergeq",
     "4th to merge",
-    1797145798157
+    1797145831585
    ],
    "T-7355": [
     "mergeq",
     "5th to merge",
-    1797146578157
+    1797146611585
    ],
    "T-7698": [
     "mergeq",
     "6th to merge",
-    1797148678157
+    1797148651585
    ],
    "T-7358": [
     "mergeq",
     "7th to merge",
-    1797152038157
+    1797152011585
    ],
    "T-5462": [
     "mergeq",
     "8th to merge",
-    1797155938157
+    1797155911585
    ],
    "T-8434": [
     "mergeq",
     "9th to merge",
-    1797158038157
+    1797158071585
    ],
    "T-8088": [
     "mergeq",
     "10th to merge",
-    1797158698157
+    1797158671585
    ],
    "T-8424": [
     "mergeq",
     "11th to merge",
-    1797160198157
+    1797160171585
    ]
   },
   "nm": {
@@ -593,7 +601,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T11:41:58Z",
+  "at": "2026-12-13T11:46:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -606,12 +614,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 124,
+    "inline": 129,
     "conflicted": null,
     "failed": null,
-    "held": 11462,
+    "held": 11467,
     "retry": null,
-    "parked": 4414
+    "parked": 4419
    },
    "cur": [],
    "ld": [
@@ -621,12 +629,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T11:41:34Z",
-    "ld": 4.85,
+    "at": "2026-12-13T11:46:07Z",
+    "ld": 4.0,
     "c": 8,
     "sb": 0,
     "dk": [
-     49.9,
+     49.8,
      228.3
     ],
     "ss": [
@@ -650,39 +658,39 @@
  },
  "hc": {
   "wait": {
-   "n": 17,
+   "n": null,
    "limit": 20,
-   "in_line": 11,
-   "parked": 6,
+   "in_line": null,
+   "parked": null,
    "open": true,
    "mq": false,
-   "counted": "2026-12-13T11:14:54+00:00",
+   "counted": null,
    "by": {
     "app": {
-     "n": 15,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": null,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-13T11:41:58+00:00"
+   "at": "2026-12-13T11:46:31+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T11:41:58+00:00"
+   "at": "2026-12-13T11:46:31+00:00"
   }
  },
  "fw": {
-  "at": 1797162097,
+  "at": 1797162359,
   "s": [
    [
     "main",
@@ -834,8 +842,8 @@
    [
     "main",
     "T-8440",
-    "review",
-    1797161981,
+    "building",
+    1797162131,
     [],
     0,
     0
@@ -878,15 +886,6 @@
    ],
    [
     "b",
-    "T-8462",
-    "building",
-    1797159067,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-6869/Ines",
     "building",
     1797159903,
@@ -906,7 +905,7 @@
   ],
   "mh": [
    1,
-   1797162010,
+   1797162131,
    0
   ],
   "pr": 1,
@@ -1118,20 +1117,14 @@
   "x": [
    "held",
    "T-8146",
-   2482,
+   2486,
    10
   ]
  },
  "ck": {
-  "at": 1797162118,
+  "at": 1797162391,
   "n": 4,
   "j": [
-   [
-    "T-8121",
-    2,
-    2,
-    1797161993
-   ],
    [
     "T-8121",
     0,
@@ -1143,9 +1136,15 @@
     0,
     null,
     1797161876
+   ],
+   [
+    "T-4477",
+    0,
+    null,
+    1797162465
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1191,15 +1190,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-13T05:51:07-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-13T06:05:02-05:00"
   },
   {
@@ -1231,13 +1221,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
-  "lanes": 6,
+  "main": 3,
+  "lanes": 5,
   "total": 8,
-  "at": "6:43 AM",
+  "at": "6:48 AM",
   "why": "",
-  "at_iso": "2026-12-13T11:43:00+00:00",
+  "at_iso": "2026-12-13T11:48:00+00:00",
   "started": "2:41 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:48 AM ET</p></section>"
  }
 }

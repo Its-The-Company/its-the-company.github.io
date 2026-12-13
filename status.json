@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T21:45:11.059937+00:00",
+ "at": "2026-12-13T21:49:19.240837+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -39,25 +39,33 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-8677 prompt field read once",
+   "task": "[build] T-8636 units and seen run",
    "model": "opus",
-   "started": "2026-12-13T19:42:15.672Z",
-   "seconds": 7375,
+   "started": "2026-12-13T21:12:53.911Z",
+   "seconds": 2185,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "idris",
-   "task": "[build] T-8636 units and seen run",
+   "task": "[build] T-8677 finish prompt rows",
    "model": "opus",
-   "started": "2026-12-13T21:12:53.911Z",
-   "seconds": 1937,
+   "started": "2026-12-13T21:47:35.540Z",
+   "seconds": 103,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Idris x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-8677 prompt field read once",
+   "model": "opus",
+   "started": "2026-12-13T19:42:15.672Z",
+   "seconds": null,
+   "finished": "2026-12-13T21:47:05.883000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-8636 tiled waves widgets",
@@ -81,14 +89,6 @@
    "started": "2026-12-13T20:51:43.518Z",
    "seconds": null,
    "finished": "2026-12-13T20:54:18.310000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-7641 review fixes",
-   "model": "opus",
-   "started": "2026-12-13T20:21:22.829Z",
-   "seconds": null,
-   "finished": "2026-12-13T20:51:24.816000+00:00"
   }
  ],
  "queue": {
@@ -143,8 +143,20 @@
   "week_pct": 22.92,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T21:46:00+00:00",
+  "read_at": "2026-12-13T21:49:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-8203",
+    "w": "Maren",
+    "k": "design",
+    "t": "Draw the Controls setting's error and empty states still missing",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T16:47:31-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-7861",
@@ -156,6 +168,18 @@
     "at": "2026-12-13T16:35:20-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-8624",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Mark the Page tree by its view alone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T16:46:39-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -198,14 +222,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-13T16:39:00-05:00",
+   "at": "2026-12-13T16:49:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T16:46:00-05:00",
+  "at": "2026-12-13T16:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -220,9 +244,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-8677 prompt field read once",
+   "task": "[build] T-8636 units and seen run",
    "model": "opus",
-   "since": "2026-12-13T19:42:15.672Z",
+   "since": "2026-12-13T21:12:53.911Z",
    "next": [],
    "effort": "high"
   },
@@ -272,22 +296,22 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Read each prompt field's name once at large text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T19:42:15.672Z",
-    "o": "c",
-    "task": "T-8677"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Daily widgets that share one animated background",
     "m": "opus",
     "e": "high",
     "at": "2026-12-13T21:12:53.911Z",
     "o": "i",
     "task": "T-8636"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Read each prompt field's name once at large text",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T21:47:35.540Z",
+    "o": "c",
+    "task": "T-8677"
    }
   ],
   "src": "plan",
@@ -452,107 +476,107 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T21:45:11Z",
+  "at": "2026-12-13T21:49:05Z",
   "s": {
    "T-4183": [
     "mergeq",
     "",
-    1797173531059
+    1797173525033
    ],
    "T-6869": [
     "mergeq",
     "",
-    1797165551059
+    1797165545033
    ],
    "T-8227": [
     "mergeq",
     "",
-    1797168311059
+    1797168305033
    ],
    "T-8148": [
     "mergeq",
     "",
-    1797168551059
+    1797168545033
    ],
    "T-8151": [
     "mergeq",
     "",
-    1797169091059
+    1797169085033
    ],
    "T-7698": [
     "mergeq",
     "",
-    1797175391059
+    1797175385033
    ],
    "T-8434": [
     "mergeq",
     "",
-    1797175751059
+    1797175745033
    ],
    "T-7623": [
     "mergeq",
     "",
-    1797177611059
+    1797177665033
    ],
    "T-7749": [
     "mergeq",
     "",
-    1797181391059
+    1797181385033
    ],
    "T-4193": [
     "mergeq",
     "",
-    1797182351059
+    1797182345033
    ],
    "T-8368": [
     "mergeq",
     "",
-    1797182891059
+    1797182945033
    ],
    "T-8607": [
     "mergeq",
     "",
-    1797184211059
+    1797184205033
    ],
    "T-8201": [
     "mergeq",
     "",
-    1797188891059
+    1797188885033
    ],
    "T-7696": [
     "mergeq",
     "",
-    1797189671059
+    1797189665033
    ],
    "T-4840": [
     "mergeq",
     "",
-    1797190331059
+    1797190325033
    ],
    "T-7406": [
     "mergeq",
     "",
-    1797192371059
+    1797192365033
    ],
    "T-8202": [
     "mergeq",
     "",
-    1797193871059
+    1797193865033
    ],
    "T-7761": [
     "mergeq",
     "",
-    1797194231059
+    1797194285033
    ],
    "T-8699": [
     "mergeq",
     "",
-    1797198191059
+    1797198185033
    ],
    "T-7754": [
     "mergeq",
     "",
-    1797195911059
+    1797195905033
    ],
    "T-7986": [
     "mergetest",
@@ -620,7 +644,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T21:45:11Z",
+  "at": "2026-12-13T21:49:05Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -633,12 +657,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 266,
+    "inline": 270,
     "conflicted": null,
-    "failed": 131,
-    "held": 10362,
+    "failed": 135,
+    "held": 10366,
     "retry": null,
-    "parked": 8183
+    "parked": 8187
    },
    "cur": [],
    "ld": [
@@ -648,12 +672,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T21:45:11Z",
-    "ld": 6.91,
+    "at": "2026-12-13T21:49:06Z",
+    "ld": 5.05,
     "c": 8,
     "sb": 0,
     "dk": [
-     39.0,
+     36.4,
      228.3
     ],
     "ss": [
@@ -663,18 +687,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T21:44:09Z",
-    "ld": 26.02,
+    "at": "2026-12-13T21:48:55Z",
+    "ld": 23.63,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     390.2,
+     391.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -705,15 +728,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T21:45:11+00:00"
+   "at": "2026-12-13T21:49:19+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T21:45:11+00:00"
+   "at": "2026-12-13T21:49:05+00:00"
   }
  },
  "fw": {
-  "at": 1797198289,
+  "at": 1797198539,
   "s": [
    [
     "main",
@@ -824,7 +847,7 @@
     1797197101,
     [],
     0,
-    2
+    1
    ],
    [
     "main",
@@ -930,7 +953,7 @@
     1797189465,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -951,9 +974,27 @@
    ],
    [
     "a",
+    "T-8203/Maren",
+    "building",
+    1797198451,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-7861/Operator",
     "building",
     1797197720,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-8624/Idris",
+    "building",
+    1797198399,
     [],
     0,
     0
@@ -965,7 +1006,7 @@
     1797194064,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
@@ -1317,20 +1358,14 @@
   "x": [
    "held",
    "T-8146",
-   3085,
+   3089,
    17
   ]
  },
  "ck": {
-  "at": 1797198311,
+  "at": 1797198545,
   "n": 4,
   "j": [
-   [
-    "T-7986",
-    2,
-    3,
-    1797197502
-   ],
    [
     "T-7986",
     2,
@@ -1350,13 +1385,13 @@
     1797197934
    ],
    [
-    "T-8698",
-    2,
-    2,
-    1797198249
+    "T-8636",
+    0,
+    null,
+    1797198503
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1375,7 +1410,25 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-13T16:47:31-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-13T16:35:20-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-13T16:46:39-05:00"
   },
   {
    "w": "Operator",
@@ -1416,12 +1469,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "4:46 PM",
+  "lanes": 4,
+  "total": 6,
+  "at": "4:49 PM",
   "why": "",
-  "at_iso": "2026-12-13T21:46:00+00:00",
+  "at_iso": "2026-12-13T21:49:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:49 PM ET</p></section>"
  }
 }

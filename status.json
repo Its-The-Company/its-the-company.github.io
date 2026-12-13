@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T21:21:48.144161+00:00",
+ "at": "2026-12-13T21:32:06.674095+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-8677 prompt field read once",
    "model": "opus",
    "started": "2026-12-13T19:42:15.672Z",
-   "seconds": 5972,
+   "seconds": 6591,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[build] T-8636 units and seen run",
    "model": "opus",
    "started": "2026-12-13T21:12:53.911Z",
-   "seconds": 534,
+   "seconds": 1152,
    "finished": null,
    "effort": "high"
   }
@@ -99,19 +99,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 21.0,
+   "pct": 23.0,
    "resets_at": "2026-12-13T17:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T16:20:48.447730-05:00",
+   "read_at": "2026-12-13T16:30:53.796517-05:00",
    "source": "live",
-   "left": 79.0,
+   "left": 77.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 11.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T16:20:48.447730-05:00",
+   "read_at": "2026-12-13T16:30:53.796517-05:00",
    "source": "live",
    "left": 89.0,
    "left_words": "of your weekly allowance left"
@@ -123,7 +123,7 @@
    "read_at": "2026-12-13T16:12:08.731828-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T16:20:48.447730-05:00"
+  "read_at": "2026-12-13T16:30:53.796517-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -143,7 +143,7 @@
   "week_pct": 22.92,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T21:29:00+00:00",
+  "read_at": "2026-12-13T21:33:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -188,7 +188,7 @@
   }
  ],
  "disk": {
-  "free_gb": 39,
+  "free_gb": 36,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -197,14 +197,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-13T16:21:00-05:00",
+   "at": "2026-12-13T16:30:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T16:29:00-05:00",
+  "at": "2026-12-13T16:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -361,19 +361,19 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "The VoiceOver test for a hidden widget now checks the label shows without hidden first, so its...",
+    "at": "2026-12-13T16:24:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "The how-it-works page now says, in the right place and truly, when a Page's drawing is prepared...",
+    "at": "2026-12-13T16:24:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "The task page now shows the main account's always-on session and the work it builds, instead of...",
     "at": "2026-12-13T16:17:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The Home Screen designer plan now says only what we know: the widgets' loops are timed to match...",
-    "at": "2026-12-13T14:16:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A Builder session that picks up the features the premades need now takes those first and builds...",
-    "at": "2026-12-13T13:50:00-05:00"
    }
   ],
   "count": {
@@ -383,8 +383,16 @@
    "you": 6
   },
   "fin": {
-   "n": 16,
+   "n": 18,
    "rows": [
+    [
+     "T-7460",
+     "Tidy the refresh button name..."
+    ],
+    [
+     "T-7500",
+     "Keep the marked Page tree..."
+    ],
     [
      "T-8002",
      "Show main's session; give..."
@@ -400,14 +408,6 @@
     [
      "T-8532",
      "Give the batch rule gate..."
-    ],
-    [
-     "T-8618",
-     "Put the widget survey..."
-    ],
-    [
-     "T-8431",
-     "Let a premade use the..."
     ]
    ]
   }
@@ -451,117 +451,112 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T21:21:48Z",
+  "at": "2026-12-13T21:32:06Z",
   "s": {
    "T-4183": [
     "mergeq",
     "",
-    1797173508144
+    1797173526674
    ],
    "T-6869": [
     "mergeq",
     "",
-    1797165528144
+    1797165546674
    ],
    "T-8227": [
     "mergeq",
     "",
-    1797168288144
+    1797168306674
    ],
    "T-8148": [
     "mergeq",
     "",
-    1797168588144
+    1797168546674
    ],
    "T-8151": [
     "mergeq",
     "",
-    1797169068144
+    1797169086674
    ],
    "T-7698": [
     "mergeq",
     "",
-    1797175428144
+    1797175386674
    ],
    "T-8434": [
     "mergeq",
     "",
-    1797175728144
+    1797175746674
    ],
    "T-7623": [
     "mergeq",
     "",
-    1797177648144
+    1797177606674
    ],
    "T-7749": [
     "mergeq",
     "",
-    1797181368144
+    1797181386674
    ],
    "T-4193": [
     "mergeq",
     "",
-    1797182388144
+    1797182346674
    ],
    "T-8368": [
     "mergeq",
     "",
-    1797182928144
+    1797182946674
    ],
    "T-8607": [
     "mergeq",
     "",
-    1797184188144
+    1797184206674
    ],
    "T-8201": [
     "mergeq",
     "",
-    1797188868144
-   ],
-   "T-7500": [
-    "mergeq",
-    "",
-    1797189648144
+    1797188886674
    ],
    "T-7696": [
     "mergeq",
     "",
-    1797189648144
+    1797189666674
    ],
    "T-8086": [
     "mergeq",
     "",
-    1797189888144
+    1797189846674
    ],
    "T-4840": [
     "mergeq",
     "",
-    1797190308144
+    1797190326674
    ],
    "T-7406": [
     "mergeq",
     "",
-    1797192408144
+    1797192366674
    ],
    "T-8652": [
     "mergeq",
     "",
-    1797193428144
+    1797193446674
    ],
    "T-8202": [
     "mergeq",
     "",
-    1797193908144
+    1797193866674
    ],
    "T-7761": [
     "mergeq",
     "",
-    1797194268144
+    1797194286674
    ],
    "T-7754": [
     "mergeq",
     "",
-    1797195948144
+    1797195906674
    ],
    "T-8636": [
     "mergetest",
@@ -583,7 +578,6 @@
    "T-8368": "Main's held lines go to...",
    "T-8607": "Start check frees what an...",
    "T-8201": "Draw the Controls setting on...",
-   "T-7500": "Keep the marked Page tree...",
    "T-7696": "Test the editor settings...",
    "T-8086": "Read the land share 3 days...",
    "T-4840": "Read the sensor rows from...",
@@ -608,7 +602,6 @@
    "T-8368": "Odalys",
    "T-8607": "Odalys",
    "T-8201": "Maren",
-   "T-7500": "Idris",
    "T-7696": "Idris",
    "T-8086": "Odalys",
    "T-4840": "Idris",
@@ -618,6 +611,8 @@
    "T-7761": "Operator",
    "T-7754": "Operator",
    "T-8636": "Idris",
+   "T-7460": "Pernille",
+   "T-7500": "Idris",
    "T-8002": "Odalys",
    "T-8635": "Maren",
    "T-8402": "Odalys",
@@ -627,17 +622,15 @@
    "T-8284": "Odalys",
    "T-7465": "Maren",
    "T-8260": "Idris",
-   "T-8261": "Idris",
-   "T-8121": "Idris",
-   "T-8376": "Maren"
+   "T-8261": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-13T21:21:48Z",
+  "at": "2026-12-13T21:32:06Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 21,
+    "inline": 20,
     "conflicted": 0,
     "failed": 1,
     "held": 3,
@@ -646,12 +639,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 233,
+    "inline": 248,
     "conflicted": null,
-    "failed": 108,
-    "held": 10339,
+    "failed": 118,
+    "held": 10349,
     "retry": null,
-    "parked": 8160
+    "parked": 8170
    },
    "cur": [],
    "ld": [
@@ -661,12 +654,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T21:21:50Z",
-    "ld": 3.8,
+    "at": "2026-12-13T21:32:09Z",
+    "ld": 4.8,
     "c": 8,
     "sb": 0,
     "dk": [
-     39.0,
+     36.4,
      228.3
     ],
     "ss": [
@@ -676,34 +669,34 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T21:17:56Z",
-    "ld": 32.51,
+    "at": "2026-12-13T21:31:42Z",
+    "ld": 17.53,
     "c": 12,
     "sb": 3,
     "dk": [
-     390.4,
+     389.9,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 26,
+   "n": 24,
    "limit": 20,
-   "in_line": 23,
+   "in_line": 21,
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-13T21:12:21+00:00",
+   "counted": "2026-12-13T21:25:36+00:00",
    "by": {
     "app": {
-     "n": 21,
+     "n": 19,
      "limit": 20,
      "open": true
     },
@@ -718,15 +711,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T21:21:48+00:00"
+   "at": "2026-12-13T21:32:06+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T21:21:48+00:00"
+   "at": "2026-12-13T21:32:06+00:00"
   }
  },
  "fw": {
-  "at": 1797196877,
+  "at": 1797197500,
   "s": [
    [
     "main",
@@ -749,8 +742,8 @@
    [
     "main",
     "T-4477",
-    "merging",
-    1797196010,
+    "held",
+    1797139992,
     [
      [
       "T-7927",
@@ -810,7 +803,7 @@
      ]
     ],
     25,
-    2
+    0
    ],
    [
     "main",
@@ -833,26 +826,17 @@
    [
     "main",
     "T-7986",
-    "waiting",
-    1797192213,
+    "merging",
+    1797197101,
     [],
     0,
-    0
+    2
    ],
    [
     "main",
     "T-8440",
     "held",
     1797177895,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-7460",
-    "waiting",
-    1797191429,
     [],
     0,
     0
@@ -887,8 +871,8 @@
    [
     "main",
     "T-7748",
-    "held",
-    1797185502,
+    "waiting",
+    1797197409,
     [],
     0,
     0
@@ -939,7 +923,7 @@
       1,
       1797186314,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -969,7 +953,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -987,12 +971,12 @@
     1797194064,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1797195274,
+   1797197165,
    0
   ],
   "pr": 1,
@@ -1088,25 +1072,9 @@
    ]
   ],
   "t": [
-   "T-4477",
-   1797196010,
+   "T-7986",
+   1797197101,
    [
-    [
-     "T-7500",
-     1797190628
-    ],
-    [
-     "T-7460",
-     1797191429
-    ],
-    [
-     "T-8264",
-     1797191625
-    ],
-    [
-     "T-7986",
-     1797192213
-    ],
     [
      "T-8262",
      1797194459
@@ -1114,6 +1082,14 @@
     [
      "T-4183",
      1797196661
+    ],
+    [
+     "T-8264",
+     1797197188
+    ],
+    [
+     "T-7748",
+     1797197409
     ]
    ],
    null
@@ -1313,25 +1289,34 @@
     "T-8002",
     1797196640,
     0
+   ],
+   [
+    "T-4477",
+    1797197082,
+    1236
+   ],
+   [
+    "T-7500",
+    1797197089,
+    6461
+   ],
+   [
+    "T-7460",
+    1797197092,
+    5663
    ]
   ],
   "x": [
    "held",
    "T-8146",
-   3062,
-   19
+   3072,
+   16
   ]
  },
  "ck": {
-  "at": 1797196908,
+  "at": 1797197526,
   "n": 4,
   "j": [
-   [
-    "T-8636",
-    2,
-    1,
-    1797195999
-   ],
    [
     "T-8636",
     2,
@@ -1343,9 +1328,27 @@
     2,
     2,
     1797197047
+   ],
+   [
+    "T-7986",
+    2,
+    3,
+    1797197502
+   ],
+   [
+    "T-7986",
+    2,
+    1,
+    1797197565
+   ],
+   [
+    "T-7853",
+    0,
+    null,
+    1797197551
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1407,10 +1410,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "4:29 PM",
+  "at": "4:33 PM",
   "why": "",
-  "at_iso": "2026-12-13T21:29:00+00:00",
+  "at_iso": "2026-12-13T21:33:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:33 PM ET</p></section>"
  }
 }

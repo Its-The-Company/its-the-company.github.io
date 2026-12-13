@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T21:59:54.595872+00:00",
+ "at": "2026-12-13T22:04:06.722555+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-8636 units and seen run",
    "model": "opus",
    "started": "2026-12-13T21:12:53.911Z",
-   "seconds": 2820,
+   "seconds": 3072,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[build] T-8677 finish prompt rows",
    "model": "opus",
    "started": "2026-12-13T21:47:35.540Z",
-   "seconds": 739,
+   "seconds": 991,
    "finished": null,
    "effort": "high"
   }
@@ -143,20 +143,8 @@
   "week_pct": 25.0,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T22:01:00+00:00",
+  "read_at": "2026-12-13T22:04:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-8203",
-    "w": "Maren",
-    "k": "design",
-    "t": "Draw the Controls setting's error and empty states still missing",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T16:47:31-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "b",
     "task": "T-8624",
@@ -205,7 +193,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T17:01:00-05:00",
+  "at": "2026-12-13T17:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -452,102 +440,107 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T21:59:54Z",
+  "at": "2026-12-13T22:04:06Z",
   "s": {
    "T-6869": [
     "mergeq",
     "",
-    1797165534595
+    1797165546722
    ],
    "T-8227": [
     "mergeq",
     "",
-    1797168294595
+    1797168306722
    ],
    "T-8148": [
     "mergeq",
     "",
-    1797168534595
+    1797168546722
    ],
    "T-8151": [
     "mergeq",
     "",
-    1797169074595
+    1797169086722
    ],
    "T-7698": [
     "mergeq",
     "",
-    1797175434595
+    1797175386722
    ],
    "T-8434": [
     "mergeq",
     "",
-    1797175734595
+    1797175746722
    ],
    "T-7749": [
     "mergeq",
     "",
-    1797181374595
+    1797181386722
    ],
    "T-4193": [
     "mergeq",
     "",
-    1797182394595
+    1797182346722
    ],
    "T-8368": [
     "mergeq",
     "",
-    1797182934595
+    1797182946722
    ],
    "T-8607": [
     "mergeq",
     "",
-    1797184194595
+    1797184206722
    ],
    "T-8201": [
     "mergeq",
     "",
-    1797188874595
+    1797188886722
    ],
    "T-7696": [
     "mergeq",
     "",
-    1797189654595
+    1797189666722
    ],
    "T-4840": [
     "mergeq",
     "",
-    1797190314595
+    1797190326722
    ],
    "T-7406": [
     "mergeq",
     "",
-    1797192414595
+    1797192366722
    ],
    "T-8202": [
     "mergeq",
     "",
-    1797193914595
+    1797193866722
    ],
    "T-7761": [
     "mergeq",
     "",
-    1797194274595
+    1797194286722
    ],
    "T-8699": [
     "mergeq",
     "",
-    1797198174595
+    1797198186722
+   ],
+   "T-8203": [
+    "mergeq",
+    "",
+    1797199386722
    ],
    "T-7861": [
     "mergeq",
     "",
-    1797199014595
+    1797199026722
    ],
    "T-7754": [
     "mergeq",
     "",
-    1797195954595
+    1797195906722
    ],
    "T-8137": [
     "mergetest",
@@ -556,26 +549,27 @@
    ]
   },
   "nm": {
-   "T-6869": "Rule how long a forged since-time may last",
-   "T-8227": "Sort the tap rows in Export measurements by arrival",
-   "T-8148": "Run only the touched app tests at merge",
-   "T-8151": "Merge up to three small account lines together",
-   "T-7698": "Decide how Overlap clocks makes room for extra large",
-   "T-8434": "Speak Overlap clocks in one 12- or 24-hour format",
-   "T-7749": "Fix the failed MacBook job for AIEditApplyUITests",
-   "T-4193": "TestFlight builds and the App Store page are ready",
-   "T-8368": "Main's held lines go to accounts while main cannot work",
-   "T-8607": "Start check frees what an out-of-usage account held",
-   "T-8201": "Draw the Controls setting on iPad",
-   "T-7696": "Test the editor settings rows in Settings",
-   "T-4840": "Read the sensor rows from the gate build's export",
-   "T-7406": "Shorten the wait after a widget tap on iOS 27",
-   "T-8202": "Write the Controls setting section of the how-it-works page",
-   "T-7761": "Fix the failed MacBook job for AIEditSettingsUITests",
-   "T-8699": "Plan whole-screen themes in the Home Screen Designer",
-   "T-7861": "Fix the failed MacBook job for AIEditApplyUITests",
-   "T-7754": "Fix the failed MacBook job for AIEditNoChangeUITests",
-   "T-8137": "Remove arbitrary limits from the Builder"
+   "T-6869": "Rule how long a forged...",
+   "T-8227": "Sort the tap rows in Export...",
+   "T-8148": "Run only the touched app...",
+   "T-8151": "Merge up to three small...",
+   "T-7698": "Decide how Overlap clocks...",
+   "T-8434": "Speak Overlap clocks in one...",
+   "T-7749": "Fix the failed MacBook job...",
+   "T-4193": "TestFlight builds and the...",
+   "T-8368": "Main's held lines go to...",
+   "T-8607": "Start check frees what an...",
+   "T-8201": "Draw the Controls setting on...",
+   "T-7696": "Test the editor settings...",
+   "T-4840": "Read the sensor rows from...",
+   "T-7406": "Shorten the wait after a...",
+   "T-8202": "Write the Controls setting...",
+   "T-7761": "Fix the failed MacBook job...",
+   "T-8699": "Plan whole-screen themes in...",
+   "T-8203": "Draw the Controls setting's...",
+   "T-7861": "Fix the failed MacBook job...",
+   "T-7754": "Fix the failed MacBook job...",
+   "T-8137": "Remove arbitrary limits from..."
   },
   "wk": {
    "T-6869": "Ines",
@@ -595,6 +589,7 @@
    "T-8202": "Maren",
    "T-7761": "Operator",
    "T-8699": "Maren",
+   "T-8203": "Maren",
    "T-7861": "Operator",
    "T-7754": "Operator",
    "T-8137": "Idris",
@@ -613,11 +608,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T21:59:54Z",
+  "at": "2026-12-13T22:04:06Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 18,
+    "inline": 19,
     "conflicted": 0,
     "failed": 1,
     "held": 3,
@@ -626,12 +621,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 260,
+    "inline": 254,
     "conflicted": null,
-    "failed": 146,
-    "held": 10377,
+    "failed": 150,
+    "held": 10381,
     "retry": null,
-    "parked": 3548
+    "parked": 3552
    },
    "cur": [],
    "ld": [
@@ -641,8 +636,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T21:59:56Z",
-    "ld": 4.69,
+    "at": "2026-12-13T22:03:36Z",
+    "ld": 4.2,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -675,11 +670,11 @@
   "wait": {
    "n": 24,
    "limit": 20,
-   "in_line": 21,
-   "parked": 3,
+   "in_line": 19,
+   "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-13T21:37:06+00:00",
+   "counted": "2026-12-13T21:59:42+00:00",
    "by": {
     "app": {
      "n": 19,
@@ -697,15 +692,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T21:59:54+00:00"
+   "at": "2026-12-13T22:04:06+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T21:59:54+00:00"
+   "at": "2026-12-13T22:04:06+00:00"
   }
  },
  "fw": {
-  "at": 1797199171,
+  "at": 1797199420,
   "s": [
    [
     "main",
@@ -929,15 +924,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-8203/Maren",
-    "building",
-    1797198451,
-    [],
     0,
     0
    ],
@@ -1310,12 +1296,12 @@
   "x": [
    "held",
    "T-8146",
-   3100,
+   3104,
    16
   ]
  },
  "ck": {
-  "at": 1797199194,
+  "at": 1797199446,
   "n": 4,
   "j": [
    [
@@ -1323,12 +1309,6 @@
     0,
     null,
     1797197551
-   ],
-   [
-    "T-8137",
-    2,
-    0,
-    1797197934
    ],
    [
     "T-8636",
@@ -1347,9 +1327,15 @@
     2,
     3,
     1797198659
+   ],
+   [
+    "T-8677",
+    0,
+    null,
+    1797199437
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1360,15 +1346,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-13T15:34:29-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-13T16:47:31-05:00"
   },
   {
    "w": "Operator",
@@ -1418,12 +1395,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 2,
-  "total": 4,
-  "at": "5:01 PM",
+  "lanes": 1,
+  "total": 3,
+  "at": "5:04 PM",
   "why": "",
-  "at_iso": "2026-12-13T22:01:00+00:00",
+  "at_iso": "2026-12-13T22:04:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:04 PM ET</p></section>"
  }
 }

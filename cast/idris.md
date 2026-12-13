@@ -51,10 +51,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-6596 12-12: ShellUITests widget-link test now waits on Sun's sheet (T-6331), reads the tab after Done; MacBook J-...1834-...3729b7 green, whole unit J-...1839-...55ff62 green (4834). Needs review. Lesson: xc_run needs -scheme PyWidget -destination; uncommitted paths need --local/--here.
 - T-4183 12-12 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b): T-8111 shot 65b5bc36bb, T-4468 Distance PNG a33f186199 (partial). Units fault = T-8372; T-8375 my dup (note queued in lane outbox). Pernille PASS b4a5435562; handoff Lows fixed. Lesson: search the board via main's ops/board.md, never the lane copy.
 - T-4186 12-12 (a3): T-4281 Pernille PASS (b0b6e2a0bc); PNGs in ops/evidence/T-4281 (app glyph reads as a checkbox; waits Maren words). T-7785: UI half done on FCC3968B; whole-unit pair needs a boot slot. Lesson: a --here pair's 2nd run waits up to 45 min on the boot gate (Sim shut after each run): start the 1st by T-75 min. 12-12 eve: 6 tries 5:34-6:02 PM all exit 75 (gate, CPU, lane b on FCC3968B); any lane's boot restarts the gate, so the pair needs a kept-booted Sim or own id (111bf5b6b9). Give xc_run's background job a long timeout (default 600 s killed mine).
 - T-7803 12-12: partial 647de196c2 (iPad two columns, unit + whole target green). iPad UI run red at the chat: Pro bought after pywidget(start:) forgetPro never reached the app; fix setup, rerun on sim T7803 iPad (EEDC44AD), then fold. T-7804 not started.
+- T-4184 12-12 (session 17): L1 comment fixed 528325930b; all 4 steps still blocked (no iOS 18 runtime, T-4494, T-8376 open); whole unit J-...2052-...475197 green (4834). check FAULTs on T-0866 in 2 commits (fold needs rebase). Lesson: background xc_run dies at 10 min; use timeout 3000000.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T09:31:02.609397+00:00",
+ "at": "2026-12-13T09:35:29.466185+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-7598 Day progress XL seen",
    "model": "opus",
    "started": "2026-12-13T07:45:51.394Z",
-   "seconds": 6311,
+   "seconds": 6578,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[build] T-7986 premade shared lists",
    "model": "opus",
    "started": "2026-12-13T08:59:33.667Z",
-   "seconds": 1888,
+   "seconds": 2155,
    "finished": null,
    "effort": "high"
   }
@@ -91,19 +91,19 @@
  "meter": {
   "five_hour": {
    "pct": 12.0,
-   "resets_at": "2026-12-13T12:40:00.413445+00:00",
+   "resets_at": "2026-12-13T07:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T04:22:46.690384-05:00",
-   "source": "usage",
+   "read_at": "2026-12-13T04:31:23.307726-05:00",
+   "source": "live",
    "left": 88.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 2.0,
-   "resets_at": "2026-12-20T07:00:00.413462+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T04:22:46.690384-05:00",
-   "source": "usage",
+   "read_at": "2026-12-13T04:31:23.307726-05:00",
+   "source": "live",
    "left": 98.0,
    "left_words": "of your weekly allowance left"
   },
@@ -114,7 +114,7 @@
    "read_at": "2026-12-13T04:22:46.690384-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T04:22:46.690384-05:00"
+  "read_at": "2026-12-13T04:31:23.307726-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -134,7 +134,7 @@
   "week_pct": 4.5,
   "usage_pct": 86.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T09:32:00+00:00",
+  "read_at": "2026-12-13T09:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -171,18 +171,6 @@
     "at": "2026-12-13T04:32:09-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-8434",
-    "w": "Pernille",
-    "k": "build",
-    "t": "Speak Overlap clocks in one 12- or 24-hour format",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T04:31:59-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -243,7 +231,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T04:32:00-05:00",
+  "at": "2026-12-13T04:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -254,7 +242,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 13.4 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-13T02:40:38.849534-05:00"
  },
@@ -496,37 +484,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T09:31:02Z",
+  "at": "2026-12-13T09:35:29Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797142802609
+    1797142769466
    ],
    "T-7354": [
     "mergeq",
     "2nd to merge",
-    1797136982609
+    1797137009466
    ],
    "T-7197": [
     "mergeq",
     "3rd to merge",
-    1797145802609
+    1797145829466
    ],
    "T-7355": [
     "mergeq",
     "4th to merge",
-    1797146582609
+    1797146609466
    ],
    "T-7698": [
     "mergeq",
     "5th to merge",
-    1797148682609
+    1797148709466
    ],
    "T-7358": [
     "mergeq",
     "6th to merge",
-    1797152042609
+    1797152069466
    ],
    "T-8088": [
     "merged",
@@ -571,7 +559,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T09:31:02Z",
+  "at": "2026-12-13T09:35:29Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -584,12 +572,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 134,
+    "inline": 138,
     "conflicted": null,
     "failed": null,
-    "held": 9628,
+    "held": 9633,
     "retry": null,
-    "parked": 3087
+    "parked": 3092
    },
    "cur": [],
    "ld": [
@@ -599,12 +587,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T09:30:35Z",
-    "ld": 10.3,
+    "at": "2026-12-13T09:34:59Z",
+    "ld": 6.24,
     "c": 8,
     "sb": 0,
     "dk": [
-     49.6,
+     49.5,
      228.3
     ],
     "ss": [
@@ -652,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T09:31:02+00:00"
+   "at": "2026-12-13T09:35:29+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T09:31:02+00:00"
+   "at": "2026-12-13T09:35:29+00:00"
   }
  },
  "fw": {
-  "at": 1797154211,
+  "at": 1797154508,
   "s": [
    [
     "main",
@@ -776,8 +764,8 @@
    [
     "main",
     "T-7973",
-    "building",
-    1797152291,
+    "held",
+    1797154260,
     [],
     0,
     0
@@ -819,6 +807,24 @@
     0
    ],
    [
+    "a",
+    "T-7496/Operator",
+    "building",
+    1797154329,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-8434/Pernille",
+    "building",
+    1797154319,
+    [],
+    0,
+    0
+   ],
+   [
     "b",
     "T-4184/Idris",
     "building",
@@ -854,7 +860,7 @@
   ],
   "mh": [
    1,
-   1797152398,
+   1797154260,
    0
   ],
   "pr": 1,
@@ -1036,12 +1042,12 @@
   "x": [
    "held",
    "T-8129",
-   2700,
-   6
+   2705,
+   7
   ]
  },
  "ck": {
-  "at": 1797154262,
+  "at": 1797154529,
   "n": 4,
   "j": [
    [
@@ -1095,12 +1101,12 @@
   },
   {
    "w": "Operator",
-   "a": "Jeremy's Account",
+   "a": "Evan's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-13T04:31:59-05:00"
+   "at": "2026-12-13T04:32:08-05:00"
   },
   {
    "w": "Operator",
@@ -1141,12 +1147,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 6,
-  "total": 8,
-  "at": "4:32 AM",
+  "lanes": 5,
+  "total": 7,
+  "at": "4:37 AM",
   "why": "",
-  "at_iso": "2026-12-13T09:32:00+00:00",
+  "at_iso": "2026-12-13T09:37:00+00:00",
   "started": "2:41 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:37 AM ET</p></section>"
  }
 }

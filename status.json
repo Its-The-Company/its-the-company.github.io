@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T00:59:25.084964+00:00",
+ "at": "2026-12-13T01:03:36.367521+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,20 +71,8 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T01:00:00+00:00",
+  "read_at": "2026-12-13T01:03:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-4186",
-    "w": "Idris",
-    "k": "build",
-    "t": "The editor completes code, shows errors and previews",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-12T18:28:12-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-7465",
@@ -180,7 +168,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T20:00:00-05:00",
+  "at": "2026-12-12T20:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -410,22 +398,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T00:59:25Z",
+  "at": "2026-12-13T01:03:36Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797122605084
+    1797122616367
    ],
    "T-4477": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797123145084
+    1797123156367
    ],
    "T-4185": [
     "mergeq",
     "3rd to merge",
-    1797122125084
+    1797122136367
+   ],
+   "T-4186": [
+    "mergeq",
+    "4th to merge",
+    1797123696367
    ],
    "T-8088": [
     "merged",
@@ -438,29 +431,23 @@
     "on main 6:37 PM ET",
     1797118652000,
     "Operator"
-   ],
-   "T-4186": [
-    "merged",
-    "on main 3:15 PM ET",
-    1797106512000,
-    "Pernille"
    ]
   },
   "nm": {
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4477": "People build a widget from blocks without code",
    "T-4185": "Launcher widgets open the apps a person chose",
+   "T-4186": "The editor completes code, shows errors and previews",
    "T-8088": "Run the dice taps in the widget on iOS 27",
-   "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-4186": "The editor completes code, shows errors and previews"
+   "T-4184": "A person's own script becomes a Home Screen widget"
   },
   "wk": {
    "T-4183": "Idris",
    "T-4477": "Idris",
    "T-4185": "Idris",
+   "T-4186": "Idris",
    "T-8088": "Idris",
    "T-4184": "Idris",
-   "T-4186": "Idris",
    "T-6596": "Operator",
    "T-7519": "Idris",
    "T-8136": "Odalys",
@@ -476,25 +463,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T00:59:25Z",
+  "at": "2026-12-13T01:03:36Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 9
+    "parked": 8
    },
    "m": {
-    "checking": 7,
+    "checking": 11,
     "inline": 20,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 8907
+    "parked": 6941
    },
    "cur": [
     [
@@ -503,7 +490,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     7
+     11
     ]
    ],
    "ld": [
@@ -513,12 +500,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T00:59:08Z",
-    "ld": 2.59,
+    "at": "2026-12-13T01:03:10Z",
+    "ld": 3.41,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.1,
+     16.2,
      228.3
     ],
     "ss": [
@@ -528,12 +515,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T00:57:47Z",
-    "ld": 20.22,
+    "at": "2026-12-13T01:02:20Z",
+    "ld": 10.68,
     "c": 12,
     "sb": 1,
     "dk": [
-     384.9,
+     384.7,
      926.4
     ],
     "sn": [
@@ -568,15 +555,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T00:59:25+00:00"
+   "at": "2026-12-13T01:03:36+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-13T00:59:25+00:00"
+   "at": "2026-12-13T01:03:30+00:00"
   }
  },
  "fw": {
-  "at": 1797123512,
+  "at": 1797123768,
   "s": [
    [
     "main",
@@ -593,58 +580,6 @@
     "held",
     1796992173,
     [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-4186/Idris",
-    "building",
-    1797118092,
-    [
-     [
-      "T-7785",
-      1,
-      1797118092,
-      1,
-      0
-     ],
-     [
-      "T-4281",
-      1,
-      1797118092,
-      1,
-      0
-     ],
-     [
-      "T-7274",
-      1,
-      1797118092,
-      0,
-      0
-     ],
-     [
-      "T-6859",
-      1,
-      1797118092,
-      0,
-      0
-     ],
-     [
-      "T-7520",
-      1,
-      1797118092,
-      0,
-      0
-     ],
-     [
-      "T-0518",
-      1,
-      1797118092,
-      0,
-      0
-     ]
-    ],
     0,
     0
    ],
@@ -717,14 +652,26 @@
    [
     "T-4181",
     [
+     "T-4280",
      "T-1033",
      "T-4433",
      "T-4435",
      "T-4494",
      "T-5820",
      "T-5843",
-     "T-6889",
-     "T-1011"
+     "T-6889"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4186",
+    [
+     "T-7274",
+     "T-6859",
+     "T-7520",
+     "T-0518",
+     "T-7785"
     ],
     0,
     ""
@@ -785,12 +732,6 @@
     [],
     0,
     ""
-   ],
-   [
-    "T-4187",
-    [],
-    0,
-    "T-4183"
    ]
   ],
   "t": [
@@ -1054,7 +995,7 @@
   "x": [
    "held",
    "T-8129",
-   2188,
+   2193,
    3
   ]
  },
@@ -1067,15 +1008,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-12T19:33:45-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-12T18:28:12-05:00"
   },
   {
    "w": "Operator",
@@ -1142,12 +1074,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "8:00 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "8:03 PM",
   "why": "",
-  "at_iso": "2026-12-13T01:00:00+00:00",
+  "at_iso": "2026-12-13T01:03:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:00 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:03 PM ET</p></section>"
  }
 }

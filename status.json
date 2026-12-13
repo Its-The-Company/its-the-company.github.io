@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T10:32:31.995736+00:00",
+ "at": "2026-12-13T10:37:06.624082+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -27,19 +27,18 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "maren",
    "task": "[report] morning",
    "model": "opus",
    "started": "2026-12-13T10:31:44.058Z",
-   "seconds": 47,
-   "finished": null,
-   "effort": "medium"
+   "seconds": null,
+   "finished": "2026-12-13T10:33:17.606Z"
   }
  ],
- "who": "Maren",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -48,31 +47,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 17.0,
-   "resets_at": "2026-12-13T07:40:00-05:00",
+   "pct": 19.0,
+   "resets_at": "2026-12-13T12:40:00.963312+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T05:23:17.026335-05:00",
-   "source": "live",
-   "left": 83.0,
+   "read_at": "2026-12-13T05:34:49.568603-05:00",
+   "source": "usage",
+   "left": 81.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 3.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "pct": 4.0,
+   "resets_at": "2026-12-20T07:00:00.963332+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T05:23:17.026335-05:00",
-   "source": "live",
-   "left": 97.0,
+   "read_at": "2026-12-13T05:34:49.568603-05:00",
+   "source": "usage",
+   "left": 96.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-13T04:57:40.835702-05:00",
+   "read_at": "2026-12-13T05:34:49.568603-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T05:23:17.026335-05:00"
+  "read_at": "2026-12-13T05:34:49.568603-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -92,8 +91,20 @@
   "week_pct": 4.5,
   "usage_pct": 86.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T10:36:00+00:00",
+  "read_at": "2026-12-13T10:40:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-8121",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Tidy where a button's function runs",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T05:37:37-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-8088",
@@ -177,7 +188,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T05:36:00-05:00",
+  "at": "2026-12-13T05:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -190,15 +201,6 @@
  "pool": null,
  "lanes": [
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[report] morning",
-   "model": "opus",
-   "since": "2026-12-13T10:31:44.058Z",
-   "next": [],
-   "effort": "medium"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, from Investor an Investor c7643056026 (10:07...",
@@ -210,6 +212,14 @@
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
    "model": null,
    "since": null,
    "next": []
@@ -240,17 +250,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Maren",
-    "k": "report",
-    "t": "Morning",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-13T10:31:44.058Z",
-    "o": "c"
-   }
-  ],
+  "run": [],
   "open": [
    {
     "w": "Odalys",
@@ -553,15 +553,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T10:32:31+00:00"
+   "at": "2026-12-13T10:37:06+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T10:32:31+00:00"
+   "at": "2026-12-13T10:37:06+00:00"
   }
  },
  "fw": {
-  "at": 1797157928,
+  "at": 1797158209,
   "s": [
    [
     "main",
@@ -654,7 +654,7 @@
     1797154654,
     [],
     0,
-    0
+    2
    ],
    [
     "main",
@@ -717,7 +717,7 @@
     1797156795,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -733,15 +733,6 @@
     "T-7498/Operator",
     "building",
     1797156487,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-8434/Pernille",
-    "building",
-    1797156365,
     [],
     0,
     0
@@ -979,7 +970,7 @@
   "x": [
    "held",
    "T-8129",
-   2762,
+   2767,
    8
   ]
  },
@@ -1023,12 +1014,9 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-13T02:41:04-05:00"
+   "a": "Main",
+   "t": "Morning report",
+   "at": "2026-12-13T05:31:24-05:00"
   },
   {
    "w": "Operator",
@@ -1083,13 +1071,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 4,
+  "main": 0,
+  "lanes": 5,
   "total": 5,
-  "at": "5:36 AM",
+  "at": "5:40 AM",
   "why": "",
-  "at_iso": "2026-12-13T10:36:00+00:00",
+  "at_iso": "2026-12-13T10:40:00+00:00",
   "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:36 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:40 AM ET</p></section>"
  }
 }

@@ -52,7 +52,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7973 12-13: copy T-7973-idris ready (Vendor link, editor offline); local run refused 3:59 (0% idle) and 4:30 (boot gap). Runner keeps shots only for failing jobs, so local only. Rerun the xc_run command (scheme PyWidget, 17e, -resultBundlePath) when idle, then export attachments.
 
+- T-7598 12-13: copy T-7598-idris head 78d587451c (seen test built, NOT run: every --here try 2:54-5:05 AM exit 75, boot gap + 0% idle). Owed: iPhone run (sim 904D5C9F), iPad 45 min later (AFBD6D97), xcresult_shots to ops/evidence/T-7550/, doc sentence, host suite. Lesson: run_host --both under load >70 outlives 50 min.
+
+- T-8440 12-13: copy T-8440-idris commit bff82b4848 (BuilderCodeFilesTests editor gets temp WidgetScriptSave + stub scriptSaved; App Group listed before/after each test; testing.md section). 8 suspect classes named in the doc, unfixed. Old CodeBuilderOff rows stay on the runner sim.
+
 ## Lessons
+- ConsoleModel with a projectStore writes the real App Group by default (widgetScripts, scriptSaved): stub both in unit tests.
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
 - T-8088 12-13 0:00: e5f5027bdb = tap steps on routes.jsonl + no StoreKit read on a premade tap (whole unit J-...2325-...20d3f5 green). Timed seen test still uncommitted, never run (patch: scratch T-8088-idris/seen-test-timed-shots.patch): the mini's CPU gate said 0% idle all night. Next: seen run, then commit test + steps evidence.

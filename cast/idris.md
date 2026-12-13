@@ -33,9 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-8089 12-10: reworked per an Investor c7607008713/c7607213169: no button count or size; only accessoryInline 0 (Apple's interactivity page). Head 1fa95aa22c; needs review; seen check needs a Claude key; T-8137 holds the rest. Lesson: xc_run carries at most 20 -only-testing values, and narrows a whole-target ask to changed classes.
-
-
 - T-7838/T-7462 12-10: copy T-7838-idris head 04f6ae18ae (5 picks/fixes + docs); 2252-234f8e green; picture look owed (runner no PNGs). Test fixes after Maren's review need a reviewer.
 - T-8146 12-10: copy T-8146-idris head 00faf7d5c8 (PyBridge.h guard + testing.md before figures); local cache build red at base, green with guard, warm rebuild 374 s vs 708 s cold. runner_cas.json stays off: runner reads main only; needs review, merge, then switch on + 3 after-measures.
 
@@ -51,12 +48,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7598 12-13: copy T-7598-idris head 78d587451c (seen test built, NOT run: every --here try 2:54-5:05 AM exit 75, boot gap + 0% idle). Owed: iPhone run (sim 904D5C9F), iPad 45 min later (AFBD6D97), xcresult_shots to ops/evidence/T-7550/, doc sentence, host suite. Lesson: run_host --both under load >70 outlives 50 min.
 
-- T-8440 12-13: copy T-8440-idris head 45a378f256 (editor sends stubbed; own-key App Group check; testing.md). Green 13/0, 91=91. Whole target not run (narrowed; opt-in is a banned XC_ prefix). Needs review + land; 8 suspects unfixed. Lesson: a ConsoleModel with a projectStore writes the real App Group.
+- T-8440 12-13: copy T-8440-idris head 6913e9681c (Pernille's M1/L1-L3 fixed: Discard checks sent text edited-then-original; tearDown XCTFails on list error but still cleans). J-...0722-...305371 green 13/0, 76=76. Needs re-review + land; 8 suspects unfixed. Lesson: a ConsoleModel with a projectStore writes the real App Group.
+
+- T-8129 12-13: copy T-8129-idris head 9851ca01e4 (Count App Open, counts file, Use/Forget counts, docs). Runner J-...0818-...403842 green 77/0; 4.33 ms a count. Seen test built only (--here exit 75, 0% idle). Owed: seen run + PNGs, review, land. Lesson: a test layout of 60 apps needs 3 pages (grid 4x6).
 
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-8088 12-13: e5f5027bdb (tap steps on routes.jsonl, no StoreKit read on premade tap; whole unit green). Timed seen test uncommitted, never run (scratch T-8088-idris/seen-test-timed-shots.patch; mini 0% idle). Next: seen run, commit.
 - T-7356 12-13: testAddWidget lacked the 'Edit Home Screen' menu path; fix in scratch T-7356-idris/addwidget-menu-path.patch, untested (boot gate 75 x4). Run on FCC3968B, commit, jobs.py create.
 {% endraw %}
 

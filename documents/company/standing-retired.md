@@ -148,6 +148,7 @@ Investors' words stay in log/<span title="The worker who reads both graders and 
 - (private) \| 2026-12-09 11:00 PM ET \| update \| by operator \| the 30 MB figure comes from documents/app/widget-python.md (one measured iPhone 15), not the charter
 - (private) \| 2026-12-01 7:48 PM ET \| update \| by (private) \| rewritten by the 2026-12-11 8:33 PM ET ruling
 - typed into a Claude session on the Mac mini (12-13 12:31 AM, premade Builder features) \| 2026-12-13 12:31 AM ET \| update \| by Idris \| a lane_stops rule needs a GitHub link, so the pause is the dispatcher's switch
+- typed into a Claude session on the Mac mini (12-13 12:31 AM, premade Builder features) \| 2026-12-13 12:31 AM ET \| update \| by Idris \| the dispatcher's switch did not pause the lanes' ticks; switched back on
 {% endraw %}
 
 </div>

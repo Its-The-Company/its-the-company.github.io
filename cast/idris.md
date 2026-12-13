@@ -48,12 +48,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; runner (iPhone19,2, iPhone 18 Pro) green J-...1833-...04065b (43); 17e run 7:10-7:18 PM showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
 
+- T-8386 12-13: copy T-8386-idris head 54351064e7 (card "now" clamp + test + docs); runner J-...0330-...20166d green 12/0. Needs review + land.
+
+- T-7973 12-13: copy T-7973-idris ready (Vendor link, editor offline); local run refused 3:59 (0% idle) and 4:30 (boot gap). Runner keeps shots only for failing jobs, so local only. Rerun the xc_run command (scheme PyWidget, 17e, -resultBundlePath) when idle, then export attachments.
+
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-7803 12-12: partial 647de196c2 (iPad two columns, unit + whole target green). iPad UI run red at the chat: Pro bought after pywidget(start:) forgetPro never reached the app; fix setup, rerun on sim T7803 iPad (EEDC44AD), then fold. T-7804 not started.
-- T-4184 12-12 (session 17): L1 comment fixed 528325930b; all 4 steps still blocked (no iOS 18 runtime, T-4494, T-8376 open); whole unit J-...2052-...475197 green (4834). check FAULTs on T-0866 in 2 commits (fold needs rebase). Lesson: background xc_run dies at 10 min; use timeout 3000000.
 - T-8088 12-13 0:00: e5f5027bdb = tap steps on routes.jsonl + no StoreKit read on a premade tap (whole unit J-...2325-...20d3f5 green). Timed seen test still uncommitted, never run (patch: scratch T-8088-idris/seen-test-timed-shots.patch): the mini's CPU gate said 0% idle all night. Next: seen run, then commit test + steps evidence.
+- T-7356 12-13: testAddWidget lacked the 'Edit Home Screen' menu path (press on a widget/icon); fix + PWPRESS logs + keepScreen in scratch T-7356-idris/addwidget-menu-path.patch, untested (boot gate 75 x4, 3:24-4:28 AM). Run on FCC3968B, commit, jobs.py create.
 {% endraw %}
 
 

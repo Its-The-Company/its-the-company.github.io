@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T11:30:30.455689+00:00",
+ "at": "2026-12-13T11:32:42.449873+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-8440 test run logs",
    "model": "opus",
    "started": "2026-12-13T10:13:31.721Z",
-   "seconds": 4618,
+   "seconds": 4750,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[review] T-7986",
    "model": "opus",
    "started": "2026-12-13T11:24:57.946Z",
-   "seconds": 332,
+   "seconds": 464,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[test] T-7460 refresh name test",
    "model": "opus",
    "started": "2026-12-13T11:28:24.457Z",
-   "seconds": 125,
+   "seconds": 257,
    "finished": null,
    "effort": "high"
   }
@@ -143,7 +143,7 @@
   "week_pct": 4.5,
   "usage_pct": 85.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T11:31:00+00:00",
+  "read_at": "2026-12-13T11:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -202,6 +202,7 @@
     "e": "medium",
     "at": "2026-12-13T06:05:03-05:00",
     "n": "Jeremy",
+    "d": 1,
     "src": "plan-b"
    },
    {
@@ -252,7 +253,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T06:31:00-05:00",
+  "at": "2026-12-13T06:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -515,62 +516,62 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T11:30:30Z",
+  "at": "2026-12-13T11:32:42Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797154710455
+    1797154662449
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797159570455
+    1797159582449
    ],
    "T-7354": [
     "mergeq",
     "3rd to merge",
-    1797137010455
+    1797136962449
    ],
    "T-7197": [
     "mergeq",
     "4th to merge",
-    1797145830455
+    1797145842449
    ],
    "T-7355": [
     "mergeq",
     "5th to merge",
-    1797146610455
+    1797146562449
    ],
    "T-7698": [
     "mergeq",
     "6th to merge",
-    1797148710455
+    1797148662449
    ],
    "T-7358": [
     "mergeq",
     "7th to merge",
-    1797152070455
+    1797152022449
    ],
    "T-5462": [
     "mergeq",
     "8th to merge",
-    1797155910455
+    1797155922449
    ],
    "T-8088": [
     "mergeq",
     "9th to merge",
-    1797158670455
+    1797158682449
    ],
    "T-8434": [
     "mergeq",
     "10th to merge",
-    1797158070455
+    1797158082449
    ],
    "T-8424": [
     "mergeq",
     "11th to merge",
-    1797160230455
+    1797160182449
    ],
    "T-8031": [
     "mergetest",
@@ -618,25 +619,15 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T11:30:30Z",
+  "at": "2026-12-13T11:32:42Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 11,
-    "conflicted": 0,
-    "failed": 0,
-    "held": 2,
-    "retry": 0,
-    "parked": 12
+    "inline": 11
    },
    "m": {
     "checking": null,
-    "inline": 112,
-    "conflicted": null,
-    "failed": null,
-    "held": 11451,
-    "retry": null,
-    "parked": 4403
+    "inline": 115
    },
    "cur": [],
    "ld": [
@@ -646,12 +637,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T11:30:09Z",
-    "ld": 3.2,
+    "at": "2026-12-13T11:32:57Z",
+    "ld": 2.74,
     "c": 8,
     "sb": 0,
     "dk": [
-     50.1,
+     50.0,
      228.3
     ],
     "ss": [
@@ -701,15 +692,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T11:30:30+00:00"
+   "at": "2026-12-13T11:32:42+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T11:30:30+00:00"
+   "at": "2026-12-13T11:32:42+00:00"
   }
  },
  "fw": {
-  "at": 1797161396,
+  "at": 1797161518,
   "s": [
    [
     "main",
@@ -1141,12 +1132,12 @@
   "x": [
    "held",
    "T-8129",
-   2820,
+   2822,
    10
   ]
  },
  "ck": {
-  "at": 1797161430,
+  "at": 1797161562,
   "n": 4,
   "j": [
    [
@@ -1162,10 +1153,10 @@
     1797160973
    ],
    [
-    "T-7732",
+    "T-8440",
     2,
     0,
-    1797161366
+    1797161673
    ]
   ],
   "wn": 1
@@ -1257,10 +1248,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "6:31 AM",
+  "at": "6:36 AM",
   "why": "",
-  "at_iso": "2026-12-13T11:31:00+00:00",
+  "at_iso": "2026-12-13T11:36:00+00:00",
   "started": "2:41 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:36 AM ET</p></section>"
  }
 }

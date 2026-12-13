@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T02:07:07.852082+00:00",
+ "at": "2026-12-13T02:10:51.943452+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T02:07:00+00:00",
+  "read_at": "2026-12-13T02:10:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -168,7 +168,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T21:07:00-05:00",
+  "at": "2026-12-12T21:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -398,52 +398,52 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T02:07:07Z",
+  "at": "2026-12-13T02:08:50Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1797124447852
+    1797124490738
    ],
    "T-4186": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797127267852
+    1797127250738
    ],
    "T-6747": [
     "mergeq",
     "3rd to merge",
-    1797124687852
+    1797124670738
    ],
    "T-6756": [
     "mergeq",
     "4th to merge",
-    1797125227852
+    1797125210738
    ],
    "T-6754": [
     "mergeq",
     "5th to merge",
-    1797125347852
+    1797125330738
    ],
    "T-6966": [
     "mergeq",
     "6th to merge",
-    1797126187852
+    1797126170738
    ],
    "T-6981": [
     "mergeq",
     "7th to merge",
-    1797126607852
+    1797126590738
    ],
    "T-7188": [
     "mergeq",
     "8th to merge",
-    1797127087852
+    1797127130738
    ],
    "T-6753": [
     "mergeq",
     "9th to merge",
-    1797124207852
+    1797124250738
    ],
    "T-4184": [
     "mergetest",
@@ -451,9 +451,14 @@
     null
    ],
    "T-7465": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-8088": [
     "merged",
-    "on main 9:00 PM ET",
-    1797127205000,
+    "on main 9:01 PM ET",
+    1797127301000,
     "Idris"
    ]
   },
@@ -468,7 +473,8 @@
    "T-7188": "Fix the failed MacBook job for AddWidgetTests",
    "T-6753": "Fix the failed MacBook job for CompletionUITests",
    "T-4184": "A person's own script becomes a Home Screen widget",
-   "T-7465": "Redesign the Projects page with previews, folders and..."
+   "T-7465": "Redesign the Projects page with previews, folders and...",
+   "T-8088": "Run the dice taps in the widget on iOS 27"
   },
   "wk": {
    "T-4477": "Idris",
@@ -482,6 +488,7 @@
    "T-6753": "Operator",
    "T-4184": "Idris",
    "T-7465": "Maren",
+   "T-8088": "Idris",
    "T-6596": "Operator",
    "T-7519": "Idris",
    "T-8136": "Odalys",
@@ -497,7 +504,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T02:07:07Z",
+  "at": "2026-12-13T02:08:50Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -509,13 +516,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 6,
-    "inline": 39,
+    "checking": 8,
+    "inline": 41,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 9125
+    "parked": 9126
    },
    "cur": [
     [
@@ -524,7 +531,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     6
+     8
     ]
    ],
    "ld": [
@@ -534,19 +541,21 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T02:06:20Z",
-    "ld": 2.86,
+    "at": "2026-12-13T02:09:22Z",
+    "ld": 5.6,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     17.8,
+     22.5,
      228.3
     ],
     "ss": [
      109.1,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
     "at": "2026-12-13T02:05:54Z",
@@ -591,15 +600,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T02:07:07+00:00"
+   "at": "2026-12-13T02:10:51+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-13T02:07:07+00:00"
+   "at": "2026-12-13T02:08:50+00:00"
   }
  },
  "fw": {
-  "at": 1797127554,
+  "at": 1797127839,
   "s": [
    [
     "main",
@@ -615,6 +624,24 @@
     "T-8129",
     "held",
     1796992173,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8088/Idris",
+    "building",
+    1797127642,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-7465",
+    "building",
+    1797127613,
     [],
     0,
     0
@@ -657,7 +684,7 @@
   ],
   "mh": [
    1,
-   1797115251,
+   1797127620,
    0
   ],
   "pr": 1,
@@ -1043,7 +1070,7 @@
   "x": [
    "held",
    "T-8129",
-   2256,
+   2261,
    4
   ]
  },
@@ -1104,21 +1131,10 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-13T02:03:46Z",
-  "seconds": 175.0
+  "sent": "2026-12-13T02:00:22Z",
+  "seconds": 427.0
  },
- "inbox": [
-  {
-   "id": "c7664043206",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "approve"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1135,10 +1151,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "9:07 PM",
+  "at": "9:10 PM",
   "why": "",
-  "at_iso": "2026-12-13T02:07:00+00:00",
+  "at_iso": "2026-12-13T02:10:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:10 PM ET</p></section>"
  }
 }

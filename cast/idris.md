@@ -46,16 +46,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
-- T-8111 12-11: copy T-4183-idris head 5e6dc0d2d4 (review L3: Setup + EditorPreview say Words.size); ProjectSetupUITests green J-...1706-...094f9a (6). Needs re-review. Open for Maren: Gallery/Project card keep "Circular" (GalleryPager.name). 17e shot owed.
 - T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; runner (iPhone19,2, iPhone 18 Pro) green J-...1833-...04065b (43); 17e run 7:10-7:18 PM showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
 
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-4286 12-12: 2ffe1f9329 passed Pernille's re-review (2 Lows, fixed in the next T-4286 doc commit: log line once per process, editor route untried not absent). #300 c7659867268 overstates 'no way yet': correct it. Needs landing.
-- T-6229 12-12: ce9bcbc117 docs: trap proven (runs 160814/162301). Needs review. Lesson: a manual simctl boot counts in the 45-min boot gap.
-- T-4186 12-12 (a3): T-4281 Pernille PASS (b0b6e2a0bc); PNGs in ops/evidence/T-4281 (app glyph reads as a checkbox; waits Maren words). T-7785: UI half done on FCC3968B; whole-unit pair needs a boot slot. Lesson: a --here pair's 2nd run waits up to 45 min on the boot gate (Sim shut after each run): start the 1st by T-75 min.
 - T-6596 12-12: ShellUITests widget-link test now waits on Sun's sheet (T-6331), reads the tab after Done; MacBook J-...1834-...3729b7 green, whole unit J-...1839-...55ff62 green (4834). Needs review. Lesson: xc_run needs -scheme PyWidget -destination; uncommitted paths need --local/--here.
+- T-4183 12-12 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b): T-8111 shot 65b5bc36bb, T-4468 Distance PNG a33f186199 (partial). Units fault = T-8372; T-8375 my dup (note queued in lane outbox). Pernille PASS b4a5435562; handoff Lows fixed. Lesson: search the board via main's ops/board.md, never the lane copy.
+- T-4186 12-12 (a3): T-4281 Pernille PASS (b0b6e2a0bc); PNGs in ops/evidence/T-4281 (app glyph reads as a checkbox; waits Maren words). T-7785: UI half done on FCC3968B; whole-unit pair needs a boot slot. Lesson: a --here pair's 2nd run waits up to 45 min on the boot gate (Sim shut after each run): start the 1st by T-75 min. 12-12 eve: 6 tries 5:34-6:02 PM all exit 75 (gate, CPU, lane b on FCC3968B); any lane's boot restarts the gate, so the pair needs a kept-booted Sim or own id (111bf5b6b9). Give xc_run's background job a long timeout (default 600 s killed mine).
 {% endraw %}
 
 

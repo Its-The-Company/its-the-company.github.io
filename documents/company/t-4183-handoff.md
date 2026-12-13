@@ -5,12 +5,58 @@ section: "documents"
 description: "The 12-10 7:45 PM note is replaced. Since then both T-4468 Page slices are on main: e0e4841eb1 (= d22fd84e9e, one preview at a time) and 468b67ce96 (= 26e3bbfe80, Pernille&#x27;s review fix). No phone proof gates T-4183&#x27;s\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4183-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/T-4183-handoff.md</code></span></div><h1>T-4183 handoff</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 52 · Sat Dec 12</span><span><code>ops/plans/T-4183-handoff.md</code></span></div><h1>T-4183 handoff</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session 12-12 6:30-6:40 PM: T-4468's Distance shot committed (partial); nothing else buildable
+
+- a33f186199 (partial, no Plain/Evidence/ws): pywidget/app-guide-shots/t4468-4-distance-setup.png, byte copy of the
+  6:04 PM attachment (1170x2532): Setup with Lisbon, widget "TO LISBON 1,618 km South of you, as of 6:04 PM".
+  `plan T-4183 T-4468` named only the host suites: 7742 tests / 0 failed on both interpreters (3.9.6, 3.13.18).
+  No Xcode run (the plan names none for a PNG); nothing waits on a test slot.
+- Pernille's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> on 46501714ba is given (0e07a4ac1f, 6:24 PM; pywidget/docs/reviews/t4183-1df22cde-pernille.md):
+  the no-time path storing the young system fix it serves is acceptable. The finishing commit cites it; not owed.
+- Still owed for T-4468's finishing commit: GitHub's 12-10 red still unexplained (its test now keeps
+  t4468-github-unsaved); the coordinator's call on T-4468's several partial commits (one step, one commit); then the
+  commit with Plain:, Evidence:, ws:.
+- The Units fault (Miles highlighted, widget km; distance.json default "device" not in metric/imperial) is on the
+  board as T-8372 (owner Idris, part of T-4183). I added T-8375 by mistake (I had searched the worktree's stale
+  ops/board.md, not the board on main). The note "duplicate of T-8372" for T-8375 is queued, not yet on main's
+  board: it is a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> record (ops/lane-outbox/b-1797118809880715000-68060.json) until the outbox drains; check
+  T-8375's line on main then. Lesson: search the board through tools/board.py or main's ops/board.md, never the
+  lane's copy.
+- a33f186199's message misquotes the spoken words (no comma after "you"); it cannot be amended. The exact words are
+  "Lisbon, 1,618 kilometers, south of you, as of 6:04 PM" (Pernille's review b4a5435562).
+- Not built, by the recorded decisions (rule 9): T-6820 (Evan's pick A, #325 c7360113379); T-6822, T-6823, T-6824
+  (T-7105 retired WidgetScreen.swift; notes 12-03, 12-04); T-7206 (overtaken by T-7105, its 12-06 note).
+
+## Session 12-12 4:36-6:25 PM: T-8111 finished (1df22cde39), T-4468's Distance shot taken, not committed
+
+- One 17e run (--here, ops/runs/xcodebuild-20261212-180214.log, bundle ops/runs/t4183-shots-1212.xcresult,
+  attachments in scratch T-4183-idris/shots1212): ProjectSetupUITests.testGetFromGalleryThenSetUpInTheBuilderAndSee...
+  and PremadePageUITests.testDistanceTakesAPlaceOnSetup, 2 executed, 0 failures. Build ops/runs/xcodebuild-20261212-163710.log.
+  The Mac mini's gates (45-min boot, 0% idle) held the run from 4:38 PM to 6:02 PM.
+- T-8111: the open size menu (seven names whole, divider before the Lock Screen sizes) committed as
+  pywidget/app-guide-shots/t8111-size-menu-17e.png. builder.md already names the sizes (lines 120-121); not changed.
+- T-4468: the Distance shot is taken (test green, spoken words "Lisbon, 1,618 kilometers, south of you, as of 6:04 PM")
+  but NOT committed: `check` said MERGE POINT: yes (106 minutes) right after T-8111's commit. The PNG (1170x2532) is
+  in scratch T-4183-idris/shots1212/988FE0EA-C830-4BDF-880E-A839D9375D47.png and in the bundle above. Next session:
+  copy it to pywidget/app-guide-shots/t4468-4-distance-setup.png, run `plan T-4183 T-4468`, commit it as
+  "T-4468 Idris: ... (partial)" with no Plain/Evidence/ws. Then only Pernille's ruling on 46501714ba (the no-time
+  path stores the fix it serves) is left of what that commit owed (since given in 0e07a4ac1f: acceptable). GitHub's 12-10 red is still
+  unexplained; its test now keeps t4468-github-unsaved and names the cause if it recurs. One-step-one-commit: T-4468 now
+  has several partial commits on main; the coordinator decides on the finishing commit.
+- Seen, not fixed (new line needed): on the Distance shot, Units shows Miles highlighted while the widget says km.
+  distance.json's units default is "device", which is not one of its options (metric, imperial); distance.py reads
+  store.get("units", "metric"). Check what the choice row shows for a value outside its options.
+- Not built, by the recorded decisions (rule 9): T-6820 (Evan's pick A), T-6822/T-6823/T-6824 (T-7105 retired
+  WidgetScreen.swift), T-7206 (overtaken by T-7105). T-5708 held on #462.
+
+# T-4183 handoff (Idris, 2026-12-11 ~5:50 AM ET, copy T-4183-idris/wt)
+
 ## Session 12-11 3:55-5:50 AM: Pernille's M fixed, Distance still open, the other steps not built
 
 - T-4468 (partial): Pernille's M (record 402d9f1a4b) fixed: the GitHub test waits for the file inline, so an unsaved Return

@@ -80,6 +80,19 @@ mini is busy (T-7600); the quiet way through (load5 under 10, 60% idle) did not 
 the whole target passed on the runner at HEAD (J-20261212-1545-land-chk-a5ab71-3-15ae0d, 4834, 0 failures), not on
 the same Simulator. Next: start the pair 75 minutes before a session's last run, or ask Odalys whether xc.sh can keep
 the Simulator booted between two runs of one task.
+
+## 2026-12-12 (Idris, T-4186 session, 5:32-6:05 PM ET): the pair could not start
+
+No code change. EditorThemeMakerUITests `--here` on FCC3968B was asked six times and refused each time (exit 75,
+nothing ran): 5:34 PM the boot gate (a Simulator booted on the mini 40 min before); 5:41 PM, 5:47 PM, 5:52 PM, 5:57 PM the
+mini's CPU 0% idle (load 15-27 1-min, no Simulator daemons; the busiest processes at 6:03 PM were agent sessions and git); 6:02 PM another <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>'s
+xc.sh Simulator run at the Xcode lock (lane b, its destination the iPhone 17e by name; FCC3968B was the one booted).
+The boot gap is kept for the whole mini (tools/xc_route.py BOOT_GAP_S: "a Simulator was booted on the Mac mini N min
+ago"), so any lane's boot restarts it, and xc.sh shuts what a run booted (T-1014). While the mini stays busy and other
+lanes boot, the pair's second run waits 45 minutes after the first, and with lane b's 6:01 PM boot the pair would not end
+before this session's 7:30 PM reply. A quiet mini (load5 under 10, 60% idle: T-7600) lets a boot through inside the gap,
+so the pair fits in a quiet window. Next: try it then, or ask Odalys whether xc.sh can keep the Simulator booted between
+two runs of one task, or whether this check may use a Simulator id of its own.
 {% endraw %}
 
 </div>

@@ -155,6 +155,23 @@ in light and dark, but the light and dark PNGs are still unviewed. Review: pywid
   3. Not the strip's: in light, the Builder's Small preview of "Coded" draws no card edge (white on the white page);
      in dark the card shows.
   Still owed: Maren's words (item 1), then the shots again with them; item 3's fact row.
+
+## 2026-12-12 evening (Idris, T-4186 session, from 6:30 PM ET): item 3's fact row, and a reason that contradicted itself
+
+- Item 3 in code, with the DRAFT words: the run detail (WidgetActivityView) shows a "Why" fact under "Ran in" for an
+  app-lane run of a widget whose row carries `lane_reason` (RunLogRecorder.row writes it from `lane-moved`, T-4280).
+  The words are the strip's (`LaneReadout.why(row)` -> `Words.reason`), so Maren's copy changes both places at once.
+  No figure stands in it: the row's figures are the app's run, not the widget's run that moved it, and they show as
+  the detail's own "Took" and "Memory peak" facts.
+- Found by reading, fixed: after a move the strip's figures may be the app's own runs ("estimated in the app"), and
+  `Words.reason` put them in the reason whether or not they bore it out: a widget moved for time whose app runs take
+  0.9 s read "Took 0.9 s, the widget allows 2.0". Now a figure stands in the memory or time reason only when it is
+  over (`overMemory`, `overTime`); otherwise the reason's figureless words.
+- Tests: `LaneReadoutTests.testAFigureThatDoesNotBearTheMoveOutIsLeftOut`, `testTheRunDetailSaysWhyAnAppRunRanThere`.
+  No UI check of the "Why" fact yet: LaneReadoutSeed's app rows carry no `lane_reason` (the real recorder adds it).
+
+Left: Maren's words (item 1, still DRAFT, now also the "Why" label); the PNGs again with them; the stand-alone editor
+shows no strip. Needs Pernille's review (app code).
 {% endraw %}
 
 </div>

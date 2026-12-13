@@ -48,7 +48,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Review lesson (T-5449, 11-21): a prompt that points to work.md brings in each step it names; check each one against the new mode (run_loop_failing's 'fix', the retired report session).
 - T-5644 (11-23): a slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
-- T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it). #325 c7582977397.
+- T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it).
+- T-8361 (12-12): ruled a killed premade <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> once per new build (ADR-007 6a); code T-8399 Idris.
 - T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
 {% endraw %}
 

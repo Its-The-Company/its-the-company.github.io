@@ -111,7 +111,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 | | A hand-written view as a block | idea |
 | | Sharing by file, with app-made pictures | being built |
 | | Pictures or video the sender made, as a shared file's preview | ruled out |
-| | The iPad's two columns | idea |
+| | The iPad's two columns | being built |
 | Pages | A project's own Page, opened full screen | works in the Simulator |
 | | Editing Pages in the Builder | idea |
 | | The premades' settings screens as Pages | ruled out |
@@ -119,7 +119,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 </div>
 
 
-62 entries: **works in the Simulator** 33, **being built** 9, **idea** 10, **ruled out** 10, **seen on a phone** 0.
+62 entries: **works in the Simulator** 33, **being built** 10, **idea** 9, **ruled out** 10, **seen on a phone** 0.
 
 ## Making a project
 
@@ -819,11 +819,22 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ### The iPad's two columns
 
-- **What it holds:** on iPad, palette and layers on the left, the widget in the middle, style on the right; the chat
-  over the list's column.
-- **Solutions considered:** Maren's frames 1 and 2 (ADR-008 section 8) and frame 13 of the layout mockups.
-- **Status:** **idea.** On iPad the Builder is the phone's layout until this line starts.
-- **Evidence:** ADR-008 section 8; documents/app/builder.md.
+- **What it holds:** on iPad, editing in two columns: the stage, its tool row and Edit with AI on the left; Layers \|
+  Code and the list on the right, with the chat over that column only; the divider is the preview's handle (drag to
+  widen or narrow, past the fold line to fold the preview to one line).
+- **Solutions considered:** Maren's frames 1 and 2 (ADR-008 section 8: palette, widget and style in three columns);
+  frame 13 of the layout mockups (two columns, the one built by T-7803, since the second layout's list holds the style).
+- **How it was tested:** pure rules in `BuilderColumnsTests` on the runner's iPhone Simulator, 7 tests green (when
+  the columns apply, frame 13's share and limits, where the divider settles or folds, VoiceOver's steps, the stage's
+  height; J-20261212-1751-land-chk-a5ab71-1-05231e), and the whole unit target green with it
+  (J-20261212-1756-land-chk-a5ab71-1-18c89e). `BuilderColumnsUITests` is written for an iPad in landscape and has not
+  ran there once on 12-12: the columns, the divider's share and its widening, and Code keeping the columns passed; it
+  stopped at the chat (the Pro screen showed, a setup fault), so the chat and the fold are unseen.
+- **Odds:** good for the layout rules; the look against frame 13 and the chat over the right column are unproven until
+  an iPad run.
+- **Status:** **being built.** The two columns are in the app (T-7803, partial); the seen check on an iPad in
+  landscape is owed.
+- **Evidence:** documents/app/builder-blocks.md, "The iPad's two columns"; ADR-008 section 8.
 - **Board lines:** T-7803.
 
 ## Pages
@@ -860,7 +871,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ## Tally
 
-62 entries: **works in the Simulator** 33, **being built** 9, **idea** 10, **ruled out** 10, **seen on a phone** 0.
+62 entries: **works in the Simulator** 33, **being built** 10, **idea** 9, **ruled out** 10, **seen on a phone** 0.
 
 ## Sources
 

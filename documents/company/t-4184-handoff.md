@@ -76,10 +76,10 @@ Test and docs only; no app code changed.
 
 ## Left
 
-- T-0866's rest (Maren's st.main and con.refresh.fail are in, session 14): `st.main`'s Widget-row form (a tap opens
-  the file at the import); `con.part.notsent` (still DRAFT C51); the refusal clock on a placed widget, not seen on the
-  Simulator (needs a person, a phone or the runner); Maren to rule on Ines's "Fix the cause" Low. Where the row's warning sits is now T-8376
-  (Maren); T-0866 needs it.
+- T-0866's rest: `con.part.notsent` (still DRAFT C51); the refusal clock on a placed widget, not seen on the
+  Simulator (needs a person, a phone or the runner); Maren to rule on Ines's "Fix the cause" Low. `st.main`'s row form
+  is built (sessions 18-19); its look in PNGs is owed: the runner returns no PNGs, so the seen shots of
+  testAWidgetThatImportsMainSaysSoOnItsRowAndTheLineOpensTheImport need a local run with T7544_SHOTS set, for Maren.
 - Pernille's session-14 Lows L1-L3: done in session 15 (below); her once-per-merge review passed (record 5304e62eab).
 - Her session-15 Low (copy-card-pending.md: Idris's update inside Maren's paragraph): done in session 16 (below).
 - Session 13's two mutants each red alone: done in session 16 (below).
@@ -90,12 +90,9 @@ Test and docs only; no app code changed.
 
 ## Next
 
-T-0866 stays open (partial) and now waits on T-8376 (Maren: where the stale-import warning sits on a widget card or its
-Last runs row; T-0866's Links say `needs T-8376`, so the packet gives 0 steps until it merges). When it has: the row form
-(session 15's list, still true): `ProjectSetupModel` runs `WidgetScriptSave.mainImport` for each widget output on reload,
-the line drawn with the warn glyph (11.11's a11y) where Maren says, a tap routed as `.fileLine(file, line:)`
-(WidgetTapRouting.swift:229, AppShell's `openAt`), a test, and the look. Then the blocked steps as their blockers clear
-(T-0678, T-4280, T-1882, T-2021: see Left).
+T-0866 stays open (partial). `st.main`'s row form is in (session 18, taken in by session 19). Left for the line: the seen PNGs of the row and
+badge at Large and AX5 (a local --here run with T7544_SHOTS set), `con.part.notsent` once C51 clears, and the refusal
+clock on a placed widget. Then the blocked steps as their blockers clear (T-0678, T-4280, T-1882, T-2021: see Left).
 
 ## Session 15 (personal/b2, 2026-12-12 ~4:25 PM ET, from main at e2632eb11d)
 
@@ -170,6 +167,75 @@ No step finished; no step's code built. Each blocker re-checked against today's 
   (The first whole-target run's job still finished: xc_run reads an identical queued request.)
 
 Left and Next: as in "Left" above; T-0866 waits on T-8376; the four blocked steps as their blockers clear.
+
+## Session 18 (personal/b2, 2026-12-13 ~12:33-2:05 AM ET, from a610829664, Maren's T-8376)
+
+Stopped before it landed: its commits bcf489c1e6 (the build), 58b55dfc78 (this note) and Pernille's passed review
+b25383af22/f47bb717f8 sit on <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/b2/20261213-023245-23907. Session 19 took the build in by path (see below).
+
+- T-0866 (partial slice): `st.main`'s row form, as spec 11.4 (T-8376) says. `ProjectSetupModel.reload` reads each
+  widget's sent folder (widgets/<key>/) with `WidgetScriptSave.mainImport` (the widget's own file named by its view)
+  off the main actor, as the last runs are (`readMainImports`, superseded by a newer reload; `mainImportsLoaded` for
+  tests), into `mainImports`; a reload that finds none clears it. `ProjectLastRunsRow` is a VStack: the runs button as
+  it was (its `project.runs.<output>` id moved onto it), then, with an import, a hairline and the warning button
+  (`project.main.<output>`; exclamationmark.triangle.fill in statusWarning, Footnote medium, label "[title], [st.main]",
+  value "[path], line [n]", no hint). The card gets `ProjectMainImportBadge` (fixed 24 pt, hidden from VoiceOver) at
+  the preview's top trailing corner and the words at the end of its label. The tap: `mainImportDestination(for:)` gives
+  `.fileLine(project/<path>, line:)`; ProjectsView's `openLine` asks Pro's gate, then `ConsoleModel.openAt`, then
+  `done()`. Seed PW_SEED_MAIN_IMPORT (Debug) for the UI test. documents/app/project-save.md says it.
+- Tests: ProjectLastRunsTests testAWidgetThatImportsMainGetsTheRowsWarningAndItsTapOpensTheImport (sibling, own file
+  by its view, cleared on reload) and testTheWarningReadsTheApprovedWords; UI
+  testAWidgetThatImportsMainSaysSoOnItsRowAndTheLineOpensTheImport (label, value, card label, runs still open
+  Activity, the line opens helper.py in the editor). Red with `readMainImports()` left out of reload (mutant, not
+  committed): J-20261213-0046-land-chk-a5ab71-1-50336d, the sibling assertion, 4 failures.
+- Checks: build + the touched classes (ProjectLastRunsTests, ProjectPartsTests, ProjectShareTests; the runner narrowed
+  the build ask, T-7531) J-20261213-0041-land-chk-a5ab71-1-290be5 (48, 0 failures); the plan's 9-class unit ask was
+  answered from that same job, so WidgetScriptSaveTests etc. ran only in the whole run. UI ProjectLastRunsUITests +
+  ProjectsUITests + AddWidgetTests J-20261213-0051-land-chk-a5ab71-1-22482d (13, 1 skipped, 0 failures). Whole
+  PyWidgetTests target (XC_WHOLE_TARGET=1) J-20261213-0113-land-chk-a5ab71-2-123580 (4845 executed, 5 skipped, 0
+  failures). Maren's step: the whole target at a6108296 passed in J-20261213-0012-land-chk-a5ab71-1-169d93 (4843, 4
+  skipped, 0 failures; xc_run read it for this session's first build ask).
+- Host suites NOT run: host_keep waited in heavy_slot's queue 12:41-1:31 AM and 1:33-1:59 AM and never got a slot (load
+  ~20-30, a dozen waiters); stopped at MERGE POINT: yes. The merge's landcheck runs them; owed before landing.
+- Steps 3-5 not started, blockers re-checked at ~00:50: T-0678, only iOS 26.0 and 27.0 runtimes and no new ruling in
+  log/rulings.md or log/decisions.md; T-4280, T-4494 still open on main's board; T-1882, waits on T-0678.
+
+## Session 19 (personal/b2, 2026-12-13 ~3:29-5:28 AM ET, from main at 3cc1c73f70 with Maren's T-8376 345bef32ee)
+
+- Step 1, T-8376, is Maren's 345bef32ee on this branch (her own a610829664 restored by path; spec.md's base unchanged).
+- T-0866 (partial slice, one commit): session 18's bcf489c1e6 taken in by path (its five files unchanged on HEAD since
+  its base 91218f48cd, so it held as built), plus Pernille's three Lows from her passed review b25383af22:
+  - L1: the seed now also writes Tide chart's sent folder (a helper importing json, not main), and the UI test waits
+    for Tide chart's row before saying it has no warning, so that check is no longer met by a missing folder.
+  - L2: the UI test launches with `-ui-editor-probe` and waits for `sel=6` (line 2's start in "x = 1\nimport main").
+  - L3: documents/app/project-save.md's date and sources (ProjectSetup.swift, both test files).
+  - Host red found and fixed: privacy's PICKED_CEILING 67 -> 68. The unit diff of scope_units against 345bef32ee is
+    exactly ProjectsView.swift `openLine` (reached from the files list as openFileInEditor is; calls no listed API).
+    widgets was red once in the same host run under load 62 and passed alone (1096 tests).
+- Checks: build + touched classes J-20261213-0337-land-chk-a5ab71-4-591b56 (48, 0 failures) and, at the final Swift,
+  J-20261213-0402-land-chk-a5ab71-2-096412 (48, 0 failures; the plan's 9-class ask was answered from it). UI
+  ProjectLastRunsUITests + ProjectsUITests + AddWidgetTests J-20261213-0409-land-chk-a5ab71-2-379b79 (13, 1 skipped,
+  0 failures; the new test passed with the L1/L2 checks). Whole PyWidgetTests (XC_WHOLE_TARGET=1 on a build ask; a
+  test-without-building ask is answered from the last build job) J-20261213-0412-land-chk-a5ab71-3-1680c8 (4845
+  executed, 5 skipped, 0 failures), WidgetScriptSaveTests in it. Host at the Swift before the ceiling edit: 47 of 50
+  suite runs passed (privacy red both, widgets once on 3.9 at load 62, then 1096/0 alone); after the edit
+  test_user_granted_files 13/0 on 3.9 and 3.15. The full host run at the commit's content (b4ef327b3c) waited for a
+  heavy slot from 4:45 AM past the session and was stopped: owed before landing (the landcheck runs it).
+- Steps 3-5 re-checked ~3:40 AM, none cleared, no commit: T-0678, still only iOS 26.0 and 27.0 runtimes and no ruling on
+  app-side taps; T-4280, T-4494 still open on the board; T-1882, waits on T-0678. log/rulings.md's four new rulings
+  (12-13 12:29-12:45 AM) are about the Builder sessions; log/decisions.md has nothing new since 12-12 9:30 PM.
+
+## Pernille's review (session 19)
+
+Pernille, 2026-12-13 ~05:4x ET, b4ef327b3c with 345bef32ee and 25c4c9f2ff: pass, nothing High or Medium. Spec 11.4
+items 1-6 met; `st.main` matches copy-card-pending.md:173 byte for byte; her L1-L3 on bcf489c1e6 are met; the
+PICKED_CEILING 67 -> 68 is exactly ProjectsView.swift `openLine` (scope_units rerun at 345bef32ee and HEAD); the Swift
+blobs of jobs 0402, 0409 and 0412 equal HEAD's. Her Lows, for the next session:
+- L1 ProjectSetup.swift:266-268,281: no test pins that a newer reload supersedes or cancels the `mainImports` read, or
+  the repeated-output dedupe (`lastRuns` has testASupersededReadIsCancelled; this read has no counterpart).
+- L2 ProjectSetup.swift:485-488: deleting `ProjectMainImportBadge` from the card fails no test (its PNGs are owed).
+- L3 ProjectSetup.swift:1082: the seed's `else { continue }` skips Tide chart's folder silently, so
+  ProjectLastRunsUITests.swift:98 would pass on a missing folder again; a failed seed should be loud.
 {% endraw %}
 
 </div>

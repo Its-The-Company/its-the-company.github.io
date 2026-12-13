@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T17:19:02.812246+00:00",
+ "at": "2026-12-13T17:20:52.462308+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -42,7 +42,7 @@
    "task": "[build] T-7748 Home Screen grid table",
    "model": "opus",
    "started": "2026-12-13T16:37:30.244Z",
-   "seconds": 2492,
+   "seconds": 2602,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[build] T-7732 clear removed widget files",
    "model": "opus",
    "started": "2026-12-13T17:17:08.324Z",
-   "seconds": 114,
+   "seconds": 224,
    "finished": null,
    "effort": "high"
   }
@@ -251,14 +251,6 @@
    "effort": "high"
   },
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, from Investor an Investor c7643056026 (10:07...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
@@ -270,6 +262,14 @@
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P1, from T-8301 (put down 12-13 3:5x AM by...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P0, Investor an Investor c7609328104 (10:59 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -316,13 +316,6 @@
   ],
   "src": "plan",
   "open": [
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Let every account work on one feature at once",
-    "s": "next",
-    "o": "c"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -383,9 +376,20 @@
     "t": "Open a link from any Builder layer",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Show a Builder time in another place's time zone",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
+   {
+    "w": "Odalys",
+    "t": "Every account can now be given a different step of the same feature main is working on, and the...",
+    "at": "2026-12-13T12:19:00-05:00"
+   },
    {
     "w": "Idris+operator",
     "t": "The redesigned Projects page was seen on the iPhone 17e Simulator: each project's drawings...",
@@ -394,11 +398,6 @@
    {
     "w": "Idris",
     "t": "While the Builder is on, a widget's compiled code and design file now open read-only, with a...",
-    "at": "2026-12-13T11:35:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The Builder's Code tab now opens on a list of the project's files in three groups, compiled...",
     "at": "2026-12-13T11:35:00-05:00"
    }
   ],
@@ -409,8 +408,12 @@
    "you": 6
   },
   "fin": {
-   "n": 9,
+   "n": 10,
    "rows": [
+    [
+     "T-8284",
+     "Let every account work on..."
+    ],
     [
      "T-7465",
      "Redesign the Projects page..."
@@ -430,10 +433,6 @@
     [
      "T-8376",
      "Place the stale-import..."
-    ],
-    [
-     "T-7189",
-     "Fix the failed MacBook job..."
     ]
    ]
   }
@@ -477,82 +476,77 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T17:19:02Z",
+  "at": "2026-12-13T17:20:52Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797173522812
+    1797173512462
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797179762812
+    1797179752462
    ],
    "T-8424": [
     "mergeq",
     "3rd to merge",
-    1797160202812
+    1797160192462
    ],
    "T-4185": [
     "mergeq",
     "4th to merge",
-    1797163862812
+    1797163852462
    ],
    "T-6869": [
     "mergeq",
     "5th to merge",
-    1797165542812
+    1797165532462
    ],
    "T-8227": [
     "mergeq",
     "6th to merge",
-    1797168302812
+    1797168292462
    ],
    "T-8148": [
     "mergeq",
     "7th to merge",
-    1797168542812
+    1797168592462
    ],
    "T-8151": [
     "mergeq",
     "8th to merge",
-    1797169082812
+    1797169072462
    ],
    "T-8002": [
     "mergeq",
     "9th to merge",
-    1797173822812
+    1797173872462
    ],
    "T-7698": [
     "mergeq",
     "10th to merge",
-    1797175382812
+    1797175432462
    ],
    "T-8434": [
     "mergeq",
     "11th to merge",
-    1797175742812
+    1797175732462
    ],
    "T-7623": [
     "mergeq",
     "12th to merge",
-    1797177662812
-   ],
-   "T-8284": [
-    "mergeq",
-    "13th to merge",
-    1797180722812
+    1797177652462
    ],
    "T-4193": [
     "mergeq",
-    "14th to merge",
-    1797182342812
+    "13th to merge",
+    1797182392462
    ],
    "T-7749": [
     "mergeq",
-    "15th to merge",
-    1797181382812
+    "14th to merge",
+    1797181372462
    ],
    "T-7718": [
     "mergetest",
@@ -573,7 +567,6 @@
    "T-7698": "Decide how Overlap clocks makes room for extra large",
    "T-8434": "Speak Overlap clocks in one 12- or 24-hour format",
    "T-7623": "Fix the failed MacBook job for AddWidgetTests",
-   "T-8284": "Let every account work on one feature at once",
    "T-4193": "TestFlight builds and the App Store page are ready",
    "T-7749": "Fix the failed MacBook job for AIEditApplyUITests",
    "T-7718": "Keep the layout screen title whole"
@@ -591,10 +584,10 @@
    "T-7698": "Ines",
    "T-8434": "Pernille",
    "T-7623": "Operator",
-   "T-8284": "Odalys",
    "T-4193": "Idris",
    "T-7749": "Operator",
    "T-7718": "Idris",
+   "T-8284": "Odalys",
    "T-7465": "Maren",
    "T-8260": "Idris",
    "T-8261": "Idris",
@@ -607,11 +600,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T17:19:02Z",
+  "at": "2026-12-13T17:20:52Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 14,
+    "inline": 13,
     "conflicted": 0,
     "failed": 1,
     "held": 2,
@@ -620,12 +613,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 129,
+    "inline": 143,
     "conflicted": null,
-    "failed": 280,
-    "held": 11799,
+    "failed": 282,
+    "held": 11801,
     "retry": null,
-    "parked": 7917
+    "parked": 7919
    },
    "cur": [],
    "ld": [
@@ -635,12 +628,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T17:19:03Z",
-    "ld": 5.93,
+    "at": "2026-12-13T17:20:25Z",
+    "ld": 5.16,
     "c": 8,
     "sb": 0,
     "dk": [
-     45.8,
+     43.2,
      228.3
     ],
     "ss": [
@@ -692,11 +685,11 @@
      "open": true
     }
    },
-   "at": "2026-12-13T17:19:02+00:00"
+   "at": "2026-12-13T17:20:52+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-13T17:19:02+00:00"
+   "at": "2026-12-13T17:20:52+00:00"
   }
  },
  "fw": {
@@ -1265,7 +1258,7 @@
   ]
  },
  "ck": {
-  "at": 1797182342,
+  "at": 1797182452,
   "n": 4,
   "j": [
    [

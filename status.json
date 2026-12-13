@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-13T08:25:35.706680+00:00",
+ "at": "2026-12-13T08:31:00.911583+00:00",
  "session": {
   "active": true,
-  "kind": "audit",
-  "started": "2026-12-13T03:04:52-05:00",
+  "kind": "coord",
+  "started": "2026-12-13T02:41:04-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -27,63 +27,58 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
-   "name": "general-purpose",
-   "task": "[plan] audit reader 3 of 3",
+   "name": "idris",
+   "task": "[build] T-8399 lift killed premade",
    "model": "opus",
-   "started": "2026-12-13T08:05:59.337Z",
-   "seconds": null,
-   "finished": "2026-12-13T08:22:36.441000+00:00"
+   "started": "2026-12-13T07:45:28.446Z",
+   "seconds": 2732,
+   "finished": null,
+   "effort": "medium"
   },
   {
-   "name": "general-purpose",
-   "task": "[plan] audit reader 2 of 3",
+   "name": "idris",
+   "task": "[build] T-8386 project card now",
    "model": "opus",
-   "started": "2026-12-13T08:05:51.839Z",
-   "seconds": null,
-   "finished": "2026-12-13T08:21:55.023000+00:00"
+   "started": "2026-12-13T07:45:38.787Z",
+   "seconds": 2722,
+   "finished": null,
+   "effort": "high"
   },
   {
-   "name": "general-purpose",
-   "task": "[plan] audit reader 1 of 3",
+   "name": "idris",
+   "task": "[build] T-7598 Day progress XL seen",
    "model": "opus",
-   "started": "2026-12-13T08:05:44.285Z",
-   "seconds": null,
-   "finished": "2026-12-13T08:21:23.814000+00:00"
-  },
-  {
-   "name": "general-purpose",
-   "task": "[audit] audit reader 3 of 3",
-   "model": "opus",
-   "started": "2026-12-13T08:05:32.438Z",
-   "seconds": null,
-   "finished": "2026-12-13T08:05:32.511Z"
+   "started": "2026-12-13T07:45:51.394Z",
+   "seconds": 2709,
+   "finished": null,
+   "effort": "high"
   }
  ],
+ "who": "Idris x3",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 379,
+  "runnable_count": 378,
   "blocked_count": 12
  },
  "meter": {
   "five_hour": {
-   "pct": 6.0,
+   "pct": 7.0,
    "resets_at": "2026-12-13T07:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T03:21:56.498974-05:00",
+   "read_at": "2026-12-13T03:26:58.985763-05:00",
    "source": "live",
-   "left": 94.0,
+   "left": 93.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 1.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T03:21:56.498974-05:00",
+   "read_at": "2026-12-13T03:26:58.985763-05:00",
    "source": "live",
    "left": 99.0,
    "left_words": "of your weekly allowance left"
@@ -95,7 +90,7 @@
    "read_at": "2026-12-13T03:14:09.264569-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T03:21:56.498974-05:00"
+  "read_at": "2026-12-13T03:26:58.985763-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,9 +108,9 @@
  "next_tick": null,
  "personal": {
   "week_pct": 4.5,
-  "usage_pct": 100.0,
+  "usage_pct": 86.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T08:30:00+00:00",
+  "read_at": "2026-12-13T08:34:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -205,14 +200,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-13T03:23:00-05:00",
+   "at": "2026-12-13T03:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T03:30:00-05:00",
+  "at": "2026-12-13T03:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -222,20 +217,25 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-13T02:40:38.849534-05:00"
+ },
  "lanes": [
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-8399 lift killed premade",
+   "model": "opus",
+   "since": "2026-12-13T07:45:28.446Z",
+   "next": [],
+   "effort": "medium"
+  },
   {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, from Investor an Investor c7643056026 (10:07...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
    "model": null,
    "since": null,
    "next": []
@@ -274,7 +274,39 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Lift a killed premade on a new app build",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-13T07:45:28.446Z",
+    "o": "c",
+    "task": "T-8399"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Show \"now\" on a just-edited project card",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T07:45:38.787Z",
+    "o": "c",
+    "task": "T-8386"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "See Day progress at extra large on a Home Screen",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-13T07:45:51.394Z",
+    "o": "c",
+    "task": "T-7598"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Odalys",
@@ -363,13 +395,13 @@
    }
   ],
   "count": {
-   "next": 379,
+   "next": 378,
    "wait": 1,
    "blocked": 11,
    "you": 6
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
     [
      "T-8267",
@@ -437,43 +469,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T08:25:35Z",
+  "at": "2026-12-13T08:31:00Z",
   "s": {
    "T-4183": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797149735706
+    1797149760911
    ],
    "T-7354": [
     "mergeq",
     "2nd to merge",
-    1797137015706
+    1797136980911
    ],
    "T-7197": [
     "mergeq",
     "3rd to merge",
-    1797145835706
+    1797145800911
    ],
    "T-7355": [
     "mergeq",
     "4th to merge",
-    1797146555706
+    1797146580911
    ],
    "T-7698": [
     "mergeq",
     "5th to merge",
-    1797148655706
+    1797148680911
    ],
    "T-8038": [
     "mergeq",
     "6th to merge",
-    1797149975706
+    1797149940911
    ],
    "T-8088": [
-    "merged",
-    "on main 3:14 AM ET",
-    1797149678000,
-    "Pernille"
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-4184": [
     "merged",
@@ -507,11 +538,12 @@
    "T-8270": "Idris",
    "T-8273": "Idris",
    "T-8274": "Idris",
-   "T-8277": "Idris"
+   "T-8277": "Idris",
+   "T-8263": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-13T08:25:35Z",
+  "at": "2026-12-13T08:31:00Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -523,13 +555,13 @@
     "parked": 12
    },
    "m": {
-    "checking": 10,
-    "inline": 63,
+    "checking": 15,
+    "inline": 68,
     "conflicted": null,
     "failed": null,
-    "held": 9563,
+    "held": 9568,
     "retry": null,
-    "parked": 4218
+    "parked": 4223
    },
    "cur": [
     [
@@ -538,7 +570,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     15
     ]
    ],
    "ld": [
@@ -548,12 +580,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T08:25:38Z",
-    "ld": 6.34,
+    "at": "2026-12-13T08:31:11Z",
+    "ld": 6.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     52.9,
+     52.7,
      228.3
     ],
     "ss": [
@@ -563,12 +595,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-13T08:21:47Z",
-    "ld": 39.43,
+    "at": "2026-12-13T08:30:10Z",
+    "ld": 18.24,
     "c": 12,
     "sb": 3,
     "dk": [
-     394.7,
+     391.8,
      926.4
     ],
     "sn": [
@@ -605,15 +637,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T08:25:35+00:00"
+   "at": "2026-12-13T08:31:00+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T08:25:35+00:00"
+   "at": "2026-12-13T08:31:00+00:00"
   }
  },
  "fw": {
-  "at": 1797150318,
+  "at": 1797150651,
   "s": [
    [
     "main",
@@ -699,7 +731,7 @@
     1797146553,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -708,13 +740,22 @@
     1797146557,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-7598",
     "building",
     1797146560,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8088/Idris",
+    "building",
+    1797150107,
     [],
     0,
     0
@@ -747,7 +788,7 @@
       "T-8376",
       1,
       1797147816,
-      0,
+      1,
       0
      ],
      [
@@ -927,12 +968,12 @@
   "x": [
    "held",
    "T-8129",
-   2635,
+   2641,
    3
   ]
  },
  "ck": {
-  "at": 1797150335,
+  "at": 1797150660,
   "n": 4,
   "j": [
    [
@@ -1026,7 +1067,6 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1037,13 +1077,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 3,
   "lanes": 5,
-  "total": 5,
-  "at": "3:30 AM",
+  "total": 8,
+  "at": "3:34 AM",
   "why": "",
-  "at_iso": "2026-12-13T08:30:00+00:00",
-  "started": "3:04 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:04 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:30 AM ET</p></section>"
+  "at_iso": "2026-12-13T08:34:00+00:00",
+  "started": "2:41 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 2:41 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 3:34 AM ET</p></section>"
  }
 }

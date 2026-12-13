@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T14:03:08.406149+00:00",
+ "at": "2026-12-13T14:08:07.774983+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -38,35 +38,34 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[review] T-8440",
+   "name": "idris",
+   "task": "[build] T-8129 finish app-open counts",
    "model": "opus",
-   "started": "2026-12-13T14:02:05.973Z",
-   "seconds": 62,
+   "started": "2026-12-13T14:02:25.017Z",
+   "seconds": 342,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-7460",
    "model": "opus",
    "started": "2026-12-13T14:02:12.694Z",
-   "seconds": 55,
-   "finished": null,
-   "effort": "high"
+   "seconds": null,
+   "finished": "2026-12-13T14:04:14.279000+00:00"
   },
   {
-   "name": "idris",
-   "task": "[build] T-8129 finish app-open counts",
+   "name": "pernille",
+   "task": "[review] T-8440",
    "model": "opus",
-   "started": "2026-12-13T14:02:25.017Z",
-   "seconds": 43,
-   "finished": null,
-   "effort": "high"
+   "started": "2026-12-13T14:02:05.973Z",
+   "seconds": null,
+   "finished": "2026-12-13T14:03:40.752000+00:00"
   }
  ],
- "who": "Pernille, Idris x2",
- "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -75,19 +74,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 2.0,
+   "pct": 3.0,
    "resets_at": "2026-12-13T12:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-13T09:00:52.132270-05:00",
+   "read_at": "2026-12-13T09:06:43.657850-05:00",
    "source": "live",
-   "left": 98.0,
+   "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 5.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-13T09:00:52.132270-05:00",
+   "read_at": "2026-12-13T09:06:43.657850-05:00",
    "source": "live",
    "left": 95.0,
    "left_words": "of your weekly allowance left"
@@ -99,7 +98,7 @@
    "read_at": "2026-12-13T08:50:17.374153-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-13T09:00:52.132270-05:00"
+  "read_at": "2026-12-13T09:06:43.657850-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -119,7 +118,7 @@
   "week_pct": 68.84,
   "usage_pct": 67.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T14:05:00+00:00",
+  "read_at": "2026-12-13T14:08:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -217,7 +216,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-13T09:05:00-05:00",
+  "at": "2026-12-13T09:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -230,20 +229,11 @@
  "pool": null,
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-8440",
-   "model": "opus",
-   "since": "2026-12-13T14:02:05.973Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Idris",
    "state": "running",
-   "task": "[review] T-7460",
+   "task": "[build] T-8129 finish app-open counts",
    "model": "opus",
-   "since": "2026-12-13T14:02:12.694Z",
+   "since": "2026-12-13T14:02:25.017Z",
    "next": [],
    "effort": "high"
   },
@@ -259,6 +249,14 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, from T-8301 (put down 12-13 3:5x AM by...",
    "model": null,
    "since": null,
    "next": []
@@ -282,26 +280,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Stop a unit test leaving run logs on Simulators",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T14:02:05.973Z",
-    "o": "c",
-    "task": "T-8440"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Tidy the refresh button name test and its docs paragraph",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-13T14:02:12.694Z",
-    "o": "c",
-    "task": "T-7460"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -451,82 +429,87 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T14:03:08Z",
+  "at": "2026-12-13T14:05:25Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797154688406
+    1797154705871
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797159608406
+    1797159565871
    ],
    "T-7698": [
     "mergeq",
     "3rd to merge",
-    1797148688406
+    1797148705871
    ],
    "T-7358": [
     "mergeq",
     "4th to merge",
-    1797152048406
+    1797152065871
    ],
    "T-5462": [
     "mergeq",
     "5th to merge",
-    1797155888406
+    1797155905871
    ],
    "T-8434": [
     "mergeq",
     "6th to merge",
-    1797158048406
+    1797158065871
    ],
    "T-8424": [
     "mergeq",
     "7th to merge",
-    1797160208406
+    1797160225871
    ],
    "T-4185": [
     "mergeq",
     "8th to merge",
-    1797163868406
+    1797163885871
    ],
    "T-6869": [
     "mergeq",
     "9th to merge",
-    1797165548406
+    1797165565871
    ],
    "T-8148": [
     "mergeq",
     "10th to merge",
-    1797168548406
+    1797168565871
    ],
    "T-8151": [
     "mergeq",
     "11th to merge",
-    1797169088406
+    1797169105871
    ],
    "T-8088": [
     "mergeq",
     "12th to merge",
-    1797169388406
+    1797169405871
    ],
    "T-7732": [
     "mergeq",
     "13th to merge",
-    1797167828406
+    1797167845871
    ],
    "T-8227": [
     "mergeq",
     "14th to merge",
-    1797168308406
+    1797168265871
+   ],
+   "T-8121": [
+    "mergeq",
+    "15th to merge",
+    1797170665871
    ],
    "T-7501": [
     "mergeq",
-    "15th to merge",
-    1797167768406
+    "16th to merge",
+    1797167785871
    ],
    "T-8264": [
     "mergetest",
@@ -549,6 +532,7 @@
    "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-7732": "Clear a removed widget copy's Parameter files",
    "T-8227": "Sort the tap rows in Export measurements by arrival",
+   "T-8121": "Tidy where a button's function runs",
    "T-7501": "Fix the failed MacBook job for AIEditEntryUITests",
    "T-8264": "Pick a widget or Page atop the Builder"
   },
@@ -567,16 +551,17 @@
    "T-8088": "Idris",
    "T-7732": "Idris",
    "T-8227": "Idris",
+   "T-8121": "Idris",
    "T-7501": "Operator",
    "T-8264": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-13T14:03:08Z",
+  "at": "2026-12-13T14:05:25Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 14,
+    "inline": 15,
     "conflicted": 0,
     "failed": 1,
     "held": 2,
@@ -585,12 +570,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 98,
+    "inline": 86,
     "conflicted": null,
-    "failed": 85,
-    "held": 11603,
+    "failed": 87,
+    "held": 11605,
     "retry": null,
-    "parked": 4555
+    "parked": 4558
    },
    "cur": [],
    "ld": [
@@ -600,12 +585,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T14:02:20Z",
-    "ld": 3.65,
+    "at": "2026-12-13T14:05:35Z",
+    "ld": 3.27,
     "c": 8,
     "sb": 0,
     "dk": [
-     41.0,
+     46.2,
      228.3
     ],
     "ss": [
@@ -655,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T14:03:08+00:00"
+   "at": "2026-12-13T14:08:07+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T14:03:08+00:00"
+   "at": "2026-12-13T14:05:25+00:00"
   }
  },
  "fw": {
-  "at": 1797170544,
+  "at": 1797170700,
   "s": [
    [
     "main",
@@ -704,6 +689,13 @@
       0
      ],
      [
+      "T-8479",
+      5,
+      1797170698,
+      0,
+      0
+     ],
+     [
       "T-8431",
       5,
       1797152469,
@@ -737,16 +729,9 @@
       1797148382,
       0,
       0
-     ],
-     [
-      "T-8259",
-      5,
-      1797142231,
-      0,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -815,8 +800,8 @@
    [
     "main",
     "T-8440",
-    "review",
-    1797170513,
+    "waiting",
+    1797170694,
     [],
     0,
     0
@@ -824,8 +809,8 @@
    [
     "main",
     "T-7460",
-    "review",
-    1797170513,
+    "waiting",
+    1797170693,
     [],
     0,
     0
@@ -902,7 +887,7 @@
   ],
   "mh": [
    1,
-   1797170515,
+   1797170696,
    0
   ],
   "pr": 1,
@@ -1018,6 +1003,14 @@
     [
      "T-7986",
      1797170444
+    ],
+    [
+     "T-7460",
+     1797170693
+    ],
+    [
+     "T-8440",
+     1797170694
     ]
    ],
    null
@@ -1127,20 +1120,14 @@
   "x": [
    "held",
    "T-8146",
-   2623,
-   10
+   2625,
+   12
   ]
  },
  "ck": {
-  "at": 1797170588,
+  "at": 1797170725,
   "n": 4,
   "j": [
-   [
-    "T-8264",
-    2,
-    0,
-    1797168327
-   ],
    [
     "T-7356",
     2,
@@ -1152,6 +1139,12 @@
     2,
     2,
     1797170471
+   ],
+   [
+    "T-8260",
+    2,
+    0,
+    1797170809
    ]
   ],
   "wn": 0
@@ -1228,13 +1221,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 1,
   "lanes": 5,
-  "total": 8,
-  "at": "9:05 AM",
+  "total": 6,
+  "at": "9:08 AM",
   "why": "",
-  "at_iso": "2026-12-13T14:05:00+00:00",
+  "at_iso": "2026-12-13T14:08:00+00:00",
   "started": "8:56 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 8:56 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:08 AM ET</p></section>"
  }
 }

@@ -52,11 +52,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - Older lessons, dated logs, older threads: archive.md.
 - T-4468, T-7933/7956/7985 threads: archive.md (12-11).
-- T-7990 12-12: re-review FAIL on doc only (code judged right); doc test record fixed; Lows on T-8358. Needs Pernille's OK, then land. Lesson: cite a J- run only from its result.json (slot, times) and joblogs/ log if kept; slots differ, retries inflate "executed".
-- A cherry-picked handoff commit + the step commit = check FAULT (one step, one commit): fold with reset --soft and recommit by path. Runner narrows "whole PyWidgetTests" to changed classes: a true whole run is local only.
 - T-4286 12-12: 2ffe1f9329 passed Pernille's re-review (2 Lows, fixed in the next T-4286 doc commit: log line once per process, editor route untried not absent). #300 c7659867268 overstates 'no way yet': correct it. Needs landing.
 - T-6229 12-12: ce9bcbc117 docs: trap proven (runs 160814/162301). Needs review. Lesson: a manual simctl boot counts in the 45-min boot gap.
 - T-4186 12-12 (a3): T-4281 Pernille PASS (b0b6e2a0bc); PNGs in ops/evidence/T-4281 (app glyph reads as a checkbox; waits Maren words). T-7785: UI half done on FCC3968B; whole-unit pair needs a boot slot. Lesson: a --here pair's 2nd run waits up to 45 min on the boot gate (Sim shut after each run): start the 1st by T-75 min.
+- T-6596 12-12: ShellUITests widget-link test now waits on Sun's sheet (T-6331), reads the tab after Done; MacBook J-...1834-...3729b7 green, whole unit J-...1839-...55ff62 green (4834). Needs review. Lesson: xc_run needs -scheme PyWidget -destination; uncommitted paths need --local/--here.
 {% endraw %}
 
 

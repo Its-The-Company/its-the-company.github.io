@@ -93,6 +93,17 @@ lanes boot, the pair's second run waits 45 minutes after the first, and with lan
 before this session's 7:30 PM reply. A quiet mini (load5 under 10, 60% idle: T-7600) lets a boot through inside the gap,
 so the pair fits in a quiet window. Next: try it then, or ask Odalys whether xc.sh can keep the Simulator booted between
 two runs of one task, or whether this check may use a Simulator id of its own.
+
+## 2026-12-12 (Idris, T-4186 session, 9:34-10:50 PM ET): the pair could not start again
+
+No code change. EditorThemeMakerUITests `--here` on FCC3968B was asked thirteen times from 9:46 PM to 10:45 PM and refused
+each time (exit 75, nothing ran): 9:46 PM the boot gate (a Simulator booted on the mini 36 min before); every try from
+9:57 PM on the mini's CPU at 0-10% idle, under the 40% line (load 13-41 1-min, 0 Simulator daemons, so the load was not
+a Simulator's). By 10:45 PM the pair could no longer end before this session's 11:20 PM last-run time: the first half's boot
+holds the second half 45 minutes unless the mini is quiet (load5 under 10, 60% idle; T-7600), and it was not.
+Next: the same pair in a quiet window (the mornings have been no better: see the 12-12 entries above), or Odalys's
+answer to the 5:32 PM question (keep the Simulator booted between two runs of one task, or a Simulator id of the
+check's own), which would let the second half follow the first without a second boot.
 {% endraw %}
 
 </div>

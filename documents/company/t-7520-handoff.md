@@ -52,6 +52,23 @@ found, so the next one starts further on:
   go together: the console sheet first, then its ⋯ with Runs.
 - Suggested split for the board: (a) console sheet with detents and its ⋯ menu, (b) the s4 status strip with all six
   states, (c) the idle ">>>" bar after Pernille's evaluator, (d) Maren's C5 review of the traceback card pictures.
+
+## 2026-12-12 (Idris, T-4186 session, 9:50-10:40 PM ET): item 2's state and words, not yet drawn
+
+A partial slice: the s4 run state as a value, its words and the model's facts; no strip is drawn yet, so nothing on
+screen changed. `App/Editor/RunStatus.swift`: `RunStatus` (idle, running, waiting, finished, failed, stopped) from
+`ConsoleModel.runStatus` (a run out, `pendingInput`, the last run's `RunOutcome`, this window's run count), with s4's
+icon (SF Symbol), colour token, word and detail word for word. `ConsoleModel` keeps `lastOutcome` and `runCount`.
+Tests: `Tests/RunStatusTests.swift` (5: the six states, a run out over the last outcome, SyntaxError kinds and exit
+codes, the words, icons and colours, and the model's records).
+
+Two gaps, kept visible in the code rather than filled in:
+- Waiting's detail is "input() on line N", but the bridge's input_request record carries the prompt and wait id, not
+  the line, so the detail says "input()" until the runtime sends the line (a question for Pernille).
+- "run N" counts this window's runs since launch; the Runs log's numbering (14 days) is item 4's to settle.
+
+Next: the strip itself (one row over the console in `EditorPanel`, a TimelineView for Running's seconds, a static dot
+under Reduce Motion), with a UI test that keeps its six frames in light and dark for Maren; then items 3-4.
 {% endraw %}
 
 </div>

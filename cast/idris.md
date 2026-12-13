@@ -33,9 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-7838/T-7462 12-10: copy T-7838-idris head 04f6ae18ae (5 picks/fixes + docs); 2252-234f8e green; picture look owed (runner no PNGs). Test fixes after Maren's review need a reviewer.
-- T-8146 12-10: copy T-8146-idris head 00faf7d5c8 (PyBridge.h guard + testing.md before figures); local cache build red at base, green with guard, warm rebuild 374 s vs 708 s cold. runner_cas.json stays off: runner reads main only; needs review, merge, then switch on + 3 after-measures.
-
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
 - T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
 
@@ -52,9 +49,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7718 12-13: copy T-7718-idris head ffa28841cc (Pernille M1/L1 fixed: at AX XL no 17 pt fallback, fails if frame no taller than a 17 pt label; doc states the rule). Look run refused x5 (5th: load 91, exit 75). Owed: look run on FCC3968B (if title-cut at AX XL, read t7718-title frame height first), frames + doc line in one commit, re-review, units at the new head (units J-...1148-...025710 green at older 9c58eb6c, 12:22 PM).
 
+- T-7748 12-13: copy T-7748-idris head d7be9364e3 (402x874 grid row from runner GRID lines + test reads only page-dot pages, not App Library). Runner green: units J-...1231-...533012 14/0, grid UI J-...1247-...330f25 1/0. Needs review + land.
+
+- T-7710 12-13: copy T-7710-idris head ca539f0944 (PromptFormAX5UITests). RED by design: J-...1423-...433148, AX5 Who paid row is a button labelled "Who paid, Who paid, Ada" + a separate "Who paid" text. Needs an app-fix task (PromptDesk.swift, text/number rows likely too); pick/index-1 path unrun. Do not weaken the test.
+
 ## Lessons
-- T-7356 12-13: testAddWidget lacked the 'Edit Home Screen' menu path; fix in scratch T-7356-idris/addwidget-menu-path.patch, untested (boot gate 75 x4). Run on FCC3968B, commit, jobs.py create.
-- T-7732 12-13: NOT committed; patch /Volumes/SANDISK SSD/company-scratch/T-7732-idris/t7732-placement-sweep.patch (PlacementSweep + tests, dev-list names, guard, doc). Targeted run 28 pass, guard self-match fixed but unrun; whole target owed (job J-20261213-0734-land-chk-a5ab71-3-407822).
+- T-7732 12-13: copy T-7732-idris head e371820a1f (Pernille M1/M2/L1-L3 fixed: copy goes after 3 trusted misses over 24 h, missing.json count; log cleared first). J-...1440-...31f2c3 green 174/0 at 5bbc122f (same tree). Item 4 refused by test_health lint: needs ruling. Needs Pernille re-review + land. Lesson: WidgetNames is @MainActor.
 {% endraw %}
 
 

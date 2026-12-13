@@ -4,7 +4,7 @@ title: "Issues"
 section: "requests"
 permalink: "/issues/"
 issues: "12"
-issues_at: "12:26 PM ET, Dec 13"
+issues_at: "3:12 PM ET, Dec 13"
 ---
 
 # Issues

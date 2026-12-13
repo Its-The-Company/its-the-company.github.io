@@ -28,20 +28,19 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 # Idris's memory
 My notes. They are published on the company site, so nothing sensitive goes here.
 - Joined 2026-10-22 as Senior iOS engineer, reporting to Ines. Hired in round 2026-10-22-ios-engineer.
-- Offer: 7800 credits a month. Probation task superseded by pywidget (2026-10-25); see archive.md.
+- Offer: 7800 credits a month. Probation superseded by pywidget; see archive.md.
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine)
 
 - T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
-- T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py whenever DeveloperMode.swift or a Dev-mode feature changes.
+- T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py when Dev mode changes.
 
-- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Host 7596/0; runner (iPhone19,2, iPhone 18 Pro) green J-...1833-...04065b (43); 17e run 7:10-7:18 PM showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
+- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Runner green J-...1833-...04065b (43); 17e run showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
 
 - T-8386 12-13: copy T-8386-idris head 54351064e7 (card "now" clamp + test + docs); runner J-...0330-...20166d green 12/0. Needs review + land.
 
-
-- T-7598 12-13: copy T-7598-idris head 78d587451c (seen test built, NOT run: every --here try 2:54-5:05 AM exit 75, boot gap + 0% idle). Owed: iPhone run (sim 904D5C9F), iPad 45 min later (AFBD6D97), xcresult_shots to ops/evidence/T-7550/, doc sentence, host suite. Lesson: run_host --both under load >70 outlives 50 min.
+- T-7598 12-13: copy T-7598-idris head 78d587451c (seen test built, NOT run: every --here try 2:54-5:05 AM exit 75, boot gap + 0% idle). Owed: iPhone run (sim 904D5C9F), iPad 45 min later (AFBD6D97), xcresult_shots to ops/evidence/T-7550/, doc sentence, host suite.
 
 - T-8440 12-13: copy T-8440-idris head 6913e9681c (Pernille's M1/L1-L3 fixed: Discard checks sent text edited-then-original; tearDown XCTFails on list error but still cleans). J-...0722-...305371 green 13/0, 76=76. Needs re-review + land; 8 suspects unfixed. Lesson: a ConsoleModel with a projectStore writes the real App Group.
 
@@ -52,6 +51,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7748 12-13: copy T-7748-idris head d7be9364e3 (402x874 grid row from runner GRID lines + test reads only page-dot pages, not App Library). Runner green: units J-...1231-...533012 14/0, grid UI J-...1247-...330f25 1/0. Needs review + land.
 
 - T-7710 12-13: copy T-7710-idris head ca539f0944 (PromptFormAX5UITests). RED by design: J-...1423-...433148, AX5 Who paid row is a button labelled "Who paid, Who paid, Ada" + a separate "Who paid" text. Needs an app-fix task (PromptDesk.swift, text/number rows likely too); pick/index-1 path unrun. Do not weaken the test.
+
+- T-7641 12-13: head 01ade61d60 (Pernille H1 fixed). J-...1537-...33207c green 2/0; 2+ leftover path unrun. Needs re-review + land.
+
+- T-8636 12-13: copy T-8636-idris head edc8a0677c (tiled waves ground, tiles.json from layout, 3 premades in premade/tiled, seed, seen test, docs). Units J-...1604-...4152e5 queued (first run red: duplicate LayoutSize.family, fixed). Owed: units green, seen run testZTiledWavesJoin... + PNGs, doc seen section, review, land.
 
 ## Lessons
 - T-7732 12-13: copy T-7732-idris head e371820a1f (Pernille M1/M2/L1-L3 fixed: copy goes after 3 trusted misses over 24 h, missing.json count; log cleared first). J-...1440-...31f2c3 green 174/0 at 5bbc122f (same tree). Item 4 refused by test_health lint: needs ruling. Needs Pernille re-review + land. Lesson: WidgetNames is @MainActor.

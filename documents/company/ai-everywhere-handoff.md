@@ -66,18 +66,71 @@ showing AIEditChatView inline in place of the Layers or Code panel with the stag
 Code / the button returning to the tab that was open, the UI test the line names, and docs. The app-wide sheet's
 Sessions (AIEditSheetContent) is the piece to reuse for the head's Sessions button.
 
-## Owed (Lows left open by Pernille's third review, and others)
+## Follow-up, 12-13 07:4x to 12:xx ET (Idris, owner ai-everywhere, branch ai-everywhere/T-8267-b)
 
-- A timing text can stay in the composer when send() refuses on its own checks (no Pro, no key, History restoring)
-  after Send to Claude: clear `request` in send()'s early returns when the line is the app's (AIEditSession.send,
-  `byApp`).
-- AIEditMeasureTool.widgets is tested only on a project with no widget outputs; a made project's Undo finds it by name
-  (the untouched check guards it). Both stated in ai-edit.md.
-- Not drawn as the frames: the iPad's two-column sheet (frame 23); the sparkles button as its own glass circle on
-  Projects (it sits in the trailing group); frame 17's "Button delay (set in Layers)" row.
-- No `--here` seen run on the iPhone 17e: the UI tests ran on the runner's Simulator (iPhone 18 Pro); their t8267-* to
-  t8274-* screenshots stay in the runner's results.
-- The how-it-works page (handbook section 3) for these parts is not written.
+What the first session left owed, and what became of it. On main from 0b5b207d46 to 77b860200d (merge.sh --task
+T-8267, 15:5x ET; its checks: host suites 7824 tests, 0 failed suites, one passed on a second run; the whole unit
+target J-20261213-1549-land-chk-a5ab71-6-34226b, 2966 executed, 3 skipped, 0 failures, and
+J-20261213-1549-land-chk-a5ab71-5-3285f7, 1937 executed, 2 skipped, 0 failures). The IDs below are main's; the job
+names give the branch commit each job ran at (8 hex), before the rebase:
+
+- **Frame 23, done in code** (fa369c1fef, 2ea37967af, c2f6d2b2e8): on an iPad the app-wide sheet is two columns,
+  the Sessions list ("Sessions · n") beside the chat, and no Chat \| Sessions control; the sheet has its own size,
+  frame 23's 940 x 732, made smaller to fit the whole window with a 24 pt margin (AIEditSheetLayout.sheet(in:),
+  AIEditSheetSize, the room measured ignoring every safe area so the keyboard never shrinks it); a sheet under 705 pt
+  wide (an iPad mini upright), a compact presenter (Split View, Slide Over) and every iPhone keep the one column with
+  the tabs. One AIEditChatView in one place for both layouts. **Not yet seen on an iPad**: the iPad branch of
+  AIEditEverywhereUITests/testTheSessionsList... (it also types into the composer and checks the sheet keeps its
+  columns) has never run; the runner's Simulator is an iPhone. See "Seen runs".
+- **Frame 09, done** (fa369c1fef, 2bf97bcf2e, 2ea37967af): a fixed ToolbarSpacer between the AI button and the + and
+  More pill on Projects (and New File and More on a project's page), behind `#available(iOS 26.0)` (the app targets
+  iOS 18; before 26 no bar has glass), and only where the button is drawn (Pro sold). Shot t8267-0-projects-bar.
+- **The three Lows, done** (fa369c1fef, 40ef22e4b3): send() refused on its own checks after Send to Claude clears the
+  timing text and the card keeps its button (testSendToClaudeRefusedLeavesNoTimingInTheComposer); AIEditMeasureTool.
+  widgets tested on a project with two widget outputs and a run, without an index (the views' literal keys) and with
+  one (`<id>.<name>`); a made project's Undo finds it by the ID the store gave (AIEditAppChange.Kind.madeProject's
+  `id`), keeps one renamed since, never deletes a later project of the same name, and a change kept without an ID
+  is undone by name (three tests). A store with no index (every store before the move) gives `name:` IDs, so there
+  the name lookup stays.
+- **How-it-works page, done** (bc3b88ac6e, fingerprints refreshed in 2ea37967af, c2f6d2b2e8): App page part 10,
+  "Edit with AI across the app", pywidget/docs/how-it-works/ai-edit.md, fourteen boxes; tools/site/how_it_works.py
+  and tests/site_how_it_works_test.py (68/0).
+- **Review**: Pernille, three rounds: FAIL at 40ef22e4b3 (M1 the iPad sheet's size unproven with .page, M2 a page
+  sentence false before iOS 26, L1-L5), FAIL at 2ea37967af (M3 the measured room shrank with the keyboard, L6, L7),
+  PASS at c2f6d2b2e8, record a4bfd4cc91 (ops/reviews/dfcd6a5683...md). Her Lows left open: the iPad UI branch
+  assumes an on-screen keyboard (fails with Connect Hardware Keyboard on) and waits a fixed 0.8 s.
+- **Tests (MacBook runner, iPhone)**: J-20261213-0811-land-chk-a5ab71-1-230a06 at 789c699d (compile: ToolbarSpacer
+  is iOS 26 only); J-20261213-0849-land-chk-a5ab71-2-0518b3 at 41c6d07d (116 passed, 3 failed: the new ID and
+  widget-key tests on a store with no index; fixed in the tests); J-20261213-0934-land-chk-a5ab71-2-16733b at
+  279b056d (121 executed, 1 skipped, 0 failures); J-20261213-1036-land-chk-a5ab71-3-3512e4 at 6946a200 (116 unit
+  passed, 1 skipped; UI 4 passed, 1 failed: testALiveButtonTest... at launch, "Application 'app.pywidget' does not
+  have a process ID", untouched by this change); J-20261213-1147-land-chk-a5ab71-6-14e5ee at 6946a200
+  (AIEditEverywhereUITests 5 executed, 0 failures).
+
+## Seen runs (owed item 4)
+
+**Not done.** The iPhone 17e seen run of the AI button and the app-wide chat was tried with `--here` on per-task
+Simulator `T8267 iPhone 17e` (F4F4F772-E36B-44A0-B76E-C618DCA7DA91) about every 5 minutes from about 9:00 AM to 11:27 AM ET,
+31 tries, every one refused by xc.sh's Simulator gate (T-5865): the Mac mini's CPU 0% idle (load 20 to 300), another
+xcodebuild test run going, or a Simulator booted under 45 minutes before. The iPad run (the Sessions test's iPad branch
+and the AI button test, on per-task `T8267 iPad Pro 11-inch`, 8F8009C3-947A-4FBB-98F3-F6A4E42F030F) was tried 18 times
+from 11:32 AM to 12:57 PM, every one refused for the CPU at 0% idle. Not forced. Both per-task Simulators were removed
+afterwards (`tools/xc_sim.py remove --task T-8267`), never booted; make new ones for the run. The UI tests ran only on the
+runner's iPhone; their t8267-* to t8274-* shots stay in the runner's results. Owed: run AIEditEverywhereUITests with
+`tools/xc_run.sh T-8267 --here -- ... -destination 'platform=iOS Simulator,id=<udid>' -resultBundlePath <abs> test
+-only-testing:PyWidgetUITests/AIEditEverywhereUITests` on an iPhone 17e and the iPad branch on an iPad when the mini is
+quiet, read the shots (tools/xcresult_shots.py) against frames 09, 12, 15 and 23, then remove the per-task
+Simulators (`tools/xc_sim.py remove --task T-8267`). The first merge try (12:1x to 14:1x) waited 7200 s for the
+app turn and merged nothing.
+
+## Still owed
+
+- documents/app/ai-edit.md says frame 23 and frame 09's circle are "Not built yet" and states the two Lows fixed
+  here as open: it was held by T-8264 (project-builder) all session (claim_paths.py check), so it is unchanged.
+  Rewrite that paragraph (lines 87 to 90) and the Lows when it is free.
+- Frame 17's "Button delay (set in Layers)" row is still not drawn.
+- T-8266 (the Builder's panel swap): another session of Idris's was building it at the same time; see its own
+  records.
 {% endraw %}
 
 </div>

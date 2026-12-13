@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T00:05:55.930153+00:00",
+ "at": "2026-12-13T00:10:27.675693+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T00:07:00+00:00",
+  "read_at": "2026-12-13T00:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -168,7 +168,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T19:07:00-05:00",
+  "at": "2026-12-12T19:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -179,7 +179,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 12.1 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 16.6 a core is over 10)",
   "n": 8,
   "at": "2026-12-12T09:56:51.897879-05:00"
  },
@@ -398,12 +398,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T00:05:55Z",
+  "at": "2026-12-13T00:10:07Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797119815930
+    1797119767020
    ],
    "T-4184": [
     "mergetest",
@@ -420,27 +420,19 @@
     "on main 3:15 PM ET",
     1797106512000,
     "Pernille"
-   ],
-   "T-4185": [
-    "merged",
-    "on main 12:27 PM ET",
-    1797096438000,
-    "Operator"
    ]
   },
   "nm": {
    "T-4183": "The Gallery shows, previews and opens every premade",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-4477": "People build a widget from blocks without code",
-   "T-4186": "The editor completes code, shows errors and previews",
-   "T-4185": "Launcher widgets open the apps a person chose"
+   "T-4186": "The editor completes code, shows errors and previews"
   },
   "wk": {
    "T-4183": "Idris",
    "T-4184": "Idris",
    "T-4477": "Idris",
    "T-4186": "Idris",
-   "T-4185": "Idris",
    "T-7519": "Idris",
    "T-8136": "Odalys",
    "T-6229": "Idris",
@@ -456,7 +448,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T00:05:55Z",
+  "at": "2026-12-13T00:10:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -469,12 +461,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 14,
     "conflicted": null,
     "failed": null,
-    "held": 12470,
+    "held": 12474,
     "retry": null,
-    "parked": 9154
+    "parked": 9159
    },
    "cur": [],
    "ld": [
@@ -484,12 +476,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T00:05:58Z",
-    "ld": 18.5,
+    "at": "2026-12-13T00:09:44Z",
+    "ld": 18.39,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.9,
+     14.3,
      228.3
     ],
     "ss": [
@@ -539,15 +531,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T00:05:55+00:00"
+   "at": "2026-12-13T00:10:27+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-13T00:05:55+00:00"
+   "at": "2026-12-13T00:10:15+00:00"
   }
  },
  "fw": {
-  "at": 1797120330,
+  "at": 1797120577,
   "s": [
    [
     "main",
@@ -621,9 +613,9 @@
    ],
    [
     "a",
-    "T-4185/Idris",
+    "T-7465",
     "building",
-    1797120307,
+    1797120363,
     [],
     0,
     0
@@ -749,6 +741,12 @@
     "T-4186"
    ],
    [
+    "T-4185",
+    [],
+    0,
+    ""
+   ],
+   [
     "T-4187",
     [],
     0,
@@ -759,12 +757,6 @@
     [],
     0,
     "T-4186"
-   ],
-   [
-    "T-4189",
-    [],
-    0,
-    "T-4181"
    ]
   ],
   "t": [
@@ -1008,12 +1000,17 @@
     "T-8088",
     1797120020,
     840
+   ],
+   [
+    "T-4185",
+    1797120465,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8129",
-   2135,
+   2140,
    3
   ]
  },
@@ -1094,10 +1091,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "7:07 PM",
+  "at": "7:10 PM",
   "why": "",
-  "at_iso": "2026-12-13T00:07:00+00:00",
+  "at_iso": "2026-12-13T00:10:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:10 PM ET</p></section>"
  }
 }

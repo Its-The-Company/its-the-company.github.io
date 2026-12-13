@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-13T01:44:20.828588+00:00",
+ "at": "2026-12-13T01:46:55.282377+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 379,
+  "runnable_count": 380,
   "blocked_count": 12
  },
  "meter": {
@@ -71,7 +71,7 @@
   "week_pct": 169.48,
   "usage_pct": 63.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-13T01:44:00+00:00",
+  "read_at": "2026-12-13T01:47:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -94,6 +94,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-12T20:32:53-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6981",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix the failed MacBook job for AppPicturesMoreUITests",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-12T20:45:49-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -133,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-12T20:44:00-05:00",
+  "at": "2026-12-12T20:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -289,7 +301,7 @@
    }
   ],
   "count": {
-   "next": 379,
+   "next": 380,
    "wait": 1,
    "blocked": 11,
    "you": 6
@@ -363,57 +375,57 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-13T01:44:12Z",
+  "at": "2026-12-13T01:46:55Z",
   "s": {
    "T-4183": [
     "mergeq",
     "1st to merge",
-    1797122652860
+    1797122635282
    ],
    "T-4477": [
     "mergeq",
     "2nd to merge",
-    1797124452860
+    1797124435282
    ],
    "T-8088": [
     "mergeq",
     "3rd to merge",
-    1797125952860
+    1797125995282
    ],
    "T-7465": [
     "mergeq",
     "4th to merge",
-    1797125772860
+    1797125815282
    ],
    "T-4186": [
     "mergeq",
     "5th to merge",
-    1797125772860
+    1797125815282
    ],
    "T-6747": [
     "mergeq",
     "6th to merge",
-    1797124692860
+    1797124675282
    ],
    "T-6756": [
     "mergeq",
     "7th to merge",
-    1797125232860
+    1797125215282
    ],
    "T-6754": [
     "mergeq",
     "8th to merge",
-    1797125352860
+    1797125335282
    ],
    "T-6966": [
     "mergeq",
     "9th to merge",
-    1797126192860
+    1797126175282
    ],
    "T-6753": [
     "mergeq",
     "10th to merge",
-    1797124212860
+    1797124255282
    ],
    "T-6963": [
     "mergetest",
@@ -469,7 +481,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-13T01:44:12Z",
+  "at": "2026-12-13T01:46:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -482,12 +494,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 16,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5013
+    "parked": 5016
    },
    "cur": [],
    "ld": [
@@ -497,8 +509,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-13T01:44:13Z",
-    "ld": 3.28,
+    "at": "2026-12-13T01:46:55Z",
+    "ld": 2.36,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -550,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-13T01:44:20+00:00"
+   "at": "2026-12-13T01:46:55+00:00"
   },
   "bl": {
    "n": 12,
-   "at": "2026-12-13T01:44:07+00:00"
+   "at": "2026-12-13T01:46:55+00:00"
   }
  },
  "fw": {
-  "at": 1797126230,
+  "at": 1797126353,
   "s": [
    [
     "main",
@@ -603,6 +615,15 @@
     [],
     0,
     1
+   ],
+   [
+    "b",
+    "T-6981/Operator",
+    "building",
+    1797126349,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -978,7 +999,7 @@
   "x": [
    "held",
    "T-8129",
-   2234,
+   2236,
    4
   ]
  },
@@ -1009,6 +1030,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-12T20:32:53-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-12T20:45:48-05:00"
   }
  ],
  "reply": {
@@ -1030,12 +1060,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "8:44 PM",
+  "lanes": 3,
+  "total": 3,
+  "at": "8:47 PM",
   "why": "",
-  "at_iso": "2026-12-13T01:44:00+00:00",
+  "at_iso": "2026-12-13T01:47:00+00:00",
   "started": "9:57 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:44 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:57 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:47 PM ET</p></section>"
  }
 }

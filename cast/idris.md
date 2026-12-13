@@ -54,7 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7641 12-13: head 01ade61d60 (Pernille H1 fixed). J-...1537-...33207c green 2/0; 2+ leftover path unrun. Needs re-review + land.
 
-- T-8636 12-13: copy T-8636-idris head edc8a0677c (tiled waves ground, tiles.json from layout, 3 premades in premade/tiled, seed, seen test, docs). Units J-...1604-...4152e5 queued (first run red: duplicate LayoutSize.family, fixed). Owed: units green, seen run testZTiledWavesJoin... + PNGs, doc seen section, review, land.
+- T-8636 12-13: copy T-8636-idris head edc8a0677c (tiled waves ground, tiles.json from layout, 3 premades in premade/tiled, seed, seen test, docs). Units J-...1604-...4152e5 RED 4897/5: (a) two Runtime/premade listing tests see the new tiled/ folder; (b) a test pinning WidgetCenter callers now finds HomeScreenLayoutStore.swift; (c) TiledGroundTests read-back equality x2; (d) TiledGroundTests store save throws LayoutProblem 1 x2. Fix these first. Owed: units green, seen run testZTiledWavesJoin... + PNGs, doc seen section, review, land.
 
 ## Lessons
 - T-7732 12-13: copy T-7732-idris head e371820a1f (Pernille M1/M2/L1-L3 fixed: copy goes after 3 trusted misses over 24 h, missing.json count; log cleared first). J-...1440-...31f2c3 green 174/0 at 5bbc122f (same tree). Item 4 refused by test_health lint: needs ruling. Needs Pernille re-review + land. Lesson: WidgetNames is @MainActor.

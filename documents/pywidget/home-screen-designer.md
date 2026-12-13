@@ -475,6 +475,47 @@ What this costs: 13 board lines, most of them the size of a planner stage. What 
 and blames the app for broken waves, which is why the fixes are one tap away and the words never promise more than
 the record.
 
+## Drawings (step 2)
+
+Maren, T-8652, 2026-12-13: the designer's screens for the Investors' look. Ten SVGs in `home-screen-designer/`, each
+light above and dark below, written by `home-screen-designer/draw.py` as geometry and text (no generated image, no
+outside asset, no SF Symbol file: every symbol is a stand-in path; the build uses SF Symbols). The interface is the
+Swiss set (creative/approved.md item 10); the red waves are widget content from Evan's example, a DRAFT, as above.
+`python3 -I pywidget/docs/design/home-screen-designer/draw.py --check` tests every text run against every colour it
+sits on (4.5:1, or 3:1 for large text), and flags words wider than the room given them in buttons, rows and cards
+(an estimate of their width, since an SVG can't measure; the build lays out with SwiftUI).
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Drawings (step 2), scrolls sideways" style="--tw:718px" markdown="1">
+
+| Screen | iPhone 17e | iPad (11-inch, landscape) |
+|---|---|---|
+| **The Add sheet**: Your widgets (with a size that doesn't fit offering the next free place), Gallery (real catalog names; Habit tracker, the one Pro premade, with its tag), Apps (kinds, a typed name, a symbol tile) | 01-add-sheet-iphone.svg | 02-add-sheet-ipad.svg |
+| **The selection bar**: a Python premade (Open), a Builder design (Open in Builder; Size lists Small and Medium only, B4), Background (Its own or the page's tile set, each with its picture) | 03-selection-iphone.svg | 04-selection-ipad.svg |
+| **Background...**: light and dark previews of the page, the kind (Waves; Ridges and Sky later), both palettes, the shape numbers, Still (free, default) or Moving (Pro) | 05-background-iphone.svg | 06-background-ipad.svg |
+| **The AI's proposal**: the mockup (dashed, Build all, One at a time, Change, Discard), after Build all (four cards, Undo all 4 changes), One at a time (Keep) | 07-ai-proposal-iphone.svg | 08-ai-proposal-ipad.svg |
+| **Check the join**: the step (a picture, They meet, They don't meet), the three fixes and On its own | 09-check-join-iphone.svg | 10-check-join-ipad.svg |
+
+</div>
+
+
+What the drawings decide, and what they leave open:
+
+- **The iPad shows the iPhone's page**, at the planner's built 72% (`LayoutCanvasMetrics.scale`), with the Add sheet,
+  the selection and Background... as a side panel and the layout's chat beside the canvas. No iPad grid is measured,
+  so no iPad Home Screen is designed, and an iPad's widgets draw On its own. Open: whether the iPad's Check the join
+  says so (drawn) or is left out of Steps on an iPad.
+- **The canvas is drawn on the measured grid** (rows 98 points apart, a Small 166 points), so the cuts on it join as
+  the Home Screen's will. The planner's canvas today spaces places 90 points apart with a 158-point Small
+  (`LayoutCanvasMetrics`). Step 8 should draw a tiled page at the measured rectangles where the grid is measured, or
+  the canvas's join won't match the phone's.
+- **The words** follow the approved voice and promise only the record: Check the join asks ("PyWidget can't see your
+  Home Screen, so only you can tell"), and no line says PyWidget finds or arranges anything.
+- **Weather, Time and Sunset** are T-8636's tiled premades (`premade/tiled`), not in the Gallery yet; the proposal
+  says "from the Gallery" for when they are. The Gallery tab shows today's catalog names.
+- **Not decided here**: the symbols (stand-ins for SF Symbols the build picks), and the sizes on Your widgets and
+  Gallery rows, which the build reads from each output's families.
+
 ## Build steps
 
 Board-line-sized, in order. Owners are a suggestion for the Operator; every line's code is reviewed by someone other
@@ -492,7 +533,7 @@ than its author (Commandment 13). Steps that read T-8096's work say "after integ
    save is written).
 2. **Draw the designer's screens for the Investors' look.** Maren. The Add sheet, the selection bar, Background...,
    the proposal state and Check the join, iPhone 17e and iPad, light and dark, code-drawn. Targets:
-   pywidget/docs/design/home-screen-designer/ (new).
+   pywidget/docs/design/home-screen-designer/ (new). Drawn (T-8652): see "Drawings (step 2)" above.
 3. **The tile set in the layout file** (after T-8636). Idris. An optional `tiles` key (version stays 1, as
    `progress` did), read strictly, so a person's own tile sets are kept; `tiles.json` derived from it in place of
    T-8636's hard-coded set; reader tests for both. Targets:

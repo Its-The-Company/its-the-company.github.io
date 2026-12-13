@@ -934,6 +934,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-13 7:55 AM ET** (typed into a Claude session on the Mac mini (12-13 7:55 AM, SanDisk deep clean)): The premade Builder features session deep-cleans the SanDisk SSD, removing everything no running session uses, as thoroughly as its Mac mini clean of 12-13, and changes the automated cleaners so they keep getting the same results by themselves.
 - **2026-12-13 10:13 AM ET** ((private)): The Builder supports drawing any arbitrary shape point by point, with a new point-editor panel (the survey's fixed-path gap, ranked 43 and marked 'not'); built as T-8563.
 - **2026-12-13 1:39 PM ET** ((private)): A Home Screen Designer is planned: a deep dive first (T-8635: the layout tool made a designer with widgets from Projects or the Gallery and app icons, backgrounds tiled from one larger animation by placement, AI Everywhere making a screen's mockup or its widgets from a prompt), then a proof of concept of daily widgets sharing one animated background (T-8636).
+- **2026-12-13 5:11 PM ET** ((private)): Option B for all three on #521: the phone calendar data source (calendar and reminders, after permission), public writes for the pixel canvas (with filtering, reporting, blocking and removal under App Store rule 1.2) and licensed custom fonts are in 1.0; fonts come first as a proposal of named fonts and licences for the Investors' approve, and any cost needs approve (T-8746, T-8747, T-8748).
 {% endraw %}
 
 </div>

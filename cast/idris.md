@@ -33,11 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine)
 
-- T-8204 12-11: copy T-8204-idris head a1446cdc80 (L1-a/L1-b: no route-file I/O before a tap's run; J-...1248-...29eda7 green, 108); needs re-review of a1446cdc80 + land. Killed premade not <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> (needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>).
-- T-8084 12-11: Pernille's review fixed in 1f01f67609 + doc 35a24e70be (branch T-8084-idris): export under #if TESTER_PRO, 4 needles, split-key scrub; unit/UI/Release green. Seen PNGs owed; needs re-review. Lesson: run test_tester_pro_flag.py when Dev mode changes.
-
-- T-8031 12-11: copy T-8031-idris head 7aa6f7e184 (gauge value_from/value_symbol, minor 17; PW_SEED_GAUGE). Runner green J-...1833-...04065b (43); 17e run showed the storage gauge does NOT draw "12 GB" (UI test checks the label only): fix owed. Owed: PNGs (local gate), review, land; gauge row + Add = new step.
-
 - T-8386 12-13: copy T-8386-idris head 54351064e7 (card "now" clamp + test + docs); runner J-...0330-...20166d green 12/0. Needs review + land.
 
 - T-7598 12-13: copy T-7598-idris head 78d587451c (seen test built, NOT run: every --here try 2:54-5:05 AM exit 75, boot gap + 0% idle). Owed: iPhone run (sim 904D5C9F), iPad 45 min later (AFBD6D97), xcresult_shots to ops/evidence/T-7550/, doc sentence, host suite.
@@ -50,11 +45,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-7748 12-13: copy T-7748-idris head d7be9364e3 (402x874 grid row from runner GRID lines + test reads only page-dot pages, not App Library). Runner green: units J-...1231-...533012 14/0, grid UI J-...1247-...330f25 1/0. Needs review + land.
 
-- T-7710 12-13: copy T-7710-idris head ca539f0944 (PromptFormAX5UITests). RED by design: J-...1423-...433148, AX5 Who paid row is a button labelled "Who paid, Who paid, Ada" + a separate "Who paid" text. Needs an app-fix task (PromptDesk.swift, text/number rows likely too); pick/index-1 path unrun. Do not weaken the test.
+- T-7710/T-8677 12-13: copy T-7710-idris, test ca539f0944, fix head 5ce7183921 (rows not LabeledContent; entry carries name+id; label hidden, id pwPrompt.label.<key>). J-...1703-...576ef6: fields now named right, but XCUITest still lists the hidden label (48 'What' id pwPrompt.label.what), so "no text beside it" can't tell hidden from spoken: needs <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>/other check. Docs line unverified. Lesson: XCUITest tree shows accessibilityHidden Texts.
 
 - T-7641 12-13: head 01ade61d60 (Pernille H1 fixed). J-...1537-...33207c green 2/0; 2+ leftover path unrun. Needs re-review + land.
 
-- T-8636 12-13: copy T-8636-idris head edc8a0677c (tiled waves ground, tiles.json from layout, 3 premades in premade/tiled, seed, seen test, docs). Units J-...1604-...4152e5 RED 4897/5: (a) two Runtime/premade listing tests see the new tiled/ folder; (b) a test pinning WidgetCenter callers now finds HomeScreenLayoutStore.swift; (c) TiledGroundTests read-back equality x2; (d) TiledGroundTests store save throws LayoutProblem 1 x2. Fix these first. Owed: units green, seen run testZTiledWavesJoin... + PNGs, doc seen section, review, land.
+- T-8636 12-13: copy T-8636-idris head d31c047c0b (Pernille early review H1/M1/M2/Lows fixed f73d475c; unit reds fixed bae0311c; seen test index env d31c047c). Units J-...1743-...01451a queued at bae0311c; seen re-queued (seen5.log). Owed: units green, seen PNGs + memory figure, doc seen section, Pernille re-review, land. Lesson: a UI seed that needs project ids must launch with PW_PROJECTS_INDEX=1.
 
 ## Lessons
 - T-7732 12-13: copy T-7732-idris head e371820a1f (Pernille M1/M2/L1-L3 fixed: copy goes after 3 trusted misses over 24 h, missing.json count; log cleared first). J-...1440-...31f2c3 green 174/0 at 5bbc122f (same tree). Item 4 refused by test_health lint: needs ruling. Needs Pernille re-review + land. Lesson: WidgetNames is @MainActor.

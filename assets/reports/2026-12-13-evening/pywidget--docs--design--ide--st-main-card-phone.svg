@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1130" width="920" height="1130" font-family="-apple-system, system-ui, 'Helvetica Neue', sans-serif">
+  <!-- T-8376, Maren, 2026-12-13. Spec 11.4, "st.main on a widget card". Written by hand: no generator, no model, no
+       outside asset. A Paper (light) tokens from pywidget/docs/design/tokens.json. iPhone 17e, 390 x 844 pt.
+       Frame 1 at Large (default), frame 2 at AX5 (Apple's table, HIG typography page saved in research/inbound).
+       Line breaks measured with AppKit's system font at the row's text width (303 pt at Large, 274 pt at AX5). -->
+  <defs>
+    <clipPath id="dev"><rect width="390" height="844" rx="44"/></clipPath>
+    <g id="warn15"><path d="M7.5 2.2l6 10.3h-12z" fill="#8F5400"/><path d="M7.5 6v3.2" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/><circle cx="7.5" cy="10.8" r="0.85" fill="#FFFFFF"/></g>
+    <g id="badge"><circle r="12" fill="#FFFFFF" stroke="#E3DFD6"/><path d="M0 -6.2l6 10.3h-12z" fill="#8F5400"/><path d="M0 -2.4v3.2" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/><circle cx="0" cy="2.4" r="0.85" fill="#FFFFFF"/></g>
+    <g id="xc"><circle cx="6.5" cy="-4.5" r="6" fill="#B3261E"/><path d="M4.3 -6.7l4.4 4.4M8.7 -6.7l-4.4 4.4" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/></g>
+    <g id="ok"><circle cx="6.5" cy="-4.5" r="6" fill="#1D7442"/><path d="M3.9 -4.4l1.8 1.8 3.5-3.6" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <rect width="920" height="1130" fill="#EEEBE4"/>
+  <text x="40" y="34" font-size="15" font-weight="600" fill="#1C1B19">1 · Large (default)</text>
+  <text x="490" y="34" font-size="15" font-weight="600" fill="#1C1B19">2 · AX5, the largest size, scrolled to Last runs</text>
+
+  <!-- FRAME 1: Large -->
+  <g transform="translate(40,50)">
+    <g clip-path="url(#dev)">
+      <rect width="390" height="844" fill="#F7F5F0"/>
+      <text x="40" y="34" font-size="16" font-weight="600" fill="#1C1B19">12:46</text>
+      <text x="16" y="88" font-size="17" fill="#2350B0">‹ Projects</text>
+      <circle cx="356" cy="82" r="16" fill="#FFFFFF" stroke="#E3DFD6"/><text x="356" y="87" font-size="17" text-anchor="middle" fill="#2350B0">⋯</text>
+      <text x="16" y="140" font-family="'New York', ui-serif, Georgia, serif" font-size="34" font-weight="700" fill="#1C1B19">Trip Tracker</text>
+      <text x="16" y="164" font-size="15" fill="#5C5850">Changed 2 minutes ago</text>
+      <text x="32" y="204" font-size="13" fill="#5C5850">WIDGETS</text>
+      <!-- card 1: the preview (fixed 150 tall), the warn badge in its top-right corner, title and size -->
+      <rect x="16" y="216" width="173" height="150" rx="14" fill="#FFFFFF" stroke="#E3DFD6"/>
+      <rect x="45" y="233" width="116" height="116" rx="22" fill="#F7F5F0" stroke="#E3DFD6"/>
+      <text x="57" y="262" font-size="12" font-weight="600" fill="#5C5850">Platform 4</text>
+      <text x="57" y="296" font-size="28" font-weight="700" fill="#1C1B19">12:52</text>
+      <text x="57" y="318" font-size="12" fill="#5C5850">to Harbour</text>
+      <use href="#badge" x="169" y="236"/>
+      <text x="16" y="391" font-size="17" font-weight="600" fill="#1C1B19">Trip card</text>
+      <text x="16" y="411" font-size="15" fill="#5C5850">Small</text>
+      <!-- card 2: no warning, unchanged -->
+      <rect x="201" y="216" width="173" height="150" rx="14" fill="#FFFFFF" stroke="#E3DFD6"/>
+      <rect x="230" y="233" width="116" height="116" rx="22" fill="#F7F5F0" stroke="#E3DFD6"/>
+      <text x="242" y="262" font-size="12" font-weight="600" fill="#5C5850">Next train</text>
+      <text x="242" y="296" font-size="28" font-weight="700" fill="#1C1B19">4 min</text>
+      <text x="242" y="318" font-size="12" fill="#5C5850">Platform 2</text>
+      <text x="201" y="391" font-size="17" font-weight="600" fill="#1C1B19">Next train</text>
+      <text x="201" y="411" font-size="15" fill="#5C5850">Small</text>
+      <!-- Last runs -->
+      <text x="32" y="452" font-size="13" fill="#5C5850">LAST RUNS</text>
+      <rect x="16" y="464" width="358" height="328" rx="12" fill="#FFFFFF"/>
+      <text x="32" y="492" font-size="15" font-weight="600" fill="#1C1B19">Trip card</text>
+      <use href="#xc" x="32" y="516"/><text x="53" y="516" font-size="15" fill="#1C1B19">Error</text><text x="338" y="516" font-size="15" text-anchor="end" fill="#5C5850">12:40 AM</text>
+      <text x="53" y="534" font-size="13" fill="#5C5850">ImportError: cannot import name 'STOPS' fro…</text>
+      <use href="#xc" x="32" y="558"/><text x="53" y="558" font-size="15" fill="#1C1B19">Error</text><text x="338" y="558" font-size="15" text-anchor="end" fill="#5C5850">12:10 AM</text>
+      <text x="53" y="576" font-size="13" fill="#5C5850">ImportError: cannot import name 'STOPS' fro…</text>
+      <use href="#ok" x="32" y="600"/><text x="53" y="600" font-size="15" fill="#1C1B19">Finished</text><text x="338" y="600" font-size="15" text-anchor="end" fill="#5C5850">11:40 PM</text>
+      <path d="M351 540l5 5-5 5" fill="none" stroke="#6A665D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- the hairline between the row's two buttons, then st.main: glyph and words in status.warning, footnote, medium -->
+      <line x1="32" y1="620.5" x2="374" y2="620.5" stroke="#E3DFD6"/>
+      <use href="#warn15" x="32" y="634"/>
+      <text font-size="13" font-weight="500" fill="#8F5400"><tspan x="55" y="645">A widget can’t import main.py; move that code</tspan><tspan x="55" y="663">to another file</tspan></text>
+      <!-- the next widget's row -->
+      <line x1="32" y1="680.5" x2="374" y2="680.5" stroke="#E3DFD6"/>
+      <text x="32" y="708" font-size="15" font-weight="600" fill="#1C1B19">Next train</text>
+      <use href="#ok" x="32" y="732"/><text x="53" y="732" font-size="15" fill="#1C1B19">Finished</text><text x="338" y="732" font-size="15" text-anchor="end" fill="#5C5850">12:40 AM</text>
+      <use href="#ok" x="32" y="754"/><text x="53" y="754" font-size="15" fill="#1C1B19">Finished</text><text x="338" y="754" font-size="15" text-anchor="end" fill="#5C5850">12:10 AM</text>
+      <use href="#ok" x="32" y="776"/><text x="53" y="776" font-size="15" fill="#1C1B19">Finished</text><text x="338" y="776" font-size="15" text-anchor="end" fill="#5C5850">11:40 PM</text>
+      <path d="M351 744l5 5-5 5" fill="none" stroke="#6A665D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="128" y="828" width="134" height="5" rx="2.5" fill="#1C1B19"/>
+    </g>
+    <rect width="390" height="844" rx="44" fill="none" stroke="#C9C4B8" stroke-width="2"/>
+    <!-- tap areas (annotation, not drawn in the app) -->
+    <rect x="16" y="621" width="358" height="59" fill="none" stroke="#2350B0" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="16" y="465" width="358" height="155" fill="none" stroke="#6A665D" stroke-width="1" stroke-dasharray="2 4"/>
+  </g>
+
+  <!-- FRAME 2: AX5 -->
+  <g transform="translate(490,50)">
+    <g clip-path="url(#dev)">
+      <rect width="390" height="844" fill="#F7F5F0"/>
+      <!-- cards scrolled under the bar: the grid keeps two to a row; the preview is fixed, so the badge adds no height -->
+      <rect x="16" y="-22" width="173" height="150" rx="14" fill="#FFFFFF" stroke="#E3DFD6"/>
+      <rect x="201" y="-22" width="173" height="150" rx="14" fill="#FFFFFF" stroke="#E3DFD6"/>
+      <text font-size="53" font-weight="600" fill="#1C1B19"><tspan x="16" y="184">Trip</tspan><tspan x="16" y="246">card</tspan></text>
+      <text font-size="53" font-weight="600" fill="#1C1B19"><tspan x="201" y="184">Next</tspan><tspan x="201" y="246">train</tspan></text>
+      <text x="16" y="304" font-size="49" fill="#5C5850">Small</text>
+      <text x="201" y="304" font-size="49" fill="#5C5850">Small</text>
+      <text x="32" y="368" font-size="44" fill="#5C5850">LAST RUNS</text>
+      <rect x="16" y="384" width="358" height="440" rx="12" fill="#FFFFFF"/>
+      <text x="32" y="442" font-size="49" font-weight="600" fill="#1C1B19">Trip card</text>
+      <!-- break: the row's three runs, drawn as today (T-7544), are left out here -->
+      <path d="M32 468l10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6 10 -6 10 6" fill="none" stroke="#C9C4B8" stroke-width="1.5"/>
+      <line x1="32" y1="486.5" x2="374" y2="486.5" stroke="#E3DFD6"/>
+      <g transform="translate(32,500) scale(2.93)"><use href="#warn15"/></g>
+      <text font-size="44" font-weight="500" fill="#8F5400"><tspan x="84" y="536">A widget</tspan><tspan x="84" y="588">can’t import</tspan><tspan x="84" y="640">main.py;</tspan><tspan x="84" y="692">move that</tspan><tspan x="84" y="744">code to</tspan><tspan x="84" y="796">another file</tspan></text>
+      <!-- status bar and inline nav bar drawn last, over the scrolled content; bars do not scale (spec 2) -->
+      <rect width="390" height="98" fill="#F7F5F0"/>
+      <line x1="0" y1="98.5" x2="390" y2="98.5" stroke="#E3DFD6"/>
+      <text x="40" y="34" font-size="16" font-weight="600" fill="#1C1B19">12:46</text>
+      <text x="16" y="82" font-size="17" fill="#2350B0">‹ Projects</text>
+      <text x="195" y="82" font-size="17" font-weight="600" text-anchor="middle" fill="#1C1B19">Trip Tracker</text>
+      <rect x="128" y="828" width="134" height="5" rx="2.5" fill="#1C1B19"/>
+    </g>
+    <rect width="390" height="844" rx="44" fill="none" stroke="#C9C4B8" stroke-width="2"/>
+    <rect x="16" y="487" width="358" height="331" fill="none" stroke="#2350B0" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+
+  <!-- notes -->
+  <g font-size="13" fill="#1C1B19">
+    <text x="40" y="928" font-weight="600">What the frames show (spec 11.4, T-8376)</text>
+    <text x="40" y="950">• st.main sits on the widget's Last runs row, under its runs, as its own button (blue dashes: the tap, which opens the importing file at the import).</text>
+    <text x="40" y="970">  The runs above it stay one button to Activity (grey dots). A hairline inset 16 parts the two. Words: approved st.main, unchanged.</text>
+    <text x="40" y="990">• The card carries only the warn glyph, a 24 pt badge in the preview's top-right corner. The preview is a fixed 150 pt, so the grid stays two to a row at every size.</text>
+    <text x="40" y="1010">• On a 173 pt card the words would run to 13 lines at AX5 and break inside words (widge|t, impor|t, anoth|er); on the row they take 6 lines at AX5 and 2 at Large.</text>
+    <text x="40" y="1030">• Glyph: exclamationmark.triangle.fill in status.warning (#8F5400 on bg.surface, 6.11:1; B Studio #FFC266 on #151926, 10.98:1). Words in status.warning, footnote, medium.</text>
+    <text x="40" y="1050">• Widget art, names, times and the ImportError detail line are illustrative. The Projects tab bar is left out. A Paper only; B Studio uses the same layout with its tokens.</text>
+    <text x="40" y="1080" fill="#5C5850">Drawn by hand in SVG by Maren, 2026-12-13. No generated image, no outside asset. Glyph path is draw_ide.py's own "warn".</text>
+  </g>
+</svg>

@@ -17,6 +17,7 @@ description: "The Builder is how someone who doesn&#x27;t write Python makes a w
 - Amended 2026-12-02 (Idris, T-6807) by an Investor's "do it", #325 c7354015890 (1:09 PM ET 12-02), to the proposal c7352449012: the Builder edits the parts of one project screen (Widgets, Pages, Shared); a widget opens to its display, one Settings section and its files; a one-part project opens straight on that part; Edit Widget on the Home Screen shows the widget's Settings in 1.0. Section 23; where an earlier section differs, section 23 is right.
 - Amended 2026-12-03 (Idris, T-7107) by an Investor's #325 c7397144921 (7:46 PM ET 12-03): a text's typeface, bold, italic and alignment; any piece's exact size in points, resized by its corners with an option to keep its proportions; and pieces placed anywhere, on a one-point grid. Built as catalog 1's style rows (minor 1; section 4.1's additive rule, no design-file version change; the root refuses a size or place in both readers). Sections 7 and 14 carry dated lines; the person's side is `documents/app/builder-canvas.md`, "Size, place and text style".
 - Amended 2026-12-08 (Maren with Idris, T-7331) by an Investor's #325 c7427559648 (6:51 PM ET 12-04): the project screen already has a place for Live Activities and Controls, as two more groups of parts after Widgets, each opening on the Builder's Setup as a widget does, so adding them later is a new kind in one list and not a redesign. Section 25; nothing is built by it.
+- Amended 2026-12-13 (Idris, T-8259) by an Investor's #503 answers c7641348847 and c7641389819 (8:33 and 8:35 PM ET 12-11), the T-8258 frames he approved (c7642558358, 9:39 PM ET 12-11), and an Investor's words typed into a Mac mini session (12:29 AM ET 12-13, `log/rulings.md`): the compiled view and the design file are view-only while the Builder is on and hand-editing starts only after Turn the Builder off in settings; Code lists the project's files; a function opens full screen with Run, its console and the live widget; a rename reaches the whole project after listing the places; one Builder per project, its parts picked from the title, Scripts among them. Section 26; where an earlier section differs, section 26 is right.
 - Asked by: the Investors' answers that shape the Builder, each read where it is recorded (`log/rulings.md`, [`documents/restructuring/06-decisions.md`](../restructuring/06-decisions.html)):
   - #270 A (an Investor, 10:41 AM ET 11-13): 1.0 waits for the Builder; the firm release date is fixed at the Builder's first phone proof.
   - #276 A "for now" (10:50 AM ET 11-13): the Gallery holds only our premade projects, widgets and components; the Builder lets a person pick from premade components; sharing Python is for a later build.
@@ -539,6 +540,134 @@ Source: an Investor, #325 c7427559648 (6:51 PM ET 12-04): Live Activities and Co
 **25.3 What a later build touches.** One case and one heading string each in the kind list; Setup's rows per kind; the manifest kinds; the + sheet's rows; the line counting parts under the title, which is not built yet (`documents/app/project-screen.md`). The project screen itself is not redrawn. Idris is asked to check the Swift side of this plan: Maren read the kind list from the file and has not run it.
 
 Maren
+
+## 26. Amendment of 2026-12-13 (T-8259): the Builder's code and parts, one Builder per project, Scripts in it
+
+Source: an Investor, #503 plan mode c7641206455 (8:25 PM ET 12-11), his answers c7641348847 and c7641389819 (8:33 and
+8:35 PM ET), and his approval of the 23 T-8258 frames as drawn, c7642558358 (9:39 PM ET; `log/rulings.md` 2026-12-11
+9:39 PM, with the one undrawn choice the company made: a part switched away from with unsaved changes gets a dot in the
+picker, and no question). an Investor, typed into a Mac mini session at 12:29 AM ET 12-13 (`log/rulings.md` 2026-12-13
+12:29 AM): the one Builder holds all of a project's Widgets, Pages and Scripts, "including support for scripts that do not
+impact a visual component". The plan is [`ops/plans/builder-code-and-parts.md`](../company/builder-code-and-parts.html); the frames and their words are
+[`pywidget/docs/design/builder-code-and-parts.md`](builder-code-and-parts.html) (Part A, frames 01 to 08 and 18 to 21). Idris.
+
+**What stands.** One way, strict: Python is never read back into blocks (c7149027427 A). The strict design-file reader
+and its caps, the fingerprints, the Builder's own copy, Undo and "Back to the Builder" (section 9); section 9's cases 1
+to 3 for a change made outside the app, case 2 included (a design file changed outside the app that still reads is
+kept); every rule about files from someone else (sections 9 and 11, Q1 A); 22.1's frame for a new Widget or Page;
+22.3 to 22.5; 23.1's groups as `ProjectProductKind` builds them (Widgets, Pages, Scripts; Shared is not a part);
+section 25. What changes is how code is edited while the Builder is on, and that the Builder is one screen per project.
+
+### 26.1 Compiled files are view-only while the Builder is on (answer 1; frames 01 to 03)
+
+While `builder.on` is true, a widget's compiled view (`widget.py`) and its design file open read-only, in the Builder's
+Code and in the code editor alike: a lock tag, no Run (the widget on the stage is the view's preview), and the note "The
+Builder writes this file. Change it in Layers, or turn the Builder off to type in it." (draft words, frame 01) with a
+link to the one way to type in it. This **supersedes 22.2's last two rows** (the first-edit warning on the compiled view,
+and the save-time reading of a design file edited in the editor with its "Add it back") and the matching part of
+section 9's 12-01 amendment note: nobody types in these files while the Builder is on, so there is no first edit to warn
+about and no in-app design-file edit to read back. "Add it back" stays where it still has a use: a design file changed
+outside the app that case 3 would otherwise turn off, which Pernille's step-12 list governs.
+
+**Turn the Builder off** is a row of its own in a BUILDER section of the part's Setup (frame 02), the screen's only
+red row, and asks first (frame 03, a system alert: "Turn the Builder off? You can then type in widget.py. Layers will
+say This widget is code until you go Back to the Builder."). It does what section 9's "Edit by hand" did: `builder.on`
+false, the banner with Undo, "Back to the Builder" later. It is the only way to hand-edit a compiled file. Built by T-8260.
+
+### 26.2 Code is the project's files (answer 2; frames 04 and 18)
+
+The Builder's Code tab opens on the project's files as a list in three groups: **Compiled, read only** (each view and
+design file the Builder writes, locked), **Functions** (button and data function files), **Helpers** (every other
+Python file; a Shared one is tagged Shared and is as editable as the rest). Each row says in one line what the file
+holds and which parts use it. A locked file opens as 26.1 says; any other opens full screen (26.3), and its edits join
+the part's draft, so Save and Discard keep or drop them with the rest. Editing a function or helper never turns the
+Builder off (section 9, "What never turns the Builder off"). On an iPad the list and the open file are two panels beside
+the stage, which narrows to 380 pt while Code is open (frame 18). Built by T-8261.
+
+### 26.3 One function full screen, with Run, its console and the live widget (answer 3; frames 05 and 19)
+
+A function opened from its layer row or from Code takes the whole screen: the same editor as Code, showing only that
+function's file; the live widget (80% on the iPhone, its own column on the iPad) beside the sample inputs; Run; and the
+function's console (its prints and its result). **Sample inputs**: a function that takes `state` and `args` runs with
+the "Run with" values, which are kept in the project beside the function, as a data function's saved sample is
+(`DataTest`, c7250545393), so they are the same on the next open and on another phone with the project. Running it runs
+the function as a button tap would (ADR-011), against the part's draft, so the live widget shows what the tap would
+draw; nothing is sent to the Home Screen until Save. Built by T-8262.
+
+### 26.4 A rename reaches the whole project, after listing the places (answer 4; frames 06 and 20)
+
+Renaming a function starts from its name (frame 06). Before anything changes, a sheet lists every place the name is
+used, in three groups: in this part's files, in the Builder (bindings and button actions in the design files), and in
+the project's other widgets and Pages; each row gives the file and line, or the piece. The button names the count
+("Rename in 9 places"). The places are found by reading the Python with `ast` (definitions, calls, imports, attribute
+references to the module it lives in) and the design files' function references, so text in a string or a comment is
+not renamed; the sheet says that a name built while the code runs (`getattr`, text) can't be found. A new name that is
+not a Python identifier, is a keyword, or is already used in a file the rename touches is refused with the reason. The
+rename is one coordinated write: every file changed, the views compiled again from the changed design files, the
+fingerprints, the Builder's own copy; Undo puts every file back. The finding and rewriting live in the app's Python
+(`pywidget_builder`), so the host tests check them. Built by T-8263.
+
+### 26.5 One Builder per project: the parts picker (answer 5; frames 07, 08 and 21)
+
+The Builder is one screen per project. Its title is a picker of the project's parts (a menu on the iPhone, a popover on
+the iPad), in 23.1's order: **Widgets** (each with its sizes), **Pages** (each with its count of blocks), **Scripts**
+(26.6), then New widget, New Page and New script. To make room on the iPhone the view button beside it keeps only its
+icon (frame 07, approved). Swiping the stage moves between the sizes of the chosen widget only; it never changes the
+part, so Layers never swaps under a swipe. A Page is not a size: its stage shows the Page cut off at the foot to say it
+scrolls, a label stands where the size dots were, and Layers lists the Page's blocks (frame 08; the Page's own blocks are
+T-4478's). **Per part, as today**: each part keeps its own Layers, draft, undo, Save and Discard, and Builder on or off.
+A part left with unsaved changes keeps them while the Builder is open and shows a dot in the picker; there is no question
+on switching. Discard and Save act on the part on screen; leaving the Builder with any part's changes unsaved asks
+once, naming the parts. Nothing project-wide is built: no undo across parts. Opening a part from Projects (a card's
+drawing, `ProjectLanding`) opens the one Builder on that part. Built by T-8264.
+
+### 26.6 Scripts: parts that draw nothing (an Investor, 12-13)
+
+A **Script** is 23.1's: a `run` output, together with any `shortcut` output that runs the same file (`ProjectParts.groups`).
+It draws nothing on any screen, so the Builder has no stage, sizes, Layers or Builder switch for it. Chosen in the
+picker, a Script shows:
+- **Where the stage would be, its run**: Run, the time and outcome of its last run in the app, and its console (prints,
+  the error with its line). A line under it says what starts it: "Runs when you tap Run" and, for each Shortcuts action
+  on its file, "Shortcuts: <its title>". A script runs as a whole file, as the editor's Run runs it (`ConsoleModel.run`),
+  so it needs no sample inputs; in the Builder it runs the part's draft text with the project's folder as its working
+  folder and first import path (the text run the editor's preview and nested files use, T-6749, T-7106), so trying an
+  edit needs no Save. One run at a time, as everywhere in the app (T-0568).
+- **Below it, Code**: its file open and editable, with 26.2's list of the project's other files a tap away. A Script is
+  ordinary Python the Builder never writes, so nothing about it is read-only and nothing in it turns the Builder off.
+  Its edits join its part's draft, like any Code edit (26.2).
+- **The AI button** opens the project's session, as on any part ([`ops/plans/ai-everywhere.md`](../company/ai-everywhere.html), T-8266, which swaps the
+  Code panel for the chat here as it swaps Layers or Code on a widget).
+
+A script that writes files a widget reads, or asks for widgets to refresh, does so through the same calls as from the
+editor (ADR-007); the Builder shows only the script's own run.
+
+**Which projects open in the Builder.** 22.1 gave a project made with only a Script no `builder` entry and never offered
+it the Builder. The entry stays out (there is nothing to compile, and nothing to turn off), but the one Builder now opens
+on any project with a Widget, a Page or a Script, so a Script-only project opens on its Script there, and New widget or
+New Page in its picker writes 22.1's frame and the `builder` entry at that moment. This is closer to the Investors' own
+words of 12-01 ("only a project started from scratch never offers the Builder", c7330984689): a project from scratch,
+with no part, still opens in the code editor and never offers the Builder. Built by T-8416.
+
+### 26.7 What this changes elsewhere
+
+- Section 9 and 22.2: as 26.1 says. 22.2's first table row (ordinary Python is free) stands.
+- 22.1: as 26.6 says.
+- 23.3 ("The Builder is not a screen of its own reached from the project"; already narrowed by T-7105's Setup tab): the
+  Builder is one screen per project, reached from a part. The project page (23.1's groups) stays the overview, where parts
+  are added, removed and set up; each row and card opens the Builder on its part.
+- `ProjectLanding` (`ProjectCardActions.swift`): `.page` and `.script` land in the one Builder on that part once 26.5 and
+  26.6 are built; until then they land where they do today.
+- [`ops/plans/builder-code-and-parts.md`](../company/builder-code-and-parts.html), the person's pages `documents/app/builder.md` and `documents/app/project-setup.md`:
+  each build step brings its page in line.
+
+### 26.8 Steps (board lines, each part of T-4477)
+
+T-8260 (26.1), T-8261 (26.2), T-8262 (26.3), T-8263 (26.4), T-8264 (26.5), and T-8416 for 26.6, the Script part in the
+picker with its run, console and Code, after T-8264. The release date is not re-estimated here: the Script part
+reuses the console and the editor the app already has (the editor's Run for a script file), and the Operator re-reads
+the range when T-8264 is sized.
+
+Idris
 {% endraw %}
 
 </div>

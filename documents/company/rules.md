@@ -952,6 +952,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-14 7:56 AM ET** ((private)): Every Gallery and Designer line is worked on now, not one after another: the main account's spare sessions build them alongside Jeremy's Gallery session, a line starting as soon as what it needs is built (on top of that work's copy when it waits only to merge), each still reviewed and merged on its own; the automated lanes still don't take them.
 - **2026-12-14 7:58 AM ET** ((private)): The 1-second bar in T-8088's Done line measures the first visible change on the widget after the touch (the tumble or the turn starting), not the landed face; the animation's length is not counted, and the tumble stays as it is.
 - **2026-12-14 8:06 AM ET** ((private)): Build 21 is uploaded as soon as its build number change is on main, without waiting for the survey work; Build 22 follows once the survey work (rounds 1 to 3) lands. This updates Evan's 7:50 AM ET ruling for Build 21 only.
+- **2026-12-14 9:11 AM ET** ((private)): T-5434 is no longer a premade: it is a personal widget using IMDb's free personal-use data, never published or shipped in the app; done when someone can build it in the Builder alone once the Builder updates are in (the company's tests use a made-up file in the same format).
 {% endraw %}
 
 </div>

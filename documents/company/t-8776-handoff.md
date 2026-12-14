@@ -25,7 +25,7 @@ merged as a group with T-8755, main 2ad858844c -> 02e7f7f1d0 (12-14 about 1:15 P
 tree: the guard suites, app-host (the MacBook's red was the runner's own `git ls-files` error in its job folder; the
 Mac mini's run was green), and the app's unit tests on the MacBook in two halves (half b
 J-20261214-1238-land-chk-a5ab71-6-21f2ac: 2,001 executed, 0 failures; the merge counted app-unit-tests green). The
-board line is not ticked by this session. Slice (b) is not started.
+board line is not ticked by this session. Slice (b): see "Slice (b)" below.
 
 ## Slice (a): built
 
@@ -166,16 +166,141 @@ MacBook runner, iPhone 17e Simulator, via `tools/xc_run.sh T-8776 --local`.
   order; check the sheet open is Chess's. Fixed in 6ae3bb5d70.
 - Round 9 (a fresh agent, at 6ae3bb5d70): PASS, no findings. Recorded with `tools/merge.sh review --by Pernille`. Lane a's change and this one merge cleanly (`git merge-tree`).
 
-## Left for slice (b) and T-8777
+## Slice (b): built (12-14, from main c06715ab69)
 
-- (b): stored pictures and their cache (keyed by item, version, size, light/dark, theme, mode), the line "Pictures show
-  sample data. Open one to see yours.", two tiles a row on iPhone, the lazy grid with plain stacks up to 60 and the
-  30th-tile UI test, live runs only in the detail (permission and offline states move there), GalleryPicturesTests,
-  GalleryModelRunAllTests and GalleryPreviewTests updated; the result rows' pictures.
-- Owed beyond (b), to settle with Maren: Get at the detail's foot beside Add widget (section 5); the search field
-  under the large title and, on iPad, in the column (frames 01, 08).
+Spec: gallery-search.md sections 1, 4, 5, 8, 10, question 1 and the T-8776 build step; Maren's "After the build" item 3
+(in `/Volumes/SANDISK SSD/company-scratch/T-8776-maren/wt`, under review, not on main when this was built): Get in the
+detail's foot. Maren accepted the other three departures (search field above the title, iPad field across the bar,
+"time" with Site status fourth); no build change for those, nor for her hue-table edges (JSON and section 9 only).
+
+- **Stored pictures** (`App/Gallery/GalleryPictures.swift`, new): each item's bundled sample tree drawn by GalleryWell
+  through ImageRenderer, no Python. Made once per key, kept in memory (NSCache, 96 MB / 400 pictures) and as PNGs in
+  Caches/gallery-pictures/<version>-<build>-d<drawing>/ (other builds' folders removed). Key: item, version (SHA-256 of
+  the sample tree), size in pixels, light/dark, theme drawn, mode, text size. Its decisions 1 to 7 are in the file.
+  A picture not made yet shows a spinner; one that can't be drawn shows the outline.
+- **Theme:** the key's theme is the one drawn: Any = the item's own (premades: Paper and Studio's greys), Paper =
+  `paperStudio`. So a premade's picture is the same file under both; an item with its own theme gets a new one. The
+  Filters sheet now says "Pictures are drawn in the theme you pick; own colours stay." (frame 03).
+- **Tiles** (`GalleryTile`): one button: the picture in the card frame (well 124 pt iPhone, 150 iPad, 194 at AX sizes),
+  the name, the category line ("By maker" for community), badges, why it matched. Two a row on iPhone (174 pt on the
+  17e), four on iPad (fewer, never under two, when the column is under 4 x 150 pt), one at AX sizes (`GalleryLayout`).
+  No family pager, no state line or button. VoiceOver: "Countdown, Small widget, Premade. Time and dates." (no state).
+  "Pictures show sample data. Open one to see yours." over the tiles. Result rows carry the picture in a 60 pt square
+  (not at AX sizes).
+- **The lazy grid:** up to 60 results plain stacks; above, the same rows in a `LazyVStack` (tiles and result rows).
+- **Only the open item runs** (`GalleryModel.ask/open/closed`): the run engine is unchanged but runs only items asked
+  for; the detail's `.task` opens its item, closing it un-asks it. The foreground rerun reruns only an open detail's
+  kept preview; reopening past stale_after reruns it. The screen's own `runShelf` is gone.
+- **The detail** holds the run's states: spinner, the state line (`gallery.state.<id>`), Allow / Try again / Open
+  Settings (`gallery.action.<id>`).
+- **Get in the foot** (Maren's item 3): one row, Get left (filled), Add widget / Unlock Pro right (outlined), half each,
+  10 pt apart; alone, full width and filled; the got line with Open, lane line, Add another copy, failure line and the
+  Pro lines (with Edit this with Pro) above the row; at AX sizes the buttons stacked and the lines at the end of the
+  body. Ids unchanged.
+- **Debug:** `PW_GALLERY_LONG=<n>` makes the shelf n items ("long-k"), for the lazy-grid UI test.
+- Docs: `documents/app/gallery.md`.
+
+### Decisions a reviewer may disagree with (slice b)
+
+- Tiles lost their VoiceOver value (the widget's own words) and have no custom actions. Section 8 / frame 10 give a
+  tile the actions Get and Add widget; not built: Get needs the detail's whole Get flow (design compile, send, samples)
+  and Add widget the detail's add sheet. Owed, for Maren to keep or drop (Pernille's L3, round 1).
+- Section 10's "rows fixed-height per text size" is not built: the lazy stack measures rows as they come.
+- Light/dark stays in the key though GalleryWell fixes the well's appearance by mode (GalleryPictures decision 4).
+- The detail's Add widget now always names the first family (no tile page is remembered; GalleryAdd decision 2).
+
+### VoiceOver and the lazy grid
+
+GallerySearchUITests.testTheThirtiethTileOfALongListIsReachedAndOpens (200 items) checks the stack is really lazy
+(fewer than 200 tiles in the tree at the top), then scrolls until the 30th, and later the 120th, tile is in the
+accessibility tree, checks each is one element with its own label, taps it and checks its own detail opened. That is
+the tree VoiceOver reads; VoiceOver's own swipe-to-scroll was not walked by a person with VoiceOver on (no VoiceOver
+automation in XCUITest). Results: see Test runs (b).
+
+### Held file: AppPicturesMoreUITests (lane b66)
+
+`pywidget/ios/UITests/AppPicturesMoreUITests.swift` is held by lane b66 and still looks for the state's button on the
+tile, which slice (b) moved into the detail (Pernille's M2, round 1). Its fix, for b66 or whoever lands after both:
+- `shootPrompt`: after `scrollTo(app, tile(app, id), ...)`, `tile(app, id).tap()`, wait for `gallery.done`, then find
+  `gallery.action.<id>` in the detail (a plain bordered button in its body) and tap it.
+- `testMotionPrompt`: open steps' detail before the guard; read `gallery.well.systemSmall`'s label (it ends "Sample
+  data." while Motion is not asked) and look for `gallery.action.steps` there.
+- `testEveryPremadePage`: after opening each detail, wait up to 60 s for `gallery.well.<family>` to exist and for its
+  label not to contain "Running preview." (the detail starts the run now).
+Until then `testLocationPrompt` fails and `testMotionPrompt` skips with a wrong reason; both are opt-in picture runs.
+
+### Test runs (b)
+
+- Unit at 7656e18036, J-20261214-1332-land-chk-a5ab71-2-209e3e: GalleryPicturesTests, GalleryModelRunAllTests,
+  GalleryPreviewTests, GalleryPagerTests, GalleryRetryTests, GallerySearchTests, GalleryFaceTests, GalleryCostTests: 87
+  executed, 0 failures.
+- UI at fd13f9934f, J-20261214-1338-land-chk-a5ab71-1-06633d: GallerySearchUITests and GalleryUITests, 20 executed,
+  1 skipped (the opt-in shots), 0 failures, none on a second try. Among them **the lazy list's 30th and 120th tiles
+  reached, one element each, and opened** (210 s), the permission detail with Allow, two tiles a row, one at AX sizes,
+  the whole Gallery scrolled with no run.
+- Unit at fe0b08f0, J-20261214-1437-land-chk-a5ab71-1-519e01: exit 65, a Swift 6 compile error (fixed in 57dd6735f7).
+  UI jobs J-…1443-…-37f7ad and J-…1444-…-0527a1 at 930ae591 failed on the same build error.
+- **Unit at 123566dc, J-20261214-1520-land-chk-a5ab71-2-08d6fe: 92 executed, 0 failures** (the eight Gallery classes,
+  with rounds 1 to 4's new tests).
+- **UI at b20e2062 (app code as 123566dc), J-20261214-1550-land-chk-a5ab71-6-30c6b3: GallerySearchUITests and
+  GalleryUITests 20 executed, 1 skipped (opt-in shots), 0 failures**, none on a second try: the long list's 30th and
+  120th tiles (205 s), Get beside Add widget and stacked at AX3, the permission detail.
+- UI at b20e2062, J-20261214-1606-land-chk-a5ab71-1-47e018: PremadePageUITests and ShellUITests green (32 executed,
+  one failing test): ScrollSmoothnessUITests' Gallery sideways probe found nothing ("scroll horizontal: none"; its
+  vertical Gallery scrolls 1.0% and 1.2% dropped, longest 51 and 54 ms, inside 5% / 150 ms). Probe dropped in
+  64ccba8df5.
+- UI at 64ccba8d, J-20261214-1650-land-chk-a5ab71-1-3745eb: ScrollSmoothnessUITests passed (1 executed, 0 failures).
+- Rebased onto main 2026-12-14 ~5 PM with Maren's T-8776 commits (9cb6835f45 to 54eab97d29): one conflict, in
+  documents/app/gallery.md (her wording kept for the field and "time"; this slice's for the rest).
+
+### Review (b)
+
+- Round 1 (Pernille, a fresh agent, at fd13f9934f): FAIL. M1: a closed detail stayed asked, so its item reran on
+  foreground return and a run cut short by closing was picked up by the next open; M2: AppPicturesMoreUITests (held,
+  above). Lows: tile actions (owed, above); rows not lazy above 60; renders on the main actor and no cost limit; the
+  light/dark key part; stale pictures across Debug builds; a failed render spinning for ever; stale comments; this
+  handoff. Fixed in 5d0eaef9a9 (M1 with two tests; rows lazy; 96 MB cost limit; `drawing` in the folder name; a failed
+  key remembered with a test; comments; ScrollSmoothnessUITests' vacuous wait dropped and its chip-row probe renamed),
+  except M2 (held) and the tile actions (owed).
+- Round 2 (a fresh agent, at 5803754083): FAIL. M1: a detail opened for the first time showed nothing while its run
+  went (the tile rule's quiet first 300 ms, and nothing observed changed until the run landed). Lows: a stale rerun
+  cut short by closing was recorded (an offline preview became "didn't run"); docs (folder name, rerun wording);
+  no test of Get's place in the foot; the held file's fix needs to reach lane b66; VoiceOver walk and the seen run
+  not listed as owed; a test name. Fixed in fe0b08f0f8 (GalleryDetailRun: spinner and "Running preview…" at once,
+  with a test; cancelled reruns record nothing, with a test; Get beside Add widget, and stacked at AX3, in
+  GalleryUITests; docs; test renamed), the rest listed below.
+- Round 3 (a fresh agent, at 66f7aba9d8): FAIL. M1: PremadePageUITests' weather sheet test read its Medium well's
+  value before the well existed (the run now starts as the sheet opens). Lows: a spinner for ever on an item that
+  can't run (the Debug long list); owed items only in this handoff (the coordinator files board lines); the opt-in
+  shots test waited on a missing well. Fixed in 930ae59139. The next unit job found a Swift 6 error there
+  (J-20261214-1437-land-chk-a5ab71-1-519e01, exit 65: `GalleryPictures.drawing`, a main-actor static, read from the
+  nonisolated `appBuild`), fixed in 57dd6735f7.
+- Round 4 (a fresh agent, at 57dd6735f7, with an isolation sweep): PASS. Lows: a picture the store held but the view
+  didn't could stick on a spinner after an eviction (fixed in 123566dcb5); this record; watch the 10 s waits for Sun's
+  Small well in ShellUITests and PremadePageUITests (no change; raise to 30 s if they flake).
+- Round 5 (a fresh agent, at 123566dcb5): PASS. Low, left: each picture view holds its picture in `@State`, so a long
+  lazy list keeps every picture it has shown and the 96 MB bound doesn't <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> that; fine at 20 premades, to revisit with
+  community items (`.onDisappear { made = nil }` was not taken: an eager stack doesn't rerun `.task` on reappearing).
+- Round 6 (a fresh agent, at 64ccba8df5, the scroll test's change): PASS. Lows: the scrolling-smoothness page and the
+  test's comments still named the pager probe (fixed in 3697586924); FrameMonitor's sideways axis and its "H" control
+  have no user now (left: app debug code outside this slice).
+
+## Left after slice (b), and T-8777
+
+- (b): built, above. Owed: the tile's VoiceOver actions Get and Add widget (or Maren drops them); the
+  AppPicturesMoreUITests fix (held by b66; the coordinator passes it on); VoiceOver's own swipe through the long list
+  walked by a person (or Accessibility Inspector's auto-navigate) on the Simulator; the seen run (light and dark,
+  default and AX3 text) the board line asks for.
+- Settled by Maren (12-14): Get in the foot (built in b); the field above the title and across the iPad's bar, kept.
 - T-8777: GalleryView's purpose (browse or pick), Fits here, Page-only items hidden, the size step, Place with Get once
   and Undo.
+  What slice (b) leaves it: tiles are `GalleryTile(entry:model:open:item:why:picture:box:)`, one button whose tap
+  opens the detail (or the copy in Projects); a pick purpose replaces that tap. `pictureSpec(_:)` in GalleryView draws
+  any item in the screen's mode and chosen theme, so "Theme follows the page" is setting `filter.theme`; the size
+  step can draw each family with `GalleryPicture` (a `GalleryPictureSpec` per family) or live wells. Only an opened
+  item runs (`GalleryModel.open/closed`), so the picker runs nothing. Get lives in `GalleryDetailView`'s foot
+  (`getButton`, `getLines`, `get()`); Place's "Get once" can reuse `GalleryGet.copies`/`copyWithDesign` as `getNow`
+  does. Columns come from `GalleryLayout.columns(width:regular:large:set:)` (the picker's side panel draws three).
 {% endraw %}
 
 </div>

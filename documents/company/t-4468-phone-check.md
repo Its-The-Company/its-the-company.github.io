@@ -24,6 +24,38 @@ on build 14 is added to that card, in the order it is done, before it is posted.
 This file says where each step comes from in the code at e90d9bcfc47d, what the Simulator tests already cover, and
 what was left out. Nobody has run these steps on a phone yet.
 
+## Seen on the iPhone 17e Simulator: the line's Done when (12-14)
+
+Since Ines's note of 12-10 on the line (T-6256; an Investor #325 c7266537020, `log/rulings.md` 2026-11-29 8:54 PM), no
+phone proof gates T-4468: its Done when is read on its tests and the iPhone 17e Simulator. This check is now an item
+on the Investors' TestFlight list (#422) and blocks nothing. What the Simulator showed, each premade got from the
+Gallery, opened, its card tapped, its input set on the Builder's Setup, and the widget there drawn by one run of the
+copy's own file, which reads the same `scripts/<key>/premade.json` a placed widget's next run reads:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Seen on the iPhone 17e Simulator: the line&#x27;s Done when (12-14), scrolls sideways" style="--tw:1358px" markdown="1">
+
+| Premade | Input set on Setup | The widget on Setup (what the test waits for in its words; what the shot draws) | Test | Shot |
+|---|---|---|---|---|
+| Countdown | an event added, "Setup 972522", Dec 18 | the event's name; draws "Setup 972…", 7 days, Fri, Dec 18 | ProjectSetupUITests.testGetFromGalleryThenSetUpInTheBuilderAndSeeTheChangeOnSetupAndEdit | `t4468-1-countdown-setup.png` |
+| Sky (Sun) | Place: Lisbon, for the sample London | "Lisbon"; draws Sunrise 7:44 AM, "in 42 min, 54 sec · L…" (the name cut at Small) | PremadePageUITests.testSkyTakesItsPlaceOnSetupAndItsWidgetNamesIt | `t4468-2-sky-setup.png` |
+| Overlap clocks | a place added: Tokyo | "Tokyo"; Small draws its first three (New York, London, Berlin) | PremadePageUITests.testOverlapClocksTakesAPlaceOnSetupAndItsWidgetNamesIt | `t4468-3-overlap-clocks-setup.png` |
+| Distance | the first place changed to Lisbon | "Lisbon, 1,618 kilometers, south of you, as of 6:04 PM" | PremadePageUITests.testDistanceTakesAPlaceOnSetup | `t4468-4-distance-setup.png` |
+| Habit tracker | the habit Read renamed Swim laps | "Swim laps"; draws Swim laps, 5 day streak | PremadePageUITests.testHabitsTakesAHabitOnSetupAndItsWidgetNamesIt | `t4468-5-habits-setup.png` |
+| GitHub repository | swiftlang/swift, for the sample python/cpython | "swiftlang/swift, 70,687 stars, 9,734 open issues, CI passing" | PremadePageUITests.testGitHubTakesItsRepositoryOnSetup | `t4468-6-github-setup.png` |
+| Shortcuts launcher | a shortcut added: Lights off | "Lights off"; Small draws its first (Good morning) | PremadePageUITests.testShortcutsTakesAShortcutOnSetupAndItsWidgetNamesIt | `t4468-7-shortcuts-setup.png` |
+
+</div>
+
+
+The shots are in `pywidget/app-guide-shots/`. Six come from the 12-11 run (`ops/runs/xcodebuild-20261211-014622.log`,
+those six tests passed; 5ec52f2e52) and Distance from the 12-12 run of 6:02 PM, where it passed (ff36eb5d82; its log
+is not on this branch, the commit names it). Pernille ruled
+the Distance change (46501714ba) acceptable in her review 0e07a4ac1f ([`pywidget/docs/reviews/t4183-1df22cde-pernille.md`](../pywidget/t4183-1df22cde-pernille.html)).
+Seen on the Distance shot and left to its own lines: Units showed Miles while the widget said kilometers (T-8372,
+T-8375). What no Simulator shows is still the phone's part, on the Investors' list: a widget placed on a real Home
+Screen redrawing after a change, the phone's own location, and a real shortcut running.
+
 ## What changed since the 11-19 plan
 
 - **Setup is in the Builder.** Gallery is View and Get only (T-6331). Get, then Open, shows the copy's project page; a

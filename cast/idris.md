@@ -49,9 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-8747: 1300232f05 design note; names owed T-8764/65/67 (By says an Investor).
-- T-7874: handoff ops/plans/T-7874-handoff.md; Unlock Pro (App Group) outlives PW_PRO_GRANT_RESET. xc_run needs -scheme/-destination.
 - T-9119: a MacBook runner job carries NO build setting (only OTHER_SWIFT_FLAGS), so a condition on the xc_run line reaches only SPM packages. To test the gate build, hand-edit the copy's project.yml Debug conditions (5 targets) for that one job, revert after "queued J-"; only gate_session_build.sh may name the condition in a file. A changed tree is a new job (re-running the command does not read the old one). Runner stops a job at 1800 s: keep a measuring test under ~25 min.
 - Never edit Swift in a copy while its build runs; never commit while a run I started runs (I did once, T-8943 research commit).
+- T-7973 12-14: chess shots run never started (exit 75, mini 0-34% idle 6:40-8:24 AM). Cmd ready: --here, FCC3968B, -resultBundlePath in scratch T-7973-idris, -only-testing ChessDesignUITests + WidgetKitCheckTests/testZChess...; doc line now 2506.
 {% endraw %}
 
 

@@ -35,6 +35,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8943 12-14: copy T-8943-idris/wt head 92b3b459e2 (git status empty). Fix: ViewTreeSchema.isValid compiled (dice check 154 ms -> ~3-40), tapSink reload, actions parsed once, per-widget reload kinds. Units J-...0359-...370f6d green 373/0 at 9483c28c. Host: widgets suite TIMEOUT x2 under load, rest green. After figure NOT measured: MacBook job J-20261214-0411-land-chk-a5ab71-6-36fd83 (read via same xc_run cmd from wt3); gate-flag <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> jobs (wt5 after, wt6 before) got exit 75. Its "lane" jobs had no lane compiled in (see T-9119 lesson). Runner carries no TEST_RUNNER env: test armed by a working-tree constant. Queue: reply keeps place; edit nothing in the tree until "queued J-".
 - T-9119 12-14: copy T-9119-idris/wt head = finishing commit (tree clean). Review owed (Pernille) on RefreshWidgetIntent.swift reruns change; After row unmeasured (runner 1800 s limit x2). Checkers/Chess not tapped; step 3 not built (init 25-60 ms only).
+- T-8658 404890e6 (copy T-8658-idris/wt) units+designer UI green 100/0 (J-20261214-0953-land-chk-a5ab71-5-32aa9c). Owed: seen PNGs light/dark (--here refused, load 20; use -resultBundlePath, export attachments t8658-*), review, land. Background offers Its own only; chip-drop on page chips not built; HomeScreenRow/ProjectBrowser/LayoutEditorDebug touched for Open.
+- T-8659 12-14 (copy T-8659-idris/wt, base d8301a367d, moved up from 8d50280be7 by detached checkout: it lacked T-8657): units J-...0905-...08fac1 140/0 at 2ff8cdac; UI AIEditLayoutUITests J-...1027-...33132a 2/0 at 9d6a0b8c (needs LayoutEditorDebug ProStore.start). Build/One at a time dimmed until T-8660; waves not drawn (no T-8653). Owed: seen PNGs (t8659-*, not extracted), Pernille review, host tests.
 - T-8386 54351064e7 green 12/0; needs review + land.
 - T-7598 78d587451c seen test never run (exit 75). Owed iPhone 904D5C9F, iPad AFBD6D97 +45 min, shots to ops/evidence/T-7550/.
 - T-8440 6913e9681c green 13/0; needs re-review + land; 8 suspects unfixed. ConsoleModel with projectStore writes real App Group.
@@ -44,7 +46,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7710/T-8677 5ce7183921: XCUITest lists accessibilityHidden Texts, so "no text beside it" needs another check.
 - T-7641 01ade61d60 green 2/0; re-review + land.
 - T-8636 d31c047c0b: units, seen PNGs, Pernille re-review owed. UI seed needing project ids: PW_PROJECTS_INDEX=1.
-- T-7866: patch scratch T-7866-idris/*.patch (unlockProOff) untested.
 
 ## Lessons
 - T-8747: 1300232f05 design note; names owed T-8764/65/67 (By says an Investor).

@@ -168,7 +168,8 @@ mini (section 4.2).
    list leaves out symbols Apple limits to its own products.
 6. **The words check** (build step B) runs on every word the item carries, including block text, block titles,
    Page titles, title, description and maker name:
-   - text is normalised first (NFKC; zero-width and direction-override characters removed; look-alike letters folded);
+   - text is normalised first (NFKC; zero-width and direction-override characters removed; look-alike letters folded;
+     as built, direction overrides are refused outright, 3.4);
    - a refused-word list, kept in the repo (built at step B, as L12 s10 and ADR-006 13.4 proposed);
    - no web addresses, email addresses or phone numbers;
    - a **flag list** for the areas of section 7. A flag doesn't refuse an item. It sends the item to the desk marked
@@ -179,6 +180,65 @@ mini (section 4.2).
 The phone's checks are a convenience. **A changed app could skip them**, because CloudKit checks no field values on
 its servers (T-8747 s2). So the desk runs them again before a worker reads anything (4.2), and every phone runs the
 strict reader on every item before drawing it.
+
+### 3.4 The words check as built (step B, T-8860)
+
+`pywidget/python/pywidget_builder/wordcheck.py`, stdlib only, with its lists in `gallery_words.json` beside it. Its
+tests are `pywidget/tests/builder/test_wordcheck.py`.
+
+- **Calls.** `check_item(fields)` takes `{field: text}` or `(field, text)` pairs and returns one Result. A field is
+  named by the caller, and that name comes back on each finding. `check_text(text, field)` and `check_handle(handle)`
+  check one piece. A Result has `ok` (nothing refused) and `needs_read` (a flag was raised). Its `refused` and
+  `flagged` hold findings, each with field, code, match (the maker's own words), area and why. `as_dict()` gives
+  JSON for the bridge and the desk.
+- **The copy check's hook.** `words_check(places)` is the hook step A's `community.py` (T-8859) takes. It gets
+  every word and name of an item as `{part, block, where, kind, text}` and returns
+  `{place, code, words, flag}` entries. A refusal carries its code. A flag carries `flag_<area>` with `flag` true,
+  which marks the item for a closer read and refuses nothing. The item's title, description and maker, and each
+  credit's maker, take their field rules. Every other place is block text, and a name is checked like any words. A
+  place with nothing left to see once invisible characters and marks are taken out is refused (too_short for a
+  title or maker, hidden for the rest). Lengths are community.py's to refuse, and so are line breaks and control
+  characters in text holding one it refuses (U+0000 to U+001F, U+007F to U+009F), so the hook leaves those out
+  rather than report them twice. A U+2028 or U+2029 line break in a title or maker, which community.py can't see,
+  is refused by the hook. "words" is the maker's own words that set off a finding, or "" when there are none to show, so
+  the Share sheet words each code itself. The app and the desk pass `wordcheck.words_check`; with no hook,
+  community.py refuses the item as `words_not_run`.
+- **Field rules.** Three field names carry rules of section 3.1. `title` is one line of 1 to 40 characters,
+  `description` is at most 200, and `maker` is one line of 1 to 30, under the handle rules below. Every other field is
+  block text, where line breaks are allowed. The 4,000 characters in all are step A's cap. Characters are counted as
+  a person sees them, so an emoji is one.
+- **Refused:** a refused word; a link; an email address; a phone number; direction controls and blank-looking filler
+  characters; control characters; private-use characters (the Apple logo among them). In a handle it also refuses a
+  name that looks real (8.1), an @, and a line break.
+- **Real-looking handles.** At any length, a handle is refused when a given name, a title or an initial stands
+  next to a family name (Made by Emma Johnson, J. Smith, the real Dr Patel). In a handle of two or three words, a
+  given name with any other word is refused too (Emma Stone, Lucas the Cat), and so is a title first (Dr Who). One
+  word that runs the parts together is refused (EmmaJohnson92, jsmith). Leet and letter-spacing don't get past it
+  (3mma J0hnson). A given name alone passes. So do given names that are everyday words (Rose, Max, Will, Carol,
+  Scott, Terry), which the list leaves out on purpose. This errs toward refusing, and the desk reads the rest.
+- **Flagged, never refused:** the areas of section 7, plus hate, a given name next to a family name in other text, an
+  @name, and a refused word with letters starred, hashed, dashed or underlined out (f**k, sh-t).
+- **Unseen by the check, so the desk reads it:** words spelled out ("five five five", "at gmail"); words split into
+  pieces longer than one letter ("fu ck") or run into a stray letter ("x s h i t"); languages and scripts beyond the
+  lists; web addresses in other scripts; a bare address, with no path after it, whose ending is not on the list or is
+  also a word (example.pw, example.club; example.club/me is refused); a dot with spaces round it before an ending
+  other than com, net, org, xyz or biz ("London. UK" stays text); phone numbers in pairs of digits with no leading 0;
+  and pictures made of symbols.
+- **Known false refusals.** A name, a dot and a word with a slash after it reads as a link (St.Louis/Chicago). Ten
+  digits or more in a row read as a phone number (Order #1234567890), and so does a row of numbers with a group of
+  three digits or more that isn't on an even scale. A handle of two or three words with a given name in it is
+  refused (Lucas the Cat), and so is a single letter beside a family name (Plan B Lee).
+  Unicode's newer emoji pass on an older Python, because unassigned characters are not refused.
+- **A list that can't be read** raises `WordListError`, so the check never passes an item it could not read.
+- **The lists.** The starting lists were written for this step: a modest refused list with no slurs, flag words for
+  each area, a look-alike table and two short name lists. Nothing was copied, so no outside licence applies. A fuller
+  refused list has to come from a list whose licence allows it: the licence is read before anything is copied, and
+  its notice is kept in the file. A fuller look-alike table can come
+  from Unicode's `confusables.txt` (UTS #39, Unicode License v3). Fuller name lists can come from the U.S. Social
+  Security Administration's baby names and the Census Bureau's surnames, which are U.S. government works.
+- **In the app.** `pywidget/ios/project.yml`'s "Install pywidget_builder" step copies `*.py`, `goldens.json` and
+  `themes.json` only. Step D adds `gallery_words.json` to that copy; until then the check raises `WordListError` in
+  the app.
 
 ## 4. Checks before an item shows
 

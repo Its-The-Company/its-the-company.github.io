@@ -172,6 +172,11 @@ in light and dark, but the light and dark PNGs are still unviewed. Review: pywid
 
 Left: Maren's words (item 1, still DRAFT, now also the "Why" label); the PNGs again with them; the stand-alone editor
 shows no strip. Needs Pernille's review (app code).
+
+## 2026-12-14 (Idris, T-4186 session, 8:03-9:45 AM ET): no commit
+
+Unchanged: Maren's words (still DRAFT), the PNGs again with them, the stand-alone editor's strip, Pernille's review of
+the app code from 12-12. T-4280's rule is in code and its proof is T-4494 item 3 (internal build); nothing new there.
 {% endraw %}
 
 </div>

@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-6859 handoff: Offer Edit with AI with your own key in Pro"
 section: "documents"
-description: "The offer itself: key setting, model choice and the Edit with AI button in every build behind Pro; Pro tag and the"
+description: "Card #442 (an Anthropic key for App Review and the seen check) is still OPEN with 0 comments (checked 08:3x ET), so the pasted-key edit cannot be tried; no code is left for this step. No Pernille agent was started."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6859-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 49 · Wed Dec 9</span><span><code>ops/plans/T-6859-handoff.md</code></span></div><h1>T-6859 handoff: Offer Edit with AI with your own key in Pro</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -138,6 +138,11 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
   whole-suite run after a quiet mini can still hit it once. Still open and not ours: items 1 and 3 (a real key, card
   #442, an Investor); the step stays open until a pasted key is tried. This commit is a partial slice, no Plain:,
   Evidence: or ws: lines.
+
+## 2026-12-14 (Idris, T-4186 session, 8:03-9:45 AM ET): no commit
+
+Card #442 (an Anthropic key for App Review and the seen check) is still OPEN with 0 comments (checked 08:3x ET), so the
+pasted-key edit cannot be tried; no code is left for this step. No Pernille agent was started.
 {% endraw %}
 
 </div>

@@ -55,6 +55,11 @@ Run Edit with AI previews inside the preview sandbox. Parts 1, 3 and 4 are built
   device is the Investors' own iPhone 15, which stays untouched unless they offer it. The simulator runtimes are
   still only iOS 26.0 and 27.0. Part 2 needs a company test iPhone (or the Investors' say-so) and a person at it for
   the Local Network prompt; the drafts, `offered = true` and slice-4 L4 follow that run.
+
+## 2026-12-14 (Idris, T-4186 session, 8:03-9:45 AM ET): no commit
+
+Step 1 needs a company test iPhone and a person at it (part 2, the Local Network prompt); none is connected, so no
+Pernille agent was started. Nothing changed since the 12-11 entry above.
 {% endraw %}
 
 </div>

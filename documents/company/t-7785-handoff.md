@@ -104,6 +104,13 @@ holds the second half 45 minutes unless the mini is quiet (load5 under 10, 60% i
 Next: the same pair in a quiet window (the mornings have been no better: see the 12-12 entries above), or Odalys's
 answer to the 5:32 PM question (keep the Simulator booted between two runs of one task, or a Simulator id of the
 check's own), which would let the second half follow the first without a second boot.
+
+## 2026-12-14 (Idris, T-4186 session, 8:03-9:45 AM ET): no commit
+
+The put-back is on main (87bf9fbe39) and passed twice; what the done-when still asks is EditorThemeMakerUITests and then
+the whole PyWidgetTests on one Simulator. This session's runs all queued on the MacBook runner (20 to 25 min each,
+three checks at a time, several exit 75 "no place in the queue"), and the Mac mini was busy, so the pair could not be
+placed on one id. No code change.
 {% endraw %}
 
 </div>

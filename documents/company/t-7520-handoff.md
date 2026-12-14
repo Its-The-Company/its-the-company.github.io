@@ -69,6 +69,12 @@ Two gaps, kept visible in the code rather than filled in:
 
 Next: the strip itself (one row over the console in `EditorPanel`, a TimelineView for Running's seconds, a static dot
 under Reduce Motion), with a UI test that keeps its six frames in light and dark for Maren; then items 3-4.
+
+## 2026-12-14 (Idris, T-4186 session, 8:03-9:45 AM ET): no commit
+
+Not started: the step still wants Maren's C5 review and the strip's words, and an evaluator for the ">>>" bar (T-0518
+waits on the same evaluator). The session's time went to T-8363, since every Xcode run waited 15 to 25 minutes in the
+runner's queue.
 {% endraw %}
 
 </div>

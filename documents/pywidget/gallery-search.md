@@ -28,7 +28,7 @@ thousands of widgets and Pages, from PyWidget and, later in 1.0, from the people
 
 **What you see.**
 
-- **The front** (frame 01): the large title, the search field, a row of chips (Filters, then the categories; Premades
+- **The front** (frame 01): the search field, the large title, a row of chips (Filters, then the categories; Premades
   only joins them once community items exist), and the tiles, two to a row on iPhone. **Premades come first and carry a
   Premade badge.** A widget that also has a **Page** carries a Page badge. Each tile shows a stored picture of the
   widget; the live preview runs only for the item you open.
@@ -64,12 +64,12 @@ tiles and rows that are wider than the room given them (an estimate: an
 SVG can't measure text).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The frames, scrolls sideways" data-n="1" style="--tw:865px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The frames, scrolls sideways" data-n="1" style="--tw:835px" markdown="1">
 
 | # | Screen | iPhone 17e | iPad (11-inch, landscape) |
 |---|---|---|---|
 | 01 | The front, and the front while pictures are still being made | 01-front-iphone.svg | 08-ipad.svg |
-| 02 | Typing a search, with results; after Search | 02-search-iphone.svg | (the same field, in the filter column of 08) |
+| 02 | Typing a search, with results; after Search | 02-search-iphone.svg | (the same field, across the bar of 08) |
 | 03 | The filters; two filters on; a filter that finds nothing | 03-filters-iphone.svg | (the filter column of 08) |
 | 04 | No results; an empty Gallery | 04-states-iphone.svg | |
 | 05 | An item's detail with its badges: a premade, a Pro premade | 05-detail-iphone.svg | 08-ipad.svg, right |
@@ -91,6 +91,8 @@ dark (item 9; `themes.json` `paper_studio`). The new words follow the approved v
 filter; the theme "Waves red", which stands for a theme a person made (T-8699's example, in T-8635's red); and the
 community items' own colours (Big clock's orange), which stand for people's content. The Premade badge is built
 from approved parts (the accent and a system seal symbol), so I don't count it as new identity, but say so if you do.
+(All three were then approved "for now" on #524, `creative/approved.md` item 11; this paragraph keeps the words the
+Investors read.)
 
 ## What exists today, and what it decides
 
@@ -119,8 +121,9 @@ from approved parts (the accent and a system seal symbol), so I don't count it a
 
 
 
-- **One search field**, the system's (`.searchable`), at the top of the front, under the large title: "Search widgets
-  and Pages". The AI button stays at the right of the bar.
+- **One search field**, the system's (`.searchable`), at the top of the front, in the bar's drawer above the large
+  title, as on Projects: "Search widgets and Pages". The AI button stays at the right of the bar. (Drawn under the
+  title when #524 approved this page; moved to match the build, see "After the build" below.)
 - **Results as you type.** Each letter runs the search again; there is no Search button to wait for. While the
   keyboard is up, results are rows (more fit above the keyboard); after Search, or when the keyboard goes, they are
   tiles.
@@ -131,9 +134,11 @@ from approved parts (the accent and a system seal symbol), so I don't count it a
   underlined, as on Projects). A person can see why something odd turned up.
 - **Order:** premades always before community items (Evan's answer). Within each: a match in the name, then a keyword
   holding the typed word as a whole word ("time" in "time left"), then a keyword with a word that starts with it ("time"
-  in "train times"), then the category's name, then the caption (Site status matches "time" in "the response time" and
-  comes last); ties keep the catalog's order for premades (the bundled list's order, which the tool sets from `order`)
-  and go by name for community items. Never by popularity: there are no likes, and Get counts are not used (#293 A).
+  in "train times"), then the category's name, then the caption; ties keep the catalog's order for premades (the
+  bundled list's order, which the tool sets from `order`) and go by name for community items. Never by popularity:
+  there are no likes, and Get counts are not used (#293 A). So "time" gives Countdown ("time left"), Day progress
+  ("time"), Overlap clocks ("time zones"), Site status ("response time") and Day phases ("train times"), as frame 02
+  draws them.
 - **A category whose name matches** is offered first, as a row that opens that category ("Time and dates · Category ·
   4 widgets").
 - **The result count is spoken** to VoiceOver as it changes ("5 results"), after a short pause in typing.
@@ -147,7 +152,7 @@ premades only, both stay hidden (questions 3 and 4), and the sheet shows Categor
 holds wherever another frame draws the Premades only chip (01, 02, 04, 07, 08, 09, 10) or the Colour row (08): each
 says so under its title.
 
-- **Where they live.** On iPhone, a chip row under the search field: **Filters** (opens the sheet, and counts the
+- **Where they live.** On iPhone, a chip row under the large title: **Filters** (opens the sheet, and counts the
   filters on), **Premades only** (once community items exist), then **All** and each category. On iPad, the filters are
   a column at the left, always open (frame 08). Every filter that is on shows as a chip, so nothing filters out of
   sight.
@@ -263,9 +268,10 @@ says so under its title.
 
 - **iPhone**: two tiles a row, each two of Swiss's four columns (174 pt on the iPhone 17e, [`swiss-tokens.md`](swiss-tokens.html) 5).
   Today's single column of full-width tiles was right for 20 items; two a row shows twice as many per screen.
-- **iPad**: the filters as a column at the left (300 pt), always open; the tiles in four columns; the detail as a
-  centred sheet. Frame 08's column draws Premades only and the Colour row as they will be once community items, and
-  items with their own colours, exist (questions 3 and 4); until then the column holds Category and Theme.
+- **iPad**: the search field across the bar, above the filters and the tiles, as on Projects; the filters as a
+  column at the left (300 pt), always open; the tiles in four columns; the detail as a centred sheet. Frame 08's
+  column draws Premades only and the Colour row as they will be once community items, and items with their own
+  colours, exist (questions 3 and 4); until then the column holds Category and Theme.
 - **Dynamic Type** (frame 10, left): at the accessibility sizes, one tile a row; the chips fold into a "Filters" button
   that says what is on ("Filters: none") and, once community items exist, a Premades only switch row; names wrap and are
   never cut; badges grow with the text.
@@ -349,9 +355,34 @@ betting or politics category, and "Activity" counts steps, it gives no advice. T
 that fall in those fields are refused.
 
 **The hue table** (version 1), in OKLCH, the same colour space `themes-pro/themes_pro.py` uses. A colour with chroma
-under 0.04 is `grey` (black and white included). Otherwise by hue angle: `red` 345 to 35, `orange` 35 to 70 with
-lightness 0.55 or more (under that it is `brown`), `yellow` 70 to 110, `green` 110 to 165, `teal` 165 to 215, `blue`
-215 to 275, `purple` 275 to 315, `pink` 315 to 345. The swatch colours drawn in frame 03 are DRAFT.
+under 0.04 is `grey` (black and white included). Otherwise by hue angle, each range from its start up to its end:
+`red` 10 to 35, `orange` 35 to 75 with lightness 0.55 or more (under that it is `brown`), `yellow` 75 to 110, `green`
+110 to 165, `teal` 165 to 215, `blue` 215 to 275, `purple` 275 to 315, `pink` 315 to 10 (through 0). The swatch
+colours drawn in frame 03 were DRAFT here and are approved for now (#524, `creative/approved.md` item 11); each falls
+in its own range, held by `tests/widgets/test_gallery_facts.py`:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 9. The search facts, as a format, scrolls sideways" style="--tw:566px" markdown="1">
+
+| Swatch | Colour | OKLCH L, C, hue | Range |
+|---|---|---|---|
+| Red | #D93A2B | 0.587, 0.198, 29.6 | red 10 to 35 |
+| Orange | #E8821E | 0.705, 0.160, 57.7 | orange 35 to 75, L 0.55 or more |
+| Yellow | #E8C21E | 0.823, 0.163, 94.0 | yellow 75 to 110 |
+| Green | #2E9E4F | 0.619, 0.153, 149.1 | green 110 to 165 |
+| Teal | #1F9E9A | 0.635, 0.103, 191.5 | teal 165 to 215 |
+| Blue | #2F6FDB | 0.561, 0.178, 260.3 | blue 215 to 275 |
+| Purple | #7B4FD0 | 0.544, 0.190, 295.0 | purple 275 to 315 |
+| Pink | #D9488F | 0.623, 0.192, 354.0 | pink 315 to 10 |
+| Brown | #8A5A3B | 0.513, 0.078, 53.0 | brown 35 to 75, L under 0.55 |
+| Grey | #8B8B89 | 0.636, 0.003 | grey, chroma under 0.04 |
+
+</div>
+
+
+The first edges (red 345 to 35, orange 35 to 70, yellow 70 to 110, pink 315 to 345) put the Pink swatch (hue 354) in
+red and CSS orange (#FFA500, hue 70.7) in yellow; the edges moved on 2026-12-14 before any item had colours of its own,
+so no item's facts changed and the table stays version 1.
 
 **Keywords, a first draft for T-8775** (Pernille owns the final list): Countdown: days, date, until, time left, trip,
 birthday. Sky: sun, sunrise, sunset, moon, twilight, daylight. Next 24 hours: weather, forecast, rain, temperature,
@@ -378,6 +409,43 @@ roll, flip, random. The rest follow the same rule: words a person would type who
   today. Tiles never run. This removes up to 20 runs at every Gallery visit now, and thousands later.
 - **Community data, later.** The community catalog is one file of facts, fetched and kept, then updated by
   difference; the premades never wait for it (T-8778 decides where it lives).
+
+## After the build: slice (a)'s departures, settled (Maren, 2026-12-14)
+
+T-8776 slice (a) (main 1c19cc7904 to c06715ab69) departed from the frames #524 approved in four places, listed in
+[`ops/plans/T-8776-handoff.md`](../company/t-8776-handoff.html). As this page's owner:
+
+1. **The search field above the large title** (frame 01 drew it under). Accepted; the frames now draw it there. The
+   field is the system's (`.searchable`, section 1), which iOS puts in the navigation bar's drawer, above the scroll
+   content; the Swiss large title is content (`ThemeLargeTitle`), so the field sits above it. Projects is built the
+   same way (`ProjectBrowser.swift`, though its frames also drew the field under the title), so the app's two lists
+   agree. The field is still first, always shown, with the same words; nothing the Investors chose changes.
+2. **On iPad the field spans the bar** (frame 08 put it at the top of the filter column). Accepted; frame 08 now
+   draws it across the bar, with the bar's inline title the Gallery has had on iPad since T-6220 (frame 08 had drawn
+   a large title there too). Same reason as 1, and Projects' iPad matches; the column, always open, holds the filters.
+3. **Get stays at the top of the detail.** Not accepted: section 5's one change ("Get moves from the top of the sheet
+   to the foot, beside Add widget") is part of what #524 approved, and frames 05 and 08 draw it. Slice (b) builds it:
+   - The pinned foot (`GalleryDetailView.foot`, its `safeAreaInset`) holds one row: **Get** at the left
+     (`.borderedProminent`, today's Get, Adding… and Added states, id `gallery.get`) and the foot's other button at
+     the right (Add widget `gallery.foot.add`, or Unlock Pro `gallery.foot.unlock`, as `GalleryFoot.button` chooses),
+     now `.bordered`, as frame 05 draws it. Each takes half the row, 10 pt apart, `.controlSize(.large)`.
+   - With only one of them offered (Get not offered, or no foot button), that one takes the whole row, prominent.
+   - What answers Get moves with it, into the foot above the row, so the answer shows where the tap was: the "got"
+     line with Open, the lane line, Add another copy, and the failure line. On a Pro premade not bought, the Free / Pro
+     adds lines sit there too, as frame 05's Habit tracker draws them, with today's Edit this with Pro under them
+     (frame 05 doesn't draw it; it stays, as a borderless button, as now).
+   - At the accessibility text sizes the foot holds only the two buttons, stacked, Get above, each the full width; the
+     lines that answer Get and the Pro lines stay at the end of the scrolling body, so the foot never fills the sheet;
+     after a Get there, VoiceOver reads the answer line, as it reads the lane line now.
+   - The body loses `getRow` and `proSplit`; the scroll view keeps its bottom inset from the foot, so the last fact
+     row rests above it. Tests that find Get by `gallery.get` keep working; any that scroll the body to reach it
+     change to look in the foot.
+4. **"time" puts Site status fourth.** Accepted; frame 02 now draws it fourth and Day phases last. Frame 02 already
+   said Site status matched "response time", a keyword T-8775 gave it, and section 1's own order puts a whole-word
+   keyword ("response time") above a keyword's word start ("train times"). The rule the Investors approved is kept;
+   only the drawing was wrong.
+
+The hue table's edges moved too (section 9), so each approved swatch falls in its own named range.
 
 ## Build steps
 
@@ -425,8 +493,9 @@ line's code is reviewed by someone other than its author.
   in under 16 ms on the Simulator); `GalleryPicturesTests.swift` (new: one picture per key, made from the tree with no
   run, a theme change makes new ones); `GalleryModelRunAllTests.swift` and `GalleryPreviewTests.swift` updated (no
   tile runs; the open item runs once). UI: `pywidget/ios/UITests/GallerySearchUITests.swift` (new: type "time" and see
-  five results with Countdown first and Site status last; Games and play shows five; open Chess; the 30th tile of a
-  generated long list is reached and activated); `GalleryUITests.swift` and `PremadePageUITests.swift` kept green.
+  five results in order, Countdown, Day progress, Overlap clocks, Site status, Day phases; Games and play shows five;
+  open Chess; the 30th tile of a generated long list is reached and activated); `GalleryUITests.swift` and
+  `PremadePageUITests.swift` kept green.
   Seen: the iPhone 17e Simulator, light and dark, default and AX3 text.
 
 ### T-8777: Open the Gallery as the designer's picker (Idris)

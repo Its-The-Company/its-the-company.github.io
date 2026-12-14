@@ -129,6 +129,11 @@ today's three themes is one such file with the same values, so no saved design c
 pictures, web addresses, code, or a font file. Fonts stay the four system designs: no font file ships inside a theme,
 so no font licence is ever in question (Commandment 6's asset rule), and the app's size doesn't grow with each theme.
 
+**Icons.** A theme does not hold an icon set either. A set (a project's part, [`icon-sets.md`](icon-sets.html), T-9194) takes its colours
+from a theme and remembers which, and a theme can be shared together with the sets made from it; the Theme sheet lists
+them. A theme can never change an icon already on the Home Screen, which iOS keeps as a saved picture. That is
+[`icon-sets.md`](icon-sets.html), section 4, and it adds no key to this file.
+
 **Light and dark** follow [`theme-modes.md`](theme-modes.html): one theme, two looks; a person may mix one theme's light with another's dark
 on a page, as a Builder widget can today.
 
@@ -301,8 +306,11 @@ typed when they shared; nothing else about them is in the file. The widget's own
 4. **Names and marks.** Theme names that use other companies' names or marks ("like Spotify") are refused at publish
    (5.2); the list and the review are part of decision 1.
 5. **Whether the shelf waits for Apple's written answer** (#275), as the shelf of block projects does.
-6. **Pro.** Whether making and choosing themes is free (my recommendation: free; the AI stays Pro as now, and a moving
-   tiled ground stays Pro as T-8635 says) or part of Pro.
+6. **Pro.** Whether making and choosing themes is free or part of Pro. The Investors' #410 C (7:42 PM ET, 11-30)
+   already says every theme the app has today is free, and Pro gets looks and themes added later and the theme
+   editor; making a theme by hand is the theme editor, so under #410 C it is Pro. This plan first recommended free
+   without #410 in view; with it on record, the T-8720 card recommends keeping #410 C (the AI stays Pro as now, and a
+   moving tiled ground stays Pro as T-8635 says). It is that card's question 2.
 
 Under #293 the shelf, if built, has no likes, comments or feed: a widget's page lists its styles, the maker's own
 first, then newest first.
@@ -347,19 +355,19 @@ Waves red version of Weather with thin hands", "Which widgets don't take this th
 ## 7. What needs the Investors (Gate 2 and the rest)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 7. What needs the Investors (Gate 2 and the rest), scrolls sideways" style="--tw:916px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 7. What needs the Investors (Gate 2 and the rest), scrolls sideways" style="--tw:960px" markdown="1">
 
 | Part | Needs an approve? | Why |
 |---|---|---|
 | The theme mechanism, files, the designer's flow, the AI tools | No | Company decisions; the screens are drawn in the approved Swiss set |
 | **Paper** (`paper_studio`) as a preset | No | The approved widget look: item 9 ("the pre-mades should use Paper/Studio as the default for light/dark mode") and [`theme-modes.md`](theme-modes.html) |
-| **Swiss as a widget theme** | Yes (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> card with previews, T-8720) | Item 10 approves Swiss as the app's own look, provisionally; it says nothing of widget themes, and the guide infers nothing |
+| **Swiss as a widget theme** | Yes (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> card with previews, T-8720, question 1) | Item 10 approves Swiss as the app's own look, provisionally; it says nothing of widget themes, and the guide infers nothing (checked again 12-14: no <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> in `log/rulings.md` settles it) |
 | Themes a person makes | No | Their own content, as a person's own colours in the Builder are today |
-| **Ember, Fern and Graphite as widget themes** | Yes (C51 card with previews, T-8720) | Item 5 approved them as editor themes only |
+| **Ember, Fern and Graphite as widget themes** | Yes (C51 card with previews, T-8720, question 1) | Item 5 approved them as editor themes only |
 | Any other preset we would ship, and the Waves red colours if we shipped them | Yes | Item 9 leaves "which other prebuilt themes ship and how each looks" open |
 | The new screens' look beyond today's components | Yes, on the card | Item 9: "the specifics of the design work come later" |
-| A Gallery shelf of everyone's themes and styles | Yes: section 5's six decisions | #274 A, #275, #293; 1.2; spending on a server |
-| Pro or free | Yes | #87 set Pro's contents |
+| A Gallery shelf of everyone's themes and styles | Yes: section 5's decisions 1 to 5 (the T-8720 card's question 3; decision 6 is its question 2) | #274 A, #275, #293; 1.2; spending on a server |
+| Pro or free | Yes (the T-8720 card's question 2) | #87 set Pro's contents; #410 C (11-30) made today's themes free and put the theme editor and later themes in Pro |
 
 </div>
 
@@ -378,6 +386,38 @@ Waves red version of Weather with thin hands", "Which widgets don't take this th
   sharing; it holds nothing else about them. With the AI, the themes and the layout go to Anthropic with the person's
   own key, on Send, as the layout does in T-8635 (its step 12's privacy line covers themes too).
 
+## The screens, drawn (T-8720)
+
+Drawn 12-14 by `screen-themes/draw.py` (run `python3 -I draw.py --check` there: every file matches the script, holds
+no picture, link or outside font, and every text run reaches 4.5:1, or 3:1 for large words, on every ground it sits
+on; 998 runs, 0 problems). Each file holds the light appearance above and the dark below. The interface is the
+approved Swiss set; the dashed presets, Swiss, Ember, Fern and Graphite, are marked **Awaiting the Investors'
+approve** wherever they show. Waves red (yours) and Sea glass (from a file, by a made-up "Ana") stand for people's
+themes. The script loads `home-screen-designer/draw.py` for its frame, buttons and symbols, so `--check` fails here
+when a change there would move these files.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: The screens, drawn (T-8720), scrolls sideways" data-n="2" style="--tw:536px" markdown="1">
+
+| Screen | iPhone 17e | iPad |
+|---|---|---|
+| The Theme sheet: Whole Home Screen or This page; PyWidget's presets; yours and from files; New theme and Make with AI; the question before Whole Home Screen clears a page's own theme | 01 | 02 |
+| Each widget's state: Made for it, Takes its colours, Keeps its own (a badge on the page, the words beside it); the card with Make one with AI, Make one yourself, Leave it; Keep its own look in a widget's menu | 03 | 04 |
+| A widget's style sheet: each option and where its value comes from (you, the theme, the widget's default); the styles for one widget, each with its credit | 05 | 06 |
+| The opening card: a theme file (name, by, based on, what it changes, Keep or Discard), a style file, and a file the strict reader refuses | 07 | 08 |
+| The presets for the card: Weather, Time and Sunset in Paper, Swiss, Ember, Fern and Graphite | 09 | (the same widgets) |
+
+</div>
+
+
+
+
+Ember, Fern and Graphite are drawn in item 5's approved colours, mapped: the page colour is the widget's ground, the
+keyword colour its accent, the selection colour its wells, the comment colour its second words; the system typeface.
+**The card** is `ops/requests/t8720-screen-themes-card.md`: question 1 the four presets and the screens' look, question
+2 Pro or free (#410 C: the five presets free, making a theme by hand or with AI and a moving tiled ground Pro), question 3 the shelf's five decisions (section 5's 1 to 5). Recommended: A (all four presets),
+E (keep #410 C), F (no shelf in 1.0). With no answer only Paper ships, #410 C stands and there is no shelf.
+
 ## Recommendation
 
 **One theme file that holds a look; themes applied where the widget is drawn; style options declared as data; remixes
@@ -395,7 +435,7 @@ as credited style files, shared by file until the Investors decide on a shelf.**
    state from its last drawing: made for the theme, takes its colours, or keeps its own, and offers AI or by hand for
    the last.
 4. **A remix is a style file** with a `based_on` chain shown in words. Sharing by file and the company's own Gallery
-   shelf now; a shelf of everyone's work only on the Investors' six decisions in section 5.
+   shelf now; a shelf of everyone's work only on the Investors' decisions in section 5 (the T-8720 card).
 5. **The AI** writes theme files, style files, design changes and, only where needed, a change to the person's own
    code shown as a change; never a picture.
 
@@ -440,9 +480,11 @@ than its author.
    pywidget/ios/Tests/ThemeShareTests.swift (new).
 9. **T-8720 Draw the theme screens and ask the Investors.** Maren with Ines. The Theme sheet, cell states, style
    sheet and opening card, code-drawn, light and dark; one card for the presets that need an approve (Swiss, Ember,
-   Fern and Graphite as widget themes) and the shelf's six decisions. Targets: pywidget/docs/design/screen-themes/ (new).
+   Fern and Graphite as widget themes), Pro or free, and the shelf's decisions. Targets:
+   pywidget/docs/design/screen-themes/ (new). Drawn 12-14: see "The screens, drawn" above; the card is
+   `ops/requests/t8720-screen-themes-card.md`.
 
-Not in these steps, named so they aren't forgotten: the shelf itself (waits on step 9's answers); `sky` grounds
+Not in these steps, named so they aren't forgotten: icon sets that take a theme's colours ([`icon-sets.md`](icon-sets.html), T-9194: its steps 7 and 8 sit after T-8716 and T-8719); the shelf itself (waits on step 9's answers); `sky` grounds
 (after `integrate2` lands); a person's own photo as a ground (T-8635 left it for later; never chosen by the AI).
 
 ## What would make this fail

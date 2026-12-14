@@ -169,7 +169,7 @@ mini (section 4.2).
 6. **The words check** (build step B) runs on every word the item carries, including block text, block titles,
    Page titles, title, description and maker name:
    - text is normalised first (NFKC; zero-width and direction-override characters removed; look-alike letters folded;
-     as built, direction overrides are refused outright, 3.4);
+     as built, direction overrides are refused outright, 3.5);
    - a refused-word list, kept in the repo (built at step B, as L12 s10 and ADR-006 13.4 proposed);
    - no web addresses, email addresses or phone numbers;
    - a **flag list** for the areas of section 7. A flag doesn't refuse an item. It sends the item to the desk marked
@@ -181,7 +181,46 @@ The phone's checks are a convenience. **A changed app could skip them**, because
 its servers (T-8747 s2). So the desk runs them again before a worker reads anything (4.2), and every phone runs the
 strict reader on every item before drawing it.
 
-### 3.4 The words check as built (step B, T-8860)
+### 3.4 As built (step A, T-8859)
+
+`pywidget/python/pywidget_builder/community.py` (stdlib only, so the phone and the desk run the same code) holds the
+checks of 3.3, and its module docstring is the full contract. Tests: `pywidget/tests/builder/test_community.py`.
+
+- **The calls.** The phone: `make_copy(files, words, leave_out=(), app=None, words_check=None)` takes the project's
+  files (`project_files(root)` reads them) and the Share sheet's words, and returns a report: each check passed or
+  failed, each problem with its words and, for a picture or a link, the fix "leave_out"; the copy's bytes only when
+  everything passes. The desk (T-8866), and every phone before it draws an item: `check_item(data, words_check=None)`
+  and `read_item(...)`, which trust nothing the item says. Get (T-8863): `get_project(data, item_id, project_id)`
+  gives the new project's files, the `from` credit of section 9 among them. `to_wire(report)` is the app's record.
+- **What an item is.** One JSON document, `pywidget.community` version 1, written the one canonical way design files
+  are; other bytes are refused. It holds each widget's design (at most 6), the bind names each design reads with the
+  ready-made row and output behind each, the rows' names, the four words of 3.1 step 3, the licence, the catalog and
+  app versions, and the earlier credits.
+- **The words check (step B) plugs in.** Every word the item carries is listed once with its place (`places`),
+  with the names the receiving phone keeps (widget names, settings keys, bound names); the `words_check` hook takes
+  that list and returns refusals and flags. Step A does not judge words, but with no hook nothing passes: the copy
+  is not made and the desk lists nothing. Step B also refuses words that are empty once normalised.
+- **The app version** is sent as "1.0" or "1.0.2 (42)"; the phone always passes it.
+- **Readings made in building it,** for review:
+  - Bound names may also read the design's own settings fields, the saved state, or a List's or Board's item. None
+    reads the phone or the network, and the plan shares "blocks and settings". A field's label, default and options
+    are the maker's words and go to the words check; where a Symbol draws a field, any symbol name among its default
+    and options must be on the community list too. A `place` setting that offers Use Current Location is refused.
+  - A Button travels only as a refresh button. "Open PyWidget" and the three rules buttons (Add 1, On and off, Next)
+    are refused until a recorded decision adds them; no action opens an item's own Page yet. A refresh Button's
+    leftover settings and a Board's tap function are dropped from the copy, and the maker is told.
+  - Your saved apps is refused: it exists only in the launcher build. Last updated and Dice are allowed.
+  - A project holding components is refused, since their makers' credit (section 9) can't be checked yet. A project
+    with a Page, or a widget written in Python, is refused; its scripts are simply not sent.
+  - The community symbol list is the bundled picker list less any name of an Apple product or service. Apple's SF
+    Symbols terms were not read (section 16), and today the filter removes no bundled symbol.
+  - Every block, setting, style row and ready-made row the catalog has, and the design's other keys, theme values,
+    settings kinds, rule tests and Text part kinds, is listed in the module, and a test fails when the catalog gains
+    one the module hasn't listed, so nothing new travels until it is decided.
+  - "Saved by the Builder" is checked by the fingerprints and by the design being in the Builder's canonical bytes.
+    A design written outside the app in exactly those bytes can't be told apart.
+
+### 3.5 The words check as built (step B, T-8860)
 
 `pywidget/python/pywidget_builder/wordcheck.py`, stdlib only, with its lists in `gallery_words.json` beside it. Its
 tests are `pywidget/tests/builder/test_wordcheck.py`.
@@ -419,7 +458,7 @@ first, so moderation stays a reading job; a person's own projects may hold any p
 | Kind of thing | In a community item |
 |---|---|
 | Text (any block's words, titles, Page titles) | Yes, through the words check. Emoji are text. They pass through the same check, and the desk reads them |
-| SF Symbols | Yes, from the bundled list. Symbols Apple limits to its own products are left out (checked at step A against Apple's SF Symbols terms, not read for this plan) |
+| SF Symbols | Yes, from the bundled list. Symbols Apple limits to its own products are left out: step A leaves out names of Apple's products and services, but Apple's SF Symbols terms are still unread (section 16) |
 | Colours, theme roles, shapes, gauges, charts | Yes. They are settings, not pictures. A drawing made of them is caught by the desk's renders (4.2) |
 | Fonts | Only the app's bundled fonts, named by the catalog. Nothing uploaded |
 | Image block, project assets, photos, drawn pictures | **No.** Left out of the shared copy, with the maker told why |
@@ -796,7 +835,7 @@ measured.
 
 | Step | What | Owner | Files | Tests | Days |
 |---|---|---|---|---|---|
-| A | The community copy and its checks: allowlist, strict read, leave-out of pictures and links, built-in data names, caps, symbol list | Pernille | `pywidget/python/pywidget_builder/community.py` | `pywidget/python/tests/test_community.py`: hostile documents (ADR-008 6's list), every refused block, canonical bytes, round trip to a Get project | 2 |
+| A | The community copy and its checks: allowlist, strict read, leave-out of pictures and links, built-in data names, caps, symbol list (built: T-8859, section 3.4) | Pernille | `pywidget/python/pywidget_builder/community.py` | `pywidget/tests/builder/test_community.py`: hostile documents (ADR-008 6's list), every refused block, canonical bytes, round trip to a Get project | 2 |
 | B | The words check: normalising, refused words, links, emails and phone numbers, the flag list | Odalys with Wrenna | `pywidget/python/pywidget_builder/wordcheck.py`, `pywidget/python/pywidget_builder/gallery_words.json` | `test_wordcheck.py`: look-alike letters, zero-width and direction characters, emoji, false positives from a word sample | 1.5 |
 | C | The Gallery store on CloudKit: record types, submit, withdraw, delete request, index and items fetch with change tags, reports, limits, busy answers; compiled out of Release builds until the go-live build (section 14) | Idris with Pernille | `pywidget/ios/App/Community/GalleryStore.swift`, its stand-in store; shares T-8764's CloudKit adapter | Host tests on the stand-in: limits, retries, a removed item dropped, a banned maker refused | 3 |
 | D | Share to the Gallery and My Gallery items (frames 01, 02) | Maren with Idris | `pywidget/ios/App/Community/ShareToGalleryView.swift`, `MyGalleryItemsView.swift` | UI tests of each check's fix, the ticks, Withdraw; VoiceOver labels | 2.5 |

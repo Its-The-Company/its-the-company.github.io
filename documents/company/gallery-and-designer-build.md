@@ -255,7 +255,7 @@ when it starts.
 | `pywidget/ios/project.yml` | lane b54 | B4 (the Photos purpose string), B7 (the icon build setting); possibly C (the container's entitlement) | each waits for the claim to clear |
 | `pywidget/ios/App/Projects/ProjectCards.swift`, `App/Pages/ProjectPage.swift` | lane b | community E (the Get copy's credit on its project page) | E waits for the claim to clear |
 | `pywidget/ios/App/Builder/BuilderCanvasView.swift` | lane a3 | T-8658 reads it as the model | read only; if the ring and handles are shared rather than copied, that part waits for a3 |
-| `pywidget/docs/design/screen-themes.md` and its drawing | lane b8 | the Gallery's Theme filter, T-8777's "Theme follows the page" | read when it lands; nothing here edits it |
+| [`pywidget/docs/design/screen-themes.md`](../pywidget/screen-themes.html) and its drawing | lane b8 | the Gallery's Theme filter, T-8777's "Theme follows the page" | read when it lands; nothing here edits it |
 | `creative/approved.md`, `log/rulings.md`, [`handbook/rules.md`](rules.html), `ops/plans/gallery-and-designer.md` | lane a3 | the Investors' answers are recorded there | the Operator records the answers; this plan edits none of them |
 
 </div>

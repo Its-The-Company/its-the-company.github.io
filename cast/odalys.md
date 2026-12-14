@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8391 12-12: a board line can cite an old <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>; find the newest (12-06 full speed beat 11-14) before asking. Show the other side: the week a and b ran out 37/17 h early merged most (560 vs 326). The dispatcher hands out before the tick's Spread hold, so a usage_mode diff alone would hand tasks to held slots.
 - T-8402 12-13: a <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span> cap must count only the leading run of what it lifts: the bundle (T-8188) can bridge a premade step in through a plain step's file, so "up to the last premade" carried 9 non-premade steps (limit 25). Simulate the live board before/after, not just the fixture. feature_session packet without --dry writes the shared take record: simulate with --dry (I had to release T-7808).
 - T-8002 12-13: an old line may be mostly shipped by a later one (T-8006); run the live tool and look for what it skips silently, not what it logs: a held feature in main's record hides all its steps from main-next.
+- T-8368 12-13: releasing a fence in dispatch is half: the start check (personal_claims start_refusal) has its own floor; probe it read-only on live IDs and put the rest on the board (T-8607). Red suites under load 40+: show they read none of my files before calling them unrelated.
 {% endraw %}
 
 

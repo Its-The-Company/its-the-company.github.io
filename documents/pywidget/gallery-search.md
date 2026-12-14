@@ -478,7 +478,7 @@ PreviewTreeCache); `pywidget/widgets/premade/CATALOG.md` and `catalog/`; `pywidg
 `pywidget/tests/widgets/test_premade_theme.py`; `pywidget/ios/App/AIEdit/AIEditAppChanges.swift`;
 [`home-screen-designer.md`](home-screen-designer.html) and its `draw.py`; [`builder-code-and-parts.md`](builder-code-and-parts.html) Part B; `projects-page/draw.py` and
 `documents/app/projects-page.md`; `documents/app/pages.md`; [`themes.md`](themes.html), [`theme-modes.md`](theme-modes.html), [`swiss-tokens.md`](swiss-tokens.html);
-`pywidget_builder/themes.json`; `screen-themes.md` at 005dddd963 (lane b8).
+`pywidget_builder/themes.json`; [`screen-themes.md`](screen-themes.html) at 005dddd963 (lane b8).
 {% endraw %}
 
 </div>

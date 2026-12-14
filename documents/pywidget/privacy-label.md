@@ -2,7 +2,7 @@
 layout: "default"
 title: "pywidget v1: App Privacy label draft"
 section: "documents"
-description: "Each is a fact about the build that the release checklist must confirm, not assume."
+description: "(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hold for every build whose Release keeps the public canvas off. The first build that turns the canvas&#x27;s public writes on answers Yes, data is collected\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/app-store-drafts/' | relative_url }}">← App Store Drafts</a><a href="{{ '/documents/pywidget/privacy-label.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Draft</span><span>Day 4 · Sun Oct 25</span><span><code>pywidget/docs/release/privacy-label.md</code></span></div><h1>pywidget v1: App Privacy label draft</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
@@ -53,6 +53,8 @@ What they settle:
 
 </div>
 
+
+*(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hold for every build whose Release keeps the public canvas off. The first build that turns the canvas's public writes on answers **Yes, data is collected**: User ID and Other User Content, both linked to the user, App Functionality only, no tracking. Section 5a has the rows, Apple's words and the manifest change. Condition 2 below ("No company server") stays true, since the canvas lives in Apple's CloudKit, but it no longer carries "Data Not Collected" in that build: the public database is the company's to read.)*
 
 ## 2. Conditions the "Data Not Collected" answer rests on
 
@@ -154,6 +156,8 @@ Cross-check against T-0036 (be590a2c, pywidget/ios/Privacy/): Python.framework d
 |---|---|
 | 1.1-1.2 HealthKit, contacts, photos, calendar, reminders modules [S5 3.2] | None while data stays on the device; each needs a purpose string and permission flow. Health data also falls under Guideline 5.1.3 [S6, recall]. |
 | Any crash or analytics SDK | Diagnostics, possibly Usage Data; "not linked to you" only if truly unlinked. |
+| **1.0 public canvas** (T-8764 to T-8766; Investors' ruling an Investor #521 c7681404405, 12-13) | Identifiers > User ID and User Content > Other User Content, linked, App Functionality, no tracking. Section 5a. |
+| **Community <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> update, after 1.0** (T-8859 to T-8867; #524 question 13 A) | User ID (iCloud ID, random maker ID, maker name) and Other User Content (items, reports), linked, App Functionality, no tracking. Section 5b. |
 | Phase 3 sync, web IDE, accounts | Contact Info (email), Identifiers (user ID), User Content; linked to the user. |
 | Marketplace (C10) | User Content, Identifiers, possibly Usage Data; plus 4.7.3 consent per item [S7]. |
 | A first-party weather or other web data widget | Location (coarse or precise) unless the provider never retains it; read the person-read page first. |
@@ -163,6 +167,54 @@ Cross-check against T-0036 (be590a2c, pywidget/ios/Privacy/): Python.framework d
 
 
 Apple expects answers to be kept current; when practices change, the answers in App Store Connect are updated [S2, S4].
+
+## 5a. The public canvas build (T-8767, Wrenna, Sun 2026-12-13 6:05 PM ET)
+
+Source: the design note [`ops/plans/T-8747-public-canvas.md`](../company/t-8747-public-canvas.html) (on main, d6692b8dbe), s5, whose table left the label rows "Wrenna to check". Checked against A1 as saved (fetched 2026-10-26 1:16 AM ET; no fresh fetch, the data-type table quoted below is the one in that copy). Nothing is built yet: the call set is on `builder-gaps/integrate2`, not main (design s0). **These answers apply from the first Release build that turns public writes on, and are entered in App Store Connect by the Investors on that day, with the policy's canvas text** (privacy-policy-draft.md, "Public canvas build"; publish-gate item 5).
+
+**Why the answer flips.** A1's "collect": "transmitting data off the device in a way that allows you and/or your third-party partners to access it for a period longer than what is necessary to service the transmitted request in real time." Shared boxes (T-7996) stay in the person's own iCloud, which we cannot read; the canvas uses the public database of `iCloud.app.pywidget`, which the company can read for as long as a record stays (up to 30 days for dots and reports, longer for a ban; design s5). CloudKit is Apple's, but the container is ours, so this is our collection, not "data collected by Apple".
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5a. The public canvas build (T-8767, Wrenna, Sun 2026-12-13 6:05 PM ET), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
+
+| Label row (A1's words) | Canvas data | Linked to you | Tracking | Purpose |
+|---|---|---|---|---|
+| Identifiers > **User ID**: "Such as screen name, handle, account ID, assigned user ID, customer number, or other user- or account-level ID that can be used to identify a particular user or account" | `creatorUserRecordID` on every dot and report, and on a ban record (design s5 row 2). Apple: CloudKit "assigns them a unique identifier" when a user first accesses a container (CKContainer page, fetched 2026-12-13 6:00 PM ET, `research/inbound/apple/developer.apple.com/documentation_cloudkit_ckcontainer.md-4cb12b18.html`). | **Yes** | **No** | App Functionality |
+| User Content > **Other User Content**: "Any other user-generated content" | The dot (cell, colour, day) and the report (which dot, one fixed reason; no free text) (design s5 rows 1 and 3) | **Yes** | **No** | App Functionality |
+
+</div>
+
+
+- **Linked.** A1: "Data collected from an app is often linked to the user's identity, unless specific privacy protections are put in place before collection to de-identify or anonymize it", and "'Personal Information' and 'Personal Data', as defined under relevant privacy laws, are considered linked to the user." The ID is stored with each record on purpose (one dot a day, report counting, bans), so neither row can be "Not Linked".
+- **Purpose.** A1's App Functionality: "Such as to authenticate the user, enable features, prevent fraud, implement security measures..."; drawing the canvas, keeping one dot a day and moderating reports and bans all fit. Not Analytics, Product Personalization, advertising or Other Purposes (design s5: "Nothing is used for tracking, advertising or analytics").
+- **Not chosen:** Gameplay Content ("saved games, multiplayer matching or gameplay logic, or user-generated content in-game"; pywidget is not a game), Photos or Videos (a dot is not a photo), Emails or Text Messages (no text), Device ID (the ID is account-level, not device-level), Customer Support (a report is a moderation flag inside the app, not a support request). The hidden-people list is on the iPhone only: not collected (s0a item 2).
+- **Optional disclosure does not apply**: placing a dot is the canvas's primary function, not an infrequent side case (s0a item 7).
+- **The privacy manifest must agree** (s4; T-8764's file, Idris's edit): the app's `PrivacyInfo.xcprivacy` gains two `NSPrivacyCollectedDataTypes` entries, User ID and Other User Content, each linked true, tracking false, purpose App Functionality. The key and value names (`NSPrivacyCollectedDataTypeUserID`, `NSPrivacyCollectedDataTypeOtherUserContent`, `NSPrivacyCollectedDataTypePurposeAppFunctionality`) are **[recall]**: read Apple's privacy-manifest page before typing them. The widget extension writes no canvas record (its Report button opens the app, design s4.2), so its manifest stays empty unless T-8765 changes that. The checks in s8a that expect an empty list need the same change, in the same build.
+- **Conditions this rests on** (re-check at the build): no field beyond cell, colour, day, reason and CloudKit's own; no free text anywhere in a canvas record; no discoverability request (a CKUserIdentity lookup would bring names into reach); no analytics on canvas use. Any of these changing changes this section first.
+
+## 5b. The community shelf update (T-8869, Wrenna, Sun 2026-12-13)
+
+**DRAFT. For the update that opens the community shelf, which is not 1.0** (#524 question 13 A, an Investor 8:54 PM ET 12-13: the shelf ships in its own update after 1.0, once Apple answers the letter in writing). Until then the shelf is compiled out of Release builds (design s14), and this section changes nothing in 1.0's label. Source: [`pywidget/docs/design/community-gallery.md`](community-gallery.html) s8.1, which left the label rows "to confirm at step K". Checked against A1 as saved (fetched 2026-10-26 1:16 AM ET; no fresh fetch). Entered by the Investors in App Store Connect on the day the shelf update ships, with the policy's Gallery text (privacy-policy-draft.md, "Community shelf update"; publish-gate item 6).
+
+**The answer is "Yes, we collect" for the same reason as the canvas (5a):** what is shared and reported sits in the public database of `iCloud.app.pywidget`, which the company can read for as long as each record stays (design s8.1: up to 2 years for decisions). If the canvas has shipped, the label already says Yes, and the shelf adds no new row, only new data under the same two rows, plus one new recipient (Anthropic) that the label does not list by name.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 5b. The community shelf update (T-8869, Wrenna, Sun 2026-12-13), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
+
+| Label row (A1's words) | Gallery data | Linked | Tracking | Purpose |
+|---|---|---|---|---|
+| Identifiers > **User ID**: "Such as screen name, handle, account ID, assigned user ID, customer number, or other user- or account-level ID that can be used to identify a particular user or account" | The iCloud user record ID on every submission and report; the random maker ID the desk assigns; **the maker name**, which is a made-up handle, and A1 names "screen name, handle" under User ID | **Yes** | **No** | App Functionality |
+| User Content > **Other User Content**: "Any other user-generated content" | The item (blocks, title, description, category, colours) and the report (which item, one fixed reason) | **Yes** | **No** | App Functionality |
+
+</div>
+
+
+- **Name, not chosen (a reading for the Investors).** Design s8.1 proposed Name "conservatively, in case a real one slips through". A1's Name row is "Such as first or last name"; the maker name is meant to be made up (#524 Q17), the words check refuses real-looking ones, and A1 puts "handle" under User ID. My draft answer is User ID only. Declaring Name as well would also be true of a slipped-through real name and costs only a line on the product page. **[theirs]**.
+- **Not chosen:** Photos or Videos and Audio Data (an item carries none, design s6); Emails or Text Messages (no messages); Customer Support (an appeal or a legal notice is an email to the support address, which stays outside the label, s2 item 8); Usage Data and Diagnostics (no analytics; a Get is recorded nowhere, design s8.2); Device ID (the IDs are account-level). The blocked-makers list and the age range stay on the device: not collected.
+- **Optional disclosure does not apply**: sharing and reporting are the Gallery's own functions.
+- **Anthropic.** The reviewers' reading sends items and maker names to Anthropic (design s8.1). A1's "collect" covers data "you and/or your third-party partners" can access, so the two rows above already cover it; the label names no recipients. The policy names Anthropic, and the Share sheet asks first (Guideline 5.1.2(i)).
+- **The privacy manifest** gets the same two `NSPrivacyCollectedDataTypes` entries as the canvas (5a), if the canvas has not added them already. Key names are **[recall]**, as in 5a.
+- **Conditions this rests on** (re-check at the shelf update): no free text beyond title, description and maker name; no picture, link or contact field; no discoverability request; no analytics on Gallery use; the Get path writes nothing to iCloud.
 
 ## 6. Sources
 
@@ -201,7 +253,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 ### 8b. Every kind of data the app or its extensions touch
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 8b. Every kind of data the app or its extensions touch, scrolls sideways" style="--tw:1201px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 8b. Every kind of data the app or its extensions touch, scrolls sideways" style="--tw:1201px" markdown="1">
 
 | Data | Where (file:line) | Can it leave the device? | Label row that covers it |
 |---|---|---|---|
@@ -230,7 +282,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 ### 8c. Every label row, and the code that makes it true
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 8c. Every label row, and the code that makes it true, scrolls sideways" style="--tw:860px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8c. Every label row, and the code that makes it true, scrolls sideways" style="--tw:860px" markdown="1">
 
 | Label row (s1) | The code that makes it true at HEAD | Holds? |
 |---|---|---|

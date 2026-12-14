@@ -51,8 +51,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8636 12-13: copy T-8636-idris head d31c047c0b (Pernille early review H1/M1/M2/Lows fixed f73d475c; unit reds fixed bae0311c; seen test index env d31c047c). Units J-...1743-...01451a queued at bae0311c; seen re-queued (seen5.log). Owed: units green, seen PNGs + memory figure, doc seen section, Pernille re-review, land. Lesson: a UI seed that needs project ids must launch with PW_PROJECTS_INDEX=1.
 
+- T-7866 12-13: 4/5 fixed on main (T-7754, T-7462+T-7465, T-8196). Pro-sheet test: Unlock Pro left on in sim App Group by Builder*/EditorThemeMaker tests. Untested patch: scratch T-7866-idris/*.patch (unlockProOff). Owed: run, commit.
+
 ## Lessons
-- T-7732 12-13: copy T-7732-idris head e371820a1f (Pernille M1/M2/L1-L3 fixed: copy goes after 3 trusted misses over 24 h, missing.json count; log cleared first). J-...1440-...31f2c3 green 174/0 at 5bbc122f (same tree). Item 4 refused by test_health lint: needs ruling. Needs Pernille re-review + land. Lesson: WidgetNames is @MainActor.
+- T-8747 12-13: committed 1300232f05 (design note + docs page, CloudKit public DB, no cost). T-8764..T-8767 on main's board (board_tick add writes main's board); By says an Investor, should be Idris; names owed T-8764/65/67. T-8764 needs T-7996/T-7997 on main.
 {% endraw %}
 
 

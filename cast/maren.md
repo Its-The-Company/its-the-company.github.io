@@ -44,6 +44,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-12 T-8357: Chat menu on double tap (reactions + Reply), long press and right-click left to the browser so text selects. Lessons: prove a gesture is left alone with window listeners that record defaultPrevented; mousedown detail 2 preventDefault stops a double click selecting a word; Chromium/Android fire contextmenu on a long touch, so never hijack it; leave 500 ms between test gestures (400 ms tap window).
 - 12-13 T-8652: Home Screen Designer drawn, 10 SVGs + draw.py in pywidget/docs/design/home-screen-designer/ (cc327770c7, amended). Open: Check the join on iPad; canvas pitch 90 vs measured 98 for tiled pages (step 8). Lessons: give text() a required ground so "every run checked" is true; qlmanage thumbnails are square, so tile the viewBox (scratch render.sh); "Its own" ground is not "On its own" Place, draw them differently.
 - 12-13 T-8203: Controls four states drawn (design/controls/5-states-iphone, docs page how-it-works/controls.md). Lessons: sort error states into "blocks save" (danger, Save off) and "saves with a stand-in" (footer grey); docs pages outside PARTS in tools/site/how_it_works.py need no anchors; generalise a sheet by frame count so old sheets stay byte-identical.
+- 12-13 T-8201: iPad Controls sheets 6-9, ported by hand after T-8203 took 5. Lessons: back chevrons must point left (mine pointed right for two days); iPad menus do not dim, modals are form sheets; read every PNG a shared helper change rewrites.
 {% endraw %}
 
 

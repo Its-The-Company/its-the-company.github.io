@@ -53,6 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## 2026-11-29 T-5526 store-ask dates redone from the 2027-07-12 date of record (state.md line 6; board line said 07-17): SBP approval by ~2027-06-27, nominate by ~2027-06-21, lag 2-7 weeks. Dated line appended in CORRECTIONS T-0337 section + note in ops/board_notes/T-0337.md; no board_tick (T-5848).
 - 2026-11-29 Report 72 (Day 39 evening) written, report_check ok, not committed. Two #325 comments gave different times for my skill-repo reads (12:10-12:21 PM vs 12:30-12:40 PM); I wrote no time.
 - 2026-12-10 T-7494 app-open counting: board_tick add writes the LIVE board in the main checkout (not the worktree); Wikipedia REST /api/ is robots-refused, a refusal ends that source. Count file lives beside layout in app container, not App Group.
+- 2026-12-13 T-8767 public canvas: policy text held in its own section until the build that turns public writes on (publish-gate 5); label flips to User ID + Other User Content, linked; rating stays 4+ unless Social Media read Yes (13+). Open: SLOT 2A address, P7-P9.
 {% endraw %}
 
 

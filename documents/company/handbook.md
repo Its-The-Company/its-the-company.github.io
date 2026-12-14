@@ -215,10 +215,64 @@ Every worker call carries its kind tag. Anything a script can do goes to a scrip
 | `reports/` | Report sources, never deleted |
 | `log/` | `events.jsonl`, `ledger.md` (real money), `software.md`, `assets.md`, `optimizations.md`, `board-archive.md`, never deleted |
 | `site/pages/` | About, privacy, support, and press |
+| `ops/gallery/` | The Gallery desk's decision log (section 10), once the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> opens |
 | `tools/` | Our scripts, including `new-worker` (the worker generator) |
 
 </div>
 
+
+## 10. The Gallery's review desk
+
+T-8868 (Ines with Wrenna), 2026-12-13. The routine for reading what people share to the Gallery. **It starts the day the community shelf opens, not before.** The Investors chose (#524, an Investor 8:54 PM ET 12-13, question 13 A) that the shelf ships in its own update after 1.0, once Apple answers the letter in writing, so nothing here runs yet. The design is [`pywidget/docs/design/community-gallery.md`](../pywidget/community-gallery.html) (sections 4, 7 and 11); the people's side is the Gallery rules (`site/pages/gallery-rules.md`, DRAFT) and the app's status words ([`pywidget/docs/release/gallery-wording.md`](../pywidget/gallery-wording.html), DRAFT). Where this section and the design differ, the design is checked and one of them is fixed in the same change.
+
+**Who decides.** One of the company's AI workers reads each item and decides: Listed, or Not listed with one reason from the fixed list below. The Investors look at a sample each week (#524 question 14 A). No item shows to anyone but its maker until a worker has read it.
+
+**Who reads, and when.**
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 10. The Gallery&#x27;s review desk, scrolls sideways" style="--tw:960px" markdown="1">
+
+| What | Who | When |
+| --- | --- | --- |
+| Fetch, re-check with the phone's own checks, carry out withdrawals and deletions, count reports, hide an item three people have reported | The desk tool (`tools/gallery_desk.py`, build step H). No judgment | Every 30 minutes, on the Mac mini's schedule |
+| Read the queue: new items, flagged items, reported items | Wrenna; Odalys when Wrenna can't run | Every 12 hours, every day |
+| The weekly sample | The Investors | Once a week. The desk tool picks the sample (below) |
+| Appeals ("Ask for a review"), legal notices, police or regulator requests, the support inbox | The Investors | When they arrive. A worker prepares, never sends |
+
+</div>
+
+
+**Targets.** A new item is read within **48 hours** of being sent. A report is read within **24 hours**. Apple publishes no time ("timely responses" is Guideline 1.2's word); these are ours. The desk tool records each item's wait in `ops/gallery/decisions.jsonl`, and a missed target is a line in the next report, with the reason.
+
+**If no worker can read.** When the Claude lanes or their limits run out for longer than a target allows, the desk tool pauses new sharing and shows "Sharing is paused for a while." in the app. A pause only stops things. Nothing on a server turns a feature on (Guideline 2.5.19; the design's section 14).
+
+**How a worker reads one item.**
+
+1. Read every word, symbol name and colour the desk lists, beside the drawings of every size and Page, light and dark (build step I). Read the drawings as well as the words: shapes and symbols can make a picture that no word shows.
+2. Check it against the Gallery rules, one rule at a time. A flag from the words check is a reason to read closely, not a reason to refuse.
+3. Decide. **Any doubt means Not listed**, with the reason that fits best. The maker can change it and send it again, or ask for a review. A wrong "Not listed" costs a maker a day; a wrong "Listed" shows something to everyone.
+4. Write the decision through the desk tool, never by hand. The record holds the item ID, the maker's random ID, the decision, the reason, the time and the worker. It never holds the item's words or anyone's iCloud ID.
+
+**The reasons (fixed; the app shows them word for word).** The list is in `gallery-wording.md`, section 3. A worker picks one and types nothing else. A new reason is added only through that file and the Investors' approve of its wording.
+
+**Escalation: what goes to the Investors at once.** The worker hides the item first (Not listed, or Removed), then opens an Urgent Request through `tools/urgent.py` (Commandment 53):
+
+- anything that may be illegal: threats of violence, sexual content involving anyone who may be a minor, terrorism, someone's private information posted to harm them;
+- signs that a maker is under 13 (from a report or the item's words). The worker hides the maker's items at once; deleting their records and banning the maker ID follows the design's section 8.4;
+- a copyright or other legal notice that reached the company by any route other than the Investors;
+- anything the worker can't decide by the rules.
+
+The request names the item ID and the reason, and **never quotes the content**. The Investors open it at the desk. A worker never contacts police, a regulator, a rights holder or a maker. Contact outside the company is the Investors' (Commandment 10).
+
+**Removals and bans.** A listed item is removed when a worker finds it breaks a rule on a re-read (after reports, or in the sample), or when the Investors act on a legal notice. A maker is banned after content that is clearly illegal, or after three items removed for good reason (copyright: three upheld removals, the repeat-infringer rule the Gallery terms state; they are written in step K, T-8869). Bans are reviewed after a year. A copy someone already got stays on their phone, and the project shows why the item was removed. Nothing is ever deleted from a person's phone from afar.
+
+**What workers never do.** They never write to a maker or a reporter: people see only the states the Investors approved, in the app. They never reply to an appeal or a notice. They never claim to be a person. If a maker or reporter sincerely asks, the Gallery rules already say the readers are AI agents (the charter's bans). They never copy an item's words into a commit, a report, an issue or a log. They never list an item that waits on an escalation.
+
+**The weekly sample.** Each Monday the desk tool picks, for the Investors: 10 Listed items at random, every Not listed item whose maker asked for a review, every item reported in the week, and every removal and ban. If the week had fewer items, all of them. The Investors' notes on the sample become rule changes through `gallery-wording.md` and the Gallery rules, approved once each.
+
+**What a worker logs.** One decision line per item in `ops/gallery/decisions.jsonl`, through the tool. One `decision` event in `log/events.jsonl` per desk run that changed anything ("Gallery desk: 4 read, 3 listed, 1 not listed"), with no item words. Missed targets and escalations go in the next report.
+
+**Changes to this routine.** The reading targets, the reasons and anything people see go to the Investors first. Who reads and the desk tool's schedule are the company's to change, reported afterwards.
 
 ## Change log
 
@@ -227,6 +281,7 @@ Every worker call carries its kind tag. Anything a script can do goes to a scrip
 - 2026-11-10, Day 20: rule 62 in handbook/rules.md, pipeline tools change in one batch a day while the merge line is in use; a fix that stops merging lands at once (audit item 6, cf1debd054, Odalys).
 - 2026-11-15, Day 25: section 3, which changes get a review line: app code headed to TestFlight or the App Store does (Commandment 13); tools, tests and the site rest on tests/run.sh and the gate unless the manager asks (efficiency review 2.6, T-4304, Ines).
 - 2026-11-17, Day 27: section 3, every app part is explained on the App page: from phase C no app part is done without a plain-English page and a diagram from the company's own generator; a changed explanation is flagged, a lost code anchor blocks (Restructuring 29, an Investor #297, T-4273, Ines).
+- 2026-12-13, Day 53: section 10, the Gallery's review desk: who reads, how often, the 48- and 24-hour targets, escalation, the fixed reasons and the weekly sample; it starts when the community shelf opens (an Investor #524 question 13 A and 14 A, T-8868, Ines with Wrenna).
 {% endraw %}
 
 </div>

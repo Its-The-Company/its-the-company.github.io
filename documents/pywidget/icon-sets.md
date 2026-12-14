@@ -26,6 +26,10 @@ The drawing is on the docs page, `documents/app/icon-sets.md`, as `documents/app
 `documents/app/icon_sets_svg.py` as rectangles, paths and words (no generated image, no outside asset;
 `--check` holds every text to 4.5:1 on its ground and every mark to 3:1).
 
+Step 1's screens are drawn (T-9272): the project page's Icon sets group, the set, one icon, the Theme sheet's icon row
+with Redraw, and the set's steps, in light and dark on the iPhone 17e, in `pywidget/docs/design/icon-sets/` (`draw.py`
+and five SVGs). They show nothing the recalled facts below say.
+
 How each fact is marked, as in T-8779: **[repo]** our own code, plans or earlier findings, with the file; **[Apple]**
 a developer.apple.com page the company saved, named in T-8779; **[recalled]** from memory and not read, so it goes on
 the phone check and no text in the app relies on it until then.

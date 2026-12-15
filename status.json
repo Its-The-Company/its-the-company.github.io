@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T20:20:45.064128+00:00",
+ "at": "2026-12-15T20:24:37.154181+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,15 +22,7 @@
    "task": "[tools] T-9828 T-9830 merge rules",
    "model": "opus",
    "started": "2026-12-15T16:44:00.171Z",
-   "seconds": 13004,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-9863 study widgets batch 1",
-   "model": "opus",
-   "started": "2026-12-15T19:01:54.746Z",
-   "seconds": 4730,
+   "seconds": 13236,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[design] T-9864 test suites",
    "model": "opus",
    "started": "2026-12-15T19:34:31.922Z",
-   "seconds": 2773,
+   "seconds": 3005,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[review] T-9777 and T-9840",
    "model": "opus",
    "started": "2026-12-15T19:46:25.507Z",
-   "seconds": 2059,
+   "seconds": 2291,
    "finished": null
   },
   {
@@ -54,12 +46,36 @@
    "task": "[design] T-7808 Builder frames vs mockups",
    "model": "opus",
    "started": "2026-12-15T20:03:59.230Z",
-   "seconds": 1005,
+   "seconds": 1237,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7807 line marks Lows",
+   "model": "opus",
+   "started": "2026-12-15T20:21:11.109Z",
+   "seconds": 206,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-9863 survey on main",
+   "model": "opus",
+   "started": "2026-12-15T20:24:01.229Z",
+   "seconds": 35,
    "finished": null
   }
  ],
- "who": "Odalys, Pernille x2, Maren x2",
+ "who": "Odalys, Maren x2, Pernille, Idris x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-9863 study widgets batch 1",
+   "model": "opus",
+   "started": "2026-12-15T19:01:54.746Z",
+   "seconds": null,
+   "finished": "2026-12-15T20:23:46.196000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-9838 settle re-check",
@@ -83,14 +99,6 @@
    "started": "2026-12-15T20:01:50.596Z",
    "seconds": null,
    "finished": "2026-12-15T20:03:01.425000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-9839 settle onto main",
-   "model": "opus",
-   "started": "2026-12-15T19:56:57.627Z",
-   "seconds": null,
-   "finished": "2026-12-15T20:01:35.454000+00:00"
   }
  ],
  "queue": {
@@ -101,20 +109,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 4.0,
-   "resets_at": "2026-12-16T01:00:00.965904+00:00",
+   "pct": 5.0,
+   "resets_at": "2026-12-15T20:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T15:20:34.100728-05:00",
-   "source": "usage",
-   "left": 96.0,
+   "read_at": "2026-12-15T15:24:15.004662-05:00",
+   "source": "live",
+   "left": 95.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 59.0,
-   "resets_at": "2026-12-20T07:00:00.965923+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T15:20:34.100728-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T15:24:15.004662-05:00",
+   "source": "live",
    "left": 41.0,
    "left_words": "of your weekly allowance left"
   },
@@ -125,7 +133,7 @@
    "read_at": "2026-12-15T15:20:34.100728-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T15:20:34.100728-05:00"
+  "read_at": "2026-12-15T15:24:15.004662-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +153,7 @@
   "week_pct": 60.66,
   "usage_pct": 50.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T20:21:00+00:00",
+  "read_at": "2026-12-15T20:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -182,7 +190,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T15:21:00-05:00",
+  "at": "2026-12-15T15:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -207,14 +215,6 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-9863 study widgets batch 1",
-   "model": "opus",
-   "since": "2026-12-15T19:01:54.746Z",
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[design] T-9864 test suites",
@@ -223,11 +223,19 @@
    "next": []
   },
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-9777 and T-9840",
+   "model": "opus",
+   "since": "2026-12-15T19:46:25.507Z",
+   "next": []
+  },
+  {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-7807 line marks Lows",
+   "model": "opus",
+   "since": "2026-12-15T20:21:11.109Z",
    "next": []
   },
   {
@@ -259,15 +267,6 @@
     "task": "T-9828"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Open the study's widgets in Layers",
-    "m": "opus",
-    "at": "2026-12-15T19:01:54.746Z",
-    "o": "c",
-    "task": "T-9863"
-   },
-   {
     "w": "Maren",
     "k": "design",
     "t": "Group widgets into a few test suites",
@@ -293,6 +292,24 @@
     "at": "2026-12-15T20:03:59.230Z",
     "o": "c",
     "task": "T-7808"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Fix the five Lows from the line marks review",
+    "m": "opus",
+    "at": "2026-12-15T20:21:11.109Z",
+    "o": "c",
+    "task": "T-7807"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Open the study's widgets in Layers",
+    "m": "opus",
+    "at": "2026-12-15T20:24:01.229Z",
+    "o": "c",
+    "task": "T-9863"
    }
   ],
   "src": "plan",
@@ -441,12 +458,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T20:20:45Z",
+  "at": "2026-12-15T20:24:37Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248925064
+    1797248917154
    ]
   },
   "nm": {
@@ -459,7 +476,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T20:20:45Z",
+  "at": "2026-12-15T20:24:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -472,12 +489,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1952,
+    "inline": 1956,
     "conflicted": null,
     "failed": null,
-    "held": 7058,
+    "held": 7062,
     "retry": null,
-    "parked": 2590
+    "parked": 2594
    },
    "cur": [],
    "ld": [
@@ -487,8 +504,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T20:20:12Z",
-    "ld": 1.88,
+    "at": "2026-12-15T20:24:10Z",
+    "ld": 1.46,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -540,15 +557,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T20:20:45+00:00"
+   "at": "2026-12-15T20:24:37+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T20:20:45+00:00"
+   "at": "2026-12-15T20:24:30+00:00"
   }
  },
  "fw": {
-  "at": 1797365990,
+  "at": 1797366235,
   "s": [
    [
     "main",
@@ -904,13 +921,13 @@
    [
     "main",
     "T-9838",
-    "review",
-    1797365933,
+    "waiting",
+    1797366028,
     [
      [
       "T-9811",
-      2,
-      1797365933,
+      3,
+      1797366028,
       1,
       0
      ]
@@ -997,11 +1014,20 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-7807",
+    "building",
+    1797366058,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
    1,
-   1797365933,
+   1797366058,
    0
   ],
   "pr": 1,
@@ -1052,30 +1078,6 @@
     ],
     14,
     ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-8776",
-     "T-6820",
-     "T-6822",
-     "T-6824",
-     "T-6826",
-     "T-7206",
-     "T-8372",
-     "T-8378"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866",
-     "T-9215"
-    ],
-    0,
-    ""
    ]
   ],
   "t": [
@@ -1085,6 +1087,10 @@
     [
      "T-9839",
      1797364988
+    ],
+    [
+     "T-9838",
+     1797366028
     ]
    ],
    null
@@ -1164,12 +1170,12 @@
   "x": [
    "held",
    "T-8129",
-   3115,
-   25
+   3119,
+   26
   ]
  },
  "ck": {
-  "at": 1797366045,
+  "at": 1797366277,
   "n": 1,
   "j": [],
   "wn": 0
@@ -1203,13 +1209,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 0,
-  "total": 5,
-  "at": "3:21 PM",
+  "total": 6,
+  "at": "3:24 PM",
   "why": "",
-  "at_iso": "2026-12-15T20:21:00+00:00",
+  "at_iso": "2026-12-15T20:24:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:24 PM ET</p></section>"
  }
 }

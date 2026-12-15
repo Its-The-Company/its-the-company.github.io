@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T20:56:33.833640+00:00",
+ "at": "2026-12-15T21:03:25.160627+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -8,8 +8,8 @@
   "coord": {
    "active": true,
    "started": 1796285079,
-   "restarts": 21,
-   "last_handoff": 1797367961
+   "restarts": 22,
+   "last_handoff": 1797368275
   },
   "flow": [],
   "done": [],
@@ -22,7 +22,7 @@
    "task": "[tools] T-9828 T-9830 merge rules",
    "model": "opus",
    "started": "2026-12-15T16:44:00.171Z",
-   "seconds": 15153,
+   "seconds": 15564,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[review] T-9777 and T-9840",
    "model": "opus",
    "started": "2026-12-15T19:46:25.507Z",
-   "seconds": 4208,
+   "seconds": 4619,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[design] T-7808 Builder frames vs mockups",
    "model": "opus",
    "started": "2026-12-15T20:03:59.230Z",
-   "seconds": 3154,
+   "seconds": 3565,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-7807 line marks Lows",
    "model": "opus",
    "started": "2026-12-15T20:21:11.109Z",
-   "seconds": 2122,
+   "seconds": 2534,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[build] T-8248 fine-tune pad",
    "model": "opus",
    "started": "2026-12-15T20:29:54.627Z",
-   "seconds": 1599,
+   "seconds": 2010,
    "finished": null
   }
  ],
@@ -101,20 +101,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 15.0,
-   "resets_at": "2026-12-16T01:00:00.296125+00:00",
+   "pct": 16.0,
+   "resets_at": "2026-12-15T20:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T15:52:19.459554-05:00",
-   "source": "usage",
-   "left": 85.0,
+   "read_at": "2026-12-15T15:59:28.881566-05:00",
+   "source": "live",
+   "left": 84.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 61.0,
-   "resets_at": "2026-12-20T07:00:00.296150+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T15:52:19.459554-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T15:59:28.881566-05:00",
+   "source": "live",
    "left": 39.0,
    "left_words": "of your weekly allowance left"
   },
@@ -125,7 +125,7 @@
    "read_at": "2026-12-15T15:52:19.459554-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T15:52:19.459554-05:00"
+  "read_at": "2026-12-15T15:59:28.881566-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +145,7 @@
   "week_pct": 62.72,
   "usage_pct": 50.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T20:57:00+00:00",
+  "read_at": "2026-12-15T21:04:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -166,7 +166,7 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -175,14 +175,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T15:56:00-05:00",
+   "at": "2026-12-15T16:01:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T15:57:00-05:00",
+  "at": "2026-12-15T16:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -441,39 +441,39 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T20:51:25Z",
+  "at": "2026-12-15T21:03:25Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248905061
+    1797248905160
+   ],
+   "T-7807": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-8248": [
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-8636": [
-    "testq",
-    "1st for a Simulator",
-    1797366985061
    ]
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-8248": "Build the Builder fine-tune pad",
-   "T-8636": "Daily widgets that share one animated background"
+   "T-7807": "Fix the five Lows from the line marks review",
+   "T-8248": "Build the Builder fine-tune pad"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-7807": "Idris",
    "T-8248": "Idris",
-   "T-8636": "Idris",
    "T-8677": "Idris",
    "T-7710": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-15T20:51:25Z",
+  "at": "2026-12-15T21:03:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -482,16 +482,16 @@
     "failed": 0,
     "held": 2,
     "retry": 0,
-    "parked": 18
+    "parked": 17
    },
    "m": {
     "checking": null,
-    "inline": 1983,
+    "inline": 1995,
     "conflicted": null,
     "failed": null,
-    "held": 7088,
+    "held": 7100,
     "retry": null,
-    "parked": 2620
+    "parked": 2632
    },
    "cur": [],
    "ld": [
@@ -501,12 +501,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T20:50:54Z",
-    "ld": 3.03,
+    "at": "2026-12-15T21:02:59Z",
+    "ld": 6.46,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.8,
+     27.5,
      228.3
     ],
     "ss": [
@@ -518,11 +518,11 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T20:47:35Z",
-    "ld": 0.33,
+    "at": "2026-12-15T20:59:19Z",
+    "ld": 0.22,
     "c": 12,
     "dk": [
-     377.8,
+     377.9,
      926.4
     ]
    }
@@ -554,15 +554,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T20:56:33+00:00"
+   "at": "2026-12-15T21:03:25+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T20:56:33+00:00"
+   "at": "2026-12-15T21:03:25+00:00"
   }
  },
  "fw": {
-  "at": 1797368177,
+  "at": 1797368560,
   "s": [
    [
     "main",
@@ -631,7 +631,7 @@
     "main",
     "T-8636",
     "merging",
-    1797364541,
+    1797361296,
     [],
     0,
     0
@@ -953,9 +953,17 @@
    [
     "main",
     "T-9839",
-    "waiting",
-    1797364988,
-    [],
+    "merging",
+    1797368261,
+    [
+     [
+      "T-9863",
+      4,
+      1797368261,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1011,7 +1019,7 @@
     1797366058,
     [],
     0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1070,13 +1078,9 @@
    ]
   ],
   "t": [
-   "T-8636",
-   1797364541,
+   "T-9839",
+   1797368261,
    [
-    [
-     "T-9839",
-     1797364988
-    ],
     [
      "T-9838",
      1797366028
@@ -1163,15 +1167,28 @@
   "x": [
    "held",
    "T-8129",
-   3151,
-   27
+   3158,
+   26
   ]
  },
  "ck": {
-  "at": 1797367885,
-  "n": 1,
-  "j": [],
-  "wn": 0
+  "at": 1797368605,
+  "n": 4,
+  "j": [
+   [
+    "T-7807",
+    2,
+    0,
+    1797368391
+   ],
+   [
+    "T-8248",
+    0,
+    null,
+    1797368616
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -1205,10 +1222,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "3:57 PM",
+  "at": "4:04 PM",
   "why": "",
-  "at_iso": "2026-12-15T20:57:00+00:00",
+  "at_iso": "2026-12-15T21:04:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:04 PM ET</p></section>"
  }
 }

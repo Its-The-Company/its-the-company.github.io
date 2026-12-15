@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T05:24:16.464248+00:00",
+ "at": "2026-12-15T05:27:54.229160+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -29,32 +29,48 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[tools] T-9221 merge turn limit",
-   "model": "opus",
-   "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 13172,
-   "finished": null
-  },
-  {
    "name": "pernille",
    "task": "[review] T-9428",
    "model": "opus",
    "started": "2026-12-15T05:24:05.872Z",
-   "seconds": 10,
+   "seconds": 228,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[review] T-9221",
+   "model": "opus",
+   "started": "2026-12-15T05:26:59.163Z",
+   "seconds": 55,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-7809 settle onto main",
+   "model": "sonnet",
+   "started": "2026-12-15T05:27:42.171Z",
+   "seconds": 12,
+   "finished": null
+  }
+ ],
+ "who": "Pernille, Idris x2",
+ "recent": [
   {
    "name": "maren",
    "task": "[review] T-7809 batch",
    "model": "sonnet",
    "started": "2026-12-15T05:24:13.124Z",
-   "seconds": 3,
-   "finished": null
-  }
- ],
- "who": "Odalys, Pernille, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-15T05:26:27.427000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-9221 merge turn limit",
+   "model": "opus",
+   "started": "2026-12-15T01:44:44.265Z",
+   "seconds": null,
+   "finished": "2026-12-15T05:26:20.413000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-8943 T-9119 settled form",
@@ -70,22 +86,6 @@
    "started": "2026-12-15T02:50:19.078Z",
    "seconds": null,
    "finished": "2026-12-15T04:26:41.278000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-8636 settled form",
-   "model": "sonnet",
-   "started": "2026-12-15T04:21:47.850Z",
-   "seconds": null,
-   "finished": "2026-12-15T04:22:45.235000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-8636 settle rebase",
-   "model": "opus",
-   "started": "2026-12-15T02:50:54.437Z",
-   "seconds": null,
-   "finished": "2026-12-15T04:21:19.898000+00:00"
   }
  ],
  "queue": {
@@ -140,7 +140,7 @@
   "week_pct": 60.11,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T05:24:00+00:00",
+  "read_at": "2026-12-15T05:27:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -177,7 +177,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T00:24:00-05:00",
+  "at": "2026-12-15T00:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -194,14 +194,6 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-9221 merge turn limit",
-   "model": "opus",
-   "since": "2026-12-15T01:44:44.265Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "running",
    "task": "[review] T-9428",
@@ -210,17 +202,25 @@
    "next": []
   },
   {
-   "name": "Maren",
+   "name": "Idris",
    "state": "running",
-   "task": "[review] T-7809 batch",
-   "model": "sonnet",
-   "since": "2026-12-15T05:24:13.124Z",
+   "task": "[review] T-9221",
+   "model": "opus",
+   "since": "2026-12-15T05:26:59.163Z",
    "next": []
   },
   {
-   "name": "Idris",
+   "name": "Maren",
    "state": "next",
-   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
    "model": null,
    "since": null,
    "next": []
@@ -245,15 +245,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Keep the app-turn wait out of the merge time limit",
-    "m": "opus",
-    "at": "2026-12-15T01:44:44.265Z",
-    "o": "c",
-    "task": "T-9221"
-   },
-   {
     "w": "Pernille",
     "k": "review",
     "t": "Build the Builder's roomier editing screen from its mockups",
@@ -263,11 +254,20 @@
     "task": "T-9428"
    },
    {
-    "w": "Maren",
+    "w": "Idris",
     "k": "review",
+    "t": "Keep the app-turn wait out of the merge time limit",
+    "m": "opus",
+    "at": "2026-12-15T05:26:59.163Z",
+    "o": "c",
+    "task": "T-9221"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
     "t": "Rename a layer in the Builder",
     "m": "sonnet",
-    "at": "2026-12-15T05:24:13.124Z",
+    "at": "2026-12-15T05:27:42.171Z",
     "o": "c",
     "task": "T-7809"
    }
@@ -434,12 +434,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T05:24:16Z",
+  "at": "2026-12-15T05:27:54Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248896464
+    1797248934229
    ],
    "T-9438": [
     "mergetest",
@@ -466,7 +466,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T05:24:16Z",
+  "at": "2026-12-15T05:27:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -479,12 +479,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1056,
+    "inline": 1059,
     "conflicted": null,
     "failed": null,
-    "held": 1692,
+    "held": 1696,
     "retry": null,
-    "parked": 1693
+    "parked": 1697
    },
    "cur": [],
    "ld": [
@@ -494,8 +494,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T05:24:16Z",
-    "ld": 0.53,
+    "at": "2026-12-15T05:27:30Z",
+    "ld": 0.55,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -547,15 +547,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T05:24:16+00:00"
+   "at": "2026-12-15T05:27:54+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T05:24:16+00:00"
+   "at": "2026-12-15T05:27:42+00:00"
   }
  },
  "fw": {
-  "at": 1797312159,
+  "at": 1797312426,
   "s": [
    [
     "main",
@@ -905,13 +905,13 @@
    [
     "main",
     "T-9428",
-    "building",
-    1797293084,
+    "review",
+    1797312232,
     [
      [
       "T-4477",
-      1,
-      1797293084,
+      2,
+      1797312232,
       1,
       0
      ]
@@ -922,13 +922,13 @@
    [
     "main",
     "T-9429",
-    "building",
-    1797293086,
+    "held",
+    1797312233,
     [
      [
       "T-4477",
       1,
-      1797293086,
+      1797312233,
       1,
       0
      ]
@@ -975,41 +975,41 @@
    [
     "main",
     "T-7809",
-    "building",
-    1797293085,
+    "merging",
+    1797312419,
     [
      [
-      "T-4477",
-      1,
-      1797293085,
+      "T-7803",
+      4,
+      1797312419,
       1,
       0
      ],
      [
-      "T-7803",
-      1,
-      1797293085,
+      "T-4477",
+      4,
+      1797312419,
       1,
       0
      ],
      [
       "T-7810",
-      1,
-      1797293085,
+      4,
+      1797312419,
       1,
       1
      ],
      [
       "T-7447",
-      1,
-      1797293085,
+      4,
+      1797312419,
       1,
       0
      ],
      [
       "T-7806",
-      1,
-      1797293085,
+      4,
+      1797312419,
       1,
       0
      ]
@@ -1065,8 +1065,8 @@
    [
     "main",
     "T-9460",
-    "merging",
-    1797307589,
+    "waiting",
+    1797312235,
     [],
     0,
     0
@@ -1092,8 +1092,8 @@
    [
     "main",
     "T-9221",
-    "building",
-    1797299059,
+    "review",
+    1797312402,
     [],
     0,
     0
@@ -1101,7 +1101,7 @@
   ],
   "mh": [
    1,
-   1797309104,
+   1797312419,
    0
   ],
   "pr": 1,
@@ -1177,6 +1177,10 @@
     [
      "T-7710",
      1797310248
+    ],
+    [
+     "T-9460",
+     1797312235
     ]
    ],
    null
@@ -1185,12 +1189,12 @@
   "x": [
    "held",
    "T-8146",
-   4983,
-   17
+   4987,
+   19
   ]
  },
  "ck": {
-  "at": 1797312256,
+  "at": 1797312474,
   "n": 4,
   "j": [
    [
@@ -1241,10 +1245,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "12:24 AM",
+  "at": "12:27 AM",
   "why": "",
-  "at_iso": "2026-12-15T05:24:00+00:00",
+  "at_iso": "2026-12-15T05:27:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:27 AM ET</p></section>"
  }
 }

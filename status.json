@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T17:24:54.134343+00:00",
+ "at": "2026-12-15T17:27:34.562825+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-8025 drawn die seen run",
    "model": "opus",
    "started": "2026-12-15T15:29:35.013Z",
-   "seconds": 6919,
+   "seconds": 7079,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9838 Builder as-of stamp",
    "model": "opus",
    "started": "2026-12-15T16:20:23.732Z",
-   "seconds": 3870,
+   "seconds": 4030,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[tools] T-9828 T-9830 merge rules",
    "model": "opus",
    "started": "2026-12-15T16:44:00.171Z",
-   "seconds": 2453,
+   "seconds": 2614,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[review] T-9428",
    "model": "opus",
    "started": "2026-12-15T17:07:02.430Z",
-   "seconds": 1071,
+   "seconds": 1232,
    "finished": null
   }
  ],
@@ -137,7 +137,7 @@
   "week_pct": 54.49,
   "usage_pct": 50.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T17:24:00+00:00",
+  "read_at": "2026-12-15T17:29:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -158,7 +158,7 @@
   }
  ],
  "disk": {
-  "free_gb": 34,
+  "free_gb": 31,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -167,14 +167,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T12:21:00-05:00",
+   "at": "2026-12-15T12:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T12:24:00-05:00",
+  "at": "2026-12-15T12:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -415,23 +415,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T17:24:44Z",
+  "at": "2026-12-15T17:27:34Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248924167
+    1797248914562
+   ],
+   "T-9838": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-9119": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file"
+   "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-9838": "Show a premade's as of stamp in the Builder",
+   "T-9119": "Find and cut the wait before every widget tap"
   },
   "wk": {
-   "T-8712": "Pernille"
+   "T-8712": "Pernille",
+   "T-9838": "Idris",
+   "T-9119": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-15T17:24:44Z",
+  "at": "2026-12-15T17:27:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -444,12 +458,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1776,
+    "inline": 1779,
     "conflicted": null,
     "failed": null,
-    "held": 6882,
+    "held": 6885,
     "retry": null,
-    "parked": 2414
+    "parked": 2417
    },
    "cur": [],
    "ld": [
@@ -459,12 +473,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T17:24:09Z",
-    "ld": 1.24,
+    "at": "2026-12-15T17:27:02Z",
+    "ld": 1.72,
     "c": 8,
     "sb": 1,
     "dk": [
-     34.3,
+     31.0,
      228.3
     ],
     "ss": [
@@ -476,8 +490,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T17:22:13Z",
-    "ld": 0.17,
+    "at": "2026-12-15T17:25:49Z",
+    "ld": 0.21,
     "c": 12,
     "dk": [
      378.4,
@@ -512,15 +526,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T17:24:54+00:00"
+   "at": "2026-12-15T17:27:34+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T17:24:44+00:00"
+   "at": "2026-12-15T17:27:34+00:00"
   }
  },
  "fw": {
-  "at": 1797355436,
+  "at": 1797355631,
   "s": [
    [
     "main",
@@ -1136,34 +1150,24 @@
   "x": [
    "held",
    "T-8129",
-   2939,
+   2942,
    23
   ]
  },
  "ck": {
-  "at": 1797355484,
-  "n": 1,
+  "at": 1797355654,
+  "n": 4,
   "j": [
    [
     "T-9838",
+    2,
     0,
-    null,
-    1797355383
+    1797355581
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
- "operators": [
-  {
-   "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-15T12:22:45-05:00"
-  }
- ],
+ "operators": [],
  "reply": {
   "sent": "2026-12-15T17:14:34Z",
   "seconds": 489.0
@@ -1184,10 +1188,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "12:24 PM",
+  "at": "12:29 PM",
   "why": "",
-  "at_iso": "2026-12-15T17:24:00+00:00",
+  "at_iso": "2026-12-15T17:29:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:24 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:29 PM ET</p></section>"
  }
 }

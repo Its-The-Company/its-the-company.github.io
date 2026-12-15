@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T02:11:08.915558+00:00",
+ "at": "2026-12-15T02:15:15.329181+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[tools] T-9221 merge turn limit",
    "model": "opus",
    "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 1584,
+   "seconds": 1831,
    "finished": null
   }
  ],
@@ -59,24 +59,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 459,
+  "runnable_count": 457,
   "blocked_count": 15
  },
  "meter": {
   "five_hour": {
-   "pct": 32.0,
+   "pct": 34.0,
    "resets_at": "2026-12-14T23:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-14T21:07:17.091350-05:00",
+   "read_at": "2026-12-14T21:11:28.277592-05:00",
    "source": "live",
-   "left": 68.0,
+   "left": 66.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 37.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-14T21:07:17.091350-05:00",
+   "read_at": "2026-12-14T21:11:28.277592-05:00",
    "source": "live",
    "left": 63.0,
    "left_words": "of your weekly allowance left"
@@ -88,7 +88,7 @@
    "read_at": "2026-12-14T21:02:59.354827-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-14T21:07:17.091350-05:00"
+  "read_at": "2026-12-14T21:11:28.277592-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -108,7 +108,7 @@
   "week_pct": 48.35,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T02:12:00+00:00",
+  "read_at": "2026-12-15T02:15:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -145,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-14T21:12:00-05:00",
+  "at": "2026-12-14T21:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -294,30 +294,38 @@
   ],
   "done": [
    {
-    "w": "Ines",
-    "t": "The decision task is marked finished on the board once this branch lands.",
-    "at": "2026-12-14T20:50:00-05:00"
+    "w": "Wrenna",
+    "t": "The notes behind the letter to Apple now say plainly that Apple's answer would cover shared...",
+    "at": "2026-12-14T21:14:00-05:00"
    },
    {
     "w": "Odalys",
-    "t": "Before the change, a branch waiting to be merged blocked about a quarter of the session places...",
-    "at": "2026-12-14T20:31:00-05:00"
+    "t": "when a spare can't take a lane's work, the handoff now marks it bad and tries the next free...",
+    "at": "2026-12-14T21:12:00-05:00"
    },
    {
-    "w": "Idris",
-    "t": "Picking a theme on a Builder widget already works behind the Theme icon, with Custom for your...",
-    "at": "2026-12-14T19:06:00-05:00"
+    "w": "Ines",
+    "t": "The decision task is marked finished on the board once this branch lands.",
+    "at": "2026-12-14T20:50:00-05:00"
    }
   ],
   "count": {
-   "next": 459,
+   "next": 457,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 2,
+   "n": 4,
    "rows": [
+    [
+     "T-8870",
+     "Rewrite the letter to Apple..."
+    ],
+    [
+     "T-9260",
+     "A refused land handoff tries..."
+    ],
     [
      "T-9239",
      "Decide whether a refresh tap..."
@@ -368,87 +376,62 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T02:11:08Z",
+  "at": "2026-12-15T02:14:58Z",
   "s": {
    "T-9400": [
     "mergeq",
     "1st to merge",
-    1797289988915
+    1797289978825
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797298208915
+    1797298198825
    ],
    "T-8712": [
     "mergeq",
     "3rd to merge",
-    1797248888915
-   ],
-   "T-9260": [
-    "mergeq",
-    "4th to merge",
-    1797275948915
-   ],
-   "T-8146": [
-    "mergeq",
-    "5th to merge",
-    1797275948915
-   ],
-   "T-8870": [
-    "mergeq",
-    "6th to merge",
-    1797276908915
-   ],
-   "T-9007": [
-    "mergeq",
-    "7th to merge",
-    1797277268915
-   ],
-   "T-9240": [
-    "mergeq",
-    "8th to merge",
-    1797277808915
+    1797248938825
    ],
    "T-9141": [
     "mergeq",
-    "9th to merge",
-    1797279008915
+    "4th to merge",
+    1797278998825
    ],
    "T-8960": [
     "mergeq",
-    "10th to merge",
-    1797279008915
+    "5th to merge",
+    1797278998825
    ],
    "T-8088": [
     "mergeq",
-    "11th to merge",
-    1797282188915
+    "6th to merge",
+    1797282178825
    ],
    "T-4536": [
     "mergeq",
-    "12th to merge",
-    1797283268915
+    "7th to merge",
+    1797283258825
    ],
    "T-8907": [
     "mergeq",
-    "13th to merge",
-    1797285368915
+    "8th to merge",
+    1797285358825
    ],
    "T-6007": [
     "mergeq",
-    "14th to merge",
-    1797285968915
+    "9th to merge",
+    1797285958825
    ],
    "T-6706": [
     "mergeq",
-    "15th to merge",
-    1797288668915
+    "10th to merge",
+    1797288658825
    ],
    "T-8129": [
     "mergeq",
-    "16th to merge",
-    1797289208915
+    "11th to merge",
+    1797289198825
    ],
    "T-7809": [
     "mergetest",
@@ -460,11 +443,6 @@
    "T-9400": "Lift the holds put in for Build 21",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9260": "A refused land handoff tries the next spare",
-   "T-8146": "Let merge test builds use the compile cache",
-   "T-8870": "Rewrite the letter to Apple for a 1.0 shelf",
-   "T-9007": "Post the whole-screen themes card for the Investors' answer",
-   "T-9240": "Measure turning off the scratch drive's file-change log",
    "T-9141": "Stop other sessions taking work the Investors gave one...",
    "T-8960": "Bring back app changes as a bar a day",
    "T-8088": "Run the dice taps in the widget on iOS 27",
@@ -479,11 +457,6 @@
    "T-9400": "Odalys",
    "T-4184": "Idris",
    "T-8712": "Pernille",
-   "T-9260": "Odalys",
-   "T-8146": "Idris",
-   "T-8870": "Wrenna",
-   "T-9007": "Maren",
-   "T-9240": "Odalys",
    "T-9141": "Odalys",
    "T-8960": "Odalys",
    "T-8088": "Idris",
@@ -493,30 +466,32 @@
    "T-6706": "Odalys",
    "T-8129": "Idris",
    "T-7809": "Idris",
+   "T-8870": "Wrenna",
+   "T-9260": "Odalys",
    "T-9239": "Ines",
    "T-8086": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-15T02:11:08Z",
+  "at": "2026-12-15T02:14:58Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 14,
+    "inline": 9,
     "conflicted": 0,
     "failed": 2,
     "held": 2,
     "retry": 0,
-    "parked": 17
+    "parked": 18
    },
    "m": {
     "checking": null,
-    "inline": 361,
+    "inline": 294,
     "conflicted": null,
-    "failed": 1729,
-    "held": 6783,
+    "failed": 1733,
+    "held": 6787,
     "retry": null,
-    "parked": 1700
+    "parked": 1649
    },
    "cur": [],
    "ld": [
@@ -526,33 +501,32 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T02:10:29Z",
-    "ld": 3.55,
+    "at": "2026-12-15T02:14:59Z",
+    "ld": 2.78,
     "c": 8,
     "sb": 0,
     "dk": [
-     36.0,
+     36.2,
      228.3
     ],
     "ss": [
-     183.2,
+     183.1,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-15T02:06:34Z",
-    "ld": 10.73,
+    "at": "2026-12-15T02:13:46Z",
+    "ld": 8.03,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     387.6,
+     392.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -583,15 +557,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T02:11:08+00:00"
+   "at": "2026-12-15T02:15:15+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T02:11:08+00:00"
+   "at": "2026-12-15T02:15:09+00:00"
   }
  },
  "fw": {
-  "at": 1797300632,
+  "at": 1797300880,
   "s": [
    [
     "main",
@@ -957,7 +931,7 @@
      ]
     ],
     18,
-    2
+    1
    ],
    [
     "main",
@@ -1015,11 +989,11 @@
       1,
       1797293084,
       1,
-      2
+      1
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1032,7 +1006,7 @@
       1,
       1797293086,
       1,
-      2
+      1
      ]
     ],
     0,
@@ -1085,11 +1059,11 @@
       1,
       1797293085,
       1,
-      2
+      1
      ]
     ],
     0,
-    2
+    1
    ],
    [
     "main",
@@ -1210,26 +1184,6 @@
   ],
   "m": [
    [
-    "T-4186",
-    1797283245,
-    6189
-   ],
-   [
-    "T-8755",
-    1797287611,
-    0
-   ],
-   [
-    "T-4193",
-    1797290940,
-    6454
-   ],
-   [
-    "T-9273",
-    1797290943,
-    5499
-   ],
-   [
     "T-8776",
     1797290946,
     5335
@@ -1248,37 +1202,57 @@
     "T-8852",
     1797299551,
     6864
+   ],
+   [
+    "T-9260",
+    1797300746,
+    0
+   ],
+   [
+    "T-8146",
+    1797300835,
+    0
+   ],
+   [
+    "T-8870",
+    1797300848,
+    0
+   ],
+   [
+    "T-9240",
+    1797300866,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8146",
-   4791,
+   4795,
    16
   ],
-  "mn": 47
+  "mn": 51
  },
  "ck": {
-  "at": 1797300668,
+  "at": 1797300898,
   "n": 4,
   "j": [
    [
     "T-7809",
     2,
+    2,
+    1797300394
+   ],
+   [
+    "T-9428",
+    2,
     0,
-    1797298998
+    1797300795
    ],
    [
     "T-4477",
     2,
     1,
-    1797299587
-   ],
-   [
-    "T-7809",
-    2,
-    2,
-    1797300394
+    1797300826
    ]
   ],
   "wn": 0
@@ -1314,10 +1288,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "9:12 PM",
+  "at": "9:15 PM",
   "why": "",
-  "at_iso": "2026-12-15T02:12:00+00:00",
+  "at_iso": "2026-12-15T02:15:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:15 PM ET</p></section>"
  }
 }

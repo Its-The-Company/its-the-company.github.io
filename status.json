@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T22:56:00.521853+00:00",
+ "at": "2026-12-15T22:59:45.877748+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9839 charts goldens fix",
    "model": "",
    "started": "2026-12-15T22:36:11.617Z",
-   "seconds": 1188,
+   "seconds": 1414,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[design] T-7808 iPhone Builder shots",
    "model": "",
    "started": "2026-12-15T22:36:19.964Z",
-   "seconds": 1180,
+   "seconds": 1405,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-9777 review M1 fix",
    "model": "",
    "started": "2026-12-15T22:36:29.160Z",
-   "seconds": 1171,
+   "seconds": 1396,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[review] T-9828 T-9830",
    "model": "",
    "started": "2026-12-15T22:36:44.210Z",
-   "seconds": 1156,
+   "seconds": 1381,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[build] T-9863 study widgets in Layers",
    "model": "",
    "started": "2026-12-15T22:39:44.307Z",
-   "seconds": 976,
+   "seconds": 1201,
    "finished": null
   },
   {
@@ -62,7 +62,7 @@
    "task": "[build] T-8248 fine-tune pad runs",
    "model": "",
    "started": "2026-12-15T22:55:56.644Z",
-   "seconds": 3,
+   "seconds": 229,
    "finished": null
   }
  ],
@@ -153,7 +153,7 @@
   "week_pct": 47.98,
   "usage_pct": 42.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T22:56:00+00:00",
+  "read_at": "2026-12-15T22:59:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -183,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T17:55:00-05:00",
+   "at": "2026-12-15T17:57:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T17:56:00-05:00",
+  "at": "2026-12-15T17:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -448,12 +448,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T22:56:00Z",
+  "at": "2026-12-15T22:59:45Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248940521
+    1797248925877
+   ],
+   "T-9839": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-8636": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-9863": [
     "merged",
@@ -464,16 +474,20 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-9839": "Draw charts the way the premades draw them",
+   "T-8636": "Daily widgets that share one animated background",
    "T-9863": "Open the study's widgets in Layers"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-9839": "Idris",
+   "T-8636": "Idris",
    "T-9863": "Idris",
    "T-9905": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-15T22:56:00Z",
+  "at": "2026-12-15T22:59:45Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -486,12 +500,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2107,
+    "inline": 2111,
     "conflicted": null,
     "failed": null,
-    "held": 7213,
+    "held": 7217,
     "retry": null,
-    "parked": 2446
+    "parked": 2450
    },
    "cur": [],
    "ld": [
@@ -501,8 +515,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T22:55:35Z",
-    "ld": 2.4,
+    "at": "2026-12-15T22:59:46Z",
+    "ld": 2.01,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -518,8 +532,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T22:46:45Z",
-    "ld": 0.25,
+    "at": "2026-12-15T22:56:27Z",
+    "ld": 0.23,
     "c": 12,
     "dk": [
      377.7,
@@ -554,15 +568,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T22:56:00+00:00"
+   "at": "2026-12-15T22:59:45+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T22:56:00+00:00"
+   "at": "2026-12-15T22:59:39+00:00"
   }
  },
  "fw": {
-  "at": 1797375339,
+  "at": 1797375464,
   "s": [
    [
     "main",
@@ -828,8 +842,8 @@
    [
     "main",
     "T-8248",
-    "held",
-    1797369729,
+    "building",
+    1797375344,
     [],
     0,
     1
@@ -1024,7 +1038,7 @@
   ],
   "mh": [
    1,
-   1797375328,
+   1797375344,
    0
   ],
   "pr": 1,
@@ -1173,25 +1187,25 @@
   "x": [
    "held",
    "T-8129",
-   3271,
-   28
+   3273,
+   27
   ]
  },
  "ck": {
-  "at": 1797375360,
+  "at": 1797375585,
   "n": 1,
   "j": [
-   [
-    "T-9839",
-    0,
-    null,
-    1797375047
-   ],
    [
     "T-9777",
     0,
     null,
     1797375050
+   ],
+   [
+    "T-8248",
+    0,
+    null,
+    1797375564
    ]
   ],
   "wn": 2
@@ -1228,10 +1242,10 @@
   "main": 6,
   "lanes": 0,
   "total": 6,
-  "at": "5:56 PM",
+  "at": "5:59 PM",
   "why": "",
-  "at_iso": "2026-12-15T22:56:00+00:00",
+  "at_iso": "2026-12-15T22:59:00+00:00",
   "started": "5:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:59 PM ET</p></section>"
  }
 }

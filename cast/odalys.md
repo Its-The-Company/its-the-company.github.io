@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8002 12-13: an old line may be mostly shipped by a later one (T-8006); run the live tool and look for what it skips silently, not what it logs: a held feature in main's record hides all its steps from main-next.
 - T-8368 12-13: releasing a fence in dispatch is half: the start check (personal_claims start_refusal) has its own floor; probe it read-only on live IDs and put the rest on the board (T-8607). Red suites under load 40+: show they read none of my files before calling them unrelated.
 - T-8360 12-14: a trial window after a usage reset measures load, not the change (0.9 -> 2.9 jobs); say so beside the verdict. Write sum rules (re-asks, crossings, callers) before summing, and verdict under each alternative if a partial was seen. Investor text: check every absolute ("no run", "same requests") against the table.
+- T-8086 12-14: a change that adds a log line can fool the old classifier ("waits to land as personal/<spare>" read as waiting): check the tool on the new lines before a before/after. Report the old method and the corrected one side by side; give idle-free shares when the denominator moved.
 {% endraw %}
 
 

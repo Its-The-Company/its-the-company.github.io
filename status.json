@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T04:58:01.342564+00:00",
+ "at": "2026-12-15T05:01:44.096250+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[tools] T-9221 merge turn limit",
    "model": "opus",
    "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 11597,
+   "seconds": 11819,
    "finished": null
   }
  ],
@@ -80,20 +80,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
-   "resets_at": "2026-12-15T09:39:59.541993+00:00",
+   "pct": 1.0,
+   "resets_at": "2026-12-15T04:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-14T23:47:54.059633-05:00",
-   "source": "usage",
-   "left": 100.0,
+   "read_at": "2026-12-14T23:58:46.953739-05:00",
+   "source": "live",
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 46.0,
-   "resets_at": "2026-12-20T06:59:59.542020+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-14T23:47:54.059633-05:00",
-   "source": "usage",
+   "read_at": "2026-12-14T23:58:46.953739-05:00",
+   "source": "live",
    "left": 54.0,
    "left_words": "of your weekly allowance left"
   },
@@ -104,7 +104,7 @@
    "read_at": "2026-12-14T23:47:54.059633-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-14T23:47:54.059633-05:00"
+  "read_at": "2026-12-14T23:58:46.953739-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -124,7 +124,7 @@
   "week_pct": 60.11,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T04:58:00+00:00",
+  "read_at": "2026-12-15T05:01:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -161,7 +161,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-14T23:58:00-05:00",
+  "at": "2026-12-15T00:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -400,12 +400,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T04:58:01Z",
+  "at": "2026-12-15T05:01:24Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248941342
+    1797248904880
    ],
    "T-9438": [
     "mergetest",
@@ -432,7 +432,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T04:58:01Z",
+  "at": "2026-12-15T05:01:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -445,12 +445,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1029,
+    "inline": 1033,
     "conflicted": null,
     "failed": null,
-    "held": 1666,
+    "held": 1669,
     "retry": null,
-    "parked": 1667
+    "parked": 1670
    },
    "cur": [],
    "ld": [
@@ -460,12 +460,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T04:57:50Z",
-    "ld": 2.32,
+    "at": "2026-12-15T05:01:25Z",
+    "ld": 1.45,
     "c": 8,
     "sb": 0,
     "dk": [
-     38.6,
+     39.4,
      228.3
     ],
     "ss": [
@@ -513,15 +513,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T04:58:01+00:00"
+   "at": "2026-12-15T05:01:44+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T04:58:01+00:00"
+   "at": "2026-12-15T05:01:38+00:00"
   }
  },
  "fw": {
-  "at": 1797310656,
+  "at": 1797310780,
   "s": [
    [
     "main",
@@ -1164,13 +1164,13 @@
   "x": [
    "held",
    "T-8146",
-   4958,
+   4960,
    17
   ],
   "mn": 59
  },
  "ck": {
-  "at": 1797310681,
+  "at": 1797310884,
   "n": 4,
   "j": [
    [
@@ -1221,10 +1221,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "11:58 PM",
+  "at": "12:01 AM",
   "why": "",
-  "at_iso": "2026-12-15T04:58:00+00:00",
+  "at_iso": "2026-12-15T05:01:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:01 AM ET</p></section>"
  }
 }

@@ -46,7 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Release line (11-19, T-4871 landed): likely Thu 2027-07-15 (04-04 to 12-01) in milestones.json and T-4266-release-range.py; T-4770's 07-27 checked line predates T-4871. Ratios 0.57/0.50 are two points, 0.50 retracted. Packets quoting an older date are stale: run the tool first.
 - #340 (T-5504, 11-21): is a widget refresh button Pro? Rec A (not Pro); mine to write in (plan s1, s10.5; premade-inputs s0; 06-dec 9); T-4692, T-0678 wait. Lane rule: Builder/Pages step above T-4673.
 - Review lesson (T-5449, 11-21): a prompt that points to work.md brings in each step it names; check each one against the new mode (run_loop_failing's 'fix', the retired report session).
-- T-5644 (11-23): a slow pace can be lanes waiting on the merge road, not the limit: read ops/runs/personal-tick-<acct>.log first.
+- Usage lesson (12-15, efficiency-2026-12-15.md): compare points per uncapped hour over whole weeks, never one fill-up; meters drop to 0 early (a: 12-03, 12-05). My 12-14 "2.9x" was owned.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it).
 - T-8361 (12-12): ruled a killed premade <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> once per new build (ADR-007 6a); code T-8399 Idris.

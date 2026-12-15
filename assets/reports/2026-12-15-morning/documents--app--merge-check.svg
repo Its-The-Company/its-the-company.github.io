@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550" width="960" height="550" role="img" aria-label="Where a merge check's time goes, and Xcode's compilation cache">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.t{font-size:19px;font-weight:700;fill:#1d1f23}.e{font-size:12px;font-weight:700;fill:#5b616b;letter-spacing:.04em}.h{font-size:14px;font-weight:700;fill:#1d1f23}.s{font-size:12.5px;fill:#5b616b}.g{font-size:12.5px;fill:#1e7a3c}</style></defs>
+<rect width="960" height="550" fill="#ffffff"/>
+<text x="30" y="38" class="t">Where a merge check's time goes, and the compile cache</text>
+<text x="30" y="72" class="e">1. ONE LAND CHECK ON THE MACBOOK, CACHE OFF (J-20261211-0329, 3 JOBS AT ONCE), TO SCALE</text>
+<rect x="30" y="88" width="40" height="56" rx="4" fill="#fdf3dc" stroke="#8a5a00" stroke-width="1.4"/>
+<rect x="70" y="88" width="194" height="56" rx="4" fill="#e8f0fd" stroke="#2f6fdf" stroke-width="1.4"/>
+<rect x="264" y="88" width="666" height="56" rx="4" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.4"/>
+<text x="80" y="112" class="h">Build: 4 min 31 s</text>
+<text x="80" y="131" class="s">about 1,280 compile steps</text>
+<text x="278" y="112" class="h">The tests: about 15 min 30 s (4,740 run)</text>
+<text x="278" y="131" class="s">Not what T-8146 changes; each runs once the build is done.</text>
+<text x="30" y="164" class="s">Setup: 56 s</text>
+<text x="272" y="164" class="s">first test starts 5 min 27 s after the job began</text>
+<line x1="264" y1="82" x2="264" y2="150" stroke="#b3261e" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="30" y="188" class="s">Setup fetches and checks the pinned Python and editor parts and makes the project.</text>
+<text x="30" y="204" class="s">The job's whole run is 21 min; the wait before a first test is the part the cache can shorten.</text>
+<text x="30" y="232" class="e">2. WHAT THE CACHE DOES TO EACH COMPILE STEP (XCODE'S CONTENT-KEYED COMPILATION CACHE)</text>
+<rect x="30" y="246" width="200" height="86" rx="8" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="42" y="268" class="h">A compile step</text>
+<text x="42" y="287" class="s">one source file, with its</text>
+<text x="42" y="303" class="s">flags and what it includes</text>
+<text x="42" y="320" class="s">(about 1,280 per job)</text>
+<line x1="230" y1="289" x2="270" y2="289" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="272" y="246" width="200" height="86" rx="8" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="284" y="268" class="h">Look its key up</text>
+<text x="284" y="287" class="s">&lt;work&gt;/cache/</text>
+<text x="284" y="303" class="s">CompilationCache.noindex,</text>
+<text x="284" y="320" class="s">shared by the jobs at once</text>
+<line x1="472" y1="270" x2="512" y2="252" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="472" y1="308" x2="512" y2="326" stroke="#8a5a00" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="514" y="246" width="416" height="40" rx="8" fill="#eef7f0" stroke="#1e7a3c" stroke-width="1.4"/>
+<text x="526" y="271" class="h">Found: take the stored result, no compile</text>
+<rect x="514" y="296" width="416" height="40" rx="8" fill="#fdf3dc" stroke="#8a5a00" stroke-width="1.4"/>
+<text x="526" y="321" class="h">Not found: compile, store it for the next job</text>
+<text x="30" y="358" class="s">The cache is emptied when it holds more than 10 GB, and after a red job whose output shows a cache error, so a bad cache never stays.</text>
+<text x="30" y="396" class="e">3. THE SWITCH, AND WHAT HAD TO BE TRUE BEFORE IT COULD GO ON</text>
+<rect x="30" y="410" width="290" height="124" rx="8" fill="#f6f7f9" stroke="#1d1f23" stroke-width="1.6"/>
+<text x="42" y="432" class="h">ops/runner_cas.json on main</text>
+<text x="42" y="451" class="s">{"on": true} keeps the cache</text>
+<text x="42" y="466" class="s">settings; anything else drops</text>
+<text x="42" y="481" class="s">both from the job's steps.</text>
+<text x="42" y="496" class="s">Read at each job's start, from</text>
+<text x="42" y="511" class="s">main: no release, one commit.</text>
+<line x1="320" y1="472" x2="360" y2="472" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="362" y="410" width="290" height="124" rx="8" fill="#f6f7f9" stroke="#2f6fdf" stroke-width="1.6"/>
+<text x="374" y="432" class="h">The runner's job</text>
+<text x="374" y="451" class="s">COMPILATION_CACHE_ENABLE_CACHING</text>
+<text x="374" y="466" class="s">=YES and COMPILATION_CACHE_</text>
+<text x="374" y="481" class="s">CAS_PATH reach xcodebuild,</text>
+<text x="374" y="496" class="s">or the output log says</text>
+<text x="374" y="511" class="s">"compilation cache off".</text>
+<line x1="652" y1="472" x2="692" y2="472" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="694" y="410" width="236" height="124" rx="8" fill="#f6f7f9" stroke="#b3261e" stroke-width="1.6"/>
+<text x="706" y="432" class="h">The test target's header</text>
+<text x="706" y="451" class="s">PyBridge.h is read twice (the</text>
+<text x="706" y="466" class="s">app's, then the test target's</text>
+<text x="706" y="481" class="s">bridging header); with the</text>
+<text x="706" y="496" class="s">cache that was an error. It now</text>
+<text x="706" y="511" class="s">has an include guard (T-8146).</text>
+</svg>

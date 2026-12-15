@@ -49,8 +49,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8025 12-15 (copy T-8025-idris/wt, da3f955bd9): BuilderDiceSeed + BuilderDiceRollUITests built clean (build-for-testing exit 0); 17e run held by load gate 10 times 10:34 AM-12:30 PM. Owed: run, frames to documents/app/builder-dice-seen/, Status line, review (seed is App code).
 - T-9838 12-15 (copy T-9838-idris/wt): N8 built 15620ec813 + doc c1ec5f2c00 (show_in stale/fresh fold to one When; root stale_minutes = stale_after). Host 9902/0. Owed: Swift units (exit 75 x6 11:32 AM-12:47: MacBook "could not make its iPhone Simulator", mini busy), review. Open: community refuses stale_minutes until decided; ports' sampled_at is the run's, not the reading's.
+- T-9839 12-15 (copy T-9839-idris/wt): N9 built d9b6890ec1 + 06a6d36bb3 (11 Chart settings, minor 40, CHART_HELPER_FORM; ChartParts holds Steps/Storage/Altitude charts equal). Builder 1215/0. Owed: host --both, Swift BuilderChartBlockTests, review, editor controls (BuilderChartSection), merge with T-9838 (minor 39).
 
 ## Lessons
+- Adding a Chart row: test_community, test_design (required), test_compiler (helper list), test_theme (golden count), test_chart_paints all list it. Run the whole builder folder before committing.
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 {% endraw %}
 

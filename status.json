@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T03:23:34.243611+00:00",
+ "at": "2026-12-15T03:27:51.229676+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[tools] T-9221 merge turn limit",
    "model": "opus",
    "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 5929,
+   "seconds": 6186,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[build] T-8943 T-9119 settle rebase",
    "model": "opus",
    "started": "2026-12-15T02:50:19.078Z",
-   "seconds": 1995,
+   "seconds": 2252,
    "finished": null
   },
   {
@@ -49,7 +49,7 @@
    "task": "[build] T-8636 settle rebase",
    "model": "opus",
    "started": "2026-12-15T02:50:54.437Z",
-   "seconds": 1959,
+   "seconds": 2216,
    "finished": null
   }
  ],
@@ -124,7 +124,7 @@
   "week_pct": 52.27,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T03:24:00+00:00",
+  "read_at": "2026-12-15T03:29:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -154,14 +154,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-14T22:24:00-05:00",
+   "at": "2026-12-14T22:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-14T22:24:00-05:00",
+  "at": "2026-12-14T22:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -418,33 +418,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T03:23:34Z",
+  "at": "2026-12-15T03:27:51Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1797298174243
+    1797298191229
    ],
    "T-8712": [
     "mergeq",
     "2nd to merge",
-    1797248914243
+    1797248931229
    ],
    "T-9438": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-8636": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ]
   },
   "nm": {
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9438": "Find why dark widgets look purple on Jeremy's phone"
+   "T-9438": "Find why dark widgets look purple on Jeremy's phone",
+   "T-8636": "Daily widgets that share one animated background"
   },
   "wk": {
    "T-4184": "Idris",
    "T-8712": "Pernille",
    "T-9438": "Idris",
+   "T-8636": "Idris",
    "T-6007": "Odalys",
    "T-9400": "Odalys",
    "T-6706": "Odalys",
@@ -457,7 +464,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T03:23:34Z",
+  "at": "2026-12-15T03:27:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -470,12 +477,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 524,
+    "inline": 528,
     "conflicted": null,
     "failed": null,
-    "held": 6856,
+    "held": 6860,
     "retry": null,
-    "parked": 1659
+    "parked": 1664
    },
    "cur": [],
    "ld": [
@@ -485,10 +492,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T03:22:50Z",
-    "ld": 1.53,
+    "at": "2026-12-15T03:28:11Z",
+    "ld": 6.79,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
      38.7,
      228.3
@@ -497,7 +504,9 @@
      183.1,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
     "at": "2026-12-15T03:19:37Z",
@@ -540,15 +549,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T03:23:34+00:00"
+   "at": "2026-12-15T03:27:51+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T03:23:34+00:00"
+   "at": "2026-12-15T03:27:51+00:00"
   }
  },
  "fw": {
-  "at": 1797304936,
+  "at": 1797305198,
   "s": [
    [
     "main",
@@ -1197,21 +1206,15 @@
   "x": [
    "held",
    "T-8146",
-   4863,
+   4867,
    15
   ],
   "mn": 59
  },
  "ck": {
-  "at": 1797305014,
+  "at": 1797305271,
   "n": 4,
   "j": [
-   [
-    "T-9438",
-    2,
-    2,
-    1797304318
-   ],
    [
     "T-9428",
     2,
@@ -1223,6 +1226,18 @@
     2,
     1,
     1797304777
+   ],
+   [
+    "T-9438",
+    2,
+    2,
+    1797305328
+   ],
+   [
+    "T-9438",
+    2,
+    3,
+    1797305328
    ]
   ],
   "wn": 0
@@ -1259,10 +1274,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "10:24 PM",
+  "at": "10:29 PM",
   "why": "",
-  "at_iso": "2026-12-15T03:24:00+00:00",
+  "at_iso": "2026-12-15T03:29:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:24 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:29 PM ET</p></section>"
  }
 }

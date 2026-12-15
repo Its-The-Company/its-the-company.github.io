@@ -33,7 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8943/T-9119 12-15 group-check reds fixed: T-8943 07b3c3630b (targeted 158/0 on mini), T-9119 583364c527 (copy recreated, untested: load gate). TapStages marks must sit after LaneRestBench reading. xcodegen dirties App/Info.plist (CloudKit keys): checkout before reply. After row still unmeasured.
 - T-8658 404890e6 (copy T-8658-idris/wt) units+designer UI green 100/0. Owed: seen PNGs light/dark (use -resultBundlePath, export t8658-*), review, land. Chip-drop on page chips not built.
 - T-8659 12-14 (copy T-8659-idris/wt, base d8301a367d): units 140/0 at 2ff8cdac; UI AIEditLayoutUITests 2/0 at 9d6a0b8c. Owed: seen PNGs (t8659-*), Pernille review, host tests.
 - T-8386 54351064e7 green 12/0; needs review + land.
@@ -45,14 +44,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7710/T-8677 5ce7183921: XCUITest lists accessibilityHidden Texts, so "no text beside it" needs another check.
 - T-7641 01ade61d60 green 2/0; re-review + land.
 - T-8636 12-15: settled on main 6452129b70, tip f5feecc077 (copy T-8636-idris/wt; 3 conflicts, both sides kept: ProjectsView seeds, PremadesTests list, PreviewQueueTests reload list). Host --both 9892/0; landcheck green (9878/0). Ready to land (land cmds refused in session). Units last run on old tip (5301/0); land reruns xc.
-- T-9428 12-15 (copy T-9428-idris/wt): settled on main a13280a717, tip 216be3ab31 (1 conflict: split digests, regenerated --write). Host --both 9894/0; units 5327, 4 fails = 2 BridgeTests T3364 Distance/Progress gallery 'Unsupported' first try, passed on retry (log xcodebuild-20261215-103825). Landcheck green 9880/0. Untracked xcodeproj must be regenerated (xcodegen) after settle. Owed: Pernille re-review, Maren on 1 row at AX5, seen PNGs.
+- T-9428 tip 216be3ab31: host 9894/0, landcheck 9880/0; BridgeTests T3364 flaky first try. Owed: Pernille re-review, Maren AX5 row, seen PNGs.
+- T-9777 12-15 eb0ef74669 (partial): N5 built as design-file settings from catalog (premade_builder.design_settings), host 9884/0. No port: Shortcuts/Habits need a per-size widget_url (Builder writes it on root only). Owed: GalleryGetTests (exit 75), a port for Done-when's xc case.
 
 - T-8025 12-15 (copy T-8025-idris/wt, da3f955bd9): BuilderDiceSeed + BuilderDiceRollUITests built clean (build-for-testing exit 0); 17e run held by load gate 10 times 10:34 AM-12:30 PM. Owed: run, frames to documents/app/builder-dice-seen/, Status line, review (seed is App code).
 - T-9838 12-15 (copy T-9838-idris/wt): N8 built 15620ec813 + doc c1ec5f2c00 (show_in stale/fresh fold to one When; root stale_minutes = stale_after). Host 9902/0. Owed: Swift units (exit 75 x6 11:32 AM-12:47: MacBook "could not make its iPhone Simulator", mini busy), review. Open: community refuses stale_minutes until decided; ports' sampled_at is the run's, not the reading's.
-- T-9839 12-15 (copy T-9839-idris/wt): N9 built d9b6890ec1 + 06a6d36bb3 (11 Chart settings, minor 40, CHART_HELPER_FORM; ChartParts holds Steps/Storage/Altitude charts equal). Builder 1215/0. Owed: host --both, Swift BuilderChartBlockTests, review, editor controls (BuilderChartSection), merge with T-9838 (minor 39).
+- T-9839 12-15 (copy T-9839-idris/wt): N9 built, tip af73082eb6 (11 Chart settings, minor 40, CHART_HELPER_FORM; ChartParts holds Steps/Storage/Altitude charts equal; AI rules + split digests updated). Host --both 9914/0. Owed: Swift BuilderChartBlockTests+AIEditBuilderTests (exit 75 x2, load gate), review, editor controls (BuilderChartSection), merge with T-9838 (minor 39).
+- T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
 
 ## Lessons
-- Adding a Chart row: test_community, test_design (required), test_compiler (helper list), test_theme (golden count), test_chart_paints all list it. Run the whole builder folder before committing.
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 {% endraw %}
 

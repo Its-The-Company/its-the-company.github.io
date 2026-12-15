@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T23:27:39.368157+00:00",
+ "at": "2026-12-15T23:31:48.621902+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[build] T-9839 charts goldens fix",
-   "model": "",
-   "started": "2026-12-15T22:36:11.617Z",
-   "seconds": 3087,
-   "finished": null
-  },
-  {
    "name": "maren",
    "task": "[design] T-7808 iPhone Builder shots",
    "model": "",
    "started": "2026-12-15T22:36:19.964Z",
-   "seconds": 3079,
+   "seconds": 3328,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-9777 review M1 fix",
    "model": "",
    "started": "2026-12-15T22:36:29.160Z",
-   "seconds": 3070,
+   "seconds": 3319,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[build] T-9863 study widgets in Layers",
    "model": "",
    "started": "2026-12-15T22:39:44.307Z",
-   "seconds": 2875,
+   "seconds": 3124,
    "finished": null
   },
   {
@@ -54,7 +46,7 @@
    "task": "[build] T-8088 dice tap decode cut",
    "model": "",
    "started": "2026-12-15T23:06:29.631Z",
-   "seconds": 1269,
+   "seconds": 1518,
    "finished": null
   },
   {
@@ -62,7 +54,7 @@
    "task": "[build] T-9931 study re-measure",
    "model": "",
    "started": "2026-12-15T23:21:10.288Z",
-   "seconds": 389,
+   "seconds": 638,
    "finished": null
   },
   {
@@ -70,12 +62,20 @@
    "task": "[build] T-9864 rebase settle",
    "model": "",
    "started": "2026-12-15T23:23:34.521Z",
-   "seconds": 244,
+   "seconds": 494,
    "finished": null
   }
  ],
- "who": "Idris x4, Maren x2, Pernille",
+ "who": "Maren x2, Idris x3, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-9839 charts goldens fix",
+   "model": "",
+   "started": "2026-12-15T22:36:11.617Z",
+   "seconds": null,
+   "finished": "2026-12-15T23:31:40.416000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-9828 T-9830",
@@ -99,14 +99,6 @@
    "started": "2026-12-15T22:53:33.275Z",
    "seconds": null,
    "finished": "2026-12-15T22:54:11.585000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[design] T-9905 review fixes",
-   "model": "",
-   "started": "2026-12-15T22:51:56.490Z",
-   "seconds": null,
-   "finished": "2026-12-15T22:53:20.707000+00:00"
   }
  ],
  "queue": {
@@ -117,21 +109,21 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 36.0,
+   "pct": 38.0,
    "resets_at": "2026-12-15T20:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T18:25:33.871638-05:00",
+   "read_at": "2026-12-15T18:31:00.479757-05:00",
    "source": "live",
-   "left": 64.0,
+   "left": 62.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 64.0,
+   "pct": 65.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T18:25:33.871638-05:00",
+   "read_at": "2026-12-15T18:31:00.479757-05:00",
    "source": "live",
-   "left": 36.0,
+   "left": 35.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -141,7 +133,7 @@
    "read_at": "2026-12-15T17:55:52.406461-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T18:25:33.871638-05:00"
+  "read_at": "2026-12-15T18:31:00.479757-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -161,7 +153,7 @@
   "week_pct": 47.98,
   "usage_pct": 42.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T23:28:00+00:00",
+  "read_at": "2026-12-15T23:31:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -198,7 +190,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T18:28:00-05:00",
+  "at": "2026-12-15T18:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -215,19 +207,19 @@
  },
  "lanes": [
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-9839 charts goldens fix",
-   "model": null,
-   "since": "2026-12-15T22:36:11.617Z",
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[design] T-7808 iPhone Builder shots",
    "model": null,
    "since": "2026-12-15T22:36:19.964Z",
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-9777 review M1 fix",
+   "model": null,
+   "since": "2026-12-15T22:36:29.160Z",
    "next": []
   },
   {
@@ -265,14 +257,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Draw charts the way the premades draw them",
-    "at": "2026-12-15T22:36:11.617Z",
-    "o": "i",
-    "task": "T-9839"
-   },
    {
     "w": "Maren",
     "k": "design",
@@ -476,21 +460,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T23:27:39Z",
+  "at": "2026-12-15T23:31:28Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248919368
+    1797248908698
    ],
-   "T-9777": [
+   "T-9839": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-8088": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-9863": [
@@ -502,14 +481,12 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9777": "Carry a premade's settings into its Builder design",
-   "T-8088": "Run the dice taps in the widget on iOS 27",
+   "T-9839": "Draw charts the way the premades draw them",
    "T-9863": "Open the study's widgets in Layers"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-9777": "Idris",
-   "T-8088": "Idris",
+   "T-9839": "Idris",
    "T-9863": "Idris",
    "T-9828": "Odalys",
    "T-9830": "Odalys",
@@ -518,7 +495,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T23:27:39Z",
+  "at": "2026-12-15T23:31:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -531,12 +508,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2139,
+    "inline": 2143,
     "conflicted": null,
     "failed": null,
-    "held": 7245,
+    "held": 7249,
     "retry": null,
-    "parked": 2478
+    "parked": 2481
    },
    "cur": [],
    "ld": [
@@ -546,12 +523,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T23:27:40Z",
-    "ld": 2.67,
+    "at": "2026-12-15T23:31:31Z",
+    "ld": 2.27,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.9,
+     25.9,
      228.3
     ],
     "ss": [
@@ -563,8 +540,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T23:25:42Z",
-    "ld": 0.25,
+    "at": "2026-12-15T23:28:55Z",
+    "ld": 0.28,
     "c": 12,
     "dk": [
      377.6,
@@ -599,15 +576,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T23:27:39+00:00"
+   "at": "2026-12-15T23:31:48+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T23:27:39+00:00"
+   "at": "2026-12-15T23:31:48+00:00"
   }
  },
  "fw": {
-  "at": 1797377234,
+  "at": 1797377474,
   "s": [
    [
     "main",
@@ -984,7 +961,7 @@
     1797374145,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1216,22 +1193,28 @@
   "x": [
    "held",
    "T-8129",
-   3302,
+   3306,
    26
   ]
  },
  "ck": {
-  "at": 1797377259,
+  "at": 1797377488,
   "n": 1,
   "j": [
    [
-    "T-9839",
+    "T-9777",
     0,
     null,
-    1797376817
+    1797377357
+   ],
+   [
+    "T-8088",
+    0,
+    null,
+    1797377481
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1262,13 +1245,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 0,
-  "total": 7,
-  "at": "6:28 PM",
+  "total": 6,
+  "at": "6:31 PM",
   "why": "",
-  "at_iso": "2026-12-15T23:28:00+00:00",
+  "at_iso": "2026-12-15T23:31:00+00:00",
   "started": "5:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:31 PM ET</p></section>"
  }
 }

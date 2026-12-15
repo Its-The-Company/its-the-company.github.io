@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T07:49:14.637633+00:00",
+ "at": "2026-12-15T07:52:12.190662+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-9429 units and host",
    "model": "sonnet",
    "started": "2026-12-15T06:17:27.463Z",
-   "seconds": 5507,
+   "seconds": 5684,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[build] T-8943 T-9119 unit reds",
    "model": "opus",
    "started": "2026-12-15T07:48:40.186Z",
-   "seconds": 34,
+   "seconds": 212,
    "finished": null
   }
  ],
@@ -89,19 +89,19 @@
  "meter": {
   "five_hour": {
    "pct": 11.0,
-   "resets_at": "2026-12-15T09:40:00.926883+00:00",
+   "resets_at": "2026-12-15T04:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T02:44:02.465252-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T02:50:05.256518-05:00",
+   "source": "live",
    "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 47.0,
-   "resets_at": "2026-12-20T07:00:00.926904+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T02:44:02.465252-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T02:50:05.256518-05:00",
+   "source": "live",
    "left": 53.0,
    "left_words": "of your weekly allowance left"
   },
@@ -112,7 +112,7 @@
    "read_at": "2026-12-15T02:44:02.465252-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T02:44:02.465252-05:00"
+  "read_at": "2026-12-15T02:50:05.256518-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -132,7 +132,7 @@
   "week_pct": 61.41,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T07:49:00+00:00",
+  "read_at": "2026-12-15T07:53:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -162,14 +162,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T02:45:00-05:00",
+   "at": "2026-12-15T02:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T02:49:00-05:00",
+  "at": "2026-12-15T02:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -417,19 +417,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T07:48:56Z",
+  "at": "2026-12-15T07:52:12Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248936220
+    1797248892190
+   ],
+   "T-9438": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file"
+   "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-9438": "Find why dark widgets look purple on Jeremy's phone"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-9438": "Idris",
    "T-9221": "Odalys",
    "T-9606": "Pernille",
    "T-6007": "Odalys",
@@ -444,25 +451,15 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T07:48:56Z",
+  "at": "2026-12-15T07:52:12Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
-    "conflicted": 0,
-    "failed": 0,
-    "held": 3,
-    "retry": 0,
-    "parked": 22
+    "inline": 1
    },
    "m": {
     "checking": null,
-    "inline": 1200,
-    "conflicted": null,
-    "failed": null,
-    "held": 1837,
-    "retry": null,
-    "parked": 1838
+    "inline": 1204
    },
    "cur": [],
    "ld": [
@@ -472,8 +469,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T07:48:57Z",
-    "ld": 1.02,
+    "at": "2026-12-15T07:51:46Z",
+    "ld": 1.71,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -489,11 +486,11 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T07:47:27Z",
-    "ld": 0.24,
+    "at": "2026-12-15T07:50:09Z",
+    "ld": 0.26,
     "c": 12,
     "dk": [
-     378.4,
+     378.5,
      926.4
     ]
    }
@@ -525,15 +522,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T07:49:14+00:00"
+   "at": "2026-12-15T07:52:12+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T07:49:07+00:00"
+   "at": "2026-12-15T07:52:12+00:00"
   }
  },
  "fw": {
-  "at": 1797320915,
+  "at": 1797321057,
   "s": [
    [
     "main",
@@ -1173,28 +1170,15 @@
   "x": [
    "held",
    "T-8146",
-   5129,
+   5131,
    18
   ]
  },
  "ck": {
-  "at": 1797320936,
+  "at": 1797321132,
   "n": 1,
-  "j": [
-   [
-    "T-9438",
-    0,
-    null,
-    1797320840
-   ],
-   [
-    "T-9438",
-    0,
-    null,
-    1797320844
-   ]
-  ],
-  "wn": 2
+  "j": [],
+  "wn": 0
  },
  "operators": [
   {
@@ -1229,10 +1213,10 @@
   "main": 2,
   "lanes": 0,
   "total": 2,
-  "at": "2:49 AM",
+  "at": "2:53 AM",
   "why": "",
-  "at_iso": "2026-12-15T07:49:00+00:00",
+  "at_iso": "2026-12-15T07:53:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:49 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:53 AM ET</p></section>"
  }
 }

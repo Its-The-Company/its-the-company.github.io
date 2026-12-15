@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T02:22:12.225261+00:00",
+ "at": "2026-12-15T02:25:13.908595+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[tools] T-9221 merge turn limit",
    "model": "opus",
    "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 2247,
+   "seconds": 2429,
    "finished": null
   }
  ],
@@ -59,7 +59,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 457,
+  "runnable_count": 455,
   "blocked_count": 15
  },
  "meter": {
@@ -108,7 +108,7 @@
   "week_pct": 48.35,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T02:22:00+00:00",
+  "read_at": "2026-12-15T02:25:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -145,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-14T21:22:00-05:00",
+  "at": "2026-12-14T21:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -294,30 +294,38 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The test now proves App changes counts a change made just before or just after midnight on the...",
+    "at": "2026-12-14T21:22:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "The Investors have one request asking them to run the thirteen size-test widgets on their phones...",
+    "at": "2026-12-14T21:22:00-05:00"
+   },
+   {
     "w": "Wrenna",
     "t": "The notes behind the letter to Apple now say plainly that Apple's answer would cover shared...",
     "at": "2026-12-14T21:14:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "when a spare can't take a lane's work, the handoff now marks it bad and tries the next free...",
-    "at": "2026-12-14T21:12:00-05:00"
-   },
-   {
-    "w": "Ines",
-    "t": "The decision task is marked finished on the board once this branch lands.",
-    "at": "2026-12-14T20:50:00-05:00"
    }
   ],
   "count": {
-   "next": 457,
+   "next": 455,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 4,
+   "n": 6,
    "rows": [
+    [
+     "T-8960",
+     "Bring back app changes as a..."
+    ],
+    [
+     "T-4536",
+     "Ask the Investors for a..."
+    ],
     [
      "T-8870",
      "Rewrite the letter to Apple..."
@@ -376,57 +384,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T02:21:51Z",
+  "at": "2026-12-15T02:24:27Z",
   "s": {
    "T-9400": [
     "mergeq",
     "1st to merge",
-    1797289971217
+    1797290007083
    ],
    "T-4184": [
     "mergeq",
     "2nd to merge",
-    1797298191217
+    1797298167083
    ],
    "T-8712": [
     "mergeq",
     "3rd to merge",
-    1797248931217
-   ],
-   "T-8960": [
-    "mergeq",
-    "4th to merge",
-    1797279051217
-   ],
-   "T-8088": [
-    "mergeq",
-    "5th to merge",
-    1797282171217
-   ],
-   "T-4536": [
-    "mergeq",
-    "6th to merge",
-    1797283251217
+    1797248907083
    ],
    "T-8907": [
     "mergeq",
-    "7th to merge",
-    1797285351217
+    "4th to merge",
+    1797285387083
    ],
    "T-6007": [
     "mergeq",
-    "8th to merge",
-    1797285951217
+    "5th to merge",
+    1797285927083
    ],
    "T-6706": [
     "mergeq",
-    "9th to merge",
-    1797288651217
+    "6th to merge",
+    1797288627083
    ],
    "T-8129": [
     "mergeq",
-    "10th to merge",
-    1797289191217
+    "7th to merge",
+    1797289227083
    ],
    "T-7809": [
     "mergetest",
@@ -438,9 +431,6 @@
    "T-9400": "Lift the holds put in for Build 21",
    "T-4184": "A person's own script becomes a Home Screen widget",
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-8960": "Bring back app changes as a bar a day",
-   "T-8088": "Run the dice taps in the widget on iOS 27",
-   "T-4536": "Ask the Investors for a size-ladder export from their phones",
    "T-8907": "Retire the App page, make it a Document",
    "T-6007": "Find why fseventsd grows into swap",
    "T-6706": "Keep request issues open while the company still asks...",
@@ -451,14 +441,13 @@
    "T-9400": "Odalys",
    "T-4184": "Idris",
    "T-8712": "Pernille",
-   "T-8960": "Odalys",
-   "T-8088": "Idris",
-   "T-4536": "Idris",
    "T-8907": "Odalys",
    "T-6007": "Odalys",
    "T-6706": "Odalys",
    "T-8129": "Idris",
    "T-7809": "Idris",
+   "T-8960": "Odalys",
+   "T-4536": "Idris",
    "T-8870": "Wrenna",
    "T-9260": "Odalys",
    "T-9239": "Ines",
@@ -466,11 +455,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T02:21:51Z",
+  "at": "2026-12-15T02:24:27Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 8,
+    "inline": 5,
     "conflicted": 0,
     "failed": 2,
     "held": 2,
@@ -479,12 +468,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 283,
+    "inline": 204,
     "conflicted": null,
-    "failed": 1740,
-    "held": 6794,
+    "failed": 1743,
+    "held": 6797,
     "retry": null,
-    "parked": 1601
+    "parked": 1604
    },
    "cur": [],
    "ld": [
@@ -494,12 +483,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T02:21:10Z",
-    "ld": 1.98,
+    "at": "2026-12-15T02:23:37Z",
+    "ld": 2.02,
     "c": 8,
     "sb": 0,
     "dk": [
-     38.9,
+     38.8,
      228.3
     ],
     "ss": [
@@ -550,15 +539,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T02:22:12+00:00"
+   "at": "2026-12-15T02:25:13+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T02:22:12+00:00"
+   "at": "2026-12-15T02:24:27+00:00"
   }
  },
  "fw": {
-  "at": 1797301271,
+  "at": 1797301397,
   "s": [
    [
     "main",
@@ -1177,26 +1166,6 @@
   ],
   "m": [
    [
-    "T-8776",
-    1797290946,
-    5335
-   ],
-   [
-    "T-8086",
-    1797298279,
-    0
-   ],
-   [
-    "T-9239",
-    1797299427,
-    0
-   ],
-   [
-    "T-8852",
-    1797299551,
-    6864
-   ],
-   [
     "T-9260",
     1797300746,
     0
@@ -1215,18 +1184,38 @@
     "T-9240",
     1797300866,
     0
+   ],
+   [
+    "T-9141",
+    1797301284,
+    0
+   ],
+   [
+    "T-8960",
+    1797301335,
+    0
+   ],
+   [
+    "T-8088",
+    1797301343,
+    0
+   ],
+   [
+    "T-4536",
+    1797301351,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8146",
-   4802,
+   4804,
    16
   ],
-  "mn": 51
+  "mn": 55
  },
  "ck": {
-  "at": 1797301311,
+  "at": 1797301467,
   "n": 4,
   "j": [
    [
@@ -1281,10 +1270,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "9:22 PM",
+  "at": "9:25 PM",
   "why": "",
-  "at_iso": "2026-12-15T02:22:00+00:00",
+  "at_iso": "2026-12-15T02:25:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:25 PM ET</p></section>"
  }
 }

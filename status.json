@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T21:22:30.415384+00:00",
+ "at": "2026-12-15T21:26:32.365958+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-9828 T-9830 merge rules",
    "model": "opus",
    "started": "2026-12-15T16:44:00.171Z",
-   "seconds": 16710,
+   "seconds": 16952,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[design] T-7808 Builder frames vs mockups",
    "model": "opus",
    "started": "2026-12-15T20:03:59.230Z",
-   "seconds": 4711,
+   "seconds": 4953,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-7807 line marks Lows",
    "model": "opus",
    "started": "2026-12-15T20:21:11.109Z",
-   "seconds": 3679,
+   "seconds": 3921,
    "finished": null
   }
  ],
@@ -85,20 +85,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 20.0,
-   "resets_at": "2026-12-15T20:00:00-05:00",
+   "pct": 21.0,
+   "resets_at": "2026-12-16T01:00:00.559092+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T16:19:37.525875-05:00",
-   "source": "live",
-   "left": 80.0,
+   "read_at": "2026-12-15T16:23:07.635727-05:00",
+   "source": "usage",
+   "left": 79.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 62.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "resets_at": "2026-12-20T07:00:00.559110+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T16:19:37.525875-05:00",
-   "source": "live",
+   "read_at": "2026-12-15T16:23:07.635727-05:00",
+   "source": "usage",
    "left": 38.0,
    "left_words": "of your weekly allowance left"
   },
@@ -106,10 +106,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-15T15:52:19.459554-05:00",
+   "read_at": "2026-12-15T16:23:07.635727-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T16:19:37.525875-05:00"
+  "read_at": "2026-12-15T16:23:07.635727-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -126,10 +126,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 62.72,
+  "week_pct": 63.75,
   "usage_pct": 50.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T21:23:00+00:00",
+  "read_at": "2026-12-15T21:26:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -166,7 +166,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T16:23:00-05:00",
+  "at": "2026-12-15T16:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -407,14 +407,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T21:22:30Z",
+  "at": "2026-12-15T21:26:32Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248910415
+    1797248912365
    ],
-   "T-9839": [
+   "T-7807": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -422,17 +422,17 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9839": "Draw charts the way the premades draw them"
+   "T-7807": "Fix the five Lows from the line marks review"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-9839": "Idris",
+   "T-7807": "Idris",
    "T-8677": "Idris",
    "T-7710": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-15T21:22:30Z",
+  "at": "2026-12-15T21:26:32Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -445,12 +445,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2014,
+    "inline": 2018,
     "conflicted": null,
     "failed": null,
-    "held": 7120,
+    "held": 7124,
     "retry": null,
-    "parked": 2652
+    "parked": 2656
    },
    "cur": [],
    "ld": [
@@ -460,8 +460,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T21:22:31Z",
-    "ld": 1.46,
+    "at": "2026-12-15T21:26:08Z",
+    "ld": 1.35,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -477,8 +477,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T21:20:32Z",
-    "ld": 5.66,
+    "at": "2026-12-15T21:23:12Z",
+    "ld": 3.82,
     "c": 12,
     "dk": [
      377.7,
@@ -513,15 +513,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T21:22:30+00:00"
+   "at": "2026-12-15T21:26:32+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T21:22:30+00:00"
+   "at": "2026-12-15T21:26:20+00:00"
   }
  },
  "fw": {
-  "at": 1797369703,
+  "at": 1797369950,
   "s": [
    [
     "main",
@@ -787,8 +787,8 @@
    [
     "main",
     "T-8248",
-    "building",
-    1797366616,
+    "held",
+    1797369729,
     [],
     0,
     1
@@ -986,12 +986,12 @@
     1797366058,
     [],
     0,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1797369442,
+   1797369729,
    0
   ],
   "pr": 1,
@@ -1130,22 +1130,15 @@
   "x": [
    "held",
    "T-8129",
-   3177,
-   27
+   3181,
+   28
   ]
  },
  "ck": {
-  "at": 1797369750,
+  "at": 1797369992,
   "n": 1,
-  "j": [
-   [
-    "T-7807",
-    0,
-    null,
-    1797368907
-   ]
-  ],
-  "wn": 1
+  "j": [],
+  "wn": 0
  },
  "operators": [
   {
@@ -1162,13 +1155,25 @@
   "sent": "2026-12-15T21:07:44Z",
   "seconds": 608.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7750265583",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Feel free to get creative with the..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1179,10 +1184,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "4:23 PM",
+  "at": "4:26 PM",
   "why": "",
-  "at_iso": "2026-12-15T21:23:00+00:00",
+  "at_iso": "2026-12-15T21:26:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:26 PM ET</p></section>"
  }
 }

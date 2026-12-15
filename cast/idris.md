@@ -49,6 +49,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-9428 12-15 (copy T-9428-idris/wt): Pernille's M1+Lows fixed, f9eafbdddf b94fd3ccff. Units J-20261215-0038-land-chk-a5ab71-6-498e6e 44/0; UI J-...0050-...43aeb2 7/9 (largest-size floor 2 red, measured 1 row) then J-...0109-...35cd4a green at floor 1. Owed: Pernille re-review, Maren on 1 row at AX5, seen PNGs, Page tap via askPro unchanged.
 
+- T-9429 12-15 (copy T-9429-idris/wt): Pernille's M1-M3+Lows fixed, head e97cc40a6e; host --both 9876/0. Units not run (xc exit 75 from 3:10 AM to 5:00 AM, CPU gate): owed, one unit run (AIEditBuilder blank line only). Test "copy sent before its design" REFUSED by pre-commit test_health (reads a file as text); patch in T-9429-idris/refused-test.patch, not committed. Re-review owed. xc_run path with a space needs quotes.
+
 ## Lessons
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 {% endraw %}

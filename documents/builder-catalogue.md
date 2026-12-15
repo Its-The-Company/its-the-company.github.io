@@ -824,15 +824,17 @@ until close to release. Every Builder status below therefore stops at the Simula
   widen or narrow, past the fold line to fold the preview to one line).
 - **Solutions considered:** Maren's frames 1 and 2 (ADR-008 section 8: palette, widget and style in three columns);
   frame 13 of the layout mockups (two columns, the one built by T-7803, since the second layout's list holds the style).
-- **How it was tested:** pure rules in `BuilderColumnsTests` on the runner's iPhone Simulator, 7 tests green (when
-  the columns apply, frame 13's share and limits, where the divider settles or folds, VoiceOver's steps, the stage's
-  height; J-20261212-1751-land-chk-a5ab71-1-05231e), and the whole unit target green with it
-  (J-20261212-1756-land-chk-a5ab71-1-18c89e). `BuilderColumnsUITests` is written for an iPad in landscape and has not
-  ran there once on 12-12: the columns, the divider's share and its widening, and Code keeping the columns passed; it
+- **How it was tested:** pure rules in `BuilderColumnsTests` on the runner's iPhone Simulator, 9 tests green (when
+  the columns apply, an iPhone in landscape keeping one column and the phone's rules, frame 13's share and limits,
+  where the divider settles or folds, the column following a drag, VoiceOver's steps, the stage's height and a
+  measured notice), and `BuilderStageTests`' session test for the divider's share (a reload keeps it, Discard ends
+  it): 20 tests, J-20261213-1833-land-chk-a5ab71-1-05467f. The whole unit target was green with the first slice
+  (J-20261212-1756-land-chk-a5ab71-1-18c89e). `BuilderColumnsUITests` is written for an iPad in landscape and has run
+  there once, on 12-12: the columns, the divider's share and its widening, and Code keeping the columns passed; it
   stopped at the chat (the Pro screen showed, a setup fault), so the chat and the fold are unseen.
 - **Odds:** good for the layout rules; the look against frame 13 and the chat over the right column are unproven until
   an iPad run.
-- **Status:** **being built.** The two columns are in the app (T-7803, partial); the seen check on an iPad in
+- **Status:** **being built**. The two columns are in the app (T-7803, partial); the seen check on an iPad in
   landscape is owed.
 - **Evidence:** documents/app/builder-blocks.md, "The iPad's two columns"; ADR-008 section 8.
 - **Board lines:** T-7803.

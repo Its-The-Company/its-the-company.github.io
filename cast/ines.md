@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it).
 - T-8361 (12-12): ruled a killed premade <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> once per new build (ADR-007 6a); code T-8399 Idris.
+- T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).
 - T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
 {% endraw %}
 

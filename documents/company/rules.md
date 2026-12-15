@@ -976,6 +976,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-15 4:22 PM ET** ((private)): The plan may be creative in how it builds this. If features like Game Center need ready-made functions or connectors (separate from Layers) to be intuitive, the plan proposes them and says how they fit with the functions a person sets up in the Code tab.
 - **2026-12-15 5:08 PM ET** ((private)): T-7808 covers the iPhone only for now (the iPad set waits); its iPhone 17e run goes as soon as possible, unless something still has to be added to build the outstanding mockup features first.
 - **2026-12-15 5:10 PM ET** ((private)): Pause editing Pages in the Builder and every other Pages request; widgets come first.
+- **2026-12-15 6:16 PM ET** ((private)): The general layers plan (pywidget/docs/design/general-layers-plan.md) is approved: build its steps now in its order (study re-measure T-9931, per-size tap T-9887, Components sheet T-9932, grid repeat and data-following taps T-9933 with T-9883, richer saved values T-9934, Connect sheet T-9935, score post T-9936, web data T-9937), each selectable from the Builder intuitively, and use them to remake every premade so it is Layers friendly (T-9811).
 {% endraw %}
 
 </div>

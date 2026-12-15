@@ -33,8 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8658 404890e6 (copy T-8658-idris/wt) units+designer UI green 100/0. Owed: seen PNGs light/dark (use -resultBundlePath, export t8658-*), review, land. Chip-drop on page chips not built.
-- T-8659 12-14 (copy T-8659-idris/wt, base d8301a367d): units 140/0 at 2ff8cdac; UI AIEditLayoutUITests 2/0 at 9d6a0b8c. Owed: seen PNGs (t8659-*), Pernille review, host tests.
 - T-8386 54351064e7 green 12/0; needs review + land.
 - T-7598 78d587451c seen test never run (exit 75). Owed iPhone 904D5C9F, iPad AFBD6D97 +45 min, shots to ops/evidence/T-7550/.
 - T-8440 6913e9681c green 13/0; needs re-review + land; 8 suspects unfixed. ConsoleModel with projectStore writes real App Group.
@@ -51,6 +49,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9838 12-15 (copy T-9838-idris/wt): N8 built 15620ec813 + doc c1ec5f2c00 (show_in stale/fresh fold to one When; root stale_minutes = stale_after). Host 9902/0. Owed: Swift units (exit 75 x6 11:32 AM-12:47: MacBook "could not make its iPhone Simulator", mini busy), review. Open: community refuses stale_minutes until decided; ports' sampled_at is the run's, not the reading's.
 - T-9839 12-15 (copy T-9839-idris/wt): N9 built, tip af73082eb6 (11 Chart settings, minor 40, CHART_HELPER_FORM; ChartParts holds Steps/Storage/Altitude charts equal; AI rules + split digests updated). Host --both 9914/0. Owed: Swift BuilderChartBlockTests+AIEditBuilderTests (exit 75 x2, load gate), review, editor controls (BuilderChartSection), merge with T-9838 (minor 39).
 - T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
+
+- T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.
 
 ## Lessons
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T05:58:08.380936+00:00",
+ "at": "2026-12-15T06:01:48.632835+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -30,18 +30,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[review] T-9221",
-   "model": "opus",
-   "started": "2026-12-15T05:26:59.163Z",
-   "seconds": 1869,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-9428 review fixes",
    "model": "opus",
    "started": "2026-12-15T05:32:42.202Z",
-   "seconds": 1526,
+   "seconds": 1746,
    "finished": null
   },
   {
@@ -49,12 +41,28 @@
    "task": "[build] T-9606 date-proof Word duel test",
    "model": "opus",
    "started": "2026-12-15T05:56:45.860Z",
-   "seconds": 82,
+   "seconds": 302,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-9221 review fix",
+   "model": "sonnet",
+   "started": "2026-12-15T06:01:08.058Z",
+   "seconds": 40,
    "finished": null
   }
  ],
- "who": "Idris x2, Pernille",
+ "who": "Idris, Pernille, Odalys",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-9221",
+   "model": "opus",
+   "started": "2026-12-15T05:26:59.163Z",
+   "seconds": null,
+   "finished": "2026-12-15T06:00:55.193000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7809 settle onto main",
@@ -78,14 +86,6 @@
    "started": "2026-12-15T05:24:13.124Z",
    "seconds": null,
    "finished": "2026-12-15T05:26:27.427000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-9221 merge turn limit",
-   "model": "opus",
-   "started": "2026-12-15T01:44:44.265Z",
-   "seconds": null,
-   "finished": "2026-12-15T05:26:20.413000+00:00"
   }
  ],
  "queue": {
@@ -97,19 +97,19 @@
  "meter": {
   "five_hour": {
    "pct": 6.0,
-   "resets_at": "2026-12-15T09:40:00.378805+00:00",
+   "resets_at": "2026-12-15T04:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T00:54:52.377591-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T00:59:11.894171-05:00",
+   "source": "live",
    "left": 94.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 47.0,
-   "resets_at": "2026-12-20T07:00:00.378824+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T00:54:52.377591-05:00",
-   "source": "usage",
+   "read_at": "2026-12-15T00:59:11.894171-05:00",
+   "source": "live",
    "left": 53.0,
    "left_words": "of your weekly allowance left"
   },
@@ -120,7 +120,7 @@
    "read_at": "2026-12-15T00:54:52.377591-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T00:54:52.377591-05:00"
+  "read_at": "2026-12-15T00:59:11.894171-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -140,7 +140,7 @@
   "week_pct": 61.41,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T05:58:00+00:00",
+  "read_at": "2026-12-15T06:01:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -170,14 +170,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T00:55:00-05:00",
+   "at": "2026-12-15T01:01:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T00:58:00-05:00",
+  "at": "2026-12-15T01:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,9 +196,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[review] T-9221",
+   "task": "[build] T-9428 review fixes",
    "model": "opus",
-   "since": "2026-12-15T05:26:59.163Z",
+   "since": "2026-12-15T05:32:42.202Z",
    "next": []
   },
   {
@@ -210,17 +210,17 @@
    "next": []
   },
   {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
-   "model": null,
-   "since": null,
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-9221 review fix",
+   "model": "sonnet",
+   "since": "2026-12-15T06:01:08.058Z",
    "next": []
   },
   {
-   "name": "Odalys",
+   "name": "Maren",
    "state": "next",
-   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
    "model": null,
    "since": null,
    "next": []
@@ -246,15 +246,6 @@
   "run": [
    {
     "w": "Idris",
-    "k": "review",
-    "t": "Keep the app-turn wait out of the merge time limit",
-    "m": "opus",
-    "at": "2026-12-15T05:26:59.163Z",
-    "o": "c",
-    "task": "T-9221"
-   },
-   {
-    "w": "Idris",
     "k": "build",
     "t": "Build the Builder's roomier editing screen from its mockups",
     "m": "opus",
@@ -270,6 +261,15 @@
     "at": "2026-12-15T05:56:45.860Z",
     "o": "c",
     "task": "T-9606"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Keep the app-turn wait out of the merge time limit",
+    "m": "sonnet",
+    "at": "2026-12-15T06:01:08.058Z",
+    "o": "c",
+    "task": "T-9221"
    }
   ],
   "src": "plan",
@@ -434,12 +434,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T05:58:08Z",
+  "at": "2026-12-15T06:01:41Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248948380
+    1797248921267
    ],
    "T-8636": [
     "mergetest",
@@ -466,7 +466,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T05:58:08Z",
+  "at": "2026-12-15T06:01:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -479,12 +479,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1089,
+    "inline": 1093,
     "conflicted": null,
     "failed": null,
-    "held": 1726,
+    "held": 1730,
     "retry": null,
-    "parked": 1727
+    "parked": 1731
    },
    "cur": [],
    "ld": [
@@ -494,12 +494,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T05:58:08Z",
-    "ld": 2.42,
+    "at": "2026-12-15T06:01:11Z",
+    "ld": 1.71,
     "c": 8,
     "sb": 0,
     "dk": [
-     39.2,
+     39.4,
      228.3
     ],
     "ss": [
@@ -547,15 +547,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T05:58:08+00:00"
+   "at": "2026-12-15T06:01:48+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T05:58:08+00:00"
+   "at": "2026-12-15T06:01:35+00:00"
   }
  },
  "fw": {
-  "at": 1797314246,
+  "at": 1797314496,
   "s": [
    [
     "main",
@@ -1092,8 +1092,8 @@
    [
     "main",
     "T-9221",
-    "review",
-    1797312402,
+    "building",
+    1797314470,
     [],
     0,
     0
@@ -1110,7 +1110,7 @@
   ],
   "mh": [
    1,
-   1797314194,
+   1797314470,
    0
   ],
   "pr": 1,
@@ -1190,12 +1190,12 @@
   "x": [
    "held",
    "T-8146",
-   5018,
+   5022,
    17
   ]
  },
  "ck": {
-  "at": 1797314288,
+  "at": 1797314501,
   "n": 4,
   "j": [
    [
@@ -1252,10 +1252,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "12:58 AM",
+  "at": "1:01 AM",
   "why": "",
-  "at_iso": "2026-12-15T05:58:00+00:00",
+  "at_iso": "2026-12-15T06:01:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:01 AM ET</p></section>"
  }
 }

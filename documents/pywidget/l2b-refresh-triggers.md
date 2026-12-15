@@ -952,6 +952,155 @@ Investors' lane decision for the store build (6a.5).
    It becomes worth its 3 to 4 days then, and only then.
 
 No board line was added. The trigger for one is either of the two decisions in the recommendation.
+
+## T-8943. A widget redraws at once after a tap: the stages, the fixes, the figures
+
+Idris, 2026-12-14 (12:00 AM to 4:30 AM ET). Asked by an Investor #503 (c7687803343, 11:40 PM ET 12-13): "Investigate all
+methods to make this as lightning quick as possible so a tap not only runs the code quickly but actively refreshes
+quickly ... ideally be added in the next build and applied to all of the active premades and as a general fix to the
+widget rendering." **Status: measured and one large cut made; the cut's own Simulator "After" is pending its job (see
+the last table).**
+
+**How it was measured.** Each tap is timed from the touch (the call of XCUITest's `tap()`, which itself takes 0.45 to
+0.6 s to return) through one line per stage that the app and the widget extension each write on one millisecond clock
+(`Shared/TapStages.swift`, Debug builds only; a Release build writes nothing), to the first screenshot that shows the
+widget changed (`UITests/TapStagesTests.swift`, `scripts/tap_stages_summary.py`). The picture's time is the middle of the
+span between the last unchanged shot and the first changed one, which is 160 to 180 ms wide, so it is good to about
+plus or minus 85 ms. Runs: the MacBook runner's iPhone 17e Simulator, iOS 27.2, through `tools/xc_run.sh --local` (the
+job's own xcodebuild log carries the lines; ops/evidence/T-8943/). The Mac mini's load kept every run of its own at exit
+75 all night, so no figure here is from the Mac mini. The runner carries no setting of ours, so the test is switched on by
+a constant flipped in the job's working tree, never committed.
+
+**Which build is "the next TestFlight build".** Every internal TestFlight build has the lane compiled in and
+WidgetPython's switch on, so on iOS 27 a button whose function fits runs its Python **inside the widget**; the App Store
+configuration (lane off) wakes the app in the background (section 6). The jobs for the dice with the lane compiled in
+(`PYWIDGET_LANE_FORCED`, `J-20261214-0228`, `-0340`) never got the dice into the widget: the test waited 60 s for a run of
+the widget's own and saw none ("widget-lane renders: 0 before, 0 after"), so the dice's taps ran in the app, as the App
+Store's do. Two more jobs with the gate build's flag (`PYWIDGET_LANE_GATE`) are queued (see the last table). So **every
+dice figure below is the app path (iOS 27's background intent)**, and the counter and toggle, whose taps are rules the
+extension applies with no Python, are the same in both builds.
+
+**No premade is a counter or a toggle.** None of the 20 premades declares a `state_action` (widget-buttons.md, "Instant
+feedback"); the ones with taps are Dice and coin, Dot, Tic-tac-toe, Checkers and Chess, all Python. The counter and the
+toggle here are rules widgets written for the test (the Builder's "Add 1" and "On and off" make them), the nearest thing
+to "a tap whose effect is a saved value".
+
+### Before: where a tap's time goes (medians, ms after the touch call, J-20261214-0228, iOS 27.2 Simulator)
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: Before: where a tap&#x27;s time goes (medians, ms after the touch call…, scrolls sideways" style="--tw:1419px" markdown="1">
+
+| Stage | Counter (rules, extension), 10 taps | Toggle (rules, extension), 10 taps | Dice, app path, warm, 6 taps | Dice, app path, cold, 4 taps |
+|---|---|---|---|---|
+| Intent starts (`perform()` begins) | 282 to 297 | 285 to 288 | 421 | 2,377 (the app's start: 1,970 ms from process creation) |
+| Action read, Python ready, request built | no Python | no Python | +46 | +48 |
+| The handler (Python) | the rules, 3 to 5 | the rules, 3 to 4 | 31 | 74 |
+| The drawing checked (**the schema check**) | none | none | **154 (range 743 to 988 ms in all)** | **289** |
+| The drawing written, reload asked, row written | none | none | 2, 0, 5 | 3, 5, 9 |
+| `perform()` returns | +0 to 1 | +0 | +2 | +2 |
+| iOS asks the extension for the timeline | **+178 (iOS's)** | **+177 (iOS's)** | +169 | +2,451 (the app was cold) |
+| The extension answers (reads and decodes tree.json) | +3 | +4 | **+49** (a 76 KB tree) | +47 |
+| The new picture seen | +277 to 296 | +298 | +321 | +334 |
+| **`perform()` begins to the picture** | **466 to 488** | **487 to 488** | **886 (856 to 1,167)** | 3,307 (1,088 to 6,188) |
+
+</div>
+
+
+What this shows:
+
+1. **A rules tap is already as quick as ours can make it**: our part, the rules, is 3 to 5 ms and `perform()` returns
+   at once. The 466 to 488 ms from `perform()` to the picture is almost all iOS's: 178 ms before it asks the extension
+   for the timeline, a 3 ms answer, then about 300 ms until the screen changes (about 80 ms of that is this test's own
+   screenshot reads). Nothing in our files moves those stretches; the one thing tried (asking for the reload ourselves
+   as the drawing is written, below) has no drawing to wait on for a rules tap.
+2. **A Python tap's biggest stretch of ours is the drawing's check, not Python**: the handler is 31 ms, and the tree
+   check in `RunResultSink.finish` is **154 ms warm and 289 ms cold** on the dice's 76 KB tree: five times Python. It is
+   the same stretch the lane's in-widget tap passes through (same sink), and every premade and every widget a person
+   writes pays it on every run. This is what T-8212's 340 to 600 ms "inside `perform()`" was.
+3. **Cold taps are the app's start**: 2.0 to 2.3 s from process creation to `perform()` on this iOS 27 Simulator, the
+   loader cost found in T-7406 (the phone's is not known; M1).
+4. The extension's own read of the 76 KB tree is 49 ms (the rules widgets' tiny tree 3 ms), and a Roll lays out 29
+   flipbook frames, so a lighter dice drawing would shorten it. That is the dice's look (Maren and the Investors', creative
+   identity), so it is a proposal here, not a change (section 6a, the T-8088 arithmetic).
+
+### What was built, in order of gain
+
+1. **The drawing's check reads the schema and the tree as Swift values** (`ViewTreeSchema.isValid`; the cut for stretch
+   2). The checker cast every schema keyword of every `oneOf` alternative on JSON values, and each alternative that did not
+   match went on to check the node's whole subtree. `isValid` now compiles the schema once (`Fast`, `FastNode`) and reads
+   the tree once (`J`); `errors(_:)` still lists every problem, unchanged. Host figures (the same code, `-O`, Mac mini
+   load 100 to 150, best of 3; ops/evidence/T-8943/schema-validate-bench.txt):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: What was built, in order of gain, scrolls sideways" style="--tw:493px" markdown="1">
+
+   | Premade tree | Size | Before | After |
+   |---|---|---|---|
+   | Dice and coin | 76 KB | 1,527 ms | **39 ms** |
+   | Dot | 47 KB | 1,225 ms | **21 ms** |
+   | Chess | 26 KB | 822 ms | **14 ms** |
+   | Checkers | 26 KB | 596 ms | **16 ms** |
+   | Weather (a widget with no taps) | 33 KB | 543 ms | **29 ms** |
+   | Tic-tac-toe | 10 KB | 361 ms | **3 ms** |
+
+</div>
+
+
+   The host runs are slower than the Simulator's 154 ms in absolute terms (the Mac was at load 100 to 150), so read the
+   ratio, about 30 to 40 times, not the milliseconds. The verdicts are held together by the existing schema tests, a
+   test over every golden and schema-invalid fixture, a seeded mutation test, and a host differential run of 750 mutations
+   of five premade trees with 374 refused trees and **0 disagreements**
+   (`ViewTreeSchemaCheckTests.testIsValidGivesTheVerdictOfTheFullListOnEveryFixture`,
+   `.testIsValidAgreesWithTheFullListOnSeededMutationsOfATree`). It applies to **every premade with taps and to every
+   widget**, because it is the one check every run's drawing passes (`RunResultSink.finish`), in the app and in the
+   extension alike.
+2. **A tap in the widget asks for the reload as its drawing is written** (`ExtensionLane.tapSink`): the lane's tap
+   writes the drawing, then the row, status and loop-breaker, and only then does `perform()` return and the system reload
+   [Apple: "When you return from the `perform()` function, the system reloads the widget's timeline"]. The reload now
+   starts beside the row writes. Lane builds only; **not timed** (no Dice run in the widget lane happened).
+3. **A draw parses tree.json's `actions` once, not twice** (`TreeButtonFiles.read`): the dice's 76 KB tree was parsed
+   twice for every drawing, for the declared timeouts and for the rules-only functions. Not timed.
+4. **A run's reload asks only for the kinds that can draw the widget** (`WidgetWriter.reloadDrawnKinds(forWidget:)`): the
+   second extension (location) is no longer woken by a tap on a widget that declares no location. Not timed.
+
+**Tried and left (with the reason).** `invalidatableContent` for a pending look: iOS 27.2 draws none on the Home Screen
+(T-7406). Asking for a reload from a rules tap: nothing is written that the system's own reload would not read.
+Python in the extension for the store build (the lane decision): not built, as asked; a request card is below.
+
+**Python in the extension on iOS 27 for the App Store build (for an Investor card; not built).** It is built and on in
+every internal TestFlight build, behind the WidgetPython switch (T-7878). What it gains in the build that reaches the App
+Store, from the measured switch-on and switch-off runs in widget-python.md (iOS 27.0 Simulator, a counter-like "Add",
+12-09): touch to the new value saved **129 ms median** in the widget against **2.54 s** with pywidget closed and 159 ms
+with pywidget already awake. The cost is the Investors' question: Python in the widget's process, a memory limit of
+about 11 MB per run on the one phone measured (6a.1), and App Review risk rated medium in L20 only because no ruling
+covers the process.
+
+**Apple's public pages** (research/inbound/apple/; fetched 2026-12-14 12:07 AM ET one at a time, 5 s apart, and the
+10-29 copy of "Adding interactivity to widgets and Live Activities"): `WidgetCenter.reloadTimelines(ofKind:)` ("Reloads
+the timelines for all widgets of a particular kind": no call reloads one placed widget); `AppIntent.perform()`;
+`Toggle(isOn:intent:label:)`; "When you return from the `perform()` function, the system reloads the widget's timeline",
+"Interactions with a toggle or button always guarantee a timeline reload", "Make sure any code that's necessary for the
+timeline update runs before you return from `perform()`". Our drawing is written before `perform()` returns in every
+path; no page promises that a reload asked earlier is drawn earlier.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: What was built, in order of gain, scrolls sideways" style="--tw:870px" markdown="1">
+
+| After (T-8943) | Dice, app path, warm | Counter | Toggle |
+|---|---|---|---|
+| Before (above) | `perform()` to picture 886 ms; the drawing's check 154 ms | 466 to 488 ms | 487 to 488 ms |
+| After, same route | **Not returned by 4:30 AM.** Queued 4:11 AM: MacBook job `J-20261214-0411-land-chk-a5ab71-6-36fd83` (lane flag, the final code); read it with the command in ops/evidence/T-8943/lane-after4b.log's header, or from `wt3` | not returned | not returned |
+| Dice in the widget lane (gate flag), Before and After | Two jobs queued 4:0x AM from copies `wt6` (before) and `wt5` (after), each turned away at the queue's bound (exit 75, "keep your place"); not returned | | |
+
+</div>
+
+
+So the only "After" figure that exists is the host one (the check, 30 to 40 times quicker on every premade's tree, tables
+above); the Simulator's stage table with the fix has not been read yet. Expected from the Before row, not a measurement:
+the dice's `perform()` to picture falls by about the check's 154 ms (to about 730 ms); the rules widgets do not change.
+The 3 ms and 0.18 s stretches that are iOS's stay. The honest bound of this change on a tap's feel is therefore about 0.15
+s on the dice's warm tap and 0.29 s on its cold one, out of about 0.9 s from `perform()` to the picture; the rest is
+iOS's, the dice's own 29-frame drawing (49 ms to read, a design question), and on a cold tap the app's start.
 {% endraw %}
 
 </div>

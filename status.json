@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T07:22:49.302415+00:00",
+ "at": "2026-12-15T07:27:53.338993+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] T-9429 units and host",
    "model": "sonnet",
    "started": "2026-12-15T06:17:27.463Z",
-   "seconds": 3921,
+   "seconds": 4225,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[build] T-9641 commit generated plist",
    "model": "sonnet",
    "started": "2026-12-15T07:08:20.165Z",
-   "seconds": 869,
+   "seconds": 1173,
    "finished": null
   }
  ],
@@ -83,7 +83,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 455,
+  "runnable_count": 456,
   "blocked_count": 15
  },
  "meter": {
@@ -132,7 +132,7 @@
   "week_pct": 61.41,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T07:25:00+00:00",
+  "read_at": "2026-12-15T07:29:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -169,7 +169,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T02:25:00-05:00",
+  "at": "2026-12-15T02:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -327,6 +327,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "A change waiting in the line to merge no longer runs out of retries after two hours of waiting,...",
+    "at": "2026-12-15T02:25:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "A Word duel test broke at midnight because it guessed using a fixed date while the game used the...",
     "at": "2026-12-15T01:37:00-05:00"
@@ -335,22 +340,21 @@
     "w": "Odalys",
     "t": "The Mac mini's swap pile is the system's file-change tracker holding memory that only restarting...",
     "at": "2026-12-14T21:49:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Everything the company paused to get Build 21 out is running again, and the Investors were told...",
-    "at": "2026-12-14T21:35:00-05:00"
    }
   ],
   "count": {
-   "next": 455,
+   "next": 456,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 10,
+   "n": 11,
    "rows": [
+    [
+     "T-9221",
+     "Keep the app-turn wait out..."
+    ],
     [
      "T-9606",
      "Make the Word duel test not..."
@@ -370,10 +374,6 @@
     [
      "T-8960",
      "Bring back app changes as a..."
-    ],
-    [
-     "T-4536",
-     "Ask the Investors for a..."
     ]
    ]
   }
@@ -417,12 +417,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T07:22:49Z",
+  "at": "2026-12-15T07:27:53Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248929302
+    1797248933338
+   ],
+   "T-9641": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-9423": [
     "testing",
@@ -432,11 +437,14 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-9641": "Commit the app settings file the project now makes",
    "T-9423": "Make corner drags resize widgets in the designer"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-9641": "Idris",
    "T-9423": "Idris",
+   "T-9221": "Odalys",
    "T-9606": "Pernille",
    "T-6007": "Odalys",
    "T-9400": "Odalys",
@@ -450,7 +458,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T07:22:49Z",
+  "at": "2026-12-15T07:27:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -463,12 +471,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1174,
+    "inline": 1179,
     "conflicted": null,
     "failed": null,
-    "held": 1811,
+    "held": 1816,
     "retry": null,
-    "parked": 1812
+    "parked": 1817
    },
    "cur": [],
    "ld": [
@@ -478,12 +486,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T07:23:23Z",
-    "ld": 8.75,
+    "at": "2026-12-15T07:27:25Z",
+    "ld": 7.78,
     "c": 8,
     "sb": 1,
     "dk": [
-     38.6,
+     37.2,
      228.3
     ],
     "ss": [
@@ -495,7 +503,7 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T07:20:09Z",
+    "at": "2026-12-15T07:25:55Z",
     "ld": 0.22,
     "c": 12,
     "dk": [
@@ -531,15 +539,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T07:22:49+00:00"
+   "at": "2026-12-15T07:27:53+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T07:22:49+00:00"
+   "at": "2026-12-15T07:27:53+00:00"
   }
  },
  "fw": {
-  "at": 1797319363,
+  "at": 1797319625,
   "s": [
    [
     "main",
@@ -1124,15 +1132,6 @@
    ],
    [
     "main",
-    "T-9221",
-    "merging",
-    1797318410,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-9641",
     "building",
     1797318487,
@@ -1143,7 +1142,7 @@
   ],
   "mh": [
    1,
-   1797318487,
+   1797319532,
    0
   ],
   "pr": 1,
@@ -1152,7 +1151,23 @@
    1,
    1796285079
   ],
-  "q": [],
+  "q": [
+   [
+    "T-4181",
+    [
+     "T-0678",
+     "T-4280",
+     "T-1882",
+     "T-2021",
+     "T-0956",
+     "T-1033",
+     "T-4433",
+     "T-4435"
+    ],
+    0,
+    ""
+   ]
+  ],
   "t": [
    "T-9423",
    1797318394,
@@ -1177,27 +1192,32 @@
     "T-9606",
     1797316677,
     200
+   ],
+   [
+    "T-9221",
+    1797319527,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8146",
-   5103,
+   5107,
    19
   ]
  },
  "ck": {
-  "at": 1797319369,
-  "n": 1,
+  "at": 1797319673,
+  "n": 4,
   "j": [
    [
     "T-9641",
+    2,
     0,
-    null,
-    1797319354
+    1797319587
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1232,10 +1252,10 @@
   "main": 2,
   "lanes": 0,
   "total": 2,
-  "at": "2:25 AM",
+  "at": "2:29 AM",
   "why": "",
-  "at_iso": "2026-12-15T07:25:00+00:00",
+  "at_iso": "2026-12-15T07:29:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:25 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:29 AM ET</p></section>"
  }
 }

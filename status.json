@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T16:18:08.011147+00:00",
+ "at": "2026-12-15T16:22:27.521969+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,15 +22,7 @@
    "task": "[build] T-9428 settle onto main",
    "model": "opus",
    "started": "2026-12-15T15:28:58.768Z",
-   "seconds": 2949,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-9811 port three premades",
-   "model": "opus",
-   "started": "2026-12-15T15:29:22.859Z",
-   "seconds": 2925,
+   "seconds": 3208,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-8025 drawn die seen run",
    "model": "opus",
    "started": "2026-12-15T15:29:35.013Z",
-   "seconds": 2912,
+   "seconds": 3172,
    "finished": null
   },
   {
@@ -46,12 +38,28 @@
    "task": "[build] T-8636 fix host red",
    "model": "opus",
    "started": "2026-12-15T15:41:31.252Z",
-   "seconds": 2196,
+   "seconds": 2456,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-9838 Builder as-of stamp",
+   "model": "opus",
+   "started": "2026-12-15T16:20:23.732Z",
+   "seconds": 123,
    "finished": null
   }
  ],
  "who": "Idris x4",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-9811 port three premades",
+   "model": "opus",
+   "started": "2026-12-15T15:29:22.859Z",
+   "seconds": null,
+   "finished": "2026-12-15T16:18:21.280000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-9119",
@@ -69,19 +77,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 9.0,
+   "pct": 10.0,
    "resets_at": "2026-12-15T15:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T11:17:27.222167-05:00",
+   "read_at": "2026-12-15T11:20:20.286822-05:00",
    "source": "live",
-   "left": 91.0,
+   "left": 90.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 52.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T11:17:27.222167-05:00",
+   "read_at": "2026-12-15T11:20:20.286822-05:00",
    "source": "live",
    "left": 48.0,
    "left_words": "of your weekly allowance left"
@@ -93,7 +101,7 @@
    "read_at": "2026-12-15T10:57:05.398183-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T11:17:27.222167-05:00"
+  "read_at": "2026-12-15T11:20:20.286822-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,7 +121,7 @@
   "week_pct": 53.46,
   "usage_pct": 50.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T16:20:00+00:00",
+  "read_at": "2026-12-15T16:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -134,7 +142,7 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 30,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -143,14 +151,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T11:18:00-05:00",
+   "at": "2026-12-15T11:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T11:20:00-05:00",
+  "at": "2026-12-15T11:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -229,15 +237,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Port the untried premades to Builder designs",
-    "m": "opus",
-    "at": "2026-12-15T15:29:22.859Z",
-    "o": "c",
-    "task": "T-9811"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Start a drawn animation on a tap in the Builder",
     "m": "opus",
     "at": "2026-12-15T15:29:35.013Z",
@@ -252,6 +251,15 @@
     "at": "2026-12-15T15:41:31.252Z",
     "o": "c",
     "task": "T-8636"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Show a premade's as of stamp in the Builder",
+    "m": "opus",
+    "at": "2026-12-15T16:20:23.732Z",
+    "o": "c",
+    "task": "T-9838"
    }
   ],
   "src": "plan",
@@ -391,12 +399,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T16:18:08Z",
+  "at": "2026-12-15T16:22:27Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248948011
+    1797248907521
    ]
   },
   "nm": {
@@ -407,7 +415,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T16:18:08Z",
+  "at": "2026-12-15T16:22:27Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -420,12 +428,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1709,
+    "inline": 1714,
     "conflicted": null,
     "failed": null,
-    "held": 6815,
+    "held": 6820,
     "retry": null,
-    "parked": 2347
+    "parked": 2351
    },
    "cur": [],
    "ld": [
@@ -435,8 +443,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T16:18:09Z",
-    "ld": 4.01,
+    "at": "2026-12-15T16:22:05Z",
+    "ld": 3.22,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -488,15 +496,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T16:18:08+00:00"
+   "at": "2026-12-15T16:22:27+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T16:18:08+00:00"
+   "at": "2026-12-15T16:22:27+00:00"
   }
  },
  "fw": {
-  "at": 1797351410,
+  "at": 1797351727,
   "s": [
    [
     "main",
@@ -904,8 +912,8 @@
    [
     "main",
     "T-9811",
-    "building",
-    1797348490,
+    "held",
+    1797351610,
     [],
     0,
     0
@@ -918,11 +926,28 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-9838",
+    "building",
+    1797351610,
+    [
+     [
+      "T-9811",
+      1,
+      1797351610,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
    ]
   ],
   "mh": [
    1,
-   1797349278,
+   1797351610,
    0
   ],
   "pr": 1,
@@ -1091,12 +1116,12 @@
   "x": [
    "held",
    "T-8129",
-   2872,
-   19
+   2877,
+   20
   ]
  },
  "ck": {
-  "at": 1797351488,
+  "at": 1797351747,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1131,10 +1156,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "11:20 AM",
+  "at": "11:24 AM",
   "why": "",
-  "at_iso": "2026-12-15T16:20:00+00:00",
+  "at_iso": "2026-12-15T16:24:00+00:00",
   "started": "10:21 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 10:21 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:24 AM ET</p></section>"
  }
 }

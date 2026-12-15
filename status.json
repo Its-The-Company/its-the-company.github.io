@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T23:19:59.930492+00:00",
+ "at": "2026-12-15T23:22:13.768783+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9839 charts goldens fix",
    "model": "",
    "started": "2026-12-15T22:36:11.617Z",
-   "seconds": 2628,
+   "seconds": 2762,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[design] T-7808 iPhone Builder shots",
    "model": "",
    "started": "2026-12-15T22:36:19.964Z",
-   "seconds": 2619,
+   "seconds": 2753,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-9777 review M1 fix",
    "model": "",
    "started": "2026-12-15T22:36:29.160Z",
-   "seconds": 2610,
+   "seconds": 2744,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-9863 study widgets in Layers",
    "model": "",
    "started": "2026-12-15T22:39:44.307Z",
-   "seconds": 2415,
+   "seconds": 2549,
    "finished": null
   },
   {
@@ -54,11 +54,19 @@
    "task": "[build] T-8088 dice tap decode cut",
    "model": "",
    "started": "2026-12-15T23:06:29.631Z",
-   "seconds": 810,
+   "seconds": 944,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-9931 study re-measure",
+   "model": "",
+   "started": "2026-12-15T23:21:10.288Z",
+   "seconds": 63,
    "finished": null
   }
  ],
- "who": "Idris x3, Maren, Pernille",
+ "who": "Idris x4, Maren, Pernille",
  "recent": [
   {
    "name": "pernille",
@@ -96,7 +104,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 487,
+  "runnable_count": 486,
   "blocked_count": 15
  },
  "meter": {
@@ -145,7 +153,7 @@
   "week_pct": 47.98,
   "usage_pct": 42.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T23:20:00+00:00",
+  "read_at": "2026-12-15T23:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -166,7 +174,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -175,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T18:18:00-05:00",
+   "at": "2026-12-15T18:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T18:20:00-05:00",
+  "at": "2026-12-15T18:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -288,6 +296,14 @@
     "at": "2026-12-15T23:06:29.631Z",
     "o": "i",
     "task": "T-8088"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Re-measure the widget study on today's Builder",
+    "at": "2026-12-15T23:21:10.288Z",
+    "o": "i",
+    "task": "T-9931"
    }
   ],
   "src": "plan",
@@ -362,6 +378,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Three daily widgets (Weather, Time, Sunset) now show one continuous picture of waves across the...",
+    "at": "2026-12-15T18:21:00-05:00"
+   },
+   {
     "w": "Ines",
     "t": "The plan wrongly said nothing can post a Game Center score; the app already can, only the...",
     "at": "2026-12-15T17:54:00-05:00"
@@ -370,22 +391,21 @@
     "w": "Operator",
     "t": "Mac mini load per core stayed within its limit of 7.99 per core for a full day, so the...",
     "at": "2026-12-15T14:53:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "In the prompt form, VoiceOver already reads each field's name once, and the automatic test now...",
-    "at": "2026-12-15T13:36:00-05:00"
    }
   ],
   "count": {
-   "next": 487,
+   "next": 486,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-8636",
+     "Daily widgets that share one..."
+    ],
     [
      "T-9905",
      "Plan general configurable..."
@@ -432,27 +452,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T23:18:12Z",
+  "at": "2026-12-15T23:22:13Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248892628
+    1797248893768
    ],
-   "T-9777": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-8636": [
+   "T-8088": [
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-8088": [
-    "testq",
-    "1st for a Simulator",
-    1797376392628
    ],
    "T-9863": [
     "merged",
@@ -463,22 +473,19 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9777": "Carry a premade's settings into its Builder design",
-   "T-8636": "Daily widgets that share one animated background",
    "T-8088": "Run the dice taps in the widget on iOS 27",
    "T-9863": "Open the study's widgets in Layers"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-9777": "Idris",
-   "T-8636": "Idris",
    "T-8088": "Idris",
    "T-9863": "Idris",
+   "T-8636": "Idris",
    "T-9905": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-15T23:18:12Z",
+  "at": "2026-12-15T23:22:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -491,12 +498,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2130,
+    "inline": 2134,
     "conflicted": null,
     "failed": null,
-    "held": 7235,
+    "held": 7239,
     "retry": null,
-    "parked": 2468
+    "parked": 2472
    },
    "cur": [],
    "ld": [
@@ -506,12 +513,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T23:18:13Z",
-    "ld": 1.17,
+    "at": "2026-12-15T23:21:45Z",
+    "ld": 1.78,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.8,
+     27.5,
      228.3
     ],
     "ss": [
@@ -523,11 +530,11 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-15T23:15:49Z",
-    "ld": 0.25,
+    "at": "2026-12-15T23:18:00Z",
+    "ld": 0.21,
     "c": 12,
     "dk": [
-     377.7,
+     377.6,
      926.4
     ]
    }
@@ -559,15 +566,15 @@
      "open": true
     }
    },
-   "at": "2026-12-15T23:19:59+00:00"
+   "at": "2026-12-15T23:22:13+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T23:18:12+00:00"
+   "at": "2026-12-15T23:22:13+00:00"
   }
  },
  "fw": {
-  "at": 1797376793,
+  "at": 1797376914,
   "s": [
    [
     "main",
@@ -628,15 +635,6 @@
     "T-7641",
     "held",
     1797195274,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-8636",
-    "merging",
-    1797374003,
     [],
     0,
     0
@@ -923,13 +921,13 @@
    [
     "main",
     "T-9838",
-    "waiting",
-    1797366028,
+    "merging",
+    1797376903,
     [
      [
       "T-9811",
-      3,
-      1797366028,
+      4,
+      1797376903,
       1,
       0
      ]
@@ -970,7 +968,7 @@
     1797374145,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1025,11 +1023,20 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-9931",
+    "building",
+    1797376857,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
    1,
-   1797375976,
+   1797376912,
    0
   ],
   "pr": 1,
@@ -1078,19 +1085,14 @@
      "T-8031",
      "T-8034"
     ],
-    19,
+    20,
     ""
    ]
   ],
   "t": [
-   "T-8636",
-   1797374003,
-   [
-    [
-     "T-9838",
-     1797366028
-    ]
-   ],
+   "T-9838",
+   1797376903,
+   [],
    null
   ],
   "m": [
@@ -1173,17 +1175,22 @@
     "T-9905",
     1797375263,
     0
+   ],
+   [
+    "T-8636",
+    1797376899,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8129",
-   3295,
+   3297,
    27
   ]
  },
  "ck": {
-  "at": 1797376692,
+  "at": 1797376933,
   "n": 1,
   "j": [
    [
@@ -1191,9 +1198,15 @@
     0,
     null,
     1797376755
+   ],
+   [
+    "T-9839",
+    0,
+    null,
+    1797376817
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1224,13 +1237,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 0,
-  "total": 5,
-  "at": "6:20 PM",
+  "total": 6,
+  "at": "6:24 PM",
   "why": "",
-  "at_iso": "2026-12-15T23:20:00+00:00",
+  "at_iso": "2026-12-15T23:24:00+00:00",
   "started": "5:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:24 PM ET</p></section>"
  }
 }

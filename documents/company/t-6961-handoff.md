@@ -73,6 +73,34 @@ with its code-drawn diagram.
 3. The app's warnings: a new wallpaper, a moved widget, Tinted or Clear, a dimmed dark wallpaper.
 4. Seen on the iPhone 17e Simulator: a Small and a Large widget placed where the person said, light and dark; docs
    in `documents/app/builder-files.md`.
+
+## Wallpaper limit, read (T-8099, Idris with Maren, 2026-12-13)
+
+Read signed out, one page at a time, at least 5 s apart (the 10-26 <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>), each saved under
+`research/inbound/apple/developer.apple.com/` and listed in `research/inbound/apple/index.tsv`:
+
+- `documentation_widgetkit.md` (WidgetKit's top page): its topics are widgets, Live Activities, controls, timelines,
+  configuration and previews. Nothing hands an app or a widget the wallpaper.
+- `documentation_widgetkit_widgetrenderingmode.md` and `.../widgetrenderingmode/accented.md`: fullColor, accented
+  (two colour groups) and vibrant; a widget reads its mode from `.widgetRenderingMode`. It says how the system colours
+  the widget, never what is behind it. Used: the widget draws its piece only in fullColor (TreeInvisibleGround).
+- `creating-views-for-widgets-live-activities-and-watch-complications.md` and `widgets-and-complications-collection.md`:
+  fonts, sizes, appearances; no wallpaper.
+- With TimelineProviderContext (12-08; no place) and the PHPicker and PhotosPicker pages (12-10; the app sees only what
+  the person picks), no iOS API gives the wallpaper or the widget's place. The person names the place and their
+  screenshot is the source.
+
+The day's <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> of 12 Apple pages was reached before "Preparing widgets for additional platforms, contexts, and
+appearances" (its path from the collection page: `documentation/WidgetKit/Preparing-widgets-for-additional-contexts-and-appearances`);
+read it next, one page.
+
+## Round 3 (2026-12-13, branch builder-gaps/t6961)
+
+Built: the Builder row and sheet (T-8106), the piece's rectangle (T-8105), the frame settled from SpringBoard's tree
+in 135 earlier run logs (T-8100: 2 pt inside SpringBoard's frame), the pieces kept and drawn (T-8107), the warnings
+(T-8108), the design settings (T-8103, catalog minor 36), the docs page's "How to set it up" and its diagram (T-8110).
+Owed: T-8101 (one HomeScreenGridUITests run on a 393 x 852 Simulator: the MacBook runner can't target one), every
+Simulator seen check, T-8109's UI test with a known wallpaper, and the widget's memory with a Large piece.
 {% endraw %}
 
 </div>

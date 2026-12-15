@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-15T02:49:25.513272+00:00",
+ "at": "2026-12-15T02:50:05.334460+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[tools] T-9221 merge turn limit",
    "model": "opus",
    "started": "2026-12-15T01:44:44.265Z",
-   "seconds": 3881,
+   "seconds": 3921,
    "finished": null
   }
  ],
@@ -59,7 +59,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 453,
+  "runnable_count": 452,
   "blocked_count": 15
  },
  "meter": {
@@ -108,7 +108,7 @@
   "week_pct": 50.96,
   "usage_pct": 56.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-15T02:49:00+00:00",
+  "read_at": "2026-12-15T02:50:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -145,7 +145,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-14T21:49:00-05:00",
+  "at": "2026-12-14T21:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -295,6 +295,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "The Mac mini's swap pile is the system's file-change tracker holding memory that only restarting...",
+    "at": "2026-12-14T21:49:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Everything the company paused to get Build 21 out is running again, and the Investors were told...",
     "at": "2026-12-14T21:35:00-05:00"
    },
@@ -302,22 +307,21 @@
     "w": "Odalys",
     "t": "The tool that tidies up our request issues no longer closes one while",
     "at": "2026-12-14T21:34:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The test now proves App changes counts a change made just before or just after midnight on the...",
-    "at": "2026-12-14T21:22:00-05:00"
    }
   ],
   "count": {
-   "next": 453,
+   "next": 452,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 8,
+   "n": 9,
    "rows": [
+    [
+     "T-6007",
+     "Find why fseventsd grows..."
+    ],
     [
      "T-9400",
      "Lift the holds put in for..."
@@ -337,10 +341,6 @@
     [
      "T-8870",
      "Rewrite the letter to Apple..."
-    ],
-    [
-     "T-9260",
-     "A refused land handoff tries..."
     ]
    ]
   }
@@ -384,17 +384,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-15T02:48:01Z",
+  "at": "2026-12-15T02:49:56Z",
   "s": {
    "T-4184": [
     "mergeq",
     "1st to merge",
-    1797298201954
+    1797298196852
    ],
    "T-8712": [
     "mergeq",
     "2nd to merge",
-    1797248941954
+    1797248936852
    ],
    "T-4477": [
     "mergetest",
@@ -411,6 +411,7 @@
    "T-4184": "Idris",
    "T-8712": "Pernille",
    "T-4477": "Idris",
+   "T-6007": "Odalys",
    "T-9400": "Odalys",
    "T-6706": "Odalys",
    "T-8960": "Odalys",
@@ -422,7 +423,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-15T02:48:01Z",
+  "at": "2026-12-15T02:49:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -435,12 +436,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 488,
+    "inline": 490,
     "conflicted": null,
     "failed": null,
-    "held": 6820,
+    "held": 6822,
     "retry": null,
-    "parked": 1624
+    "parked": 1626
    },
    "cur": [],
    "ld": [
@@ -450,12 +451,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-15T02:47:25Z",
-    "ld": 1.29,
+    "at": "2026-12-15T02:49:31Z",
+    "ld": 1.41,
     "c": 8,
     "sb": 0,
     "dk": [
-     38.9,
+     38.1,
      228.3
     ],
     "ss": [
@@ -507,11 +508,11 @@
      "open": true
     }
    },
-   "at": "2026-12-15T02:49:25+00:00"
+   "at": "2026-12-15T02:50:05+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-15T02:49:25+00:00"
+   "at": "2026-12-15T02:50:05+00:00"
   }
  },
  "fw": {
@@ -1182,7 +1183,7 @@
   "mn": 58
  },
  "ck": {
-  "at": 1797302881,
+  "at": 1797302996,
   "n": 4,
   "j": [
    [
@@ -1196,9 +1197,21 @@
     2,
     0,
     1797302570
+   ],
+   [
+    "T-9438",
+    0,
+    null,
+    1797302985
+   ],
+   [
+    "T-9438",
+    0,
+    null,
+    1797302988
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1232,10 +1245,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "9:49 PM",
+  "at": "9:50 PM",
   "why": "",
-  "at_iso": "2026-12-15T02:49:00+00:00",
+  "at_iso": "2026-12-15T02:50:00+00:00",
   "started": "8:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:49 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 8:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:50 PM ET</p></section>"
  }
 }

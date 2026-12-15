@@ -40,7 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-7948 12-11: a tool that imports a __main__ tool gets a second module copy (own probe cache): alias sys.modules. Keep a check's stderr off a won claim: dispatch reads the last line of stdout+stderr. A record written before its copy (coordinator's line in no feature) is the start's own: check every documented order, not just mine.
 - T-8131 12-12: a linked copy's .git can name an entry another tree now owns; git -C there judges and touches that tree. Read the gitdir files, hash blobs, test against what refs reach (rev-list --objects --all), not what exists: an added blob gc drops. Spy on subprocess.run.
 - T-8362 12-12: rev-list --all counts every worktree's HEAD, so a copy's own detached HEAD vouches for its files; when the copy goes with them, read refs alone (for-each-ref | rev-list --stdin). The sweep posts nothing now: on-record refusal = ban row, any failure = retry row.
 - T-8383 12-12: a down-signal alarm can be a frozen record: check the record's newest row against the first-hand log (merge.jsonl) before blaming the process; a collect killed silently at a stale timeout froze flow.jsonl. Profile before speeding up (87 of 114 s in one function's git calls).
@@ -50,6 +49,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8368 12-13: releasing a fence in dispatch is half: the start check (personal_claims start_refusal) has its own floor; probe it read-only on live IDs and put the rest on the board (T-8607). Red suites under load 40+: show they read none of my files before calling them unrelated.
 - T-8360 12-14: a trial window after a usage reset measures load, not the change (0.9 -> 2.9 jobs); say so beside the verdict. Write sum rules (re-asks, crossings, callers) before summing, and verdict under each alternative if a partial was seen. Investor text: check every absolute ("no run", "same requests") against the table.
 - T-8086 12-14: a change that adds a log line can fool the old classifier ("waits to land as personal/<spare>" read as waiting): check the tool on the new lines before a before/after. Report the old method and the corrected one side by side; give idle-free shares when the denominator moved.
+- T-9141 12-14: a rule written in prose on a line ("not the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>") binds no tool; only a note a parser reads does. Widen the existing grammar (Account: main) so every road's existing check refuses it, then prove each road fails on the old parser.
+- T-8960 12-14: a re-dealt line may already be on main (two T-8960 commits, board unticked): check git log --all --grep before building; add what the packet asks that is missing (an ET-midnight case) and prove it bites by a mutation (UTC bucketing fails it).
 {% endraw %}
 
 

@@ -15,7 +15,7 @@ Maren, 2026-12-13, from 4:03 PM ET, with Pernille (Python runtime) and Idris (iO
 (an Investor, #503 c7679856959, 3:33 PM ET 12-13). It builds on the designer plan (T-8635,
 [`home-screen-designer.md`](home-screen-designer.html)), the Builder's themes (`pywidget/python/pywidget_builder/themes.json`, T-7108 and
 T-7954's [`theme-modes.md`](theme-modes.html)), the theme kits ([`themes.md`](themes.html), T-7123) and the dynamic themes planned in T-8096
-(`ops/plans/T-8096-animated-premades.md`, on `builder-gaps/integrate2`, not on main yet). This page is a plan and a
+([`ops/plans/T-8096-animated-premades.md`](../company/t-8096-animated-premades.html), on `builder-gaps/integrate2`, not on main yet). This page is a plan and a
 drawing: nothing here is built. Pernille and Idris have not read it yet; each owner's read comes before the build
 lines they own.
 
@@ -502,7 +502,7 @@ Not in these steps, named so they aren't forgotten: icon sets that take a theme'
 
 [`pywidget/docs/design/home-screen-designer.md`](home-screen-designer.html) and `home_screen_designer_svg.py`; [`theme-modes.md`](theme-modes.html); [`themes.md`](themes.html);
 `pywidget/python/pywidget_builder/themes.json` and `compiler.py` (`theme_values`, `themed`, `look`);
-`pywidget/docs/design/themes-pro/themes.json`; `ops/plans/T-8096-animated-premades.md` on `builder-gaps/integrate2`;
+`pywidget/docs/design/themes-pro/themes.json`; [`ops/plans/T-8096-animated-premades.md`](../company/t-8096-animated-premades.html) on `builder-gaps/integrate2`;
 `pywidget/ios/Shared/Premades.swift` (`TreeTheme`) and `TreePaint.swift`; `pywidget/widgets/premade/_premade.py`;
 `documents/app/theme.md`, `widget-parameter.md`, `project-manifest.md`, `gallery-get.md`;
 [`pywidget/docs/decisions/ADR-006-marketplace-staging.md`](adr-006-marketplace-staging.html); [`ops/plans/pywidget/plan.md`](pywidget-plan.html) (#274, #275, #293);

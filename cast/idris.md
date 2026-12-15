@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-7973 12-14: chess shots run never started (exit 75, mini 0-34% idle 6:40-8:24 AM). Cmd ready: --here, FCC3968B, -resultBundlePath in scratch T-7973-idris, -only-testing ChessDesignUITests + WidgetKitCheckTests/testZChess...; doc line now 2506.
+- T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 {% endraw %}
 
 

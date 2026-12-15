@@ -275,6 +275,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 | App Shortcuts | App/Intents/RunScriptIntents.swift:205-217 (AppShortcutsProvider: Run Script, Run Script with Input, Refresh Widgets) | Apple may extract anonymized phrases and titles (Apple's AppShortcutsProvider page, policy-draft held row) | s0a item 4 (Apple's own collection): no label change. Policy finding F2 |
 | Links out | Shared/TreeView.swift:163 (a widget's Link opens its URL); App/Store/ProPaywallView.swift:451 (legal links); the one hard-coded host in our Swift is www.apple.com | The open web, by the person's tap | Condition 7 |
 | Bench log | App/Bench.swift:6, :78-81 (bench.jsonl in the App Group, only under the -bench launch argument) | No | s0a item 2 |
+| Game Center (T-7993, T-7998) | App/Device/GameCenterCall.swift (GKTurnBasedMatch, GKLeaderboard; the app only); Shared/GameCenterShared.swift (`gamecenter.json` in the App Group: one signed-in flag, no name or id); widgets/premade/wordduel.py `_post` | Moves and scores go to Apple's Game Center under the person's own Game Center player, only when they tap Play online. **Word duel keeps the top 3 friends' Game Center display names and scores of today's board in the widget's shared state (App Group)**; they stay on the device | Apple's Game Center is Apple's service, signed in by the person; the label's answer for data we collect is unchanged. Owed: a line in the privacy policy draft naming Game Center |
 
 </div>
 

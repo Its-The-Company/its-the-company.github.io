@@ -974,6 +974,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-15 3:54 PM ET** ((private)): Build general, configurable Builder layers from which a person can make any widget (a game board among them) instead of one-purpose layers per premade; work already designed (the Board block) stays. A plan comes first: how to build it, the features needed and the gaps. Niche premade-specific additions not yet started wait for the plan.
 - **2026-12-15 4:07 PM ET** ((private)): Adds to the 3:54 PM ruling: niche features built from the small building blocks (a game board, for example) go in a new layer type, Components; 1.0 ships a small set of ready-made Components. The Layers list keeps only the essential, most-used pieces (text, shapes, images, buttons and the like), each justified by common use or ease for a new designer; existing niche layers may move to Components. First: a report itemizing the smallest building blocks every conceivable feature needs and what each builds, existing layers included.
 - **2026-12-15 4:22 PM ET** ((private)): The plan may be creative in how it builds this. If features like Game Center need ready-made functions or connectors (separate from Layers) to be intuitive, the plan proposes them and says how they fit with the functions a person sets up in the Code tab.
+- **2026-12-15 5:08 PM ET** ((private)): T-7808 covers the iPhone only for now (the iPad set waits); its iPhone 17e run goes as soon as possible, unless something still has to be added to build the outstanding mockup features first.
+- **2026-12-15 5:10 PM ET** ((private)): Pause editing Pages in the Builder and every other Pages request; widgets come first.
 {% endraw %}
 
 </div>

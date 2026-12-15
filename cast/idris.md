@@ -33,7 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8943 12-14 settled onto main 8a42a0ada2 (after T-4477): branch T-8943-settled head 6b590a5fed. Settle changed substance: reloadDrawnKinds(forWidget:) also reloads Controls (main's T-7148), so Pernille re-review owed. TreeActionButton merge mechanical (one parse + main's ruleV). Units J-20261214-2248-land-chk-a5ab71-2-1876a4 374/0; host --both 9810/0. After figure still NOT measured. Its old "<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>" jobs had no lane compiled in. Queue: edit nothing in the tree until "queued J-".
 - T-9254 12-14: 6099a92159 (copy T-9254-idris/wt; fixes Pernille M1 timer after exec, L1 legacy run.json moves) host --both ok, units J-20261214-1801-land-chk-a5ab71-5-119470 12/0 (narrowed to BuilderFunctionScreenTests). Needs re-review + land. Limit: a Button fn naming settings/kept/apps runs as data fn. xc_run works with absolute path, no cd.
 - T-9119 12-14 settled onto main 8a42a0ada2: T-9119-settled head 7e3da55422 (its T-8943 commits = identical trees to T-8943-settled; same Controls re-review owed; units J-20261214-2256-land-chk-a5ab71-2-44f562 401/0, host --both 9810/0); After row unmeasured (runner 1800 s limit x2). Checkers/Chess not tapped; step 3 not built (init 25-60 ms only).
 - T-8658 404890e6 (copy T-8658-idris/wt) units+designer UI green 100/0 (J-20261214-0953-land-chk-a5ab71-5-32aa9c). Owed: seen PNGs light/dark (--here refused, load 20; use -resultBundlePath, export attachments t8658-*), review, land. Background offers Its own only; chip-drop on page chips not built; HomeScreenRow/ProjectBrowser/LayoutEditorDebug touched for Open.
@@ -48,8 +47,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7641 01ade61d60 green 2/0; re-review + land.
 - T-8636 12-14: settled on main 8a42a0ada2, tip a78bd2fa1a (copy T-8636-idris/wt; one conflict, list union). Units J-20261214-2240-land-chk-a5ab71-5-48deb3 5301/0, host --both 9812/0. Landcheck red only on time (widgets+dsl TIMEOUT 600 s at load 24/8 cores, no rerun reached): rerun at low load, then land. xc_run -project PyWidget.xcodeproj (runs in pywidget/ios).
 
+- T-9428 12-15 (copy T-9428-idris/wt): Pernille's M1+Lows fixed, f9eafbdddf b94fd3ccff. Units J-20261215-0038-land-chk-a5ab71-6-498e6e 44/0; UI J-...0050-...43aeb2 7/9 (largest-size floor 2 red, measured 1 row) then J-...0109-...35cd4a green at floor 1. Owed: Pernille re-review, Maren on 1 row at AX5, seen PNGs, Page tap via askPro unchanged.
+
 ## Lessons
-- T-7973 12-14: chess shots run never started (exit 75, mini 0-34% idle 6:40-8:24 AM). Cmd ready: --here, FCC3968B, -resultBundlePath in scratch T-7973-idris, -only-testing ChessDesignUITests + WidgetKitCheckTests/testZChess...; doc line now 2506.
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 {% endraw %}
 

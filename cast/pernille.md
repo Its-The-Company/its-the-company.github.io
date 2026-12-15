@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8088 review 12-13 (Idris, burst parser): PASS notes, record 15c9b5cc3d. Lesson: run a log parser on the real log; a "rested" frame needs a <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> time.
 - T-9423 review 12-14 (f39ce87816, Idris, corner reach 8->20): PASS, record cb69a09610. Open: Builder's handleReach still 8 (same short target?). Lesson: find the pre-fix failing run in ops/metrics/land_xc.jsonl.
 - T-9438 review 12-14 (eb5a6a547f, Idris, dark widgets grey): PASS, record 75754998fa. Lesson: for a theme switch, grep every paint call for a theme-less default before trusting the one switch.
+- T-9606 12-15 (192b1b9c05): Word duel design test pinned DAY but DesignView execs a fresh wordduel.py (TODAY None = real date); miss now from today's+tomorrow's word. Lesson: a pinned module attr doesn't reach a re-exec'd copy; fake datetime.date.today to sweep dates.
 - T-9254 review 12-14 (36c701007e, Idris, Run data inputs by name): FINDINGS M1 timer now includes the file's exec, but a tap's run_handler timer starts after _go ran the file (runner.py:1669 then finish/emit), so a slow-loading file fails Run, not a tap; test/doc pin it wrongly. Lesson: even my own card's premise gets checked against run_handler.
 {% endraw %}
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T17:15:51.564253+00:00",
+ "at": "2026-12-16T17:18:34.506253+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9989 combine Build 22 redesigns",
    "model": "opus",
    "started": "2026-12-16T14:36:34.684Z",
-   "seconds": 9556,
+   "seconds": 9719,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-10009 Day phases design",
    "model": "opus",
    "started": "2026-12-16T16:26:03.113Z",
-   "seconds": 2988,
+   "seconds": 3151,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-10021 Altitude and location delete",
    "model": "opus",
    "started": "2026-12-16T16:36:18.765Z",
-   "seconds": 2372,
+   "seconds": 2535,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-10011 Habits and Shortcuts",
    "model": "opus",
    "started": "2026-12-16T16:40:00.368Z",
-   "seconds": 2151,
+   "seconds": 2314,
    "finished": null
   }
  ],
@@ -93,20 +93,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 34.0,
-   "resets_at": "2026-12-16T21:00:00.259007+00:00",
+   "pct": 36.0,
+   "resets_at": "2026-12-16T16:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T12:11:04.824714-05:00",
-   "source": "usage",
-   "left": 66.0,
+   "read_at": "2026-12-16T12:18:06.311444-05:00",
+   "source": "live",
+   "left": 64.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 92.0,
-   "resets_at": "2026-12-20T07:00:00.259026+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T12:11:04.824714-05:00",
-   "source": "usage",
+   "read_at": "2026-12-16T12:18:06.311444-05:00",
+   "source": "live",
    "left": 8.0,
    "left_words": "of your weekly allowance left"
   },
@@ -117,7 +117,7 @@
    "read_at": "2026-12-16T12:11:04.824714-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T12:11:04.824714-05:00"
+  "read_at": "2026-12-16T12:18:06.311444-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -137,7 +137,7 @@
   "week_pct": 48.56,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T17:15:00+00:00",
+  "read_at": "2026-12-16T17:19:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -167,14 +167,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T12:13:00-05:00",
+   "at": "2026-12-16T12:18:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T12:15:00-05:00",
+  "at": "2026-12-16T12:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -415,23 +415,30 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T17:15:32Z",
+  "at": "2026-12-16T17:18:34Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248912563
+    1797248914506
+   ],
+   "T-10021": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file"
+   "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-10021": "Keep Altitude's heights and delete them with Location"
   },
   "wk": {
-   "T-8712": "Pernille"
+   "T-8712": "Pernille",
+   "T-10021": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-16T17:15:32Z",
+  "at": "2026-12-16T17:18:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -444,12 +451,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3207,
+    "inline": 3210,
     "conflicted": null,
     "failed": null,
-    "held": 8313,
+    "held": 8316,
     "retry": null,
-    "parked": 2546
+    "parked": 2549
    },
    "cur": [],
    "ld": [
@@ -459,8 +466,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T17:15:07Z",
-    "ld": 1.38,
+    "at": "2026-12-16T17:18:35Z",
+    "ld": 1.14,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -476,17 +483,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T17:11:21Z",
-    "ld": 15.84,
+    "at": "2026-12-16T17:16:44Z",
+    "ld": 8.03,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     377.0,
+     379.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -517,15 +523,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T17:15:51+00:00"
+   "at": "2026-12-16T17:18:34+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T17:15:40+00:00"
+   "at": "2026-12-16T17:18:34+00:00"
   }
  },
  "fw": {
-  "at": 1797441327,
+  "at": 1797441447,
   "s": [
    [
     "main",
@@ -994,7 +1000,7 @@
     1797431695,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1053,7 +1059,7 @@
     1797438364,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1168,26 +1174,26 @@
   "x": [
    "held",
    "T-8853",
-   3793,
+   3795,
    30
   ],
   "mn": 17
  },
  "ck": {
-  "at": 1797441332,
+  "at": 1797441514,
   "n": 4,
   "j": [
-   [
-    "T-10008",
-    2,
-    3,
-    1797440188
-   ],
    [
     "T-10021",
     2,
     0,
     1797441081
+   ],
+   [
+    "T-10009",
+    2,
+    1,
+    1797441404
    ]
   ],
   "wn": 0
@@ -1223,10 +1229,10 @@
   "main": 4,
   "lanes": 0,
   "total": 4,
-  "at": "12:15 PM",
+  "at": "12:19 PM",
   "why": "",
-  "at_iso": "2026-12-16T17:15:00+00:00",
+  "at_iso": "2026-12-16T17:19:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:15 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:19 PM ET</p></section>"
  }
 }

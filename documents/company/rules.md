@@ -993,6 +993,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 6:57 AM ET** ((private)): Diagnose why the merge's two MacBook test jobs sent at 4:08 AM ET 12-16 never returned. Standing: identify issues with the company's processes and diagnose slowdowns proactively, as they happen, rather than only noting them; an Investor need not ask first.
 - **2026-12-16 7:06 AM ET** ((private)): Publish exactly what Edit with AI sends the model (its instructions, the widget library guide, the coding rules, the Builder rules) as a key document on the website. Standing rule: any change to those texts updates that website document in the same change, held by a test so they cannot drift. To be perfected before launch.
 - **2026-12-16 7:36 AM ET** ((private)): Card #552 answered A: premade redesigns go on and the Layers gaps are built alongside them, with visible progress on closing the gaps as work goes on. The company may pivot to a gap first when it proves more instrumental and would otherwise mean a lot of rework in the premades.
+- **2026-12-16 7:54 AM ET** ((private)): Building a whole widget with AI stays a key feature; Layers must not make it slower or less convenient. The Builder and Layers are for small adjustments to AI-made widgets, and for building fully by hand when a person chooses. Build time with Edit with AI is a key consideration in every Builder design decision; make Edit with AI think natively in Layers and Components so building in Layers is as fast as in Python.
 {% endraw %}
 
 </div>

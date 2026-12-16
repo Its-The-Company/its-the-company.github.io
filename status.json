@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T09:16:36.503113+00:00",
+ "at": "2026-12-16T09:19:38.701022+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,28 @@
    "task": "[build] T-4185 launcher phone test",
    "model": "",
    "started": "2026-12-16T07:09:28.073Z",
-   "seconds": 7628,
+   "seconds": 7810,
    "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-4477 doc commit",
+   "model": "",
+   "started": "2026-12-16T09:17:16.599Z",
+   "seconds": null,
+   "finished": "2026-12-16T09:18:04.948000+00:00"
   },
   {
    "name": "pernille",
    "task": "[design] T-4477 doc fixes before merge",
    "model": "",
    "started": "2026-12-16T09:16:01.621Z",
-   "seconds": 34,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-16T09:17:06.801000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-4477 T-9955 T-9959",
@@ -51,28 +59,12 @@
    "started": "2026-12-16T09:10:03.403Z",
    "seconds": null,
    "finished": "2026-12-16T09:12:11.697000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-4477 game wait wire, refresh",
-   "model": "",
-   "started": "2026-12-16T07:12:34.718Z",
-   "seconds": null,
-   "finished": "2026-12-16T09:09:41.323000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-9961",
-   "model": "",
-   "started": "2026-12-16T09:00:46.939Z",
-   "seconds": null,
-   "finished": "2026-12-16T09:03:39.585000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 475,
+  "runnable_count": 476,
   "blocked_count": 17
  },
  "meter": {
@@ -121,7 +113,7 @@
   "week_pct": 46.56,
   "usage_pct": 36.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T09:16:00+00:00",
+  "read_at": "2026-12-16T09:19:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -151,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T04:13:00-05:00",
+   "at": "2026-12-16T04:17:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T04:16:00-05:00",
+  "at": "2026-12-16T04:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -183,14 +175,6 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[design] T-4477 doc fixes before merge",
-   "model": null,
-   "since": "2026-12-16T09:16:01.621Z",
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
@@ -202,6 +186,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -232,14 +224,6 @@
     "at": "2026-12-16T07:09:28.073Z",
     "o": "i",
     "task": "T-4185"
-   },
-   {
-    "w": "Pernille",
-    "k": "design",
-    "t": "People build a widget from blocks without code",
-    "at": "2026-12-16T09:16:01.621Z",
-    "o": "c",
-    "task": "T-4477"
    }
   ],
   "src": "plan",
@@ -330,7 +314,7 @@
    }
   ],
   "count": {
-   "next": 475,
+   "next": 476,
    "wait": 1,
    "blocked": 16,
    "you": 10
@@ -404,12 +388,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T09:15:49Z",
+  "at": "2026-12-16T09:18:09Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248929674
+    1797248889386
    ]
   },
   "nm": {
@@ -428,7 +412,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T09:15:49Z",
+  "at": "2026-12-16T09:18:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -441,12 +425,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2727,
+    "inline": 2730,
     "conflicted": null,
     "failed": null,
-    "held": 7833,
+    "held": 7835,
     "retry": null,
-    "parked": 2066
+    "parked": 2069
    },
    "cur": [],
    "ld": [
@@ -456,12 +440,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T09:15:43Z",
-    "ld": 1.24,
+    "at": "2026-12-16T09:17:25Z",
+    "ld": 1.04,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.7,
+     40.8,
      228.3
     ],
     "ss": [
@@ -515,15 +499,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T09:16:36+00:00"
+   "at": "2026-12-16T09:19:38+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-16T09:15:49+00:00"
+   "at": "2026-12-16T09:18:09+00:00"
   }
  },
  "fw": {
-  "at": 1797412590,
+  "at": 1797412764,
   "s": [
    [
     "main",
@@ -942,20 +926,20 @@
    [
     "main",
     "T-4477/Pernille",
-    "building",
-    1797412563,
+    "waiting",
+    1797412697,
     [
      [
       "T-9955",
-      1,
-      1797412563,
+      3,
+      1797412697,
       1,
       0
      ],
      [
       "T-9959",
-      1,
-      1797412563,
+      3,
+      1797412697,
       1,
       0
      ]
@@ -1000,7 +984,7 @@
   ],
   "mh": [
    1,
-   1797412563,
+   1797412693,
    0
   ],
   "pr": 1,
@@ -1051,14 +1035,6 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866"
-    ],
-    0,
-    ""
    ]
   ],
   "t": [
@@ -1088,6 +1064,10 @@
     [
      "?",
      1797412047
+    ],
+    [
+     "T-9955",
+     1797412697
     ]
    ],
    null
@@ -1177,12 +1157,12 @@
   "x": [
    "held",
    "T-8853",
-   3314,
-   26
+   3317,
+   27
   ]
  },
  "ck": {
-  "at": 1797412549,
+  "at": 1797412689,
   "n": 4,
   "j": [
    [
@@ -1224,13 +1204,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "4:16 AM",
+  "total": 1,
+  "at": "4:19 AM",
   "why": "",
-  "at_iso": "2026-12-16T09:16:00+00:00",
+  "at_iso": "2026-12-16T09:19:00+00:00",
   "started": "1:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:16 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 1:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:19 AM ET</p></section>"
  }
 }

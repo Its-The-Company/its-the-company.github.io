@@ -998,6 +998,10 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 8:57 AM ET** ((private)): Card #550 approved (option A): the company runs merge.sh review again to record Pernille's passed re-review of T-8248 (settle2, 6609838137), then merges it.
 - **2026-12-16 9:26 AM ET** ((private)): Everything Build 22 needs (premade redesigns, the blocks and fixes they wait on, the held-list step, the build itself) goes ahead of all other work in every session; Build 22 changes merge first and in as few merge runs as can be.
 - **2026-12-16 10:27 AM ET** ((private)): A study widget may be offered in the Gallery once it is done (real data function, preview sample, any service terms met, its Builder design held by test); until then it stays off the Gallery shelf and first-open pass.
+- **2026-12-16 12:03 PM ET** ((private)): Nothing is called or treated as a Pro feature from now on: everything stays in the free app until the Investors decide what Pro holds, closer to launch. Layers' animation (the Flipbook / Animation block) is supported for everyone, so premade designs use it where the premade animates (Dice's tumble, Patterns' motion).
+- **2026-12-16 12:30 PM ET** ((private)): When the main account's own seven-day meter (ops/live_meter.json reading.seven_day.pct, not a cost estimate) reaches 98%, Build 22 goes to internal TestFlight from main as it stands, whatever is unfinished, and all other work pauses while it is pushed.
+- **2026-12-16 12:30 PM ET** ((private)): As an account nears its weekly limit, work in hand is wrapped up: partial work committed in its copy with what is left named, merges recorded, and the hand-off listing each piece so it resumes at once when usage returns (Saturday morning for this week).
+- **2026-12-16 12:40 PM ET** ((private)): No tool change: a work session's cap is already set from the meter's fresh weekly percent at its start (T-5869); see the Operator's correction c7780077434.
 {% endraw %}
 
 </div>

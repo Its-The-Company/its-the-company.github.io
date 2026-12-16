@@ -51,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
 - T-10014 12-16 (copy T-10014-idris/wt, tip 9094b7e355 = Maren's review fixes on 0305821d47+b0c7cafafa, base 66ac4e8bea): Components a section of Layers; tabs Layers|Connect. Units BuilderAddConnectTests 17/0 at 9094b7e3. Owed: UI rerun after heading ids, re-review, land, seen PNG, Maren words.
 
+- T-10028 12-16 (copy T-10028-idris/wt, partial f0c27131ff on Ines's 72c1608b6f): only the catalog.py Low done. Next steps 1-5 in that commit's body (BuilderDocument drops by_size; Swift reader; 19 cases in scratch scripts/add_cases.py; Low 1 tap; then held).
+
 ## Lessons
 - xc_run --local snapshots the tree (untracked too) when the job gets a slot, not when asked: keep code still until "queued J-"; --out files go outside the copy. Clone <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>: 2 checks.
 {% endraw %}

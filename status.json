@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T18:29:15.523788+00:00",
+ "at": "2026-12-16T18:32:20.018661+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10008 offer the 8 redesigns",
    "model": "opus",
    "started": "2026-12-16T18:10:01.774Z",
-   "seconds": 1153,
+   "seconds": 1338,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 49.62,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T18:29:00+00:00",
+  "read_at": "2026-12-16T18:32:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -143,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T13:25:00-05:00",
+   "at": "2026-12-16T13:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T13:29:00-05:00",
+  "at": "2026-12-16T13:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -369,24 +369,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T18:29:15Z",
+  "at": "2026-12-16T18:32:00Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248895523
+    1797248940479
+   ],
+   "T-10008": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file"
+   "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-10008": "Offer every redesigned premade in every build"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-10008": "Maren",
    "T-10014": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-16T18:29:15Z",
+  "at": "2026-12-16T18:32:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -399,12 +406,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3281,
+    "inline": 3283,
     "conflicted": null,
     "failed": null,
-    "held": 8386,
+    "held": 8389,
     "retry": null,
-    "parked": 2620
+    "parked": 2622
    },
    "cur": [],
    "ld": [
@@ -414,8 +421,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T18:28:51Z",
-    "ld": 0.85,
+    "at": "2026-12-16T18:32:01Z",
+    "ld": 0.79,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -431,17 +438,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T18:23:11Z",
-    "ld": 18.74,
+    "at": "2026-12-16T18:31:52Z",
+    "ld": 4.7,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     377.4,
+     379.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -472,15 +478,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T18:29:15+00:00"
+   "at": "2026-12-16T18:32:20+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T18:29:04+00:00"
+   "at": "2026-12-16T18:32:20+00:00"
   }
  },
  "fw": {
-  "at": 1797445708,
+  "at": 1797445845,
   "s": [
    [
     "main",
@@ -1114,13 +1120,13 @@
   "x": [
    "held",
    "T-8853",
-   3866,
+   3868,
    33
   ],
   "mn": 18
  },
  "ck": {
-  "at": 1797445755,
+  "at": 1797445920,
   "n": 4,
   "j": [
    [
@@ -1128,9 +1134,21 @@
     2,
     2,
     1797445391
+   ],
+   [
+    "T-9958",
+    0,
+    null,
+    1797445882
+   ],
+   [
+    "T-9958",
+    0,
+    null,
+    1797445885
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1164,10 +1182,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "1:29 PM",
+  "at": "1:32 PM",
   "why": "",
-  "at_iso": "2026-12-16T18:29:00+00:00",
+  "at_iso": "2026-12-16T18:32:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:32 PM ET</p></section>"
  }
 }

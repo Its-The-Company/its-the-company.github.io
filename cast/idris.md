@@ -34,7 +34,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
 - T-8025 (copy T-8025-idris/wt, da3f955bd9): dice seed + UITests built clean. Owed: 17e run, frames to documents/app/builder-dice-seen/, Status line, review.
-- T-9838, T-9839: landed on main (STALE_SINCE 39, CHART_FORM_SINCE 40). Still owed: Chart editor controls (BuilderChartSection); stale_minutes in community.
+- T-9933 12-16 (copy T-9933-idris/wt, 890c9fbbb5 on cherry-pick 31ddae9225 of a15b468b9a): List axis grid = Board node (blocks/_grid.py, minor 41), host green. Owed: Swift run (BuilderGridTests, J-20261216-0746), review, seen 17e, Board Component as grid (my doc edit was refused: stopped), function_online control, test_premade_board_cells red on main (Claims premade moved).
+- T-9838, T-9839: landed on main. Still owed: Chart editor controls; stale_minutes in community.
 - T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
 
 - T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.

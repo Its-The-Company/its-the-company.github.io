@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T15:07:15.607967+00:00",
+ "at": "2026-12-16T15:10:17.783282+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9989 combine Build 22 redesigns",
    "model": "opus",
    "started": "2026-12-16T14:36:34.684Z",
-   "seconds": 1840,
+   "seconds": 2023,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9988 Dice and Patterns",
    "model": "opus",
    "started": "2026-12-16T14:36:57.585Z",
-   "seconds": 1818,
+   "seconds": 2000,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-9958 kept history designs",
    "model": "opus",
    "started": "2026-12-16T14:37:09.837Z",
-   "seconds": 1805,
+   "seconds": 1987,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-8301 weather terms and redesign",
    "model": "opus",
    "started": "2026-12-16T14:37:21.035Z",
-   "seconds": 1794,
+   "seconds": 1976,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[build] T-10014 Components under Layers",
    "model": "opus",
    "started": "2026-12-16T15:01:09.474Z",
-   "seconds": 366,
+   "seconds": 548,
    "finished": null
   },
   {
@@ -62,11 +62,19 @@
    "task": "[build] T-9863 fix shelf test red",
    "model": "opus",
    "started": "2026-12-16T15:02:56.917Z",
-   "seconds": 258,
+   "seconds": 440,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-9887 settle onto today's main",
+   "model": "opus",
+   "started": "2026-12-16T15:07:34.927Z",
+   "seconds": 162,
    "finished": null
   }
  ],
- "who": "Maren, Ines, Pernille x3, Idris",
+ "who": "Maren, Ines, Pernille x3, Idris x2",
  "recent": [
   {
    "name": "pernille",
@@ -94,19 +102,19 @@
  "meter": {
   "five_hour": {
    "pct": 29.0,
-   "resets_at": "2026-12-16T16:00:00.311819+00:00",
+   "resets_at": "2026-12-16T11:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T10:04:51.090589-05:00",
-   "source": "usage",
+   "read_at": "2026-12-16T10:07:46.058826-05:00",
+   "source": "live",
    "left": 71.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 85.0,
-   "resets_at": "2026-12-20T07:00:00.311844+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T10:04:51.090589-05:00",
-   "source": "usage",
+   "read_at": "2026-12-16T10:07:46.058826-05:00",
+   "source": "live",
    "left": 15.0,
    "left_words": "of your weekly allowance left"
   },
@@ -117,7 +125,7 @@
    "read_at": "2026-12-16T10:04:51.090589-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T10:04:51.090589-05:00"
+  "read_at": "2026-12-16T10:07:46.058826-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -137,7 +145,7 @@
   "week_pct": 44.87,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T15:07:00+00:00",
+  "read_at": "2026-12-16T15:11:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -174,7 +182,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T10:07:00-05:00",
+  "at": "2026-12-16T10:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -294,6 +302,15 @@
     "at": "2026-12-16T15:02:56.917Z",
     "o": "c",
     "task": "T-9863"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give each widget size its own tap address",
+    "m": "opus",
+    "at": "2026-12-16T15:07:34.927Z",
+    "o": "c",
+    "task": "T-9887"
    }
   ],
   "src": "plan",
@@ -433,14 +450,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T15:07:05Z",
+  "at": "2026-12-16T15:10:17Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248945344
+    1797248897783
    ],
-   "T-9958": [
+   "T-10008": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -453,17 +470,17 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9958": "Pass a premade's kept history to its design",
+   "T-10008": "Offer every redesigned premade in every build",
    "T-10014": "Put Components under Layers in the Add menu"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-9958": "Pernille",
+   "T-10008": "Maren",
    "T-10014": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-16T15:07:05Z",
+  "at": "2026-12-16T15:10:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -476,12 +493,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3078,
+    "inline": 3082,
     "conflicted": null,
     "failed": null,
-    "held": 8184,
+    "held": 8187,
     "retry": null,
-    "parked": 2418
+    "parked": 2421
    },
    "cur": [],
    "ld": [
@@ -491,12 +508,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T15:06:36Z",
-    "ld": 1.92,
+    "at": "2026-12-16T15:10:24Z",
+    "ld": 2.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     42.7,
+     41.5,
      228.3
     ],
     "ss": [
@@ -508,17 +525,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T15:01:14Z",
-    "ld": 8.26,
+    "at": "2026-12-16T15:09:51Z",
+    "ld": 5.97,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     379.1,
+     380.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -549,15 +565,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T15:07:15+00:00"
+   "at": "2026-12-16T15:10:17+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T15:07:05+00:00"
+   "at": "2026-12-16T15:10:17+00:00"
   }
  },
  "fw": {
-  "at": 1797433629,
+  "at": 1797433753,
   "s": [
    [
     "main",
@@ -898,8 +914,8 @@
    [
     "main",
     "T-9887",
-    "review",
-    1797433244,
+    "building",
+    1797433643,
     [],
     0,
     0
@@ -1173,7 +1189,7 @@
   ],
   "mh": [
    1,
-   1797433362,
+   1797433643,
    0
   ],
   "pr": 1,
@@ -1196,11 +1212,6 @@
   ],
   "m": [
    [
-    "T-7755",
-    1797408737,
-    389
-   ],
-   [
     "T-7732",
     1797408739,
     2040
@@ -1219,29 +1230,29 @@
   "x": [
    "held",
    "T-8853",
-   3664,
+   3666,
    27
   ],
   "mn": 17
  },
  "ck": {
-  "at": 1797433625,
+  "at": 1797433817,
   "n": 4,
   "j": [
    [
-    "T-9958",
+    "T-10008",
     2,
-    2,
-    1797432357
+    0,
+    1797433639
    ],
    [
-    "T-10008",
-    0,
-    null,
-    1797433622
+    "T-9863",
+    2,
+    1,
+    1797433791
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1270,13 +1281,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 0,
-  "total": 6,
-  "at": "10:07 AM",
+  "total": 7,
+  "at": "10:11 AM",
   "why": "",
-  "at_iso": "2026-12-16T15:07:00+00:00",
+  "at_iso": "2026-12-16T15:11:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:11 AM ET</p></section>"
  }
 }

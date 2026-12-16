@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T08:31:26.568538+00:00",
+ "at": "2026-12-16T08:34:27.569170+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,18 +19,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-7406 tap wait fixes",
-   "model": "",
-   "started": "2026-12-16T06:39:58.983Z",
-   "seconds": 6687,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-4185 launcher phone test",
    "model": "",
    "started": "2026-12-16T07:09:28.073Z",
-   "seconds": 4918,
+   "seconds": 5099,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-4477 game wait wire, refresh",
    "model": "",
    "started": "2026-12-16T07:12:34.718Z",
-   "seconds": 4731,
+   "seconds": 4912,
    "finished": null
   },
   {
@@ -46,12 +38,20 @@
    "task": "[build] T-9961 chart controls tidy",
    "model": "",
    "started": "2026-12-16T07:50:19.561Z",
-   "seconds": 2467,
+   "seconds": 2648,
    "finished": null
   }
  ],
- "who": "Idris x3, Pernille",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-7406 tap wait fixes",
+   "model": "",
+   "started": "2026-12-16T06:39:58.983Z",
+   "seconds": null,
+   "finished": "2026-12-16T08:32:28.694000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-8129",
@@ -75,14 +75,6 @@
    "started": "2026-12-16T07:30:54.663Z",
    "seconds": null,
    "finished": "2026-12-16T07:34:15.035000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-9892 doc settle again",
-   "model": "",
-   "started": "2026-12-16T07:26:53.801Z",
-   "seconds": null,
-   "finished": "2026-12-16T07:30:41.190000+00:00"
   }
  ],
  "queue": {
@@ -137,7 +129,7 @@
   "week_pct": 45.98,
   "usage_pct": 36.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T08:31:00+00:00",
+  "read_at": "2026-12-16T08:34:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -167,14 +159,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T03:26:00-05:00",
+   "at": "2026-12-16T03:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T03:31:00-05:00",
+  "at": "2026-12-16T03:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -193,9 +185,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-7406 tap wait fixes",
+   "task": "[build] T-4185 launcher phone test",
    "model": null,
-   "since": "2026-12-16T06:39:58.983Z",
+   "since": "2026-12-16T07:09:28.073Z",
    "next": []
   },
   {
@@ -241,14 +233,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Shorten the wait after a widget tap on iOS 27",
-    "at": "2026-12-16T06:39:58.983Z",
-    "o": "c",
-    "task": "T-7406"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -436,12 +420,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T08:30:33Z",
+  "at": "2026-12-16T08:34:13Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248913130
+    1797248893933
    ]
   },
   "nm": {
@@ -460,7 +444,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T08:30:33Z",
+  "at": "2026-12-16T08:34:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -473,12 +457,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2682,
+    "inline": 2686,
     "conflicted": null,
     "failed": null,
-    "held": 7788,
+    "held": 7791,
     "retry": null,
-    "parked": 2021
+    "parked": 2025
    },
    "cur": [],
    "ld": [
@@ -488,8 +472,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T08:30:33Z",
-    "ld": 1.36,
+    "at": "2026-12-16T08:33:50Z",
+    "ld": 0.99,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -547,15 +531,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T08:31:26+00:00"
+   "at": "2026-12-16T08:34:27+00:00"
   },
   "bl": {
    "n": 17,
-   "at": "2026-12-16T08:30:33+00:00"
+   "at": "2026-12-16T08:34:21+00:00"
   }
  },
  "fw": {
-  "at": 1797409766,
+  "at": 1797410007,
   "s": [
    [
     "main",
@@ -965,8 +949,8 @@
    [
     "main",
     "T-7406",
-    "building",
-    1797403140,
+    "held",
+    1797409962,
     [],
     0,
     0
@@ -1039,7 +1023,7 @@
   ],
   "mh": [
    1,
-   1797408750,
+   1797409962,
    0
   ],
   "pr": 1,
@@ -1208,12 +1192,12 @@
   "x": [
    "held",
    "T-8853",
-   3267,
-   25
+   3271,
+   26
   ]
  },
  "ck": {
-  "at": 1797409833,
+  "at": 1797410053,
   "n": 4,
   "j": [
    [
@@ -1261,13 +1245,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 0,
-  "total": 4,
-  "at": "3:31 AM",
+  "total": 3,
+  "at": "3:34 AM",
   "why": "",
-  "at_iso": "2026-12-16T08:31:00+00:00",
+  "at_iso": "2026-12-16T08:34:00+00:00",
   "started": "1:25 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:25 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 3:34 AM ET</p></section>"
  }
 }

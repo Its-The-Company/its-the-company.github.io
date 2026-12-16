@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T17:35:08.961442+00:00",
+ "at": "2026-12-16T17:38:56.562575+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,24 +18,32 @@
  },
  "workers": [
   {
-   "name": "maren",
-   "task": "[build] T-9989 combine Build 22 redesigns",
+   "name": "idris",
+   "task": "[review] T-9989 joined redesign change",
    "model": "opus",
-   "started": "2026-12-16T14:36:34.684Z",
-   "seconds": 10714,
+   "started": "2026-12-16T17:37:29.538Z",
+   "seconds": 87,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-10009 Day phases",
    "model": "opus",
    "started": "2026-12-16T17:34:40.381Z",
-   "seconds": 28,
-   "finished": null
-  }
- ],
- "who": "Maren, Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-16T17:38:08.773000+00:00"
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-9989 combine Build 22 redesigns",
+   "model": "opus",
+   "started": "2026-12-16T14:36:34.684Z",
+   "seconds": null,
+   "finished": "2026-12-16T17:36:51.289000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-10021 Altitude and location delete",
@@ -51,47 +59,31 @@
    "started": "2026-12-16T16:26:03.113Z",
    "seconds": null,
    "finished": "2026-12-16T17:33:24.707000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-10030 build number bump",
-   "model": "opus",
-   "started": "2026-12-16T17:32:56.275Z",
-   "seconds": null,
-   "finished": "2026-12-16T17:33:23.824000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10028 reader reads tap per size",
-   "model": "opus",
-   "started": "2026-12-16T17:27:10.766Z",
-   "seconds": null,
-   "finished": "2026-12-16T17:32:45.437000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 498,
+  "runnable_count": 499,
   "blocked_count": 15
  },
  "meter": {
   "five_hour": {
-   "pct": 43.0,
+   "pct": 45.0,
    "resets_at": "2026-12-16T16:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T12:33:48.985646-05:00",
+   "read_at": "2026-12-16T12:38:51.212765-05:00",
    "source": "live",
-   "left": 57.0,
+   "left": 55.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 92.0,
+   "pct": 93.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T12:33:48.985646-05:00",
+   "read_at": "2026-12-16T12:38:51.212765-05:00",
    "source": "live",
-   "left": 8.0,
+   "left": 7.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -101,7 +93,7 @@
    "read_at": "2026-12-16T12:11:04.824714-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T12:33:48.985646-05:00"
+  "read_at": "2026-12-16T12:38:51.212765-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -121,7 +113,7 @@
   "week_pct": 48.56,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T17:35:00+00:00",
+  "read_at": "2026-12-16T17:38:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -142,7 +134,7 @@
   }
  ],
  "disk": {
-  "free_gb": 43,
+  "free_gb": 40,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -151,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T12:33:00-05:00",
+   "at": "2026-12-16T12:38:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T12:35:00-05:00",
+  "at": "2026-12-16T12:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -175,19 +167,19 @@
  },
  "lanes": [
   {
-   "name": "Maren",
+   "name": "Idris",
    "state": "running",
-   "task": "[build] T-9989 combine Build 22 redesigns",
+   "task": "[review] T-9989 joined redesign change",
    "model": "opus",
-   "since": "2026-12-16T14:36:34.684Z",
+   "since": "2026-12-16T17:37:29.538Z",
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[review] T-10009 Day phases",
-   "model": "opus",
-   "since": "2026-12-16T17:34:40.381Z",
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -226,22 +218,13 @@
  "tasks": {
   "run": [
    {
-    "w": "Maren",
-    "k": "build",
-    "t": "Redesign Distance, GitHub, clocks and Site status in Layers",
-    "m": "opus",
-    "at": "2026-12-16T14:36:34.684Z",
-    "o": "c",
-    "task": "T-9989"
-   },
-   {
     "w": "Idris",
     "k": "review",
-    "t": "Carry Day phases' settings into its design",
+    "t": "Redesign Distance, GitHub, clocks and Site status in Layers",
     "m": "opus",
-    "at": "2026-12-16T17:34:40.381Z",
+    "at": "2026-12-16T17:37:29.538Z",
     "o": "c",
-    "task": "T-10009"
+    "task": "T-9989"
    }
   ],
   "src": "plan",
@@ -332,7 +315,7 @@
    }
   ],
   "count": {
-   "next": 498,
+   "next": 499,
    "wait": 1,
    "blocked": 14,
    "you": 8
@@ -386,12 +369,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T17:35:08Z",
+  "at": "2026-12-16T17:38:48Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248888961
+    1797248928769
    ],
    "T-10008": [
     "mergetest",
@@ -410,7 +393,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T17:35:08Z",
+  "at": "2026-12-16T17:38:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -423,12 +406,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3227,
+    "inline": 3230,
     "conflicted": null,
     "failed": null,
-    "held": 8332,
+    "held": 8336,
     "retry": null,
-    "parked": 2566
+    "parked": 2569
    },
    "cur": [],
    "ld": [
@@ -438,12 +421,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T17:34:43Z",
-    "ld": 1.45,
+    "at": "2026-12-16T17:38:22Z",
+    "ld": 1.19,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.1,
+     40.5,
      228.3
     ],
     "ss": [
@@ -495,15 +478,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T17:35:08+00:00"
+   "at": "2026-12-16T17:38:56+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T17:35:08+00:00"
+   "at": "2026-12-16T17:38:56+00:00"
   }
  },
  "fw": {
-  "at": 1797442457,
+  "at": 1797442704,
   "s": [
    [
     "main",
@@ -889,8 +872,8 @@
    [
     "main",
     "T-9988",
-    "building",
-    1797439613,
+    "held",
+    1797442655,
     [],
     0,
     0
@@ -898,8 +881,8 @@
    [
     "main",
     "T-9989",
-    "building",
-    1797431695,
+    "review",
+    1797442629,
     [],
     5,
     0
@@ -955,7 +938,7 @@
     1797431695,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1003,8 +986,8 @@
    [
     "main",
     "T-10009",
-    "held",
-    1797442420,
+    "waiting",
+    1797442700,
     [],
     0,
     0
@@ -1047,16 +1030,9 @@
       1797442364,
       1,
       0
-     ],
-     [
-      "T-9958",
-      1,
-      1797442364,
-      1,
-      0
      ]
     ],
-    1,
+    2,
     0
    ],
    [
@@ -1113,7 +1089,7 @@
   ],
   "mh": [
    1,
-   1797442420,
+   1797442697,
    0
   ],
   "pr": 1,
@@ -1138,6 +1114,10 @@
     [
      "?",
      1797442416
+    ],
+    [
+     "T-10009",
+     1797442700
     ]
    ],
    null
@@ -1146,13 +1126,13 @@
   "x": [
    "held",
    "T-8853",
-   3811,
-   30
+   3816,
+   32
   ],
   "mn": 18
  },
  "ck": {
-  "at": 1797442508,
+  "at": 1797442728,
   "n": 4,
   "j": [
    [
@@ -1177,21 +1157,33 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-16T12:34:06-05:00"
+   "t": "Inbox \u2013 Evan's 12:38 PM Message on GitHub",
+   "at": "2026-12-16T12:38:28-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-16T17:33:23Z",
   "seconds": 42.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7779977123",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Do sessions need to have a spending..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1199,13 +1191,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "12:35 PM",
+  "total": 1,
+  "at": "12:38 PM",
   "why": "",
-  "at_iso": "2026-12-16T17:35:00+00:00",
+  "at_iso": "2026-12-16T17:38:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:38 PM ET</p></section>"
  }
 }

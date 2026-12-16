@@ -33,14 +33,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-7641 01ade61d60 green 2/0; re-review + land.
-- T-8636 12-15: settled on main 6452129b70, tip f5feecc077 (copy T-8636-idris/wt; 3 conflicts, both sides kept: ProjectsView seeds, PremadesTests list, PreviewQueueTests reload list). Host --both 9892/0; landcheck green (9878/0). Ready to land (land cmds refused in session). Units last run on old tip (5301/0); land reruns xc.
-- T-9428 tip 216be3ab31: host 9894/0, landcheck 9880/0; BridgeTests T3364 flaky first try. Owed: Pernille re-review, Maren AX5 row, seen PNGs.
-- T-9777 12-15 eb0ef74669 (partial): N5 built as design-file settings from catalog (premade_builder.design_settings), host 9884/0. No port: Shortcuts/Habits need a per-size widget_url (Builder writes it on root only). Owed: GalleryGetTests (exit 75), a port for Done-when's xc case.
-
-- T-8025 12-15 (copy T-8025-idris/wt, da3f955bd9): BuilderDiceSeed + BuilderDiceRollUITests built clean (build-for-testing exit 0); 17e run held by load gate 10 times 10:34 AM-12:30 PM. Owed: run, frames to documents/app/builder-dice-seen/, Status line, review (seed is App code).
-- T-9838 12-15 (copy T-9838-idris/wt): N8 built 15620ec813 + doc c1ec5f2c00 (show_in stale/fresh fold to one When; root stale_minutes = stale_after). Host 9902/0. Owed: Swift units (exit 75 x6 11:32 AM-12:47: MacBook "could not make its iPhone Simulator", mini busy), review. Open: community refuses stale_minutes until decided; ports' sampled_at is the run's, not the reading's.
-- T-9839 12-15 (copy T-9839-idris/wt): N9 built, tip af73082eb6 (11 Chart settings, minor 40, CHART_HELPER_FORM; ChartParts holds Steps/Storage/Altitude charts equal; AI rules + split digests updated). Host --both 9914/0. Owed: Swift BuilderChartBlockTests+AIEditBuilderTests (exit 75 x2, load gate), review, editor controls (BuilderChartSection), merge with T-9838 (minor 39).
+- T-8025 (copy T-8025-idris/wt, da3f955bd9): dice seed + UITests built clean. Owed: 17e run, frames to documents/app/builder-dice-seen/, Status line, review.
+- T-9838, T-9839: landed on main (STALE_SINCE 39, CHART_FORM_SINCE 40). Still owed: Chart editor controls (BuilderChartSection); stale_minutes in community.
 - T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
 
 - T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.
@@ -49,11 +43,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
 
-- T-9937 (Pernille's) PASSED 12-15 at f30c6df806 (per-hop public->private redirect refusal). Done.
+- T-9892 12-16 (copy T-9892-idris/wt, tip dde1608b61): L2+L3 175bffee3c, L1 Swift+docs dde1608b61; host both Pythons OK, xc BuilderChartBlockTests 10/0. Owed: review, land, seen 17e, theme-role picker for soft_paint, AI rules naming the refusals.
+- T-4184 s22 12-15 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332 (badge test, L1 case), T-9215 c856058b69 (race, not leak). Owed: review; T-0678 testQ on 26.0+27.0 (widgetkit_check exit 75 x3, mini idle gate); T-1882 needs B5 (not built); T-4280 needs T-4494.
+
+- T-8088 (copy T-8088-idris/wt, 9d5d5b0c58): patches applied, bft exit 0. Owed: whole-target run, Pernille re-review, seen run.
+- T-8029 (copy T-4477-idris/wt, e1567297c8): pictures still owed. Mini runs exit 75 x5 (12-15 10:38 PM, 10:57 PM; 12-16 12:07 AM, 12:12 AM, 12:22 AM, idle 0-16%). Target PyWidgetUITests; then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/, add it to the sources line.
 
 ## Lessons
-
-- T-8088 12-15 (copy T-8088-idris/wt, tip 9d5d5b0c58): all 3 patches applied (git am --3way; settled TapStages marks into performInWidget), build-for-testing exit 0 (needs xcodegen generate + Vendor/python symlink + fetch_editor.sh --offline). Whole PyWidgetTests: exit 75 x2 (runner: no Simulator; mini load gate). Owed: whole-target run (XC_WHOLE_TARGET=1), Pernille re-review, seen run.
+- While merges are live, run only named host suites, never --both on everything (holds both heavy slots).
 {% endraw %}
 
 

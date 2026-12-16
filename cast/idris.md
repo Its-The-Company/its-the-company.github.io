@@ -51,7 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8029 (copy T-4477-idris/wt, e1567297c8): pictures still owed. Mini runs exit 75 x5 (12-15 10:38 PM, 10:57 PM; 12-16 12:07 AM, 12:12 AM, 12:22 AM, idle 0-16%). Target PyWidgetUITests; then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/, add it to the sources line.
 - T-9961 12-16 (copy T-9961-idris/wt, f43e714c9f on T-9892 tip 1f8cb5fd70): kind change keeps only settings both kinds draw; kind-aware notes. Host 4 suites OK; BuilderChartBlockTests exit 75 x2 (job J-20261216-0329-land-chk-a5ab71-6-2500d1 queued). Owed: that run, review.
 
-- T-9960 12-16 (copy T-4185-idris/wt, staged): pre-commit refused a source-text read (T-4753). Owed: commit, launcher-build xc run (exit 75 x3), review.
+- T-9960 12-16 (copy T-4185-idris/wt, tip 1e3819d250): review fixes (Stocks deleted after picks, tiles fit per size, list picks optional); launcher build xc exit 0 on iPhone 17e. Owed: units run, queued as J-20261216-0521-land-chk-a5ab71-1-4361b7 (MacBook, my wait was stopped); read its result; review; seen on phone.
 
 ## Lessons
 - While merges are live, run only named host suites, never --both on everything (holds both heavy slots).

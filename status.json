@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T19:43:35.481855+00:00",
+ "at": "2026-12-16T19:47:05.968741+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10037 settings designs draw on Setup",
    "model": "opus",
    "started": "2026-12-16T18:41:17.591Z",
-   "seconds": 3737,
+   "seconds": 3948,
    "finished": null
   }
  ],
@@ -113,7 +113,7 @@
   "week_pct": 49.62,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T19:44:00+00:00",
+  "read_at": "2026-12-16T19:47:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -143,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T14:40:00-05:00",
+   "at": "2026-12-16T14:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T14:44:00-05:00",
+  "at": "2026-12-16T14:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -299,6 +299,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "a new copy of Quote or Day progress now shows its widget on the setup screen straight away...",
+    "at": "2026-12-16T14:43:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261216-1154-host-chk-a5ab71-1-59d874) passed, so the...",
     "at": "2026-12-16T12:20:00-05:00"
@@ -307,11 +312,6 @@
     "w": "Idris+maren",
     "t": "The Builder's Add menu no longer has a Components tab: Components are now a titled section at...",
     "at": "2026-12-16T12:20:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "MacBook job queue wait, 90th percentile minutes stayed within its limit of 7.16 minutes for a...",
-    "at": "2026-12-16T11:31:00-05:00"
    }
   ],
   "count": {
@@ -321,8 +321,12 @@
    "you": 8
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-10032",
+     "Make a held premade pass..."
+    ],
     [
      "T-10014",
      "Put Components under Layers..."
@@ -369,14 +373,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T19:43:35Z",
+  "at": "2026-12-16T19:46:57Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248915481
+    1797248937931
    ],
-   "T-10032": [
+   "T-10037": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -384,16 +388,17 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-10032": "Make a held premade pass Setup right after Get"
+   "T-10037": "Draw settings-reading designs on Setup after Get"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-10037": "Idris",
    "T-10032": "Idris",
    "T-10014": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-16T19:43:35Z",
+  "at": "2026-12-16T19:46:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -406,12 +411,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3355,
+    "inline": 3358,
     "conflicted": null,
     "failed": null,
-    "held": 2361,
+    "held": 2365,
     "retry": null,
-    "parked": 2694
+    "parked": 2697
    },
    "cur": [],
    "ld": [
@@ -421,8 +426,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T19:43:35Z",
-    "ld": 0.76,
+    "at": "2026-12-16T19:46:58Z",
+    "ld": 0.82,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -438,17 +443,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T19:36:32Z",
-    "ld": 10.82,
+    "at": "2026-12-16T19:44:39Z",
+    "ld": 4.38,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     366.5,
+     368.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -479,15 +483,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T19:43:35+00:00"
+   "at": "2026-12-16T19:47:05+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T19:43:35+00:00"
+   "at": "2026-12-16T19:46:51+00:00"
   }
  },
  "fw": {
-  "at": 1797450137,
+  "at": 1797450393,
   "s": [
    [
     "main",
@@ -807,18 +811,25 @@
    [
     "main",
     "T-4477/Pernille",
-    "waiting",
-    1797446182,
+    "merging",
+    1797450238,
     [
      [
       "T-9955",
-      3,
-      1797446182,
+      4,
+      1797450238,
+      1,
+      2
+     ],
+     [
+      "T-9959",
+      4,
+      1797450238,
       1,
       0
      ]
     ],
-    1,
+    0,
     0
    ],
    [
@@ -1008,8 +1019,16 @@
     "T-10021",
     "held",
     1797442364,
-    [],
-    3,
+    [
+     [
+      "T-9863",
+      1,
+      1797442364,
+      1,
+      0
+     ]
+    ],
+    2,
     0
    ],
    [
@@ -1065,15 +1084,6 @@
    ],
    [
     "main",
-    "T-10032",
-    "merging",
-    1797447809,
-    [],
-    0,
-    2
-   ],
-   [
-    "main",
     "T-10037",
     "building",
     1797446463,
@@ -1084,7 +1094,7 @@
   ],
   "mh": [
    1,
-   1797448023,
+   1797450241,
    0
   ],
   "pr": 1,
@@ -1095,13 +1105,9 @@
   ],
   "q": [],
   "t": [
-   "T-10032",
-   1797447809,
+   "T-9955",
+   1797450238,
    [
-    [
-     "T-9955",
-     1797446182
-    ],
     [
      "T-10009",
      1797446683
@@ -1125,13 +1131,13 @@
   "x": [
    "held",
    "T-8853",
-   3939,
-   32
+   3944,
+   31
   ],
-  "mn": 18
+  "mn": 19
  },
  "ck": {
-  "at": 1797450215,
+  "at": 1797450417,
   "n": 4,
   "j": [
    [
@@ -1139,6 +1145,18 @@
     2,
     2,
     1797449792
+   ],
+   [
+    "T-9955",
+    2,
+    0,
+    1797450279
+   ],
+   [
+    "T-9955",
+    2,
+    1,
+    1797450279
    ]
   ],
   "wn": 0
@@ -1175,10 +1193,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "2:44 PM",
+  "at": "2:47 PM",
   "why": "",
-  "at_iso": "2026-12-16T19:44:00+00:00",
+  "at_iso": "2026-12-16T19:47:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:44 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 2:47 PM ET</p></section>"
  }
 }

@@ -33,9 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-9838, T-9839: landed on main. Still owed: Chart editor controls; stale_minutes in community.
-- T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
-
 - T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.
 
 - T-9932 12-15 (copy T-9932-idris/wt, tip dd09504fad): Add menu Layers|Components tabs (BuilderAddComponents.swift), six blocks moved, units 43/0 and UI 5/0 green on MacBook. Owed: review, land, seen on 17e, "from Components" row tag. Macbook queue ~7 min before each run; xc job logs read with gzip -dc.
@@ -43,14 +40,16 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
 
 - T-9892 12-16 (copy T-9892-idris/wt, tip dde1608b61): L2+L3 175bffee3c, L1 Swift+docs dde1608b61; host both Pythons OK, xc BuilderChartBlockTests 10/0. Owed: review, land, seen 17e, theme-role picker for soft_paint, AI rules naming the refusals.
-- T-4184 s22 12-15 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332 (badge test, L1 case), T-9215 c856058b69 (race, not leak). Owed: review; T-0678 testQ on 26.0+27.0 (widgetkit_check exit 75 x3, mini idle gate); T-1882 needs B5 (not built); T-4280 needs T-4494.
+- T-4184 s22 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332, T-9215 c856058b69. Owed: review; T-0678 testQ 26.0+27.0; T-1882 needs B5; T-4280 needs T-4494.
 
 - T-8088 12-16 (copy T-8088-idris/wt, tip 168897bd8b on main 1695145957, branch T-8088-settle): settled by cherry-pick (lane_settle refuses a detached copy); only widget-python.md conflicted, Swift patches identical. Owed: whole-target run, seen run.
 - T-8943 12-16 (copy T-8943-idris/wt, tip 81b4ff5bfa on main ae77b0d9ef): decode cut a669525125 (JSONValue.Parsed), After row same-Mac A/B: dice perform() 397->87 ms. Owed: Pernille review, seen 17e, land:xc. Left: rules(for:) skip-decode (~7 ms).
-- T-8029 (copy T-4477-idris/wt, e1567297c8): pictures still owed. Mini runs exit 75 x5 (12-15 10:38 PM, 10:57 PM; 12-16 12:07 AM, 12:12 AM, 12:22 AM, idle 0-16%). Target PyWidgetUITests; then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/, add it to the sources line.
+- T-8029 (copy T-4477-idris/wt, e1567297c8): pictures owed (mini exit 75 x5). PyWidgetUITests, then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/ + sources line.
 - T-9961 12-16 (copy T-9961-idris/wt, f43e714c9f on T-9892 tip 1f8cb5fd70): kind change keeps only settings both kinds draw; kind-aware notes. Host 4 suites OK; BuilderChartBlockTests exit 75 x2 (job J-20261216-0329-land-chk-a5ab71-6-2500d1 queued). Owed: that run, review.
 
 - T-9960 12-16 (copy T-4185-idris/wt, tip 1e3819d250): review fixes (Stocks deleted after picks, tiles fit per size, list picks optional); launcher build xc exit 0 on iPhone 17e. Owed: units run, queued as J-20261216-0521-land-chk-a5ab71-1-4361b7 (MacBook, my wait was stopped); read its result; review; seen on phone.
+- T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
+- T-10014 12-16 (copy T-10014-idris/wt, tip 9094b7e355 = Maren's review fixes on 0305821d47+b0c7cafafa, base 66ac4e8bea): Components a section of Layers; tabs Layers|Connect. Units BuilderAddConnectTests 17/0 at 9094b7e3. Owed: UI rerun after heading ids, re-review, land, seen PNG, Maren words.
 
 ## Lessons
 - xc_run --local snapshots the tree (untracked too) when the job gets a slot, not when asked: keep code still until "queued J-"; --out files go outside the copy. Clone <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>: 2 checks.

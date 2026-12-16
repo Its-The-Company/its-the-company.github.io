@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T02:21:36.179593+00:00",
+ "at": "2026-12-16T02:25:46.241101+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "maren",
-   "task": "[build] T-9864 rebase settle",
-   "model": "",
-   "started": "2026-12-15T23:23:34.521Z",
-   "seconds": 10681,
-   "finished": null
-  },
-  {
    "name": "pernille",
    "task": "[build] T-9937 review fixes",
    "model": "",
    "started": "2026-12-16T01:25:24.509Z",
-   "seconds": 3371,
+   "seconds": 3621,
    "finished": null
   },
   {
@@ -38,12 +30,20 @@
    "task": "[build] T-9811 redesign tictactoe checkers",
    "model": "",
    "started": "2026-12-16T01:35:03.202Z",
-   "seconds": 2792,
+   "seconds": 3043,
    "finished": null
   }
  ],
- "who": "Maren, Pernille, Idris",
+ "who": "Pernille, Idris",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[build] T-9864 rebase settle",
+   "model": "",
+   "started": "2026-12-15T23:23:34.521Z",
+   "seconds": null,
+   "finished": "2026-12-16T02:25:30.033000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-9863 settle onto main",
@@ -67,14 +67,6 @@
    "started": "2026-12-16T01:49:50.347Z",
    "seconds": null,
    "finished": "2026-12-16T01:51:21.151000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-9839 finish settle checks",
-   "model": "",
-   "started": "2026-12-16T01:22:13.883Z",
-   "seconds": null,
-   "finished": "2026-12-16T01:49:38.992000+00:00"
   }
  ],
  "queue": {
@@ -85,31 +77,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 11.0,
-   "resets_at": "2026-12-16T01:00:00-05:00",
+   "pct": 12.0,
+   "resets_at": "2026-12-16T06:00:00.453822+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T21:16:40.568911-05:00",
-   "source": "live",
-   "left": 89.0,
+   "read_at": "2026-12-15T21:24:31.294477-05:00",
+   "source": "usage",
+   "left": 88.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 69.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "pct": 70.0,
+   "resets_at": "2026-12-20T07:00:00.453843+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T21:16:40.568911-05:00",
-   "source": "live",
-   "left": 31.0,
+   "read_at": "2026-12-15T21:24:31.294477-05:00",
+   "source": "usage",
+   "left": 30.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-15T20:52:31.627434-05:00",
+   "read_at": "2026-12-15T21:24:31.294477-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T21:16:40.568911-05:00"
+  "read_at": "2026-12-15T21:24:31.294477-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -126,10 +118,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 51.73,
+  "week_pct": 52.48,
   "usage_pct": 42.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T02:22:00+00:00",
+  "read_at": "2026-12-16T02:25:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -150,7 +142,7 @@
   }
  ],
  "disk": {
-  "free_gb": 27,
+  "free_gb": 24,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -159,14 +151,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T21:19:00-05:00",
+   "at": "2026-12-15T21:25:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T21:22:00-05:00",
+  "at": "2026-12-15T21:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -183,14 +175,6 @@
  },
  "lanes": [
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[build] T-9864 rebase settle",
-   "model": null,
-   "since": "2026-12-15T23:23:34.521Z",
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "running",
    "task": "[build] T-9937 review fixes",
@@ -204,6 +188,14 @@
    "task": "[build] T-9811 redesign tictactoe checkers",
    "model": null,
    "since": "2026-12-16T01:35:03.202Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -233,14 +225,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Maren",
-    "k": "build",
-    "t": "Group widgets into a few test suites",
-    "at": "2026-12-15T23:23:34.521Z",
-    "o": "c",
-    "task": "T-9864"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -416,12 +400,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T02:21:36Z",
+  "at": "2026-12-16T02:25:38Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248916179
+    1797248918675
    ],
    "T-9811": [
     "merged",
@@ -445,7 +429,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T02:21:36Z",
+  "at": "2026-12-16T02:25:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -458,12 +442,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2313,
+    "inline": 2317,
     "conflicted": null,
     "failed": null,
-    "held": 7419,
+    "held": 7423,
     "retry": null,
-    "parked": 1939
+    "parked": 1943
    },
    "cur": [],
    "ld": [
@@ -473,8 +457,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T02:21:13Z",
-    "ld": 1.7,
+    "at": "2026-12-16T02:25:15Z",
+    "ld": 1.42,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -528,15 +512,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T02:21:36+00:00"
+   "at": "2026-12-16T02:25:46+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T02:21:36+00:00"
+   "at": "2026-12-16T02:25:46+00:00"
   }
  },
  "fw": {
-  "at": 1797387641,
+  "at": 1797387889,
   "s": [
    [
     "main",
@@ -1153,12 +1137,12 @@
   "x": [
    "held",
    "T-8129",
-   3476,
+   3480,
    25
   ]
  },
  "ck": {
-  "at": 1797387696,
+  "at": 1797387938,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1208,6 +1192,16 @@
     "done": 0
    },
    "title": "Are merges now sent to the macbook"
+  },
+  {
+   "id": "c7756909462",
+   "state": "received",
+   "position": 4,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "I also received the following..."
   }
  ],
  "trimmed": [
@@ -1224,13 +1218,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 0,
-  "total": 3,
-  "at": "9:22 PM",
+  "total": 2,
+  "at": "9:25 PM",
   "why": "",
-  "at_iso": "2026-12-16T02:22:00+00:00",
+  "at_iso": "2026-12-16T02:25:00+00:00",
   "started": "5:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:25 PM ET</p></section>"
  }
 }

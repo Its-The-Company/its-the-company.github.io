@@ -54,6 +54,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-9932 12-15 (copy T-9932-idris/wt, tip dd09504fad): Add menu Layers|Components tabs (BuilderAddComponents.swift), six blocks moved, units 43/0 and UI 5/0 green on MacBook. Owed: review, land, seen on 17e, "from Components" row tag. Macbook queue ~7 min before each run; xc job logs read with gzip -dc.
 
+- T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
+
 ## Lessons
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 

@@ -33,8 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8025 (copy T-8025-idris/wt, da3f955bd9): dice seed + UITests built clean. Owed: 17e run, frames to documents/app/builder-dice-seen/, Status line, review.
-- T-9933 12-16 (copy T-9933-idris/wt, 890c9fbbb5 on cherry-pick 31ddae9225 of a15b468b9a): List axis grid = Board node (blocks/_grid.py, minor 41), host green. Owed: Swift run (BuilderGridTests, J-20261216-0746), review, seen 17e, Board Component as grid (my doc edit was refused: stopped), function_online control, test_premade_board_cells red on main (Claims premade moved).
 - T-9838, T-9839: landed on main. Still owed: Chart editor controls; stale_minutes in community.
 - T-9840 12-15 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built (ground_from, cells_drawn, board_drawn; minor 39), host 9906/0, Claims+Word duel boards node-equal. Owed: Swift units (exit 75 x2), review, N10 verdict in premades-in-builder.md at settle (base lacks T-9811 slice 4). Ports still blocked: play/tap Board, pills, cells() ground.
 
@@ -55,7 +53,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9960 12-16 (copy T-4185-idris/wt, tip 1e3819d250): review fixes (Stocks deleted after picks, tiles fit per size, list picks optional); launcher build xc exit 0 on iPhone 17e. Owed: units run, queued as J-20261216-0521-land-chk-a5ab71-1-4361b7 (MacBook, my wait was stopped); read its result; review; seen on phone.
 
 ## Lessons
-- While merges are live, run only named host suites, never --both on everything (holds both heavy slots).
 - xc_run --local snapshots the tree (untracked too) when the job gets a slot, not when asked: keep code still until "queued J-"; --out files go outside the copy. Clone <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>: 2 checks.
 {% endraw %}
 

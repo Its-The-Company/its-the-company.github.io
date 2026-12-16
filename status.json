@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T22:17:47.506794+00:00",
+ "at": "2026-12-16T22:20:51.126843+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[build] T-9958 settle onto main",
+   "model": "opus",
+   "started": "2026-12-16T22:17:57.109Z",
+   "seconds": 174,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
  "recent": [
   {
    "name": "odalys",
@@ -96,7 +105,7 @@
   "week_pct": 42.43,
   "usage_pct": 30.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T22:17:00+00:00",
+  "read_at": "2026-12-16T22:20:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -133,7 +142,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T17:17:00-05:00",
+  "at": "2026-12-16T17:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -149,6 +158,14 @@
   "at": "2026-12-16T16:28:18.813847-05:00"
  },
  "lanes": [
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-9958 settle onto main",
+   "model": "opus",
+   "since": "2026-12-16T22:17:57.109Z",
+   "next": []
+  },
   {
    "name": "Idris",
    "state": "next",
@@ -174,14 +191,6 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, step 13 of...",
@@ -199,7 +208,17 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Pass a premade's kept history to its design",
+    "m": "opus",
+    "at": "2026-12-16T22:17:57.109Z",
+    "o": "c",
+    "task": "T-9958"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -362,12 +381,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T22:17:33Z",
+  "at": "2026-12-16T22:20:44Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248913920
+    1797248924170
    ]
   },
   "nm": {
@@ -384,7 +403,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T22:17:33Z",
+  "at": "2026-12-16T22:20:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -397,12 +416,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3509,
+    "inline": 3512,
     "conflicted": null,
     "failed": null,
-    "held": 2515,
+    "held": 2518,
     "retry": null,
-    "parked": 2627
+    "parked": 2630
    },
    "cur": [],
    "ld": [
@@ -412,12 +431,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T22:17:34Z",
+    "at": "2026-12-16T22:20:17Z",
     "ld": 0.72,
     "c": 8,
     "sb": 1,
     "dk": [
-     42.8,
+     40.2,
      228.3
     ],
     "ss": [
@@ -467,15 +486,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T22:17:47+00:00"
+   "at": "2026-12-16T22:20:51+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T22:17:47+00:00"
+   "at": "2026-12-16T22:20:38+00:00"
   }
  },
  "fw": {
-  "at": 1797459429,
+  "at": 1797459566,
   "s": [
    [
     "main",
@@ -920,17 +939,9 @@
    [
     "main",
     "T-9958",
-    "merging",
-    1797459363,
-    [
-     [
-      "T-10012",
-      4,
-      1797459363,
-      1,
-      0
-     ]
-    ],
+    "building",
+    1797459481,
+    [],
     0,
     0
    ],
@@ -1054,7 +1065,7 @@
   ],
   "mh": [
    1,
-   1797459363,
+   1797459481,
    0
   ],
   "pr": 1,
@@ -1071,6 +1082,11 @@
    null
   ],
   "m": [
+   [
+    "T-9952",
+    1797399481,
+    0
+   ],
    [
     "T-9948",
     1797401086,
@@ -1140,13 +1156,13 @@
   "x": [
    "held",
    "T-8853",
-   4094,
+   4097,
    23
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1797459453,
+  "at": 1797459644,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1179,13 +1195,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 0,
-  "total": 0,
-  "at": "5:17 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-16T22:17:00+00:00",
+  "total": 1,
+  "at": "5:20 PM",
+  "why": "",
+  "at_iso": "2026-12-16T22:20:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:17 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:20 PM ET</p></section>"
  }
 }

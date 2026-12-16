@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T17:53:54.244540+00:00",
+ "at": "2026-12-16T18:03:15.161162+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,20 +22,28 @@
    "task": "[build] T-10032 held premade Setup fault",
    "model": "opus",
    "started": "2026-12-16T17:40:07.352Z",
-   "seconds": 826,
+   "seconds": 1387,
    "finished": null
+  }
+ ],
+ "who": "Idris",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-9989 joined change re-review",
+   "model": "opus",
+   "started": "2026-12-16T18:00:41.417Z",
+   "seconds": null,
+   "finished": "2026-12-16T18:01:05.571000+00:00"
   },
   {
    "name": "maren",
    "task": "[build] T-9989 hold back three, drop Pro word",
    "model": "opus",
    "started": "2026-12-16T17:42:10.680Z",
-   "seconds": 703,
-   "finished": null
-  }
- ],
- "who": "Idris, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-16T18:00:31.126000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-9955 limit fix",
@@ -51,22 +59,6 @@
    "started": "2026-12-16T17:43:52.815Z",
    "seconds": null,
    "finished": "2026-12-16T17:49:17.909000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-9989 joined redesign change",
-   "model": "opus",
-   "started": "2026-12-16T17:37:29.538Z",
-   "seconds": null,
-   "finished": "2026-12-16T17:41:52.130000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-10009 Day phases",
-   "model": "opus",
-   "started": "2026-12-16T17:34:40.381Z",
-   "seconds": null,
-   "finished": "2026-12-16T17:38:08.773000+00:00"
   }
  ],
  "queue": {
@@ -77,19 +69,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 48.0,
+   "pct": 49.0,
    "resets_at": "2026-12-16T16:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T12:48:01.535977-05:00",
+   "read_at": "2026-12-16T12:58:59.750574-05:00",
    "source": "live",
-   "left": 52.0,
+   "left": 51.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 93.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T12:48:01.535977-05:00",
+   "read_at": "2026-12-16T12:58:59.750574-05:00",
    "source": "live",
    "left": 7.0,
    "left_words": "of your weekly allowance left"
@@ -101,7 +93,7 @@
    "read_at": "2026-12-16T12:41:11.185970-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T12:48:01.535977-05:00"
+  "read_at": "2026-12-16T12:58:59.750574-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -121,7 +113,7 @@
   "week_pct": 49.09,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T17:54:00+00:00",
+  "read_at": "2026-12-16T18:03:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -151,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T12:54:00-05:00",
+   "at": "2026-12-16T12:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T12:54:00-05:00",
+  "at": "2026-12-16T13:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -184,10 +176,10 @@
   },
   {
    "name": "Maren",
-   "state": "running",
-   "task": "[build] T-9989 hold back three, drop Pro word",
-   "model": "opus",
-   "since": "2026-12-16T17:42:10.680Z",
+   "state": "next",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -233,15 +225,6 @@
     "at": "2026-12-16T17:40:07.352Z",
     "o": "c",
     "task": "T-10032"
-   },
-   {
-    "w": "Maren",
-    "k": "build",
-    "t": "Redesign Distance, GitHub, clocks and Site status in Layers",
-    "m": "opus",
-    "at": "2026-12-16T17:42:10.680Z",
-    "o": "c",
-    "task": "T-9989"
    }
   ],
   "src": "plan",
@@ -386,12 +369,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T17:53:54Z",
+  "at": "2026-12-16T18:02:55Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248934244
+    1797248935708
    ]
   },
   "nm": {
@@ -403,7 +386,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T17:53:54Z",
+  "at": "2026-12-16T18:02:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -416,12 +399,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3245,
+    "inline": 3254,
     "conflicted": null,
     "failed": null,
-    "held": 8351,
+    "held": 8360,
     "retry": null,
-    "parked": 2584
+    "parked": 2593
    },
    "cur": [],
    "ld": [
@@ -431,12 +414,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T17:53:30Z",
-    "ld": 1.17,
+    "at": "2026-12-16T18:02:35Z",
+    "ld": 2.67,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.4,
+     43.1,
      228.3
     ],
     "ss": [
@@ -448,12 +431,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T17:49:57Z",
-    "ld": 31.31,
+    "at": "2026-12-16T18:01:11Z",
+    "ld": 32.76,
     "c": 12,
     "sb": 2,
     "dk": [
-     371.8,
+     368.3,
      926.4
     ],
     "sn": [
@@ -489,15 +472,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T17:53:54+00:00"
+   "at": "2026-12-16T18:03:15+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T17:53:42+00:00"
+   "at": "2026-12-16T18:03:15+00:00"
   }
  },
  "fw": {
-  "at": 1797443591,
+  "at": 1797444140,
   "s": [
    [
     "main",
@@ -835,16 +818,9 @@
       1797443400,
       1,
       0
-     ],
-     [
-      "T-9959",
-      3,
-      1797443400,
-      1,
-      0
      ]
     ],
-    0,
+    1,
     0
    ],
    [
@@ -892,11 +868,11 @@
    [
     "main",
     "T-9989",
-    "building",
-    1797442937,
+    "waiting",
+    1797444080,
     [],
     5,
-    1
+    0
    ],
    [
     "main",
@@ -1101,7 +1077,7 @@
   ],
   "mh": [
    1,
-   1797442937,
+   1797444074,
    0
   ],
   "pr": 1,
@@ -1130,6 +1106,10 @@
     [
      "T-9955",
      1797443400
+    ],
+    [
+     "?",
+     1797444080
     ]
    ],
    null
@@ -1138,26 +1118,20 @@
   "x": [
    "held",
    "T-8853",
-   3830,
-   32
+   3840,
+   33
   ],
   "mn": 18
  },
  "ck": {
-  "at": 1797443634,
+  "at": 1797444175,
   "n": 4,
   "j": [
    [
     "T-10032",
     2,
     0,
-    1797443391
-   ],
-   [
-    "T-9989",
-    2,
-    2,
-    1797443397
+    1797444071
    ]
   ],
   "wn": 0
@@ -1191,13 +1165,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "12:54 PM",
+  "total": 1,
+  "at": "1:03 PM",
   "why": "",
-  "at_iso": "2026-12-16T17:54:00+00:00",
+  "at_iso": "2026-12-16T18:03:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:03 PM ET</p></section>"
  }
 }

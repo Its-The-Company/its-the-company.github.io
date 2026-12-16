@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T04:31:54.849310+00:00",
+ "at": "2026-12-16T04:35:40.314352+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,19 +18,11 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[tools] T-9947 merges to MacBook",
-   "model": "opus",
-   "started": "2026-12-16T03:21:14.184Z",
-   "seconds": 4240,
-   "finished": null
-  },
-  {
    "name": "idris",
    "task": "[build] T-9887 per-size tap",
    "model": "opus",
    "started": "2026-12-16T03:32:16.045Z",
-   "seconds": 3578,
+   "seconds": 3804,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[build] T-9948 web pictures batch",
    "model": "opus",
    "started": "2026-12-16T03:32:31.408Z",
-   "seconds": 3563,
+   "seconds": 3788,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[build] T-9811 Claims and Word duel",
    "model": "opus",
    "started": "2026-12-16T03:58:51.988Z",
-   "seconds": 1982,
+   "seconds": 2208,
    "finished": null
   },
   {
@@ -54,7 +46,7 @@
    "task": "[build] T-4184 script widget batch",
    "model": "opus",
    "started": "2026-12-16T04:01:38.388Z",
-   "seconds": 1816,
+   "seconds": 2041,
    "finished": null
   },
   {
@@ -62,12 +54,28 @@
    "task": "[research] T-9952 home screen questions",
    "model": "opus",
    "started": "2026-12-16T04:23:23.149Z",
-   "seconds": 511,
+   "seconds": 737,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-9947 merge time cap",
+   "model": "opus",
+   "started": "2026-12-16T04:33:17.725Z",
+   "seconds": 142,
    "finished": null
   }
  ],
- "who": "Odalys, Idris x2, Pernille, Ines, Wrenna",
+ "who": "Idris x3, Pernille, Ines, Wrenna",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-9947 merges to MacBook",
+   "model": "opus",
+   "started": "2026-12-16T03:21:14.184Z",
+   "seconds": null,
+   "finished": "2026-12-16T04:32:53.666000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-9949 last check",
@@ -91,14 +99,6 @@
    "started": "2026-12-16T04:07:10.723Z",
    "seconds": null,
    "finished": "2026-12-16T04:08:36.986000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] T-9949 last wording fix",
-   "model": "opus",
-   "started": "2026-12-16T04:06:45.459Z",
-   "seconds": null,
-   "finished": "2026-12-16T04:07:01.341000+00:00"
   }
  ],
  "queue": {
@@ -153,7 +153,7 @@
   "week_pct": 49.01,
   "usage_pct": 40.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T04:32:00+00:00",
+  "read_at": "2026-12-16T04:35:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -190,7 +190,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T23:32:00-05:00",
+  "at": "2026-12-15T23:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -206,14 +206,6 @@
   "at": "2026-12-15T22:16:34.043244-05:00"
  },
  "lanes": [
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[tools] T-9947 merges to MacBook",
-   "model": "opus",
-   "since": "2026-12-16T03:21:14.184Z",
-   "next": []
-  },
   {
    "name": "Idris",
    "state": "running",
@@ -253,19 +245,18 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Send merges' app tests to the MacBook again",
-    "m": "opus",
-    "at": "2026-12-16T03:21:14.184Z",
-    "o": "i",
-    "task": "T-9947"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -310,6 +301,15 @@
     "at": "2026-12-16T04:23:23.149Z",
     "o": "c",
     "task": "T-9952"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Send merges' app tests to the MacBook again",
+    "m": "opus",
+    "at": "2026-12-16T04:33:17.725Z",
+    "o": "c",
+    "task": "T-9947"
    }
   ],
   "src": "plan",
@@ -454,12 +454,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T04:31:54Z",
+  "at": "2026-12-16T04:35:26Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248934849
+    1797248906561
    ],
    "T-9811": [
     "mergetest",
@@ -478,7 +478,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T04:31:54Z",
+  "at": "2026-12-16T04:35:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -491,12 +491,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2443,
+    "inline": 2447,
     "conflicted": null,
     "failed": null,
-    "held": 7549,
+    "held": 7553,
     "retry": null,
-    "parked": 2069
+    "parked": 2073
    },
    "cur": [],
    "ld": [
@@ -506,8 +506,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T04:31:24Z",
-    "ld": 1.66,
+    "at": "2026-12-16T04:35:03Z",
+    "ld": 1.22,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -523,12 +523,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T04:28:25Z",
-    "ld": 3.22,
+    "at": "2026-12-16T04:33:20Z",
+    "ld": 2.2,
     "c": 12,
     "sb": 0,
     "dk": [
-     385.5,
+     384.2,
      926.4
     ],
     "sn": []
@@ -561,15 +561,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T04:31:54+00:00"
+   "at": "2026-12-16T04:35:40+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T04:31:54+00:00"
+   "at": "2026-12-16T04:35:34+00:00"
   }
  },
  "fw": {
-  "at": 1797395484,
+  "at": 1797395728,
   "s": [
    [
     "main",
@@ -987,8 +987,8 @@
    [
     "main",
     "T-9947",
-    "building",
-    1797391246,
+    "review",
+    1797395584,
     [],
     0,
     0
@@ -1104,7 +1104,7 @@
       1,
       1797393666,
       0,
-      0
+      1
      ]
     ],
     0,
@@ -1122,7 +1122,7 @@
   ],
   "mh": [
    1,
-   1797395191,
+   1797395584,
    0
   ],
   "pr": 1,
@@ -1222,16 +1222,29 @@
   "x": [
    "held",
    "T-8129",
-   3606,
+   3610,
    34
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1797395514,
+  "at": 1797395726,
   "n": 4,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-9811",
+    2,
+    0,
+    1797395602
+   ],
+   [
+    "T-9215",
+    0,
+    null,
+    1797395672
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -1240,24 +1253,24 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-15T23:32:04-05:00"
+   "t": "Inbox \u2013 Evan's 11:35 PM Message on GitHub",
+   "at": "2026-12-15T23:35:38-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-16T04:24:49Z",
-  "seconds": 113.0
+  "sent": "2026-12-16T04:30:57Z",
+  "seconds": 15.0
  },
  "inbox": [
   {
-   "id": "c7759282382",
+   "id": "c7759363411",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Should host tests run on the macbook..."
+   "title": "Prioritize this change and expedite..."
   }
  ],
  "trimmed": [
@@ -1277,10 +1290,10 @@
   "main": 6,
   "lanes": 0,
   "total": 6,
-  "at": "11:32 PM",
+  "at": "11:35 PM",
   "why": "",
-  "at_iso": "2026-12-16T04:32:00+00:00",
+  "at_iso": "2026-12-16T04:35:00+00:00",
   "started": "10:16 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:35 PM ET</p></section>"
  }
 }

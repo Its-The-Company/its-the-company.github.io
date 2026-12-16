@@ -33,10 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.
-
-- T-9932 12-15 (copy T-9932-idris/wt, tip dd09504fad): Add menu Layers|Components tabs (BuilderAddComponents.swift), six blocks moved, units 43/0 and UI 5/0 green on MacBook. Owed: review, land, seen on 17e, "from Components" row tag. Macbook queue ~7 min before each run; xc job logs read with gzip -dc.
-
 - T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
 
 - T-9892 12-16 (copy T-9892-idris/wt, tip dde1608b61): L2+L3 175bffee3c, L1 Swift+docs dde1608b61; host both Pythons OK, xc BuilderChartBlockTests 10/0. Owed: review, land, seen 17e, theme-role picker for soft_paint, AI rules naming the refusals.
@@ -53,8 +49,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-10028 12-16 (copy T-10028-idris/wt, partial f0c27131ff on Ines's 72c1608b6f): only the catalog.py Low done. Next steps 1-5 in that commit's body (BuilderDocument drops by_size; Swift reader; 19 cases in scratch scripts/add_cases.py; Low 1 tap; then held).
 
+- T-10032 12-16 (copy T-10032-idris/wt, 99febdd853 on main 0e899cdb42): layers() sample kept so Setup draws; units+UI 31/0 (J-...1300-52f817). Owed: review, land, designAfter test; then five more join held.
+
+- T-10037 12-16 (copy T-10037-idris/wt, tip a66d5e19b2 on Maren 0ea45a92d9): cause = Page-carrying copies drew by CopySettingsPage.preview (plain run of compiled view); fix BuilderScreenModel.builderPagePreview, 8 held. Both checks died compiling (Sendable). Owed: build+units+ProjectSetupUITests, review.
+
 ## Lessons
-- xc_run --local snapshots the tree (untracked too) when the job gets a slot, not when asked: keep code still until "queued J-"; --out files go outside the copy. Clone <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>: 2 checks.
+- xc_run: cd to the copy in the SAME call (cwd resets; else it runs main and passes, T-10032). --local snapshots at slot time: keep code still till "queued J-"; --out outside the copy. <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span>: 2 checks. Swift 6 Sendable errors only show on the runner: keep closures plain (if-let, not Optional.map).
 {% endraw %}
 
 

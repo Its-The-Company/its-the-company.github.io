@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T05:46:19.257970+00:00",
+ "at": "2026-12-16T05:49:22.255473+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,23 +19,23 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-9887 settle and Low",
-   "model": "opus",
-   "started": "2026-12-16T05:03:21.954Z",
-   "seconds": 2577,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-8943 faster tap redraw",
    "model": "opus",
    "started": "2026-12-16T05:18:20.939Z",
-   "seconds": 1678,
+   "seconds": 1861,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-9887 settle and Low",
+   "model": "opus",
+   "started": "2026-12-16T05:03:21.954Z",
+   "seconds": null,
+   "finished": "2026-12-16T05:47:17.068000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-9892 chart controls",
@@ -59,14 +59,6 @@
    "started": "2026-12-16T05:19:48.291Z",
    "seconds": null,
    "finished": "2026-12-16T05:30:01.195000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[build] T-9864 settle onto main",
-   "model": "opus",
-   "started": "2026-12-16T05:13:20.963Z",
-   "seconds": null,
-   "finished": "2026-12-16T05:25:18.706000+00:00"
   }
  ],
  "queue": {
@@ -121,7 +113,7 @@
   "week_pct": 51.7,
   "usage_pct": 40.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T05:46:00+00:00",
+  "read_at": "2026-12-16T05:49:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -158,7 +150,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T00:46:00-05:00",
+  "at": "2026-12-16T00:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -177,9 +169,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-9887 settle and Low",
+   "task": "[build] T-8943 faster tap redraw",
    "model": "opus",
-   "since": "2026-12-16T05:03:21.954Z",
+   "since": "2026-12-16T05:18:20.939Z",
    "next": []
   },
   {
@@ -225,15 +217,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Give each widget size its own tap address",
-    "m": "opus",
-    "at": "2026-12-16T05:03:21.954Z",
-    "o": "c",
-    "task": "T-9887"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -406,12 +389,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T05:45:33Z",
+  "at": "2026-12-16T05:49:22Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248913092
+    1797248902255
    ],
    "T-8943": [
     "mergetest",
@@ -438,7 +421,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T05:45:33Z",
+  "at": "2026-12-16T05:49:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -451,12 +434,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2517,
+    "inline": 2521,
     "conflicted": null,
     "failed": null,
-    "held": 7623,
+    "held": 7626,
     "retry": null,
-    "parked": 2143
+    "parked": 2147
    },
    "cur": [],
    "ld": [
@@ -466,8 +449,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T05:45:05Z",
-    "ld": 1.74,
+    "at": "2026-12-16T05:48:56Z",
+    "ld": 1.18,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -483,15 +466,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T05:40:38Z",
-    "ld": 22.58,
+    "at": "2026-12-16T05:47:19Z",
+    "ld": 16.3,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     368.8,
+     364.3,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -523,15 +507,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T05:46:19+00:00"
+   "at": "2026-12-16T05:49:22+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T05:45:33+00:00"
+   "at": "2026-12-16T05:49:10+00:00"
   }
  },
  "fw": {
-  "at": 1797399882,
+  "at": 1797400130,
   "s": [
    [
     "main",
@@ -825,7 +809,7 @@
     "main",
     "T-9811",
     "waiting",
-    1797399073,
+    1797399986,
     [],
     0,
     0
@@ -1010,14 +994,14 @@
       0
      ]
     ],
-    26,
+    27,
     0
    ],
    [
     "main",
     "T-9887",
-    "building",
-    1797397386,
+    "held",
+    1797400044,
     [],
     0,
     0
@@ -1075,11 +1059,11 @@
    [
     "main",
     "T-9892",
-    "building",
-    1797397479,
+    "held",
+    1797399963,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1088,12 +1072,12 @@
     1797398306,
     [],
     0,
-    1
+    2
    ]
   ],
   "mh": [
    1,
-   1797399734,
+   1797400044,
    0
   ],
   "pr": 1,
@@ -1141,11 +1125,11 @@
     ],
     [
      "?",
-     1797399073
+     1797399245
     ],
     [
      "?",
-     1797399245
+     1797399986
     ]
    ],
    null
@@ -1190,12 +1174,12 @@
   "x": [
    "held",
    "T-8129",
-   3680,
-   34
+   3684,
+   36
   ]
  },
  "ck": {
-  "at": 1797399933,
+  "at": 1797400162,
   "n": 4,
   "j": [
    [
@@ -1206,12 +1190,12 @@
    ],
    [
     "T-8943",
+    2,
     0,
-    null,
-    1797399930
+    1797399944
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1255,13 +1239,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "12:46 AM",
+  "total": 1,
+  "at": "12:49 AM",
   "why": "",
-  "at_iso": "2026-12-16T05:46:00+00:00",
+  "at_iso": "2026-12-16T05:49:00+00:00",
   "started": "10:16 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:49 AM ET</p></section>"
  }
 }

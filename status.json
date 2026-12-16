@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T22:20:51.126843+00:00",
+ "at": "2026-12-16T22:23:28.369722+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9958 settle onto main",
    "model": "opus",
    "started": "2026-12-16T22:17:57.109Z",
-   "seconds": 174,
+   "seconds": 331,
    "finished": null
   }
  ],
@@ -105,7 +105,7 @@
   "week_pct": 42.43,
   "usage_pct": 30.9,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T22:20:00+00:00",
+  "read_at": "2026-12-16T22:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -126,7 +126,7 @@
   }
  ],
  "disk": {
-  "free_gb": 43,
+  "free_gb": 40,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -135,14 +135,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T17:17:00-05:00",
+   "at": "2026-12-16T17:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T17:20:00-05:00",
+  "at": "2026-12-16T17:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -381,12 +381,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T22:20:44Z",
+  "at": "2026-12-16T22:23:28Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248924170
+    1797248908369
    ]
   },
   "nm": {
@@ -403,7 +403,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T22:20:44Z",
+  "at": "2026-12-16T22:23:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -416,12 +416,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3512,
+    "inline": 3515,
     "conflicted": null,
     "failed": null,
-    "held": 2518,
+    "held": 2521,
     "retry": null,
-    "parked": 2630
+    "parked": 2632
    },
    "cur": [],
    "ld": [
@@ -431,8 +431,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T22:20:17Z",
-    "ld": 0.72,
+    "at": "2026-12-16T22:22:38Z",
+    "ld": 0.76,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -486,15 +486,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T22:20:51+00:00"
+   "at": "2026-12-16T22:23:28+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T22:20:38+00:00"
+   "at": "2026-12-16T22:23:28+00:00"
   }
  },
  "fw": {
-  "at": 1797459566,
+  "at": 1797459709,
   "s": [
    [
     "main",
@@ -941,7 +941,15 @@
     "T-9958",
     "building",
     1797459481,
-    [],
+    [
+     [
+      "T-10012",
+      1,
+      1797459481,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1083,11 +1091,6 @@
   ],
   "m": [
    [
-    "T-9952",
-    1797399481,
-    0
-   ],
-   [
     "T-9948",
     1797401086,
     1986
@@ -1156,13 +1159,13 @@
   "x": [
    "held",
    "T-8853",
-   4097,
+   4099,
    23
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1797459644,
+  "at": 1797459808,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1198,10 +1201,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "5:20 PM",
+  "at": "5:24 PM",
   "why": "",
-  "at_iso": "2026-12-16T22:20:00+00:00",
+  "at_iso": "2026-12-16T22:24:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:24 PM ET</p></section>"
  }
 }

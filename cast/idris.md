@@ -46,11 +46,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9892 12-16 (copy T-9892-idris/wt, tip dde1608b61): L2+L3 175bffee3c, L1 Swift+docs dde1608b61; host both Pythons OK, xc BuilderChartBlockTests 10/0. Owed: review, land, seen 17e, theme-role picker for soft_paint, AI rules naming the refusals.
 - T-4184 s22 12-15 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332 (badge test, L1 case), T-9215 c856058b69 (race, not leak). Owed: review; T-0678 testQ on 26.0+27.0 (widgetkit_check exit 75 x3, mini idle gate); T-1882 needs B5 (not built); T-4280 needs T-4494.
 
-- T-8088 (copy T-8088-idris/wt, 9d5d5b0c58): patches applied, bft exit 0. Owed: whole-target run, Pernille re-review, seen run.
+- T-8088 12-16 (copy T-8088-idris/wt, tip 168897bd8b on main 1695145957, branch T-8088-settle): settled by cherry-pick (lane_settle refuses a detached copy); only widget-python.md conflicted, Swift patches identical. Owed: whole-target run, seen run.
+- T-8943 12-16 (copy T-8943-idris/wt, tip 81b4ff5bfa on main ae77b0d9ef): decode cut a669525125 (JSONValue.Parsed), After row same-Mac A/B: dice perform() 397->87 ms. Owed: Pernille review, seen 17e, land:xc. Left: rules(for:) skip-decode (~7 ms).
 - T-8029 (copy T-4477-idris/wt, e1567297c8): pictures still owed. Mini runs exit 75 x5 (12-15 10:38 PM, 10:57 PM; 12-16 12:07 AM, 12:12 AM, 12:22 AM, idle 0-16%). Target PyWidgetUITests; then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/, add it to the sources line.
 
 ## Lessons
 - While merges are live, run only named host suites, never --both on everything (holds both heavy slots).
+- xc_run --local snapshots the tree (untracked too) when the job gets a slot, not when asked: keep code still until "queued J-"; --out files go outside the copy. Clone <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>: 2 checks.
 {% endraw %}
 
 

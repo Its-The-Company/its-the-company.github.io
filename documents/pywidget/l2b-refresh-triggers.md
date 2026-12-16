@@ -958,8 +958,8 @@ No board line was added. The trigger for one is either of the two decisions in t
 Idris, 2026-12-14 (12:00 AM to 4:30 AM ET). Asked by an Investor #503 (c7687803343, 11:40 PM ET 12-13): "Investigate all
 methods to make this as lightning quick as possible so a tap not only runs the code quickly but actively refreshes
 quickly ... ideally be added in the next build and applied to all of the active premades and as a general fix to the
-widget rendering." **Status: measured and one large cut made; the cut's own Simulator "After" is pending its job (see
-the last table).**
+widget rendering." **Status (12-16): measured, two cuts made, and the Simulator's Before and After read on the same Mac
+(the last tables): about 0.3 to 0.35 s of ours off every dice tap.**
 
 **How it was measured.** Each tap is timed from the touch (the call of XCUITest's `tap()`, which itself takes 0.45 to
 0.6 s to return) through one line per stage that the app and the widget extension each write on one millisecond clock
@@ -1068,6 +1068,38 @@ What this shows:
 4. **A run's reload asks only for the kinds that can draw the widget** (`WidgetWriter.reloadDrawnKinds(forWidget:)`): the
    second extension (location) is no longer woken by a tap on a widget that declares no location. Not timed.
 
+5. **(12-16) The tree's decode reads the parsed bytes, not a guess per node** (`JSONValue.Parsed`, `ViewTreeDocument.decode`).
+   Every draw in the extension (`TreeFile.read`) and every tap's action lookup (`WidgetActionSigning.candidates`, from
+   `WidgetButtonTap.resolve` and, in the widget, `WidgetStateRules.rules` first) decode the whole tree.json into
+   `JSONValue`s, and `JSONValue.init(from:)` found each node's kind by asking the decoder for a Bool, a number, a string and
+   a list in turn, every wrong guess a thrown `DecodingError`: four for each object, two for each string. The tree is now
+   parsed once by JSONSerialization (the parser the drawing's check uses) and each view converted from it in one pass,
+   found by the decoder's coding path; a value holding a number with more digits than a Double carries (an
+   `NSDecimalNumber`) is left to the decoder as before, so the two premade trees that hold such numbers, Weather and Steps, gain least. Host figures (Mac mini, best of 5,
+   ops/evidence/T-8943/tree-decode-bench.txt, its source beside it):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: What was built, in order of gain, scrolls sideways" style="--tw:822px" markdown="1">
+
+   | Premade tree | Size | Before, -O | After, -O | Before, -Onone | After, -Onone |
+   |---|---|---|---|---|---|
+   | Dice and coin | 76 KB | 84 ms | **6.7 ms** | 99 ms | **7.9 ms** |
+   | Dot | 47 KB | 28 ms | **4.2 ms** | 33 ms | **5.3 ms** |
+   | Chess | 26 KB | 22 ms | **2.4 ms** | 21 ms | **2.6 ms** |
+   | Checkers | 26 KB | 21 ms | **1.9 ms** | 22 ms | **2.4 ms** |
+   | Tic-tac-toe | 10 KB | 6 ms | **0.8 ms** | 6 ms | **1.0 ms** |
+   | Weather (a widget with no taps; it holds long decimals) | 33 KB | 20 ms | **12.3 ms** | 17 ms | **14.8 ms** |
+
+</div>
+
+
+   The values are equal on all 23 premade trees (the bench) and on every premade tree and golden in
+   `TreeDecodeQuickTests`, which also holds true against 1, false against 0, null, a 50-digit number, nesting and escapes. A host run of 1,380
+   seeded mutations of the 23 trees (ops/evidence/T-8943/tree-decode-mutations.txt) gave 555 equal decodes, 825 refused by
+   both and **0 disagreements**; a second run of 4,600 mutations inside the views alone gave 4,543 equal, 57 refused by both,
+   **0 disagreements**.
+   It applies to every widget, premade or not, on every draw, and to every tap's lookup in the app and in the widget.
+
 **Tried and left (with the reason).** An explicit reload from a Python tap in the widget (item 2: at most 8 ms, and more
 timeline asks). `invalidatableContent` for a pending look: iOS 27.2 draws none on the Home Screen
 (T-7406). Asking for a reload from a rules tap: nothing is written that the system's own reload would not read.
@@ -1089,24 +1121,83 @@ the timelines for all widgets of a particular kind": no call reloads one placed 
 timeline update runs before you return from `perform()`". Our drawing is written before `perform()` returns in every
 path; no page promises that a reload asked earlier is drawn earlier.
 
+**The After run (12-16), Before and After on the same Mac, 46 minutes apart.** Both are MacBook runner jobs on its iPhone
+17e Simulator, iOS 27.2, the App Store configuration (the dice's tap runs in the app; the counter and toggle are rules in
+the extension), with the same test, 2 cold and 3 warm taps of each widget. **After** is today's main with the tree-decode
+change (item 5), job `J-20261216-0035-land-chk-a5ab71-2-24a70c`. **Before** is the same tree with the two timed cuts (items 1
+and 5) undone in the working tree for the job only, items 3 and 4 kept, and the new test held out (`ViewTreeSchema.isValid` as the full list, as before item 1, and
+TreeTimeline.swift as on main, the old decode), job `J-20261216-0045-land-chk-a5ab71-1-30d2cc`; never committed. That undone check times the same as the code before
+any T-8943 change on the host (ops/evidence/T-8943/before-flip-check.txt), so it is the original check; its 290 ms
+against J-0228's 154 is the run and the drawing, not the flip. Medians,
+ms after the touch call; the dice's drawing was 47 to 48 KB in these runs. Taps, per-tap lines and summaries:
+ops/evidence/T-8943/plain-before-1216* and plain-after2*. "iOS asks the extension for this widget" is the ask
+for the tapped widget's own id (the summary script's first ask can be another placed widget's). A first After try,
+`J-20261216-0020-land-chk-a5ab71-6-339833` (main alone), failed before any tap: the Home Screen's Add Widget sheet never
+appeared (WidgetKitCheckTests.swift:4082 and :4095, twice; plain-after-1216-placement-failed.log), so it gave no figures.
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 22: What was built, in order of gain, scrolls sideways" style="--tw:870px" markdown="1">
 
-| After (T-8943) | Dice, app path, warm | Counter | Toggle |
-|---|---|---|---|
-| Before (above) | `perform()` to picture 886 ms; the drawing's check 154 ms | 466 to 488 ms | 487 to 488 ms |
-| After, same route | **Not returned by 4:30 AM.** Queued 4:11 AM: MacBook job `J-20261214-0411-land-chk-a5ab71-6-36fd83` (lane flag, the final code); read it with the command in ops/evidence/T-8943/lane-after4b.log's header, or from `wt3` | not returned | not returned |
-| Dice in the widget lane (gate flag), Before and After | Two jobs queued 4:0x AM from copies `wt6` (before) and `wt5` (after), each turned away at the queue's bound (exit 75, "keep your place"); not returned | | |
+<div class="tbl" role="region" tabindex="0" aria-label="Table 23: What was built, in order of gain, scrolls sideways" data-n="6 7 8 9" style="--tw:1184px" markdown="1">
+
+| After (T-8943) | Dice warm, Before | Dice warm, After | Dice cold, Before | Dice cold, After | Counter, Before | Counter, After | Toggle, Before | Toggle, After |
+|---|---|---|---|---|---|---|---|---|
+| `perform()` begins | 418 | 619 | 2,475 | 2,350 | 277 | 288 | 272 | 281 |
+| action found in the tree (a decode) | **480** | **626** | **2,517** | **2,376** | - | - | - | - |
+| rules answered | - | - | - | - | 280 | 291 | 276 | 283 |
+| Python ready | 481 | 627 | 2,523 | 2,378 | - | - | - | - |
+| request built | 483 | 629 | 2,532 | 2,388 | - | - | - | - |
+| Python answered | 516 | 659 | 2,619 | 2,463 | - | - | - | - |
+| drawing in hand | 517 | 661 | 2,624 | 2,468 | - | - | - | - |
+| drawing checked | **807** | **698** | **2,933** | **2,512** | - | - | - | - |
+| drawing written | 808 | 699 | 2,935 | 2,513 | - | - | - | - |
+| reload asked | 808 | 699 | 2,945 | 2,520 | - | - | - | - |
+| row written | 814 | 705 | 2,954 | 2,526 | - | - | - | - |
+| `perform()` returns | 815 | 706 | 2,955 | 2,527 | 280 | 291 | 276 | 284 |
+| iOS asks the extension for this widget | 1,030 | 846 | 4,284 | 3,571 | 466 | 416 | 437 | 395 |
+| the extension answers (reads and decodes the tree) | **1,080** | **858** | **4,334** | **3,585** | **470** | **420** | **441** | **399** |
+| timeline returned (Debug's own second read) | 1,123 | 864 | 4,376 | 3,591 | 471 | 422 | 442 | 400 |
+| first changed screenshot | 1,502 | 1,107 | 4,727 | 3,909 | 760 | 579 | 549 | 559 |
+| `perform()` begins to the picture | **1,090** | **488** | **2,252** | **1,560** | **484** | **291** | **277** | **278** |
 
 </div>
 
 
-So the only "After" figure that exists is the host one (the check, 30 to 40 times quicker on every premade's tree, tables
-above); the Simulator's stage table with the fix has not been read yet. Expected from the Before row, not a measurement:
-the dice's `perform()` to picture falls by about the check's 154 ms (to about 730 ms); the rules widgets do not change.
-The 3 ms and 0.18 s stretches that are iOS's stay. The honest bound of this change on a tap's feel is therefore about 0.15
-s on the dice's warm tap and 0.29 s on its cold one, out of about 0.9 s from `perform()` to the picture; the rest is
-iOS's, the dice's own 29-frame drawing (49 ms to read, a design question), and on a cold tap the app's start.
+Our own stretches of the dice's tap, Before to After (warm; cold in brackets):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 24: What was built, in order of gain, scrolls sideways" style="--tw:644px" markdown="1">
+
+| Stretch | Before | After | The cut |
+|---|---|---|---|
+| `perform()` begins to the action found (a tree decode) | 62 ms (42) | **7 ms** (26) | item 5 |
+| The drawing's check | 290 ms (309) | **37 ms** (44) | item 1 |
+| iOS's ask to the extension's answer (a tree decode) | 50 ms (50) | **12 ms** (14) | item 5 |
+| The answer to the timeline's return (a second decode, Debug builds only) | 43 ms (42) | **6 ms** (6) | item 5 |
+| `perform()` begins to `perform()` returns, in all | 397 ms (480) | **87 ms** (177) | items 1 and 5 |
+
+</div>
+
+
+What this shows, and what it does not:
+
+1. **Ours is cut by about 0.3 to 0.35 s on every dice tap**: warm, 253 ms off the check, 55 off the action lookup and
+   38 off the extension's read (cold: 265, 16 and 36), plus about 37 off a read only Debug builds make. Python itself is
+   30 to 33 ms warm in both runs; `perform()` now returns 87 ms after it begins on a warm tap, against 397.
+2. **The touch-to-picture figures moved more than our stretches, and not only for the dice.** The dice's `perform()` to
+   the picture went from 1,090 to 488 ms warm and 2,252 to 1,560 cold, but the counter, whose path neither cut touches
+   in any way that costs more than a few ms (its tree is tiny), went from 484 to 291 ms, all of it after the extension
+   had answered, in iOS's drawing; the toggle stayed at 277 and 278. So about 0.2 s of the dice's drop is this
+   Simulator's own run-to-run spread in iOS's part, and **the fair figure of the cuts is the 0.35 s of ours**, not
+   the 0.6 s end to end. On a phone in Release the decode costs are smaller in milliseconds (host -O figures in item 5)
+   but in the same proportion.
+3. **What stays is iOS's and the dice's look**: 110 to 215 ms on a warm tap from `perform()` returning to iOS's ask
+   for the widget (1.0 to 1.3 s on the dice's cold taps), and 240 to 380 ms from the timeline's return to the first
+   changed screenshot for the dice (its 29-frame flipbook; 110 to 290 ms for the rules widgets), plus, on a cold tap,
+   the app's start (1.7 to 2.1 s more before `perform()` than a warm tap on this Simulator, T-7406's loader cost).
+4. The counter and toggle (rules in the extension, no Python) are as quick as before: rules 3 ms, `perform()` returns at
+   once, the extension answers in 4 ms.
+
+The 12-14 runs agree with the per-stage cuts: J-20261214-0411 (item 1 only, an earlier version of the test) had the
+check at 35 ms, the action lookup at 45 ms and the extension's read at 51 ms; today's After has 37, 7 and 12.
 
 ## T-9119. The wait before every widget tap: which path a tap takes in the Investors' build, and where its time goes
 
@@ -1133,7 +1224,7 @@ that passes is drawn as `WidgetButtonIntent`, which iOS 27 runs **in the widget'
 tap there is the app's.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 23: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 25: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
 
 | Premade, function (declared `timeout`) | Lane placement (`premade_lanes.py`) | Path in the TestFlight build | Why | Seen |
 |---|---|---|---|---|
@@ -1232,7 +1323,7 @@ each shot is 160 to 180 ms wide, so a figure is good to about plus or minus 85 m
 **Before (T-9119 start: T-8943's code on the gate configuration), J-20261214-0654-land-chk-a5ab71-1-1372f1.** "Cold" below means the app was stopped first; on the in-widget path the app plays no part, and all 25 taps of this job ran in **one already-running extension process** (pid 89851, 173 s to 1,062 s old). **A tap after the extension has been ended (a phone ends it between taps) pays the extension's own launch and Python's start and was not measured; it is the likeliest remaining multi-second path in this build on a phone.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 24: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 26: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
 
 | Premade, tap | Path, rows | Touch to first change, cold taps | Touch to first change, warm taps | Touch to `perform()` | `perform()` to first change |
 |---|---|---|---|---|---|
@@ -1272,7 +1363,7 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 (`routes-<id>.jsonl`, T-8204 and T-8212). One export taken right after a Roll tap names the path and the stretch.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 25: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:878px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 27: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:878px" markdown="1">
 
 | After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter, toggle (rules) |
 |---|---|---|---|---|

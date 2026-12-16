@@ -236,6 +236,58 @@ blobs of jobs 0402, 0409 and 0412 equal HEAD's. Her Lows, for the next session:
 - L2 ProjectSetup.swift:485-488: deleting `ProjectMainImportBadge` from the card fails no test (its PNGs are owed).
 - L3 ProjectSetup.swift:1082: the seed's `else { continue }` skips Tide chart's folder silently, so
   ProjectLastRunsUITests.swift:98 would pass on a missing folder again; a failed seed should be loud.
+
+## Session 20 (personal/b2, 2026-12-14 ~8:31 AM- ET, from main at f2c134be5d, which carries session 19's 167c0cc664)
+
+- T-0866 (partial slice): Pernille's session-19 Lows L1-L3.
+  - L1: ProjectSetupModel takes a `mainImportReader` (default WidgetScriptSave.mainImport), passed to the static
+    `readMainImports(_:reader:)` as `lastRunsReader` is. New ProjectLastRunsTests:
+    testASupersededMainImportReadIsCancelled (the held first read is cancelled, the newer read's helper.py line 2 is
+    published) and testACancelledMainImportReadStopsBetweenWidgetsAndReadsARepeatedOutputOnce (a cancelled read stops
+    before widget B; [A from a, B, A from c] keeps a's import and reads a and b only). Mutants not run (queue time):
+    deleting `mainImportsRead?.cancel()` should redden the first, deleting the `seen.insert` guard the second; deleting
+    only the `n == mainImportsAsked` check reddens neither, since the cancel covers it.
+  - L2: NOT done; red, so left out of the commit. The badge is hidden from VoiceOver, so the try was pixels: in
+    testAWidgetThatImportsMainSaysSoOnItsRowAndTheLineOpensTheImport, > 20 pixels within 16 a channel of light
+    statusWarning (#8F5400) in Next tide's card's top-trailing 40 pt square, 0 in Tide chart's. UI job
+    J-20261214-0946-land-chk-a5ab71-1-50b9a4 (iPhone 18 Pro, iOS 27.2) found 0 on Next tide's card, though the card's
+    label carried the words (the import was read). Not diagnosed: the job keeps no screenshot. Patch at
+    company-scratch/T-4184-idris/s20-L2-badge-pixels.patch; next: attach the card's screenshot (keep()), then fix the
+    region or colour (theme.color may not be the asset's light value; the element's frame may not be the card's).
+  - L3: ProjectSeed.mainImport stops the app (preconditionFailure, "PW_SEED_MAIN_IMPORT: ...") when helper.py, the App
+    Group widgets folder, a widget's send target or its sent folder cannot be written, instead of `continue`/`try?`.
+- Checks: host_keep at the Swift, 50 suites on 3.9.6 and 3.13.18, 8576 tests, 0 failed. Build + touched classes
+  J-20261214-0911-land-chk-a5ab71-2-435f2b (48, 0 failures; both new tests passed).
+- Blocked, no commit, not re-investigated (the packet's 8:30 AM re-check): T-0678, only the iOS 26.0 and 27.0 runtimes
+  exist. T-1882, waits on T-0678. T-2021, the mini is nowhere near >= 40% idle (load 13-37 this session).
+- The seen PNGs (T7544_SHOTS, --here) not tried: load stayed 10-37, never idle.
+- More checks: whole PyWidgetTests J-20261214-0950-land-chk-a5ab71-2-07b361 (4983 executed, 5 skipped, 0 failures;
+  exit 65 from one crash, Index out of range in AIEditBackgroundTests testAStoppedRequestWithStepsDoneCarriesOn, which
+  passed on its relaunch: not this change's code). Not run: the plan's 9-class ask (two exits 75; the whole target
+  covers its classes); a host re-run at the final content (the UI file back to HEAD) waited for heavy slots and was
+  stopped at 10:22 AM for the reply-by time; mutants of L1 and L2.
+- Next: L2 (above), the seen PNGs, then T-0866's rest as in Next.
+
+## Session 22 (copy T-4184-idris on the Mac mini, 2026-12-15 ~11:00 PM- ET, from main at 93057fbb04)
+
+- T-0866 (partial slice, one commit): session 20's c3094f56d6 cherry-picked clean (its content was on no branch main
+  holds), plus Pernille's session-20 Lows:
+  - L1 (ProjectSetup.swift `readMainImports`): testACancelledMainImportRead... gains a third case, a repeated output whose
+    first read finds nothing ([A from a: none, B, A from c: other.py:5]) is read once: reads a and b, publishes nothing.
+  - L3 (her session-19 L2, the badge had no test): the widget card is its own view, `ProjectWidgetCard` (the body of
+    ProjectGroupsSections' `card(_:)` moved unchanged), so a unit test draws it with ImageRenderer.
+    testTheCardDrawsTheBadgeAtItsTopTrailingCornerOnlyWithAnImport compares the card with and without the import: > 40
+    pixels differ in the top-trailing 40 pt square, none outside it, and the card is as before once the import goes.
+    Compared drawing to drawing, so no theme colour is assumed (session 20's pixel try looked for #8F5400; several
+    looks have statusWarning #111111, #F0F0F0 or #FFC266). Session 20's UI pixel patch is not used.
+  - Mutants, one run J-20261215-2314-land-chk-a5ab71-2-25a610 (exit 65, exactly 3 failing tests): the badge line
+    replaced by EmptyView reddens the card test (0 pixels changed); `seen.insert` swapped for `read[a.output] == nil`
+    reddens the L1 case (reads a, b, c); the same run held T-9215's mutant (below).
+- Checks: build + touched classes J-20261215-2302-land-chk-a5ab71-3-54ade4 (57, 0 failures, the cherry-pick alone); the
+  plan's 9 unit classes at the final Swift J-20261215-2307-land-chk-a5ab71-5-121c65 (520 executed, 1 skipped, 0
+  failures; both new tests passed); UI ProjectsUITests + AddWidgetTests J-20261215-2314-land-chk-a5ab71-3-55ccc2 (11, 1
+  skipped, 0 failures).
+- Not done: the seen PNGs and recording for T-4184's Done; T-0866's rest as in session 14's Next.
 {% endraw %}
 
 </div>

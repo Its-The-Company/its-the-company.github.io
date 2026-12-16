@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9828/9830 12-15: a liveness probe can say up while every job fails (online: idle; premerge: HalfStopped all day): test the predicate on the live record before building on it. A cap must use the caller's clock (the Bash shell ancestor's etime), and none where no caller limit exists (lanes merged 12 runs >7200 s).
 - T-9947 12-15 review: a fixture that writes the expected row last can't catch "newest anywhere"; seed the wrong row newest, and test each machine-specific read both ways.
 - T-9954 12-15: before routing more work to a machine, read its own recent reds and the other machine's verdicts; gate the new route on that health in code (macbook_sound).
+- T-10037 12-16 re-review: when an equality is loosened to a subset, compute what the old one covered on the live list (REDESIGNED grew 4->13; Chess has a 5 s match_tap nobody pins). Check the stated reason too ("shrank" was false).
 - T-8960 12-14: a re-dealt line may already be on main (two T-8960 commits, board unticked): check git log --all --grep before building; add what the packet asks that is missing (an ET-midnight case) and prove it bites by a mutation (UTC bucketing fails it).
 {% endraw %}
 

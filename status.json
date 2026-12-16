@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T21:07:44.855500+00:00",
+ "at": "2026-12-16T21:10:38.350121+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -60,21 +60,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": null,
+   "pct": 0.0,
    "resets_at": null,
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T15:45:09.724558-05:00",
-   "source": "live",
-   "last_reset": "2026-12-16T16:00:00-05:00",
-   "left": null,
+   "read_at": "2026-12-16T16:08:58.916389-05:00",
+   "source": "usage",
+   "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 95.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "resets_at": "2026-12-20T07:00:00.104340+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T15:45:09.724558-05:00",
-   "source": "live",
+   "read_at": "2026-12-16T16:08:58.916389-05:00",
+   "source": "usage",
    "left": 5.0,
    "left_words": "of your weekly allowance left"
   },
@@ -82,10 +81,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-16T15:32:04.565182-05:00",
+   "read_at": "2026-12-16T16:08:58.916389-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T15:45:09.724558-05:00"
+  "read_at": "2026-12-16T16:08:58.916389-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -105,7 +104,7 @@
   "week_pct": 50.14,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T21:07:00+00:00",
+  "read_at": "2026-12-16T21:11:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -126,7 +125,7 @@
   }
  ],
  "disk": {
-  "free_gb": 40,
+  "free_gb": 43,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -135,14 +134,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T16:05:00-05:00",
+   "at": "2026-12-16T16:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T16:07:00-05:00",
+  "at": "2026-12-16T16:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -363,12 +362,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T21:07:44Z",
+  "at": "2026-12-16T21:10:38Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248924855
+    1797248918350
    ]
   },
   "nm": {
@@ -383,7 +382,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T21:07:44Z",
+  "at": "2026-12-16T21:10:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -396,12 +395,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3439,
+    "inline": 3442,
     "conflicted": null,
     "failed": null,
-    "held": 2445,
+    "held": 2448,
     "retry": null,
-    "parked": 2557
+    "parked": 2560
    },
    "cur": [],
    "ld": [
@@ -411,12 +410,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T21:07:20Z",
-    "ld": 1.76,
+    "at": "2026-12-16T21:10:39Z",
+    "ld": 1.11,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.1,
+     42.8,
      228.3
     ],
     "ss": [
@@ -466,15 +465,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T21:07:44+00:00"
+   "at": "2026-12-16T21:10:38+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T21:07:33+00:00"
+   "at": "2026-12-16T21:10:38+00:00"
   }
  },
  "fw": {
-  "at": 1797455241,
+  "at": 1797455367,
   "s": [
    [
     "main",
@@ -1123,13 +1122,13 @@
   "x": [
    "held",
    "T-8853",
-   4025,
+   4027,
    28
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1797455264,
+  "at": 1797455438,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1166,10 +1165,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "4:07 PM",
+  "at": "4:11 PM",
   "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-16T21:07:00+00:00",
+  "at_iso": "2026-12-16T21:11:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:07 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 4:11 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

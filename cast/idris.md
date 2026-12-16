@@ -52,8 +52,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-8248 12-15 (copy T-8248-idris/wt, f9916d0d9a): fine-tune pad, option B (C not built). bft exit 0 at 486446a2. Owed: units BuilderFineTuneTests (exit 75 x4), seen 17e + iPad (no iPad sim on mini: create one), fill SEEN-PENDING in builder-canvas.md, speed felt by a person, review.
 
+- T-9932 12-15 (copy T-9932-idris/wt, tip dd09504fad): Add menu Layers|Components tabs (BuilderAddComponents.swift), six blocks moved, units 43/0 and UI 5/0 green on MacBook. Owed: review, land, seen on 17e, "from Components" row tag. Macbook queue ~7 min before each run; xc job logs read with gzip -dc.
+
 ## Lessons
 - T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
+
+- T-8088 12-15 (copy T-8088-idris/wt, tip 9d5d5b0c58): all 3 patches applied (git am --3way; settled TapStages marks into performInWidget), build-for-testing exit 0 (needs xcodegen generate + Vendor/python symlink + fetch_editor.sh --offline). Whole PyWidgetTests: exit 75 x2 (runner: no Simulator; mini load gate). Owed: whole-target run (XC_WHOLE_TARGET=1), Pernille re-review, seen run.
 {% endraw %}
 
 

@@ -33,13 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8386 54351064e7 green 12/0; needs review + land.
-- T-7598 78d587451c seen test never run (exit 75). Owed iPhone 904D5C9F, iPad AFBD6D97 +45 min, shots to ops/evidence/T-7550/.
-- T-8440 6913e9681c green 13/0; needs re-review + land; 8 suspects unfixed. ConsoleModel with projectStore writes real App Group.
-- T-8129 4d6daced32: units, seen PNGs, Maren re-review owed.
-- T-7718 ffa28841cc: look run on FCC3968B, re-review, units owed.
-- T-7748 d7be9364e3 green; needs review + land.
-- T-7710/T-8677 5ce7183921: XCUITest lists accessibilityHidden Texts, so "no text beside it" needs another check.
 - T-7641 01ade61d60 green 2/0; re-review + land.
 - T-8636 12-15: settled on main 6452129b70, tip f5feecc077 (copy T-8636-idris/wt; 3 conflicts, both sides kept: ProjectsView seeds, PremadesTests list, PreviewQueueTests reload list). Host --both 9892/0; landcheck green (9878/0). Ready to land (land cmds refused in session). Units last run on old tip (5301/0); land reruns xc.
 - T-9428 tip 216be3ab31: host 9894/0, landcheck 9880/0; BridgeTests T3364 flaky first try. Owed: Pernille re-review, Maren AX5 row, seen PNGs.
@@ -56,8 +49,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
 
+- T-9937 (Pernille's) PASSED 12-15 at f30c6df806 (per-hop public->private redirect refusal). Done.
+
 ## Lessons
-- T-8146 fa31ffc648 (b2): #527 trial PASSED 12-14 (cache on, 5030 runs, row in metrics); switch on in branch. Owed: review (runner_cas.json, trial tool, testing.md), land, 3 after-measurements. Long runs: run_in_background + Monitor, never foreground (10-min <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>).
 
 - T-8088 12-15 (copy T-8088-idris/wt, tip 9d5d5b0c58): all 3 patches applied (git am --3way; settled TapStages marks into performInWidget), build-for-testing exit 0 (needs xcodegen generate + Vendor/python symlink + fetch_editor.sh --offline). Whole PyWidgetTests: exit 75 x2 (runner: no Simulator; mini load gate). Owed: whole-target run (XC_WHOLE_TARGET=1), Pernille re-review, seen run.
 {% endraw %}

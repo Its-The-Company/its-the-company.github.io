@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T15:03:20.796188+00:00",
+ "at": "2026-12-16T15:07:15.607967+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9989 combine Build 22 redesigns",
    "model": "opus",
    "started": "2026-12-16T14:36:34.684Z",
-   "seconds": 1606,
+   "seconds": 1840,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9988 Dice and Patterns",
    "model": "opus",
    "started": "2026-12-16T14:36:57.585Z",
-   "seconds": 1583,
+   "seconds": 1818,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-9958 kept history designs",
    "model": "opus",
    "started": "2026-12-16T14:37:09.837Z",
-   "seconds": 1570,
+   "seconds": 1805,
    "finished": null
   },
   {
@@ -46,15 +46,7 @@
    "task": "[build] T-8301 weather terms and redesign",
    "model": "opus",
    "started": "2026-12-16T14:37:21.035Z",
-   "seconds": 1559,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-9887",
-   "model": "opus",
-   "started": "2026-12-16T15:00:57.105Z",
-   "seconds": 143,
+   "seconds": 1794,
    "finished": null
   },
   {
@@ -62,7 +54,7 @@
    "task": "[build] T-10014 Components under Layers",
    "model": "opus",
    "started": "2026-12-16T15:01:09.474Z",
-   "seconds": 131,
+   "seconds": 366,
    "finished": null
   },
   {
@@ -70,12 +62,20 @@
    "task": "[build] T-9863 fix shelf test red",
    "model": "opus",
    "started": "2026-12-16T15:02:56.917Z",
-   "seconds": 23,
+   "seconds": 258,
    "finished": null
   }
  ],
- "who": "Maren, Ines, Pernille x4, Idris",
+ "who": "Maren, Ines, Pernille x3, Idris",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-9887",
+   "model": "opus",
+   "started": "2026-12-16T15:00:57.105Z",
+   "seconds": null,
+   "finished": "2026-12-16T15:07:08.176000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-9887 finish settle by Edit",
@@ -93,20 +93,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 27.0,
-   "resets_at": "2026-12-16T11:00:00-05:00",
+   "pct": 29.0,
+   "resets_at": "2026-12-16T16:00:00.311819+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T10:02:43.952150-05:00",
-   "source": "live",
-   "left": 73.0,
+   "read_at": "2026-12-16T10:04:51.090589-05:00",
+   "source": "usage",
+   "left": 71.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 85.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "resets_at": "2026-12-20T07:00:00.311844+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T10:02:43.952150-05:00",
-   "source": "live",
+   "read_at": "2026-12-16T10:04:51.090589-05:00",
+   "source": "usage",
    "left": 15.0,
    "left_words": "of your weekly allowance left"
   },
@@ -114,10 +114,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-16T09:27:02.434747-05:00",
+   "read_at": "2026-12-16T10:04:51.090589-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T10:02:43.952150-05:00"
+  "read_at": "2026-12-16T10:04:51.090589-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -134,10 +134,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 44.34,
+  "week_pct": 44.87,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T15:04:00+00:00",
+  "read_at": "2026-12-16T15:07:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -158,7 +158,7 @@
   }
  ],
  "disk": {
-  "free_gb": 44,
+  "free_gb": 43,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -167,14 +167,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T10:01:00-05:00",
+   "at": "2026-12-16T10:06:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T10:04:00-05:00",
+  "at": "2026-12-16T10:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -276,15 +276,6 @@
     "at": "2026-12-16T14:37:21.035Z",
     "o": "c",
     "task": "T-8301"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Give each widget size its own tap address",
-    "m": "opus",
-    "at": "2026-12-16T15:00:57.105Z",
-    "o": "c",
-    "task": "T-9887"
    },
    {
     "w": "Idris",
@@ -442,30 +433,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T15:03:20Z",
+  "at": "2026-12-16T15:07:05Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248900796
+    1797248945344
    ],
    "T-9958": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-10014": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-9958": "Pass a premade's kept history to its design"
+   "T-9958": "Pass a premade's kept history to its design",
+   "T-10014": "Put Components under Layers in the Add menu"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-9958": "Pernille"
+   "T-9958": "Pernille",
+   "T-10014": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-16T15:03:20Z",
+  "at": "2026-12-16T15:07:05Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -478,12 +476,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3075,
+    "inline": 3078,
     "conflicted": null,
     "failed": null,
-    "held": 8180,
+    "held": 8184,
     "retry": null,
-    "parked": 2414
+    "parked": 2418
    },
    "cur": [],
    "ld": [
@@ -493,12 +491,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T15:03:21Z",
-    "ld": 2.25,
+    "at": "2026-12-16T15:06:36Z",
+    "ld": 1.92,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.5,
+     42.7,
      228.3
     ],
     "ss": [
@@ -551,15 +549,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T15:03:20+00:00"
+   "at": "2026-12-16T15:07:15+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T15:03:20+00:00"
+   "at": "2026-12-16T15:07:05+00:00"
   }
  },
  "fw": {
-  "at": 1797433380,
+  "at": 1797433629,
   "s": [
    [
     "main",
@@ -1042,7 +1040,7 @@
       1,
       1797431695,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -1099,7 +1097,7 @@
     1797431695,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1134,7 +1132,7 @@
     1797431698,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1221,13 +1219,13 @@
   "x": [
    "held",
    "T-8853",
-   3660,
+   3664,
    27
   ],
   "mn": 17
  },
  "ck": {
-  "at": 1797433400,
+  "at": 1797433625,
   "n": 4,
   "j": [
    [
@@ -1237,13 +1235,13 @@
     1797432357
    ],
    [
-    "T-8301",
-    2,
-    1,
-    1797433274
+    "T-10008",
+    0,
+    null,
+    1797433622
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1272,13 +1270,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 0,
-  "total": 7,
-  "at": "10:04 AM",
+  "total": 6,
+  "at": "10:07 AM",
   "why": "",
-  "at_iso": "2026-12-16T15:04:00+00:00",
+  "at_iso": "2026-12-16T15:07:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:04 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:07 AM ET</p></section>"
  }
 }

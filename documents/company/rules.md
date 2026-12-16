@@ -997,6 +997,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 8:57 AM ET** ((private)): Card #549 approved (option A): the company finishes T-9887's settle by joining the two edits in documents/app/builder-blocks.md with a direct file edit (not the refused text command); then a re-review and the merge.
 - **2026-12-16 8:57 AM ET** ((private)): Card #550 approved (option A): the company runs merge.sh review again to record Pernille's passed re-review of T-8248 (settle2, 6609838137), then merges it.
 - **2026-12-16 9:26 AM ET** ((private)): Everything Build 22 needs (premade redesigns, the blocks and fixes they wait on, the held-list step, the build itself) goes ahead of all other work in every session; Build 22 changes merge first and in as few merge runs as can be.
+- **2026-12-16 10:27 AM ET** ((private)): A study widget may be offered in the Gallery once it is done (real data function, preview sample, any service terms met, its Builder design held by test); until then it stays off the Gallery shelf and first-open pass.
 {% endraw %}
 
 </div>

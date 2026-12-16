@@ -54,6 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-11-29 Report 72 (Day 39 evening) written, report_check ok, not committed. Two #325 comments gave different times for my skill-repo reads (12:10-12:21 PM vs 12:30-12:40 PM); I wrote no time.
 - 2026-12-10 T-7494 app-open counting: board_tick add writes the LIVE board in the main checkout (not the worktree); Wikipedia REST /api/ is robots-refused, a refusal ends that source. Count file lives beside layout in app container, not App Group.
 - 2026-12-13 T-8767 public canvas: policy text held in its own section until the build that turns public writes on (publish-gate 5); label flips to User ID + Other User Content, linked; rating stays 4+ unless Social Media read Yes (13+). Open: SLOT 2A address, P7-P9.
+- 2026-12-15 T-9949 AI pictures: OpenAI/Stability/BFL terms bar bots; ai.google.dev and cloud.google.com docs redirect to refused hosts; leginfo 403. crawl_slot has no 5 s floor off Apple: sleep 6 s between same-host runs myself.
 {% endraw %}
 
 

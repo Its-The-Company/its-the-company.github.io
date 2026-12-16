@@ -123,6 +123,17 @@ A design that is not held (Chess, Word duel, Claims, Patterns) is still the copy
 ## Open for a decision (not mine)
 
 `PremadeDesigns.inThisBuild` (T-7894's L2, the Operator's decision, 12-09) keeps every premade's design out of an App Store build until the Builder can make Chess's layers play. Get now asks it per premade: a design held equal to its Python's by the test above is added in every build, and Chess's (with Word duel's, Claims' and Patterns') stays in test builds. That narrows the recorded L2 decision to the designs no picture test holds. The ruling that covers the narrowing is the Investor's of 2026-12-14 6:54 PM ET (`log/rulings.md`, an Investor, session thecompany-53), which sends the session to make every premade Builder-friendly "so a downloaded premade opens in Layers" and the survey's Builder-friendly widgets Gallery-ready, "and none that aren't yet": a design held equal by a test is Builder-friendly in that sense and is offered in every build; one that is not held is not, and stays out of an App Store build.
+
+## N9, the premades' charts (12-15, Idris, T-9839)
+
+Built: the Chart block's settings for the three charts (documents/app/builder-blocks.md, "A Chart drawn as Steps, Storage and Altitude draw theirs"; catalog minor 40). `test_premade_builder.ChartParts` holds each chart equal to the premade's own drawing from its sample, node for node, in the picture's terms. No whole design was added: each of the three also needs the stamp (N8, T-9838) and its data. The settings each port uses, measured against the code:
+
+- **Steps** (`steps.step_bars`): Medium's week `kind bars, goal <goal>, bar_gap 0.28, headroom 0.08, goal_under, soft_paint line.strong`, the layer's foreground `text.primary` (today's bar is P, not the accent). Large's hours are a second Chart with `mark none, bar_gap 0.35` and no goal (step_bars' `today_last=False, gap=0.35`); with a soft paint the empty marked path is drawn as the premade draws it.
+- **Storage** (`_premade.ring`, Medium at 104 pt): `kind ring, ring_width 8, ring_radius 0.5 - 4/104 (0.4615…), soft_paint bg.sunken`, the ink from data (`foreground_from`: `status.warning` when space is low, else `accent`), in a 104 by 104 frame. Not matched and not in the sample: the premade clamps its arc to 0.9999 of a turn and draws a dot at 0.
+- **Altitude** (`altitude.profile`): `kind area` (Small: `line`, its `fill=False`), `edge` (points at i/(n-1), not slot middles), `margin 20` (its min−20 to max+20 over the whole height, not 6% insets), `soft_paint accent.soft` (the ground at full strength), `dot_width/dot_height` 0.05/0.12 (Small, Medium), 0.025/0.037 (XL), 0.026/0.036 (XL portrait).
+- **All three**: `own_voice` off (the root's summary says the widget, as the premade's label does). The picture now reads a path rectangle with a corner radius of 0 as one with none (step_bars passes 0.0).
+- **What a port should check first**: a Chart's look `foreground` is written on its node as `foregroundStyle` too; it draws nothing different, but the whole-picture test compares it. ChartParts allows it on the Chart's own node; a whole design will need the same allowance or a look without it.
+- **Not yet in the editor**: the Chart's panel (`BuilderChartSection`) has no control for the eleven settings; a design file sets them.
 {% endraw %}
 
 </div>

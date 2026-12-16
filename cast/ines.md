@@ -42,16 +42,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7158 (12-10): ops/plans/premades-builder.md is T-7839's order; gap lines T-8025..T-8034; estimates c7578146600. No overall release date (c7427682106).
 - A packet's premise is a claim (T-3585): count from the gate's own log. "Live" may be only a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> ref, "back to to do" may already be on HEAD: merge-base --is-ancestor both ways (T-3864, T-4096). Outbox ticks can be lost: board-grep a "ticked" ID.
 - feature grouping T-4228 — done 11-14; both switches off, mine to switch; 17, 18 open; code-written slots are not the author's words
-- T-4796 done 11-20 (d73d09ed5f): #324 A ruled: Pro = Python a widget button runs; lane's own runs free. 06-decisions item 9 left on T-4998. A done-when phrase must sit on one line (greppable).
 - Release line (11-19, T-4871 landed): likely Thu 2027-07-15 (04-04 to 12-01) in milestones.json and T-4266-release-range.py; T-4770's 07-27 checked line predates T-4871. Ratios 0.57/0.50 are two points, 0.50 retracted. Packets quoting an older date are stale: run the tool first.
 - #340 (T-5504, 11-21): is a widget refresh button Pro? Rec A (not Pro); mine to write in (plan s1, s10.5; premade-inputs s0; 06-dec 9); T-4692, T-0678 wait. Lane rule: Builder/Pages step above T-4673.
-- Review lesson (T-5449, 11-21): a prompt that points to work.md brings in each step it names; check each one against the new mode (run_loop_failing's 'fix', the retired report session).
 - Usage lesson (12-15, efficiency-2026-12-15.md): compare points per uncapped hour over whole weeks, never one fill-up; meters drop to 0 early (a: 12-03, 12-05). My 12-14 "2.9x" was owned.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
-- T-6253 (12-10): phase B 50->41 open steps (9 ticked), 17 truly left; open question: is the extension lane on in 1.0 (5 T-4181 lines hang on it).
-- T-8361 (12-12): ruled a killed premade <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> once per new build (ADR-007 6a); code T-8399 Idris.
 - T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).
-- T-9811 (12-15, 3c798b5491 in copy T-9811-ines): pywidget/docs/design/premade-capabilities.md; bar = function and styling, not picture. Ready now: tictactoe, checkers, claims, wordduel; 11 wait on T-9777 (branch, not on main). Weather "held" (plan s6) was stale: feed.on_terms exists; owed a correction line. Check branches (merge-base) before saying "built".
+- T-9811 (12-15): ported Claims, Word duel (05ad96f330, 9f37503c4d), fixed Checkers' 543 KB tree over the 512 KiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (0f745c8c87); copy T-9811-ines, Xcode green J-20261215-2332. Lesson: a host check that never sums all 8 sizes misses the tree cap; an Xcode loop over a sorted set stops at the first red, so later items are unchecked.
 - T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
 {% endraw %}
 

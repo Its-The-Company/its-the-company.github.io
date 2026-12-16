@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T00:10:48.454883+00:00",
+ "at": "2026-12-16T00:13:32.255564+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-9863 study widgets in Layers",
    "model": "",
    "started": "2026-12-15T22:39:44.307Z",
-   "seconds": 5464,
+   "seconds": 5627,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9864 rebase settle",
    "model": "",
    "started": "2026-12-15T23:23:34.521Z",
-   "seconds": 2833,
+   "seconds": 2997,
    "finished": null
   },
   {
@@ -38,28 +38,44 @@
    "task": "[build] T-9932 Components sheet",
    "model": "",
    "started": "2026-12-16T00:03:26.531Z",
-   "seconds": 441,
+   "seconds": 605,
    "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-7808 iPhone shots restart",
+   "model": "",
+   "started": "2026-12-16T00:12:22.148Z",
+   "seconds": 70,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-8088 re-review",
+   "model": "",
+   "started": "2026-12-16T00:12:30.929Z",
+   "seconds": 61,
+   "finished": null
+  }
+ ],
+ "who": "Pernille x2, Maren x2, Idris",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[design] T-8088 page fix",
+   "model": "",
+   "started": "2026-12-16T00:10:23.570Z",
+   "seconds": null,
+   "finished": "2026-12-16T00:11:34.875000+00:00"
   },
   {
    "name": "idris",
    "task": "[test] T-7807 local runs",
    "model": "",
    "started": "2026-12-16T00:06:19.235Z",
-   "seconds": 269,
-   "finished": null
+   "seconds": null,
+   "finished": "2026-12-16T00:11:18.626000+00:00"
   },
-  {
-   "name": "idris",
-   "task": "[design] T-8088 page fix",
-   "model": "",
-   "started": "2026-12-16T00:10:23.570Z",
-   "seconds": 24,
-   "finished": null
-  }
- ],
- "who": "Pernille, Maren, Idris x3",
- "recent": [
   {
    "name": "idris",
    "task": "[test] T-8088 whole-target run",
@@ -75,22 +91,6 @@
    "started": "2026-12-16T00:05:29.928Z",
    "seconds": null,
    "finished": "2026-12-16T00:05:49.530000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-9931",
-   "model": "",
-   "started": "2026-12-15T23:58:43.114Z",
-   "seconds": null,
-   "finished": "2026-12-16T00:04:47.644000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-7808 iPhone Builder shots",
-   "model": "",
-   "started": "2026-12-15T22:36:19.964Z",
-   "seconds": null,
-   "finished": "2026-12-16T00:04:04.469000+00:00"
   }
  ],
  "queue": {
@@ -145,7 +145,7 @@
   "week_pct": 49.48,
   "usage_pct": 42.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T00:10:00+00:00",
+  "read_at": "2026-12-16T00:14:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -182,7 +182,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T19:10:00-05:00",
+  "at": "2026-12-15T19:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -274,18 +274,18 @@
     "task": "T-9932"
    },
    {
-    "w": "Idris",
-    "k": "test",
-    "t": "Fix the five Lows from the line marks review",
-    "at": "2026-12-16T00:06:19.235Z",
-    "o": "i",
-    "task": "T-7807"
+    "w": "Maren",
+    "k": "design",
+    "t": "Take a screenshot of every Builder frame beside its mockup",
+    "at": "2026-12-16T00:12:22.148Z",
+    "o": "c",
+    "task": "T-7808"
    },
    {
-    "w": "Idris",
-    "k": "design",
+    "w": "Pernille",
+    "k": "review",
     "t": "Run the dice taps in the widget on iOS 27",
-    "at": "2026-12-16T00:10:23.570Z",
+    "at": "2026-12-16T00:12:30.929Z",
     "o": "c",
     "task": "T-8088"
    }
@@ -444,14 +444,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T00:10:48Z",
+  "at": "2026-12-16T00:13:32Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248928454
+    1797248912255
    ],
-   "T-8088": [
+   "T-9932": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -465,12 +465,12 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-8088": "Run the dice taps in the widget on iOS 27",
+   "T-9932": "Add the Components sheet beside Layers",
    "T-9863": "Open the study's widgets in Layers"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-8088": "Idris",
+   "T-9932": "Idris",
    "T-9863": "Idris",
    "T-9828": "Odalys",
    "T-9830": "Odalys",
@@ -479,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T00:10:48Z",
+  "at": "2026-12-16T00:13:32Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -492,12 +492,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2182,
+    "inline": 2185,
     "conflicted": null,
     "failed": null,
-    "held": 7288,
+    "held": 7291,
     "retry": null,
-    "parked": 2239
+    "parked": 2242
    },
    "cur": [],
    "ld": [
@@ -507,8 +507,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T00:10:18Z",
-    "ld": 1.16,
+    "at": "2026-12-16T00:13:04Z",
+    "ld": 1.44,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -524,12 +524,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T00:07:11Z",
-    "ld": 5.25,
+    "at": "2026-12-16T00:11:13Z",
+    "ld": 7.89,
     "c": 12,
     "sb": 1,
     "dk": [
-     380.1,
+     380.3,
      926.4
     ],
     "sn": [
@@ -540,16 +540,16 @@
  },
  "hc": {
   "wait": {
-   "n": 13,
+   "n": 11,
    "limit": 20,
    "in_line": 1,
-   "parked": 12,
+   "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-15T23:52:49+00:00",
+   "counted": "2026-12-16T00:10:58+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 10,
      "limit": 20,
      "open": true
     },
@@ -564,15 +564,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T00:10:48+00:00"
+   "at": "2026-12-16T00:13:32+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T00:10:48+00:00"
+   "at": "2026-12-16T00:13:32+00:00"
   }
  },
  "fw": {
-  "at": 1797379796,
+  "at": 1797379961,
   "s": [
    [
     "main",
@@ -892,11 +892,11 @@
    [
     "main",
     "T-8088",
-    "building",
-    1797379420,
+    "review",
+    1797379929,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -976,7 +976,7 @@
     1797374367,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -990,8 +990,8 @@
    [
     "main",
     "T-7808",
-    "held",
-    1797379508,
+    "building",
+    1797379928,
     [],
     0,
     0
@@ -1003,7 +1003,7 @@
     1797379530,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1021,12 +1021,12 @@
     1797379381,
     [],
     0,
-    0
+    1
    ]
   ],
   "mh": [
    1,
-   1797379530,
+   1797379929,
    0
   ],
   "pr": 1,
@@ -1188,25 +1188,25 @@
   "x": [
    "held",
    "T-8129",
-   3345,
-   29
+   3348,
+   28
   ]
  },
  "ck": {
-  "at": 1797379848,
+  "at": 1797380012,
   "n": 4,
   "j": [
    [
-    "T-7807",
+    "T-9863",
     2,
     1,
-    1797379631
+    1797379873
    ],
    [
-    "T-9932",
+    "T-7807",
     0,
     null,
-    1797379813
+    1797380046
    ]
   ],
   "wn": 1
@@ -1219,20 +1219,32 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-15T19:02:00-05:00"
+   "at": "2026-12-15T19:13:56-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-16T00:01:00Z",
-  "seconds": 59.0
+  "sent": "2026-12-16T00:10:53Z",
+  "seconds": 36.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7754255645",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Responding to this: top priority,..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1243,10 +1255,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "7:10 PM",
+  "at": "7:14 PM",
   "why": "",
-  "at_iso": "2026-12-16T00:10:00+00:00",
+  "at_iso": "2026-12-16T00:14:00+00:00",
   "started": "5:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:10 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:14 PM ET</p></section>"
  }
 }

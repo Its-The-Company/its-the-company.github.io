@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T18:38:26.068580+00:00",
+ "at": "2026-12-16T18:41:24.679772+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,16 +18,32 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[build] T-10009 settle onto main",
+   "model": "opus",
+   "started": "2026-12-16T18:39:22.847Z",
+   "seconds": 121,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10037 settings designs draw on Setup",
+   "model": "opus",
+   "started": "2026-12-16T18:41:17.591Z",
+   "seconds": 7,
+   "finished": null
+  }
+ ],
+ "who": "Pernille, Idris",
+ "recent": [
+  {
    "name": "maren",
    "task": "[build] T-10008 offer the 8 redesigns",
    "model": "opus",
    "started": "2026-12-16T18:10:01.774Z",
-   "seconds": 1704,
-   "finished": null
-  }
- ],
- "who": "Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-16T18:40:08.701000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-9955 after rebase",
@@ -51,37 +67,29 @@
    "started": "2026-12-16T17:40:07.352Z",
    "seconds": null,
    "finished": "2026-12-16T18:08:21.196000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[build] T-9989 hold back three, drop Pro word",
-   "model": "opus",
-   "started": "2026-12-16T17:42:10.680Z",
-   "seconds": null,
-   "finished": "2026-12-16T18:08:16.493000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 499,
+  "runnable_count": 500,
   "blocked_count": 15
  },
  "meter": {
   "five_hour": {
-   "pct": 51.0,
+   "pct": 52.0,
    "resets_at": "2026-12-16T16:00:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T13:18:36.625399-05:00",
+   "read_at": "2026-12-16T13:40:07.068983-05:00",
    "source": "live",
-   "left": 49.0,
+   "left": 48.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 94.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T13:18:36.625399-05:00",
+   "read_at": "2026-12-16T13:40:07.068983-05:00",
    "source": "live",
    "left": 6.0,
    "left_words": "of your weekly allowance left"
@@ -93,7 +101,7 @@
    "read_at": "2026-12-16T13:11:24.856198-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T13:18:36.625399-05:00"
+  "read_at": "2026-12-16T13:40:07.068983-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,7 +121,7 @@
   "week_pct": 49.62,
   "usage_pct": 34.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T18:38:00+00:00",
+  "read_at": "2026-12-16T18:42:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -143,14 +151,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T13:34:00-05:00",
+   "at": "2026-12-16T13:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T13:38:00-05:00",
+  "at": "2026-12-16T13:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -167,17 +175,25 @@
  },
  "lanes": [
   {
-   "name": "Maren",
+   "name": "Pernille",
    "state": "running",
-   "task": "[build] T-10008 offer the 8 redesigns",
+   "task": "[build] T-10009 settle onto main",
    "model": "opus",
-   "since": "2026-12-16T18:10:01.774Z",
+   "since": "2026-12-16T18:39:22.847Z",
    "next": []
   },
   {
    "name": "Idris",
+   "state": "running",
+   "task": "[build] T-10037 settings designs draw on Setup",
+   "model": "opus",
+   "since": "2026-12-16T18:41:17.591Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
    "state": "next",
-   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
    "model": null,
    "since": null,
    "next": []
@@ -186,14 +202,6 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -218,13 +226,22 @@
  "tasks": {
   "run": [
    {
-    "w": "Maren",
+    "w": "Pernille",
     "k": "build",
-    "t": "Offer every redesigned premade in every build",
+    "t": "Carry Day phases' settings into its design",
     "m": "opus",
-    "at": "2026-12-16T18:10:01.774Z",
+    "at": "2026-12-16T18:39:22.847Z",
     "o": "c",
-    "task": "T-10008"
+    "task": "T-10009"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Draw settings-reading designs on Setup after Get",
+    "m": "opus",
+    "at": "2026-12-16T18:41:17.591Z",
+    "o": "c",
+    "task": "T-10037"
    }
   ],
   "src": "plan",
@@ -315,7 +332,7 @@
    }
   ],
   "count": {
-   "next": 499,
+   "next": 500,
    "wait": 1,
    "blocked": 14,
    "you": 8
@@ -369,12 +386,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T18:38:06Z",
+  "at": "2026-12-16T18:41:24Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248946639
+    1797248904679
    ],
    "T-10008": [
     "mergetest",
@@ -393,7 +410,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-16T18:38:06Z",
+  "at": "2026-12-16T18:41:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -406,12 +423,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3289,
+    "inline": 3293,
     "conflicted": null,
     "failed": null,
-    "held": 8395,
+    "held": 8398,
     "retry": null,
-    "parked": 2629
+    "parked": 2632
    },
    "cur": [],
    "ld": [
@@ -421,12 +438,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T18:38:07Z",
-    "ld": 0.85,
+    "at": "2026-12-16T18:40:54Z",
+    "ld": 1.49,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.1,
+     41.5,
      228.3
     ],
     "ss": [
@@ -460,7 +477,7 @@
    "parked": 6,
    "open": true,
    "mq": false,
-   "counted": "2026-12-16T18:20:21+00:00",
+   "counted": "2026-12-16T18:37:45+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -478,15 +495,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T18:38:26+00:00"
+   "at": "2026-12-16T18:41:24+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T18:38:19+00:00"
+   "at": "2026-12-16T18:41:24+00:00"
   }
  },
  "fw": {
-  "at": 1797446262,
+  "at": 1797446428,
   "s": [
    [
     "main",
@@ -925,11 +942,11 @@
    [
     "main",
     "T-10008",
-    "building",
-    1797444590,
+    "held",
+    1797446417,
     [],
     6,
-    1
+    0
    ],
    [
     "main",
@@ -969,8 +986,8 @@
    [
     "main",
     "T-10009",
-    "waiting",
-    1797442700,
+    "building",
+    1797446370,
     [],
     0,
     0
@@ -1013,9 +1030,16 @@
       1797442364,
       1,
       0
+     ],
+     [
+      "T-9958",
+      1,
+      1797442364,
+      1,
+      2
      ]
     ],
-    2,
+    1,
     0
    ],
    [
@@ -1081,7 +1105,7 @@
   ],
   "mh": [
    1,
-   1797445877,
+   1797446426,
    0
   ],
   "pr": 1,
@@ -1095,10 +1119,6 @@
    "T-9958",
    1797445872,
    [
-    [
-     "T-10009",
-     1797442700
-    ],
     [
      "T-10032",
      1797444567
@@ -1122,35 +1142,29 @@
   "x": [
    "held",
    "T-8853",
-   3875,
+   3878,
    32
   ],
   "mn": 18
  },
  "ck": {
-  "at": 1797446286,
+  "at": 1797446484,
   "n": 4,
   "j": [
    [
-    "T-10008",
-    2,
-    2,
-    1797445391
-   ],
-   [
     "T-9958",
-    2,
     0,
-    1797445912
+    null,
+    1797446454
    ],
    [
     "T-9958",
-    2,
-    1,
-    1797445912
+    0,
+    null,
+    1797446458
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1181,13 +1195,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 0,
-  "total": 1,
-  "at": "1:38 PM",
+  "total": 2,
+  "at": "1:42 PM",
   "why": "",
-  "at_iso": "2026-12-16T18:38:00+00:00",
+  "at_iso": "2026-12-16T18:42:00+00:00",
   "started": "9:27 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:27 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 1:42 PM ET</p></section>"
  }
 }

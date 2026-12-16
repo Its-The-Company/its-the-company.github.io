@@ -51,7 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-10032 12-16 (copy T-10032-idris/wt, 99febdd853 on main 0e899cdb42): layers() sample kept so Setup draws; units+UI 31/0 (J-...1300-52f817). Owed: review, land, designAfter test; then five more join held.
 
-- T-10037 12-16 (copy T-10037-idris/wt, tip 6534d42a98 on Maren 0ea45a92d9): cause = Page path drew compiled view plain; Setup+project card fixed, 10 held, J-...1436-274987 53/0. Owed: review, land, seen PNGs.
+- T-10037 12-16 (copy T-10037-idris/wt, branch T-10037-settle tip f1901e960b on main 87d22a47aa): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
 
 ## Lessons
 - xc_run: cd to the copy in the SAME call (cwd resets; else it runs main and passes, T-10032). --local snapshots at slot time: keep code still till "queued J-"; --out outside the copy. <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span>: 2 checks. Never run tools/runner_queue.py bare: it queues a job. Swift 6 Sendable errors only show on the runner: keep closures plain (if-let, not Optional.map).

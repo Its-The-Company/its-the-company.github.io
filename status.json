@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-16T04:58:07.946643+00:00",
+ "at": "2026-12-16T05:00:34.707742+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,15 +22,7 @@
    "task": "[build] T-9948 web pictures batch",
    "model": "opus",
    "started": "2026-12-16T03:32:31.408Z",
-   "seconds": 5136,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-4184 script widget batch",
-   "model": "opus",
-   "started": "2026-12-16T04:01:38.388Z",
-   "seconds": 3389,
+   "seconds": 5283,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[research] T-9956 direct-open launchers",
    "model": "opus",
    "started": "2026-12-16T04:51:39.292Z",
-   "seconds": 388,
+   "seconds": 535,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[review] T-9887 per-size tap",
    "model": "opus",
    "started": "2026-12-16T04:56:25.650Z",
-   "seconds": 102,
+   "seconds": 249,
    "finished": null
   },
   {
@@ -54,12 +46,36 @@
    "task": "[review] T-9957 and T-9954",
    "model": "opus",
    "started": "2026-12-16T04:57:07.687Z",
-   "seconds": 60,
+   "seconds": 207,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-9811 premade redesigns",
+   "model": "opus",
+   "started": "2026-12-16T04:58:19.331Z",
+   "seconds": 135,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-4184 two steps",
+   "model": "opus",
+   "started": "2026-12-16T05:00:24.340Z",
+   "seconds": 10,
    "finished": null
   }
  ],
- "who": "Pernille x2, Idris x2, Wrenna",
+ "who": "Pernille x4, Wrenna, Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-4184 script widget batch",
+   "model": "opus",
+   "started": "2026-12-16T04:01:38.388Z",
+   "seconds": null,
+   "finished": "2026-12-16T05:00:06.660000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-9947 fixes",
@@ -83,14 +99,6 @@
    "started": "2026-12-16T03:32:16.045Z",
    "seconds": null,
    "finished": "2026-12-16T04:56:09.078000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-9954 host route when slots full",
-   "model": "opus",
-   "started": "2026-12-16T04:39:43.605Z",
-   "seconds": null,
-   "finished": "2026-12-16T04:52:02.911000+00:00"
   }
  ],
  "queue": {
@@ -101,31 +109,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 43.0,
-   "resets_at": "2026-12-16T01:00:00-05:00",
+   "pct": 44.0,
+   "resets_at": "2026-12-16T06:00:00.382591+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-15T23:57:33.216589-05:00",
-   "source": "live",
-   "left": 57.0,
+   "read_at": "2026-12-15T23:59:27.622034-05:00",
+   "source": "usage",
+   "left": 56.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 74.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "pct": 75.0,
+   "resets_at": "2026-12-20T07:00:00.382634+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-15T23:57:33.216589-05:00",
-   "source": "live",
-   "left": 26.0,
+   "read_at": "2026-12-15T23:59:27.622034-05:00",
+   "source": "usage",
+   "left": 25.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-15T23:21:07.487817-05:00",
+   "read_at": "2026-12-15T23:59:27.622034-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-15T23:57:33.216589-05:00"
+  "read_at": "2026-12-15T23:59:27.622034-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -142,10 +150,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 49.01,
+  "week_pct": 50.35,
   "usage_pct": 40.2,
   "work_pct": 100.0,
-  "read_at": "2026-12-16T04:59:00+00:00",
+  "read_at": "2026-12-16T05:02:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -175,14 +183,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-15T23:57:00-05:00",
+   "at": "2026-12-15T23:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-15T23:59:00-05:00",
+  "at": "2026-12-16T00:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -207,19 +215,19 @@
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-4184 script widget batch",
-   "model": "opus",
-   "since": "2026-12-16T04:01:38.388Z",
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "running",
    "task": "[research] T-9956 direct-open launchers",
    "model": "opus",
    "since": "2026-12-16T04:51:39.292Z",
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[review] T-9957 and T-9954",
+   "model": "opus",
+   "since": "2026-12-16T04:57:07.687Z",
    "next": []
   },
   {
@@ -259,15 +267,6 @@
     "task": "T-9948"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "A person's own script becomes a Home Screen widget",
-    "m": "opus",
-    "at": "2026-12-16T04:01:38.388Z",
-    "o": "c",
-    "task": "T-4184"
-   },
-   {
     "w": "Wrenna",
     "k": "research",
     "t": "Plan launcher widgets that open apps directly",
@@ -293,6 +292,24 @@
     "at": "2026-12-16T04:57:07.687Z",
     "o": "c",
     "task": "T-9957"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Port the untried premades to Builder designs",
+    "m": "opus",
+    "at": "2026-12-16T04:58:19.331Z",
+    "o": "c",
+    "task": "T-9811"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "A person's own script becomes a Home Screen widget",
+    "m": "opus",
+    "at": "2026-12-16T05:00:24.340Z",
+    "o": "c",
+    "task": "T-4184"
    }
   ],
   "src": "plan",
@@ -437,31 +454,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-16T04:58:07Z",
+  "at": "2026-12-16T05:00:34Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248947946
+    1797248914707
    ],
-   "T-0678": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-9811": [
+    "merged",
+    "on main 7:59 PM ET",
+    1797382740000,
+    "Idris"
    ]
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-0678": "Make a refresh tap redraw its widget"
+   "T-9811": "Port the untried premades to Builder designs"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-0678": "Idris",
+   "T-9811": "Idris",
    "T-9949": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-12-16T04:58:07Z",
+  "at": "2026-12-16T05:00:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -474,12 +492,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2469,
+    "inline": 2472,
     "conflicted": null,
     "failed": null,
-    "held": 7575,
+    "held": 7578,
     "retry": null,
-    "parked": 2096
+    "parked": 2098
    },
    "cur": [],
    "ld": [
@@ -489,12 +507,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-16T04:57:43Z",
-    "ld": 2.51,
+    "at": "2026-12-16T05:00:35Z",
+    "ld": 2.09,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.5,
+     38.0,
      228.3
     ],
     "ss": [
@@ -506,12 +524,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-16T04:56:23Z",
-    "ld": 2.45,
+    "at": "2026-12-16T04:59:07Z",
+    "ld": 2.9,
     "c": 12,
     "sb": 0,
     "dk": [
-     379.4,
+     378.5,
      926.4
     ],
     "sn": []
@@ -544,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-16T04:58:07+00:00"
+   "at": "2026-12-16T05:00:34+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-16T04:58:07+00:00"
+   "at": "2026-12-16T05:00:34+00:00"
   }
  },
  "fw": {
-  "at": 1797397069,
+  "at": 1797397190,
   "s": [
    [
     "main",
@@ -845,8 +863,8 @@
    [
     "main",
     "T-9811",
-    "held",
-    1797396495,
+    "review",
+    1797397086,
     [],
     0,
     0
@@ -1132,7 +1150,7 @@
   ],
   "mh": [
    1,
-   1797397047,
+   1797397086,
    0
   ],
   "pr": 1,
@@ -1206,35 +1224,18 @@
   "x": [
    "held",
    "T-8129",
-   3633,
-   36
+   3635,
+   35
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1797397087,
+  "at": 1797397234,
   "n": 4,
-  "j": [
-   [
-    "T-0678",
-    2,
-    0,
-    1797396985
-   ]
-  ],
+  "j": [],
   "wn": 0
  },
- "operators": [
-  {
-   "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-15T23:50:49-05:00"
-  }
- ],
+ "operators": [],
  "reply": {
   "sent": "2026-12-16T04:49:48Z",
   "seconds": 60.0
@@ -1253,13 +1254,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 0,
-  "total": 5,
-  "at": "11:59 PM",
+  "total": 6,
+  "at": "12:02 AM",
   "why": "",
-  "at_iso": "2026-12-16T04:59:00+00:00",
+  "at_iso": "2026-12-16T05:02:00+00:00",
   "started": "10:16 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:16 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:02 AM ET</p></section>"
  }
 }

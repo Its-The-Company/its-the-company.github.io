@@ -1002,6 +1002,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 12:30 PM ET** ((private)): When the main account's own seven-day meter (ops/live_meter.json reading.seven_day.pct, not a cost estimate) reaches 98%, Build 22 goes to internal TestFlight from main as it stands, whatever is unfinished, and all other work pauses while it is pushed.
 - **2026-12-16 12:30 PM ET** ((private)): As an account nears its weekly limit, work in hand is wrapped up: partial work committed in its copy with what is left named, merges recorded, and the hand-off listing each piece so it resumes at once when usage returns (Saturday morning for this week).
 - **2026-12-16 12:40 PM ET** ((private)): No tool change: a work session's cap is already set from the meter's fresh weekly percent at its start (T-5869); see the Operator's correction c7780077434.
+- **2026-12-16 5:30 PM ET** ((private)): Before the Build 22 push, the company keeps building Steps, Storage and Day phases (T-9958, T-10009) as long as enough of main's week is left to push Build 22 after them; the push is never put at risk for them (answers #553, option B).
 {% endraw %}
 
 </div>

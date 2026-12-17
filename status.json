@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T05:21:03.677279+00:00",
+ "at": "2026-12-17T05:23:56.376444+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,9 +16,26 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-10071 remove From Scratch",
+   "model": "opus",
+   "started": "2026-12-17T05:21:51.776Z",
+   "seconds": 124,
+   "finished": null
+  }
+ ],
+ "who": "Idris",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10104",
+   "model": "opus",
+   "started": "2026-12-17T05:21:40.327Z",
+   "seconds": null,
+   "finished": "2026-12-17T05:22:02.421000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-10071 new projects Layers",
@@ -31,7 +48,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 507,
+  "runnable_count": 509,
   "blocked_count": 15
  },
  "meter": {
@@ -80,7 +97,7 @@
   "week_pct": 42.39,
   "usage_pct": 30.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T05:21:00+00:00",
+  "read_at": "2026-12-17T05:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -110,14 +127,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-17T00:16:00-05:00",
+   "at": "2026-12-17T00:21:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-17T00:21:00-05:00",
+  "at": "2026-12-17T00:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -135,10 +152,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-10071 remove From Scratch",
+   "model": "opus",
+   "since": "2026-12-17T05:21:51.776Z",
    "next": []
   },
   {
@@ -183,7 +200,17 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open new projects' widgets on Layers in the Builder",
+    "m": "opus",
+    "at": "2026-12-17T05:21:51.776Z",
+    "o": "c",
+    "task": "T-10071"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -272,7 +299,7 @@
    }
   ],
   "count": {
-   "next": 507,
+   "next": 509,
    "wait": 1,
    "blocked": 14,
    "you": 8
@@ -321,12 +348,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T05:21:03Z",
+  "at": "2026-12-17T05:23:56Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248943677
+    1797248936376
    ]
   },
   "nm": {
@@ -337,7 +364,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T05:21:03Z",
+  "at": "2026-12-17T05:23:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -350,12 +377,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3932,
+    "inline": 3935,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 20389
+    "parked": 20392
    },
    "cur": [],
    "ld": [
@@ -365,8 +392,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T05:20:39Z",
-    "ld": 0.41,
+    "at": "2026-12-17T05:23:54Z",
+    "ld": 0.6,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -418,15 +445,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T05:21:03+00:00"
+   "at": "2026-12-17T05:23:56+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T05:20:52+00:00"
+   "at": "2026-12-17T05:23:56+00:00"
   }
  },
  "fw": {
-  "at": 1797484814,
+  "at": 1797484956,
   "s": [
    [
     "main",
@@ -976,11 +1003,20 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-10104",
+    "merging",
+    1797484934,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
    1,
-   1797484801,
+   1797484928,
    0
   ],
   "pr": 1,
@@ -1066,17 +1102,11 @@
     [],
     0,
     "T-4186"
-   ],
-   [
-    "T-4187",
-    [],
-    0,
-    "T-4183"
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-10104",
+   1797484934,
    [],
    null
   ],
@@ -1084,15 +1114,28 @@
   "x": [
    "held",
    "T-8853",
-   4517,
-   25
+   4520,
+   26
   ]
  },
  "ck": {
-  "at": 1797484863,
+  "at": 1797485036,
   "n": 4,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-10104",
+    0,
+    null,
+    1797484984
+   ],
+   [
+    "T-10104",
+    0,
+    null,
+    1797484986
+   ]
+  ],
+  "wn": 2
  },
  "operators": [
   {
@@ -1121,13 +1164,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 0,
-  "total": 0,
-  "at": "12:21 AM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-17T05:21:00+00:00",
+  "total": 1,
+  "at": "12:24 AM",
+  "why": "",
+  "at_iso": "2026-12-17T05:24:00+00:00",
   "started": "10:45 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:45 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:21 AM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 10:45 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:24 AM ET</p></section>"
  }
 }

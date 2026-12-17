@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "at": "2026-12-17T17:27:48.926119+00:00",
+ "at": "2026-12-17T17:39:43.704700+00:00",
  "session": {
-  "active": true,
-  "kind": "coord",
-  "started": "2026-12-16T22:45:02-05:00",
+  "active": false,
+  "kind": "",
+  "started": null,
   "coord": {
    "active": true,
    "started": 1796285079,
-   "restarts": 28,
-   "last_handoff": 1797478800
+   "restarts": 29,
+   "last_handoff": 1797528579
   },
   "flow": [],
   "done": [],
@@ -55,25 +55,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 514,
+  "runnable_count": 512,
   "blocked_count": 15
  },
  "meter": {
   "five_hour": {
    "pct": 0.0,
-   "resets_at": null,
+   "resets_at": "2026-12-17T17:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-17T12:22:26.523572-05:00",
-   "source": "usage",
+   "read_at": "2026-12-17T12:29:20.591655-05:00",
+   "source": "live",
    "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 99.0,
-   "resets_at": "2026-12-20T07:00:00+00:00",
+   "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-17T12:22:26.523572-05:00",
-   "source": "usage",
+   "read_at": "2026-12-17T12:29:20.591655-05:00",
+   "source": "live",
    "left": 1.0,
    "left_words": "of your weekly allowance left"
   },
@@ -84,7 +84,7 @@
    "read_at": "2026-12-17T12:22:26.523572-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-17T12:22:26.523572-05:00"
+  "read_at": "2026-12-17T12:29:20.591655-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -99,12 +99,12 @@
   "show_coverage": false,
   "words": "of this week's allowance"
  },
- "next_tick": null,
+ "next_tick": "2026-12-16T22:58:08-05:00",
  "personal": {
   "week_pct": 42.37,
-  "usage_pct": 30.0,
+  "usage_pct": 29.5,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T17:28:00+00:00",
+  "read_at": "2026-12-17T17:44:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -134,14 +134,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-17T12:23:00-05:00",
+   "at": "2026-12-17T12:44:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-17T12:28:00-05:00",
+  "at": "2026-12-17T12:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -149,13 +149,9 @@
    "b": "full"
   }
  },
- "next_tick_why": "session",
+ "next_tick_why": "last_tick",
  "idle": null,
- "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 22 (held: too few lands in 3 hours to judge a raise)",
-  "n": 22,
-  "at": "2026-12-16T22:43:08.522583-05:00"
- },
+ "pool": null,
  "lanes": [
   {
    "name": "Idris",
@@ -208,7 +204,6 @@
  ],
  "tasks": {
   "run": [],
-  "src": "plan",
   "open": [
    {
     "w": "Idris",
@@ -280,39 +275,26 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "A test about getting Chess now uses the same widget name the real Chess design has, so it checks...",
+    "at": "2026-12-17T12:38:00-05:00"
+   },
+   {
+    "w": "Idris+operator",
+    "t": "A Roll or Flip tap now redraws only the widget that was tapped; for 20 seconds the other widgets...",
+    "at": "2026-12-17T12:28:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "The test file merge_turn_test.sh passes again on a clean copy of main (ca53f1ee6) in the nightly...",
     "at": "2026-12-17T04:52:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The test file site_swipe_test.py passes again on a clean copy of main (ca53f1ee6) in the nightly...",
-    "at": "2026-12-17T04:52:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Median minutes from finished to merged stayed within its limit of 1440 minutes for a full day,...",
-    "at": "2026-12-17T03:23:00-05:00"
    }
   ],
   "count": {
-   "next": 514,
+   "next": 512,
    "wait": 1,
    "blocked": 14,
    "you": 8
-  },
-  "fin": {
-   "n": 2,
-   "rows": [
-    [
-     "T-10071",
-     "Open new projects' widgets..."
-    ],
-    [
-     "T-10104",
-     "Put Build 23 on internal..."
-    ]
-   ]
   }
  },
  "qr": [
@@ -354,25 +336,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T17:27:48Z",
+  "at": "2026-12-17T17:39:43Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248928926
+    1797248923704
    ]
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file"
   },
   "wk": {
-   "T-8712": "Pernille",
-   "T-10071": "Idris",
-   "T-10104": "Idris"
+   "T-8712": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-17T17:27:48Z",
+  "at": "2026-12-17T17:39:43Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -385,12 +365,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4659,
+    "inline": 4671,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 21116
+    "parked": 21128
    },
    "cur": [],
    "ld": [
@@ -400,8 +380,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T17:27:49Z",
-    "ld": 0.72,
+    "at": "2026-12-17T17:39:01Z",
+    "ld": 0.45,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -435,7 +415,7 @@
    "parked": 0,
    "open": true,
    "mq": false,
-   "counted": "2026-12-17T17:09:18+00:00",
+   "counted": "2026-12-17T17:27:59+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -453,15 +433,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T17:27:48+00:00"
+   "at": "2026-12-17T17:39:43+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T17:27:48+00:00"
+   "at": "2026-12-17T17:39:43+00:00"
   }
  },
  "fw": {
-  "at": 1797528398,
+  "at": 1797529183,
   "s": [
    [
     "main",
@@ -900,15 +880,7 @@
     "T-10011",
     "held",
     1797441940,
-    [
-     [
-      "T-9887",
-      1,
-      1797441940,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -993,20 +965,11 @@
     [],
     0,
     0
-   ],
-   [
-    "main",
-    "T-10126",
-    "merging",
-    1797527376,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1797527373,
+   1797528545,
    0
   ],
   "pr": 1,
@@ -1101,8 +1064,8 @@
    ]
   ],
   "t": [
-   "T-10126",
-   1797527376,
+   "",
+   0,
    [],
    null
   ],
@@ -1121,32 +1084,27 @@
     "T-10071",
     1797489841,
     0
+   ],
+   [
+    "T-10126",
+    1797528502,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8853",
-   5244,
-   26
+   5257,
+   25
   ]
  },
  "ck": {
-  "at": 1797528468,
+  "at": 1797529183,
   "n": 4,
   "j": [],
   "wn": 0
  },
- "operators": [
-  {
-   "w": "Operator",
-   "a": "Main plan",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-17T11:41:38-05:00"
-  }
- ],
+ "operators": [],
  "reply": {
   "sent": "2026-12-17T16:41:05Z",
   "seconds": 32.0
@@ -1157,7 +1115,6 @@
   "queue_text",
   "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1168,10 +1125,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "12:28 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-17T17:28:00+00:00",
-  "started": "10:45 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 10:45 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:28 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "at": "12:44 PM",
+  "why": "Between sessions: no session is running. Last check 10:43 PM ET.",
+  "at_iso": "2026-12-17T17:44:00+00:00",
+  "started": "",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:44 PM ET</p><p class=\"an-why\">Between sessions: no session is running. Last check 10:43 PM ET.</p></section>"
  }
 }

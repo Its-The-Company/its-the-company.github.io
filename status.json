@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T03:08:41.833004+00:00",
+ "at": "2026-12-17T03:11:44.918322+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,18 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "odalys",
    "task": "[review] T-10026 settle 2",
    "model": "opus",
    "started": "2026-12-17T03:08:22.752Z",
-   "seconds": 19,
-   "finished": null
-  }
- ],
- "who": "Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-17T03:08:52.321000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-10009 night fix",
@@ -51,14 +50,6 @@
    "started": "2026-12-17T02:02:35.870Z",
    "seconds": null,
    "finished": "2026-12-17T02:52:55.464000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-10026 settle",
-   "model": "opus",
-   "started": "2026-12-17T02:08:21.873Z",
-   "seconds": null,
-   "finished": "2026-12-17T02:09:00.267000+00:00"
   }
  ],
  "queue": {
@@ -113,7 +104,7 @@
   "week_pct": 43.71,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T03:08:00+00:00",
+  "read_at": "2026-12-17T03:11:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -134,7 +125,7 @@
   }
  ],
  "disk": {
-  "free_gb": 42,
+  "free_gb": 40,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -143,14 +134,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T22:04:00-05:00",
+   "at": "2026-12-16T22:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T22:08:00-05:00",
+  "at": "2026-12-16T22:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -167,14 +158,6 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[review] T-10026 settle 2",
-   "model": "opus",
-   "since": "2026-12-17T03:08:22.752Z",
-   "next": []
-  },
-  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
@@ -186,6 +169,14 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
    "model": null,
    "since": null,
    "next": []
@@ -216,17 +207,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Odalys",
-    "k": "review",
-    "t": "Animate the Dice tumble and Patterns motion in Layers",
-    "m": "opus",
-    "at": "2026-12-17T03:08:22.752Z",
-    "o": "c",
-    "task": "T-10026"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -389,19 +370,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T03:07:56Z",
+  "at": "2026-12-17T03:11:28Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248936271
+    1797248908969
+   ],
+   "T-10026": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file"
+   "T-8712": "Keep a whole-screen theme in one checked file",
+   "T-10026": "Animate the Dice tumble and Patterns motion in Layers"
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-10026": "Ines",
    "T-10009": "Pernille",
    "T-10030": "Idris",
    "T-9958": "Pernille",
@@ -414,7 +402,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T03:07:56Z",
+  "at": "2026-12-17T03:11:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -427,12 +415,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3799,
+    "inline": 3803,
     "conflicted": null,
     "failed": null,
-    "held": 2806,
+    "held": 2809,
     "retry": null,
-    "parked": 2917
+    "parked": 2920
    },
    "cur": [],
    "ld": [
@@ -442,12 +430,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T03:07:32Z",
-    "ld": 0.82,
+    "at": "2026-12-17T03:11:06Z",
+    "ld": 0.8,
     "c": 8,
     "sb": 0,
     "dk": [
-     42.5,
+     39.8,
      228.3
     ],
     "ss": [
@@ -457,12 +445,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-17T02:54:06Z",
-    "ld": 2.52,
+    "at": "2026-12-17T03:10:32Z",
+    "ld": 0.27,
     "c": 12,
     "sb": 0,
     "dk": [
-     366.8,
+     378.1,
      926.4
     ],
     "sn": []
@@ -495,15 +483,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T03:08:41+00:00"
+   "at": "2026-12-17T03:11:44+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T03:08:41+00:00"
+   "at": "2026-12-17T03:11:28+00:00"
   }
  },
  "fw": {
-  "at": 1797476904,
+  "at": 1797477041,
   "s": [
    [
     "main",
@@ -1015,10 +1003,10 @@
     "main",
     "T-10026",
     "merging",
-    1797476791,
+    1797476943,
     [],
     0,
-    0
+    2
    ],
    [
     "main",
@@ -1055,7 +1043,7 @@
       1,
       1797475986,
       1,
-      0
+      2
      ]
     ],
     0,
@@ -1075,8 +1063,8 @@
   ],
   "q": [],
   "t": [
-   "",
-   0,
+   "T-10026",
+   1797476943,
    [],
    null
   ],
@@ -1165,16 +1153,29 @@
   "x": [
    "held",
    "T-8853",
-   4386,
-   25
+   4388,
+   26
   ],
   "mn": 23
  },
  "ck": {
-  "at": 1797476876,
+  "at": 1797477088,
   "n": 4,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-10026",
+    0,
+    null,
+    1797476948
+   ],
+   [
+    "T-10026",
+    0,
+    null,
+    1797476950
+   ]
+  ],
+  "wn": 2
  },
  "operators": [
   {
@@ -1206,13 +1207,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 0,
-  "total": 1,
-  "at": "10:08 PM",
-  "why": "",
-  "at_iso": "2026-12-17T03:08:00+00:00",
+  "total": 0,
+  "at": "10:11 PM",
+  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
+  "at_iso": "2026-12-17T03:11:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:08 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:11 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

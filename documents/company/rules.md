@@ -1008,6 +1008,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 7:59 PM ET** ((private)): T-10026 is started at once, ahead of the wrap-up near the weekly limit: Patterns' Layers design gets its motion and Dice's its tumble with the Animation block, for Build 23.
 - **2026-12-16 10:28 PM ET** ((private)): The company builds Builder features and proves any conceivable widget can be built with them. It builds a widget as a premade only to prove a new feature works end to end or when an Investor asks; a premade's own details are pursued only when they show a fault in a feature.
 - **2026-12-16 10:38 PM ET** ((private)): Fix at once that a new project with a widget opens in the Builder on Layers (T-10071, ahead of every other line), then push Build 23 to internal TestFlight with it and what is on main.
+- **2026-12-17 11:19 AM ET** ((private)): No more automated 30-minute updates on #503; post when something real happens (a landing, a build, an answer). Build app work until main reaches its usage limit.
 {% endraw %}
 
 </div>

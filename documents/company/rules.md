@@ -1003,6 +1003,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 12:30 PM ET** ((private)): As an account nears its weekly limit, work in hand is wrapped up: partial work committed in its copy with what is left named, merges recorded, and the hand-off listing each piece so it resumes at once when usage returns (Saturday morning for this week).
 - **2026-12-16 12:40 PM ET** ((private)): No tool change: a work session's cap is already set from the meter's fresh weekly percent at its start (T-5869); see the Operator's correction c7780077434.
 - **2026-12-16 5:30 PM ET** ((private)): Before the Build 22 push, the company keeps building Steps, Storage and Day phases (T-9958, T-10009) as long as enough of main's week is left to push Build 22 after them; the push is never put at risk for them (answers #553, option B).
+- **2026-12-16 7:07 PM ET** ((private)): Build 22 goes to internal TestFlight as soon as Day phases (T-10009) has merged to main, without waiting for the meter to reach 98%; other work waits for the push.
+- **2026-12-16 7:11 PM ET** ((private)): Build 22 goes to internal TestFlight now from main as it stands, without Day phases (T-10009), which goes in Build 23.
 {% endraw %}
 
 </div>

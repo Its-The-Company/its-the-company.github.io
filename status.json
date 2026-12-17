@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T00:40:51.837108+00:00",
+ "at": "2026-12-17T00:43:09.446895+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 490,
+  "runnable_count": 489,
   "blocked_count": 15
  },
  "meter": {
@@ -104,7 +104,7 @@
   "week_pct": 42.82,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T00:40:00+00:00",
+  "read_at": "2026-12-17T00:43:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -134,14 +134,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T19:38:00-05:00",
+   "at": "2026-12-16T19:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T19:40:00-05:00",
+  "at": "2026-12-16T19:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -280,6 +280,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Build 22 went to internal TestFlight at 7:38 PM ET on 12-16 without the Day phases, with 14...",
+    "at": "2026-12-16T19:41:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "A rebuilt Gallery widget can now remember what it read between runs, as the original does...",
     "at": "2026-12-16T18:32:00-05:00"
@@ -288,22 +293,21 @@
     "w": "Pernille",
     "t": "the weather premade now asks the Norwegian weather service through the shared terms helper, with...",
     "at": "2026-12-16T17:15:00-05:00"
-   },
-   {
-    "w": "Maren+idris",
-    "t": "every redesigned premade is now offered in every build, so getting one from the Gallery opens it...",
-    "at": "2026-12-16T17:15:00-05:00"
    }
   ],
   "count": {
-   "next": 490,
+   "next": 489,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
+    [
+     "T-10030",
+     "Put Build 22 on internal..."
+    ],
     [
      "T-9958",
      "Pass a premade's kept..."
@@ -323,10 +327,6 @@
     [
      "T-10037",
      "Draw settings-reading..."
-    ],
-    [
-     "T-9988",
-     "Redesign Dice, Dot, Chess..."
     ]
    ]
   }
@@ -370,12 +370,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T00:40:44Z",
+  "at": "2026-12-17T00:42:56Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248924669
+    1797248936332
    ]
   },
   "nm": {
@@ -383,6 +383,7 @@
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-10030": "Idris",
    "T-9958": "Pernille",
    "T-8301": "Pernille",
    "T-10008": "Maren",
@@ -393,7 +394,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T00:40:44Z",
+  "at": "2026-12-17T00:42:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -406,12 +407,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3652,
+    "inline": 3654,
     "conflicted": null,
     "failed": null,
-    "held": 2658,
+    "held": 2661,
     "retry": null,
-    "parked": 2770
+    "parked": 2772
    },
    "cur": [],
    "ld": [
@@ -421,8 +422,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T00:39:54Z",
-    "ld": 1.23,
+    "at": "2026-12-17T00:42:06Z",
+    "ld": 1.06,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -474,15 +475,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T00:40:51+00:00"
+   "at": "2026-12-17T00:43:09+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T00:40:44+00:00"
+   "at": "2026-12-17T00:42:56+00:00"
   }
  },
  "fw": {
-  "at": 1797468026,
+  "at": 1797468146,
   "s": [
    [
     "main",
@@ -927,11 +928,11 @@
    [
     "main",
     "T-10009",
-    "held",
-    1797466451,
+    "merging",
+    1797468093,
     [],
     0,
-    0
+    2
    ],
    [
     "main",
@@ -1031,20 +1032,11 @@
     ],
     0,
     0
-   ],
-   [
-    "main",
-    "T-10030",
-    "merging",
-    1797468020,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1797468020,
+   1797468090,
    0
   ],
   "pr": 1,
@@ -1055,8 +1047,8 @@
   ],
   "q": [],
   "t": [
-   "",
-   0,
+   "T-10009",
+   1797468093,
    [],
    null
   ],
@@ -1140,21 +1132,39 @@
     "T-9958",
     1797463946,
     0
+   ],
+   [
+    "T-10030",
+    1797468064,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8853",
-   4238,
+   4240,
    24
   ],
-  "mn": 21
+  "mn": 22
  },
  "ck": {
-  "at": 1797468044,
+  "at": 1797468176,
   "n": 4,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-10009",
+    0,
+    null,
+    1797468100
+   ],
+   [
+    "T-10009",
+    0,
+    null,
+    1797468102
+   ]
+  ],
+  "wn": 2
  },
  "operators": [
   {
@@ -1189,10 +1199,10 @@
   "main": 0,
   "lanes": 0,
   "total": 0,
-  "at": "7:40 PM",
+  "at": "7:43 PM",
   "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-17T00:40:00+00:00",
+  "at_iso": "2026-12-17T00:43:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:40 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:43 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

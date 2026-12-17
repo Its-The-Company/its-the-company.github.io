@@ -52,9 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 
 ## Lessons
-- xc_run: call it by the copy's absolute path (ROOT comes from the script's path; no cd needed). --local snapshots at slot time: keep code still till "queued J-"; --out outside the copy. <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span> 2. Needs -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e' (bare exits 64). Whole-target asks get narrowed to touched classes (T-7531). Swift 6 Sendable errors only on the runner: if-let, not Optional.map.
-- UI suites skip the release send after Create unless PW_NEW_SEND=1.
-- T-10071 (3dcaa70df7 partial): not reproduced on +; ask Evan: undesigned Get or AI create_project (T-9810)?
+- T-10071 12-17 (copy T-10071-idris/wt, 38d548ad17): From scratch + From the Gallery removed (Evan #556). Units 25/0 (J-...0050-37712e), 8 UI classes 22/0 (J-...0055-19c2ba). Owed: WidgetKitCheck+AppPicturesMore callers, review, land.
 {% endraw %}
 
 

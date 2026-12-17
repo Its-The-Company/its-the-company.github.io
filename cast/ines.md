@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).
 - T-9811 (12-15): ported Claims, Word duel (05ad96f330, 9f37503c4d), fixed Checkers' 543 KB tree over the 512 KiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (0f745c8c87); copy T-9811-ines, Xcode green J-20261215-2332. Lesson: a host check that never sums all 8 sizes misses the tree cap; an Xcode loop over a sorted set stops at the first red, so later items are unchecked.
+- T-10026 (12-16): a tool run without cd runs MAIN's copy (cwd resets); call a copy's script by absolute path. Builder motion limits: design file 256 KB, list frames count 60x in the points budget, tree 512 KiB over every named size.
 - T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
 {% endraw %}
 

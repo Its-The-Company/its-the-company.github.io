@@ -1005,6 +1005,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-16 5:30 PM ET** ((private)): Before the Build 22 push, the company keeps building Steps, Storage and Day phases (T-9958, T-10009) as long as enough of main's week is left to push Build 22 after them; the push is never put at risk for them (answers #553, option B).
 - **2026-12-16 7:07 PM ET** ((private)): Build 22 goes to internal TestFlight as soon as Day phases (T-10009) has merged to main, without waiting for the meter to reach 98%; other work waits for the push.
 - **2026-12-16 7:11 PM ET** ((private)): Build 22 goes to internal TestFlight now from main as it stands, without Day phases (T-10009), which goes in Build 23.
+- **2026-12-16 7:59 PM ET** ((private)): T-10026 is started at once, ahead of the wrap-up near the weekly limit: Patterns' Layers design gets its motion and Dice's its tumble with the Animation block, for Build 23.
 {% endraw %}
 
 </div>

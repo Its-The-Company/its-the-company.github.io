@@ -33,9 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-9935 12-15 (copy T-9935-idris/wt, tip 8fe57cade9, on T-9932 tip 2b9fb612c6): Connect tab (BuilderAddConnect.swift), units+UI green (UI 2/0 incl. AX5). Owed: review, land, seen PNGs, web entry (web_data is a form; no catalog key/Swift form yet), Maren words.
-
-- T-9892 12-16 (copy T-9892-idris/wt, tip dde1608b61): L2+L3 175bffee3c, L1 Swift+docs dde1608b61; host both Pythons OK, xc BuilderChartBlockTests 10/0. Owed: review, land, seen 17e, theme-role picker for soft_paint, AI rules naming the refusals.
 - T-4184 s22 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332, T-9215 c856058b69. Owed: review; T-0678 testQ 26.0+27.0; T-1882 needs B5; T-4280 needs T-4494.
 
 - T-8088 12-16 (copy T-8088-idris/wt, tip 168897bd8b on main 1695145957, branch T-8088-settle): settled by cherry-pick (lane_settle refuses a detached copy); only widget-python.md conflicted, Swift patches identical. Owed: whole-target run, seen run.
@@ -52,9 +49,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10032 12-16 (copy T-10032-idris/wt, 99febdd853 on main 0e899cdb42): layers() sample kept so Setup draws; units+UI 31/0 (J-...1300-52f817). Owed: review, land, designAfter test; then five more join held.
 
 - T-10037 12-16 (copy T-10037-idris/wt, branch T-10037-settle tip f1901e960b on main 87d22a47aa): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
+- T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 
 ## Lessons
-- xc_run: cd to the copy in the SAME call (cwd resets; else it runs main and passes, T-10032). --local snapshots at slot time: keep code still till "queued J-"; --out outside the copy. <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span>: 2 checks. Never run tools/runner_queue.py bare: it queues a job. Swift 6 Sendable errors only show on the runner: keep closures plain (if-let, not Optional.map).
+- xc_run: cd to the copy in the SAME call (cwd resets; else it runs main and passes, T-10032). --local snapshots at slot time: keep code still till "queued J-"; --out outside the copy. <span title="A measured fact that holds a grade below a letter, however good the rest is.">Cap</span>: 2 checks. xc_run needs -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e' (bare -only-testing exits 64). Never run tools/runner_queue.py bare: it queues a job. Swift 6 Sendable errors only show on the runner: keep closures plain (if-let, not Optional.map).
 {% endraw %}
 
 

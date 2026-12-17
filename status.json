@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T03:05:38.033111+00:00",
+ "at": "2026-12-17T03:08:41.833004+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "odalys",
+   "task": "[review] T-10026 settle 2",
+   "model": "opus",
+   "started": "2026-12-17T03:08:22.752Z",
+   "seconds": 19,
+   "finished": null
+  }
+ ],
+ "who": "Odalys",
  "recent": [
   {
    "name": "idris",
@@ -104,7 +113,7 @@
   "week_pct": 43.71,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T03:05:00+00:00",
+  "read_at": "2026-12-17T03:08:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -141,7 +150,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T22:05:00-05:00",
+  "at": "2026-12-16T22:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -158,6 +167,14 @@
  },
  "lanes": [
   {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[review] T-10026 settle 2",
+   "model": "opus",
+   "since": "2026-12-17T03:08:22.752Z",
+   "next": []
+  },
+  {
    "name": "Idris",
    "state": "next",
    "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
@@ -169,14 +186,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
    "model": null,
    "since": null,
    "next": []
@@ -207,7 +216,17 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Odalys",
+    "k": "review",
+    "t": "Animate the Dice tumble and Patterns motion in Layers",
+    "m": "opus",
+    "at": "2026-12-17T03:08:22.752Z",
+    "o": "c",
+    "task": "T-10026"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -370,12 +389,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T03:05:20Z",
+  "at": "2026-12-17T03:07:56Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248900261
+    1797248936271
    ]
   },
   "nm": {
@@ -395,7 +414,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T03:05:20Z",
+  "at": "2026-12-17T03:07:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -408,12 +427,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3797,
+    "inline": 3799,
     "conflicted": null,
     "failed": null,
-    "held": 2803,
+    "held": 2806,
     "retry": null,
-    "parked": 2914
+    "parked": 2917
    },
    "cur": [],
    "ld": [
@@ -423,8 +442,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T03:04:51Z",
-    "ld": 0.91,
+    "at": "2026-12-17T03:07:32Z",
+    "ld": 0.82,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -476,15 +495,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T03:05:38+00:00"
+   "at": "2026-12-17T03:08:41+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T03:05:38+00:00"
+   "at": "2026-12-17T03:08:41+00:00"
   }
  },
  "fw": {
-  "at": 1797476645,
+  "at": 1797476904,
   "s": [
    [
     "main",
@@ -995,8 +1014,8 @@
    [
     "main",
     "T-10026",
-    "held",
-    1797475104,
+    "merging",
+    1797476791,
     [],
     0,
     0
@@ -1045,7 +1064,7 @@
   ],
   "mh": [
    1,
-   1797475986,
+   1797476791,
    0
   ],
   "pr": 1,
@@ -1056,8 +1075,8 @@
   ],
   "q": [],
   "t": [
-   "?",
-   1797476218,
+   "",
+   0,
    [],
    null
   ],
@@ -1146,13 +1165,13 @@
   "x": [
    "held",
    "T-8853",
-   4381,
-   27
+   4386,
+   25
   ],
   "mn": 23
  },
  "ck": {
-  "at": 1797476720,
+  "at": 1797476876,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1187,13 +1206,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 0,
-  "total": 0,
-  "at": "10:05 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-17T03:05:00+00:00",
+  "total": 1,
+  "at": "10:08 PM",
+  "why": "",
+  "at_iso": "2026-12-17T03:08:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:05 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:08 PM ET</p></section>"
  }
 }

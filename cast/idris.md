@@ -51,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10037 12-16 (copy T-10037-idris/wt, branch T-10037-settle tip f1901e960b on main 87d22a47aa): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
 - T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 
+- T-10072 12-17 (copy T-10072-idris/wt, branch T-10072-limits, 11da90c9ac + fixes): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> gone (32 KB file, 4,096 req, 640 KB session), max_tokens 128K, 1 h wait, read in parts >512 KB, card diff shows changes+3. AIEditTests 42/0 J-...1324-30edf3. Owed: rerun, review, land, real-key check (non-streamed 128K).
+
 ## Lessons
 - T-10071 12-17 (copy T-10071-idris/wt, 38d548ad17): From scratch + From the Gallery removed (Evan #556). Units 25/0 (J-...0050-37712e), 8 UI classes 22/0 (J-...0055-19c2ba). Owed: WidgetKitCheck+AppPicturesMore callers, review, land.
 {% endraw %}

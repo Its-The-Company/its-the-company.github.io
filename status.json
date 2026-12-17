@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T02:36:48.371602+00:00",
+ "at": "2026-12-17T02:39:25.781505+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,11 +22,19 @@
    "task": "[build] T-10064 offer Chess Steps Storage",
    "model": "opus",
    "started": "2026-12-17T02:02:35.870Z",
-   "seconds": 2052,
+   "seconds": 2209,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-10009 Day phases tomorrow label",
+   "model": "opus",
+   "started": "2026-12-17T02:38:19.128Z",
+   "seconds": 66,
    "finished": null
   }
  ],
- "who": "Idris",
+ "who": "Idris, Pernille",
  "recent": [
   {
    "name": "odalys",
@@ -113,7 +121,7 @@
   "week_pct": 43.71,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T02:36:00+00:00",
+  "read_at": "2026-12-17T02:39:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -143,14 +151,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T21:34:00-05:00",
+   "at": "2026-12-16T21:39:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T21:36:00-05:00",
+  "at": "2026-12-16T21:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -175,6 +183,14 @@
    "next": []
   },
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-10009 Day phases tomorrow label",
+   "model": "opus",
+   "since": "2026-12-17T02:38:19.128Z",
+   "next": []
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
@@ -186,14 +202,6 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -225,6 +233,15 @@
     "at": "2026-12-17T02:02:35.870Z",
     "o": "i",
     "task": "T-10064"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Carry Day phases' settings into its design",
+    "m": "opus",
+    "at": "2026-12-17T02:38:19.128Z",
+    "o": "c",
+    "task": "T-10009"
    }
   ],
   "src": "plan",
@@ -389,22 +406,29 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T02:36:25Z",
+  "at": "2026-12-17T02:39:25Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248905285
+    1797248905781
    ],
    "T-10026": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-10009": [
+    "merged",
+    "on main 8:01 PM ET",
+    1797469286000,
+    "Pernille"
    ]
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-10026": "Animate the Dice tumble and Patterns motion in Layers"
+   "T-10026": "Animate the Dice tumble and Patterns motion in Layers",
+   "T-10009": "Carry Day phases' settings into its design"
   },
   "wk": {
    "T-8712": "Pernille",
@@ -421,7 +445,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T02:36:25Z",
+  "at": "2026-12-17T02:39:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -434,12 +458,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3768,
+    "inline": 3771,
     "conflicted": null,
     "failed": null,
-    "held": 2774,
+    "held": 2777,
     "retry": null,
-    "parked": 2885
+    "parked": 2888
    },
    "cur": [],
    "ld": [
@@ -449,8 +473,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T02:36:18Z",
-    "ld": 0.61,
+    "at": "2026-12-17T02:39:22Z",
+    "ld": 0.87,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -486,7 +510,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-17T02:17:39+00:00",
+   "counted": "2026-12-17T02:35:48+00:00",
    "by": {
     "app": {
      "n": 5,
@@ -504,15 +528,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T02:36:48+00:00"
+   "at": "2026-12-17T02:39:25+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T02:36:48+00:00"
+   "at": "2026-12-17T02:39:25+00:00"
   }
  },
  "fw": {
-  "at": 1797474938,
+  "at": 1797475093,
   "s": [
    [
     "main",
@@ -1024,10 +1048,10 @@
     "main",
     "T-10026",
     "merging",
-    1797473348,
+    1797473345,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1064,7 +1088,7 @@
       1,
       1797472941,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -1084,8 +1108,8 @@
   ],
   "q": [],
   "t": [
-   "T-10026",
-   1797473348,
+   "",
+   0,
    [],
    null
   ],
@@ -1174,21 +1198,15 @@
   "x": [
    "held",
    "T-8853",
-   4353,
-   25
+   4355,
+   24
   ],
   "mn": 23
  },
  "ck": {
-  "at": 1797474985,
+  "at": 1797475165,
   "n": 4,
   "j": [
-   [
-    "T-10026",
-    2,
-    0,
-    1797474325
-   ],
    [
     "T-10064",
     2,
@@ -1228,13 +1246,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 0,
-  "total": 1,
-  "at": "9:36 PM",
+  "total": 2,
+  "at": "9:39 PM",
   "why": "",
-  "at_iso": "2026-12-17T02:36:00+00:00",
+  "at_iso": "2026-12-17T02:39:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:39 PM ET</p></section>"
  }
 }

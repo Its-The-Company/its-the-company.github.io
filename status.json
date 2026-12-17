@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T02:55:39.253572+00:00",
+ "at": "2026-12-17T02:58:51.425255+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,18 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-10009 night fix",
    "model": "opus",
    "started": "2026-12-17T02:55:17.819Z",
-   "seconds": 21,
-   "finished": null
-  }
- ],
- "who": "Idris",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-17T02:56:47.444000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-10009 Day phases tomorrow label",
@@ -51,14 +50,6 @@
    "started": "2026-12-17T02:08:21.873Z",
    "seconds": null,
    "finished": "2026-12-17T02:09:00.267000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-10026",
-   "model": "opus",
-   "started": "2026-12-17T02:01:53.043Z",
-   "seconds": null,
-   "finished": "2026-12-17T02:05:35.243000+00:00"
   }
  ],
  "queue": {
@@ -69,19 +60,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-12-17T02:10:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T21:51:17.032953-05:00",
+   "read_at": "2026-12-16T21:56:19.736481-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 98.0,
    "resets_at": "2026-12-20T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T21:51:17.032953-05:00",
+   "read_at": "2026-12-16T21:56:19.736481-05:00",
    "source": "live",
    "left": 2.0,
    "left_words": "of your weekly allowance left"
@@ -93,7 +84,7 @@
    "read_at": "2026-12-16T21:48:12.383342-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T21:51:17.032953-05:00"
+  "read_at": "2026-12-16T21:56:19.736481-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,7 +104,7 @@
   "week_pct": 43.71,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T02:55:00+00:00",
+  "read_at": "2026-12-17T02:59:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -150,7 +141,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T21:55:00-05:00",
+  "at": "2026-12-16T21:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -168,10 +159,10 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "running",
-   "task": "[review] T-10009 night fix",
-   "model": "opus",
-   "since": "2026-12-17T02:55:17.819Z",
+   "state": "next",
+   "task": "Idris, P0, from T-8090 (Investor an Investor c7587438843,...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -216,17 +207,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Carry Day phases' settings into its design",
-    "m": "opus",
-    "at": "2026-12-17T02:55:17.819Z",
-    "o": "c",
-    "task": "T-10009"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -389,23 +370,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T02:55:39Z",
+  "at": "2026-12-17T02:58:51Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248919253
-   ],
-   "T-10009": [
-    "merged",
-    "on main 8:01 PM ET",
-    1797469286000,
-    "Pernille"
+    1797248931425
    ]
   },
   "nm": {
-   "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-10009": "Carry Day phases' settings into its design"
+   "T-8712": "Keep a whole-screen theme in one checked file"
   },
   "wk": {
    "T-8712": "Pernille",
@@ -421,7 +395,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T02:55:39Z",
+  "at": "2026-12-17T02:58:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -434,12 +408,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3787,
+    "inline": 3790,
     "conflicted": null,
     "failed": null,
-    "held": 2793,
+    "held": 2797,
     "retry": null,
-    "parked": 2905
+    "parked": 2908
    },
    "cur": [],
    "ld": [
@@ -449,8 +423,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T02:55:40Z",
-    "ld": 0.76,
+    "at": "2026-12-17T02:58:52Z",
+    "ld": 1.02,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -502,15 +476,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T02:55:39+00:00"
+   "at": "2026-12-17T02:58:51+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T02:55:33+00:00"
+   "at": "2026-12-17T02:58:51+00:00"
   }
  },
  "fw": {
-  "at": 1797476115,
+  "at": 1797476258,
   "s": [
    [
     "main",
@@ -1082,17 +1056,12 @@
   ],
   "q": [],
   "t": [
-   "",
-   0,
+   "?",
+   1797476218,
    [],
    null
   ],
   "m": [
-   [
-    "T-9952",
-    1797399481,
-    0
-   ],
    [
     "T-9948",
     1797401086,
@@ -1177,13 +1146,13 @@
   "x": [
    "held",
    "T-8853",
-   4372,
-   26
+   4375,
+   27
   ],
   "mn": 23
  },
  "ck": {
-  "at": 1797476139,
+  "at": 1797476331,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1218,13 +1187,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 0,
-  "total": 1,
-  "at": "9:55 PM",
-  "why": "",
-  "at_iso": "2026-12-17T02:55:00+00:00",
+  "total": 0,
+  "at": "9:59 PM",
+  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
+  "at_iso": "2026-12-17T02:59:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:59 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
  }
 }

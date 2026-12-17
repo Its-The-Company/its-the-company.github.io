@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T01:00:33.738838+00:00",
+ "at": "2026-12-17T01:03:25.078109+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "ines",
+   "task": "[build] T-10026 Dice tumble Patterns motion",
+   "model": "opus",
+   "started": "2026-12-17T01:01:04.629Z",
+   "seconds": 140,
+   "finished": null
+  }
+ ],
+ "who": "Ines",
  "recent": [
   {
    "name": "idris",
@@ -55,36 +64,36 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 489,
+  "runnable_count": 488,
   "blocked_count": 15
  },
  "meter": {
   "five_hour": {
-   "pct": 8.0,
-   "resets_at": "2026-12-16T21:10:00-05:00",
+   "pct": 9.0,
+   "resets_at": "2026-12-17T02:10:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-16T19:40:20.306708-05:00",
-   "source": "live",
-   "left": 92.0,
+   "read_at": "2026-12-16T20:03:15.751791-05:00",
+   "source": "usage",
+   "left": 91.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 96.0,
-   "resets_at": "2026-12-20T02:00:00-05:00",
+   "pct": 97.0,
+   "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-16T19:40:20.306708-05:00",
-   "source": "live",
-   "left": 4.0,
+   "read_at": "2026-12-16T20:03:15.751791-05:00",
+   "source": "usage",
+   "left": 3.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-20T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-16T19:25:43.854426-05:00",
+   "read_at": "2026-12-16T20:03:15.751791-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-16T19:40:20.306708-05:00"
+  "read_at": "2026-12-16T20:03:15.751791-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -101,10 +110,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 42.82,
+  "week_pct": 43.27,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T01:00:00+00:00",
+  "read_at": "2026-12-17T01:03:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -134,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T19:58:00-05:00",
+   "at": "2026-12-16T20:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T20:00:00-05:00",
+  "at": "2026-12-16T20:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -157,6 +166,14 @@
   "at": "2026-12-16T16:28:18.813847-05:00"
  },
  "lanes": [
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[build] T-10026 Dice tumble Patterns motion",
+   "model": "opus",
+   "since": "2026-12-17T01:01:04.629Z",
+   "next": []
+  },
   {
    "name": "Idris",
    "state": "next",
@@ -196,18 +213,20 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P2, from T-8044 (Odalys). OPT-058 (the Bash output...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Ines",
+    "k": "build",
+    "t": "Animate the Dice tumble and Patterns motion in Layers",
+    "m": "opus",
+    "at": "2026-12-17T01:01:04.629Z",
+    "o": "i",
+    "task": "T-10026"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -280,6 +299,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "Day phases now opens as an editable Builder design when you get it from the Gallery, and draws...",
+    "at": "2026-12-16T20:01:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "Build 22 went to internal TestFlight at 7:38 PM ET on 12-16 without the Day phases, with 14...",
     "at": "2026-12-16T19:41:00-05:00"
@@ -288,22 +312,21 @@
     "w": "Pernille",
     "t": "A rebuilt Gallery widget can now remember what it read between runs, as the original does...",
     "at": "2026-12-16T18:32:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "the weather premade now asks the Norwegian weather service through the shared terms helper, with...",
-    "at": "2026-12-16T17:15:00-05:00"
    }
   ],
   "count": {
-   "next": 489,
+   "next": 488,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 8,
+   "n": 9,
    "rows": [
+    [
+     "T-10009",
+     "Carry Day phases' settings..."
+    ],
     [
      "T-10030",
      "Put Build 22 on internal..."
@@ -323,10 +346,6 @@
     [
      "T-10010",
      "Redesign the weather premade..."
-    ],
-    [
-     "T-10037",
-     "Draw settings-reading..."
     ]
    ]
   }
@@ -370,12 +389,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T01:00:27Z",
+  "at": "2026-12-17T01:03:25Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248907040
+    1797248905078
    ]
   },
   "nm": {
@@ -383,6 +402,7 @@
   },
   "wk": {
    "T-8712": "Pernille",
+   "T-10009": "Pernille",
    "T-10030": "Idris",
    "T-9958": "Pernille",
    "T-8301": "Pernille",
@@ -394,7 +414,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T01:00:27Z",
+  "at": "2026-12-17T01:03:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -407,12 +427,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3672,
+    "inline": 3675,
     "conflicted": null,
     "failed": null,
-    "held": 2678,
+    "held": 2681,
     "retry": null,
-    "parked": 2789
+    "parked": 2792
    },
    "cur": [],
    "ld": [
@@ -422,8 +442,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T01:00:02Z",
-    "ld": 1.14,
+    "at": "2026-12-17T01:03:21Z",
+    "ld": 0.79,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -475,15 +495,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T01:00:33+00:00"
+   "at": "2026-12-17T01:03:25+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T01:00:33+00:00"
+   "at": "2026-12-17T01:03:25+00:00"
   }
  },
  "fw": {
-  "at": 1797469179,
+  "at": 1797469308,
   "s": [
    [
     "main",
@@ -929,7 +949,7 @@
     "main",
     "T-10009",
     "merging",
-    1797468093,
+    1797468090,
     [],
     0,
     0
@@ -1003,8 +1023,8 @@
    [
     "main",
     "T-10026",
-    "held",
-    1797440734,
+    "building",
+    1797469248,
     [],
     0,
     0
@@ -1036,7 +1056,7 @@
   ],
   "mh": [
    1,
-   1797468090,
+   1797469248,
    0
   ],
   "pr": 1,
@@ -1047,17 +1067,12 @@
   ],
   "q": [],
   "t": [
-   "T-10009",
-   1797468093,
+   "",
+   0,
    [],
    null
   ],
   "m": [
-   [
-    "T-9957",
-    1797399455,
-    2069
-   ],
    [
     "T-9952",
     1797399481,
@@ -1137,18 +1152,23 @@
     "T-10030",
     1797468064,
     0
+   ],
+   [
+    "T-10009",
+    1797469289,
+    0
    ]
   ],
   "x": [
    "held",
    "T-8853",
-   4257,
-   24
+   4259,
+   23
   ],
-  "mn": 22
+  "mn": 23
  },
  "ck": {
-  "at": 1797469227,
+  "at": 1797469405,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1160,26 +1180,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 7:59 PM Message on GitHub",
-   "at": "2026-12-16T20:00:11-05:00"
+   "t": "Work session",
+   "at": "2026-12-16T20:01:10-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-17T00:58:30Z",
-  "seconds": 27.0
+  "sent": "2026-12-17T00:59:47Z",
+  "seconds": 82.0
  },
- "inbox": [
-  {
-   "id": "c7791120867",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Work on this right now!"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1194,13 +1203,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 1,
   "lanes": 0,
-  "total": 0,
-  "at": "8:00 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-17T01:00:00+00:00",
+  "total": 1,
+  "at": "8:03 PM",
+  "why": "",
+  "at_iso": "2026-12-17T01:03:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:00 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:03 PM ET</p></section>"
  }
 }

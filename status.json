@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-17T02:52:11.884115+00:00",
+ "at": "2026-12-17T02:55:39.253572+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,23 +19,31 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-10064 offer Chess Steps Storage",
+   "task": "[review] T-10009 night fix",
    "model": "opus",
-   "started": "2026-12-17T02:02:35.870Z",
-   "seconds": 2976,
+   "started": "2026-12-17T02:55:17.819Z",
+   "seconds": 21,
    "finished": null
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[build] T-10009 Day phases tomorrow label",
    "model": "opus",
    "started": "2026-12-17T02:38:19.128Z",
-   "seconds": 832,
-   "finished": null
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-17T02:55:06.549000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10064 offer Chess Steps Storage",
+   "model": "opus",
+   "started": "2026-12-17T02:02:35.870Z",
+   "seconds": null,
+   "finished": "2026-12-17T02:52:55.464000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[review] T-10026 settle",
@@ -51,22 +59,6 @@
    "started": "2026-12-17T02:01:53.043Z",
    "seconds": null,
    "finished": "2026-12-17T02:05:35.243000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[build] T-10026 Dice tumble Patterns motion",
-   "model": "opus",
-   "started": "2026-12-17T01:01:04.629Z",
-   "seconds": null,
-   "finished": "2026-12-17T02:01:28.131000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[release] T-10030 Build 22 to TestFlight",
-   "model": "sonnet",
-   "started": "2026-12-17T00:12:17.074Z",
-   "seconds": null,
-   "finished": "2026-12-17T00:39:41.825000+00:00"
   }
  ],
  "queue": {
@@ -121,7 +113,7 @@
   "week_pct": 43.71,
   "usage_pct": 30.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-17T02:52:00+00:00",
+  "read_at": "2026-12-17T02:55:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -151,14 +143,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-16T21:49:00-05:00",
+   "at": "2026-12-16T21:55:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-16T21:52:00-05:00",
+  "at": "2026-12-16T21:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -177,17 +169,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-10064 offer Chess Steps Storage",
+   "task": "[review] T-10009 night fix",
    "model": "opus",
-   "since": "2026-12-17T02:02:35.870Z",
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-10009 Day phases tomorrow label",
-   "model": "opus",
-   "since": "2026-12-17T02:38:19.128Z",
+   "since": "2026-12-17T02:55:17.819Z",
    "next": []
   },
   {
@@ -202,6 +186,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -227,19 +219,10 @@
   "run": [
    {
     "w": "Idris",
-    "k": "build",
-    "t": "Offer Chess, Steps and Storage after Get",
-    "m": "opus",
-    "at": "2026-12-17T02:02:35.870Z",
-    "o": "i",
-    "task": "T-10064"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
+    "k": "review",
     "t": "Carry Day phases' settings into its design",
     "m": "opus",
-    "at": "2026-12-17T02:38:19.128Z",
+    "at": "2026-12-17T02:55:17.819Z",
     "o": "c",
     "task": "T-10009"
    }
@@ -406,17 +389,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-17T02:52:11Z",
+  "at": "2026-12-17T02:55:39Z",
   "s": {
    "T-8712": [
     "mergeq",
     "1st to merge",
-    1797248891884
-   ],
-   "T-10064": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1797248919253
    ],
    "T-10009": [
     "merged",
@@ -427,12 +405,10 @@
   },
   "nm": {
    "T-8712": "Keep a whole-screen theme in one checked file",
-   "T-10064": "Offer Chess, Steps and Storage after Get",
    "T-10009": "Carry Day phases' settings into its design"
   },
   "wk": {
    "T-8712": "Pernille",
-   "T-10064": "Idris",
    "T-10009": "Pernille",
    "T-10030": "Idris",
    "T-9958": "Pernille",
@@ -445,7 +421,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-17T02:52:11Z",
+  "at": "2026-12-17T02:55:39Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -458,12 +434,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3784,
+    "inline": 3787,
     "conflicted": null,
     "failed": null,
-    "held": 2790,
+    "held": 2793,
     "retry": null,
-    "parked": 2901
+    "parked": 2905
    },
    "cur": [],
    "ld": [
@@ -473,8 +449,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-17T02:52:12Z",
-    "ld": 0.53,
+    "at": "2026-12-17T02:55:40Z",
+    "ld": 0.76,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -488,17 +464,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-17T02:50:48Z",
-    "ld": 0.43,
+    "at": "2026-12-17T02:54:06Z",
+    "ld": 2.52,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     364.7,
+     366.8,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -510,7 +484,7 @@
    "parked": 4,
    "open": true,
    "mq": false,
-   "counted": "2026-12-17T02:35:48+00:00",
+   "counted": "2026-12-17T02:53:21+00:00",
    "by": {
     "app": {
      "n": 5,
@@ -528,15 +502,15 @@
      "open": true
     }
    },
-   "at": "2026-12-17T02:52:11+00:00"
+   "at": "2026-12-17T02:55:39+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-17T02:52:11+00:00"
+   "at": "2026-12-17T02:55:33+00:00"
   }
  },
  "fw": {
-  "at": 1797475838,
+  "at": 1797476115,
   "s": [
    [
     "main",
@@ -1080,24 +1054,24 @@
    [
     "main",
     "T-10064",
-    "building",
-    1797472941,
+    "held",
+    1797475986,
     [
      [
       "T-10026",
       1,
-      1797472941,
+      1797475986,
       1,
       0
      ]
     ],
     0,
-    1
+    0
    ]
   ],
   "mh": [
    1,
-   1797475108,
+   1797475986,
    0
   ],
   "pr": 1,
@@ -1114,6 +1088,11 @@
    null
   ],
   "m": [
+   [
+    "T-9952",
+    1797399481,
+    0
+   ],
    [
     "T-9948",
     1797401086,
@@ -1198,22 +1177,15 @@
   "x": [
    "held",
    "T-8853",
-   4368,
-   25
+   4372,
+   26
   ],
   "mn": 23
  },
  "ck": {
-  "at": 1797475931,
+  "at": 1797476139,
   "n": 4,
-  "j": [
-   [
-    "T-10009",
-    2,
-    0,
-    1797475848
-   ]
-  ],
+  "j": [],
   "wn": 0
  },
  "operators": [
@@ -1224,12 +1196,12 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-16T21:45:11-05:00"
+   "at": "2026-12-16T21:54:15-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-17T02:44:31Z",
-  "seconds": 40.0
+  "sent": "2026-12-17T02:53:37Z",
+  "seconds": 37.0
  },
  "inbox": [],
  "trimmed": [
@@ -1246,13 +1218,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "9:52 PM",
+  "total": 1,
+  "at": "9:55 PM",
   "why": "",
-  "at_iso": "2026-12-17T02:52:00+00:00",
+  "at_iso": "2026-12-17T02:55:00+00:00",
   "started": "4:28 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 4:28 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:55 PM ET</p></section>"
  }
 }

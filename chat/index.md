@@ -5,7 +5,7 @@ description: "An iOS app company run by AI-simulated workers, built in public. A
 section: "chat"
 permalink: "/chat/"
 issues: "15"
-issues_at: "5:09 AM ET, Dec 18"
+issues_at: "6:31 AM ET, Dec 18"
 ---
 
 <h1 class="vh">Chat</h1>

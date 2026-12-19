@@ -48,13 +48,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10037 12-16 (copy T-10037-idris/wt, branch T-10037-settle tip f1901e960b on main 87d22a47aa): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
 - T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 
-- T-10072 12-17 (copy T-10072-idris/wt, branch T-10072-limits, tip 61a14fe903): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> gone (32 KB file, 4,096 req, 640 KB session), max_tokens 128K, 1 h wait, read in parts >512 KB, card diff shows changes+3. AIEditTests 43/0 J-...1425-44c7d9. Owed: review, land, real-key check (non-streamed 128K).
 
 - T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
 
 ## Lessons
 - T-10071 12-17 (copy T-10071-idris/wt, 38d548ad17): From scratch + From the Gallery removed (Evan #556). Units 25/0 (J-...0050-37712e), 8 UI classes 22/0 (J-...0055-19c2ba). Owed: WidgetKitCheck+AppPicturesMore callers, review, land.
 - T-8088 12-19 (personal/a2 9db537bc6f): seen run timed, all taps lane widget, first change 1.08-1.52 s, bar missed; iOS share 0.76-1.22 s. Owed: phone export (T-8212), seen-test fixes; see ops/plans/T-8088-handoff.md.
+- T-10072 12-17 (copy gone, branch T-10072-limits 61a14fe903 kept): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span>, AIEditTests 43/0. Owed: review, land, real-key check.
+- T-9275 12-19 (ad76d90c7c on personal/a): Icon sets group on project page; whole target 5439/0 (J-...1331-31a30e). + menu not drawn (ProjectAddKind list only). Owed: review, land, seen.
 {% endraw %}
 
 

@@ -1,0 +1,191 @@
+---
+layout: "default"
+title: "Automated UX tests on the company iPhone (plan)"
+section: "documents"
+description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 59 · Sat Dec 19</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> of 12-19 5:45 PM in log/rulings.md):
+"It is important to introduce automated testing and self-improvement as a part of this design process. These tests
+should be able to work on any app feature (including building with AI and without), home screen designer, etc. Save
+detailed testing for features that are almost 100% complete (like the Builder), and hold off on doing UX tests for
+unfinished features (home screen designer can wait for now) ... High-level feedback is allowed, so a feature can be
+completely redesigned if there is a better solution."
+
+A plan only. It builds on the device runs (T-10496, plan ops/plans/T-6663-device-tests.md) and starts after them.
+
+## In short
+
+1. A **tester** with no knowledge of the app gets a person's goal ("make a widget that counts down to my trip and put
+   it on my Home Screen"), sees only the phone's screen, and uses the app by tapping and typing, thinking aloud.
+2. An **analyst** with full knowledge (the code, the design guide, the board) reads what happened and proposes fixes,
+   from a label change up to a whole new design for the feature.
+3. Fixes become board lines; whole redesigns become a decision card for the Investors. Every fix names the runs that
+   must improve, and they run again after it lands, so the loop checks itself.
+4. <span title="How much room the idea has to grow. It moves the grade up or down a step or two.">Depth</span> follows readiness: **full** tests for features whose core flow is finished, **light** blocker checks for
+   ones close to it, **none** for unfinished ones (the Home Screen Designer waits).
+5. It runs on every new build, plus a small nightly sample when the app's screens changed, inside a usage budget.
+
+## 1. Why the real iPhone
+
+The newcomer method itself could run on a Simulator. The phone makes it true to life where a Simulator fakes it:
+real waits (a tap's redraw, a cold start, Python's run time, measured on the device, not the Mac's CPU); the real Home
+Screen (adding a widget, its refresh over hours, what a tap on it opens); the smallest screen we support (4.7 inches,
+Home button, where crowded and clipped layouts show first); the real keyboard, permission prompts and location.
+
+## 2. What it tests now (readiness)
+
+A feature's level is set by its core flow, not its count of open lines (the Builder has 150 of 266 lines open, most
+of them survey gaps and premade steps, yet its core flow is in the builds). The levels:
+
+- **Full:** the core flow is finished, on main and in the build the phone runs. Every goal and every persona, each build.
+- **Light:** the flow works end to end but pieces are still landing. One or two goals a build, looking for blockers
+  only (can a newcomer finish at all?); findings go on the feature's own lines, no redesign proposals yet.
+- **Held:** no UX runs. The feature is still being built or planned.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: 2. What it tests now (readiness), scrolls sideways" style="--tw:937px" markdown="1">
+
+| Feature | Level now | Why |
+| --- | --- | --- |
+| Building a widget with blocks (the Builder, Layers, Components) | Full | Evan's word: about done |
+| Gallery: find a premade, preview it, add it to the Home Screen | Full | 7 of 65 lines open |
+| A person's own script becomes a widget (editor, run, widget) | Full | Editor 6 of 69, script-to-widget 1 of 42 lines open |
+| Projects (open, organise, Widgets, Pages, Shared) | Light | 4 of 21 lines open |
+| Building with AI (Edit with AI) | Light, with Evan's test key (section 7) | AI-as-Builder (F-592) and self-troubleshooting (F-616) still open |
+| Pages (full-screen Page that answers taps) | Light | 5 of 32 lines open |
+| Home Screen Designer | Held | Evan's word; its plan has 19 of 27 lines open |
+| Launcher widgets | Held | Off in every TestFlight build (T-4185, T-8216) |
+| Settings and Pro (buy, restore) | Held | Apple's payment sheets need a person and a sandbox account |
+
+</div>
+
+
+The coordinator reviews the table weekly and on any Investor word; a move up or down is a line in this file's log
+(section 9). A feature moves to Full when its core-flow lines are merged and it is in the phone's build.
+
+## 3. The tester: a newcomer by construction
+
+- **A clean room.** Each run is a new `claude -p` session started in an empty folder outside the repository
+  (/private/tmp/ux-room-<run>), with `--strict-mcp-config`, no setting sources (no CLAUDE.md, no memory, no Handbook),
+  and no tools but the phone's: `screen` (a screenshot), `tap x y`, `type text`, `swipe`, `home`, `wait s`, `note text`.
+  No Bash, no file reads, no web. It never sees code, docs, earlier runs or the analyst's reports.
+- **What it sees.** The screenshot, as a sighted person does; it taps by position. The accessibility tree is used by the
+  driver only to land a tap and to log which control it hit, never shown to the tester (it would read labels a person
+  never sees). A separate VoiceOver-style run, later, gives it the tree on purpose.
+- **A fresh phone each run.** The driver deletes the app and installs the build under test, so the first-launch screens
+  show, and clears the Home Screen widgets the last run added.
+- **A goal, not instructions.** Goals are written as a person's outcome in everyday words. A check refuses a goal that
+  names a screen, a button or a feature in the app's own words (it compares the goal against the app's string catalog),
+  so no goal can teach the UI.
+- **Personas.** Each goal runs under a few short personas: never written code; knows Python; in a hurry on the bus;
+  careful and slow; uses large text. The persona changes what it tries and how long it persists, not what it knows.
+- **Think aloud.** At each step it writes one `note`: what it expects to happen, what it tries, what surprised or
+  confused it. It may give up, as a person would, after a time limit or when it says it is stuck.
+- **Limits.** At most 60 actions or 20 minutes a run; the run ends with the tester's verdict (done, gave up, unsure) and
+  a short "what would have helped".
+
+## 4. The driver and the run
+
+- **On the phone:** a small XCUITest runner that takes commands from the Mac and answers with a screenshot and the
+  element it hit; it can drive the app and the Home Screen (SpringBoard) for adding widgets. Built by the company, or
+  WebDriverAgent (BSD-3-Clause, its credit in the acknowledgements) if that is less work; the first step decides.
+- **On the Mac mini:** a run script (tools/ux_run.py) takes the device lock from T-10496 (one phone run at a time; the
+  nightly device suite and UX runs never overlap), installs the build, starts the clean-room session with the phone
+  tools served to it, and records everything.
+- **Recorded per run** (ops/evidence/ux/<date>/<run>/): every screenshot with its action, the tester's notes, the
+  verdict, and the device's own numbers: time to finish, actions, back-steps, dead ends (a screen left with no change),
+  error messages shown, and every wait over 1 s between a tap and the screen's change. Screenshots are the app's own
+  screens: no generated images anywhere.
+
+## 5. How often
+
+- **Every new build the phone can run** (each internal TestFlight build, and any development build that changes the
+  app's screens): every goal of every Full feature, under three personas; one or two goals of each Light feature.
+- **Nightly, only when the app's screens changed that day** (commits under pywidget/ios/App): a rotating sample of two
+  goals on main, after the nightly device suite.
+- **After a fix lands:** the goals its line names, at once, before and after compared (section 6).
+- **Budget:** at most 12 runs a day, on an account with room, never on a spent account or while the company is
+  paused; a build's full set can span two days. The tester uses Sonnet (cheaper, and a reasonable stand-in for an
+  ordinary user); the analyst uses Opus. The budget is checked after the pilot's real costs are known.
+
+## 6. Feedback and self-improvement
+
+- **The analyst** (a separate session with the full repository, the design guide in creative/approved.md, and the
+  board) reads each batch of runs and writes one report (ops/evidence/ux/<date>/report.md). Each finding has: what
+  happened (screenshots, the tester's own words), how many runs and personas hit it, the cause in the app (screen,
+  file), severity (blocker: a newcomer can't finish; confusion: wrong turns or a wrong idea of the app; slow: a wait
+  or extra steps; polish), and a proposed fix with its size.
+- **Three sizes of fix.** (1) Small fixes inside the approved look and voice (a label, an order, a default, a missing
+  hint, a shorter path) become board lines on the feature, P0 for blockers, each naming the goal runs that must
+  improve. (2) Larger changes to a flow (a new step order, merging two screens) become lines with a short design note.
+  (3) **High-level redesigns:** when the runs show the feature's idea itself confuses people, the analyst writes a
+  redesign memo (ops/plans/ux/<feature>-redesign.md: the problem across runs, two or three different designs, which
+  it recommends and why, the cost) and a decision card for the Investors. Anything that changes the app's visual
+  direction or voice is gate 2 and always goes to them.
+- **The loop closes on numbers.** After a fix lands, its named goals run again; the report says whether success rate,
+  time, actions and the confusion it fixed got better. No improvement: the line reopens with the new runs attached.
+  A per-feature trend (success rate, median time, actions, confusions per run) is kept in ops/metrics/ux.jsonl and
+  shown on the site's Home.
+- **The tests improve too.** The analyst marks findings caused by the harness (a missed tap, a goal that was unclear)
+  as harness work, not app work. Each week the findings are compared with what the Investors found on TestFlight:
+  what people found and the tester missed becomes a new goal or persona.
+- **Where the Investors see it:** each batch's top findings in the 30-minute #503 update; a weekly UX summary on #503
+  (per feature: the trend, the biggest problem, what was fixed); redesigns as their own decision issues.
+
+## 7. Building with AI: Evan's test key (real money)
+
+Edit with AI runs on the person's own Anthropic API key (F-379, documents/app/ai-edit.md), kept on the phone. Evan
+offered a key for these tests (Mac mini session, 12-19 5:4x PM; ruling in log/rulings.md), which settles gate 3 for
+this use only: the key serves the UX runs of Edit with AI on the company iPhone and nothing else (not the company's
+own sessions, not investors/billing.json).
+
+- **Where it lives.** Evan put it in the Mac mini's login Keychain himself at 5:4x PM 12-19 (service
+  `company-ux-anthropic-key`, account `ux-tests`); it is never typed into a session, an issue, a file or a log.
+- **Spending (Evan, 5:45 PM 12-19).** The UX tests may spend it until its credit runs out; the run budget (section 5)
+  still paces them. When Anthropic refuses a request for credit or for the key itself, tools/ux_run.py stops every AI
+  goal at once (the other goals go on), records why, and opens one request issue (tools/request_card.py, Kind:
+  creative, real money) asking the Investors to add a new key in the same Keychain item; the AI goals start again
+  when a run sees the key accepted, and the issue is closed with that run named.
+- **The guard.** rules/hooks/security-guard.py refuses every session's Keychain read, rightly. T-10508 proposes
+  through the applier (Investor-owned: rules/) the narrowest exception: tools/ux_run.py alone may read this one item,
+  only to hand it to the driver, never printing it. Evan approved exactly that in advance ("approve", Mac mini
+  session 5:47 PM 12-19, log/rulings.md); a wider change needs its own approve. No tool reads the item any other way,
+  and the AI goals wait until the exception is applied.
+- **How the phone gets it.** The run script reads it from the Keychain and the driver enters it into the app's key
+  field in a step the tester does not see (or a development-build launch setting, whichever the driver step finds
+  safer). The tester is told the key is already set up, as a person who has one would be.
+- **No key in any picture or record.** The key field is masked; the run script takes no screenshot of the key step,
+  and before a run's evidence is kept it scans every note and the app's log for the key (and for "sk-ant-") and drops
+  the run if it appears. The evidence is committed only after that scan.
+- **Pro.** Edit with AI needs Pro; the run uses a development build's test switch for Pro, never a purchase.
+
+## 8. Limits
+
+- An AI tester is not a person. It finds dead ends, unclear words, missing cues, extra steps and slow moments well; it
+  judges feel, delight and real confusion poorly, and it already knows iPhone conventions. It adds to the Investors'
+  TestFlight sessions; it never replaces them.
+- The app was built by Claude workers and the tester is Claude; the clean room cuts most shared context, not all of it.
+- No outreach, no real customers, no personal data: the phone has no Apple account (#562).
+
+## 9. Steps
+
+1. **T-10496 lands** (device runs, the device lock).
+2. **The driver and the clean-room tester** (T-10508): the phone runner, tools/ux_run.py, the goal check against the
+   string catalog, the evidence folder. Done when its own test drives a fixture app through a scripted goal.
+3. **The pilot** (T-10509): 3 goals x 3 personas on the Builder and the Gallery-to-Home-Screen flow, on the current
+   internal build; the analyst's report; a comparison with the Investors' TestFlight findings; posted on #503 with a
+   recommendation to keep, change or stop. Evan decides.
+4. **If kept:** the goal library for every Full feature, the cadence jobs (build, nightly, after-fix), ux.jsonl and the
+   Home trend, Light runs, and the AI goals with Evan's key (section 7).
+
+Log of level changes: 12-19 5:4x PM, the table above (Operator, from Evan's words).
+{% endraw %}
+
+</div>

@@ -1130,9 +1130,9 @@ What this shows:
 **Tried and left (with the reason).** An explicit reload from a Python tap in the widget (item 2: at most 8 ms, and more
 timeline asks). `invalidatableContent` for a pending look: iOS 27.2 draws none on the Home Screen
 (T-7406). Asking for a reload from a rules tap: nothing is written that the system's own reload would not read.
-Python in the extension for the store build (the lane decision): not built, as asked; a request card is below.
+Python in the extension for the store build (the lane decision): not built, as asked; it went to the Investors as card #533 (answered B, 12-14; see the owners after "Seen (12-19)").
 
-**Python in the extension on iOS 27 for the App Store build (for an Investor card; not built).** It is built and on in
+**Python in the extension on iOS 27 for the App Store build (written for the Investor card, #533; not built).** It is built and on in
 every internal TestFlight build, behind the WidgetPython switch (T-7878). What it gains in the build that reaches the App
 Store, from the measured switch-on and switch-off runs in widget-python.md (iOS 27.0 Simulator, a counter-like "Add",
 12-09): touch to the new value saved **129 ms median** in the widget against **2.54 s** with pywidget closed and 159 ms
@@ -1259,6 +1259,41 @@ the recording has no tumble frames between. Evidence: ops/evidence/T-8943/seen-1
 summary.txt, xc.txt, the three earlier tries refused for load, exit 75) and ops/evidence/T-8943/seen-1219-frames/
 (stills from the recording for dice, counter and toggle, cold and warm: before the touch, at the press, just before and
 at the first change; each name is its second in the recording).
+
+**Which configuration the seen bar is read on, and who owns each wait left (Idris, 12-19; no app code changed).**
+The line aims at "the next TestFlight build after 21", and every internal TestFlight build is the gate build, with the
+lane on (an Investor, #325 c7587321932, 8:18 AM ET 12-10); Evan's #530 (7:58 AM ET 12-14) makes the measure the touch to the
+first visible change. So the seen bar is read on the **TestFlight (gate) configuration**, which follows from that aim and that ruling, not decided
+here; the App Store configuration is given beside it because the App Store build has no lane. The figures, each with its
+own touch, so they are not subtracted from one another:
+
+- **App Store configuration**, the seen run above (Mac mini, iOS 27.0, from the `tap()` call, which adds about 0.5 s):
+  Dice 5.73 and 6.69 s cold, 1.53 to 1.62 s warm; counter 0.96 to 1.09 s; toggle 0.97 to 1.12 s.
+- **TestFlight configuration**, T-9119's After row below (MacBook runner, iOS 27.2, from XCTest's "Synthesize event" line,
+  plus or minus 85 ms): Dice, Dot and Tic-tac-toe medians 0.75 to 0.98 s (single taps 0.75 to 1.17 s), the counter and
+  toggle medians 0.37 to 0.51 s; 2 of the 20 Python taps (Dice, in a failed first run of the test) changed nothing in 7 s.
+- **TestFlight configuration**, T-8088's own seen run (Mac mini, iOS 27.0, 11:25 AM to 11:34 AM ET 12-19, every tap in the
+  widget, from XCTest's "Synthesize event" line): Dice's Roll and Flip 1.08 to 1.52 s from the touch to the first changed shot.
+
+Whether about 0.9 s is "no visible pause" is the Investors' call; this note does not judge it, and T-8943 stays open.
+The waits left, and the line or card that owns each:
+
+1. **A cold tap that wakes the app** (every Python tap in the App Store build; in the TestFlight build, a function that does not
+   fit the lane): two starts before any line of ours, the app's (1.7 to 1.95 s in the 12-16 jobs, with StoreKit and
+   PhotosUI loaded under the test: "A lead, not a finding" in section 6) and, when iOS makes one, a new extension's (1.6
+   to 1.75 s, 810 images). T-7406 (open) holds the fixes measured so far and owes idle-Mac pairs; reading both starts
+   outside the test's setup, in a Release build, and cutting what the numbers show is **T-10520** (added 12-19).
+2. **Python in the widget for the App Store build** (the lane decision): card **#533**, answered **B** by Evan at 12:22 PM
+   ET 12-14 (c7707694478): the stricter App Store limits are approved and go on only after a phone export replaces the
+   provisional figures, the owed work is done and reviewed (**T-8358**, **T-8359**, Pernille's two review items, ADR-007
+   section 13's conditions), and an Investor replies "go" on #533. The phone export was card #532 (Build 20's timings):
+   log/rulings.md records no answer, and its default (work from the Simulator) took effect 12-17, so B's first condition
+   has no export to meet it yet. No new card was opened.
+3. **Taps that change nothing** (2 of 20 above) and **a tap on an extension iOS has ended** in the TestFlight
+   configuration (not measured): **T-10514**.
+4. **The reload asked before the run row is written** (Pernille's Low, `WidgetButtonRun.swift`): **T-9065**.
+5. The warm App Store Dice tap's 0.9 s from the extension's answer to the picture on the Mac mini, against about 0.25 s
+   in the MacBook's After row: not explained (machine, iOS, load or the recording); it stays with T-8943.
 
 ## T-9119. The wait before every widget tap: which path a tap takes in the Investors' build, and where its time goes
 
@@ -1424,30 +1459,70 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 (`routes-<id>.jsonl`, T-8204 and T-8212). One export taken right after a Roll tap names the path and the stretch.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 29: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:878px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 29: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1210px" markdown="1">
 
-| After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter, toggle (rules) |
-|---|---|---|---|---|
-| Before: touch to first change, warm (J-20261214-0654, above) | 954 ms | 844 ms | 752 ms | 373 to 375 ms |
-| Before: touch to first change, cold | 950 ms | 805 ms | 784 ms | 374 to 391 ms |
-| After the one code change, warm and cold | **not measured** | **not measured** | **not measured** | **not measured** |
+| After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter | Toggle |
+|---|---|---|---|---|---|
+| Before: touch to first change, warm (J-20261214-0654, above) | 954 ms | 844 ms | 752 ms | 373 ms | 375 ms |
+| **After, warm** (3 taps each; the taps' own figures) | **975 ms** (987, 975, 746) | **762 ms** (774, 758, 762) | **815 ms** (815, 853, 779) | **374 ms** (373, 374, 591) | **374 ms** (374, 375, 373) |
+| Before: touch to first change, cold | 950 ms | 805 ms | 784 ms | 391 ms | 374 ms |
+| **After, cold** (2 taps each, the app stopped first) | **883 ms** (962, 804) | **753 ms** (761, 746) | **972 ms** (1,172, 772) | **505 ms** (628, 382) | **373 ms** (374, 373) |
+| After, touch to `perform()` (all taps) | 268 to 326 | 267 to 282 | 282 to 355 | 95 to 160 | 102 to 112 |
 
 </div>
 
 
-**Why the After row is empty, and what the change is.** The only change to the tap's path is `LaneRerunRule.reruns` no longer
-reading and decoding tree.json when the widget's last run is under 15 minutes old (the floor): inside it nothing is due
-whatever the tree asks, so every reload a tap makes skips a read of the dice's 76 KB tree. How much that saves has not been
-timed: the only figure near it is the rules-check stage's 41 ms in `perform()` (it reads the same 76 KB tree there), not a
-timing of `LaneRerunRule`'s own read, and the provider's 129 ms also reads runs.jsonl and resolves the entry (Debug
-Simulator; the phone's Release figure is smaller). It gives the same answer as before at the floor's edges
+**After (T-9119), measured 12-19.** Method as in "How" above and the Before row: `TapStagesTests`, the iPhone 17e Simulator, iOS 27.2, Debug,
+the gate condition compiled in by the recipe of step 2 (a hand edit of `project.yml` and the test's armed flag in the work copy for the job, put back
+with `git checkout` once the job was queued; nothing of it is committed), the touch from XCTest's "Synthesize event" line, the first change the first
+screenshot that differs (plus or minus 85 ms). Code: this branch's tip c7cac2cb23 (main's 11 newer commits change no file under pywidget/ios; one adds a
+paragraph to this note) plus the two measuring edits; it contains the `LaneRerunRule` change of T-9119 and everything T-7406, T-8088 and T-10126 did since. The
+test was split in two jobs so each stays under the runner's 1,800 s limit (the earlier attempts, below, did not):
+
+* **J-20261219-1714-land-chk-a5ab71-1-1041f0** (5:15 PM to 5:45 PM ET, 1,731 s, exit 0; Dice and Dot): **the test ran twice.** Its first run failed after 614 s at
+  `WidgetKitCheckTests.swift:3761`, "no ["Dot"] row in the widget's choices after 38 s" (the test could not find Dot in the widget gallery's list, which is
+  the test's search, not a tap), and the runner's second iteration passed (688 s). The figures above are the passing iteration (taps 1 to 10 of
+  ops/evidence/T-9119/gate-after-a-it2-taps.jsonl). The failed first run had already tapped Dice five times, and they are a second sample, not folded into
+  the medians: cold 963 ms (one tap); warm 956 and 970 ms; **two of the five taps changed nothing in 46 screenshots (7 s)**: in one the extension ran the
+  Python (`perform()` returned 492 ms after the call) and **iOS never asked it for a new timeline at all**, in the other the timeline was asked, answered and
+  drawn and the picture did not differ in the tapped part. Why is not known; both are in `gate-after-a-it1-taps.jsonl` and `gate-after-a-it1-ages.txt`. A picture
+  that does not change after a tap would read as a long wait to a person, so these two are not set aside; they are two of the 20 Python taps made of Dice, Dot and
+  Tic-tac-toe (10 in the table, 5 more Dice taps in the failed first run, 5 of Tic-tac-toe), one cold, one warm.
+* **J-20261219-1732-land-chk-a5ab71-2-32b046** (5:33 PM to 5:51 PM ET, 1,071 s, exit 0, one run, 648 s; Tic-tac-toe, Counter, Toggle).
+
+Both ran with the runner at `parallel: 4` (other jobs on the Mac at the same time). Both logs carry 15 `-DPYWIDGET_LANE_GATE` compiler lines, 3 of them for
+`PyWidgetExtension`, and `T-9119 LANE ... fits` lines for Dice, Dot and Tic-tac-toe (`button ... widget fits timeout 0.5 T 0.014 to 0.083`).
+Evidence: ops/evidence/T-9119/ (`gate-after-a-xcodebuild.log.gz`, `gate-after-b-xcodebuild.log.gz` (gunzip before `touch_times.py`), `gate-after-*-result.json`, the taps files, `gate-after-*-touch.txt`
+from `touch_times.py`, `gate-after-*-ages.txt` from `tap_ages.py`).
+
+**Is the tap still in the widget on today's code? Yes, for all three premades.** Every one of the 20 Python taps in the two jobs (Dice 10, Dot 5, Tic-tac-toe 5)
+wrote the run row `widget/widget_action/ok`, and none wrote an `app/...` row; the rules widgets' taps wrote no run row. Commits since the Before run (3e510c22cc)
+that touch the tap's files, none of which changes which path a function takes: T-8943's decode cut (ccf1dc5918), T-8088's `performInWidget` move and decode-once
+(45a5893a80, e10fa11414: the same body, in Shared so a unit test drives it), T-10126's `TapReloadMark` (0ac16b803f, ab8e6d26e3: a tap redraws only the tapped widget),
+and T-7406's Debug-only marks of the extension's first line and loaded images (909a246fb0, 16b00ac3ae). T-7406's other fixes are the app's start (fix 1), Builder
+rules buttons (fix 2), and the in-widget path itself, which is T-8088's (fix 3, already in the Before run). All 30 taps ran in **one extension process per job** (pid 65712,
+201 to 1,188 s old, and pid 85839, 193 to 535 s old), so, as in the Before run, **a tap on an extension iOS has ended was not measured**.
+
+**What the comparison shows.** **Nothing changed beyond what a shot can tell apart.** Warm, the five medians are within 82 ms of the Before ones (dice +21, Dot -82,
+Tic-tac-toe +63, counter +1, toggle -1); cold, within 67 ms for dice (-67), Dot (-52) and toggle (-1), and further for Tic-tac-toe (+188: its two taps were 1,172 and 772 ms) and
+the counter (+114: 628 and 382 ms); with two cold taps each, one slow tap moves a median by that much. Each figure is good to about plus or minus 85 ms, so none of
+these is a change. **The time is still what it was: 0.37 s for a rules tap, 0.75 to 0.98 s for a Python tap in the widget; no tap of the 30 took 2 s to change the picture (two showed no change at all, below).** The one
+difference in the tap's stages is the count of timeline asks after a tap: **1 for every tap, Python or rules** (the Before run's dice taps drew 2 to 3, the
+ones in the Where-the-time-goes paragraph above); that matches T-10126's change (only the tapped widget redraws), but it was not isolated here, and it
+did not shorten the touch to first change. The `LaneRerunRule` change itself, whose saving was estimated at about 40 ms for the dice, is below this method's
+resolution, so these figures can neither show it nor rule it out; the unit test that holds its equivalence is the evidence it changes no answer.
+
+**Where a multi-second wait remains (found, not fixed here).** (1) A tap whose function does not fit, or the App Store build (no lane): the app wakes, 1.2 s
+warm and about 5.2 to 5.5 s cold on this Simulator, as measured in "After (T-7406)" above and unchanged by this task. (2) A tap on an extension iOS has ended (a phone
+does this between taps): not measured here either; the likeliest remaining multi-second path in the TestFlight build. (3) The two unchanged pictures (board T-10514, which also holds the ended-extension tap) in the
+failed first iteration above: unexplained, to be put on the board. The phone's Export measurements still say which path a tap took.
+
+**The earlier attempts at this row (12-14), and `gate-after-b2.log`.** That log is the LaneRerunRule change's own try, not a partial After: J-20261214-0755-land-chk-a5ab71-4-012b43
+(stopped by the runner at its 1,801 s limit) and J-20261214-0826-land-chk-a5ab71-4-110d8f (exit 75, still running when the wait ended); it holds no
+`TAPSTAGES` line (0 of them), so no figure came from it. The change: `LaneRerunRule.reruns` no longer reads and decodes tree.json when the widget's last run is under 15
+minutes old (the floor), since inside it nothing is due whatever the tree asks. It gives the same answer as before at the floor's edges
 (`RefreshTapTests.testTheVerdictAtTheFloorsEdgesIsTheFullRulesWhateverTheTreeAsks`; it cannot fail on the old code, which
-gave the same verdicts, so it holds the equivalence, not the saving). Its Simulator run was queued four times: the first
-build did not compile (a main-actor error in the new test, 207 s), and the corrected gate-configuration job
-(J-20261214-0755 and its rerun J-20261214-0826, both 5 widgets) was stopped by the runner at its 1,800 s limit twice (the
-run that gave the Before row took 1,610 s); a third, three-widget job waited behind three of this clone's jobs and could not
-start before the 10:00 AM deadline. So the saving is **not measured**; if it is near the rules-check stage's 41 ms for the dice's tree it would be about 40 ms on the dice and
-less on Dot and Tic-tac-toe (their trees are 47 and 10 KB), which is a guess from that stage, not a timing of this read. Units for the final code (after the explicit reload came out): J-20261214-1207-land-chk-a5ab71-4-123aab,
+gave the same verdicts, so it holds the equivalence, not the saving). Units for the final code (after the explicit reload came out): J-20261214-1207-land-chk-a5ab71-4-123aab,
 400 tests in the 17 classes the change touches, 0 failures; host suite `run_host.py --both` 8,426 tests, 0 failed suites (run by hand in this clone, not a queued job, so it has no job ID).
 {% endraw %}
 

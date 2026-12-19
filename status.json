@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-19T15:18:27.937924+00:00",
+ "at": "2026-12-19T15:34:22.504129+00:00",
  "session": {
   "active": true,
-  "kind": "coord",
-  "started": "2026-12-19T10:12:40-05:00",
+  "kind": "morning",
+  "started": "2026-12-19T10:12:39-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -18,7 +18,16 @@
  },
  "workers": [],
  "who": "",
- "recent": [],
+ "recent": [
+  {
+   "name": "maren",
+   "task": "[report] morning",
+   "model": "opus",
+   "started": "2026-12-19T15:13:09.434Z",
+   "seconds": null,
+   "finished": "2026-12-19T15:14:16.232000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -71,7 +80,7 @@
   "week_pct": 41.58,
   "usage_pct": 29.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-19T15:18:00+00:00",
+  "read_at": "2026-12-19T15:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -129,7 +138,7 @@
   }
  ],
  "disk": {
-  "free_gb": 44,
+  "free_gb": 43,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -138,14 +147,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-19T10:17:00-05:00",
+   "at": "2026-12-19T10:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-12-19T10:18:00-05:00",
+  "at": "2026-12-19T10:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -349,11 +358,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-19T15:18:05Z",
-  "s": {}
+  "at": "2026-12-19T15:34:01Z",
+  "s": {
+   "T-8776": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ]
+  },
+  "nm": {
+   "T-8776": "Search and filter the Gallery"
+  },
+  "wk": {
+   "T-8776": "Idris"
+  }
  },
  "ln": {
-  "at": "2026-12-19T15:18:05Z",
+  "at": "2026-12-19T15:34:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -371,7 +392,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 23866
+    "parked": 23882
    },
    "cur": [],
    "ld": [
@@ -381,12 +402,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-19T15:18:06Z",
-    "ld": 5.19,
+    "at": "2026-12-19T15:33:34Z",
+    "ld": 5.24,
     "c": 8,
     "sb": 0,
     "dk": [
-     44.1,
+     43.0,
      228.3
     ],
     "ss": [
@@ -405,7 +426,7 @@
    "parked": 0,
    "open": true,
    "mq": false,
-   "counted": "2026-12-19T10:08:52-05:00",
+   "counted": "2026-12-19T15:20:30+00:00",
    "by": {
     "app": {
      "n": 0,
@@ -423,15 +444,15 @@
      "open": true
     }
    },
-   "at": "2026-12-19T15:18:27+00:00"
+   "at": "2026-12-19T15:34:22+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-19T15:18:27+00:00"
+   "at": "2026-12-19T15:34:22+00:00"
   }
  },
  "fw": {
-  "at": 1797693466,
+  "at": 1797694389,
   "s": [
    [
     "main",
@@ -679,8 +700,8 @@
    [
     "main",
     "T-9840",
-    "building",
-    1797437257,
+    "held",
+    1797693473,
     [],
     0,
     0
@@ -757,7 +778,7 @@
       0
      ]
     ],
-    15,
+    17,
     0
    ],
    [
@@ -915,8 +936,8 @@
    [
     "main",
     "T-10072",
-    "building",
-    1797537143,
+    "held",
+    1797693473,
     [],
     0,
     0
@@ -951,7 +972,7 @@
   ],
   "mh": [
    1,
-   1797693176,
+   1797693473,
    0
   ],
   "pr": 1,
@@ -1055,12 +1076,12 @@
   "x": [
    "held",
    "T-8853",
-   7995,
-   25
+   8010,
+   27
   ]
  },
  "ck": {
-  "at": 1797693485,
+  "at": 1797694441,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1072,8 +1093,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-19T10:12:40-05:00"
+   "t": "Morning report",
+   "at": "2026-12-19T10:12:39-05:00"
   },
   {
    "w": "Operator",
@@ -1122,10 +1143,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "10:18 AM",
+  "at": "10:34 AM",
   "why": "",
-  "at_iso": "2026-12-19T15:18:00+00:00",
+  "at_iso": "2026-12-19T15:34:00+00:00",
   "started": "",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 10:34 AM ET</p></section>"
  }
 }

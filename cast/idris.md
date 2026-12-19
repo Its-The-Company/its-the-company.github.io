@@ -33,9 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-4184 s22 (copy /private/tmp/company-scratch/T-4184-idris/wt): T-0866 5acb4f8332, T-9215 c856058b69. Owed: review; T-0678 testQ 26.0+27.0; T-1882 needs B5; T-4280 needs T-4494.
-
-- T-8088 12-16 (copy T-8088-idris/wt, tip 168897bd8b on main 1695145957, branch T-8088-settle): settled by cherry-pick (lane_settle refuses a detached copy); only widget-python.md conflicted, Swift patches identical. Owed: whole-target run, seen run.
 - T-8943 12-16 (copy T-8943-idris/wt, tip 81b4ff5bfa on main ae77b0d9ef): decode cut a669525125 (JSONValue.Parsed), After row same-Mac A/B: dice perform() 397->87 ms. Owed: Pernille review, seen 17e, land:xc. Left: rules(for:) skip-decode (~7 ms).
 - T-8029 (copy T-4477-idris/wt, e1567297c8): pictures owed (mini exit 75 x5). PyWidgetUITests, then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/ + sources line.
 - T-9961 12-16 (copy T-9961-idris/wt, f43e714c9f on T-9892 tip 1f8cb5fd70): kind change keeps only settings both kinds draw; kind-aware notes. Host 4 suites OK; BuilderChartBlockTests exit 75 x2 (job J-20261216-0329-land-chk-a5ab71-6-2500d1 queued). Owed: that run, review.
@@ -53,8 +50,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-10072 12-17 (copy T-10072-idris/wt, branch T-10072-limits, tip 61a14fe903): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> gone (32 KB file, 4,096 req, 640 KB session), max_tokens 128K, 1 h wait, read in parts >512 KB, card diff shows changes+3. AIEditTests 43/0 J-...1425-44c7d9. Owed: review, land, real-key check (non-streamed 128K).
 
+- T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
+
 ## Lessons
 - T-10071 12-17 (copy T-10071-idris/wt, 38d548ad17): From scratch + From the Gallery removed (Evan #556). Units 25/0 (J-...0050-37712e), 8 UI classes 22/0 (J-...0055-19c2ba). Owed: WidgetKitCheck+AppPicturesMore callers, review, land.
+- T-8088 12-19 (personal/a2 9db537bc6f): seen run timed, all taps lane widget, first change 1.08-1.52 s, bar missed; iOS share 0.76-1.22 s. Owed: phone export (T-8212), seen-test fixes; see ops/plans/T-8088-handoff.md.
 {% endraw %}
 
 

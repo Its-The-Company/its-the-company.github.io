@@ -301,6 +301,38 @@ Until then `testLocationPrompt` fails and `testMotionPrompt` skips with a wrong 
   item runs (`GalleryModel.open/closed`), so the picker runs nothing. Get lives in `GalleryDetailView`'s foot
   (`getButton`, `getLines`, `get()`); Place's "Get once" can reuse `GalleryGet.copies`/`copyWithDesign` as `getNow`
   does. Columns come from `GalleryLayout.columns(width:regular:large:set:)` (the picker's side panel draws three).
+
+## Session 12-19 (Idris, lane a3, 10:08 AM to 12:00 PM ET): the seen run not taken; the VoiceOver walk filed
+
+- **The VoiceOver walk is on the board** as its own line for a person: T-10416 "Walk the Gallery's long list with
+  VoiceOver" (Investors, P2; added with `board_tick.py add --by Idris`; how to set it up is in the line).
+- **The seen walk is written, built, not run.** `GallerySeenUITests` (opt-in, `TEST_RUNNER_GALLERY_SEEN=1`): four
+  tests, light and dark by default text and AX3 (`UICTContentSizeCategoryAccessibilityXL`), each shooting
+  t8776-seen-<1-front\|2-time-rows\|3-time-tiles\|4-filters-sheet\|5-detail-top\|6-detail-facts\|7-no-results>-<style>-<size>.
+  Chess's detail is reached by searching "chess" (at AX3 the chip row folds into "Filters: none"). Premades only can't
+  be shown: it is hidden while every item is a premade (question 4, no community store on main), so the Filters
+  sheet's shot is where its absence is seen and the test asserts it absent. The file is in scratch
+  T-8776-idris/GallerySeenUITests.swift (copy it to pywidget/ios/UITests/, then `xcodegen generate`). With it,
+  `build-for-testing` was green on this Mac (exit 0, ops/runs/xcodebuild-20261219-102102.log) after
+  `scripts/fetch_editor.sh --offline` re-vendored Runestone: this worktree's Vendor/Runestone lacked patch 0004
+  (T-7807's line bars), so main failed to compile here first (`AccessibleTextView` has no `drawnLineBars`).
+- **Why not run:** the pictures need a `--here` run on the Mac mini (the runner returns only a failing test's
+  attachments). Every try was refused, exit 75, nothing ran: 10:12 AM and 10:13 AM (a Simulator booted here minutes before;
+  one boot per 45 min while busy, T-7600), 10:56 AM and 11:06 AM (T-8657's LayoutDesignerUITests running here), 11:10 AM and
+  11:41 AM (boots at 10:56 AM and 11:25 AM restarted the 45-minute gap). The next window after 11:25 AM's boot is 12:10 PM, past
+  this session's reply time.
+- **The run, when a window opens** (one command, from the worktree root):
+  `TEST_RUNNER_GALLERY_SEEN=1 tools/xc_run.sh T-8776 --here --out <scratch>/seen-1.txt -- test -project
+  PyWidget.xcodeproj -scheme PyWidget -destination id=<the 17e> -resultBundlePath <scratch>/seen-1.xcresult
+  -only-testing:PyWidgetUITests/GallerySeenUITests`, then `python3 tools/xcresult_shots.py <bundle>
+  documents/app/gallery-seen --match t8776-seen`, look at all 28, and record them in gallery.md as
+  projects-page.md's step 10 does.
+- **gallery.md is stale against the tests** (patch in scratch T-8776-idris/gallery-md.patch, held for the shots to
+  confirm): "time" gives seven, not five (Word duel and Patterns by their captions, after the five keywords); the
+  Colour row shows (Claims: orange, green, blue, purple; Patterns: blue), not "no premade has any"; the Theme row's
+  "Every premade takes your theme ... all twenty" is wrong for those two, and "Show 20 widgets" and "a widget in two
+  categories (Day phases)" (Word duel is in two too) want the count the Filters sheet shows; the Not yet VoiceOver
+  bullet now points at T-10416. 23 premades in widgets/premade/catalog/.
 {% endraw %}
 
 </div>

@@ -40,8 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-8002 12-13: an old line may be mostly shipped by a later one (T-8006); run the live tool and look for what it skips silently, not what it logs: a held feature in main's record hides all its steps from main-next.
-- T-8368 12-13: releasing a fence in dispatch is half: the start check (personal_claims start_refusal) has its own floor; probe it read-only on live IDs and put the rest on the board (T-8607). Red suites under load 40+: show they read none of my files before calling them unrelated.
 - T-8360 12-14: a trial window after a usage reset measures load, not the change (0.9 -> 2.9 jobs); say so beside the verdict. Write sum rules (re-asks, crossings, callers) before summing, and verdict under each alternative if a partial was seen. Investor text: check every absolute ("no run", "same requests") against the table.
 - T-8086 12-14: a change that adds a log line can fool the old classifier ("waits to land as personal/<spare>" read as waiting): check the tool on the new lines before a before/after. Report the old method and the corrected one side by side; give idle-free shares when the denominator moved.
 - T-9141 12-14: a rule written in prose on a line ("not the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>") binds no tool; only a note a parser reads does. Widen the existing grammar (Account: main) so every road's existing check refuses it, then prove each road fails on the old parser.
@@ -51,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9954 12-15: before routing more work to a machine, read its own recent reds and the other machine's verdicts; gate the new route on that health in code (macbook_sound).
 - T-10037 12-16 re-review: when an equality is loosened to a subset, compute what the old one covered on the live list (REDESIGNED grew 4->13; Chess has a 5 s match_tap nobody pins). Check the stated reason too ("shrank" was false).
 - T-8960 12-14: a re-dealt line may already be on main (two T-8960 commits, board unticked): check git log --all --grep before building; add what the packet asks that is missing (an ET-midnight case) and prove it bites by a mutation (UTC bucketing fails it).
+- T-10129 12-19: a watcher line can read a budget fact as a process fault: merges 0 because every account was spent (Full speed). Check dispatch.log "pick operator: none" and meter rows before blaming the merge road; dispatch_meters has no rows while lanes are spent.
 {% endraw %}
 
 

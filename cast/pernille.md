@@ -46,6 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10009 tomorrow 12-16 pm (copy T-10009-pernille, branch T-10009-tomorrow): night words fix (Small date, live sunrise, Medium "sunrise"), host test pins 9:23 PM and 1:00 AM. Lessons: XCTAssertEqual prints the FIRST arg first: read which is mine before trusting a brief; host word checks must not filter times the app keeps; xc_run needs -project/-scheme/-destination after --.
 - T-10072 review 12-17 (Idris, slice 1 limits): NOT passed, High = non-streamed request at max_tokens 128K (Anthropic says stream above ~16K; OTPM may be estimated from max_tokens). Lesson: "the model's ceiling" is not free to ask for; check transport and rate limits.
 - T-9958 settle 12-16 (copy T-9958-pernille, branch T-9958-settle on main ae6cd4b2b1, tip c2fe0c0ee6): red at rebase after T-10037; Steps/Storage stay WAITING beside Chess, not held. Lesson: when main grows a twin of a class I copied (DataPremade), merge my delta into main's, never keep two; regenerate digests from main's side with --write.
+- T-7406 review 12-19 (Idris, 61ea7083a7..4b4335f1cb): CHANGES REQUESTED, High = fix 3's "4.2 s off a cold tap" pairs fresh-extension befores with a running-extension after (fair pair ~2.1 s). Lesson: check every cold row's extension pid and age, not only the tree.
 {% endraw %}
 
 

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-19T21:42:03.115152+00:00",
+ "at": "2026-12-19T22:36:24.582354+00:00",
  "session": {
   "active": true,
   "kind": "coord",
-  "started": "2026-12-19T10:12:40-05:00",
+  "started": "2026-12-19T17:05:49-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -16,14 +16,48 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [],
+ "workers": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-10488 gate queue",
+   "model": "opus",
+   "started": "2026-12-19T22:12:41.912Z",
+   "seconds": 1422,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-10489 runner carries settings",
+   "model": "opus",
+   "started": "2026-12-19T22:12:52.266Z",
+   "seconds": 1412,
+   "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] T-10501 Amper trademark check",
+   "model": "opus",
+   "started": "2026-12-19T22:26:19.648Z",
+   "seconds": 604,
+   "finished": null
+  }
+ ],
+ "who": "Odalys x2, Wrenna",
+ "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-10503 Amper icon mockups",
+   "model": "opus",
+   "started": "2026-12-19T22:26:32.405Z",
+   "seconds": null,
+   "finished": "2026-12-19T22:29:28.444000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 540,
-  "blocked_count": 13
+  "runnable_count": 555,
+  "blocked_count": 12
  },
  "meter": {
   "five_hour": {
@@ -36,12 +70,12 @@
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 6.0,
-   "resets_at": "2026-12-26T10:00:00-05:00",
+   "pct": 3.0,
+   "resets_at": "2026-12-26T14:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-19T16:34:57.955787-05:00",
+   "read_at": "2026-12-19T17:05:59.091472-05:00",
    "source": "live",
-   "left": 94.0,
+   "left": 97.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -51,7 +85,7 @@
    "read_at": "2026-12-18T06:14:45.059382-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-19T16:34:57.955787-05:00"
+  "read_at": "2026-12-19T17:05:59.091472-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -68,20 +102,20 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 41.58,
-  "usage_pct": 29.4,
+  "week_pct": 51.82,
+  "usage_pct": 34.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-19T21:42:00+00:00",
+  "read_at": "2026-12-19T22:36:00+00:00",
   "running": [
    {
     "lane": "a",
-    "task": "T-9275",
+    "task": "T-9181",
     "w": "Idris",
-    "k": "build",
-    "t": "Show icon sets on the project page",
+    "k": "fix",
+    "t": "Show the message box when an AI chat resumes",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-19T15:43:23-05:00",
+    "at": "2026-12-19T17:13:26-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -93,42 +127,55 @@
     "t": "Run the dice taps in the widget on iOS 27",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-19T14:49:45-05:00",
+    "at": "2026-12-19T17:13:26-05:00",
     "n": "Evan",
     "d": 1,
     "src": "plan-a"
    },
    {
     "lane": "a3",
-    "task": "T-8943",
-    "k": "fix",
-    "t": "Make a widget redraw at once after a tap",
+    "task": "T-10466",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Free main's working tasks while main is spent",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-19T15:45:35-05:00",
+    "at": "2026-12-19T17:24:28-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
    {
     "lane": "b",
-    "task": "T-10128",
-    "k": "build",
-    "t": "Make Pattern an everyday layer, premade figures Components",
+    "task": "T-9503",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Send a failed merge to its fix",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-19T15:44:17-05:00",
+    "at": "2026-12-19T17:23:52-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-9504",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Cut long sessions at checkpoints and record their cost",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-19T17:25:05-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
    {
     "lane": "b3",
-    "task": "T-9887",
-    "w": "Idris",
-    "k": "build",
-    "t": "Give each widget size its own tap address",
+    "task": "T-9119",
+    "k": "fix",
+    "t": "Find and cut the wait before every widget tap",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-19T15:54:27-05:00",
+    "at": "2026-12-19T17:11:59-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -152,7 +199,7 @@
   }
  ],
  "disk": {
-  "free_gb": 30,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -161,14 +208,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-19T16:42:00-05:00",
+   "at": "2026-12-19T17:34:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 1,
-  "at": "2026-12-19T16:42:00-05:00",
+  "at": "2026-12-19T17:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -181,9 +228,25 @@
  "pool": {
   "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 20 (held: too few lands in 3 hours to judge a raise)",
   "n": 20,
-  "at": "2026-12-19T10:08:52.736627-05:00"
+  "at": "2026-12-19T17:03:19.003241-05:00"
  },
  "lanes": [
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-10488 gate queue",
+   "model": "opus",
+   "since": "2026-12-19T22:12:41.912Z",
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[research] T-10501 Amper trademark check",
+   "model": "opus",
+   "since": "2026-12-19T22:26:19.648Z",
+   "next": []
+  },
   {
    "name": "Idris",
    "state": "next",
@@ -201,25 +264,9 @@
    "next": []
   },
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, Investor ask (an Investor c7686338031, 10:14...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, step 13 of...",
    "model": null,
    "since": null,
    "next": []
@@ -234,7 +281,35 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Queue Simulator checks on the Mac mini, never refuse",
+    "m": "opus",
+    "at": "2026-12-19T22:12:41.912Z",
+    "o": "i",
+    "task": "T-10488"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "MacBook jobs carry build settings and return screenshots",
+    "m": "opus",
+    "at": "2026-12-19T22:12:52.266Z",
+    "o": "i",
+    "task": "T-10489"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Check the name Amper against existing trademarks",
+    "m": "opus",
+    "at": "2026-12-19T22:26:19.648Z",
+    "o": "c",
+    "task": "T-10501"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -323,9 +398,9 @@
    }
   ],
   "count": {
-   "next": 540,
-   "wait": 1,
-   "blocked": 12,
+   "next": 555,
+   "wait": 2,
+   "blocked": 10,
    "you": 6
   },
   "fin": {
@@ -372,33 +447,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-19T21:42:03Z",
+  "at": "2026-12-19T22:34:57Z",
   "s": {
-   "T-10129": [
+   "T-10451": [
     "mergeq",
     "1st to merge",
-    1797712863115
+    1797718617085
    ],
    "T-8776": [
-    "mergeq",
-    "2nd to merge",
-    1797712983115
-   ],
-   "T-10128": [
     "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    "Xcode checks on the MacBook, 2nd to merge",
+    1797718437085
    ],
-   "T-8943": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-9275": [
-    "merged",
-    "on main 3:09 PM ET",
-    1797710957000,
-    "Idris"
+   "T-5854": [
+    "mergeq",
+    "3rd to merge",
+    1797718857085
    ],
    "T-8088": [
     "merged",
@@ -408,44 +472,49 @@
    ]
   },
   "nm": {
-   "T-10129": "Raise the number of merges a day",
+   "T-10451": "Rank app lines by theme in the dispatcher",
    "T-8776": "Search and filter the Gallery",
-   "T-10128": "Make Pattern an everyday layer, premade figures Components",
-   "T-8943": "Make a widget redraw at once after a tap",
-   "T-9275": "Show icon sets on the project page",
+   "T-5854": "Fix a MacBook test job that failed",
    "T-8088": "Run the dice taps in the widget on iOS 27"
   },
   "wk": {
-   "T-10129": "Odalys",
+   "T-10451": "Odalys",
    "T-8776": "Idris",
-   "T-10128": "Idris",
-   "T-8943": "Idris",
-   "T-9275": "Idris",
+   "T-5854": "Operator",
    "T-8088": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-19T21:42:03Z",
+  "at": "2026-12-19T22:34:57Z",
   "mq": {
    "n": {
-    "checking": 0,
+    "checking": 1,
     "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 3
+    "parked": 6
    },
    "m": {
-    "checking": null,
-    "inline": 60,
+    "checking": 21,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 24250
+    "parked": 3925
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-8776"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     21
+    ]
+   ],
    "ld": [
     0,
     null
@@ -453,12 +522,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-19T21:42:04Z",
-    "ld": 1.97,
+    "at": "2026-12-19T22:34:09Z",
+    "ld": 1.51,
     "c": 8,
     "sb": 1,
     "dk": [
-     29.8,
+     26.0,
      228.3
     ],
     "ss": [
@@ -470,55 +539,56 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-19T21:36:03Z",
-    "ld": 0.95,
+    "at": "2026-12-19T22:33:05Z",
+    "ld": 25.01,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     368.5,
+     359.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 4,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 2,
+   "parked": 2,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-19T22:17:17+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 3,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-19T21:42:03+00:00"
+   "at": "2026-12-19T22:36:24+00:00"
   },
   "bl": {
-   "n": 13,
-   "at": "2026-12-19T21:41:55+00:00"
+   "n": 12,
+   "at": "2026-12-19T22:34:57+00:00"
   }
  },
  "fw": {
-  "at": 1797716501,
+  "at": 1797719771,
   "s": [
    [
     "main",
@@ -603,15 +673,6 @@
    ],
    [
     "main",
-    "T-7447",
-    "held",
-    1797293086,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-8088",
     "held",
     1797422033,
@@ -624,15 +685,6 @@
     "T-8025",
     "held",
     1797355831,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-9830",
-    "held",
-    1797353025,
     [],
     0,
     0
@@ -719,7 +771,7 @@
      ]
     ],
     17,
-    1
+    0
    ],
    [
     "main",
@@ -908,10 +960,55 @@
     0
    ],
    [
-    "a",
-    "T-9275/Idris",
+    "main",
+    "T-10488",
     "building",
-    1797713003,
+    1797716707,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10489",
+    "building",
+    1797716708,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10501",
+    "building",
+    1797719159,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10502",
+    "held",
+    1797719160,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10503",
+    "held",
+    1797719374,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-9181/Idris",
+    "building",
+    1797718406,
     [],
     0,
     0
@@ -920,42 +1017,51 @@
     "a",
     "T-8088/Idris",
     "building",
-    1797709785,
+    1797718406,
     [],
     0,
     0
    ],
    [
     "a",
-    "T-8943",
+    "T-10466/Odalys",
     "building",
-    1797713135,
+    1797719068,
     [],
     0,
     0
    ],
    [
     "b",
-    "T-10128",
+    "T-9503/Odalys",
     "building",
-    1797713057,
-    [],
-    0,
-    1
-   ],
-   [
-    "b",
-    "T-9887/Idris",
-    "building",
-    1797713667,
+    1797719032,
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-9504/Odalys",
+    "building",
+    1797719105,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-9119",
+    "building",
+    1797718319,
+    [],
+    0,
+    2
    ]
   ],
   "mh": [
    1,
-   1797715168,
+   1797719374,
    0
   ],
   "pr": 1,
@@ -1050,8 +1156,8 @@
    ]
   ],
   "t": [
-   "",
-   0,
+   "T-8776",
+   1797718400,
    [],
    null
   ],
@@ -1090,24 +1196,46 @@
     "T-4477",
     1797716348,
     0
+   ],
+   [
+    "T-10129",
+    1797716687,
+    0
+   ],
+   [
+    "T-8943",
+    1797718388,
+    0
    ]
   ],
   "x": [
    "held",
-   "T-7718",
-   7886,
-   29
+   "T-8908",
+   8345,
+   32
   ]
  },
  "ck": {
-  "at": 1797716523,
+  "at": 1797719697,
   "n": 4,
   "j": [
    [
-    "T-10128",
+    "T-8776",
     2,
     1,
-    1797715398
+    1797718531
+   ],
+   [
+    "T-9119",
+    2,
+    2,
+    1797718531
+   ],
+   [
+    "T-9119",
+    2,
+    3,
+    1797719585
    ]
   ],
   "wn": 0
@@ -1120,7 +1248,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-19T16:38:37-05:00"
+   "at": "2026-12-19T17:05:49-05:00"
   },
   {
    "w": "Operator",
@@ -1129,7 +1257,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-19T15:43:23-05:00"
+   "at": "2026-12-19T17:13:26-05:00"
   },
   {
    "w": "Operator",
@@ -1138,7 +1266,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-19T14:49:45-05:00"
+   "at": "2026-12-19T17:13:26-05:00"
   },
   {
    "w": "Operator",
@@ -1147,7 +1275,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-19T15:45:35-05:00"
+   "at": "2026-12-19T17:24:28-05:00"
   },
   {
    "w": "Operator",
@@ -1156,7 +1284,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-19T15:44:17-05:00"
+   "at": "2026-12-19T17:23:52-05:00"
   },
   {
    "w": "Operator",
@@ -1165,12 +1293,21 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-19T15:54:27-05:00"
+   "at": "2026-12-19T17:25:05-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-19T17:11:59-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-19T21:36:40Z",
-  "seconds": 116.0
+  "sent": "2026-12-19T22:28:32Z",
+  "seconds": 36.0
  },
  "inbox": [],
  "trimmed": [
@@ -1185,12 +1322,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "4:42 PM",
+  "lanes": 6,
+  "total": 6,
+  "at": "5:36 PM",
   "why": "",
-  "at_iso": "2026-12-19T21:42:00+00:00",
+  "at_iso": "2026-12-19T22:36:00+00:00",
   "started": "",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:42 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:36 PM ET</p></section>"
  }
 }

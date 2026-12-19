@@ -33,7 +33,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-8943 12-16 (copy T-8943-idris/wt, tip 81b4ff5bfa on main ae77b0d9ef): decode cut a669525125 (JSONValue.Parsed), After row same-Mac A/B: dice perform() 397->87 ms. Owed: Pernille review, seen 17e, land:xc. Left: rules(for:) skip-decode (~7 ms).
 - T-8029 (copy T-4477-idris/wt, e1567297c8): pictures owed (mini exit 75 x5). PyWidgetUITests, then xcresult_shots --max 1300 into documents/app/builder-time-zone-seen/ + sources line.
 - T-9961 12-16 (copy T-9961-idris/wt, f43e714c9f on T-9892 tip 1f8cb5fd70): kind change keeps only settings both kinds draw; kind-aware notes. Host 4 suites OK; BuilderChartBlockTests exit 75 x2 (job J-20261216-0329-land-chk-a5ab71-6-2500d1 queued). Owed: that run, review.
 
@@ -55,6 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8088 12-19 (personal/a2 9db537bc6f): seen run timed, all taps lane widget, first change 1.08-1.52 s, bar missed; iOS share 0.76-1.22 s. Owed: phone export (T-8212), seen-test fixes; see ops/plans/T-8088-handoff.md.
 - T-10072 12-17 (copy gone, branch T-10072-limits 61a14fe903 kept): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span>, AIEditTests 43/0. Owed: review, land, real-key check.
 - T-9275 12-19 (ad76d90c7c on personal/a): Icon sets group on project page; whole target 5439/0 (J-...1331-31a30e). + menu not drawn (ProjectAddKind list only). Owed: review, land, seen.
+- T-8943 12-19 (a3 b437fb3eda, partial): seen run done on mini 17e: dice cold 5.7-6.7 s, warm 1.5-1.6; counter/toggle ~1.0 (incl 0.5 s tap()). Bar not met (dice). Owed: the dice's cold/warm waits, land:xc. Frames via simctl recordVideo + frames.swift (no ffmpeg; zsh needs arrays to split).
 {% endraw %}
 
 

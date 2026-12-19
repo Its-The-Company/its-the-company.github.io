@@ -1226,6 +1226,40 @@ What this shows, and what it does not:
 The 12-14 runs agree with the per-stage cuts: J-20261214-0411 (item 1 only, an earlier version of the test) had the
 check at 35 ms, the action lookup at 45 ms and the extension's read at 51 ms; today's After has 37, 7 and 12.
 
+**Seen (12-19).** The seen check, on the Mac mini's iPhone 17e Simulator (iOS 27.0), App Store configuration
+(`scripts/tap_stages.sh <out> <udid> plain`, branch personal/a3 at 5b1ee8a825, which contains the decode cut
+2637690f67), 2 cold taps (app stopped) and 3 warm of each, from 4:34
+to 4:42 PM ET; the screen was recorded the whole time (`simctl io recordVideo`). Seconds from the touch call to the first
+screenshot that shows the new drawing; the recording's own first change after the button's press look agrees within
+0.2 s. Every figure includes the 0.5 s the test's `tap()` takes to return.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 26: What was built, in order of gain, scrolls sideways" style="--tw:858px" markdown="1">
+
+| Seen, 12-19 | Cold | Warm |
+|---|---|---|
+| Dice and coin (premade, the app runs the Python) | **5.73, 6.69** (recording 5.75, 6.66) | **1.53 to 1.62** (recording 1.38 to 1.53) |
+| Counter (rules, the test's own widget) | 0.97, 1.09 | 0.96 to 1.03 |
+| Toggle (rules, the test's own widget) | 1.06, 1.12 | 0.97 to 0.99 |
+
+</div>
+
+
+**This does not meet the bar "a tap redraws with no visible pause".** A cold dice tap leaves the widget unchanged for
+more than five seconds (the stills show "Tap Roll" at 5.65 s and the new faces at 5.80 s): the intent began 2.8 to 4.2 s after
+the touch call (the app's process was 2.3 and 3.5 s old by then: its start), then 1.2 s passed from `perform()` returning to iOS's ask for the widget and 1.3 s from the
+extension's answer to the picture. A warm dice tap shows its new faces about 0.9 s after the extension has answered, so
+about a second after the press look with nothing changing between. The counter and toggle change about 0.75 s after
+the intent begins (no app involved, cold or warm). These are slower than the MacBook's After row above (dice cold
+3.9 s, warm 1.1 s), and four things differ: the machine, iOS (27.0 here, 27.2 there), this Mac mini's load (6 to 15
+around the run) and the recording during the taps; which of them makes the gap is not known. The long cold dice pause
+is on both. A warm dice tap here took 0.9 s from the extension's answer to the picture, against about 0.25 s in the
+After run. A first change is a jump to the landed faces:
+the recording has no tumble frames between. Evidence: ops/evidence/T-8943/seen-1219-run/ (per-tap.txt, taps.jsonl,
+summary.txt, xc.txt, the three earlier tries refused for load, exit 75) and ops/evidence/T-8943/seen-1219-frames/
+(stills from the recording for dice, counter and toggle, cold and warm: before the touch, at the press, just before and
+at the first change; each name is its second in the recording).
+
 ## T-9119. The wait before every widget tap: which path a tap takes in the Investors' build, and where its time goes
 
 Idris, 2026-12-14. Asked by an Investor #503 (c7697512614, 6:38 AM ET 12-14): a delay "up to maybe 2+ seconds after the tap
@@ -1251,7 +1285,7 @@ that passes is drawn as `WidgetButtonIntent`, which iOS 27 runs **in the widget'
 tap there is the app's.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 26: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 27: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
 
 | Premade, function (declared `timeout`) | Lane placement (`premade_lanes.py`) | Path in the TestFlight build | Why | Seen |
 |---|---|---|---|---|
@@ -1350,7 +1384,7 @@ each shot is 160 to 180 ms wide, so a figure is good to about plus or minus 85 m
 **Before (T-9119 start: T-8943's code on the gate configuration), J-20261214-0654-land-chk-a5ab71-1-1372f1.** "Cold" below means the app was stopped first; on the in-widget path the app plays no part, and all 25 taps of this job ran in **one already-running extension process** (pid 89851, 173 s to 1,062 s old). **A tap after the extension has been ended (a phone ends it between taps) pays the extension's own launch and Python's start and was not measured; it is the likeliest remaining multi-second path in this build on a phone.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 27: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 28: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
 
 | Premade, tap | Path, rows | Touch to first change, cold taps | Touch to first change, warm taps | Touch to `perform()` | `perform()` to first change |
 |---|---|---|---|---|---|
@@ -1390,7 +1424,7 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 (`routes-<id>.jsonl`, T-8204 and T-8212). One export taken right after a Roll tap names the path and the stretch.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 28: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:878px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 29: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:878px" markdown="1">
 
 | After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter, toggle (rules) |
 |---|---|---|---|---|

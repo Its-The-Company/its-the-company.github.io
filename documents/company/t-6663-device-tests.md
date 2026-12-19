@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, Mon 12-07, 12:15 PM ET. Card: board T-6663 (an Investor, #325 c7316167582, 12-01 10:35 AM ET). It was due 12-03 and is late; written before the phone arrives this afternoon. A plan only: no tool, test or Handbook\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 47 · Mon Dec 7</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 59 · Sat Dec 19</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -170,6 +170,21 @@ Now:
 Proposed:
 
 \| **Testing on real devices** \| TestFlight builds; the one-time setup of the company's iPhone SE (Apple ID, trust, Developer Mode, development registration, passcode) \| The Investors set up the SE and test each TestFlight build on their own iPhones, plus what needs a person: walking and motion, purchases, VoiceOver near release. The company runs its own tests on development builds on the SE, plugged into the Mac mini, through tools/xc.sh, with screenshots and step logs \|
+
+## 8. Arrival check (Operator, 12-19 5:1x PM ET, Evan's Mac mini session)
+
+Read with `xcrun devicectl` on the Mac mini, no sign-in: the phone is an **iPhone SE (3rd generation)** (iPhone14,6),
+named `Company iPhone SE`, on **iOS 27.3** (24C69), paired over the cable, Developer Mode on, and Xcode's device services
+ready (Xcode 27.1 prepared it). Evan turned on Enable UI Automation. He answered **"A, do it" on #561** (5:14 PM ET).
+
+- iOS 27.3 is past the 27.1 line in section 2: Xcode 27.1 prepared the phone, so a run should work; if a run refuses
+  the phone's iOS, the fix is a free Xcode update on the Mac mini (not a step for the Investors). Evan was asked to keep
+  Automatic Updates off.
+- Not seen from here (Evan was given the list, step by step in #562): the team registration at developer.apple.com
+  (step 11), passcode and Touch ID off, Auto-Lock Never, Automatic Updates off, Low Power Mode off, no Apple account.
+  The first device run shows whether the registration is there: a signing refusal names it, and it goes to the Investors.
+- Update (Evan, Mac mini session, 12-19 evening): the phone is registered with the team at developer.apple.com (step 11).
+- Update (Evan, 12-19 evening): passcode set and Touch ID off, Auto-Lock Never, Automatic Updates off, Low Power Mode off, Optimized charging on, no Apple account; #562 closed.
 {% endraw %}
 
 </div>

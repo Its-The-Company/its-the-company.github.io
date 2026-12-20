@@ -49,10 +49,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 - T-10497 12-19 (scratch T-10497-idris, branch T-10497-survey 29dfadaf41): unit suite on the phone sorted; new lines T-10580/81/82. UI blocked: 'Timed out while enabling automation mode' (passcode?), Investor step at the phone. Owed: review, land, UI run.
+- T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 1f43bef261): canvas cut at 3 AnyView seams (pinnedNotes, stage, piece). Debug depth test crashed on phone before fix; Release test build does not compile (Debug-only test API); Release app build exit 0. Phone unpaired 12:22 AM ET 12-20. Owed: depths -> real ceiling (now 0), phone run of all 13 cause-A suites, review, land:xc, seen in Release.
 - T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
 
 ## Lessons
-- T-9275 12-19 (ad76d90c7c on personal/a): Icon sets group on project page; whole target 5439/0 (J-...1331-31a30e). + menu not drawn (ProjectAddKind list only). Owed: review, land, seen.
 - T-8943 12-19 (b3): owners named: cold starts T-10520 (new), lane #533=B -> T-8358/8359, no-change taps T-10514, Low T-9065. Bar read on TestFlight config; ~0.9 s is Investors' call. Owed: land:xc, seen. board_tick add/note write main's board directly or via lane-outbox.
 {% endraw %}
 

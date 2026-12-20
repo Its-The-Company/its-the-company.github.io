@@ -131,6 +131,124 @@ index 96d2899233..d4bbb34f62 100644
 2. Run `-only-testing:PyWidgetTests` once. Commit "T-8042 Idris: ...". Have the change reviewed (it touches pywidget/).
 3. T-8367 (P3, rows among many widgets) overlaps. If the fix meets its Done-when, say so; do not tick it from here.
 4. Don't tick T-8042 by hand. runner_watch ticks it once a nightly part passes, which also needs T-10688.
+
+## 5. 12-20 11:2x ET, lane-b (Idris)
+
+Stopped by the Investors' pause <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> (Jeremy, #503 c7890055729, 11:12 AM ET). The patch is reverted in the work copy. Nothing in pywidget/ is committed.
+
+**What ran.** No test ran. testR was asked for twice with `tools/xc_run.sh T-8042 --here`:
+- 10:57: the Mac mini's gate refused `--here` (CPU 0% idle, load 30/35). The run was sent to the MacBook runner's pre-merge queue. It waited 1,208 s and was still 4th when it timed out with exit 75 at 11:17 AM (a wait, not a red).
+- 11:18: the second request kept its place (1 ahead). It was stopped at about 11:22 AM for the pause, before it reached the runner.
+
+There are no PWTREE-WK-PAGE lines and no finding. The cause in section 2 is still unproven.
+
+**Corrected patch (review before any run; it replaces section 3's diff).** There are two changes to the diff in section 3:
+1. **Timing.** `listed` was extended by 4 s at the swipe. The settle after it and a second settle before the next swipe could take about 7-8 s per step, so the loop could stop partway down the list with `ends < 2`. Now the read after one swipe is reused as the read before the next one (`prev`, cleared when the toward-a-match branch swipes). The 4 s starts only after the settle.
+2. **Top.** Going up with a scroll bar, only its 0% counts as the top. The first cell's place is used only when there is no bar.
+
+**Routing note for the next run.** The patch is uncommitted, so the MacBook runner can't take it (exit 2). The Mac mini's gate sends Simulator runs to the MacBook when the Mac mini is loaded. A pass only counts if it ran on a Simulator with the long list (the Mac mini's iPhone 17e) and its PWTREE-WK-PAGE lines show the bar moving past 0% over several swipes. If `stalls` climbs while the bar holds still, the swipe target (`sb`, mid-screen) is the cause, not the reads.
+
+Apply this from the worktree root with `git apply`, then follow section 4:
+
+```diff
+diff --git a/pywidget/ios/UITests/WidgetKitCheckTests.swift b/pywidget/ios/UITests/WidgetKitCheckTests.swift
+index 96d2899233..529b3150cf 100644
+--- a/pywidget/ios/UITests/WidgetKitCheckTests.swift
++++ b/pywidget/ios/UITests/WidgetKitCheckTests.swift
+@@ -3714,7 +3714,7 @@ final class WidgetKitCheckTests: XCTestCase {
+         // and T stopped at 16 swipes with the list at 81%, a bare "Countdown" row drew at 91%, and testR, at 40, passed.
+         // One slow swipe pages about one page, so 60 reaches the end and back on a 25-page list; paging still stops once
+         // both ends are reached (`ends`).
+-        var row = found(), drawn: Date?, swipes = 0, toward = 0, pagingDown = true, ends = 0
++        var row = found(), drawn: Date?, swipes = 0, toward = 0, pagingDown = true, ends = 0, stalls = 0
+         let opened = Date()
+         var listed = opened.addingTimeInterval(18)
+         // T-7734: the drawn cells from one snapshot of the list. Read by index (allElementsBoundByIndex, then each one's
+@@ -3727,28 +3727,64 @@ final class WidgetKitCheckTests: XCTestCase {
+             }
+             return walk(root)
+         }
+-        func edge() -> String {
+-            let all = drawnCells()
+-            return (pagingDown ? all.last : all.first).map { "\($0.label) \($0.frame.minY)" } ?? ""
++        // T-8042: the list's own scroll bar ("Vertical scroll bar, 10 pages", value "0%" at the top), read by one query
++        // and not through the snapshot, so an end has a second witness.
++        let bar = list.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH 'Vertical scroll bar'")).firstMatch
++        func barValue() -> String? { bar.exists ? bar.value as? String : nil }
++        // T-8042: what the list shows: every drawn cell's label and top, and the scroll bar's value. An empty cell read (a
++        // snapshot that failed) is unknown, never "unchanged" and never "at the top".
++        struct View: Equatable { var cells: [String]; var top: CGFloat?; var bar: String? }
++        func view() -> View {
++            var all = drawnCells()
++            if all.isEmpty { usleep(500_000); all = drawnCells() }
++            return View(cells: all.map { "\($0.label)@\(Int($0.frame.minY))" }, top: all.first?.frame.minY, bar: barValue())
++        }
++        // After a swipe, read until two reads in a row agree (the list stopped), at most 3 s.
++        func settled() -> View {
++            var last = view()
++            let until = Date().addingTimeInterval(3)
++            while Date() < until {
++                usleep(400_000)
++                let now = view()
++                if now == last, !now.cells.isEmpty { return now }
++                last = now
++            }
++            return last
+         }
++        var lastRead = "", prev: View?
+         while row == nil, Date() < listed {
+             if drawn == nil, cells.count > 0 { drawn = Date() }
+             if let drawn, swipes < maxSwipes {
+                 if let match = rows.allElementsBoundByIndex.first {
+                     if match.frame.midY < list.frame.minY { sb.swipeDown(velocity: .slow) } else { sb.swipeUp(velocity: .slow) }
+-                    swipes += 1; toward += 1
++                    swipes += 1; toward += 1; prev = nil
+                     listed = max(listed, Date().addingTimeInterval(4))
+                 } else if ends < 2, Date() > drawn.addingTimeInterval(2) {
+-                    // At the top (its first drawn cell at the list's top edge) a swipe down could pull the sheet away.
+-                    let atTop = !pagingDown && (drawnCells().first?.frame.minY ?? 0) >= list.frame.minY - 1
+-                    let was = edge()
+-                    if !atTop {
++                    // T-8042 (J-20261220-0226-xc-test-3): an end was counted on one read 500 ms after one swipe, so E, I, R
++                    // and T stopped after a swipe each way with the list still at 0% of 10 pages. Now an end is a positive
++                    // read (the first cell at the list's top, or the bar at 0% going up, 100% going down) or three
++                    // swipes in a row that moved nothing, each read once the list has settled. The read after one swipe is
++                    // the read before the next (only a 500 ms wait and `found()` lie between), so each swipe costs one
++                    // settle, and the 4 s it adds start after that settle. With a bar, its 0% is the top; the first cell's
++                    // place is the witness only when there is no bar.
++                    let was = prev ?? settled()
++                    let atTop = !pagingDown && (was.bar.map { $0 == "0%" } ?? (was.top.map { $0 >= list.frame.minY - 1 } ?? false))
++                    let atFoot = pagingDown && was.bar == "100%"
++                    var now = was
++                    if !atTop, !atFoot {
+                         if pagingDown { sb.swipeUp(velocity: .slow) } else { sb.swipeDown(velocity: .slow) }
+                         swipes += 1
++                        now = settled()
+                         listed = max(listed, Date().addingTimeInterval(4))
+-                        usleep(500_000)
++                        let known = !was.cells.isEmpty && !now.cells.isEmpty
++                        let moved = (known && was.cells != now.cells) || (was.bar != nil && now.bar != nil && was.bar != now.bar)
++                        stalls = moved ? 0 : stalls + 1
+                     }
+-                    if atTop || edge() == was { pagingDown.toggle(); ends += 1 }
++                    lastRead = "\(now.cells.count) cells, last \(now.cells.last ?? "none"), bar \(now.bar ?? "none")"
++                    print("PWTREE-WK-PAGE \(pagingDown ? "down" : "up") swipe \(swipes): before \(was.cells.count) cells, "
++                          + "last \(was.cells.last ?? "none"), bar \(was.bar ?? "none"); after \(lastRead); stalls \(stalls)")
++                    prev = now
++                    if atTop || atFoot || stalls >= 3 { pagingDown.toggle(); ends += 1; stalls = 0 }
+                 }
+             }
+             usleep(500_000)
+@@ -3760,7 +3796,7 @@ final class WidgetKitCheckTests: XCTestCase {
+         let waited = Int(Date().timeIntervalSince(opened).rounded())
+         let pick = try XCTUnwrap(row, "no \(Self.pickerTitles(title)) row in the widget's choices after \(waited) s (\(rows.count) listed "
+                                      + "but not hittable, \(cells.count) cells drawn, \(swipes) swipes, \(toward) toward a listed match, "
+-                                     + "list ends reached: \(ends))")
++                                     + "list ends reached: \(ends); last read: \(lastRead.isEmpty ? "none" : lastRead))")
+         pick.tap()
+         sleep(2)
+         // Below the sheet is the blurred Home Screen; a tap there closes it. Home, if the sheet is still up.
+```
 {% endraw %}
 
 </div>

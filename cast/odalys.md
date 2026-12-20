@@ -53,6 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9503 12-20: a live lane claim holds queue_check landed_done (auto-tick never fires, line re-dealt); hand tick with board_tick.
 - T-10700 12-20: never land my own work with tools/merge.sh unless the packet says so; review, then the coordinator merges. Stop my background runs with TaskStop, never <span title="A test written in advance. If it fires, we drop the idea.">kill</span>. run.sh holds all output to its end: run suites directly, each to a file.
 - T-8907 12-20: at load 35 run.sh does about 2 suites a minute; a full run cannot reach site_* in 2 h. Run only the Done-when suites from the first minute: my own full run held a heavy slot (its kill was refused) and the named run started 37 min late.
+- T-10762 12-20: a switch read live leaks into every rigged suite (builder_spread's rig dealt process lines); patch its path in the shared rig, and a test of the switch re-patches after the rig.
 {% endraw %}
 
 

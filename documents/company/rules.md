@@ -1027,6 +1027,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-19 7:20 PM ET** ((private)): Option A on #564: the Investors ran the USPTO search themselves and go ahead with the app name "Amper", the store name plain "Amper" (no "Amper: Widgets"). The icon mockups (T-10503) resume now; the rename of the app and the site (T-10504, T-10505) follows once the process fixes land. Store text stays away from manufacturing, and music stays a look, not a feature claim.
 - **2026-12-19 8:12 PM ET** ((private)): The #474 Home Screen guide check is no longer asked of the Investors: the company runs it on the company iPhone SE as a UI test with --device once device runs work (T-10496), after measuring the SE's Home Screen grid (T-10544).
 - **2026-12-19 8:43 PM ET** ((private)): The next build ships with the Home Screen label "&" (CFBundleDisplayName; spoken name Amper), to learn whether TestFlight or App Review rejects it (T-10553); the throwaway label test (T-10548) is dropped. All app icon work is paused until the Investors give the go-ahead; the next round (T-10554) brings a few more mockups that are less drab, less minimal, less like a font, less two-coloured and less AI-looking, shown alone without made-up neighbour icons.
+- **2026-12-19 11:51 PM ET** ((private)): Jeremy's 12-16 testing requests (#503 c7792628734: T-10078 to T-10088) go first among the Builder's steps, ahead of the other Builder work.
 {% endraw %}
 
 </div>

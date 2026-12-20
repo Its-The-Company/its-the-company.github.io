@@ -1361,7 +1361,7 @@ file and what is new:
   configuration with the probe, `TAP_STAGES_TRAIL=1.5 scripts/tap_stages.sh <out> <udid> gate dice,counter,toggle`: the first
   waited in the Simulator queue from 1:53 to 2:43 AM ET 12-20 (another run ahead, then a merge's host tests, then 0% idle
   CPU at load 25 to 39) and was stopped by my own 50-minute wait, never started; the second, 2:44 to 2:52 AM ET with an
-  8-minute queue limit, ended exit 75 (`ops/evidence/T-8943/pending-probe-1220/`); the third, 3:49 to 4:39 AM ET with a 50-minute limit and Dot added as a Button control in the same run (`pending-look-probe-1220-dot.patch`, the as-run patch), stayed second in the queue and ended exit 75 at 3,004 s (load 21 to 72, 0% idle; `pending-probe-1220/run3/`). The unpatched gate seen-run patch (script and test hunks only) is `ops/evidence/T-8943/seen-gate-1220.patch`. Nothing was built or tapped, so **no
+  8-minute queue limit, ended exit 75 (`ops/evidence/T-8943/pending-probe-1220/`); the third, 3:49 to 4:39 AM ET with a 50-minute limit and Dot added as a Button control in the same run (`pending-look-probe-1220-dot.patch`, the as-run patch), stayed second in the queue and ended exit 75 at 3,004 s (load 21 to 72, 0% idle; `pending-probe-1220/run3/`). The unpatched gate seen-run patch (script and test hunks only) is `ops/evidence/T-8943/seen-gate-1220.patch`. Tries 4 to 6 (6:00 to 7:17 AM ET, the same as-run patch on a copy of main with no app difference, widgets `dice,counter,toggle,dot`; `pending-probe-1220/run4/`): the fourth stood first in the queue, waited 1,208 s behind a merge's host tests and ended exit 75 at 2,858 s; the fifth (limit 900 s) and sixth (limit 600 s) ended exit 75 at 914 s and 600 s with the CPU 0 to 31% idle at load 15 to 22. Nothing was built or tapped, so **no
   figure exists for the pending look yet**, and nothing of it is claimed. What the run decides: if the target changes in the
   first shot after the touch, a Python tap's first visible change would move from about 0.75 to 1.0 s (gate configuration,
   T-9119's After row) to under 0.2 s, and a rules tap's from 0.37 s, because iOS's hold (item 2) and the run both come after
@@ -1375,7 +1375,14 @@ probe run above could not stand for it: the patch changes the drawing of all thr
 Toggles, the toggle widget's face marked `invalidatableContent`), so none of them is the TestFlight drawing. The seen run
 needs the unpatched gate build (`scripts/tap_stages.sh gate` from the patch with only the script and test files applied),
 and the next probe run needs a control left a Button in the same run (Dot or Tic-tac-toe), so Toggle and Button taps are
-read side by side on one Simulator. T-9119's After row (MacBook runner, iOS 27.2: Python taps 0.75 to 0.98 s, rules
+read side by side on one Simulator. Not tried on 12-20 morning: the probe goes first and never got a slot (item 1). A
+MacBook runner job cannot stand in for the seen run: it gives no screen recording and `TapStagesTests` keeps no shots (no
+`XCTAttachment`), so the frames would exist nowhere; it waits for a Mac mini slot. The probe is different, since its answer
+is the `trail` figures in the test's own lines: a `jobs.py create` job builds a main commit, which holds the patches only as
+unapplied files, but T-9119's `tools/xc_run.sh --local` route (step 2's recipe) builds the work copy's snapshot, so it can
+carry the probe with the patch applied, `tapStagesArmedOnRunner` true, the gate condition by the recipe and the trail fixed
+at 1.5 s in the test (the environment variable is not known to reach the runner), split in jobs under the runner's 1,800 s
+limit. Not queued on 12-20: it was not ready inside the session's time. It is the next route if the Mac mini stays refused. T-9119's After row (MacBook runner, iOS 27.2: Python taps 0.75 to 0.98 s, rules
 0.37 s from the touch) and T-8088's Mac mini run (Dice 1.08 to 1.52 s) stay the gate configuration's latest figures.
 
 **Item 2. iOS's wait between `perform()` returning and its ask for the tapped widget: not ours, measured from the runs on

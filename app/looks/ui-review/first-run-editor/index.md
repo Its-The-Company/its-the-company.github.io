@@ -1,7 +1,7 @@
 ---
 layout: "default"
 title: "UI review: the first run and the editor (where the buttons sit)"
-section: "app"
+section: "documents"
 description: "UI review (T-6068): proposals for where the app's buttons go. Paper and Studio stay the approved look."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/app/looks/' | relative_url }}">← Look picker</a></div>

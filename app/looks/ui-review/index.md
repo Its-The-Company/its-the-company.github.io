@@ -1,7 +1,7 @@
 ---
 layout: "default"
 title: "UI review: where the buttons go on pywidget's screens (T-6068)"
-section: "app"
+section: "documents"
 description: "UI review (T-6068): proposals for where the app's buttons go. Paper and Studio stay the approved look."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/app/looks/' | relative_url }}">← Look picker</a></div>

@@ -35,10 +35,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
 - T-10037 12-16 (T-10037-settle f1901e960b): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
-- T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 - T-10497 12-19 (scratch T-10497-idris, branch T-10497-survey 29dfadaf41): unit suite on the phone sorted; new lines T-10580/81/82. UI blocked: 'Timed out while enabling automation mode' (passcode?), Investor step at the phone. Owed: review, land, UI run.
-- T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565 = Odalys review fixes, words only): 3 AnyView seams; Sim depths 38/27/38, ceiling 40 (Sim-anchored). Phone unpaired 12:22 AM ET 12-20. before-depth job J-...0107-410857 (branch T-10580-before, never land). Owed: Sim depth rerun at 0a773a15 (Odalys Low 2; 3 tries exit 75 in queue, 12-20 to 5:48 AM), phone run of all 13 cause-A suites, re-review, land:xc, seen in Release.
-- T-10553 12-20 (copy T-10553-idris/wt, 958874353a on 3d36685e18): "&" label + 5 gallery searches share widgetGalleryAppRow (types "&" then "PyWidget", prints which found). AddWidget UI run exit 75 x2 (no runner place; ask again within 3600 s keeps place). Owed: that run, name.md finding, review, land, seen, 3.13 widgets.
 - T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
 - T-10618 12-20 (copy T-10618-idris/wt, tip after 25562b56a0): ColdTapDeviceUITests written, sim build exit 0; phone exit 75 (unpaired). Owed: phone run in lane-forced Debug, devicectl appGroup pull of routes.jsonl, #503 post, review, land.
 - T-10640 12-20 (copy T-10640-idris/wt, branch T-10640-fix a9b3243fb5 on T-6282's 45829fb240): ProjectSetupUITests besides:; J-...0248-54f32b 7/0. Owed: review, land after T-6282.
@@ -48,8 +45,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10582 12-20 (copy T-10582-idris/wt, d3bcf77f52..810542046c, 7 partials; 810542046c = Pernille review fixes, untested): Sim ask 75 x2 (queue, 4 ahead). Owed: Sim run of DeviceModulesSlice2/ExtensionRuntime/TreeNodes, re-review, phone run (#568), survey "second run".
 - T-10082/T-10083 12-20 (copy T-4477-idris: wt branch T-10082-readonly 3dc4b65f9d; wt10083 branch T-10083-code-room 7f04e4671d on it): built, unrun (runner queue exit 75 x2 each). Owed: runs, review, land; T-10083 Test equivalence waits on T-10081.
 
+- T-10079 12-20 (copy T-4477-maren/wt, 863fe385a8 partial, never compiled): parts list in ProjectPartsList.swift, card tap -> list. Job J-20261220-0751-land-chk-a5ab71-1-101922 unread (same xc_run reads it). Owed: result, 9 suites tapping part files (Projects, RunLog...), doc shots, review.
+
 ## Lessons
-- A background xc_run needs timeout 7200000; the default 600000 <span title="A test written in advance. If it fires, we drop the idea.">kills</span> it in the queue.
+- T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
+- T-8042 12-20 (patch T-8042-idris/setWidget-paging.patch on 9f44ddbe98, untested): setWidget ends now need 3 settled unchanged reads or bar 0%/100%; empty snapshot = unknown. Owed: testR (then testE) run with PWTREE-WK-PAGE lines, unit target, commit. Queue gave no place 7:19-8:20 AM.
+- xc_run: always run_in_background + timeout 7200000 from the start, with -project/-scheme/-destination; a foreground one is moved to background and killed at 10 min.
 {% endraw %}
 
 

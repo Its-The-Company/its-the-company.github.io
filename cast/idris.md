@@ -34,8 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
 - T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
-- T-10028 12-16 (copy T-10028-idris/wt, partial f0c27131ff on Ines's 72c1608b6f): only the catalog.py Low done. Next steps 1-5 in that commit's body (BuilderDocument drops by_size; Swift reader; 19 cases in scratch scripts/add_cases.py; Low 1 tap; then held).
-- T-10032 12-16 (copy T-10032-idris/wt, 99febdd853 on main 0e899cdb42): layers() sample kept so Setup draws; units+UI 31/0 (J-...1300-52f817). Owed: review, land, designAfter test; then five more join held.
 - T-10037 12-16 (T-10037-settle f1901e960b): one change (9 redesigns+T-10008+T-10037+4 games), 14 held, J-...1514-29b82e 33/0. Owed: Odalys review, land, seen PNGs.
 - T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 - T-10497 12-19 (scratch T-10497-idris, branch T-10497-survey 29dfadaf41): unit suite on the phone sorted; new lines T-10580/81/82. UI blocked: 'Timed out while enabling automation mode' (passcode?), Investor step at the phone. Owed: review, land, UI run.
@@ -47,7 +45,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10616 12-20 (copy T-10616-idris/wt, branch T-10616-<span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">ladder</span> 095a63d730): SizeLadderDeviceUITests + plan T-4282-phone-ladder.md. Owed: Sim compile (J-...0259-59f9a4, 75 x2), phone run when paired, export copy-off, Ladder 12 numbers, review.
 - T-10581 12-20 (copy T-10581-idris/wt, tip 836c623192 = Pernille L1 guard closes runs parent + L2 words): Sim job J-20261220-0427-land-chk-a5ab71-5-12aaeb (at 3e115742, same code) was running on MacBook 4:54 AM; asks 75 x2. Owed: read that result, re-review, phone run --device (#568), land:xc.
 
-- T-10582 12-20 (copy T-10582-idris/wt, d3bcf77f52..fc24eb274b, 6 partials): TestRepo + repo/ mirror; Sim 125 suites 2119/0 (J-...0520-59f619). Owed: review, phone run (#568), survey "second run", 5 G reads.
+- T-10582 12-20 (copy T-10582-idris/wt, d3bcf77f52..810542046c, 7 partials; 810542046c = Pernille review fixes, untested): Sim ask 75 x2 (queue, 4 ahead). Owed: Sim run of DeviceModulesSlice2/ExtensionRuntime/TreeNodes, re-review, phone run (#568), survey "second run".
+- T-10082/T-10083 12-20 (copy T-4477-idris: wt branch T-10082-readonly 3dc4b65f9d; wt10083 branch T-10083-code-room 7f04e4671d on it): built, unrun (runner queue exit 75 x2 each). Owed: runs, review, land; T-10083 Test equivalence waits on T-10081.
 
 ## Lessons
 - A background xc_run needs timeout 7200000; the default 600000 <span title="A test written in advance. If it fires, we drop the idea.">kills</span> it in the queue.

@@ -40,12 +40,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-9947 12-15 review: a fixture that writes the expected row last can't catch "newest anywhere"; seed the wrong row newest, and test each machine-specific read both ways.
-- T-9954 12-15: before routing more work to a machine, read its own recent reds and the other machine's verdicts; gate the new route on that health in code (macbook_sound).
+- T-10492 12-19: read the record a reviewer names first (run holder.json has no account); else "unknown". One item per edit call.
+- T-10566 12-19: python3 -I skips every Playwright part (user site); run a site JS whole in osascript JSC with a fake DOM and a sync Promise (its jobs never drain). Site builds on the SSD take 10+ min.
 - T-10037 12-16 re-review: when an equality is loosened to a subset, compute what the old one covered on the live list (REDESIGNED grew 4->13; Chess has a 5 s match_tap nobody pins). Check the stated reason too ("shrank" was false).
 - T-8960 12-14: a re-dealt line may already be on main (two T-8960 commits, board unticked): check git log --all --grep before building; add what the packet asks that is missing (an ET-midnight case) and prove it bites by a mutation (UTC bucketing fails it).
 - T-10489 12-19: pre-commit refuses tests that read source text; make the condition a function and test it, and prove "sandbox unchanged" by loading the base runner via git show. Never run mutants while suites load the same files.
-- T-10488 12-19: two looks that can disagree (route yes, recheck no) loop on the lock: make the requeued look wait one poll. Test shell code by running it (pre-commit refuses source-text reads).
+- T-10488/T-10561 12-19: two looks that can disagree loop on the lock: the requeued look waits one poll. A helper that may outlive xc.sh holds none of the caller's pipes, or its reader hangs. Test shell by running it.
 - T-10490 12-19: state in git's common dir is shared by every copy; a hook that writes it must step only in main's checkout (absolute-git-dir == common dir) and make nothing while unarmed: dispatch suites run cmd_tick on the real ROOT and their guards caught my stray state file.
 - T-10490 review 12-19: "passed later" is no cover; the newest result that ran the test must pass, run it (skipped 0: results name no skips) on main. Gate live hooks on __main__, not root.
 - T-10492 12-19: "unmeasured" often means unsummed: main's streams are whole in ops/runs and runs-archive .gz (governor.read_run). Charge a turn to the calls whose results it reads, per thread; check the biggest bucket on live data.

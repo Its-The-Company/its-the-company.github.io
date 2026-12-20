@@ -137,7 +137,8 @@ var d = dock.getBoundingClientRect(), v = Math.min(W.innerHeight || 0, d.height 
 return m.getBoundingClientRect().bottom <= v + 2;
 }
 function latestShow() { var at = atLast(); if (at && jump.textContent !== 'Latest') seenAll(); jump.hidden = at; }
-if (W.addEventListener) { W.addEventListener('scroll', latestShow, { passive: true }); W.addEventListener('resize', latestShow); }
+function topLoad() { if (eb && !busy && eb.getBoundingClientRect().bottom > 0) eb.onclick(); }
+if (W.addEventListener) { W.addEventListener('scroll', latestShow, { passive: true }); W.addEventListener('scroll', topLoad, { passive: true }); W.addEventListener('resize', latestShow); }
 function login(x) { return String((x && x.user && x.user.login) || '').toLowerCase(); }
 function numOf(c) { return +String(c.issue_url || '').split('/').pop(); }
 function isInv(l) { return names.indexOf(l) >= 0; }
@@ -212,8 +213,9 @@ return b;
 }
 function sysEl(x) { var s = el('div', 'cv-sys'); mk(s, 'span', 'cv-ok', ''); put(s, txt('Received ' + clock(x.at))); copyBtn(s, 'Received ' + clock(x.at)); return s; }
 var log = null, head = null, pin = null, anchor = null, shown = {}, lastDay = '', lastAt = '', waitEl = null, pinObs = null;
+var low = {}, oerr = {}, busy = 0, eb = null;
 function items(n) {
-var i = issue(n), out = i ? [{ id: 'i' + n, l: login(i), body: i.body, at: i.created_at }] : [];
+var i = issue(n), out = i && !(low[n] > 1) ? [{ id: 'i' + n, l: login(i), body: i.body, at: i.created_at }] : [];
 return out.concat(msgsOf(n).map((c) => { return { id: c.id, l: login(c), body: c.body, at: c.created_at, rx: c.reactions }; }));
 }
 function add(x, clamp) {
@@ -236,9 +238,10 @@ var all = items(n), start = Math.max(0, all.length - limit), q = -1, j;
 for (j = all.length - 1; j >= 0; j--) if (isInv(all[j].l)) { q = j; break; }
 var answered = q >= 0 && all.slice(q + 1).some((x) => !isInv(x.l) && !isReceipt(x.body));
 if (q >= 0 && start > q) start = q;
-if (start > 0) {
-var e = mk(log, 'button', 'cv-earlier', 'Load earlier messages'); e.type = 'button';
-e.onclick = () => { var de = DE, below = de.scrollHeight - W.scrollY; limit += 30; drawView(false); W.scrollTo(0, de.scrollHeight - below); };
+if (oerr[n]) { var f = mk(log, 'p', 'muted cv-oerr', 'Earlier messages did not load (' + oerr[n] + '). '), r = mk(f, 'button', 'cv-earlier', 'Retry'); r.type = 'button'; r.onclick = () => { older(n); }; }
+else if (start > 0 || low[n] > 1) {
+eb = mk(log, 'button', 'cv-earlier', busy === n ? 'Loading earlier messages...' : 'Load earlier messages'); eb.type = 'button';
+eb.onclick = () => { if (busy) return; limit = all.length - start + 30; if (start < 30 && low[n] > 1) older(n); else keep(); };
 }
 all.slice(0, start).forEach((x) => { shown[x.id] = 1; });
 all.slice(start).forEach((x, j2) => { var m = add(x, answered && j2 + start === q); if (j2 + start === q) anchor = m; });
@@ -276,19 +279,28 @@ function update() {
 if (typeof cur !== 'number' || !log) return;
 var nw = items(cur).filter((x) => !shown[x.id]), de = DE;
 if (!nw.length) return waitLine();
-if (nw.some((x) => x.at < lastAt)) { var below = de ? de.scrollHeight - W.scrollY : 0; drawView(false); if (de && W.scrollTo) W.scrollTo(0, de.scrollHeight - below); return; }
+if (nw.some((x) => x.at < lastAt)) return keep();
 var at = nearBottom() && !box();
 nw.forEach((x) => { add(x); }); waitLine();
 if (at) { bottom(); markSeen(cur); } else { jump.textContent = 'Latest · ' + nw.length + ' new'; jump.hidden = false; }
 }
+function keep() { var below = DE.scrollHeight - W.scrollY; drawView(false); W.scrollTo(0, DE.scrollHeight - below); }
+function merge(n, l) { var by = {}; (threads[n] || []).concat(l).forEach((c) => { by[c.id] = c; }); threads[n] = Object.keys(by).map((k) => by[k]).sort(byAt); }
+function older(n) {
+var p = low[n] - 1;
+if (busy || !(p >= 1)) return;
+busy = n; oerr[n] = ''; if (cur === n) keep();
+get(RI + '/' + n + '/comments?per_page=100&page=' + p).then((l) => { merge(n, l || []); low[n] = p; }, (e) => { oerr[n] = e.message || 'no answer'; })
+.then(() => { busy = 0; if (cur === n) keep(); });
+}
 function readThread(n) {
 if (!issue(n)) get(RI + '/' + n).then((i) => { extra[n] = i; if (cur === n) { drawTabs(); drawView(true); } }, () => {});
 var have = threads[n], i = issue(n), base = RI + '/' + n + '/comments?per_page=100';
-var paths = have && have.length ? [base + '&since=' + have[have.length - 1].created_at] : newestPages(i && i.comments).map((p) => p > 1 ? base + '&page=' + p : base);
+var ps = have && have.length ? 0 : newestPages(i && i.comments), paths = ps ? ps.map((p) => p > 1 ? base + '&page=' + p : base) : [base + '&since=' + have[have.length - 1].created_at];
 return Promise.all(paths.map((p) => get(p))).then((lists) => {
-var by = {}, first = !have;
-(have || []).concat(comments.filter((c) => numOf(c) === n)).concat([].concat.apply([], lists.map((l) => l || []))).forEach((c) => { by[c.id] = c; });
-threads[n] = Object.keys(by).map((k) => by[k]).sort(byAt);
+var first = !have;
+merge(n, comments.filter((c) => numOf(c) === n).concat([].concat.apply([], lists.map((l) => l || []))));
+if (ps) low[n] = ps[0];
 if (cur !== n) return;
 if (first) drawView(true); else update();
 drawTabs();
@@ -302,7 +314,7 @@ attr(e, 'data-t', new Date(d.t).toISOString()); e.title = 'Deadline: ' + d.text;
 function box() { var f = document.activeElement, s = f && f.tagName === 'TEXTAREA' && f.closest('.cv-view [aria-labelledby]'); return s && s.getAttribute('aria-labelledby'); }
 function drawView(open) {
 var k = box(), f = document.activeElement, a = f && f.selectionStart, z = f && f.selectionEnd;
-view.textContent = ''; log = head = anchor = null;
+view.textContent = ''; log = head = anchor = eb = null;
 if (!lastDraw) { var p = mk(view, 'p', 'muted', S.rejected() ? NO_TOKEN + ' ' : 'Loading...'); if (S.rejected()) mk(p, 'a', null, 'Change the token').href = connect; return; }
 if (cur === 'main') return;  // no Chat issue yet: nothing above the box until the first message (T-3080)
 drawThread(open);

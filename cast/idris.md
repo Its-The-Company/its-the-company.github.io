@@ -48,11 +48,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10064 12-16 (copy T-10064-idris/wt, branch T-10064-settle tip 2506946a24 on T-10026's 52f185cc63): Chess, Steps, Storage held. J-...2130-5267d8: Get suites green; UI held loop timed out at Storage (allowance now 1500). Owed: UI rerun, review, land; day_phases words red (T-10009's).
 
 
+- T-10497 12-19 (scratch T-10497-idris, branch T-10497-survey 29dfadaf41): unit suite on the phone sorted; new lines T-10580/81/82. UI blocked: 'Timed out while enabling automation mode' (passcode?), Investor step at the phone. Owed: review, land, UI run.
 - T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
 
 ## Lessons
-- T-8088 12-19 (personal/a2 9db537bc6f): seen run timed, all taps lane widget, first change 1.08-1.52 s, bar missed; iOS share 0.76-1.22 s. Owed: phone export (T-8212), seen-test fixes; see ops/plans/T-8088-handoff.md.
-- T-10072 12-17 (copy gone, branch T-10072-limits 61a14fe903 kept): AI Edit <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifted</span>, AIEditTests 43/0. Owed: review, land, real-key check.
 - T-9275 12-19 (ad76d90c7c on personal/a): Icon sets group on project page; whole target 5439/0 (J-...1331-31a30e). + menu not drawn (ProjectAddKind list only). Owed: review, land, seen.
 - T-8943 12-19 (b3): owners named: cold starts T-10520 (new), lane #533=B -> T-8358/8359, no-change taps T-10514, Low T-9065. Bar read on TestFlight config; ~0.9 s is Investors' call. Owed: land:xc, seen. board_tick add/note write main's board directly or via lane-outbox.
 {% endraw %}

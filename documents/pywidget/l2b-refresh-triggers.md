@@ -1361,7 +1361,7 @@ file and what is new:
   configuration with the probe, `TAP_STAGES_TRAIL=1.5 scripts/tap_stages.sh <out> <udid> gate dice,counter,toggle`: the first
   waited in the Simulator queue from 1:53 to 2:43 AM ET 12-20 (another run ahead, then a merge's host tests, then 0% idle
   CPU at load 25 to 39) and was stopped by my own 50-minute wait, never started; the second, 2:44 to 2:52 AM ET with an
-  8-minute queue limit, ended exit 75 (`ops/evidence/T-8943/pending-probe-1220/`). Nothing was built or tapped, so **no
+  8-minute queue limit, ended exit 75 (`ops/evidence/T-8943/pending-probe-1220/`); the third, 3:49 to 4:39 AM ET with a 50-minute limit and Dot added as a Button control in the same run (`pending-look-probe-1220-dot.patch`, the as-run patch), stayed second in the queue and ended exit 75 at 3,004 s (load 21 to 72, 0% idle; `pending-probe-1220/run3/`). The unpatched gate seen-run patch (script and test hunks only) is `ops/evidence/T-8943/seen-gate-1220.patch`. Nothing was built or tapped, so **no
   figure exists for the pending look yet**, and nothing of it is claimed. What the run decides: if the target changes in the
   first shot after the touch, a Python tap's first visible change would move from about 0.75 to 1.0 s (gate configuration,
   T-9119's After row) to under 0.2 s, and a rules tap's from 0.37 s, because iOS's hold (item 2) and the run both come after

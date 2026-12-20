@@ -51,7 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10490 review 12-19: "passed later" is no cover; the newest result that ran the test must pass, run it (skipped 0: results name no skips) on main. Gate live hooks on __main__, not root.
 - T-10492 12-19: "unmeasured" often means unsummed: main's streams are whole in ops/runs and runs-archive .gz (governor.read_run). Charge a turn to the calls whose results it reads, per thread; check the biggest bucket on live data.
 - T-10129 12-19: a watcher line can read a budget fact as a process fault: merges 0 because every account was spent (Full speed). Check dispatch.log "pick operator: none" and meter rows before blaming the merge road; dispatch_meters has no rows while lanes are spent.
-- T-10491 review 12-19: a row is a request, not a run (one held run asked 30 times); key runs by (checkout, task), a record entry by whether its work started.
+- T-10491 reviews 12-19: a row is a request, not a run; a run is (checkout, task) up to its result row, so columns share units. A cell the record can't hold is "-", never 0. Check each mutation bites.
+- T-10496 12-19: read the router's predicate before adding a destination (sim_run counts any ",id=" as a Simulator). A new kind of run keeps the machine's standing locks (T-0140/T-0875); a plan's "others go on" is no licence to skip them.
 - T-10491 12-19: a log line kind can go dead (no "start main" since 11-23): check the newest date of each pattern before counting it, and plant the live shape in fixtures, or the table says 0 where the truth is unknown.
 {% endraw %}
 

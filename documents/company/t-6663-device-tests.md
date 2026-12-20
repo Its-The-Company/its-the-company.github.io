@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, Mon 12-07, 12:15 PM ET. Card: board T-6663 (an Investor, #325 c7316167582, 12-01 10:35 AM ET). It was due 12-03 and is late; written before the phone arrives this afternoon. A plan only: no tool, test or Handbook\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 59 · Sat Dec 19</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -125,6 +125,13 @@ preparation.
   the step log: the step, the time, what was seen, and the app's own event rows. This is the run-lines.txt shape the
   Simulator checks already use. Both are taken from the result bundle with xcresulttool and filed beside the run.
 - **Board lines to add after setup**, each reviewed: `--device` with the lock and locked check; the survey; the job.
+- **A line's phone check (T-10794, built):** a worker whose line needs the phone runs, in its own copy,
+  `python3 tools/xc_device.py ask T-NNNN PyWidgetTests/Class[/method] ...` (1 to 20 tests, unit or UI). It makes the
+  project if the copy has none, builds, runs the named tests on the phone through `tools/xc_run.sh --device`, and writes
+  one row to ops/metrics/device_runs.jsonl. `python3 tools/xc_device.py asked T-NNNN` gives the newest result (0 passed,
+  1 red, 75 none yet or the phone busy, gone or locked) and `table T-NNNN` its table for the line's evidence. A check
+  stops itself within 6,600 s (XC_DEVICE_ASK_S), and a stopped command (TERM or Ctrl-C) stops its build or run too, so
+  the phone and Xcode locks are freed. Run it as a background command and wait on its exit.
 
 ## 5. Phone checks that move from the Investors to the SE
 

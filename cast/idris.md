@@ -34,7 +34,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
 - T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
-- T-10497 12-20 (scratch T-10497-idris, branch T-10497-survey cd78f92247): UI automation works now. Shard 1 (LayoutDesigner+HomeScreenGuideLook) 24/25, crash opening Builder canvas (T-10580); WidgetKitCheck 0/18/31 skip, app group finder Simulator-only. Owed: 104 UI classes (shards in /tmp/T10497-shards.txt, may be gone), app-group line, review, land.
+- T-10497 12-20 (scratch T-10497-idris, branch T-10497-survey cd78f92247): UI automation works now. Shard 1 (LayoutDesigner+HomeScreenGuideLook) 24/25, crash opening Builder canvas (T-10580); WidgetKitCheck 0/18/31 skip, app group finder Simulator-only. Owed: 104 UI classes, app-group line, review, land.
+- T-10709 12-20 (copy T-10709-idris/wt, 45db7336c7+72cdbbbaf9+cd6bd688cd card retitles/notes once on unpaired<->missing change): 132/0, jobs_loop 196/0; unpaired JSON assumed. Owed: re-review, land.
 - T-8776 12-19 (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a3, 00ae9a5812 handoff): seen walk GallerySeenUITests + gallery.md fixes <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> in scratch T-8776-idris; every --here refused (45-min boot gap). Owed: the run, 28 shots, finishing commit. VO walk = T-10416.
 - T-10618 12-20 (copy T-10618-idris/wt, tip after 25562b56a0): ColdTapDeviceUITests written, sim build exit 0; phone exit 75 (unpaired). Owed: phone run in lane-forced Debug, devicectl appGroup pull of routes.jsonl, #503 post, review, land.
 - T-10640 12-20 (copy T-10640-idris/wt, branch T-10640-fix a9b3243fb5 on T-6282's 45829fb240): ProjectSetupUITests besides:; J-...0248-54f32b 7/0. Owed: review, land after T-6282.
@@ -46,6 +47,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10082/T-10083 12-20 (copy T-4477-idris: wt branch T-10082-readonly 3dc4b65f9d; wt10083 5cf8545152): J-...0850-299f3c 2 red (test bugs, fixed, unrun, 75 x2). Owed: rerun, review, land.
 
 - T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
+
+- T-8112 12-20 (copy T-8112-idris/wt, a2e6751e06+313e6aa6ac Maren's Low: non-worker author keeps old credit): queue_check_test 224/0. Owed: re-review, land.
 
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.

@@ -47,6 +47,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10561/T-10530/T-10576 review 12-19 (Odalys, one copy, fcc3fb1c7b..23b2ed4504): NOT passed, High = xc.sh dfree's `wait $DKEEP $DHOLDER` is a bare wait when both empty, so a stalled/survivor Simulator run hangs on its xcodebuild (xc_stall_test red on copy, 34/0 main). Lesson: a cleanup helper's wait with empty args waits on every child; run the stall suite on any xc.sh exit-path change.
 - T-7406 review 12-19 (Idris, 61ea7083a7..4b4335f1cb): CHANGES REQUESTED, High = fix 3's "4.2 s off a cold tap" pairs fresh-extension befores with a running-extension after (fair pair ~2.1 s). Lesson: check every cold row's extension pid and age, not only the tree.
 - T-9887 12-20 (branch T-9887-pernille, 61ca56f98f): partial; size_taps None guard + test (Ines' fdaa510a06), catalog by_size note. Done-when waits on T-10011 settling 72c1608b6f (archived ref) and T-10028. Lesson: I wrote test counts before the output arrived (they matched, still wrong); report only what a tool returned.
+- T-10028 review 12-20 (Idris, reader, 427741ad06): NOT passed, Medium = Python's `by.get(f) is None` takes a null size entry as absent, Swift refuses it (bad_setting); no table case. Lesson: probe `null` at every spot a port uses a lookup-then-None test.
+- T-10700 review 12-20 (Odalys, turn yield, e5f4e51d80): PASS. Medium = groups on, so only a put-first change passes a group's checks; Lows = unlock check-then-rm race, moved_reads skips tools/ the app build runs. Lesson: a suite past 10 min needs a longer background limit; count only a finished run.
 {% endraw %}
 
 

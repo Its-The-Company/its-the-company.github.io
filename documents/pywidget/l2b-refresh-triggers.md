@@ -1129,7 +1129,7 @@ What this shows:
 
 **Tried and left (with the reason).** An explicit reload from a Python tap in the widget (item 2: at most 8 ms, and more
 timeline asks). `invalidatableContent` for a pending look: iOS 27.2 draws none on the Home Screen
-(T-7406). Asking for a reload from a rules tap: nothing is written that the system's own reload would not read.
+(T-7406; no evidence file holds this, see "Slice 12-20", item 1). Asking for a reload from a rules tap: nothing is written that the system's own reload would not read.
 Python in the extension for the store build (the lane decision): not built, as asked; it went to the Investors as card #533 (answered B, 12-14; see the owners after "Seen (12-19)").
 
 **Python in the extension on iOS 27 for the App Store build (written for the Investor card, #533; not built).** It is built and on in
@@ -1330,6 +1330,90 @@ which did not fit this session. On a cold tap the dice's own answer to the recor
 iOS's ask for the dice came 0.89 and 3.12 s after `perform()` returned. Evidence: ops/evidence/T-8943/seen-1219-run/own-answer.txt
 (per tap, from `own_answer.py` beside it), summary-own-id.txt, and ops/evidence/T-8943/plain-after2-summary-own-id.txt and
 plain-before-1216-summary-own-id.txt (the 12-16 runs read the same way; the After table above already used each widget's own ask).
+
+**Slice 12-20 (Idris): the immediate look, iOS's wait before it asks, the dice's drawing.** Evan's standing instruction
+(log/rulings.md): improve the tap delay until no room is left, with no time goal. Each stage below ends in a cut or in a
+measured reason it goes no lower.
+
+**Item 1. The immediate look: a change at the touch, before iOS asks for the timeline.** Item 2 shows the wait before the
+ask is iOS's and no call of ours shortens it, so the one way past it is a look iOS draws by itself at the touch. What is on
+file and what is new:
+
+* **Never built for a tap.** The renderer draws a tree's `Toggle` node as `TreeToggle`, a still picture of its `isOn` with
+  no intent ("no SetValueIntent until 1.1", L5 S7), and every tap target is `Button(intent:)` (`WidgetButtonExtensionIntent.drawn`,
+  `TreeActionButton`). The counter and toggle in the tables are Buttons with a `state_action`.
+* **Apple's route for it** (the saved "Adding interactivity to widgets and Live Activities" page): "`Toggle` updates its
+  appearance optimistically and indicates its new state immediately — without waiting for the result of the performed
+  action", and "If you define your own `ToggleStyle`, check the `isOn` property and add the correct appearance for on and off
+  states". So a tap target drawn as `Toggle(isOn:intent:)` with a style whose on look differs could change at the touch, and
+  the new drawing then replaces it when iOS asks.
+* **`invalidatableContent`.** This section's line "iOS 27.2 draws none on the Home Screen (T-7406)" has no evidence file
+  under ops/evidence/ or bench/ and no log line; it is a claim, not a measurement, until the probe below reads it.
+* **The probe, built, not yet run** (`ops/evidence/T-8943/pending-look-probe.patch`, to apply to a working tree for one
+  run and put back; none of it is in the app or the tests): in the widget, the counter's and the dice's tap target drawn as `Toggle(isOn: false, intent:)` with a style
+  that draws the face at 0.4 opacity while on; the test's toggle widget keeps its Button with the face marked
+  `invalidatableContent()`. In the same patch, `TapStagesTests` finds the target as a button or a switch and, with
+  `TAP_STAGES_TRAIL=<s>`, keeps shooting after the first change, each shot's difference from the rest picture in the measured
+  part and in the tapped target's own frame, and from the shot before; `pending_look.py` reads the touch from XCTest's
+  "Synthesize event" line (from the `tap()` call when the log has none, which runs 0.1 to 0.5 s early) and gives touch to pending look and touch to the new drawing per tap. `scripts/tap_stages.sh gate`
+  builds the internal TestFlight configuration itself (its setting read from `scripts/gate_session_build.sh --setting`).
+* **Its run waits on a test slot.** Two tries on the Mac mini's iPhone 17e Simulator (iOS 27.0, already booted), the gate
+  configuration with the probe, `TAP_STAGES_TRAIL=1.5 scripts/tap_stages.sh <out> <udid> gate dice,counter,toggle`: the first
+  waited in the Simulator queue from 1:53 to 2:43 AM ET 12-20 (another run ahead, then a merge's host tests, then 0% idle
+  CPU at load 25 to 39) and was stopped by my own 50-minute wait, never started; the second, 2:44 to 2:52 AM ET with an
+  8-minute queue limit, ended exit 75 (`ops/evidence/T-8943/pending-probe-1220/`). Nothing was built or tapped, so **no
+  figure exists for the pending look yet**, and nothing of it is claimed. What the run decides: if the target changes in the
+  first shot after the touch, a Python tap's first visible change would move from about 0.75 to 1.0 s (gate configuration,
+  T-9119's After row) to under 0.2 s, and a rules tap's from 0.37 s, because iOS's hold (item 2) and the run both come after
+  it. Before it ships it needs Maren's pending look (the probe's 0.4 opacity is a stand-in), VoiceOver kept a button (a
+  `Toggle` reads as a switch; the probe's test finds it as one), the 1.1 note on live Toggles (L5 S7) read again, and review.
+* **Mac too, and the Lock Screen**: not in the probe. Apple's page says an iPhone widget on a Mac waits longer for the new
+  timeline ("This process may take extra time"); a look at the touch would cover that wait too (inferred, not measured).
+
+**Item 4. The TestFlight-configuration seen run on the iPhone 17e Simulator: not run; it waits on a test slot.** The
+probe run above could not stand for it: the patch changes the drawing of all three widgets it taps (dice and counter as
+Toggles, the toggle widget's face marked `invalidatableContent`), so none of them is the TestFlight drawing. The seen run
+needs the unpatched gate build (`scripts/tap_stages.sh gate` from the patch with only the script and test files applied),
+and the next probe run needs a control left a Button in the same run (Dot or Tic-tac-toe), so Toggle and Button taps are
+read side by side on one Simulator. T-9119's After row (MacBook runner, iOS 27.2: Python taps 0.75 to 0.98 s, rules
+0.37 s from the touch) and T-8088's Mac mini run (Dice 1.08 to 1.52 s) stay the gate configuration's latest figures.
+
+**Item 2. iOS's wait between `perform()` returning and its ask for the tapped widget: not ours, measured from the runs on
+file (no new run).** The four things of ours that could move it, one by one (`ops/evidence/T-8943/asks_order.py`, output
+`asks-order-1220.txt`, over the 12-19 Mac mini run and the 12-16 MacBook After run):
+
+1. *Which reload call, and when.* A dice tap through the app calls `reloadTimelines(ofKind:)` before `perform()` returns
+   (`WidgetWriter.reloadDrawnKinds`). iOS answers that call at once for the **other** placed widget of the kind: its ask
+   comes 15 to 32 ms after the return (Mac mini, 4 of 5 taps) and 16 to 22 ms (MacBook, 5 of 5). The **tapped** widget's
+   own ask, on the same taps, comes 484 to 576 ms (Mac mini, warm) and 138 to 140 ms (MacBook, warm) after the return. So
+   an explicit reload reaches iOS at once and still does not bring the tapped widget's ask forward: iOS holds that one.
+   The counter and toggle taps (cold and warm; no app is involved) ask for no reload of ours and wait the same (Mac mini
+   441 to 634 ms, MacBook 105 to 199 ms). The **cold dice taps** are longer and not in these ranges: the tapped widget's ask
+   came 887 and 3,115 ms after the return on the Mac mini and 191 and 1,898 ms on the MacBook, and on each Mac's second cold
+   tap even the other widget's ask came late (2,336 and 1,681 ms), which points at a new extension process being started
+   (T-10520's line, the cold start; not measured here).
+   T-8943 item 2 (12-14) had already found an explicit reload from the widget's own tap at most 7 ms sooner.
+2. *`TapReloadMark`.* The 12-16 MacBook runs predate it (T-10126, 12-17), so the Mac mini and MacBook figures above also
+   differ by it. The clean pair is T-9119's own, the same MacBook in the gate configuration: Before (12-14, no mark) and After
+   (12-19, the mark), counter 373 and 374 ms, toggle 375 and 374 ms from the touch to the first change (warm medians). The
+   mark is written before `perform()` returns and read only in the extension's answer for other widgets
+   (`LaneRerunRule.reruns`).
+3. *Timeline entries and payload.* The dice premade's tree holds **one** entry (`atEnd`), as small as an answer gets, and
+   its 76 KB waits the same as the rules widgets' small trees (the extension reads those in 3 to 4 ms) on each Mac. The
+   extension's own answer is 4 ms (rules) to 16 ms (dice) once asked; the wait is before it.
+4. *Returning from `perform()` earlier.* A rules tap already returns 0 to 1 ms after the rules (3 to 5 ms after it
+   begins) and waits the full stretch. Apple's page asks that "any code that's necessary for the timeline update runs before
+   you return from `perform()`", so the drawing cannot be written after the return.
+
+So the 0.11 to 0.2 s (MacBook, iOS 27.2) and 0.44 to 0.63 s (Mac mini, iOS 27.0) of warm taps and rules taps are iOS's own hold on the tapped widget
+after the intent, alike for a 3 ms rules tap and a Python tap, with or without our reload, whatever the payload. **No call
+of ours shortens it.** What can be done about it is not to wait for it: item 1.
+
+**Item 3. The dice's own drawing after its answer (about 0.2 s against 0.04 s for a rules widget): not cut in this slice.**
+The 29 flipbook frames are the tumble the Investors ruled stays (an Investor #530), so a cut has to leave the tumble
+pixel-identical, shown by a golden compare of every frame, and needs its own before-and-after pair of runs. No such cut was
+built or measured here; it stays on T-8943's line (board note, 12-20). Item 1's pending look makes this stretch matter
+less: it comes after the first visible change, not before it.
 
 ## T-9119. The wait before every widget tap: which path a tap takes in the Investors' build, and where its time goes
 

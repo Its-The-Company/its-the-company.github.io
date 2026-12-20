@@ -45,12 +45,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10028 (T-10028-reader 427741ad06): Xcode unrun; Sim run, review, held after T-10011.
 - T-10082/T-10083 12-20 (copy T-4477-idris: wt branch T-10082-readonly 3dc4b65f9d; wt10083 5cf8545152): J-...0850-299f3c 2 red (test bugs, fixed, unrun, 75 x2). Owed: rerun, review, land.
 
-- T-10079 12-20 (copy T-4477-maren/wt; 54aee34568 dedup fix of ProjectsView, 71d061ae79 nine UI suites): J-0751 = exit 65, duplicated block. Sim run J-20261220-1003-land-chk-a5ab71-2-45270f (log ../xc-run8.log). Red on purpose: RunLog More>Activity, BuilderFiles design edit (no route). Owed: result, review, doc shots.
 
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
-- T-8042 12-20 (patch T-8042-idris/setWidget-paging.patch on 9f44ddbe98, untested): setWidget ends now need 3 settled unchanged reads or bar 0%/100%; empty snapshot = unknown. Owed: testR (then testE) run with PWTREE-WK-PAGE lines, unit target, commit. Queue gave no place 7:19-8:20 AM.
 - xc_run: always run_in_background + timeout 7200000 from the start, with -project/-scheme/-destination; a foreground one is moved to background and killed at 10 min.
+- T-10079 12-20 (copy T-4477-maren/wt; 54aee34568, 71d061ae79): Sim run J-20261220-1003-land-chk-a5ab71-2-45270f, 2 red on purpose (RunLog More>Activity, BuilderFiles edit). Owed: result, review, doc shots.
+- T-9891 12-20 PAUSED (app pause): 6 Lows in ops/plans/T-9891-handoff.patch, 6 classes 111/0 J-...1203-289d4d. Owed: whole target, commit, re-review.
+- T-8042 setWidget paging patch, untested: see archive.md.
+- xc_run from a lane: an uncommitted change needs --here; a whole-target ask is narrowed unless XC_WHOLE_TARGET=1.
+- T-8519 12-20 paused (app pause): all 6 items made, patch in scratch T-8519-idris, handoff ops/plans/T-8519-handoff.md (b329421ee3). Owed: whole target, commit, UI job light+dark.
 {% endraw %}
 
 

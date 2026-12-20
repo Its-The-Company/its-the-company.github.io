@@ -1032,6 +1032,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-20 12:29 AM ET** ((private)): Widget tap delay has no fixed time goal: the company keeps cutting it (T-8943 and the lines from it) until it finds no further room, and says so with the measurements; 'no visible pause' is not a stop while room remains.
 - **2026-12-20 12:41 AM ET** ((private)): For the time being the 5-hour usage limit is removed: no session, lane or pool is held, stopped or sized by a 5-hour reading or window on any account, and the usage meter, site pages and reports no longer show a 5-hour figure. A refusal the service itself sends is still read as a refusal (whatever its limit type), and the week limit and Fable's cap stay.
 - **2026-12-20 6:42 AM ET** ((private)): Premade work is a stress test of the Builder, not polishing the final product: understanding how to implement widget features in general comes before perfecting a particular premade, and work that only perfects one premade stops.
+- **2026-12-20 7:02 AM ET** ((private)): The company makes three fixes to its own machinery, as listed in c7886299073: a merge holding the app merge turn past an hour passes it on (T-10700); the MacBook runner returns results again (T-10701); a stale usage reading no longer counts main out (T-10702).
 {% endraw %}
 
 </div>

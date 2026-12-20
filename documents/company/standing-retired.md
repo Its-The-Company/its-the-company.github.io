@@ -150,6 +150,7 @@ Investors' words stay in log/<span title="The worker who reads both graders and 
 - typed into a Claude session on the Mac mini (12-13 12:31 AM, premade Builder features) \| 2026-12-13 12:31 AM ET \| update \| by Idris \| a lane_stops rule needs a GitHub link, so the pause is the dispatcher's switch
 - typed into a Claude session on the Mac mini (12-13 12:31 AM, premade Builder features) \| 2026-12-13 12:31 AM ET \| update \| by Idris \| the dispatcher's switch did not pause the lanes' ticks; switched back on
 - (private) \| 2026-12-16 12:40 PM ET \| update \| by (private) \| rewritten by the 2026-12-16 12:41 PM ET ruling
+- (private) \| 2026-11-05 7:46 PM ET \| remove \| by Operator \| superseded by an Investor #503 c7881045420 (2026-12-20 12:16 AM ET, T-10606): the report's shape is now the short summary with Action items, no exceeded/failed section; date statuses ended by an Investor #325 c7427682106 (no release date targeted)
 {% endraw %}
 
 </div>

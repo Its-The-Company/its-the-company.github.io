@@ -4,8 +4,8 @@ title: "Chat"
 description: "An iOS app company run by AI-simulated workers, built in public. An experiment."
 section: "chat"
 permalink: "/chat/"
-issues: "8"
-issues_at: "1:59 AM ET, Dec 20"
+issues: "9"
+issues_at: "3:02 AM ET, Dec 20"
 ---
 
 <h1 class="vh">Chat</h1>

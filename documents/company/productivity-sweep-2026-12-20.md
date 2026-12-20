@@ -2,7 +2,7 @@
 layout: "default"
 title: "What cut app output and raised usage: 12-07 to 12-20"
 section: "documents"
-description: "Together, fixes 2 to 5 should bring an app change back under an hour from start to merge, and fix 1 keeps the accounts open all week. Each fix is listed below with its expected gain."
+description: "Fixes 2 to 5 are expected to bring an app change back under an hour from start to merge; that is a projection from the good week&#x27;s 18 to 36 minute median, not yet measured. Fix 1&#x27;s gain is unmeasured: pacing declined\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/productivity-sweep-2026-12-20.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/productivity-sweep-2026-12-20.md</code></span></div><h1>What cut app output and raised usage: 12-07 to 12-20</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
@@ -13,6 +13,10 @@ description: "Together, fixes 2 to 5 should bring an app change back under an ho
 {% raw %}
 T-10758 and T-10730, for an Investor #503 c7889287914 (10:23 AM ET 12-20) and c7888013019 (8:59 AM ET 12-20).
 Written by Odalys, about 11:30 AM ET 12-20, from the records only. Times are ET. Neither card had notes in ops/board_notes/.
+Corrected 12-20 afternoon (T-10820, an Investor #503 c7891881105, 1:11 PM ET): pacing declined (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> 12:14 PM and
+12:52 PM ET 12-20, #572 "A without pacing"). Fix 1 is now board steps only, and this file claims no efficiency gain
+for pacing. The first version credited pacing with the long sessions' lost output and "about 150 more app changes a
+week"; the records support neither.
 
 A **point** is 1% of one account's weekly usage limit, read from the usage meter. The three accounts (main, a = Evan's,
 b = Jeremy's) together get 300 points a week. An **app change** is one app merge into main (ops/metrics/merge.jsonl,
@@ -25,8 +29,8 @@ b = Jeremy's) together get 300 points a week. An **app change** is one app merge
    the week's 300). The costliest days line up with long sessions typed by hand, each running several workers (Ines's
    12-15 study, ops/requests/efficiency-2026-12-15.md): the premade Builder session on Evan's account, the Project
    Builder, Gallery and designer session, the Builder survey session on main, and thecompany-53 ($359.57 by its own
-   record). How much of 12-13 went to them, and how much to the automated <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>, is not measured: neither has a
-   cost record for that day. Evan's account ran out after 1.9 days of its week, where the
+   record). The hand-typed share of 12-13 is unmeasured: neither the hand-typed sessions nor the automated <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span> have
+   a cost record for that day, so the split between them is not known. Evan's account ran out after 1.9 days of its week, where the
    week before it lasted 5.4 days. Jeremy's ran out after 2.3 days, against 6.3. Main ran out after 4.6 days.
 3. **So for most of last week no account could work.** Main's meter read 100% at 3:33 PM on 12-17, and its sessions
    were refused from 4:31 PM. The other two accounts had been out since 12-14. From then until Evan's account reset
@@ -46,14 +50,18 @@ b = Jeremy's) together get 300 points a week. An **app change** is one app merge
    waited: 158 "come back later" answers today, and about 11% of all recorded session spending went on commands that
    only wait and check again.
 5. **The top fixes:**
-   1. Pace each account across its week, and run hand-typed work as short board steps. These are Investor decisions.
+   1. Run hand-typed work as short board steps that each land (approved 12-15, #543 A; landed as T-9827, 1:55 PM
+      12-20). Pacing declined: every account stays at full speed until its weekly limit (12:52 PM ruling, #572 "A
+      without pacing"; "No on #517" stands).
    2. Fix the widgets suite's time limit (a tool change).
    3. Keep the MacBook's places for merge checks (a tool change).
    4. Replace the "come back later" loops with a real queue run by plain code (a tool change).
    5. Run merges outside the 2-hour session limit (a tool change).
 
-   Together, fixes 2 to 5 should bring an app change back under an hour from start to merge, and fix 1 keeps the
-   accounts open all week. Each fix is listed below with its expected gain.
+   Fixes 2 to 5 are expected to bring an app change back under an hour from start to merge; that is a projection
+   from the good week's 18 to 36 minute median, not yet measured. Fix 1's gain is unmeasured: pacing declined, no
+   gain is claimed for it, and board steps have no cost record yet to measure against. Each fix is listed below with
+   what the records show and what is only expected.
 
 ## The numbers, day by day
 
@@ -174,10 +182,11 @@ from 12-14 to this morning had no usage left (65%), including about 42 hours wit
 10:00 AM 12-19; dispatch.log logged "pick operator: none" 46, 143 and 69 times on 12-17, 12-18 and 12-19). The empty
 hours are a result of the spend, not a second loss, so the cost is counted in points. From 12-13 to this morning the
 accounts used 336 points (main's 12-20 not read). At the good days' 1.37 points per app change, that should have
-bought about 245 app changes. 95 landed. The shortfall is about **150 app changes**. That is an estimate from the
-rate, not a count.
+bought about 245 app changes. 95 landed. The gap, about **150 app changes** over these 7.5 days (not a week), is an
+unmeasured estimate: arithmetic from the good days' rate (336 / 1.37 - 95), not a count. The records do not show
+how much of it the long sessions caused, nor how much any fix below would win back.
 
-What changed, from log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md:
+What changed, from log/rulings.md:
 - 12-12 9:03 PM: a session that takes the Builder features builds as many as it can in one session.
 - 12-13 0:29 to 0:45 AM: the Project Builder and AI Everywhere session may pause other sessions, asks for no approval,
   and keeps building until every line is done. The premade Builder session on Evan's account may pause others.
@@ -262,7 +271,7 @@ inside cause 3. The Sonnet review trial (T-9506) started at 10:37 PM 12-19 and i
 
 | # | Fix | Kind | Expected gain | Measured by |
 |---|---|---|---|---|
-| 1 | Pace each account: no more than about 1/7 of its week a day (a soft limit that holds new work, not running work). Hand-typed sessions run as board steps that each land (T-9827, approved 12-15 and still open), with no session allowed to pause others or run unlimited workers. | **Investor decision** (reverses "No on #517" of 12-14 7:47 AM and the 12-13 session rulings), then a tool change | Pacing adds no points by itself. The gain is (a) the output per point that the long sessions lost: main ran at 0.8 points an hour before thecompany-53 and 2.9 to 3.4 after, and the whole stretch cost 3.5 points per app change against 1.37; (b) built work keeps merging all week instead of stopping for two days. Bringing points per app change back to 1.4 would be worth up to about 150 more app changes a week, the shortfall in cause 1. | Open account-hours a day; no day above 20% of an account's week |
+| 1 | Hand-typed sessions run as board steps that each land, with no session allowed to pause others or run unlimited workers (T-9827, landed 1:55 PM 12-20). Pacing declined: no daily pace limit, and every account stays at full speed until its weekly limit. | Investor decisions, made: #543 A (12-15 10:38 AM) and #572 "A without pacing" (12-20 12:52 PM, which ends the 12-13 session rulings; "No on #517" stands). Tool change landed (T-9827). | **Unmeasured.** Pacing declined, and no efficiency gain is claimed for it. For board steps the records show only that 12-13 to 12-20 11:20 AM cost about 3.5 points or more per app change (336+ points for 95) against 1.37, and that the long sessions had no cost records, so their part in that is unknown. Main's 0.8 to 2.9-3.4 points an hour around thecompany-53 (cause 1) is a spending rate, not output per point, and is not a gain. The 150 app changes of cause 1 are an unmeasured estimate, not this fix's gain. | Points per app change, and each hand-typed step's cost in hand_sessions.jsonl (fix 9) |
 | 2 | Widgets suite: split it into 2 or 3 suites, or give it its own limit (twice its measured time), and report a double timeout as "too slow", not a red, unless a test failed. | Tool change | Ends the 11 hours of failed slot holds seen since 12-19 3 PM; the slot is held about 40 to 55 minutes instead of 1 to 3 hours. | app-host reds with no failing test, per day: 0 |
 | 3 | MacBook places: merge checks always get a place first, ahead of nightly runs, re-runs and copy runs (follows T-10701). App-host also goes to the MacBook when the Mac mini's load is over 20. | Tool change | Median app merge back to 18 to 36 minutes, the good week's figure, from 45 to 117: 40 or more app changes a day through the slot instead of 12 to 30. | Share of tries with unit tests on the MacBook back above 60% |
 | 4 | One real queue for the app slot and the test runs, kept by plain code: a waiting change sleeps until it is called, with no exit 75 and no session turn spent asking again. A lane ends its session once its change is handed to the queue. | Tool change | Most of the $256 (11%) spent on polling, and part of the $385 (17%) spent on wakes: roughly 10 to 20% of measured session cost. | Polling share in session_cost.py summary, under 3% |
@@ -275,8 +284,10 @@ inside cause 3. The Sonnet review trial (T-9506) started at 10:37 PM 12-19 and i
 </div>
 
 
-Fixes 2 to 5 are plain code and can be built in parallel while app work is paused. Fix 1 needs the Investors' word
-before anything else, because the rulings it changes are theirs.
+Fixes 2 to 5 are plain code and can be built in parallel while app work is paused. The losses they target are
+measured (11 hours of failed slot holds, the median minutes to merge, $256 of polling and $385 of wakes, 68 cut
+tries); the gains in their rows are expected, not yet measured. Fix 1 has the Investors' word: board steps yes
+(T-9827 landed), pacing declined. It stays first by number only; its gain is unmeasured.
 
 ## Method and limits
 

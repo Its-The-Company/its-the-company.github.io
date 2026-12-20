@@ -45,11 +45,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10028 (T-10028-reader 427741ad06): Xcode unrun; Sim run, review, held after T-10011.
 - T-10082/T-10083 12-20 (copy T-4477-idris: wt branch T-10082-readonly 3dc4b65f9d; wt10083 5cf8545152): J-...0850-299f3c 2 red (test bugs, fixed, unrun, 75 x2). Owed: rerun, review, land.
 
+- T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
 
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
-- xc_run: always run_in_background + timeout 7200000 from the start, with -project/-scheme/-destination; a foreground one is moved to background and killed at 10 min.
-- T-10079 12-20 (copy T-4477-maren/wt; 54aee34568, 71d061ae79): Sim run J-20261220-1003-land-chk-a5ab71-2-45270f, 2 red on purpose (RunLog More>Activity, BuilderFiles edit). Owed: result, review, doc shots.
 - T-9891 12-20 PAUSED (app pause): 6 Lows in ops/plans/T-9891-handoff.patch, 6 classes 111/0 J-...1203-289d4d. Owed: whole target, commit, re-review.
 - T-8042 setWidget paging patch, untested: see archive.md.
 - xc_run from a lane: an uncommitted change needs --here; a whole-target ask is narrowed unless XC_WHOLE_TARGET=1.

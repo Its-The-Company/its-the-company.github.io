@@ -37,7 +37,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 1.0 = Builder + Pages + widget taps/buttons (#270, #272, #41). Likely Wed 2027-07-21, range 04-13 to 12-10 (T-4870, 11-18: snap drag and drop checked at 4.25 slot weeks; two-way editing #287 C still unchecked by Idris). Range: ops/plans/T-4266-release-range.py. B-staged Pro stands.
 - Board: never pre-number lines (`add` assigns IDs, T-2354); grep the board before `add`; stage my lines only (T-3204). A <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> `add` writes main's live board; card: no Base/By (pass --by), one Done-when kind + docs page (T-4672).
 - Showcase premades: ops/plans/T-4672-showcase-premades.md (themes split, Pro words are proposals).
-- Standing lessons: run `date` before every stamp; grep my own proposals and git log before <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>; read a new rule against the ADR it touches; when two fixes interact, check the bound under both. Never write "ships as is" without a grep at HEAD (T-0791: an unbuilt BGAppRefresh went into the guide as shipped).
+- Standing lessons: run `date` before every stamp; grep my own proposals and git log before <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>; read a new rule against the ADR it touches; when two fixes interact, check the bound under both. Never write "ships as is" without a grep at HEAD (T-0791: an unbuilt BGAppRefresh went into the guide as shipped). Never call code "absent" from a `grep -l | head` (T-10725: it showed docs only; givesWay was in ExtensionLane.swift).
 - Never route round a refusal by copying the refused content another way (11-05 E1 route, owned 11-15).
 - T-7158 (12-10): ops/plans/premades-builder.md is T-7839's order; gap lines T-8025..T-8034; estimates c7578146600. No overall release date (c7427682106).
 - A packet's premise is a claim (T-3585): count from the gate's own log. "Live" may be only a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> ref, "back to to do" may already be on HEAD: merge-base --is-ancestor both ways (T-3864, T-4096). Outbox ticks can be lost: board-grep a "ticked" ID.
@@ -47,9 +47,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Usage lesson (12-15, efficiency-2026-12-15.md): compare points per uncapped hour over whole weeks, never one fill-up; meters drop to 0 early (a: 12-03, 12-05). My 12-14 "2.9x" was owned.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).
-- T-9811 (12-15): ported Claims, Word duel (05ad96f330, 9f37503c4d), fixed Checkers' 543 KB tree over the 512 KiB <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (0f745c8c87); copy T-9811-ines, Xcode green J-20261215-2332. Lesson: a host check that never sums all 8 sizes misses the tree cap; an Xcode loop over a sorted set stops at the first red, so later items are unchecked.
-- T-10026 (12-16): a tool run without cd runs MAIN's copy (cwd resets); call a copy's script by absolute path. Builder motion limits: design file 256 KB, list frames count 60x in the points budget, tree 512 KiB over every named size.
-- T-7924 (12-11): hosted server plan ops/plans/hosted-server.md: rec one DigitalOcean Droplet NYC $6/mo + domain; waits on approve (gate 3); code changes 1-8 not on board.
+- T-9811 lesson: a host check that never sums all 8 sizes misses the tree <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>; an Xcode loop over a sorted set stops at the first red.
+- T-10026: a tool run without cd runs MAIN's copy; call a copy's script by absolute path.
+- T-7924: hosted server plan ops/plans/hosted-server.md waits on approve (gate 3).
+- T-10725 (12-20): board sweep plan ops/plans/T-10725-board-sweep.md; T-10453 (mine) = its slice 6 P0 moves.
 {% endraw %}
 
 

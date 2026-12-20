@@ -40,8 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-10492 12-19: read the record a reviewer names first (run holder.json has no account); else "unknown". One item per edit call.
-- T-10566 12-19: python3 -I skips every Playwright part (user site); run a site JS whole in osascript JSC with a fake DOM and a sync Promise (its jobs never drain). Site builds on the SSD take 10+ min.
 - T-8960 12-14: a re-dealt line may already be on main (two T-8960 commits, board unticked): check git log --all --grep before building; add what the packet asks that is missing (an ET-midnight case) and prove it bites by a mutation (UTC bucketing fails it).
 - T-10489 12-19: pre-commit refuses tests that read source text; make the condition a function and test it, and prove "sandbox unchanged" by loading the base runner via git show. Never run mutants while suites load the same files.
 - T-10488/T-10561 12-19: two looks that can disagree loop on the lock: the requeued look waits one poll. A helper that may outlive xc.sh holds none of the caller's pipes, or its reader hangs. Test shell by running it.
@@ -53,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10496 12-19: read the router's predicate before adding a destination (sim_run counts any ",id=" as a Simulator). A new kind of run keeps the machine's standing locks (T-0140/T-0875); a plan's "others go on" is no licence to skip them.
 - T-10491 12-19: a log line kind can go dead (no "start main" since 11-23): check the newest date of each pattern before counting it, and plant the live shape in fixtures, or the table says 0 where the truth is unknown.
 - T-10466 12-19: a fence read from a record another process keeps (coord_holder.json) must read main's copy by path, not the importing checkout's; default the holder arg to a sentinel (None already means none live).
+- T-9503 12-19 re-deal: a merged line stays open when its subject lacks "Name:" (queue_check LANDED_SUBJ wants "T-NNNN Odalys:"); read sweep_log for the ID first. A re-deal with nothing missing gets no cosmetic commit.
+- T-9503 12-20: a live lane claim holds queue_check landed_done (auto-tick never fires, line re-dealt); hand tick with board_tick.
 {% endraw %}
 
 

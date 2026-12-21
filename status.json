@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T13:39:21.832708+00:00",
+ "at": "2026-12-21T13:42:16.142351+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10101 Edit with AI batch",
    "model": "",
    "started": "2026-12-21T12:04:14.747Z",
-   "seconds": 5707,
+   "seconds": 5881,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-4191 accessibility steps",
    "model": "",
    "started": "2026-12-21T13:17:05.423Z",
-   "seconds": 1336,
+   "seconds": 1510,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[test] T-10458 seen run",
    "model": "",
    "started": "2026-12-21T13:19:18.064Z",
-   "seconds": 1203,
+   "seconds": 1378,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-8421 per-tap steps",
    "model": "",
    "started": "2026-12-21T13:25:35.584Z",
-   "seconds": 826,
+   "seconds": 1000,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[test] T-10817 UI test runs",
    "model": "",
    "started": "2026-12-21T13:26:22.240Z",
-   "seconds": 779,
+   "seconds": 953,
    "finished": null
   },
   {
@@ -62,7 +62,7 @@
    "task": "[build] T-9892 L2 warn not refuse",
    "model": "",
    "started": "2026-12-21T13:30:35.516Z",
-   "seconds": 526,
+   "seconds": 700,
    "finished": null
   }
  ],
@@ -110,19 +110,19 @@
  "meter": {
   "five_hour": {
    "pct": 4.0,
-   "resets_at": "2026-12-21T18:20:00+00:00",
+   "resets_at": "2026-12-21T13:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T08:35:58.653882-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T08:41:22.829124-05:00",
+   "source": "live",
    "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 12.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T08:35:58.653882-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T08:41:22.829124-05:00",
+   "source": "live",
    "left": 88.0,
    "left_words": "of your weekly allowance left"
   },
@@ -133,7 +133,7 @@
    "read_at": "2026-12-21T08:35:58.653882-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T08:35:58.653882-05:00"
+  "read_at": "2026-12-21T08:41:22.829124-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -153,7 +153,7 @@
   "week_pct": 80.7,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T13:39:00+00:00",
+  "read_at": "2026-12-21T13:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -247,7 +247,7 @@
   }
  ],
  "disk": {
-  "free_gb": 28,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -256,14 +256,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T08:35:00-05:00",
+   "at": "2026-12-21T08:39:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T08:39:00-05:00",
+  "at": "2026-12-21T08:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -524,29 +524,29 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T13:39:01Z",
+  "at": "2026-12-21T13:42:16Z",
   "s": {
    "T-11288": [
     "mergeq",
     "1st to merge",
-    1797859981990
+    1797859996142
    ],
    "T-10128": [
     "mergeq",
     "2nd to merge",
-    1797859081990
+    1797859036142
    ],
    "T-8776": [
     "mergeq",
     "3rd to merge",
-    1797858541990
+    1797858556142
    ],
    "T-8165": [
     "mergeq",
     "4th to merge",
-    1797859741990
+    1797859756142
    ],
-   "T-9887": [
+   "T-10582": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -569,7 +569,7 @@
    "T-10128": "Make Pattern an everyday layer, premade figures Components",
    "T-8776": "Search and filter the Gallery",
    "T-8165": "Fix the failed MacBook job for AIEditChatUITests",
-   "T-9887": "Give each widget size its own tap address",
+   "T-10582": "Make the unit suite read true on a phone",
    "T-10618": "Measure cold widget taps on the company iPhone",
    "T-4191": "VoiceOver and large text work on every screen"
   },
@@ -578,7 +578,7 @@
    "T-10128": "Idris",
    "T-8776": "Idris",
    "T-8165": "Operator",
-   "T-9887": "Idris",
+   "T-10582": "Idris",
    "T-10618": "Idris",
    "T-4191": "Idris",
    "T-10773": "Odalys",
@@ -586,7 +586,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T13:39:01Z",
+  "at": "2026-12-21T13:42:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -599,12 +599,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 737
+    "parked": 740
    },
    "cur": [],
    "ld": [
@@ -614,12 +614,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T13:38:16Z",
-    "ld": 1.87,
+    "at": "2026-12-21T13:42:18Z",
+    "ld": 2.03,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.5,
+     24.0,
      228.3
     ],
     "ss": [
@@ -631,18 +631,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T13:35:02Z",
-    "ld": 23.81,
+    "at": "2026-12-21T13:41:46Z",
+    "ld": 18.89,
     "c": 12,
-    "sb": 3,
+    "sb": 1,
     "dk": [
-     363.8,
+     367.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -673,15 +671,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T13:39:21+00:00"
+   "at": "2026-12-21T13:42:16+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T13:39:01+00:00"
+   "at": "2026-12-21T13:42:16+00:00"
   }
  },
  "fw": {
-  "at": 1797860318,
+  "at": 1797860444,
   "s": [
    [
     "main",
@@ -1033,7 +1031,7 @@
      ]
     ],
     1,
-    2
+    0
    ],
    [
     "main",
@@ -1082,7 +1080,7 @@
       3,
       1797854741,
       1,
-      2
+      0
      ],
      [
       "T-8129",
@@ -1323,13 +1321,13 @@
   "x": [
    "held",
    "T-7718",
-   10283,
+   10285,
    38
   ],
   "mn": 62
  },
  "ck": {
-  "at": 1797860341,
+  "at": 1797860536,
   "n": 4,
   "j": [
    [
@@ -1339,22 +1337,10 @@
     1797859610
    ],
    [
-    "T-9887",
-    2,
-    3,
-    1797859388
-   ],
-   [
-    "T-9887",
-    2,
-    2,
-    1797859466
-   ],
-   [
-    "T-9951",
+    "T-4191",
     2,
     0,
-    1797860102
+    1797860506
    ]
   ],
   "wn": 0
@@ -1445,10 +1431,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "8:39 AM",
+  "at": "8:42 AM",
   "why": "",
-  "at_iso": "2026-12-21T13:39:00+00:00",
+  "at_iso": "2026-12-21T13:42:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:39 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:42 AM ET</p></section>"
  }
 }

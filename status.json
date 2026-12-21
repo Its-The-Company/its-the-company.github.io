@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T22:06:22.274023+00:00",
+ "at": "2026-12-21T22:14:22.792166+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 12445,
+   "seconds": 12926,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 4971,
+   "seconds": 5452,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[test] T-8908 frames run",
    "model": "",
    "started": "2026-12-21T20:54:45.234Z",
-   "seconds": 4297,
+   "seconds": 4777,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 3107,
+   "seconds": 3587,
    "finished": null
   },
   {
@@ -103,20 +103,28 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 928,
+   "seconds": 1408,
    "finished": null
   },
   {
    "name": "idris",
-   "task": "[test] T-10731 unit run",
-   "model": "sonnet",
-   "started": "2026-12-21T21:55:18.255Z",
-   "seconds": 664,
+   "task": "[test] T-10731 unit run, second",
+   "model": "",
+   "started": "2026-12-21T22:10:00.714Z",
+   "seconds": 262,
    "finished": null
   }
  ],
  "who": "Idris x5, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[test] T-10731 unit run",
+   "model": "sonnet",
+   "started": "2026-12-21T21:55:18.255Z",
+   "seconds": null,
+   "finished": "2026-12-21T22:09:43.925000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10101 merge-red fix read",
@@ -140,14 +148,6 @@
    "started": "2026-12-21T21:46:30.396Z",
    "seconds": null,
    "finished": "2026-12-21T21:50:30.981000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-10079 UI rerun",
-   "model": "",
-   "started": "2026-12-21T20:54:35.231Z",
-   "seconds": null,
-   "finished": "2026-12-21T21:46:07.259000+00:00"
   }
  ],
  "queue": {
@@ -202,7 +202,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T22:06:00+00:00",
+  "read_at": "2026-12-21T22:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -293,7 +293,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -302,14 +302,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T17:05:00-05:00",
+   "at": "2026-12-21T17:09:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T17:06:00-05:00",
+  "at": "2026-12-21T17:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -421,8 +421,7 @@
     "w": "Idris",
     "k": "test",
     "t": "Stop the widget extension loading StoreKit at start",
-    "m": "sonnet",
-    "at": "2026-12-21T21:55:18.255Z",
+    "at": "2026-12-21T22:10:00.714Z",
     "o": "c",
     "task": "T-10731"
    }
@@ -587,62 +586,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T22:05:56Z",
+  "at": "2026-12-21T22:14:10Z",
   "s": {
-   "T-11521": [
+   "T-11348": [
     "mergeq",
     "1st to merge",
-    1797888836800
+    1797887290254
+   ],
+   "T-11521": [
+    "mergeq",
+    "2nd to merge",
+    1797888850254
    ],
    "T-11522": [
     "mergeq",
-    "2nd to merge",
-    1797889016800
-   ],
-   "T-10435": [
-    "mergeq",
     "3rd to merge",
-    1797888356800
+    1797889030254
    ],
    "T-11336": [
     "mergeq",
     "4th to merge",
-    1797889136800
+    1797889150254
    ],
    "T-9425": [
     "mergeq",
     "5th to merge",
-    1797888236800
-   ],
-   "T-11348": [
-    "mergeq",
-    "6th to merge",
-    1797887276800
+    1797888250254
    ],
    "T-10819": [
     "mergeq",
-    "7th to merge",
-    1797889256800
+    "6th to merge",
+    1797889270254
    ],
    "T-11389": [
     "mergeq",
-    "8th to merge",
-    1797890216800
+    "7th to merge",
+    1797890230254
    ],
    "T-8351": [
     "mergeq",
-    "9th to merge",
-    1797889856800
-   ],
-   "T-10731": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-4477": [
-    "testq",
-    "1st for a Simulator",
-    1797890216800
+    "8th to merge",
+    1797889870254
    ],
    "T-11288": [
     "merged",
@@ -652,31 +636,25 @@
    ]
   },
   "nm": {
+   "T-11348": "Make jedi completion work on phones",
    "T-11521": "Find why account a took no work",
    "T-11522": "Find why account b took no work",
-   "T-10435": "Let a person's own Python function draw a Pattern",
    "T-11336": "Keep the AI chat answer on screen past the keyboard",
    "T-9425": "Find the simplest way to tell the designer your apps",
-   "T-11348": "Make jedi completion work on phones",
    "T-10819": "Steady the paywall restore and links UI test",
    "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
-   "T-10731": "Stop the widget extension loading StoreKit at start",
-   "T-4477": "People build a widget from blocks without code",
    "T-11288": "Show a pressed look on a widget at the touch"
   },
   "wk": {
+   "T-11348": "Idris",
    "T-11521": "Odalys",
    "T-11522": "Odalys",
-   "T-10435": "Idris",
    "T-11336": "Idris",
    "T-9425": "Wrenna",
-   "T-11348": "Idris",
    "T-10819": "Idris",
    "T-11389": "Pernille",
    "T-8351": "Operator",
-   "T-10731": "Idris",
-   "T-4477": "Idris",
    "T-11288": "Idris",
    "T-11388": "Odalys",
    "T-10640": "Idris",
@@ -689,11 +667,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T22:05:56Z",
+  "at": "2026-12-21T22:14:10Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 9,
+    "inline": 8,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -702,12 +680,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 29,
+    "inline": 36,
     "conflicted": null,
     "failed": null,
-    "held": 14405,
+    "held": 14414,
     "retry": null,
-    "parked": 1199
+    "parked": 1207
    },
    "cur": [],
    "ld": [
@@ -717,12 +695,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T22:05:59Z",
-    "ld": 3.31,
+    "at": "2026-12-21T22:13:36Z",
+    "ld": 3.08,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.9,
+     13.3,
      228.3
     ],
     "ss": [
@@ -734,17 +712,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T21:53:39Z",
-    "ld": 11.32,
+    "at": "2026-12-21T22:11:12Z",
+    "ld": 3.78,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     361.9,
+     357.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -775,15 +754,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T22:06:22+00:00"
+   "at": "2026-12-21T22:14:22+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T22:06:22+00:00"
+   "at": "2026-12-21T22:14:10+00:00"
   }
  },
  "fw": {
-  "at": 1797890739,
+  "at": 1797891125,
   "s": [
    [
     "main",
@@ -1155,11 +1134,19 @@
    [
     "main",
     "T-10101",
-    "waiting",
-    1797890053,
-    [],
+    "merging",
+    1797890970,
+    [
+     [
+      "T-9951",
+      4,
+      1797890970,
+      1,
+      0
+     ]
+    ],
     2,
-    0
+    2
    ],
    [
     "main",
@@ -1411,13 +1398,9 @@
   ],
   "q": [],
   "t": [
-   "T-10435",
-   1797889228,
+   "T-10101",
+   1797890970,
    [
-    [
-     "T-10101",
-     1797890053
-    ],
     [
      "T-10819",
      1797890221
@@ -1429,26 +1412,38 @@
   "x": [
    "held",
    "T-7718",
-   10790,
-   43
+   10796,
+   42
   ],
-  "mn": 96
+  "mn": 97
  },
  "ck": {
-  "at": 1797890756,
+  "at": 1797891250,
   "n": 4,
   "j": [
    [
-    "T-10731",
+    "T-10082",
     2,
     1,
-    1797889806
+    1797891220
    ],
    [
-    "T-10082",
+    "T-10101",
+    2,
+    3,
+    1797890997
+   ],
+   [
+    "T-10101",
+    2,
+    2,
+    1797891072
+   ],
+   [
+    "T-10731",
     0,
     null,
-    1797889561
+    1797891222
    ]
   ],
   "wn": 1
@@ -1540,10 +1535,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "5:06 PM",
+  "at": "5:14 PM",
   "why": "",
-  "at_iso": "2026-12-21T22:06:00+00:00",
+  "at_iso": "2026-12-21T22:14:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:14 PM ET</p></section>"
  }
 }

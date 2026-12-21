@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T16:23:52.534353+00:00",
+ "at": "2026-12-21T16:26:53.502081+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10101 review fixes",
    "model": "",
    "started": "2026-12-21T15:03:00.076Z",
-   "seconds": 4852,
+   "seconds": 5033,
    "finished": null
   },
   {
@@ -30,15 +30,7 @@
    "task": "[build] T-10079 settle onto main",
    "model": "",
    "started": "2026-12-21T15:49:57.202Z",
-   "seconds": 2035,
-   "finished": null
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-11381 atomic layers design",
-   "model": "",
-   "started": "2026-12-21T16:07:05.250Z",
-   "seconds": 1007,
+   "seconds": 2216,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 326,
+   "seconds": 507,
    "finished": null
   },
   {
@@ -54,7 +46,7 @@
    "task": "[test] T-10081 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:42.823Z",
-   "seconds": 309,
+   "seconds": 490,
    "finished": null
   },
   {
@@ -62,12 +54,28 @@
    "task": "[test] T-10082 T-10083 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:53.276Z",
-   "seconds": 299,
+   "seconds": 480,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11381 atomic layers design",
+   "model": "sonnet",
+   "started": "2026-12-21T16:24:51.040Z",
+   "seconds": 122,
    "finished": null
   }
  ],
- "who": "Idris x4, Maren, Odalys",
+ "who": "Idris x4, Odalys, Pernille",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-11381 atomic layers design",
+   "model": "",
+   "started": "2026-12-21T16:07:05.250Z",
+   "seconds": null,
+   "finished": "2026-12-21T16:24:37.104000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[ops] T-11089 per-suite host reuse on",
@@ -91,14 +99,6 @@
    "started": "2026-12-21T15:52:40.814Z",
    "seconds": null,
    "finished": "2026-12-21T15:57:53.914000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10082 T-10083 Builder code screen",
-   "model": "",
-   "started": "2026-12-21T15:22:03.802Z",
-   "seconds": null,
-   "finished": "2026-12-21T15:53:14.388000+00:00"
   }
  ],
  "queue": {
@@ -153,7 +153,7 @@
   "week_pct": 100.87,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T16:23:00+00:00",
+  "read_at": "2026-12-21T16:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +234,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -243,14 +243,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T11:19:00-05:00",
+   "at": "2026-12-21T11:24:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T11:23:00-05:00",
+  "at": "2026-12-21T11:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -275,14 +275,6 @@
    "next": []
   },
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-11381 atomic layers design",
-   "model": null,
-   "since": "2026-12-21T16:07:05.250Z",
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "running",
    "task": "[ops] T-11388 Mac mini slice 2",
@@ -292,8 +284,16 @@
   },
   {
    "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-11381 atomic layers design",
+   "model": "sonnet",
+   "since": "2026-12-21T16:24:51.040Z",
+   "next": []
+  },
+  {
+   "name": "Maren",
    "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
    "model": null,
    "since": null,
    "next": []
@@ -334,14 +334,6 @@
     "task": "T-10079"
    },
    {
-    "w": "Maren",
-    "k": "design",
-    "t": "Rebuild gauges, bars, charts and boards from atomic layers",
-    "at": "2026-12-21T16:07:05.250Z",
-    "o": "c",
-    "task": "T-11381"
-   },
-   {
     "w": "Odalys",
     "k": "ops",
     "t": "Finish keeping Simulator runs off the Mac mini",
@@ -364,6 +356,15 @@
     "at": "2026-12-21T16:18:53.276Z",
     "o": "c",
     "task": "T-10082"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Rebuild gauges, bars, charts and boards from atomic layers",
+    "m": "sonnet",
+    "at": "2026-12-21T16:24:51.040Z",
+    "o": "c",
+    "task": "T-11381"
    }
   ],
   "src": "plan",
@@ -527,27 +528,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T16:23:40Z",
+  "at": "2026-12-21T16:26:53Z",
   "s": {
    "T-11349": [
     "mergeq",
     "1st to merge",
-    1797870040320
+    1797870053502
    ],
    "T-10582": [
     "mergeq",
     "2nd to merge",
-    1797868360320
+    1797868373502
    ],
    "T-10640": [
     "mergeq",
     "3rd to merge",
-    1797869200320
+    1797869213502
    ],
    "T-8351": [
     "mergeq",
     "4th to merge",
-    1797868960320
+    1797868913502
+   ],
+   "T-10544": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-10618": [
     "testing",
@@ -560,6 +566,7 @@
    "T-10582": "Make the unit suite read true on a phone",
    "T-10640": "ProjectSetupUITests ignores copies made before launch",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
+   "T-10544": "Run the Home Screen guide check on the company iPhone",
    "T-10618": "Measure cold widget taps on the company iPhone"
   },
   "wk": {
@@ -567,6 +574,7 @@
    "T-10582": "Idris",
    "T-10640": "Idris",
    "T-8351": "Operator",
+   "T-10544": "Idris",
    "T-10618": "Idris",
    "T-11330": "Odalys",
    "T-8165": "Operator",
@@ -580,7 +588,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T16:23:40Z",
+  "at": "2026-12-21T16:26:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -593,12 +601,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
-    "held": 14063,
+    "held": 14066,
     "retry": null,
-    "parked": 856
+    "parked": 859
    },
    "cur": [],
    "ld": [
@@ -608,12 +616,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T16:23:41Z",
-    "ld": 2.35,
+    "at": "2026-12-21T16:26:30Z",
+    "ld": 1.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.6,
+     17.0,
      228.3
     ],
     "ss": [
@@ -667,15 +675,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T16:23:52+00:00"
+   "at": "2026-12-21T16:26:53+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T16:23:52+00:00"
+   "at": "2026-12-21T16:26:40+00:00"
   }
  },
  "fw": {
-  "at": 1797870140,
+  "at": 1797870384,
   "s": [
    [
     "main",
@@ -1221,8 +1229,8 @@
    [
     "main",
     "T-11381",
-    "building",
-    1797869207,
+    "review",
+    1797870291,
     [],
     0,
     0
@@ -1284,7 +1292,7 @@
   ],
   "mh": [
    1,
-   1797869936,
+   1797870291,
    0
   ],
   "pr": 1,
@@ -1309,13 +1317,13 @@
   "x": [
    "held",
    "T-7718",
-   10446,
+   10450,
    43
   ],
   "mn": 75
  },
  "ck": {
-  "at": 1797870220,
+  "at": 1797870413,
   "n": 4,
   "j": [
    [
@@ -1423,10 +1431,10 @@
   "main": 6,
   "lanes": 5,
   "total": 11,
-  "at": "11:23 AM",
+  "at": "11:26 AM",
   "why": "",
-  "at_iso": "2026-12-21T16:23:00+00:00",
+  "at_iso": "2026-12-21T16:26:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:23 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:26 AM ET</p></section>"
  }
 }

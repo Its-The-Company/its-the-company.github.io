@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T05:49:12.913786+00:00",
+ "at": "2026-12-21T05:52:43.692501+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,20 +18,11 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[build] T-11089 faster merge host check",
-   "model": "opus",
-   "started": "2026-12-21T03:54:52.406Z",
-   "seconds": 6860,
-   "finished": null,
-   "effort": "high"
-  },
-  {
    "name": "idris",
    "task": "[test] T-10497 phone survey and reruns",
    "model": "opus",
    "started": "2026-12-21T05:02:35.267Z",
-   "seconds": 2797,
+   "seconds": 3008,
    "finished": null,
    "effort": "high"
   },
@@ -40,13 +31,21 @@
    "task": "[build] T-11119 cherry callers to cache",
    "model": "opus",
    "started": "2026-12-21T04:47:46.213Z",
-   "seconds": 3686,
+   "seconds": 3897,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Odalys, Idris, Pernille",
+ "who": "Idris, Pernille",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-11089 faster merge host check",
+   "model": "opus",
+   "started": "2026-12-21T03:54:52.406Z",
+   "seconds": null,
+   "finished": "2026-12-21T05:50:54.205000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-10969",
@@ -70,14 +69,6 @@
    "started": "2026-12-21T04:06:03.428Z",
    "seconds": null,
    "finished": "2026-12-21T04:13:14.865000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-10773 slice 2 STOP MAIN",
-   "model": "opus",
-   "started": "2026-12-21T02:49:00.776Z",
-   "seconds": null,
-   "finished": "2026-12-21T04:13:14.479000+00:00"
   }
  ],
  "queue": {
@@ -132,7 +123,7 @@
   "week_pct": 1875.91,
   "usage_pct": 99.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T05:52:00+00:00",
+  "read_at": "2026-12-21T05:55:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -169,7 +160,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T00:52:00-05:00",
+  "at": "2026-12-21T00:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -185,15 +176,6 @@
   "at": "2026-12-20T19:54:58.772506-05:00"
  },
  "lanes": [
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-11089 faster merge host check",
-   "model": "opus",
-   "since": "2026-12-21T03:54:52.406Z",
-   "next": [],
-   "effort": "high"
-  },
   {
    "name": "Pernille",
    "state": "running",
@@ -211,6 +193,14 @@
    "since": "2026-12-21T05:02:35.267Z",
    "next": [],
    "effort": "high"
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P0, Investor ask (an Investor c7889287914, 10:23...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Maren",
@@ -239,16 +229,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Cut the merge's Python host check to minutes",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T03:54:52.406Z",
-    "o": "i",
-    "task": "T-11089"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -432,127 +412,127 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T05:49:12Z",
+  "at": "2026-12-21T05:52:43Z",
   "s": {
    "T-10497": [
     "mergeq",
     "",
-    1797821652913
+    1797821623692
    ],
    "T-10322": [
     "mergeq",
     "",
-    1797795672913
+    1797795703692
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799812913
+    1797799843692
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800292913
+    1797800263692
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802632913
+    1797802603692
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805152913
+    1797805183692
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805752913
+    1797805783692
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808332913
+    1797808303692
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809172913
+    1797809203692
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809232913
+    1797809203692
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810132913
+    1797810103692
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811872913
+    1797811843692
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797813012913
+    1797813043692
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813252913
+    1797813283692
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813912913
+    1797813943692
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814512913
+    1797814483692
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815112913
+    1797815143692
    ],
    "T-10786": [
     "mergeq",
     "",
-    1797818412913
+    1797818443692
    ],
    "T-6978": [
     "mergeq",
     "",
-    1797821532913
+    1797821503692
    ],
    "T-7637": [
     "mergeq",
     "",
-    1797822132913
+    1797822163692
    ],
    "T-7638": [
     "mergeq",
     "",
-    1797822552913
+    1797822523692
    ],
    "T-10616": [
     "mergeq",
     "",
-    1797825732913
+    1797825703692
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797826212913
+    1797826183692
    ],
    "T-10834": [
     "mergeq",
     "",
-    1797827172913
+    1797827203692
    ]
   },
   "nm": {
@@ -617,25 +597,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T05:49:12Z",
+  "at": "2026-12-21T05:52:43Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 30,
+    "inline": 31,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 19
+    "parked": 18
    },
    "m": {
     "checking": null,
-    "inline": 289,
+    "inline": 287,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 294
+    "parked": 271
    },
    "cur": [],
    "ld": [
@@ -645,12 +625,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T05:49:17Z",
-    "ld": 2.94,
+    "at": "2026-12-21T05:52:47Z",
+    "ld": 2.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.8,
+     32.5,
      228.3
     ],
     "ss": [
@@ -700,15 +680,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T05:49:12+00:00"
+   "at": "2026-12-21T05:52:43+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T05:49:12+00:00"
+   "at": "2026-12-21T05:52:43+00:00"
   }
  },
  "fw": {
-  "at": 1797832131,
+  "at": 1797832344,
   "s": [
    [
     "main",
@@ -1288,8 +1268,8 @@
    [
     "main",
     "T-11089",
-    "building",
-    1797825274,
+    "held",
+    1797832269,
     [],
     0,
     0
@@ -1299,15 +1279,6 @@
     "T-11119",
     "building",
     1797828454,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-11014/Odalys",
-    "building",
-    1797831918,
     [],
     0,
     0
@@ -1324,7 +1295,7 @@
   ],
   "mh": [
    1,
-   1797831629,
+   1797832269,
    0
   ],
   "pr": 1,
@@ -1333,7 +1304,23 @@
    1,
    1796285079
   ],
-  "q": [],
+  "q": [
+   [
+    "T-4181",
+    [
+     "T-0678",
+     "T-1882",
+     "T-2021",
+     "T-0956",
+     "T-1033",
+     "T-4433",
+     "T-4435",
+     "T-4494"
+    ],
+    0,
+    ""
+   ]
+  ],
   "t": [
    "T-10776",
    1797826279,
@@ -1365,12 +1352,12 @@
   "x": [
    "held",
    "T-7718",
-   9813,
-   37
+   9816,
+   38
   ]
  },
  "ck": {
-  "at": 1797832152,
+  "at": 1797832363,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1405,13 +1392,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 0,
-  "total": 3,
-  "at": "12:52 AM",
+  "total": 2,
+  "at": "12:55 AM",
   "why": "",
-  "at_iso": "2026-12-21T05:52:00+00:00",
+  "at_iso": "2026-12-21T05:55:00+00:00",
   "started": "7:55 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:52 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 12:55 AM ET</p></section>"
  }
 }

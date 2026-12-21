@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T21:00:20.449759+00:00",
+ "at": "2026-12-21T21:03:15.757158+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,7 +82,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 8484,
+   "seconds": 8659,
    "finished": null
   },
   {
@@ -90,7 +90,7 @@
    "task": "[build] T-10731 StoreKit off at start",
    "model": "",
    "started": "2026-12-21T19:42:05.540Z",
-   "seconds": 4694,
+   "seconds": 4870,
    "finished": null
   },
   {
@@ -98,7 +98,7 @@
    "task": "[test] T-10081 UI run",
    "model": "",
    "started": "2026-12-21T20:17:39.977Z",
-   "seconds": 2560,
+   "seconds": 2735,
    "finished": null
   },
   {
@@ -106,7 +106,7 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 1009,
+   "seconds": 1185,
    "finished": null
   },
   {
@@ -114,7 +114,7 @@
    "task": "[test] T-10079 UI rerun",
    "model": "",
    "started": "2026-12-21T20:54:35.231Z",
-   "seconds": 345,
+   "seconds": 520,
    "finished": null
   },
   {
@@ -122,7 +122,7 @@
    "task": "[test] T-8908 frames run",
    "model": "",
    "started": "2026-12-21T20:54:45.234Z",
-   "seconds": 335,
+   "seconds": 510,
    "finished": null
   }
  ],
@@ -213,7 +213,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T21:00:00+00:00",
+  "read_at": "2026-12-21T21:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -236,6 +236,29 @@
     "at": "2026-12-21T13:00:48-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-11374",
+    "k": "build",
+    "t": "Finish drawing 3D models in the Pattern layer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T16:00:32-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-11348",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Make jedi completion work on phones",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T16:00:34-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -266,14 +289,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T15:58:00-05:00",
+   "at": "2026-12-21T16:01:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T16:00:00-05:00",
+  "at": "2026-12-21T16:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -550,37 +573,43 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T21:00:10Z",
+  "at": "2026-12-21T21:03:15Z",
   "s": {
    "T-8048": [
     "mergeq",
     "1st to merge",
-    1797880810171
+    1797880815757
    ],
    "T-10640": [
     "mergeq",
     "2nd to merge",
-    1797881350171
+    1797881355757
    ],
    "T-11380": [
     "mergeq",
     "3rd to merge",
-    1797882610171
+    1797882615757
    ],
    "T-10819": [
     "mergeq",
     "4th to merge",
-    1797883150171
+    1797883155757
    ],
    "T-11389": [
     "mergeq",
     "5th to merge",
-    1797885370171
+    1797885375757
    ],
    "T-11347": [
     "testq",
     "2nd for a Simulator",
-    1797882970171
+    1797882975757
+   ],
+   "T-11348": [
+    "merged",
+    "on main 2:33 PM ET",
+    1797881620000,
+    ""
    ]
   },
   "nm": {
@@ -589,7 +618,8 @@
    "T-11380": "Finish the Home Screen guide check on the company iPhone",
    "T-10819": "Steady the paywall restore and links UI test",
    "T-11389": "Count a Gallery copy's days in the phone's zone",
-   "T-11347": "Read the phone's four remaining path and clock failures"
+   "T-11347": "Read the phone's four remaining path and clock failures",
+   "T-11348": "Make jedi completion work on phones"
   },
   "wk": {
    "T-8048": "Odalys",
@@ -598,6 +628,7 @@
    "T-10819": "Idris",
    "T-11389": "Pernille",
    "T-11347": "Idris",
+   "T-11348": "Idris",
    "T-8663": "Wrenna",
    "T-10454": "Maren",
    "T-9361": "Odalys",
@@ -606,7 +637,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T21:00:10Z",
+  "at": "2026-12-21T21:03:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -619,12 +650,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 70,
+    "inline": 73,
     "conflicted": null,
     "failed": null,
-    "held": 14340,
+    "held": 14343,
     "retry": null,
-    "parked": 1133
+    "parked": 1136
    },
    "cur": [],
    "ld": [
@@ -634,12 +665,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T20:59:42Z",
-    "ld": 1.67,
+    "at": "2026-12-21T21:02:39Z",
+    "ld": 2.25,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.0,
+     21.7,
      228.3
     ],
     "ss": [
@@ -693,15 +724,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T21:00:20+00:00"
+   "at": "2026-12-21T21:03:15+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T21:00:10+00:00"
+   "at": "2026-12-21T21:03:15+00:00"
   }
  },
  "fw": {
-  "at": 1797886757,
+  "at": 1797886879,
   "s": [
    [
     "main",
@@ -994,30 +1025,8 @@
     "T-4477/Maren",
     "held",
     1797795722,
-    [
-     [
-      "T-10079",
-      1,
-      1797795722,
-      1,
-      0
-     ],
-     [
-      "T-7927",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-8025",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    29,
+    [],
+    32,
     0
    ],
    [
@@ -1104,16 +1113,9 @@
       1797884670,
       1,
       0
-     ],
-     [
-      "T-9953",
-      4,
-      1797884670,
-      1,
-      0
      ]
     ],
-    0,
+    1,
     2
    ],
    [
@@ -1324,6 +1326,24 @@
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-11374",
+    "building",
+    1797886832,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-11348/Idris",
+    "building",
+    1797886834,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1353,13 +1373,13 @@
   "x": [
    "held",
    "T-7718",
-   10723,
+   10725,
    41
   ],
   "mn": 92
  },
  "ck": {
-  "at": 1797886810,
+  "at": 1797886995,
   "n": 4,
   "j": [
    [
@@ -1416,6 +1436,24 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T13:00:48-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T16:00:32-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T16:00:33-05:00"
   }
  ],
  "reply": {
@@ -1437,12 +1475,12 @@
  ],
  "agents_now": {
   "main": 6,
-  "lanes": 2,
-  "total": 8,
-  "at": "4:00 PM",
+  "lanes": 4,
+  "total": 10,
+  "at": "4:03 PM",
   "why": "",
-  "at_iso": "2026-12-21T21:00:00+00:00",
+  "at_iso": "2026-12-21T21:03:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:00 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:03 PM ET</p></section>"
  }
 }

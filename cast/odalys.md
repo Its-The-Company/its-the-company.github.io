@@ -40,6 +40,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
+- T-10508 12-20: a scratch copy needs `scripts/fetch_editor.sh --offline` for Vendor (a symlink to main's Vendor is unpatched: the app won't compile). A fixture that returns the value under test (scale) proves nothing: make it lie. Raw logs moved into evidence carry the UDID.
 - T-10895 12-20: investor_age.scan(root=) reads messages from its own ROOT, not root: pass load_messages(root). A "new ask" window of 48 h let 28 of 182 menu lines through; "since the focus was set" lets none at set time. Measure an exemption on the live menu before choosing it.
 - T-10773 r3 12-20: once a guard removes the natural crash, plant a raise to test the guard; report a count only after reading its file.
 - T-10831 12-20: a figure filed as main's came from whichever account ran the coordinator; check whose session wrote a reading. A /usage with only a cost summary meant signed out, and a 6 h failed-read pause then hid the 4 PM sign-in: read the pause stamps before blaming the read.
@@ -47,7 +48,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10794 12-20: children in their own session outlive the loop's <span title="A test written in advance. If it fires, we drop the idea.">kill</span>: budget steps, pass TERM on. Review: a faked board_tick hid a refused tick; test a tool's board writes against the real one on a temp BOARD (COMPANY_LANE popped).
 (12-20 T-10968: memory_archive --limit 2 moved 12 lessons to archive.md, T-9503..T-10946; read there.)
 - T-10968 12-20: on the Mac mini a .metadata_never_index inside a folder is ignored (indexed in <1 min); a *.noindex folder name works; the marker counts only at a volume root. mdfind -count needs 'kMDItemDisplayName == "*" || kMDItemFSName == "*"' (each alone read 0 on some indexed folders). mdfind on the Company SSD can hang: bound it. Never name the personal profile folder, nor -onlyin ~ (covers it): security-guard refuses.
+- T-9295 12-20: a board line 6 days old was out of date (T-10489 had built the runner side). Before building, call the routing functions on the exact argv. ops/runner_options.json (off) silently shuts every carried option, and decide()'s log row does not name it.
+- T-10773 s2 12-20: an "Investor-owned change needed" claim was wrong: every lane/coord session's parent is tools/session_holder.py (company), so a --stop-file there stops one slot. Look for the company-owned parent before writing a card. heavy_slot allows 2 suite runs machine-wide: start the baseline early.
 - Standing: edits by Edit/Write only (#576); run only the named suites, each to a file; never land my own work with merge.sh; stop my runs with TaskStop.
+- T-8360 12-20 re-deal: a subject "T-NNNN Title words" never ticks (LANDED_SUBJ wants "T-NNNN Name:"). A measure taken minutes after its window closes drifts as late rows land: rerun before reporting, date the correction.
 {% endraw %}
 
 

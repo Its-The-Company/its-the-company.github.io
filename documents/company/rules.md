@@ -1051,6 +1051,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-20 6:40 PM ET** (typed into a Claude session on the Mac mini (12-20 evening, main_green)): Main's green check (tools/main_green.py) runs at most every 3 hours, only while the Mac mini's one-minute load is under 20, and without its lands part, so it stops holding heavy-run slots merges wait for; its host check, board line and bisect on a red stay.
 - **2026-12-20 8:08 PM ET** ((private)): During the app pause, a change that only fixes test code (the app's test files, no app source) may merge; this answers the company's 7:59 PM question about fixes the iPhone survey (T-10497) finds.
 - **2026-12-20 8:47 PM ET** ((private)): No UX test run (the T-10509 pilot or any later UX goal run) is scheduled or started until the Investors say so; the changes they asked for a few days ago, including Setup becoming part of the Builder, land first. Building the harness (T-10508) with no UX test run is not a UX test.
+- **2026-12-20 10:55 PM ET** ((private)): Build all three host-check speedups in T-11089 (reuse when no Python changed, MacBook route under load, one host check at a time); and the app's Python host tests run on one interpreter only, the later one (the newest installed, nearest the app's embedded CPython 3.15.1), not the system Python 3.9 as well.
+- **2026-12-20 11:08 PM ET** ((private)): The changes that speed up the merge itself (T-11089's pieces, T-10776 widgets split, T-10969 git loops) go first; the 5-change app trial (T-10961) is rerun only after they land; its merges wait meanwhile.
 {% endraw %}
 
 </div>

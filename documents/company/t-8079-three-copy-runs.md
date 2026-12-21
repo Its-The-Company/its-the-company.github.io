@@ -126,7 +126,9 @@ they agree, the rule did not decide it; if they differ, the report says so.
 - Command, on the main checkout's records (the tool there is byte for byte this checkout's):
   `python3 tools/test_queue_measure.py --root <main checkout> --since 2026-12-14T00:00 --until 2026-12-14T04:23:11 --cap 3`
   plus every `queue_wait` row in ops/metrics/land_xc.jsonl with its `at` in that window, by the rules above.
-  The before column is the same script over the before window (`--cap 2`); it reproduces every figure above.
+  The before column is the same script over the before window (`--cap 2`); it reproduced every figure above on 12-14.
+  Five cells of this table moved when it was rerun on 2026-12-20 (see "Rerun on 2026-12-20" below); they are
+  corrected here.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: After: measured (T-8360, 2026-12-14 4:30 AM ET), scrolls sideways" style="--tw:960px" markdown="1">
@@ -141,14 +143,14 @@ they agree, the rule did not decide it; if they differ, the report says so.
 | ..."place" rows only (the before had no other kind) | 4.40 h, 208 s | 13.19 h, 625 s |
 | give-ups (exit 75) | 0 | 13 (13 requests, one each); minutes between a give-up and the re-ask, not in the sum: median 189 s, max 712 s |
 | hours someone waited (overlaps counted once) | 2.33 h | 3.98 h (91% of the window) |
-| ...with the runner under 3 jobs | 77.1% | 25.4% |
+| ...with the runner under 3 jobs | 77.1% | 16.2% |
 | ...with in-work jobs running below the cap | 33.6% (cap 2) | 79.3% (cap 3) |
 | in-work job run time | median 258 s, p90 1,187 s, n 65, 0 timeouts | median 496 s, p90 1,437 s, n 43, 0 timeouts |
-| in-work: place to start on the runner | median 24 s, p90 102 s | median 183 s, p90 688 s |
+| in-work: place to start on the runner | median 24 s, p90 102 s | median 186 s, p90 746 s |
 | merge check: queued to start / run time | median 23 s, p90 140 s / median 872 s, p90 1,175 s, n 11, 0 timeouts | median 63 s, p90 876 s / median 958 s, p90 1,103 s, n 8, 0 timeouts |
-| lane land: queued to start | median 58 s, p90 90 s, n 4 | none in the window |
+| lane land: queued to start | median 89 s, p90 100 s, n 5 | none in the window |
 | merges' app unit tests | median 898 s, n 12 (11 green, 1 wait) | 1,093 s, n 1 (green); 1 app merge stopped (143) |
-| runner: jobs running on average; share of time with 3 or more | 0.9; 6.9% | 2.9; 73.8% |
+| runner: jobs running on average; share of time with 3 or more | 0.9; 6.9% | 3.0; 82.1% |
 
 </div>
 
@@ -158,10 +160,10 @@ One job of the "other" kind (not an in-work or merge check, so outside revert li
 **Verdict: the summed wait per request did not fall; it rose from 208 s to 832 s, four times as much.** It rose under
 every alternative of the rules (clipped 188 to 773 s; "worker" only 813 s; "place" rows only 625 s; the give-up gaps
 would only add to it), so the rules did not decide it. The load is not the before's: after the weekly reset the
-runner averaged 2.9 jobs against 0.9, and had 3 or more running 74% of the time. The trial therefore can't say what 3
+runner averaged 3.0 jobs against 0.9, and had 3 or more running 82% of the time. The trial therefore can't say what 3
 copy runs do on a quiet day. It does say that on a busy night the third copy place did not shorten the waits: 79% of
 the waiting happened with fewer than 3 in-work jobs running, while placed jobs waited longer for a place on the runner
-itself (place to start p90 688 s against 102 s).
+itself (place to start p90 746 s against 102 s).
 
 **Revert rule, judged on all 76: it fires.**
 1. Time-outs of in-work or merge-check jobs: 0 and 0. Not met.
@@ -170,11 +172,84 @@ itself (place to start p90 688 s against 102 s).
 3. Merge-check queued-to-start p90 876 s, over the 600 s line (n 8): met. Lane land: none in the window.
 4. Merge app-unit runs ending "wait" or stopped: 1 (the 143), not over 2. Not met.
 
-So `"in_work_jobs": 2` is set in ops/runner_slots.json (this commit). The runner takes it at its first poll after the
-commit reaches main; callers as they rebase.
+So `"in_work_jobs": 2` is set in ops/runner_slots.json (commit 1852401bdc, on main at 10:29 AM ET 12-14). The runner
+takes it at its first poll after that; callers as they rebase.
 
-Open: the first full 24 h after the start (12-14 12:00 AM to 12-15 12:00 AM ET) can't be measured before 12-15.
-It is context only; with the revert in, its later hours run at 2.
+### The first full 24 h, for context (T-8360, measured 2026-12-20)
+
+The method asks for the first full 24 h after the start, 12-14 12:00 AM to 12-15 12:00 AM ET. It mixes the two limits:
+the revert (commit 1852401bdc) reached main at 10:29:05 AM ET 12-14 and the runner reads main's ops/runner_slots.json
+at every poll (its next commits on origin/macbook-results are at 10:29:14 AM and 10:30:17 AM), so the day is split at
+10:30 AM. Callers on older bases kept their own cap of 3 for a while after; the runner held them to 2. This is context
+only: it does not re-judge the verdict or the revert, which were fixed on the 76.
+
+Commands, on the main checkout's records (the tool unchanged since 12-12: `git log --since=2026-12-12 --
+tools/test_queue_measure.py` is empty):
+`python3 tools/test_queue_measure.py --root <main checkout> --since <S> --until <U> --cap <C> --json`, with
+(S, U, C) = (2026-12-14T00:00, 2026-12-15T00:00, 3), (2026-12-14T00:00, 2026-12-14T10:30, 3) and
+(2026-12-14T10:30, 2026-12-15T00:00, 2); and for the sums, every `queue_wait` row of ops/metrics/land_xc.jsonl with
+`at` in [S, U), `waited_s` summed over all outcomes and callers and divided by the tool's in_work.requests
+(the reader below, the same rules as above; over the before and the 76 windows it gives 4.40 h / 76 and
+17.56 h / 76 again):
+
+```
+python3 -I - <main checkout>/ops/metrics/land_xc.jsonl <S> <U> <requests> <<'PY'
+import json, sys, datetime as dt
+path, a, b, req = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
+ET = dt.timezone(dt.timedelta(hours=-5))
+A, B = (dt.datetime.fromisoformat(x).replace(tzinfo=ET) for x in (a, b))
+rows = [r for r in (json.loads(l) for l in open(path) if '"queue_wait"' in l)
+        if r.get("event") == "queue_wait" and A <= dt.datetime.fromisoformat(r["at"]) < B]
+tot = sum(r["waited_s"] for r in rows)
+place = sum(r["waited_s"] for r in rows if r.get("outcome") == "place")
+print(len(rows), round(tot / 3600, 2), "h", round(tot / req), "s a request; place rows", round(place / req), "s")
+PY
+```
+
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The first full 24 h, for context (T-8360, measured 2026-12-20), scrolls sideways" style="--tw:1280px" markdown="1">
+
+| measure | 12:00 AM to 10:30 AM (limit 3, 10.5 h) | 10:30 AM to 12:00 AM (limit 2, 13.5 h) | whole 24 h |
+|---|---|---|---|
+| in-work requests | 161 | 156 | 317 |
+| summed wait, queue_wait rows | 38.81 h, 868 s a request (99 rows: 68 place, 31 give-up) | 46.73 h, 1,078 s a request (127 rows: 76 place, 51 give-up) | 85.54 h, 971 s a request (226 rows) |
+| ..."place" rows only | 637 s a request | 688 s a request | 662 s a request |
+| give-ups (exit 75) | 31 | 51 | 82 |
+| hours someone waited (overlaps once) | 8.48 h | 11.44 h | 19.93 h |
+| ...with in-work jobs below the window's limit | 63.8% (of 3) | 29.5% (of 2) | 84.6% (of 3) |
+| runner: jobs on average; share with 3 or more | 3.1; 86.2% | 3.0; 73.0% | 3.1; 78.8% |
+| in-work job run time | median 553 s, p90 1,506 s, n 93, 2 timeouts | median 720 s, p90 1,680 s, n 87, 2 timeouts | median 602 s, p90 1,586 s, n 179, 4 timeouts |
+| merge check: queued to start | median 108 s, p90 316 s, n 18 | median 24 s, p90 649 s, n 62 | median 28 s, p90 649 s, n 80 |
+| lane land: queued to start | median 22 s, p90 25 s, n 2 | median 40 s, p90 1,457 s, n 7 | median 25 s, p90 1,457 s, n 9 |
+| merges' app unit tests | median 1,093 s, n 3 (3 green) | median 1,118 s, n 14 (10 green, 3 stopped, 1 red) | median 1,115 s, n 17 |
+
+</div>
+
+
+What it says: taken at face value, the wait a request was about 24% higher after going back to 2 (1,078 s against
+868 s), with nearly the same mean load (3.0 against 3.1 jobs), which points towards 3, not 2. But the two halves differ
+in more than the limit: merge checks 62 against 18, the time of day, and callers on older bases still at 3 after
+10:30 AM; in-work jobs timed out in both (2 and 2). So the day can't separate the limit's effect from those. It does
+not change the verdict, which is judged on the 76 against the before (no 40% fall at 3; it rose fourfold), and the
+revert stays, because its rule, fixed in advance, fired on the 76. Whether 3 helps at a steady high load is open.
+
+### Rerun on 2026-12-20 (T-8360)
+
+The same commands over the same windows, rerun on 2026-12-20, match the 12-14 table on every figure the verdict and
+the revert rule use (summed waits 4.40 h and 17.56 h; in-work run p90 1,437 s; merge-check queued p90 876 s; 0
+timeouts of in-work or merge-check jobs). Five cells had moved with the tool unchanged; the cause is not traced (late
+rows after 4:30 AM 12-14 could explain the after cells, but not the before's lane land, whose window closed 12-12).
+They are corrected in the table above:
+- after: place to start median 183 s, p90 688 s, now 186 s, 746 s;
+- after: jobs running on average 2.9, now 3.0 (3.01); share with 3 or more 73.8%, now 82.1%;
+- after: share of waiting with the runner under 3 jobs 25.4%, now 16.2% (the field the before's 77.1% comes from,
+  share_fewer_than_slots_less_one_running);
+- before: lane land queued to start median 58 s, p90 90 s, n 4, now median 89 s, p90 100 s, n 5. The "Before" table
+  above keeps its 12-12 figures as recorded.
+- The before's 208 s a request is 15,850 s / 76 = 208.6 s, given as 208 since 12-12.
+The #325 text below carries 3.0 jobs. It was not posted before this correction: no record in log/, and none of
+#325's 2,326 comments on 2026-12-20 (`gh issue view 325 --comments`, read only) holds "3-copy-runs trial" or "832 s".
 
 ### #325 report (for the main session to post)
 
@@ -185,7 +260,7 @@ It is context only; with the revert in, its later hours run at 2.
 > 12:00 PM ET, the first 76 requests then, at a limit of 2). That is four times as much, not the 40% drop we set as
 > the test. It rose under every counting rule we set out, whichever we used.
 >
-> A fair caveat: this was a much busier night. After the weekly usage reset the MacBook ran 2.9 jobs on average,
+> A fair caveat: this was a much busier night. After the weekly usage reset the MacBook ran 3.0 jobs on average,
 > against 0.9 before. So we can't say what 3 would do on a quiet day. On a busy one it didn't help: most of the
 > waiting happened while fewer than 3 copy runs were going.
 >
@@ -193,8 +268,16 @@ It is context only; with the revert in, its later hours run at 2.
 > - copy runs got slower under the load (p90 1,437 s, over the 1,365 s line);
 > - a merge's check waited 876 s to start (the line is 600 s).
 >
-> No copy run or merge check hit its time limit. The setting is back to 2 in ops/runner_slots.json; the MacBook picks it up at its first
-> check after that change reaches main. Method and full table: ops/plans/T-8079-three-copy-runs.md, "After: measured".
+> No copy run or merge check hit its time limit in those 76. The setting went back to 2 in ops/runner_slots.json on
+> Dec 14 at 10:29 AM ET, and the MacBook reads it at every check.
+>
+> For context, the whole of Dec 14 (12:00 AM to 12:00 AM ET): the load stayed near 3 jobs all day, and after the
+> switch back to 2 at 10:30 AM the waits were about 24% higher, 1,078 s a request against 868 s before. Taken at face
+> value that points towards 3. But the afternoon also had more than three times the merge checks (62 against 18), so
+> that day can't separate the limit's effect. The revert stands because its rule fired, not because 2 was shown
+> better; whether 3 helps under steady heavy load is still open.
+>
+> Method and full table: ops/plans/T-8079-three-copy-runs.md, "After: measured".
 {% endraw %}
 
 </div>

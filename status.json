@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T23:34:06.381021+00:00",
+ "at": "2026-12-21T23:37:08.355242+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,6 +12,16 @@
    "last_handoff": 1797870881
   },
   "flow": [
+   {
+    "t": "T-11458",
+    "name": "Keep public canvas writes off below 13 and in Release",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1797896080
+     }
+    ]
+   },
    {
     "t": "T-10582",
     "name": "Make the unit suite read true on a phone",
@@ -61,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 17710,
+   "seconds": 17892,
    "finished": null
   },
   {
@@ -69,7 +79,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 8371,
+   "seconds": 8553,
    "finished": null
   },
   {
@@ -77,15 +87,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 6192,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10435 Pattern function widget",
-   "model": "",
-   "started": "2026-12-21T22:47:20.247Z",
-   "seconds": 2806,
+   "seconds": 6374,
    "finished": null
   },
   {
@@ -93,12 +95,28 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 2046,
+   "seconds": 2228,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10435 widget side",
+   "model": "sonnet",
+   "started": "2026-12-21T23:36:17.169Z",
+   "seconds": 51,
    "finished": null
   }
  ],
- "who": "Idris x5",
+ "who": "Idris x4, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10435 Pattern function widget",
+   "model": "",
+   "started": "2026-12-21T22:47:20.247Z",
+   "seconds": null,
+   "finished": "2026-12-21T23:36:05.011000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-10731 review fixes",
@@ -122,20 +140,12 @@
    "started": "2026-12-21T22:50:27.654Z",
    "seconds": null,
    "finished": "2026-12-21T22:53:27.421000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-10731 unit run, second",
-   "model": "",
-   "started": "2026-12-21T22:10:00.714Z",
-   "seconds": null,
-   "finished": "2026-12-21T22:50:12.632000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 526,
+  "runnable_count": 525,
   "blocked_count": 11
  },
  "meter": {
@@ -184,7 +194,7 @@
   "week_pct": 93.15,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T23:34:00+00:00",
+  "read_at": "2026-12-21T23:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -195,30 +205,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-21T17:27:11-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-11549",
-    "w": "Idris",
-    "k": "test",
-    "t": "Test reading app names from Home Screen screenshots",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T16:28:30-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-11380",
-    "w": "Idris",
-    "k": "test",
-    "t": "Finish the Home Screen guide check on the company iPhone",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T17:30:59-05:00",
     "n": "Evan",
     "src": "plan-a"
    }
@@ -258,7 +244,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T18:34:00-05:00",
+  "at": "2026-12-21T18:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -283,17 +269,17 @@
    "next": []
   },
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-10945 (fix 4 of...",
-   "model": null,
-   "since": null,
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-10435 widget side",
+   "model": "sonnet",
+   "since": "2026-12-21T23:36:17.169Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P0, Investor ask (an Investor, 11:04 AM ET...",
+   "task": "Odalys, P1, from T-10945 (fix 4 of...",
    "model": null,
    "since": null,
    "next": []
@@ -352,18 +338,19 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Let a person's own Python function draw a Pattern",
-    "at": "2026-12-21T22:47:20.247Z",
-    "o": "c",
-    "task": "T-10435"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Pick a layer's data from a searchable menu",
     "at": "2026-12-21T22:59:59.593Z",
     "o": "c",
     "task": "T-10084"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Let a person's own Python function draw a Pattern",
+    "m": "sonnet",
+    "at": "2026-12-21T23:36:17.169Z",
+    "o": "c",
+    "task": "T-10435"
    }
   ],
   "src": "plan",
@@ -436,6 +423,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "In the AI chat, a Done button above the keyboard now puts the keyboard away, so Claude's answer...",
+    "at": "2026-12-21T18:34:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Mac mini load per core stayed within its limit of 5.74 per core for a full day, so the...",
     "at": "2026-12-21T18:31:00-05:00"
@@ -444,22 +436,21 @@
     "w": "Idris+pernille",
     "t": "The gallery and premade picture tests now retry a blank render up to three times and call a...",
     "at": "2026-12-21T17:56:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Code completion on a phone now offers names from the project's own files and the standard...",
-    "at": "2026-12-21T17:34:00-05:00"
    }
   ],
   "count": {
-   "next": 526,
+   "next": 525,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 14,
+   "n": 15,
    "rows": [
+    [
+     "T-11336",
+     "Keep the AI chat answer on..."
+    ],
     [
      "T-11184",
      "Retry blank renders in the..."
@@ -479,10 +470,6 @@
     [
      "T-10101",
      "Let Edit with AI..."
-    ],
-    [
-     "T-11522",
-     "Find why account b took no work"
     ]
    ]
   }
@@ -526,84 +513,84 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T23:33:57Z",
+  "at": "2026-12-21T23:37:08Z",
   "s": {
-   "T-11336": [
-    "mergeq",
-    "1st to merge",
-    1797889137584
-   ],
    "T-8351": [
     "mergeq",
-    "2nd to merge",
-    1797889857584
+    "1st to merge",
+    1797889868355
    ],
    "T-11389": [
     "mergeq",
-    "3rd to merge",
-    1797890217584
+    "2nd to merge",
+    1797890228355
    ],
    "T-9427": [
     "mergeq",
-    "4th to merge",
-    1797892077584
+    "3rd to merge",
+    1797892088355
    ],
    "T-11288": [
     "mergeq",
-    "5th to merge",
-    1797894477584
+    "4th to merge",
+    1797894488355
    ],
-   "T-11458": [
+   "T-11549": [
+    "mergeq",
+    "5th to merge",
+    1797896168355
+   ],
+   "T-11380": [
     "mergeq",
     "6th to merge",
-    1797892917584
+    1797896228355
    ],
    "T-11374": [
     "mergeq",
     "7th to merge",
-    1797893757584
+    1797893768355
    ],
    "T-10683": [
     "mergeq",
     "8th to merge",
-    1797895077584
+    1797895088355
+   ],
+   "T-10079": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-10435": [
     "merged",
     "on main 5:09 PM ET",
     1797890960000,
     "Idris"
-   ],
-   "T-11380": [
-    "merged",
-    "on main 4:32 PM ET",
-    1797888777000,
-    ""
    ]
   },
   "nm": {
-   "T-11336": "Keep the AI chat answer on screen past the keyboard",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-9427": "Number the website chat's lists one, two, three",
    "T-11288": "Show a pressed look on a widget at the touch",
-   "T-11458": "Keep public canvas writes off below 13 and in Release",
+   "T-11549": "Test reading app names from Home Screen screenshots",
+   "T-11380": "Finish the Home Screen guide check on the company iPhone",
    "T-11374": "Finish drawing 3D models in the Pattern layer",
    "T-10683": "Find why jedi completion fails only on the company iPhone",
-   "T-10435": "Let a person's own Python function draw a Pattern",
-   "T-11380": "Finish the Home Screen guide check on the company iPhone"
+   "T-10079": "Open a project to a list of its parts",
+   "T-10435": "Let a person's own Python function draw a Pattern"
   },
   "wk": {
-   "T-11336": "Idris",
    "T-8351": "Operator",
    "T-11389": "Pernille",
    "T-9427": "Odalys",
    "T-11288": "Idris",
-   "T-11458": "Idris",
+   "T-11549": "Idris",
+   "T-11380": "Idris",
    "T-11374": "Idris",
    "T-10683": "Idris",
+   "T-10079": "Idris",
    "T-10435": "Idris",
-   "T-11380": "Idris",
+   "T-11336": "Idris",
    "T-11184": "Idris",
    "T-11348": "Idris",
    "T-9953": "Idris",
@@ -614,12 +601,11 @@
    "T-10640": "Idris",
    "T-8663": "Wrenna",
    "T-10454": "Maren",
-   "T-9361": "Odalys",
-   "T-10481": "Idris"
+   "T-9361": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-21T23:33:57Z",
+  "at": "2026-12-21T23:37:08Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -632,12 +618,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 59,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
-    "held": 14493,
+    "held": 14497,
     "retry": null,
-    "parked": 1219
+    "parked": 1222
    },
    "cur": [],
    "ld": [
@@ -647,12 +633,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T23:33:19Z",
-    "ld": 1.11,
+    "at": "2026-12-21T23:37:08Z",
+    "ld": 0.97,
     "c": 8,
     "sb": 1,
     "dk": [
-     10.2,
+     7.2,
      228.3
     ],
     "ss": [
@@ -664,12 +650,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T23:30:43Z",
-    "ld": 8.67,
+    "at": "2026-12-21T23:36:09Z",
+    "ld": 4.76,
     "c": 12,
     "sb": 0,
     "dk": [
-     350.0,
+     364.6,
      926.4
     ],
     "sn": []
@@ -702,15 +688,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T23:34:06+00:00"
+   "at": "2026-12-21T23:37:08+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T23:33:51+00:00"
+   "at": "2026-12-21T23:37:02+00:00"
   }
  },
  "fw": {
-  "at": 1797895993,
+  "at": 1797896118,
   "s": [
    [
     "main",
@@ -1029,9 +1015,30 @@
       0,
       0,
       0
+     ],
+     [
+      "T-8028",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8031",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7996",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    27,
+    25,
     0
    ],
    [
@@ -1216,7 +1223,7 @@
     1797887679,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1277,7 +1284,7 @@
     1797893216,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1317,15 +1324,6 @@
    ],
    [
     "a",
-    "T-11549/Idris",
-    "building",
-    1797888510,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-11380/Idris",
     "building",
     1797892259,
@@ -1347,8 +1345,8 @@
   ],
   "q": [],
   "t": [
-   "T-11458",
-   1797893741,
+   "",
+   0,
    [],
    null
   ],
@@ -1356,13 +1354,13 @@
   "x": [
    "held",
    "T-7718",
-   10877,
-   43
+   10879,
+   42
   ],
-  "mn": 104
+  "mn": 106
  },
  "ck": {
-  "at": 1797896037,
+  "at": 1797896228,
   "n": 4,
   "j": [
    [
@@ -1370,9 +1368,15 @@
     0,
     null,
     1797894274
+   ],
+   [
+    "T-10081",
+    0,
+    null,
+    1797896038
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1390,26 +1394,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-21T17:27:11-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T16:28:30-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T17:30:59-05:00"
   }
  ],
  "reply": {
@@ -1432,12 +1418,12 @@
  ],
  "agents_now": {
   "main": 5,
-  "lanes": 3,
-  "total": 8,
-  "at": "6:34 PM",
+  "lanes": 1,
+  "total": 6,
+  "at": "6:37 PM",
   "why": "",
-  "at_iso": "2026-12-21T23:34:00+00:00",
+  "at_iso": "2026-12-21T23:37:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:34 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:37 PM ET</p></section>"
  }
 }

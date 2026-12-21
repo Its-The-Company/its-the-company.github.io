@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T21:18:32.605383+00:00",
+ "at": "2026-12-21T21:21:23.821490+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 9576,
+   "seconds": 9747,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[build] T-10731 StoreKit off at start",
    "model": "",
    "started": "2026-12-21T19:42:05.540Z",
-   "seconds": 5787,
+   "seconds": 5958,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 2101,
+   "seconds": 2273,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[test] T-10079 UI rerun",
    "model": "",
    "started": "2026-12-21T20:54:35.231Z",
-   "seconds": 1437,
+   "seconds": 1608,
    "finished": null
   },
   {
@@ -103,7 +103,7 @@
    "task": "[test] T-8908 frames run",
    "model": "",
    "started": "2026-12-21T20:54:45.234Z",
-   "seconds": 1427,
+   "seconds": 1598,
    "finished": null
   },
   {
@@ -111,7 +111,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 237,
+   "seconds": 408,
    "finished": null
   },
   {
@@ -119,7 +119,7 @@
    "task": "[build] T-10101 merge red fix",
    "model": "",
    "started": "2026-12-21T21:15:04.714Z",
-   "seconds": 207,
+   "seconds": 379,
    "finished": null
   }
  ],
@@ -161,25 +161,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 527,
+  "runnable_count": 530,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
    "pct": 12.0,
-   "resets_at": "2026-12-21T23:20:00+00:00",
+   "resets_at": "2026-12-21T18:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T16:16:04.060377-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T16:20:57.617855-05:00",
+   "source": "live",
    "left": 88.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 19.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T16:16:04.060377-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T16:20:57.617855-05:00",
+   "source": "live",
    "left": 81.0,
    "left_words": "of your weekly allowance left"
   },
@@ -190,7 +190,7 @@
    "read_at": "2026-12-21T16:16:04.060377-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T16:16:04.060377-05:00"
+  "read_at": "2026-12-21T16:20:57.617855-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -210,7 +210,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T21:18:00+00:00",
+  "read_at": "2026-12-21T21:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -317,7 +317,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T16:18:00-05:00",
+  "at": "2026-12-21T16:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -528,7 +528,7 @@
    }
   ],
   "count": {
-   "next": 527,
+   "next": 530,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -602,29 +602,29 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T21:18:16Z",
+  "at": "2026-12-21T21:21:23Z",
   "s": {
    "T-11380": [
     "mergeq",
     "1st to merge",
-    1797882616313
+    1797882623821
    ],
    "T-10819": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797887776313
+    1797887783821
    ],
    "T-11348": [
     "mergeq",
     "3rd to merge",
-    1797887296313
+    1797887303821
    ],
    "T-11389": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1797887776313
+    1797887783821
    ],
-   "T-11374": [
+   "T-10081": [
     "testing",
     "Mac Mini \u00b7 test",
     null
@@ -633,11 +633,6 @@
     "testing",
     "MacBook \u00b7 test",
     null
-   ],
-   "T-10081": [
-    "testq",
-    "1st for a Simulator",
-    1797887836313
    ]
   },
   "nm": {
@@ -645,18 +640,16 @@
    "T-10819": "Steady the paywall restore and links UI test",
    "T-11348": "Make jedi completion work on phones",
    "T-11389": "Count a Gallery copy's days in the phone's zone",
-   "T-11374": "Finish drawing 3D models in the Pattern layer",
-   "T-10101": "Let Edit with AI troubleshoot widgets by itself",
-   "T-10081": "Test the widget from the Builder"
+   "T-10081": "Test the widget from the Builder",
+   "T-10101": "Let Edit with AI troubleshoot widgets by itself"
   },
   "wk": {
    "T-11380": "Idris",
    "T-10819": "Idris",
    "T-11348": "Idris",
    "T-11389": "Pernille",
-   "T-11374": "Idris",
-   "T-10101": "Idris",
    "T-10081": "Idris",
+   "T-10101": "Idris",
    "T-10640": "Idris",
    "T-8663": "Wrenna",
    "T-10454": "Maren",
@@ -667,7 +660,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T21:18:16Z",
+  "at": "2026-12-21T21:21:23Z",
   "mq": {
    "n": {
     "checking": 2,
@@ -679,13 +672,13 @@
     "parked": 16
    },
    "m": {
-    "checking": 2,
-    "inline": 49,
+    "checking": 5,
+    "inline": 52,
     "conflicted": null,
     "failed": null,
-    "held": 14358,
+    "held": 14361,
     "retry": null,
-    "parked": 1151
+    "parked": 1154
    },
    "cur": [
     [
@@ -694,7 +687,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     5
     ],
     [
      [
@@ -702,7 +695,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     2
+     5
     ]
    ],
    "ld": [
@@ -712,12 +705,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T21:18:18Z",
-    "ld": 3.53,
+    "at": "2026-12-21T21:21:25Z",
+    "ld": 3.07,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.3,
+     15.7,
      228.3
     ],
     "ss": [
@@ -729,16 +722,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T21:17:12Z",
-    "ld": 9.04,
+    "at": "2026-12-21T21:19:33Z",
+    "ld": 15.64,
     "c": 12,
     "sb": 2,
     "dk": [
-     353.1,
+     352.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -770,15 +763,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T21:18:32+00:00"
+   "at": "2026-12-21T21:21:23+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T21:18:16+00:00"
+   "at": "2026-12-21T21:21:23+00:00"
   }
  },
  "fw": {
-  "at": 1797887871,
+  "at": 1797887997,
   "s": [
    [
     "main",
@@ -1207,7 +1200,7 @@
     1797878738,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1345,7 +1338,7 @@
     1797882110,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1424,13 +1417,13 @@
   "x": [
    "held",
    "T-7718",
-   10742,
+   10744,
    41
   ],
   "mn": 94
  },
  "ck": {
-  "at": 1797887896,
+  "at": 1797888083,
   "n": 4,
   "j": [
    [
@@ -1450,9 +1443,15 @@
     2,
     0,
     1797887832
+   ],
+   [
+    "T-10731",
+    0,
+    null,
+    1797887910
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1541,10 +1540,10 @@
   "main": 7,
   "lanes": 6,
   "total": 13,
-  "at": "4:18 PM",
+  "at": "4:21 PM",
   "why": "",
-  "at_iso": "2026-12-21T21:18:00+00:00",
+  "at_iso": "2026-12-21T21:21:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:18 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:21 PM ET</p></section>"
  }
 }

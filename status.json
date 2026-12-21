@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T21:49:42.660002+00:00",
+ "at": "2026-12-21T21:52:40.923535+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 11446,
+   "seconds": 11624,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 3971,
+   "seconds": 4150,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[test] T-8908 frames run",
    "model": "",
    "started": "2026-12-21T20:54:45.234Z",
-   "seconds": 3297,
+   "seconds": 3475,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 2107,
+   "seconds": 2286,
    "finished": null
   },
   {
@@ -103,20 +103,28 @@
    "task": "[build] T-10101 merge red fix",
    "model": "",
    "started": "2026-12-21T21:15:04.714Z",
-   "seconds": 2077,
+   "seconds": 2256,
    "finished": null
   },
+  {
+   "name": "idris",
+   "task": "[build] T-10079 review fixes",
+   "model": "",
+   "started": "2026-12-21T21:50:54.062Z",
+   "seconds": 106,
+   "finished": null
+  }
+ ],
+ "who": "Idris x5, Maren",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-10079 parts list",
    "model": "",
    "started": "2026-12-21T21:46:30.396Z",
-   "seconds": 192,
-   "finished": null
-  }
- ],
- "who": "Idris x4, Maren, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-21T21:50:30.981000+00:00"
+  },
   {
    "name": "idris",
    "task": "[test] T-10079 UI rerun",
@@ -140,14 +148,6 @@
    "started": "2026-12-21T21:12:06.443Z",
    "seconds": null,
    "finished": "2026-12-21T21:14:19.005000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-10081 UI run",
-   "model": "",
-   "started": "2026-12-21T20:17:39.977Z",
-   "seconds": null,
-   "finished": "2026-12-21T21:11:45.213000+00:00"
   }
  ],
  "queue": {
@@ -159,19 +159,19 @@
  "meter": {
   "five_hour": {
    "pct": 13.0,
-   "resets_at": "2026-12-21T23:20:00+00:00",
+   "resets_at": "2026-12-21T18:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T16:48:45.043975-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T16:51:12.710428-05:00",
+   "source": "live",
    "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 19.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T16:48:45.043975-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T16:51:12.710428-05:00",
+   "source": "live",
    "left": 81.0,
    "left_words": "of your weekly allowance left"
   },
@@ -182,7 +182,7 @@
    "read_at": "2026-12-21T16:48:45.043975-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T16:48:45.043975-05:00"
+  "read_at": "2026-12-21T16:51:12.710428-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -202,7 +202,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T21:49:00+00:00",
+  "read_at": "2026-12-21T21:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -238,18 +238,6 @@
     "at": "2026-12-21T16:39:52-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-8351",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for AIEditChatUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T16:41:49-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -310,7 +298,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T16:49:00-05:00",
+  "at": "2026-12-21T16:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -343,17 +331,17 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-10079 parts list",
-   "model": null,
-   "since": "2026-12-21T21:46:30.396Z",
-   "next": []
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, from T-10945 (fix 4 of...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P0, Investor ask (an Investor, 11:04 AM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -419,10 +407,10 @@
     "task": "T-10101"
    },
    {
-    "w": "Pernille",
-    "k": "review",
+    "w": "Idris",
+    "k": "build",
     "t": "Open a project to a list of its parts",
-    "at": "2026-12-21T21:46:30.396Z",
+    "at": "2026-12-21T21:50:54.062Z",
     "o": "c",
     "task": "T-10079"
    }
@@ -587,53 +575,52 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T21:49:20Z",
+  "at": "2026-12-21T21:52:40Z",
   "s": {
    "T-11389": [
     "mergeq",
     "1st to merge",
-    1797885320554
+    1797885340923
    ],
    "T-11521": [
     "mergeq",
     "2nd to merge",
-    1797888860554
+    1797888880923
    ],
    "T-11522": [
     "mergeq",
     "3rd to merge",
-    1797888980554
+    1797889000923
    ],
    "T-10435": [
     "mergeq",
     "4th to merge",
-    1797888380554
+    1797888400923
    ],
    "T-11336": [
     "mergeq",
     "5th to merge",
-    1797889160554
+    1797889120923
    ],
    "T-9425": [
     "mergeq",
     "6th to merge",
-    1797888260554
+    1797888280923
    ],
    "T-11348": [
     "mergeq",
     "7th to merge",
-    1797887300554
+    1797887260923
    ],
    "T-10819": [
     "mergeq",
     "8th to merge",
-    1797889280554
+    1797889240923
    ],
    "T-8351": [
-    "merged",
-    "on main 11:53 AM ET",
-    1797872035000,
-    "Idris"
+    "mergeq",
+    "9th to merge",
+    1797889900923
    ]
   },
   "nm": {
@@ -668,11 +655,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T21:49:20Z",
+  "at": "2026-12-21T21:52:40Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 8,
+    "inline": 9,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -681,12 +668,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
-    "held": 14389,
+    "held": 14392,
     "retry": null,
-    "parked": 1182
+    "parked": 1185
    },
    "cur": [],
    "ld": [
@@ -696,12 +683,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T21:48:54Z",
-    "ld": 1.88,
+    "at": "2026-12-21T21:52:16Z",
+    "ld": 1.54,
     "c": 8,
     "sb": 1,
     "dk": [
-     17.9,
+     17.3,
      228.3
     ],
     "ss": [
@@ -713,12 +700,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T21:47:50Z",
-    "ld": 1.22,
+    "at": "2026-12-21T21:50:05Z",
+    "ld": 0.83,
     "c": 12,
     "sb": 0,
     "dk": [
-     355.0,
+     367.3,
      926.4
     ],
     "sn": []
@@ -727,39 +714,39 @@
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 22,
    "limit": 20,
-   "in_line": 6,
+   "in_line": 9,
    "parked": 13,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T21:34:07+00:00",
+   "counted": "2026-12-21T21:51:15+00:00",
    "by": {
     "app": {
-     "n": 13,
+     "n": 15,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 10,
+     "n": 11,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 1,
+     "n": 2,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-21T21:49:42+00:00"
+   "at": "2026-12-21T21:52:40+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T21:49:42+00:00"
+   "at": "2026-12-21T21:52:40+00:00"
   }
  },
  "fw": {
-  "at": 1797889740,
+  "at": 1797889866,
   "s": [
    [
     "main",
@@ -1331,7 +1318,7 @@
     "a",
     "T-11458",
     "building",
-    0,
+    1797880259,
     [],
     0,
     0
@@ -1340,7 +1327,7 @@
     "a",
     "T-11549/Idris",
     "building",
-    0,
+    1797888510,
     [],
     0,
     0
@@ -1349,16 +1336,7 @@
     "a",
     "T-9427/Odalys",
     "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-8351/Operator",
-    "building",
-    0,
+    1797889192,
     [],
     0,
     0
@@ -1367,7 +1345,7 @@
     "b",
     "T-11374",
     "building",
-    0,
+    1797886832,
     [],
     0,
     0
@@ -1376,7 +1354,7 @@
     "b",
     "T-10683/Idris",
     "building",
-    0,
+    1797889311,
     [],
     0,
     0
@@ -1409,20 +1387,20 @@
   "x": [
    "held",
    "T-7718",
-   10773,
+   10775,
    44
   ],
   "mn": 96
  },
  "ck": {
-  "at": 1797889760,
+  "at": 1797889960,
   "n": 4,
   "j": [
    [
     "T-10731",
-    0,
-    null,
-    1797887910
+    2,
+    1,
+    1797889806
    ],
    [
     "T-10082",
@@ -1431,7 +1409,7 @@
     1797889561
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1477,15 +1455,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T16:41:49-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-21T16:00:32-05:00"
   },
   {
@@ -1518,12 +1487,12 @@
  ],
  "agents_now": {
   "main": 6,
-  "lanes": 6,
-  "total": 12,
-  "at": "4:49 PM",
+  "lanes": 5,
+  "total": 11,
+  "at": "4:52 PM",
   "why": "",
-  "at_iso": "2026-12-21T21:49:00+00:00",
+  "at_iso": "2026-12-21T21:52:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:49 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:52 PM ET</p></section>"
  }
 }

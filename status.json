@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T04:49:18.914392+00:00",
+ "at": "2026-12-21T04:53:41.254522+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-11089 faster merge host check",
    "model": "opus",
    "started": "2026-12-21T03:54:52.406Z",
-   "seconds": 3266,
+   "seconds": 3528,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[build] T-11119 cherry callers to cache",
    "model": "opus",
    "started": "2026-12-21T04:47:46.213Z",
-   "seconds": 92,
+   "seconds": 355,
    "finished": null,
    "effort": "high"
   }
@@ -134,8 +134,21 @@
   "week_pct": 208.44,
   "usage_pct": 99.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T04:50:00+00:00",
+  "read_at": "2026-12-21T04:55:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-9242",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Find what makes the file-change tracker grow",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-20T23:52:52-05:00",
+    "n": "Evan",
+    "d": 1,
+    "src": "plan-a"
+   },
    {
     "lane": "b3",
     "task": "T-7765",
@@ -184,7 +197,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-20T23:50:00-05:00",
+  "at": "2026-12-20T23:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -435,132 +448,132 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T04:49:18Z",
+  "at": "2026-12-21T04:53:41Z",
   "s": {
    "T-10497": [
     "mergeq",
     "",
-    1797821658914
+    1797821621254
    ],
    "T-10322": [
     "mergeq",
     "",
-    1797795678914
+    1797795701254
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799818914
+    1797799841254
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800298914
+    1797800261254
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802638914
+    1797802661254
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805158914
+    1797805181254
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805758914
+    1797805781254
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808278914
+    1797808301254
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809178914
+    1797809201254
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809238914
+    1797809201254
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810138914
+    1797810101254
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811878914
+    1797811841254
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797813018914
+    1797813041254
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813258914
+    1797813281254
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813918914
+    1797813941254
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814518914
+    1797814481254
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815118914
+    1797815141254
    ],
    "T-10786": [
     "mergeq",
     "",
-    1797818418914
+    1797818441254
    ],
    "T-11036": [
     "mergeq",
     "",
-    1797821478914
+    1797821501254
    ],
    "T-6978": [
     "mergeq",
     "",
-    1797821538914
+    1797821501254
    ],
    "T-7637": [
     "mergeq",
     "",
-    1797822138914
+    1797822161254
    ],
    "T-7638": [
     "mergeq",
     "",
-    1797822498914
+    1797822521254
    ],
    "T-8343": [
     "mergeq",
     "",
-    1797828018914
+    1797827981254
    ],
    "T-8373": [
     "mergeq",
     "",
-    1797826158914
+    1797826121254
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797826218914
+    1797826181254
    ]
   },
   "nm": {
@@ -624,7 +637,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T04:49:18Z",
+  "at": "2026-12-21T04:53:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -637,12 +650,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 239,
+    "inline": 243,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 181
+    "parked": 186
    },
    "cur": [],
    "ld": [
@@ -652,12 +665,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T04:49:20Z",
-    "ld": 2.69,
+    "at": "2026-12-21T04:53:13Z",
+    "ld": 2.01,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.0,
+     29.9,
      228.3
     ],
     "ss": [
@@ -705,15 +718,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T04:49:18+00:00"
+   "at": "2026-12-21T04:53:41+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T04:49:18+00:00"
+   "at": "2026-12-21T04:53:41+00:00"
   }
  },
  "fw": {
-  "at": 1797828523,
+  "at": 1797828771,
   "s": [
    [
     "main",
@@ -1373,13 +1386,13 @@
   "x": [
    "held",
    "T-7718",
-   9753,
+   9757,
    36
   ],
   "mn": 78
  },
  "ck": {
-  "at": 1797828558,
+  "at": 1797828821,
   "n": 4,
   "j": [
    [
@@ -1405,7 +1418,16 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-20T23:13:48-05:00"
+   "at": "2026-12-20T23:52:17-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-20T23:52:52-05:00"
   },
   {
    "w": "Operator",
@@ -1418,8 +1440,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-21T04:11:38Z",
-  "seconds": 128.0
+  "sent": "2026-12-21T04:51:48Z",
+  "seconds": 27.0
  },
  "inbox": [],
  "trimmed": [
@@ -1437,12 +1459,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 1,
-  "total": 3,
-  "at": "11:50 PM",
+  "lanes": 2,
+  "total": 4,
+  "at": "11:55 PM",
   "why": "",
-  "at_iso": "2026-12-21T04:50:00+00:00",
+  "at_iso": "2026-12-21T04:55:00+00:00",
   "started": "7:55 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 11:50 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:55 PM ET</p></section>"
  }
 }

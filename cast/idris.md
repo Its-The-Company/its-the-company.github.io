@@ -54,7 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
 - T-8042 setWidget paging patch, untested: see archive.md.
-- T-8519 12-20 paused (app pause): all 6 items made, patch in scratch T-8519-idris, handoff ops/plans/T-8519-handoff.md (b329421ee3). Owed: whole target, commit, UI job light+dark.
+- A phone build-for-testing under load runs past 20 min: start it run_in_background with a long timeout, then wait in the foreground.
 {% endraw %}
 
 

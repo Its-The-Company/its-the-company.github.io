@@ -5,7 +5,7 @@ section: "documents"
 description: "The board holds 442 open app lines and 161 of them are P0, so neither the list nor the priority says what the company is building or what comes next. Group every line into a few themes, rank the themes, let that order\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/themes.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 59 · Sat Dec 19</span><span><code>ops/plans/themes.md</code></span></div><h1>The work in themes (Jeremy's plan, 12-19)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/themes.md</code></span></div><h1>The work in themes (Jeremy's plan, 12-19)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -184,6 +184,39 @@ Main's own sessions are paused until the weekly reset (Sun 12-20 2:00 AM ET); th
 4. **T-10455 Check after a week whether themes helped** ([measure], Odalys, P2, a week after T-10451 lands). Compare the week before and after
    step 1: lines in hand per theme, features finished, app merges a day, partial copies on the SSD. Report on #503 with
    a keep, change or switch-off recommendation.
+
+## Step 2 done
+
+Ines, Sun 12-20, 3:23 PM ET (T-10453), read against main's live board at 3:14 PM. In this <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> every change is
+queued in `ops/lane-outbox/` and reaches the board when the branch lands; a line claimed or changed by then is
+refused there and goes to `ops/lane-outbox/failed/` for a person. Each move puts the line just before the open line
+that already follows it, so the order of open lines does not change and no line is reworded.
+
+- **P0 to P1: 50 app lines.** 49 in the themes from Builder screen to Release, plus T-10616 (the size-<span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">ladder</span> run on
+  the company iPhone, an Investor ask with no theme yet): judged by hand, since it is neither Builder abilities nor
+  broken.
+- **Kept at P0: 52.** 43 Builder abilities lines (T-10074 and T-10580 among them are also [fix] lines). 8 broken
+  lines, each a [fix] at P0: T-7406, T-8943, T-9065, T-10073 (Phone widgets), T-7003, T-10077 (Premades), T-9181 (AI),
+  T-10075 (Projects). No line counted as broken because its own tests went red: main's record of work in hand held 52
+  entries and none was fix work. T-10688 (count WidgetKitCheckTests' whole time each night) was judged by hand. It is
+  in Tests but is not a failed-job line, so it stays at P0: it is the fix for the time limit that most of the failed
+  jobs share.
+- **Failed-job lines: 6 ticked, 45 set to P2.** 52 were open when the pass started. The other 8 of the 60 had closed
+  before it: T-10306 (12-19), T-5854 (12-19), T-6271, T-7428, T-7854, T-7866, and T-8043 and T-8058 (re-runs that
+  passed). T-8062 was closed by Idris at 3:22 PM during the pass, so its move was taken back out.
+  - The check was `python3 tools/failed_job_recheck.py plan` plus a read of each failing test's newest later run
+    (`origin/macbook-results`). The tool's own rule covered none of the 52, because it asks for a whole job that passed
+    with nothing skipped anywhere. Judged by hand, 6 were green: the test that failed ran in the newest job that covers
+    it, the job was complete, on main, with the same options, and that test was neither failing nor skipped. These
+    were T-8175, T-8327 and T-8482 (that job passed), and T-8179, T-8330 and T-8355 (that job failed, but only in
+    other classes). Each tick's Evidence is that run's result.json.
+  - The other 45 are red on their newest run, were stopped at the time limit, or were never run again. T-8167's
+    re-run (J-20261220-1413-xc-test) was still queued. At P2 they stay on T-10490's road, which reads no priority:
+    a re-run that passes ticks its line.
+- **One known risk at landing.** A move whose target, or the line it is placed before, closes before the branch
+  lands (the re-run road ticks failed-job lines by itself) is refused on replay and listed in `failed/`. Three P2
+  moves (T-8173, T-8352, T-8481) are placed before the next line that stays open, past a line ticked above. Among
+  open lines their order is the same.
 
 ## Risks
 

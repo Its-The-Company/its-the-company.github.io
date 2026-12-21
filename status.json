@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T12:31:24.626062+00:00",
+ "at": "2026-12-21T12:34:29.025315+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10101 Edit with AI batch",
    "model": "",
    "started": "2026-12-21T12:04:14.747Z",
-   "seconds": 1629,
+   "seconds": 1814,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[ops] T-11287 red app merges",
    "model": "",
    "started": "2026-12-21T12:04:56.467Z",
-   "seconds": 1588,
+   "seconds": 1772,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[tools] T-10773 stop sessions from Chat",
    "model": "",
    "started": "2026-12-21T12:05:56.608Z",
-   "seconds": 1528,
+   "seconds": 1712,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-10817 steady two UI tests",
    "model": "",
    "started": "2026-12-21T12:08:28.518Z",
-   "seconds": 1376,
+   "seconds": 1560,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[build] T-9892 settle onto main",
    "model": "",
    "started": "2026-12-21T12:10:11.997Z",
-   "seconds": 1272,
+   "seconds": 1457,
    "finished": null
   },
   {
@@ -62,7 +62,7 @@
    "task": "[build] T-9891 Layers badge Lows",
    "model": "",
    "started": "2026-12-21T12:14:27.697Z",
-   "seconds": 1016,
+   "seconds": 1201,
    "finished": null
   }
  ],
@@ -129,7 +129,7 @@
   "week_pct": 73.97,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T12:31:00+00:00",
+  "read_at": "2026-12-21T12:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -221,7 +221,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -230,14 +230,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T07:30:00-05:00",
+   "at": "2026-12-21T07:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T07:31:00-05:00",
+  "at": "2026-12-21T07:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -494,12 +494,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T12:31:00Z",
+  "at": "2026-12-21T12:34:29Z",
   "s": {
    "T-8165": [
     "mergeq",
     "1st to merge",
-    1797855720866
+    1797855689025
    ],
    "T-11029": [
     "mergetest",
@@ -507,10 +507,9 @@
     null
    ],
    "T-10618": [
-    "merged",
-    "on main 4:00 AM ET",
-    1797843614000,
-    "Idris"
+    "testq",
+    "1st for a Simulator",
+    1797856349025
    ],
    "T-10773": [
     "merged",
@@ -534,7 +533,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T12:31:00Z",
+  "at": "2026-12-21T12:34:29Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -547,12 +546,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 13,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 643
+    "parked": 647
    },
    "cur": [],
    "ld": [
@@ -562,12 +561,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T12:31:01Z",
-    "ld": 2.17,
+    "at": "2026-12-21T12:34:33Z",
+    "ld": 2.16,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.5,
+     25.4,
      228.3
     ],
     "ss": [
@@ -621,15 +620,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T12:31:24+00:00"
+   "at": "2026-12-21T12:34:29+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T12:31:11+00:00"
+   "at": "2026-12-21T12:34:29+00:00"
   }
  },
  "fw": {
-  "at": 1797856186,
+  "at": 1797856434,
   "s": [
    [
     "main",
@@ -1186,6 +1185,15 @@
    ],
    [
     "a",
+    "T-10618/Idris",
+    "building",
+    1797856191,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-8351/Operator",
     "building",
     1797856042,
@@ -1223,7 +1231,7 @@
   ],
   "mh": [
    1,
-   1797855255,
+   1797856274,
    0
   ],
   "pr": 1,
@@ -1254,16 +1262,6 @@
   ],
   "m": [
    [
-    "T-10553",
-    1797852067,
-    0
-   ],
-   [
-    "T-8776",
-    1797855713,
-    0
-   ],
-   [
     "T-8943",
     1797855751,
     0
@@ -1277,13 +1275,13 @@
   "x": [
    "held",
    "T-7718",
-   10214,
+   10218,
    37
   ],
   "mn": 61
  },
  "ck": {
-  "at": 1797856260,
+  "at": 1797856469,
   "n": 4,
   "j": [
    [
@@ -1397,10 +1395,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "7:31 AM",
+  "at": "7:34 AM",
   "why": "",
-  "at_iso": "2026-12-21T12:31:00+00:00",
+  "at_iso": "2026-12-21T12:34:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:34 AM ET</p></section>"
  }
 }

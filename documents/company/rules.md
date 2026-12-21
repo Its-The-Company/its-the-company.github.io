@@ -1059,6 +1059,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-21 6:45 AM ET** ((private)): Every account runs unpaused: the app pause stays off and Evan's and Jeremy's accounts run 3 sessions each (already in force since 5:57 AM ET 12-21, b76e577b61).
 - **2026-12-21 8:54 AM ET** ((private)): Answering card #581: the company may write the Mission proposal's diff block (the charter's one Mission line, before and after) by hand, as #309's was, after a deny rule refused copying CLAUDE.md into a scratch folder on 12-20. The proposal then goes through the applier (charter 59).
 - **2026-12-21 11:35 AM ET** ((private)): A classifier or guard refusal stops only the refused action, never the task: the task goes on by the allowed tools (the Edit and Write tools, not a reworded script), and no task is held unless it names an open issue whose answer can unblock it; T-11184, T-8908 and T-10011 are released now (T-11395). A security guard's refusal is still never routed around, and sections 6, 7 and 11 and Commandment 2's limits stand.
+- **2026-12-21 1:54 PM ET** ((private)): Jeremy's eleven Builder requests of 12-16 come first: the ten still open are P0 (T-10080 and T-10082 to T-10088 raised from P1 at 1:58 PM ET 12-21), aimed at a new build today; progress on them is reported in each half-hourly update.
 {% endraw %}
 
 </div>

@@ -39,7 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
-- 12-16 T-9989/T-10008 combined Build 22 copy (T-9989-maren/wt): picked Ines T-9988, Pernille T-9990/T-10010; held set left at dice/dot/patterns/progress/quote; new UI test shows EVERY held design's Setup fails after Get (decision open). Lessons: a guessed cause must be tested on a control (Quote/Dot) before it decides anything; unit runs are narrowed by land_xc, name explicit -only-testing classes; an Edit refused as "unread" leaves conflict markers: grep markers before every `cherry-pick --continue`.
 - 12-20 T-10458 partial 2c105045e3 (copy). Lessons: call xc_run.sh by the copy's absolute path (cwd resets to main); qlmanage crops need a square window.
 - 12-20 T-10759 theme view mockups d3bea05350 (copy; pywidget/docs/design/site/theme-view.md, B recommended, A/B need approve for 13 colours). Lesson: "in hand" is mostly held/reserved; give every option, the pick too, an "against it".
 - 12-16 T-10014 review: FINDINGS 4 Low. Lesson: check the card's premise against the base code.

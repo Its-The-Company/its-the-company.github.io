@@ -5,12 +5,25 @@ section: "documents"
 description: "No step was committed this session. The worktree is left clean; T-7462&#x27;s work is in scratch /Volumes/SANDISK SSD/company-scratch/T-4477-idris, patch t7462-worktree-at-054219fe26.patch (the final state, saved 12-10\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-4477-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 52 · Sat Dec 12</span><span><code>ops/plans/T-4477-handoff.md</code></span></div><h1>T-4477 handoff (personal/b2, then personal/b3)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 61 · Mon Dec 21</span><span><code>ops/plans/T-4477-handoff.md</code></span></div><h1>T-4477 handoff (personal/b2, then personal/b3)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+## Session of 2026-12-21 7:00 AM to 08:5x ET (personal/b2, from main 6538e8ae72): T-8029 partial, unseen
+
+- **T-8029**: one partial commit (no Plain/Evidence/ws): `BuilderValueZoneSeenUITests.swift` and builder-canvas.md's
+  "A time in another place's zone" section, taken from archive e1567297c8 (the UI test unchanged; the docs' Seen line
+  now says 12-21 had no run). builder-gaps/t8029 (5cf5e91a59, eaa5279731) is already on main (value.py, tests).
+- Green: whole PyWidgetTests 5448/0 (5 skipped) at 6538e8ae (J-20261221-0701-land-chk-a5ab71-3-19d422) and at
+  88a22a7b = HEAD + the UI test file (J-20261221-0736-land-chk-a5ab71-2-55d949).
+- **Owed**: the zone UI run (`-only-testing:PyWidgetUITests/BuilderValueZoneSeenUITests`, action `test`, with
+  `-resultBundlePath` in scratch so the `t8029-*` pictures come back; it goes to the Mac mini queue only), then
+  `tools/xcresult_shots.py --match t8029-`, read 2 to 4 (Tokyo's time, the minute moving), the host suites
+  (host_keep waited 80 min for a slot, stopped unrun), then the finishing commit with Plain/Evidence/ws.
+  12-21 tries: Mac mini queue place 4 for 15 min (stopped); MacBook runner no place in 1200 s (exit 75).
+
 ## Session of 2026-12-12 5:43 PM to 19:4x ET (personal/b3, from main 08e4e23bc7): T-7803 partial, T-7804 not started
 
 - **T-7803** (the iPad's two columns, frame 13): one partial commit (no Plain/Evidence/ws), "T-7803 Idris: the Builder in two columns ...". Built:

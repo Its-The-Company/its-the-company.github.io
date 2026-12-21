@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T16:36:11.218276+00:00",
+ "at": "2026-12-21T16:39:16.199235+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10079 settle onto main",
    "model": "",
    "started": "2026-12-21T15:49:57.202Z",
-   "seconds": 2774,
+   "seconds": 2958,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 1064,
+   "seconds": 1249,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[test] T-10081 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:42.823Z",
-   "seconds": 1048,
+   "seconds": 1233,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[test] T-10082 T-10083 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:53.276Z",
-   "seconds": 1037,
+   "seconds": 1222,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[build] T-10101 fix never-sent note",
    "model": "",
    "started": "2026-12-21T16:33:18.248Z",
-   "seconds": 172,
+   "seconds": 357,
    "finished": null
   }
  ],
@@ -96,7 +96,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 502,
+  "runnable_count": 503,
   "blocked_count": 11
  },
  "meter": {
@@ -145,7 +145,7 @@
   "week_pct": 107.6,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T16:36:00+00:00",
+  "read_at": "2026-12-21T16:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,7 +254,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T11:36:00-05:00",
+  "at": "2026-12-21T11:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -449,7 +449,7 @@
    }
   ],
   "count": {
-   "next": 502,
+   "next": 503,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -523,27 +523,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T16:35:47Z",
+  "at": "2026-12-21T16:38:57Z",
   "s": {
    "T-11349": [
     "mergeq",
     "1st to merge",
-    1797870047210
+    1797870057884
    ],
    "T-10582": [
     "mergeq",
     "2nd to merge",
-    1797868367210
+    1797868377884
    ],
    "T-10640": [
     "mergeq",
     "3rd to merge",
-    1797869207210
+    1797869157884
    ],
    "T-8351": [
     "mergeq",
     "4th to merge",
-    1797868907210
+    1797868917884
    ]
   },
   "nm": {
@@ -570,7 +570,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T16:35:47Z",
+  "at": "2026-12-21T16:38:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -583,12 +583,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
-    "held": 14075,
+    "held": 14078,
     "retry": null,
-    "parked": 868
+    "parked": 872
    },
    "cur": [],
    "ld": [
@@ -598,12 +598,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T16:35:15Z",
-    "ld": 1.48,
+    "at": "2026-12-21T16:38:40Z",
+    "ld": 1.62,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.4,
+     16.9,
      228.3
     ],
     "ss": [
@@ -615,16 +615,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T16:32:31Z",
-    "ld": 21.78,
+    "at": "2026-12-21T16:36:02Z",
+    "ld": 15.52,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     358.3,
+     353.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner"
     ]
    }
   }
@@ -655,15 +656,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T16:36:11+00:00"
+   "at": "2026-12-21T16:39:16+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T16:36:11+00:00"
+   "at": "2026-12-21T16:38:57+00:00"
   }
  },
  "fw": {
-  "at": 1797870893,
+  "at": 1797871142,
   "s": [
    [
     "main",
@@ -796,16 +797,8 @@
     "T-4185",
     "held",
     1797709987,
-    [
-     [
-      "T-9960",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    0,
+    [],
+    1,
     0
    ],
    [
@@ -957,7 +950,7 @@
     "held",
     1797795722,
     [],
-    25,
+    26,
     0
    ],
    [
@@ -1099,23 +1092,8 @@
     "T-4191",
     "held",
     1797863864,
-    [
-     [
-      "T-0479",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-0894",
-      0,
-      0,
-      0,
-      0
-     ]
-    ],
-    0,
+    [],
+    2,
     0
    ],
    [
@@ -1209,8 +1187,8 @@
    [
     "main",
     "T-11381",
-    "building",
-    1797870451,
+    "held",
+    1797870931,
     [],
     0,
     0
@@ -1228,7 +1206,7 @@
     "a",
     "T-11347/Idris",
     "building",
-    0,
+    1797868652,
     [],
     0,
     0
@@ -1237,7 +1215,7 @@
     "a",
     "T-10414",
     "building",
-    0,
+    1797866320,
     [],
     0,
     0
@@ -1246,7 +1224,7 @@
     "a",
     "T-11336/Idris",
     "building",
-    0,
+    1797870473,
     [],
     0,
     0
@@ -1255,7 +1233,7 @@
     "b",
     "T-11348/Idris",
     "building",
-    0,
+    1797868311,
     [],
     0,
     1
@@ -1264,7 +1242,7 @@
     "b",
     "T-10481/Idris",
     "building",
-    0,
+    1797864495,
     [],
     0,
     0
@@ -1273,7 +1251,7 @@
     "b",
     "T-10544/Idris",
     "building",
-    0,
+    1797868543,
     [],
     0,
     0
@@ -1281,7 +1259,7 @@
   ],
   "mh": [
    1,
-   1797870847,
+   1797870931,
    0
   ],
   "pr": 1,
@@ -1306,13 +1284,13 @@
   "x": [
    "held",
    "T-7718",
-   10459,
-   43
+   10463,
+   44
   ],
   "mn": 75
  },
  "ck": {
-  "at": 1797870947,
+  "at": 1797871137,
   "n": 4,
   "j": [
    [
@@ -1329,18 +1307,18 @@
    ],
    [
     "T-8351",
-    0,
-    null,
-    1797870948
+    2,
+    2,
+    1797870962
    ],
    [
     "T-8351",
-    0,
-    null,
-    1797870951
+    2,
+    3,
+    1797870962
    ]
   ],
-  "wn": 3
+  "wn": 1
  },
  "operators": [
   {
@@ -1359,7 +1337,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T10:57:32-05:00"
+   "at": "2026-12-21T11:38:53-05:00"
   },
   {
    "w": "Operator",
@@ -1408,28 +1386,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-21T16:04:30Z",
-  "seconds": 74.0
+  "sent": "2026-12-21T16:35:54Z",
+  "seconds": 178.0
  },
- "inbox": [
-  {
-   "id": "c7919268648",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "why are these tasks held after their..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1441,10 +1407,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "11:36 AM",
+  "at": "11:39 AM",
   "why": "",
-  "at_iso": "2026-12-21T16:36:00+00:00",
+  "at_iso": "2026-12-21T16:39:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:36 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:39 AM ET</p></section>"
  }
 }

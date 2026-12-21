@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T12:00:49.506651+00:00",
+ "at": "2026-12-21T12:06:25.837814+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,13 +16,38 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[build] T-10101 Edit with AI batch",
+   "model": "",
+   "started": "2026-12-21T12:04:14.747Z",
+   "seconds": 131,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-11287 red app merges",
+   "model": "",
+   "started": "2026-12-21T12:04:56.467Z",
+   "seconds": 89,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-10773 stop sessions from Chat",
+   "model": "",
+   "started": "2026-12-21T12:05:56.608Z",
+   "seconds": 29,
+   "finished": null
+  }
+ ],
+ "who": "Idris, Odalys x2",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 495,
+  "runnable_count": 496,
   "blocked_count": 11
  },
  "meter": {
@@ -30,7 +55,7 @@
    "pct": 9.0,
    "resets_at": "2026-12-21T08:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T07:00:32.507676-05:00",
+   "read_at": "2026-12-21T07:05:14.840767-05:00",
    "source": "live",
    "left": 91.0,
    "left_words": "of your 5-hour allowance left"
@@ -39,7 +64,7 @@
    "pct": 11.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T07:00:32.507676-05:00",
+   "read_at": "2026-12-21T07:05:14.840767-05:00",
    "source": "live",
    "left": 89.0,
    "left_words": "of your weekly allowance left"
@@ -51,7 +76,7 @@
    "read_at": "2026-12-21T06:51:46.487328-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T07:00:32.507676-05:00"
+  "read_at": "2026-12-21T07:05:14.840767-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -71,7 +96,7 @@
   "week_pct": 88.04,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T12:00:00+00:00",
+  "read_at": "2026-12-21T12:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -94,6 +119,7 @@
     "e": "high",
     "at": "2026-12-21T06:00:46-05:00",
     "n": "Evan",
+    "d": 1,
     "src": "plan-a"
    },
    {
@@ -163,7 +189,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -172,14 +198,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T06:56:00-05:00",
+   "at": "2026-12-21T07:05:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T07:00:00-05:00",
+  "at": "2026-12-21T07:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -196,19 +222,19 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-10945 (fix 4 of...",
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-10101 Edit with AI batch",
    "model": null,
-   "since": null,
+   "since": "2026-12-21T12:04:14.747Z",
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-8090 (Investor an Investor c7587438843,...",
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] T-11287 red app merges",
    "model": null,
-   "since": null,
+   "since": "2026-12-21T12:04:56.467Z",
    "next": []
   },
   {
@@ -245,7 +271,32 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let Edit with AI troubleshoot widgets by itself",
+    "at": "2026-12-21T12:04:14.747Z",
+    "o": "c",
+    "task": "T-10101"
+   },
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Clear the two red app merges from Monday morning",
+    "at": "2026-12-21T12:04:56.467Z",
+    "o": "c",
+    "task": "T-11287"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Stop and start sessions from Chat",
+    "at": "2026-12-21T12:05:56.608Z",
+    "o": "c",
+    "task": "T-10773"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -333,7 +384,7 @@
    }
   ],
   "count": {
-   "next": 495,
+   "next": 496,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -382,23 +433,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T12:00:38Z",
+  "at": "2026-12-21T12:06:06Z",
   "s": {
    "T-8776": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797854258343
+    1797854226173
+   ],
+   "T-10773": [
+    "merged",
+    "on main 9:47 PM ET",
+    1797821263000,
+    "Odalys"
    ]
   },
   "nm": {
-   "T-8776": "Search and filter the Gallery"
+   "T-8776": "Search and filter the Gallery",
+   "T-10773": "Stop and start sessions from Chat"
   },
   "wk": {
-   "T-8776": "Idris"
+   "T-8776": "Idris",
+   "T-10773": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-21T12:00:38Z",
+  "at": "2026-12-21T12:06:06Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -410,13 +469,13 @@
     "parked": 19
    },
    "m": {
-    "checking": 3,
+    "checking": 9,
     "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 613
+    "parked": 618
    },
    "cur": [
     [
@@ -425,7 +484,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     3
+     9
     ]
    ],
    "ld": [
@@ -435,12 +494,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T12:00:12Z",
-    "ld": 1.89,
+    "at": "2026-12-21T12:05:34Z",
+    "ld": 1.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.4,
+     22.6,
      228.3
     ],
     "ss": [
@@ -493,15 +552,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T12:00:49+00:00"
+   "at": "2026-12-21T12:06:25+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T12:00:38+00:00"
+   "at": "2026-12-21T12:06:18+00:00"
   }
  },
  "fw": {
-  "at": 1797854418,
+  "at": 1797854662,
   "s": [
    [
     "main",
@@ -886,7 +945,7 @@
      ]
     ],
     15,
-    0
+    1
    ],
    [
     "main",
@@ -972,8 +1031,8 @@
    [
     "main",
     "T-10101",
-    "held",
-    1797853988,
+    "building",
+    1797854639,
     [],
     0,
     1
@@ -1030,7 +1089,7 @@
     1797854390,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1044,7 +1103,7 @@
   ],
   "mh": [
    1,
-   1797853988,
+   1797854639,
    0
   ],
   "pr": 1,
@@ -1150,13 +1209,13 @@
   "x": [
    "held",
    "T-7718",
-   10184,
-   36
+   10188,
+   35
   ],
   "mn": 58
  },
  "ck": {
-  "at": 1797854438,
+  "at": 1797854766,
   "n": 4,
   "j": [
    [
@@ -1167,12 +1226,18 @@
    ],
    [
     "T-10128",
-    2,
     0,
-    1797854374
+    null,
+    1797854248
+   ],
+   [
+    "T-4477",
+    0,
+    null,
+    1797854479
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1255,13 +1320,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 3,
   "lanes": 6,
-  "total": 6,
-  "at": "7:00 AM",
+  "total": 9,
+  "at": "7:06 AM",
   "why": "",
-  "at_iso": "2026-12-21T12:00:00+00:00",
+  "at_iso": "2026-12-21T12:06:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:06 AM ET</p></section>"
  }
 }

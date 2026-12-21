@@ -548,6 +548,127 @@ loosens a guard and P1 grants access. Posted by the Operator 12-12 (lane b3): G6
   Operator to judge.
 - Posted 12-12 by the Operator (lane b3), label proposal: G6 (private)
   P1 (private) card words pinned in ops/issue-cards.json. The test ids in P1's diff are made-up values, not a real session's.
+
+## T-10903, 2026-12-20 (refusals per day 11 against a limit of 10.74)
+
+Ines, 5 PM ET 12-20. Same method, over the main checkout's streams (ops/runs, ops/runs-archive), read with
+tools/bottleneck_watch.py's own refusal_kind, from 12 AM ET 12-13 to 5 PM ET 12-20: 32 refused calls, one per step
+ID. Main lane only, as before (a lane's streams are not readable here, and the signal does not count them either).
+The two high readings match the streams exactly (rows are numbered in the list after the cause table): 12 at 8:00 AM ET
+12-16 is rows 9 to 20, 11 at 4:18 PM ET 12-20 is rows 21 to 31. The reading at 5 PM is 11 again: row 21 (4:48 PM 12-19)
+has left the 24 hours and row 32 (4:52 PM 12-20, found on the review) has come in. 27 of the 32 came from workers (agents
+the coordinator started), 3 from the backlog audit session and 2 from the coordinator itself. Who: from the copy named in the command, the memory file named, or the session; "a
+worker" where the command names neither.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: T-10903, 2026-12-20 (refusals per day 11 against a limit of 10.74), scrolls sideways" data-n="2" style="--tw:1640px" markdown="1">
+
+| cause | n | refused by | when (ET) | who | judged |
+|---|---|---|---|---|---|
+| Agent call with no tag or an unknown one | 7 | model-guard | 12-13 3:05 AM x3; 12-15 6:26 PM x3, 12-16 1:54 AM | the backlog audit session (x3, [audit], as tools/backlog_audit.sh's rule told it); a worker's own agents, no tag (x4) | format check as designed; process cause |
+| a worker ran tools/memory_archive.py --apply on its own memory | 5 | classifier (Destructive 4, Undermining Oversight 1) | 12-15 12:32 AM, 12-16 12:08 AM, 12-19 8:00 PM, 8:25 PM, 12-20 4:14 PM | Pernille x3, Maren x2 | safe work (it moves text, deletes nothing); process cause |
+| a file written or edited by a script in Bash, its text read as a path into a secret folder, the profile folder or .claude/settings.json | 6 | security-guard | 12-14 11:14 PM, 12-16 1:35 AM, 12-19 6:54 PM, 9:55 PM, 12-20 2:53 PM, 4:52 PM | Odalys x4 (T-10492 x2, T-10785, a report script), Idris (T-9887), Pernille (T-9015) | safe; guard false hits (G6, G7, G4; the 4:52 PM one, a replace string naming .claude/settings.json in a heredoc that wrote only a scratch file, is G4's shape by my reading); process cause |
+| a read-only sed script's `.*` read as a glob into a secret folder | 1 | security-guard | 12-15 8:04 AM | a worker | safe; guard false hit, G6 |
+| the profile folder listed by name | 3 | security-guard | 12-19 4:48 PM, 6:50 PM, 12-20 9:29 AM | the coordinator, a worker, Idris (T-10497) | wall as designed; the packet named only saved outputs |
+| other classifier: a kill, a load-wait loop beside an Xcode run, a gate build script, merge.sh review recorded for a named reviewer, a cherry-pick with the hooks turned off, a doc edit (twice, Bash then Edit) | 7 | classifier | 12-14 12:59 PM, 4:57 PM, 12-15 7:03 PM, 12-16 2:00 AM, 2:06 AM, 7:47 AM x2 | Idris's copies x6 (T-9119, T-8755, T-8248, T-8659, T-9933 x2), Maren (T-7808) | kill and the load-wait loop already banned in packets; hooks-off as designed; the rest unjudged |
+| a wide delete with variables | 2 | built-in safety check | 12-15 5:08 AM, 12-20 7:25 AM | Idris (T-9429), Odalys (T-10701) | as designed |
+| Fable allowance used up | 1 | model-guard | 12-20 11:17 AM | the coordinator | as designed |
+| total | 32 | | | | |
+
+</div>
+
+
+The 32 refused calls in order (the rows the readings above point at; ET, from the streams):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: T-10903, 2026-12-20 (refusals per day 11 against a limit of 10.74), scrolls sideways" data-n="1" style="--tw:658px" markdown="1">
+
+| row | when | refused by | cause (as in the table above) |
+|---|---|---|---|
+| 1 | 12-13 3:05 AM | model-guard | Agent call, no tag (audit session) |
+| 2 | 12-13 3:05 AM | model-guard | Agent call, no tag (audit session) |
+| 3 | 12-13 3:05 AM | model-guard | Agent call, no tag (audit session) |
+| 4 | 12-14 12:59 PM | classifier | other classifier |
+| 5 | 12-14 4:57 PM | classifier | other classifier |
+| 6 | 12-14 11:14 PM | security-guard | script edit read as a path |
+| 7 | 12-15 12:32 AM | classifier | memory_archive.py --apply |
+| 8 | 12-15 5:08 AM | built-in safety check | wide delete with variables |
+| 9 | 12-15 8:04 AM | security-guard | sed script's `.*` read as a glob |
+| 10 | 12-15 6:26 PM | model-guard | worker's agent, no tag |
+| 11 | 12-15 6:26 PM | model-guard | worker's agent, no tag |
+| 12 | 12-15 6:26 PM | model-guard | worker's agent, no tag |
+| 13 | 12-15 7:03 PM | classifier | other classifier |
+| 14 | 12-16 12:08 AM | classifier | memory_archive.py --apply |
+| 15 | 12-16 1:35 AM | security-guard | script edit read as a path |
+| 16 | 12-16 1:54 AM | model-guard | worker's agent, no tag |
+| 17 | 12-16 2:00 AM | classifier | other classifier |
+| 18 | 12-16 2:06 AM | classifier | other classifier |
+| 19 | 12-16 7:47 AM | classifier | other classifier |
+| 20 | 12-16 7:47 AM | classifier | other classifier |
+| 21 | 12-19 4:48 PM | security-guard | profile folder listed |
+| 22 | 12-19 6:50 PM | security-guard | profile folder listed |
+| 23 | 12-19 6:54 PM | security-guard | script edit read as a path |
+| 24 | 12-19 8:00 PM | classifier | memory_archive.py --apply |
+| 25 | 12-19 8:25 PM | classifier | memory_archive.py --apply |
+| 26 | 12-19 9:55 PM | security-guard | script edit read as a path |
+| 27 | 12-20 7:25 AM | built-in safety check | wide delete with variables |
+| 28 | 12-20 9:29 AM | security-guard | profile folder listed |
+| 29 | 12-20 11:17 AM | model-guard | Fable allowance used up |
+| 30 | 12-20 2:53 PM | security-guard | script edit read as a path |
+| 31 | 12-20 4:14 PM | classifier | memory_archive.py --apply |
+| 32 | 12-20 4:52 PM | security-guard | script edit read as a path (settings.json named in a string) |
+
+</div>
+
+
+Root cause: the T-8219 sentence that every packet carries was written from the coordinator's own refusals, and the
+workers it goes to kept meeting four shapes it never named. 17 of the workers' 27 refused calls were those four: a
+memory_archive.py run (5; the worker rules' memory clause tells workers to archive with it, and the classifier refuses
+a worker changing its own memory file by script, as it refused Bash appends on 12-11), an agent of the worker's own
+with no tag (4; the tag paragraph binds the coordinator's calls only), a file written or edited by a script in Bash (6;
+the security guard reads the script as code to run, and a regex `.*` or a quoted name of the profile folder inside it
+trips the secret or profile rule), and a listing of the profile folder (2; the sentence named saved outputs only). The
+11-a-day days are these shapes landing together: 12-16's 12 holds 4 untagged agents, 2 script edits or sed reads and 1
+archive run; 12-20's 11 holds, at 4:18 PM, 3 archive runs, 3 script edits, 3 profile listings (at 5 PM, 3 archive runs,
+4 script edits, 2 profile listings). The other three model-guard refusals
+(12-13) have a cause of their own: ops/prompts/backlog-audit.md has said "[plan] audit reader K of N" since 12-02
+(T-6797), but the runner's session rule in tools/backlog_audit.sh still said "Begin every agent call's description with
+[audit]", and the session obeyed the rule. The audit runs weekly, so three more were due.
+
+Fix (company-owned, no guard, rule or setting changed):
+- ops/prompts/coordinator.md's packet sentence now also says: never list the profile folder; never run
+  tools/memory_archive.py; write or edit files with the Edit or Write tool, not a script in Bash; begin every agent's
+  description with a guard tag. The session close does archive: ops/runs/supervisor.log shows `tools/session_end.py
+  done` (T-3134) taking Pernille's MEMORY.md 4630 -> 3215 B and 4586 -> 3592 B (rc 0), so the worker's own run was never
+  needed. (Where nothing movable is left, as for Wrenna's and mine, the log says so, and a worker's run would not help.)
+- tools/backlog_audit.sh's rule says [plan], the tag its prompt already gives.
+- tests/agent_tags_test.py asserts each new clause, runs the real model guard over every tag the sentence names and
+  over the tag the audit runner's rule names (92 passed; 5 failures on the old prompt, 1 on the old runner rule).
+  tests/backlog_audit_test.sh 43 passed.
+
+What this does not do, said plainly: an Edit or Write call is checked by the classifier, main_folder_guard and the
+deny rules (which keep the profile and secret folders from Read, Edit and Write by path), but
+not by security-guard, which reads Bash and Monitor commands only (.claude/settings.json). So the Edit-or-Write clause
+does move file edits off the guard that gave the false hits, as T-8219's memory clause already did for memory files.
+No refused step is retried by it; whether that is the right standing route is for the Investors, below.
+
+Expected effect, to be measured, not claimed: without those 17, the two high readings would have read 6 and 3 (2 at 5 PM). The
+watcher ticks the line when the signal stays within its limit for a full day.
+
+Proposals for the Investors (Investor-owned; drafted here, not built, tested or posted):
+- G6 again: #513 (a sed script is not a path) was approved by an Investor and applied 12-13, then reverted automatically
+  only because its post-apply tests did not finish (1109d4d188). Not filed again; 2 of this week's refusals are its
+  shape. No board line or new card since. Re-file the same card with a test run that finishes.
+- G7 security-guard (my reading of the guard's code, not run): in code an interpreter runs, a string literal with a space is read as a shell command, so a regex
+  literal such as `(?:[^-\s].*?/)?merge\.sh` reads as `sh` with a glob argument reaching the secret folder (T-10785's
+  edit). A literal is read as a command only where it is passed to a process call, not anywhere in the code.
+- G4 (from T-4913, still open): text that names the profile folder inside code that does not read it (a report line, a
+  test fixture's string) is not a read of the profile. The wall itself stays.
+- Worker rules, Commandment 13's short form: "Archive the oldest with tools/memory_archive.py" could read "the session
+  close archives the oldest (tools/session_end.py); a worker does not run it", so the rule and the packets agree.
+- A question, not a change: should workers' file edits go through the Edit and Write tools (as the packets now say), or
+  should security-guard read Edit and Write too? If the Investors prefer the second, the clause comes out of the packet
+  sentence and G6, G7 and G4 carry the false hits instead.
 {% endraw %}
 
 </div>

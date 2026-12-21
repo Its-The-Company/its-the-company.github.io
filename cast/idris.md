@@ -49,12 +49,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
 
 - T-8112 12-20 (copy T-8112-idris/wt, a2e6751e06+313e6aa6ac Maren's Low: non-worker author keeps old credit): queue_check_test 224/0. Owed: re-review, land.
+- T-10688 12-20 (copy T-10688-idris/wt, ecc4818b83): ui_table reads kept job logs; WKC 3,675 s, own part. Owed: review, land.
 
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
-- T-9891 12-20 PAUSED (app pause): 6 Lows in ops/plans/T-9891-handoff.patch, 6 classes 111/0 J-...1203-289d4d. Owed: whole target, commit, re-review.
 - T-8042 setWidget paging patch, untested: see archive.md.
-- xc_run from a lane: an uncommitted change needs --here; a whole-target ask is narrowed unless XC_WHOLE_TARGET=1.
 - T-8519 12-20 paused (app pause): all 6 items made, patch in scratch T-8519-idris, handoff ops/plans/T-8519-handoff.md (b329421ee3). Owed: whole target, commit, UI job light+dark.
 {% endraw %}
 

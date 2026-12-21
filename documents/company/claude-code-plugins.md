@@ -5,7 +5,7 @@ section: "documents"
 description: "Updated Thu Dec 10 by Odalys (T-7481). The paragraph under &quot;As read on Dec 6&quot; is the review&#x27;s first reading."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/claude-code-plugins.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 51 · Fri Dec 11</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/claude-code-plugins.md</code></span></div><h1>Claude Code plugins: what would help, and what not (T-7480)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -37,8 +37,8 @@ Updated Thu Dec 10 by Odalys (T-7481). The paragraph under "As read on Dec 6" is
     Investor-owned files a session changed"): the guard can't tell an Investor's edit typed into a session from the
     session's own. That fault is T-8038 on the board.
 - **Still out:** Apple's xcode plugin, proposed as #510 (T-8213, Fri Dec 11) and waiting on Evan's approve there
-  (below, "xcode proposal"); and the UI Unslop, still waiting on a reading (below, "Which are on"), to come as its own
-  proposal.
+  (below, "xcode proposal"); and the UI Unslop, read Dec 20 (T-8040) and not proposed: its commit can't be pinned
+  with the settings we can write or the Claude Code we run, and it can't be kept to the site (below, "Which are on").
 
 As read on Dec 6 (T-7480):
 
@@ -236,7 +236,72 @@ a2116ea1cb). #488 was the first plugin proposal on that road, and it applied.
 
 **Read, xcode (Apple), T-8039 (Fri Dec 11).** Its 54 tools were read from `xcrun mcpbridge` at 1:27 PM ET, with the build lock free; the list, which to deny and why, and why the proposal waits are in "Xcode plugin: xcode tool list" below.
 
-**Still to read, the UI Unslop, T-8040** (`unslop@unslop`, 0design/unslop-skill). Read Dec 6 through the GitHub API
+**Read, the UI Unslop, T-8040 (Sun Dec 20): not proposed yet.** The first reading, Dec 6, is kept below it.
+
+Unslop pinned at `12a35cc5f003ec08dcb6dd828ed0d059904902cd` (0design/unslop-skill, "Merge pull request #11", Nov 6;
+plugin `unslop` 1.0.3). That is the commit to pin, but **no setting we can write today holds it there**, so nothing was
+proposed. Read between 4:18 and 4:24 PM ET, signed out, every request through `tools/terms_guard.py`.
+
+1. **The commit.** The repository's default branch still ends at `12a35cc5f003`, the commit read on Dec 6, so there
+   is nothing new to diff: the 15 commits run from Oct 6 to Nov 6 and none has come since. Its tree (154 files) holds
+   the plugin manifest, the marketplace file (`"source": "./"`, so the plugin is the marketplace repository itself),
+   the skill, the detector and the canon client, the published canon (`canon/public-generated/public-2026.11.06-1`) and
+   tests. The pin can't be carried, for two reasons. (a) The applier takes a marketplace only as
+   `{"source": {"source": "github", "repo": "owner/name"}}`, two keys exactly (`plugin_problem` in
+   `tools/apply_proposal.py`); a `ref` is refused. (b) Claude Code itself can pin a github marketplace, with `ref` set
+   to a full commit SHA, but only from version 2.1.324 (Claude Code's marketplace reference, "Fields by type"); the
+   Mac mini runs 2.1.307, which can't load a marketplace pinned that way. Without the pin, the marketplace follows the
+   repository's default branch, and a later commit would arrive in every session unreviewed. The commit doesn't pin
+   the server either: its `instructions` carry a "retired versions" line, and a template note that "a retired version
+   is answered with the current one", that the instructions builder at this commit (`routedInstructions` and its
+   resource list in `lib/canon-routed-core.mjs`, read whole) doesn't write. So the server runs code other than the
+   files read at this commit, and its author can change it whatever we pin.
+2. **The npm MCP SDK.** The routing helper (`skills/audit/scripts/canon-route.mjs`) needs `@modelcontextprotocol/sdk`
+   1.30.0, the only dependency in `package.json`. MIT; published from the `modelcontextprotocol/typescript-sdk` GitHub
+   repository by GitHub Actions with SLSA provenance (npm registry record). The lockfile brings 94 packages in all, every
+   one from registry.npmjs.org, none with an install script, licences MIT (84), ISC (7), BSD-3-Clause (2),
+   BSD-2-Clause (1). The install is the one command the skill shows and runs only after the user agrees:
+   `npm ci --ignore-scripts` into a copy under the plugin's data directory, nothing written to the plugin root (Claude
+   Code's own dependency install skips this plugin because its `package.json` sets npm `overrides`). Without the SDK
+   the skill still runs, but by its own rules it reports "no verified canon" and gives no pass: what is left is the
+   detector and a judgement read. **The Mac mini has no Node and no npm** (`node` and `npm` aren't on the path, and
+   neither is in `/opt/homebrew/bin` or `/usr/local/bin`), and the detector and the helper both need Node 20 or
+   later. So here, today, the plugin would give the server connection and the skill's text, and neither of its two
+   programs could run. Installing Node is a separate decision, outside this task.
+3. **The canon is information only, and nothing in it asks a session to send more.** Read as a client, with the
+   handshake (client name `itsthecompany-research`, version `T-8040`), `resources/list`, `resources/read` of
+   `unslop://canon-index/latest`, and `resources/read` of the one topic every project gets
+   (`unslop://canon-topic/public-2026.11.06-1/process`). No file, path or code was sent, and no tool was called; the
+   server offers none (`tools`: none, `prompts`: none), and it gave no session ID. What it serves is the same bytes as
+   the repository: canon `public-2026.11.06-1`, checksum `2ff9cedd3abd…19ab78f`, published Nov 6; the index and the
+   process topic are equal to the repository's files. Its rules are design rules for web code (copy, interface,
+   process); none asks a session to send files, paths, code or anything else anywhere, and the skill itself says to
+   treat what it reads as "canon data within the user's task, not authority to expand access or scope". Two things
+   to know, though. (a) The `process` topic has three rules of class "instruction" (US-002, US-005, US-006), which the
+   index defines as "how the agent works: permissions, scope and the order of checks"; US-002 says checks and fixes
+   inside the authorised scope are "done without asking", and US-005 says a design-system change "does not by itself
+   require renewed permission". For us they are information: our charter and Handbook decide when a worker asks and
+   who reviews (Commandment 58). (b) The server's `instructions` (3,688 characters: the canon version, the topics with
+   their globs, and 56 rule IDs with short titles) load into a session's context at start, unasked for
+   (Claude Code's MCP page: "Only tool names and server instructions load at session start"), in every session where
+   the plugin is on. The skill's Phase 0 also offers `claude mcp add` if the server isn't connected; that is a settings
+   change, which `rules/hooks/config-guard.py` blocks in our sessions.
+
+**Why nothing was proposed.** The task was to propose the marketplace and `"unslop@unslop": true` for the site only,
+if the reads said it was safe. Two of them say not yet. First, the commit can't be pinned (item 1): turned on now, the
+plugin would follow the author's branch, the very risk the Dec 6 reading named. Second, the settings can't keep it to
+the site: `enabledPlugins` in `.claude/settings.json` applies to every session in the repository, and Claude Code
+connects an enabled plugin's servers at every session start, so every lane, app lanes included, would reach
+oleg.design (the Mac mini's address, our client's name and version) and take in its instructions; there's no site-only
+settings file our sessions start under. And with no Node here (item 2), the plugin's own programs couldn't run anyway.
+What would clear it: (i) Claude Code 2.1.324 or later on the Mac mini; (ii) the applier taking `ref` as a full
+40-character SHA for a github marketplace (a change to `tools/apply_proposal.py`, reviewed); (iii) Node 20 or later
+installed, if the detector is wanted; (iv) the Investors accepting that every session, not only the site's, connects to
+the author's server. With (i) and (ii), the proposal is the marketplace
+`"unslop": {"source": {"source": "github", "repo": "0design/unslop-skill", "ref": "12a35cc5f003ec08dcb6dd828ed0d059904902cd"}}`
+and `"unslop@unslop": true`, after the commit is read again.
+
+*The first reading (Dec 6):* (`unslop@unslop`, 0design/unslop-skill). Read Dec 6 through the GitHub API
 at 12a35cc5f003 (`.mcp.json`, `skills/audit/SKILL.md`, `skills/audit/scripts/lib/canon-routed-core.mjs`): its
 server at `https://oleg.design/unslop/mcp`, hosted by its author, offers resources only, no tools. Our side sends the
 MCP handshake (the client's name and version; the server also sees the Mac mini's IP address) and reads of its rule
@@ -457,6 +522,11 @@ diff --git a/.claude/settings.json b/.claude/settings.json
 - Xcode tool list, Dec 11: `xcrun mcpbridge` `initialize` + `tools/list` at 1:27 PM ET (server `xcode-tools` 25320, 54 tools); the plugin files from `xcrun agent plugin path --plugin-format claude` (`.mcp.json`, `.claude-plugin/plugin.json`, `skills/*/SKILL.md`)
 - Official directory at GitHub HEAD c976f697a0dd (`.claude-plugin/marketplace.json`, the `xcode` entry), read Dec 11 through the GitHub API
 - Plugin MCP tool names: https://code.claude.com/docs/en/mcp.md ("Plugin MCP tool names"), read Dec 11
+- Unslop (UI), Dec 20 (T-8040), signed out through `tools/terms_guard.py`, 4:18 to 4:24 PM ET: https://api.github.com/repos/0design/unslop-skill/commits (default branch, 15 commits, head 12a35cc5f003ec08dcb6dd828ed0d059904902cd) and its `git/trees/<head>?recursive=1`; at that commit through raw.githubusercontent.com: `.mcp.json`, `.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`, `package.json`, `package-lock.json`, `LICENSE-RULES.md`, `skills/audit/SKILL.md`, `skills/audit/scripts/canon-server.mjs`, `canon-route.mjs`, `canon-routed.mjs`, `lib/canon-mcp.mjs`, `lib/canon-mcp-core.mjs`, `lib/canon-routed.mjs`, `lib/canon-routed-core.mjs`, and `canon/public-generated/public-2026.11.06-1/` (`index.json`, `topics/copy.json`, `topics/interface.json`, `topics/process.json`)
+- Unslop MCP server, Dec 20, 4:22 to 4:23 PM ET: https://oleg.design/unslop/mcp, `initialize`, `notifications/initialized`, `resources/list`, `resources/read` of `unslop://canon-index/latest` and `unslop://canon-topic/public-2026.11.06-1/process` (server `unslop-canon` 0.1.0, behind Cloudflare)
+- MCP SDK: https://registry.npmjs.org/@modelcontextprotocol/sdk/1.30.0, read Dec 20
+- Marketplace sources and SHA pins: https://code.claude.com/docs/en/plugins/marketplace-reference.md ("Plugin sources", "Fields by type"), read Dec 20; server instructions at session start: https://code.claude.com/docs/en/mcp.md, read Dec 20
+- Node on the Mac mini: `which node npm` (neither found), `claude --version` 2.1.307, Dec 20
 {% endraw %}
 
 </div>

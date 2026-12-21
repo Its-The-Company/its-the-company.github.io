@@ -291,7 +291,7 @@ function set(row,k,w,h){var c=row.querySelector('[data-w="'+k+'"]');if(!c)return
 var p=w&&typeof w.pct==='number'?w.pct:null,t=w?pace(w.resets_at,h):null,r=w&&w.resets_at?et(w.resets_at):'';
 i.style.width=(p===null?0:Math.max(0,Math.min(100,p)))+'%';i.className=p!==null&&p>=100?'hot':'';v.textContent=p===null?'–':Math.round(p)+'%';
 if(s){s.hidden=t===null;if(t!==null)s.style.left=t+'%'}
-if(n){n.className=p!==null&&p>=100?'meta lk-hotw':'meta';n.textContent=p===null?'no reading yet':w.resets_at&&Date.parse(w.resets_at)<=Date.now()?'reset due, not read yet':!r?(p>=100?'at its limit · ':'')+'reset time not known':p>=100?'at its limit · paused until '+r:'resets '+r}return p}
+if(n){n.className=p!==null&&p>=100?'meta lk-hotw':'meta';n.textContent=p===null?(w&&w.read_at?'not read since '+et(w.read_at)+' ET':'no reading yet'):w.resets_at&&Date.parse(w.resets_at)<=Date.now()?'reset due, not read yet':!r?(p>=100?'at its limit · ':'')+'reset time not known':p>=100?'at its limit · paused until '+r:'resets '+r}return p}
 function draw(st){var ms=(st.personal||{}).meters,m=st.meter||{},z=0;
 [].forEach.call(document.querySelectorAll('.lk-acct[data-acct]'),function(row){var a=row.getAttribute('data-acct');
 if(a==='main'){if(m.five_hour)set(row,'five',m.five_hour,5);if(m.weekly)set(row,'week',m.weekly,168);return}

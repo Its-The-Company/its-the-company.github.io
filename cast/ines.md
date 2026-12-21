@@ -42,8 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7158 (12-10): ops/plans/premades-builder.md is T-7839's order; gap lines T-8025..T-8034; estimates c7578146600. No overall release date (c7427682106).
 - A packet's premise is a claim (T-3585): count from the gate's own log. "Live" may be only a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> ref, "back to to do" may already be on HEAD: merge-base --is-ancestor both ways (T-3864, T-4096). Outbox ticks can be lost: board-grep a "ticked" ID.
 - feature grouping T-4228 — done 11-14; both switches off, mine to switch; 17, 18 open; code-written slots are not the author's words
-- Release line (11-19, T-4871 landed): likely Thu 2027-07-15 (04-04 to 12-01) in milestones.json and T-4266-release-range.py; T-4770's 07-27 checked line predates T-4871. Ratios 0.57/0.50 are two points, 0.50 retracted. Packets quoting an older date are stale: run the tool first.
-- #340 (T-5504, 11-21): is a widget refresh button Pro? Rec A (not Pro); mine to write in (plan s1, s10.5; premade-inputs s0; 06-dec 9); T-4692, T-0678 wait. Lane rule: Builder/Pages step above T-4673.
 - Usage lesson (12-15, efficiency-2026-12-15.md): compare points per uncapped hour over whole weeks, never one fill-up; meters drop to 0 early (a: 12-03, 12-05). My 12-14 "2.9x" was owned.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).
@@ -51,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10026: a tool run without cd runs MAIN's copy; call a copy's script by absolute path.
 - T-7924: hosted server plan ops/plans/hosted-server.md waits on approve (gate 3).
 - T-10725 (12-20): board sweep plan ops/plans/T-10725-board-sweep.md; T-10453 (mine) = its slice 6 P0 moves.
+- T-10607 (12-20): evening posts the next day's outcomes on #503 (marker <!-- outcomes: date -->); tools/outcomes_check.py prior/draft/posted is its check. Outcomes never reorder the board.
 {% endraw %}
 
 

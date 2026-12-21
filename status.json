@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T01:47:28.678868+00:00",
+ "at": "2026-12-21T01:49:59.720166+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-10773 retry failed STOP write",
    "model": "opus",
    "started": "2026-12-21T01:09:56.913Z",
-   "seconds": 2251,
+   "seconds": 2402,
    "finished": null,
    "effort": "high"
   },
@@ -42,16 +42,7 @@
    "task": "[build] T-10969 git loops load",
    "model": "opus",
    "started": "2026-12-21T01:10:08.567Z",
-   "seconds": 2240,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-10508 phone UX driver",
-   "model": "opus",
-   "started": "2026-12-21T01:10:44.941Z",
-   "seconds": 2203,
+   "seconds": 2391,
    "finished": null,
    "effort": "high"
   },
@@ -60,7 +51,7 @@
    "task": "[build] T-10895 theme focus v1",
    "model": "opus",
    "started": "2026-12-21T01:12:08.200Z",
-   "seconds": 2120,
+   "seconds": 2271,
    "finished": null,
    "effort": "high"
   },
@@ -69,7 +60,16 @@
    "task": "[build] T-10968 review fixes",
    "model": "opus",
    "started": "2026-12-21T01:13:54.409Z",
-   "seconds": 2014,
+   "seconds": 2165,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-10508 phone UX driver",
+   "model": "opus",
+   "started": "2026-12-21T01:10:44.941Z",
+   "seconds": 2354,
    "finished": null,
    "effort": "high"
   }
@@ -96,25 +96,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 524,
-  "blocked_count": 11
+  "runnable_count": 523,
+  "blocked_count": 12
  },
  "meter": {
   "five_hour": {
-   "pct": 10.0,
-   "resets_at": "2026-12-20T22:20:00-05:00",
+   "pct": 11.0,
+   "resets_at": "2026-12-21T03:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-20T20:46:00.269070-05:00",
-   "source": "live",
-   "left": 90.0,
+   "read_at": "2026-12-20T20:47:36.515170-05:00",
+   "source": "usage",
+   "left": 89.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 2.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-20T20:46:00.269070-05:00",
-   "source": "live",
+   "read_at": "2026-12-20T20:47:36.515170-05:00",
+   "source": "usage",
    "left": 98.0,
    "left_words": "of your weekly allowance left"
   },
@@ -122,10 +122,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-20T20:16:19.750822-05:00",
+   "read_at": "2026-12-20T20:47:36.515170-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-20T20:46:00.269070-05:00"
+  "read_at": "2026-12-20T20:47:36.515170-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +145,7 @@
   "week_pct": 69.48,
   "usage_pct": 99.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T01:47:00+00:00",
+  "read_at": "2026-12-21T01:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -255,7 +255,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-20T20:47:00-05:00",
+  "at": "2026-12-20T20:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -461,10 +461,10 @@
    }
   ],
   "count": {
-   "next": 524,
+   "next": 523,
    "wait": 2,
-   "blocked": 9,
-   "you": 6
+   "blocked": 10,
+   "you": 7
   },
   "fin": {
    "n": 3,
@@ -523,127 +523,127 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T01:47:28Z",
+  "at": "2026-12-21T01:49:59Z",
   "s": {
    "T-4191": [
     "mergeq",
     "",
-    1797788188678
+    1797788219720
    ],
    "T-7768": [
     "mergeq",
     "",
-    1797788848678
+    1797788819720
    ],
    "T-8360": [
     "mergeq",
     "",
-    1797789088678
+    1797789059720
    ],
    "T-9831": [
     "mergeq",
     "",
-    1797790948678
+    1797790919720
    ],
    "T-9242": [
     "mergeq",
     "",
-    1797793168678
+    1797793199720
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797793408678
+    1797793439720
    ],
    "T-10322": [
     "mergeq",
     "",
-    1797795688678
+    1797795719720
    ],
    "T-10616": [
     "mergeq",
     "",
-    1797799108678
+    1797799079720
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799828678
+    1797799799720
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800308678
+    1797800279720
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802648678
+    1797802619720
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805168678
+    1797805199720
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805768678
+    1797805799720
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808288678
+    1797808319720
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809188678
+    1797809159720
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809248678
+    1797809219720
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810148678
+    1797810119720
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811828678
+    1797811859720
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797813028678
+    1797812999720
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813268678
+    1797813299720
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813928678
+    1797813959720
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814528678
+    1797814499720
    ],
    "T-10626": [
     "mergeq",
     "",
-    1797816928678
+    1797816959720
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815128678
+    1797815099720
    ],
    "T-10497": [
     "testing",
@@ -710,7 +710,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T01:47:28Z",
+  "at": "2026-12-21T01:49:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -719,16 +719,16 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 15
+    "parked": 16
    },
    "m": {
     "checking": null,
-    "inline": 203,
+    "inline": 205,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 295
+    "parked": 151
    },
    "cur": [],
    "ld": [
@@ -738,12 +738,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T01:47:01Z",
-    "ld": 1.16,
+    "at": "2026-12-21T01:50:01Z",
+    "ld": 1.49,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.1,
+     30.0,
      228.3
     ],
     "ss": [
@@ -753,8 +753,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T01:44:59Z",
-    "ld": 1.78,
+    "at": "2026-12-21T01:49:07Z",
+    "ld": 0.87,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -791,15 +791,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T01:47:28+00:00"
+   "at": "2026-12-21T01:49:59+00:00"
   },
   "bl": {
-   "n": 11,
-   "at": "2026-12-21T01:47:28+00:00"
+   "n": 12,
+   "at": "2026-12-21T01:49:59+00:00"
   }
  },
  "fw": {
-  "at": 1797817615,
+  "at": 1797817776,
   "s": [
    [
     "main",
@@ -936,16 +936,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-8025",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    20,
+    21,
     0
    ],
    [
@@ -1155,8 +1148,8 @@
    [
     "main",
     "T-10616",
-    "merging",
-    1797770989,
+    "waiting",
+    1797817650,
     [],
     0,
     0
@@ -1253,9 +1246,17 @@
    [
     "main",
     "T-10776",
-    "waiting",
-    1797813044,
-    [],
+    "merging",
+    1797817643,
+    [
+     [
+      "T-9991",
+      4,
+      1797817643,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1399,13 +1400,9 @@
   ],
   "q": [],
   "t": [
-   "T-8776",
-   1797814552,
+   "T-10776",
+   1797817643,
    [
-    [
-     "T-10776",
-     1797813044
-    ],
     [
      "T-10626",
      1797814792
@@ -1413,6 +1410,10 @@
     [
      "T-9991",
      1797814958
+    ],
+    [
+     "T-10616",
+     1797817650
     ]
    ],
    null
@@ -1421,13 +1422,13 @@
   "x": [
    "held",
    "T-7718",
-   9571,
+   9574,
    38
   ],
   "mn": 79
  },
  "ck": {
-  "at": 1797817648,
+  "at": 1797817799,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1440,7 +1441,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-20T20:45:14-05:00"
+   "at": "2026-12-20T20:48:35-05:00"
   },
   {
    "w": "Operator",
@@ -1466,7 +1467,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-20T19:52:45-05:00"
   },
   {
@@ -1498,8 +1499,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-21T01:44:22Z",
-  "seconds": 52.0
+  "sent": "2026-12-21T01:47:47Z",
+  "seconds": 47.0
  },
  "inbox": [],
  "trimmed": [
@@ -1517,10 +1518,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "8:47 PM",
+  "at": "8:51 PM",
   "why": "",
-  "at_iso": "2026-12-21T01:47:00+00:00",
+  "at_iso": "2026-12-21T01:51:00+00:00",
   "started": "7:55 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:47 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:51 PM ET</p></section>"
  }
 }

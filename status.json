@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-21T10:55:36.859060+00:00",
+ "at": "2026-12-21T10:58:42.031694+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-21T05:31:43-05:00",
+  "kind": "coord",
+  "started": "2026-12-21T01:46:03-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -20,18 +20,42 @@
  "who": "",
  "recent": [
   {
-   "name": "idris",
-   "task": "[report] morning",
-   "model": "opus",
-   "started": "2026-12-21T10:31:57.355Z",
+   "name": "pernille",
+   "task": "[review] T-11228",
+   "model": "sonnet",
+   "started": "2026-12-21T10:30:36.059Z",
    "seconds": null,
-   "finished": "2026-12-21T10:37:20.305Z"
+   "finished": "2026-12-21T10:47:27.327000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-11228 unit test waits",
+   "model": "",
+   "started": "2026-12-21T09:24:27.412Z",
+   "seconds": null,
+   "finished": "2026-12-21T10:30:19.219000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11222",
+   "model": "sonnet",
+   "started": "2026-12-21T09:15:19.102Z",
+   "seconds": null,
+   "finished": "2026-12-21T09:24:03.731000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-11222 split host check load",
+   "model": "",
+   "started": "2026-12-21T09:04:38.079Z",
+   "seconds": null,
+   "finished": "2026-12-21T09:15:01.305000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 497,
+  "runnable_count": 496,
   "blocked_count": 11
  },
  "meter": {
@@ -78,9 +102,9 @@
  "next_tick": null,
  "personal": {
   "week_pct": 78.98,
-  "usage_pct": 88.8,
+  "usage_pct": 88.6,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T10:55:00+00:00",
+  "read_at": "2026-12-21T10:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -91,18 +115,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-21T05:21:16-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-8349",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Fix the red Xcode sim test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T05:48:08-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -154,7 +166,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T05:55:00-05:00",
+  "at": "2026-12-21T05:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -164,7 +176,11 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 13 (held: too few lands in 3 hours to judge a raise)",
+  "n": 13,
+  "at": "2026-12-21T01:45:26.763392-05:00"
+ },
  "lanes": [
   {
    "name": "Odalys",
@@ -217,6 +233,7 @@
  ],
  "tasks": {
   "run": [],
+  "src": "plan",
   "open": [
    {
     "k": "process",
@@ -288,6 +305,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "A Swift change's merge queued its unit tests only after the suites, 79 to 179 seconds in, and...",
+    "at": "2026-12-21T05:57:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "The Workflow page's test passes again; the fix came with T-9332 (the main-only pin task) on Dec...",
     "at": "2026-12-21T05:53:00-05:00"
    },
@@ -295,22 +317,21 @@
     "w": "Idris",
     "t": "Every change to the dispatcher no longer cancels the kept iPhone test passes, and the nightly...",
     "at": "2026-12-21T05:51:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The Home Work panel test failed at 2 AM because no task had merged in the last 24 hours, so Day...",
-    "at": "2026-12-21T05:47:00-05:00"
    }
   ],
   "count": {
-   "next": 497,
+   "next": 496,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 3,
+   "n": 30,
    "rows": [
+    [
+     "T-11228",
+     "Cut the waits around a..."
+    ],
     [
      "T-8347",
      "Fix the red site accounts test"
@@ -322,6 +343,14 @@
     [
      "T-10371",
      "Fix the red site t3428 test"
+    ],
+    [
+     "T-11222",
+     "Keep the split host check..."
+    ],
+    [
+     "T-11240",
+     "Fill main's places that..."
     ]
    ]
   }
@@ -365,27 +394,25 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T10:55:25Z",
-  "s": {
-   "T-8349": [
-    "merged",
-    "on main 4:55 AM ET",
-    1797846956000,
-    "Odalys"
-   ]
-  },
-  "nm": {
-   "T-8349": "Fix the red Xcode sim test"
-  },
+  "at": "2026-12-21T10:58:42Z",
+  "s": {},
   "wk": {
-   "T-8349": "Odalys",
+   "T-11228": "Odalys",
    "T-8347": "Odalys",
    "T-8348": "Idris",
-   "T-10371": "Maren"
+   "T-10371": "Maren",
+   "T-11222": "Odalys",
+   "T-11240": "Odalys",
+   "T-8075": "Odalys",
+   "T-10847": "Odalys",
+   "T-10370": "Odalys",
+   "T-10537": "Odalys",
+   "T-8344": "Maren",
+   "T-7637": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-21T10:55:25Z",
+  "at": "2026-12-21T10:58:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -403,7 +430,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 548
+    "parked": 551
    },
    "cur": [],
    "ld": [
@@ -413,12 +440,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T10:55:27Z",
-    "ld": 3.14,
+    "at": "2026-12-21T10:58:17Z",
+    "ld": 2.66,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.2,
+     30.4,
      228.3
     ],
     "ss": [
@@ -428,8 +455,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T10:53:28Z",
-    "ld": 0.37,
+    "at": "2026-12-21T10:55:34Z",
+    "ld": 0.34,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -466,15 +493,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T10:55:36+00:00"
+   "at": "2026-12-21T10:58:42+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T10:55:25+00:00"
+   "at": "2026-12-21T10:58:42+00:00"
   }
  },
  "fw": {
-  "at": 1797850425,
+  "at": 1797850682,
   "s": [
    [
     "main",
@@ -978,28 +1005,10 @@
     0
    ],
    [
-    "main",
-    "T-11228",
-    "merging",
-    1797850054,
-    [],
-    0,
-    0
-   ],
-   [
     "a",
     "T-11246/Ines",
     "building",
     1797848476,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-8349/Odalys",
-    "building",
-    1797850088,
     [],
     0,
     0
@@ -1016,7 +1025,7 @@
   ],
   "mh": [
    1,
-   1797850054,
+   1797850638,
    0
   ],
   "pr": 1,
@@ -1030,12 +1039,24 @@
    "",
    0,
    [],
-   [
-    "T-8347",
-    1797850429
-   ]
+   null
   ],
   "m": [
+   [
+    "T-10970",
+    1797843701,
+    0
+   ],
+   [
+    "T-8369",
+    1797843892,
+    0
+   ],
+   [
+    "T-6978",
+    1797844140,
+    0
+   ],
    [
     "T-10497",
     1797844484,
@@ -1125,18 +1146,28 @@
     "T-8348",
     1797850277,
     0
+   ],
+   [
+    "T-8347",
+    1797850436,
+    0
+   ],
+   [
+    "T-11228",
+    1797850629,
+    0
    ]
   ],
   "x": [
    "held",
    "T-7718",
-   10118,
+   10122,
    36
   ],
-  "mn": 54
+  "mn": 56
  },
  "ck": {
-  "at": 1797850525,
+  "at": 1797850722,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1144,9 +1175,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-21T05:31:43-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-21T01:46:03-05:00"
   },
   {
    "w": "Operator",
@@ -1156,15 +1190,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T05:21:16-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T05:48:08-05:00"
   },
   {
    "w": "Operator",
@@ -1184,21 +1209,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 3,
-  "total": 3,
-  "at": "5:55 AM",
+  "lanes": 2,
+  "total": 2,
+  "at": "5:58 AM",
   "why": "",
-  "at_iso": "2026-12-21T10:55:00+00:00",
-  "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:55 AM ET</p></section>"
+  "at_iso": "2026-12-21T10:58:00+00:00",
+  "started": "1:46 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:58 AM ET</p></section>"
  }
 }

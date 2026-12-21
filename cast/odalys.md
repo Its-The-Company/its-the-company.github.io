@@ -40,6 +40,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
+- T-10895 12-20: investor_age.scan(root=) reads messages from its own ROOT, not root: pass load_messages(root). A "new ask" window of 48 h let 28 of 182 menu lines through; "since the focus was set" lets none at set time. Measure an exemption on the live menu before choosing it.
 - T-10773 r3 12-20: once a guard removes the natural crash, plant a raise to test the guard; report a count only after reading its file.
 - T-10946 12-20: read the switch file before the routing code: ops/merge_macbook.json "suites" had been false since 11-24, so no rule after it could fire. At load 85 the slotted runs were about 11% of CPU; the rest was Spotlight, jekyll, git loops and a device build. Slots don't bound load.
 - T-10900 12-20: a background road I add (T-10490 rechecks) takes workers' runner places; split waits by background jobs live (0: p90 2, 1: 20, 2: 57). A 24 h window rises after a fix until bad rows age out: project it. `git commit -- path` commits the whole file, not the index.

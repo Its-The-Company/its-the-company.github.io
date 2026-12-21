@@ -1049,6 +1049,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-20 6:26 PM ET** ((private)): Merge T-10946's fix, and fix its follow-ups as well where they improve development efficiency (Spotlight indexing load, the git loops, the MacBook read as full from stale check-ins), in parallel where possible.
 - **2026-12-20 6:29 PM ET** (typed into a Claude session on the Mac mini (12-20 evening, guards key)): The guards key is narrowed in that hand session (T-10971: tools/, tests/ and handbook/ count only by what the guard suites read) and lands as a P0 process line; the app trial T-10961 starts only once T-10971 has merged, beside T-10946; when it is done, the company posts it on the main thread (#503) so every account's sessions know.
 - **2026-12-20 6:40 PM ET** (typed into a Claude session on the Mac mini (12-20 evening, main_green)): Main's green check (tools/main_green.py) runs at most every 3 hours, only while the Mac mini's one-minute load is under 20, and without its lands part, so it stops holding heavy-run slots merges wait for; its host check, board line and bisect on a red stay.
+- **2026-12-20 8:08 PM ET** ((private)): During the app pause, a change that only fixes test code (the app's test files, no app source) may merge; this answers the company's 7:59 PM question about fixes the iPhone survey (T-10497) finds.
+- **2026-12-20 8:47 PM ET** ((private)): No UX test run (the T-10509 pilot or any later UX goal run) is scheduled or started until the Investors say so; the changes they asked for a few days ago, including Setup becoming part of the Builder, land first. Building the harness (T-10508) with no UX test run is not a UX test.
 {% endraw %}
 
 </div>

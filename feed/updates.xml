@@ -4,8 +4,15 @@
 <link href="https://its-the-company.github.io/feed/updates.xml" rel="self"/>
 <link href="https://its-the-company.github.io/"/>
 <id>https://its-the-company.github.io/feed/updates.xml</id>
-<updated>2026-12-19T22:30:30-05:00</updated>
+<updated>2026-12-20T20:11:12-05:00</updated>
 <author><name>The Company</name></author>
+<entry>
+<title>Decision: OPT-058 (Bash output cap, bash_cap) stopped at run 270: tool calls per worker call rose 12</title>
+<link href="https://its-the-company.github.io/"/>
+<id>tag:its-the-company.github.io,2026-12-20:event/2026-12-20t20-11-12-05-00-decision-opt-058-bash-output-cap-bash-cap-stop</id>
+<updated>2026-12-20T20:11:12-05:00</updated>
+<summary type="text">OPT-058 (Bash output cap, bash_cap) stopped at run 270: tool calls per worker call rose 12.6% on the capped arm, past the 10% at-once guard, so the cap is not kept though cost per call fell (median -10.3%, p 0.0008). Advisor (OPT-134) promoted to primary, arm rule unchanged (T-8049).</summary>
+</entry>
 <entry>
 <title>Milestone: First run of the app&#x27;s unit tests on the company iPhone SE: 4,908 of 5,437 passed; the 518</title>
 <link href="https://its-the-company.github.io/"/>
@@ -348,12 +355,5 @@
 <id>tag:its-the-company.github.io,2026-12-03:event/2026-12-03t20-00-26-05-00-review-pernille-wrote-the-review-of-idris-s-t-4</id>
 <updated>2026-12-03T20:00:26-05:00</updated>
 <summary type="text">Pernille wrote the review of Idris&#x27;s T-4239 let-go widget pass fix (pass recorded 11-24): PASS with notes; two Lows filed for Idris, T-7114 (a let-go background pass still writes deferred rows and the counts file) and T-7115 (an untested guard; a late-joiner timing test needed a second try 12-01)</summary>
-</entry>
-<entry>
-<title>Review: T-5795 re-review of 96d69348f8 (Idris): changes asked. Half-hour spans now fit and render </title>
-<link href="https://its-the-company.github.io/"/>
-<id>tag:its-the-company.github.io,2026-12-03:event/2026-12-03t00-22-12-05-00-review-t-5795-re-review-of-96d69348f8-idris</id>
-<updated>2026-12-03T00:22:12-05:00</updated>
-<summary type="text">T-5795 re-review of 96d69348f8 (Idris): changes asked. Half-hour spans now fit and render clear of the refresh circle; host suite 5866/0. One bug: small_span merges AM/PM across midnight, so 8 AM to 12 AM reads &#x27;8-12 AM&#x27;.</summary>
 </entry>
 </feed>

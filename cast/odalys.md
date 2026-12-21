@@ -41,8 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 - T-10508 12-20: a scratch copy needs `scripts/fetch_editor.sh --offline` for Vendor (a symlink to main's Vendor is unpatched: the app won't compile). A fixture that returns the value under test (scale) proves nothing: make it lie. Raw logs moved into evidence carry the UDID.
-- T-10895 12-20: investor_age.scan(root=) reads messages from its own ROOT, not root: pass load_messages(root). A "new ask" window of 48 h let 28 of 182 menu lines through; "since the focus was set" lets none at set time. Measure an exemption on the live menu before choosing it.
-- T-10773 r3 12-20: once a guard removes the natural crash, plant a raise to test the guard; report a count only after reading its file.
 - T-10831 12-20: a figure filed as main's came from whichever account ran the coordinator; check whose session wrote a reading. A /usage with only a cost summary meant signed out, and a 6 h failed-read pause then hid the 4 PM sign-in: read the pause stamps before blaming the read.
 - T-10776 12-20: at 0% idle every suite slows ~10x, but compare parts side by side first: 3 of 4 passed and one file (builder, 16% of bytes) held most of the time. Balance by measured seconds (--durations 0), never bytes; time the heaviest single test before splitting.
 - T-10794 12-20: children in their own session outlive the loop's <span title="A test written in advance. If it fires, we drop the idea.">kill</span>: budget steps, pass TERM on. Review: a faked board_tick hid a refused tick; test a tool's board writes against the real one on a temp BOARD (COMPANY_LANE popped).
@@ -52,6 +50,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10773 s2 12-20: an "Investor-owned change needed" claim was wrong: every lane/coord session's parent is tools/session_holder.py (company), so a --stop-file there stops one slot. Look for the company-owned parent before writing a card. heavy_slot allows 2 suite runs machine-wide: start the baseline early.
 - Standing: edits by Edit/Write only (#576); run only the named suites, each to a file; never land my own work with merge.sh; stop my runs with TaskStop.
 - T-8360 12-20 re-deal: a subject "T-NNNN Title words" never ticks (LANDED_SUBJ wants "T-NNNN Name:"). A measure taken minutes after its window closes drifts as late rows land: rerun before reporting, date the correction.
+- T-11036 12-20: Idris landed the same HOME fix on main (c2c629a576, 9:18 PM, no task ID) two minutes after I claimed the line (9:16 PM); my copy d8183631a2 was dropped as a duplicate and I only ticked it on main's commit. Before fixing a P0 test, read `git log main` for the file; a fix with no task ID is invisible to the board. Prove a "machine-only" failure with the old file under HOME=$(mktemp -d).
+- T-8373 12-20: before killing a supervisor child, find who restarts it: supervisor.sh starts live_status once per session, stops it at the end, never respawns; a kill leaves only inbox_watch's 5-min heartbeat.
 {% endraw %}
 
 

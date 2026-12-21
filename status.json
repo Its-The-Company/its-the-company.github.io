@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T06:03:40.607940+00:00",
+ "at": "2026-12-21T06:05:48.233925+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-10497 phone survey and reruns",
    "model": "opus",
    "started": "2026-12-21T05:02:35.267Z",
-   "seconds": 3665,
+   "seconds": 3792,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-11119 cherry callers to cache",
    "model": "opus",
    "started": "2026-12-21T04:47:46.213Z",
-   "seconds": 4554,
+   "seconds": 4682,
    "finished": null,
    "effort": "high"
   }
@@ -123,7 +123,7 @@
   "week_pct": 1875.91,
   "usage_pct": 99.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T06:04:00+00:00",
+  "read_at": "2026-12-21T06:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -185,7 +185,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T01:04:00-05:00",
+  "at": "2026-12-21T01:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -437,127 +437,127 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T06:03:40Z",
+  "at": "2026-12-21T06:05:48Z",
   "s": {
    "T-10497": [
     "mergeq",
     "",
-    1797821620607
+    1797821628233
    ],
    "T-10322": [
-    "mergeq",
+    "mergetest",
     "",
-    1797795700607
+    1797833088233
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799840607
+    1797799848233
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800260607
+    1797800268233
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802660607
+    1797802608233
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805180607
+    1797805188233
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805780607
+    1797805788233
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808300607
+    1797808308233
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809200607
+    1797809208233
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809200607
+    1797809208233
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810100607
+    1797810108233
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811840607
+    1797811848233
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797813040607
+    1797813048233
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813280607
+    1797813288233
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813940607
+    1797813948233
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814480607
+    1797814488233
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815140607
+    1797815148233
    ],
    "T-10786": [
     "mergeq",
     "",
-    1797818440607
+    1797818448233
    ],
    "T-6978": [
     "mergeq",
     "",
-    1797821500607
+    1797821508233
    ],
    "T-7637": [
     "mergeq",
     "",
-    1797822160607
+    1797822168233
    ],
    "T-7638": [
-    "mergeq",
+    "mergetest",
     "",
-    1797822520607
+    1797833088233
    ],
    "T-10616": [
-    "mergeq",
+    "mergetest",
     "",
-    1797825700607
+    1797833088233
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797826180607
+    1797826188233
    ],
    "T-8343": [
     "mergeq",
     "",
-    1797827980607
+    1797827988233
    ]
   },
   "nm": {
@@ -623,11 +623,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T06:03:40Z",
+  "at": "2026-12-21T06:05:48Z",
   "mq": {
    "n": {
-    "checking": 2,
-    "inline": 29,
+    "checking": 3,
+    "inline": 28,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -635,13 +635,13 @@
     "parked": 17
    },
    "m": {
-    "checking": 578,
-    "inline": 298,
+    "checking": 1,
+    "inline": 305,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 308
+    "parked": 310
    },
    "cur": [
     [
@@ -650,7 +650,15 @@
      ],
      "iPhone app tests",
      "MacBook",
-     606
+     1
+    ],
+    [
+     [
+      "T-7638"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     1
     ],
     [
      [
@@ -658,7 +666,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     550
+     1
     ]
    ],
    "ld": [
@@ -668,8 +676,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T06:03:19Z",
-    "ld": 2.41,
+    "at": "2026-12-21T06:05:23Z",
+    "ld": 2.12,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -683,12 +691,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T06:02:43Z",
-    "ld": 0.6,
+    "at": "2026-12-21T06:04:46Z",
+    "ld": 0.81,
     "c": 12,
     "sb": 0,
     "dk": [
-     380.2,
+     380.0,
      926.4
     ],
     "sn": []
@@ -697,13 +705,13 @@
  },
  "hc": {
   "wait": {
-   "n": 47,
+   "n": 46,
    "limit": 20,
-   "in_line": 30,
-   "parked": 17,
+   "in_line": 31,
+   "parked": 15,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T05:50:05+00:00",
+   "counted": "2026-12-21T06:04:44+00:00",
    "by": {
     "app": {
      "n": 18,
@@ -711,25 +719,25 @@
      "open": true
     },
     "other": {
-     "n": 33,
+     "n": 32,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 3,
+     "n": 2,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-21T06:03:40+00:00"
+   "at": "2026-12-21T06:05:48+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T06:03:40+00:00"
+   "at": "2026-12-21T06:05:48+00:00"
   }
  },
  "fw": {
-  "at": 1797833000,
+  "at": 1797833128,
   "s": [
    [
     "main",
@@ -1132,7 +1140,7 @@
     1797830146,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1303,6 +1311,15 @@
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-8346/Odalys",
+    "building",
+    1797832917,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1377,25 +1394,25 @@
   "x": [
    "held",
    "T-7718",
-   9827,
+   9830,
    37
   ]
  },
  "ck": {
-  "at": 1797833020,
+  "at": 1797833148,
   "n": 4,
   "j": [
    [
     "T-10322",
-    0,
-    null,
-    1797833055
+    2,
+    2,
+    1797833086
    ],
    [
     "T-10616",
-    0,
-    null,
-    1797833068
+    2,
+    3,
+    1797833086
    ],
    [
     "T-7638",
@@ -1404,7 +1421,7 @@
     1797833086
    ]
   ],
-  "wn": 3
+  "wn": 1
  },
  "operators": [
   {
@@ -1457,10 +1474,10 @@
   "main": 2,
   "lanes": 2,
   "total": 4,
-  "at": "1:04 AM",
+  "at": "1:07 AM",
   "why": "",
-  "at_iso": "2026-12-21T06:04:00+00:00",
+  "at_iso": "2026-12-21T06:07:00+00:00",
   "started": "7:55 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:04 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:07 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T15:09:23.151198+00:00",
+ "at": "2026-12-21T15:12:19.231975+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10079 project parts list",
    "model": "",
    "started": "2026-12-21T14:46:42.557Z",
-   "seconds": 1360,
+   "seconds": 1536,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9809 project AI session",
    "model": "",
    "started": "2026-12-21T14:46:53.766Z",
-   "seconds": 1349,
+   "seconds": 1525,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-10081 test widget from Builder",
    "model": "",
    "started": "2026-12-21T14:51:54.196Z",
-   "seconds": 1048,
+   "seconds": 1225,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-10101 review fixes",
    "model": "",
    "started": "2026-12-21T15:03:00.076Z",
-   "seconds": 383,
+   "seconds": 559,
    "finished": null
   },
   {
@@ -54,20 +54,28 @@
    "task": "[review] T-11330 merge slot fix",
    "model": "sonnet",
    "started": "2026-12-21T15:06:50.511Z",
-   "seconds": 152,
+   "seconds": 328,
    "finished": null
   },
   {
    "name": "pernille",
-   "task": "[review] T-9892 settle and L2 warn",
+   "task": "[review] T-9892 rebase diff",
    "model": "sonnet",
-   "started": "2026-12-21T15:08:43.852Z",
-   "seconds": 39,
+   "started": "2026-12-21T15:11:17.453Z",
+   "seconds": 61,
    "finished": null
   }
  ],
  "who": "Idris x4, Pernille x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-9892 settle and L2 warn",
+   "model": "sonnet",
+   "started": "2026-12-21T15:08:43.852Z",
+   "seconds": null,
+   "finished": "2026-12-21T15:10:12.964000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-9892 L2 warn not refuse",
@@ -91,37 +99,29 @@
    "started": "2026-12-21T15:00:11.337Z",
    "seconds": null,
    "finished": "2026-12-21T15:02:35.773000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10101 Edit with AI batch",
-   "model": "",
-   "started": "2026-12-21T12:04:14.747Z",
-   "seconds": null,
-   "finished": "2026-12-21T14:59:51.498000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 498,
+  "runnable_count": 499,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 23.0,
+   "pct": 25.0,
    "resets_at": "2026-12-21T13:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T10:07:02.802663-05:00",
+   "read_at": "2026-12-21T10:12:05.657606-05:00",
    "source": "live",
-   "left": 77.0,
+   "left": 75.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 14.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T10:07:02.802663-05:00",
+   "read_at": "2026-12-21T10:12:05.657606-05:00",
    "source": "live",
    "left": 86.0,
    "left_words": "of your weekly allowance left"
@@ -133,7 +133,7 @@
    "read_at": "2026-12-21T09:45:01.660127-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T10:07:02.802663-05:00"
+  "read_at": "2026-12-21T10:12:05.657606-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -153,7 +153,7 @@
   "week_pct": 94.15,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T15:09:00+00:00",
+  "read_at": "2026-12-21T15:12:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -224,7 +224,7 @@
   }
  ],
  "disk": {
-  "free_gb": 13,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -233,14 +233,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T10:04:00-05:00",
+   "at": "2026-12-21T10:12:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T10:09:00-05:00",
+  "at": "2026-12-21T10:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -353,8 +353,8 @@
     "k": "review",
     "t": "Add controls for the premade chart settings",
     "m": "sonnet",
-    "at": "2026-12-21T15:08:43.852Z",
-    "o": "i",
+    "at": "2026-12-21T15:11:17.453Z",
+    "o": "c",
     "task": "T-9892"
    }
   ],
@@ -445,7 +445,7 @@
    }
   ],
   "count": {
-   "next": 498,
+   "next": 499,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -519,27 +519,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T15:08:53Z",
+  "at": "2026-12-21T15:12:19Z",
   "s": {
    "T-4477": [
     "mergeq",
     "1st to merge",
-    1797863693745
+    1797863659231
    ],
    "T-7406": [
     "mergeq",
     "2nd to merge",
-    1797861893745
+    1797861859231
    ],
    "T-10618": [
     "mergeq",
     "3rd to merge",
-    1797865733745
+    1797865759231
    ],
    "T-8165": [
     "mergeq",
     "4th to merge",
-    1797864833745
+    1797864799231
    ],
    "T-10081": [
     "testing",
@@ -549,7 +549,7 @@
    "T-10128": [
     "testq",
     "1st for a Simulator",
-    1797862913745
+    1797862879231
    ]
   },
   "nm": {
@@ -576,7 +576,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T15:08:53Z",
+  "at": "2026-12-21T15:12:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -589,12 +589,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 24,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 801
+    "parked": 804
    },
    "cur": [],
    "ld": [
@@ -604,12 +604,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T15:08:20Z",
-    "ld": 3.53,
+    "at": "2026-12-21T15:12:21Z",
+    "ld": 3.23,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.8,
+     15.4,
      228.3
     ],
     "ss": [
@@ -662,15 +662,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T15:09:23+00:00"
+   "at": "2026-12-21T15:12:19+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T15:09:23+00:00"
+   "at": "2026-12-21T15:12:07+00:00"
   }
  },
  "fw": {
-  "at": 1797865640,
+  "at": 1797865895,
   "s": [
    [
     "main",
@@ -798,11 +798,11 @@
    [
     "main",
     "T-9892",
-    "building",
-    1797854998,
+    "review",
+    1797865886,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -993,7 +993,7 @@
       3,
       1797864637,
       1,
-      1
+      0
      ],
      [
       "T-7927",
@@ -1001,9 +1001,30 @@
       0,
       0,
       0
+     ],
+     [
+      "T-8025",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8026",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8027",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    22,
+    19,
     0
    ],
    [
@@ -1100,7 +1121,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1204,7 +1225,7 @@
     1797864336,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1217,7 +1238,7 @@
       3,
       1797864637,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -1228,15 +1249,6 @@
     "T-10081",
     "building",
     1797864611,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-10618/Idris",
-    "building",
-    1797856191,
     [],
     0,
     0
@@ -1288,7 +1300,7 @@
   ],
   "mh": [
    1,
-   1797865597,
+   1797865886,
    0
   ],
   "pr": 1,
@@ -1313,13 +1325,13 @@
   "x": [
    "held",
    "T-7718",
-   10371,
+   10376,
    37
   ],
   "mn": 69
  },
  "ck": {
-  "at": 1797865733,
+  "at": 1797865939,
   "n": 4,
   "j": [
    [
@@ -1418,10 +1430,10 @@
   "main": 6,
   "lanes": 4,
   "total": 10,
-  "at": "10:09 AM",
+  "at": "10:12 AM",
   "why": "",
-  "at_iso": "2026-12-21T15:09:00+00:00",
+  "at_iso": "2026-12-21T15:12:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:12 AM ET</p></section>"
  }
 }

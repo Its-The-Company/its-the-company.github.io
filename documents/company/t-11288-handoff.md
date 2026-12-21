@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-11288 handoff: the pressed look on widget Buttons"
 section: "documents"
-description: "State: built and committed on personal/b, then reverted because it was not tested. Lane rule (coordinator, 12-21): nothing goes in untested. The Simulator UI run and the whole unit suite could not both finish green by\u2026"
+description: "12-21 afternoon (second session): cherry-picked again (d193f0e5aa, e32cc94145), one Simulator UI run, red, reverted again at 13:30 (534888d4ae, bff51345b2). personal/b&#x27;s tree equals 05ffea5f16 again; press_look.py is in\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-11288-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 61 · Mon Dec 21</span><span><code>ops/plans/T-11288-handoff.md</code></span></div><h1>T-11288 handoff: the pressed look on widget Buttons</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,6 +11,11 @@ description: "State: built and committed on personal/b, then reverted because it
 <div class="doc-body" markdown="1">
 
 {% raw %}
+**12-21 afternoon (second session): cherry-picked again (d193f0e5aa, e32cc94145), one Simulator UI run, red, reverted
+again at 1:30 PM (534888d4ae, bff51345b2). personal/b's tree equals 05ffea5f16 again; press_look.py is in d193f0e5aa.**
+See "The 12-21 afternoon run" at the end. The unit suite was not run (no point once the UI run was red, and the Mac
+mini had three other unit runs queued).
+
 **State: built and committed on personal/b, then reverted because it was not tested.** <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span> rule (coordinator, 12-21):
 nothing goes in untested. The Simulator UI run and the whole unit suite could not both finish green by 9:24 AM ET, so
 85a1b02883 (the build) and 9ed0f24dd0 (comment wording) were undone with `git revert`: 706ed545bc reverts 9ed0f24dd0,
@@ -71,6 +76,33 @@ nothing goes in untested. The Simulator UI run and the whole unit suite could no
 - **Lesson for the copy:** a `git worktree add` copy needs the ignored `pywidget/ios/Vendor/` copied in before xcodegen.
 - Nothing in this work was tested on any device or Simulator. The probe figures cited above are badbb17780's, not
   this build's.
+
+## The 12-21 afternoon run (evidence: ops/evidence/T-11288/ui-run-1221/)
+
+- Command as in step 1 above (`--here`, iPhone 17e FCC3968B, gate condition, flag flipped in the tree only). Queued
+  12:04 PM; waited 1,156 s for a merge's host tests, then the CPU gate; xcodebuild from 12:31 PM (log
+  `ops/runs/xcodebuild-20261221-123127.log`, ignored, not committed); test from 12:39:16 PM.
+- **Iteration 1, 12:39 PM to 1:05 PM, failed (1,602 s):** `WidgetKitCheckTests.swift:3763`, no `stage_counter_pwwapyfx` row
+  in the widget's choices after 19 s (0 listed, 12 cells drawn, 4 swipes). A placement failure: the counter was never
+  placed, so neither counter nor toggle was tapped, and the counter/toggle question (open question 2) is still open.
+  Not a fault shown in this change's code, and not ruled out as one either.
+- **What it did tap:** dice, dot, tic-tac-toe, both looks, 4 taps each (24). Every target was accessibility type 9
+  (button), value empty; every drawing reported the look asked for (`draw: pressed look` / `plain button`).
+- **The figures do not separate the looks.** No "Synthesize event" line matched, so times run from the `tap()` call
+  (which itself takes 0.5 to 0.6 s). First visible change, both looks, 707 to 761 ms (dot plain warm 1,149 to 1,153).
+  `press_look.py`'s "look before the new drawing" counts plain Button taps as often as pressed-look ones (dice: plain
+  4 of 4, pressed 3 of 4; all three widgets: plain 8 of 12, pressed 8 of 12). So either a plain widget Button already gets
+  iOS's own touch highlight on the Simulator, or the first shot comes too late to tell them apart. **This run is no
+  evidence that the Toggle drawing shows anything sooner than a plain Button.** The size of the control's change does
+  not separate them either (`control-diff-by-look.txt`): at its first shot, pressed-look taps 0.14 to 16.1, plain taps
+  0.04 to 107.8 (dice: pressed 0.14 to 8.07, plain 1.29 to 7.66). The 0.6 opacity is not seen as a bigger change.
+  Unresolved which it is: a plain widget Button's own highlight on the Simulator, or both looks sitting on the first
+  shot after `tap()` returns (the measuring floor). Next, before another run: a still at each look's first shot (TAP_
+  STAGES_TRAIL keeps diffs only, no images), then the premise with Ines if the plain Button already highlights.
+- Iteration 2 (retry) began 1:05:58 PM; I stopped it at 1:32 PM (TaskStop) once the code was reverted, so the Mac mini went
+  back to the queued runs. It had tapped the same 24 (iter2-*; timed from the touch this time): first change 601 to
+  654 ms in both looks (dot plain warm 1,305 to 1,307), the same pattern; every target type 9. It was stopped before
+  its counter placement ended, so whether :3763 recurs is not known.
 {% endraw %}
 
 </div>

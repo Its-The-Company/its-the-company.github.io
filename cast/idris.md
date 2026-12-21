@@ -50,7 +50,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
 - T-10582 12-21 (personal/b3: 71ee2b3129 state-tokens guard narrowed to shipped targets, Sim PyWidgetTests green 5450/0; ae60cf311c Pernille Mediums+Low, Sim job J-...0902-land-chk-a5ab71-3 queued; phone `xc_device.py ask T-10582 PyWidgetTests` run). Host suites: use HOST_PY python3.13 (3.15 reds bridge/tooling are not ours). Owed: read results, board lines, survey "Unit suite, second run".
-- T-11348 12-21 (b 9308c1b596): phone+Sim EditorToolingTests 25/0. Owed: review, land.
+- T-11348: fix on main 12-21 (57767c607b), phone+Sim 25/0. Whole-unit Sim job rides <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox: in a lane, Sim runs exit 75 "queued (lane)", result only after landing.
 - T-10616 12-20 (a2, ops/plans/T-10616-handoff.md): owed export, devicectl copy, setWidget retry, rerun, <span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">Ladder</span> 12, review.
 - T-10128 12-21 (b3 147748b08b): Sim 35/0+UI 1/0. Owed: review, land:xc; whole PyWidgetTests unrun.
 - T-11288 12-21 (ops/plans/T-11288-handoff.md): built 85a1b02883+9ed0f24dd0, reverted untested. Owed: cherry-pick, UI run, L2b row, review.

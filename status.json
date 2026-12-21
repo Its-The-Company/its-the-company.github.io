@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-21T06:46:02.121213+00:00",
+ "at": "2026-12-21T06:49:18.375978+00:00",
  "session": {
-  "active": false,
-  "kind": "",
-  "started": null,
+  "active": true,
+  "kind": "coord",
+  "started": "2026-12-21T01:46:03-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -16,42 +16,26 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[review] T-11089",
+   "model": "sonnet",
+   "started": "2026-12-21T06:47:57.123Z",
+   "seconds": 81,
+   "finished": null
+  },
   {
    "name": "pernille",
-   "task": "[build] T-11119 cherry callers to cache",
-   "model": "opus",
-   "started": "2026-12-21T04:47:46.213Z",
-   "seconds": null,
-   "finished": "2026-12-21T06:28:43.880000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-10497 phone survey and reruns",
-   "model": "opus",
-   "started": "2026-12-21T05:02:35.267Z",
-   "seconds": null,
-   "finished": "2026-12-21T06:28:43.639000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-11089 faster merge host check",
-   "model": "opus",
-   "started": "2026-12-21T03:54:52.406Z",
-   "seconds": null,
-   "finished": "2026-12-21T05:50:54.205000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-10969",
-   "model": "sonnet",
-   "started": "2026-12-21T03:24:06.930Z",
-   "seconds": null,
-   "finished": "2026-12-21T04:41:36.758000+00:00"
+   "task": "[tools] T-11119 cherry callers cache",
+   "model": "",
+   "started": "2026-12-21T06:48:06.575Z",
+   "seconds": 71,
+   "finished": null
   }
  ],
+ "who": "Idris, Pernille",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -61,19 +45,19 @@
  "meter": {
   "five_hour": {
    "pct": 23.0,
-   "resets_at": "2026-12-21T08:20:00+00:00",
+   "resets_at": "2026-12-21T03:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T01:45:26.609040-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T01:46:15.106979-05:00",
+   "source": "live",
    "left": 77.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 9.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T01:45:26.609040-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T01:46:15.106979-05:00",
+   "source": "live",
    "left": 91.0,
    "left_words": "of your weekly allowance left"
   },
@@ -84,7 +68,7 @@
    "read_at": "2026-12-21T01:45:26.609040-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T01:45:26.609040-05:00"
+  "read_at": "2026-12-21T01:46:15.106979-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -99,12 +83,12 @@
   "show_coverage": false,
   "words": "of this week's allowance"
  },
- "next_tick": "2026-12-21T02:00:26-05:00",
+ "next_tick": null,
  "personal": {
   "week_pct": 2536.51,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T06:46:00+00:00",
+  "read_at": "2026-12-21T06:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -166,7 +150,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T01:46:00-05:00",
+  "at": "2026-12-21T01:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -174,10 +158,30 @@
    "b": "full"
   }
  },
- "next_tick_why": "last_tick",
+ "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 13 (held: too few lands in 3 hours to judge a raise)",
+  "n": 13,
+  "at": "2026-12-21T01:45:26.763392-05:00"
+ },
  "lanes": [
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[review] T-11089",
+   "model": "sonnet",
+   "since": "2026-12-21T06:47:57.123Z",
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[tools] T-11119 cherry callers cache",
+   "model": null,
+   "since": "2026-12-21T06:48:06.575Z",
+   "next": []
+  },
   {
    "name": "Odalys",
    "state": "next",
@@ -187,25 +191,9 @@
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-8090 (Investor an Investor c7587438843,...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -228,7 +216,26 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Cut the merge's Python host check to minutes",
+    "m": "sonnet",
+    "at": "2026-12-21T06:47:57.123Z",
+    "o": "i",
+    "task": "T-11089"
+   },
+   {
+    "w": "Pernille",
+    "k": "tools",
+    "t": "Send the last git cherry callers through the cache",
+    "at": "2026-12-21T06:48:06.575Z",
+    "o": "i",
+    "task": "T-11119"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Odalys",
@@ -320,6 +327,10 @@
    "wait": 2,
    "blocked": 9,
    "you": 6
+  },
+  "fin": {
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -361,137 +372,137 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T06:46:02Z",
+  "at": "2026-12-21T06:49:10Z",
   "s": {
    "T-10497": [
     "mergeq",
     "",
-    1797821642121
+    1797821650115
    ],
    "T-10322": [
     "mergeq",
     "",
-    1797795722121
+    1797795670115
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799802121
+    1797799810115
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800282121
+    1797800290115
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802622121
+    1797802630115
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805202121
+    1797805210115
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805802121
+    1797805750115
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808322121
+    1797808330115
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809162121
+    1797809170115
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809222121
+    1797809230115
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810122121
+    1797810130115
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811862121
+    1797811870115
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797813002121
+    1797813010115
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813302121
+    1797813310115
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813962121
+    1797813910115
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814502121
+    1797814510115
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815102121
+    1797815110115
    ],
    "T-10786": [
     "mergeq",
     "",
-    1797818402121
+    1797818410115
    ],
    "T-6978": [
     "mergeq",
     "",
-    1797821522121
+    1797821530115
    ],
    "T-7637": [
     "mergeq",
     "",
-    1797822182121
+    1797822190115
    ],
    "T-7638": [
     "mergeq",
     "",
-    1797822542121
+    1797822550115
    ],
    "T-10616": [
     "mergeq",
     "",
-    1797825722121
+    1797825730115
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797826202121
+    1797826210115
    ],
    "T-8343": [
     "mergeq",
     "",
-    1797828002121
+    1797828010115
    ],
    "T-8390": [
     "mergeq",
     "",
-    1797828482121
+    1797828490115
    ],
    "T-9242": [
     "mergeq",
     "",
-    1797831182121
+    1797831190115
    ]
   },
   "nm": {
@@ -552,7 +563,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T06:46:02Z",
+  "at": "2026-12-21T06:49:10Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -564,13 +575,13 @@
     "parked": 17
    },
    "m": {
-    "checking": 41,
-    "inline": 346,
+    "checking": 44,
+    "inline": 349,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 350
+    "parked": 353
    },
    "cur": [
     [
@@ -579,7 +590,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     41
+     44
     ]
    ],
    "ld": [
@@ -589,12 +600,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T06:46:03Z",
-    "ld": 1.51,
+    "at": "2026-12-21T06:49:10Z",
+    "ld": 1.4,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.4,
+     29.7,
      228.3
     ],
     "ss": [
@@ -645,20 +656,683 @@
      "open": true
     }
    },
-   "at": "2026-12-21T06:46:02+00:00"
+   "at": "2026-12-21T06:49:18+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T06:46:02+00:00"
+   "at": "2026-12-21T06:49:04+00:00"
   }
  },
+ "fw": {
+  "at": 1797835694,
+  "s": [
+   [
+    "main",
+    "T-8129",
+    "held",
+    1797709987,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7598",
+    "held",
+    1797282967,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7718",
+    "held",
+    1797243328,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7641",
+    "held",
+    1797815575,
+    [
+     [
+      "T-10553",
+      1,
+      1797815575,
+      1,
+      0
+     ],
+     [
+      "T-7406",
+      1,
+      1797815575,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8659",
+    "held",
+    1797404830,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8908",
+    "held",
+    1797769273,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8656",
+    "held",
+    1797255612,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8248",
+    "held",
+    1797404424,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7464",
+    "held",
+    1797292553,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8025",
+    "held",
+    1797355831,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9840",
+    "held",
+    1797709988,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7808",
+    "held",
+    1797380066,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4477",
+    "held",
+    1797795722,
+    [
+     [
+      "T-7927",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8025",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8026",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8027",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8028",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8029",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8031",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-7996",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    12,
+    0
+   ],
+   [
+    "main",
+    "T-9951",
+    "held",
+    1797391921,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9892",
+    "held",
+    1797709987,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8657",
+    "held",
+    1797403284,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-7406",
+    "held",
+    1797409962,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4185",
+    "held",
+    1797709987,
+    [
+     [
+      "T-9960",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9961",
+    "held",
+    1797411826,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9933",
+    "held",
+    1797426184,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9936",
+    "held",
+    1797424861,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9991",
+    "held",
+    1797826173,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10011",
+    "held",
+    1797441940,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10012",
+    "held",
+    1797431764,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10021",
+    "held",
+    1797442364,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10025",
+    "held",
+    1797440734,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10028",
+    "held",
+    1797783264,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10064",
+    "held",
+    1797475986,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10072",
+    "held",
+    1797693473,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10454",
+    "held",
+    1797706279,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-8853",
+    "held",
+    1797710121,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10553",
+    "held",
+    1797830149,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10497",
+    "building",
+    1797829331,
+    [
+     [
+      "T-11029",
+      1,
+      1797829331,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10580",
+    "held",
+    1797815574,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10616",
+    "held",
+    1797830146,
+    [],
+    0,
+    1
+   ],
+   [
+    "main",
+    "T-10618",
+    "held",
+    1797815573,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10640",
+    "held",
+    1797754159,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10581",
+    "held",
+    1797815574,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10458",
+    "held",
+    1797783263,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10582",
+    "held",
+    1797766175,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4477/Maren",
+    "held",
+    1797795722,
+    [
+     [
+      "T-10079",
+      1,
+      1797795722,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9887",
+    "held",
+    1797830151,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10730",
+    "held",
+    1797783251,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10759",
+    "held",
+    1797786812,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10776",
+    "held",
+    1797832925,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10773",
+    "held",
+    1797826409,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10608",
+    "held",
+    1797805130,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10508",
+    "held",
+    1797826410,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11029",
+    "held",
+    1797826411,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-9295",
+    "held",
+    1797826409,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11089",
+    "review",
+    1797835664,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11119",
+    "building",
+    1797828454,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8347/Odalys",
+    "building",
+    1797835421,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-8346/Odalys",
+    "building",
+    1797832917,
+    [],
+    0,
+    0
+   ]
+  ],
+  "mh": [
+   1,
+   1797835665,
+   0
+  ],
+  "pr": 1,
+  "co": [
+   1,
+   1,
+   1796285079
+  ],
+  "q": [
+   [
+    "T-4181",
+    [
+     "T-0678",
+     "T-1882",
+     "T-2021",
+     "T-0956",
+     "T-1033",
+     "T-4433",
+     "T-4435",
+     "T-4494"
+    ],
+    0,
+    ""
+   ]
+  ],
+  "t": [
+   "T-10322",
+   1797832910,
+   [],
+   null
+  ],
+  "m": [
+   [
+    "T-11036",
+    1797831069,
+    0
+   ],
+   [
+    "T-8373",
+    1797831188,
+    0
+   ],
+   [
+    "T-10895",
+    1797831612,
+    0
+   ],
+   [
+    "T-10834",
+    1797832568,
+    0
+   ],
+   [
+    "T-7765",
+    1797834702,
+    0
+   ]
+  ],
+  "x": [
+   "held",
+   "T-7718",
+   9872,
+   36
+  ]
+ },
  "ck": {
-  "at": 1797835562,
+  "at": 1797835750,
   "n": 4,
   "j": [],
   "wn": 0
  },
  "operators": [
+  {
+   "w": "Operator",
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-21T01:46:03-05:00"
+  },
   {
    "w": "Operator",
    "a": "Evan's Account",
@@ -686,7 +1360,6 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
   "task_title",
   "done_text",
@@ -695,13 +1368,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 2,
-  "total": 2,
-  "at": "1:46 AM",
+  "total": 4,
+  "at": "1:49 AM",
   "why": "",
-  "at_iso": "2026-12-21T06:46:00+00:00",
-  "started": "",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:46 AM ET</p></section>"
+  "at_iso": "2026-12-21T06:49:00+00:00",
+  "started": "1:46 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 2, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 1:49 AM ET</p></section>"
  }
 }

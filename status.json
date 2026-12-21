@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T17:56:19.357089+00:00",
+ "at": "2026-12-21T17:59:30.809155+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -54,7 +54,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 5872,
+   "seconds": 6064,
    "finished": null
   }
  ],
@@ -96,7 +96,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 509,
+  "runnable_count": 510,
   "blocked_count": 11
  },
  "meter": {
@@ -145,7 +145,7 @@
   "week_pct": 114.32,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T17:56:00+00:00",
+  "read_at": "2026-12-21T17:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -157,18 +157,6 @@
     "e": "high",
     "at": "2026-12-21T10:57:32-05:00",
     "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-10414",
-    "k": "build",
-    "t": "Draw any 3D model in the Pattern layer",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T10:18:40-05:00",
-    "n": "Evan",
-    "d": 1,
     "src": "plan-a"
    },
    {
@@ -240,7 +228,7 @@
   }
  ],
  "disk": {
-  "free_gb": 11,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -249,14 +237,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T12:55:00-05:00",
+   "at": "2026-12-21T12:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T12:56:00-05:00",
+  "at": "2026-12-21T12:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -419,7 +407,7 @@
    }
   ],
   "count": {
-   "next": 509,
+   "next": 510,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -493,27 +481,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T17:56:19Z",
+  "at": "2026-12-21T17:59:30Z",
   "s": {
    "T-11348": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797874039357
+    1797873990809
+   ],
+   "T-10414": [
+    "mergeq",
+    "2nd to merge",
+    1797875850809
    ],
    "T-10640": [
     "testq",
     "2nd for a Simulator",
-    1797872059357
+    1797872070809
    ],
    "T-8351": [
     "testq",
     "3rd for a Simulator",
-    1797872059357
+    1797872070809
    ],
    "T-10582": [
     "testq",
     "4th for a Simulator",
-    1797873919357
+    1797873930809
    ],
    "T-11288": [
     "merged",
@@ -524,6 +517,7 @@
   },
   "nm": {
    "T-11348": "Make jedi completion work on phones",
+   "T-10414": "Draw any 3D model in the Pattern layer",
    "T-10640": "ProjectSetupUITests ignores copies made before launch",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-10582": "Make the unit suite read true on a phone",
@@ -531,6 +525,7 @@
   },
   "wk": {
    "T-11348": "Idris",
+   "T-10414": "Idris",
    "T-10640": "Idris",
    "T-8351": "Operator",
    "T-10582": "Idris",
@@ -549,11 +544,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T17:56:19Z",
+  "at": "2026-12-21T17:59:30Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -561,13 +556,13 @@
     "parked": 17
    },
    "m": {
-    "checking": 29,
-    "inline": null,
+    "checking": 33,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 14156,
+    "held": 14159,
     "retry": null,
-    "parked": 968
+    "parked": 972
    },
    "cur": [
     [
@@ -576,7 +571,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     29
+     33
     ]
    ],
    "ld": [
@@ -586,12 +581,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T17:56:21Z",
-    "ld": 1.17,
+    "at": "2026-12-21T17:59:00Z",
+    "ld": 1.28,
     "c": 8,
     "sb": 1,
     "dk": [
-     13.8,
+     13.2,
      228.3
     ],
     "ss": [
@@ -617,39 +612,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 15,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 2,
+   "parked": 13,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-21T17:57:31+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 10,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 8,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-21T17:56:19+00:00"
+   "at": "2026-12-21T17:59:30+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T17:56:19+00:00"
+   "at": "2026-12-21T17:59:24+00:00"
   }
  },
  "fw": {
-  "at": 1797875663,
+  "at": 1797875909,
   "s": [
    [
     "main",
@@ -1023,8 +1018,16 @@
     "T-10101",
     "held",
     1797874829,
-    [],
-    2,
+    [
+     [
+      "T-9951",
+      1,
+      1797874829,
+      1,
+      0
+     ]
+    ],
+    1,
     0
    ],
    [
@@ -1221,15 +1224,6 @@
    ],
    [
     "a",
-    "T-10414",
-    "building",
-    1797866320,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-11336/Idris",
     "building",
     1797870473,
@@ -1287,13 +1281,13 @@
   "x": [
    "held",
    "T-7718",
-   10538,
+   10543,
    48
   ],
   "mn": 79
  },
  "ck": {
-  "at": 1797875779,
+  "at": 1797875970,
   "n": 4,
   "j": [
    [
@@ -1335,15 +1329,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T11:38:53-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-21T10:18:40-05:00"
   },
   {
    "w": "Operator",
@@ -1402,12 +1387,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "12:56 PM",
+  "lanes": 5,
+  "total": 6,
+  "at": "12:59 PM",
   "why": "",
-  "at_iso": "2026-12-21T17:56:00+00:00",
+  "at_iso": "2026-12-21T17:59:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:59 PM ET</p></section>"
  }
 }

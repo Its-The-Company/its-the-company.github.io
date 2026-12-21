@@ -123,9 +123,10 @@ The fix is a prompt change, so it starts at the first coordinator session that s
 that session's start (the first `ops/runs/*-coord.jsonl` stamped after the landing commit). Three days later, from the
 main checkout:
 
-    python3 tools/capacity_slots.py --main-check <the target, four-fifths of 3> --since "<L>" --until "<L + 3 days>"
+    python3 tools/capacity_slots.py --main-check --since "<L>" --until "<L + 3 days>"
 
-(T-8075's board line carries it with the number.) Met when it exits 0 and its first line ends in "met", not "not
+(Since T-11246 the tool works the target out itself, four-fifths of main's places over the hours it had week left; it
+was written here first with a number, four-fifths of 3, and T-8075's board line carries that number.) Met when it exits 0 and its first line ends in "met", not "not
 met". Beside it, the quality number: app steps ticked on main in the same 3
 days against the 3 days before L (`python3 tools/capacity_slots.py --main-check 0 --since "<L - 3 days>" --until
 "<L>"` for the helper count before, and the board's ticked app lines by their tick dates). A rise in helpers with no
@@ -311,6 +312,114 @@ so no new card is opened: it would re-ask a question decided a day ago. The opti
 
 The company recommends A; its decision is board line T-11246 (Ines, by 12-28). After main's next crossing of the 97% line, the ruling's own report (merges landed, hours
 with no merge tried) goes beside this table.
+
+### T-11246: the decision (Ines, 12-21)
+
+**Yes: option A.** `--main-check` judges main's places only on the hours main has week left, against the places it had
+then, and counts the hours past its week line apart as "week budget". The 12-20 rule (an Investor #503 c7892809932, #574
+C) is the Investors' and stays as it is; this changes only how the company measures. Why: past its line main starts no
+worker by that ruling, so an empty place then is the rule working, not a place we failed to fill. Mixing those hours in
+made 12-17 to 12-20 look like a scheduling failure when the record shows a week limit. It also flatters nothing: the
+hours after the 12-20 reset are all week-left hours and read 2.82 of 6, which is short of 4.8. Odalys builds it, with a
+test.
+
+**The spec.**
+
+1. *Source: the dispatcher's own record* (ops/runs/dispatch.log under `--root`), not the words of a turn. Main is past
+   its line at a dispatcher tick when that tick's main entry is either of these:
+   - `rate-limit pause until T` (the 100% case; for example 12-17 to `2026-12-20T02:00:00-05:00`). The pause runs to
+     its own T even if ticks are missing.
+   - `week at N% (line L%)` with N >= L. L is read from the entry, not from a constant: the line was 90% until T-10847
+     made it 97% (tools/governor.py `MAIN_RESERVE_FRACTION`, 0.03), and older entries must keep their own line.
+     Main's last entry of this kind is 12-17 3:00 PM, before the pause; main has not crossed since, so no `line 97%`
+     entry exists yet. The test uses a made-up one.
+   
+   An entry that says only `reading stale (N min old)` is a failed meter reading, not a limit. Those hours stay in the
+   measure. An entry with both a pause and a stale reading counts as past the line, because the pause decides.
+2. *Whole wall-clock hours.* The measure goes hour by hour (5:00 to 6:00, and so on). An hour is "week budget" if the
+   last dispatcher tick at or before its start showed main past its line, or if a pause record's span covers its
+   start. Any other hour is "week left", including an hour with no tick before it in the window. While an hour is week
+   budget, all of main's places are out of the measure: asleep, merge, own-check, timer and the rest. Those
+   place-hours are reported apart under "week budget", as hours and place-hours, split into pause hours and past-line
+   hours. The T-11240 split of asleep by reason is still printed, over the week-left hours only.
+3. *The average* is helper-hours at work over the week-left hours, divided by the place-hours the place history gives
+   for those same hours. With a 6-place history it reads "N of 6".
+4. *The target: the tool works it out; 4.8 is not passed in.* The target is four-fifths (a named constant,
+   `MAIN_PLACES_TARGET_FRACTION = 0.8`) of the place count, weighted by place-hours over the week-left hours. That is
+   4.8 for a window wholly at 6 places. If the window spans a change from 3 to 6, the target is weighted the same way.
+   The reason: the 2.4 bug was a fixed number that outlived a change in the place count. A target worked out from
+   the place history cannot go stale that way.
+   - `--main-check` takes its number optionally. With none, the tool works out the target. A number given still
+     overrides it, so T-8075's old `--main-check 2.4` command keeps running, and the tool then prints the worked-out
+     target beside the given one.
+   - The help text, the header note at the top of tools/capacity_slots.py and T-8048's done-when change to the bare
+     `--main-check`.
+5. *Output and exit.*
+   - One line gives week-left hours of the window, week-budget hours (pause / past line), the average "N of P" and
+     "target T: met / not met".
+   - Exit 0 if met, 1 if not met, 2 if there is no record of main, as now. Add 3 if there are no week-left hours in
+     the window ("not judged: main past its line throughout").
+6. *Test* (tests/capacity_slots_test.py), on a made-up dispatch log and streams:
+   - a pause that starts mid-hour and ends at 2:00 AM (whole hours only);
+   - a `line 97%` past-line stretch and a `line 90%` one;
+   - a stale-only stretch that stays week left;
+   - places going from 3 to 6 inside the window (a weighted target);
+   - the derived target of 4.8 at 6 places;
+   - an explicit number overriding the derived target;
+   - a window that is all week budget (exit 3).
+
+### T-11246: built (Odalys, 12-21)
+
+`tools/capacity_slots.py`: `main_entry` reads main's own part of each dispatch.log line (the `a:` and `b:` parts on the
+same line carry their own `week at 100% (line 100%)`, so only the `main: not eligible (...)` or `main=` part is read;
+`main: three sessions on` says nothing of the week and changes nothing). `week_budget_hours` reads the log from 8 days
+before `--since` (the 12-17 pause began before the window) and gives each whole clock hour its state as the spec says.
+`main_check` takes the target as optional, works it out as `MAIN_PLACES_TARGET_FRACTION` (0.8) of the place-hours over
+the week-left hours, prints a given number with the worked-out one beside it, and exits 3 with no week-left hour.
+Tests: `tests/capacity_slots_test.py` class WeekLeft (7 tests, the spec's list plus a stale reading beside a week
+figure and a run with no dispatch.log).
+
+**One case the spec did not name, decided in the build.** From 12-20 2:34 AM to 5:21 PM ET every main entry read
+`reading stale (2659 to 3545 min old); week at 100% (line 90%)`, with no pause (main=10.57 again from 5:36 PM). The
+100% is the reading of about 12-18 6:15 AM, taken before the 12-20 2:00 AM reset: a figure of the old week. Read
+literally ("week at N% (line L%)" with N >= L), those entries put 15 whole hours (3:00 AM to 6:00 PM 12-20) past the
+line, while the helpers ran 53 helper-hours in them. The tool reads a stale entry as a failed reading even beside a
+week figure: only a pause makes a stale entry a limit, as the spec has it for the pause. The tie-break is the decision's own sentence: "the hours after the 12-20 reset are all week-left hours and read 2.82 of 6". Run the literal way (a
+scratch run, not kept), the window below would read 12.0 h week left, 1.94 of 6. If Ines wants the literal rule, it is
+one condition in `main_entry`.
+
+**The rerun.** From this copy against the main checkout's records, 12-21 about 5:30 AM ET:
+
+    python3 tools/capacity_slots.py --root [local folder] \
+      --since "2026-12-18 05:00" --until "2026-12-21 05:00" --main-check
+
+Printed (exit 1):
+
+    main, 2026-12-19 10:12 AM to 2026-12-21 05:00: 27.0 h week left, 15.8 h week budget (15.8 pause / 0.0 past line);
+    at work in 2.82 of 6 places on average over the week-left hours; target 4.8: not met
+
+Beside the T-11240 table (same window, same records):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: T-11246: built (Odalys, 12-21), scrolls sideways" style="--tw:1001px" markdown="1">
+
+| | All hours (T-11240, old measure) | Week-left hours (T-11246) | Week budget, out of the measure |
+|---|---:|---:|---:|
+| hours of record | 42.8 | 27.0 (12-20 2:00 AM on) | 15.8 (pause, 12-19 10:12 AM to 12-20 2:00 AM) |
+| place-hours | 256.7 | 162.0 | 94.7 |
+| at work, places on average | 2.29 of 6 | **2.82 of 6** | (21.9 helper-hours ran) |
+| target | 2.4 given | **4.8 worked out: not met** | not judged |
+| asleep, place-hours | 46.2 | 10.6 | out |
+| merge, place-hours | 39.7 (39.6 in the 5:00 AM run) | 36.7 | out |
+| asleep for "week budget" words | 30.6 | 0.1 | out |
+
+</div>
+
+
+Past-line hours (not a pause) in the window: none. The old command, `--main-check 2.4`, still runs: "target 2.4
+(given; worked out 4.8): met". Week left, main's largest empty kind is merges running (36.7 place-hours, 22.7%), then
+its own test runs (15.3) and retry timers (15.1); asleep is 10.6 (6.5%), most of it after a turn about a merge (7.5).
+The empty places main can still fill are the merge and test waits, not the week.
 {% endraw %}
 
 </div>

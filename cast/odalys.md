@@ -40,9 +40,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
-- T-10508 12-20: a scratch copy needs `scripts/fetch_editor.sh --offline` for Vendor (a symlink to main's Vendor is unpatched: the app won't compile). A fixture that returns the value under test (scale) proves nothing: make it lie. Raw logs moved into evidence carry the UDID.
-- T-10831 12-20: a figure filed as main's came from whichever account ran the coordinator; check whose session wrote a reading. A /usage with only a cost summary meant signed out, and a 6 h failed-read pause then hid the 4 PM sign-in: read the pause stamps before blaming the read.
-- T-10776 12-20: at 0% idle every suite slows ~10x, but compare parts side by side first: 3 of 4 passed and one file (builder, 16% of bytes) held most of the time. Balance by measured seconds (--durations 0), never bytes; time the heaviest single test before splitting.
 - T-10794 12-20: children in their own session outlive the loop's <span title="A test written in advance. If it fires, we drop the idea.">kill</span>: budget steps, pass TERM on. Review: a faked board_tick hid a refused tick; test a tool's board writes against the real one on a temp BOARD (COMPANY_LANE popped).
 (12-20 T-10968: memory_archive --limit 2 moved 12 lessons to archive.md, T-9503..T-10946; read there.)
 - T-10968 12-20: on the Mac mini a .metadata_never_index inside a folder is ignored (indexed in <1 min); a *.noindex folder name works; the marker counts only at a volume root. mdfind -count needs 'kMDItemDisplayName == "*" || kMDItemFSName == "*"' (each alone read 0 on some indexed folders). mdfind on the Company SSD can hang: bound it. Never name the personal profile folder, nor -onlyin ~ (covers it): security-guard refuses.
@@ -53,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11036 12-20: Idris landed the same HOME fix on main (c2c629a576, 9:18 PM, no task ID) two minutes after I claimed the line (9:16 PM); my copy d8183631a2 was dropped as a duplicate and I only ticked it on main's commit. Before fixing a P0 test, read `git log main` for the file; a fix with no task ID is invisible to the board. Prove a "machine-only" failure with the old file under HOME=$(mktemp -d).
 - T-8075 12-21: coord streams move to ops/runs-archive/*.gz after 48 h and capacity_slots reads only ops/runs: unpack to a scratch --root. A fix that took one cause can just move the empties (test waits went to a week-budget sleep).
 - T-11228 12-21: a card's guess (a recheck held the slot) was wrong again: macbook-results progress commits name who ran; a job's `seconds` starts after the runner's archive (50-108 s), so started+seconds is not its end. After a sed-free edit, re-read the line: a dropped space glued two env assignments and silently falsified a row field.
+- T-11246 12-21: a spec's claim about the record ("no such entry since") was wrong: grep the log for each rule's pattern before coding. A stale meter reading carries the old week's figure past a reset; only a pause makes it a limit.
 {% endraw %}
 
 

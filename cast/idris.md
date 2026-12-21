@@ -49,11 +49,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
 
 - T-8112 12-20 (copy T-8112-idris/wt, a2e6751e06+313e6aa6ac Maren's Low: non-worker author keeps old credit): queue_check_test 224/0. Owed: re-review, land.
+- T-11029 12-20 (copy T-11029-idris/wt, 6afdbb55f5+0b34b42c57): PyWidgetUIApp from .pywidget() waits out Game Center after launch; GameCenterLaunchUITests. Owed: Sim build, phone run result, review, app-side switch after pause.
 - T-10688 12-20 (copy T-10688-idris/wt, ecc4818b83): ui_table reads kept job logs; WKC 3,675 s, own part. Owed: review, land.
 
 ## Lessons
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
 - T-8042 setWidget paging patch, untested: see archive.md.
+- Agent Bash cwd is the main folder: run a copy's xc_run.sh by its absolute path with an absolute --out, or it runs main's.
 - A phone build-for-testing under load runs past 20 min: start it run_in_background with a long timeout, then wait in the foreground.
 {% endraw %}
 

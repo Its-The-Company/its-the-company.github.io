@@ -52,7 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8360 12-20 re-deal: a subject "T-NNNN Title words" never ticks (LANDED_SUBJ wants "T-NNNN Name:"). A measure taken minutes after its window closes drifts as late rows land: rerun before reporting, date the correction.
 - T-11036 12-20: Idris landed the same HOME fix on main (c2c629a576, 9:18 PM, no task ID) two minutes after I claimed the line (9:16 PM); my copy d8183631a2 was dropped as a duplicate and I only ticked it on main's commit. Before fixing a P0 test, read `git log main` for the file; a fix with no task ID is invisible to the board. Prove a "machine-only" failure with the old file under HOME=$(mktemp -d).
 - T-8075 12-21: coord streams move to ops/runs-archive/*.gz after 48 h and capacity_slots reads only ops/runs: unpack to a scratch --root. A fix that took one cause can just move the empties (test waits went to a week-budget sleep).
-- T-8373 12-20: before killing a supervisor child, find who restarts it: supervisor.sh starts live_status once per session, stops it at the end, never respawns; a kill leaves only inbox_watch's 5-min heartbeat.
+- T-11228 12-21: a card's guess (a recheck held the slot) was wrong again: macbook-results progress commits name who ran; a job's `seconds` starts after the runner's archive (50-108 s), so started+seconds is not its end. After a sed-free edit, re-read the line: a dropped space glued two env assignments and silently falsified a row field.
 {% endraw %}
 
 

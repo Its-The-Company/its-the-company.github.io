@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T10:27:54.313966+00:00",
+ "at": "2026-12-21T10:30:54.703276+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,16 +18,24 @@
  },
  "workers": [
   {
+   "name": "pernille",
+   "task": "[review] T-11228",
+   "model": "sonnet",
+   "started": "2026-12-21T10:30:36.059Z",
+   "seconds": 18,
+   "finished": null
+  }
+ ],
+ "who": "Pernille",
+ "recent": [
+  {
    "name": "odalys",
    "task": "[tools] T-11228 unit test waits",
    "model": "",
    "started": "2026-12-21T09:24:27.412Z",
-   "seconds": 3806,
-   "finished": null
-  }
- ],
- "who": "Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-21T10:30:19.219000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11222",
@@ -51,14 +59,6 @@
    "started": "2026-12-21T07:06:11.972Z",
    "seconds": null,
    "finished": "2026-12-21T07:44:56.206000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-11089 re-review",
-   "model": "sonnet",
-   "started": "2026-12-21T07:06:00.181Z",
-   "seconds": null,
-   "finished": "2026-12-21T07:09:51.045000+00:00"
   }
  ],
  "queue": {
@@ -113,7 +113,7 @@
   "week_pct": 72.9,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T10:27:00+00:00",
+  "read_at": "2026-12-21T10:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -175,7 +175,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T05:27:00-05:00",
+  "at": "2026-12-21T05:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -192,11 +192,19 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "running",
-   "task": "[tools] T-11228 unit test waits",
+   "task": "[review] T-11228",
+   "model": "sonnet",
+   "since": "2026-12-21T10:30:36.059Z",
+   "next": []
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, from T-10945 (fix 4 of...",
    "model": null,
-   "since": "2026-12-21T09:24:27.412Z",
+   "since": null,
    "next": []
   },
   {
@@ -211,14 +219,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
    "model": null,
    "since": null,
    "next": []
@@ -243,10 +243,11 @@
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "tools",
+    "w": "Pernille",
+    "k": "review",
     "t": "Cut the waits around a merge's app unit tests",
-    "at": "2026-12-21T09:24:27.412Z",
+    "m": "sonnet",
+    "at": "2026-12-21T10:30:36.059Z",
     "o": "c",
     "task": "T-11228"
    }
@@ -412,32 +413,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T10:27:40Z",
+  "at": "2026-12-21T10:30:33Z",
   "s": {
    "T-10371": [
     "mergeq",
     "1st to merge",
-    1797847600874
+    1797847593591
    ],
    "T-8348": [
     "mergeq",
     "2nd to merge",
-    1797847600874
+    1797847593591
    ],
    "T-8347": [
     "mergeq",
     "3rd to merge",
-    1797848140874
+    1797848133591
    ],
    "T-7638": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1797848560874
+    1797848553591
    ],
    "T-10919": [
     "mergeq",
     "5th to merge",
-    1797848560874
+    1797848553591
    ]
   },
   "nm": {
@@ -468,7 +469,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T10:27:40Z",
+  "at": "2026-12-21T10:30:33Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -480,13 +481,13 @@
     "parked": 20
    },
    "m": {
-    "checking": 5,
-    "inline": 16,
+    "checking": 8,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 520
+    "parked": 523
    },
    "cur": [
     [
@@ -495,7 +496,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     5
+     8
     ]
    ],
    "ld": [
@@ -505,12 +506,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T10:27:08Z",
-    "ld": 2.47,
+    "at": "2026-12-21T10:30:06Z",
+    "ld": 2.48,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.9,
+     30.8,
      228.3
     ],
     "ss": [
@@ -561,15 +562,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T10:27:54+00:00"
+   "at": "2026-12-21T10:30:54+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T10:27:40+00:00"
+   "at": "2026-12-21T10:30:54+00:00"
   }
  },
  "fw": {
-  "at": 1797848776,
+  "at": 1797849020,
   "s": [
    [
     "main",
@@ -1223,13 +1224,13 @@
   "x": [
    "held",
    "T-7718",
-   10090,
+   10094,
    37
   ],
   "mn": 50
  },
  "ck": {
-  "at": 1797848860,
+  "at": 1797849033,
   "n": 4,
   "j": [
    [
@@ -1292,10 +1293,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "5:27 AM",
+  "at": "5:30 AM",
   "why": "",
-  "at_iso": "2026-12-21T10:27:00+00:00",
+  "at_iso": "2026-12-21T10:30:00+00:00",
   "started": "1:46 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:27 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:30 AM ET</p></section>"
  }
 }

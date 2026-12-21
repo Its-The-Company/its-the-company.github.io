@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T02:30:59.105922+00:00",
+ "at": "2026-12-21T02:35:30.054091+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[build] T-10969 git loops load",
    "model": "opus",
    "started": "2026-12-21T01:10:08.567Z",
-   "seconds": 4850,
+   "seconds": 5121,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[build] T-10895 theme focus v1",
    "model": "opus",
    "started": "2026-12-21T01:12:08.200Z",
-   "seconds": 4730,
+   "seconds": 5001,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[build] T-10508 phone UX driver",
    "model": "opus",
    "started": "2026-12-21T01:10:44.941Z",
-   "seconds": 4814,
+   "seconds": 5085,
    "finished": null,
    "effort": "high"
   },
@@ -60,7 +60,7 @@
    "task": "[build] T-11029 Game Center out of UI tests",
    "model": "opus",
    "started": "2026-12-21T02:20:32.556Z",
-   "seconds": 626,
+   "seconds": 897,
    "finished": null,
    "effort": "high"
   },
@@ -69,13 +69,21 @@
    "task": "[review] T-10773 review 4 fix",
    "model": "sonnet",
    "started": "2026-12-21T02:22:52.928Z",
-   "seconds": 486,
+   "seconds": 757,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Odalys x3, Idris, Pernille",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[review] T-10810",
+   "model": "sonnet",
+   "started": "2026-12-21T01:10:25.568Z",
+   "seconds": null,
+   "finished": "2026-12-21T02:33:48.328000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[build] T-10773 retry failed STOP write",
@@ -99,14 +107,6 @@
    "started": "2026-12-21T01:13:54.409Z",
    "seconds": null,
    "finished": "2026-12-21T02:17:29.430000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[review] T-10810",
-   "model": "sonnet",
-   "started": "2026-12-21T01:10:25.568Z",
-   "seconds": null,
-   "finished": "2026-12-21T01:33:39.960000+00:00"
   }
  ],
  "queue": {
@@ -117,20 +117,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 16.0,
-   "resets_at": "2026-12-21T03:20:00+00:00",
+   "pct": 17.0,
+   "resets_at": "2026-12-20T22:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-20T21:24:48.662068-05:00",
-   "source": "usage",
-   "left": 84.0,
+   "read_at": "2026-12-20T21:34:02.470321-05:00",
+   "source": "live",
+   "left": 83.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 3.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-20T21:24:48.662068-05:00",
-   "source": "usage",
+   "read_at": "2026-12-20T21:34:02.470321-05:00",
+   "source": "live",
    "left": 97.0,
    "left_words": "of your weekly allowance left"
   },
@@ -141,7 +141,7 @@
    "read_at": "2026-12-20T21:24:48.662068-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-20T21:24:48.662068-05:00"
+  "read_at": "2026-12-20T21:34:02.470321-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -161,7 +161,7 @@
   "week_pct": 69.48,
   "usage_pct": 99.7,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T02:35:00+00:00",
+  "read_at": "2026-12-21T02:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -209,6 +209,7 @@
     "e": "high",
     "at": "2026-12-20T21:16:31-05:00",
     "n": "Jeremy",
+    "d": 1,
     "src": "plan-b"
    },
    {
@@ -259,7 +260,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-20T21:35:00-05:00",
+  "at": "2026-12-20T21:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -529,132 +530,132 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T02:30:59Z",
+  "at": "2026-12-21T02:35:30Z",
   "s": {
    "T-4191": [
     "mergeq",
     "",
-    1797788219105
+    1797788190054
    ],
    "T-7768": [
     "mergeq",
     "",
-    1797788819105
+    1797788850054
    ],
    "T-8360": [
     "mergeq",
     "",
-    1797789059105
+    1797789090054
    ],
    "T-9831": [
     "mergeq",
     "",
-    1797790919105
+    1797790890054
    ],
    "T-9242": [
     "mergeq",
     "",
-    1797793199105
+    1797793170054
    ],
    "T-9829": [
     "mergeq",
     "",
-    1797793439105
+    1797793410054
    ],
    "T-10322": [
     "mergeq",
     "",
-    1797795719105
+    1797795690054
    ],
    "T-10616": [
     "mergeq",
     "",
-    1797799079105
+    1797799110054
    ],
    "T-9240": [
     "mergeq",
     "",
-    1797799799105
+    1797799830054
    ],
    "T-10622": [
     "mergeq",
     "",
-    1797800279105
+    1797800310054
    ],
    "T-9332": [
     "mergeq",
     "",
-    1797802619105
+    1797802650054
    ],
    "T-8215": [
     "mergeq",
     "",
-    1797805199105
+    1797805170054
    ],
    "T-10810": [
     "mergeq",
     "",
-    1797805799105
+    1797805770054
    ],
    "T-10614": [
     "mergeq",
     "",
-    1797808319105
+    1797808290054
    ],
    "T-10607": [
     "mergeq",
     "",
-    1797809159105
+    1797809190054
    ],
    "T-8045": [
     "mergeq",
     "",
-    1797809219105
+    1797809250054
    ],
    "T-10919": [
     "mergeq",
     "",
-    1797810119105
+    1797810150054
    ],
    "T-10970": [
     "mergeq",
     "",
-    1797811859105
+    1797811830054
    ],
    "T-10128": [
     "mergeq",
     "",
-    1797812999105
+    1797813030054
    ],
    "T-10968": [
     "mergeq",
     "",
-    1797813299105
+    1797813270054
    ],
    "T-10582": [
     "mergeq",
     "",
-    1797813959105
+    1797813930054
    ],
    "T-8223": [
     "mergeq",
     "",
-    1797814499105
+    1797814530054
    ],
    "T-8369": [
     "mergeq",
     "",
-    1797815099105
+    1797815130054
    ],
    "T-10786": [
     "mergeq",
     "",
-    1797818399105
+    1797818430054
    ],
    "T-10945": [
     "mergeq",
     "",
-    1797819599105
+    1797819630054
    ]
   },
   "nm": {
@@ -716,7 +717,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T02:30:59Z",
+  "at": "2026-12-21T02:35:30Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -729,12 +730,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 220,
+    "inline": 225,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 192
+    "parked": 197
    },
    "cur": [],
    "ld": [
@@ -744,12 +745,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T02:31:05Z",
-    "ld": 3.6,
+    "at": "2026-12-21T02:35:39Z",
+    "ld": 4.05,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.7,
+     34.7,
      228.3
     ],
     "ss": [
@@ -759,18 +760,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T02:29:49Z",
-    "ld": 8.93,
+    "at": "2026-12-21T02:35:00Z",
+    "ld": 7.49,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     373.5,
+     377.5,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -778,19 +776,19 @@
   "wait": {
    "n": 40,
    "limit": 20,
-   "in_line": 27,
-   "parked": 13,
+   "in_line": 26,
+   "parked": 14,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T02:19:47+00:00",
+   "counted": "2026-12-21T02:30:25+00:00",
    "by": {
     "app": {
-     "n": 20,
+     "n": 19,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 24,
+     "n": 25,
      "limit": 20,
      "open": true
     },
@@ -800,15 +798,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T02:30:59+00:00"
+   "at": "2026-12-21T02:35:30+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T02:30:59+00:00"
+   "at": "2026-12-21T02:35:30+00:00"
   }
  },
  "fw": {
-  "at": 1797820243,
+  "at": 1797820518,
   "s": [
    [
     "main",
@@ -1044,7 +1042,7 @@
      ]
     ],
     2,
-    2
+    0
    ],
    [
     "main",
@@ -1309,8 +1307,8 @@
    [
     "main",
     "T-10810",
-    "review",
-    1797815321,
+    "merging",
+    1797820438,
     [],
     0,
     0
@@ -1390,7 +1388,7 @@
   ],
   "mh": [
    1,
-   1797819777,
+   1797820438,
    0
   ],
   "pr": 1,
@@ -1423,13 +1421,13 @@
   "x": [
    "held",
    "T-7718",
-   9615,
+   9619,
    38
   ],
   "mn": 79
  },
  "ck": {
-  "at": 1797820259,
+  "at": 1797820530,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1450,7 +1448,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-20T21:24:19-05:00"
   },
   {
@@ -1511,10 +1509,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "9:35 PM",
+  "at": "9:40 PM",
   "why": "",
-  "at_iso": "2026-12-21T02:35:00+00:00",
+  "at_iso": "2026-12-21T02:40:00+00:00",
   "started": "7:55 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:55 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:40 PM ET</p></section>"
  }
 }

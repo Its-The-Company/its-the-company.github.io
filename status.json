@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T16:51:35.474787+00:00",
+ "at": "2026-12-21T16:54:37.736759+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,7 +11,29 @@
    "restarts": 37,
    "last_handoff": 1797870881
   },
-  "flow": [],
+  "flow": [
+   {
+    "t": "T-10640",
+    "name": "ProjectSetupUITests ignores copies made before launch",
+    "w": "Idris",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1797872040
+     }
+    ]
+   },
+   {
+    "t": "T-8351",
+    "name": "Fix the failed MacBook job for AIEditChatUITests",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1797872040
+     }
+    ]
+   }
+  ],
   "done": [],
   "landed": 0,
   "failed": 0
@@ -22,7 +44,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 1989,
+   "seconds": 2171,
    "finished": null
   },
   {
@@ -30,7 +52,7 @@
    "task": "[test] T-10081 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:42.823Z",
-   "seconds": 1972,
+   "seconds": 2154,
    "finished": null
   },
   {
@@ -38,7 +60,7 @@
    "task": "[build] T-10101 fix never-sent note",
    "model": "",
    "started": "2026-12-21T16:33:18.248Z",
-   "seconds": 1097,
+   "seconds": 1279,
    "finished": null
   }
  ],
@@ -129,7 +151,7 @@
   "week_pct": 107.6,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T16:51:00+00:00",
+  "read_at": "2026-12-21T16:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -238,7 +260,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T11:51:00-05:00",
+  "at": "2026-12-21T11:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -491,39 +513,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T16:51:14Z",
+  "at": "2026-12-21T16:54:37Z",
   "s": {
+   "T-10582": [
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1797872077736
+   ],
    "T-11349": [
     "mergeq",
-    "1st to merge",
-    1797870014812
-   ],
-   "T-10582": [
-    "mergeq",
     "2nd to merge",
-    1797868394812
-   ],
-   "T-10640": [
-    "mergeq",
-    "3rd to merge",
-    1797869174812
+    1797870037736
    ],
    "T-8351": [
-    "mergeq",
-    "4th to merge",
-    1797868934812
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-11349": "Read GalleryGetRunTests' phone failure",
    "T-10582": "Make the unit suite read true on a phone",
-   "T-10640": "ProjectSetupUITests ignores copies made before launch",
+   "T-11349": "Read GalleryGetRunTests' phone failure",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests"
   },
   "wk": {
-   "T-11349": "Idris",
    "T-10582": "Idris",
-   "T-10640": "Idris",
+   "T-11349": "Idris",
    "T-8351": "Operator",
    "T-11330": "Odalys",
    "T-10618": "Idris",
@@ -538,11 +553,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T16:51:14Z",
+  "at": "2026-12-21T16:54:37Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 4,
+    "checking": 1,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -550,15 +565,24 @@
     "parked": 16
    },
    "m": {
-    "checking": null,
-    "inline": 47,
+    "checking": 0,
+    "inline": 34,
     "conflicted": null,
     "failed": null,
-    "held": 14091,
+    "held": 14094,
     "retry": null,
-    "parked": 929
+    "parked": 933
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-10582"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     0
+    ]
+   ],
    "ld": [
     0,
     null
@@ -566,12 +590,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T16:51:09Z",
-    "ld": 2.02,
+    "at": "2026-12-21T16:54:15Z",
+    "ld": 1.98,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.8,
+     14.0,
      228.3
     ],
     "ss": [
@@ -625,15 +649,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T16:51:35+00:00"
+   "at": "2026-12-21T16:54:37+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T16:51:27+00:00"
+   "at": "2026-12-21T16:54:37+00:00"
   }
  },
  "fw": {
-  "at": 1797871880,
+  "at": 1797872002,
   "s": [
    [
     "main",
@@ -1261,27 +1285,15 @@
   "x": [
    "held",
    "T-7718",
-   10475,
+   10477,
    46
   ],
   "mn": 75
  },
  "ck": {
-  "at": 1797871874,
+  "at": 1797872077,
   "n": 4,
   "j": [
-   [
-    "T-8351",
-    2,
-    2,
-    1797870962
-   ],
-   [
-    "T-8351",
-    2,
-    3,
-    1797870962
-   ],
    [
     "T-10081",
     2,
@@ -1293,9 +1305,15 @@
     2,
     1,
     1797871819
+   ],
+   [
+    "T-10582",
+    0,
+    null,
+    1797872059
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1384,10 +1402,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "11:51 AM",
+  "at": "11:54 AM",
   "why": "",
-  "at_iso": "2026-12-21T16:51:00+00:00",
+  "at_iso": "2026-12-21T16:54:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:51 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:54 AM ET</p></section>"
  }
 }

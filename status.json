@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T21:55:49.805815+00:00",
+ "at": "2026-12-21T21:58:46.710578+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 11813,
+   "seconds": 11990,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 4339,
+   "seconds": 4516,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[test] T-8908 frames run",
    "model": "",
    "started": "2026-12-21T20:54:45.234Z",
-   "seconds": 3664,
+   "seconds": 3841,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 2474,
+   "seconds": 2651,
    "finished": null
   },
   {
@@ -103,7 +103,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 295,
+   "seconds": 472,
    "finished": null
   },
   {
@@ -111,7 +111,7 @@
    "task": "[test] T-10731 unit run",
    "model": "sonnet",
    "started": "2026-12-21T21:55:18.255Z",
-   "seconds": 31,
+   "seconds": 208,
    "finished": null
   }
  ],
@@ -202,7 +202,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T21:55:00+00:00",
+  "read_at": "2026-12-21T21:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -302,14 +302,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T16:53:00-05:00",
+   "at": "2026-12-21T16:56:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T16:55:00-05:00",
+  "at": "2026-12-21T16:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -587,57 +587,62 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T21:55:31Z",
+  "at": "2026-12-21T21:58:46Z",
   "s": {
-   "T-11389": [
-    "mergeq",
-    "1st to merge",
-    1797885331367
-   ],
    "T-11521": [
     "mergeq",
-    "2nd to merge",
-    1797888871367
+    "1st to merge",
+    1797888886710
    ],
    "T-11522": [
     "mergeq",
-    "3rd to merge",
-    1797888991367
+    "2nd to merge",
+    1797889006710
    ],
    "T-10435": [
     "mergeq",
-    "4th to merge",
-    1797888391367
+    "3rd to merge",
+    1797888406710
    ],
    "T-11336": [
     "mergeq",
-    "5th to merge",
-    1797889171367
+    "4th to merge",
+    1797889126710
    ],
    "T-9425": [
     "mergeq",
-    "6th to merge",
-    1797888271367
+    "5th to merge",
+    1797888286710
    ],
    "T-11348": [
     "mergeq",
-    "7th to merge",
-    1797887251367
+    "6th to merge",
+    1797887266710
    ],
    "T-10819": [
     "mergeq",
+    "7th to merge",
+    1797889246710
+   ],
+   "T-11389": [
+    "mergeq",
     "8th to merge",
-    1797889231367
+    1797890266710
    ],
    "T-8351": [
     "mergeq",
     "9th to merge",
-    1797889891367
+    1797889906710
    ],
    "T-10731": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-4477": [
+    "testq",
+    "1st for a Simulator",
+    1797890206710
    ],
    "T-11288": [
     "merged",
@@ -647,7 +652,6 @@
    ]
   },
   "nm": {
-   "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-11521": "Find why account a took no work",
    "T-11522": "Find why account b took no work",
    "T-10435": "Let a person's own Python function draw a Pattern",
@@ -655,12 +659,13 @@
    "T-9425": "Find the simplest way to tell the designer your apps",
    "T-11348": "Make jedi completion work on phones",
    "T-10819": "Steady the paywall restore and links UI test",
+   "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-10731": "Stop the widget extension loading StoreKit at start",
+   "T-4477": "People build a widget from blocks without code",
    "T-11288": "Show a pressed look on a widget at the touch"
   },
   "wk": {
-   "T-11389": "Pernille",
    "T-11521": "Odalys",
    "T-11522": "Odalys",
    "T-10435": "Idris",
@@ -668,8 +673,10 @@
    "T-9425": "Wrenna",
    "T-11348": "Idris",
    "T-10819": "Idris",
+   "T-11389": "Pernille",
    "T-8351": "Operator",
    "T-10731": "Idris",
+   "T-4477": "Idris",
    "T-11288": "Idris",
    "T-11388": "Odalys",
    "T-10640": "Idris",
@@ -682,7 +689,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T21:55:31Z",
+  "at": "2026-12-21T21:58:46Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -695,12 +702,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 21,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
-    "held": 14395,
+    "held": 14398,
     "retry": null,
-    "parked": 1188
+    "parked": 1191
    },
    "cur": [],
    "ld": [
@@ -710,12 +717,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T21:55:32Z",
-    "ld": 2.0,
+    "at": "2026-12-21T21:58:49Z",
+    "ld": 2.76,
     "c": 8,
     "sb": 1,
     "dk": [
-     17.1,
+     16.2,
      228.3
     ],
     "ss": [
@@ -768,15 +775,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T21:55:49+00:00"
+   "at": "2026-12-21T21:58:46+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T21:55:31+00:00"
+   "at": "2026-12-21T21:58:46+00:00"
   }
  },
  "fw": {
-  "at": 1797890117,
+  "at": 1797890243,
   "s": [
    [
     "main",
@@ -909,8 +916,16 @@
     "T-4185",
     "held",
     1797709987,
-    [],
-    1,
+    [
+     [
+      "T-9960",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1184,8 +1199,8 @@
    [
     "main",
     "T-10819",
-    "held",
-    1797854895,
+    "waiting",
+    1797890221,
     [],
     0,
     0
@@ -1204,8 +1219,23 @@
     "T-4191",
     "held",
     1797863864,
-    [],
-    2,
+    [
+     [
+      "T-0479",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0894",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1307,8 +1337,8 @@
    [
     "main",
     "T-10731",
-    "held",
-    1797889467,
+    "building",
+    1797890119,
     [],
     0,
     1
@@ -1317,7 +1347,7 @@
     "a",
     "T-11458",
     "building",
-    1797880259,
+    0,
     [],
     0,
     0
@@ -1326,7 +1356,7 @@
     "a",
     "T-11549/Idris",
     "building",
-    1797888510,
+    0,
     [],
     0,
     0
@@ -1335,7 +1365,7 @@
     "a",
     "T-9427/Odalys",
     "building",
-    1797889192,
+    0,
     [],
     0,
     0
@@ -1344,7 +1374,7 @@
     "b",
     "T-11288",
     "building",
-    1797890078,
+    0,
     [],
     0,
     0
@@ -1353,7 +1383,7 @@
     "b",
     "T-11374",
     "building",
-    1797886832,
+    0,
     [],
     0,
     0
@@ -1362,7 +1392,7 @@
     "b",
     "T-10683/Idris",
     "building",
-    1797889311,
+    0,
     [],
     0,
     0
@@ -1370,7 +1400,7 @@
   ],
   "mh": [
    1,
-   1797890045,
+   1797890119,
    0
   ],
   "pr": 1,
@@ -1385,12 +1415,12 @@
    1797889228,
    [
     [
-     "T-11389",
-     1797889314
-    ],
-    [
      "T-10101",
      1797890053
+    ],
+    [
+     "T-10819",
+     1797890221
     ]
    ],
    null
@@ -1399,13 +1429,13 @@
   "x": [
    "held",
    "T-7718",
-   10779,
-   45
+   10781,
+   43
   ],
   "mn": 96
  },
  "ck": {
-  "at": 1797890131,
+  "at": 1797890326,
   "n": 4,
   "j": [
    [
@@ -1510,10 +1540,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "4:55 PM",
+  "at": "4:58 PM",
   "why": "",
-  "at_iso": "2026-12-21T21:55:00+00:00",
+  "at_iso": "2026-12-21T21:58:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:58 PM ET</p></section>"
  }
 }

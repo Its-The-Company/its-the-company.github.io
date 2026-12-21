@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T10:09:34.287669+00:00",
+ "at": "2026-12-21T10:11:09.693626+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-11228 unit test waits",
    "model": "",
    "started": "2026-12-21T09:24:27.412Z",
-   "seconds": 2706,
+   "seconds": 2802,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 502,
+  "runnable_count": 501,
   "blocked_count": 11
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 72.9,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T10:09:00+00:00",
+  "read_at": "2026-12-21T10:11:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -150,7 +150,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T05:09:00-05:00",
+  "at": "2026-12-21T05:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -298,6 +298,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "The tool that measures how full the main account's work places are now says why the session...",
+    "at": "2026-12-21T05:10:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "Three days after the coordinator's fill fix, the main account kept 1.39 of its 3 work places...",
     "at": "2026-12-21T05:04:00-05:00"
    },
@@ -305,22 +310,21 @@
     "w": "Odalys",
     "t": "Main now keeps only its last 3% of the week in reserve instead of 10%, so it starts work until...",
     "at": "2026-12-21T05:03:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "a merge that was carrying a second change could leave an empty stray file behind when that...",
-    "at": "2026-12-21T05:00:00-05:00"
    }
   ],
   "count": {
-   "next": 502,
+   "next": 501,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 24,
+   "n": 25,
    "rows": [
+    [
+     "T-11240",
+     "Fill main's places that..."
+    ],
     [
      "T-8075",
      "Check main's three places..."
@@ -340,10 +344,6 @@
     [
      "T-8344",
      "Fix the red home now line test"
-    ],
-    [
-     "T-7637",
-     "Fix the red supervisor inbox..."
     ]
    ]
   }
@@ -387,40 +387,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T10:09:14Z",
+  "at": "2026-12-21T10:10:50Z",
   "s": {
    "T-10582": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797847754432
+    1797847730553
    ],
    "T-10371": [
     "mergeq",
     "2nd to merge",
-    1797847574432
+    1797847550553
    ],
    "T-8348": [
     "mergeq",
     "3rd to merge",
-    1797847634432
+    1797847610553
    ],
    "T-7638": [
     "mergeq",
     "4th to merge",
-    1797846434432
-   ],
-   "T-11240": [
-    "mergeq",
-    "5th to merge",
-    1797847694432
+    1797846470553
    ]
   },
   "nm": {
    "T-10582": "Make the unit suite read true on a phone",
    "T-10371": "Fix the red site t3428 test",
    "T-8348": "Fix the red Xcode inputs test",
-   "T-7638": "Fix the red swift strings catalog test",
-   "T-11240": "Fill main's places that sleep empty"
+   "T-7638": "Fix the red swift strings catalog test"
   },
   "wk": {
    "T-10582": "Idris",
@@ -438,16 +432,15 @@
    "T-10730": "Odalys",
    "T-8045": "Odalys",
    "T-10607": "Ines",
-   "T-10614": "Odalys",
-   "T-8390": "Odalys"
+   "T-10614": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-21T10:09:14Z",
+  "at": "2026-12-21T10:10:50Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 4,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -455,22 +448,22 @@
     "parked": 20
    },
    "m": {
-    "checking": 0,
-    "inline": 2,
+    "checking": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 501
+    "parked": 503
    },
    "cur": [
     [
      [
       "T-10582"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     0
+     2
     ]
    ],
    "ld": [
@@ -480,8 +473,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T10:08:43Z",
-    "ld": 2.24,
+    "at": "2026-12-21T10:10:51Z",
+    "ld": 2.32,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -495,15 +488,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T10:05:41Z",
-    "ld": 4.14,
+    "at": "2026-12-21T10:09:14Z",
+    "ld": 5.85,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     383.4,
+     379.6,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -533,15 +528,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T10:09:34+00:00"
+   "at": "2026-12-21T10:11:09+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T10:09:27+00:00"
+   "at": "2026-12-21T10:10:50+00:00"
   }
  },
  "fw": {
-  "at": 1797847660,
+  "at": 1797847788,
   "s": [
    [
     "main",
@@ -1196,23 +1191,23 @@
   "x": [
    "held",
    "T-7718",
-   10072,
+   10074,
    36
   ],
   "mn": 47
  },
  "ck": {
-  "at": 1797847754,
+  "at": 1797847850,
   "n": 4,
   "j": [
    [
     "T-10582",
-    0,
-    null,
-    1797847713
+    2,
+    1,
+    1797847754
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1247,10 +1242,10 @@
   "main": 1,
   "lanes": 0,
   "total": 1,
-  "at": "5:09 AM",
+  "at": "5:11 AM",
   "why": "",
-  "at_iso": "2026-12-21T10:09:00+00:00",
+  "at_iso": "2026-12-21T10:11:00+00:00",
   "started": "1:46 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 5:11 AM ET</p></section>"
  }
 }

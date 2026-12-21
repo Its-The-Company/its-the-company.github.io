@@ -223,10 +223,79 @@ not make without the Operator's say. Until then the step back is a command, not 
 In-work Simulator runs still wait for the MacBook rather than take the Mac mini's slot: the gate (T-5865) sends every run the
 runner can carry there (39 of 39 today), and the three changes above hold the rest off the merge.
 
+## Slice 2 (T-11388, Odalys, 12-21)
+
+From Pernille's three Lows on slice 1 and the Operator's 11:1x AM note (workers' `xc_run.sh --local build-for-testing` failed
+with exit 65). Figures: the main folder's ops/metrics/xc_route.jsonl and the two workers' own xcodebuild logs, 12-21 to 11:25 AM.
+
+1. **The in-work pause could pass the run timeout** (tools/xc_route.py, keep_apart). A run that used the whole 3,600 s gate
+   queue, then waited 1,200 s here and up to 1,800 s of pause, had 6,600 s behind it before it started, against the 5,400 s
+   background timeout of xc_run.sh: it would be killed with no exit 75. route() now notes its start and hands keep_apart the
+   seconds spent (`spent`); the whole wait here is held to 5,400 s less a unit run's 1,200 s less `spent` (4,200 s with
+   nothing spent), the pause first. Spent 0: unchanged (1,200 s + up to 1,800 s). Spent 1,500: 2,700 s at most. Spent 3,000: the
+   plain 1,200 s. Spent 3,600 (the full queue): 600 s. Spent past 4,200: no wait. A run that goes on early while the merge's host
+   tests still run costs the merge one Simulator on the Mac mini for that time; a killed run costs a whole rerun. Not covered:
+   the Xcode lock wait (XC_LOCK_WAIT, 1,800 s) that follows in xc.sh and a run longer than a narrowed unit run's 1,200 s.
+2. **No test pinned merge.sh's `export HEAVY_SLOT_PRIORITY=merge`.** A source-text pin is refused by tools/test_health.py (T-4753),
+   so tests/merge_host_route_test.sh, which runs the real merge.sh in a throwaway repository, now has its route and its run_host.py
+   stand-ins write what they inherit: "merge" on every call with the app turn held, "unset" with MERGE_APP_TURN=0 (the way back).
+3. **heavy_slot.py, two Lows.**
+   - A merge waiter kept one-slot runs out of an idle slot for its whole wait (up to 3,600 s). Now a one-slot run that has itself
+     waited merge_defer_s (300 s, a default in heavy_slot.py; same as wide_defer_s) takes an idle slot, unless a merge
+     waiter that needs only ONE slot waits (merge-one.lock, held by such a waiter: a merge clamped to one general slot, 12-21's
+     4,302 s check, stays fully ahead). A run that needs two slots never passes a merge. The cost: a merge pair can wait for a
+     slot a one-slot run took after 300 s; it waits for that run's end, not for another's start.
+   - A merge killed while its heavy_slot.py child waits left the child holding merge.lock up to max_wait_s. Every orphan_check_s
+     (30 s) a merge waiter checks its merge (the nearest ancestor running merge.sh, else its parent; not the shells above it, which
+     may end while the merge lives on); when that is gone it lets merge.lock go and waits on as an ordinary run (it still
+     takes a slot and runs its command, as before; stopping that is not done here).
+   Tests (tests/heavy_slot_test.py): idle slot taken after merge_defer_s, held back before it, a one-slot merge stays fully ahead,
+   a killed merge's waiter lets merge.lock go while a live one keeps it.
+4. **Exit 65 on `xc_run.sh --local ... build-for-testing`.** Cause: both workers ran `-scheme PyWidget build-for-testing` with no
+   -destination (T-9809 9:52 AM, T-10081 9:59 AM; their logs' first lines). xcodebuild then takes "the first of multiple matching
+   destinations", My Mac (Designed for iPad) or Any iOS Device, and signs for a device: "Ad Hoc code signing is not allowed with SDK
+   'iOS 27.1'" and "requires a provisioning profile". The same run with `-destination 'platform=iOS Simulator,...'` built (T-10081,
+   10:00 AM, TEST BUILD SUCCEEDED). The route also read it as "not a Simulator destination" (decide(): `iOS Simulator` not in the
+   destination), so a no-destination run stayed on the Mac mini and was never checked on the MacBook. 9 XC_LOCAL=1 rows today
+   (7 test, 2 build-for-testing) carry that reason, and it is also given to a bare `id=` destination, which this fix does not
+   touch. Confirmed from the workers' xcodebuild logs (line 2) to have had no -destination: T-9809's and T-10081's
+   build-for-testing and T-10101's four test runs (6 rows); T-11288's has an id= (its gate rows say @id); T-8421's and
+   T-9892's were not read. The workers' way out was --here with an id= destination, a kind the runner
+   cannot carry. Fix (tools/xc_run.sh): a build, build-for-testing, test or test-without-building with no -destination, -sdk,
+   query flag or --device gets `-destination 'platform=iOS Simulator,name=iPhone 17e'` (merge.sh's, park_batch's and
+   alpha_run's) and one stderr line says so. decide() on the new argv, with XC_LOCAL stripped and build-for-testing judged as a
+   test, answers "runner"; on the old argv, "local, not a Simulator destination". Tests: tests/xc_run_test.sh.
+   Still true: build-for-testing and test-without-building WITHOUT --local are "not a test or build run" and stay on the Mac mini
+   (5 rows today); workers need --local for that pair.
+5. **Can the runner carry -test-iterations and TEST_RUNNER_* flags?**
+   - `-test-iterations N` (T-10817, 7:47 and 8:16 AM): not in kinds.json's extra_test_args, so the run stayed here ("arguments the
+     runner's command does not carry"). A runner-side change IS needed, and is made: kinds.json xc-test and xc-test-launcher take
+     -test-iterations (2, 3, 4, 5, 10, 20), -run-tests-until-failure and -retry-tests-on-failure (the runner puts them before
+     the action; xc.sh drops its own second try when the caller brings one). VERSION 57; the runner updates itself between jobs
+     (no new kind, so no Investor approval; Commandment 61 is for new kinds). The route needs no change.
+   - TEST_RUNNER_* names: carried as test_env when the name is in kinds.json's list or runner.py's TEST_ENV_MORE. T-10458's
+     TEST_RUNNER_GALLERY_LEFTOVERS is in neither, and its UI test is not in main (no file names it), so it is not added: the name
+     goes in kinds.json (one line) and VERSION rises when that test lands. T-10458 also gave it as an ARGUMENT, `NAME=1`, which
+     xcodebuild reads as a build setting and the runner's job cannot carry, so it said "a build setting the runner's job does
+     not carry". xc_run.sh now has `--env TEST_RUNNER_NAME=value` (repeatable, TEST_RUNNER_ names and plain values only), which
+     sets it in xc.sh's environment, the form the route carries, with no `NAME=1 tools/xc_run.sh` prefix (T-6804).
+   - **None of this moves a run until `ops/runner_options.json` says "on": true.** It has said false since T-5866 (11-25) and
+     the route reads main's copy: while off, every carried option stays here: id= destinations (9 of today's 12 Mac mini Simulator
+     rows), TEST_RUNNER_* names, -collect-test-diagnostics, -test-iterations, build settings, result bundles. Its own note gives the
+     step to the Operator after one real probe job carrying them passes on the MacBook. Not done here. Runner 57 (this change)
+     must be installed first for a probe with -test-iterations.
+   Tests: tests/macbook_runner_test.py, tests/xc_route_test.py, tests/xc_run_test.sh.
+
+Can workers use `--local` for every run kind now? For every PyWidget unit or UI run with a Simulator name destination (and now
+without one), yes: it is checked on the MacBook. Still the Mac mini: runs with an id= destination, TEST_RUNNER_* names,
+-collect-test-diagnostics, -test-iterations, build settings or a result bundle while the switch above is off; any other
+scheme than PyWidget (T-10580: 12 rows today), -workspace, a non-Debug configuration, a run not from pywidget/ios, a build with
+arguments the runner can't carry, --device (the phone), and the merge's own runs (LOCAL_CALLERS).
+
 ## Open
 
-- The runs the runner cannot carry (id=, TEST_RUNNER_*, -test-iterations) need runner support to leave the Mac mini; that is a
-  separate line (the MacBook's runner is not changed here).
+- Turn `ops/runner_options.json` on after a probe job (Operator), once runner 57 is installed.
+- Stopping a killed merge's orphaned waiter outright (it now only gives up its priority and still runs its command).
 - Wire `runner_slots_rule.py apply` into the supervisor tick (Operator's decision).
 - Worker copies write their own ops/metrics/xc.jsonl; a main-folder row per finished mini run would make the next measure
   complete.

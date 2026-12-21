@@ -420,6 +420,109 @@ Past-line hours (not a pause) in the window: none. The old command, `--main-chec
 (given; worked out 4.8): met". Week left, main's largest empty kind is merges running (36.7 place-hours, 22.7%), then
 its own test runs (15.3) and retry timers (15.1); asleep is 10.6 (6.5%), most of it after a turn about a merge (7.5).
 The empty places main can still fill are the merge and test waits, not the week.
+
+## T-8048: merge hours (Odalys, 12-21)
+
+The line's rule from T-8075: not met, so name the largest empty kind and fix that next. It was "merge", 36.7
+place-hours of the 162.0 week-left place-hours in the T-11246 rerun (12-20 2:00 AM to 12-21 5:00 AM).
+
+**No other line owns it.** The open lines on merges (T-11089 the host check's minutes, T-8047 a landing slot for the
+a and b accounts, T-10961 the app trial, T-8251 the halves, T-8125 a queued call's hour) are about how long a merge
+takes or where a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> lands. None is about main starting no agent while its merges run, so T-8048 links to none of
+them.
+
+**What a merge place-hour is.** In `tools/capacity_slots.py` a place is empty when fewer helper agents run than main
+has places. An empty place is "merge" while a background shell of main's session that names `tools/merge.sh` runs
+(not `merge.sh review`), one place per shell at most, and this is decided before own-check, timer, awake and asleep.
+So it means "a merge was running while a place was empty", not "the merge held the place". In those 27 hours main ran
+223 such shells, 78.9 shell-hours: nearly 3 at any time, most of them a merge started again after it waited for the
+app turn (each about 15 minutes). Nearly every empty place in those hours gets the merge label, whatever kept it
+empty. About 3.7 of the shell-hours were runs of merge.sh's own test suites (T-10700, T-10755, T-10785), not merges: a
+small label fault, left as it is.
+
+**Does main hold a place for its own merge? No.** The coordinator sets a line merging when its merge starts (134
+`main-feature ... --state merging` calls in the 12-20 and 12-21 streams), and `main-next` has not counted a merging
+line since T-8152. What holds the places is `main-next`'s count of the rest of the record. Its "N of M sessions
+working" counts every line in hand whose record says building or review, whether or not an agent runs for it. A
+worker that ends its turn to wait for a queued Xcode run, a Simulator run or its review leaves its line "building".
+The coordinator took that count as its places: a turn that ended by about 3:17 AM 12-20 said "All six places are still
+filled" (that turn's time is approximate: see the first measure fault below). Over the 27 week-left hours the
+coordinator streams show 2.82 agents at work on average of 6 places, while 15 of the 20 `main-next` readings in the
+12-20 and 12-21 streams said 4 to 7 lines working. Each reading, beside the helpers the streams show running at its
+timestamp and over the 15 minutes after it (a reading comes early in a wake, before that wake's agents start, so the
+count at its own timestamp is low):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: T-8048: merge hours (Odalys, 12-21), scrolls sideways" data-n="3 4 5" style="--tw:617px" markdown="1">
+
+| When (ET) | main-next: working of places, to take | Helpers at the reading | Helpers, mean of the next 15 min | Helpers, most in the next 15 min |
+|---|---|---:|---:|---:|
+| 12-20 2:37 AM | 0 of 6, 6 | 0 | 2.8 | 6 |
+| 12-20 3:02 AM | 5 of 6, 1 | 0 | 0.8 | 2 |
+| 12-20 3:10 AM | 5 of 6, 1 | 1 | 0.7 | 1 |
+| 12-20 3:44 AM | 5 of 6, 1 | 1 | 2.2 | 3 |
+| 12-20 3:48 AM | 4 of 6, 2 | 1 | 2.7 | 4 |
+| 12-20 3:52 AM | 5 of 6, 1 | 2 | 2.9 | 4 |
+| 12-20 4:56 AM | 5 of 6, 1 | 2 | 3.0 | 4 |
+| 12-20 6:31 AM | 5 of 6, 1 | 3 | 3.9 | 5 |
+| 12-20 6:57 AM | 4 of 6, 3 | 3 | 4.1 | 5 |
+| 12-20 11:24 AM | 0 of 9, 9 | 3 | 2.1 | 3 |
+| 12-20 2:35 PM | 7 of 6, 0 | 0 | 0.8 | 6 |
+| 12-20 2:45 PM | 4 of 6, 2 | 0 | 4.1 | 6 |
+| 12-20 3:18 PM | 5 of 6, 4 | 3 | 4.8 | 6 |
+| 12-20 4:12 PM | 6 of 6, 4 | 3 | 3.9 | 5 |
+| 12-20 7:58 PM | 1 of 6, 5 | 0 | 1.2 | 5 |
+| 12-20 9:38 PM | 5 of 6, 1 | 4 | 3.1 | 4 |
+| 12-20 9:43 PM | 4 of 6, 4 | 2 | 3.4 | 4 |
+| 12-21 7:01 AM | 1 of 6, 5 | 0 | 3.3 | 6 |
+| 12-21 1:36 PM | 0 of 6, 6 | 0 | 2.4 | 5 |
+| 12-21 1:55 PM | 6 of 6, 0 | 2 | 2.1 | 3 |
+
+</div>
+
+
+(Read from the tool results in ops/runs/2026122*-coord.jsonl, each at the newest timestamp before it; a "to take"
+above M less N is a call with `--n`. The 11:24 AM reading's 9 places is that call's ops/dispatch.json. Helpers are
+`capacity_slots.py`'s spans, read each minute.) In the 15 readings where the record said 4 or more working, it counted
+75 lines working; the agents running in the 15 minutes after averaged 42.4 in all (62 at their most): about 1.8 lines
+counted for each agent at work. A first count at the readings' own timestamps (27 agents) was too low for the reason
+above and is not used. The gap is that count's, not the merges'; how many of the 36.7 merge place-hours it explains
+cannot be read from the record, which keeps only its newest state.
+
+**Not all of it is that.** 15.8 of the 36.7 place-hours fall in hours from 12-20 1:00 PM on, under the app pause
+(ops/pause_app.json on from 12-20 12:25 PM to 12-21 5:57 AM), when `main-next` dealt only process and tools lines; how
+much of that time a source was truly empty cannot be told from the record, which keeps only its newest state. 20.9
+fall before the pause.
+
+**Two measure faults found, not fixed here.** (1) Stream 20261220-023416 holds no result line between its lines 2402
+and 22675; 320 come at its end (2:20 PM). A turn runs from an init line to its result, so the tool counts main awake
+from about 3:40 AM to 2:20 PM 12-20, and every turn's closing words in those hours carry the 2:20 PM time: the T-11240
+asleep-by-reason split is wrong for that stretch. The merge figure is not touched, as merge is decided before the turn
+state. (2) The suites named above.
+
+**The change** (ops/prompts/coordinator.md, under the fill rule, "Count the agents, not the record"): the places taken
+are the agents running now, from the coordinator's own task list, never `main-next`'s working count; it calls
+`main-next --n <places less the agents running>` and fills by the same sources. It never says the places are full
+unless that many agents run. One limit: no new line while the lines in hand (building, review, merging) reach twice
+the places, because each takes a copy's disk and waits on the same test slots. Why the prompt and not the tool: only
+the coordinator knows which of its agents are running; `tools/dispatch.py` sees the record alone, and `--n` already
+exists. `tools/capacity_slots.py` is unchanged.
+
+**What it can and cannot show.** It fills places with agents, which is what the measure counts. More lines in hand
+also wait on the same test slots, so helpers may rise while finished app steps do not; the next read puts the ticked
+app steps beside the places, as T-8075's did. The read is T-11459: three days of week-left hours after this change
+reaches main, L being the first coordinator stream that starts after it (as T-8075 set L).
+
+**The done-when.** T-8048's line still says `file: ops/plans/main-places.md "2.4"`. This file has held "2.4" since
+12-10, and since 12-21 also the given-target line of the old command, so that done-when no longer tells met from not
+met. `tools/board_tick.py` has no mode that edits a line's Done when (its modes: tick, add, block, unblock, release,
+note, wait, owner, title, answered, move, links, targets, runnable, id, dups), and the board is never written by hand.
+So the done-when is not replaced yet. The one it should carry is recorded in a note on the line: this file holding a
+phrase with no place count in it (the line's own ID, a colon, "target met"), which T-11459's read writes, by a note on
+that line, only when `--main-check` prints met at its worked-out target. A number like 4.8 would go stale the way 2.4
+did, as it holds only for a window wholly at 6 places. This section describes the phrase without writing it. T-11465
+adds the mode that sets a Done when; T-8048 needs T-11459 and T-11465, and until T-11465 lands the old done-when must
+not be used to tick it.
 {% endraw %}
 
 </div>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T15:18:44.940782+00:00",
+ "at": "2026-12-21T15:21:51.548968+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10079 project parts list",
    "model": "",
    "started": "2026-12-21T14:46:42.557Z",
-   "seconds": 1922,
+   "seconds": 2108,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9809 project AI session",
    "model": "",
    "started": "2026-12-21T14:46:53.766Z",
-   "seconds": 1911,
+   "seconds": 2097,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-10081 test widget from Builder",
    "model": "",
    "started": "2026-12-21T14:51:54.196Z",
-   "seconds": 1610,
+   "seconds": 1797,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-10101 review fixes",
    "model": "",
    "started": "2026-12-21T15:03:00.076Z",
-   "seconds": 944,
+   "seconds": 1131,
    "finished": null
   },
   {
@@ -54,20 +54,28 @@
    "task": "[review] T-11330 merge slot fix",
    "model": "sonnet",
    "started": "2026-12-21T15:06:50.511Z",
-   "seconds": 714,
+   "seconds": 901,
    "finished": null
+  }
+ ],
+ "who": "Idris x4, Pernille",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-11355 test teardown order",
+   "model": "",
+   "started": "2026-12-21T15:20:25.873Z",
+   "seconds": null,
+   "finished": "2026-12-21T15:20:48.194000+00:00"
   },
   {
    "name": "pernille",
    "task": "[review] T-9892 rebase diff",
    "model": "sonnet",
    "started": "2026-12-21T15:11:17.453Z",
-   "seconds": 447,
-   "finished": null
-  }
- ],
- "who": "Idris x4, Pernille x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-21T15:18:46.615000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-9892 settle and L2 warn",
@@ -83,22 +91,6 @@
    "started": "2026-12-21T13:30:35.516Z",
    "seconds": null,
    "finished": "2026-12-21T15:08:29.383000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-11330 Simulator runs off the Mac mini",
-   "model": "",
-   "started": "2026-12-21T14:11:16.671Z",
-   "seconds": null,
-   "finished": "2026-12-21T15:06:30.250000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10101 Edit with AI batch",
-   "model": "sonnet",
-   "started": "2026-12-21T15:00:11.337Z",
-   "seconds": null,
-   "finished": "2026-12-21T15:02:35.773000+00:00"
   }
  ],
  "queue": {
@@ -109,31 +101,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 25.0,
-   "resets_at": "2026-12-21T13:20:00-05:00",
+   "pct": 26.0,
+   "resets_at": "2026-12-21T18:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T10:12:05.657606-05:00",
-   "source": "live",
-   "left": 75.0,
+   "read_at": "2026-12-21T10:20:54.012801-05:00",
+   "source": "usage",
+   "left": 74.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 14.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "pct": 15.0,
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T10:12:05.657606-05:00",
-   "source": "live",
-   "left": 86.0,
+   "read_at": "2026-12-21T10:20:54.012801-05:00",
+   "source": "usage",
+   "left": 85.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T09:45:01.660127-05:00",
+   "read_at": "2026-12-21T10:20:54.012801-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T10:12:05.657606-05:00"
+  "read_at": "2026-12-21T10:20:54.012801-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -150,10 +142,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 94.15,
+  "week_pct": 100.87,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T15:18:00+00:00",
+  "read_at": "2026-12-21T15:21:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -244,14 +236,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T10:15:00-05:00",
+   "at": "2026-12-21T10:20:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T10:18:00-05:00",
+  "at": "2026-12-21T10:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -358,15 +350,6 @@
     "at": "2026-12-21T15:06:50.511Z",
     "o": "c",
     "task": "T-11330"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Add controls for the premade chart settings",
-    "m": "sonnet",
-    "at": "2026-12-21T15:11:17.453Z",
-    "o": "c",
-    "task": "T-9892"
    }
   ],
   "src": "plan",
@@ -530,17 +513,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T15:18:44Z",
+  "at": "2026-12-21T15:21:51Z",
   "s": {
    "T-7406": [
-    "mergeq",
-    "1st to merge",
-    1797861884940
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1797866391548
    ],
    "T-10618": [
-    "mergeq",
-    "2nd to merge",
-    1797865724940
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1797866391548
+   ],
+   "T-10481": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-10128": [
     "testing",
@@ -551,11 +539,13 @@
   "nm": {
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-10618": "Measure cold widget taps on the company iPhone",
+   "T-10481": "Rerun the Add-menu UI tests after Pattern moved to Layers",
    "T-10128": "Make Pattern an everyday layer, premade figures Components"
   },
   "wk": {
    "T-7406": "Idris",
    "T-10618": "Idris",
+   "T-10481": "Idris",
    "T-10128": "Idris",
    "T-8165": "Operator",
    "T-8129": "Idris",
@@ -567,11 +557,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T15:18:44Z",
+  "at": "2026-12-21T15:21:51Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 2,
+    "checking": 2,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -579,15 +569,32 @@
     "parked": 17
    },
    "m": {
-    "checking": null,
-    "inline": 42,
+    "checking": 2,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 811
+    "parked": 814
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-7406"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ],
+    [
+     [
+      "T-10618"
+     ],
+     "iPhone app tests",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -595,12 +602,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T15:18:46Z",
-    "ld": 2.69,
+    "at": "2026-12-21T15:21:01Z",
+    "ld": 2.43,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.9,
+     14.7,
      228.3
     ],
     "ss": [
@@ -612,15 +619,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T15:16:58Z",
-    "ld": 9.82,
+    "at": "2026-12-21T15:19:20Z",
+    "ld": 15.2,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     375.8,
+     372.0,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-2",
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -650,15 +660,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T15:18:44+00:00"
+   "at": "2026-12-21T15:21:51+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T15:18:44+00:00"
+   "at": "2026-12-21T15:21:51+00:00"
   }
  },
  "fw": {
-  "at": 1797866267,
+  "at": 1797866395,
   "s": [
    [
     "main",
@@ -696,7 +706,7 @@
       1,
       1797815575,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -786,8 +796,8 @@
    [
     "main",
     "T-9892",
-    "review",
-    1797865886,
+    "waiting",
+    1797866337,
     [],
     0,
     0
@@ -808,7 +818,7 @@
     1797409962,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -996,37 +1006,9 @@
       0,
       0,
       0
-     ],
-     [
-      "T-8026",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-8027",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-8028",
-      0,
-      0,
-      0,
-      0
-     ],
-     [
-      "T-8031",
-      0,
-      0,
-      0,
-      0
      ]
     ],
-    17,
+    21,
     0
    ],
    [
@@ -1257,6 +1239,15 @@
    ],
    [
     "a",
+    "T-10414",
+    "building",
+    1797866320,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-8351/Operator",
     "building",
     1797856042,
@@ -1302,7 +1293,7 @@
   ],
   "mh": [
    1,
-   1797865886,
+   1797866331,
    0
   ],
   "pr": 1,
@@ -1313,22 +1304,27 @@
   ],
   "q": [],
   "t": [
-   "",
-   0,
-   [],
+   "T-10618",
+   1797866335,
+   [
+    [
+     "T-9892",
+     1797866337
+    ]
+   ],
    null
   ],
   "m": [],
   "x": [
    "held",
    "T-7718",
-   10382,
-   36
+   10384,
+   38
   ],
   "mn": 71
  },
  "ck": {
-  "at": 1797866324,
+  "at": 1797866511,
   "n": 4,
   "j": [
    [
@@ -1342,9 +1338,21 @@
     0,
     null,
     1797865717
+   ],
+   [
+    "T-10618",
+    2,
+    3,
+    1797866360
+   ],
+   [
+    "T-7406",
+    0,
+    null,
+    1797866349
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1421,13 +1429,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 5,
-  "total": 11,
-  "at": "10:18 AM",
+  "total": 10,
+  "at": "10:21 AM",
   "why": "",
-  "at_iso": "2026-12-21T15:18:00+00:00",
+  "at_iso": "2026-12-21T15:21:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:21 AM ET</p></section>"
  }
 }

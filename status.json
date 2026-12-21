@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T08:54:18.720232+00:00",
+ "at": "2026-12-21T08:58:29.743085+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 506,
+  "runnable_count": 505,
   "blocked_count": 11
  },
  "meter": {
@@ -104,7 +104,7 @@
   "week_pct": 281.83,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T08:54:00+00:00",
+  "read_at": "2026-12-21T08:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -129,6 +129,18 @@
     "at": "2026-12-21T02:58:47-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-10121",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Fix the red macbook runner test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T03:57:33-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -166,7 +178,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T03:54:00-05:00",
+  "at": "2026-12-21T03:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -304,6 +316,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "Helper sessions started inside a company session get the Opus",
+    "at": "2026-12-21T03:55:00-05:00"
+   },
+   {
     "w": "Ines",
     "t": "Each evening the company now posts what it expects to happen the next day, and a small checker...",
     "at": "2026-12-21T03:41:00-05:00"
@@ -312,22 +329,21 @@
     "w": "Odalys",
     "t": "Every progress update on the Builder issue now says which of Jeremy's eleven 12-16 Builder...",
     "at": "2026-12-21T03:39:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The workflow record's collect spends most of its time asking git the same slow question for...",
-    "at": "2026-12-21T03:37:00-05:00"
    }
   ],
   "count": {
-   "next": 506,
+   "next": 505,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 15,
+   "n": 16,
    "rows": [
+    [
+     "T-8045",
+     "Check the advisor reaches..."
+    ],
     [
      "T-10607",
      "Post the next day's outcomes..."
@@ -347,10 +363,6 @@
     [
      "T-9332",
      "Name the main pin on the..."
-    ],
-    [
-     "T-9829",
-     "Recheck only the conflict..."
     ]
    ]
   }
@@ -394,82 +406,71 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T08:54:18Z",
+  "at": "2026-12-21T08:58:29Z",
   "s": {
    "T-10497": [
     "mergeq",
     "1st to merge",
-    1797821658720
-   ],
-   "T-8045": [
-    "mergeq",
-    "2nd to merge",
-    1797809238720
+    1797821669743
    ],
    "T-10919": [
     "mergeq",
-    "3rd to merge",
-    1797810138720
+    "2nd to merge",
+    1797810149743
    ],
    "T-10970": [
     "mergeq",
-    "4th to merge",
-    1797811878720
+    "3rd to merge",
+    1797811829743
    ],
    "T-8369": [
     "mergeq",
-    "5th to merge",
-    1797815118720
+    "4th to merge",
+    1797815129743
    ],
    "T-6978": [
     "mergeq",
-    "6th to merge",
-    1797821538720
+    "5th to merge",
+    1797821549743
    ],
    "T-7637": [
     "mergeq",
-    "7th to merge",
-    1797822138720
+    "6th to merge",
+    1797822149743
    ],
    "T-7638": [
     "mergeq",
-    "8th to merge",
-    1797822498720
+    "7th to merge",
+    1797822509743
    ],
    "T-8344": [
     "mergeq",
-    "9th to merge",
-    1797834978720
+    "8th to merge",
+    1797834989743
    ],
    "T-8347": [
     "mergeq",
-    "10th to merge",
-    1797836778720
+    "9th to merge",
+    1797836729743
    ],
    "T-10537": [
     "mergeq",
-    "11th to merge",
-    1797837378720
+    "10th to merge",
+    1797837389743
    ],
    "T-8349": [
     "mergeq",
-    "12th to merge",
-    1797838878720
-   ],
-   "T-10730": [
-    "mergeq",
-    "13th to merge",
-    1797843258720
+    "11th to merge",
+    1797838889743
    ],
    "T-10582": [
     "mergeq",
-    "14th to merge",
-    1797839718720
+    "12th to merge",
+    1797839729743
    ]
   },
   "nm": {
    "T-10497": "Survey both test suites on the company iPhone",
-   "T-8045": "Check the advisor reaches subagents and the remaining...",
    "T-10919": "Propose dropping the Mission's July release estimate",
    "T-10970": "Stop stale check-ins marking the MacBook full",
    "T-8369": "Prompts and measure after the P1 guard change",
@@ -480,12 +481,10 @@
    "T-8347": "Fix the red site accounts test",
    "T-10537": "Keep queued Simulator runs alive past the shell's limit",
    "T-8349": "Fix the red Xcode sim test",
-   "T-10730": "Account for the drop in app changes and its usage",
    "T-10582": "Make the unit suite read true on a phone"
   },
   "wk": {
    "T-10497": "Idris",
-   "T-8045": "Odalys",
    "T-10919": "Ines",
    "T-10970": "Odalys",
    "T-8369": "Odalys",
@@ -496,8 +495,8 @@
    "T-8347": "Odalys",
    "T-10537": "Odalys",
    "T-8349": "Odalys",
-   "T-10730": "Odalys",
    "T-10582": "Idris",
+   "T-8045": "Odalys",
    "T-10607": "Ines",
    "T-10614": "Odalys",
    "T-8390": "Odalys",
@@ -508,16 +507,15 @@
    "T-8343": "Odalys",
    "T-10622": "Odalys",
    "T-10776": "Odalys",
-   "T-10786": "Odalys",
-   "T-11119": "Pernille"
+   "T-10786": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-21T08:54:18Z",
+  "at": "2026-12-21T08:58:29Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 14,
+    "inline": 12,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -526,12 +524,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 349,
+    "inline": 353,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 426
+    "parked": 431
    },
    "cur": [],
    "ld": [
@@ -541,12 +539,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T08:54:19Z",
-    "ld": 2.73,
+    "at": "2026-12-21T08:58:31Z",
+    "ld": 2.43,
     "c": 8,
     "sb": 0,
     "dk": [
-     29.5,
+     27.4,
      228.3
     ],
     "ss": [
@@ -556,16 +554,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T08:41:29Z",
-    "ld": 0.55,
+    "at": "2026-12-21T08:56:15Z",
+    "ld": 5.42,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     367.8,
+     359.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -596,15 +596,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T08:54:18+00:00"
+   "at": "2026-12-21T08:58:29+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T08:54:18+00:00"
+   "at": "2026-12-21T08:58:29+00:00"
   }
  },
  "fw": {
-  "at": 1797843190,
+  "at": 1797843460,
   "s": [
    [
     "main",
@@ -998,7 +998,7 @@
     1797842295,
     [],
     0,
-    2
+    1
    ],
    [
     "main",
@@ -1151,15 +1151,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-10730/Odalys",
-    "building",
-    1797842400,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1255,26 +1246,30 @@
     "T-10607",
     1797842471,
     0
+   ],
+   [
+    "T-8045",
+    1797843309,
+    0
+   ],
+   [
+    "T-10730",
+    1797843426,
+    0
    ]
   ],
   "x": [
    "held",
    "T-7718",
-   9997,
+   10002,
    37
   ],
-  "mn": 29
+  "mn": 31
  },
  "ck": {
-  "at": 1797843258,
+  "at": 1797843509,
   "n": 4,
   "j": [
-   [
-    "T-10618",
-    2,
-    1,
-    1797842489
-   ],
    [
     "T-10618",
     2,
@@ -1311,6 +1306,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T02:58:47-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T03:57:33-05:00"
   }
  ],
  "reply": {
@@ -1333,12 +1337,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 2,
-  "total": 2,
-  "at": "3:54 AM",
+  "lanes": 3,
+  "total": 3,
+  "at": "3:58 AM",
   "why": "",
-  "at_iso": "2026-12-21T08:54:00+00:00",
+  "at_iso": "2026-12-21T08:58:00+00:00",
   "started": "1:46 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:58 AM ET</p></section>"
  }
 }

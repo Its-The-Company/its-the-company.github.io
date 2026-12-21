@@ -197,6 +197,44 @@ The same tests failed as in the whole run, so they are not left over from its 91
   OutsideProjectRunPathsTests, RunFileCheckTests, StateLooksTests and WidgetActionRequestTests 1 each, WidgetIDTests 2.
   T-10582 reads these with the 13.
 
+### 2b. Unit suite, second run (T-10582, Idris, 12-21)
+
+`python3 tools/xc_device.py ask T-10582 PyWidgetTests` on the company iPhone SE, branch personal/b3 at ae60cf311c, 8:57 AM to
+9:21 AM ET: **5,449 run, 5,375 passed, 24 failed, 49 skipped** (the first survey: 5,437 run, 518 failed, 11 skipped). The
+same code passed on the Simulator (the MacBook runner, J-20261221-0902-land-chk-a5ab71-3-554383): 5,451 executed, 5
+skipped, 0 failures. Tests that read the repository by path now read the bundle's `repo/` copy (TestRepo, with its own test
+that the copy exists); a test whose subject is the repository itself (the app's Swift sources, the saved evidence shots,
+the source asset catalog) skips on a phone with its reason. The 49 skips are those, plus the ones the Simulator also skips.
+
+The 24, by cause:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2b. Unit suite, second run (T-10582, Idris, 12-21), scrolls sideways" style="--tw:1124px" markdown="1">
+
+| Cause | Tests | What it is | Where it goes |
+| --- | --- | --- | --- |
+| E | 8 AIPreviewSandboxTests | the preview sandbox cannot make its folder on a phone (mkdir errno 1) | T-10581, as before |
+| D | 3 BridgeTests (testPreviewRunWritesNoAppGroupFile, testRefreshTakesOnlyTheTreeNamedByTreeSeq, testT0753TheSinkMakesOnlyAPremadesFolder), WidgetFolderAppNamesTests 1, WidgetIDTests 1 | the temporary folder is [local folder] and the code under test names it /var/...; T0753 also read ExtensionLane.swift from the checkout | fixed in 2a5b810c3b (one resolve of the folder after it exists; the source read skips on a phone); not yet run on the phone |
+| skip read as failure | DrawRecordTests 3 | `try XCTUnwrap(try extensionSources()[...])`: the autoclosure turns the skip into a failure | fixed in 2a5b810c3b (scan outside XCTUnwrap); not yet run on the phone |
+| open | ConsoleModelsTests 2, OutsideProjectRunPathsTests 1, PremadeSnapshotTests 1 (clock labels) | the first three still fail after the earlier setUp that resolves links; the clock test finds no "6 PM" label on the phone | board line "Read the phone's four remaining path and clock failures" |
+| open | EditorToolingTests 2 | completion falls back from jedi on a phone | board line "Make jedi completion work on phones" |
+| open | GalleryGetRunTests 1 | 8 result mismatches, unread | board line "Read GalleryGetRunTests' phone failure" |
+
+</div>
+
+
+BridgeTests/testT3364DistanceDrawsInTheGalleryAndAsAWidget, testT3364ProgressDraws... and testEachPressReplaysItsFrames...
+failed the first try and passed the second (xc.sh's own rerun): the gallery tile's preview came back "failed", no tree.
+They are counted as passed; if they come back red on a quiet phone they get a line of their own.
+
+The earlier "13 not read" of section 2a: ConsoleModelsTests 2 and EditorToolingTests 2 are above, still red; the others
+(WidgetScriptSaveTests, WidgetRefusalMoveTests, OutsideProjectTests, RunLogRecorderTests, AIEditEntry, RunFileCheck,
+StateLooks, WidgetActionRequest) passed this time. Cause H (LaneChoiceTests, ExtensionLaneTests with headroom 0) passed.
+
+Host side, this slice: `tests/widgets/test_state_words.py` holds the shipped targets only (the test bundle's copy of
+state-tokens.json is for WidgetFaceRuleTests); all 26 host suites pass under python3.13 (merge.sh's HOST_PY); under the
+machine's python3.15, bridge and tooling go red for reasons that are not this branch's (3.15 lazy imports).
+
 ### 3. PyWidgetUITests (UI): blocked at its start
 
 Two tries, 10:15 PM (the owed checks: LayoutDesignerUITests, the two WidgetKitCheckTests, HomeScreenGuideLookUITests) and

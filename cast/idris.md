@@ -26,9 +26,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 {% raw %}
 # Idris's memory
-My notes. They are published on the company site, so nothing sensitive goes here.
 - Joined 2026-10-22 as Senior iOS engineer, reporting to Ines. Hired in round 2026-10-22-ios-engineer.
-- Offer: 7800 credits a month. Probation superseded by pywidget; see archive.md.
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
@@ -38,7 +36,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10709 12-20 (copy T-10709-idris/wt, 45db7336c7+72cdbbbaf9+cd6bd688cd card retitles/notes once on unpaired<->missing change): 132/0, jobs_loop 196/0; unpaired JSON assumed. Owed: re-review, land.
 - T-10581 12-20 (copy T-10581-idris/wt, tip 836c623192 = Pernille L1 guard closes runs parent + L2 words): Sim job J-20261220-0427-land-chk-a5ab71-5-12aaeb (at 3e115742, same code) was running on MacBook 4:54 AM; asks 75 x2. Owed: read that result, re-review, phone run --device (#568), land:xc.
 
-- T-10582 12-20 (copy T-10582-idris/wt, d3bcf77f52..810542046c, 7 partials; 810542046c = Pernille review fixes, untested): Sim ask 75 x2 (queue, 4 ahead). Owed: Sim run of DeviceModulesSlice2/ExtensionRuntime/TreeNodes, re-review, phone run (#568), survey "second run".
 - T-10028 (T-10028-reader 427741ad06): Xcode unrun; Sim run, review, held after T-10011.
 - T-10082/T-10083 12-21 (copy T-4477-idris wt old; rebased onto main 88b491c940 in copy T-10082-idris/wt, tip a24bad4416, 4 picks, conflict-free after splitting 3dc4b65f9d first): build-for-testing queued on MacBook (2 asks 75). Owed: build + rerun J-...0850-299f3c's 2 reds, review, land.
 
@@ -54,6 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10580 12-20 (copy T-10580-idris/wt, branch T-10580-fix 0a773a1565, Odalys fixes): 3 AnyView seams; Sim depths 38/27/38, ceiling 40. Owed: Sim depth rerun at 0a773a15, phone run of 13 cause-A suites, re-review, land:xc, seen in Release. Detail in archive.md.
 - T-8042 setWidget paging patch, untested: see archive.md.
 - T-11288 12-21 (handoff ops/plans/T-11288-handoff.md): pressed look built 85a1b02883+9ed0f24dd0, reverted untested (Sim queue 75). Owed: cherry-pick, UI run + PyWidgetTests green, L2b row, review.
+- T-10582 12-21 (personal/b3: 71ee2b3129 state-tokens guard narrowed to shipped targets, Sim PyWidgetTests green 5450/0; ae60cf311c Pernille Mediums+Low, Sim job J-...0902-land-chk-a5ab71-3 queued; phone `xc_device.py ask T-10582 PyWidgetTests` run). Host suites: use HOST_PY python3.13 (3.15 reds bridge/tooling are not ours). Owed: read results, board lines, survey "Unit suite, second run".
 {% endraw %}
 
 

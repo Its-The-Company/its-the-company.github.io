@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T09:04:50.718017+00:00",
+ "at": "2026-12-21T09:08:01.232430+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-11222 split host check load",
    "model": "",
    "started": "2026-12-21T09:04:38.079Z",
-   "seconds": 12,
+   "seconds": 203,
    "finished": null
   }
  ],
@@ -69,20 +69,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
-   "resets_at": "2026-12-21T13:20:00+00:00",
+   "pct": 1.0,
+   "resets_at": "2026-12-21T08:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T04:00:26.043869-05:00",
-   "source": "usage",
-   "left": 100.0,
+   "read_at": "2026-12-21T04:07:17.644824-05:00",
+   "source": "live",
+   "left": 99.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 9.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T04:00:26.043869-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T04:07:17.644824-05:00",
+   "source": "live",
    "left": 91.0,
    "left_words": "of your weekly allowance left"
   },
@@ -93,7 +93,7 @@
    "read_at": "2026-12-21T04:00:26.043869-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T04:00:26.043869-05:00"
+  "read_at": "2026-12-21T04:07:17.644824-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -113,8 +113,20 @@
   "week_pct": 93.94,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T09:05:00+00:00",
+  "read_at": "2026-12-21T09:08:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-10194",
+    "w": "Pernille",
+    "k": "tools",
+    "t": "Fix the red site swipe test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T04:05:39-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-10847",
@@ -126,18 +138,6 @@
     "at": "2026-12-21T02:58:47-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-10121",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Fix the red macbook runner test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T03:57:33-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -175,7 +175,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T04:05:00-05:00",
+  "at": "2026-12-21T04:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -412,67 +412,61 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T09:04:50Z",
+  "at": "2026-12-21T09:08:01Z",
   "s": {
    "T-10497": [
     "mergeq",
     "1st to merge",
-    1797821630718
-   ],
-   "T-8369": [
-    "mergeq",
-    "2nd to merge",
-    1797815150718
+    1797821641232
    ],
    "T-6978": [
     "mergeq",
-    "3rd to merge",
-    1797821510718
+    "2nd to merge",
+    1797821521232
    ],
    "T-7637": [
     "mergeq",
-    "4th to merge",
-    1797822170718
+    "3rd to merge",
+    1797822181232
    ],
    "T-7638": [
     "mergeq",
-    "5th to merge",
-    1797822530718
+    "4th to merge",
+    1797822541232
    ],
    "T-8344": [
     "mergeq",
-    "6th to merge",
-    1797834950718
+    "5th to merge",
+    1797834961232
    ],
    "T-8347": [
     "mergeq",
-    "7th to merge",
-    1797836750718
+    "6th to merge",
+    1797836761232
    ],
    "T-10537": [
     "mergeq",
-    "8th to merge",
-    1797837410718
+    "7th to merge",
+    1797837361232
    ],
    "T-8349": [
     "mergeq",
-    "9th to merge",
-    1797838910718
+    "8th to merge",
+    1797838921232
    ],
    "T-10582": [
     "mergeq",
-    "10th to merge",
-    1797839690718
+    "9th to merge",
+    1797839701232
    ],
    "T-10370": [
     "mergeq",
-    "11th to merge",
-    1797843770718
+    "10th to merge",
+    1797843721232
    ]
   },
   "nm": {
    "T-10497": "Survey both test suites on the company iPhone",
-   "T-8369": "Prompts and measure after the P1 guard change",
    "T-6978": "Fix the red personal account test",
    "T-7637": "Fix the red supervisor inbox first test",
    "T-7638": "Fix the red swift strings catalog test",
@@ -485,7 +479,6 @@
   },
   "wk": {
    "T-10497": "Idris",
-   "T-8369": "Odalys",
    "T-6978": "Odalys",
    "T-7637": "Odalys",
    "T-7638": "Pernille",
@@ -510,11 +503,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T09:04:50Z",
+  "at": "2026-12-21T09:08:01Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 11,
+    "inline": 10,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -523,12 +516,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 149,
+    "inline": 137,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 437
+    "parked": 440
    },
    "cur": [],
    "ld": [
@@ -538,8 +531,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T09:04:23Z",
-    "ld": 2.54,
+    "at": "2026-12-21T09:07:31Z",
+    "ld": 2.35,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -553,16 +546,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T09:02:25Z",
-    "ld": 2.06,
+    "at": "2026-12-21T09:04:36Z",
+    "ld": 6.81,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     363.8,
+     359.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -593,15 +587,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T09:04:50+00:00"
+   "at": "2026-12-21T09:08:01+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T09:04:50+00:00"
+   "at": "2026-12-21T09:08:01+00:00"
   }
  },
  "fw": {
-  "at": 1797843840,
+  "at": 1797843972,
   "s": [
    [
     "main",
@@ -1123,6 +1117,24 @@
     0
    ],
    [
+    "main",
+    "T-11222",
+    "building",
+    1797843859,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-10194/Pernille",
+    "building",
+    1797843939,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-10847/Odalys",
     "building",
@@ -1143,7 +1155,7 @@
   ],
   "mh": [
    1,
-   1797843643,
+   1797843859,
    0
   ],
   "pr": 1,
@@ -1160,26 +1172,6 @@
    null
   ],
   "m": [
-   [
-    "T-10616",
-    1797841488,
-    1783
-   ],
-   [
-    "T-10622",
-    1797841581,
-    0
-   ],
-   [
-    "T-8343",
-    1797841595,
-    0
-   ],
-   [
-    "T-8390",
-    1797841674,
-    0
-   ],
    [
     "T-9242",
     1797841803,
@@ -1249,18 +1241,23 @@
     "T-10970",
     1797843701,
     0
+   ],
+   [
+    "T-8369",
+    1797843892,
+    0
    ]
   ],
   "x": [
    "held",
    "T-7718",
-   10008,
+   10010,
    37
   ],
-  "mn": 34
+  "mn": 35
  },
  "ck": {
-  "at": 1797843890,
+  "at": 1797844081,
   "n": 4,
   "j": [
    [
@@ -1295,16 +1292,16 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T02:58:47-05:00"
+   "at": "2026-12-21T04:05:39-05:00"
   },
   {
    "w": "Operator",
-   "a": "Jeremy's Account",
+   "a": "Evan's Account",
    "sr": 1,
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T03:57:33-05:00"
+   "at": "2026-12-21T02:58:47-05:00"
   }
  ],
  "reply": {
@@ -1329,10 +1326,10 @@
   "main": 1,
   "lanes": 2,
   "total": 3,
-  "at": "4:05 AM",
+  "at": "4:08 AM",
   "why": "",
-  "at_iso": "2026-12-21T09:05:00+00:00",
+  "at_iso": "2026-12-21T09:08:00+00:00",
   "started": "1:46 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 4:08 AM ET</p></section>"
  }
 }

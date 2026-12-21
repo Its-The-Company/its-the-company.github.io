@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T16:29:36.768336+00:00",
+ "at": "2026-12-21T16:33:08.799576+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,18 +19,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-10101 review fixes",
-   "model": "",
-   "started": "2026-12-21T15:03:00.076Z",
-   "seconds": 5196,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-10079 settle onto main",
    "model": "",
    "started": "2026-12-21T15:49:57.202Z",
-   "seconds": 2379,
+   "seconds": 2591,
    "finished": null
   },
   {
@@ -38,7 +30,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 670,
+   "seconds": 882,
    "finished": null
   },
   {
@@ -46,7 +38,7 @@
    "task": "[test] T-10081 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:42.823Z",
-   "seconds": 653,
+   "seconds": 865,
    "finished": null
   },
   {
@@ -54,7 +46,7 @@
    "task": "[test] T-10082 T-10083 runs and fixes",
    "model": "",
    "started": "2026-12-21T16:18:53.276Z",
-   "seconds": 643,
+   "seconds": 855,
    "finished": null
   },
   {
@@ -62,12 +54,20 @@
    "task": "[design] T-11381 review fixes",
    "model": "",
    "started": "2026-12-21T16:27:28.617Z",
-   "seconds": 128,
+   "seconds": 340,
    "finished": null
   }
  ],
- "who": "Idris x4, Odalys, Maren",
+ "who": "Idris x3, Odalys, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10101 review fixes",
+   "model": "",
+   "started": "2026-12-21T15:03:00.076Z",
+   "seconds": null,
+   "finished": "2026-12-21T16:33:05.575000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11381 atomic layers design",
@@ -91,14 +91,6 @@
    "started": "2026-12-21T14:20:53.255Z",
    "seconds": null,
    "finished": "2026-12-21T16:21:49.344000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10081 test widget from Builder",
-   "model": "",
-   "started": "2026-12-21T14:51:54.196Z",
-   "seconds": null,
-   "finished": "2026-12-21T16:15:10.144000+00:00"
   }
  ],
  "queue": {
@@ -110,19 +102,19 @@
  "meter": {
   "five_hour": {
    "pct": 36.0,
-   "resets_at": "2026-12-21T18:20:00+00:00",
+   "resets_at": "2026-12-21T13:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T11:27:32.819190-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T11:32:47.046796-05:00",
+   "source": "live",
    "left": 64.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 16.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T11:27:32.819190-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T11:32:47.046796-05:00",
+   "source": "live",
    "left": 84.0,
    "left_words": "of your weekly allowance left"
   },
@@ -133,7 +125,7 @@
    "read_at": "2026-12-21T11:27:32.819190-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T11:27:32.819190-05:00"
+  "read_at": "2026-12-21T11:32:47.046796-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -153,7 +145,7 @@
   "week_pct": 107.6,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T16:30:00+00:00",
+  "read_at": "2026-12-21T16:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -262,7 +254,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T11:30:00-05:00",
+  "at": "2026-12-21T11:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -281,9 +273,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-10101 review fixes",
+   "task": "[build] T-10079 settle onto main",
    "model": null,
-   "since": "2026-12-21T15:03:00.076Z",
+   "since": "2026-12-21T15:49:57.202Z",
    "next": []
   },
   {
@@ -329,14 +321,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Let Edit with AI troubleshoot widgets by itself",
-    "at": "2026-12-21T15:03:00.076Z",
-    "o": "c",
-    "task": "T-10101"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -539,61 +523,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T16:29:36Z",
+  "at": "2026-12-21T16:32:52Z",
   "s": {
    "T-11349": [
     "mergeq",
     "1st to merge",
-    1797870036768
+    1797870052571
    ],
    "T-10582": [
     "mergeq",
     "2nd to merge",
-    1797868356768
+    1797868372571
    ],
    "T-10640": [
     "mergeq",
     "3rd to merge",
-    1797869196768
+    1797869212571
    ],
    "T-8351": [
     "mergeq",
     "4th to merge",
-    1797868956768
-   ],
-   "T-10544": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-10414": [
-    "testq",
-    "1st for a Simulator",
-    1797870456768
-   ],
-   "T-10481": [
-    "testq",
-    "2nd for a Simulator",
-    1797870456768
+    1797868912571
    ]
   },
   "nm": {
    "T-11349": "Read GalleryGetRunTests' phone failure",
    "T-10582": "Make the unit suite read true on a phone",
    "T-10640": "ProjectSetupUITests ignores copies made before launch",
-   "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
-   "T-10544": "Run the Home Screen guide check on the company iPhone",
-   "T-10414": "Draw any 3D model in the Pattern layer",
-   "T-10481": "Rerun the Add-menu UI tests after Pattern moved to Layers"
+   "T-8351": "Fix the failed MacBook job for AIEditChatUITests"
   },
   "wk": {
    "T-11349": "Idris",
    "T-10582": "Idris",
    "T-10640": "Idris",
    "T-8351": "Operator",
-   "T-10544": "Idris",
-   "T-10414": "Idris",
-   "T-10481": "Idris",
    "T-11330": "Odalys",
    "T-10618": "Idris",
    "T-8165": "Operator",
@@ -607,7 +570,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T16:29:36Z",
+  "at": "2026-12-21T16:32:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -620,12 +583,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 25,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
-    "held": 14069,
+    "held": 14072,
     "retry": null,
-    "parked": 862
+    "parked": 865
    },
    "cur": [],
    "ld": [
@@ -635,12 +598,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T16:29:38Z",
-    "ld": 1.75,
+    "at": "2026-12-21T16:32:25Z",
+    "ld": 1.64,
     "c": 8,
     "sb": 1,
     "dk": [
-     17.0,
+     16.9,
      228.3
     ],
     "ss": [
@@ -694,15 +657,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T16:29:36+00:00"
+   "at": "2026-12-21T16:33:08+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T16:29:36+00:00"
+   "at": "2026-12-21T16:32:52+00:00"
   }
  },
  "fw": {
-  "at": 1797870510,
+  "at": 1797870760,
   "s": [
    [
     "main",
@@ -1234,7 +1197,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1345,38 +1308,26 @@
   "x": [
    "held",
    "T-7718",
-   10453,
+   10457,
    43
   ],
   "mn": 75
  },
  "ck": {
-  "at": 1797870576,
+  "at": 1797870772,
   "n": 4,
   "j": [
    [
-    "T-10101",
+    "T-11348",
     2,
     0,
-    1797870417
+    1797870751
    ],
    [
-    "T-8351",
-    2,
-    2,
-    1797869593
-   ],
-   [
-    "T-8351",
-    2,
-    3,
-    1797869709
-   ],
-   [
-    "T-11348",
+    "T-10082",
     0,
     null,
-    1797869916
+    1797870760
    ]
   ],
   "wn": 1
@@ -1465,13 +1416,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 6,
-  "total": 12,
-  "at": "11:30 AM",
+  "total": 11,
+  "at": "11:33 AM",
   "why": "",
-  "at_iso": "2026-12-21T16:30:00+00:00",
+  "at_iso": "2026-12-21T16:33:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:30 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:33 AM ET</p></section>"
  }
 }

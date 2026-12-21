@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T20:51:03.258540+00:00",
+ "at": "2026-12-21T20:54:10.696869+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,15 +82,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 7926,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10079 UI runs retry",
-   "model": "",
-   "started": "2026-12-21T19:05:18.961Z",
-   "seconds": 6344,
+   "seconds": 8114,
    "finished": null
   },
   {
@@ -98,7 +90,7 @@
    "task": "[build] T-10731 StoreKit off at start",
    "model": "",
    "started": "2026-12-21T19:42:05.540Z",
-   "seconds": 4137,
+   "seconds": 4325,
    "finished": null
   },
   {
@@ -106,7 +98,7 @@
    "task": "[test] T-10081 UI run",
    "model": "",
    "started": "2026-12-21T20:17:39.977Z",
-   "seconds": 2003,
+   "seconds": 2190,
    "finished": null
   },
   {
@@ -114,12 +106,20 @@
    "task": "[test] T-11184 Simulator run again",
    "model": "sonnet",
    "started": "2026-12-21T20:43:30.702Z",
-   "seconds": 452,
+   "seconds": 639,
    "finished": null
   }
  ],
- "who": "Idris x5",
+ "who": "Idris x4",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10079 UI runs retry",
+   "model": "",
+   "started": "2026-12-21T19:05:18.961Z",
+   "seconds": null,
+   "finished": "2026-12-21T20:51:23.750000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-8908 Builder stress test",
@@ -143,14 +143,6 @@
    "started": "2026-12-21T20:29:36.191Z",
    "seconds": null,
    "finished": "2026-12-21T20:31:13.542000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] why Builder requests undealt",
-   "model": "sonnet",
-   "started": "2026-12-21T20:23:01.908Z",
-   "seconds": null,
-   "finished": "2026-12-21T20:30:26.379000+00:00"
   }
  ],
  "queue": {
@@ -205,7 +197,7 @@
   "week_pct": 88.84,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T20:51:00+00:00",
+  "read_at": "2026-12-21T20:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -265,7 +257,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T15:51:00-05:00",
+  "at": "2026-12-21T15:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -339,14 +331,6 @@
     "at": "2026-12-21T18:38:56.286Z",
     "o": "c",
     "task": "T-10082"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Open a project to a list of its parts",
-    "at": "2026-12-21T19:05:18.961Z",
-    "o": "c",
-    "task": "T-10079"
    },
    {
     "w": "Idris",
@@ -534,37 +518,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T20:51:03Z",
+  "at": "2026-12-21T20:53:47Z",
   "s": {
    "T-8048": [
     "mergeq",
     "1st to merge",
-    1797880803258
+    1797880847507
    ],
    "T-10640": [
     "mergeq",
     "2nd to merge",
-    1797881343258
+    1797881387507
    ],
    "T-11380": [
     "mergeq",
     "3rd to merge",
-    1797882603258
+    1797882587507
    ],
    "T-10819": [
     "mergeq",
     "4th to merge",
-    1797883143258
+    1797883127507
    ],
    "T-11389": [
     "mergeq",
     "5th to merge",
-    1797885363258
+    1797885347507
    ],
    "T-11347": [
     "testq",
     "2nd for a Simulator",
-    1797882963258
+    1797882947507
    ]
   },
   "nm": {
@@ -590,7 +574,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T20:51:03Z",
+  "at": "2026-12-21T20:53:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -603,12 +587,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 61,
+    "inline": 64,
     "conflicted": null,
     "failed": null,
-    "held": 14331,
+    "held": 14333,
     "retry": null,
-    "parked": 1124
+    "parked": 1126
    },
    "cur": [],
    "ld": [
@@ -618,12 +602,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T20:51:02Z",
-    "ld": 1.08,
+    "at": "2026-12-21T20:53:48Z",
+    "ld": 1.34,
     "c": 8,
     "sb": 1,
     "dk": [
-     11.0,
+     10.7,
      228.3
     ],
     "ss": [
@@ -635,17 +619,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T20:50:05Z",
-    "ld": 8.98,
+    "at": "2026-12-21T20:52:13Z",
+    "ld": 31.99,
     "c": 12,
     "sb": 3,
     "dk": [
-     356.6,
+     356.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -677,15 +661,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T20:51:03+00:00"
+   "at": "2026-12-21T20:54:10+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T20:51:03+00:00"
+   "at": "2026-12-21T20:53:58+00:00"
   }
  },
  "fw": {
-  "at": 1797886238,
+  "at": 1797886376,
   "s": [
    [
     "main",
@@ -1151,7 +1135,7 @@
     1797878738,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1337,13 +1321,13 @@
   "x": [
    "held",
    "T-7718",
-   10715,
+   10717,
    41
   ],
   "mn": 92
  },
  "ck": {
-  "at": 1797886263,
+  "at": 1797886427,
   "n": 4,
   "j": [
    [
@@ -1363,9 +1347,15 @@
     2,
     2,
     1797886205
+   ],
+   [
+    "T-11184",
+    0,
+    null,
+    1797886322
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1414,13 +1404,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 2,
-  "total": 7,
-  "at": "3:51 PM",
+  "total": 6,
+  "at": "3:54 PM",
   "why": "",
-  "at_iso": "2026-12-21T20:51:00+00:00",
+  "at_iso": "2026-12-21T20:54:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 3:54 PM ET</p></section>"
  }
 }

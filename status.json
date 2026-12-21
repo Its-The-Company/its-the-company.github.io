@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T10:52:21.901792+00:00",
+ "at": "2026-12-21T10:55:36.859060+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -31,7 +31,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 498,
+  "runnable_count": 497,
   "blocked_count": 11
  },
  "meter": {
@@ -80,7 +80,7 @@
   "week_pct": 78.98,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T10:52:00+00:00",
+  "read_at": "2026-12-21T10:55:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,7 +154,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T05:52:00-05:00",
+  "at": "2026-12-21T05:55:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -287,6 +287,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The Workflow page's test passes again; the fix came with T-9332 (the main-only pin task) on Dec...",
+    "at": "2026-12-21T05:53:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "Every change to the dispatcher no longer cancels the kept iPhone test passes, and the nightly...",
     "at": "2026-12-21T05:51:00-05:00"
@@ -295,22 +300,21 @@
     "w": "Maren",
     "t": "The Home Work panel test failed at 2 AM because no task had merged in the last 24 hours, so Day...",
     "at": "2026-12-21T05:47:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A check that should have ended at about 3:53 AM waited seven more minutes in a line for a...",
-    "at": "2026-12-21T05:22:00-05:00"
    }
   ],
   "count": {
-   "next": 498,
+   "next": 497,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-8347",
+     "Fix the red site accounts test"
+    ],
     [
      "T-8348",
      "Fix the red Xcode inputs test"
@@ -361,13 +365,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T10:52:21Z",
+  "at": "2026-12-21T10:55:25Z",
   "s": {
-   "T-8347": [
-    "mergeq",
-    "1st to merge",
-    1797848181901
-   ],
    "T-8349": [
     "merged",
     "on main 4:55 AM ET",
@@ -376,22 +375,21 @@
    ]
   },
   "nm": {
-   "T-8347": "Fix the red site accounts test",
    "T-8349": "Fix the red Xcode sim test"
   },
   "wk": {
-   "T-8347": "Odalys",
    "T-8349": "Odalys",
+   "T-8347": "Odalys",
    "T-8348": "Idris",
    "T-10371": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-21T10:52:21Z",
+  "at": "2026-12-21T10:55:25Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -400,12 +398,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 36,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 544
+    "parked": 548
    },
    "cur": [],
    "ld": [
@@ -415,12 +413,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T10:52:23Z",
-    "ld": 3.36,
+    "at": "2026-12-21T10:55:27Z",
+    "ld": 3.14,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.6,
+     30.2,
      228.3
     ],
     "ss": [
@@ -430,8 +428,8 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T10:50:59Z",
-    "ld": 0.43,
+    "at": "2026-12-21T10:53:28Z",
+    "ld": 0.37,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -468,15 +466,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T10:52:21+00:00"
+   "at": "2026-12-21T10:55:36+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T10:52:21+00:00"
+   "at": "2026-12-21T10:55:25+00:00"
   }
  },
  "fw": {
-  "at": 1797850300,
+  "at": 1797850425,
   "s": [
    [
     "main",
@@ -1032,14 +1030,12 @@
    "",
    0,
    [],
-   null
+   [
+    "T-8347",
+    1797850429
+   ]
   ],
   "m": [
-   [
-    "T-6978",
-    1797844140,
-    0
-   ],
    [
     "T-10497",
     1797844484,
@@ -1134,13 +1130,13 @@
   "x": [
    "held",
    "T-7718",
-   10116,
+   10118,
    36
   ],
   "mn": 54
  },
  "ck": {
-  "at": 1797850341,
+  "at": 1797850525,
   "n": 4,
   "j": [],
   "wn": 0
@@ -1199,10 +1195,10 @@
   "main": 0,
   "lanes": 3,
   "total": 3,
-  "at": "5:52 AM",
+  "at": "5:55 AM",
   "why": "",
-  "at_iso": "2026-12-21T10:52:00+00:00",
+  "at_iso": "2026-12-21T10:55:00+00:00",
   "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:52 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:55 AM ET</p></section>"
  }
 }

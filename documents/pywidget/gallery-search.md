@@ -412,8 +412,9 @@ roll, flip, random. The rest follow the same rule: words a person would type who
 
 ## After the build: slice (a)'s departures, settled (Maren, 2026-12-14)
 
-T-8776 slice (a) (main 1c19cc7904 to c06715ab69) departed from the frames #524 approved in four places, listed in
-[`ops/plans/T-8776-handoff.md`](../company/t-8776-handoff.html). As this page's owner:
+T-8776 slice (a) (main 1c19cc7904 to c06715ab69) departed from the frames #524 approved in four places, listed below
+(first listed in the slice's handoff, deleted by T-8776's finishing commit: `git show e48fcbe82f:ops/plans/T-8776-handoff.md`;
+its fix steps for the held AppPicturesMoreUITests are now in `ops/board_notes/T-8062.md`). As this page's owner:
 
 1. **The search field above the large title** (frame 01 drew it under). Accepted; the frames now draw it there. The
    field is the system's (`.searchable`, section 1), which iOS puts in the navigation bar's drawer, above the scroll

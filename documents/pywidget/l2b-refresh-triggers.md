@@ -1163,7 +1163,7 @@ for the tapped widget's own id (the summary script's first ask can be another pl
 appeared (WidgetKitCheckTests.swift:4082 and :4095, twice; plain-after-1216-placement-failed.log), so it gave no figures.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 24: What was built, in order of gain, scrolls sideways" data-n="6 7 8 9" style="--tw:1184px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 24: What was built, in order of gain, scrolls sideways" data-n="6 8" style="--tw:1853px" markdown="1">
 
 | After (T-8943) | Dice warm, Before | Dice warm, After | Dice cold, Before | Dice cold, After | Counter, Before | Counter, After | Toggle, Before | Toggle, After |
 |---|---|---|---|---|---|---|---|---|
@@ -1184,6 +1184,10 @@ appeared (WidgetKitCheckTests.swift:4082 and :4095, twice; plain-after-1216-plac
 | timeline returned (Debug's own second read) | 1,123 | 864 | 4,376 | 3,591 | 471 | 422 | 442 | 400 |
 | first changed screenshot | 1,502 | 1,107 | 4,727 | 3,909 | 760 | 579 | 549 | 559 |
 | `perform()` begins to the picture | **1,090** | **488** | **2,252** | **1,560** | **484** | **291** | **277** | **278** |
+| 12-21 probe, Toggle look (Mac mini, iOS 27.0, gate; ms **from the touch**, middle of the shot): first change on the tapped face | - | **807** (798-824; the first shot the test can take) | - | 795, none | - | none on 4 of 5 | - | not read |
+| 12-21 probe: the new drawing (the next step in the picture) | - | 1,492 (1,475-1,731) | - | none in 2.4 s, 1,495 | - | 904 (778-1,252; 4 of 5 taps) | - | not read |
+| 12-21 probe: `perform()` begins / returns / iOS asks for the tapped widget (medians) | - | 360 / 504 / 1,027 | - | 522, 368 / 889, 520 / 1,542, 1,059 | - | 123 / 128 / 708 (all 5) | - | - |
+| 12-21 seen run, Button as shipped (same Simulator, gate) | not run: exit 75 twice in the queue (slice 12-21) | | | | | | | |
 
 </div>
 
@@ -1421,6 +1425,62 @@ The 29 flipbook frames are the tumble the Investors ruled stays (an Investor #53
 pixel-identical, shown by a golden compare of every frame, and needs its own before-and-after pair of runs. No such cut was
 built or measured here; it stays on T-8943's line (board note, 12-20). Item 1's pending look makes this stretch matter
 less: it comes after the first visible change, not before it.
+
+**Slice 12-21 (Idris): the probe ran, and the seen run.** Both on the Mac mini's iPhone 17e Simulator (iOS 27.0), in the
+internal TestFlight configuration (`tap_stages.sh ... gate`, `TAP_STAGES_TRAIL=1.5`). Times here are ms **from the touch**
+(XCTest's "Synthesize event" line), not from the touch call as in the After table above, and this Simulator is the slower
+Mac's, so they compare with each other and not with the 27.2 rows.
+
+**The probe (item 1), run 6:13 AM to 06:45 AM ET, exit 65; `ops/evidence/T-8943/pending-probe-1221/`** (run.txt, taps.jsonl,
+trail.txt, pending.txt). The patch was applied for the run only and reverted (`git diff --stat` empty under pywidget/ios
+after). The first iteration failed before any tap (the Home Screen's widget list never showed "Dice and coin",
+WidgetKitCheckTests.swift:3763). The second tapped the dice 5 times and the counter 5 times, both drawn as
+`Toggle(isOn:intent:)` with the 0.4-opacity stand-in style; it then tapped the toggle widget (Button, face marked
+`invalidatableContent`) once and failed straight after, when the patch's line read the control's frame after the tap and no
+"On and off" button matched any more (TapStagesTests.swift:217). So **the toggle's `invalidatableContent` and the Dot
+control gave no figure**, and the claim "iOS 27.2 draws none" stays unmeasured.
+
+What the shots show. The test cannot shoot before `tap()` returns, 0.30 to 0.56 s after the touch, so its first shot starts
+0.46 s (counter) to 0.74 s (dice) after the touch: **a look earlier than that cannot be timed by this test**, only seen to be
+there by then.
+
+* **Dice, warm (3 taps): a look before the new drawing.** The first shot, 0.71 to 0.91 s after the touch, already differs
+  from the rest picture by 5.1 to 5.4% of the dice's pixels and stays so; then one step of the same size at 1.39 to 1.82 s
+  brings the dice to 0.6 to 0.9% from rest, the new face. iOS asked for the tapped widget's timeline at 998 to 1,105 ms, so
+  the first look was on screen **before iOS had asked us for anything**: it is iOS's own, the Toggle's optimistic look.
+  First visible change: by 0.81 s (the first shot's middle, median of the 3) against the new drawing at 1.49 s (median), so
+  **about 0.68 s sooner or more** on a warm dice tap (the look may have come earlier than the first shot). Python ran in the extension (`perform()` began 359 to 361 ms after the touch, returned
+  at 497 to 505).
+* **Dice, cold.** Tap 0: 8.1% from the first shot (0.71 s) to the trail's end (2.4 s), no new drawing inside it. Tap 1:
+  0.16% in the first three shots (over the test's 0.02 line, but a thirtieth of the warm taps' look), then 5.7% at 1.41 s
+  and no second step: no dimmed look shown on this tap.
+* **Counter (5 taps): not shown.** The control's own frame read 0 change on 4 of the 5 taps (30% on cold tap 0, with the
+  part unchanged: read as a wrong frame), so the toggle-style look was not seen on the counter's face; on 4 taps the part
+  changed at 0.69 to 1.14 s (warm 0.69 to 0.92), which is the new drawing
+  (iOS's ask at 596 to 708 ms warm). On 3 warm taps the first shot (0.46 s) already differed by 0.17 to 0.66% and the next
+  step brought another value; with the control frame at 0 that is not read as a pending look.
+
+**Verdict:** a gain on the dice, about 0.68 s or more warm, shown before iOS's ask; not shown on the counter, and not read on
+the toggle (`invalidatableContent`) or the Button control. Not built in this slice (packet); the build is a new board line,
+with Maren's pending look in place of the stand-in, VoiceOver kept reading it as a button, and review. The cold tap 1 and the
+counter say the look is not on every Toggle tap, so that line starts with a run that reads each premade's control frame.
+A screen recording was tried and gave no frames (the first could not write to the external disk; the second was stopped
+with TaskStop and left unfinalized).
+
+**The seen run (item 4), the unpatched gate build: not run, it waits on a test slot.** The as-run patch is
+`seen-gate-1220.patch` with one test change: the tapped control's frame is read before the tap, not after it, so the probe's
+:217 failure cannot recur and the first shot is not held back by a query (`ops/evidence/T-8943/seen-gate-1221-asrun.patch`;
+reverted after, `git diff --stat` empty under pywidget/ios). Command: `XC_GATE_QUEUE_WAIT=<s> TAP_STAGES_TRAIL=1.5
+pywidget/ios/scripts/tap_stages.sh ops/evidence/T-8943/seen-1221-run FCC3968B-7D31-43EB-9C8B-98696CD4957F gate
+dice,counter,toggle`, with Simulator stills to be taken by `simctl io screenshot` in a loop (about 2 s apart here; the
+recording route was blocked, "Host recording is already in progress", after the probe's stopped recording). Try 1, 6:46 AM to
+07:11 AM ET, limit 1,500 s: second in the Mac mini's Simulator queue behind one run throughout, exit 75 at 1,514 s
+(`seen-1221-run/try1-xc.txt`). Try 2, 7:12 AM to 7:15 AM, limit 180 s: CPU 5% idle at load 12 to 14, exit 75 at 193 s
+(`try2-xc.txt`). No third try: the probe's build and test took 32 minutes, so a run started after 7:15 AM could not end, be
+read and be committed before the 8:00 AM reply. Nothing was built or tapped and no frame exists, so **the Toggle look's
+same-day Button comparison is still owed**; it is T-11288's first step. Until it runs, the dice's comparison is the
+probe's own new drawing (1,492 ms) and the 12-19 App Store run on this Simulator (warm dice, first change 1.53 to 1.62 s from
+the touch call; `seen-1219-run/per-tap.txt`).
 
 ## T-9119. The wait before every widget tap: which path a tap takes in the Investors' build, and where its time goes
 

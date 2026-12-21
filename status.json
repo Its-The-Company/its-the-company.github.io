@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T15:15:31.348525+00:00",
+ "at": "2026-12-21T15:18:44.940782+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10079 project parts list",
    "model": "",
    "started": "2026-12-21T14:46:42.557Z",
-   "seconds": 1728,
+   "seconds": 1922,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-9809 project AI session",
    "model": "",
    "started": "2026-12-21T14:46:53.766Z",
-   "seconds": 1717,
+   "seconds": 1911,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-10081 test widget from Builder",
    "model": "",
    "started": "2026-12-21T14:51:54.196Z",
-   "seconds": 1417,
+   "seconds": 1610,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[build] T-10101 review fixes",
    "model": "",
    "started": "2026-12-21T15:03:00.076Z",
-   "seconds": 751,
+   "seconds": 944,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[review] T-11330 merge slot fix",
    "model": "sonnet",
    "started": "2026-12-21T15:06:50.511Z",
-   "seconds": 520,
+   "seconds": 714,
    "finished": null
   },
   {
@@ -62,7 +62,7 @@
    "task": "[review] T-9892 rebase diff",
    "model": "sonnet",
    "started": "2026-12-21T15:11:17.453Z",
-   "seconds": 253,
+   "seconds": 447,
    "finished": null
   }
  ],
@@ -104,7 +104,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 499,
+  "runnable_count": 498,
   "blocked_count": 11
  },
  "meter": {
@@ -153,8 +153,19 @@
   "week_pct": 94.15,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T15:15:00+00:00",
+  "read_at": "2026-12-21T15:18:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-10414",
+    "k": "build",
+    "t": "Draw any 3D model in the Pattern layer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T10:18:40-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-8351",
@@ -240,7 +251,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T10:15:00-05:00",
+  "at": "2026-12-21T10:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -430,6 +441,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "Saving your API key in Settings' Edit with AI now puts the keyboard away, so the project and...",
+    "at": "2026-12-21T10:17:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "The \"Count App Open\" action's counts now show in the Home Screen planner's Usage step, and \"Use...",
     "at": "2026-12-21T09:56:00-05:00"
    },
@@ -437,22 +453,21 @@
     "w": "Idris",
     "t": "Search and filters in the Gallery were walked on the iPhone 17e Simulator in light and dark at...",
     "at": "2026-12-21T09:22:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "the Builder no longer fails to make a widget whose per-size tap has no data to read yet; it...",
-    "at": "2026-12-21T09:21:00-05:00"
    }
   ],
   "count": {
-   "next": 499,
+   "next": 498,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 7,
+   "n": 8,
    "rows": [
+    [
+     "T-8165",
+     "Fix the failed MacBook job..."
+    ],
     [
      "T-8129",
      "Count app opens for the Home..."
@@ -472,10 +487,6 @@
     [
      "T-10128",
      "Make Pattern an everyday..."
-    ],
-    [
-     "T-10773",
-     "Stop and start sessions from..."
     ]
    ]
   }
@@ -519,47 +530,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T15:15:31Z",
+  "at": "2026-12-21T15:18:44Z",
   "s": {
-   "T-4477": [
-    "mergeq",
-    "1st to merge",
-    1797863671348
-   ],
    "T-7406": [
     "mergeq",
-    "2nd to merge",
-    1797861871348
+    "1st to merge",
+    1797861884940
    ],
    "T-10618": [
     "mergeq",
-    "3rd to merge",
-    1797865771348
-   ],
-   "T-8165": [
-    "mergeq",
-    "4th to merge",
-    1797864811348
+    "2nd to merge",
+    1797865724940
    ],
    "T-10128": [
-    "testq",
-    "1st for a Simulator",
-    1797862891348
+    "testing",
+    "MacBook \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-4477": "People build a widget from blocks without code",
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-10618": "Measure cold widget taps on the company iPhone",
-   "T-8165": "Fix the failed MacBook job for AIEditChatUITests",
    "T-10128": "Make Pattern an everyday layer, premade figures Components"
   },
   "wk": {
-   "T-4477": "Idris",
    "T-7406": "Idris",
    "T-10618": "Idris",
-   "T-8165": "Operator",
    "T-10128": "Idris",
+   "T-8165": "Operator",
    "T-8129": "Idris",
    "T-8776": "Idris",
    "T-9887": "Idris",
@@ -569,11 +567,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T15:15:31Z",
+  "at": "2026-12-21T15:18:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 4,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -582,12 +580,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 42,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 808
+    "parked": 811
    },
    "cur": [],
    "ld": [
@@ -597,12 +595,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T15:15:33Z",
-    "ld": 3.28,
+    "at": "2026-12-21T15:18:46Z",
+    "ld": 2.69,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.0,
+     14.9,
      228.3
     ],
     "ss": [
@@ -614,12 +612,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T15:14:44Z",
-    "ld": 15.26,
+    "at": "2026-12-21T15:16:58Z",
+    "ld": 9.82,
     "c": 12,
     "sb": 0,
     "dk": [
-     356.2,
+     375.8,
      926.4
     ],
     "sn": []
@@ -628,16 +626,16 @@
  },
  "hc": {
   "wait": {
-   "n": 17,
+   "n": 18,
    "limit": 20,
-   "in_line": 3,
+   "in_line": 4,
    "parked": 14,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T15:04:07+00:00",
+   "counted": "2026-12-21T15:15:17+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 13,
      "limit": 20,
      "open": true
     },
@@ -652,15 +650,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T15:15:31+00:00"
+   "at": "2026-12-21T15:18:44+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T15:15:31+00:00"
+   "at": "2026-12-21T15:18:44+00:00"
   }
  },
  "fw": {
-  "at": 1797866018,
+  "at": 1797866267,
   "s": [
    [
     "main",
@@ -975,13 +973,13 @@
    [
     "main",
     "T-4477/Maren",
-    "waiting",
-    1797864637,
+    "held",
+    1797795722,
     [
      [
       "T-10079",
-      3,
-      1797864637,
+      1,
+      1797795722,
       1,
       0
      ],
@@ -1012,9 +1010,23 @@
       0,
       0,
       0
+     ],
+     [
+      "T-8028",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-8031",
+      0,
+      0,
+      0,
+      0
      ]
     ],
-    19,
+    17,
     0
    ],
    [
@@ -1220,13 +1232,13 @@
    [
     "main",
     "T-4477",
-    "waiting",
-    1797864637,
+    "building",
+    1797864337,
     [
      [
       "T-10079",
-      3,
-      1797864637,
+      1,
+      1797864337,
       1,
       0
      ]
@@ -1301,27 +1313,22 @@
   ],
   "q": [],
   "t": [
-   "T-8165",
-   1797864948,
-   [
-    [
-     "T-4477",
-     1797864637
-    ]
-   ],
+   "",
+   0,
+   [],
    null
   ],
   "m": [],
   "x": [
    "held",
    "T-7718",
-   10378,
-   37
+   10382,
+   36
   ],
-  "mn": 69
+  "mn": 71
  },
  "ck": {
-  "at": 1797866131,
+  "at": 1797866324,
   "n": 4,
   "j": [
    [
@@ -1348,6 +1355,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-21T09:51:18-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T10:18:40-05:00"
   },
   {
    "w": "Operator",
@@ -1406,12 +1422,12 @@
  ],
  "agents_now": {
   "main": 6,
-  "lanes": 4,
-  "total": 10,
-  "at": "10:15 AM",
+  "lanes": 5,
+  "total": 11,
+  "at": "10:18 AM",
   "why": "",
-  "at_iso": "2026-12-21T15:15:00+00:00",
+  "at_iso": "2026-12-21T15:18:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:15 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:18 AM ET</p></section>"
  }
 }

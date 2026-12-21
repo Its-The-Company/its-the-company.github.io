@@ -56,7 +56,6 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-11288 12-21 (ops/plans/T-11288-handoff.md): built 85a1b02883+9ed0f24dd0, reverted untested. Owed: cherry-pick, UI run, L2b row, review.
 - T-10580 12-20 (T-10580-idris/wt, T-10580-fix 0a773a1565): owed Sim depth rerun, phone run, re-review, land:xc. See archive.md.
 - iOS platform.system() is "iOS": jedi/parso take Linux paths under $HOME, unwritable on a phone.
-- XCUITest isHittable can be true under a pinned safeAreaInset foot: check row.maxY <= foot.minY.
 {% endraw %}
 
 

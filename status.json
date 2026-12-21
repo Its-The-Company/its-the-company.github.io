@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T14:28:59.069294+00:00",
+ "at": "2026-12-21T14:32:03.695692+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-10101 Edit with AI batch",
    "model": "",
    "started": "2026-12-21T12:04:14.747Z",
-   "seconds": 8684,
+   "seconds": 8868,
    "finished": null
   },
   {
@@ -30,7 +30,7 @@
    "task": "[build] T-4191 accessibility steps",
    "model": "",
    "started": "2026-12-21T13:17:05.423Z",
-   "seconds": 4313,
+   "seconds": 4498,
    "finished": null
   },
   {
@@ -38,7 +38,7 @@
    "task": "[build] T-9892 L2 warn not refuse",
    "model": "",
    "started": "2026-12-21T13:30:35.516Z",
-   "seconds": 3503,
+   "seconds": 3688,
    "finished": null
   },
   {
@@ -46,7 +46,7 @@
    "task": "[ops] T-11330 Simulator runs off the Mac mini",
    "model": "",
    "started": "2026-12-21T14:11:16.671Z",
-   "seconds": 1062,
+   "seconds": 1247,
    "finished": null
   },
   {
@@ -54,7 +54,7 @@
    "task": "[ops] T-11089 per-suite host reuse on",
    "model": "",
    "started": "2026-12-21T14:20:53.255Z",
-   "seconds": 485,
+   "seconds": 670,
    "finished": null
   }
  ],
@@ -101,19 +101,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 11.0,
+   "pct": 13.0,
    "resets_at": "2026-12-21T13:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T09:21:40.916578-05:00",
+   "read_at": "2026-12-21T09:31:45.117492-05:00",
    "source": "live",
-   "left": 89.0,
+   "left": 87.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 13.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T09:21:40.916578-05:00",
+   "read_at": "2026-12-21T09:31:45.117492-05:00",
    "source": "live",
    "left": 87.0,
    "left_words": "of your weekly allowance left"
@@ -125,7 +125,7 @@
    "read_at": "2026-12-21T09:11:06.715437-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T09:21:40.916578-05:00"
+  "read_at": "2026-12-21T09:31:45.117492-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +145,7 @@
   "week_pct": 87.42,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T14:29:00+00:00",
+  "read_at": "2026-12-21T14:32:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -244,7 +244,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T09:29:00-05:00",
+  "at": "2026-12-21T09:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -513,79 +513,87 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T14:28:37Z",
+  "at": "2026-12-21T14:31:38Z",
   "s": {
    "T-11288": [
     "mergeq",
     "1st to merge",
-    1797859957815
+    1797859958013
    ],
    "T-7406": [
     "mergeq",
     "2nd to merge",
-    1797861877815
+    1797861878013
    ],
    "T-8165": [
     "mergeq",
     "3rd to merge",
-    1797862717815
-   ],
-   "T-4191": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    1797862718013
    ],
    "T-10458": [
     "testq",
     "1st for a Simulator",
-    1797862897815
-   ],
-   "T-10618": [
-    "testq",
-    "2nd for a Simulator",
-    1797862897815
+    1797862898013
    ],
    "T-9892": [
     "testq",
-    "3rd for a Simulator",
-    1797862897815
+    "2nd for a Simulator",
+    1797862898013
+   ],
+   "T-10128": [
+    "testq",
+    "4th for a Simulator",
+    1797862898013
+   ],
+   "T-10618": [
+    "merged",
+    "on main 4:00 AM ET",
+    1797843614000,
+    "Idris"
    ],
    "T-11089": [
     "merged",
     "on main 2:37 AM ET",
     1797838636000,
     "Odalys"
+   ],
+   "T-4191": [
+    "merged",
+    "on main 11:01 PM ET",
+    1797825681000,
+    "Idris"
    ]
   },
   "nm": {
    "T-11288": "Show a pressed look on a widget at the touch",
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-8165": "Fix the failed MacBook job for AIEditChatUITests",
-   "T-4191": "VoiceOver and large text work on every screen",
    "T-10458": "Settle the Gallery's seen-run leftovers",
-   "T-10618": "Measure cold widget taps on the company iPhone",
    "T-9892": "Add controls for the premade chart settings",
-   "T-11089": "Cut the merge's Python host check to minutes"
+   "T-10128": "Make Pattern an everyday layer, premade figures Components",
+   "T-10618": "Measure cold widget taps on the company iPhone",
+   "T-11089": "Cut the merge's Python host check to minutes",
+   "T-4191": "VoiceOver and large text work on every screen"
   },
   "wk": {
    "T-11288": "Idris",
    "T-7406": "Idris",
    "T-8165": "Operator",
-   "T-4191": "Idris",
    "T-10458": "Idris",
-   "T-10618": "Idris",
    "T-9892": "Idris",
+   "T-10128": "Idris",
+   "T-10618": "Idris",
    "T-11089": "Odalys",
+   "T-4191": "Idris",
    "T-8776": "Idris",
    "T-9887": "Idris",
    "T-9891": "Idris",
-   "T-10128": "Idris",
    "T-10773": "Odalys",
    "T-10194": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-21T14:28:37Z",
+  "at": "2026-12-21T14:31:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -598,12 +606,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 24,
+    "inline": 27,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 761
+    "parked": 764
    },
    "cur": [],
    "ld": [
@@ -613,12 +621,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T14:28:41Z",
-    "ld": 2.38,
+    "at": "2026-12-21T14:31:38Z",
+    "ld": 2.4,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.9,
+     19.1,
      228.3
     ],
     "ss": [
@@ -630,17 +638,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T14:23:32Z",
-    "ld": 5.9,
+    "at": "2026-12-21T14:29:47Z",
+    "ld": 39.63,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     359.4,
+     354.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -671,15 +680,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T14:28:59+00:00"
+   "at": "2026-12-21T14:32:03+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T14:28:37+00:00"
+   "at": "2026-12-21T14:31:38+00:00"
   }
  },
  "fw": {
-  "at": 1797863214,
+  "at": 1797863466,
   "s": [
    [
     "main",
@@ -998,7 +1007,7 @@
     1797766175,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1149,7 +1158,7 @@
     1797850985,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1296,7 +1305,7 @@
     1797858642,
     [],
     0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1330,21 +1339,15 @@
   "x": [
    "held",
    "T-7718",
-   10331,
+   10335,
    37
   ],
   "mn": 66
  },
  "ck": {
-  "at": 1797863317,
+  "at": 1797863498,
   "n": 4,
   "j": [
-   [
-    "T-9953",
-    2,
-    0,
-    1797863012
-   ],
    [
     "T-11029",
     2,
@@ -1359,9 +1362,15 @@
    ],
    [
     "T-2021",
+    2,
+    0,
+    1797863387
+   ],
+   [
+    "T-10582",
     0,
     null,
-    1797863004
+    1797863387
    ]
   ],
   "wn": 1
@@ -1382,7 +1391,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-21T07:29:51-05:00"
   },
   {
@@ -1443,10 +1452,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "9:29 AM",
+  "at": "9:32 AM",
   "why": "",
-  "at_iso": "2026-12-21T14:29:00+00:00",
+  "at_iso": "2026-12-21T14:32:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:32 AM ET</p></section>"
  }
 }

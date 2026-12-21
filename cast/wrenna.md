@@ -56,6 +56,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-13 T-8767 public canvas: policy text held in its own section until the build that turns public writes on (publish-gate 5); label flips to User ID + Other User Content, linked; rating stays 4+ unless Social Media read Yes (13+). Open: SLOT 2A address, P7-P9.
 - 2026-12-16 T-9956 direct launcher: swiftc -typecheck against the SDK is cheap API evidence (label "not seen on a phone"). Keep "drawn at once" <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> apart from "rows offered".
 - 2026-12-19 T-10501/2 Amper: tsdr.uspto.gov/statusview/snNNN reads signed out (by serial, not a search); tmsearch stays WAF. itunes /search is robots-refused whatever a brief says. Ines review: TSDR "Status Date" is not "Date Abandoned"; bot check is Cmd 11, money is rule 50; never-change lists include widget kinds and every Keychain service.
+- 2026-12-21 T-9425 app list: Home Screen screenshots + Vision is the only route giving places; dock/large icons/folders defeat it. Lines T-11548-50 (Idris). Settings/App Library/Shortcuts claims stay [knowledge]: support.apple.com refused. Edit scratch files with Write too, not a heredoc.
 - 2026-12-15 T-9949 AI pictures: OpenAI/Stability/BFL terms bar bots; ai.google.dev and cloud.google.com docs redirect to refused hosts; leginfo 403. crawl_slot has no 5 s floor off Apple: sleep 6 s between same-host runs myself.
 {% endraw %}
 

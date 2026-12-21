@@ -71,15 +71,16 @@ a.href = t ? '#t=' + p.slice(1) : p; if (!t) { a.rel = 'noopener'; a.target = '_
 });
 }
 function md(text, box) {
-var para = null, list = null, ltag = '', li = null, m;
+var para = null, list = null, ltag = '', li = null, at = null, gap = 0, m;
 strip(text).split('\n').forEach((ln) => {
-if (!ln.trim()) { para = list = li = null; return; }
-if ((m = /^\s*([-*+]|\d{1,3}[.)])\s+(.*)$/.exec(ln))) {
-var tag = /\d/.test(m[1]) ? 'ol' : 'ul';
-if (!list || ltag !== tag) { para = null; list = mk(box, tag); ltag = tag; }
-return inline(li = mk(list, 'li'), m[2]);
+if (!ln.trim()) { para = null; gap = 1; return; }
+if ((m = /^\s*([-*+]|(\d{1,3})[.)])\s+(.*)$/.exec(ln))) {
+var tag = m[2] ? 'ol' : 'ul';
+if (!list || ltag !== tag) { para = null; list = mk(box, tag); ltag = tag; if (m[2] && +m[2] !== 1) list.start = +m[2]; }
+gap = 0;
+return inline(at = li = mk(list, 'li'), m[3]);
 }
-if (li && /^\s{2,}\S/.test(ln)) return inline(li, ' ' + ln.trim());
+if (li && /^\s{2,}\S/.test(ln)) { if (gap) at = mk(li, 'p'); inline(at, (gap ? '' : ' ') + ln.trim()); gap = 0; return; }
 list = li = null;
 if (para) mk(para, 'br'); else para = mk(box, 'p');
 inline(para, ln);

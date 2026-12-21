@@ -31,6 +31,10 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
+- T-11579/80/81 12-21 (copy T-11579-idris/wt, f69f4934e3, a832f1ab9f, 027a7be9ca; privacy ceiling test passes): units+host queued, logs in company-scratch/T-11579-idris/. Owed: read results, review, land.
+- T-10435 12-21 (copy T-10435-idris/wt, 3756e54a7b + 0545f52d78): widget side, schema "own", docs done; host 10706/0, Sim J-20261221-1830-land-chk-a5ab71-5-0945e4 17/0. Owed: review, land, T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
+
+- T-10731 12-21 (copy T-10731-idris/wt, 039f16f711 over 3e90a46671+bf68fc855d): Pernille M (ExtensionGrantMemory, last answer kept in extension Keychain) + L (animation gate test) + d-line probe in testF. Builds/tests unrun: disk 8.9 GB gate; units queued MacBook (xc_run --local, log /tmp/t10731-units.log). Owed: read result, UI test run, re-review, note's after numbers (images, ended-cold tap), land.
 - T-10101/T-9951/T-9953 12-21 (copy T-10101-idris/wt, f268e29dee, 110ba9d858, 33f7c96745; each 82-88/0 on runner): owed: review, land:xc, run_host --both (never got a slot), Photos picker in DeferredKit (PhotosUI refused at launch, T-7877), privacy draft sentence, iPhone run. xc_run needs -destination 'platform=iOS Simulator,name=iPhone 17e'; the run snapshots the tree at its "queued" line, so new files or edits before then are in it.
 - T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
 - T-10709 12-20 (copy T-10709-idris/wt, 45db7336c7+72cdbbbaf9+cd6bd688cd card retitles/notes once on unpaired<->missing change): 132/0, jobs_loop 196/0; unpaired JSON assumed. Owed: re-review, land.
@@ -49,7 +53,6 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
-- T-10582 12-21 (personal/b3: 71ee2b3129 state-tokens guard narrowed to shipped targets, Sim PyWidgetTests green 5450/0; ae60cf311c Pernille Mediums+Low, Sim job J-...0902-land-chk-a5ab71-3 queued; phone `xc_device.py ask T-10582 PyWidgetTests` run). Host suites: use HOST_PY python3.13 (3.15 reds bridge/tooling are not ours). Owed: read results, board lines, survey "Unit suite, second run".
 - T-11348: fix on main 12-21 (57767c607b), phone+Sim 25/0. Whole-unit Sim job rides <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox: in a lane, Sim runs exit 75 "queued (lane)", result only after landing.
 - T-10616 12-20 (a2, ops/plans/T-10616-handoff.md): owed export, devicectl copy, setWidget retry, rerun, <span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">Ladder</span> 12, review.
 - T-10128 12-21 (b3 147748b08b): Sim 35/0+UI 1/0. Owed: review, land:xc; whole PyWidgetTests unrun.

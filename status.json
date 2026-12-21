@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T18:03:33.436625+00:00",
+ "at": "2026-12-21T18:11:51.278848+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -54,7 +54,7 @@
    "task": "[ops] T-11388 Mac mini slice 2",
    "model": "",
    "started": "2026-12-21T16:18:26.416Z",
-   "seconds": 6307,
+   "seconds": 6804,
    "finished": null
   }
  ],
@@ -101,20 +101,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 44.0,
-   "resets_at": "2026-12-21T13:20:00-05:00",
+   "pct": 45.0,
+   "resets_at": "2026-12-21T18:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T12:53:27.412297-05:00",
-   "source": "live",
-   "left": 56.0,
+   "read_at": "2026-12-21T13:10:58.971700-05:00",
+   "source": "usage",
+   "left": 55.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 17.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T12:53:27.412297-05:00",
-   "source": "live",
+   "read_at": "2026-12-21T13:10:58.971700-05:00",
+   "source": "usage",
    "left": 83.0,
    "left_words": "of your weekly allowance left"
   },
@@ -122,10 +122,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T12:37:41.803929-05:00",
+   "read_at": "2026-12-21T13:10:58.971700-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T12:53:27.412297-05:00"
+  "read_at": "2026-12-21T13:10:58.971700-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -145,7 +145,7 @@
   "week_pct": 114.32,
   "usage_pct": 87.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T18:03:00+00:00",
+  "read_at": "2026-12-21T18:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -193,31 +193,6 @@
     "n": "Jeremy",
     "d": 1,
     "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-10481",
-    "w": "Idris",
-    "k": "build",
-    "t": "Rerun the Add-menu UI tests after Pattern moved to Layers",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T09:48:15-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-10544",
-    "w": "Idris",
-    "k": "test",
-    "t": "Run the Home Screen guide check on the company iPhone",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T10:55:43-05:00",
-    "n": "Jeremy",
-    "d": 1,
-    "src": "plan-b"
    }
   ]
  },
@@ -239,7 +214,7 @@
   }
  ],
  "disk": {
-  "free_gb": 13,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -248,14 +223,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T13:03:00-05:00",
+   "at": "2026-12-21T13:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T13:03:00-05:00",
+  "at": "2026-12-21T13:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -492,32 +467,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T18:03:25Z",
+  "at": "2026-12-21T18:11:35Z",
   "s": {
    "T-11348": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797874045505
+    1797873995053
    ],
    "T-10414": [
     "mergeq",
     "2nd to merge",
-    1797875845505
+    1797875855053
+   ],
+   "T-10481": [
+    "mergeq",
+    "3rd to merge",
+    1797876575053
+   ],
+   "T-10544": [
+    "mergeq",
+    "4th to merge",
+    1797876635053
    ],
    "T-10640": [
     "testq",
     "2nd for a Simulator",
-    1797872125505
+    1797872075053
    ],
    "T-8351": [
     "testq",
     "3rd for a Simulator",
-    1797872125505
+    1797872075053
    ],
    "T-10582": [
     "testq",
     "4th for a Simulator",
-    1797873985505
+    1797873935053
    ],
    "T-11288": [
     "merged",
@@ -529,6 +514,8 @@
   "nm": {
    "T-11348": "Make jedi completion work on phones",
    "T-10414": "Draw any 3D model in the Pattern layer",
+   "T-10481": "Rerun the Add-menu UI tests after Pattern moved to Layers",
+   "T-10544": "Run the Home Screen guide check on the company iPhone",
    "T-10640": "ProjectSetupUITests ignores copies made before launch",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-10582": "Make the unit suite read true on a phone",
@@ -537,6 +524,8 @@
   "wk": {
    "T-11348": "Idris",
    "T-10414": "Idris",
+   "T-10481": "Idris",
+   "T-10544": "Idris",
    "T-10640": "Idris",
    "T-8351": "Operator",
    "T-10582": "Idris",
@@ -555,11 +544,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T18:03:25Z",
+  "at": "2026-12-21T18:11:35Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 1,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -567,13 +556,13 @@
     "parked": 17
    },
    "m": {
-    "checking": 36,
-    "inline": 6,
+    "checking": 45,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 14163,
+    "held": 14171,
     "retry": null,
-    "parked": 976
+    "parked": 984
    },
    "cur": [
     [
@@ -582,7 +571,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     36
+     45
     ]
    ],
    "ld": [
@@ -592,12 +581,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T18:02:56Z",
-    "ld": 1.07,
+    "at": "2026-12-21T18:11:03Z",
+    "ld": 1.33,
     "c": 8,
     "sb": 1,
     "dk": [
-     12.5,
+     16.8,
      228.3
     ],
     "ss": [
@@ -623,16 +612,16 @@
  },
  "hc": {
   "wait": {
-   "n": 15,
+   "n": 16,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 3,
    "parked": 13,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T17:57:31+00:00",
+   "counted": "2026-12-21T18:09:19+00:00",
    "by": {
     "app": {
-     "n": 10,
+     "n": 11,
      "limit": 20,
      "open": true
     },
@@ -647,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T18:03:33+00:00"
+   "at": "2026-12-21T18:11:51+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T18:03:19+00:00"
+   "at": "2026-12-21T18:11:35+00:00"
   }
  },
  "fw": {
-  "at": 1797876156,
+  "at": 1797876647,
   "s": [
    [
     "main",
@@ -1029,8 +1018,23 @@
     "T-10101",
     "held",
     1797874829,
-    [],
-    2,
+    [
+     [
+      "T-9951",
+      1,
+      1797874829,
+      1,
+      0
+     ],
+     [
+      "T-9953",
+      1,
+      1797874829,
+      1,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1091,8 +1095,23 @@
     "T-4191",
     "held",
     1797863864,
-    [],
-    2,
+    [
+     [
+      "T-0479",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0894",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1236,24 +1255,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-10481/Idris",
-    "building",
-    1797864495,
-    [],
-    0,
-    1
-   ],
-   [
-    "b",
-    "T-10544/Idris",
-    "building",
-    1797868543,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1283,13 +1284,13 @@
   "x": [
    "held",
    "T-7718",
-   10547,
+   10555,
    49
   ],
   "mn": 79
  },
  "ck": {
-  "at": 1797876205,
+  "at": 1797876695,
   "n": 4,
   "j": [
    [
@@ -1358,24 +1359,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T12:03:11-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-21T09:48:15-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T10:55:42-05:00"
   }
  ],
  "reply": {
@@ -1398,12 +1381,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "1:03 PM",
+  "lanes": 4,
+  "total": 5,
+  "at": "1:11 PM",
   "why": "",
-  "at_iso": "2026-12-21T18:03:00+00:00",
+  "at_iso": "2026-12-21T18:11:00+00:00",
   "started": "7:00 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:03 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 1, started 7:00 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 1:11 PM ET</p></section>"
  }
 }

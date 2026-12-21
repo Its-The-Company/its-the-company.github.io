@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T09:57:40.256499+00:00",
+ "at": "2026-12-21T10:00:47.152584+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] T-11228 unit test waits",
    "model": "",
    "started": "2026-12-21T09:24:27.412Z",
-   "seconds": 1992,
+   "seconds": 2179,
    "finished": null
   }
  ],
@@ -64,7 +64,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 504,
+  "runnable_count": 503,
   "blocked_count": 11
  },
  "meter": {
@@ -113,7 +113,7 @@
   "week_pct": 48.6,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T09:57:00+00:00",
+  "read_at": "2026-12-21T10:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -187,7 +187,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T04:57:00-05:00",
+  "at": "2026-12-21T05:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -350,7 +350,7 @@
    }
   ],
   "count": {
-   "next": 504,
+   "next": 503,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -424,37 +424,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T09:57:20Z",
+  "at": "2026-12-21T10:00:47Z",
   "s": {
-   "T-8349": [
-    "mergeq",
-    "1st to merge",
-    1797838880114
-   ],
    "T-10582": [
     "mergeq",
-    "2nd to merge",
-    1797839720114
+    "1st to merge",
+    1797839687152
    ],
    "T-10847": [
     "mergeq",
-    "3rd to merge",
-    1797845840114
-   ],
-   "T-10370": [
-    "mergeq",
-    "4th to merge",
-    1797843740114
+    "2nd to merge",
+    1797845807152
    ],
    "T-7638": [
     "mergeq",
-    "5th to merge",
-    1797846440114
+    "3rd to merge",
+    1797846467152
    ],
    "T-8075": [
     "mergeq",
-    "6th to merge",
-    1797846620114
+    "4th to merge",
+    1797846587152
    ],
    "T-10581": [
     "mergetest",
@@ -463,19 +453,15 @@
    ]
   },
   "nm": {
-   "T-8349": "Fix the red Xcode sim test",
    "T-10582": "Make the unit suite read true on a phone",
    "T-10847": "Keep main's last 3% for merges and answers",
-   "T-10370": "Fix the red merge group test",
    "T-7638": "Fix the red swift strings catalog test",
    "T-8075": "Check main's three places three days after the fill fix",
    "T-10581": "Let the AI preview write its project copy on phones"
   },
   "wk": {
-   "T-8349": "Odalys",
    "T-10582": "Idris",
    "T-10847": "Odalys",
-   "T-10370": "Odalys",
    "T-7638": "Pernille",
    "T-8075": "Odalys",
    "T-10581": "Idris",
@@ -494,25 +480,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T09:57:20Z",
+  "at": "2026-12-21T10:00:47Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 6,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 21
+    "parked": 20
    },
    "m": {
     "checking": null,
-    "inline": 37,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 489
+    "parked": 493
    },
    "cur": [],
    "ld": [
@@ -522,12 +508,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T09:57:21Z",
+    "at": "2026-12-21T10:00:48Z",
     "ld": 2.12,
     "c": 8,
     "sb": 0,
     "dk": [
-     28.6,
+     25.9,
      228.3
     ],
     "ss": [
@@ -537,12 +523,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T09:56:31Z",
-    "ld": 18.24,
+    "at": "2026-12-21T09:59:36Z",
+    "ld": 12.83,
     "c": 12,
     "sb": 2,
     "dk": [
-     363.4,
+     363.0,
      926.4
     ],
     "sn": [
@@ -578,15 +564,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T09:57:40+00:00"
+   "at": "2026-12-21T10:00:47+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T09:57:20+00:00"
+   "at": "2026-12-21T10:00:40+00:00"
   }
  },
  "fw": {
-  "at": 1797846989,
+  "at": 1797847121,
   "s": [
    [
     "main",
@@ -1242,13 +1228,13 @@
   "x": [
    "held",
    "T-7718",
-   10061,
+   10063,
    38
   ],
   "mn": 42
  },
  "ck": {
-  "at": 1797847040,
+  "at": 1797847247,
   "n": 4,
   "j": [
    [
@@ -1326,10 +1312,10 @@
   "main": 1,
   "lanes": 3,
   "total": 4,
-  "at": "4:57 AM",
+  "at": "5:00 AM",
   "why": "",
-  "at_iso": "2026-12-21T09:57:00+00:00",
+  "at_iso": "2026-12-21T10:00:00+00:00",
   "started": "1:46 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:57 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 1, started 1:46 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 5:00 AM ET</p></section>"
  }
 }

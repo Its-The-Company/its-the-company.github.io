@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T10:40:09.542084+00:00",
+ "at": "2026-12-21T10:43:19.475347+00:00",
  "session": {
   "active": true,
   "kind": "morning",
@@ -36,20 +36,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 5.0,
-   "resets_at": "2026-12-21T08:20:00-05:00",
+   "pct": 6.0,
+   "resets_at": "2026-12-21T13:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T05:40:08.509957-05:00",
-   "source": "live",
-   "left": 95.0,
+   "read_at": "2026-12-21T05:40:14.617449-05:00",
+   "source": "usage",
+   "left": 94.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 10.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T05:40:08.509957-05:00",
-   "source": "live",
+   "read_at": "2026-12-21T05:40:14.617449-05:00",
+   "source": "usage",
    "left": 90.0,
    "left_words": "of your weekly allowance left"
   },
@@ -57,10 +57,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T05:06:11.888600-05:00",
+   "read_at": "2026-12-21T05:40:14.617449-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T05:40:08.509957-05:00"
+  "read_at": "2026-12-21T05:40:14.617449-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -77,10 +77,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 72.9,
+  "week_pct": 78.98,
   "usage_pct": 88.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T10:40:00+00:00",
+  "read_at": "2026-12-21T10:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -142,7 +142,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T05:40:00-05:00",
+  "at": "2026-12-21T05:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -340,27 +340,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T10:40:09Z",
+  "at": "2026-12-21T10:43:19Z",
   "s": {
    "T-10371": [
     "mergeq",
     "1st to merge",
-    1797847569542
+    1797847579475
    ],
    "T-8348": [
     "mergeq",
     "2nd to merge",
-    1797847629542
+    1797847639475
    ],
    "T-8347": [
     "mergeq",
     "3rd to merge",
-    1797848169542
+    1797848179475
    ],
    "T-7638": [
-    "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1797848529542
+    "mergeq",
+    "4th to merge",
+    1797846439475
    ]
   },
   "nm": {
@@ -377,11 +377,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-21T10:40:09Z",
+  "at": "2026-12-21T10:43:19Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 3,
+    "checking": 0,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -389,24 +389,15 @@
     "parked": 20
    },
    "m": {
-    "checking": 18,
-    "inline": 33,
+    "checking": null,
+    "inline": 36,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 532
+    "parked": 535
    },
-   "cur": [
-    [
-     [
-      "T-7638"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     18
-    ]
-   ],
+   "cur": [],
    "ld": [
     0,
     null
@@ -414,12 +405,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T10:40:12Z",
-    "ld": 3.78,
+    "at": "2026-12-21T10:43:21Z",
+    "ld": 3.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.1,
+     30.0,
      228.3
     ],
     "ss": [
@@ -429,30 +420,27 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-21T10:22:24Z",
-    "ld": 1.94,
+    "at": "2026-12-21T10:42:54Z",
+    "ld": 0.59,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     375.6,
+     379.9,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 22,
+   "n": 21,
    "limit": 20,
-   "in_line": 5,
+   "in_line": 4,
    "parked": 17,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T10:27:08+00:00",
+   "counted": "2026-12-21T10:39:15+00:00",
    "by": {
     "app": {
      "n": 13,
@@ -460,7 +448,7 @@
      "open": true
     },
     "other": {
-     "n": 13,
+     "n": 12,
      "limit": 20,
      "open": true
     },
@@ -470,15 +458,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T10:40:09+00:00"
+   "at": "2026-12-21T10:43:19+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T10:40:09+00:00"
+   "at": "2026-12-21T10:43:19+00:00"
   }
  },
  "fw": {
-  "at": 1797849550,
+  "at": 1797849682,
   "s": [
    [
     "main",
@@ -998,6 +986,15 @@
     [],
     0,
     0
+   ],
+   [
+    "b",
+    "T-10194/Pernille",
+    "building",
+    1797849592,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
@@ -1019,21 +1016,6 @@
    null
   ],
   "m": [
-   [
-    "T-10607",
-    1797842471,
-    0
-   ],
-   [
-    "T-8045",
-    1797843309,
-    0
-   ],
-   [
-    "T-10730",
-    1797843426,
-    0
-   ],
    [
     "T-10919",
     1797843612,
@@ -1138,22 +1120,15 @@
   "x": [
    "held",
    "T-7718",
-   10103,
+   10105,
    37
   ],
   "mn": 51
  },
  "ck": {
-  "at": 1797849609,
+  "at": 1797849799,
   "n": 4,
-  "j": [
-   [
-    "T-7638",
-    2,
-    2,
-    1797848544
-   ]
-  ],
+  "j": [],
   "wn": 0
  },
  "operators": [
@@ -1201,10 +1176,10 @@
   "main": 0,
   "lanes": 2,
   "total": 2,
-  "at": "5:40 AM",
+  "at": "5:43 AM",
   "why": "",
-  "at_iso": "2026-12-21T10:40:00+00:00",
+  "at_iso": "2026-12-21T10:43:00+00:00",
   "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 5:43 AM ET</p></section>"
  }
 }

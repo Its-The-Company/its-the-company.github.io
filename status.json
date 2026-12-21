@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T18:37:38.633436+00:00",
+ "at": "2026-12-21T18:40:39.625006+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -66,9 +66,67 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [],
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10101 re-review",
+   "model": "sonnet",
+   "started": "2026-12-21T18:37:58.583Z",
+   "seconds": 161,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-11388 merge-route review",
+   "model": "sonnet",
+   "started": "2026-12-21T18:38:16.100Z",
+   "seconds": 143,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10079 UI runs",
+   "model": "",
+   "started": "2026-12-21T18:38:34.755Z",
+   "seconds": 124,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10081 UI run",
+   "model": "",
+   "started": "2026-12-21T18:38:45.686Z",
+   "seconds": 113,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10082 UI runs",
+   "model": "",
+   "started": "2026-12-21T18:38:56.286Z",
+   "seconds": 103,
+   "finished": null
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-11381 review fixes",
+   "model": "",
+   "started": "2026-12-21T18:39:23.184Z",
+   "seconds": 76,
+   "finished": null
+  }
+ ],
+ "who": "Pernille, Idris x4, Maren",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-11381 re-review",
+   "model": "sonnet",
+   "started": "2026-12-21T18:38:06.348Z",
+   "seconds": null,
+   "finished": "2026-12-21T18:38:58.828000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -77,20 +135,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
-   "resets_at": "2026-12-21T23:20:00+00:00",
+   "pct": 2.0,
+   "resets_at": "2026-12-21T18:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T13:34:00.780039-05:00",
-   "source": "usage",
-   "left": 100.0,
+   "read_at": "2026-12-21T13:39:32.015131-05:00",
+   "source": "live",
+   "left": 98.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 17.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T13:34:00.780039-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T13:39:32.015131-05:00",
+   "source": "live",
    "left": 83.0,
    "left_words": "of your weekly allowance left"
   },
@@ -101,7 +159,7 @@
    "read_at": "2026-12-21T13:34:00.780039-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T13:34:00.780039-05:00"
+  "read_at": "2026-12-21T13:39:32.015131-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -121,7 +179,7 @@
   "week_pct": 84.06,
   "usage_pct": 82.4,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T18:37:00+00:00",
+  "read_at": "2026-12-21T18:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -157,6 +215,18 @@
     "at": "2026-12-21T13:35:44-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-9361",
+    "w": "Odalys",
+    "k": "site",
+    "t": "Check the app guide document on the live site",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T13:39:47-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -202,7 +272,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -211,14 +281,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T13:35:00-05:00",
+   "at": "2026-12-21T13:39:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T13:37:00-05:00",
+  "at": "2026-12-21T13:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -235,33 +305,33 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-10945 (fix 4 of...",
-   "model": null,
-   "since": null,
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-10101 re-review",
+   "model": "sonnet",
+   "since": "2026-12-21T18:37:58.583Z",
    "next": []
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-8090 (Investor an Investor c7587438843,...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-11388 merge-route review",
+   "model": "sonnet",
+   "since": "2026-12-21T18:38:16.100Z",
    "next": []
   },
   {
    "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
+   "state": "running",
+   "task": "[design] T-11381 review fixes",
    "model": null,
-   "since": null,
+   "since": "2026-12-21T18:39:23.184Z",
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P2, from T-8262 (Idris's check of its red,...",
+   "task": "Odalys, P1, from T-10945 (fix 4 of...",
    "model": null,
    "since": null,
    "next": []
@@ -284,7 +354,58 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Let Edit with AI troubleshoot widgets by itself",
+    "m": "sonnet",
+    "at": "2026-12-21T18:37:58.583Z",
+    "o": "c",
+    "task": "T-10101"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Finish keeping Simulator runs off the Mac mini",
+    "m": "sonnet",
+    "at": "2026-12-21T18:38:16.100Z",
+    "o": "c",
+    "task": "T-11388"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open a project to a list of its parts",
+    "at": "2026-12-21T18:38:34.755Z",
+    "o": "c",
+    "task": "T-10079"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Test the widget from the Builder",
+    "at": "2026-12-21T18:38:45.686Z",
+    "o": "c",
+    "task": "T-10081"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Offer turning the Builder off only from Read Only",
+    "at": "2026-12-21T18:38:56.286Z",
+    "o": "c",
+    "task": "T-10082"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Rebuild gauges, bars, charts and boards from atomic layers",
+    "at": "2026-12-21T18:39:23.184Z",
+    "o": "c",
+    "task": "T-11381"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -421,48 +542,57 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T18:37:27Z",
+  "at": "2026-12-21T18:40:39Z",
   "s": {
    "T-11288": [
     "mergeq",
     "1st to merge",
-    1797878127450
+    1797878139625
    ],
    "T-11336": [
     "mergeq",
     "2nd to merge",
-    1797877947450
+    1797877959625
    ],
    "T-11374": [
     "mergeq",
     "3rd to merge",
-    1797876927450
+    1797876939625
    ],
    "T-10414": [
-    "mergetest",
-    "Xcode checks on the MacBook, 4th to merge",
-    1797876747450
+    "mergeq",
+    "4th to merge",
+    1797875859625
    ],
    "T-10544": [
     "mergetest",
     "Xcode checks on the MacBook, 5th to merge",
-    1797876807450
+    1797876759625
    ],
    "T-10481": [
-    "mergetest",
-    "Xcode checks on the MacBook, 6th to merge",
-    1797876747450
+    "mergeq",
+    "6th to merge",
+    1797877719625
+   ],
+   "T-11348": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-10081": [
+    "testq",
+    "1st for a Simulator",
+    1797878439625
+   ],
+   "T-10101": [
+    "testq",
+    "2nd for a Simulator",
+    1797878439625
    ],
    "T-10582": [
     "testq",
-    "1st for a Simulator",
-    1797873987450
-   ],
-   "T-11348": [
-    "merged",
-    "on main 1:12 PM ET",
-    1797876725000,
-    "Idris"
+    "3rd for a Simulator",
+    1797873939625
    ]
   },
   "nm": {
@@ -472,8 +602,10 @@
    "T-10414": "Draw any 3D model in the Pattern layer",
    "T-10544": "Run the Home Screen guide check on the company iPhone",
    "T-10481": "Rerun the Add-menu UI tests after Pattern moved to Layers",
-   "T-10582": "Make the unit suite read true on a phone",
-   "T-11348": "Make jedi completion work on phones"
+   "T-11348": "Make jedi completion work on phones",
+   "T-10081": "Test the widget from the Builder",
+   "T-10101": "Let Edit with AI troubleshoot widgets by itself",
+   "T-10582": "Make the unit suite read true on a phone"
   },
   "wk": {
    "T-11288": "Idris",
@@ -482,16 +614,18 @@
    "T-10414": "Idris",
    "T-10544": "Idris",
    "T-10481": "Idris",
-   "T-10582": "Idris",
-   "T-11348": "Idris"
+   "T-11348": "Idris",
+   "T-10081": "Idris",
+   "T-10101": "Idris",
+   "T-10582": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-21T18:37:27Z",
+  "at": "2026-12-21T18:40:39Z",
   "mq": {
    "n": {
-    "checking": 3,
-    "inline": 3,
+    "checking": 1,
+    "inline": 5,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -499,38 +633,22 @@
     "parked": 17
    },
    "m": {
-    "checking": 25,
-    "inline": 5,
+    "checking": 28,
+    "inline": 12,
     "conflicted": null,
     "failed": null,
-    "held": 14197,
+    "held": 14200,
     "retry": null,
-    "parked": 1010
+    "parked": 1013
    },
    "cur": [
     [
      [
-      "T-10414"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     25
-    ],
-    [
-     [
       "T-10544"
      ],
-     "iPhone app tests, sent and waiting its turn",
-     "MacBook",
-     24
-    ],
-    [
-     [
-      "T-10481"
-     ],
      "iPhone app tests",
      "MacBook",
-     25
+     28
     ]
    ],
    "ld": [
@@ -540,12 +658,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T18:36:59Z",
-    "ld": 2.01,
+    "at": "2026-12-21T18:40:11Z",
+    "ld": 2.29,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.7,
+     15.2,
      228.3
     ],
     "ss": [
@@ -599,15 +717,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T18:37:38+00:00"
+   "at": "2026-12-21T18:40:39+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T18:37:27+00:00"
+   "at": "2026-12-21T18:40:39+00:00"
   }
  },
  "fw": {
-  "at": 1797878205,
+  "at": 1797878357,
   "s": [
    [
     "main",
@@ -901,7 +1019,7 @@
     "held",
     1797795722,
     [],
-    29,
+    30,
     0
    ],
    [
@@ -979,8 +1097,8 @@
    [
     "main",
     "T-10101",
-    "held",
-    1797874829,
+    "review",
+    1797878253,
     [],
     2,
     0
@@ -1092,13 +1210,13 @@
    [
     "main",
     "T-4477",
-    "held",
-    1797871499,
+    "building",
+    1797878256,
     [
      [
       "T-10079",
       1,
-      1797871499,
+      1797878256,
       1,
       0
      ]
@@ -1109,8 +1227,8 @@
    [
     "main",
     "T-10081",
-    "held",
-    1797872311,
+    "building",
+    1797878257,
     [],
     0,
     0
@@ -1127,13 +1245,13 @@
    [
     "main",
     "T-10082",
-    "held",
-    1797871640,
+    "building",
+    1797878259,
     [
      [
       "T-10083",
       1,
-      1797871640,
+      1797878259,
       1,
       0
      ]
@@ -1153,8 +1271,8 @@
    [
     "main",
     "T-11381",
-    "held",
-    1797870931,
+    "building",
+    1797878352,
     [],
     0,
     0
@@ -1162,8 +1280,8 @@
    [
     "main",
     "T-11388",
-    "held",
-    1797877616,
+    "review",
+    1797878254,
     [],
     0,
     0
@@ -1216,7 +1334,7 @@
   ],
   "mh": [
    1,
-   1797878187,
+   1797878352,
    0
   ],
   "pr": 1,
@@ -1241,13 +1359,13 @@
   "x": [
    "held",
    "T-7718",
-   10581,
-   50
+   10583,
+   44
   ],
   "mn": 80
  },
  "ck": {
-  "at": 1797878247,
+  "at": 1797878439,
   "n": 4,
   "j": [
    [
@@ -1255,18 +1373,6 @@
     0,
     null,
     1797874768
-   ],
-   [
-    "T-10414",
-    2,
-    3,
-    1797876757
-   ],
-   [
-    "T-10481",
-    2,
-    2,
-    1797876924
    ],
    [
     "T-10544",
@@ -1321,6 +1427,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T13:39:47-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-21T13:18:45-05:00"
   },
   {
@@ -1349,13 +1464,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 5,
-  "total": 5,
-  "at": "1:37 PM",
+  "main": 6,
+  "lanes": 6,
+  "total": 12,
+  "at": "1:40 PM",
   "why": "",
-  "at_iso": "2026-12-21T18:37:00+00:00",
+  "at_iso": "2026-12-21T18:40:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:40 PM ET</p></section>"
  }
 }

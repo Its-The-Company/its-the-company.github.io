@@ -39,6 +39,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
+- 12-21 T-8908 partial ba627c7642 (copy .../T-8908-maren/wt): 37 designs pass, 9 mockups, page sections done; Simulator frames run exit 75 (disk 11 GB free, under 20 GB line). Owed: rerun frames, xcresult_shots, read frames vs mockups, make.py, Idris reviews Swift. Lesson: grep every `missing=` key against MISSING and VIEW_TREE before running make.py.
 - 12-20 T-10458 partial 2c105045e3 (copy). Lessons: call xc_run.sh by the copy's absolute path (cwd resets to main); qlmanage crops need a square window.
 - 12-20 T-10759 theme view mockups d3bea05350 (copy; pywidget/docs/design/site/theme-view.md, B recommended, A/B need approve for 13 colours). Lesson: "in hand" is mostly held/reserved; give every option, the pick too, an "against it".
 - 12-16 T-10014 review: FINDINGS 4 Low. Lesson: check the card's premise against the base code.
@@ -46,6 +47,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-16 T-9864 settle onto ae77b0d9ef: T-9931's re-measure gave Sticky note a shadow, so the any-of `new-looks` let it stand in for all three looks; split into fade/shadow/strikethrough (51 features, 18 widgets). Lessons: after a settle, rerun every <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">generator</span> a doc pastes and diff it, a green test may not hold the doc; a feature with any-of signals hides a coverage drop; lane_settle replays the old review-record commit, drop it after.
 - 12-20 T-7636 b0048689d8 (copy): proposals test red was the mock (T.Api ignores ?state=closed, so Closed issues redrew #981). Lessons: python -u when output goes to a file; keep the test's tmp and rerun a mock fix against the built dst instead of a 20-min rebuild.
 - 12-21 T-11381 atomic-layers design c793480242 (copy; pywidget/docs/design/atomic-layers.md, 8 atoms, one `follow` rule, 11 steps). Lessons: check the direction's "today" claims in the catalog (about 20 `_from` rows already existed); a compiled view knows only the family name, so shares of a frame need a view-tree change; a shell heredoc for a scratch file is still the FIRST RULE's breach, use Write.
+- 12-21 T-10454 community-sharing.md 59520b853f (D1-D7; canvas writes on main lack 13+ gate and Release switch). Lessons: a design doc's go-live gates may already be bypassed by code landed under another line; grep the code before trusting the plan. A new file needs git add by path before commit by path.
 - 12-20 T-8202 Controls docs page: Idris's iOS note and the <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> truth fixes ported to main's page; frames stay linked from design/controls (copies drift). Lesson: a parked patch's claims about frames go stale after a redraw; grep the SVGs before pasting.
 {% endraw %}
 

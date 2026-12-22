@@ -142,6 +142,45 @@ Tests: tests/land_host_test.py (the line from fixture rows and a fixture heavy-s
 runner on a stand-in clock; the shell glue with a stand-in tool; the real git route on a bare origin read back by
 runner.py's own validate_job and job_argv).
 
+## What a MacBook job can't run (T-11407, Odalys, 2026-12-22)
+
+J-20261220-0046-host-suite-fast (runner 55) had 133 red suites. Method: the job rebuilt on the Mac mini, a `git archive`
+checkout with the runner's own excludes under its own sandbox profile, HOME and TMPDIR (Runner.profile()); run at
+5e7d5b822e and again with T-11407's fixes. The rows matched the MacBook's where both are on record
+(supervisor_sync_cause 11 pass, 18 fail; the mktemp, ps and no-repository errors word for word). The Mac mini differs in
+its Python (3.15, there 3.11) and has no Playwright under that HOME.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: What a MacBook job can&#x27;t run (T-11407, Odalys, 2026-12-22), scrolls sideways" style="--tw:960px" markdown="1">
+
+| cause | suites of the 133 | state |
+|---|---|---|
+| no research/ in the checkout | as_titles, asks, gen_yield, github_hold, gitlab_gitbook_terms, gradebook, hunt, lane_next, method_v2, mobile_gap, pitch_checks, red_team, robots_pages, robots_rules, site_build_unit, site_funnel, site_lifts, store_hints, terms_locate, terms_routes, top3_day30, wiki_robots (red in the copy again with research/ taken out) | fixed by runner 56 (T-10971) |
+| green now, its 12-20 cause not traced one by one | agent_tags, alpha_run, check_wt, commit_paths, fav_notice, heavy_slot, home_now_line, land_fix, memory_commit, merge_limit_split, merge_queue, protect_records, records_round, site_documents, site_method_v2, site_standing, ssd_guard, supervisor_inbox_first, swift_strings_catalog, terms_guard, usage_limit_alarm, xc_gate_queue, xc_route, xc_sim, inbox_watch, guard, backlog_audit, dispatch_tick | green in the copy or on the MacBook since |
+| ps cannot start (setuid) | session_holder, session_end, scratch, refusals, lane_landcheck, personal_claims_sweep, site_agents_now, disk_ssd_trees, machine_load, site_running, merge_host_route, merge_together | fixed: tests/run.sh puts tests/ps_standin.py on PATH there |
+| same, not covered by the stand-in | stop_stuck (pcpu, time), xc_hang (red with it, not traced) | open |
+| mktemp ignores TMPDIR | upload, xc_run, agent_worktree, supervisor_sync_cause, supervisor_amend_watch, supervisor_held_merge | fixed |
+| a fixed /tmp path | site_needs, h185_d, facts | fixed |
+| git with no committer; git packing behind a fixture | flow, board_notes_readers (both red there in merges of 12-22) | fixed |
+| no repository in the checkout | board_stale_deps, disk_sweep_temp, land_xc_halves, lane_fetch_check, nightly_mutants, nightly_suites, request_card, sim_boot_check, site_how_it_works, apply_proposal_pin (green in the copy once it had a one-commit repository); taskstore, route_status, site_ideas (they read history, green on the Mac mini); personal_land parts 8 and 9 (T-10565) | open, by the runner's design (no .git) |
+| no network, localhost included | personal_cred, poc_multiplayer, site_server_backlog | by design |
+| no sandbox inside a sandbox | macbook_runner, macbook_runner_update, pkg_sandbox (/tmp first), xc_helpers | by design |
+| Playwright there without its Chromium | site_timeline (seen on the MacBook); home_graph, new_look_html, new_look_options, site_look_picker, site_red_team, site_s30, site_session_chart, site_store_read, site_tables_qa (no Playwright at all in the copy, so likely, not shown); chat_pin_name, chat_plan_long_answer, chat_poll_focus, site_best_ideas, site_chat_only, site_day30, site_doc_badges, site_home_replace, site_live, site_task_graph (green in the copy, where they may skip the browser) | not known on the MacBook |
+| red on the Mac mini too, 12-22 | board_held_check, lane_env, site_lanes, idle_alarm, amend_compact (no numpy) | not the MacBook's |
+| cause not found | disk_sweep, investor_waits, personal_lane, apply_proposal, land_xc, main_gate, xc_route_local, merge_group, merge_side_by_side, personal_evidence, personal_pool, personal_pool_requeue | unknown. With the stand-in, disk_sweep is 67 pass, 1 fail; merge_group and personal_evidence showed failures and were not run to the end; investor_waits is red with a repository too; the rest were not run in the copy. The follow-up is T-11915 |
+
+</div>
+
+
+So the whole suite cannot be green in a MacBook job, and a red whole-suite job says nothing of a change (231bde56eb said so
+on 11-22). Worse, tools/runner_watch.py read such a job on main as a full Xcode suite: replayed at 3:00 AM 12-20, this one
+made main red and held every lane's Xcode check. T-11407 stops that. The proof job (host-suite, 70 suites, task T-6271)
+names only the suites a job can run; T-11407 ticks itself when it passes.
+
+What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
+Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,
+result to verdict).
+
 ## Open
 
 - Confirm step: drop it once the verdict rows show no overturned MacBook red over at least 20 reds.

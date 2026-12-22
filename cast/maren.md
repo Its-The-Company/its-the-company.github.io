@@ -39,8 +39,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
-- 12-21 T-8908 partial ba627c7642 (copy .../T-8908-maren/wt): 37 designs pass, 9 mockups, page sections done; Simulator frames run exit 75 (disk 11 GB free, under 20 GB line). Owed: rerun frames, xcresult_shots, read frames vs mockups, make.py, Idris reviews Swift. Lesson: grep every `missing=` key against MISSING and VIEW_TREE before running make.py.
-- 12-20 T-10458 partial 2c105045e3 (copy). Lessons: call xc_run.sh by the copy's absolute path (cwd resets to main); qlmanage crops need a square window.
 - 12-20 T-10759 theme view mockups d3bea05350 (copy; pywidget/docs/design/site/theme-view.md, B recommended, A/B need approve for 13 colours). Lesson: "in hand" is mostly held/reserved; give every option, the pick too, an "against it".
 - 12-16 T-10014 review: FINDINGS 4 Low. Lesson: check the card's premise against the base code.
 - 12-19 T-10503 Amper icon mockups (creative/icon-amper/, 5 <span title="One product idea inside a lane. C1 is the lane&#x27;s first idea.">concepts</span>, Onward recommended); card awaits posting; my fixes for Ines's review f0d6b2365a (Channel's red/cyan split read as TikTok). Lessons: check marks against famous logos' looks; run the copy's request_card; inline SVGs on one page share ids, suffix per mode; playwright needs plain python3, not -I; request_card writes ops/issue-cards.json, put it back in a copy.

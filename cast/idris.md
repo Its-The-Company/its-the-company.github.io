@@ -31,7 +31,6 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-11579/80/81 12-21 (copy T-11579-idris/wt, f69f4934e3, a832f1ab9f, 027a7be9ca; privacy ceiling test passes): host 5351/5353 0 failed; Sim J-20261221-1926-land-chk-a5ab71-3-575bbd 87/0 at 027a7be9. Owed: review, land.
 - T-10435 12-21 (copy T-10435-idris/wt, 3756e54a7b + 0545f52d78): widget side, schema "own", docs done; host 10706/0, Sim J-20261221-1830-land-chk-a5ab71-5-0945e4 17/0. Owed: review, land, T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
 
 - T-10731 12-21 (copy T-10731-idris/wt, 039f16f711 over 3e90a46671+bf68fc855d): Pernille M (ExtensionGrantMemory, last answer kept in extension Keychain) + L (animation gate test) + d-line probe in testF. Builds/tests unrun: disk 8.9 GB gate; units queued MacBook (xc_run --local, log /tmp/t10731-units.log). Owed: read result, UI test run, re-review, note's after numbers (images, ended-cold tap), land.
@@ -53,8 +52,6 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
-- T-10616 12-20 (a2, ops/plans/T-10616-handoff.md): owed export, devicectl copy, setWidget retry, rerun, <span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">Ladder</span> 12, review.
-- T-10128 12-21 (b3 147748b08b): Sim 35/0+UI 1/0. Owed: review, land:xc; whole PyWidgetTests unrun.
 - T-10580 12-20 (T-10580-idris/wt, T-10580-fix 0a773a1565): owed Sim depth rerun, phone run, re-review, land:xc. See archive.md.
 {% endraw %}
 

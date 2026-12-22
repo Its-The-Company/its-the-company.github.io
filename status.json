@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T04:22:26.250702+00:00",
+ "at": "2026-12-22T04:25:26.789030+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -8,10 +8,20 @@
   "coord": {
    "active": true,
    "started": 1796285079,
-   "restarts": 40,
-   "last_handoff": 1797910049
+   "restarts": 41,
+   "last_handoff": 1797913393
   },
   "flow": [
+   {
+    "t": "T-10819",
+    "name": "Steady the paywall restore and links UI test",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1797913364
+     }
+    ]
+   },
    {
     "t": "T-11507",
     "steps": [
@@ -108,16 +118,7 @@
    "task": "[ops] T-11698 effort switch",
    "model": "",
    "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 2595,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-11699 merge queue cut",
-   "model": "",
-   "started": "2026-12-22T03:39:22.441Z",
-   "seconds": 2583,
+   "seconds": 2776,
    "finished": null,
    "effort": "max"
   },
@@ -126,7 +127,7 @@
    "task": "[build] T-11579 attachment refusals",
    "model": "",
    "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 2548,
+   "seconds": 2729,
    "finished": null,
    "effort": "xhigh"
   },
@@ -135,7 +136,7 @@
    "task": "[build] T-10712 report graphs",
    "model": "",
    "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 2543,
+   "seconds": 2723,
    "finished": null,
    "effort": "xhigh"
   },
@@ -144,7 +145,7 @@
    "task": "[ops] T-11707 stuck-session check",
    "model": "",
    "started": "2026-12-22T03:47:51.462Z",
-   "seconds": 2074,
+   "seconds": 2255,
    "finished": null,
    "effort": "max"
   },
@@ -153,7 +154,7 @@
    "task": "[build] T-10081 lost typing fix",
    "model": "",
    "started": "2026-12-22T03:48:43.474Z",
-   "seconds": 2022,
+   "seconds": 2203,
    "finished": null,
    "effort": "max"
   },
@@ -162,13 +163,21 @@
    "task": "[build] T-10079 parts list findings",
    "model": "",
    "started": "2026-12-22T03:52:39.475Z",
-   "seconds": 1786,
+   "seconds": 1967,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Odalys x3, Idris x3, Maren",
+ "who": "Odalys x2, Idris x3, Maren",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[ops] T-11699 merge queue cut",
+   "model": "",
+   "started": "2026-12-22T03:39:22.441Z",
+   "seconds": null,
+   "finished": "2026-12-22T04:25:09.750000+00:00"
+  },
   {
    "name": "idris",
    "task": "[design] T-11691 code layer note",
@@ -192,14 +201,6 @@
    "started": "2026-12-22T03:39:51.882Z",
    "seconds": null,
    "finished": "2026-12-22T04:12:02.153000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-11638 any account any task",
-   "model": "",
-   "started": "2026-12-22T03:39:46.844Z",
-   "seconds": null,
-   "finished": "2026-12-22T04:11:46.488000+00:00"
   }
  ],
  "queue": {
@@ -254,7 +255,7 @@
   "week_pct": 82.73,
   "usage_pct": 76.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T04:22:00+00:00",
+  "read_at": "2026-12-22T04:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -302,6 +303,18 @@
     "src": "plan-b"
    },
    {
+    "lane": "b2",
+    "task": "T-11200",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix the failed MacBook job for AIEditNoChangeUITests",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:24:55-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b3",
     "task": "T-11357",
     "w": "Pernille",
@@ -342,14 +355,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T23:17:00-05:00",
+   "at": "2026-12-21T23:22:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T23:22:00-05:00",
+  "at": "2026-12-21T23:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -427,15 +440,6 @@
     "at": "2026-12-22T03:39:10.386Z",
     "o": "c",
     "task": "T-11698"
-   },
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Cut the time app merges wait for their turn",
-    "e": "max",
-    "at": "2026-12-22T03:39:22.441Z",
-    "o": "c",
-    "task": "T-11699"
    },
    {
     "w": "Idris",
@@ -636,13 +640,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T04:22:26Z",
+  "at": "2026-12-22T04:25:26Z",
   "s": {
-   "T-10819": [
-    "mergeq",
-    "1st to merge",
-    1797913286250
-   ],
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -662,13 +661,11 @@
    ]
   },
   "nm": {
-   "T-10819": "Steady the paywall restore and links UI test",
    "T-10084": "Pick a layer's data from a searchable menu",
    "T-11288": "Show a pressed look on a widget at the touch",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
   "wk": {
-   "T-10819": "Idris",
    "T-10084": "Idris",
    "T-11288": "Idris",
    "T-11374": "Idris",
@@ -678,11 +675,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T04:22:26Z",
+  "at": "2026-12-22T04:25:26Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -691,12 +688,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 14782,
+    "held": 14785,
     "retry": null,
-    "parked": 1556
+    "parked": 1559
    },
    "cur": [],
    "ld": [
@@ -706,12 +703,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T04:21:51Z",
-    "ld": 2.99,
+    "at": "2026-12-22T04:25:29Z",
+    "ld": 2.84,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.7,
+     20.9,
      228.3
     ],
     "ss": [
@@ -763,15 +760,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T04:22:26+00:00"
+   "at": "2026-12-22T04:25:26+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T04:22:26+00:00"
+   "at": "2026-12-22T04:25:19+00:00"
   }
  },
  "ck": {
-  "at": 1797913346,
+  "at": 1797913526,
   "n": 4,
   "j": [
    [
@@ -779,12 +776,6 @@
     2,
     0,
     1797912515
-   ],
-   [
-    "T-11579",
-    2,
-    2,
-    1797913278
    ]
   ],
   "wn": 0
@@ -805,8 +796,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T23:08:22-05:00"
+   "t": "Work session",
+   "at": "2026-12-21T23:25:21-05:00"
   },
   {
    "w": "Operator",
@@ -841,33 +832,30 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 11:19 PM Message on GitHub",
-   "at": "2026-12-21T23:19:49-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:24:55-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:22:38-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-22T04:09:03Z",
-  "seconds": 109.0
+  "sent": "2026-12-22T04:19:16Z",
+  "seconds": 200.0
  },
- "inbox": [
-  {
-   "id": "c7936861938",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "is there a bookkeeping move that we..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -875,13 +863,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
-  "lanes": 5,
+  "main": 6,
+  "lanes": 6,
   "total": 12,
-  "at": "11:22 PM",
+  "at": "11:25 PM",
   "why": "",
-  "at_iso": "2026-12-22T04:22:00+00:00",
+  "at_iso": "2026-12-22T04:25:00+00:00",
   "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:25 PM ET</p></section>"
  }
 }

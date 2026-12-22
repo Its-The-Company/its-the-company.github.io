@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T21:38:24.961836+00:00",
+ "at": "2026-12-22T21:41:35.196789+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[build] T-11408 Edit with AI tests",
    "model": "opus",
    "started": "2026-12-22T19:36:12.547Z",
-   "seconds": 7332,
+   "seconds": 7522,
    "finished": null,
    "effort": "xhigh"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 3143,
+   "seconds": 3333,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +88,7 @@
    "task": "[tools] T-12040 merge waits for last run",
    "model": "opus",
    "started": "2026-12-22T20:52:06.337Z",
-   "seconds": 2778,
+   "seconds": 2968,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +97,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 2756,
+   "seconds": 2946,
    "finished": null,
    "effort": "max"
   },
@@ -106,7 +106,7 @@
    "task": "[review] T-7268 second read of front order",
    "model": "opus",
    "started": "2026-12-22T21:31:32.883Z",
-   "seconds": 412,
+   "seconds": 602,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +115,7 @@
    "task": "[build] T-10081 Test button keyboard cause",
    "model": "opus",
    "started": "2026-12-22T19:36:01.589Z",
-   "seconds": 7343,
+   "seconds": 7533,
    "finished": null,
    "effort": "max"
   },
@@ -124,7 +124,7 @@
    "task": "[test] T-11637 premade screen tests",
    "model": "opus",
    "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 3986,
+   "seconds": 4177,
    "finished": null,
    "effort": "xhigh"
   },
@@ -133,7 +133,7 @@
    "task": "[build] T-12019 redraw old card pictures",
    "model": "opus",
    "started": "2026-12-22T21:13:03.282Z",
-   "seconds": 1521,
+   "seconds": 1711,
    "finished": null,
    "effort": "xhigh"
   },
@@ -142,12 +142,21 @@
    "task": "[review] T-10029 second read of update asks",
    "model": "opus",
    "started": "2026-12-22T21:36:41.756Z",
-   "seconds": 103,
+   "seconds": 293,
    "finished": null,
    "effort": "max"
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-11930 words for the empty card",
+   "model": "opus",
+   "started": "2026-12-22T21:38:30.134Z",
+   "seconds": 185,
+   "finished": null,
+   "effort": "xhigh"
   }
  ],
- "who": "Idris x5, Pernille x2, Odalys x2",
+ "who": "Idris x5, Pernille x2, Odalys x2, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -185,26 +194,26 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 315,
+  "runnable_count": 318,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 38.0,
+   "pct": 39.0,
    "resets_at": "2026-12-22T19:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T16:35:54.312202-05:00",
+   "read_at": "2026-12-22T16:40:57.634430-05:00",
    "source": "live",
-   "left": 62.0,
+   "left": 61.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 69.0,
+   "pct": 70.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T16:35:54.312202-05:00",
+   "read_at": "2026-12-22T16:40:57.634430-05:00",
    "source": "live",
-   "left": 31.0,
+   "left": 30.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -214,7 +223,7 @@
    "read_at": "2026-12-22T16:13:17.078938-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T16:35:54.312202-05:00"
+  "read_at": "2026-12-22T16:40:57.634430-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -235,12 +244,12 @@
   "usage_pct": 53.1,
   "work_pct": 100.0,
   "all": {
-   "pct": 61.7,
+   "pct": 62.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-22T13:45:08.380655-05:00"
   },
-  "read_at": "2026-12-22T21:38:00+00:00",
+  "read_at": "2026-12-22T21:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -299,6 +308,18 @@
     "at": "2026-12-22T14:45:15-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-11962",
+    "w": "Maren",
+    "k": "design",
+    "t": "Decide what a refused widget button shows",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-22T16:39:52-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -336,7 +357,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T16:38:00-05:00",
+  "at": "2026-12-22T16:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -380,17 +401,18 @@
    "effort": "max"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] T-11930 words for the empty card",
+   "model": "opus",
+   "since": "2026-12-22T21:38:30.134Z",
+   "next": [],
+   "effort": "xhigh"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -576,7 +598,7 @@
    }
   ],
   "count": {
-   "next": 315,
+   "next": 318,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -642,12 +664,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T21:38:24Z",
+  "at": "2026-12-22T21:41:10Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797975204961
+    1797975190132
    ],
    "T-11969": [
     "mergetest",
@@ -693,7 +715,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T21:38:24Z",
+  "at": "2026-12-22T21:41:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -706,12 +728,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 15818,
+    "held": 15821,
     "retry": null,
-    "parked": 2464
+    "parked": 2466
    },
    "cur": [],
    "ld": [
@@ -721,8 +743,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T21:38:04Z",
-    "ld": 6.84,
+    "at": "2026-12-22T21:40:41Z",
+    "ld": 6.21,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -730,7 +752,7 @@
      228.3
     ],
     "ss": [
-     138.2,
+     138.1,
      953.7
     ],
     "sn": [
@@ -781,15 +803,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T21:38:24+00:00"
+   "at": "2026-12-22T21:41:35+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T21:38:24+00:00"
+   "at": "2026-12-22T21:41:10+00:00"
   }
  },
  "fw": {
-  "at": 1797975411,
+  "at": 1797975553,
   "s": [
    [
     "main",
@@ -1021,20 +1043,11 @@
     [],
     0,
     1
-   ],
-   [
-    "b",
-    "T-10549/Odalys",
-    "building",
-    0,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1797975406,
+   1797975544,
    0
   ],
   "pr": 1,
@@ -1086,6 +1099,14 @@
      "T-10127",
      "T-8372",
      "T-6827"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4184",
+    [
+     "T-0866"
     ],
     0,
     ""
@@ -1395,14 +1416,14 @@
    ]
   ],
   "x": [
-   "turn",
-   "T-11986",
-   4,
+   "wait",
+   "T-10508",
+   6,
    2
   ]
  },
  "ck": {
-  "at": 1797975504,
+  "at": 1797975670,
   "n": 5,
   "j": [
    [
@@ -1453,9 +1474,9 @@
    "a": "Evan's Account",
    "sr": 1,
    "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-22T16:38:13-05:00"
+   "e": "xhigh",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-22T12:51:14-05:00"
   },
   {
    "w": "Operator",
@@ -1492,6 +1513,15 @@
    "e": "xhigh",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-22T14:45:15-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "xhigh",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-22T16:39:52-05:00"
   }
  ],
  "reply": {
@@ -1512,13 +1542,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
-  "lanes": 5,
-  "total": 14,
-  "at": "4:38 PM",
+  "main": 10,
+  "lanes": 6,
+  "total": 16,
+  "at": "4:41 PM",
   "why": "",
-  "at_iso": "2026-12-22T21:38:00+00:00",
+  "at_iso": "2026-12-22T21:41:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:38 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:41 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-21T23:58:34.551379+00:00",
+ "at": "2026-12-22T00:01:35.421193+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -8,8 +8,8 @@
   "coord": {
    "active": true,
    "started": 1796285079,
-   "restarts": 37,
-   "last_handoff": 1797870881
+   "restarts": 38,
+   "last_handoff": 1797897610
   },
   "flow": [
    {
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 19178,
+   "seconds": 19359,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 9839,
+   "seconds": 10020,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 7660,
+   "seconds": 7841,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 3514,
+   "seconds": 3695,
    "finished": null
   },
   {
@@ -103,7 +103,7 @@
    "task": "[build] T-11579 AI edit follow-ups",
    "model": "",
    "started": "2026-12-21T23:39:07.654Z",
-   "seconds": 1166,
+   "seconds": 1347,
    "finished": null
   }
  ],
@@ -115,7 +115,7 @@
    "model": "",
    "started": "2026-12-21T22:53:42.408Z",
    "seconds": null,
-   "finished": "2026-12-21T23:39:07.769000+00:00"
+   "finished": "2026-12-21T23:59:30.708000+00:00"
   },
   {
    "name": "pernille",
@@ -145,7 +145,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 524,
+  "runnable_count": 523,
   "blocked_count": 11
  },
  "meter": {
@@ -194,7 +194,7 @@
   "week_pct": 93.15,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-21T23:58:00+00:00",
+  "read_at": "2026-12-22T00:01:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -231,7 +231,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T18:58:00-05:00",
+  "at": "2026-12-21T19:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -409,6 +409,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "A person's own Python function can now draw a Pattern layer, a still figure or a looping...",
+    "at": "2026-12-21T18:59:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "A numbered list in a website Chat message now counts 1, 2, 3 as on GitHub, instead of starting...",
     "at": "2026-12-21T18:39:00-05:00"
@@ -417,22 +422,21 @@
     "w": "Idris",
     "t": "In the AI chat, a Done button above the keyboard now puts the keyboard away, so Claude's answer...",
     "at": "2026-12-21T18:34:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Mac mini load per core stayed within its limit of 5.74 per core for a full day, so the...",
-    "at": "2026-12-21T18:31:00-05:00"
    }
   ],
   "count": {
-   "next": 524,
+   "next": 523,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-10435",
+     "Let a person's own Python..."
+    ],
     [
      "T-9427",
      "Number the website chat's..."
@@ -452,10 +456,6 @@
     [
      "T-9953",
      "Attach pictures and files in..."
-    ],
-    [
-     "T-9951",
-     "Fix the Edit with AI gaps..."
     ]
    ]
   }
@@ -499,47 +499,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-21T23:58:34Z",
+  "at": "2026-12-22T00:01:35Z",
   "s": {
    "T-8351": [
     "mergeq",
     "1st to merge",
-    1797889894551
+    1797889895421
    ],
    "T-11389": [
-    "mergeq",
-    "2nd to merge",
-    1797890254551
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1797897635421
    ],
    "T-11374": [
     "mergeq",
     "3rd to merge",
-    1797893794551
+    1797893795421
    ],
    "T-11288": [
     "mergeq",
     "4th to merge",
-    1797894454551
-   ],
-   "T-11549": [
-    "mergeq",
-    "5th to merge",
-    1797896134551
+    1797894455421
    ],
    "T-11380": [
     "mergeq",
-    "6th to merge",
-    1797896254551
+    "5th to merge",
+    1797896255421
    ],
    "T-10683": [
     "mergeq",
-    "7th to merge",
-    1797895114551
+    "6th to merge",
+    1797895115421
    ],
    "T-11406": [
     "mergeq",
-    "8th to merge",
-    1797896374551
+    "7th to merge",
+    1797896375421
    ],
    "T-10079": [
     "mergetest",
@@ -552,7 +547,6 @@
    "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-11374": "Finish drawing 3D models in the Pattern layer",
    "T-11288": "Show a pressed look on a widget at the touch",
-   "T-11549": "Test reading app names from Home Screen screenshots",
    "T-11380": "Finish the Home Screen guide check on the company iPhone",
    "T-10683": "Find why jedi completion fails only on the company iPhone",
    "T-11406": "Fix the failed MacBook job for AIEditNoChangeUITests",
@@ -563,11 +557,11 @@
    "T-11389": "Pernille",
    "T-11374": "Idris",
    "T-11288": "Idris",
-   "T-11549": "Idris",
    "T-11380": "Idris",
    "T-10683": "Idris",
    "T-11406": "Operator",
    "T-10079": "Idris",
+   "T-10435": "Idris",
    "T-9427": "Odalys",
    "T-11336": "Idris",
    "T-11184": "Idris",
@@ -578,16 +572,15 @@
    "T-11522": "Odalys",
    "T-11388": "Odalys",
    "T-10640": "Idris",
-   "T-8663": "Wrenna",
-   "T-10454": "Maren"
+   "T-8663": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-12-21T23:58:34Z",
+  "at": "2026-12-22T00:01:35Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 8,
+    "checking": 1,
+    "inline": 6,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -595,15 +588,24 @@
     "parked": 14
    },
    "m": {
-    "checking": null,
-    "inline": 45,
+    "checking": 1,
+    "inline": 48,
     "conflicted": null,
     "failed": null,
-    "held": 14518,
+    "held": 14521,
     "retry": null,
-    "parked": 1243
+    "parked": 1246
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-11389"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     1
+    ]
+   ],
    "ld": [
     0,
     null
@@ -611,12 +613,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-21T23:57:52Z",
-    "ld": 1.4,
+    "at": "2026-12-22T00:01:36Z",
+    "ld": 1.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     10.1,
+     7.4,
      228.3
     ],
     "ss": [
@@ -628,34 +630,33 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-21T23:53:42Z",
-    "ld": 42.53,
+    "at": "2026-12-22T00:00:17Z",
+    "ld": 29.05,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     351.5,
+     353.0,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 19,
+   "n": 18,
    "limit": 20,
-   "in_line": 8,
+   "in_line": 7,
    "parked": 11,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T23:49:47+00:00",
+   "counted": "2026-12-22T00:00:10+00:00",
    "by": {
     "app": {
-     "n": 12,
+     "n": 11,
      "limit": 20,
      "open": true
     },
@@ -670,15 +671,15 @@
      "open": true
     }
    },
-   "at": "2026-12-21T23:58:34+00:00"
+   "at": "2026-12-22T00:01:35+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-21T23:58:34+00:00"
+   "at": "2026-12-22T00:01:28+00:00"
   }
  },
  "fw": {
-  "at": 1797897495,
+  "at": 1797897616,
   "s": [
    [
     "main",
@@ -1078,8 +1079,23 @@
     "T-4191",
     "held",
     1797863864,
-    [],
-    2,
+    [
+     [
+      "T-0479",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0894",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1189,15 +1205,6 @@
    ],
    [
     "main",
-    "T-10435",
-    "merging",
-    1797896261,
-    [],
-    0,
-    2
-   ],
-   [
-    "main",
     "T-10084/Pernille",
     "building",
     1797893871,
@@ -1235,9 +1242,16 @@
       1797896332,
       1,
       0
+     ],
+     [
+      "T-11581",
+      1,
+      1797896332,
+      1,
+      0
      ]
     ],
-    1,
+    0,
     0
    ],
    [
@@ -1291,7 +1305,7 @@
   ],
   "mh": [
    1,
-   1797896462,
+   1797897593,
    0
   ],
   "pr": 1,
@@ -1302,27 +1316,22 @@
   ],
   "q": [],
   "t": [
-   "T-10435",
-   1797896261,
-   [
-    [
-     "T-11389",
-     1797889314
-    ]
-   ],
+   "T-11389",
+   1797897593,
+   [],
    null
   ],
   "m": [],
   "x": [
    "held",
    "T-7718",
-   10902,
-   46
+   10904,
+   45
   ],
-  "mn": 107
+  "mn": 109
  },
  "ck": {
-  "at": 1797897514,
+  "at": 1797897695,
   "n": 4,
   "j": [
    [
@@ -1332,25 +1341,19 @@
     1797896170
    ],
    [
-    "T-10435",
-    2,
-    1,
-    1797896417
-   ],
-   [
-    "T-10435",
-    2,
-    3,
-    1797896442
-   ],
-   [
     "T-10084",
     0,
     null,
     1797896838
+   ],
+   [
+    "T-11389",
+    0,
+    null,
+    1797897605
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1385,10 +1388,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "6:58 PM",
+  "at": "7:01 PM",
   "why": "",
-  "at_iso": "2026-12-21T23:58:00+00:00",
+  "at_iso": "2026-12-22T00:01:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:01 PM ET</p></section>"
  }
 }

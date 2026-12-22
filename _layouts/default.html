@@ -768,6 +768,16 @@ html,body,.cv-dock textarea,.cv-dock .cv-state{overscroll-behavior-y:auto}
 .report-quote blockquote{margin:0;font-size:var(--fs-3);font-style:italic}.report-quote blockquote p{margin:0}
 .report-quote figcaption{margin-top:var(--s1);font-size:var(--fs-1);color:var(--muted)}
 .rchart{margin:var(--s3) 0}.rchart figcaption{font-weight:600;margin-bottom:var(--s2)}
+/* T-10712: a typed chart block, drawn by tools/site/report_charts.py, narrow and wide; the figure's width picks one. */
+.rchart.rc-t{container-type:inline-size;margin:var(--s5) 0}.rc-sub{display:block;max-width:760px;font-weight:400;font-size:var(--fs-0);color:var(--muted)}
+.rc{display:block;width:100%;height:auto;max-width:460px}.rc-w{display:none;max-width:760px}
+@container (min-width:640px){.rc-n{display:none}.rc-w{display:block}}
+.rc text{font-size:12px;fill:var(--ink);font-variant-numeric:tabular-nums}.rc .m{fill:var(--muted)}.rc .b{font-weight:600}.rc .v{font-size:13px;font-weight:700}
+.rc .f-a{fill:var(--accent)}.rc .f-was{fill:var(--muted);opacity:.7}.rc .f-over{fill:var(--warm)}.rc .track{fill:var(--soft-2)}
+.rc line{stroke-width:1}.rc .grid{stroke:var(--line)}.rc .axis{stroke:var(--muted)}.rc .limit{stroke:var(--muted);stroke-width:1.5;stroke-dasharray:5 4}
+.rc .plan{stroke:var(--ink);stroke-width:2.5}.rc .ring{stroke:var(--page);stroke-width:6}
+.rc .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.rc .open{stroke-dasharray:4 5}
+.rc .s1{stroke:var(--accent)}.rc .s2{stroke:var(--pink)}.rc .s3{stroke:var(--muted)}.rc .dot{stroke:var(--page);stroke-width:1.5}.rc .fs1{fill:var(--accent)}.rc .dot.fs2{fill:var(--page);stroke:var(--pink);stroke-width:2}.rc .fs3{fill:var(--muted)}
 /* The Issues page's option, note and Send rules (needs.js box()), shared with Chat's Plan mode cards (T-2344). */
 .ny-opts{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s2) 0}.ny-opts .cv-tool{text-align:left;white-space:normal;max-width:100%}
 .ny-box .cv-tool[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:transparent}

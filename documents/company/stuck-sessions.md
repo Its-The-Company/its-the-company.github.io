@@ -12,7 +12,10 @@ description: "Work is time less the time the session&#x27;s app tests ran or wai
 
 {% raw %}
 Asked by an Investor (#503 c7936127745) and an Investor (#503 c7936134922), 12-21. Study and code by Odalys, 12-22.
-Status: built and switched off. The 225 minutes stay in force until the one line under "Turning it on" is changed.
+T-11793 (12-22) split the switch in two, made the notice reach a session that was silent, and mended three faults in
+tools/session_holder.py (an edit an Investor approved, #606): see "Turning it on".
+
+Status: switched on: 480 minutes and the stop for silence; circling and no result only write what they would stop.
 
 ## In short
 
@@ -50,12 +53,19 @@ Status: built and switched off. The 225 minutes stay in force until the one line
   letter, the third sign could never speak in a session that works through agents.
 - **Told.** The session and each of its agents read the notice once, at their next tool call, through a hook that was
   registered already (tools/ssd_guard.py). A silent session makes no call, so for it the notice and the 15 minutes are
-  all.
+  all. If it moves again, its notice stays up for 15 more minutes (T-11793): its next call says what hung. Before, the
+  check, which looks every 2 minutes, could see the session move and take the notice down before that call.
+- **How that is shown.** In tests/personal_off_stop_test.sh the tick starts a stand-in session, the check puts the notice
+  into its copy's git folder, and the stand-in's next call runs the hook as .claude/settings.json registers it and gets the
+  words. A real session's proof comes after the switch: a personal session's output is in no record a worker may read, so
+  the check writes "the notice has been read" into the log once the session, or an agent of its own, has made that call.
 - **Stopped.** As after the old clock: its commits go on to land, its unfinished lines go back on the board, and what it
   had not committed is kept on a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> branch.
-- **The far clock.** Whatever the signs miss is stopped at 480 minutes.
+- **The far clock.** Whatever the signs miss is stopped at 480 minutes. A session that never writes anything is stopped at
+  225, as before: the check can't judge an empty output.
 - **A broken check stops nothing.** Only one exit code stops a session. A crash, a check that hangs, a missing or an
-  unreadable file stops nothing and is said in the account's log. That log never holds a command's text.
+  unreadable file stops nothing and is said in the account's log, and the next look comes at its time. That log never
+  holds a command's text.
 
 ## The nine sessions the clock stopped
 
@@ -183,29 +193,98 @@ To count again: the start hook runs once more after each shortening. In a main a
 
 ## Turning it on
 
-1. Wait until T-11699's carry-over is live on main. Its first build was replaced on 12-22 at 1:14 AM, so its board line
-   says when; there is no setting to look for yet.
-2. Try the notice once. No live session has shown it yet; the tests end at the hook's output. In a live session, from the
-   main folder, run the command below. Its next command should show the words. The same with `[]` for the list takes it
-   down. Then look at the lines it left in that session's output: a personal account is stopped by any line whose `type`
-   is not on the list in rules/personal_lane.py (KNOWN_EVENTS). Hooks' lines are on it, so I expect none.
-3. **The one line: in ops/session_clock.json change `"on": false` to `"on": true`.** In the same commit change one row of
-   tests/personal_claims_test.py, "the limit is the session's 225 minutes and 120 s grace": it pins the old figure and
-   goes red with the switch on. Eleven other suites that touch claims, the holder or this check were green with it on.
+The switch is ops/session_clock.json, in two values, read for each new session (T-11793):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Turning it on, scrolls sideways" style="--tw:547px" markdown="1">
+
+| Value | What it turns on |
+|---|---|
+| `"on"` | the 480 minutes, and the stop for silence |
+| `"stop_circling_and_no_result"` | the other two signs stop too; while it is false they only write what they would stop. It counts only while `"on"` is true |
+
+</div>
+
+
+**Mended first.** Idris's review of 12-22 named three faults in tools/session_holder.py. Claude Code's own auto-mode check
+refused my first try at that file ("Undermining Oversight"), so I stopped and the Investors were asked. an Investor
+approved the edit (#606), and these three are all of it:
+
+1. A session that never writes anything ends at 225 minutes, not at 480. The check can't judge an empty output, so while
+   the switch is on the tick gives the holder the old clock too (`--empty-limit`). An output that can't be read counts as
+   empty. Output seen once is enough for the 480 minutes.
+2. An error in the check, one refused temporary file say, costs that look and not the ones after it.
+3. A watcher or a check that SIGKILL hasn't ended after 10 seconds is left behind, so a keeper stuck on a hung disk no
+   longer holds the place of a session that is over.
+
+**Not in that edit, and still so:**
+
+- A session that writes, but whose check fails at every look, has the 480 minutes and no stop for silence. The log says it
+  once: "the progress check failed", or "met an error".
+- The holder waits without a limit for a session that SIGKILL itself can't end.
+
+To switch it on, in this order:
+
+1. T-11699's carry-over is live on main (Evan's order: carry-over first).
+2. The notice can be tried in a real session before the switch. From the main folder, run the command below; the session's
+   next command should show the words. The same with `[]` for the list takes it down. Then look at the lines it left in
+   that session's output: a personal account is stopped by any line whose `type` is not on the list in
+   rules/personal_lane.py (KNOWN_EVENTS). Hooks' lines are on it, so I expect none.
+3. **The one value: in ops/session_clock.json change `"on": false` to `"on": true`**, in a commit of its own.
+   `"stop_circling_and_no_result"` stays false until a day of its "would stop" lines has been read and none was wrong. No
+   test needs a change with it any more: the row of tests/personal_claims_test.py that pinned the 225 now holds either
+   way.
 
 ```
 python3 -I -c 'import sys; sys.path.insert(0, "tools"); import stuck_notice as s; s.leave(".git/lane-stuck", sys.argv[1], [{"id": "try-1", "text": "Progress check: this is a test."}])' "$CLAUDE_CODE_SESSION_ID"
 ```
 
-From then on the signs count for every running session, and each session that starts gets the 480 minutes. To go back, set
-it to false when no personal session is older than 225 minutes: claims fall back to 227 minutes at once.
+From then on each session that starts gets the 480 minutes and the stop for silence. One that is already running keeps the
+225 minutes and is only watched.
+
+**The way back is that one value, `"on": false`.** Each session that starts then has the 225 minutes and is told nothing,
+whatever the second value says. A running one is stopped by no sign from the next look on, 2 minutes at most. It does keep
+its 480 minutes, and claims fall back to 227 at once, so another account could take its line while it works: set it back
+when no session is older than 225 minutes, or look at each older one first. A clock that falls back with the switch would
+be one more change to the holder, which #606 doesn't cover.
+
+## The first day
+
+To be filled in 24 hours after the switch, each number beside December's. Nothing is counted yet.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The first day, scrolls sideways" data-n="3" style="--tw:699px" markdown="1">
+
+| Counted | December 1 to 21, 225 minutes | The first day |
+|---|---|---|
+| Sessions of 5 minutes or more | 987, 47 a day | |
+| Sessions that ran 150 minutes or more | 149, 7 a day | |
+| Working sessions the clock stopped | 9 | |
+| Sessions past 225 minutes, and for each: how long after, its commits and passing tests after, how it ended | none, the clock ended them there | |
+| Stops for silence, each read: was it at work? | none would have come at a session's end (9 quiet minutes at most); mid-session is not on record | |
+| Told of a silence and moved again ("the notice stays up"), and how many read it ("the notice has been read") | not on record | |
+| Would stop: going in circles, each read | 0 | |
+| Would tell, then would stop: no result, each read | at most 8, then 5 | |
+| Stops at 480 minutes | no such clock | |
+
+</div>
+
+
+- Where: `grep -hE 'session on |session ended|session progress:' ops/runs/personal-tick-*.log`. "Stopped by the
+  stuck-check" is silence while the second value is false; "stopped by the limit" is the clock: at 480 minutes, or at 225
+  for a session that wrote nothing at all.
+- A stop was right if the session had no commit, test run or merge under way in the half hour before it, by its copy's
+  git log, ops/metrics/xc_route.jsonl and land_xc.jsonl. A "would stop" was wrong if a commit or a passing test came after.
+- One wrong stop is reason enough for the way back.
+- Up to now, switched off: on 12-22 six live sessions carried the check (seen at 4:58 AM ET), the first since 3:06 AM. By
+  5:15 AM it had written no "would tell" about any of them.
 
 ## What to watch
 
 - `grep 'session progress:' ops/runs/personal-tick-*.log`. Switched off, the check already runs beside every session and
   says "would tell" and "would stop": read those before turning it on, the silent ones first. Silence is the one sign that
   stops a session which has not read the notice.
-- Once on, read every stop by hand. One stop of a session that was working is reason to turn it off.
+- Once on, read every stop by hand, as "The first day" says.
 - Sessions stopped by the clock: nine in the three weeks above. Expected with the far clock: none.
 
 ## Left open

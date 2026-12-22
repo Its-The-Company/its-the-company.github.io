@@ -49,12 +49,27 @@ at once, two of them for unfinished work.
 
 **Added to the plan:**
 
-- T-11699: batches of about ten steps for each session, with files reserved when a batch is handed out and a failed step taken
-  out while the rest merge. Today's rule (tools/batch_size.py) gives ten; the 100-minute hand-in ends most sessions at two or
-  three. The hand-in time rises as far as the 225-minute session limit allows. Go down to five or six if taking out bad steps
-  costs more than it saves.
-- T-11699: check the next group while the current one is being checked; skip the Python check (median 16 minutes) when a change
-  touches nothing it tests (T-11089); split the app tests (median 17 minutes) in two. Every check stays.
+- T-11699 (Pernille, 12-22): more finished steps in each app merge.
+  - **Tried before:** a target of 5 to 8 steps a batch, since November 25; riders (a waiting change goes onto one tree with the
+    merge that holds the turn, and both are checked once), since November; and a first build on 12-22 that kept one movable
+    record for each batch. Its review proved that it could lose finished steps, so none of it is used.
+  - **What is different:** a rider no longer needs a run of its own. On 12-21, 22 of 29 merge groups held one change, and
+    beside at least 14 of those a finished, reviewed branch of a personal account waited with no run. Such a step is now put in
+    line at its exact commit when its session hands it over, and the next app merge takes it with the others, up to three. It is
+    only an offer: no branch or copy is moved, a step that fails its checks is taken out, marked and sent back, and one that no
+    merge takes is landed by its own account, as before. The main account's steps are not <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>: they stay in line with their
+    own runs, where the next merge already takes them.
+  - **How it is judged:** steps landed for each app merge turn, over the two days after it is switched on. Since 12-15 the mean
+    is 1.7, and 45 of 66 turns carried one. If the mean is no higher after two days, or one finished step is lost, it goes back.
+  - **Why three and not six:** about 30 in 100 of the accounts' changes are red at their first check. Idris's review of 12-22
+    estimates that a merge taking six of them is red nine times in ten and lands 0.73 steps a round, against 0.88 when it takes
+    three. The limit was six before this, so it goes to three when this is switched on.
+  - **The way back:** `"parked": false` and `"max": 6` in ops/merge_group.json. Steps already in line are then landed by their own
+    accounts.
+  - **Not changed:** the hand-in stays at 100 minutes, because a later one gives 2.2 steps a batch against 2.0 and only 7 of 273
+    account sessions of 12-19 to 12-22 ended by it. The app tests are not split further: their median was 15.2 minutes before the
+    split and is 17.7 since. Checking the next group while the current one is checked stays on hold.
+- T-11089: skip the Python check (median 16 minutes) when a change touches nothing it tests. Every check stays.
 - T-11700: the first six batches, two for each account, sharing no files.
 - T-11698: main's places 6 to 10, kept full. Two builders side by side in each personal session, tried first on one session.
 - Claude Code stays at 2.1.354 until January 3 unless a newer one is needed: a version change stopped both accounts on 12-21.

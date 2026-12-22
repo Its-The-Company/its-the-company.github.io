@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T04:19:15.163207+00:00",
+ "at": "2026-12-22T04:22:26.250702+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -108,7 +108,7 @@
    "task": "[ops] T-11698 effort switch",
    "model": "",
    "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 2404,
+   "seconds": 2595,
    "finished": null,
    "effort": "max"
   },
@@ -117,7 +117,7 @@
    "task": "[ops] T-11699 merge queue cut",
    "model": "",
    "started": "2026-12-22T03:39:22.441Z",
-   "seconds": 2392,
+   "seconds": 2583,
    "finished": null,
    "effort": "max"
   },
@@ -126,7 +126,7 @@
    "task": "[build] T-11579 attachment refusals",
    "model": "",
    "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 2357,
+   "seconds": 2548,
    "finished": null,
    "effort": "xhigh"
   },
@@ -135,7 +135,7 @@
    "task": "[build] T-10712 report graphs",
    "model": "",
    "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 2351,
+   "seconds": 2543,
    "finished": null,
    "effort": "xhigh"
   },
@@ -144,7 +144,7 @@
    "task": "[ops] T-11707 stuck-session check",
    "model": "",
    "started": "2026-12-22T03:47:51.462Z",
-   "seconds": 1883,
+   "seconds": 2074,
    "finished": null,
    "effort": "max"
   },
@@ -153,7 +153,7 @@
    "task": "[build] T-10081 lost typing fix",
    "model": "",
    "started": "2026-12-22T03:48:43.474Z",
-   "seconds": 1831,
+   "seconds": 2022,
    "finished": null,
    "effort": "max"
   },
@@ -162,7 +162,7 @@
    "task": "[build] T-10079 parts list findings",
    "model": "",
    "started": "2026-12-22T03:52:39.475Z",
-   "seconds": 1595,
+   "seconds": 1786,
    "finished": null,
    "effort": "max"
   }
@@ -205,24 +205,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 547,
+  "runnable_count": 548,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 29.0,
-   "resets_at": "2026-12-21T23:20:00-05:00",
+   "pct": 0.0,
+   "resets_at": "2026-12-22T04:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T23:16:40.925501-05:00",
+   "read_at": "2026-12-21T23:21:44.009202-05:00",
    "source": "live",
-   "left": 71.0,
+   "left": 100.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 25.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T23:16:40.925501-05:00",
+   "read_at": "2026-12-21T23:21:44.009202-05:00",
    "source": "live",
    "left": 75.0,
    "left_words": "of your weekly allowance left"
@@ -234,7 +234,7 @@
    "read_at": "2026-12-21T23:09:03.546354-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T23:16:40.925501-05:00"
+  "read_at": "2026-12-21T23:21:44.009202-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -254,7 +254,7 @@
   "week_pct": 82.73,
   "usage_pct": 76.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T04:19:00+00:00",
+  "read_at": "2026-12-22T04:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -295,18 +295,6 @@
     "task": "T-11692",
     "k": "build",
     "t": "Add the Builder settings the study found missing",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T23:09:58-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b2",
-    "task": "T-10819",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Steady the paywall restore and links UI test",
     "m": "opus",
     "e": "high",
     "at": "2026-12-21T23:09:58-05:00",
@@ -361,7 +349,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T23:19:00-05:00",
+  "at": "2026-12-21T23:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -526,6 +514,13 @@
     "o": "i"
    },
    {
+    "w": "Odalys",
+    "k": "process",
+    "t": "Refuse a process change until past tries are...",
+    "s": "next",
+    "o": "i"
+   },
+   {
     "w": "Ines",
     "k": "process",
     "t": "Design and plan tests for the next ten features",
@@ -559,13 +554,6 @@
     "t": "Run every account on Opus 5.6 and Sonnet 5.6",
     "s": "next",
     "o": "i"
-   },
-   {
-    "w": "Odalys",
-    "k": "process",
-    "t": "Make every board change reach all accounts...",
-    "s": "next",
-    "o": "i"
    }
   ],
   "done": [
@@ -586,7 +574,7 @@
    }
   ],
   "count": {
-   "next": 547,
+   "next": 548,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -648,8 +636,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T04:19:15Z",
+  "at": "2026-12-22T04:22:26Z",
   "s": {
+   "T-10819": [
+    "mergeq",
+    "1st to merge",
+    1797913286250
+   ],
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -666,36 +659,30 @@
     "on main 7:58 PM ET",
     1797901118000,
     "Idris"
-   ],
-   "T-10819": [
-    "merged",
-    "on main 5:32 PM ET",
-    1797892359000,
-    "Idris"
    ]
   },
   "nm": {
+   "T-10819": "Steady the paywall restore and links UI test",
    "T-10084": "Pick a layer's data from a searchable menu",
    "T-11288": "Show a pressed look on a widget at the touch",
-   "T-11374": "Finish drawing 3D models in the Pattern layer",
-   "T-10819": "Steady the paywall restore and links UI test"
+   "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
   "wk": {
+   "T-10819": "Idris",
    "T-10084": "Idris",
    "T-11288": "Idris",
    "T-11374": "Idris",
-   "T-10819": "Idris",
    "T-8351": "Operator",
    "T-11712": "Odalys",
    "T-11597": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T04:19:15Z",
+  "at": "2026-12-22T04:22:26Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -704,12 +691,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 14779,
+    "held": 14782,
     "retry": null,
-    "parked": 1553
+    "parked": 1556
    },
    "cur": [],
    "ld": [
@@ -719,12 +706,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T04:18:47Z",
-    "ld": 2.84,
+    "at": "2026-12-22T04:21:51Z",
+    "ld": 2.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.2,
+     18.7,
      228.3
     ],
     "ss": [
@@ -736,12 +723,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T04:16:12Z",
-    "ld": 12.66,
+    "at": "2026-12-22T04:21:18Z",
+    "ld": 7.9,
     "c": 12,
     "sb": 1,
     "dk": [
-     352.3,
+     351.2,
      926.4
     ],
     "sn": [
@@ -752,16 +739,16 @@
  },
  "hc": {
   "wait": {
-   "n": 10,
+   "n": 11,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T04:04:40+00:00",
+   "counted": "2026-12-22T04:21:00+00:00",
    "by": {
     "app": {
-     "n": 6,
+     "n": 7,
      "limit": 20,
      "open": true
     },
@@ -776,15 +763,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T04:19:15+00:00"
+   "at": "2026-12-22T04:22:26+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T04:19:15+00:00"
+   "at": "2026-12-22T04:22:26+00:00"
   }
  },
  "ck": {
-  "at": 1797913155,
+  "at": 1797913346,
   "n": 4,
   "j": [
    [
@@ -794,10 +781,10 @@
     1797912515
    ],
    [
-    "T-10081",
+    "T-11579",
     2,
-    1,
-    1797912972
+    2,
+    1797913278
    ]
   ],
   "wn": 0
@@ -854,30 +841,33 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T23:09:58-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T23:14:52-05:00"
+   "t": "Inbox \u2013 Jeremy's 11:19 PM Message on GitHub",
+   "at": "2026-12-21T23:19:49-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-22T04:09:03Z",
   "seconds": 109.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7936861938",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "is there a bookkeeping move that we..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -886,12 +876,12 @@
  ],
  "agents_now": {
   "main": 7,
-  "lanes": 6,
-  "total": 13,
-  "at": "11:19 PM",
+  "lanes": 5,
+  "total": 12,
+  "at": "11:22 PM",
   "why": "",
-  "at_iso": "2026-12-22T04:19:00+00:00",
+  "at_iso": "2026-12-22T04:22:00+00:00",
   "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:19 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:22 PM ET</p></section>"
  }
 }

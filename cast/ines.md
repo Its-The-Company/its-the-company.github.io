@@ -51,7 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10725 (12-20): board sweep plan ops/plans/T-10725-board-sweep.md; T-10453 (mine) = its slice 6 P0 moves.
 - T-10607 (12-20): evening posts the next day's outcomes on #503 (marker <!-- outcomes: date -->); tools/outcomes_check.py prior/draft/posted is its check. Outcomes never reorder the board.
 - T-11288 (12-21): closed, nothing built; a probe without today's widget beside it has no baseline. T-8943 keeps the slow redraw.
-- T-11472 (12-22): atomic layers mockup review = pywidget/docs/design/atomic-layers.md section 9; whether System look exists is Evan's. Lesson: after changing one build step, check every step's Done-when against its own Needs (my 5b asked for step 8's Length).
+- T-11472 (12-22): atomic layers mockup review = pywidget/docs/design/atomic-layers.md section 9; whether System look exists is Evan's. Lesson: after changing one build step, check every step's Done-when against its own Needs (my 5b asked for step 8's Length). On the board: T-11473..T-11485, 5b = T-11805, 12a = T-11806; T-11481's settings go under Size and place (decided in its note). A commit by path takes another session's fresh line too: read the diff first, then commit in a second call.
 - T-11700 (12-22): ops/plans/work-ahead.md; "free" lines are often built or overtaken: read notes first. Before closing a line, relink those that need it; `add` refuses "waits until" in any sense.
 {% endraw %}
 

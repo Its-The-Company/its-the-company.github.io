@@ -161,6 +161,24 @@ no Xcode run. At 12:20 AM ET 12-22, 94 of 553 open lines were such work, and mai
 of them. So the notes T-11700 asks for go on the board as [design] lines whose Targets name a file under pywidget/docs/:
 those it offers.
 
+**Every change of the sprint against past tries (T-11717, 12-22).**
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The switch (T-11698), scrolls sideways" style="--tw:960px" markdown="1">
+
+| Change | Earlier try | Verdict |
+|---|---|---|
+| Higher effort, more places (T-11698) | The table above | Goes ahead, measured this time: compare the tasks merged and the usage of 12-22 to 1-03 with 12-14 to 12-21 |
+| Large batches (T-11699) | Target 5 to 8 steps since 11-25; 45 of the 66 app turns 12-15 to 12-21 carried one step, mean 1.7 | Changed: letting sessions run longer would have given 2.2 steps a batch in place of 2.0, so it was cut. Built instead: a finished, reviewed step rides with the next merge |
+| Stop stuck sessions by progress (T-11707) | On main since 11-18, no failure found | Goes ahead, off until T-11793 is done |
+| Any account takes any task (T-11638) | 12-10 and 12-13; both left a feature with one account | Goes ahead without that rule |
+| Split the app tests in two (T-7796) | On since 12-11 | Not built again. No gain seen: a green app-test check took a median 14.5 min before (296 merges from 11-28) and 18.2 min after (112 merges). The suite grew in that time, so this does not show the split does harm. It takes two of the MacBook's four places: compare a day without it |
+| Check the next group beside the current one | T-7795, 12-08: merging not faster | Held until the MacBook is shown to have room |
+| Helpers side by side in one session | 12-13 and 12-14, the costliest days | One session first, usage for each merged change compared |
+
+</div>
+
+
 Until it lands, main starts hard work with effort "max" by hand.
 {% endraw %}
 

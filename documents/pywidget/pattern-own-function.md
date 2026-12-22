@@ -158,10 +158,14 @@ without rebuilding the widget.
 
 * Host (`pywidget/tests/dsl/test_pattern_own.py`): a fixture function draws a still figure and a 12-frame loop; one
   that raises, one that runs past its time and one that returns past the budget each draw their plain message, and
-  the tree passes `ui.validate`.
+  the tree passes `ui.validate` and the view-tree schema (`docs/design/viewtree.schema.json`, whose Animation
+  `pattern` now takes this kind beside the fourteen: kind "own", `size`, `paths`, the inks, `width` and `ground`; the
+  widget checks a tree against it before drawing, so a schema that refused "own" would draw a blank widget).
 * Swift (`pywidget/ios/Tests/PatternOwnTests.swift`): the same fixtures' trees (`pywidget/tests/fixtures/
   pattern-own.json`, written by the host test with `--write`), drawn by the widget's renderer (`TreeNodeView`,
-  `TreeAnimation.plan`, `PatternDrawn`, `PatternFrame`) through ImageRenderer on the Simulator.
+  `TreeAnimation.plan`, `PatternDrawn`, `OwnFigure`, `PatternFrame`) through ImageRenderer on the Simulator, and held
+  to the schema by the app's own validator (`ViewTreeSchema`); a loop that is not the frames it names, a line of
+  an odd number of numbers, or more than DRAWN_MOST points in a widget draws nothing, as an unknown node does.
 {% endraw %}
 
 </div>

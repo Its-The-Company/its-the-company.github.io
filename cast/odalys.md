@@ -51,6 +51,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11388 review 12-21: a test that passes on the old code proves nothing: run it against `git stash push <file>` first (my two-bypasser test passed until the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> held a slot, then went red). merge.sh takes the app turn only on a real land (SAY=0): pin that with a real land in the throwaway repo, not --say-only.
 - T-11522 12-21: a "machine limit" freeze line: read the tick's "machine room 0 (...)" reason first (it was the disk gate, real), and check other worktrees for an uncommitted fix of the twin line (b had T-11521's).
 - T-11246 12-21: a spec's claim about the record ("no such entry since") was wrong: grep the log for each rule's pattern before coding. A stale meter reading carries the old week's figure past a reset; only a pause makes it a limit.
+- T-11521 12-21 re-deal: my landed fix 74701d10ed had no Plain:/Evidence:/ws: lines, so the line never ticked and was dealt again. Before coding a re-dealt line, `git log --all --grep=T-NNNN`: if the fix is on main, the finishing commit is the paperwork.
 {% endraw %}
 
 

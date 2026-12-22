@@ -31,7 +31,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-11579/80/81 12-21 (copy T-11579-idris/wt, f69f4934e3, a832f1ab9f, 027a7be9ca; privacy ceiling test passes): units+host queued, logs in company-scratch/T-11579-idris/. Owed: read results, review, land.
+- T-11579/80/81 12-21 (copy T-11579-idris/wt, f69f4934e3, a832f1ab9f, 027a7be9ca; privacy ceiling test passes): host 5351/5353 0 failed; Sim J-20261221-1926-land-chk-a5ab71-3-575bbd 87/0 at 027a7be9. Owed: review, land.
 - T-10435 12-21 (copy T-10435-idris/wt, 3756e54a7b + 0545f52d78): widget side, schema "own", docs done; host 10706/0, Sim J-20261221-1830-land-chk-a5ab71-5-0945e4 17/0. Owed: review, land, T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
 
 - T-10731 12-21 (copy T-10731-idris/wt, 039f16f711 over 3e90a46671+bf68fc855d): Pernille M (ExtensionGrantMemory, last answer kept in extension Keychain) + L (animation gate test) + d-line probe in testF. Builds/tests unrun: disk 8.9 GB gate; units queued MacBook (xc_run --local, log /tmp/t10731-units.log). Owed: read result, UI test run, re-review, note's after numbers (images, ended-cold tap), land.
@@ -41,7 +41,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-10581 12-20 (copy T-10581-idris/wt, tip 836c623192 = Pernille L1 guard closes runs parent + L2 words): Sim job J-20261220-0427-land-chk-a5ab71-5-12aaeb (at 3e115742, same code) was running on MacBook 4:54 AM; asks 75 x2. Owed: read that result, re-review, phone run --device (#568), land:xc.
 
 - T-10028 (T-10028-reader 427741ad06): Xcode unrun; Sim run, review, held after T-10011.
-- T-10082/T-10083 12-21 (copy T-4477-idris wt old; rebased onto main 88b491c940 in copy T-10082-idris/wt, tip a24bad4416, 4 picks, conflict-free after splitting 3dc4b65f9d first): build-for-testing queued on MacBook (2 asks 75). Owed: build + rerun J-...0850-299f3c's 2 reds, review, land.
+- T-10082/T-10083 12-21 (copy T-4477-idris wt old; rebased onto main 88b491c940 in copy T-10082-idris/wt, tip bdd5055cb0 (9ccd418300+bdd5055cb0 test fixes after a24bad4416)): 12-21 MacBook UI run of Builder{CompiledFiles,CodeView,Files}UITests all green (14/0); BuilderTextFit/testAPremadesLongTitleFitsItsBlock still red, stale since T-9428 (fails at line 114 'project not listed', not our change; verify on main). Owed: that test, unit run, review, land.
 
 - T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
 

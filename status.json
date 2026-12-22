@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T11:46:21.802041+00:00",
+ "at": "2026-12-22T11:49:25.684356+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 25620,
+   "seconds": 25804,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 3739,
+   "seconds": 3923,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +136,7 @@
    "task": "[tools] T-8209 fix the review's findings",
    "model": "opus",
    "started": "2026-12-22T11:04:40.985Z",
-   "seconds": 2500,
+   "seconds": 2684,
    "finished": null,
    "effort": "max"
   },
@@ -145,7 +145,7 @@
    "task": "[build] T-10079 settle on main, UI run",
    "model": "opus",
    "started": "2026-12-22T09:47:24.540Z",
-   "seconds": 7137,
+   "seconds": 7321,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +154,7 @@
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 473,
+   "seconds": 657,
    "finished": null,
    "effort": "xhigh"
   }
@@ -202,21 +202,21 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 42.0,
+   "pct": 43.0,
    "resets_at": "2026-12-22T09:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T06:39:57.746001-05:00",
+   "read_at": "2026-12-22T06:48:00.652969-05:00",
    "source": "live",
-   "left": 58.0,
+   "left": 57.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 44.0,
+   "pct": 45.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T06:39:57.746001-05:00",
+   "read_at": "2026-12-22T06:48:00.652969-05:00",
    "source": "live",
-   "left": 56.0,
+   "left": 55.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -226,7 +226,7 @@
    "read_at": "2026-12-22T06:22:57.761538-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T06:39:57.746001-05:00"
+  "read_at": "2026-12-22T06:48:00.652969-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -246,7 +246,7 @@
   "week_pct": 125.52,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T11:46:00+00:00",
+  "read_at": "2026-12-22T11:49:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -335,14 +335,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T06:46:00-05:00",
+   "at": "2026-12-22T06:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T06:46:00-05:00",
+  "at": "2026-12-22T06:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -623,32 +623,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T11:46:21Z",
+  "at": "2026-12-22T11:49:08Z",
   "s": {
    "T-11760": [
-    "mergeq",
-    "1st to merge",
-    1797939741802
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1797940088599
    ],
    "T-11441": [
-    "mergeq",
-    "2nd to merge",
-    1797939141802
-   ],
-   "T-11357": [
-    "mergeq",
-    "3rd to merge",
-    1797936501802
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1797940088599
    ],
    "T-11776": [
     "mergeq",
-    "4th to merge",
-    1797938721802
+    "3rd to merge",
+    1797938708599
    ],
-   "T-9181": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-11357": [
+    "mergeq",
+    "4th to merge",
+    1797940028599
    ],
    "T-10073": [
     "testing",
@@ -665,18 +660,16 @@
   "nm": {
    "T-11760": "Make main pass its Xcode checks again",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-11357": "Let Edit with AI read a widget's web replies",
    "T-11776": "Design linked components that update every copy",
-   "T-9181": "Show the message box when an AI chat resumes",
+   "T-11357": "Let Edit with AI read a widget's web replies",
    "T-10073": "Show the failure mark only when a widget failed",
    "T-11691": "Add a Builder layer that holds your code"
   },
   "wk": {
    "T-11760": "Operator",
    "T-11441": "Idris",
-   "T-11357": "Pernille",
    "T-11776": "Idris",
-   "T-9181": "Idris",
+   "T-11357": "Pernille",
    "T-10073": "Idris",
    "T-11691": "Idris",
    "T-10712": "Maren",
@@ -694,34 +687,42 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T11:46:21Z",
+  "at": "2026-12-22T11:49:08Z",
   "mq": {
    "n": {
-    "checking": 1,
-    "inline": 3,
+    "checking": 2,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 13
+    "parked": 12
    },
    "m": {
-    "checking": 30,
-    "inline": 14,
+    "checking": 1,
+    "inline": 13,
     "conflicted": null,
     "failed": null,
-    "held": 15226,
+    "held": 15229,
     "retry": null,
-    "parked": 1903
+    "parked": 1954
    },
    "cur": [
     [
      [
-      "T-11357"
+      "T-11760"
      ],
      "iPhone app tests",
      "MacBook",
-     30
+     1
+    ],
+    [
+     [
+      "T-11441"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     1
     ]
    ],
    "ld": [
@@ -731,12 +732,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T11:46:01Z",
-    "ld": 11.48,
+    "at": "2026-12-22T11:48:47Z",
+    "ld": 10.83,
     "c": 8,
     "sb": 1,
     "dk": [
-     50.7,
+     50.6,
      228.3
     ],
     "ss": [
@@ -748,17 +749,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T11:36:15Z",
-    "ld": 14.06,
+    "at": "2026-12-22T11:47:31Z",
+    "ld": 8.0,
     "c": 12,
     "sb": 2,
     "dk": [
-     349.6,
+     353.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -789,31 +790,43 @@
      "open": true
     }
    },
-   "at": "2026-12-22T11:46:21+00:00"
+   "at": "2026-12-22T11:49:25+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T11:46:21+00:00"
+   "at": "2026-12-22T11:49:08+00:00"
   }
  },
  "ck": {
-  "at": 1797939981,
+  "at": 1797940148,
   "n": 4,
   "j": [
    [
-    "T-9181",
+    "T-10084",
     2,
-    1,
-    1797938174
+    0,
+    1797940007
    ],
    [
-    "T-10084",
+    "T-10074",
     0,
     null,
-    1797939365
+    1797940004
+   ],
+   [
+    "T-11441",
+    0,
+    null,
+    1797940033
+   ],
+   [
+    "T-11760",
+    2,
+    1,
+    1797940051
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -893,10 +906,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "6:46 AM",
+  "at": "6:49 AM",
   "why": "",
-  "at_iso": "2026-12-22T11:46:00+00:00",
+  "at_iso": "2026-12-22T11:49:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:49 AM ET</p></section>"
  }
 }

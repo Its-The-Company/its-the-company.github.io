@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T22:25:20.310757+00:00",
+ "at": "2026-12-22T22:28:23.425835+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 5959,
+   "seconds": 6142,
    "finished": null,
    "effort": "max"
   },
@@ -79,16 +79,7 @@
    "task": "[tools] T-12040 merge waits for last run",
    "model": "opus",
    "started": "2026-12-22T20:52:06.337Z",
-   "seconds": 5593,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-12041 merges before long checks",
-   "model": "opus",
-   "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 5571,
+   "seconds": 5777,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +88,7 @@
    "task": "[test] T-11637 premade screen tests",
    "model": "opus",
    "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 6802,
+   "seconds": 6985,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +97,7 @@
    "task": "[review] T-10029 second read of update asks",
    "model": "opus",
    "started": "2026-12-22T21:36:41.756Z",
-   "seconds": 2918,
+   "seconds": 3101,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +106,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 2810,
+   "seconds": 2993,
    "finished": null,
    "effort": "xhigh"
   },
@@ -124,16 +115,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 1606,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10081 final read of Test button",
-   "model": "opus",
-   "started": "2026-12-22T22:00:37.815Z",
-   "seconds": 1482,
+   "seconds": 1789,
    "finished": null,
    "effort": "max"
   },
@@ -142,13 +124,39 @@
    "task": "[design] T-7268 take in the review",
    "model": "opus",
    "started": "2026-12-22T22:17:39.844Z",
-   "seconds": 460,
+   "seconds": 643,
    "finished": null,
    "effort": "max"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-12041 merges before long checks",
+   "model": "opus",
+   "started": "2026-12-22T20:52:28.868Z",
+   "seconds": 5754,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10081 join with T-11986 and run",
+   "model": "opus",
+   "started": "2026-12-22T22:27:34.580Z",
+   "seconds": 48,
+   "finished": null,
+   "effort": "xhigh"
   }
  ],
- "who": "Pernille x3, Odalys x2, Idris x2, Maren x2",
+ "who": "Pernille x2, Odalys x2, Idris x3, Maren x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10081 final read of Test button",
+   "model": "opus",
+   "started": "2026-12-22T22:00:37.815Z",
+   "seconds": null,
+   "finished": "2026-12-22T22:27:17.885000+00:00"
+  },
   {
    "name": "ines",
    "task": "[design] T-11777 settle the if in a tap",
@@ -172,38 +180,30 @@
    "started": "2026-12-22T21:13:03.282Z",
    "seconds": null,
    "finished": "2026-12-22T22:05:42.730000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10081 Test button keyboard cause",
-   "model": "opus",
-   "started": "2026-12-22T19:36:01.589Z",
-   "seconds": null,
-   "finished": "2026-12-22T22:00:25.174000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 322,
+  "runnable_count": 325,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 51.0,
-   "resets_at": "2026-12-22T19:20:00-05:00",
+   "pct": 53.0,
+   "resets_at": "2026-12-23T00:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T17:21:18.075651-05:00",
-   "source": "live",
-   "left": 49.0,
+   "read_at": "2026-12-22T17:27:31.212850-05:00",
+   "source": "usage",
+   "left": 47.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 72.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T17:21:18.075651-05:00",
-   "source": "live",
+   "read_at": "2026-12-22T17:27:31.212850-05:00",
+   "source": "usage",
    "left": 28.0,
    "left_words": "of your weekly allowance left"
   },
@@ -211,10 +211,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-22T16:51:15.501416-05:00",
+   "read_at": "2026-12-22T17:27:31.212850-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T17:21:18.075651-05:00"
+  "read_at": "2026-12-22T17:27:31.212850-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -231,7 +231,7 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 80.39,
+  "week_pct": 81.53,
   "usage_pct": 53.1,
   "work_pct": 100.0,
   "all": {
@@ -240,7 +240,7 @@
    "of": 3,
    "read_at": "2026-12-22T16:39:04.786155-05:00"
   },
-  "read_at": "2026-12-22T22:25:00+00:00",
+  "read_at": "2026-12-22T22:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -341,14 +341,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T17:20:00-05:00",
+   "at": "2026-12-22T17:27:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T17:25:00-05:00",
+  "at": "2026-12-22T17:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -490,14 +490,14 @@
     "task": "T-11408"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Test the widget from the Builder",
+    "w": "Maren",
+    "k": "design",
+    "t": "Show and change which Builder piece is in front",
     "m": "opus",
     "e": "max",
-    "at": "2026-12-22T22:00:37.815Z",
+    "at": "2026-12-22T22:17:39.844Z",
     "o": "c",
-    "task": "T-10081"
+    "task": "T-7268"
    }
   ],
   "src": "plan",
@@ -573,6 +573,11 @@
   ],
   "done": [
    {
+    "w": "Ines",
+    "t": "The plan for one widget button that does several things in order, with a plain \"if\", is ready to...",
+    "at": "2026-12-22T17:26:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261222-1646-host-chk-a5ab71-2-347cc2) passed, so the...",
     "at": "2026-12-22T17:01:00-05:00"
@@ -581,22 +586,21 @@
     "w": "Operator",
     "t": "Share of the MacBook runner's job slots in use stayed within its limit of 0.85 share for a full...",
     "at": "2026-12-22T16:27:00-05:00"
-   },
-   {
-    "w": "Ines",
-    "t": "The privacy policy draft now says that three ready-made widgets start with samples...",
-    "at": "2026-12-22T16:24:00-05:00"
    }
   ],
   "count": {
-   "next": 322,
+   "next": 325,
    "wait": 1,
    "blocked": 12,
    "you": 6
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-11777",
+     "Design several steps in one..."
+    ],
     [
      "T-11356",
      "Bring the privacy policy..."
@@ -655,12 +659,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T22:25:01Z",
+  "at": "2026-12-22T22:28:23Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797978301847
+    1797978443425
    ],
    "T-11637": [
     "mergetest",
@@ -691,6 +695,7 @@
    "T-11637": "Operator",
    "T-11408": "Operator",
    "T-11441": "Idris",
+   "T-11777": "Idris",
    "T-11356": "Ines",
    "T-7718": "Idris",
    "T-11960": "Idris",
@@ -698,7 +703,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T22:25:01Z",
+  "at": "2026-12-22T22:28:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -711,12 +716,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 15865,
+    "held": 15868,
     "retry": null,
-    "parked": 2401
+    "parked": 2404
    },
    "cur": [],
    "ld": [
@@ -726,12 +731,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T22:25:03Z",
-    "ld": 3.6,
+    "at": "2026-12-22T22:28:00Z",
+    "ld": 3.06,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.1,
+     37.2,
      228.3
     ],
     "ss": [
@@ -743,12 +748,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T22:24:10Z",
-    "ld": 26.22,
+    "at": "2026-12-22T22:25:40Z",
+    "ld": 22.66,
     "c": 12,
     "sb": 3,
     "dk": [
-     344.0,
+     343.5,
      926.4
     ],
     "sn": [
@@ -785,15 +790,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T22:25:20+00:00"
+   "at": "2026-12-22T22:28:23+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T22:25:20+00:00"
+   "at": "2026-12-22T22:28:23+00:00"
   }
  },
  "fw": {
-  "at": 1797978281,
+  "at": 1797978407,
   "s": [
    [
     "main",
@@ -1390,17 +1395,22 @@
     "T-8031",
     1797976669,
     0
+   ],
+   [
+    "T-11777",
+    1797978352,
+    0
    ]
   ],
   "x": [
    "turn",
    "T-11986",
-   51,
+   54,
    2
   ]
  },
  "ck": {
-  "at": 1797978301,
+  "at": 1797978503,
   "n": 5,
   "j": [
    [
@@ -1423,9 +1433,9 @@
    ],
    [
     "T-11977",
-    0,
-    null,
-    1797977868
+    2,
+    3,
+    1797978340
    ],
    [
     "T-12025",
@@ -1434,7 +1444,7 @@
     1797978240
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1522,10 +1532,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "5:25 PM",
+  "at": "5:28 PM",
   "why": "",
-  "at_iso": "2026-12-22T22:25:00+00:00",
+  "at_iso": "2026-12-22T22:28:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:28 PM ET</p></section>"
  }
 }

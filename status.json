@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T08:25:11.303973+00:00",
+ "at": "2026-12-22T08:28:06.579314+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -114,20 +114,11 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[build] T-11638 four review findings",
-   "model": "opus",
-   "started": "2026-12-22T04:38:35.178Z",
-   "seconds": 13596,
-   "finished": null,
-   "effort": "max"
-  },
-  {
    "name": "idris",
    "task": "[build] T-10079 finish the project parts list",
    "model": "opus",
    "started": "2026-12-22T04:39:14.701Z",
-   "seconds": 13556,
+   "seconds": 13731,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +127,7 @@
    "task": "[build] T-10712 six graph findings",
    "model": "opus",
    "started": "2026-12-22T05:54:05.398Z",
-   "seconds": 9065,
+   "seconds": 9241,
    "finished": null,
    "effort": "xhigh"
   },
@@ -145,7 +136,7 @@
    "task": "[build] T-10081 finish Test in the Builder",
    "model": "opus",
    "started": "2026-12-22T04:39:07.469Z",
-   "seconds": 13563,
+   "seconds": 13739,
    "finished": null,
    "effort": "xhigh"
   },
@@ -154,25 +145,16 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 13549,
+   "seconds": 13725,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "odalys",
-   "task": "[build] T-11722 take the result fold out",
-   "model": "opus",
-   "started": "2026-12-22T07:56:34.780Z",
-   "seconds": 1716,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "odalys",
    "task": "[ops] T-11802 what fills the disk",
    "model": "opus",
    "started": "2026-12-22T08:12:48.186Z",
-   "seconds": 743,
+   "seconds": 918,
    "finished": null,
    "effort": "max"
   },
@@ -181,7 +163,7 @@
    "task": "[build] T-11699 park lanes only, six a group",
    "model": "opus",
    "started": "2026-12-22T08:20:32.665Z",
-   "seconds": 278,
+   "seconds": 453,
    "finished": null,
    "effort": "max"
   },
@@ -190,7 +172,7 @@
    "task": "[plan] T-11472 decisions onto the board",
    "model": "opus",
    "started": "2026-12-22T08:23:02.808Z",
-   "seconds": 128,
+   "seconds": 303,
    "finished": null,
    "effort": "xhigh"
   },
@@ -199,13 +181,38 @@
    "task": "[build] T-11691 step 16 files reach the widget",
    "model": "opus",
    "started": "2026-12-22T08:24:08.703Z",
-   "seconds": 62,
+   "seconds": 237,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-11722 third look, one diff",
+   "model": "opus",
+   "started": "2026-12-22T08:26:06.880Z",
+   "seconds": 119,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Odalys x3, Idris x4, Maren, Pernille, Ines",
+ "who": "Idris x5, Maren, Odalys, Pernille, Ines",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-11638 four review findings",
+   "model": "opus",
+   "started": "2026-12-22T04:38:35.178Z",
+   "seconds": null,
+   "finished": "2026-12-22T08:28:04.510000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-11722 take the result fold out",
+   "model": "opus",
+   "started": "2026-12-22T07:56:34.780Z",
+   "seconds": null,
+   "finished": "2026-12-22T08:25:55.823000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-11472 nine frame changes",
@@ -221,28 +228,12 @@
    "started": "2026-12-22T07:56:10.876Z",
    "seconds": null,
    "finished": "2026-12-22T08:20:02.013000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[review] T-11472 atomic layers mockups",
-   "model": "opus",
-   "started": "2026-12-22T07:38:04.557Z",
-   "seconds": null,
-   "finished": "2026-12-22T08:06:42.573000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-11699 finished steps ride along",
-   "model": "opus",
-   "started": "2026-12-22T06:22:09.349Z",
-   "seconds": null,
-   "finished": "2026-12-22T07:50:18.587000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 555,
+  "runnable_count": 554,
   "blocked_count": 11
  },
  "meter": {
@@ -291,7 +282,7 @@
   "week_pct": 100.3,
   "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T08:25:00+00:00",
+  "read_at": "2026-12-22T08:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -396,7 +387,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T03:25:00-05:00",
+  "at": "2026-12-22T03:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -412,15 +403,6 @@
   "at": "2026-12-21T23:34:51.613829-05:00"
  },
  "lanes": [
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[build] T-11638 four review findings",
-   "model": "opus",
-   "since": "2026-12-22T04:38:35.178Z",
-   "next": [],
-   "effort": "max"
-  },
   {
    "name": "Idris",
    "state": "running",
@@ -438,6 +420,15 @@
    "since": "2026-12-22T05:54:05.398Z",
    "next": [],
    "effort": "xhigh"
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] T-11802 what fills the disk",
+   "model": "opus",
+   "since": "2026-12-22T08:12:48.186Z",
+   "next": [],
+   "effort": "max"
   },
   {
    "name": "Pernille",
@@ -468,16 +459,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Let every account take any open task, feature steps too",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T04:38:35.178Z",
-    "o": "i",
-    "task": "T-11638"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -520,16 +501,6 @@
    },
    {
     "w": "Odalys",
-    "k": "build",
-    "t": "Refuse a process change until past tries are read",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T07:56:34.780Z",
-    "o": "c",
-    "task": "T-11722"
-   },
-   {
-    "w": "Odalys",
     "k": "ops",
     "t": "Find what fills the disk and keep sessions running",
     "m": "opus",
@@ -547,6 +518,26 @@
     "at": "2026-12-22T08:20:32.665Z",
     "o": "c",
     "task": "T-11699"
+   },
+   {
+    "w": "Ines",
+    "k": "plan",
+    "t": "Draw mockups of the Follows row and an opened Component",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T08:23:02.808Z",
+    "o": "c",
+    "task": "T-11472"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Add a Builder layer that holds your code",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T08:24:08.703Z",
+    "o": "c",
+    "task": "T-11691"
    }
   ],
   "src": "plan",
@@ -555,13 +546,6 @@
     "w": "Odalys",
     "k": "process",
     "t": "Cut the time app merges wait for their turn",
-    "s": "next",
-    "o": "i"
-   },
-   {
-    "w": "Odalys",
-    "k": "process",
-    "t": "Check the holiday changes against past tries",
     "s": "next",
     "o": "i"
    },
@@ -620,34 +604,48 @@
     "t": "Make every board change reach all accounts...",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "process",
+    "t": "Find what cut output and raised usage from...",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
    {
     "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261222-0303-host-chk-a5ab71-1-054ee8) passed, so the...",
-    "at": "2026-12-22T03:08:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A personal account's work session will be warned, and stopped only if it stays stuck, instead of...",
-    "at": "2026-12-22T02:43:00-05:00"
+    "t": "Every process change of the holiday sprint now stands beside its earlier try and what came of...",
+    "at": "2026-12-22T03:27:00-05:00"
    },
    {
     "w": "Maren",
-    "t": "Twelve drawings show how a fine-tune pad under the Builder's stage moves and resizes a small...",
-    "at": "2026-12-22T01:55:00-05:00"
+    "t": "The drawings of a bar that follows a value now use the word Length, show what to do when a...",
+    "at": "2026-12-22T03:27:00-05:00"
+   },
+   {
+    "w": "Operator",
+    "t": "A later MacBook job for the same work (J-20261222-0303-host-chk-a5ab71-1-054ee8) passed, so the...",
+    "at": "2026-12-22T03:08:00-05:00"
    }
   ],
   "count": {
-   "next": 555,
+   "next": 554,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 13,
+   "n": 15,
    "rows": [
+    [
+     "T-11717",
+     "Check the holiday changes..."
+    ],
+    [
+     "T-11472",
+     "Draw mockups of the Follows..."
+    ],
     [
      "T-11707",
      "Stop sessions when stuck,..."
@@ -663,14 +661,6 @@
     [
      "T-11700",
      "Design and plan tests for..."
-    ],
-    [
-     "T-8216",
-     "Put the launcher widgets in..."
-    ],
-    [
-     "T-6081",
-     "Test a project's data and..."
     ]
    ]
   }
@@ -714,27 +704,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T08:24:43Z",
+  "at": "2026-12-22T08:27:51Z",
   "s": {
    "T-11374": [
     "mergeq",
     "1st to merge",
-    1797927763217
+    1797927771995
    ],
    "T-11357": [
     "mergeq",
     "2nd to merge",
-    1797927883217
+    1797927891995
    ],
    "T-11200": [
     "mergeq",
     "3rd to merge",
-    1797925903217
+    1797925911995
    ],
    "T-11441": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-11472": [
+    "merged",
+    "on main 3:27 AM ET",
+    1797928020000,
+    "Maren"
    ],
    "T-11691": [
     "merged",
@@ -748,6 +744,7 @@
    "T-11357": "Let Edit with AI read a widget's web replies",
    "T-11200": "Fix the failed MacBook job for AIEditNoChangeUITests",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
+   "T-11472": "Draw mockups of the Follows row and an opened Component",
    "T-11691": "Add a Builder layer that holds your code"
   },
   "wk": {
@@ -755,7 +752,9 @@
    "T-11357": "Pernille",
    "T-11200": "Operator",
    "T-11441": "Idris",
+   "T-11472": "Maren",
    "T-11691": "Idris",
+   "T-11717": "Odalys",
    "T-11707": "Odalys",
    "T-8247": "Maren",
    "T-11698": "Odalys",
@@ -765,13 +764,11 @@
    "T-11458": "Idris",
    "T-8105": "Idris",
    "T-7109": "Idris",
-   "T-9892": "Idris",
-   "T-9991": "Idris",
-   "T-11406": "Operator"
+   "T-9892": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T08:24:43Z",
+  "at": "2026-12-22T08:27:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -784,12 +781,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 15024,
+    "held": 15027,
     "retry": null,
-    "parked": 1798
+    "parked": 1801
    },
    "cur": [],
    "ld": [
@@ -799,12 +796,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T08:24:41Z",
-    "ld": 6.5,
+    "at": "2026-12-22T08:27:24Z",
+    "ld": 6.89,
     "c": 8,
     "sb": 0,
     "dk": [
-     54.0,
+     53.8,
      228.3
     ],
     "ss": [
@@ -855,15 +852,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T08:25:11+00:00"
+   "at": "2026-12-22T08:28:06+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T08:24:43+00:00"
+   "at": "2026-12-22T08:28:06+00:00"
   }
  },
  "ck": {
-  "at": 1797927883,
+  "at": 1797928071,
   "n": 4,
   "j": [
    [
@@ -871,12 +868,6 @@
     0,
     null,
     1797926100
-   ],
-   [
-    "T-11441",
-    2,
-    0,
-    1797926836
    ],
    [
     "T-11579",
@@ -889,9 +880,15 @@
     2,
     2,
     1797927358
+   ],
+   [
+    "T-10081",
+    0,
+    null,
+    1797928070
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -977,13 +974,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 10,
+  "main": 9,
   "lanes": 6,
-  "total": 16,
-  "at": "3:25 AM",
+  "total": 15,
+  "at": "3:28 AM",
   "why": "",
-  "at_iso": "2026-12-22T08:25:00+00:00",
+  "at_iso": "2026-12-22T08:28:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:25 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:28 AM ET</p></section>"
  }
 }

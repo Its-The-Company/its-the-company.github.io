@@ -52,25 +52,26 @@ return isNaN(d) ? '' : d.toLocaleString('en-US', Object.assign({ timeZone: 'Amer
 }
 function when(iso, wk) { return clock(iso, wk && { weekday: 'short' }); }
 function tail(m, wk) { var r = when(m.resets_at, wk); return (m.left != null ? ' · ' + Math.round(m.left) + '% left' : '') + (r ? ' · resets ' + r : ''); }
+function week(st) {
+var a = (st.personal || {}).all || {}, p = a.pct;
+return p == null ? {} : { pct: p, left: 100 - p, used_words: "of the accounts' weekly allowance used" + (a.read < a.of ? ' (' + a.read + ' of ' + a.of + ' read)' : '') };
+}
 function meters(st) {
-var box = el('div'), m = st.meter || {};
-[['5-hour', m.five_hour], ['Week', m.weekly, 1]].forEach(function (x) {
-var v = x[1]; if (!v || v.pct == null) return;
+var box = el('div');
+[['Week, all accounts', week(st)]].forEach(function (x) {
+var v = x[1]; if (v.pct == null) return;
 var d = add(box, 'div', 'meter'), p = add(d, 'p'), t = add(d, 'div', 'bar-track');
 add(p, 'b', null, x[0] + ': ' + Math.round(v.pct) + '%');
 add(p, 'span', null, ' ' + v.used_words + ' ');
-add(p, 'span', 'muted', tail(v, x[2]).slice(1));
+add(p, 'span', 'muted', tail(v).slice(1));
 t.setAttribute('role', 'img'); t.setAttribute('aria-label', Math.round(v.pct) + '% ' + v.used_words);
 add(t, 'div', 'bar-fill').style.width = Math.max(0, Math.min(100, v.pct)) + '%';
 });
 return box;
 }
 function tiles(g, tile, href) {
-var st = lastSt || {}, m = st.meter || {};
-[['5-hour', m.five_hour], ['Week', m.weekly, 1]].forEach(function (x) {
-var v = x[1] || {};
-tile(g, href, x[0] + ' usage', v.pct != null ? Math.round(v.pct) + '%' : '?', (v.used_words || 'not read yet') + tail(v, x[2]), v.pct != null ? v.pct / 100 : null);
-});
+var v = week(lastSt || {});
+tile(g, href, 'Week usage, all accounts', v.pct != null ? Math.round(v.pct) + '%' : '?', (v.used_words || 'not read yet') + tail(v), v.pct != null ? v.pct / 100 : null);
 }
 function pts(x) { return String(+(+x).toFixed(x < 1 ? 2 : 1)); }
 function added(g, tile, h) {
@@ -90,16 +91,12 @@ var b = document.querySelector && document.querySelector('.now-toggle');
 if (b) { b.setAttribute('aria-expanded', open ? 'true' : 'false'); var d = b.querySelector('.dot'); if (d) d.className = 'dot ' + (open ? 'live' : 'idle'); }
 }
 function renderStrip(st) {
-var m = st.meter || {}, q = st.queue || {};
-if (m.five_hour && m.five_hour.pct != null) {
-setText('s-5h', Math.round(m.five_hour.pct) + '%');
-setText('s-5h-r', tail(m.five_hour).slice(1));
-}
-if (m.weekly && m.weekly.pct != null) {
-setText('s-wk', Math.round(m.weekly.pct) + '%');
+var k = week(st), q = st.queue || {};
+if (k.pct != null) {
+setText('s-wk', Math.round(k.pct) + '%');
 var w = byId('s-wk'), r = byId('s-wk-r');
 if (w && !r && w.parentNode) { r = add(w.parentNode, 'small'); r.id = 's-wk-r'; }
-if (r) r.textContent = ' ' + tail(m.weekly, 1).slice(1);
+if (r) r.textContent = ' ' + tail(k).slice(1);
 }
 setText('s-ready', q.runnable_count); setText('tp-ready', q.runnable_count);
 setText('s-blocked', q.blocked_count); setText('tp-wait', q.blocked_count);

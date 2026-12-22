@@ -27,7 +27,7 @@ Jeremy asked at 11:02 PM ET on Thu 12-03 for Controls to be built into the app n
 
 This is the same 20 days as choice A on 11-20. Building now rather than after the Builder does not change the total, because one engineer builds the iOS work in turn; it does mean the Builder starts later, so its first phone proof, which fixes the firm date, also moves about 20 days. I have moved `ops/milestones.json` to Mon 2027-08-02. Live Activities, from the same message, are sized on their own and are not in this figure.
 
-**Next.** Step one is a day's throwaway test on the Simulator of what the build depends on, chiefly whether tapping a control can run the script without opening pywidget. If it cannot, every control opens pywidget to run, the figure falls by about a week, and I will say so here. The answers go in [`ops/plans/pywidget/controls.md`](../pywidget/controls.html).
+**Next.** Step one is a day's throwaway test on the Simulator of what the build depends on, chiefly whether tapping a control can run the script without opening pywidget. If it cannot, every control opens pywidget to run, the figure falls by about a week, and I will say so here. The answers go in [`ops/plans/pywidget/controls.md`](../amper/controls.html).
 
 **Still open from 11-20:** does an Investor have an iPhone 15 Pro or later, the models with the Action button? Without one, the Action button part is tested only on the Simulator, and the report will say so.
 {% endraw %}

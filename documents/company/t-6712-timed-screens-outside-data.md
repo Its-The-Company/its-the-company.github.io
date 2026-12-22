@@ -66,7 +66,7 @@ Names, numbers and words below are proposals until the first step that builds ea
   `net.request` (T-3401) has bodies and binary answers and is app-only (`NetCall.appOnlyMethods`). The extension answers
   `files` only for a premade's own folder (`LaneDevice.swift`), so a lane script has no cache of its own to write, and
   any app-only call it makes marks the widget to move to the app (`appOnlyAsks`, T-4280).
-- **The MTA.** [`pywidget/docs/research/T-4673-mta-terms.md`](../pywidget/t-4673-mta-terms.html) (6f15304fbf): the feed terms allow the data only from a
+- **The MTA.** [`pywidget/docs/research/T-4673-mta-terms.md`](../amper/t-4673-mta-terms.html) (6f15304fbf): the feed terms allow the data only from a
   non-MTA server (dft:6-11), ask for a notice when the lag passes a minute (dft:14), forbid claiming the data is accurate
   or timely (dft:15) and any claim of an MTA licence (dft:12). Evan's answers on #420: build against a small relay on the
   Mac mini, which downloads the feed politely and serves it to the Simulator and to a phone on the Mac mini's own Wi-Fi
@@ -389,7 +389,7 @@ the file is missing); `status` (`released`, or `test` while only a test server i
    the answer's tree: each pick writes an `outputs` entry. This is what a Python author gets from `feed.get` with no recipe.
 2. **NYC subway arrivals (through your server).** The MTA's terms (dft:6-11) allow the data only from a non-MTA server, so
    the recipe's address is `"person"`, `refused_hosts` lists the MTA's and the static files' hosts named in
-   [`pywidget/docs/research/T-4673-mta-terms.md`](../pywidget/t-4673-mta-terms.html) (the address check, in Python and in Swift, refuses them with words naming
+   [`pywidget/docs/research/T-4673-mta-terms.md`](../amper/t-4673-mta-terms.html) (the address check, in Python and in Swift, refuses them with words naming
    the reason), `notice` says the times may not be real time (dft:14), `credit` says the data came from the MTA and
    through the person's own server (dft:13, never "provided by the MTA", dft:12), and nothing says accurate, complete or
    timely (dft:15). `status` is `test` until the Investors choose the release-time server (#420: people's own servers or
@@ -450,7 +450,7 @@ widget extension. I have not verified either. The first is the person's own devi
 
 ### 2.7 Answer to T-5494 ("Give Day phases one way to fetch train times")
 
-Ines's review point (M1 of [`pywidget/docs/reviews/t4793-d0c4f506-pernille.md`](../pywidget/t4793-d0c4f506-pernille.html)) is right: a premade holding both
+Ines's review point (M1 of [`pywidget/docs/reviews/t4793-d0c4f506-pernille.md`](../amper/t4793-d0c4f506-pernille.html)) is right: a premade holding both
 `pywidget.http` and `urllib` is app-lane on every phone, because the scan walks the whole file and a premade is placed
 by that scan before it runs. The answer is not "`pywidget.http` until a binary-safe `net.get` exists". It is **`feed.get`
 only, in both lanes, from the first build.** Reasons: the MTA's terms put a server of ours between the phone and the feed

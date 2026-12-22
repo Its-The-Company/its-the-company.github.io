@@ -71,7 +71,7 @@ These follow the old rule and say "AI-run" on purpose (several cite Commandment 
 
 One caution for D2 and D4 to D5: where a platform's own rules ask makers to disclose AI involvement (some forums
 and stores do), that line stays, under the ruling's "disclosed where a law or platform rule requires it".
-[`pywidget/docs/research/outreach-rooms.md`](../pywidget/outreach-rooms.html) found no such rule on the pages it could read, which is "not
+[`pywidget/docs/research/outreach-rooms.md`](../amper/outreach-rooms.html) found no such rule on the pages it could read, which is "not
 published", not "not required".
 
 ## Rules that still say it (not site or app text)

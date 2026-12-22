@@ -25,14 +25,14 @@ new lines are named below for the Operator to add.
 ## In two minutes
 
 - **What it merges.** Four designs now on main:
-  - T-8774, the searchable Gallery: [`pywidget/docs/design/gallery-search.md`](../pywidget/gallery-search.html), ten frames, three build lines
+  - T-8774, the searchable Gallery: [`pywidget/docs/design/gallery-search.md`](../amper/gallery-search.html), ten frames, three build lines
     (T-8775, T-8776, T-8777), six questions.
-  - T-8652, the designer redrawn: [`pywidget/docs/design/home-screen-designer.md`](../pywidget/home-screen-designer.html), frames 01 to 17, build steps 7
+  - T-8652, the designer redrawn: [`pywidget/docs/design/home-screen-designer.md`](../amper/home-screen-designer.html), frames 01 to 17, build steps 7
     to 10 (T-8657, T-8658, T-8659, T-8660). Its text has no numbered question list; the six decisions it leaves to
     the Investors are gathered in "What waits on the Investors" below.
-  - T-8778, community widgets and Pages for 1.0: [`pywidget/docs/design/community-gallery.md`](../pywidget/community-gallery.html), steps A to M, 23 days
+  - T-8778, community widgets and Pages for 1.0: [`pywidget/docs/design/community-gallery.md`](../amper/community-gallery.html), steps A to M, 23 days
     (18 to 35), eight questions.
-  - T-8779, Shortcuts and app icons: [`pywidget/docs/research/designer-shortcuts-icons.md`](../pywidget/designer-shortcuts-icons.html), steps B1 to B8, three
+  - T-8779, Shortcuts and app icons: [`pywidget/docs/research/designer-shortcuts-icons.md`](../amper/designer-shortcuts-icons.html), steps B1 to B8, three
     questions.
 - **How big.** 27 board lines beside T-8652: 7 kept (T-8775 to T-8777, T-8657 to T-8660) and 20 new (community A
   to M, Shortcuts and icons B2 to B8). B1 folds into T-8652, which is already open.
@@ -146,7 +146,7 @@ New lines, proposed titles. The doc gives files and tests per step (section 13);
 | **G** "Show community items only to people 13 or older" | Declared Age Range; off below 13 or when not shared | Idris with Wrenna | C | `pywidget/ios/App/Community/AgeGate.swift` | each answer, including declined | 1 | yes |
 | **H** "Run the Gallery's review desk on the Mac mini" | Fetch, re-check with A and B, queue for a worker, decisions, the index, withdrawals, removals, bans, the log | Odalys with Pernille | A, B, C's records; the letter sent (question 13) | `tools/gallery_desk.py`, `ops/gallery/` | `tests/gallery_desk_test.py` against a stand-in | 3 | no |
 | **I** "Draw each waiting item for the desk" | The app's renderer in the Simulator draws each size and Page, light and dark | Idris | H | `pywidget/ios/Tests/GalleryDeskRender.swift` (new; the `PyWidgetTests` target, which runs hosted in the app) | a golden item draws the same each run | 1 | yes |
-| **J** "Write the desk routine and the Gallery rules" | Who reads, how often, targets, reasons, the wordings the Investors approve once | Ines with Wrenna | the approve | `handbook/`, `site/pages/gallery-rules.md`, [`pywidget/docs/release/gallery-wording.md`](../pywidget/gallery-wording.html) | the site's tests | 1 | no |
+| **J** "Write the desk routine and the Gallery rules" | Who reads, how often, targets, reasons, the wordings the Investors approve once | Ines with Wrenna | the approve | `handbook/`, `site/pages/gallery-rules.md`, [`pywidget/docs/release/gallery-wording.md`](../amper/gallery-wording.html) | the site's tests | 1 | no |
 | **K** "Write the Gallery's privacy, licence and takedown words" | Both policy texts, the App Privacy label, age-rating answers, the Gallery terms, Legal notices, the store description, the review notes; reading the DPLA, Anthropic's terms, the DSA, the UK Online Safety Act, UK GDPR and 17 U.S.C. 512 | Wrenna | the approve | `pywidget/docs/release/privacy-policy-draft.md`, `site/pages/privacy.md`, `privacy-label.md`, `submission-answers.md`, `site/pages/legal-notices.md`, `site/pages/gallery-terms.md` | the site's documents tests; Pernille's review | 2 | no |
 | **L** "Rewrite the letter to Apple for a 1.0 shelf" | Checked against the compiler as built | Wrenna | the approve | `pywidget/docs/release/apple-marketplace-question-draft.md` | its count command; Pernille's review | 0.5 | no |
 | **M** "Prove sharing end to end" | Two test iCloud accounts in CloudKit's development environment, then an Investor's iPhone in TestFlight | Pernille with Idris | A to L | `ops/plans/T-8778-proof.md` | the proof's steps, recorded | 1.5 | yes |
@@ -255,7 +255,7 @@ when it starts.
 | `pywidget/ios/project.yml` | lane b54 | B4 (the Photos purpose string), B7 (the icon build setting); possibly C (the container's entitlement) | each waits for the claim to clear |
 | `pywidget/ios/App/Projects/ProjectCards.swift`, `App/Pages/ProjectPage.swift` | lane b | community E (the Get copy's credit on its project page) | E waits for the claim to clear |
 | `pywidget/ios/App/Builder/BuilderCanvasView.swift` | lane a3 | T-8658 reads it as the model | read only; if the ring and handles are shared rather than copied, that part waits for a3 |
-| [`pywidget/docs/design/screen-themes.md`](../pywidget/screen-themes.html) and its drawing | lane b8 | the Gallery's Theme filter, T-8777's "Theme follows the page" | read when it lands; nothing here edits it |
+| [`pywidget/docs/design/screen-themes.md`](../amper/screen-themes.html) and its drawing | lane b8 | the Gallery's Theme filter, T-8777's "Theme follows the page" | read when it lands; nothing here edits it |
 | `creative/approved.md`, `log/rulings.md`, [`handbook/rules.md`](rules.html), `ops/plans/gallery-and-designer.md` | lane a3 | the Investors' answers are recorded there | the Operator records the answers; this plan edits none of them |
 
 </div>
@@ -333,7 +333,7 @@ T-8657 to propose with its frames.
 
 ### App Review notes
 
-[`pywidget/docs/release/review-notes-draft.md`](../pywidget/review-notes-draft.html) gains, each when its feature first ships: the designer, the tile sets
+[`pywidget/docs/release/review-notes-draft.md`](../amper/review-notes-draft.html) gains, each when its feature first ships: the designer, the tile sets
 and the layout's AI tools (T-8662; 2.3.1, 2.5.8: nothing says PyWidget arranges the Home Screen); the icon pictures
 for Add to Home Screen and the Shortcut tile (2.5.8, answered in the notes; added with T-8662's text, or by B5 if
 T-8662 has closed); and the community shelf, the desk and the reviewer's demo steps (K, only in the build that turns
@@ -409,7 +409,7 @@ d120de23c6: 10, 17, 4 and 3 files, 0 problems); `git show bed8c17cad:ops/plans/g
 `ops/board.md` (T-8652 to T-8663, T-8699, T-8712 to T-8720, T-8764 to T-8767, T-7996, T-7997);
 `python3 tools/claim_paths.py busy`; `tools/merge.sh`, `tools/xc.sh`, `tools/runner_queue.py`,
 `tools/macbook-runner/runner.py`, `tools/xcresult_shots.py`; `ops/plans/T-4266-release-range.py`,
-[`ops/plans/pywidget/plan.md`](../pywidget/pywidget-plan.html), `ops/milestones.json`; `pywidget/ios/App/Layouts/HomeScreenLayoutReader.swift` and
+[`ops/plans/pywidget/plan.md`](../amper/pywidget-plan.html), `ops/milestones.json`; `pywidget/ios/App/Layouts/HomeScreenLayoutReader.swift` and
 the line counts of the files each line names.
 {% endraw %}
 

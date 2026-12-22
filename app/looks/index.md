@@ -5,7 +5,7 @@ section: "documents"
 description: "Explorations, not the app's look: try the Swiss, Risograph and Blueprint looks on the app's screens, with their colours, fonts and panel shapes, light and dark."
 ---
 
-<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/how-the-app-works.html' | relative_url }}">← How the app works</a></div>
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/how-the-app-works.html' | relative_url }}">← How the app works</a></div>
 <div class="page-head"><div class="kicker"><span class="kind amber">Exploration</span><span>Not the app's look</span></div><h1>Look picker</h1></div>
 <style>
 .lp{display:grid;gap:var(--s4);margin:var(--s4) 0 var(--s6);grid-template-areas:"stage" "ctl"}

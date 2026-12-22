@@ -24,7 +24,7 @@ Pernille, 2026-12-09. Read this before starting another slice: the brief of 12-0
   always shows anyway, since Indent Width and Line Numbers joined it (T-7542).
 - Idris's M1 (removing the last key can leave the Editor group): 211aebed05, the confirmed Remove action calls
   `onKeySaved` itself, `testRemovingTheLastKeyTellsSettingsFromTheAction`. Idris reviewed it PASS in
-  [`pywidget/docs/reviews/t4186-534ec1e6-idris.md`](../pywidget/t4186-534ec1e6-idris.html).
+  [`pywidget/docs/reviews/t4186-534ec1e6-idris.md`](../amper/t4186-534ec1e6-idris.html).
 
 ## Left, and why no worker can close it
 

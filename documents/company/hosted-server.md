@@ -19,7 +19,7 @@ sign-up, trial or spending was made, and none will be until the Investors write 
 ## 1. What the server does today, and what a hosted box must carry
 
 The server is one Python process, `pywidget/relay/subway_relay.py`, with the game rules in
-`pywidget/relay/game_room.py` (contract: [`pywidget/docs/design/game-relay.md`](../pywidget/game-relay.html)). Standard library only.
+`pywidget/relay/game_room.py` (contract: [`pywidget/docs/design/game-relay.md`](../amper/game-relay.html)). Standard library only.
 
 - **Endpoints (unchanged on the hosted box):** `GET /arrivals?stop=&routes=&limit=` (the NYC subway B/D answer, T-4673);
   `POST /games`, `POST /games/<code>/join`, `GET|HEAD /games/<code>`, `POST /games/<code>/move` (T-7923). Plain JSON,

@@ -213,7 +213,7 @@ decides how strongly the setup sheet recommends it.
 ## 5. Phone test for the Investors' TestFlight list (#422)
 
 It gates nothing: the Investors' ruling of 11-29, 8:54 PM ET (#325 c7266537020), recorded as Ines's dated line of 12-10
-in [`ops/plans/pywidget/plan.md`](../pywidget/pywidget-plan.html) (T-6256). It needs no new build, because it uses the Run Script action already in
+in [`ops/plans/pywidget/plan.md`](../amper/pywidget-plan.html) (T-6256). It needs no new build, because it uses the Run Script action already in
 TestFlight with a five-line script. An iPhone on iOS 27, about 20 minutes. Start a screen recording first. The names of
 Shortcuts' buttons come from reports, not iOS 27, so note any that differ.
 

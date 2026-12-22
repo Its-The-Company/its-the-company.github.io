@@ -39,7 +39,7 @@ Saved pages (all listed in `research/inbound/apple/index.tsv`, folder `research/
 </div>
 
 
-## 1. ADR-007 ([`pywidget/docs/decisions/ADR-007-execution-architecture.md`](../pywidget/adr-007-execution-architecture.html))
+## 1. ADR-007 ([`pywidget/docs/decisions/ADR-007-execution-architecture.md`](../amper/adr-007-execution-architecture.html))
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: 1. ADR-007 (pywidget/docs/decisions/ADR-007-execution-architecture.md), scrolls sideways" data-n="1 2" style="--tw:1057px" markdown="1">
@@ -77,7 +77,7 @@ Saved pages (all listed in `research/inbound/apple/index.tsv`, folder `research/
 </div>
 
 
-## 2. State spec s1 and s10 ([`pywidget/docs/design/states/state-spec.md`](../pywidget/state-spec.html))
+## 2. State spec s1 and s10 ([`pywidget/docs/design/states/state-spec.md`](../amper/state-spec.html))
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 3: 2. State spec s1 and s10 (pywidget/docs/design/states/state-spec.md), scrolls sideways" data-n="1" style="--tw:1015px" markdown="1">
@@ -94,7 +94,7 @@ Saved pages (all listed in `research/inbound/apple/index.tsv`, folder `research/
 </div>
 
 
-## 3. Plan ([`ops/plans/pywidget/plan.md`](../pywidget/pywidget-plan.html))
+## 3. Plan ([`ops/plans/pywidget/plan.md`](../amper/pywidget-plan.html))
 
 No sentence says how iOS refreshes a widget. I checked lines 15, 31, 104, 111, 135, 140 and 142. They are about schedule and design: freshness slots, the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>, T-0678 and T-0793.
 
@@ -114,7 +114,7 @@ No sentence says how iOS refreshes a widget. I checked lines 15, 31, 104, 111, 1
 
 Lines 15-16 make no claim. They keep cadence and background refresh off the page, which fits K:53-56's "typically".
 
-## 5. Review notes ([`pywidget/docs/release/review-notes-draft.md`](../pywidget/review-notes-draft.html))
+## 5. Review notes ([`pywidget/docs/release/review-notes-draft.md`](../amper/review-notes-draft.html))
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 5: 5. Review notes (pywidget/docs/release/review-notes-draft.md), scrolls sideways" data-n="1 2" style="--tw:1022px" markdown="1">
@@ -126,7 +126,7 @@ Lines 15-16 make no claim. They keep cadence and background refresh off the page
 </div>
 
 
-## 6. Support page ([`pywidget/docs/release/support-page-draft.md`](../pywidget/support-page-draft.html))
+## 6. Support page ([`pywidget/docs/release/support-page-draft.md`](../amper/support-page-draft.html))
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 6: 6. Support page (pywidget/docs/release/support-page-draft.md), scrolls sideways" data-n="1 2" style="--tw:1052px" markdown="1">

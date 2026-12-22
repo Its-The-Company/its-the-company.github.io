@@ -11,7 +11,7 @@ description: "The plan is ops/plans/pywidget/live-activities.md. Read its s2 (wh
 <div class="doc-body" markdown="1">
 
 {% raw %}
-The plan is [`ops/plans/pywidget/live-activities.md`](../pywidget/live-activities.html). Read its s2 (what exists today), s3 (the design and the table of
+The plan is [`ops/plans/pywidget/live-activities.md`](../amper/live-activities.html). Read its s2 (what exists today), s3 (the design and the table of
 where each call works), s5 (steps L0 to L5) and s6 (weeks, date, what would make it fail). This note covers what slice
 1 did and where the next session starts.
 

@@ -41,15 +41,15 @@ Investors: the themes split (s6) and the Pro screen's words (s7, DRAFT strings, 
 - #41, an Investor, 11:37 PM ET 11-16 (c6938494530): "we should prioritize building a Developer mode so that Pro
   widgets can be tested moving forward". Effect line: "Build a Developer mode next, as a priority". s8 weighs each
   P1 line of this plan against these two rulings (T-4795, added 2026-11-19; the plan as first written left them out,
-  Pernille's M1 in [`pywidget/docs/reviews/t4672-efded76e-pernille.md`](../pywidget/t4672-efded76e-pernille.html)).
+  Pernille's M1 in [`pywidget/docs/reviews/t4672-efded76e-pernille.md`](../amper/t4672-efded76e-pernille.html)).
 
 **Whose views I used** (read from their files, not invented; credit where it is used below):
-- **Wrenna:** [`pywidget/docs/research/L7-competition.md`](../pywidget/l7-competition.html) (2026-10-25) for what other widget apps cannot do, and
-  [`pywidget/docs/research/L16-data-sources.md`](../pywidget/l16-data-sources.html) (2026-10-25) for every data source's terms.
-- **Maren:** [`pywidget/docs/design/widgets/README.md`](../pywidget/widgets-readme.html) (the twelve designs and their time models: what ticks with no
-  code), [`pywidget/docs/design/premade-inputs.md`](../pywidget/premade-inputs.html) (the shared Page, its field kinds, and s9's button test),
-  [`pywidget/docs/design/live-pro/spec.md`](../pywidget/live-pro-spec.html) s3 (Apple 4.4: nothing that sells inside a widget).
-- **Idris:** [`pywidget/docs/research/L2-refresh-budget.md`](../pywidget/l2-refresh-budget.html) (40 to 70 reloads a day; entries about 5 minutes apart) and
+- **Wrenna:** [`pywidget/docs/research/L7-competition.md`](../amper/l7-competition.html) (2026-10-25) for what other widget apps cannot do, and
+  [`pywidget/docs/research/L16-data-sources.md`](../amper/l16-data-sources.html) (2026-10-25) for every data source's terms.
+- **Maren:** [`pywidget/docs/design/widgets/README.md`](../amper/widgets-readme.html) (the twelve designs and their time models: what ticks with no
+  code), [`pywidget/docs/design/premade-inputs.md`](../amper/premade-inputs.html) (the shared Page, its field kinds, and s9's button test),
+  [`pywidget/docs/design/live-pro/spec.md`](../amper/live-pro-spec.html) s3 (Apple 4.4: nothing that sells inside a widget).
+- **Idris:** [`pywidget/docs/research/L2-refresh-budget.md`](../amper/l2-refresh-budget.html) (40 to 70 reloads a day; entries about 5 minutes apart) and
   ADR-011 s4 (what a button can run inside the widget, and in what time).
 
 **Brought up to date 2026-12-05, 12:37 PM ET by `date` (T-4672, Ines).** The board line stayed open after the
@@ -361,7 +361,7 @@ only.
        `Shared/RefreshWidgetsIntent.swift` runs every placed widget's script when iOS runs the intent in PyWidget's
        process. Not yet tried with Day phases on a phone.
      - **A refresh tap**, if the face has one. *(12-05: every premade now draws one, #325 c7141696226 and T-5816,
-       and it is not Pro, #340 A; the rest of this bullet is the 11-21 record.)* Maren's frames draw none ([`pywidget/docs/design/widgets/showcase.md`](../pywidget/showcase.html),
+       and it is not Pro, #340 A; the rest of this bullet is the 11-21 record.)* Maren's frames draw none ([`pywidget/docs/design/widgets/showcase.md`](../amper/showcase.html),
        Day phases), and T-4673 adds none. On iOS 18 to 26 an app-lane widget's refresh button runs only where iOS
        puts its intent: in the extension an app-lane widget runs nothing (`Shared/RefreshTapRule.swift`;
        `ExtensionLane.refresh` returns `notInLane`, `Shared/ExtensionLane.swift:288-290`). On iOS 27+ it runs in the

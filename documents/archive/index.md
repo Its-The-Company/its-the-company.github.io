@@ -2,7 +2,7 @@
 layout: "default"
 title: "Archive \u00b7 Documents"
 section: "documents"
-description: "Archived documents: the pitches, the idea hunt and the early market research from before the Investors chose pywidget, and superseded plans."
+description: "Archived documents: the pitches, the idea hunt and the early market research from before the Investors chose the app, and superseded plans."
 ---
 
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/' | relative_url }}">← Documents</a></div>

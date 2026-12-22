@@ -26,7 +26,7 @@ Paused unfinished: the code is written but no test ever ran, so nothing of it is
   2. Run `xcodegen generate`.
   3. Run `tools/xc_run.sh T-11549 -- ... test -only-testing:PyWidgetTests/LayoutScreenshotReadTests`, then the whole `PyWidgetTests` target.
   4. Fix any red.
-  5. Create [`pywidget/docs/research/home-screen-app-list.md`](../pywidget/home-screen-app-list.html) from `git show 443d5f3332:pywidget/docs/research/home-screen-app-list.md` (T-9425, still on personal/b43 only), unchanged, with a "Reading test result" section added at the end that holds the measured counts.
+  5. Create [`pywidget/docs/research/home-screen-app-list.md`](../amper/home-screen-app-list.html) from `git show 443d5f3332:pywidget/docs/research/home-screen-app-list.md` (T-9425, still on personal/b43 only), unchanged, with a "Reading test result" section added at the end that holds the measured counts.
 - The company-iPhone screenshot check waits on a person with the phone. Only the counts are recorded.
 {% endraw %}
 

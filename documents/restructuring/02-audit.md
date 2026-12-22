@@ -38,7 +38,7 @@ Phase 6 checks the mission statement against your answers and brings any new wor
 
 | The statement asks for | What the plan holds today | Where it says so |
 | --- | --- | --- |
-| Widgets from Python | In 1.0: 12 premades, a person's own widget, refresh on app open, by Shortcut and in the background (Pro) | [`ops/plans/pywidget/plan.md`](../pywidget/pywidget-plan.html), <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> note 11-04 |
+| Widgets from Python | In 1.0: 12 premades, a person's own widget, refresh on app open, by Shortcut and in the background (Pro) | [`ops/plans/pywidget/plan.md`](../amper/pywidget-plan.html), <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> note 11-04 |
 | A Python IDE with testing and preview | In 1.0: editor, console, projects, native prompts, Shortcuts actions, a preview pane | ADR-001 3.1; plan 11-04 |
 | The Builder in 1.0 | Version 1.1, target early March 2027; about 6.75 engineer-weeks, an estimate, ±50% | plan 11-04; L17-builder.md s5 |
 | Pages | A start only: "Make App" was ruled into 1.0 on 10-27, a run screen showing a project's console and native prompts; custom screens were left for 1.1. No open feature line carries it | ADR-001 ruling 10-27 |

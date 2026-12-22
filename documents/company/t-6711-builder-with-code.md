@@ -72,16 +72,16 @@ Each place I read for the editor, the Builder and previews, and what changed. "C
 
 | Place | Result |
 |---|---|
-| [`pywidget/docs/decisions/ADR-008-builder.md`](../pywidget/adr-008-builder.html) | Changed: amendment line at the top, an "Asked by" bullet, Plain summary note, notes at section 3 item 5, 8, 9, 17, 19 (steps 3, 4, 7), and the new section 22 (22.1 frame, 22.2 editing, 22.3 previews, 22.4 displays, 22.5 animations, 22.6 steps). |
+| [`pywidget/docs/decisions/ADR-008-builder.md`](../amper/adr-008-builder.html) | Changed: amendment line at the top, an "Asked by" bullet, Plain summary note, notes at section 3 item 5, 8, 9, 17, 19 (steps 3, 4, 7), and the new section 22 (22.1 frame, 22.2 editing, 22.3 previews, 22.4 displays, 22.5 animations, 22.6 steps). |
 | `ADR-001-mvp-and-phasing.md` | Changed: dated line (its Builder row and "locked" clauses). Its IDE row, which already lists the editor preview pane with "Run as widget" and the entry stepper: no change. |
 | `ADR-002`, `ADR-004`, `ADR-006`, `ADR-007`, `ADR-009` to `ADR-012` | No change. ADR-002 line 31 ("Builder preview is the SwiftUI one") and ADR-012 s7 (a project from a file is shown, not run) agree with the ruling. |
-| [`pywidget/docs/design/ide/spec.md`](../pywidget/ide-spec.html) 11.9, `draw_projects.py`, `qa-projects.json` | Changed (spec): dated line, since "Nothing of this ships in 1.0", "Start with Blocks or Code" and a read-only Code side with "Edit as Code" contradict the ruling. The drawn frames 16, 17 and iPad 6 stay as drawn: Maren redraws them (new line 7). |
-| [`pywidget/docs/design/ide/editor-preview-note.md`](../pywidget/editor-preview-note.html) (T-0135) | No change: a dated recommendation whose part A (the pane runs the unsaved buffer on Run) is what the ruling asks. |
+| [`pywidget/docs/design/ide/spec.md`](../amper/ide-spec.html) 11.9, `draw_projects.py`, `qa-projects.json` | Changed (spec): dated line, since "Nothing of this ships in 1.0", "Start with Blocks or Code" and a read-only Code side with "Edit as Code" contradict the ruling. The drawn frames 16, 17 and iPad 6 stay as drawn: Maren redraws them (new line 7). |
+| [`pywidget/docs/design/ide/editor-preview-note.md`](../amper/editor-preview-note.html) (T-0135) | No change: a dated recommendation whose part A (the pane runs the unsaved buffer on Run) is what the ruling asks. |
 | `pywidget/docs/design/new-look*`, `swiss-tokens.md`, `builder-dnd` (`design/`) | No change: the Builder frames follow #291 and say nothing of a lock. |
 | `pywidget/docs/how-it-works/screens.md` | No change by me: its Projects, StartTile and BlocksPlaceholder entries still describe three start buttons and "With blocks" (stale since T-6069), they carry hash checks tied to the code, and they are Idris's. The fix is in new line 1's Targets. |
-| [`pywidget/docs/release/press-kit-draft.md`](../pywidget/press-kit-draft.html), `store-page-draft.md`, `launch-plan-draft.md` | Changed (notes): they said the preview pane and a no-code builder are not in 1.0 or are cut to 1.1; both are in 1.0 (plan 11-04 B-staged; #270 A) and the ruling says previews always run. `review-notes-draft.md` already says "in 1.0 now": no change. Claim words still wait for the builds. |
+| [`pywidget/docs/release/press-kit-draft.md`](../amper/press-kit-draft.html), `store-page-draft.md`, `launch-plan-draft.md` | Changed (notes): they said the preview pane and a no-code builder are not in 1.0 or are cut to 1.1; both are in 1.0 (plan 11-04 B-staged; #270 A) and the ruling says previews always run. `review-notes-draft.md` already says "in 1.0 now": no change. Claim words still wait for the builds. |
 | [`documents/restructuring/03-structure.md`](../restructuring/03-structure.html), `05-timeline.md`, `06-decisions.md` (item 18) | Changed: dated lines (the lock and the "Blocks or Code" switch; the estimate is not changed; item 18). The old mockups under `04-mockups/` are history: no change. |
-| [`ops/plans/pywidget/plan.md`](../pywidget/pywidget-plan.html) | Changed: dated line after the 11-24 one. `build-brief.md` L17 and `L17-builder.md`: the brief's question and the research note, history: no change. |
+| [`ops/plans/pywidget/plan.md`](../amper/pywidget-plan.html) | Changed: dated line after the 11-24 one. `build-brief.md` L17 and `L17-builder.md`: the brief's question and the research note, history: no change. |
 | `ops/state.md` | Changed: the Builder line now carries the ruling. |
 | [`ops/plans/testflight-test-widgets.md`](testflight-test-widgets.html) | Changed: the "As code" row. |
 | [`ops/plans/app-features.md`](app-features.html) (T-4186 card, line 316) and `ops/plans/features.json` | No change to the card's words (they stay true); the board line is reworded below and the coordinator's tools carry it into the card. I did not touch the generated `features.json`. |
@@ -219,7 +219,7 @@ By: an Investor #325 c7330984689.
    documents/app/animation-component.md, its canvas part, with its code-drawn diagram. Targets:
    pywidget/ios/App/Builder, documents/app/animation-component.md. Links: part of T-4477; needs T-5830 and the canvas step.
 7. `[design] Redraw the Builder frames for one project with the code editor` \| Maren, P2: the frames 16, 17 and iPad 6 of
-   [`pywidget/docs/design/ide/spec.md`](../pywidget/ide-spec.html) 11.9 (`draw_projects.py`, `qa-projects.json`) are drawn for "Start with Blocks or
+   [`pywidget/docs/design/ide/spec.md`](../amper/ide-spec.html) 11.9 (`draw_projects.py`, `qa-projects.json`) are drawn for "Start with Blocks or
    Code" and a read-only Code side with "Edit as Code". Redraw for the ruling: no start choice; Builder files marked and
    editable; the first-edit warning and the Add it back offer; the strip of displays; the animation play and pause; the
    read-only display of a widget that is code. Words for the DRAFT strings of ADR-008 section 22. Inside the approved

@@ -22,7 +22,7 @@ this note. Pernille's finding: pywidget/docs/reviews/t3666-pernille.md, M1.
   scripts/debug_url_scheme.sh), so the link arrives through the window's `onOpenURL`. No `-ui-launcher-url`.
 - `pywidget/ios/App/LauncherTapHandling.swift`: the DEBUG hook is deleted (`testURL`, `wasBackground`, the two
   scenePhase lines); `onChange(of: scenePhase)` now only calls `openPending()`.
-- [`pywidget/docs/design/launcher/tap-path.md`](../pywidget/tap-path.html) item 6: describes the new path and drops the launch-argument text.
+- [`pywidget/docs/design/launcher/tap-path.md`](../amper/tap-path.html) item 6: describes the new path and drops the launch-argument text.
 
 ## Runs on 11-20, all iPhone 17e, XC_LOCAL=1 (logs in this worktree's ops/runs/)
 

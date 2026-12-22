@@ -11,7 +11,7 @@ description: "The plan is ops/plans/pywidget/controls.md (T-4842). Read its s3 (
 <div class="doc-body" markdown="1">
 
 {% raw %}
-The plan is [`ops/plans/pywidget/controls.md`](../pywidget/controls.html) (T-4842). Read its s3 (settings), s4 (where the script runs), s9 (C0 to C5) and s13 (C0's answers). This note covers what slice 1 did and what comes next.
+The plan is [`ops/plans/pywidget/controls.md`](../amper/controls.html) (T-4842). Read its s3 (settings), s4 (where the script runs), s9 (C0 to C5) and s13 (C0's answers). This note covers what slice 1 did and what comes next.
 
 ## Done in slice 1
 

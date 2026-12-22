@@ -13,7 +13,7 @@ description: "Controls: what they would do to the 1.0 date (T-5341, Ines)"
 {% raw %}
 **Controls: what they would do to the 1.0 date (T-5341, Ines)**
 
-Jeremy asked on Wed 2026-11-18 at 12:09 AM ET (#41) for Controls as part of the Widgets feature, sized first, with the version and the date effect reported before anything is built. Idris's plan is [`ops/plans/pywidget/controls.md`](../pywidget/controls.html) (nothing built, nothing on the board). This is that report.
+Jeremy asked on Wed 2026-11-18 at 12:09 AM ET (#41) for Controls as part of the Widgets feature, sized first, with the version and the date effect reported before anything is built. Idris's plan is [`ops/plans/pywidget/controls.md`](../amper/controls.html) (nothing built, nothing on the board). This is that report.
 
 **What Controls are.** A control is the small round button or switch that iOS 18 added to Control Center, the Lock Screen's two bottom corners and the Action button; pywidget would offer two, a "Run Python" button and a "Python Switch" (names are drafts), each running one function from the person's widget or opening its page.
 

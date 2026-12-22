@@ -11,7 +11,7 @@ description: "The project model, the app&#x27;s navigation, the Builder and the 
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Model: claude-fable-5-2. Commit read: 3cc4481247 (branch personal/a, 2026-11-12 10:25 PM ET). Of the app's files I read two, for what the project file already holds: `pywidget/ios/App/Runtime/_pywidget_runtime/app_manifest.py` and `pywidget/docs/design/manifest.schema.json`. The rest comes from phases 1 and 2 and two documents they cite: [`pywidget/docs/research/L17-builder.md`](../pywidget/l17-builder.html) ("L17") and [`pywidget/docs/decisions/ADR-006-marketplace-staging.md`](../pywidget/adr-006-marketplace-staging.html) ("ADR-006"). I built, ran and measured nothing. Project, Page, Builder, Gallery and component are placeholder names.
+Model: claude-fable-5-2. Commit read: 3cc4481247 (branch personal/a, 2026-11-12 10:25 PM ET). Of the app's files I read two, for what the project file already holds: `pywidget/ios/App/Runtime/_pywidget_runtime/app_manifest.py` and `pywidget/docs/design/manifest.schema.json`. The rest comes from phases 1 and 2 and two documents they cite: [`pywidget/docs/research/L17-builder.md`](../amper/l17-builder.html) ("L17") and [`pywidget/docs/decisions/ADR-006-marketplace-staging.md`](../amper/adr-006-marketplace-staging.html) ("ADR-006"). I built, ran and measured nothing. Project, Page, Builder, Gallery and component are placeholder names.
 
 ## Questions for the Investors, each with a recommendation
 

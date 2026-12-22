@@ -16,7 +16,7 @@ return old(st, isPub) && !(age(st) < LANE_MS) ? [] : (st.tasks || {}).run
 }
 var OWN = { a: 'Evan', b: 'Jeremy' };
 function acct(l, n) { n = String(n || OWN[l] || ''); return !n ? 'Account ' + String(l).toUpperCase() : /\baccount$/i.test(n) ? n : n + "'s Account"; }
-function word(r) { return r.lane ? acct(r.lane.charAt(0), r.n) + ' (session ' + (r.lane.slice(1) || 1) + ')' : 'Main account'; }
+function word(r) { return r.lane ? acct(r.lane.charAt(0), r.n) + ' (session ' + (r.lane.slice(1) || 1) + ')' : 'Company account'; }
 function level(r) { return r.m ? r.m.charAt(0).toUpperCase() + r.m.slice(1) + (r.e ? ', ' + r.e + ' effort' : '') : ''; }
 function et(t) { return S.clock(t); }
 function pl(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
@@ -34,8 +34,8 @@ var m = main(st, isPub), l = rows(st), ss = sessions(l), p = st.personal || {}, 
 work = ((r && r.getAttribute('data-company')) || '/company/') + 'work.html', ul, h, n = m.slice(0, 8).length + ss.length;
 box.textContent = '';
 h = mk(box, 'h2', 'cv-sec', 'Working now '); mk(h, 'span', 'cv-count', String(n));
-if (m.length) { ul = mk(box, 'ul', 'tk'); ul.setAttribute('aria-label', 'Main account'); m.slice(0, 8).forEach(x => { row(ul, x, work); }); }
-mk(box, 'p', 'tk-m', 'Main account: ' + (old(st, isPub) ? (st.at ? (m.length ? 'as of its last status, ' : 'last status ') + ago(st.at) + ' ago.' : 'no status yet.')
+if (m.length) { ul = mk(box, 'ul', 'tk'); ul.setAttribute('aria-label', 'Company account'); m.slice(0, 8).forEach(x => { row(ul, x, work); }); }
+mk(box, 'p', 'tk-m', 'Company account: ' + (old(st, isPub) ? (st.at ? (m.length ? 'as of its last status, ' : 'last status ') + ago(st.at) + ' ago.' : 'no status yet.')
 : m.length ? pl(m.length, 'call') + ' running.' : s.active ? 'a session is running, no worker call right now.' : 'between sessions.'));
 ss.forEach(x => {
 var d = x.t.filter(y => y.d).length;
@@ -52,7 +52,7 @@ return o.sort((x, y) => c[y] - c[x]).map(x => x + (c[x] > 1 ? ' ×' + c[x] : '')
 function line(st, isPub, names) {
 var o = old(st, isPub), m = o ? [] : main(st, isPub), l = rows(st).filter(r => !r.d), ss = sessions(l).length;
 if (!m.length && !l.length) return null;
-return (o ? 'main account last read ' + ago(st.at) + ' ago' : m.length + ' at work on the main account') + (ss ? ', ' + pl(l.length, 'task') + ' in ' + pl(ss, 'personal session') : '')
+return (o ? 'company account last read ' + ago(st.at) + ' ago' : m.length + ' at work on the company account') + (ss ? ', ' + pl(l.length, 'task') + ' in ' + pl(ss, 'personal session') : '')
 + (names ? ' · ' + who(m.map(r => r.w).concat(l.map(r => r.w || word(r)))) : '');
 }
 function pool(st) {

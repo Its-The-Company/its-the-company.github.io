@@ -14,7 +14,7 @@ function dot(a) { return a.filter(x => x).join(' · '); }
 function stt() { return (S.status && S.status()) || null; }
 function stale(st) { return S.lane.old(st, pub !== false); }
 function brief() {
-var st = stt() || {}, t = st.tasks || {}, c = t.count || {}, m = st.meter || {}, f = m.five_hour || {}, k = m.weekly || {},
+var st = stt() || {}, t = st.tasks || {}, c = t.count || {}, k = (st.personal || {}).all || {},
 rows = S.lane.main(st, pub !== false).concat(S.lane.rows(st)), old = !st.at || stale(st), hl = Q('.where .latest'), p, a, n = st.next_tick && et(st.next_tick);
 br.textContent = '';
 if (hl) mk(br, 'p', 'cv-bp', String(hl.textContent || '').split('. ')[0].replace(/\.$/, '') + '.');
@@ -22,8 +22,7 @@ rows.slice(0, 3).forEach(r => { mk(br, 'p', 'cv-bm', dot([r.w, r.lane && S.lane.
 if (!old && !rows.length) mk(br, 'p', null, st.session && st.session.active ? 'No worker call is running.' + (n ? ' The next tick is at ' + n + '.' : '')
 : 'No session is running.' + (n ? ' The next one starts at ' + n + '.' : ''));
 if (t.count) mk(br, 'p', 'cv-bc', (rows.length > 3 ? rows.length + ' running · ' : '') + (c.next || 0) + ' ready · ' + ((c.wait || 0) + (c.blocked || 0)) + ' waiting or blocked');
-mk(br, 'p', 'cv-bc', '5-hour ' + (f.pct != null ? Math.round(f.pct) + '% used' + (f.resets_at ? ', resets ' + et(f.resets_at) : '') : 'not read yet')
-+ (k.pct != null ? ' · week ' + Math.round(k.pct) + '%' : ''));
+mk(br, 'p', 'cv-bc', 'All accounts, week ' + (k.pct != null ? Math.round(k.pct) + '% used' : 'not read yet'));
 p = mk(br, 'p', 'cv-bl'); a = mk(p, 'a', null, 'All tasks ↓'); a.href = '#cv-tasks';
 a.onclick = e => { e.preventDefault(); if (sec.hidden) { jump = 1; W.location.hash = '#t=home'; } else sec.scrollIntoView({ block: 'start' }); };
 p.appendChild(D.createTextNode(' · '));

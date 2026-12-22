@@ -12,8 +12,8 @@ description: "Built (Pernille, 12-07, commit 9e9d1ceedc, partial). The widget&#x
 
 {% raw %}
 Pernille, 2026-12-06, from T-7468's copy (commits f8ccfde91b step 1, 00f782d461 step 2). Plan and frames:
-[`pywidget/docs/research/builder-code-view.md`](../pywidget/builder-code-view.html) (frames 02, 03, 21 to 23, 26; "Edit with AI in Code", "The fold") and
-[`pywidget/docs/design/builder-layout-2.md`](../pywidget/builder-layout-2.html) frames 14 to 16, 20, 22. Nothing here is built by T-7468.
+[`pywidget/docs/research/builder-code-view.md`](../amper/builder-code-view.html) (frames 02, 03, 21 to 23, 26; "Edit with AI in Code", "The fold") and
+[`pywidget/docs/design/builder-layout-2.md`](../amper/builder-layout-2.html) frames 14 to 16, 20, 22. Nothing here is built by T-7468.
 
 ## Where T-7468 leaves things
 

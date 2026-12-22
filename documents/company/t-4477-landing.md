@@ -170,7 +170,7 @@ The textual settle was clean, but two tests of main went red on the survey's new
 tool sees.
 
 **1. The community copy's allowlist (main's T-8859, `pywidget_builder/community.py`, design
-[`pywidget/docs/design/community-gallery.md`](../pywidget/community-gallery.html) section 3.3).** The survey adds blocks, settings, style rows, a settings kind
+[`pywidget/docs/design/community-gallery.md`](../amper/community-gallery.html) section 3.3).** The survey adds blocks, settings, style rows, a settings kind
 and field key, a top key and ready-made data rows that the allowlist had never classified, so
 `pywidget/tests/builder/test_community.py` stopped (6 failures). The rule used: pictures and links are left out, built-in
 data only and none that needs a permission, caps, and "a new block joins the list only by a recorded decision"; where the

@@ -45,6 +45,8 @@
 
   mermaid.initialize({
     startOnLoad: false, securityLevel: 'strict', theme: 'base',
+    // T-11452: workflow.py's CSS draws a group's title at weight 600; Mermaid must measure it so, or the box cuts the title
+    themeCSS: '.cluster-label .nodeLabel, .cluster-label text { font-weight: 600; }',
     themeVariables: { fontFamily: v('--font', 'sans-serif'), fontSize: '15px', primaryColor: v('--soft-2', '#e9ebf0'),
       primaryTextColor: v('--ink', '#17191d'), primaryBorderColor: v('--line', '#dfe2e8'), lineColor: v('--muted', '#5c6270'),
       background: v('--bg', '#ffffff'), mainBkg: v('--soft-2', '#e9ebf0'), clusterBkg: v('--soft', '#f3f4f7'),

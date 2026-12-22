@@ -114,7 +114,7 @@ only to the per-tap lines in their summaries, not to samples.
 
 ## The phone's figure
 
-Owed in the gate build's session: [`pywidget/docs/decisions/gate-session-build.md`](../pywidget/gate-session-build.html), "How <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">G1</span>-G3 get their numbers in
+Owed in the gate build's session: [`pywidget/docs/decisions/gate-session-build.md`](../amper/gate-session-build.html), "How <span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">G1</span>-G3 get their numbers in
 the gate build", item "A refresh tap's cost in the app". That needs the Apple membership and a phone, as every gate
 measurement does.
 

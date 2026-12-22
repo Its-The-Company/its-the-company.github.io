@@ -138,7 +138,7 @@ var d = dock.getBoundingClientRect(), v = Math.min(W.innerHeight || 0, d.height 
 return m.getBoundingClientRect().bottom <= v + 2;
 }
 function latestShow() { var at = atLast(); if (at && jump.textContent !== 'Latest') seenAll(); jump.hidden = at; }
-function topLoad() { if (eb && !busy && eb.getBoundingClientRect().bottom > 0) eb.onclick(); }
+function topLoad() { var r = eb && !busy && eb.getBoundingClientRect(); if (r && r.bottom > 0 && r.top < W.innerHeight) eb.onclick(); }
 if (W.addEventListener) { W.addEventListener('scroll', latestShow, { passive: true }); W.addEventListener('scroll', topLoad, { passive: true }); W.addEventListener('resize', latestShow); }
 function login(x) { return String((x && x.user && x.user.login) || '').toLowerCase(); }
 function numOf(c) { return +String(c.issue_url || '').split('/').pop(); }
@@ -239,10 +239,10 @@ var all = items(n), start = Math.max(0, all.length - limit), q = -1, j;
 for (j = all.length - 1; j >= 0; j--) if (isInv(all[j].l)) { q = j; break; }
 var answered = q >= 0 && all.slice(q + 1).some((x) => !isInv(x.l) && !isReceipt(x.body));
 if (q >= 0 && start > q) start = q;
-if (oerr[n]) { var f = mk(log, 'p', 'muted cv-oerr', 'Earlier messages did not load (' + oerr[n] + '). '), r = mk(f, 'button', 'cv-earlier', 'Retry'); r.type = 'button'; r.onclick = () => { older(n); }; }
+if (oerr[n] && start === 0) { var f = mk(log, 'p', 'muted cv-oerr', 'Earlier messages did not load (' + oerr[n] + '). '), r = mk(f, 'button', 'cv-earlier', 'Retry'); r.type = 'button'; r.onclick = () => { older(n); }; }
 else if (start > 0 || low[n] > 1) {
 eb = mk(log, 'button', 'cv-earlier', busy === n ? 'Loading earlier messages...' : 'Load earlier messages'); eb.type = 'button';
-eb.onclick = () => { if (busy) return; limit = all.length - start + 30; if (start < 30 && low[n] > 1) older(n); else keep(); };
+eb.onclick = () => { if (busy) return; limit = all.length - start + 30; if (start < 30 && low[n] > 1 && !oerr[n]) older(n); else keep(); };
 }
 all.slice(0, start).forEach((x) => { shown[x.id] = 1; });
 all.slice(start).forEach((x, j2) => { var m = add(x, answered && j2 + start === q); if (j2 + start === q) anchor = m; });

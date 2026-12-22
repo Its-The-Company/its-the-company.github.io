@@ -11,7 +11,7 @@ description: "Where the motif lives: headers, Gallery tiles, project cards and f
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Operator, 2026-11-25 7:4x AM ET. A plan for mockups, not an approval: Paper (light) and Studio (dark), `creative/approved.md` item 9 (#291), stay in force until the Investors approve a direction (gate 2). Earlier brief: [`pywidget/docs/design/new-look-brief.md`](../pywidget/new-look-brief.html) (T-5602, #348).
+Operator, 2026-11-25 7:4x AM ET. A plan for mockups, not an approval: Paper (light) and Studio (dark), `creative/approved.md` item 9 (#291), stay in force until the Investors approve a direction (gate 2). Earlier brief: [`pywidget/docs/design/new-look-brief.md`](../amper/new-look-brief.html) (T-5602, #348).
 
 ## The ask
 an Investor, #325 c7162542094 (7:33 AM ET 11-25, plan mode): a few mockups of alternative visual directions before the Investors commit to one. The look should shed the "vibe-coded app" feel and have a distinct personality: a chosen palette, consistent type and visual elements, and subtle motion. Two ideas: (1) a watercolor or gradient motif, with subtle motion, drawn in deterministic code and tried in several palettes; (2) a blueprint motif with a fresh take. The mockups show screens the final app will really have. The three inspiration images (`research/inbound/325/20261125T123331-*`) set the mood only: nothing is copied from them or used as an asset.

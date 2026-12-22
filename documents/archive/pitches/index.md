@@ -2,7 +2,7 @@
 layout: "default"
 title: "Pitches \u00b7 Documents"
 section: "documents"
-description: "Every idea pitched to the Investors before they chose pywidget, and the runners-up."
+description: "Every idea pitched to the Investors before they chose the app, and the runners-up."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/archive/' | relative_url }}">← Archive</a></div>
 

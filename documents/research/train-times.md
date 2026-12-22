@@ -61,7 +61,7 @@ and not a list of planned times. So Boston needs two looks: one for commuter rai
 
 | Service | Why not now | Read |
 |---|---|---|
-| **MTA subway, LIRR, Metro-North** (GTFS Realtime, no key) | Forbidden from a phone: "MTA prohibits the development of an app that would make the data available to others directly from MTA's server(s)." ([terms](https://www.mta.info/developers/terms-and-conditions); our verdict of December 1: [`pywidget/docs/research/T-4673-mta-terms.md`](../pywidget/t-4673-mta-terms.html)) | Our copy of December 1 |
+| **MTA subway, LIRR, Metro-North** (GTFS Realtime, no key) | Forbidden from a phone: "MTA prohibits the development of an app that would make the data available to others directly from MTA's server(s)." ([terms](https://www.mta.info/developers/terms-and-conditions); our verdict of December 1: [`pywidget/docs/research/T-4673-mta-terms.md`](../amper/t-4673-mta-terms.html)) | Our copy of December 1 |
 | **NJ Transit** (account) | Forbidden from a phone, in nearly the same words, and "not to be relied on for any commercial purposes" ([terms](https://developer.njtransit.com/terms/)) | 7:28 |
 | **Chicago, CTA** (JSON) | "You must first get a key", and one key's 50,000 requests a day would have to serve all our phones together ([page](https://www.transitchicago.com/developers/traintracker/), [terms](https://www.transitchicago.com/developers/terms)). A key inside the app is not safe | 7:28 |
 | **Washington, WMATA** | Its [licence page](https://developer.wmata.com/license) was refused to our reader, so its terms are unread. Search excerpt: a key is needed | Not read |
@@ -154,7 +154,7 @@ licences are accepted by using the data, which is for the Investors.
 
 - We never ask iOS for a refresh sooner than 15 minutes, and iOS decides when it comes. Apple: "a daily budget typically
   includes from 40 to 70 refreshes", or "every 15 to 60 minutes" ([page](https://developer.apple.com/documentation/widgetkit/keeping-a-widget-up-to-date);
-  our copy of October 26, in [`pywidget/docs/research/L2-refresh-budget.md`](../pywidget/l2-refresh-budget.html)). Overnight, or for a widget nobody looks at, it can be longer.
+  our copy of October 26, in [`pywidget/docs/research/L2-refresh-budget.md`](../amper/l2-refresh-budget.html)). Overnight, or for a widget nobody looks at, it can be longer.
 - A delay announced after the last read doesn't show until the next one. So the widget must never say "live" or "3 min".
 - **What it can say honestly:** clock times ("7:42"), "as of 7:31", and "Last read 7:31" once that is old. A train that has
   left makes way for the next one by the clock, with no new read. The Builder has all three pieces today: values that change

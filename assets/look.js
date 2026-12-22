@@ -280,22 +280,24 @@ document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite
 if(!S||!S.onStatus||!S.added||!u)return;function mk(p,t,c,x){var e=document.createElement(t);if(c)e.className=c;e.textContent=x;p.appendChild(e);return e}
 S.onStatus.push(function(){var g=document.createElement('div');g.className='tiles lk-pt';S.added(g,function(g,h,l,big,sub){
 var d=mk(g,'div','tile','');mk(d,'b','num',big);mk(d,'span','',sub?l+': '+sub:l)},'#usage');u.parentNode.replaceChild(g,u);u=g})});
-// T-2667 (T-2480, friesevan #41 c6651474906): each account's 5-hour and week bars, each against its own reset and its own
-// even-pace tick (JeremyFries #41 c6673789569: the accounts' weeks do not line up). The main account's from the status's meter;
-// a personal account's from personal.meters, which only the token's status carries (T-0944). Text goes in as textContent.
+// T-2667 (T-2480, friesevan #41 c6651474906): each account's week bar, against its own reset and its own even-pace tick
+// (JeremyFries #41 c6673789569: the accounts' weeks do not line up). T-10609 (friesevan #503 c7881129026): the first row is
+// every account together (personal.all, in the public status too); the three accounts' own rows fill alike, and only from the
+// token's status, which alone carries personal.meters (T-0944). T-10624: no 5-hour bar. Text goes in as textContent.
 // T-4454: a window whose reading is older than its own reset says "reset due, not read yet" in place of a reset already past.
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite;if(!S||!S.onStatus)return;
-function et(t){var d=new Date(t);return !t||isNaN(d)?'':d.toLocaleString('en-GB',{timeZone:'America/New_York',weekday:'short',hour:'2-digit',minute:'2-digit'}).replace(',','')}
+function et(t){var d=new Date(t);return !t||isNaN(d)?'':d.toLocaleString('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'2-digit',hour12:true}).replace(',','')}
 function pace(r,h){var e=Date.parse(r);return isNaN(e)?null:Math.max(0,Math.min(100,100-(e-Date.now())/(h*36e3)))}
 function set(row,k,w,h){var c=row.querySelector('[data-w="'+k+'"]');if(!c)return null;var i=c.querySelector('i'),s=c.querySelector('s'),v=c.querySelector('.lk-v'),n=c.querySelector('p');
 var p=w&&typeof w.pct==='number'?w.pct:null,t=w?pace(w.resets_at,h):null,r=w&&w.resets_at?et(w.resets_at):'';
 i.style.width=(p===null?0:Math.max(0,Math.min(100,p)))+'%';i.className=p!==null&&p>=100?'hot':'';v.textContent=p===null?'–':Math.round(p)+'%';
 if(s){s.hidden=t===null;if(t!==null)s.style.left=t+'%'}
 if(n){n.className=p!==null&&p>=100?'meta lk-hotw':'meta';n.textContent=p===null?(w&&w.read_at?'not read since '+et(w.read_at)+' ET':'no reading yet'):w.resets_at&&Date.parse(w.resets_at)<=Date.now()?'reset due, not read yet':!r?(p>=100?'at its limit · ':'')+'reset time not known':p>=100?'at its limit · paused until '+r:'resets '+r}return p}
-function draw(st){var ms=(st.personal||{}).meters,m=st.meter||{},z=0;
+function all(row,w){set(row,'week',{pct:w.pct},168);var n=row.querySelector('p');if(n&&typeof w.pct==='number')n.textContent=w.read<w.of?w.read+' of '+w.of+' accounts read':'all '+w.of+' accounts read'}
+function draw(st){var P=st.personal||{},ms=P.meters,m=st.meter||{},z=0;
 [].forEach.call(document.querySelectorAll('.lk-acct[data-acct]'),function(row){var a=row.getAttribute('data-acct');
-if(a==='main'){if(m.five_hour)set(row,'five',m.five_hour,5);if(m.weekly)set(row,'week',m.weekly,168);return}
-if(!ms)return;var r=ms[a]||null,p=set(row,'five',r&&r.five,5);set(row,'week',r&&r.week,168);if(p!==null&&p>=100)z++});
+if(a==='all'){if(P.all)all(row,P.all);return}
+if(!ms)return;var p=set(row,'week',a==='main'?m.weekly:(ms[a]||{}).week,168);if(p!==null&&p>=100)z++});
 var pz=document.getElementById('lk-pz');if(pz&&ms){pz.hidden=false;pz.querySelector('b').textContent=z}}
 S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 // T-5837 (Odalys's review, 11-27): In flight's script (T-2667 to T-4747) left with the old task list; Sessions now's
@@ -321,7 +323,7 @@ SH={full:'Full speed',spread:'Spread','double-spread':'Double Spread',midnight:'
 function lis(){return ml?[].slice.call(ml.querySelectorAll('li[data-acct]')):[]}
 function bw(){var v=lis().map(function(li){var e=li.querySelector('.lk-mn'),m=e?e.getAttribute('data-mode'):'';return [li.getAttribute('data-acct'),NM[m]?m:'']});
 if(!v.some(function(x){return x[1]}))return 'not recorded';if(v.every(function(x){return x[1]===v[0][1]}))return NM[v[0][1]];
-return v.map(function(x){return (x[0]==='main'?'Main':x[0].toUpperCase())+' '+(SH[x[1]]||'not recorded')}).join(' · ')}
+return v.map(function(x){return (x[0]==='main'?'Company':x[0].toUpperCase())+' '+(SH[x[1]]||'not recorded')}).join(' · ')}
 function show(){var m=S.modes?S.modes():null;if(m)lis().forEach(function(li){var v=m[li.getAttribute('data-acct')],e=li.querySelector('.lk-mn');if(e&&NM[v]){e.textContent=NM[v];e.setAttribute('data-mode',v)}});
 if(mt&&lis().length)mt.textContent=bw()}
 if(S.onStatus)S.onStatus.push(show);show();
@@ -406,13 +408,13 @@ i=c.querySelector('.lk-gg i');u=c.querySelector('.lk-gg u');if(i&&u&&w.limit>0){
 sm=c.querySelector(':scope > small');if(sm&&w.limit!=null)sm.textContent='limit '+w.limit+(nr?' counts both':'');qk(ln,w)}
 when=ln.querySelector('.lk-nwhen');if(when&&w.counted){old=Date.now()-Date.parse(w.counted)>18e5;when.className='lk-nwhen'+(old?' late':'');when.textContent='';mk(when,'span','lk-wd','counted ');
 when.appendChild(document.createTextNode(et(w.counted)+' ET, '+ago(w.counted)));ln.title=(typeof w.n==='number'?w.n+' tasks have finished work '+(nr?'not on main':'waiting to land')+': '+words(w)+(w.limit!=null?'; new work stops at '+w.limit:''):'The count of tasks waiting to land could not be read')+'. Counted '+et(w.counted)+' ET, read '+et(w.at)+' ET.'}}
-function draw(st){var h=(st&&st.hc)||{},m=(st&&st.meter)||{},e;
+function draw(st){var h=(st&&st.hc)||{},m=(st&&st.personal)||{},e;
 if(h.wait&&nw(h.wait.at))L.wait=h.wait;if(h.bl&&nw(h.bl.at))L.bl=h.bl;
-if(m.five_hour&&nw(m.five_hour.read_at))L.use=m;
-if(L.use){[['five_hour','5 hours'],['weekly','week']].forEach(function(k){var w=L.use[k[0]];if(w&&typeof w.pct==='number')fig('usage',k[1],Math.round(w.pct)+'%')})}
+if(m.all&&nw(m.all.read_at))L.use=m.all;
+if(L.use&&typeof L.use.pct==='number')fig('usage','week, all accounts',Math.round(L.use.pct)+'%');
 if(L.bl&&typeof L.bl.n==='number'){e=document.getElementById('lk-bk-n');if(e)e.textContent=L.bl.n}
 tick()}
-function tick(){if(L.wait)wait(L.wait);if(L.use)ag('lk-ag-usage',L.use.five_hour.read_at);if(L.bl)ag('lk-ag-bk',L.bl.at)}
+function tick(){if(L.wait)wait(L.wait);if(L.use)ag('lk-ag-usage',L.use.read_at);if(L.bl)ag('lk-ag-bk',L.bl.at)}
 setInterval(tick,15e3);S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 // T-4110: Flow's queue charts. The switch (Merge Queue or Task Queue; 24 h or 7 days) shows one chart; a tap, a drag or a pointer
 // over it, or an arrow key on it, reads the count at that time from the points the page carries (the page wrote the words).
@@ -475,7 +477,7 @@ S.onStatus.push(draw);if(S.status&&S.status())draw(S.status())});
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,box=document.getElementById('ss-body'),sec=document.getElementById('lk-ss');
 if(!S||!S.onStatus)return;var NM={},LN={},own=!!(box&&sec&&sec.hasAttribute('data-nm'));try{NM=JSON.parse(sec.getAttribute('data-nm')||'{}')}catch(e){}
 var ST=['Up next','Building','In review','Waiting to merge','Merging','Merged'],SW={building:'Building',review:'In review',waiting:'Waiting to merge',merging:'Merging',held:'Held'},
-AC=[['main','Main account']].concat(['a','b'].map(function(l){return [l,(NM.a||{})[l]||'Account '+l.toUpperCase()]})),HW={wait:'{n} has waited {m} for the merge turn',turn:'{n} has held the merge turn for {m}',held:'{n} has been held for {m}'};
+AC=[['main','Company account']].concat(['a','b'].map(function(l){return [l,(NM.a||{})[l]||'Account '+l.toUpperCase()]})),HW={wait:'{n} has waited {m} for the merge turn',turn:'{n} has held the merge turn for {m}',held:'{n} has been held for {m}'};
 function e(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#x27;')}
 function clk(s){return new Date(s*1e3).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(/[  ]/g,' ')+' ET'}
 function dtd(s){var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',month:'short',day:'numeric'}).formatToParts(new Date(s*1e3)).forEach(function(x){p[x.type]=x.value});return p.weekday+' '+p.month+' '+p.day+', '+clk(s)}

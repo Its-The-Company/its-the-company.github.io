@@ -189,7 +189,7 @@ real time" (`research/inbound/apple/developer.apple.com/app-store_app-privacy-de
 
 ## 6. No children under 13 (Commandment 7)
 
-PyWidget is not made for children and is not in the Kids Category ([`pywidget/docs/release/submission-answers.md`](../pywidget/submission-answers.html)).
+PyWidget is not made for children and is not in the Kids Category ([`pywidget/docs/release/submission-answers.md`](../amper/submission-answers.html)).
 The answer sheet expects 4+ if every age answer stays None or No (#138, an Investor 11-14 chose "No" to unrestricted
 web access). A public canvas is user content broadly
 distributed, which Apple's age-rating form asks about ("User-Generated Content: Includes the broad distribution of

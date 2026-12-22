@@ -149,16 +149,12 @@ return ' (' + s + '% / ' + (100 - s) + '% of its use)';
 function total() {
 var ms = ((S.status() || {}).personal || {}).meters, p = 0, all = 0, n = 0;
 accts.forEach((a) => { var r = ms && ms[a.id]; if (r && r.week) { p += Math.min(r.week.project_pct, r.week.pct); all += r.week.pct; n++; } });
-return n ? 'All accounts, this week: ' + (all > 0 ? Math.round(100 * p / all) + '% this project, ' + (100 - Math.round(100 * p / all)) + '% other use' : 'nothing used yet') + (n < accts.length ? ' (' + n + ' of ' + accts.length + ' read)' : '') + '.' : '';
+return n ? 'Personal accounts, this week: ' + (all > 0 ? Math.round(100 * p / all) + '% this project, ' + (100 - Math.round(100 * p / all)) + '% other use' : 'nothing used yet') + (n < accts.length ? ' (' + n + ' of ' + accts.length + ' read)' : '') + '.' : '';
 }
 function meters(w) {
 var ms = ((S.status() || {}).personal || {}).meters, r = ms && ms[w.a.id];
 var none = !ms ? 'Waiting for the live status.' : 'no reading yet';
-var f = r && r.five, nof = !!(f && !f.resets_at && !(f.pct > 0));
-w.m5.box.hidden = nof; w.m5.box.style.display = nof ? 'none' : 'block';
-if (!nof) meter(w.m5, '5-hour', f, none);
-w.mw.box.hidden = !r; w.mw.box.style.display = r ? 'block' : 'none';
-if (r) meter(w.mw, 'Week', r.week, none);
+meter(w.mw, 'Week', r && r.week, none);
 w.read.textContent = r ? 'Read ' + S.ago(r.at) + ' ago.' : '';
 }
 function draw() {
@@ -215,7 +211,7 @@ w.name.style.overflowWrap = 'anywhere';
 mk(row, 'span', null, ' ');
 w.edit = mk(row, 'button', 'btn cv-pedit', 'Edit'); w.edit.type = 'button'; w.edit.style.padding = '0 8px'; w.edit.style.fontSize = 'var(--fs-0)';
 w.edit.onclick = () => { if (a.busy || S.rejected()) return; a.edit = a.edit ? 0 : 1; a.draft = null; draw(); if (a.edit) w.input.focus(); };
-w.m5 = bar(row); w.mw = bar(row);
+w.mw = bar(row);
 w.read = mk(row, 'span', 'cv-sub'); w.read.style.display = 'block';
 w.btn = mk(row, 'button', 'btn cv-ppower'); w.btn.type = 'button'; w.btn.onclick = () => tap(a, 'power'); w.btn.onkeydown = held;
 mk(row, 'span', null, ' ');

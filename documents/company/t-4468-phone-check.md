@@ -51,7 +51,7 @@ copy's own file, which reads the same `scripts/<key>/premade.json` a placed widg
 The shots are in `pywidget/app-guide-shots/`. Six come from the 12-11 run (`ops/runs/xcodebuild-20261211-014622.log`,
 those six tests passed; 5ec52f2e52) and Distance from the 12-12 run of 6:02 PM, where it passed (ff36eb5d82; its log
 is not on this branch, the commit names it). Pernille ruled
-the Distance change (46501714ba) acceptable in her review 0e07a4ac1f ([`pywidget/docs/reviews/t4183-1df22cde-pernille.md`](../pywidget/t4183-1df22cde-pernille.html)).
+the Distance change (46501714ba) acceptable in her review 0e07a4ac1f ([`pywidget/docs/reviews/t4183-1df22cde-pernille.md`](../amper/t4183-1df22cde-pernille.html)).
 Seen on the Distance shot and left to its own lines: Units showed Miles while the widget said kilometers (T-8372,
 T-8375). What no Simulator shows is still the phone's part, on the Investors' list: a widget placed on a real Home
 Screen redrawing after a change, the phone's own location, and a real shortcut running.

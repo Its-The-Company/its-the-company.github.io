@@ -2,7 +2,7 @@
 layout: "default"
 title: "The Restructuring \u00b7 Documents"
 section: "documents"
-description: "The Investors&#x27; Restructuring of pywidget (T-4127), as it runs: the run plan, each phase&#x27;s write-up with its questions for the Investors, the working drafts and the mock-ups."
+description: "The Investors&#x27; Restructuring of Amper (T-4127), as it runs: the run plan, each phase&#x27;s write-up with its questions for the Investors, the working drafts and the mock-ups."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/' | relative_url }}">← Documents</a></div>
 

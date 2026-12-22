@@ -62,7 +62,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 | | Controls and Live Activities groups | idea |
 | | A one-part project opening straight on its part | ruled out |
 | | The Builder's banner, Undo and Back to the Builder | works in the Simulator |
-| | Show the Builder's files | works in the Simulator |
+| | Show the Builder's files | ruled out |
 | | Gallery: Get and View, premades as blocks | being built |
 | Setup | A widget card opens the Builder on Setup | works in the Simulator |
 | | What it shows (the widget's settings rows) | works in the Simulator |
@@ -119,7 +119,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 </div>
 
 
-62 entries: **works in the Simulator** 33, **being built** 10, **idea** 9, **ruled out** 10, **seen on a phone** 0.
+62 entries: **works in the Simulator** 32, **being built** 10, **idea** 9, **ruled out** 11, **seen on a phone** 0.
 
 ## Making a project
 
@@ -238,12 +238,13 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ### Show the Builder's files
 
-- **What it holds:** a switch per project that shows or hides the design file and the compiled view in the file list;
-  shown by default, so the code behind every block stays visible.
-- **Solutions considered:** only this (ADR-008 section 9; c7149027427 asked for the files to be shown or hidden).
-- **Status:** **works in the Simulator.** Shot 8 of the BuilderFilesUITests walk: the switch off, both files hidden.
-- **Evidence:** documents/app/builder-files.md, "Seen on the Simulator".
-- **Board lines:** T-6694 (done), T-6740 (done).
+- **What it held:** a switch per project that showed or hid the design file and the compiled view in the file list
+  (c7149027427 asked for the files to be shown or hidden).
+- **Solutions considered:** the switch (ADR-008 section 9, built in T-6694); a list that never shows the Builder's
+  files, with Code showing them, locked (chosen, pywidget/docs/design/setup-tab.md decision 3).
+- **Status:** **ruled out.** Taken out with the old file list when the project's parts list replaced it.
+- **Evidence:** documents/app/builder-files.md, "Not in the parts list".
+- **Board lines:** T-6694 (done), T-6740 (done), T-10079.
 
 ### Gallery: Get and View, premades as blocks
 
@@ -873,7 +874,7 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ## Tally
 
-62 entries: **works in the Simulator** 33, **being built** 10, **idea** 9, **ruled out** 10, **seen on a phone** 0.
+62 entries: **works in the Simulator** 32, **being built** 10, **idea** 9, **ruled out** 11, **seen on a phone** 0.
 
 ## Sources
 

@@ -116,8 +116,8 @@ A function is called by the names of its arguments. `ctx` carries the size, the 
 
 | Where | What runs | What the person sees |
 |---|---|---|
-| Run, in the editor | All of it, with no time limit | The picture is made and saved in the project. It reaches the widget when they open another file, go back or leave the app, as any changed file does |
-| A button on the project's Page | All of it, for up to 30 seconds | The same, but today the saved file waits until the project's screen is opened again. Step 16 sends it when the run ends |
+| Run, in the editor | All of it, with no time limit | The picture is made and saved in the project, and the widget gets it when the run ends, also when the run failed or was stopped. If they typed in a file of the project while it ran, it goes when they leave that file |
+| A button on the project's Page | All of it, for up to 30 seconds | The same, with the Page still open. Taps that wait for each other go once, after the last. If the widget can't take the file, the Page says why |
 | The canvas | All but the request | The picture it saved last; with none, whatever the code draws for that, or "habits.py uses the web. Tap Run it now to see it." |
 | Run it now | All of it, for up to 5 seconds | The live drawing, or the words that it ran out of time |
 | PyWidget redraws the widget (it is open, or iOS lets it refresh in the background) | All of it, for up to 5 seconds, about 4 of them for the request | The new picture if the service answers in time, else the one saved last |
@@ -125,6 +125,8 @@ A function is called by the names of its arguments. `ctx` carries the size, the 
 
 </div>
 
+
+If they leave PyWidget before the run ends, the run waits with it, and the widget gets the picture after they come back (read, not tried on an iPhone).
 
 So such code is written to make the picture in Run or from a Page's button, save it beside itself, and have the layer draw the saved file; then every row above shows a picture. The docs page and Edit with AI's rules say so (step 8). A picture must be a PNG of at most 1 MiB and 1.5 million pixels, and today a larger one draws nothing and says nothing; section 6 gives it words.
 

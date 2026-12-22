@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T18:48:48.404093+00:00",
+ "at": "2026-12-22T18:51:56.647491+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -88,7 +88,7 @@
    "task": "[build] T-11986 Pattern drawing on canvas",
    "model": "opus",
    "started": "2026-12-22T17:58:59.917Z",
-   "seconds": 2988,
+   "seconds": 3176,
    "finished": null,
    "effort": "xhigh"
   },
@@ -97,7 +97,7 @@
    "task": "[build] T-10081 Test button last faults",
    "model": "opus",
    "started": "2026-12-22T17:59:06.052Z",
-   "seconds": 2982,
+   "seconds": 3170,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,25 +106,16 @@
    "task": "[build] T-10029 keep every planned update",
    "model": "opus",
    "started": "2026-12-22T17:59:18.905Z",
-   "seconds": 2969,
+   "seconds": 3157,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "idris",
-   "task": "[design] T-11775 T-11777 settle both notes",
-   "model": "opus",
-   "started": "2026-12-22T17:59:26.096Z",
-   "seconds": 2962,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "ines",
    "task": "[design] T-11356 privacy policy draft",
    "model": "opus",
    "started": "2026-12-22T18:05:34.595Z",
-   "seconds": 2593,
+   "seconds": 2782,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +124,7 @@
    "task": "[build] T-11408 faster widget list tests",
    "model": "opus",
    "started": "2026-12-22T18:11:29.816Z",
-   "seconds": 2238,
+   "seconds": 2426,
    "finished": null,
    "effort": "xhigh"
   },
@@ -142,7 +133,7 @@
    "task": "[build] T-12019 clocks show own zone",
    "model": "opus",
    "started": "2026-12-22T18:23:31.741Z",
-   "seconds": 1516,
+   "seconds": 1704,
    "finished": null,
    "effort": "xhigh"
   },
@@ -151,13 +142,30 @@
    "task": "[build] T-7718 last fix and 17e look",
    "model": "opus",
    "started": "2026-12-22T18:23:36.742Z",
-   "seconds": 1511,
+   "seconds": 1699,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11775 T-11777 settle diffs",
+   "model": "opus",
+   "started": "2026-12-22T18:51:53.599Z",
+   "seconds": 3,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Pernille x3, Idris x4, Ines",
+ "who": "Pernille x4, Idris x3, Ines",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[design] T-11775 T-11777 settle both notes",
+   "model": "opus",
+   "started": "2026-12-22T17:59:26.096Z",
+   "seconds": null,
+   "finished": "2026-12-22T18:51:45.444000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-11985 last two commits",
@@ -181,14 +189,6 @@
    "started": "2026-12-22T18:09:53.429Z",
    "seconds": null,
    "finished": "2026-12-22T18:20:00.208000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-11922 ready the fifth place",
-   "model": "opus",
-   "started": "2026-12-22T17:59:40.115Z",
-   "seconds": null,
-   "finished": "2026-12-22T18:18:39.985000+00:00"
   }
  ],
  "queue": {
@@ -249,7 +249,7 @@
    "of": 3,
    "read_at": "2026-12-22T12:28:52.938154-05:00"
   },
-  "read_at": "2026-12-22T18:48:00+00:00",
+  "read_at": "2026-12-22T18:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -349,14 +349,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T13:47:00-05:00",
+   "at": "2026-12-22T13:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T13:48:00-05:00",
+  "at": "2026-12-22T13:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -457,16 +457,6 @@
     "task": "T-10029"
    },
    {
-    "w": "Idris",
-    "k": "design",
-    "t": "Design a setting's own value at one widget size",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T17:59:26.096Z",
-    "o": "c",
-    "task": "T-11775"
-   },
-   {
     "w": "Ines",
     "k": "design",
     "t": "Bring the privacy policy draft up to date",
@@ -505,6 +495,16 @@
     "at": "2026-12-22T18:23:36.742Z",
     "o": "c",
     "task": "T-7718"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Design a setting's own value at one widget size",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T18:51:53.599Z",
+    "o": "c",
+    "task": "T-11775"
    }
   ],
   "src": "plan",
@@ -662,19 +662,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T18:48:48Z",
+  "at": "2026-12-22T18:51:56Z",
   "s": {
    "T-7996": [
     "mergeq",
     "1st to merge",
-    1797963228404
+    1797963236647
    ],
    "T-11407": [
     "mergeq",
     "2nd to merge",
-    1797965028404
+    1797965036647
    ],
-   "T-11960": [
+   "T-10074": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -687,7 +687,7 @@
    "T-8031": [
     "testq",
     "1st for a Simulator",
-    1797965268404
+    1797965276647
    ],
    "T-11408": [
     "merged",
@@ -705,7 +705,7 @@
   "nm": {
    "T-7996": "Share widget data between people with CloudKit",
    "T-11407": "Fix a MacBook test job that failed",
-   "T-11960": "Mark a widget failed only for its own real faults",
+   "T-10074": "Update online games when the opponent moves",
    "T-7718": "Keep the layout screen title whole",
    "T-8031": "Put a value inside a Builder gauge",
    "T-11408": "Fix the failed MacBook job for AIEditEntryUITests",
@@ -714,7 +714,7 @@
   "wk": {
    "T-7996": "Idris",
    "T-11407": "Odalys",
-   "T-11960": "Idris",
+   "T-10074": "Idris",
    "T-7718": "Idris",
    "T-8031": "Idris",
    "T-11408": "Operator",
@@ -726,7 +726,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T18:48:48Z",
+  "at": "2026-12-22T18:51:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -739,12 +739,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": 23,
     "conflicted": null,
     "failed": null,
-    "held": 15648,
+    "held": 15651,
     "retry": null,
-    "parked": 2294
+    "parked": 2297
    },
    "cur": [],
    "ld": [
@@ -754,12 +754,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T18:48:49Z",
-    "ld": 2.76,
+    "at": "2026-12-22T18:51:57Z",
+    "ld": 2.73,
     "c": 8,
     "sb": 1,
     "dk": [
-     41.2,
+     40.7,
      228.3
     ],
     "ss": [
@@ -771,17 +771,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T18:42:21Z",
-    "ld": 5.4,
+    "at": "2026-12-22T18:51:30Z",
+    "ld": 6.45,
     "c": 12,
     "sb": 2,
     "dk": [
-     357.7,
+     360.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -812,15 +812,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T18:48:48+00:00"
+   "at": "2026-12-22T18:51:56+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T18:48:40+00:00"
+   "at": "2026-12-22T18:51:56+00:00"
   }
  },
  "fw": {
-  "at": 1797965303,
+  "at": 1797965427,
   "s": [
    [
     "main",
@@ -1000,7 +1000,7 @@
     0,
     [],
     0,
-    2
+    1
    ],
    [
     "b",
@@ -1374,34 +1374,28 @@
   "x": [
    "turn",
    "T-11985",
-   1,
+   3,
    1
   ]
  },
  "ck": {
-  "at": 1797965328,
+  "at": 1797965516,
   "n": 4,
   "j": [
    [
-    "T-11960",
-    2,
-    3,
-    1797963964
-   ],
-   [
-    "T-10074",
-    2,
-    0,
-    1797964481
-   ],
-   [
-    "T-11986",
+    "T-10081",
     2,
     1,
-    1797964941
+    1797965460
+   ],
+   [
+    "T-11960",
+    0,
+    null,
+    1797965474
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1489,10 +1483,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "1:48 PM",
+  "at": "1:52 PM",
   "why": "",
-  "at_iso": "2026-12-22T18:48:00+00:00",
+  "at_iso": "2026-12-22T18:52:00+00:00",
   "started": "12:53 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 12:53 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 12:53 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:52 PM ET</p></section>"
  }
 }

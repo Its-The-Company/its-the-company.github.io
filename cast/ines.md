@@ -41,7 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Never route round a refusal by copying the refused content another way (11-05 E1 route, owned 11-15).
 - T-7158 (12-10): ops/plans/premades-builder.md is T-7839's order; gap lines T-8025..T-8034; estimates c7578146600. No overall release date (c7427682106).
 - A packet's premise is a claim (T-3585): count from the gate's own log. "Live" may be only a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> ref, "back to to do" may already be on HEAD: merge-base --is-ancestor both ways (T-3864, T-4096). Outbox ticks can be lost: board-grep a "ticked" ID.
-- feature grouping T-4228 — done 11-14; both switches off, mine to switch; 17, 18 open; code-written slots are not the author's words
+- feature grouping T-4228 — add step places clear fits only, else flags and adds; how a line gets a theme (T-11864)
 - Usage lesson (12-15, efficiency-2026-12-15.md): compare points per uncapped hour over whole weeks, never one fill-up; meters drop to 0 early (a: 12-03, 12-05). My 12-14 "2.9x" was owned.
 - UI review T-6068 — first run/editor proposals via screens.PROPOSED; open threads
 - T-9905 (12-15): pywidget/docs/design/general-layers-plan.md: 12 pieces, Components = expand on insert, rank by unlocks not replaces; a statement count is no proxy for "simple" (helpers).

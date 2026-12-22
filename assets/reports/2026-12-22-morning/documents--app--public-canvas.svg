@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/public_canvas_svg.py (Idris, T-8747, 2026-12-13; the gate T-11458, 2026-12-21). No generated image. -->
+<title id="t">The public pixel canvas as planned: one dot a day per person, kept in iCloud, with reports, hiding, bans and removal</title>
+<desc id="d">A design, with its gate built. On the left, on this iPhone: a person 13 or older (the Declared Age Range check) taps a cell of the one public canvas, 16 by 16, and places one dot in one of eight colours; a second tap moves it; at most one save in 10 seconds and 30 a day. Report this dot and Hide dots from this person are on every dot, and Delete my canvas data removes the person's own dots and reports. In the middle, the CloudKit public database of iCloud.app.pywidget keeps a PWDot record per person per day, PWReport records with a fixed reason and no free text, and PWBan and PWHidden records that only the Moderator role writes; CloudKit sets creatorUserRecordID on each record, a per-app ID with no name. On the right, every reader applies the same rules before drawing: only a cell and a palette colour, one dot per writer per day, banned writers dropped, people this iPhone hid dropped, a dot three people reported hidden for everyone, a hidden canvas shown as removed; the widget draws this iPhone's copy. Below, the company: a Moderator screen for accounts holding the role, which the Investors grant in the CloudKit Console, removes a dot, bans a person, hides a canvas and runs the 30-day sweep; reports are read daily and answered within 24 hours. Bottom right, the gate, built: showing the canvas, a dot and a report are off in a Release build until the go-live checklist is recorded done (not yet), and in every build without a 13 or older age answer; under 13, declined and no answer keep it off, and the canvas then says "The public canvas isn't available in PyWidget now."</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="ab3261e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b3261e"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .m { font-size: 12px; font-family: Menlo, monospace; } .r { font-size: 14px; font-weight: 600; fill: #b3261e; } .g { font-size: 14px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect x="0.0" y="0.0" width="960.0" height="620.0" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.2"/>
+<text x="30.0" y="34.0" class="e">ON THIS IPHONE</text>
+<text x="345.0" y="34.0" class="e">ICLOUD, THE APP'S PUBLIC DATABASE</text>
+<text x="660.0" y="34.0" class="e">EVERY READER, BEFORE DRAWING</text>
+<rect x="30.0" y="50.0" width="280.0" height="150.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="44.0" y="74.0" class="h">Place your dot</text>
+<text x="44.0" y="94.0" class="s">13 or older (Declared Age Range)</text>
+<text x="44.0" y="112.0" class="s">the one canvas "today", 16 x 16</text>
+<text x="44.0" y="130.0" class="s">a cell and one of 8 colours,</text>
+<text x="44.0" y="148.0" class="s">nothing typed; a 2nd tap moves it</text>
+<text x="44.0" y="166.0" class="s">1 save in 10 s, 30 a day</text>
+<rect x="44.0" y="178" width="14" height="14" rx="3" fill="#e4572e" stroke="#c9ccd2"/>
+<rect x="64.0" y="178" width="14" height="14" rx="3" fill="#f3a712" stroke="#c9ccd2"/>
+<rect x="84.0" y="178" width="14" height="14" rx="3" fill="#4caf50" stroke="#c9ccd2"/>
+<rect x="104.0" y="178" width="14" height="14" rx="3" fill="#2979ff" stroke="#c9ccd2"/>
+<rect x="124.0" y="178" width="14" height="14" rx="3" fill="#8e44ad" stroke="#c9ccd2"/>
+<rect x="144.0" y="178" width="14" height="14" rx="3" fill="#ec407a" stroke="#c9ccd2"/>
+<rect x="164.0" y="178" width="14" height="14" rx="3" fill="#212121" stroke="#c9ccd2"/>
+<rect x="184.0" y="178" width="14" height="14" rx="3" fill="#fafafa" stroke="#c9ccd2"/>
+<rect x="30.0" y="222.0" width="280.0" height="130.0" rx="10" fill="#fdf1e3" stroke="#d08a2c" stroke-width="1.2"/>
+<text x="44.0" y="246.0" class="h">On every dot</text>
+<text x="44.0" y="266.0" class="s">Report this dot (a fixed reason)</text>
+<text x="44.0" y="284.0" class="s">Hide dots from this person</text>
+<text x="44.0" y="302.0" class="s">  (kept on this iPhone only)</text>
+<text x="44.0" y="320.0" class="s">Delete my canvas data</text>
+<text x="44.0" y="338.0" class="s">the support address and policy</text>
+<line x1="310.0" y1="125.0" x2="341.0" y2="125.0" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<line x1="310.0" y1="270.0" x2="341.0" y2="270.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="345.0" y="50.0" width="290.0" height="302.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="359.0" y="74.0" class="h">iCloud.app.pywidget, public</text>
+<text x="359.0" y="94.0" class="m">PWDot: one per person per day</text>
+<text x="359.0" y="112.0" class="s">  (record name from day + writer)</text>
+<text x="359.0" y="130.0" class="m">PWReport: which dot, a reason</text>
+<text x="359.0" y="148.0" class="m">PWBan: Moderator role only</text>
+<text x="359.0" y="166.0" class="m">PWHidden: Moderator role only</text>
+<text x="359.0" y="184.0" class="s"></text>
+<text x="359.0" y="202.0" class="s">CloudKit sets creatorUserRecordID:</text>
+<text x="359.0" y="220.0" class="s">a per-app ID, no name or email</text>
+<text x="359.0" y="238.0" class="s"></text>
+<text x="359.0" y="256.0" class="s">read signed out; write signed in</text>
+<text x="359.0" y="274.0" class="s">no server of ours; no new cost</text>
+<text x="359.0" y="292.0" class="s">storage "up to 1PB" (Apple)</text>
+<line x1="635.0" y1="125.0" x2="656.0" y2="125.0" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="660.0" y="50.0" width="270.0" height="200.0" rx="10" fill="#eef8f1" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="674.0" y="74.0" class="g">The same rules everywhere</text>
+<text x="674.0" y="94.0" class="s">only a cell and a palette colour</text>
+<text x="674.0" y="112.0" class="s">one dot per writer per day</text>
+<text x="674.0" y="130.0" class="s">banned writers: dropped</text>
+<text x="674.0" y="148.0" class="s">people you hid: dropped</text>
+<text x="674.0" y="166.0" class="s">3 people reported: hidden</text>
+<text x="674.0" y="184.0" class="s">canvas hidden: "Removed by</text>
+<text x="674.0" y="202.0" class="s">  PyWidget"</text>
+<text x="674.0" y="220.0" class="s">a dot the rules never make: dropped</text>
+<rect x="660.0" y="266.0" width="270.0" height="86.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="674.0" y="290.0" class="h">Drawn</text>
+<text x="674.0" y="310.0" class="s">app: every 5 min at most</text>
+<text x="674.0" y="328.0" class="s">widget: this iPhone's copy</text>
+<rect x="858.0" y="276.0" width="64.0" height="64.0" rx="4" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="869.0" y="287.0" width="6" height="6" fill="#e4572e"/>
+<rect x="876.0" y="315.0" width="6" height="6" fill="#2979ff"/>
+<rect x="883.0" y="301.0" width="6" height="6" fill="#ec407a"/>
+<rect x="890.0" y="294.0" width="6" height="6" fill="#4caf50"/>
+<rect x="897.0" y="308.0" width="6" height="6" fill="#8e44ad"/>
+<rect x="904.0" y="322.0" width="6" height="6" fill="#f3a712"/>
+<rect x="911.0" y="287.0" width="6" height="6" fill="#212121"/>
+<rect x="882.0" y="300.0" width="8" height="8" fill="none" stroke="#1d1f23" stroke-width="1.6"/>
+<rect x="904.0" y="301.0" width="6" height="6" fill="none" stroke="#b3261e" stroke-width="1" stroke-dasharray="2 2"/>
+<line x1="795.0" y1="250.0" x2="795.0" y2="262.0" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<rect x="30.0" y="384.0" width="605.0" height="146.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2"/>
+<text x="44.0" y="408.0" class="r">The company: the Moderator role (granted by the Investors in the CloudKit Console)</text>
+<text x="44.0" y="428.0" class="s">a Moderator screen, shown only to an account holding the role: today's reports, each dot in place;</text>
+<text x="44.0" y="446.0" class="s">remove a dot, ban a person (PWBan, 90 days), hide a whole day's canvas (PWHidden),</text>
+<text x="44.0" y="464.0" class="s">the 30-day sweep of old dots and reports; reports read daily, answered within 24 hours</text>
+<text x="44.0" y="482.0" class="s">until the role exists the company can remove nothing, so public writes stay off</text>
+<line x1="490.0" y1="384.0" x2="490.0" y2="356.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<rect x="660.0" y="384.0" width="270.0" height="146.0" rx="10" fill="#fff6f5" stroke="#b3261e" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="674.0" y="408.0" class="r">The gate (built): canvas off</text>
+<text x="674.0" y="428.0" class="s">Release: until T-8747 section 7 is</text>
+<text x="674.0" y="446.0" class="s">  recorded done (not yet)</text>
+<text x="674.0" y="464.0" class="s">every build: open for 13+ only;</text>
+<text x="674.0" y="482.0" class="s">  under 13, declined, none: off</text>
+<text x="674.0" y="500.0" class="s">off: nothing read or written,</text>
+<text x="674.0" y="518.0" class="s">  "isn't available in PyWidget now"</text>
+<line x1="795.0" y1="384.0" x2="795.0" y2="356.0" stroke="#b3261e" stroke-width="1.6" marker-end="url(#ab3261e)"/>
+<text x="30.0" y="552.0" class="s">The gate is built (T-11458); the rest is the plan: ops/plans/T-8747-public-canvas.md; the call set: documents/app/shared-data.md (T-7996, T-7997).</text>
+<text x="30.0" y="574.0" class="s">What the canvas collects: a dot (cell, colour, day), the writer's per-app ID, reports with a fixed reason. Not sold, shared or used for ads.</text>
+<text x="30.0" y="596.0" class="s">Today the go-live record is false and nothing asks for an age yet (T-8865), so the canvas is off in every build.</text>
+</svg>

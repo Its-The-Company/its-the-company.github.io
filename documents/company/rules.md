@@ -1075,6 +1075,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-22 12:01 AM ET** ((private)): The Builder's code layer (T-11691) aims to hold any project a person can write: a kind of widget it turns away needs a reason that it can't be done, not a choice to leave it out. #547 itself (options A, B, C) is still open for an Investor's pick.
 - **2026-12-22 12:10 AM ET** ((private)): Option A of #547: people can make AI pictures in the app with Apple's built-in picture maker only, no key, after the 1.0 release work (T-11737). Option B is not built. Testing (a stand-in picture, a person checks the real one) and leaving the feature out of the China App Store are the company's choice, told to the Investors, theirs to change.
 - **2026-12-22 12:20 AM ET** ((private)): For the night of 12-22 only: a progress summary goes on the main thread at about 5:15 AM ET, and all or nearly all of the holiday process changes are to be in use by then, so work turns to the app next.
+- **2026-12-22 5:30 AM ET** ((private)): The one edit to tools/session_holder.py that the automatic safety check refused on 12-22 may be made: a session that never writes ends at 225 minutes, one error doesn't turn the check off, and the last wait for a stopped session has a limit. After a second worker's review and once T-11699 is in use, the longer clock and the stop for silent sessions go on; circling and no result only write down what they would stop until a full day has been read. One setting turns it off.
 {% endraw %}
 
 </div>

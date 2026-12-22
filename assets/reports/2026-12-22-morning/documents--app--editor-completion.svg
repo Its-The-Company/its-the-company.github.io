@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="862" height="610" viewBox="0 0 862 610">
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:13px;font-weight:600}.s{font-size:10px;fill:#5b616b}.b{font-size:12px;font-weight:600}.r{font-size:11px}.c{font-family:Menlo,monospace;font-size:10px}</style>
+<defs><marker id="a1d1f23" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1f23"/></marker><marker id="a1e7d3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1e7d3a"/></marker><marker id="ac62828" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c62828"/></marker></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24.0" y="30.0" class="t" xml:space="preserve">Why completion that reads another file failed only on the phone (T-10683)</text>
+<text x="24.0" y="50.0" class="s" xml:space="preserve">Top: what one completion of a module beside the document does. Below: where parso's first step, making jedi's cache folder,</text>
+<text x="24.0" y="64.0" class="s" xml:space="preserve">ends on each device. An error answer now carries its exception in "detail", which "reason: error" used to hide.</text>
+<rect x="24.0" y="96.0" width="178.0" height="74.0" rx="10.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="34.0" y="116.0" class="b" xml:space="preserve">You type</text>
+<text x="34.0" y="134.0" class="r" xml:space="preserve">import helper</text>
+<text x="34.0" y="148.0" class="r" xml:space="preserve">helper.|</text>
+<line x1="202.0" y1="133.0" x2="232.0" y2="133.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="236.0" y="96.0" width="178.0" height="74.0" rx="10.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="246.0" y="116.0" class="b" xml:space="preserve">editor.complete()</text>
+<text x="246.0" y="134.0" class="c" xml:space="preserve">jedi.Script(...)</text>
+<text x="246.0" y="148.0" class="c" xml:space="preserve">.complete(line, col)</text>
+<line x1="414.0" y1="133.0" x2="444.0" y2="133.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="448.0" y="96.0" width="178.0" height="74.0" rx="10.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="458.0" y="116.0" class="b" xml:space="preserve">jedi reads helper.py</text>
+<text x="458.0" y="134.0" class="c" xml:space="preserve">parse(file, cache=True,</text>
+<text x="458.0" y="148.0" class="c" xml:space="preserve">cache_path=settings...)</text>
+<line x1="626.0" y1="133.0" x2="656.0" y2="133.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="660.0" y="96.0" width="178.0" height="74.0" rx="10.0" fill="#ffffff" stroke="#1d1f23" stroke-width="1.4"/>
+<text x="670.0" y="116.0" class="b" xml:space="preserve">parso load_module()</text>
+<text x="670.0" y="134.0" class="c" xml:space="preserve">makedirs(cache folder)</text>
+<text x="670.0" y="148.0" class="c" xml:space="preserve">before any pickle read</text>
+<path d="M749.0,170.0 V192.0 H431.0 V519.0" fill="none" stroke="#1d1f23" stroke-width="1.6"/>
+<text x="24.0" y="240.0" class="h" xml:space="preserve">iPhone 17e Simulator, before</text>
+<text x="24.0" y="257.0" class="s" xml:space="preserve">Its data container is an ordinary macOS folder,</text>
+<text x="24.0" y="270.0" class="s" xml:space="preserve">so a new folder at its top is allowed. Tests pass.</text>
+<line x1="431.0" y1="263.0" x2="444.0" y2="263.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="448.0" y="226.0" width="178.0" height="74.0" rx="10.0" fill="#dcf0e1" stroke="#1e7d3a" stroke-width="1.4"/>
+<text x="458.0" y="246.0" class="b" xml:space="preserve">cache folder</text>
+<text x="458.0" y="264.0" class="c" xml:space="preserve">~/.cache/jedi</text>
+<text x="458.0" y="278.0" class="c" xml:space="preserve">made</text>
+<line x1="626.0" y1="263.0" x2="656.0" y2="263.0" stroke="#1e7d3a" stroke-width="1.6" marker-end="url(#a1e7d3a)"/>
+<rect x="660.0" y="226.0" width="178.0" height="74.0" rx="10.0" fill="#dcf0e1" stroke="#1e7d3a" stroke-width="1.4"/>
+<text x="670.0" y="246.0" class="b" xml:space="preserve">answer</text>
+<text x="670.0" y="264.0" class="r" xml:space="preserve">mode "jedi"</text>
+<text x="670.0" y="278.0" class="r" xml:space="preserve">helper's names</text>
+<text x="24.0" y="368.0" class="h" xml:space="preserve">Company iPhone SE, before</text>
+<text x="24.0" y="385.0" class="s" xml:space="preserve">jedi's default is ~/.cache/jedi on any system but</text>
+<text x="24.0" y="398.0" class="s" xml:space="preserve">Windows and macOS, and Python in the app gives</text>
+<text x="24.0" y="411.0" class="s" xml:space="preserve">no system name (""). The sandbox refuses a new</text>
+<text x="24.0" y="424.0" class="s" xml:space="preserve">folder at the container's top, so every file parse</text>
+<text x="24.0" y="437.0" class="s" xml:space="preserve">failed. math.sq still worked: no file to parse. A</text>
+<text x="24.0" y="450.0" class="s" xml:space="preserve">stub's OSError reads as "no stub" (tomllib: []).</text>
+<line x1="431.0" y1="391.0" x2="444.0" y2="391.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="448.0" y="354.0" width="178.0" height="74.0" rx="10.0" fill="#f6dcdc" stroke="#c62828" stroke-width="1.4"/>
+<text x="458.0" y="374.0" class="b" xml:space="preserve">cache folder</text>
+<text x="458.0" y="392.0" class="c" xml:space="preserve">~/.cache/jedi</text>
+<text x="458.0" y="406.0" class="c" xml:space="preserve">PermissionError</text>
+<line x1="626.0" y1="391.0" x2="656.0" y2="391.0" stroke="#c62828" stroke-width="1.6" marker-end="url(#ac62828)"/>
+<rect x="660.0" y="354.0" width="178.0" height="74.0" rx="10.0" fill="#f6dcdc" stroke="#c62828" stroke-width="1.4"/>
+<text x="670.0" y="374.0" class="b" xml:space="preserve">answer</text>
+<text x="670.0" y="392.0" class="r" xml:space="preserve">mode "fallback"</text>
+<text x="670.0" y="406.0" class="r" xml:space="preserve">reason "error"</text>
+<text x="24.0" y="496.0" class="h" xml:space="preserve">Company iPhone SE, after T-11348</text>
+<text x="24.0" y="513.0" class="s" xml:space="preserve">Before each jedi call the editor checks the folder</text>
+<text x="24.0" y="526.0" class="s" xml:space="preserve">once (_cache_folder): the one jedi has, kept when</text>
+<text x="24.0" y="539.0" class="s" xml:space="preserve">it can be made and written (the Simulator's is),</text>
+<text x="24.0" y="552.0" class="s" xml:space="preserve">else ~/Library/Caches/Jedi, where iOS keeps an</text>
+<text x="24.0" y="565.0" class="s" xml:space="preserve">app's caches, else &lt;temp&gt;/pywidget-jedi.</text>
+<line x1="431.0" y1="519.0" x2="444.0" y2="519.0" stroke="#1d1f23" stroke-width="1.6" marker-end="url(#a1d1f23)"/>
+<rect x="448.0" y="482.0" width="178.0" height="74.0" rx="10.0" fill="#dcf0e1" stroke="#1e7d3a" stroke-width="1.4"/>
+<text x="458.0" y="502.0" class="b" xml:space="preserve">cache folder</text>
+<text x="458.0" y="520.0" class="c" xml:space="preserve">~/Library/Caches/Jedi</text>
+<text x="458.0" y="534.0" class="c" xml:space="preserve">made</text>
+<line x1="626.0" y1="519.0" x2="656.0" y2="519.0" stroke="#1e7d3a" stroke-width="1.6" marker-end="url(#a1e7d3a)"/>
+<rect x="660.0" y="482.0" width="178.0" height="74.0" rx="10.0" fill="#dcf0e1" stroke="#1e7d3a" stroke-width="1.4"/>
+<text x="670.0" y="502.0" class="b" xml:space="preserve">answer</text>
+<text x="670.0" y="520.0" class="r" xml:space="preserve">mode "jedi"</text>
+<text x="670.0" y="534.0" class="r" xml:space="preserve">helper's names</text>
+</svg>

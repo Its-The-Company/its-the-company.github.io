@@ -51,6 +51,12 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-10081 12-22 (copy T-10081-idris/wt, a5b6d0eec1): typed words kept before Test/Done/Back/a part; every refusing field reports BuilderHeld; J-20261222-0038-land-chk-a5ab71-2-42fa5c 228/0. Owed: row/parts UI suites (run-ui.log), re-review, land after T-10082 (settle BuilderCodeView: both fold args; disable Turn off in BuilderReadOnlyButton under test), #503 reply, a line for row fields with no onDisappear save. Lesson: "editing off" means tracing every writer, and a "refused" state every field that can refuse.
 
+- T-11699 12-22, my review of Odalys's batch carry-over: NOT ready, it can lose finished steps (probes: company-scratch/T-11699-idris/probe_test.py, p1-p4.txt). Owed: re-review of the fixes. Lesson: in a tool that moves branches, probe a cut after every git write and two callers at once; write the ref and record before the reset, and check arrival before a ref goes.
+
+- T-11722 12-22, my review of Odalys's "Tried:" check at f7351bdcc3: NOT ready (the refusal's own example passes unfilled; Investor-asked lines refused; a tick leaves log/optimizations.md open on main; wrong counts in OPT-086, OPT-087). Probes: company-scratch/T-11722-idris. Owed: re-review. Lesson: paste a refusal's example back unfilled; count sessions by stream files, not log lines; a file that a tool writes on main and copies also change stops merge.sh at the fast-forward.
+
+- T-11707 12-22, my review of Odalys's stuck-session check at 0be97dd501: one blocker (session_holder.py say() raises on a full disk and stops the session, switch off too). Probes: company-scratch/T-11707-odalys/idris-review (agents.py replays main's agents as one-task sessions). Owed: read the fix's diff. Lesson: probe a "stops nothing" path with writes failing (RLIMIT_FSIZE 0); a waiting bash shows fd 2 as /dev/null, so lsof its child.
+
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
 - T-10580 12-20 (T-10580-idris/wt, T-10580-fix 0a773a1565): owed Sim depth rerun, phone run, re-review, land:xc. See archive.md.

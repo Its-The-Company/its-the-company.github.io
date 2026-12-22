@@ -59,6 +59,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-21 T-9425 app list: Home Screen screenshots + Vision is the only route giving places; dock/large icons/folders defeat it. Lines T-11548-50 (Idris). Settings/App Library/Shortcuts claims stay [knowledge]: support.apple.com refused. Edit scratch files with Write too, not a heredoc. Pass 2 same day: subjects must read "T-9425 Wrenna:"; quote the saved licence (inbound, 2026-11-12) directly, never "as quoted in"; ls inbound before any fetch.
 - 2026-12-15 T-9949 AI pictures: OpenAI/Stability/BFL terms bar bots; ai.google.dev and cloud.google.com docs redirect to refused hosts; leginfo 403. crawl_slot has no 5 s floor off Apple: sleep 6 s between same-host runs myself.
 - 2026-12-22 T-10712 report graphs review: find the report's own clock first; ask what 100% is on each row.
+- 2026-12-22 T-11700 work-ahead review: test a batch plan for circles between batches; file lists come from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work.
 - 2026-12-21 model/usage read: Help Center holds the binding promotion terms (support.claude.com 19096155 holiday, 17506494 Fable resets), news posts only summarise; fetch those first. Artificial Analysis terms are an unread PDF: search excerpts only.
 {% endraw %}
 

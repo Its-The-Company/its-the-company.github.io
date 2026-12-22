@@ -5,7 +5,7 @@ section: "documents"
 description: "The most progress on the app&#x27;s abilities and planned features while usage counts half, without slowing the Mac mini, in a way that puts everything back by itself on January 3 at 7 PM ET."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/holiday-promo.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 61 · Mon Dec 21</span><span><code>ops/plans/holiday-promo.md</code></span></div><h1>Holiday promotion: the most from three accounts until January 3</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 62 · Tue Dec 22</span><span><code>ops/plans/holiday-promo.md</code></span></div><h1>Holiday promotion: the most from three accounts until January 3</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -111,6 +111,55 @@ January 3 at 7 PM ET with no edit (the pattern of tools/review_trial.py). While 
 - Unchanged: lines noted Sonnet or Haiku (record-keeping, the reports).
 - Main's places go from 6 to 10; places 7 to 10 take only work that needs no Xcode run. Back to 6 when the switch ends or
   the machine's load or disk is over its line.
+
+**Built.** The file is ops/promo_effort.json, its one reader tools/promo_effort.py: `python3 -I tools/promo_effort.py
+status` says whether it is on; `off` turns it off early and `on` brings it back (then commit the file by path). `line <ID>
+[<ID> ...]` and `kind <tag>` print the model and the effort of one Agent call. Record-keeping stays on Sonnet to the
+switch's end; the trial's own end, 12-26, would have put it on Opus. A line counts as one that may run Xcode when its files
+hold app code, when it names Xcode, a UI test or the Simulator, when it is a plan step on code, or when it is app work that
+names no file: at most six of these are at work on main at once, whatever fills the other places. The site's Home
+and tools/capacity_slots.py still take main's places as 6 (the tool shows agents past them as "over").
+
+**Every Agent call names a model and an effort, and this stays after January 3.** Every worker is registered on Sonnet
+(ops/agents.json), so a call that names no model runs on Sonnet whatever its effort. Main's session records hold 589 such
+worker calls from 11-01 to 12-21, all run on Sonnet: 144 in November, 445 in December (31% of that month's agent calls). The
+last 14, on 12-21, asked for Max or Extra high. The personal accounts' records are behind the profile wall and were not
+counted. The prompts and the feature packet now name both, and every command that prints one prints both. Words may not be
+enough: the coordinator's prompt has asked for a model on build calls since 11-24, and on seven days of December (12-10,
+12-11, 12-13 to 12-16, 12-21) 139 of its 311 build calls still left it out. The sure stop is the model guard
+(rules/hooks/model-guard.py) refusing a worker's call with no model, which only the Investors can change.
+
+It also touches the Sonnet review trial (T-9506): of main's 184 review agents in its comparison week, 12-12 to 12-19, 73
+ran on Sonnet, 58 of them because the call named no model. T-10549 has to split both weeks by the model that ran.
+
+**Tried before?** (an Investor c7936861938; read 12-21 and 12-22 from log/optimizations.md, `python3 tools/experiments.py
+list`, main's session records and ops/plans/main-places.md.) Yes, both halves in a smaller form, and neither was shown to
+help.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The switch (T-11698), scrolls sideways" style="--tw:797px" markdown="1">
+
+| Change | Earlier try | What came of it |
+|---|---|---|
+| Higher effort | OPT-037, 10-26 to 10-28: Pernille's work from medium to high | No effect: 0.265 follow-up fixes a task at high (34 tasks), 0.20 at medium (10) |
+| Higher effort | OPT-051, 10-28 to 11-03: high effort or more on every call, against a lighter table | No effect: the lighter side finished 38.1 tasks per $100 and the higher side 34.6, inside the noise (p 0.37, 30 and 31 sessions) |
+| Higher effort | Opus at Max 18 times and at Extra high 11 times before 12-21, nearly all on 10-23 | Never measured |
+| More places on main | Raised four times: 2 to 4 and 4 to 6 (11-25, 11-26), 3 to 4 and 4 to 6 (12-14, 12-15) | The places were not the limit: 1.39 of 3 filled 12-10 to 12-13, 2.82 of 6 after the 12-20 reset. After the last raise the changes waiting at once went from 0-4 to 6-12, and the 12-20 sweep advised 4 while the median app merge takes over 45 minutes |
+| More agents at once | OPT-052, 10-26: one LOCK IN evening against two spread days (measured afterwards, not a planned test) | No difference in tasks for each 1% of the week's usage (10.0 against 9.3 and 11.2), about 9.5 times the tasks an hour with about 7 times the agents (6.3 against 0.8 and 0.9) |
+
+</div>
+
+
+What is different now, and why it goes ahead: Max and Extra high were never measured here; Max goes only to hard work;
+usage counts half until January 3, so the added effort costs about half of what it would; places 7 to 10 take no line that
+may run Xcode, so they add no Xcode run and no app change to the merge queue, which the last raise made longer; load or
+disk over its line puts main back at 6; and all of it ends by itself. One cost stays: the test suites of those lines share
+the Mac mini's two heavy slots with the app merges' own checks.
+
+What the earlier tries still warn of: main has not filled 6 places yet, so 10 help only with enough ready work that needs
+no Xcode run. At 12:20 AM ET 12-22, 94 of 553 open lines were such work, and main-next, which offers app lines only, names 13
+of them. So the notes T-11700 asks for go on the board as [design] lines whose Targets name a file under pywidget/docs/:
+those it offers.
 
 Until it lands, main starts hard work with effort "max" by hand.
 {% endraw %}

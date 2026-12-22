@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T01:06:08.102814+00:00",
+ "at": "2026-12-22T01:09:20.748025+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,7 +82,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 13893,
+   "seconds": 14085,
    "finished": null
   },
   {
@@ -90,7 +90,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 11714,
+   "seconds": 11906,
    "finished": null
   },
   {
@@ -98,12 +98,20 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 7568,
+   "seconds": 7761,
    "finished": null
   }
  ],
  "who": "Idris x3",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10731 review fixes",
+   "model": "",
+   "started": "2026-12-21T22:53:42.408Z",
+   "seconds": null,
+   "finished": "2026-12-22T01:06:12.042000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-11579 AI edit follow-ups",
@@ -119,14 +127,6 @@
    "started": "2026-12-21T18:38:56.286Z",
    "seconds": null,
    "finished": "2026-12-22T00:33:50.329000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10731 review fixes",
-   "model": "",
-   "started": "2026-12-21T22:53:42.408Z",
-   "seconds": null,
-   "finished": "2026-12-22T00:23:59.049000+00:00"
   },
   {
    "name": "odalys",
@@ -189,32 +189,8 @@
   "week_pct": 97.81,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T01:06:00+00:00",
-  "running": [
-   {
-    "lane": "b",
-    "task": "T-10819",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Steady the paywall restore and links UI test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T19:51:58-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-11441",
-    "k": "build",
-    "t": "Pick your own drawing function in the Builder's Pattern rows",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-21T19:43:09-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   }
-  ]
+  "read_at": "2026-12-22T01:09:00+00:00",
+  "running": []
  },
  "api_credits": [
   {
@@ -250,7 +226,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T20:06:00-05:00",
+  "at": "2026-12-21T20:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -412,6 +388,11 @@
   ],
   "done": [
    {
+    "w": "Wrenna",
+    "t": "The app-list research now states Apple's own limit for checking whether an app is installed (25...",
+    "at": "2026-12-21T20:06:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A widget drawing check failed once because the iPhone simulator's image maker, under heavy load,...",
     "at": "2026-12-21T19:57:00-05:00"
@@ -420,11 +401,6 @@
     "w": "Odalys",
     "t": "Account a stopped taking work because the Mac mini's disk fell under its 10 GB line, which...",
     "at": "2026-12-21T19:54:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "A widget someone got from the Gallery now starts its day at midnight in the phone's own time...",
-    "at": "2026-12-21T19:26:00-05:00"
    }
   ],
   "count": {
@@ -434,8 +410,12 @@
    "you": 6
   },
   "fin": {
-   "n": 20,
+   "n": 21,
    "rows": [
+    [
+     "T-9425",
+     "Find the simplest way to..."
+    ],
     [
      "T-10322",
      "Clear the Xcode failures..."
@@ -455,10 +435,6 @@
     [
      "T-9427",
      "Number the website chat's..."
-    ],
-    [
-     "T-11336",
-     "Keep the AI chat answer on..."
     ]
    ]
   }
@@ -502,17 +478,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T01:06:08Z",
+  "at": "2026-12-22T01:09:01Z",
   "s": {
    "T-11507": [
     "mergeq",
     "1st to merge",
-    1797901568102
+    1797901561935
+   ],
+   "T-11597": [
+    "mergeq",
+    "2nd to merge",
+    1797901621935
    ],
    "T-10683": [
     "mergeq",
-    "2nd to merge",
-    1797900668102
+    "3rd to merge",
+    1797900661935
    ],
    "T-10079": [
     "mergetest",
@@ -522,28 +503,23 @@
    "T-8351": [
     "testq",
     "1st for a Simulator",
-    1797900788102
-   ],
-   "T-10819": [
-    "merged",
-    "on main 5:32 PM ET",
-    1797892359000,
-    "Idris"
+    1797900721935
    ]
   },
   "nm": {
    "T-11507": "Draw a person's own Pattern function in the widget",
+   "T-11597": "Find why account b took no work",
    "T-10683": "Find why jedi completion fails only on the company iPhone",
    "T-10079": "Open a project to a list of its parts",
-   "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
-   "T-10819": "Steady the paywall restore and links UI test"
+   "T-8351": "Fix the failed MacBook job for AIEditChatUITests"
   },
   "wk": {
    "T-11507": "Idris",
+   "T-11597": "Odalys",
    "T-10683": "Idris",
    "T-10079": "Idris",
    "T-8351": "Operator",
-   "T-10819": "Idris",
+   "T-9425": "Wrenna",
    "T-10322": "Idris",
    "T-11521": "Odalys",
    "T-11389": "Pernille",
@@ -554,30 +530,29 @@
    "T-11348": "Idris",
    "T-9953": "Idris",
    "T-9951": "Idris",
-   "T-10101": "Idris",
-   "T-11522": "Odalys"
+   "T-10101": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T01:06:08Z",
+  "at": "2026-12-22T01:09:01Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 13
+    "parked": 15
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 14586,
+    "held": 14589,
     "retry": null,
-    "parked": 1360
+    "parked": 1265
    },
    "cur": [],
    "ld": [
@@ -587,8 +562,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T01:05:46Z",
-    "ld": 4.49,
+    "at": "2026-12-22T01:09:02Z",
+    "ld": 2.96,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -604,16 +579,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T01:04:22Z",
-    "ld": 5.28,
+    "at": "2026-12-22T01:05:50Z",
+    "ld": 4.66,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     343.1,
+     344.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2"
     ]
    }
@@ -621,13 +595,13 @@
  },
  "hc": {
   "wait": {
-   "n": 16,
+   "n": 14,
    "limit": 20,
-   "in_line": 5,
+   "in_line": 3,
    "parked": 11,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T00:56:23+00:00",
+   "counted": "2026-12-22T01:06:24+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -635,25 +609,25 @@
      "open": true
     },
     "other": {
-     "n": 10,
+     "n": 9,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": 1,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-22T01:06:08+00:00"
+   "at": "2026-12-22T01:09:20+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T01:06:08+00:00"
+   "at": "2026-12-22T01:09:01+00:00"
   }
  },
  "fw": {
-  "at": 1797901492,
+  "at": 1797901736,
   "s": [
    [
     "main",
@@ -1053,8 +1027,23 @@
     "T-4191",
     "held",
     1797863864,
-    [],
-    2,
+    [
+     [
+      "T-0479",
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      "T-0894",
+      0,
+      0,
+      0,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1160,7 +1149,7 @@
     1797893624,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1169,7 +1158,7 @@
     1797893871,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1194,8 +1183,23 @@
     "T-11579",
     "building",
     1797896332,
-    [],
-    2,
+    [
+     [
+      "T-11580",
+      1,
+      1797896332,
+      1,
+      0
+     ],
+     [
+      "T-11581",
+      1,
+      1797896332,
+      1,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1203,8 +1207,23 @@
     "T-11580",
     "held",
     1797896333,
-    [],
-    2,
+    [
+     [
+      "T-11579",
+      1,
+      1797896333,
+      1,
+      0
+     ],
+     [
+      "T-11581",
+      1,
+      1797896333,
+      1,
+      0
+     ]
+    ],
+    0,
     0
    ],
    [
@@ -1212,43 +1231,22 @@
     "T-11581",
     "held",
     1797896333,
-    [],
-    2,
-    0
-   ],
-   [
-    "a",
-    "T-11507",
-    "building",
-    1797900575,
-    [],
-    2,
-    0
-   ],
-   [
-    "b",
-    "T-10819/Idris",
-    "building",
-    1797900718,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-11597/Odalys",
-    "building",
-    1797900532,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-11441",
-    "building",
-    1797900189,
-    [],
+    [
+     [
+      "T-11579",
+      1,
+      1797896333,
+      1,
+      0
+     ],
+     [
+      "T-11580",
+      1,
+      1797896333,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ]
@@ -1275,13 +1273,13 @@
   "x": [
    "held",
    "T-7718",
-   10969,
+   10973,
    45
   ],
-  "mn": 117
+  "mn": 118
  },
  "ck": {
-  "at": 1797901568,
+  "at": 1797901741,
   "n": 4,
   "j": [
    [
@@ -1308,42 +1306,13 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-21T19:24:47-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-21T19:51:57-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Inbox \u2013 Evan's 8:05 PM Message on GitHub",
-   "at": "2026-12-21T20:06:13-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-22T01:02:02Z",
-  "seconds": 71.0
+  "sent": "2026-12-22T01:05:48Z",
+  "seconds": 52.0
  },
- "inbox": [
-  {
-   "id": "c7932532277",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Done!! Got two OKs"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1359,12 +1328,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 2,
-  "total": 5,
-  "at": "8:06 PM",
+  "lanes": 0,
+  "total": 3,
+  "at": "8:09 PM",
   "why": "",
-  "at_iso": "2026-12-22T01:06:00+00:00",
+  "at_iso": "2026-12-22T01:09:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:09 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T07:54:27.502125+00:00",
+ "at": "2026-12-22T07:57:28.697386+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-11638 four review findings",
    "model": "opus",
    "started": "2026-12-22T04:38:35.178Z",
-   "seconds": 11752,
+   "seconds": 11933,
    "finished": null,
    "effort": "max"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-10079 finish the project parts list",
    "model": "opus",
    "started": "2026-12-22T04:39:14.701Z",
-   "seconds": 11712,
+   "seconds": 11893,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +136,7 @@
    "task": "[build] T-10712 six graph findings",
    "model": "opus",
    "started": "2026-12-22T05:54:05.398Z",
-   "seconds": 7222,
+   "seconds": 7403,
    "finished": null,
    "effort": "xhigh"
   },
@@ -145,7 +145,7 @@
    "task": "[build] T-10081 finish Test in the Builder",
    "model": "opus",
    "started": "2026-12-22T04:39:07.469Z",
-   "seconds": 11720,
+   "seconds": 11901,
    "finished": null,
    "effort": "xhigh"
   },
@@ -154,7 +154,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 11705,
+   "seconds": 11887,
    "finished": null,
    "effort": "xhigh"
   },
@@ -163,12 +163,30 @@
    "task": "[review] T-11472 atomic layers mockups",
    "model": "opus",
    "started": "2026-12-22T07:38:04.557Z",
-   "seconds": 982,
+   "seconds": 1164,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-11699 finished steps ride along",
+   "model": "opus",
+   "started": "2026-12-22T07:56:10.876Z",
+   "seconds": 77,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "odalys",
+   "task": "[build] T-11722 take the result fold out",
+   "model": "opus",
+   "started": "2026-12-22T07:56:34.780Z",
+   "seconds": 53,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Odalys, Idris x3, Maren, Ines",
+ "who": "Odalys x2, Idris x4, Maren, Ines",
  "recent": [
   {
    "name": "pernille",
@@ -255,7 +273,7 @@
   "week_pct": 97.44,
   "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T07:54:00+00:00",
+  "read_at": "2026-12-22T07:57:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -304,7 +322,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T02:54:00-05:00",
+  "at": "2026-12-22T02:57:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -434,6 +452,26 @@
     "at": "2026-12-22T07:38:04.557Z",
     "o": "c",
     "task": "T-11472"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Cut the time app merges wait for their turn",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T07:56:10.876Z",
+    "o": "c",
+    "task": "T-11699"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Refuse a process change until past tries are read",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T07:56:34.780Z",
+    "o": "c",
+    "task": "T-11722"
    }
   ],
   "src": "plan",
@@ -600,27 +638,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T07:54:11Z",
+  "at": "2026-12-22T07:57:28Z",
   "s": {
    "T-11549": [
     "mergeq",
     "1st to merge",
-    1797924311546
+    1797924268697
    ],
    "T-11374": [
     "mergeq",
     "2nd to merge",
-    1797925751546
+    1797925708697
    ],
    "T-11357": [
     "mergeq",
     "3rd to merge",
-    1797926051546
+    1797926008697
    ],
    "T-11200": [
     "mergeq",
     "4th to merge",
-    1797925871546
+    1797925888697
    ],
    "T-10079": [
     "mergetest",
@@ -656,7 +694,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T07:54:11Z",
+  "at": "2026-12-22T07:57:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,12 +707,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
-    "held": 14994,
+    "held": 14997,
     "retry": null,
-    "parked": 1787
+    "parked": 1790
    },
    "cur": [],
    "ld": [
@@ -684,12 +722,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T07:54:16Z",
-    "ld": 3.87,
+    "at": "2026-12-22T07:57:29Z",
+    "ld": 3.27,
     "c": 8,
     "sb": 1,
     "dk": [
-     13.6,
+     14.8,
      228.3
     ],
     "ss": [
@@ -717,16 +755,16 @@
  },
  "hc": {
   "wait": {
-   "n": 12,
+   "n": 14,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 4,
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T07:43:29+00:00",
+   "counted": "2026-12-22T07:54:23+00:00",
    "by": {
     "app": {
-     "n": 8,
+     "n": 10,
      "limit": 20,
      "open": true
     },
@@ -741,15 +779,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T07:54:27+00:00"
+   "at": "2026-12-22T07:57:28+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T07:54:11+00:00"
+   "at": "2026-12-22T07:57:19+00:00"
   }
  },
  "ck": {
-  "at": 1797926051,
+  "at": 1797926248,
   "n": 4,
   "j": [
    [
@@ -759,13 +797,13 @@
     1797922768
    ],
    [
-    "T-11374",
-    2,
-    1,
-    1797925833
+    "T-10084",
+    0,
+    null,
+    1797926100
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -806,13 +844,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 8,
   "lanes": 1,
-  "total": 7,
-  "at": "2:54 AM",
+  "total": 9,
+  "at": "2:57 AM",
   "why": "",
-  "at_iso": "2026-12-22T07:54:00+00:00",
+  "at_iso": "2026-12-22T07:57:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 2:57 AM ET</p></section>"
  }
 }

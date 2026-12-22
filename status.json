@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T22:37:28.571608+00:00",
+ "at": "2026-12-22T22:40:34.144784+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -66,20 +66,11 @@
  },
  "workers": [
   {
-   "name": "idris",
-   "task": "[test] T-11637 premade screen tests",
-   "model": "opus",
-   "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 7530,
-   "finished": null,
-   "effort": "xhigh"
-  },
-  {
    "name": "maren",
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 3538,
+   "seconds": 3724,
    "finished": null,
    "effort": "xhigh"
   },
@@ -88,7 +79,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 2334,
+   "seconds": 2520,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +88,7 @@
    "task": "[design] T-7268 take in the review",
    "model": "opus",
    "started": "2026-12-22T22:17:39.844Z",
-   "seconds": 1188,
+   "seconds": 1374,
    "finished": null,
    "effort": "max"
   },
@@ -106,7 +97,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 6299,
+   "seconds": 6485,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +106,7 @@
    "task": "[build] T-10081 join with T-11986 and run",
    "model": "opus",
    "started": "2026-12-22T22:27:34.580Z",
-   "seconds": 593,
+   "seconds": 779,
    "finished": null,
    "effort": "xhigh"
   },
@@ -124,7 +115,7 @@
    "task": "[review] T-12040 merge waits for running tests",
    "model": "opus",
    "started": "2026-12-22T22:29:17.924Z",
-   "seconds": 490,
+   "seconds": 676,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +124,7 @@
    "task": "[tools] T-12058 keep tests after one red",
    "model": "opus",
    "started": "2026-12-22T22:29:58.009Z",
-   "seconds": 450,
+   "seconds": 636,
    "finished": null,
    "effort": "max"
   },
@@ -142,13 +133,21 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 6687,
+   "seconds": 6872,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x2, Maren x2, Pernille x3, Odalys x2",
+ "who": "Maren x2, Pernille x3, Odalys x2, Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[test] T-11637 premade screen tests",
+   "model": "opus",
+   "started": "2026-12-22T20:31:58.170Z",
+   "seconds": null,
+   "finished": "2026-12-22T22:40:00.473000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-10029 second read of update asks",
@@ -172,14 +171,6 @@
    "started": "2026-12-22T22:00:37.815Z",
    "seconds": null,
    "finished": "2026-12-22T22:27:17.885000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[design] T-11777 settle the if in a tap",
-   "model": "opus",
-   "started": "2026-12-22T21:59:42.555Z",
-   "seconds": null,
-   "finished": "2026-12-22T22:20:48.282000+00:00"
   }
  ],
  "queue": {
@@ -240,7 +231,7 @@
    "of": 3,
    "read_at": "2026-12-22T16:39:04.786155-05:00"
   },
-  "read_at": "2026-12-22T22:37:00+00:00",
+  "read_at": "2026-12-22T22:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -348,7 +339,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T17:37:00-05:00",
+  "at": "2026-12-22T17:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -364,15 +355,6 @@
   "at": "2026-12-22T14:34:03.081070-05:00"
  },
  "lanes": [
-  {
-   "name": "Idris",
-   "state": "running",
-   "task": "[test] T-11637 premade screen tests",
-   "model": "opus",
-   "since": "2026-12-22T20:31:58.170Z",
-   "next": [],
-   "effort": "xhigh"
-  },
   {
    "name": "Pernille",
    "state": "running",
@@ -401,6 +383,15 @@
    "effort": "xhigh"
   },
   {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-10081 join with T-11986 and run",
+   "model": "opus",
+   "since": "2026-12-22T22:27:34.580Z",
+   "next": [],
+   "effort": "xhigh"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
@@ -419,16 +410,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "test",
-    "t": "Fix three premade UI tests that fail on the MacBook",
-    "m": "opus",
-    "e": "xhigh",
-    "at": "2026-12-22T20:31:58.170Z",
-    "o": "c",
-    "task": "T-11637"
-   },
    {
     "w": "Pernille",
     "k": "build",
@@ -498,6 +479,16 @@
     "at": "2026-12-22T22:29:17.924Z",
     "o": "c",
     "task": "T-12040"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Keep the MacBook's other tests after one red",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T22:29:58.009Z",
+    "o": "c",
+    "task": "T-12058"
    }
   ],
   "src": "plan",
@@ -659,16 +650,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T22:37:28Z",
+  "at": "2026-12-22T22:40:34Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797978928571
+    1797978934144
    ],
    "T-11986": [
-    "mergetest",
-    "iPhone tests on the MacBook",
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-11408": [
@@ -703,7 +694,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T22:37:28Z",
+  "at": "2026-12-22T22:40:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -716,12 +707,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 15877,
+    "held": 15880,
     "retry": null,
-    "parked": 2413
+    "parked": 2416
    },
    "cur": [],
    "ld": [
@@ -731,12 +722,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T22:37:30Z",
-    "ld": 2.45,
+    "at": "2026-12-22T22:40:12Z",
+    "ld": 2.75,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.5,
+     34.6,
      228.3
     ],
     "ss": [
@@ -748,12 +739,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T22:37:07Z",
-    "ld": 25.77,
+    "at": "2026-12-22T22:39:10Z",
+    "ld": 30.39,
     "c": 12,
     "sb": 3,
     "dk": [
-     344.3,
+     344.7,
      926.4
     ],
     "sn": [
@@ -790,15 +781,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T22:37:28+00:00"
+   "at": "2026-12-22T22:40:34+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T22:37:19+00:00"
+   "at": "2026-12-22T22:40:34+00:00"
   }
  },
  "fw": {
-  "at": 1797979023,
+  "at": 1797979147,
   "s": [
    [
     "main",
@@ -1058,7 +1049,7 @@
   ],
   "mh": [
    1,
-   1797978912,
+   1797979026,
    0
   ],
   "pr": 1,
@@ -1408,12 +1399,12 @@
   "x": [
    "wait",
    "T-10508",
-   64,
+   66,
    4
   ]
  },
  "ck": {
-  "at": 1797979048,
+  "at": 1797979234,
   "n": 5,
   "j": [
    [
@@ -1430,9 +1421,9 @@
    ],
    [
     "T-10029",
+    2,
     0,
-    null,
-    1797978990
+    1797979089
    ],
    [
     "T-12039",
@@ -1441,7 +1432,7 @@
     1797978993
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1526,13 +1517,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 8,
   "lanes": 6,
-  "total": 15,
-  "at": "5:37 PM",
+  "total": 14,
+  "at": "5:40 PM",
   "why": "",
-  "at_iso": "2026-12-22T22:37:00+00:00",
+  "at_iso": "2026-12-22T22:40:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:37 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:40 PM ET</p></section>"
  }
 }

@@ -53,9 +53,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11288 (12-21): closed, nothing built; a probe without today's widget beside it has no baseline. T-8943 keeps the slow redraw.
 - atomic layers review T-11472 — section 9, board IDs; check each step's Done-when against its own Needs
 - release words T-11356 — test every "never sent" and "you can delete it"; what is still wrong in the label and store page
-- 12-22: board_tick has no Done-when verb: put "Done when is now: ..." in a note. Never give a rule a reason I haven't read (corrected on T-11887). Script-only projects in the Builder: card drafted, ops/requests/T-8092-card.md.
+- 12-22: board_tick has `donewhen`, `targets` and `links` verbs; each replaces the whole value. Never give a rule a reason I haven't read (corrected on T-11887). Script-only projects in the Builder: card drafted, ops/requests/T-8092-card.md.
 - T-11700 (12-22): ops/plans/work-ahead.md; "free" lines are often built or overtaken: read notes first. Before closing a line, relink those that need it; `add` refuses "waits until" in any sense.
 - T-11774 (12-22): Builder formulas run in Python after the tap saves; steps T-9946, T-11891..T-11896. When one design note overrules another, fix both and recount the table by script.
+- T-11777 (12-22): an `if` in a tap is allowed; S2 (L5-interactivity.md:757, chair line at the end of section 15) holds the limits: no loops, nesting or formulas. A finished task's scratch folder is deleted within the hour (saved on Company SSD, disk-saves/): hand files over in coord/.
 {% endraw %}
 
 

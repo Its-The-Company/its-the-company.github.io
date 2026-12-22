@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T00:01:35.421193+00:00",
+ "at": "2026-12-22T00:04:41.238547+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 19359,
+   "seconds": 19544,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 10020,
+   "seconds": 10206,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 7841,
+   "seconds": 8027,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 3695,
+   "seconds": 3881,
    "finished": null
   },
   {
@@ -103,7 +103,7 @@
    "task": "[build] T-11579 AI edit follow-ups",
    "model": "",
    "started": "2026-12-21T23:39:07.654Z",
-   "seconds": 1347,
+   "seconds": 1533,
    "finished": null
   }
  ],
@@ -150,20 +150,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 2.0,
-   "resets_at": "2026-12-21T23:20:00-05:00",
+   "pct": 3.0,
+   "resets_at": "2026-12-22T04:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T18:47:05.803013-05:00",
-   "source": "live",
-   "left": 98.0,
+   "read_at": "2026-12-21T19:02:59.282264-05:00",
+   "source": "usage",
+   "left": 97.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 20.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T18:47:05.803013-05:00",
-   "source": "live",
+   "read_at": "2026-12-21T19:02:59.282264-05:00",
+   "source": "usage",
    "left": 80.0,
    "left_words": "of your weekly allowance left"
   },
@@ -171,10 +171,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T18:32:33.399851-05:00",
+   "read_at": "2026-12-21T19:02:59.282264-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T18:47:05.803013-05:00"
+  "read_at": "2026-12-21T19:02:59.282264-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -194,7 +194,7 @@
   "week_pct": 93.15,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T00:01:00+00:00",
+  "read_at": "2026-12-22T00:04:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -215,7 +215,7 @@
   }
  ],
  "disk": {
-  "free_gb": 10,
+  "free_gb": 7.3,
   "gate": "closed",
   "ssd": {
    "mounted": true,
@@ -224,14 +224,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions wait until 20 GB is free.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T18:58:00-05:00",
+   "at": "2026-12-21T19:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T19:01:00-05:00",
+  "at": "2026-12-21T19:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -499,42 +499,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T00:01:35Z",
+  "at": "2026-12-22T00:04:25Z",
   "s": {
    "T-8351": [
     "mergeq",
     "1st to merge",
-    1797889895421
+    1797889885763
    ],
    "T-11389": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797897635421
+    1797897625763
    ],
    "T-11374": [
     "mergeq",
     "3rd to merge",
-    1797893795421
+    1797893785763
    ],
    "T-11288": [
     "mergeq",
     "4th to merge",
-    1797894455421
-   ],
-   "T-11380": [
-    "mergeq",
-    "5th to merge",
-    1797896255421
+    1797894445763
    ],
    "T-10683": [
     "mergeq",
-    "6th to merge",
-    1797895115421
+    "5th to merge",
+    1797895105763
    ],
    "T-11406": [
     "mergeq",
-    "7th to merge",
-    1797896375421
+    "6th to merge",
+    1797896365763
    ],
    "T-10079": [
     "mergetest",
@@ -547,7 +542,6 @@
    "T-11389": "Count a Gallery copy's days in the phone's zone",
    "T-11374": "Finish drawing 3D models in the Pattern layer",
    "T-11288": "Show a pressed look on a widget at the touch",
-   "T-11380": "Finish the Home Screen guide check on the company iPhone",
    "T-10683": "Find why jedi completion fails only on the company iPhone",
    "T-11406": "Fix the failed MacBook job for AIEditNoChangeUITests",
    "T-10079": "Open a project to a list of its parts"
@@ -557,7 +551,6 @@
    "T-11389": "Pernille",
    "T-11374": "Idris",
    "T-11288": "Idris",
-   "T-11380": "Idris",
    "T-10683": "Idris",
    "T-11406": "Operator",
    "T-10079": "Idris",
@@ -576,11 +569,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T00:01:35Z",
+  "at": "2026-12-22T00:04:25Z",
   "mq": {
    "n": {
     "checking": 1,
-    "inline": 6,
+    "inline": 5,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -588,22 +581,22 @@
     "parked": 14
    },
    "m": {
-    "checking": 1,
-    "inline": 48,
+    "checking": 4,
+    "inline": 57,
     "conflicted": null,
     "failed": null,
-    "held": 14521,
+    "held": 14524,
     "retry": null,
-    "parked": 1246
+    "parked": 1249
    },
    "cur": [
     [
      [
       "T-11389"
      ],
-     "iPhone app tests, sent and waiting its turn",
+     "iPhone app tests",
      "MacBook",
-     1
+     4
     ]
    ],
    "ld": [
@@ -613,12 +606,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T00:01:36Z",
-    "ld": 1.55,
+    "at": "2026-12-22T00:03:42Z",
+    "ld": 1.51,
     "c": 8,
     "sb": 1,
     "dk": [
-     7.4,
+     7.3,
      228.3
     ],
     "ss": [
@@ -630,16 +623,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T00:00:17Z",
-    "ld": 29.05,
+    "at": "2026-12-22T00:02:16Z",
+    "ld": 23.06,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     353.0,
+     351.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3"
     ]
    }
@@ -671,15 +665,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T00:01:35+00:00"
+   "at": "2026-12-22T00:04:41+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T00:01:28+00:00"
+   "at": "2026-12-22T00:04:41+00:00"
   }
  },
  "fw": {
-  "at": 1797897616,
+  "at": 1797897868,
   "s": [
    [
     "main",
@@ -1325,13 +1319,13 @@
   "x": [
    "held",
    "T-7718",
-   10904,
+   10909,
    45
   ],
-  "mn": 109
+  "mn": 110
  },
  "ck": {
-  "at": 1797897695,
+  "at": 1797897865,
   "n": 4,
   "j": [
    [
@@ -1348,12 +1342,12 @@
    ],
    [
     "T-11389",
-    0,
-    null,
-    1797897605
+    2,
+    1,
+    1797897702
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1370,7 +1364,18 @@
   "sent": "2026-12-21T23:06:02Z",
   "seconds": 59.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7931077386",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Is this fixed"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1388,10 +1393,10 @@
   "main": 5,
   "lanes": 0,
   "total": 5,
-  "at": "7:01 PM",
+  "at": "7:04 PM",
   "why": "",
-  "at_iso": "2026-12-22T00:01:00+00:00",
+  "at_iso": "2026-12-22T00:04:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:04 PM ET</p></section>"
  }
 }

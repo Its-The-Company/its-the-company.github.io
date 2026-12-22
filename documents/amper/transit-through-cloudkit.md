@@ -14,8 +14,8 @@ description: "MTA&#x27;s eight subway feeds \u2192 the Mac mini, once a minute \
 Pernille, 2026-12-22, for Evan's question on #609 (8:42 AM ET): "What's important is that one could make a widget that
 uses NYC train times from the app".
 
-**Status: a design. Nothing here is built, and no train time has gone through CloudKit.** Run today, on the Mac mini
-alone: this page's own code, through the app's own runner, with a folder in CloudKit's place (today's `shared.public`
+**Status: a design. No train time has gone through CloudKit.** Built since (T-11985): the first two steps of the proof
+(section 8), switched off, with made-up trains and a stand-in on the Mac mini. Run for the design, on the Mac mini alone: this page's own code, through the app's own runner, with a folder in CloudKit's place (today's `shared.public`
 stand-in, not a record read by name) holding a real B, D, F and M read from December 9; a key's signature; the sizes, from
 the MTA's timetable and ten saved reads. Not run: any read of the MTA, any request to CloudKit, the Simulator, an iPhone.
 
@@ -185,10 +185,15 @@ distance instead.
 
 ## 6. All day on the Mac mini
 
-- **It starts** as one more 60-second job in `tools/jobs_loop.py`, which restarts itself; `ops/jobs_config.json` switches it
-  off. That loop's 5-minute queue log went at most 6 minutes without a line in 14 days; the proof tries 60 seconds.
-- **It costs the machine** 11,520 feed reads and 4,320 requests to CloudKit a day, by estimate under 1 GB each way. A feed
-  takes 8 to 15 ms to decode, up to 0.9 s when the machine is full. No feed is kept.
+- **It starts** as the job `cloud_copy` in `tools/jobs_loop.py`, which restarts itself. It is off until
+  `ops/jobs_config.json` says `"off": false`. The loop asks every 30 seconds and the copier makes one round a wall-clock
+  minute of it: a 60-second job really starts every 60.3 to 61.3 seconds, and once in 26 after 75, so it would lose minutes.
+  Tried for half an hour with the real loop and a stand-in: 31 minutes, 31 whole rounds.
+- **It costs the machine** 11,520 feed reads and 4,320 requests to CloudKit a day. Measured on the stand-in, a round of
+  rush-hour size is 476 KB in three requests 15 seconds apart, so at most 0.7 GB a day goes up; what comes down is by
+  estimate under 1 GB. It takes 0.8 s of processor, 20 minutes a day, nearly all of it Swift reading the signer's text: a
+  built copy would be quicker, and would lie where a session can change it. A feed takes 8 to 15 ms to decode, up to 0.9 s
+  when the machine is full. No feed is kept; the log is 0.3 MB a day.
 - **It opens nothing.** The Mac mini only sends, so what [`ops/plans/hosted-server.md`](../company/hosted-server.html) (part E) holds against a public server
   here doesn't apply, except that it isn't always up: five restarts since October 21.
 - **Who notices:** the job tells the coordinator after 10 minutes without a good save. If the whole Mac mini is off, only the
@@ -198,11 +203,11 @@ distance instead.
 
 ## 7. What only an Investor can do
 
-1. **For the first proof, make the key:** about 10 minutes, once. On the Mac mini, run one command we send; it keeps the
-   secret half in the Keychain and prints the public half. At icloud.developer.apple.com open CloudKit Database,
-   `iCloud.app.pywidget`, Settings, Tokens & Keys; add a server-to-server key (no page we read names that button as it is
-   today); paste; save; type the Key ID it shows into the command. Then approve the lines in `rules/` that let this one
-   job, and no session, read the key.
+1. **For the first proof, approve the signer and add its key:** about 7 minutes in two visits, none of it at the Mac mini.
+   [`ops/plans/new-york-trains-key.md`](../company/new-york-trains-key.html) is the card, with the file's whole text, the clicks and how each is undone. Reply
+   approve; on your own computer, add the four lines we post at icloud.developer.apple.com; reply with the Key ID it shows.
+   The secret half is made inside the Mac mini's security chip, which gives it to nobody. A file of yours reads each
+   request, answers only the jobs loop, and signs nothing but whole train records for CloudKit's development side.
 2. **For real times, say yes on #609:** "The Mac mini may read the MTA's eight subway feeds once a minute, all day, for
    anyone's widget, and keep no copy of each read."
 3. **Before the first TestFlight build with trains:** #487's step 15, with `PWTrains` on its list. We post fresh directions.
@@ -215,10 +220,10 @@ distance instead.
 
 | | What | Time | Needs |
 |---|---|---|---|
-| P1 | Made-up trains for 496 stations as signed records, tried on a stand-in: `pywidget/relay/cloud_copy.py`, its test | 45 min | |
-| P2 | The key command, the lines for `rules/`, the 60-second job and its log: `tools/cloudkit_key.sh`, `tools/jobs_loop.py`, `tests/jobs_loop_test.py` | 45 min | |
-| P3 | The key | 10 min | An Investor |
-| P4 | A round a minute for 24 hours, in CloudKit's development side | None of ours | The Mac mini |
+| P1 | **Built (T-11985).** Made-up trains for 496 stations as signed records, tried on a stand-in: `pywidget/relay/cloud_copy.py`, its test | 45 min | |
+| P2 | **Built, switched off.** The job and its log: `tools/jobs_loop.py`, `tests/jobs_loop_test.py`; the signer, as a proposal, and its test: [`ops/plans/new-york-trains-key.md`](../company/new-york-trains-key.html), `tests/cloudkit_sign_test.py` | 45 min | |
+| P3 | The approve, then the key | 7 min | An Investor |
+| P4 | `cloud_copy` switched on: a round a minute for 24 hours, in CloudKit's development side, read back with `cloud_copy.py report` | None of ours | The Mac mini |
 | P5 | PyWidget reads one record by name: `SharedCall.swift`, `SharedCloudKit.swift`, their tests | 45 min | MacBook |
 | P6 | 20 timed reads signed out in the Simulator, then on an iPhone on Wi-Fi and on mobile data | 45 min | MacBook, iPhone |
 | P7 | A real read: the B, D, F and M feed by the test relay, as #479 allows, made into records and drawn on the Mac mini alone | 45 min | |
@@ -230,6 +235,24 @@ distance instead.
 the iPhone take under 3 seconds. **If Apple slows us down:** the same day again with ten stations a record, then with a round
 every two minutes. **If that fails too,** this road is closed and the $6.00 server is the other one. Still open after it:
 whether CloudKit's live side has the same limits, whether the key works there, and the seven feeds we have never read.
+
+### P3 and P4, step by step (the Operator)
+
+1. **Post the card:** `python3 tools/request_card.py ops/plans/new-york-trains-key.md --label proposal --out
+   ops/requests/new-york-trains-key-issue.md`, then the line it prints. One comment, "Not applied automatically", follows
+   by itself and is right: the card names no test, so only an approve applies it.
+2. **After the approve,** the file is added when the session ends. Then set `"off": false` for `cloud_copy` in
+   `ops/jobs_config.json`, and run `tools/install-launchd.sh --jobs` once, so that the running loop knows the job.
+3. **A minute later:** `python3 -I pywidget/relay/cloud_copy.py key --state .git/company-jobs/cloud_copy.json`. The step
+   that added the file closed the issue, so open it again: `python3 tools/requests_close.py reopen N`. Then comment
+   "Please add these four lines on Apple's page and reply with the Key ID.", with the four lines under it. Keep those
+   words: a comment that asks for nothing lets the request sweep close the issue. If the first command says there is no
+   key yet, `ops/runs/jobs.log` has the signer's reason: post that on the issue instead, and switch the job off.
+4. **With the Key ID:** the same command with `--id` and the ID. The next minute sends the first round.
+5. **After ten minutes, and after a day:** `python3 -I pywidget/relay/cloud_copy.py report --log ops/runs/cloud_copy.jsonl`.
+
+For a new key, once an Investor has deleted the old one in Keychain Access: remove `cloud_copy.public.pem` and
+`cloud_copy.key_id` in `.git/company-jobs/`, and go on from step 3.
 
 ### Build steps
 

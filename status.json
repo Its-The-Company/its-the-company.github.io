@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T12:42:17.731970+00:00",
+ "at": "2026-12-22T12:45:21.887199+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,16 +118,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 7095,
-   "finished": null,
-   "effort": "xhigh"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-11691 step 16 fix the two Mediums",
-   "model": "opus",
-   "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 3829,
+   "seconds": 7279,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +127,7 @@
    "task": "[tools] T-11922 fifth MacBook test place",
    "model": "opus",
    "started": "2026-12-22T12:13:37.069Z",
-   "seconds": 1720,
+   "seconds": 1904,
    "finished": null,
    "effort": "max"
   },
@@ -145,7 +136,7 @@
    "task": "[research] T-11923 any train times in a widget",
    "model": "opus",
    "started": "2026-12-22T12:17:57.421Z",
-   "seconds": 1460,
+   "seconds": 1644,
    "finished": null,
    "effort": "max"
   },
@@ -154,22 +145,39 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 28976,
+   "seconds": 29160,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11691 step 16 fix the two Mediums",
+   "model": "opus",
+   "started": "2026-12-22T11:38:28.221Z",
+   "seconds": 4013,
    "finished": null,
    "effort": "xhigh"
   },
   {
    "name": "pernille",
-   "task": "[review] T-11927 names file and merges",
+   "task": "[tools] T-11937 let named changes ride together",
    "model": "opus",
-   "started": "2026-12-22T12:32:03.314Z",
-   "seconds": 614,
+   "started": "2026-12-22T12:43:56.769Z",
+   "seconds": 85,
    "finished": null,
    "effort": "max"
   }
  ],
  "who": "Idris x3, Odalys, Wrenna, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-11927 names file and merges",
+   "model": "opus",
+   "started": "2026-12-22T12:32:03.314Z",
+   "seconds": null,
+   "finished": "2026-12-22T12:43:17.427000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11691 step 16 re-read",
@@ -193,20 +201,12 @@
    "started": "2026-12-22T12:22:26.039Z",
    "seconds": null,
    "finished": "2026-12-22T12:31:16.833000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10084 to T-10086 last two commits",
-   "model": "opus",
-   "started": "2026-12-22T11:58:32.039Z",
-   "seconds": null,
-   "finished": "2026-12-22T12:29:24.440000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 583,
+  "runnable_count": 584,
   "blocked_count": 11
  },
  "meter": {
@@ -255,7 +255,7 @@
   "week_pct": 134.07,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T12:42:00+00:00",
+  "read_at": "2026-12-22T12:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -362,7 +362,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T07:42:00-05:00",
+  "at": "2026-12-22T07:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -408,9 +408,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-11927 names file and merges",
+   "task": "[tools] T-11937 let named changes ride together",
    "model": "opus",
-   "since": "2026-12-22T12:32:03.314Z",
+   "since": "2026-12-22T12:43:56.769Z",
    "next": [],
    "effort": "max"
   },
@@ -485,13 +485,13 @@
    },
    {
     "w": "Pernille",
-    "k": "review",
-    "t": "Stop the task names file from undoing app merges",
+    "k": "tools",
+    "t": "Let app changes that both add task names merge together",
     "m": "opus",
     "e": "max",
-    "at": "2026-12-22T12:32:03.314Z",
+    "at": "2026-12-22T12:43:56.769Z",
     "o": "c",
-    "task": "T-11927"
+    "task": "T-11937"
    }
   ],
   "src": "plan",
@@ -581,7 +581,7 @@
    }
   ],
   "count": {
-   "next": 583,
+   "next": 584,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -655,43 +655,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T12:42:17Z",
+  "at": "2026-12-22T12:45:08Z",
   "s": {
    "T-11760": [
     "mergeq",
     "1st to merge",
-    1797939737731
+    1797939788055
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1797941357731
+    1797941348055
    ],
    "T-11441": [
     "mergeq",
     "3rd to merge",
-    1797942917731
+    1797942908055
    ],
    "T-11357": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1797942017731
+    1797942008055
    ],
    "T-11407": [
     "mergeq",
     "5th to merge",
-    1797942797731
+    1797942788055
    ],
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-11927": [
-    "merged",
-    "on main 7:38 AM ET",
-    1797943106000,
-    "Operator"
    ],
    "T-11691": [
     "merged",
@@ -713,7 +707,6 @@
    "T-11357": "Let Edit with AI read a widget's web replies",
    "T-11407": "Fix a MacBook test job that failed",
    "T-10084": "Pick a layer's data from a searchable menu",
-   "T-11927": "Stop the task names file from undoing app merges",
    "T-11691": "Add a Builder layer that holds your code",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
@@ -724,9 +717,9 @@
    "T-11357": "Pernille",
    "T-11407": "Odalys",
    "T-10084": "Idris",
-   "T-11927": "Odalys",
    "T-11691": "Idris",
    "T-11374": "Idris",
+   "T-11927": "Odalys",
    "T-11914": "Odalys",
    "T-11776": "Idris",
    "T-11864": "Maren",
@@ -741,7 +734,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T12:42:17Z",
+  "at": "2026-12-22T12:45:08Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -753,13 +746,13 @@
     "parked": 11
    },
    "m": {
-    "checking": 22,
-    "inline": 21,
+    "checking": 25,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
-    "held": 15282,
+    "held": 15285,
     "retry": null,
-    "parked": 1958
+    "parked": 1961
    },
    "cur": [
     [
@@ -768,7 +761,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     22
+     25
     ]
    ],
    "ld": [
@@ -778,8 +771,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T12:41:31Z",
-    "ld": 1.12,
+    "at": "2026-12-22T12:44:42Z",
+    "ld": 1.01,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -795,17 +788,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T12:35:08Z",
-    "ld": 12.81,
+    "at": "2026-12-22T12:43:19Z",
+    "ld": 9.15,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     341.2,
+     338.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -836,15 +830,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T12:42:17+00:00"
+   "at": "2026-12-22T12:45:21+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T12:42:11+00:00"
+   "at": "2026-12-22T12:45:21+00:00"
   }
  },
  "ck": {
-  "at": 1797943337,
+  "at": 1797943508,
   "n": 4,
   "j": [
    [
@@ -861,9 +855,9 @@
    ],
    [
     "T-10075",
-    0,
-    null,
-    1797943328
+    2,
+    2,
+    1797943336
    ],
    [
     "T-10086",
@@ -872,7 +866,7 @@
     1797943332
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -961,10 +955,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "7:42 AM",
+  "at": "7:45 AM",
   "why": "",
-  "at_iso": "2026-12-22T12:42:00+00:00",
+  "at_iso": "2026-12-22T12:45:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:42 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:45 AM ET</p></section>"
  }
 }

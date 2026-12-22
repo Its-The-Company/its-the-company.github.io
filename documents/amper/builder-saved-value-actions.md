@@ -17,7 +17,7 @@ Idris, 2026-12-22. The design T-9934 is built from. Asked by an Investor (#503, 
 
 **In short:** a tap in a Builder widget can do more to a saved value without code: type with a board of buttons, tick one row of a list, clear, and start again each day.
 
-- 37 study designs ran a function behind a tap. 2 already work with today's actions, 9 more work with what this note adds, 7 wait for the three neighbour notes, and 19 stay functions.
+- 37 study designs ran a function behind a tap. 2 already work with today's actions, 9 more work with what this note adds, 6 wait for the three neighbour notes, and 20 stay functions.
 - New actions: **Add to the end**, **Remove the last** and **Clear**. "Set to a Number" becomes **Set to**: a number, words, a list, the tapped item, or the time now.
 - A saved value can hold one value for each row of a list, start at a number you choose, and start again each day.
 - All of it runs in the widget with no Python, as Add 1 does today.
@@ -86,11 +86,11 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 | tools/bill-split | `change`, six Buttons | the Buttons are Add 1 with a start; each share, tip and total is worked out |
 | tools/days-since | `did_it`: saves now | Set to the time now; the number of days is worked out |
 | time/habit-streak | `done`: adds today | today's tick as in habit-checkins; the run of days is worked out |
-| **The next item, or a random one (T-8082): 3** | | |
+| **The next item, or a random one (T-8082): 2** | | |
 | tools/decision-picker | `pick_again` | a random item |
-| play/d20-roll | `roll` | a random number, kept in a list of the last 20 |
 | time/journal-prompt | `another` | the next item, starting again each day |
-| **Stays a function: 19** | | |
+| **Stays a function: 20** | | |
+| play/d20-roll | `roll` | a random number, kept in a list of the last 20; no List is drawn from a saved value (builder-next-and-again.md, section 10) |
 | play/bloom-grid | `plant` | the moves follow an online match's rules (`pywidget.match`) |
 | play/claim-many | `claim` | the same |
 | play/fence-lines | `draw_fence`, `quick_match`, `leave` | the same; the last two could be the ready-made online actions |
@@ -215,7 +215,7 @@ Both are declared once, on the saved value: `widget.saved_value('glasses', start
 - One stamp for the widget, `"_day": "2026-12-22"`, sits beside its saved values, since they all turn at the same midnight. After a tap it is today's when any each-day value is saved, and gone when none is. A widget with no each-day value never touches it. The Builder's keys start with a letter, so `_day` is never one of them, and `saved_value` refuses it. A function sees it like any other key and needn't keep it.
 - The day is the calendar day where the phone is now, the first ten letters of the tap's time.
 - **Nothing runs at midnight.** An each-day value counts only while the stamp says so. A small rule drops the old ones first, the stamp with them (`fresh`); `seen` is that and then the starts of what is missing. Who applies which:
-  1. a rules tap, `fresh` before its operations (`WidgetStateRules.apply`), with `saved` from the tree.json its rules came from;
+  1. a rules tap, `fresh` before its operations (`WidgetStateRules.apply`), with `saved` from the tree.json its rules came from. Under Test in the Builder (T-10081) that is the tree on the stage (`BuilderCanvasModel.testRule`), since the test's copy of the widget may hold an older drawing or none;
   2. a draw, the Builder's canvas and a Control's switch, `seen`, all in Swift;
   3. a Python run, `seen`, by its date in the zone `PYWIDGET_ZONE` names (`runner.py:1451`, read as `premade_v1.local_zone` reads it): in `Widget.run_action` for the handler, which gets the run's moment as a new argument, then in `widget_tree.emit` for the data function and the view. The document's own `state` stays without the starts, since `WidgetButtonRun` saves the state it finds there.
 - **A widget nobody redraws at midnight.** WidgetKit draws an entry ahead of its date (`TreeTimeline.swift:457`), so the draw goes by the entry's own moment, `drawnAt`, never by the clock or by `date` alone: the current entry may be dated yesterday. In a tree with an each-day value the timeline gets one more entry at the next local midnight, a copy of the one in force then, as the age line has today. `AgeLine.nextChange` already finds that instant, also where a day starts at 1:00 AM; where the age line has an entry then, one serves both. Like the age line's, the entry isn't the script's, so it must not delay a timeline that asks again "at the end" (`TreeTimelinePlanner.timeline` skips `ageChange` entries for that; it must skip these).
@@ -266,7 +266,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 | A list in one saved value | none | **32 KiB** | half of the 64, so one full list leaves room for the widget's other values (section 4) |
 | A row's name | none | **60 letters** | the tree holds it several times for each row, and a tree has 512 KiB |
 | Words in Set to and Add to the end | none | **200 letters** | at 4 bytes each, inside an operation's 1,024 |
-| Rows How many counts | none | **500** | their names go in the tree once for each size: 500 of 60 letters, 3 bytes each, in four sizes take 366 KB of its 512 KiB |
+| Rows How many counts | none | **500** | their names go in the tree once for each size: 500 of 60 letters, 3 bytes each, in four sizes take 366 KB of its 512 KiB. A design that names no sizes is drawn for eight, which needs T-10029 first |
 
 </div>
 
@@ -276,7 +276,7 @@ Letters are code points, as in every text setting (`design.is_text`). The four n
 ## 8. Where this ends
 
 - **T-9996 (T-11777's note): a list of steps, and "if".** Also theirs: running a function or a refresh after a rule, and copying one saved value into another. A tap here does one thing; only Clear may name several values. On 12-15 F8 (several steps, with an "if") was recorded as folded into T-9934 (`log/rulings.md`, #503 c7755192748); since 12-16 it has a line of its own, T-9996 (#503 c7770468508). **That split holds.** Two things that seemed to need an "if" don't: Backspace, because Remove the last does nothing on an empty word, and water-tally, because "if it's a new day" is Starts again each day.
-- **T-8082 (T-11773's note): the next item of a list whose length changes, and a random one.** Next with a fixed number stays as it is.
+- **T-8082 (T-11773's note): the next item of a list whose length changes, and a random one.** Next with a fixed number stays as it is, but the menu calls it **Next page**, and Tell rows apart by is **Tell items apart by**: Maren's names, for whichever is built first. The file keeps `next` and `row_name`. The rest this build should know is in that note's section 14.
 - **T-9946 (T-11774's note): anything worked out**, a sum, a run of days, a number of days since.
 - An "if" goes against L5 S2 ("No expressions, conditions, loops"), the sentence that lets us tell App Review that the extension runs no code a person wrote. T-11777's note has to change it. T-11774's formulas run in Python, so they don't, and neither does this one.
 
@@ -284,7 +284,7 @@ Letters are code points, as in every text setting (`design.is_text`). The four n
 
     "saved": [{"key": "round", "start": 1}, {"key": "glasses", "start": 0, "each_day": true}]
 
-`saved` (new) is an optional top-level key in both versions of the file, beside `settings`. Each entry has a `key`, and a `start` (a number, words, or a list of words, each within Set to's limits), an `each_day` of true, or both. Anything else, or a key named twice, is `bad_saved` (new). New settings, each at the next free catalog minor when its step is built (today's is 41):
+`saved` (new) is an optional top-level key in both versions of the file, beside `settings`. Each entry has a `key`, and a `start` (a number, words, or a list of words, each within Set to's limits), an `each_day` of true, or both. Anything else, or a key named twice, is `bad_saved` (new). New settings, each at the next free catalog minor when its step is built (43 is taken now):
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 8: 9. The design file, older apps, Edit with AI, the Gallery, scrolls sideways" style="--tw:809px" markdown="1">
@@ -410,7 +410,7 @@ T-9934: "land:host (each sorted design that falls to rules compiles without its 
 | A row by its name | by its place, as packing-list, todo-checklist and todays-three do today | sorting the list would move the ticks |
 | Ticks as a list, numbers as an object | an object for both | a list knows its oldest tick, so it never fills the 64 KiB |
 | Two rows named alike keep two values ("Eggs#2") | they share one | "Drink water" three times in a list is three things to tick |
-| A full list ignores the next piece | the oldest piece goes | a sixth letter mustn't push out the first. A list of the last 20 is T-8082's |
+| A full list ignores the next piece | the oldest piece goes | a sixth letter mustn't push out the first. A list of the last 20 stays a function's (d20-roll) |
 | Start and day on the saved value | on each Button | a + and a − on one value could disagree |
 | The rule at every read | a clean-up at Python's next run, or a task at midnight | a widget that only takes rules taps may not run for hours, and iOS promises no time |
 | One more timeline entry | a reload at midnight | a reload may come late and counts against the day's allowance |
@@ -558,7 +558,7 @@ Idris
 
 ## 16. The review's decisions (Pernille, 2026-12-22)
 
-**Ready to build, from step 1.** The 37 are sorted 2, 3, 3, 3, 1, 3, 3 and 19. (This review left them at 5 for a formula and 17 functions; T-11774's note then moved signals and streak-duel to functions, the same day.) What I changed in the note, and why:
+**Ready to build, from step 1.** The 37 are sorted 2, 3, 3, 3, 1, 3, 2 and 20. (This review left them at 5 for a formula, 3 for the next item and 17 functions. The same day T-11774's note moved signals and streak-duel to functions, and T-11773's moved d20-roll.) What I changed in the note, and why:
 
 1. **A row's name is made without an import** (section 4). The draft needed `unicodedata` and `hashlib`, and a widget that imports either no longer runs in the widget. *Checked:* the lane's own check (`lane.scan_source`) refuses both and passes the helper as it is now, which names 2,000 rows alike in 3 ms on the Mac.
 2. **The rules now cover every value** (section 3): empty words, null, entries that aren't words, a start, two operations in one tap, and the two ways of writing "é", which Swift's `==` calls equal. Section 5 used to put the starts in before the operations, which would have saved them. *Checked:* the 110 rows of section 15, 31 of them new, and today's 49 come out right in my own Python copy and in a Swift one. Of 60,000 random taps the two differed on one, by section 3's known gap.

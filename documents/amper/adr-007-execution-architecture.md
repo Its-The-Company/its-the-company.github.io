@@ -170,7 +170,7 @@ On a refresh the queue calls each source once and hands the same data to every o
 | 1 | Update card | `tree.json` `version` is not one this renderer reads | card |
 | 2 | Pro card | narrowed by the dated line of 2026-12-01 below to the two cases `TreeDrawable.decide` (Shared/WidgetPlacement.swift) still draws: the closed state (no trusted flag file; a file with no product and any gate on is not trusted), where `ProGates.mayDraw` is false for every premade through `isPremadeUseLocked` (a trusted file with no product has its `premades` row off and holds no premade back); and a tree with an Animation node anywhere while `isComponentLocked("animation")` (T-5829, `mayDrawComponents`). Never for a Pro tag alone; it was "a Pro premade whose entitlement is missing from `entitlement.json`" | card |
 | 3 | Error card | no `tree.json` yet ("Script error", line, "Tap to open"); or `render-fault.json` says `tree_too_large` (its own copy) | card |
-| 4 | Error badge | `last_outcome` in {`error`, `timeout`, `stuck`, `killed`}, or the badge rules of 7.2, and a tree exists; or the id is on `.lane-demoted.json` and its `lane-moved` is not exactly `memory`, `time` or `refused_import` (a failure move, `killed` or `refused`, or no reason, or a word that is not one of those three); an unreadable list badges every id (chair line 4:58 PM ET 11-16, in 7.2) | last good render + badge |
+| 4 | Error badge | `last_outcome` in {`error`, `timeout`, `stuck`, `killed`}, or the badge rules of 7.2, and a tree exists; or the id is on `.lane-demoted.json` for a run that never came back (`lane-moved` `killed`) which began after `status.json`'s `ts`. Any other place on the list draws nothing (T-10073, 2026-12-22, in 7.2; it replaces the chair line of 4:58 PM ET 11-16 here) | last good render + badge |
 | 5 | Stale mark | the entry is at or after `sampled_at + stale_after` | last good render + clock |
 | - | Normal | otherwise | the entry's view |
 
@@ -315,6 +315,22 @@ The bridge's `status` maps to the widget's outcome (contract s11 A4): `ok` with 
   stays: `forgetMarker` unlinks by path, so `keep`'s rename landing after its second `lstat` is removed with it and that
   blame is lost once; the new text then starts in the widget and is judged on its own run. Test:
   ExtensionLaneTests `testABlameKeptOnAnOldRunsMarkerSurvivesNewText`.
+- **Dated line (Idris), 2026-12-22, T-10073** (an Investor, #503 c7793162139, 9:44 PM ET 12-16, build 22: the failure
+  mark stood on many widgets "even when it is behaving correctly or recently refreshed"). The badge says one thing: the
+  widget's newest run failed; the next good run clears it. Where the lines above say otherwise, this one stands:
+  1. "The drawn badge" and the chair line's items 2 to 4: the demotion read no longer badges by itself. `WidgetLane.badged`
+     still says the lane gave the widget up; `WidgetBadge.of` draws for it only a `killed` move whose run began after
+     `ts` (its own `killed` write was lost). `refused`, a judged report, no reason, an unknown word and an unreadable list
+     draw nothing; each move has its row in Activity.
+  2. "`oom_guard` and the badge": `showsBadge` is Activity's strip as before; the widget draws the badge for `oom_guard`
+     only with `failing_since` set, that is, when the last run that ran had failed.
+  3. The widget lane's own try, on a run nobody tapped for, that ends `timeout`, or that asked for what only the app
+     answers (`refused_import`) and ended as anything but `ok`, writes its row and leaves `status.json`'s last outcome (as
+     `deferred` does), when there is one: the lane's limits are not the app's, and the size rule's move is the answer to
+     them. A script that does not end in the app either fails there. A run that caught the refusal and ended `ok` moves
+     too, but nothing stopped it: its `ok` is written as any other, and clears the badge.
+  4. A `killed` or `stuck` found late (`ext.marker`, or the app's `run.marker`, which now has a `started` line) writes its
+     row but not `status.json`, when an `ok` ended after that run began.
 - **`entitlement_lost`.** The app rewrites `entitlement.json` and reloads each Pro kind at once. It no longer stops a premade's timeline: a Pro-tagged premade keeps running and drawing (dated line 2026-12-01 in 7.1), and what Pro opens (a premade's code and its Builder blocks, Python a widget button runs without opening the app) is gated where it is used (the editor, the Builder, the button's run), never by a card over a placed widget. Before that line it stopped Pro widgets' timelines, written at most 24 h ahead to bound the refund lag (r1 s7.2, A2).
 
 ### 7.3 Timeline and the stale entry
@@ -357,6 +373,7 @@ Contract names win (r1 s8.3): `run(RunRequest{run_id, source, argv, cwd, stdin, 
 The widget lane runs the person's own scripts on their own phone inside our sandbox. It is a memory guard and a fair way to assign blame; it gives a script nothing the app lane lacks (r1 10-29 4:54 PM).
 
 - **Must hold before the store build turns the lane on:** (a) no route crashes the app, loses or corrupts anything saved, or makes the runtime write another widget's tree or status, and a stale picture always carries its badge; (b) Swift fails closed (an unreadable report key means demote and end the process; a memory blow-up ends at the marker); (c) an ordinary script never demotes or blames another widget, and the false-alarm suite stays at zero; (d) ordinary concurrency loses nothing.
+  - **Dated note (Idris), 2026-12-22, T-10073** (an Investor, #503 c7793162139, 9:44 PM ET 12-16): "a stale picture always carries its badge" in (a) is no longer true; the words stay above as the record. By 7.2's dated line of the same day the badge says only that the widget's newest run failed. So an old picture carries none when the runs since its last good one were only put off, skipped for memory, or tried in the widget and stopped by a limit only the widget has. Activity lists them, and a picture past its `stale_after` still gets the stale mark (7.1 row 5). The rest of (a) stands.
 - **"Not held" may list** a route that needs deliberate reach into runtime internals when its worst effect is wrong blame among the person's own widgets, the lane's checks off for the rest of that process, or an off-list import; and forging a runtime file by path, where the effect ends at that widget's next status write by Swift or at demotion. Each entry names its route, effect and backstop. It may not list a route an ordinary script can hit, a break in (a) or (b), or a fail-open with no backstop (r1 10-29 4:54 PM item 3, widened 11-02 4:02 AM item 4, 11-03 7:51 PM item 1, 9:09 PM item 1).
   - **Chair line (Ines), 2026-12-13 6:11 AM ET, T-6869: a forged since-time is held, to the end of its streak** (from T-1766, 9def89b660, Idris's review at its merge, Medium; read at HEAD: WidgetStatus.swift `failed`, `deferred`, `ok`, `oomGuard`, `showsBadge`, and every Swift reader of the two keys; grep only, no build, no test). The 9:09 PM bound, "that widget's next status write by Swift", does not end a forged `failing_since` or `deferred_since`: `failed` keeps the streak's first failure and `deferred` the first deferral. I accept that, and I widen the sentence above after seeing the case, as 9:09 PM did.
     1. **The widened words.** "Not held" may also list a forged `failing_since` or `deferred_since` whose effect ends at that widget's next run that ends `ok` (for `deferred_since`, also its next run that fails), when the effect is a wrong time, an extra badge, a "Failing" Activity strip or an extra midnight redraw of the error card, never a missing signal.

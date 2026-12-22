@@ -26,6 +26,7 @@ Where: on the iPhone 17e Simulator, light and dark.
 | T-8030 | Pad one edge of a Builder layer | see a row padded on one edge on the iPhone 17e Simulator. | f08667f343 | |
 | T-8029 | Show a Builder time in another place's time zone | look at the pictures of BuilderValueZoneSeenUITests (a clock in Tokyo time). | f08667f343 | |
 | T-8028 | Turn a Builder layer by an angle from data | see an arrow turned to a bound angle on the iPhone 17e Simulator. | f08667f343 | |
+| T-10085 | Show a layer's own options first, smaller | run testTheNotesOptionsAreShorterAndInOrderAtDefaultAndLargestText on the iPhone 17e Simulator and put its card heights in documents/app/builder-canvas.md (measured so far on an iPhone 18 Pro). | 50e21d4211 | |
 | T-8550 | Builder look rows from the widget survey | see a to-do row tick and strike through on the iPhone 17e Simulator. Fonts have their own line, T-8763. | 282893f675 | |
 | T-8551 | An Image block and motion between redraws | see a picture a data function returns, on the iPhone 17e Simulator. | 282893f675 | |
 | T-8787 | Uneven Board tracks and dashed chart lines | see a Board with a wide first column on the iPhone 17e Simulator. | 282893f675 | |

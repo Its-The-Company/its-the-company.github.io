@@ -156,17 +156,18 @@ its Python (3.15, there 3.11) and has no Playwright under that HOME.
 | cause | suites of the 133 | state |
 |---|---|---|
 | no research/ in the checkout | as_titles, asks, gen_yield, github_hold, gitlab_gitbook_terms, gradebook, hunt, lane_next, method_v2, mobile_gap, pitch_checks, red_team, robots_pages, robots_rules, site_build_unit, site_funnel, site_lifts, store_hints, terms_locate, terms_routes, top3_day30, wiki_robots (red in the copy again with research/ taken out) | fixed by runner 56 (T-10971) |
-| green now, its 12-20 cause not traced one by one | agent_tags, alpha_run, check_wt, commit_paths, fav_notice, heavy_slot, home_now_line, land_fix, memory_commit, merge_limit_split, merge_queue, protect_records, records_round, site_documents, site_method_v2, site_standing, ssd_guard, supervisor_inbox_first, swift_strings_catalog, terms_guard, usage_limit_alarm, xc_gate_queue, xc_route, xc_sim, inbox_watch, guard, backlog_audit, dispatch_tick | green in the copy or on the MacBook since |
+| green now, its 12-20 cause not traced one by one | agent_tags, alpha_run, fav_notice, heavy_slot, home_now_line, merge_limit_split, protect_records, site_documents, site_method_v2, site_standing, ssd_guard, supervisor_inbox_first, terms_guard, usage_limit_alarm, xc_gate_queue, xc_route, xc_sim, inbox_watch, guard, backlog_audit, dispatch_tick | green in the copy or on the MacBook since |
 | ps cannot start (setuid) | session_holder, session_end, scratch, refusals, lane_landcheck, personal_claims_sweep, site_agents_now, disk_ssd_trees, machine_load, site_running, merge_host_route, merge_together | fixed: tests/run.sh puts tests/ps_standin.py on PATH there |
 | same, not covered by the stand-in | stop_stuck (pcpu, time), xc_hang (red with it, not traced) | open |
 | mktemp ignores TMPDIR | upload, xc_run, agent_worktree, supervisor_sync_cause, supervisor_amend_watch, supervisor_held_merge | fixed |
 | a fixed /tmp path | site_needs, h185_d, facts | fixed |
-| git with no committer; git packing behind a fixture | flow, board_notes_readers (both red there in merges of 12-22) | fixed |
+| git with no committer (the first proof job, below) | flow, records_round (red on the MacBook in merges of 12-22), check_wt (red there in the first proof job), commit_paths, land_fix, lane_landcheck, memory_commit, merge_queue (red in the copy when git can't read the machine's name). Their 12-20 rows are no longer kept, so that day's cause is not shown | fixed: tests/run.sh sets EMAIL for every suite |
+| git packing behind a fixture | board_notes_readers (red there in a merge of 12-22) | fixed |
 | no repository in the checkout | board_stale_deps, disk_sweep_temp, land_xc_halves, lane_fetch_check, nightly_mutants, nightly_suites, request_card, sim_boot_check, site_how_it_works, apply_proposal_pin (green in the copy once it had a one-commit repository); taskstore, route_status, site_ideas (they read history, green on the Mac mini); personal_land parts 8 and 9 (T-10565) | open, by the runner's design (no .git) |
 | no network, localhost included | personal_cred, poc_multiplayer, site_server_backlog | by design |
 | no sandbox inside a sandbox | macbook_runner, macbook_runner_update, pkg_sandbox (/tmp first), xc_helpers | by design |
 | Playwright there without its Chromium | site_timeline (seen on the MacBook); home_graph, new_look_html, new_look_options, site_look_picker, site_red_team, site_s30, site_session_chart, site_store_read, site_tables_qa (no Playwright at all in the copy, so likely, not shown); chat_pin_name, chat_plan_long_answer, chat_poll_focus, site_best_ideas, site_chat_only, site_day30, site_doc_badges, site_home_replace, site_live, site_task_graph (green in the copy, where they may skip the browser) | not known on the MacBook |
-| red on the Mac mini too, 12-22 | board_held_check, lane_env, site_lanes, idle_alarm, amend_compact (no numpy) | not the MacBook's |
+| red on the Mac mini too, 12-22 | board_held_check, lane_env, site_lanes, idle_alarm, amend_compact (no numpy), swift_strings_catalog (one changed sentence not in the app's string list, T-7638) | not the MacBook's |
 | cause not found | disk_sweep, investor_waits, personal_lane, apply_proposal, land_xc, main_gate, xc_route_local, merge_group, merge_side_by_side, personal_evidence, personal_pool, personal_pool_requeue | unknown. With the stand-in, disk_sweep is 67 pass, 1 fail; merge_group and personal_evidence showed failures and were not run to the end; investor_waits is red with a repository too; the rest were not run in the copy. The follow-up is T-11915 |
 
 </div>
@@ -174,8 +175,25 @@ its Python (3.15, there 3.11) and has no Playwright under that HOME.
 
 So the whole suite cannot be green in a MacBook job, and a red whole-suite job says nothing of a change (231bde56eb said so
 on 11-22). Worse, tools/runner_watch.py read such a job on main as a full Xcode suite: replayed at 3:00 AM 12-20, this one
-made main red and held every lane's Xcode check. T-11407 stops that. The proof job (host-suite, 70 suites, task T-6271)
-names only the suites a job can run; T-11407 ticks itself when it passes.
+made main red and held every lane's Xcode check. T-11407 stops that. The proof job (host-suite, 69 suites, task T-6271)
+names only the suites a job can run; T-11407 ticks itself when it passes (read in runner_watch.failed_jobs, and replayed in
+memory on its own state: a pass for T-6271 ticks T-11407, a pass for another task ticks nothing).
+
+The first proof job, J-20261222-0801-host-suite (70 suites, 12-22 8:42 AM), stopped at check_wt_test.py: "the check never
+started". No TERM was sent and no worktree was left. The tool ended itself (exit 4) at `git commit-tree`, "Author identity
+unknown": with no user.email git makes an address from the login and the machine's name, and refuses a name with no dot
+that it can't look up. A MacBook job has no ~/.gitconfig and no DNS, so it hung on the name the machine had that hour (not
+on record). Shown in the copy, old code: 0 of 5 runs red as it is, 5 of 5 red when git alone can't read the machine's name;
+and the job's own command then stops where the MacBook did, with the same three suites green before it. On the MacBook: that
+log kept no reason, but records_round_test.py had failed there at 7:43 AM on git's "Committer identity unknown", in the same
+two rows that fail in the copy. One by one on the old code, 7 of the 19 Python suites that commit were red this way, so the
+job would have stopped again and again.
+Fix: tests/run.sh sets EMAIL, which git reads just before it asks for the machine's name (a real user.email still wins), and
+says so where git could name no committer; a red unittest suite now prints each error's first line under the test's name.
+With it, in the copy with git kept from the name: 68 of the 70 green at 9366428c8e. The two reds were red on the Mac mini
+too: swift_strings_catalog (T-7638, now out of the list) and home_now_line (its test still said "Main" for the account T-10609
+renamed "Company" on 12-22; put right). At main bf7750c01c with this change: 69 of 69 green, 755 s. The copy can't show
+Python 3.11 or whatever else only the MacBook has.
 
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,

@@ -140,6 +140,121 @@ Check: `python3 tools/capacity_slots.py --since <the land time>` should show no 
 - **No money is asked for now.** The first limit is a setting, not a machine. If after the spare slot the Mac mini runs
   8 or more sessions and its 90th-percentile load stays over 80, a second Mac to build on would be the request, with
   those numbers; not before.
+
+## Five places: a day's trial (T-11922, 2026-12-22)
+
+Odalys. an Investor #503 c7950271853 (7:09 AM ET 12-22): "It is my theory that adding more macbook slots would cause work
+to finish faster there than the mac mini's, even if they are slower than expected." The MacBook runs five jobs at once
+for a day, at most three of them in-work, so two places stay for merges and the other jobs. The runner reads both numbers
+from main's ops/runner_slots.json at each poll. **Order (10:05 AM 12-22):** runner 58, below, goes first, with the four
+places there are, and installs itself. The fifth place is a commit of its own after it, and the day starts there.
+
+**The time limit (c7950590675).** An app job on the MacBook runs tools/xc.sh, as here, and xc.sh stops a run whose log
+goes still (30 s after xcodebuild's end, 180 s after a suite's, 1,800 s otherwise; exit 124). So land_xc.py now asks the
+most the job's kind allows (5,400 s) and the still log is what stops a run. A merge still waits 1,800 s for its result.
+**Not done:** jobs made through jobs.py (the daily UI parts, xc_route.py's queue) still stop at 1.5 times their expected
+time, and 17 of the 31 runs stopped with no verdict from 12-13 to 12-22 were theirs. That change goes with
+failed_job_recheck.py's own guard on long runs.
+
+**What to expect: 3 to 8% more passing work while every place is busy, and longer runs.**
+
+- The only records at five are whole unit runs of 12-01 to 12-04: median 1,122 s against 929 s at four, 1.21 times as
+  long for 1.25 times the jobs. Over 5.25 at once the work an hour fell.
+- A fit of 594 passed unit runs since 12-13 says 2.27 against 2.11 at four, 8% more.
+- All four places were busy 41% of the last day, so the fifth adds little for the rest of it.
+
+**Why any job may take the fifth place.** Builds do not fill the CPU: with four jobs they are 180 of 667% (of 1,200) at
+519 check-ins. One more app job slows a unit run by 30% of its time alone, a host job by 14%. In a replay of the last
+day's 362 jobs (50 of them host tests the Mac mini ran that day), "at most four app jobs" gave an in-work job its result
+in 23.1 minutes and "any job" in 22.3 to 23.4, against 24.1 at four places; merges came out level too. The first would
+need new runner code.
+
+**Before**, 24 hours to 7:00 AM 12-22, four places, two in-work
+(`python3 tools/test_queue_measure.py --since 2026-12-21T07:00 --until 2026-12-22T07:00`):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Five places: a day&#x27;s trial (T-11922, 2026-12-22), scrolls sideways" style="--tw:640px" markdown="1">
+
+| Figure | At four |
+|---|---|
+| Passing unit work an hour (one job alone = 1), about 4 at once | 1.82 (50 runs; the day before 2.04, 21 runs) |
+| The same, about 3 at once and about 2 | 1.54 and 1.33 |
+| Runs stopped with no verdict | 4 of 315 |
+| Merge check, queued to started | median 38 s, p90 164 s |
+| Merge unit checks that ended 75 (no result in time) | 3 of 36 |
+| In-work job, place to started | median 342 s, p90 1,893 s |
+
+</div>
+
+
+The in-work places (2 to 3) and the merges' suites and host tests on the MacBook also changed that morning, so the
+day before is not a clean "before": compare about five with about four inside the trial's own day.
+
+**After 24 hours** from the first check-in whose slots say `may_use` 5:
+`python3 tools/test_queue_measure.py --since <start> --until <start + 24 h> --slots 5 --cap 3`, and write its
+`unit_work` 5 beside 4 here, work an hour and stopped runs.
+
+- Five over four at 1.0 or more, with 40 or more runs at five: keep five.
+- 0.9 to 1.0, or fewer runs: one more day, then decide.
+- Under 0.9: back to four.
+
+One day can show a loss, not prove a gain of 8%: two groups of 40 and 50 runs with no true difference come out 0.88 to
+1.14 apart 9 times in 10 (4,000 resamples of the day above). The replay has five app jobs at once for only 2 to 3 hours
+a day, so the first reading will likely have fewer than 40 runs and say "one more day". That is not a failed trial.
+
+**Ends early**, at any look, when one of these holds:
+
+- merge checks wait over 600 s from queued to started at p90, with 8 or more of them (164 s now);
+- two unit runs stopped with no verdict (`stopped` in `unit_work`: the runner's limit, its poll's end or exit 124; none
+  at four that day);
+- more than 3 merge unit checks end 75 in 24 hours.
+
+**Way back, one line:** ops/runner_slots.json `"parallel_jobs": 5` to `4`, committed on main. The runner reads it at its
+next poll or freed place; running jobs finish. The limit change and runner 58 stay. Tried on 12-22: with the line at 4 the
+suites that read it (land_xc, land_xc_cap, runner_in_work, runner_slots_rule) pass.
+
+### Runner 58: a freed place takes the next job
+
+At 7:49 AM ET 12-22 one job ran and six waited. The poll had begun at 5:47, and a job started only while the poll had
+room for the most it may run: a whole unit run or a merge's host job until 120 minutes in, 7:47. A 63-minute UI job kept
+the poll open to 7:50, and the next poll started four of the six at 7:52. Places stood empty this way for 2.2
+place-hours on the last day and 1.0 a day over 3.3 days; between polls it was 1.0 and 0.7.
+
+- A job starts while the poll has the room it needs: 2,400 s, or 1.5 times its expected seconds when that is more. Of
+  1,102 land runs with a verdict since 12-13 none ran longer.
+- A poll lasts up to 4 hours, not 3: the most launch.py allows.
+- A waiting job past its start limit is passed over wherever it stands in the line. One behind a held in-work job
+  stopped every start until the poll ended.
+- No job runs past its poll's end, where launch.py would stop every job with no result. A job stopped there says
+  `poll_end` in its result. A land's, a merge's or a worker's app run then runs once more, as after any time-out; other
+  jobs keep their own rule for one. Since 12-12 the longest merge's host job took 1,515 s and the longest nightly run
+  1,111 s, both inside the 2,400 s.
+- A run whose log went still is killed by tools/xc.sh (exit 124), its tests' clean-up undone, so its Simulator is
+  replaced, as after a time-out. Before, the runner took it for a plain red and the next job got the same device.
+
+The last day's 312 jobs replayed: mean minutes from ask to result, in-work / merge. A model: compare rows only.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Runner 58: a freed place takes the next job, scrolls sideways" style="--tw:597px" markdown="1">
+
+| Start rule | Four places | Five places |
+|---|---|---|
+| Runner 57, limits as they were | 22.2 / 11.8 | 20.8 to 22.2 / 10.4 to 10.8 |
+| Runner 57 with the limit change alone | 25.2 / 12.5 | 23.4 to 24.3 / 10.5 to 11.6 |
+| Runner 58 | 21.4 / 10.9 | 20.2 to 21.1 / 9.5 to 10.2 |
+| A place never waits for a poll | 21.3 / 10.7 | 20.1 to 21.0 / 9.3 to 9.8 |
+
+</div>
+
+
+So the limit change must not run on runner 57. If the check-in's `update` says 58 was refused or rolled back, revert all
+of T-11922's commits on main together, newest first (`git log --oneline --grep=T-11922 main`), the fifth place's too if
+it is on. Once 58 is confirmed, a lower VERSION on main does not take it off the MacBook (the runner only goes up): a fix
+is then 59.
+
+A freed place cannot always take the next job: launch.py ends a poll with everything in it, and a release cannot change
+launch.py. It would take a new launch.py (an Investor's install) and jobs that outlive their poll. The last row says that
+is worth under half a minute a job, so it is not proposed.
 {% endraw %}
 
 </div>

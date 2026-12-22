@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T22:28:23.425835+00:00",
+ "at": "2026-12-22T22:31:21.893013+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,16 +70,7 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 6142,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-12040 merge waits for last run",
-   "model": "opus",
-   "started": "2026-12-22T20:52:06.337Z",
-   "seconds": 5777,
+   "seconds": 6320,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +79,7 @@
    "task": "[test] T-11637 premade screen tests",
    "model": "opus",
    "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 6985,
+   "seconds": 7163,
    "finished": null,
    "effort": "xhigh"
   },
@@ -97,7 +88,7 @@
    "task": "[review] T-10029 second read of update asks",
    "model": "opus",
    "started": "2026-12-22T21:36:41.756Z",
-   "seconds": 3101,
+   "seconds": 3280,
    "finished": null,
    "effort": "max"
   },
@@ -106,7 +97,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 2993,
+   "seconds": 3171,
    "finished": null,
    "effort": "xhigh"
   },
@@ -115,7 +106,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 1789,
+   "seconds": 1968,
    "finished": null,
    "effort": "max"
   },
@@ -124,7 +115,7 @@
    "task": "[design] T-7268 take in the review",
    "model": "opus",
    "started": "2026-12-22T22:17:39.844Z",
-   "seconds": 643,
+   "seconds": 822,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +124,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 5754,
+   "seconds": 5933,
    "finished": null,
    "effort": "max"
   },
@@ -142,13 +133,39 @@
    "task": "[build] T-10081 join with T-11986 and run",
    "model": "opus",
    "started": "2026-12-22T22:27:34.580Z",
-   "seconds": 48,
+   "seconds": 227,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12040 merge waits for running tests",
+   "model": "opus",
+   "started": "2026-12-22T22:29:17.924Z",
+   "seconds": 123,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-12058 keep tests after one red",
+   "model": "opus",
+   "started": "2026-12-22T22:29:58.009Z",
+   "seconds": 83,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Pernille x2, Odalys x2, Idris x3, Maren x2",
+ "who": "Pernille x3, Idris x3, Maren x2, Odalys x2",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-12040 merge waits for last run",
+   "model": "opus",
+   "started": "2026-12-22T20:52:06.337Z",
+   "seconds": null,
+   "finished": "2026-12-22T22:29:01.069000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10081 final read of Test button",
@@ -172,14 +189,6 @@
    "started": "2026-12-22T22:05:51.330Z",
    "seconds": null,
    "finished": "2026-12-22T22:15:21.988000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-12019 redraw old card pictures",
-   "model": "opus",
-   "started": "2026-12-22T21:13:03.282Z",
-   "seconds": null,
-   "finished": "2026-12-22T22:05:42.730000+00:00"
   }
  ],
  "queue": {
@@ -240,7 +249,7 @@
    "of": 3,
    "read_at": "2026-12-22T16:39:04.786155-05:00"
   },
-  "read_at": "2026-12-22T22:28:00+00:00",
+  "read_at": "2026-12-22T22:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -341,14 +350,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T17:27:00-05:00",
+   "at": "2026-12-22T17:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T17:28:00-05:00",
+  "at": "2026-12-22T17:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -385,9 +394,9 @@
   {
    "name": "Odalys",
    "state": "running",
-   "task": "[tools] T-12040 merge waits for last run",
+   "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
-   "since": "2026-12-22T20:52:06.337Z",
+   "since": "2026-12-22T20:52:28.868Z",
    "next": [],
    "effort": "max"
   },
@@ -442,16 +451,6 @@
    {
     "w": "Odalys",
     "k": "tools",
-    "t": "Keep a merge waiting for its last MacBook run",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T20:52:06.337Z",
-    "o": "c",
-    "task": "T-12040"
-   },
-   {
-    "w": "Odalys",
-    "k": "tools",
     "t": "Let merges go before nightly tests and long checks",
     "m": "opus",
     "e": "max",
@@ -498,6 +497,16 @@
     "at": "2026-12-22T22:17:39.844Z",
     "o": "c",
     "task": "T-7268"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Test the widget from the Builder",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T22:27:34.580Z",
+    "o": "c",
+    "task": "T-10081"
    }
   ],
   "src": "plan",
@@ -659,12 +668,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T22:28:23Z",
+  "at": "2026-12-22T22:31:21Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797978443425
+    1797978681893
    ],
    "T-11637": [
     "mergetest",
@@ -703,7 +712,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T22:28:23Z",
+  "at": "2026-12-22T22:31:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -716,12 +725,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 15868,
+    "held": 15871,
     "retry": null,
-    "parked": 2404
+    "parked": 2407
    },
    "cur": [],
    "ld": [
@@ -731,12 +740,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T22:28:00Z",
-    "ld": 3.06,
+    "at": "2026-12-22T22:31:21Z",
+    "ld": 2.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.2,
+     37.0,
      228.3
     ],
     "ss": [
@@ -790,15 +799,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T22:28:23+00:00"
+   "at": "2026-12-22T22:31:21+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T22:28:23+00:00"
+   "at": "2026-12-22T22:31:13+00:00"
   }
  },
  "fw": {
-  "at": 1797978407,
+  "at": 1797978649,
   "s": [
    [
     "main",
@@ -821,9 +830,17 @@
    [
     "main",
     "T-10081",
-    "review",
-    1797976841,
-    [],
+    "building",
+    1797978471,
+    [
+     [
+      "T-11986",
+      1,
+      1797978471,
+      1,
+      2
+     ]
+    ],
     0,
     0
    ],
@@ -862,15 +879,6 @@
     [],
     0,
     2
-   ],
-   [
-    "main",
-    "T-11777/Idris",
-    "merging",
-    1797978065,
-    [],
-    0,
-    0
    ],
    [
     "main",
@@ -953,8 +961,8 @@
    [
     "main",
     "T-12040",
-    "building",
-    1797972621,
+    "review",
+    1797978558,
     [],
     0,
     0
@@ -976,6 +984,24 @@
     [],
     0,
     1
+   ],
+   [
+    "main",
+    "T-12041/Odalys",
+    "building",
+    1797978501,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12058",
+    "building",
+    1797978561,
+    [],
+    0,
+    0
    ],
    [
     "a",
@@ -1042,7 +1068,7 @@
   ],
   "mh": [
    1,
-   1797978065,
+   1797978561,
    0
   ],
   "pr": 1,
@@ -1063,27 +1089,6 @@
      "T-1011",
      "T-1181",
      "T-0245"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4186",
-    [
-     "T-10581",
-     "T-4281",
-     "T-7274"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4477",
-    [
-     "T-8031",
-     "T-7996",
-     "T-7909",
-     "T-8861"
     ],
     0,
     ""
@@ -1405,12 +1410,12 @@
   "x": [
    "turn",
    "T-11986",
-   54,
+   58,
    2
   ]
  },
  "ck": {
-  "at": 1797978503,
+  "at": 1797978681,
   "n": 5,
   "j": [
    [
@@ -1529,13 +1534,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 10,
   "lanes": 6,
-  "total": 15,
-  "at": "5:28 PM",
+  "total": 16,
+  "at": "5:31 PM",
   "why": "",
-  "at_iso": "2026-12-22T22:28:00+00:00",
+  "at_iso": "2026-12-22T22:31:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:31 PM ET</p></section>"
  }
 }

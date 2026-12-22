@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T20:45:13.679002+00:00",
+ "at": "2026-12-22T20:48:15.108718+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[build] T-10081 Test button keyboard cause",
    "model": "opus",
    "started": "2026-12-22T19:36:01.589Z",
-   "seconds": 4152,
+   "seconds": 4333,
    "finished": null,
    "effort": "max"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-11408 Edit with AI tests",
    "model": "opus",
    "started": "2026-12-22T19:36:12.547Z",
-   "seconds": 4141,
+   "seconds": 4322,
    "finished": null,
    "effort": "xhigh"
   },
@@ -88,7 +88,7 @@
    "task": "[build] T-10029 keep asking for fresh data",
    "model": "opus",
    "started": "2026-12-22T19:53:30.547Z",
-   "seconds": 3103,
+   "seconds": 3284,
    "finished": null,
    "effort": "xhigh"
   },
@@ -97,7 +97,7 @@
    "task": "[test] T-11637 premade screen tests",
    "model": "opus",
    "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 795,
+   "seconds": 976,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +106,7 @@
    "task": "[build] T-11930 control and Shortcuts names",
    "model": "opus",
    "started": "2026-12-22T20:32:05.014Z",
-   "seconds": 788,
+   "seconds": 970,
    "finished": null,
    "effort": "xhigh"
   },
@@ -115,7 +115,7 @@
    "task": "[design] T-7268 which piece is in front",
    "model": "opus",
    "started": "2026-12-22T20:32:11.700Z",
-   "seconds": 781,
+   "seconds": 963,
    "finished": null,
    "effort": "max"
   },
@@ -124,7 +124,7 @@
    "task": "[review] T-12019 clocks' own city time",
    "model": "opus",
    "started": "2026-12-22T20:34:04.399Z",
-   "seconds": 669,
+   "seconds": 850,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +133,7 @@
    "task": "[design] T-11777 take in last findings",
    "model": "opus",
    "started": "2026-12-22T20:36:33.582Z",
-   "seconds": 520,
+   "seconds": 701,
    "finished": null,
    "effort": "max"
   },
@@ -142,12 +142,21 @@
    "task": "[design] T-11356 last sentence of policy",
    "model": "opus",
    "started": "2026-12-22T20:43:58.243Z",
-   "seconds": 75,
+   "seconds": 256,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12039 no weather in background",
+   "model": "opus",
+   "started": "2026-12-22T20:46:01.243Z",
+   "seconds": 133,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x6, Pernille, Maren, Ines",
+ "who": "Idris x6, Pernille x2, Maren, Ines",
  "recent": [
   {
    "name": "pernille",
@@ -185,7 +194,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 315,
+  "runnable_count": 314,
   "blocked_count": 13
  },
  "meter": {
@@ -240,7 +249,7 @@
    "of": 3,
    "read_at": "2026-12-22T13:45:08.380655-05:00"
   },
-  "read_at": "2026-12-22T20:45:00+00:00",
+  "read_at": "2026-12-22T20:48:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -348,7 +357,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T15:45:00-05:00",
+  "at": "2026-12-22T15:48:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -574,6 +583,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The plan is settled for letting one layer in the Builder look different at one widget size, in a...",
+    "at": "2026-12-22T15:47:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "When you choose a widget on the Home Screen, the list now holds only the widgets in your...",
     "at": "2026-12-22T13:47:00-05:00"
    },
@@ -581,22 +595,22 @@
     "w": "Pernille",
     "t": "Finished app changes that each add a line to the same list now merge together, and another...",
     "at": "2026-12-22T13:46:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A task can be put on hold only by naming the open task or question that will end the hold, it...",
-    "at": "2026-12-22T13:21:00-05:00"
    }
   ],
   "count": {
-   "next": 315,
+   "next": 314,
    "wait": 1,
    "blocked": 12,
    "you": 6
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-11775",
+     "Design a setting's own value..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -638,17 +652,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T20:44:56Z",
+  "at": "2026-12-22T20:48:15Z",
   "s": {
    "T-10074": [
     "mergeq",
     "1st to merge",
-    1797972116782
+    1797972075108
    ],
    "T-11960": [
     "mergeq",
     "2nd to merge",
-    1797971996782
+    1797972015108
    ],
    "T-10029": [
     "testing",
@@ -688,11 +702,12 @@
    "T-10029": "Pernille",
    "T-8031": "Idris",
    "T-11408": "Operator",
-   "T-11441": "Idris"
+   "T-11441": "Idris",
+   "T-11775": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T20:44:56Z",
+  "at": "2026-12-22T20:48:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -705,12 +720,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
-    "held": 15764,
+    "held": 15768,
     "retry": null,
-    "parked": 2410
+    "parked": 2414
    },
    "cur": [],
    "ld": [
@@ -720,12 +735,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T20:44:21Z",
-    "ld": 3.08,
+    "at": "2026-12-22T20:47:47Z",
+    "ld": 5.09,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.6,
+     37.0,
      228.3
     ],
     "ss": [
@@ -778,15 +793,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T20:45:13+00:00"
+   "at": "2026-12-22T20:48:15+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T20:45:13+00:00"
+   "at": "2026-12-22T20:48:15+00:00"
   }
  },
  "fw": {
-  "at": 1797972234,
+  "at": 1797972488,
   "s": [
    [
     "main",
@@ -908,8 +923,8 @@
    [
     "main",
     "T-11356/Ines",
-    "review",
-    1797971212,
+    "building",
+    1797972281,
     [],
     0,
     0
@@ -960,6 +975,15 @@
     0
    ],
    [
+    "main",
+    "T-12039",
+    "building",
+    1797972302,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-11441",
     "building",
@@ -983,7 +1007,7 @@
     0,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -1024,7 +1048,7 @@
   ],
   "mh": [
    1,
-   1797972226,
+   1797972302,
    0
   ],
   "pr": 1,
@@ -1084,22 +1108,6 @@
     "T-4184",
     [
      "T-0866"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4185",
-    [
-     "T-9960"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4193",
-    [
-     "T-0556"
     ],
     0,
     ""
@@ -1384,25 +1392,24 @@
     "T-11407",
     1797966735,
     0
+   ],
+   [
+    "T-11775",
+    1797972439,
+    0
    ]
   ],
   "x": [
    "wait",
    "T-7718",
-   57,
+   61,
    4
   ]
  },
  "ck": {
-  "at": 1797972296,
+  "at": 1797972495,
   "n": 4,
   "j": [
-   [
-    "T-11977",
-    2,
-    3,
-    1797971006
-   ],
    [
     "T-11441",
     2,
@@ -1426,7 +1433,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-22T14:34:39-05:00"
+   "at": "2026-12-22T15:47:44-05:00"
   },
   {
    "w": "Operator",
@@ -1484,8 +1491,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-22T18:55:54Z",
-  "seconds": 40.0
+  "sent": "2026-12-22T20:45:09Z",
+  "seconds": 153.0
  },
  "inbox": [],
  "trimmed": [
@@ -1493,6 +1500,7 @@
   "queue_text",
   "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1500,13 +1508,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 10,
   "lanes": 6,
-  "total": 15,
-  "at": "3:45 PM",
+  "total": 16,
+  "at": "3:48 PM",
   "why": "",
-  "at_iso": "2026-12-22T20:45:00+00:00",
+  "at_iso": "2026-12-22T20:48:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:45 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:48 PM ET</p></section>"
  }
 }

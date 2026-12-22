@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T03:46:22.294486+00:00",
+ "at": "2026-12-22T03:49:29.102819+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -119,7 +119,7 @@
    "task": "[ops] T-11698 effort switch",
    "model": "",
    "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 431,
+   "seconds": 618,
    "finished": null,
    "effort": "max"
   },
@@ -128,7 +128,7 @@
    "task": "[ops] T-11699 merge queue cut",
    "model": "",
    "started": "2026-12-22T03:39:22.441Z",
-   "seconds": 419,
+   "seconds": 606,
    "finished": null,
    "effort": "max"
   },
@@ -137,16 +137,7 @@
    "task": "[plan] T-11700 work ahead",
    "model": "",
    "started": "2026-12-22T03:39:29.435Z",
-   "seconds": 412,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10081 Test button",
-   "model": "",
-   "started": "2026-12-22T03:39:35.119Z",
-   "seconds": 407,
+   "seconds": 599,
    "finished": null,
    "effort": "max"
   },
@@ -155,7 +146,7 @@
    "task": "[review] T-10079 Builder parts list",
    "model": "",
    "started": "2026-12-22T03:39:40.495Z",
-   "seconds": 401,
+   "seconds": 588,
    "finished": null,
    "effort": "max"
   },
@@ -164,7 +155,7 @@
    "task": "[review] T-11638 any account any task",
    "model": "",
    "started": "2026-12-22T03:39:46.844Z",
-   "seconds": 395,
+   "seconds": 582,
    "finished": null,
    "effort": "max"
   },
@@ -173,7 +164,7 @@
    "task": "[build] T-10084 data menu tests",
    "model": "",
    "started": "2026-12-22T03:39:51.882Z",
-   "seconds": 390,
+   "seconds": 577,
    "finished": null,
    "effort": "xhigh"
   },
@@ -182,7 +173,7 @@
    "task": "[build] T-11579 attachment refusals",
    "model": "",
    "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 384,
+   "seconds": 571,
    "finished": null,
    "effort": "xhigh"
   },
@@ -191,13 +182,48 @@
    "task": "[build] T-10712 report graphs",
    "model": "",
    "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 379,
+   "seconds": 565,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[design] T-11691 code layer note",
+   "model": "",
+   "started": "2026-12-22T03:46:57.566Z",
+   "seconds": 151,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-11707 stuck-session check",
+   "model": "",
+   "started": "2026-12-22T03:47:51.462Z",
+   "seconds": 97,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10081 lost typing fix",
+   "model": "",
+   "started": "2026-12-22T03:48:43.474Z",
+   "seconds": 45,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Odalys x2, Ines, Pernille x2, Idris x3, Maren",
+ "who": "Odalys x3, Ines, Pernille, Idris x5, Maren",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10081 Test button",
+   "model": "",
+   "started": "2026-12-22T03:39:35.119Z",
+   "seconds": null,
+   "finished": "2026-12-22T03:48:23.599000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10082 settle diff",
@@ -210,24 +236,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 547,
+  "runnable_count": 548,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 20.0,
+   "pct": 21.0,
    "resets_at": "2026-12-21T23:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T22:43:07.708576-05:00",
+   "read_at": "2026-12-21T22:46:29.415945-05:00",
    "source": "live",
-   "left": 80.0,
+   "left": 79.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 23.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T22:43:07.708576-05:00",
+   "read_at": "2026-12-21T22:46:29.415945-05:00",
    "source": "live",
    "left": 77.0,
    "left_words": "of your weekly allowance left"
@@ -239,7 +265,7 @@
    "read_at": "2026-12-21T22:30:11.514491-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T22:43:07.708576-05:00"
+  "read_at": "2026-12-21T22:46:29.415945-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -259,7 +285,7 @@
   "week_pct": 76.11,
   "usage_pct": 76.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T03:46:00+00:00",
+  "read_at": "2026-12-22T03:49:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -296,7 +322,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T22:46:00-05:00",
+  "at": "2026-12-21T22:49:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -333,9 +359,9 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[review] T-10081 Test button",
+   "task": "[review] T-10079 Builder parts list",
    "model": null,
-   "since": "2026-12-22T03:39:35.119Z",
+   "since": "2026-12-22T03:39:40.495Z",
    "next": [],
    "effort": "max"
   },
@@ -398,15 +424,6 @@
    {
     "w": "Pernille",
     "k": "review",
-    "t": "Test the widget from the Builder",
-    "e": "max",
-    "at": "2026-12-22T03:39:35.119Z",
-    "o": "i",
-    "task": "T-10081"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
     "t": "Open a project to a list of its parts",
     "e": "max",
     "at": "2026-12-22T03:39:40.495Z",
@@ -439,6 +456,15 @@
     "at": "2026-12-22T03:39:57.355Z",
     "o": "c",
     "task": "T-11579"
+   },
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "Draw the report's metrics as fitting graphs, not bars",
+    "e": "xhigh",
+    "at": "2026-12-22T03:40:03.220Z",
+    "o": "c",
+    "task": "T-10712"
    }
   ],
   "src": "plan",
@@ -454,6 +480,13 @@
     "w": "Odalys",
     "k": "process",
     "t": "Cut the time app merges wait for their turn",
+    "s": "next",
+    "o": "i"
+   },
+   {
+    "w": "Odalys",
+    "k": "process",
+    "t": "Stop sessions when stuck, not on a clock",
     "s": "next",
     "o": "i"
    },
@@ -504,12 +537,6 @@
     "t": "Find what cut output and raised usage from...",
     "s": "next",
     "o": "i"
-   },
-   {
-    "k": "design",
-    "t": "Show which themes are being worked on,...",
-    "s": "next",
-    "o": "i"
    }
   ],
   "done": [
@@ -530,7 +557,7 @@
    }
   ],
   "count": {
-   "next": 547,
+   "next": 548,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -579,12 +606,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T03:46:12Z",
+  "at": "2026-12-22T03:49:29Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901632740
+    1797901589102
    ],
    "T-10084": [
     "mergetest",
@@ -602,7 +629,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T03:46:12Z",
+  "at": "2026-12-22T03:49:29Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -615,12 +642,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 159,
+    "inline": 163,
     "conflicted": null,
     "failed": null,
-    "held": 14746,
+    "held": 14749,
     "retry": null,
-    "parked": 1539
+    "parked": 1542
    },
    "cur": [],
    "ld": [
@@ -630,12 +657,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T03:45:56Z",
-    "ld": 0.62,
+    "at": "2026-12-22T03:48:55Z",
+    "ld": 0.94,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.9,
+     20.8,
      228.3
     ],
     "ss": [
@@ -647,12 +674,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T03:24:25Z",
-    "ld": 2.46,
+    "at": "2026-12-22T03:47:31Z",
+    "ld": 0.49,
     "c": 12,
     "sb": 1,
     "dk": [
-     345.4,
+     343.2,
      926.4
     ],
     "sn": [
@@ -669,7 +696,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-21T22:30:11-05:00",
+   "counted": "2026-12-22T03:48:47+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -687,15 +714,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T03:46:22+00:00"
+   "at": "2026-12-22T03:49:29+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T03:46:12+00:00"
+   "at": "2026-12-22T03:49:20+00:00"
   }
  },
  "fw": {
-  "at": 1797911132,
+  "at": 1797911255,
   "s": [
    [
     "main",
@@ -1053,16 +1080,8 @@
     "T-10817",
     "held",
     1797862198,
-    [
-     [
-      "T-10819",
-      1,
-      1797862198,
-      1,
-      0
-     ]
-    ],
-    0,
+    [],
+    1,
     0
    ],
    [
@@ -1115,16 +1134,8 @@
     "T-4477",
     "review",
     1797910820,
-    [
-     [
-      "T-10079",
-      2,
-      1797910820,
-      1,
-      0
-     ]
-    ],
-    0,
+    [],
+    1,
     0
    ],
    [
@@ -1148,32 +1159,24 @@
    [
     "main",
     "T-10082",
-    "review",
-    1797910833,
-    [
-     [
-      "T-10083",
-      2,
-      1797910833,
-      1,
-      0
-     ]
-    ],
-    0,
-    1
+    "merging",
+    1797911189,
+    [],
+    1,
+    3
    ],
    [
     "main",
     "T-10083",
-    "held",
-    1797866498,
+    "merging",
+    1797911189,
     [
      [
       "T-10082",
+      4,
+      1797911189,
       1,
-      1797866498,
-      1,
-      1
+      3
      ]
     ],
     0,
@@ -1295,11 +1298,20 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-11691",
+    "building",
+    1797911208,
+    [],
+    0,
+    0
    ]
   ],
   "mh": [
    1,
-   1797910833,
+   1797911208,
    0
   ],
   "pr": 1,
@@ -1310,8 +1322,8 @@
   ],
   "q": [],
   "t": [
-   "",
-   0,
+   "T-10082",
+   1797911189,
    [],
    null
   ],
@@ -1319,13 +1331,13 @@
   "x": [
    "held",
    "T-7718",
-   11130,
+   11132,
    46
   ],
   "mn": 121
  },
  "ck": {
-  "at": 1797911172,
+  "at": 1797911369,
   "n": 4,
   "j": [
    [
@@ -1337,11 +1349,23 @@
    [
     "T-10082",
     2,
+    2,
+    1797911239
+   ],
+   [
+    "T-10082",
+    2,
     0,
-    1797909865
+    1797911251
+   ],
+   [
+    "T-10084",
+    0,
+    null,
+    1797911262
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1351,12 +1375,12 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-21T22:45:10-05:00"
+   "at": "2026-12-21T22:48:02-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-22T03:44:37Z",
-  "seconds": 32.0
+  "sent": "2026-12-22T03:46:20Z",
+  "seconds": 97.0
  },
  "inbox": [],
  "trimmed": [
@@ -1370,13 +1394,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 11,
   "lanes": 0,
-  "total": 9,
-  "at": "10:46 PM",
+  "total": 11,
+  "at": "10:49 PM",
   "why": "",
-  "at_iso": "2026-12-22T03:46:00+00:00",
+  "at_iso": "2026-12-22T03:49:00+00:00",
   "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 9, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:46 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 11, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:49 PM ET</p></section>"
  }
 }

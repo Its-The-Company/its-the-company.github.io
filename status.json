@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T23:11:41.663985+00:00",
+ "at": "2026-12-22T23:15:06.748357+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 5591,
+   "seconds": 5796,
    "finished": null,
    "effort": "xhigh"
   },
@@ -79,7 +79,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 4387,
+   "seconds": 4592,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +88,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 8352,
+   "seconds": 8557,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +97,7 @@
    "task": "[build] T-10081 join with T-11986 and run",
    "model": "opus",
    "started": "2026-12-22T22:27:34.580Z",
-   "seconds": 2647,
+   "seconds": 2852,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +106,7 @@
    "task": "[tools] T-12058 keep tests after one red",
    "model": "opus",
    "started": "2026-12-22T22:29:58.009Z",
-   "seconds": 2503,
+   "seconds": 2708,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +115,7 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 8740,
+   "seconds": 8945,
    "finished": null,
    "effort": "max"
   },
@@ -124,7 +124,7 @@
    "task": "[build] T-11637 taps in a got widget",
    "model": "opus",
    "started": "2026-12-22T22:40:54.450Z",
-   "seconds": 1847,
+   "seconds": 2052,
    "finished": null,
    "effort": "xhigh"
   },
@@ -133,7 +133,7 @@
    "task": "[review] T-7268 re-read of the corrections",
    "model": "opus",
    "started": "2026-12-22T22:54:02.302Z",
-   "seconds": 1059,
+   "seconds": 1264,
    "finished": null,
    "effort": "max"
   },
@@ -142,7 +142,7 @@
    "task": "[tools] T-12071 dsl tests in four parts",
    "model": "opus",
    "started": "2026-12-22T23:04:13.775Z",
-   "seconds": 447,
+   "seconds": 652,
    "finished": null,
    "effort": "xhigh"
   }
@@ -185,7 +185,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 326,
+  "runnable_count": 327,
   "blocked_count": 13
  },
  "meter": {
@@ -240,7 +240,7 @@
    "of": 3,
    "read_at": "2026-12-22T17:53:13.896895-05:00"
   },
-  "read_at": "2026-12-22T23:12:00+00:00",
+  "read_at": "2026-12-22T23:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -342,14 +342,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T18:10:00-05:00",
+   "at": "2026-12-22T18:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T18:12:00-05:00",
+  "at": "2026-12-22T18:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -574,6 +574,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "When a widget's button can't run a tap, the widget stays as it is, with no warning mark: nothing...",
+    "at": "2026-12-22T18:12:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "When app changes are checked together and the last test run is still going on the MacBook, the...",
     "at": "2026-12-22T18:11:00-05:00"
@@ -582,22 +587,21 @@
     "w": "Ines",
     "t": "The plan for one widget button that does several things in order, with a plain \"if\", is ready to...",
     "at": "2026-12-22T17:26:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261222-1646-host-chk-a5ab71-2-347cc2) passed, so the...",
-    "at": "2026-12-22T17:01:00-05:00"
    }
   ],
   "count": {
-   "next": 326,
+   "next": 327,
    "wait": 1,
    "blocked": 12,
    "you": 6
   },
   "fin": {
-   "n": 6,
+   "n": 7,
    "rows": [
+    [
+     "T-11962",
+     "Decide what a refused widget..."
+    ],
     [
      "T-12040",
      "Keep a merge waiting for its..."
@@ -617,10 +621,6 @@
     [
      "T-11960",
      "Mark a widget failed only..."
-    ],
-    [
-     "T-11775",
-     "Design a setting's own value..."
     ]
    ]
   }
@@ -664,31 +664,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T23:11:41Z",
+  "at": "2026-12-22T23:15:06Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797980981663
+    1797981006748
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797980681663
-   ],
-   "T-11962": [
-    "mergeq",
-    "3rd to merge",
-    1797979901663
+    1797980706748
    ],
    "T-11408": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-11788": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-11407": [
@@ -701,18 +691,15 @@
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-11962": "Decide what a refused widget button shows",
    "T-11408": "Fix the failed MacBook job for AIEditEntryUITests",
-   "T-11788": "Explain cubes and settle the 3D model's look",
    "T-11407": "Fix a MacBook test job that failed"
   },
   "wk": {
    "T-10508": "Odalys",
    "T-11441": "Idris",
-   "T-11962": "Maren",
    "T-11408": "Operator",
-   "T-11788": "Idris",
    "T-11407": "Odalys",
+   "T-11962": "Maren",
    "T-12040": "Odalys",
    "T-11777": "Idris",
    "T-11356": "Ines",
@@ -722,11 +709,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T23:11:41Z",
+  "at": "2026-12-22T23:15:06Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -738,9 +725,9 @@
     "inline": 7,
     "conflicted": null,
     "failed": null,
-    "held": 15911,
+    "held": 15915,
     "retry": null,
-    "parked": 2447
+    "parked": 2451
    },
    "cur": [],
    "ld": [
@@ -750,12 +737,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T23:11:20Z",
-    "ld": 4.97,
+    "at": "2026-12-22T23:15:29Z",
+    "ld": 5.31,
     "c": 8,
     "sb": 1,
     "dk": [
-     32.2,
+     32.9,
      228.3
     ],
     "ss": [
@@ -809,15 +796,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T23:11:41+00:00"
+   "at": "2026-12-22T23:15:06+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T23:11:41+00:00"
+   "at": "2026-12-22T23:15:06+00:00"
   }
  },
  "fw": {
-  "at": 1797981056,
+  "at": 1797981203,
   "s": [
    [
     "main",
@@ -986,15 +973,6 @@
    ],
    [
     "main",
-    "T-12040",
-    "merging",
-    1797979925,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12041",
     "building",
     1797972634,
@@ -1077,7 +1055,7 @@
   ],
   "mh": [
    1,
-   1797980694,
+   1797981200,
    0
   ],
   "pr": 1,
@@ -1416,17 +1394,22 @@
     "T-12040",
     1797981077,
     0
+   ],
+   [
+    "T-11962",
+    1797981155,
+    0
    ]
   ],
   "x": [
    "wait",
    "T-12019",
-   54,
+   57,
    4
   ]
  },
  "ck": {
-  "at": 1797981101,
+  "at": 1797981306,
   "n": 5,
   "j": [
    [
@@ -1436,19 +1419,19 @@
     1797979246
    ],
    [
-    "T-10081",
-    2,
-    4,
-    1797979865
-   ],
-   [
     "T-12025",
     2,
     0,
     1797980222
+   ],
+   [
+    "T-11977",
+    0,
+    null,
+    1797981338
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1529,6 +1512,7 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
@@ -1536,10 +1520,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "6:12 PM",
+  "at": "6:15 PM",
   "why": "",
-  "at_iso": "2026-12-22T23:12:00+00:00",
+  "at_iso": "2026-12-22T23:15:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:15 PM ET</p></section>"
  }
 }

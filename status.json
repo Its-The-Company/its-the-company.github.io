@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T17:57:08.922996+00:00",
+ "at": "2026-12-22T18:00:11.550196+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,8 +82,72 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[build] T-11986 Pattern drawing on canvas",
+   "model": "opus",
+   "started": "2026-12-22T17:58:59.917Z",
+   "seconds": 71,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10081 Test button last faults",
+   "model": "opus",
+   "started": "2026-12-22T17:59:06.052Z",
+   "seconds": 65,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-7718 layout screen title",
+   "model": "opus",
+   "started": "2026-12-22T17:59:11.879Z",
+   "seconds": 59,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-10029 keep every planned update",
+   "model": "opus",
+   "started": "2026-12-22T17:59:18.905Z",
+   "seconds": 52,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[design] T-11775 T-11777 settle both notes",
+   "model": "opus",
+   "started": "2026-12-22T17:59:26.096Z",
+   "seconds": 45,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-11985 train card last fixes",
+   "model": "opus",
+   "started": "2026-12-22T17:59:32.932Z",
+   "seconds": 38,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-11922 ready the fifth place",
+   "model": "opus",
+   "started": "2026-12-22T17:59:40.115Z",
+   "seconds": 31,
+   "finished": null,
+   "effort": "xhigh"
+  }
+ ],
+ "who": "Pernille x4, Idris x2, Odalys",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -143,7 +207,7 @@
    "of": 3,
    "read_at": "2026-12-22T12:28:52.938154-05:00"
   },
-  "read_at": "2026-12-22T17:57:00+00:00",
+  "read_at": "2026-12-22T18:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -233,7 +297,7 @@
   }
  ],
  "disk": {
-  "free_gb": 45,
+  "free_gb": 43,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -242,14 +306,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T12:55:00-05:00",
+   "at": "2026-12-22T12:58:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T12:57:00-05:00",
+  "at": "2026-12-22T13:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -266,28 +330,31 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7936127745, 10:46...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-11986 Pattern drawing on canvas",
+   "model": "opus",
+   "since": "2026-12-22T17:58:59.917Z",
+   "next": [],
+   "effort": "xhigh"
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-10081 Test button last faults",
+   "model": "opus",
+   "since": "2026-12-22T17:59:06.052Z",
+   "next": [],
+   "effort": "xhigh"
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, Investor ask (an Investor c7774105088, 9:26...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] T-11922 ready the fifth place",
+   "model": "opus",
+   "since": "2026-12-22T17:59:40.115Z",
+   "next": [],
+   "effort": "xhigh"
   },
   {
    "name": "Wrenna",
@@ -315,7 +382,78 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Draw your own function's Pattern on the Builder's canvas",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T17:58:59.917Z",
+    "o": "i",
+    "task": "T-11986"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Test the widget from the Builder",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T17:59:06.052Z",
+    "o": "c",
+    "task": "T-10081"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Keep the layout screen title whole",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T17:59:11.879Z",
+    "o": "c",
+    "task": "T-7718"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Keep every timeline entry a premade design plans",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T17:59:18.905Z",
+    "o": "c",
+    "task": "T-10029"
+   },
+   {
+    "w": "Idris",
+    "k": "design",
+    "t": "Design a setting's own value at one widget size",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T17:59:26.096Z",
+    "o": "c",
+    "task": "T-11775"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Prove New York train times fit through CloudKit",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T17:59:32.932Z",
+    "o": "c",
+    "task": "T-11985"
+   },
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Try a fifth test place on the MacBook",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T17:59:40.115Z",
+    "o": "c",
+    "task": "T-11922"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -455,22 +593,28 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T17:57:00Z",
+  "at": "2026-12-22T18:00:01Z",
   "s": {
    "T-8031": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797961320750
+    1797961321417
    ],
    "T-10075": [
     "mergeq",
     "2nd to merge",
-    1797961500750
+    1797961501417
    ],
    "T-11407": [
     "merged",
     "on main 12:35 PM ET",
     1797960912000,
+    "Operator"
+   ],
+   "T-11922": [
+    "merged",
+    "on main 12:26 PM ET",
+    1797960360000,
     "Operator"
    ],
    "T-11441": [
@@ -484,17 +628,19 @@
    "T-8031": "Put a value inside a Builder gauge",
    "T-10075": "List only project widgets in the Home Screen picker",
    "T-11407": "Fix a MacBook test job that failed",
+   "T-11922": "Try a fifth test place on the MacBook",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows"
   },
   "wk": {
    "T-8031": "Idris",
    "T-10075": "Idris",
    "T-11407": "Odalys",
+   "T-11922": "Odalys",
    "T-11441": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T17:57:00Z",
+  "at": "2026-12-22T18:00:01Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -506,13 +652,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 15,
-    "inline": 12,
+    "checking": 18,
+    "inline": 15,
     "conflicted": null,
     "failed": null,
-    "held": 15597,
+    "held": 15600,
     "retry": null,
-    "parked": 2306
+    "parked": 2309
    },
    "cur": [
     [
@@ -521,7 +667,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     15
+     18
     ]
    ],
    "ld": [
@@ -531,12 +677,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T17:57:01Z",
-    "ld": 1.9,
+    "at": "2026-12-22T17:59:37Z",
+    "ld": 2.0,
     "c": 8,
     "sb": 1,
     "dk": [
-     44.7,
+     42.9,
      228.3
     ],
     "ss": [
@@ -548,17 +694,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T17:54:44Z",
-    "ld": 9.83,
+    "at": "2026-12-22T17:58:00Z",
+    "ld": 15.18,
     "c": 12,
     "sb": 3,
     "dk": [
-     365.3,
+     364.8,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -590,15 +736,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T17:57:08+00:00"
+   "at": "2026-12-22T18:00:11+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T17:56:54+00:00"
+   "at": "2026-12-22T18:00:11+00:00"
   }
  },
  "fw": {
-  "at": 1797962172,
+  "at": 1797962300,
   "s": [
    [
     "main",
@@ -786,7 +932,7 @@
     1797960052,
     [],
     0,
-    1
+    2
    ],
    [
     "b",
@@ -795,7 +941,7 @@
     1797960573,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -892,7 +1038,8 @@
    [
     "T-5797",
     [
-     "T-7015"
+     "T-7015",
+     "T-11974"
     ],
     0,
     ""
@@ -1134,12 +1281,12 @@
   "x": [
    "held",
    "T-11992/Odalys",
-   56,
+   58,
    2
   ]
  },
  "ck": {
-  "at": 1797962220,
+  "at": 1797962401,
   "n": 4,
   "j": [
    [
@@ -1149,13 +1296,19 @@
     1797961277
    ],
    [
+    "T-10074",
+    2,
+    2,
+    1797962280
+   ],
+   [
     "T-11960",
-    2,
-    2,
-    1797961767
+    0,
+    null,
+    1797962384
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1238,13 +1391,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 7,
   "lanes": 6,
-  "total": 6,
-  "at": "12:57 PM",
+  "total": 13,
+  "at": "1:00 PM",
   "why": "",
-  "at_iso": "2026-12-22T17:57:00+00:00",
+  "at_iso": "2026-12-22T18:00:00+00:00",
   "started": "12:53 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:53 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 12:53 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:00 PM ET</p></section>"
  }
 }

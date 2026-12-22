@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T12:17:47.436009+00:00",
+ "at": "2026-12-22T12:21:03.959085+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 5624,
+   "seconds": 5821,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 2359,
+   "seconds": 2555,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +136,7 @@
    "task": "[review] T-10084 to T-10086 last two commits",
    "model": "opus",
    "started": "2026-12-22T11:58:32.039Z",
-   "seconds": 1155,
+   "seconds": 1351,
    "finished": null,
    "effort": "max"
   },
@@ -145,7 +145,7 @@
    "task": "[review] T-8209 second read and suites",
    "model": "opus",
    "started": "2026-12-22T12:02:20.453Z",
-   "seconds": 926,
+   "seconds": 1123,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +154,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 27505,
+   "seconds": 27702,
    "finished": null,
    "effort": "xhigh"
   },
@@ -163,7 +163,7 @@
    "task": "[tools] T-11922 fifth MacBook test place",
    "model": "opus",
    "started": "2026-12-22T12:13:37.069Z",
-   "seconds": 250,
+   "seconds": 446,
    "finished": null,
    "effort": "max"
   },
@@ -172,12 +172,21 @@
    "task": "[review] T-11691 step 16 re-read",
    "model": "opus",
    "started": "2026-12-22T12:14:58.459Z",
-   "seconds": 168,
+   "seconds": 365,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] T-11923 any train times in a widget",
+   "model": "opus",
+   "started": "2026-12-22T12:17:57.421Z",
+   "seconds": 186,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x4, Pernille x2, Odalys",
+ "who": "Idris x4, Pernille x2, Odalys, Wrenna",
  "recent": [
   {
    "name": "idris",
@@ -215,24 +224,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 579,
+  "runnable_count": 580,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 48.0,
+   "pct": 50.0,
    "resets_at": "2026-12-22T09:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T07:15:27.100983-05:00",
+   "read_at": "2026-12-22T07:20:28.974507-05:00",
    "source": "live",
-   "left": 52.0,
+   "left": 50.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 46.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T07:15:27.100983-05:00",
+   "read_at": "2026-12-22T07:20:28.974507-05:00",
    "source": "live",
    "left": 54.0,
    "left_words": "of your weekly allowance left"
@@ -244,7 +253,7 @@
    "read_at": "2026-12-22T06:56:50.212743-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T07:15:27.100983-05:00"
+  "read_at": "2026-12-22T07:20:28.974507-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -264,7 +273,7 @@
   "week_pct": 128.37,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T12:18:00+00:00",
+  "read_at": "2026-12-22T12:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -364,14 +373,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T07:16:00-05:00",
+   "at": "2026-12-22T07:18:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T07:18:00-05:00",
+  "at": "2026-12-22T07:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -415,17 +424,18 @@
    "effort": "max"
   },
   {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[research] T-11923 any train times in a widget",
+   "model": "opus",
+   "since": "2026-12-22T12:17:57.421Z",
+   "next": [],
+   "effort": "max"
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P1, step 12 of...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -510,6 +520,16 @@
     "at": "2026-12-22T12:14:58.459Z",
     "o": "c",
     "task": "T-11691"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Find out how a widget could show any train times",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T12:17:57.421Z",
+    "o": "c",
+    "task": "T-11923"
    }
   ],
   "src": "plan",
@@ -599,7 +619,7 @@
    }
   ],
   "count": {
-   "next": 579,
+   "next": 580,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -673,27 +693,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T12:17:47Z",
+  "at": "2026-12-22T12:20:48Z",
   "s": {
    "T-11760": [
-    "mergetest",
-    "Xcode checks on the MacBook, 1st to merge",
-    1797940067436
+    "mergeq",
+    "1st to merge",
+    1797939768855
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1797941327436
+    1797941328855
    ],
    "T-11441": [
     "mergeq",
     "3rd to merge",
-    1797939167436
+    1797941928855
    ],
    "T-11357": [
-    "mergeq",
-    "4th to merge",
-    1797941027436
+    "mergetest",
+    "Xcode checks on the MacBook, 4th to merge",
+    1797941988855
+   ],
+   "T-10084": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-11691": [
     "merged",
@@ -713,6 +738,7 @@
    "T-9181": "Show the message box when an AI chat resumes",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
    "T-11357": "Let Edit with AI read a widget's web replies",
+   "T-10084": "Pick a layer's data from a searchable menu",
    "T-11691": "Add a Builder layer that holds your code",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
@@ -721,6 +747,7 @@
    "T-9181": "Idris",
    "T-11441": "Idris",
    "T-11357": "Pernille",
+   "T-10084": "Idris",
    "T-11691": "Idris",
    "T-11374": "Idris",
    "T-11776": "Idris",
@@ -738,11 +765,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T12:17:47Z",
+  "at": "2026-12-22T12:20:48Z",
   "mq": {
    "n": {
-    "checking": 2,
-    "inline": 2,
+    "checking": 1,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -750,30 +777,22 @@
     "parked": 11
    },
    "m": {
-    "checking": 30,
-    "inline": 11,
+    "checking": 1,
+    "inline": 12,
     "conflicted": null,
     "failed": null,
-    "held": 15257,
+    "held": 15260,
     "retry": null,
-    "parked": 1934
+    "parked": 1937
    },
    "cur": [
     [
      [
-      "T-11760"
+      "T-11357"
      ],
-     "iPhone app tests",
+     "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     30
-    ],
-    [
-     [
-      "T-11441"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     30
+     1
     ]
    ],
    "ld": [
@@ -783,12 +802,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T12:17:26Z",
-    "ld": 2.08,
+    "at": "2026-12-22T12:20:24Z",
+    "ld": 2.72,
     "c": 8,
     "sb": 1,
     "dk": [
-     46.8,
+     47.1,
      228.3
     ],
     "ss": [
@@ -800,18 +819,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T11:53:26Z",
-    "ld": 41.31,
+    "at": "2026-12-22T12:19:32Z",
+    "ld": 9.28,
     "c": 12,
     "sb": 3,
     "dk": [
-     348.8,
+     345.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -842,15 +861,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T12:17:47+00:00"
+   "at": "2026-12-22T12:21:03+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T12:17:47+00:00"
+   "at": "2026-12-22T12:20:48+00:00"
   }
  },
  "ck": {
-  "at": 1797941867,
+  "at": 1797942048,
   "n": 4,
   "j": [
    [
@@ -861,24 +880,24 @@
    ],
    [
     "T-10074",
-    0,
-    null,
-    1797940004
-   ],
-   [
-    "T-11760",
     2,
-    1,
-    1797940051
+    2,
+    1797941887
    ],
    [
     "T-11691",
+    2,
+    3,
+    1797941887
+   ],
+   [
+    "T-11357",
     0,
     null,
-    1797941727
+    1797941965
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -887,8 +906,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-22T07:16:18-05:00"
+   "t": "Inbox \u2013 Evan's 7:19 AM Message on GitHub",
+   "at": "2026-12-22T07:20:10-05:00"
   },
   {
    "w": "Operator",
@@ -949,13 +968,25 @@
   "sent": "2026-12-22T12:14:30Z",
   "seconds": 106.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7950590675",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Why is there even a time limit for..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -964,13 +995,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "7:18 AM",
+  "total": 14,
+  "at": "7:21 AM",
   "why": "",
-  "at_iso": "2026-12-22T12:18:00+00:00",
+  "at_iso": "2026-12-22T12:21:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:21 AM ET</p></section>"
  }
 }

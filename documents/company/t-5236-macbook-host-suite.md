@@ -156,12 +156,14 @@ its Python (3.15, there 3.11) and has no Playwright under that HOME.
 | cause | suites of the 133 | state |
 |---|---|---|
 | no research/ in the checkout | as_titles, asks, gen_yield, github_hold, gitlab_gitbook_terms, gradebook, hunt, lane_next, method_v2, mobile_gap, pitch_checks, red_team, robots_pages, robots_rules, site_build_unit, site_funnel, site_lifts, store_hints, terms_locate, terms_routes, top3_day30, wiki_robots (red in the copy again with research/ taken out) | fixed by runner 56 (T-10971) |
-| green now, its 12-20 cause not traced one by one | agent_tags, alpha_run, fav_notice, heavy_slot, home_now_line, merge_limit_split, protect_records, site_documents, site_method_v2, site_standing, ssd_guard, supervisor_inbox_first, terms_guard, usage_limit_alarm, xc_gate_queue, xc_route, xc_sim, inbox_watch, guard, backlog_audit, dispatch_tick | green in the copy or on the MacBook since |
+| green now, its 12-20 cause not traced one by one | agent_tags, fav_notice, heavy_slot, home_now_line, merge_limit_split, protect_records, site_documents, site_method_v2, site_standing, ssd_guard, supervisor_inbox_first, terms_guard, xc_gate_queue, xc_route, xc_sim, inbox_watch, guard, backlog_audit, dispatch_tick | green in the copy or on the MacBook since |
+| an older Python's argparse (likely: red on 3.9 in the copy, green on 3.13; not shown on the MacBook's 3.11) | usage_limit_alarm | fixed |
 | ps cannot start (setuid) | session_holder, session_end, scratch, refusals, lane_landcheck, personal_claims_sweep, site_agents_now, disk_ssd_trees, machine_load, site_running, merge_host_route, merge_together | fixed: tests/run.sh puts tests/ps_standin.py on PATH there |
 | same, not covered by the stand-in | stop_stuck (pcpu, time), xc_hang (red with it, not traced) | open |
 | mktemp ignores TMPDIR | upload, xc_run, agent_worktree, supervisor_sync_cause, supervisor_amend_watch, supervisor_held_merge | fixed |
 | a fixed /tmp path | site_needs, h185_d, facts | fixed |
 | git with no committer (the first proof job, below) | flow, records_round (red on the MacBook in merges of 12-22), check_wt (red there in the first proof job), commit_paths, land_fix, lane_landcheck, memory_commit, merge_queue (red in the copy when git can't read the machine's name). Their 12-20 rows are no longer kept, so that day's cause is not shown | fixed: tests/run.sh sets EMAIL for every suite |
+| a longer TMPDIR than the Mac mini's (the second proof job, below) | alpha_run (red there in the second proof job; the 12-20 commit has the same row, and that job's folder name is 5 characters longer) | fixed |
 | git packing behind a fixture | board_notes_readers (red there in a merge of 12-22) | fixed |
 | no repository in the checkout | board_stale_deps, disk_sweep_temp, land_xc_halves, lane_fetch_check, nightly_mutants, nightly_suites, request_card, sim_boot_check, site_how_it_works, apply_proposal_pin (green in the copy once it had a one-commit repository); taskstore, route_status, site_ideas (they read history, green on the Mac mini); personal_land parts 8 and 9 (T-10565) | open, by the runner's design (no .git) |
 | no network, localhost included | personal_cred, poc_multiplayer, site_server_backlog | by design |
@@ -194,6 +196,30 @@ With it, in the copy with git kept from the name: 68 of the 70 green at 9366428c
 too: swift_strings_catalog (T-7638, now out of the list) and home_now_line (its test still said "Main" for the account T-10609
 renamed "Company" on 12-22; put right). At main bf7750c01c with this change: 69 of 69 green, 755 s. The copy can't show
 Python 3.11 or whatever else only the MacBook has.
+
+The second proof job, J-20261222-1235-host-suite (69 suites, 12-22 12:37 PM), got past check_wt_test.py and stopped at
+alpha_run_test.py, 11 suites green and 57 not run. The full log says why (the runner pushes it, and
+tools/xc_route.py keeps it in the main checkout's ops/runs/macbook-jobs/<job>/output.log.gz; the joblogs ref is deleted once it
+is kept, so fetching that ref finds nothing): "285 not less than 260", in the row that says a long kept line is cut on
+screen. That row measured every line tools/alpha_run.sh prints, and its closing "record:" line names the test's temp folder
+twice, so the row's result hung on how long TMPDIR is. A job's TMPDIR there is 84 characters, the Mac mini's 48; the row goes
+red from 72. The rebuilt copy was green because its folder was shorter than the MacBook's. A fault of the test alone:
+the tool cuts the line as it should. Shown in the copy with an 84-character TMPDIR, old code: the job's own command stops at
+the same row with the same 285.
+Fix: the row leaves the test's own folder out of the lines it measures, and its limit is now the cut itself (200 characters
+and the 4 it is set in by), tighter than the 260 before; with the cut taken out of the tool it is red (613) at either length.
+With it, in the copy, an 84-character TMPDIR, Python 3.13: 69 of 69 green, 812 s. The Mac mini has no 3.11, so the same 69 ran
+once more on 3.9: 68 green, usage_limit_alarm_test.py red (5 rows). Its helper gave the key after the options (`said --root R
+a:five`), which 3.9's argparse refuses and 3.13's takes; the documented call, `said <key>`, works on both. The helper now calls
+it that way, no row changed. That suite was red on the MacBook on 12-20 too; whether 3.11 refuses the old order, and whether that
+was the cause then, is not shown.
+
+One job, every red: both proof jobs ended at their first red, because the command sets RUN_STOP=1 for the merge checks, and
+50 of the 69 suites have no run on the MacBook in the logs kept (they go back to 7:57 PM 12-21). So tests/run.sh now runs to its end in a job
+queued by hand (tools/jobs.py names it J-<time>-host-suite; the name is in the log path the command sets) and says so in the
+log. A merge check's job (J-<time>-host-chk-...) still stops at its first red; none of the 332 on record has the other form of
+name. This needs no runner release, which a change to kinds.json would. A copy of a job must have a TMPDIR as long as the
+MacBook's and must run all its suites, or it proves less than it seems to.
 
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,

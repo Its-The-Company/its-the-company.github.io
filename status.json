@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T12:48:22.479337+00:00",
+ "at": "2026-12-22T12:51:24.777110+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 7459,
+   "seconds": 7642,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,7 +127,7 @@
    "task": "[tools] T-11922 fifth MacBook test place",
    "model": "opus",
    "started": "2026-12-22T12:13:37.069Z",
-   "seconds": 2085,
+   "seconds": 2267,
    "finished": null,
    "effort": "max"
   },
@@ -136,7 +136,7 @@
    "task": "[research] T-11923 any train times in a widget",
    "model": "opus",
    "started": "2026-12-22T12:17:57.421Z",
-   "seconds": 1825,
+   "seconds": 2007,
    "finished": null,
    "effort": "max"
   },
@@ -145,7 +145,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 29340,
+   "seconds": 29523,
    "finished": null,
    "effort": "xhigh"
   },
@@ -154,7 +154,7 @@
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 4194,
+   "seconds": 4376,
    "finished": null,
    "effort": "xhigh"
   },
@@ -163,7 +163,7 @@
    "task": "[tools] T-11937 let named changes ride together",
    "model": "opus",
    "started": "2026-12-22T12:43:56.769Z",
-   "seconds": 265,
+   "seconds": 448,
    "finished": null,
    "effort": "max"
   },
@@ -172,12 +172,21 @@
    "task": "[review] joined Builder branch and T-10081",
    "model": "opus",
    "started": "2026-12-22T12:47:03.015Z",
-   "seconds": 79,
+   "seconds": 261,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11691 step 16 last diff",
+   "model": "opus",
+   "started": "2026-12-22T12:49:20.807Z",
+   "seconds": 123,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x3, Odalys, Wrenna, Pernille x2",
+ "who": "Idris x3, Odalys, Wrenna, Pernille x3",
  "recent": [
   {
    "name": "pernille",
@@ -215,24 +224,24 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 584,
+  "runnable_count": 583,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 58.0,
+   "pct": 59.0,
    "resets_at": "2026-12-22T09:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T07:47:37.349729-05:00",
+   "read_at": "2026-12-22T07:50:44.477953-05:00",
    "source": "live",
-   "left": 42.0,
+   "left": 41.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 47.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T07:47:37.349729-05:00",
+   "read_at": "2026-12-22T07:50:44.477953-05:00",
    "source": "live",
    "left": 53.0,
    "left_words": "of your weekly allowance left"
@@ -244,7 +253,7 @@
    "read_at": "2026-12-22T07:33:28.304705-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T07:47:37.349729-05:00"
+  "read_at": "2026-12-22T07:50:44.477953-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -264,7 +273,7 @@
   "week_pct": 134.07,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T12:48:00+00:00",
+  "read_at": "2026-12-22T12:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -371,7 +380,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T07:48:00-05:00",
+  "at": "2026-12-22T07:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -511,6 +520,16 @@
     "at": "2026-12-22T12:47:03.015Z",
     "o": "c",
     "task": "T-10081"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add a Builder layer that holds your code",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T12:49:20.807Z",
+    "o": "c",
+    "task": "T-11691"
    }
   ],
   "src": "plan",
@@ -585,6 +604,11 @@
   "done": [
    {
     "w": "Pernille",
+    "t": "A finished change could be turned away after 39 minutes of checks because a shared record, such...",
+    "at": "2026-12-22T07:50:00-05:00"
+   },
+   {
+    "w": "Pernille",
     "t": "A failed widget's error report no longer shows a password or key that was typed into a web...",
     "at": "2026-12-22T07:48:00-05:00"
    },
@@ -592,22 +616,21 @@
     "w": "Operator",
     "t": "Finished app changes are no longer sent back to repeat their tests just because the company...",
     "at": "2026-12-22T07:38:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A merge now keeps its place in the MacBook's line for as long as the MacBook is responding,...",
-    "at": "2026-12-22T07:28:00-05:00"
    }
   ],
   "count": {
-   "next": 584,
+   "next": 583,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 39,
+   "n": 40,
    "rows": [
+    [
+     "T-8209",
+     "Check the main folder before..."
+    ],
     [
      "T-11357",
      "Let Edit with AI read a..."
@@ -627,10 +650,6 @@
     [
      "T-11864",
      "Open Home on the Themes view"
-    ],
-    [
-     "T-11769",
-     "Design the smooth swipe..."
     ]
    ]
   }
@@ -674,32 +693,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T12:47:59Z",
+  "at": "2026-12-22T12:51:08Z",
   "s": {
    "T-11760": [
-    "mergeq",
-    "1st to merge",
-    1797939779225
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1797943748642
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1797941339225
+    1797941348642
    ],
    "T-11441": [
-    "mergeq",
-    "3rd to merge",
-    1797942899225
+    "mergetest",
+    "Xcode checks on the MacBook, 3rd to merge",
+    1797943748642
    ],
    "T-11407": [
     "mergeq",
     "4th to merge",
-    1797942779225
-   ],
-   "T-10084": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1797942788642
    ],
    "T-11691": [
     "merged",
@@ -719,7 +733,6 @@
    "T-9181": "Show the message box when an AI chat resumes",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
    "T-11407": "Fix a MacBook test job that failed",
-   "T-10084": "Pick a layer's data from a searchable menu",
    "T-11691": "Add a Builder layer that holds your code",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
@@ -728,9 +741,9 @@
    "T-9181": "Idris",
    "T-11441": "Idris",
    "T-11407": "Odalys",
-   "T-10084": "Idris",
    "T-11691": "Idris",
    "T-11374": "Idris",
+   "T-8209": "Odalys",
    "T-11357": "Pernille",
    "T-11927": "Odalys",
    "T-11914": "Odalys",
@@ -741,16 +754,15 @@
    "T-11774": "Pernille",
    "T-11778": "Idris",
    "T-10712": "Maren",
-   "T-11699": "Odalys",
-   "T-11772": "Idris"
+   "T-11699": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T12:47:59Z",
+  "at": "2026-12-22T12:51:08Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 4,
+    "checking": 2,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -758,15 +770,32 @@
     "parked": 11
    },
    "m": {
-    "checking": null,
-    "inline": 27,
+    "checking": 2,
+    "inline": 30,
     "conflicted": null,
     "failed": null,
-    "held": 15287,
+    "held": 15291,
     "retry": null,
-    "parked": 1964
+    "parked": 1967
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-11760"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     2
+    ],
+    [
+     [
+      "T-11441"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     2
+    ]
+   ],
    "ld": [
     0,
     null
@@ -774,8 +803,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T12:47:39Z",
-    "ld": 0.91,
+    "at": "2026-12-22T12:51:10Z",
+    "ld": 1.45,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -783,7 +812,7 @@
      228.3
     ],
     "ss": [
-     140.4,
+     139.8,
      953.7
     ],
     "sn": [
@@ -791,19 +820,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T12:43:19Z",
-    "ld": 9.15,
+    "at": "2026-12-22T12:50:02Z",
+    "ld": 5.51,
     "c": 12,
-    "sb": 3,
+    "sb": 0,
     "dk": [
-     338.8,
+     347.4,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -833,37 +858,43 @@
      "open": true
     }
    },
-   "at": "2026-12-22T12:48:22+00:00"
+   "at": "2026-12-22T12:51:24+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T12:48:22+00:00"
+   "at": "2026-12-22T12:51:18+00:00"
   }
  },
  "ck": {
-  "at": 1797943679,
+  "at": 1797943868,
   "n": 4,
   "j": [
-   [
-    "T-10084",
-    2,
-    0,
-    1797940007
-   ],
-   [
-    "T-10075",
-    2,
-    2,
-    1797943336
-   ],
    [
     "T-10086",
     0,
     null,
     1797943332
+   ],
+   [
+    "T-11760",
+    0,
+    null,
+    1797943696
+   ],
+   [
+    "T-11441",
+    0,
+    null,
+    1797943700
+   ],
+   [
+    "T-10079",
+    0,
+    null,
+    1797943719
    ]
   ],
-  "wn": 1
+  "wn": 4
  },
  "operators": [
   {
@@ -949,13 +980,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "7:48 AM",
+  "total": 14,
+  "at": "7:51 AM",
   "why": "",
-  "at_iso": "2026-12-22T12:48:00+00:00",
+  "at_iso": "2026-12-22T12:51:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:48 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:51 AM ET</p></section>"
  }
 }

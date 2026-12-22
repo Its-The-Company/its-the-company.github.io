@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-22T04:25:26.789030+00:00",
+ "at": "2026-12-22T04:38:40.752041+00:00",
  "session": {
   "active": true,
   "kind": "coord",
-  "started": "2026-12-21T22:31:12-05:00",
+  "started": "2026-12-21T23:35:59-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -90,6 +90,16 @@
     ]
    },
    {
+    "t": "T-8351",
+    "w": "Idris",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1797872040
+     }
+    ]
+   },
+   {
     "t": "T-10618",
     "steps": [
      {
@@ -114,95 +124,44 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[ops] T-11698 effort switch",
-   "model": "",
-   "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 2776,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-11579 attachment refusals",
-   "model": "",
-   "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 2729,
-   "finished": null,
-   "effort": "xhigh"
-  },
-  {
-   "name": "maren",
-   "task": "[build] T-10712 report graphs",
-   "model": "",
-   "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 2723,
+   "name": "pernille",
+   "task": "[review] T-10082 record after the fix",
+   "model": "opus",
+   "started": "2026-12-22T04:37:12.041Z",
+   "seconds": 88,
    "finished": null,
    "effort": "xhigh"
   },
   {
    "name": "odalys",
-   "task": "[ops] T-11707 stuck-session check",
-   "model": "",
-   "started": "2026-12-22T03:47:51.462Z",
-   "seconds": 2255,
+   "task": "[build] T-11699 finish large batches carry-over",
+   "model": "opus",
+   "started": "2026-12-22T04:38:15.447Z",
+   "seconds": 25,
    "finished": null,
    "effort": "max"
   },
-  {
-   "name": "idris",
-   "task": "[build] T-10081 lost typing fix",
-   "model": "",
-   "started": "2026-12-22T03:48:43.474Z",
-   "seconds": 2203,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10079 parts list findings",
-   "model": "",
-   "started": "2026-12-22T03:52:39.475Z",
-   "seconds": 1967,
-   "finished": null,
-   "effort": "max"
-  }
- ],
- "who": "Odalys x2, Idris x3, Maren",
- "recent": [
   {
    "name": "odalys",
-   "task": "[ops] T-11699 merge queue cut",
-   "model": "",
-   "started": "2026-12-22T03:39:22.441Z",
-   "seconds": null,
-   "finished": "2026-12-22T04:25:09.750000+00:00"
+   "task": "[build] T-11698 finish the effort switch",
+   "model": "opus",
+   "started": "2026-12-22T04:38:25.407Z",
+   "seconds": 15,
+   "finished": null,
+   "effort": "max"
   },
   {
-   "name": "idris",
-   "task": "[design] T-11691 code layer note",
-   "model": "",
-   "started": "2026-12-22T03:46:57.566Z",
-   "seconds": null,
-   "finished": "2026-12-22T04:14:30.403000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[plan] T-11700 work ahead",
-   "model": "",
-   "started": "2026-12-22T03:39:29.435Z",
-   "seconds": null,
-   "finished": "2026-12-22T04:12:38.676000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10084 data menu tests",
-   "model": "",
-   "started": "2026-12-22T03:39:51.882Z",
-   "seconds": null,
-   "finished": "2026-12-22T04:12:02.153000+00:00"
+   "name": "odalys",
+   "task": "[build] T-11638 four review findings",
+   "model": "opus",
+   "started": "2026-12-22T04:38:35.178Z",
+   "seconds": 5,
+   "finished": null,
+   "effort": "max"
   }
  ],
+ "who": "Pernille, Odalys x3",
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -211,19 +170,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 0.0,
+   "pct": 2.0,
    "resets_at": "2026-12-22T04:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T23:21:44.009202-05:00",
+   "read_at": "2026-12-21T23:36:06.621917-05:00",
    "source": "live",
-   "left": 100.0,
+   "left": 98.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 25.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T23:21:44.009202-05:00",
+   "read_at": "2026-12-21T23:36:06.621917-05:00",
    "source": "live",
    "left": 75.0,
    "left_words": "of your weekly allowance left"
@@ -232,10 +191,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T23:09:03.546354-05:00",
+   "read_at": "2026-12-21T23:34:51.323411-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T23:21:44.009202-05:00"
+  "read_at": "2026-12-21T23:36:06.621917-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -252,10 +211,10 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 82.73,
-  "usage_pct": 76.8,
+  "week_pct": 71.64,
+  "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T04:25:00+00:00",
+  "read_at": "2026-12-22T04:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -346,7 +305,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 18,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -355,14 +314,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T23:22:00-05:00",
+   "at": "2026-12-21T23:38:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T23:25:00-05:00",
+  "at": "2026-12-21T23:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -375,35 +334,26 @@
  "pool": {
   "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 13 (held: too few lands in 3 hours to judge a raise)",
   "n": 13,
-  "at": "2026-12-21T22:30:11.651222-05:00"
+  "at": "2026-12-21T23:34:51.613829-05:00"
  },
  "lanes": [
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-10082 record after the fix",
+   "model": "opus",
+   "since": "2026-12-22T04:37:12.041Z",
+   "next": [],
+   "effort": "xhigh"
+  },
+  {
    "name": "Odalys",
    "state": "running",
-   "task": "[ops] T-11698 effort switch",
-   "model": null,
-   "since": "2026-12-22T03:39:10.386Z",
+   "task": "[build] T-11699 finish large batches carry-over",
+   "model": "opus",
+   "since": "2026-12-22T04:38:15.447Z",
    "next": [],
    "effort": "max"
-  },
-  {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-11579 attachment refusals",
-   "model": null,
-   "since": "2026-12-22T03:39:57.355Z",
-   "next": [],
-   "effort": "xhigh"
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[build] T-10712 report graphs",
-   "model": null,
-   "since": "2026-12-22T03:40:03.220Z",
-   "next": [],
-   "effort": "xhigh"
   },
   {
    "name": "Ines",
@@ -414,9 +364,17 @@
    "next": []
   },
   {
-   "name": "Pernille",
+   "name": "Idris",
    "state": "next",
-   "task": "Pernille, P0, Investor ask (an Investor c7774105088, 9:26...",
+   "task": "Idris, P1, from T-8090 (Investor an Investor c7587438843,...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from Investor an Investor c7639284474 (6:54...",
    "model": null,
    "since": null,
    "next": []
@@ -433,58 +391,44 @@
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Switch every account to higher effort until January 3",
-    "e": "max",
-    "at": "2026-12-22T03:39:10.386Z",
+    "w": "Pernille",
+    "k": "review",
+    "t": "Offer turning the Builder off only from Read Only",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-22T04:37:12.041Z",
     "o": "c",
+    "task": "T-10082"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Cut the time app merges wait for their turn",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T04:38:15.447Z",
+    "o": "i",
+    "task": "T-11699"
+   },
+   {
+    "w": "Odalys",
+    "k": "build",
+    "t": "Switch every account to higher effort until January 3",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T04:38:25.407Z",
+    "o": "i",
     "task": "T-11698"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Keep attached file names from breaking the AI message",
-    "e": "xhigh",
-    "at": "2026-12-22T03:39:57.355Z",
-    "o": "c",
-    "task": "T-11579"
-   },
-   {
-    "w": "Maren",
-    "k": "build",
-    "t": "Draw the report's metrics as fitting graphs, not bars",
-    "e": "xhigh",
-    "at": "2026-12-22T03:40:03.220Z",
-    "o": "c",
-    "task": "T-10712"
-   },
-   {
     "w": "Odalys",
-    "k": "ops",
-    "t": "Stop sessions when stuck, not on a clock",
-    "e": "max",
-    "at": "2026-12-22T03:47:51.462Z",
-    "o": "c",
-    "task": "T-11707"
-   },
-   {
-    "w": "Idris",
     "k": "build",
-    "t": "Test the widget from the Builder",
+    "t": "Let every account take any open task, feature steps too",
+    "m": "opus",
     "e": "max",
-    "at": "2026-12-22T03:48:43.474Z",
+    "at": "2026-12-22T04:38:35.178Z",
     "o": "i",
-    "task": "T-10081"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Open a project to a list of its parts",
-    "e": "max",
-    "at": "2026-12-22T03:52:39.475Z",
-    "o": "i",
-    "task": "T-10079"
+    "task": "T-11638"
    }
   ],
   "src": "plan",
@@ -584,21 +528,8 @@
    "you": 6
   },
   "fin": {
-   "n": 3,
-   "rows": [
-    [
-     "T-8351",
-     "Fix the failed MacBook job..."
-    ],
-    [
-     "T-11712",
-     "Start personal accounts..."
-    ],
-    [
-     "T-11597",
-     "Find why account b took no work"
-    ]
-   ]
+   "n": 0,
+   "rows": []
   }
  },
  "qr": [
@@ -640,12 +571,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T04:25:26Z",
+  "at": "2026-12-22T04:38:40Z",
   "s": {
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-10819": [
+    "testq",
+    "1st for a Simulator",
+    1797913420752
    ],
    "T-11288": [
     "merged",
@@ -662,20 +598,19 @@
   },
   "nm": {
    "T-10084": "Pick a layer's data from a searchable menu",
+   "T-10819": "Steady the paywall restore and links UI test",
    "T-11288": "Show a pressed look on a widget at the touch",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
   "wk": {
    "T-10084": "Idris",
+   "T-10819": "Idris",
    "T-11288": "Idris",
-   "T-11374": "Idris",
-   "T-8351": "Operator",
-   "T-11712": "Odalys",
-   "T-11597": "Odalys"
+   "T-11374": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T04:25:26Z",
+  "at": "2026-12-22T04:38:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -684,16 +619,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 13
+    "parked": 12
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 14785,
+    "held": 14798,
     "retry": null,
-    "parked": 1559
+    "parked": 1591
    },
    "cur": [],
    "ld": [
@@ -703,12 +638,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T04:25:29Z",
-    "ld": 2.84,
+    "at": "2026-12-22T04:38:41Z",
+    "ld": 1.37,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.9,
+     18.1,
      228.3
     ],
     "ss": [
@@ -720,12 +655,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T04:21:18Z",
-    "ld": 7.9,
+    "at": "2026-12-22T04:25:52Z",
+    "ld": 5.58,
     "c": 12,
     "sb": 1,
     "dk": [
-     351.2,
+     350.3,
      926.4
     ],
     "sn": [
@@ -736,16 +671,16 @@
  },
  "hc": {
   "wait": {
-   "n": 11,
+   "n": 10,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T04:21:00+00:00",
+   "counted": "2026-12-21T23:34:51-05:00",
    "by": {
     "app": {
-     "n": 7,
+     "n": 6,
      "limit": 20,
      "open": true
     },
@@ -760,15 +695,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T04:25:26+00:00"
+   "at": "2026-12-22T04:38:40+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T04:25:19+00:00"
+   "at": "2026-12-22T04:38:34+00:00"
   }
  },
  "ck": {
-  "at": 1797913526,
+  "at": 1797914320,
   "n": 4,
   "j": [
    [
@@ -776,6 +711,12 @@
     2,
     0,
     1797912515
+   ],
+   [
+    "T-10079",
+    2,
+    1,
+    1797913552
    ]
   ],
   "wn": 0
@@ -788,7 +729,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-21T23:09:16-05:00"
+   "at": "2026-12-21T23:35:59-05:00"
   },
   {
    "w": "Operator",
@@ -796,8 +737,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-21T23:25:21-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:08:22-05:00"
   },
   {
    "w": "Operator",
@@ -853,9 +794,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
-  "recent",
   "task_done",
-  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -863,13 +802,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 4,
   "lanes": 6,
-  "total": 12,
-  "at": "11:25 PM",
+  "total": 10,
+  "at": "11:38 PM",
   "why": "",
-  "at_iso": "2026-12-22T04:25:00+00:00",
-  "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:25 PM ET</p></section>"
+  "at_iso": "2026-12-22T04:38:00+00:00",
+  "started": "11:35 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:38 PM ET</p></section>"
  }
 }

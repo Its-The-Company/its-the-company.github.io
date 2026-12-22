@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T22:22:15.932051+00:00",
+ "at": "2026-12-22T22:25:20.310757+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 5774,
+   "seconds": 5959,
    "finished": null,
    "effort": "max"
   },
@@ -79,7 +79,7 @@
    "task": "[tools] T-12040 merge waits for last run",
    "model": "opus",
    "started": "2026-12-22T20:52:06.337Z",
-   "seconds": 5409,
+   "seconds": 5593,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +88,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 5387,
+   "seconds": 5571,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +97,7 @@
    "task": "[test] T-11637 premade screen tests",
    "model": "opus",
    "started": "2026-12-22T20:31:58.170Z",
-   "seconds": 6617,
+   "seconds": 6802,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +106,7 @@
    "task": "[review] T-10029 second read of update asks",
    "model": "opus",
    "started": "2026-12-22T21:36:41.756Z",
-   "seconds": 2734,
+   "seconds": 2918,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +115,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 2625,
+   "seconds": 2810,
    "finished": null,
    "effort": "xhigh"
   },
@@ -124,7 +124,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 1422,
+   "seconds": 1606,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +133,7 @@
    "task": "[review] T-10081 final read of Test button",
    "model": "opus",
    "started": "2026-12-22T22:00:37.815Z",
-   "seconds": 1298,
+   "seconds": 1482,
    "finished": null,
    "effort": "max"
   },
@@ -142,7 +142,7 @@
    "task": "[design] T-7268 take in the review",
    "model": "opus",
    "started": "2026-12-22T22:17:39.844Z",
-   "seconds": 276,
+   "seconds": 460,
    "finished": null,
    "effort": "max"
   }
@@ -240,7 +240,7 @@
    "of": 3,
    "read_at": "2026-12-22T16:39:04.786155-05:00"
   },
-  "read_at": "2026-12-22T22:22:00+00:00",
+  "read_at": "2026-12-22T22:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -348,7 +348,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T17:22:00-05:00",
+  "at": "2026-12-22T17:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -655,14 +655,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T22:22:04Z",
+  "at": "2026-12-22T22:25:01Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797978064413
+    1797978301847
    ],
-   "T-9936": [
+   "T-11637": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -682,13 +682,13 @@
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
-   "T-9936": "Post a game score from the Builder",
+   "T-11637": "Fix three premade UI tests that fail on the MacBook",
    "T-11408": "Fix the failed MacBook job for AIEditEntryUITests",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows"
   },
   "wk": {
    "T-10508": "Odalys",
-   "T-9936": "Idris",
+   "T-11637": "Operator",
    "T-11408": "Operator",
    "T-11441": "Idris",
    "T-11356": "Ines",
@@ -698,7 +698,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T22:22:04Z",
+  "at": "2026-12-22T22:25:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -711,12 +711,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 15862,
+    "held": 15865,
     "retry": null,
-    "parked": 2398
+    "parked": 2401
    },
    "cur": [],
    "ld": [
@@ -726,12 +726,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T22:21:38Z",
-    "ld": 4.5,
+    "at": "2026-12-22T22:25:03Z",
+    "ld": 3.6,
     "c": 8,
     "sb": 1,
     "dk": [
-     37.4,
+     37.1,
      228.3
     ],
     "ss": [
@@ -743,17 +743,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T22:18:01Z",
-    "ld": 10.12,
+    "at": "2026-12-22T22:24:10Z",
+    "ld": 26.22,
     "c": 12,
     "sb": 3,
     "dk": [
-     347.3,
+     344.0,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -785,15 +785,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T22:22:15+00:00"
+   "at": "2026-12-22T22:25:20+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T22:22:15+00:00"
+   "at": "2026-12-22T22:25:20+00:00"
   }
  },
  "fw": {
-  "at": 1797978026,
+  "at": 1797978281,
   "s": [
    [
     "main",
@@ -861,8 +861,8 @@
    [
     "main",
     "T-11777/Idris",
-    "review",
-    1797974907,
+    "merging",
+    1797978065,
     [],
     0,
     0
@@ -911,6 +911,13 @@
     [
      [
       "T-11931",
+      1,
+      1797971411,
+      1,
+      0
+     ],
+     [
+      "T-11929",
       1,
       1797971411,
       1,
@@ -998,7 +1005,7 @@
     0,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1007,7 +1014,7 @@
     0,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1030,7 +1037,7 @@
   ],
   "mh": [
    1,
-   1797977838,
+   1797978065,
    0
   ],
   "pr": 1,
@@ -1072,16 +1079,6 @@
      "T-7996",
      "T-7909",
      "T-8861"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-10127",
-     "T-8372",
-     "T-6827"
     ],
     0,
     ""
@@ -1398,20 +1395,14 @@
   "x": [
    "turn",
    "T-11986",
-   47,
+   51,
    2
   ]
  },
  "ck": {
-  "at": 1797978124,
+  "at": 1797978301,
   "n": 5,
   "j": [
-   [
-    "T-9936",
-    2,
-    3,
-    1797976567
-   ],
    [
     "T-11637",
     2,
@@ -1435,9 +1426,15 @@
     0,
     null,
     1797977868
+   ],
+   [
+    "T-12025",
+    0,
+    null,
+    1797978240
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1525,10 +1522,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "5:22 PM",
+  "at": "5:25 PM",
   "why": "",
-  "at_iso": "2026-12-22T22:22:00+00:00",
+  "at_iso": "2026-12-22T22:25:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:25 PM ET</p></section>"
  }
 }

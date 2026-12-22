@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T05:32:37.803704+00:00",
+ "at": "2026-12-22T05:35:51.940561+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -125,19 +125,10 @@
  "workers": [
   {
    "name": "odalys",
-   "task": "[build] T-11699 finish large batches carry-over",
-   "model": "opus",
-   "started": "2026-12-22T04:38:15.447Z",
-   "seconds": 3262,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "odalys",
    "task": "[build] T-11698 finish the effort switch",
    "model": "opus",
    "started": "2026-12-22T04:38:25.407Z",
-   "seconds": 3252,
+   "seconds": 3446,
    "finished": null,
    "effort": "max"
   },
@@ -146,7 +137,7 @@
    "task": "[build] T-11638 four review findings",
    "model": "opus",
    "started": "2026-12-22T04:38:35.178Z",
-   "seconds": 3242,
+   "seconds": 3436,
    "finished": null,
    "effort": "max"
   },
@@ -155,7 +146,7 @@
    "task": "[build] T-11707 finish the stuck check",
    "model": "opus",
    "started": "2026-12-22T04:38:43.836Z",
-   "seconds": 3233,
+   "seconds": 3428,
    "finished": null,
    "effort": "max"
   },
@@ -164,7 +155,7 @@
    "task": "[review] T-11700 ten designs and six batches",
    "model": "opus",
    "started": "2026-12-22T04:38:52.538Z",
-   "seconds": 3225,
+   "seconds": 3419,
    "finished": null,
    "effort": "max"
   },
@@ -173,7 +164,7 @@
    "task": "[build] T-10081 finish Test in the Builder",
    "model": "opus",
    "started": "2026-12-22T04:39:07.469Z",
-   "seconds": 3210,
+   "seconds": 3404,
    "finished": null,
    "effort": "xhigh"
   },
@@ -182,7 +173,7 @@
    "task": "[build] T-10079 finish the project parts list",
    "model": "opus",
    "started": "2026-12-22T04:39:14.701Z",
-   "seconds": 3203,
+   "seconds": 3397,
    "finished": null,
    "effort": "xhigh"
   },
@@ -191,7 +182,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 3196,
+   "seconds": 3390,
    "finished": null,
    "effort": "xhigh"
   },
@@ -200,7 +191,7 @@
    "task": "[review] T-11691 code layer design note",
    "model": "opus",
    "started": "2026-12-22T04:41:01.749Z",
-   "seconds": 3096,
+   "seconds": 3290,
    "finished": null,
    "effort": "max"
   },
@@ -209,7 +200,7 @@
    "task": "[review] T-10712 report graphs and post",
    "model": "opus",
    "started": "2026-12-22T04:58:33.264Z",
-   "seconds": 2044,
+   "seconds": 2238,
    "finished": null,
    "effort": "max"
   },
@@ -218,13 +209,30 @@
    "task": "[build] T-11722 read past tries first",
    "model": "opus",
    "started": "2026-12-22T05:04:49.887Z",
-   "seconds": 1667,
+   "seconds": 1862,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-11699 carried batches",
+   "model": "opus",
+   "started": "2026-12-22T05:35:33.815Z",
+   "seconds": 18,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Odalys x5, Wrenna x2, Idris x3, Pernille",
+ "who": "Odalys x4, Wrenna x2, Idris x4, Pernille",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[build] T-11699 finish large batches carry-over",
+   "model": "opus",
+   "started": "2026-12-22T04:38:15.447Z",
+   "seconds": null,
+   "finished": "2026-12-22T05:35:17.643000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11579 re-review of six fixes",
@@ -294,7 +302,7 @@
   "week_pct": 77.38,
   "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T05:32:00+00:00",
+  "read_at": "2026-12-22T05:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -401,7 +409,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T00:32:00-05:00",
+  "at": "2026-12-22T00:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -420,9 +428,9 @@
   {
    "name": "Odalys",
    "state": "running",
-   "task": "[build] T-11699 finish large batches carry-over",
+   "task": "[build] T-11698 finish the effort switch",
    "model": "opus",
-   "since": "2026-12-22T04:38:15.447Z",
+   "since": "2026-12-22T04:38:25.407Z",
    "next": [],
    "effort": "max"
   },
@@ -472,16 +480,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Odalys",
-    "k": "build",
-    "t": "Cut the time app merges wait for their turn",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T04:38:15.447Z",
-    "o": "i",
-    "task": "T-11699"
-   },
    {
     "w": "Odalys",
     "k": "build",
@@ -551,6 +549,16 @@
     "at": "2026-12-22T04:39:21.561Z",
     "o": "c",
     "task": "T-10084"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add a Builder layer that holds your code",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T04:41:01.749Z",
+    "o": "i",
+    "task": "T-11691"
    }
   ],
   "src": "plan",
@@ -693,17 +701,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T05:32:37Z",
+  "at": "2026-12-22T05:35:51Z",
   "s": {
    "T-11288": [
     "mergeq",
     "1st to merge",
-    1797915157803
+    1797915171940
    ],
    "T-11406": [
     "mergeq",
     "2nd to merge",
-    1797915997803
+    1797915951940
    ],
    "T-10819": [
     "testing",
@@ -731,7 +739,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T05:32:37Z",
+  "at": "2026-12-22T05:35:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -744,12 +752,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 33,
+    "inline": 36,
     "conflicted": null,
     "failed": null,
-    "held": 14852,
+    "held": 14855,
     "retry": null,
-    "parked": 1645
+    "parked": 1648
    },
    "cur": [],
    "ld": [
@@ -759,8 +767,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T05:32:33Z",
-    "ld": 3.39,
+    "at": "2026-12-22T05:35:58Z",
+    "ld": 3.6,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -816,15 +824,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T05:32:37+00:00"
+   "at": "2026-12-22T05:35:51+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T05:32:37+00:00"
+   "at": "2026-12-22T05:35:51+00:00"
   }
  },
  "ck": {
-  "at": 1797917557,
+  "at": 1797917751,
   "n": 4,
   "j": [
    [
@@ -926,10 +934,10 @@
   "main": 11,
   "lanes": 6,
   "total": 17,
-  "at": "12:32 AM",
+  "at": "12:36 AM",
   "why": "",
-  "at_iso": "2026-12-22T05:32:00+00:00",
+  "at_iso": "2026-12-22T05:36:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 11, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 11, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:36 AM ET</p></section>"
  }
 }

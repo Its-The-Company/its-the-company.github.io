@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T04:06:42.602184+00:00",
+ "at": "2026-12-22T04:09:56.716091+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -119,7 +119,7 @@
    "task": "[ops] T-11698 effort switch",
    "model": "",
    "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 1652,
+   "seconds": 1846,
    "finished": null,
    "effort": "max"
   },
@@ -128,7 +128,7 @@
    "task": "[ops] T-11699 merge queue cut",
    "model": "",
    "started": "2026-12-22T03:39:22.441Z",
-   "seconds": 1640,
+   "seconds": 1834,
    "finished": null,
    "effort": "max"
   },
@@ -137,7 +137,7 @@
    "task": "[plan] T-11700 work ahead",
    "model": "",
    "started": "2026-12-22T03:39:29.435Z",
-   "seconds": 1633,
+   "seconds": 1827,
    "finished": null,
    "effort": "max"
   },
@@ -146,7 +146,7 @@
    "task": "[review] T-11638 any account any task",
    "model": "",
    "started": "2026-12-22T03:39:46.844Z",
-   "seconds": 1615,
+   "seconds": 1809,
    "finished": null,
    "effort": "max"
   },
@@ -155,7 +155,7 @@
    "task": "[build] T-10084 data menu tests",
    "model": "",
    "started": "2026-12-22T03:39:51.882Z",
-   "seconds": 1610,
+   "seconds": 1804,
    "finished": null,
    "effort": "xhigh"
   },
@@ -164,7 +164,7 @@
    "task": "[build] T-11579 attachment refusals",
    "model": "",
    "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 1605,
+   "seconds": 1799,
    "finished": null,
    "effort": "xhigh"
   },
@@ -173,7 +173,7 @@
    "task": "[build] T-10712 report graphs",
    "model": "",
    "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 1599,
+   "seconds": 1793,
    "finished": null,
    "effort": "xhigh"
   },
@@ -182,7 +182,7 @@
    "task": "[design] T-11691 code layer note",
    "model": "",
    "started": "2026-12-22T03:46:57.566Z",
-   "seconds": 1185,
+   "seconds": 1379,
    "finished": null,
    "effort": "max"
   },
@@ -191,7 +191,7 @@
    "task": "[ops] T-11707 stuck-session check",
    "model": "",
    "started": "2026-12-22T03:47:51.462Z",
-   "seconds": 1131,
+   "seconds": 1325,
    "finished": null,
    "effort": "max"
   },
@@ -200,7 +200,7 @@
    "task": "[build] T-10081 lost typing fix",
    "model": "",
    "started": "2026-12-22T03:48:43.474Z",
-   "seconds": 1079,
+   "seconds": 1273,
    "finished": null,
    "effort": "max"
   },
@@ -209,7 +209,7 @@
    "task": "[build] T-10079 parts list findings",
    "model": "",
    "started": "2026-12-22T03:52:39.475Z",
-   "seconds": 843,
+   "seconds": 1037,
    "finished": null,
    "effort": "max"
   }
@@ -249,31 +249,31 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 27.0,
-   "resets_at": "2026-12-21T23:20:00-05:00",
+   "pct": 28.0,
+   "resets_at": "2026-12-22T04:20:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T23:06:37.091135-05:00",
-   "source": "live",
-   "left": 73.0,
+   "read_at": "2026-12-21T23:09:03.546354-05:00",
+   "source": "usage",
+   "left": 72.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 24.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "pct": 25.0,
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T23:06:37.091135-05:00",
-   "source": "live",
-   "left": 76.0,
+   "read_at": "2026-12-21T23:09:03.546354-05:00",
+   "source": "usage",
+   "left": 75.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-21T22:30:11.514491-05:00",
+   "read_at": "2026-12-21T23:09:03.546354-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T23:06:37.091135-05:00"
+  "read_at": "2026-12-21T23:09:03.546354-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -290,11 +290,81 @@
  },
  "next_tick": null,
  "personal": {
-  "week_pct": 76.11,
+  "week_pct": 82.73,
   "usage_pct": 76.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T04:06:00+00:00",
-  "running": []
+  "read_at": "2026-12-22T04:10:00+00:00",
+  "running": [
+   {
+    "lane": "a",
+    "task": "T-11288",
+    "k": "fix",
+    "t": "Show a pressed look on a widget at the touch",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:08:22-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-8351",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix the failed MacBook job for AIEditChatUITests",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:08:26-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-11374",
+    "k": "build",
+    "t": "Finish drawing 3D models in the Pattern layer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:08:22-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "b",
+    "task": "T-11692",
+    "k": "build",
+    "t": "Add the Builder settings the study found missing",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:09:58-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-10819",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Steady the paywall restore and links UI test",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:09:58-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-6705",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Archive the old app tasks Evan approved removing",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:09:58-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   }
+  ]
  },
  "api_credits": [
   {
@@ -323,14 +393,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T23:06:00-05:00",
+   "at": "2026-12-21T23:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T23:06:00-05:00",
+  "at": "2026-12-21T23:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -622,25 +692,57 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T04:06:42Z",
+  "at": "2026-12-22T04:09:56Z",
   "s": {
-   "T-10082": [
+   "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-11288": [
+    "merged",
+    "on main 7:58 PM ET",
+    1797901139000,
+    ""
+   ],
+   "T-11374": [
+    "merged",
+    "on main 7:58 PM ET",
+    1797901118000,
+    "Idris"
+   ],
+   "T-8351": [
+    "merged",
+    "on main 7:50 PM ET",
+    1797900635000,
+    "Idris"
+   ],
+   "T-10819": [
+    "merged",
+    "on main 5:32 PM ET",
+    1797892359000,
+    "Idris"
    ]
   },
   "nm": {
-   "T-10082": "Offer turning the Builder off only from Read Only"
+   "T-10084": "Pick a layer's data from a searchable menu",
+   "T-11288": "Show a pressed look on a widget at the touch",
+   "T-11374": "Finish drawing 3D models in the Pattern layer",
+   "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
+   "T-10819": "Steady the paywall restore and links UI test"
   },
   "wk": {
-   "T-10082": "Idris",
+   "T-10084": "Idris",
+   "T-11288": "Idris",
+   "T-11374": "Idris",
+   "T-8351": "Operator",
+   "T-10819": "Idris",
    "T-11712": "Odalys",
    "T-11597": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T04:06:42Z",
+  "at": "2026-12-22T04:09:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -656,9 +758,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 14766,
+    "held": 14769,
     "retry": null,
-    "parked": 1540
+    "parked": 1544
    },
    "cur": [],
    "ld": [
@@ -668,8 +770,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T04:06:09Z",
-    "ld": 2.53,
+    "at": "2026-12-22T04:10:02Z",
+    "ld": 3.26,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -685,18 +787,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T04:02:13Z",
-    "ld": 7.61,
+    "at": "2026-12-22T04:08:33Z",
+    "ld": 5.62,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     339.6,
+     357.4,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -726,31 +825,31 @@
      "open": true
     }
    },
-   "at": "2026-12-22T04:06:42+00:00"
+   "at": "2026-12-22T04:09:56+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T04:06:42+00:00"
+   "at": "2026-12-22T04:09:56+00:00"
   }
  },
  "ck": {
-  "at": 1797912402,
+  "at": 1797912596,
   "n": 4,
   "j": [
    [
     "T-10084",
+    2,
     0,
-    null,
-    1797911262
+    1797912515
    ],
    [
     "T-10079",
-    0,
-    null,
-    1797912395
+    2,
+    1,
+    1797912515
    ]
   ],
-  "wn": 2
+  "wn": 0
  },
  "operators": [
   {
@@ -760,23 +859,77 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-21T23:04:02-05:00"
+   "at": "2026-12-21T23:09:16-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:08:22-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:08:26-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Inbox \u2013 Jeremy's 11:09 PM Message on GitHub",
+   "at": "2026-12-21T23:09:24-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:09:58-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:09:58-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:09:58-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-22T04:03:13Z",
-  "seconds": 22.0
+  "sent": "2026-12-22T04:06:33Z",
+  "seconds": 162.0
  },
  "inbox": [
   {
-   "id": "c7936577414",
+   "id": "c7936633000",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "approve"
+   "title": "Ensure that all of the process..."
   }
  ],
  "trimmed": [
@@ -784,6 +937,7 @@
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -792,12 +946,12 @@
  ],
  "agents_now": {
   "main": 11,
-  "lanes": 0,
-  "total": 11,
-  "at": "11:06 PM",
+  "lanes": 6,
+  "total": 17,
+  "at": "11:10 PM",
   "why": "",
-  "at_iso": "2026-12-22T04:06:00+00:00",
+  "at_iso": "2026-12-22T04:10:00+00:00",
   "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 11, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 11:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 11, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:10 PM ET</p></section>"
  }
 }

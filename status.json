@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T00:23:06.758052+00:00",
+ "at": "2026-12-22T00:26:13.682303+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -71,7 +71,7 @@
    "task": "[build] T-10082 UI runs",
    "model": "",
    "started": "2026-12-21T18:38:56.286Z",
-   "seconds": 20650,
+   "seconds": 20837,
    "finished": null
   },
   {
@@ -79,7 +79,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 11311,
+   "seconds": 11498,
    "finished": null
   },
   {
@@ -87,7 +87,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 9132,
+   "seconds": 9319,
    "finished": null
   },
   {
@@ -95,7 +95,7 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 4987,
+   "seconds": 5174,
    "finished": null
   },
   {
@@ -103,19 +103,11 @@
    "task": "[build] T-11579 AI edit follow-ups",
    "model": "",
    "started": "2026-12-21T23:39:07.654Z",
-   "seconds": 2639,
-   "finished": null
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] Mac mini disk deep clean",
-   "model": "",
-   "started": "2026-12-22T00:11:35.054Z",
-   "seconds": 691,
+   "seconds": 2826,
    "finished": null
   }
  ],
- "who": "Idris x5, Odalys",
+ "who": "Idris x5",
  "recent": [
   {
    "name": "idris",
@@ -123,7 +115,15 @@
    "model": "",
    "started": "2026-12-21T22:53:42.408Z",
    "seconds": null,
-   "finished": "2026-12-21T23:59:30.708000+00:00"
+   "finished": "2026-12-22T00:23:59.049000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] Mac mini disk deep clean",
+   "model": "",
+   "started": "2026-12-22T00:11:35.054Z",
+   "seconds": null,
+   "finished": "2026-12-22T00:23:33.104000+00:00"
   },
   {
    "name": "pernille",
@@ -140,14 +140,6 @@
    "started": "2026-12-21T22:47:20.247Z",
    "seconds": null,
    "finished": "2026-12-21T23:36:05.011000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[test] T-8908 frames run",
-   "model": "",
-   "started": "2026-12-21T20:54:45.234Z",
-   "seconds": null,
-   "finished": "2026-12-21T22:58:25.923000+00:00"
   }
  ],
  "queue": {
@@ -202,7 +194,7 @@
   "week_pct": 93.15,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T00:23:00+00:00",
+  "read_at": "2026-12-22T00:26:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -223,7 +215,7 @@
   }
  ],
  "disk": {
-  "free_gb": 9.0,
+  "free_gb": 8.7,
   "gate": "closed",
   "ssd": {
    "mounted": true,
@@ -232,14 +224,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions wait until 20 GB is free.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T19:18:00-05:00",
+   "at": "2026-12-21T19:25:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T19:23:00-05:00",
+  "at": "2026-12-21T19:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -265,10 +257,10 @@
   },
   {
    "name": "Odalys",
-   "state": "running",
-   "task": "[ops] Mac mini disk deep clean",
+   "state": "next",
+   "task": "Odalys, P1, from T-10945 (fix 4 of...",
    "model": null,
-   "since": "2026-12-22T00:11:35.054Z",
+   "since": null,
    "next": []
   },
   {
@@ -345,13 +337,6 @@
     "at": "2026-12-21T23:39:07.654Z",
     "o": "c",
     "task": "T-11579"
-   },
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Mac mini disk deep clean",
-    "at": "2026-12-22T00:11:35.054Z",
-    "o": "i"
    }
   ],
   "src": "plan",
@@ -424,6 +409,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "A widget someone got from the Gallery now starts its day at midnight in the phone's own time...",
+    "at": "2026-12-21T19:26:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "A person's own Python function can now draw a Pattern layer, a still figure or a looping...",
     "at": "2026-12-21T18:59:00-05:00"
@@ -432,11 +422,6 @@
     "w": "Odalys",
     "t": "A numbered list in a website Chat message now counts 1, 2, 3 as on GitHub, instead of starting...",
     "at": "2026-12-21T18:39:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "In the AI chat, a Done button above the keyboard now puts the keyboard away, so Claude's answer...",
-    "at": "2026-12-21T18:34:00-05:00"
    }
   ],
   "count": {
@@ -446,8 +431,12 @@
    "you": 6
   },
   "fin": {
-   "n": 17,
+   "n": 18,
    "rows": [
+    [
+     "T-11389",
+     "Count a Gallery copy's days..."
+    ],
     [
      "T-10435",
      "Let a person's own Python..."
@@ -467,10 +456,6 @@
     [
      "T-11348",
      "Make jedi completion work on..."
-    ],
-    [
-     "T-9953",
-     "Attach pictures and files in..."
     ]
    ]
   }
@@ -514,32 +499,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T00:23:06Z",
+  "at": "2026-12-22T00:25:56Z",
   "s": {
    "T-8351": [
     "mergeq",
     "1st to merge",
-    1797889866758
+    1797889856571
    ],
    "T-11389": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1797897606758
+    "mergeq",
+    "2nd to merge",
+    1797890216571
    ],
    "T-11374": [
     "mergeq",
     "3rd to merge",
-    1797893766758
+    1797893756571
    ],
    "T-11288": [
     "mergeq",
     "4th to merge",
-    1797894486758
+    1797894476571
    ],
    "T-10683": [
     "mergeq",
     "5th to merge",
-    1797895086758
+    1797895076571
    ]
   },
   "nm": {
@@ -565,12 +550,11 @@
    "T-10101": "Idris",
    "T-11522": "Odalys",
    "T-11388": "Odalys",
-   "T-10640": "Idris",
-   "T-8663": "Wrenna"
+   "T-10640": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T00:23:06Z",
+  "at": "2026-12-22T00:25:56Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -582,13 +566,13 @@
     "parked": 14
    },
    "m": {
-    "checking": 23,
-    "inline": 81,
+    "checking": 25,
+    "inline": 84,
     "conflicted": null,
     "failed": null,
-    "held": 14543,
+    "held": 14545,
     "retry": null,
-    "parked": 1268
+    "parked": 1271
    },
    "cur": [
     [
@@ -597,7 +581,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     23
+     25
     ]
    ],
    "ld": [
@@ -607,12 +591,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T00:22:41Z",
-    "ld": 0.81,
+    "at": "2026-12-22T00:25:57Z",
+    "ld": 0.63,
     "c": 8,
     "sb": 1,
     "dk": [
-     8.8,
+     8.6,
      228.3
     ],
     "ss": [
@@ -624,12 +608,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T00:22:14Z",
-    "ld": 7.12,
+    "at": "2026-12-22T00:23:38Z",
+    "ld": 7.07,
     "c": 12,
     "sb": 2,
     "dk": [
-     350.6,
+     350.4,
      926.4
     ],
     "sn": [
@@ -665,15 +649,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T00:23:06+00:00"
+   "at": "2026-12-22T00:26:13+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T00:22:55+00:00"
+   "at": "2026-12-22T00:25:56+00:00"
   }
  },
  "fw": {
-  "at": 1797898863,
+  "at": 1797899113,
   "s": [
    [
     "main",
@@ -1169,7 +1153,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1182,7 +1166,7 @@
       1,
       1797866498,
       1,
-      0
+      1
      ]
     ],
     0,
@@ -1195,7 +1179,7 @@
     1797893624,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1319,13 +1303,13 @@
   "x": [
    "held",
    "T-7718",
-   10925,
+   10929,
    45
   ],
   "mn": 111
  },
  "ck": {
-  "at": 1797898986,
+  "at": 1797899156,
   "n": 4,
   "j": [
    [
@@ -1335,16 +1319,10 @@
     1797898534
    ],
    [
-    "T-11389",
-    2,
-    1,
-    1797897702
-   ],
-   [
-    "T-10731",
+    "T-10082",
     2,
     2,
-    1797898934
+    1797899018
    ]
   ],
   "wn": 0
@@ -1357,32 +1335,20 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-21T19:12:01-05:00"
+   "at": "2026-12-21T19:24:47-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-22T00:03:09Z",
-  "seconds": 531.0
+  "sent": "2026-12-22T00:19:30Z",
+  "seconds": 280.0
  },
- "inbox": [
-  {
-   "id": "c7931470451",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Explain this: The other accounts..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1391,13 +1357,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 0,
-  "total": 6,
-  "at": "7:23 PM",
+  "total": 5,
+  "at": "7:26 PM",
   "why": "",
-  "at_iso": "2026-12-22T00:23:00+00:00",
+  "at_iso": "2026-12-22T00:26:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 7:26 PM ET</p></section>"
  }
 }

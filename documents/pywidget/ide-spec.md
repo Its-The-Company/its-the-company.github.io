@@ -993,7 +993,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | duration | row `duration_ms` from `duration_s` | in `bridge-outcome/1` |
    | memory peak | row `peak_mb` (7.5) | not sampled |
    | killed copy | row `backgrounded`, true or absent (**new**) | in the crash marker (contract s7) |
-   | output, traceback | `log/widgets/<id>/out/<row>.json` (**new**; ADR-007 chair line 2026-11-02 5:15 PM): `output` as `[stream, text]` pairs, the last 16 KiB cut at a line boundary, with `cut: true`; `error` as the bridge sent it (message at most 4 KiB, at most 100 frames, `text` for Copy and Export); the whole file at most 24 KiB; none for `deferred`, `busy` or `oom_guard` | stdout and stderr records exist during the run only |
+   | output, traceback | `log/widgets/<id>/out/<row>.json` (**new**; ADR-007 chair line 2026-11-02 5:15 PM): `output` as `[stream, text]` pairs, the last 16 KiB cut at a line boundary, with `cut: true`; `error` as the bridge sent it (message at most 4 KiB, at most 100 frames, `text` for Copy and Export); the whole file at most 24 KiB, and up to 8 KiB more with `replies` (T-11357: what a failed run's web requests were answered); none for `deferred`, `busy` or `oom_guard` | stdout and stderr records exist during the run only |
 
 </div>
 

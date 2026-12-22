@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T12:36:13.795464+00:00",
+ "at": "2026-12-22T12:39:13.915536+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 6731,
+   "seconds": 6911,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,25 +127,16 @@
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 3465,
+   "seconds": 3645,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-8209 second read and suites",
-   "model": "opus",
-   "started": "2026-12-22T12:02:20.453Z",
-   "seconds": 2033,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "odalys",
    "task": "[tools] T-11922 fifth MacBook test place",
    "model": "opus",
    "started": "2026-12-22T12:13:37.069Z",
-   "seconds": 1356,
+   "seconds": 1536,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +145,7 @@
    "task": "[review] T-11691 step 16 re-read",
    "model": "opus",
    "started": "2026-12-22T12:14:58.459Z",
-   "seconds": 1275,
+   "seconds": 1455,
    "finished": null,
    "effort": "max"
   },
@@ -163,7 +154,7 @@
    "task": "[research] T-11923 any train times in a widget",
    "model": "opus",
    "started": "2026-12-22T12:17:57.421Z",
-   "seconds": 1096,
+   "seconds": 1276,
    "finished": null,
    "effort": "max"
   },
@@ -172,7 +163,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 28612,
+   "seconds": 28792,
    "finished": null,
    "effort": "xhigh"
   },
@@ -181,13 +172,21 @@
    "task": "[review] T-11927 names file and merges",
    "model": "opus",
    "started": "2026-12-22T12:32:03.314Z",
-   "seconds": 250,
+   "seconds": 430,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x4, Odalys, Pernille x2, Wrenna",
+ "who": "Idris x3, Odalys, Pernille x2, Wrenna",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-8209 second read and suites",
+   "model": "opus",
+   "started": "2026-12-22T12:02:20.453Z",
+   "seconds": null,
+   "finished": "2026-12-22T12:37:34.158000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11914 keep the MacBook place",
@@ -211,20 +210,12 @@
    "started": "2026-12-22T09:47:24.540Z",
    "seconds": null,
    "finished": "2026-12-22T12:14:29.354000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-11914 suites wait for the MacBook",
-   "model": "opus",
-   "started": "2026-12-22T11:58:16.324Z",
-   "seconds": null,
-   "finished": "2026-12-22T12:09:07.260000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 584,
+  "runnable_count": 583,
   "blocked_count": 11
  },
  "meter": {
@@ -273,7 +264,7 @@
   "week_pct": 134.07,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T12:36:00+00:00",
+  "read_at": "2026-12-22T12:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -373,14 +364,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T07:33:00-05:00",
+   "at": "2026-12-22T07:36:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T07:36:00-05:00",
+  "at": "2026-12-22T07:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -480,16 +471,6 @@
     "at": "2026-12-22T11:38:28.221Z",
     "o": "c",
     "task": "T-11691"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Check the main folder before waiting for the app turn",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T12:02:20.453Z",
-    "o": "c",
-    "task": "T-8209"
    },
    {
     "w": "Odalys",
@@ -604,6 +585,11 @@
   "done": [
    {
     "w": "Operator",
+    "t": "Finished app changes are no longer sent back to repeat their tests just because the company...",
+    "at": "2026-12-22T07:38:00-05:00"
+   },
+   {
+    "w": "Operator",
     "t": "A merge now keeps its place in the MacBook's line for as long as the MacBook is responding,...",
     "at": "2026-12-22T07:28:00-05:00"
    },
@@ -611,22 +597,21 @@
     "w": "Operator",
     "t": "Main's own tests pass again on a clean copy of main (bee199ce0), so finished work is no longer...",
     "at": "2026-12-22T07:22:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "Someone will be able to change a component once and have every copy in the project follow, after...",
-    "at": "2026-12-22T07:09:00-05:00"
    }
   ],
   "count": {
-   "next": 584,
+   "next": 583,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 37,
+   "n": 38,
    "rows": [
+    [
+     "T-11927",
+     "Stop the task names file..."
+    ],
     [
      "T-11914",
      "Let merges wait longer for..."
@@ -646,10 +631,6 @@
     [
      "T-11770",
      "Design refresh button names..."
-    ],
-    [
-     "T-11774",
-     "Design small formulas for..."
     ]
    ]
   }
@@ -693,37 +674,43 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T12:35:59Z",
+  "at": "2026-12-22T12:38:59Z",
   "s": {
    "T-11760": [
     "mergeq",
     "1st to merge",
-    1797939779198
+    1797939779544
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1797941339198
+    1797941339544
    ],
    "T-11441": [
     "mergeq",
     "3rd to merge",
-    1797942899198
+    1797942899544
    ],
    "T-11357": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1797941999198
+    1797941999544
    ],
    "T-11407": [
     "mergeq",
     "5th to merge",
-    1797942779198
+    1797942779544
    ],
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-11927": [
+    "merged",
+    "on main 7:38 AM ET",
+    1797943106000,
+    "Operator"
    ],
    "T-11691": [
     "merged",
@@ -745,6 +732,7 @@
    "T-11357": "Let Edit with AI read a widget's web replies",
    "T-11407": "Fix a MacBook test job that failed",
    "T-10084": "Pick a layer's data from a searchable menu",
+   "T-11927": "Stop the task names file from undoing app merges",
    "T-11691": "Add a Builder layer that holds your code",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
@@ -755,6 +743,7 @@
    "T-11357": "Pernille",
    "T-11407": "Odalys",
    "T-10084": "Idris",
+   "T-11927": "Odalys",
    "T-11691": "Idris",
    "T-11374": "Idris",
    "T-11914": "Odalys",
@@ -767,12 +756,11 @@
    "T-10712": "Maren",
    "T-11699": "Odalys",
    "T-11772": "Idris",
-   "T-11802": "Odalys",
-   "T-11771": "Idris"
+   "T-11802": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T12:35:59Z",
+  "at": "2026-12-22T12:38:59Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -784,13 +772,13 @@
     "parked": 11
    },
    "m": {
-    "checking": 16,
-    "inline": 15,
+    "checking": 19,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
-    "held": 15275,
+    "held": 15278,
     "retry": null,
-    "parked": 1952
+    "parked": 1955
    },
    "cur": [
     [
@@ -799,7 +787,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     16
+     19
     ]
    ],
    "ld": [
@@ -809,12 +797,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T12:35:30Z",
-    "ld": 1.45,
+    "at": "2026-12-22T12:38:13Z",
+    "ld": 1.22,
     "c": 8,
     "sb": 1,
     "dk": [
-     49.8,
+     49.7,
      228.3
     ],
     "ss": [
@@ -867,15 +855,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T12:36:13+00:00"
+   "at": "2026-12-22T12:39:13+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T12:35:59+00:00"
+   "at": "2026-12-22T12:38:59+00:00"
   }
  },
  "ck": {
-  "at": 1797942959,
+  "at": 1797943139,
   "n": 4,
   "j": [
    [
@@ -983,13 +971,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 7,
   "lanes": 6,
-  "total": 14,
-  "at": "7:36 AM",
+  "total": 13,
+  "at": "7:39 AM",
   "why": "",
-  "at_iso": "2026-12-22T12:36:00+00:00",
+  "at_iso": "2026-12-22T12:39:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:36 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:39 AM ET</p></section>"
  }
 }

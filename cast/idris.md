@@ -53,12 +53,9 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
-- T-11348: fix on main 12-21 (57767c607b), phone+Sim 25/0. Whole-unit Sim job rides <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-outbox: in a lane, Sim runs exit 75 "queued (lane)", result only after landing.
 - T-10616 12-20 (a2, ops/plans/T-10616-handoff.md): owed export, devicectl copy, setWidget retry, rerun, <span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">Ladder</span> 12, review.
 - T-10128 12-21 (b3 147748b08b): Sim 35/0+UI 1/0. Owed: review, land:xc; whole PyWidgetTests unrun.
-- T-11288 12-21 (ops/plans/T-11288-handoff.md): built 85a1b02883+9ed0f24dd0, reverted untested. Owed: cherry-pick, UI run, L2b row, review.
 - T-10580 12-20 (T-10580-idris/wt, T-10580-fix 0a773a1565): owed Sim depth rerun, phone run, re-review, land:xc. See archive.md.
-- iOS platform.system() is "iOS": jedi/parso take Linux paths under $HOME, unwritable on a phone.
 {% endraw %}
 
 

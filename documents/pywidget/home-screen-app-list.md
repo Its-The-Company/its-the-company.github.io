@@ -50,11 +50,11 @@ screen it ends on must show names only. See "## Recommendation".
 | Door | State | Source |
 |---|---|---|
 | An API that lists installed apps or reads their icons | **Closed.** None found. In the iOS 27.1 SDK's App Intents interface, the only type that stands for "another app" is `SystemShortcut` (option G below). It is opaque and the person picks it | ADR-013 s1.5; [`app-launcher.md`](app-launcher.html) s3; SDK `AppIntents.swiftinterface` (searched today, iPhoneOS27.1.sdk) |
-| Reading the Home Screen layout (pages, folders, dock) | **Closed.** No API. "Apps may only use public APIs" | [G] 2.5.1; T-7483 findings table |
-| Private calls that enumerate apps | **Never.** App Review rejection, and a licence breach | [G] 2.5.1; [L] 3.3.1 A (quoted in [`ops/plans/T-7483-home-screen-planner-research.md`](../company/t-7483-home-screen-planner-research.html) line 68) |
-| Checking whether a named app is installed | **Narrow.** `canOpenURL` with schemes declared in `LSApplicationQueriesSchemes`, a <span title="A measured fact that holds a grade below a letter, however good the rest is.">capped</span> number (option K) | [`app-launcher.md`](app-launcher.html) s3, quoting Apple's *canOpenURL(_:)* page |
-| Screen Time's app picker | **Closed to PyWidget** (option L) | [L] 3.3.3 P (T-7483); FamilyControls pages |
-| Configuration profiles / MDM Home Screen layout | **Closed.** Supervised devices only; profiles for consumers only for Wi-Fi, APN, VPN or MDM | [L] 3.3.5 A; T-7483 findings table |
+| Reading the Home Screen layout (pages, folders, dock) | **Closed.** No API. "Apps may only use public APIs" | [G] 2.5.1; T-7483 findings table (my own SDK search covered the App Intents interface only) |
+| Private calls that enumerate apps | **Never.** App Review rejection, and a licence breach: "Applications may only use Documented APIs in the manner prescribed by Apple and must not use or call any private APIs" | [G] 2.5.1; [L] 3.3.1 A |
+| Checking whether a named app is installed | **Narrow.** `canOpenURL` with schemes declared in `LSApplicationQueriesSchemes`: "Apps linked on or after iOS 27 are limited to a maximum of 25 entries" (option K) | Apple, *canOpenURL(_:)*, saved 2026-11-05 |
+| Screen Time's app picker | **Closed to PyWidget** (option L) | [L] 3.3.3 P; FamilyControls pages |
+| Configuration profiles / MDM Home Screen layout | **Closed.** "Configuration Profiles cannot be delivered to consumers other than for the purposes of configuration of Wi-Fi, APN, VPN, or MDM settings". (That a Home Screen layout can be set only on supervised, managed devices is [knowledge]; I read no MDM page for it.) | [L] 3.3.5 A |
 | A replacement Home Screen | **Closed** | [G] 2.5.8: "Apps that create alternate desktop/home screen environments will be rejected." |
 
 </div>
@@ -62,7 +62,9 @@ screen it ends on must show names only. See "## Recommendation".
 
 Sources key: **[G]** App Review Guidelines, saved 2026-12-19 5:34 PM ET
 (`research/inbound/apple/developer.apple.com/app-store_review_guidelines-7d7ba114.html`). **[L]** the Apple Developer
-Program License Agreement, as quoted in T-7483. **[read today]** pages fetched for this task (s6). **[knowledge]** my
+Program License Agreement, saved 2026-11-12 3:10 AM ET
+(`research/inbound/apple/developer.apple.com/support_terms_apple-developer-program-license-agreement-3b1a90c7.html`),
+each section quoted from that copy. **[read today]** pages fetched for this task (s6). **[knowledge]** my
 own knowledge of iOS, not confirmed on a page or a phone. support.apple.com (the iPhone and Shortcuts user guides) is a
 refused host for our tools (`tools/terms_guard.py`), so **every claim about Settings, the App Library, Live Text,
 screenshots or the Shortcuts app's actions is [knowledge]**. I did not confirm any of them for iOS 27 specifically.
@@ -201,7 +203,8 @@ Review fit; build cost for Idris; and the difference from today's Choose app.
 
 - **What it is.** In iOS 27 a widget button made with `RunSystemShortcutIntent` takes a `SystemShortcut`, which the
   person picks in the system's widget-configuration sheet. It "can represent a custom shortcut, App Shortcut, system
-  action, or an installed app" [Apple, *SystemShortcut*, fetched 2026-12-15, quoted in `home-screen-limits.md`]. It is
+  action, or an installed app", and "only exposes metadata that the system needs to fill the configuration UI, for
+  example, the action's display representation" [Apple, *SystemShortcut*, saved 2026-12-15, re-read today]. It is
   opaque, but it exposes `displayRepresentation` [SDK, `AppIntents.swiftinterface` line 5123, read today]. The app can
   read every placed widget's configuration with `WidgetCenter.currentConfigurations()` ([`direct-launcher.md`](direct-launcher.html), quoting
   Apple's *Making a configurable widget*). So in principle the designer could learn **the system's own name** for each
@@ -241,8 +244,9 @@ Review fit; build cost for Idris; and the difference from today's Choose app.
 ### J. The App Privacy Report file
 
 - Settings > Privacy & Security > App Privacy Report can be saved as a file, whose lines name apps by **bundle
-  identifier** with the network activity of the last seven days (T-7483 findings (c) 2, from Apple's
-  *Inspecting app activity data*). That gives a partial list (only apps that used the network), with no display
+  identifier** (`"identifierType" : "bundleID"`, `"bundleID" : "com.example.App1"`), and "The system keeps a record —
+  stored only on the user's device — of the last seven days of app activity" (Apple, *Inspecting app activity data*,
+  saved 2026-12-06 for T-7483, re-read today). That gives a partial list (only apps that used the network), with no display
   names. Turning `com.spotify.client` into "Spotify" would need a lookup we can't make (the App Store search is a
   refused host). It also carries every domain each app contacted, far more than we need ([G] 5.1.1 (iii) data
   minimisation). Reading the file would take about 1.5 days, and the review risk is medium (far more data than the task
@@ -251,8 +255,10 @@ Review fit; build cost for Idris; and the difference from today's Choose app.
 ### K. `canOpenURL` with declared schemes
 
 - PyWidget can ask whether a declared scheme opens, only for schemes listed in `LSApplicationQueriesSchemes`, up to
-  the cap [`app-launcher.md`](app-launcher.html) s3 quotes from Apple's *canOpenURL(_:)* page. It answers yes or no per scheme and never
-  lists apps.
+  the <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> on Apple's *canOpenURL(_:)* page: "Apps linked on or after iOS 27 are limited to a maximum of 25 entries in
+  the `LSApplicationQueriesSchemes` key" (it was 50 from iOS 15). For an undeclared scheme the method "always returns"
+  false, "even if the device doesn't have a registered app installed". It answers yes or no per scheme and never lists
+  apps, so at most 25 named apps could ever be checked.
 - **Use:** in E's common-names list, a quiet "On this iPhone" mark for the few apps whose schemes we declare. It
   changes nothing else. **App Review:** close to the method's intended use (checking before opening) [G] 2.5.1; never
   sent anywhere ([G] 5.1.2 (iv)). **Risk: low to medium.** If a reviewer reads a long scheme list as probing, that is
@@ -266,8 +272,10 @@ Review fit; build cost for Idris; and the difference from today's Choose app.
   never reads the name** and could not write it into the layout file.
 - It needs the **Family Controls entitlement, granted on request**: "your Apple Developer Account Holder must request
   permission … Apple reviews your app" (*Requesting the Family Controls entitlement*, saved 2026-12-06). The licence
-  limits it to apps whose primary purpose is family controls or focus and device-usage management ([L] 3.3.3 P), and
-  Screen Time features may not be monetised ([G] 4.10, as quoted in T-7483). PyWidget's purpose is neither.
+  says: "To use the Family Controls Framework, Your Application must have a primary purpose of (1) offering family
+  controls for parents and guardians … and/or (2) offering individuals the ability to manage their devices to enable
+  focus and productivity" ([L] 3.3.3 P). And "You may not monetize … Apple services and technologies, such as … Screen
+  Time APIs" ([G] 4.10). PyWidget's purpose is neither.
 - It would also show other companies' icons (through the system label) inside our screen, the marks question again.
   **Closed: it doesn't fit.**
 
@@ -342,7 +350,8 @@ T-11550 touch `LayoutAddSheet.swift`, so they need T-8657 and T-10428 first.
 
 - **Certain (from pages or the SDK):** Vision gives each text's location and content; it reads stills and video
   frames. FamilyActivityPicker hides choices from the app; its entitlement is granted on request. Guidelines 2.5.1,
-  2.5.8, 5.1.1 (ii) and (iii), 5.1.2 (iv) and 5.2.1 as quoted. No installed-app type in the iOS 27.1 SDK's App
+  2.5.8, 4.10, 5.1.1 (ii) and (iii), 5.1.2 (iv) and 5.2.1 as quoted. Licence 3.3.1 A, 3.3.3 P and 3.3.5 A as quoted.
+  The App Privacy Report names apps by bundle ID and keeps seven days. No installed-app type in the iOS 27.1 SDK's App
   Intents. `SystemShortcut` exposes `displayRepresentation`.
 - **Unconfirmed, from knowledge (support.apple.com is refused, and nothing was tried on an iOS 27 phone):** Settings >
   Apps as an A to Z list; the App Library's A to Z list; dock icons without labels; the large-icon mode hiding labels;
@@ -361,8 +370,12 @@ T-11550 touch `LayoutAddSheet.swift`, so they need T-8657 and T-10428 first.
   fetched 2026-12-21 4:15:45 PM ET: `research/inbound/apple/developer.apple.com/documentation_familycontrols_familyactivitypicker.md-bf68a92c.html`.
 - Re-read from earlier saves (no new fetch): App Review Guidelines (2026-12-19), *PhotosPicker* and
   *PHPickerViewController* (2026-12-10), *canOpenURL(_:)* (2026-11-05), FamilyControls *Displaying Activity Labels*
-  and *Requesting the Family Controls entitlement* (2026-12-06), *SystemShortcut* (2026-12-15, via
-  [`home-screen-limits.md`](home-screen-limits.html)).
+  and *Requesting the Family Controls entitlement* (2026-12-06), *SystemShortcut* (2026-12-15,
+  `documentation_appintents_systemshortcut.md-bc783532.html`), *Inspecting app activity data* (2026-12-06,
+  `documentation_network_inspecting-app-activity-data.md-87843478.html`), and the Apple Developer Program License
+  Agreement (2026-11-12, sections 3.3.1 A, 3.3.3 P and 3.3.5 A). All under
+  `research/inbound/apple/developer.apple.com/`. A repeat fetch of the activity page was refused by our tool as
+  already saved (no change-watching), so the saved copy was read instead.
 - iOS 27.1 SDK: `AppIntents.framework/.../arm64e-apple-ios.swiftinterface` (`SystemShortcut` lines 5112-5151;
   `RunSystemShortcutIntent` line 3638; no other app-reference type).
 {% endraw %}

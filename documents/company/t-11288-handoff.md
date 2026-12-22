@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-11288 handoff: the pressed look on widget Buttons"
 section: "documents"
-description: "12-21 afternoon (second session): cherry-picked again (d193f0e5aa, e32cc94145), one Simulator UI run, red, reverted again at 13:30 (534888d4ae, bff51345b2). personal/b&#x27;s tree equals 05ffea5f16 again; press_look.py is in\u2026"
+description: "12-21 evening (third session): no run happened. Exit 75 at 18:04 on the disk gate (8.9 GB free, under the 10 GB line, still under after disk_keeper&#x27;s clean), after 3,600 s queued behind two merges&#x27; host tests and the\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-11288-handoff.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 61 · Mon Dec 21</span><span><code>ops/plans/T-11288-handoff.md</code></span></div><h1>T-11288 handoff: the pressed look on widget Buttons</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,6 +11,8 @@ description: "12-21 afternoon (second session): cherry-picked again (d193f0e5aa,
 <div class="doc-body" markdown="1">
 
 {% raw %}
+**12-21 evening (third session): no run happened. Exit 75 at 6:04 PM on the disk gate (8.9 GB free, under the 10 GB line, still under after disk_keeper's clean), after 3,600 s queued behind two merges' host tests and the CPU gate. Nothing built, nothing tapped, no stills. The code is again only in d193f0e5aa + e32cc94145; personal/b's pywidget/ is as before.** See "The 12-21 evening try" at the end.
+
 **12-21 afternoon (second session): cherry-picked again (d193f0e5aa, e32cc94145), one Simulator UI run, red, reverted
 again at 1:30 PM (534888d4ae, bff51345b2). personal/b's tree equals 05ffea5f16 again; press_look.py is in d193f0e5aa.**
 See "The 12-21 afternoon run" at the end. The unit suite was not run (no point once the UI run was red, and the Mac
@@ -103,6 +105,29 @@ nothing goes in untested. The Simulator UI run and the whole unit suite could no
   back to the queued runs. It had tapped the same 24 (iter2-*; timed from the touch this time): first change 601 to
   654 ms in both looks (dot plain warm 1,305 to 1,307), the same pattern; every target type 9. It was stopped before
   its counter placement ended, so whether :3763 recurs is not known.
+
+## The 12-21 evening try (evidence: ops/evidence/T-11288/ui-run-1221-evening/)
+
+- Aim: the "still at each look's first shot" step above, before another full run. Working tree only: `git cherry-pick -n
+  d193f0e5aa e32cc94145`, `tapStagesArmedOnRunner` true, and `stills-diagnostic.patch` (applies over e32cc94145's
+  TapStagesTests.swift): per tap, PNGs of the rest picture, shots 1 to 3 after `tap()` returns, the first changed shot and
+  the trail's last, named by ms from the `tap()` call, written to the scratch folder or, if the runner cannot write
+  there, the App Group's `Library/Caches/t11288-stills`. Dice only (`--env TEST_RUNNER_TAP_STAGES_WIDGETS=dice`).
+  **The patch was never compiled** (`String(format: "%04d", Int)` may want `%04ld`).
+- Queued 4:56 PM (`--here`, iPhone 17e FCC3968B). Waited behind an app merge's host tests (430 s, then 340 s more), the
+  CPU gate (0 to 11% idle, load 20 to 33), another xcodebuild test run, a second merge's host tests (1,118 s) and
+  another xcodebuild (483 s), then the disk gate: 8.9 GB free, under 10 GB, unchanged by `disk_keeper.py clean`.
+  `exit 75` at 6:04 PM. No xcodebuild log was written (newest in ops/runs is still 12:31 PM's).
+- Not requeued: the disk is under the line until someone frees space (the Mac's own disk, not the SSD), and a new
+  queue wait of up to 3,600 s would run past 6:39 PM.
+- Placement failure at :3763 (afternoon run): the diff touches only drawing (TreeActionButton, the extension's intent
+  view, the whole-widget Button), not WidgetChoices or the options list. The same kind of failure ("no [\"Dice and
+  coin\"] row in the widget's choices after 108 s", 40 swipes) hit the 12-21 probe (badbb17780, test-lines.txt), which
+  carried no part of this change, only TapStagesTests and tap_stages.sh. So it happens without this change; for this
+  run's counter id it is still not ruled out, only without a path from the diff.
+- Next: free disk on the Mac mini (above 10 GB), then the same command with the patch; read the stills crop by crop
+  (dice: part = control frame, so only the pictures can separate the looks), check each still's ms against the tap's
+  `ext: timeline drawn` and first `draw:` lines; a plain-look shot1 with the old pips dimmed takes the premise to Ines.
 {% endraw %}
 
 </div>

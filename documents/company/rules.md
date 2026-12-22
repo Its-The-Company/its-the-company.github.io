@@ -1063,6 +1063,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-21 7:07 PM ET** ((private)): Deep-clean the Mac mini's internal disk now (anything no longer needed) so the accounts can start sessions again; the Builder requests stay first; fix the reports' graphs now so they read more intuitively, as asked earlier.
 - **2026-12-21 7:19 PM ET** ((private)): No account is limited in what it may take: every account takes any open task in board order whose files are free, single feature steps (the Builder's included) too; a feature is not held whole for one step another account works; Investor asks and P0s first (T-11638).
 - **2026-12-21 7:51 PM ET** ((private)): A board change an Investor's message asks for (a priority, a queue place, a tick, a note, a block) reaches main's live board, and so every account, at once, from any session, a lane's included; it never waits for that lane's branch to land (T-11651).
+- **2026-12-21 7:55 PM ET** ((private)): Every account runs Opus 5.6 (claude-opus-5-6) wherever Opus is used, and Sonnet 5.6 (claude-sonnet-5-6) wherever a Sonnet agent is used, in place of the 5.5 models; the switch goes ahead of all other work (T-11653).
+- **2026-12-21 8:02 PM ET** ((private)): Standing approval for whatever the switch to Opus 5.6 and Sonnet 5.6 needs (#503 c7932296052, T-11653), the settings change through the applier included: no further approve is asked for it; human checks stay with the Investors.
 {% endraw %}
 
 </div>

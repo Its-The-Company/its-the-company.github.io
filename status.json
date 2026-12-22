@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T05:10:29.747869+00:00",
+ "at": "2026-12-22T05:13:31.534084+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -128,7 +128,7 @@
    "task": "[build] T-11699 finish large batches carry-over",
    "model": "opus",
    "started": "2026-12-22T04:38:15.447Z",
-   "seconds": 1934,
+   "seconds": 2116,
    "finished": null,
    "effort": "max"
   },
@@ -137,7 +137,7 @@
    "task": "[build] T-11698 finish the effort switch",
    "model": "opus",
    "started": "2026-12-22T04:38:25.407Z",
-   "seconds": 1924,
+   "seconds": 2106,
    "finished": null,
    "effort": "max"
   },
@@ -146,7 +146,7 @@
    "task": "[build] T-11638 four review findings",
    "model": "opus",
    "started": "2026-12-22T04:38:35.178Z",
-   "seconds": 1914,
+   "seconds": 2096,
    "finished": null,
    "effort": "max"
   },
@@ -155,7 +155,7 @@
    "task": "[build] T-11707 finish the stuck check",
    "model": "opus",
    "started": "2026-12-22T04:38:43.836Z",
-   "seconds": 1905,
+   "seconds": 2087,
    "finished": null,
    "effort": "max"
   },
@@ -164,7 +164,7 @@
    "task": "[review] T-11700 ten designs and six batches",
    "model": "opus",
    "started": "2026-12-22T04:38:52.538Z",
-   "seconds": 1897,
+   "seconds": 2078,
    "finished": null,
    "effort": "max"
   },
@@ -173,7 +173,7 @@
    "task": "[build] T-10081 finish Test in the Builder",
    "model": "opus",
    "started": "2026-12-22T04:39:07.469Z",
-   "seconds": 1882,
+   "seconds": 2064,
    "finished": null,
    "effort": "xhigh"
   },
@@ -182,7 +182,7 @@
    "task": "[build] T-10079 finish the project parts list",
    "model": "opus",
    "started": "2026-12-22T04:39:14.701Z",
-   "seconds": 1875,
+   "seconds": 2056,
    "finished": null,
    "effort": "xhigh"
   },
@@ -191,7 +191,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 1868,
+   "seconds": 2049,
    "finished": null,
    "effort": "xhigh"
   },
@@ -200,7 +200,7 @@
    "task": "[review] T-11691 code layer design note",
    "model": "opus",
    "started": "2026-12-22T04:41:01.749Z",
-   "seconds": 1767,
+   "seconds": 1949,
    "finished": null,
    "effort": "max"
   },
@@ -209,7 +209,7 @@
    "task": "[review] T-10712 report graphs and post",
    "model": "opus",
    "started": "2026-12-22T04:58:33.264Z",
-   "seconds": 716,
+   "seconds": 898,
    "finished": null,
    "effort": "max"
   },
@@ -218,7 +218,7 @@
    "task": "[build] T-11722 read past tries first",
    "model": "opus",
    "started": "2026-12-22T05:04:49.887Z",
-   "seconds": 339,
+   "seconds": 521,
    "finished": null,
    "effort": "xhigh"
   }
@@ -245,25 +245,25 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 550,
+  "runnable_count": 551,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
    "pct": 14.0,
-   "resets_at": "2026-12-22T09:20:00+00:00",
+   "resets_at": "2026-12-22T04:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T00:08:41.816573-05:00",
-   "source": "usage",
+   "read_at": "2026-12-22T00:11:27.334098-05:00",
+   "source": "live",
    "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 27.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T00:08:41.816573-05:00",
-   "source": "usage",
+   "read_at": "2026-12-22T00:11:27.334098-05:00",
+   "source": "live",
    "left": 73.0,
    "left_words": "of your weekly allowance left"
   },
@@ -274,7 +274,7 @@
    "read_at": "2026-12-22T00:08:41.816573-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T00:08:41.816573-05:00"
+  "read_at": "2026-12-22T00:11:27.334098-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -294,8 +294,19 @@
   "week_pct": 77.38,
   "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T05:10:00+00:00",
+  "read_at": "2026-12-22T05:13:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-11441",
+    "k": "build",
+    "t": "Pick your own drawing function in the Builder's Pattern rows",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-22T00:13:09-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-11549",
@@ -383,14 +394,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T00:08:00-05:00",
+   "at": "2026-12-22T00:10:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T00:10:00-05:00",
+  "at": "2026-12-22T00:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -633,7 +644,7 @@
    }
   ],
   "count": {
-   "next": 550,
+   "next": 551,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -682,17 +693,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T05:10:15Z",
+  "at": "2026-12-22T05:13:11Z",
   "s": {
    "T-11288": [
     "mergeq",
     "1st to merge",
-    1797915135985
+    1797915131243
    ],
    "T-11406": [
     "mergeq",
     "2nd to merge",
-    1797915975985
+    1797915971243
    ],
    "T-11374": [
     "testing",
@@ -719,7 +730,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T05:10:15Z",
+  "at": "2026-12-22T05:13:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -732,12 +743,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 14,
     "conflicted": null,
     "failed": null,
-    "held": 14830,
+    "held": 14833,
     "retry": null,
-    "parked": 1623
+    "parked": 1626
    },
    "cur": [],
    "ld": [
@@ -747,12 +758,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T05:10:17Z",
-    "ld": 3.72,
+    "at": "2026-12-22T05:12:39Z",
+    "ld": 3.67,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.3,
+     16.1,
      228.3
     ],
     "ss": [
@@ -804,15 +815,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T05:10:29+00:00"
+   "at": "2026-12-22T05:13:31+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T05:10:15+00:00"
+   "at": "2026-12-22T05:13:11+00:00"
   }
  },
  "ck": {
-  "at": 1797916215,
+  "at": 1797916391,
   "n": 4,
   "j": [
    [
@@ -838,7 +849,16 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-22T00:03:17-05:00"
+   "at": "2026-12-22T00:12:09-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-22T00:13:09-05:00"
   },
   {
    "w": "Operator",
@@ -887,8 +907,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-22T05:01:31Z",
-  "seconds": 104.0
+  "sent": "2026-12-22T05:10:58Z",
+  "seconds": 70.0
  },
  "inbox": [],
  "trimmed": [
@@ -903,12 +923,12 @@
  ],
  "agents_now": {
   "main": 11,
-  "lanes": 5,
-  "total": 16,
-  "at": "12:10 AM",
+  "lanes": 6,
+  "total": 17,
+  "at": "12:13 AM",
   "why": "",
-  "at_iso": "2026-12-22T05:10:00+00:00",
+  "at_iso": "2026-12-22T05:13:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 11, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:10 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 11, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:13 AM ET</p></section>"
  }
 }

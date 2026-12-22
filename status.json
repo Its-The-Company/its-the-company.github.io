@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T03:03:34.460517+00:00",
+ "at": "2026-12-22T03:06:34.935919+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -119,7 +119,7 @@
    "task": "[build] T-10079 last Gallery test",
    "model": "opus",
    "started": "2026-12-22T02:33:43.213Z",
-   "seconds": 1791,
+   "seconds": 1971,
    "finished": null
   },
   {
@@ -127,23 +127,7 @@
    "task": "[build] T-10084 layer panel runs",
    "model": "opus",
    "started": "2026-12-22T02:33:50.585Z",
-   "seconds": 1783,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10082 last red test",
-   "model": "opus",
-   "started": "2026-12-22T02:33:57.796Z",
-   "seconds": 1776,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[research] T-10720 Python to Builder",
-   "model": "opus",
-   "started": "2026-12-22T02:34:07.377Z",
-   "seconds": 1767,
+   "seconds": 1964,
    "finished": null
   },
   {
@@ -151,7 +135,7 @@
    "task": "[tools] T-11638 single steps dealt",
    "model": "opus",
    "started": "2026-12-22T02:34:16.553Z",
-   "seconds": 1757,
+   "seconds": 1938,
    "finished": null
   },
   {
@@ -159,12 +143,36 @@
    "task": "[build] T-10081 close test edits",
    "model": "opus",
    "started": "2026-12-22T02:38:24.232Z",
-   "seconds": 1510,
+   "seconds": 1690,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10082 T-10083 Code screen",
+   "model": "sonnet",
+   "started": "2026-12-22T03:04:59.875Z",
+   "seconds": 95,
    "finished": null
   }
  ],
- "who": "Idris x5, Odalys",
+ "who": "Idris x3, Odalys, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[research] T-10720 Python to Builder",
+   "model": "opus",
+   "started": "2026-12-22T02:34:07.377Z",
+   "seconds": null,
+   "finished": "2026-12-22T03:06:31.368000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10082 last red test",
+   "model": "opus",
+   "started": "2026-12-22T02:33:57.796Z",
+   "seconds": null,
+   "finished": "2026-12-22T03:04:47.481000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10081 Test button fixes",
@@ -183,19 +191,19 @@
  "meter": {
   "five_hour": {
    "pct": 14.0,
-   "resets_at": "2026-12-22T04:20:00+00:00",
+   "resets_at": "2026-12-21T23:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T21:57:10.793823-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T22:05:11.356297-05:00",
+   "source": "live",
    "left": 86.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 22.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T21:57:10.793823-05:00",
-   "source": "usage",
+   "read_at": "2026-12-21T22:05:11.356297-05:00",
+   "source": "live",
    "left": 78.0,
    "left_words": "of your weekly allowance left"
   },
@@ -206,7 +214,7 @@
    "read_at": "2026-12-21T21:57:10.793823-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T21:57:10.793823-05:00"
+  "read_at": "2026-12-21T22:05:11.356297-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -226,7 +234,7 @@
   "week_pct": 82.69,
   "usage_pct": 79.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T03:03:00+00:00",
+  "read_at": "2026-12-22T03:06:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -256,14 +264,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T21:59:00-05:00",
+   "at": "2026-12-21T22:06:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T22:03:00-05:00",
+  "at": "2026-12-21T22:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -297,10 +305,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, Investor ask (an Investor, 11:04 AM ET...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[review] T-10082 T-10083 Code screen",
+   "model": "sonnet",
+   "since": "2026-12-22T03:04:59.875Z",
    "next": []
   },
   {
@@ -349,24 +357,6 @@
     "task": "T-10084"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Offer turning the Builder off only from Read Only",
-    "m": "opus",
-    "at": "2026-12-22T02:33:57.796Z",
-    "o": "c",
-    "task": "T-10082"
-   },
-   {
-    "w": "Idris",
-    "k": "research",
-    "t": "How hard is converting Python widgets for the Builder",
-    "m": "opus",
-    "at": "2026-12-22T02:34:07.377Z",
-    "o": "i",
-    "task": "T-10720"
-   },
-   {
     "w": "Odalys",
     "k": "tools",
     "t": "Let every account take any open task, feature steps too",
@@ -383,6 +373,15 @@
     "at": "2026-12-22T02:38:24.232Z",
     "o": "c",
     "task": "T-10081"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Offer turning the Builder off only from Read Only",
+    "m": "sonnet",
+    "at": "2026-12-22T03:04:59.875Z",
+    "o": "c",
+    "task": "T-10082"
    }
   ],
   "src": "plan",
@@ -520,12 +519,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T03:03:08Z",
+  "at": "2026-12-22T03:06:15Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901628425
+    1797901635725
    ],
    "T-10084": [
     "mergetest",
@@ -543,7 +542,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T03:03:08Z",
+  "at": "2026-12-22T03:06:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -556,12 +555,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 116,
+    "inline": 119,
     "conflicted": null,
     "failed": null,
-    "held": 14703,
+    "held": 14706,
     "retry": null,
-    "parked": 1477
+    "parked": 1480
    },
    "cur": [],
    "ld": [
@@ -571,12 +570,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T03:03:09Z",
-    "ld": 1.86,
+    "at": "2026-12-22T03:06:16Z",
+    "ld": 1.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.9,
+     19.8,
      228.3
     ],
     "ss": [
@@ -588,12 +587,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T02:37:08Z",
-    "ld": 3.26,
+    "at": "2026-12-22T03:03:04Z",
+    "ld": 0.53,
     "c": 12,
     "sb": 1,
     "dk": [
-     350.3,
+     347.5,
      926.4
     ],
     "sn": [
@@ -628,15 +627,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T03:03:34+00:00"
+   "at": "2026-12-22T03:06:34+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T03:03:34+00:00"
+   "at": "2026-12-22T03:06:15+00:00"
   }
  },
  "fw": {
-  "at": 1797908568,
+  "at": 1797908693,
   "s": [
    [
     "main",
@@ -1264,13 +1263,13 @@
   "x": [
    "held",
    "T-7718",
-   11087,
+   11089,
    46
   ],
   "mn": 120
  },
  "ck": {
-  "at": 1797908588,
+  "at": 1797908775,
   "n": 4,
   "j": [
    [
@@ -1281,12 +1280,12 @@
    ],
    [
     "T-10079",
+    2,
     0,
-    null,
-    1797908561
+    1797908584
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1315,13 +1314,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 0,
-  "total": 6,
-  "at": "10:03 PM",
+  "total": 5,
+  "at": "10:06 PM",
   "why": "",
-  "at_iso": "2026-12-22T03:03:00+00:00",
+  "at_iso": "2026-12-22T03:06:00+00:00",
   "started": "9:29 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:03 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:06 PM ET</p></section>"
  }
 }

@@ -74,7 +74,7 @@ Where: on the iPhone 17e Simulator (the two-column layout on an iPad Simulator).
 Where: on the iPhone 17e Simulator, light and dark.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: T-11972: Home Screen Designer and Projects, scrolls sideways" data-n="5" style="--tw:870px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: T-11972: Home Screen Designer and Projects, scrolls sideways" style="--tw:1166px" markdown="1">
 
 | Task | What it is | What is left to see | On main at | Seen |
 |---|---|---|---|---|
@@ -83,6 +83,7 @@ Where: on the iPhone 17e Simulator, light and dark.
 | T-5911 | Move existing projects to the format 2 manifest | on the iPhone 17e Simulator, a Shortcut and a saved-key widget still work after a project made in the old format is moved. | 068689c4ab | |
 | T-5912 | Give each project one ID, checked at every listing | Files' Duplicate, a folder copied in and Replace each show Code from someone else; the outside page in light and with VoiceOver; a restore. | 531f43e862 | |
 | T-7785 | Make the theme maker test put the default theme back | the whole unit target run right after it on the same Simulator, green. | 87bf9fbe39 | |
+| T-7718 | Keep the layout screen title whole | "Home Screen" whole on its own line under the layout screen's bar on the iPhone 17e Simulator, at the default text size and at Accessibility XL; opened from Projects at the default size, the dock's apps and their names clear of the tab bar. Also seen on the company iPhone SE on 12-22, where the page scrolls to the dock. | see its record | 2026-12-22, as asked: pywidget/docs/evidence/T-7718/iphone-17e-layout-projects-default-light.png and the seven other iphone-17e pictures there |
 
 </div>
 

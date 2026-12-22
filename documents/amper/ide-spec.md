@@ -1012,7 +1012,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    **12.11 What T-0048 shows in the Simulator** (its done condition, for this screen): iPhone and iPad, light and dark: All while failing; Failed from the badge route; a failed run's detail; a finished run with output; working; Failed with none; no runs; the share sheet; the Clear alert; AX5 list and detail. Plus one row of each outcome in 12.4 that a fixture can make (`ok`, `error`, `timeout`, `NoTree`, `deferred` at least).
 
-   **12.12 Strings** (from `draw_activity.py --strings`; `[appname]` is `CFBundleDisplayName`, read at run time): *2026-11-17 (T-4671):* this table is sample 2 of the approved voice (s2.2); every string is cleared, approved 2026-11-16. The DRAFT column is the script's and is out of date.
+   **12.12 Strings** (from `draw_activity.py --strings`; `[appname]` is `CFBundleDisplayName`, read at run time): *2026-11-17 (T-4671):* this table is sample 2 of the approved voice (s2.2); every string is cleared, approved 2026-11-16. The DRAFT column is the script's and is out of date. *2026-12-22 (T-11356):* `note` is now the app's own sentence (`pywidget/ios/Shared/RunLog/ActivityList.swift:309-311`, T-10101 and T-11357). The old one said the runs are never sent anywhere, which stopped being true when Edit with AI could read a run. The drawn frames were not redrawn and still show the old sentence; the new one is longer, so check its lines when they are.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 26: import shared, scrolls sideways" style="--tw:954px" markdown="1">
@@ -1022,7 +1022,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `nav.title` | Activity | nav title; the back button carries the widget's file name | DRAFT |
    | `nav.export` | Export | accessibility label of the share button, top right; opens the share sheet | DRAFT |
    | `menu.activity` | Activity | row in the widget editor's ⋯ menu and in a Widget row's long-press menu | DRAFT |
-   | `note` | Runs from the last 14 days. Kept on this [device], never sent anywhere. | under the filter; [device] is iPhone or iPad | DRAFT |
+   | `note` | Runs from the last 14 days. They stay on this [device] unless you ask Edit with AI to look into a run. Then that run's report, with what it printed and the start of what websites answered it, goes to Anthropic with your key. | under the filter; [device] is iPhone or iPad | DRAFT |
    | `f.all` | All | filter | DRAFT |
    | `f.failed` | Failed | filter; the count follows in the segment, e.g. Failed 5 | DRAFT |
    | `f.menu` | Showing: [view] | the filter at AX1 and up (menu button), as s5.11's f.menu | DRAFT |

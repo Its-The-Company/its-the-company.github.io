@@ -25,36 +25,39 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from only two sources: (1) Python the user types or pastes[T-0355: , or opens from their own files (app storage or Files)], or packages picked in Files, and (2) the example scripts and premade widgets compiled into this build. The app does not download or run code from our servers or other users. There is no store, sharing or import-from-URL of others' code; [T-0191: the only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] A user's script may make its own network requests. [T-6859: Pro's Edit with AI sends project files and the request to Anthropic with their own key, not via us; edits show as a diff, kept only on Keep.]
+Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) the example scripts and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. There is no store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Users' scripts may make network requests. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
 
 RUNTIME
 CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
 [T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. The ctypes module and the Objective-C runtime bridge are removed from the build, so scripts cannot call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), and the Keychain for secrets. Location, motion and notifications are asked the first time a script needs them (purpose strings, system prompt); the app stays usable if any is refused. Files, clipboard and Keychain have no prompt. No HealthKit, contacts, photos or calendar access.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked the first time a script needs them; the app stays usable if any is refused. Photos access is add only. No HealthKit or contacts.
 
-WIDGETS [G5: delete this section if widgets are cut]
-A script can describe a widget with our Python view library. Python runs in the main app (foreground, background app refresh, or the Refresh Widgets Shortcuts action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh only updates the user's widgets.[T-2373: Pro unlocks it.][6b, T-0795 cut: drop this.] Twelve premade widgets ship[T-2372: , all free]. The GitHub status widget calls GitHub's public API from the device; no account needed; an optional token stays in the Keychain. [T-5829: Animated widgets (Pro) show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
+WIDGETS
+A script can describe a widget with our Python view library. Python runs in the main app (foreground, background refresh or the Refresh Widgets action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh only updates the user's widgets. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
+
+[T-8662: HOME SCREEN DESIGNER
+Projects > Home Screen: the user draws a plan of their Home Screen. The app can't change the real one and sees only which of its own widgets are on it; the user moves the icons by hand, from steps and guide pictures the app draws. Its App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open.]
 
 SHORTCUTS
-App Intents: Run Script, Run Script with Input, Refresh Widgets. They run one of the user's widget scripts[T-0790: , or any script from the user's library]; the input is data, not code.
+App Intents: Run Script, Run Script with Input and Refresh Widgets run the user's own scripts; input is data, not code. Open Page opens a user's page.
 
 IN-APP PURCHASE
-One non-consumable, "[Pro name]", unlocks [G6: [T-2373: background refresh]]. [T-5815: Settings tab > pywidget Pro shows it and has a Restore purchase link.] The free app is complete for the user's own Python.
+One non-consumable, "[Pro name]", unlocks [G6]. The free app is complete for the user's own Python.
 
 PRIVACY
-No account, sign-in, server, analytics or tracking. Scripts, widgets and logs stay on the device and in folders the user chooses unless the user sends them.
+No account, sign-in, server, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or asks Edit with AI].
 
 NO HIDDEN FEATURES
 There are no hidden, dormant or server-enabled features. [G8: lane out of the Release extension: The build has no code paths for features not described here.]
 
-DEMO (no account needed)
-1. [iPad: More > Open in New Window > tip_splitter.py > Run.][T-0811: iPhone: [T-5815: Projects tab > ]Examples > tip_splitter.py > Run.] It asks three questions with input().
-2. [T-5815: On Projects, tap With Python and name the project; its editor opens.] In the editor type print("hello") and tap Run.
+DEMO
+1. Projects tab > Examples > Tip splitter > Run. It asks for the bill, tip and number of people.
+2. Projects tab > + > Script > Create. In the editor type print("hello") and tap Run.
 3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion when asked.]
-4. [G5: Long-press the home screen > + > [App Name] > Python widget, then Edit Widget > [Sunrise].][T-0191: Open its source in the app.]
-5. [T-5815: Settings tab >] pywidget Pro to see and test the purchase.
+4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Python widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
+5. Settings tab > PyWidget Pro: the purchase, and Restore purchase.
 
 
 ## Gates the bracketed text depends on
@@ -65,20 +68,22 @@ DEMO (no account needed)
 | Bracket | Gate (matrix section 4) |
 |---|---|
 | ctypes and Swift-only sentences (bracket T-0043 Simulator run + G8; Ines <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> T-2310, R2) | T-0043's Simulator escape run and G8 on a Release archive both pass; a build rule (`pywidget/ios/scripts/stdlib_cut.py:36`, `:284-285`) and the `stdlib_cut.py interp` scan of the vendored Python.xcframework slices (T-2319, `pywidget/tests/stdlib/evidence/t2319-interp-scan.txt`) are not enough. No fallback that says ctypes is absent: if either fails the sentences are deleted |
-| WIDGETS section, demo step 4, and every premade mention in HOW CODE RUNS ("and premade widgets", "including our examples and premade widgets", the gallery clause) | G5 Day 14 cut line (matrix 2a claim B) |
+| WIDGETS section, demo step 4, and every premade mention in HOW CODE RUNS ("and premade widgets", "including our examples and premade widgets", the gallery clause) | G5 Day 14 cut line (matrix 2a claim B). Passed: widgets are in 1.0 (ops/v1_scope.json "widget-engine", done), so the labels on the section's head and on demo step 4 are gone since 2026-12-22 (T-11356) |
 | T-0355 bracket (opens from their own files) | T-0355 Projects and Files on main; fails: the bracket goes |
 | T-0191 brackets (gallery clause, premade source) | T-0191 gallery screen on main; fails: the brackets go, and the premade source cannot be claimed |
-| T-0790 bracket | T-0790 picker lists any script; fails: the bracket goes |
+| T-0790 bracket | T-0790 picker lists any script; fails: the bracket goes. Passed: on main since d1e58568e0 (2026-11-30), so the sentence says "the user's own scripts" with no bracket (T-11356) |
 | T-0657 bracket (Settings > Pro) | T-0657 Settings screen on main (freeze row F8); fails: the bracket goes |
-| T-0811 bracket (iPhone path to the examples) | T-0811 on main; fails: only the iPad path stays, and the page and the notes say iPad |
+| T-0811 bracket (iPhone path to the examples) | T-0811 on main; fails: only the iPad path stays, and the page and the notes say iPad. Passed: on main since ace7014b2c (2026-11-24). The Examples row sits under the projects on the Projects tab on every device (`pywidget/ios/App/Projects/ProjectBrowser.swift:564`), so demo step 1 has one path and no bracket (T-11356) |
+| T-5815 brackets (the Projects and Settings tabs) | T-5815's tab bar on main. Passed (`pywidget/ios/App/Projects/AppShell.swift:13-14`), so the labels are gone (T-11356) |
 | LANE-OFF bracket | The flag default ruled by Day 24 (launch plan LANE gate); if LANE-ON, this sentence is rewritten from the launch plan's LANE-ON text, through <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> |
 | Background refresh clause in WIDGETS | T-0795 (Ines): left as it was, not checked here |
-| Pro name and contents | G6 Investors (PROPOSAL-001, PROPOSAL-002 s6) |
-| IN-APP PURCHASE section at all | G7 App Store Connect product exists |
+| Pro name and contents | G6 Investors (PROPOSAL-001, PROPOSAL-002 s6). Undecided on purpose until close to launch, and no feature is called a paid one until then (an Investor #503 c7778992550, 2026-12-16), so [G6] holds no proposal since T-11356 |
+| IN-APP PURCHASE section at all | G7 App Store Connect product exists. If 1.0 sells nothing, the section and demo step 5 go whole |
 | "no code paths for features not described" (bracket G8: lane out of the Release extension; Ines ruling T-2309, R1) | G8 Release-extension symbol check passes with the lane and its Shared/ bridge code compiled out (HEAD today: `pywidget/ios/Shared/LaneGuard.swift:13-17`, `pywidget/ios/project.yml:329-331`, `:341`). Fallback if Python must stay linked there: replace the sentence with "Nothing is switched on at runtime or from a server." |
 | Demo step 3 wording | G9 purpose strings final |
-| T-6859 bracket (Edit with AI) | Edit with AI is in the submitted build, in Settings > Editor, with Pro (T-6859, `pywidget/ios/App/AIEdit/AIEditAccess.swift`), and the published privacy policy has its "Edit with AI (Pro)" section (privacy-policy-draft.md). Fails: the sentence goes whole. If Pro is not for sale the row is not shown, and the sentence goes too |
-| T-5829 bracket (animated widgets) | The Pro Animation component (T-5829) is in the build that is submitted, seen on an iPhone, with its frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> set from a measured iPhone limit (T-5640). Fails: the sentence goes, and section "Animation" below says what replaces it. Never sent with a frame rate in it |
+| T-6859 brackets (source (3) and the Edit with AI sentence in HOW CODE RUNS; the PRIVACY exception) | Edit with AI is in the submitted build and the published privacy policy has its "Edit with AI" section (privacy-policy-draft.md). Fails: all three brackets go whole. On main today the app asks for the purchase before it sends anything, and shows no Edit with AI at all when nothing is for sale (`pywidget/ios/App/AIEdit/AIEditAccess.swift:17-20`); T-10025 takes that out. A build with nothing for sale and without T-10025 has no Edit with AI, and all three go |
+| T-8662 bracket (the Home Screen designer) | The plan, its steps, the guide pictures and the three actions are in the submitted build (all on main at HEAD 15d7870dcb; section "Home Screen Designer" below). Fails: what is missing comes out by name, or the sentence goes whole. If Claude's part (T-8659, T-8660), a widget's Place setting (T-8655) or tiled backgrounds for a person's own plan (T-8653) ship, the sentence names them first (2.3.1 (a)) |
+| T-5829 bracket (animated widgets) | The Animation component (T-5829) is in the build that is submitted, seen on an iPhone, with its frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> set from a measured iPhone limit (T-5640). Fails: the sentence goes, and section "Animation" below says what replaces it. Never sent with a frame rate in it |
 
 </div>
 
@@ -111,51 +116,111 @@ What the notes do not say, on purpose: no frame rate and no smoothness. Nothing 
 build 10 played 5 and 2 frames a second on an Investor's iPhone, called "very choppy"). The Test: Animation widget is
 TestFlight-only and absent from the App Store build (T-5657), so the notes do not name it.
 
-Not in the notes for lack of room (3995 of 4,000 with every bracket in): the IN-APP PURCHASE line still lists only
-background refresh. The "(Pro)" in the [T-5829] sentence says it is part of Pro (2.3.2); whoever fills G6 adds
-"animated widgets" to that line if there is room after the fill, or keeps "(Pro)" as the only mention.
+Since T-11356 (2026-12-22) neither the [T-5829] sentence nor the IN-APP PURCHASE line says which features are paid: the
+Investors decide that close to launch (an Investor #503 c7778992550), and whoever fills G6 names them there then (2.3.2).
 
 If the gate fails (the component is not in the build): the sentence goes whole. If only the tap run (3) ships, it
 becomes: "Widgets can play a short animation on a tap with WidgetKit's update animation." (78 characters.)
 
-## Edit with AI (T-6859, Pernille, 2026-12-02; draft)
+## Edit with AI (T-6859, Pernille, 2026-12-02; rewritten by Ines, T-11356, 2026-12-22, at HEAD 15d7870dcb; draft)
 
-What the [T-6859] sentence in HOW CODE RUNS covers. With Pro, Settings > Editor > Edit with AI (your own key) lets the
-person paste their own Anthropic API key, pick one of their .py files and type a request. Send sends that file's text,
-its name and the request from the device straight to Anthropic's Messages API with the person's key; the answer is the
-whole new file, shown as a line diff, written only on Keep, with Undo after. Nothing goes through the company. Without
-Pro the row carries the Pro tag and opens the Pro screen, and nothing is sent. Code: `pywidget/ios/App/AIEdit/`;
-docs: `documents/app/ai-edit.md`.
+What the three [T-6859] brackets cover. Edit with AI is a chat with Claude over one project, with the person's own
+Anthropic API key; opened from the top bar of the Projects page, the Gallery or Settings, it works over all their
+projects. Settings has a page of its own too, where the person picks one project; Claude gets the same steps there as in
+that project's chat. Claude asks the app to list, read and write files, step after step, up to 30 requests after one
+Send. Code: `pywidget/ios/App/AIEdit/`; docs: `documents/app/ai-edit.md`.
 
-T-7102 (Pernille, 2026-12-03; Investor ruling an Investor #325 c7397144921): it is now a session over one project the
-person chooses. Claude asks the app to list, read, write and edit that project's files, round after round, and takes
-follow-ups. Claude runs no code (its preview tool is off until T-7216, decision 12-04). Each request sends the session so far: the requests, Claude's answers, the project's
-file list and the text of each file Claude reads or proposes. Each changed file waits as a line
-diff, written only on Keep, with Discard, and Undo after Keep.
+**What it sends**, from the device straight to Anthropic, nothing through the company: the chat so far, the project's
+name and file list, the text of each file Claude reads or writes, the pictures, PDFs and text files the person adds, a
+run report of a widget that failed (its message, its traceback, what it printed, what websites answered it) and the
+other run records, which are every widget's and not only the project's. The bracket's "widgets' run records" stands for
+the last two. The policy's "Edit with AI" section has the whole list, and the two must say the same.
 
-Why the notes say it: HOW CODE RUNS says the app runs code only from the user and the build and downloads none from our
-servers or other users. An AI edit is text from Anthropic that becomes the user's file, so the notes say where it comes
-from and that the user sees and accepts each change (2.5.2: nothing is saved in the user's project that the user has
-not kept, and kept code runs as the user's own script would). Nothing Claude wrote runs before Keep: Edit with AI runs
-no code (T-7102 decision, 12-04). The privacy sentence is the same fact as the policy's "Edit with AI (Pro)" section (5.1.1,
-5.1.2: the data goes to a third party only at the user's action, with their own account).
+**What it changes.** A change is written as Claude makes it, and its card shows the line diff with Undo (T-7444,
+an Investor #325 c7450315202, item 1). There is no Keep any more. Until T-11356 the bracket still said "kept only on
+Keep", which had been untrue since T-7444 landed.
+
+**Why the notes say it.** HOW CODE RUNS lists where code comes from. What Claude writes is text from Anthropic that becomes
+the user's own file, so it is the list's third source; until T-11356 the notes said there were only two. 2.5.2 bars apps
+that "download,
+install, or execute code which introduces or changes features or functionality of the app". Our case: Claude's text
+changes the user's project and never the app, the user can read and edit every line of it, and Claude runs no code (its
+preview tool is off until T-7216, decision 12-04). It runs only as the user's own code does: when they run it, or when a
+widget that uses it updates. The older argument, that nothing is saved which the user has not kept, went with Keep;
+no reply to App Review may use it.
 
 Open, not decided here:
+- **5.1.2(i), third-party AI.** "You must clearly disclose where personal data will be shared with third parties,
+  including with third-party AI, and obtain explicit permission before doing so." (Apple's page, last updated October 16,
+  2026, saved 2026-11-12, `research/inbound/apple/developer.apple.com/(email withheld)`.) For us: the
+  policy, the note under the field where the key is pasted (`AIEditView.swift:19-24`, drawn at `:539`), the person's own
+  key, and nothing sent before a tap on Send. Two weak points. That note doesn't name the pictures and files a person
+  adds, or that Claude can read every widget's run records; it must say what the policy says before a build is
+  submitted. And a run report goes when Claude asks for it, with no question of its own.
 - A reviewer needs an Anthropic key to see an edit. The company cannot give one without spending money (the Investors'
-  "approve", the charter's third gate); without a key the screen shows the key field and Send says no key is saved,
-  and nothing is sent. Whoever fills the notes decides with the Investors whether a demo key is offered, or whether
-  the notes say the feature needs the user's own key and nothing else.
-- The IN-APP PURCHASE line's [G6] contents do not name Edit with AI; "Pro's" in the bracket says it is part of Pro
-  (2.3.2). Whoever fills G6 adds it there if there is room.
-- Guideline 4.7 and 5.1.2(i) readings for an AI feature with the user's own key are mine from memory, not from a saved
-  Apple page; a person reads the pages before submission (matrix section 0).
+  "approve", the charter's third gate); without a key the chat shows one line and Open Settings, and nothing is sent.
+  Whoever fills the notes decides with the Investors whether a demo key is offered, or whether the notes say the feature
+  needs the user's own key and nothing else.
+- **The store description says otherwise.** store-page-draft.md:225 ends "Nothing leaves the device unless a script you run
+  sends it.", and the page doesn't mention Edit with AI. With Edit with AI in the build that is untrue (2.3.1). Its
+  owner changes it before the text is used; T-11356 left that file alone.
+- Guideline 4.7 names chatbots among "software that is not embedded in the binary" and asks for filtering and reporting
+  (4.7.1). Whether a chat with the person's own key counts is not settled; a person reads the page before submission
+  (matrix section 0).
+- **2.5.19 and "no hidden, dormant" features.** T-10025 will keep the purchase code in the app but dormant. A build like
+  that can't be sent with the NO HIDDEN FEATURES sentence as it stands: the code comes out of the Release build, or the
+  sentence changes.
+
+## Home Screen Designer (T-8662, folded into T-11356; Ines, 2026-12-22, at HEAD 15d7870dcb; draft)
+
+What the [T-8662] bracket covers, so a reviewer who reads it finds the build doing exactly that. "Designer" is the
+company's word: in the app the row says Home Screen, and the screen it opens is titled "Home Screen layout". Docs:
+`documents/app/home-screen-layouts.md`; design: [`pywidget/docs/design/home-screen-designer.md`](home-screen-designer.html), section 4.
+
+**Where a reviewer finds it.** Projects tab > Home Screen, the first row (`pywidget/ios/App/Projects/ProjectBrowser.swift:500`).
+It has three parts. In Layout the user draws pages of widgets and app tiles. In Usage they say how often they use each
+app and can ask for a suggested layout, worked out on the device. Steps lists the moves, which the user makes one at a
+time. Guide pictures are saved to Photos (add only) or handed to a shortcut. Shortcuts has the three actions the
+bracket names (`pywidget/ios/App/Intents/HomeScreenGuideIntents.swift:95`, `:112`; `AppOpenCountIntent.swift:68`).
+
+**What it doesn't do.** It doesn't move an icon, change the wallpaper or see where anything is. Steps says: "Only you can
+move icons on your Home Screen. PyWidget shows each move, and ticks the widgets it can see." iOS tells the app which of
+its own widgets are placed, never where (`LayoutStepsSource.swift:4-7`). Claude can't read or change the layout.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Home Screen Designer (T-8662, folded into T-11356; Ines, 2026-12-22, at HEAD…, scrolls sideways" style="--tw:727px" markdown="1">
+
+| Guideline | Apple's words | For us |
+|---|---|---|
+| 2.3.1 (a) | "All new features, functionality, and product changes must be described with specificity in the Notes for Review section of App Store Connect (generic descriptions will be rejected) and accessible for review." | The bracket names the screen, its limits and its three actions. What isn't built is not named: a tile set of the user's own (T-8653), a widget's Place setting (T-8655), Claude's part (T-8659, T-8660) |
+| 2.3.3 | "Screenshots should show the app in use, and not merely the title art, login page, or splash screen." | The layout screen is the app in use. A store picture of widgets whose backgrounds join is a real capture from an iPhone where a person placed those widgets by hand, never a composite |
+| 2.3.4 | "previews may only use video screen captures of the app itself" | No Home Screen animated in an editor. The Simulator never redraws a timer text, so a moving capture comes from an iPhone. Whether a recording of the Home Screen counts as "the app itself" is not settled by the page; a person decides before a preview is made |
+| 2.5.1 | "Apps may only use public APIs"; "Apps should use APIs and frameworks for their intended purposes and indicate that integration in their app description." | WidgetKit's list of the app's own placed widgets, Photos add only, App Intents. Moving backgrounds use the timer mask that the [T-5829] sentence names (Medium, section "Animation"); the designer adds no new method |
+| 2.5.8 | "Apps that create alternate desktop/home screen environments will be rejected." | It is a plan, not a second Home Screen: nothing is launched from it (Try it runs one shortcut, by the name the user typed, to check that name), and the real one is never replaced |
+| 2.5.14 | "Apps must request explicit user consent and provide a clear visual and/or audible indication when recording, logging, or otherwise making a record of user activity." | **Open.** Count App Open keeps how often the user's own automation ran, a number per app per day for 28 days, on the device only. Making the automation is the consent, but a count itself shows and says nothing. T-7494 read 2.5.1, 2.5.4, 5.1.1 and 5.1.2 for this and not 2.5.14. A person reads it before submission |
+| 5.2.1 | "Don't use protected third-party material such as trademarks, copyrighted works, or patented ideas in your app without permission" | An app tile is a system symbol, a colour and the name the user types. No other app's icon, logo or name ships with the designer, and our own pictures of it use plain names (Chat, Camera, Maps) |
+
+</div>
+
+
+The words are from Apple's page last updated October 16, 2026, saved 2026-11-12
+(`research/inbound/apple/developer.apple.com/(email withheld)`). The readings are
+provisional until a person reads the page (matrix section 0).
+
+**Words for the store page (proposed; nothing is in store-page-draft.md yet).** "Plan your Home Screen: draw pages of your
+widgets and apps, then follow the steps and guide pictures to set them up yourself." A caption for a screenshot of the
+layout: "Plan it here. Place it yourself." The store text never says PyWidget arranges, moves, reads or detects anything on
+the Home Screen (2.3.1, 2.5.8), and names no other app.
+
+**Privacy.** The plan, the placement record and the counts stay on the device; the policy draft's two layout bullets say
+so. The label gains nothing from them: none of it is sent off the device.
 
 ## HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run)
 
 Method as in store-page-draft.md section 7: **Confirmed** means I read the code at HEAD 01af3633 (pywidget/ios and pywidget/runtime unchanged since 6f3cade5, per T-0789). **Failed** means the sentence was untrue at HEAD; it is now fixed or carries the task that makes it true. No Simulator or device run in this task.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run), scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run), scrolls sideways" style="--tw:960px" markdown="1">
 
 | Claim | At HEAD | Result |
 |---|---|---|
@@ -241,12 +306,46 @@ T-7102 (Pernille, 2026-12-03): the [T-6859] bracket's "sends one file and the us
 files and the request" (Edit with AI now sends the files Claude reads in the chosen project). Recount, same check:
 3994 characters, 3994 bytes, of 4,000. Six characters of headroom.
 
+Recount 2026-12-22 (T-11356, Ines, at HEAD 15d7870dcb; again after Pernille's reviews of 86c9890880 and 847239f5fd),
+tools/store_copy_check.py --notes, every bracket in: 3982 characters, 3982 bytes, of 4,000 (3990 before). Eighteen
+characters of headroom.
+- **Added:** the [T-8662] HOME SCREEN DESIGNER paragraph; everything Edit with AI sends, and its exception in PRIVACY; Open
+  Page in SHORTCUTS.
+- **HOW CODE RUNS, put right:** code came "from only two sources", with Edit with AI's edits named four sentences later; they
+  are now source (3). "Does not ... run code from ... other users" and "no ... sharing" were not true either: a project can
+  be exported as a file, and one from someone else opens, is shown and not run, and runs once the user has tapped Make It
+  Mine and accepted its warning (`pywidget/ios/App/Projects/ProjectFileType.swift:11-15`, `ProjectTransfer.swift:541`,
+  `ProjectsView.swift:1279`, `:1302-1304`). The notes now say so. app-review-matrix.md:247 (row A) quotes the older words;
+  its owner reads it again before a submission.
+- **PRIVACY, put right:** "and in folders the user chooses" is gone. No project is kept in a folder the user picks (the policy
+  draft's source table, row "v1 dropped ..."). store-page-draft.md:225 still says "in the folders you choose".
+- **Put right, because the build says otherwise:** there was "no photos or calendar access", but scripts can read the
+  calendar and guide pictures are added to Photos (`pywidget/ios/project.yml:311`, `:314`). "Clipboard ... no prompt": iOS can
+  ask before a paste (`ClipboardCall.swift:15`). Edits "kept only on Keep": they apply at once. "Twelve premade widgets":
+  the catalogue has 23, so the number is gone. Demo step 1: the Tip splitter asks in three prompts, not with input().
+  Demo step 2: Projects has no With Python button; it is + > Script > Create. Demo step 4: Sunrise is called Sky now, and
+  since T-10075 (on main 2026-12-22, 59f6ef2fe0) Edit Widget lists only the widgets in Projects, so the step starts with
+  Get in the Gallery.
+- **Cut to make room, no claim lost:** the labels of gates that have passed (G5 on the section's head and demo step 4,
+  T-0790, T-0811, T-5815); which features are paid ([T-2373], [6b], "(Pro)"; gate G6's row says why); "no account needed" twice, as PRIVACY
+  says it; "(purpose strings, system prompt)"; the purchase screen, which was named twice; "(app storage or Files)".
+- **Put right after Pernille's review:** WIDGETS named only the GitHub widget's requests, and this list counted two games on
+  Game Center. All 23 premades read (the policy's source table, "What connects to the internet"): GitHub repository asks
+  GitHub, Next 24 hours asks MET Norway, Site status and Day phases ask addresses the user can set (not "types": Site status
+  starts with the samples apple.com and github.com, `pywidget/ios/App/Pages/PremadeSamples.swift:125`), and five games can use
+  Game Center (Chess, Checkers, Tic-tac-toe, Word duel, Claims). The user's own scripts can use it too (`pywidget.match`), so
+  it is in DEVICE FEATURES. The GitHub token's own clause went to make room; DEVICE FEATURES names the Keychain. T-11831
+  (open) leaves Day phases out of App Store builds, and the sentence holds without it: Site status still asks such addresses.
+- **Not put right, for lack of room:** the Builder, where the user makes a widget from layers without writing code, isn't
+  named, and neither are a widget's Buttons; 2.3.1 (a) asks for every new feature. Whoever fills the notes names them when
+  the brackets come off, and reads HOW CODE RUNS again: the script the Builder writes from the user's design is code too.
+
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 
 Form as store-page-draft.md section 10. Scope is the B-staged re-plan (#142; ops/plans/pywidget/plan.md chair note 2026-11-04, Ines T-2354; ops/v1_scope.json as_of 2026-11-04T22:03). "Open line" is from `grep "^- \[.\]" ops/board.md` at 10:10 PM ET; "done" means the row is done and no line is needed, with the path. Source read at HEAD 858c96cfe, no build run. Where HEAD and a row disagree, HEAD is written here and the row goes to Ines (T-2381, T-2396). Freeze is 2026-11-30. A bracket whose line misses is deleted whole, never softened. This replaces the 2026-11-03 table, which was read against the old scope.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Scope map (T-1762, Wrenna, 2026-11-04 22:10 ET): each claim and demo step…, scrolls sideways" style="--tw:1920px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Scope map (T-1762, Wrenna, 2026-11-04 22:10 ET): each claim and demo step…, scrolls sideways" style="--tw:1920px" markdown="1">
 
 | Notes claim or demo step | v1_scope row | Row state | HEAD 858c96cfe | Open line that finishes it, or done path | At risk for 11-30 |
 |---|---|---|---|---|---|

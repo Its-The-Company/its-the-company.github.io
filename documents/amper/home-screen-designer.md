@@ -5,7 +5,7 @@ section: "documents"
 description: "The design as it stands, redrawn on 12-13 from Evan&#x27;s notes. The top row is the designer in three steps: Add asks Widget or App, and Widget opens the Gallery as a picker (frames 01 and 03); a widget is selected the\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/home-screen-designer.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 53 · Sun Dec 13</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -137,7 +137,8 @@ actions (resize, background, open in the Builder), and the AI.
 Redrawn 12-13 from Evan's notes (above); the frames are under "Drawings (step 2)".
 
 1. **The row and the name.** The Projects row keeps its picture and its counts (the row is already called Home
-   Screen), and its screen, "Home Screen layout" today (`LayoutWords.title`), is renamed **Home Screen**. The three-part control stays: **Layout \| Usage \| Steps**. Layout is the designer. The top
+   Screen), and its screen, "Home Screen layout" until T-7718, is renamed **Home Screen**, on a line of its own under
+   the bar as the frames draw it. The three-part control stays: **Layout \| Usage \| Steps**. Layout is the designer. The top
    bar carries the AI button left of a pill with Undo and More (both in the planner's bar today) and a new **+**, as
    Projects carries its AI button left of its pill (T-8267).
 2. **Add asks Widget or App first** (frames 01, 02). Tapping a free place, or **+** (the first free place), opens Add

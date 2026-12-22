@@ -146,8 +146,9 @@ Check: `python3 tools/capacity_slots.py --since <the land time>` should show no 
 Odalys. an Investor #503 c7950271853 (7:09 AM ET 12-22): "It is my theory that adding more macbook slots would cause work
 to finish faster there than the mac mini's, even if they are slower than expected." The MacBook runs five jobs at once
 for a day, at most three of them in-work, so two places stay for merges and the other jobs. The runner reads both numbers
-from main's ops/runner_slots.json at each poll. **Order (10:05 AM 12-22):** runner 58, below, goes first, with the four
-places there are, and installs itself. The fifth place is a commit of its own after it, and the day starts there.
+from main's ops/runner_slots.json at each poll and each freed place. **Order:** runner 58, below, went first, with the
+four places there are: on main 12:26 PM, confirmed by the MacBook 12:33 PM 12-22. The fifth place is a commit of its own
+after it, one line, and the day starts there.
 
 **The time limit (c7950590675).** An app job on the MacBook runs tools/xc.sh, as here, and xc.sh stops a run whose log
 goes still (30 s after xcodebuild's end, 180 s after a suite's, 1,800 s otherwise; exit 124). So land_xc.py now asks the
@@ -190,28 +191,74 @@ need new runner code.
 The in-work places (2 to 3) and the merges' suites and host tests on the MacBook also changed that morning, so the
 day before is not a clean "before": compare about five with about four inside the trial's own day.
 
+**Before, by hour of day**, four places, to 12:28 PM 12-22, when runner 57 ended (jobs by the hour they finished; a pass
+is a whole job; read at 1:05 PM). In-work places: 2, and 3 from 7:11 AM 12-22. Each cell: the day from 1 PM 12-20 / the
+day from 1 PM 12-21.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Five places: a day&#x27;s trial (T-11922, 2026-12-22), scrolls sideways" style="--tw:736px" markdown="1">
+
+| Hours (ET) | App runs passed an hour | All jobs passed an hour | Time cut-offs | All four busy |
+|---|---|---|---|---|
+| 1 PM to 7 PM | 4.2 / 7.5 | 4.7 / 12.5 | 1 / 0 | 35% / 64% |
+| 7 PM to 1 AM | 2.2 / 4.0 | 5.7 / 7.8 | 0 / 0 | 6% / 13% |
+| 1 AM to 7 AM | 4.0 / 4.5 | 10.0 / 8.2 | 1 / 3 | 22% / 44% |
+| 7 AM to 12:28 PM | 8.8 / 5.3 | 11.7 / 8.6 | 0 / 3 | 44% / 72% |
+
+</div>
+
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Five places: a day&#x27;s trial (T-11922, 2026-12-22), scrolls sideways" style="--tw:788px" markdown="1">
+
+| 24 hours to 12:28 PM | 12-21 | 12-22 |
+|---|---|---|
+| Passing unit work an hour, about 4 at once | 1.87 (33 runs, 30 passed) | 1.79 (36 runs, 31 passed) |
+| Time cut-offs, every kind of job (`run_seconds`, `timeouts`) | 3 | 6, five of them workers' own runs |
+| Merge check, queued to started | median 30 s, p90 125 s | median 30 s, p90 180 s, one 1,859 s |
+
+</div>
+
+
+The passes an hour follow how much was asked for, not the places: app runs passed in the same hours differ up to 1.8
+times between two days at four. So they stand beside the answer and do not decide it. `unit_work` leaves out UI runs; the cut-offs count them.
+The longer limit reached main with runner 58, so fewer cut-offs than here is not the fifth place's doing: compare them
+with the hours at four on 58, from 12:33 PM 12-22 to the start.
+
 **After 24 hours** from the first check-in whose slots say `may_use` 5:
 `python3 tools/test_queue_measure.py --since <start> --until <start + 24 h> --slots 5 --cap 3`, and write its
-`unit_work` 5 beside 4 here, work an hour and stopped runs.
+`unit_work` 5 beside 4 here, work an hour and stopped runs, and `run_seconds`' `timeouts` of every kind.
 
-- Five over four at 1.0 or more, with 40 or more runs at five: keep five.
-- 0.9 to 1.0, or fewer runs: one more day, then decide.
-- Under 0.9: back to four.
+**The line that decides:** keep five only if passing unit work an hour at about five jobs is above that at about four in
+the same 24 hours, over 40 or more runs at five, with at most 6 time cut-offs of every kind (the count of the day before,
+under the shorter limits).
+
+- 0.9 to 1.0 of four, or fewer runs: one more day, then decide.
+- Under 0.9, or more than 6 cut-offs: back to four.
 
 One day can show a loss, not prove a gain of 8%: two groups of 40 and 50 runs with no true difference come out 0.88 to
 1.14 apart 9 times in 10 (4,000 resamples of the day above). The replay has five app jobs at once for only 2 to 3 hours
 a day, so the first reading will likely have fewer than 40 runs and say "one more day". That is not a failed trial.
+Every job that is not a merge's or a lane land's counts as in-work, the daily UI parts and host proofs too, and in-work
+stays at three. So the fifth place fills only while two merge or land jobs run beside three others.
 
 **Ends early**, at any look, when one of these holds:
 
-- merge checks wait over 600 s from queued to started at p90, with 8 or more of them (164 s now);
+- merge checks wait over 600 s from queued to started at p90, with 8 or more of them and two or more over 600 s (180 s in
+  the last day at four; one check alone waited 1,859 s that morning, which with 8 checks is the p90);
 - two unit runs stopped with no verdict (`stopped` in `unit_work`: the runner's limit, its poll's end or exit 124; none
   at four that day);
 - more than 3 merge unit checks end 75 in 24 hours.
 
-**Way back, one line:** ops/runner_slots.json `"parallel_jobs": 5` to `4`, committed on main. The runner reads it at its
-next poll or freed place; running jobs finish. The limit change and runner 58 stay. Tried on 12-22: with the line at 4 the
-suites that read it (land_xc, land_xc_cap, runner_in_work, runner_slots_rule) pass.
+**Start and way back, one line each:** ops/runner_slots.json `"parallel_jobs": 4` to `5` starts it, `5` to `4` ends it,
+each committed on main. The runner reads it at its next poll or freed place; running jobs finish. The limit change and
+runner 58 stay.
+
+**Room for longer runs.** A merge's 1,800 s count from the ask, so its wait for a place is in them. Of the last day's 32
+merge checks at four, one took longer from ask to end (it waited 1,859 s for its place); with every run 1.21 times as long
+it would have been two (the second 1,629 s, then 1,920 s). Such a merge ends 75 and asks again. The slowest lane land
+(1,902 s) would take 2,300 s, inside the 2,400 s a poll keeps for it, and inside the 3,600 s a land waits unless it waits
+over 1,300 s for its place (p90 now 1,084 s, the longest 1,685 s).
 
 ### Runner 58: a freed place takes the next job
 
@@ -232,10 +279,21 @@ place-hours on the last day and 1.0 a day over 3.3 days; between polls it was 1.
 - A run whose log went still is killed by tools/xc.sh (exit 124), its tests' clean-up undone, so its Simulator is
   replaced, as after a time-out. Before, the runner took it for a plain red and the next job got the same device.
 
+**First look, 12:33 PM to 1:15 PM 12-22** (the results branch), four places. 10 jobs started, 6 finished: 3 passed, 3 red on
+their own tests, none cut off. Twice a place freed with a job waiting that could take it: the next one started 17 s and 8 s
+later (12:54:27 PM to 12:54:44 PM, 1:08:48 to 1:08:56). From 1:04 to 1:11 PM one place stood empty while in-work jobs waited:
+three ran, the most allowed, so that is the in-work rule and no stall. It is too early to call 58 proven. **Look again**
+at two times, both counted from the poll that began 12:33 PM, if the check-in has not said `idle` since:
+
+- **2:33 PM**, two hours in, where 57 stopped starting whole unit runs and merges' host jobs. A stall is fewer than four
+  jobs running while a job the in-work rule does not hold has waited over 5 minutes. The fifth place starts after this.
+- **3:53 PM**, where 58 stops starting jobs that need 2,400 s (longer UI runs sooner). Places then empty until the poll's
+  jobs end, by 5:03 PM at the latest, and a new poll starts.
+
 The last day's 312 jobs replayed: mean minutes from ask to result, in-work / merge. A model: compare rows only.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Runner 58: a freed place takes the next job, scrolls sideways" style="--tw:597px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Runner 58: a freed place takes the next job, scrolls sideways" style="--tw:597px" markdown="1">
 
 | Start rule | Four places | Five places |
 |---|---|---|

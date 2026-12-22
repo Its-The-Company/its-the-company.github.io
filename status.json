@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T03:09:30.021804+00:00",
+ "at": "2026-12-22T03:12:37.262669+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -119,7 +119,7 @@
    "task": "[build] T-10079 last Gallery test",
    "model": "opus",
    "started": "2026-12-22T02:33:43.213Z",
-   "seconds": 2146,
+   "seconds": 2334,
    "finished": null
   },
   {
@@ -127,7 +127,7 @@
    "task": "[build] T-10084 layer panel runs",
    "model": "opus",
    "started": "2026-12-22T02:33:50.585Z",
-   "seconds": 2139,
+   "seconds": 2326,
    "finished": null
   },
   {
@@ -135,7 +135,7 @@
    "task": "[tools] T-11638 single steps dealt",
    "model": "opus",
    "started": "2026-12-22T02:34:16.553Z",
-   "seconds": 2113,
+   "seconds": 2300,
    "finished": null
   },
   {
@@ -143,15 +143,7 @@
    "task": "[build] T-10081 close test edits",
    "model": "opus",
    "started": "2026-12-22T02:38:24.232Z",
-   "seconds": 1865,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10082 T-10083 Code screen",
-   "model": "sonnet",
-   "started": "2026-12-22T03:04:59.875Z",
-   "seconds": 270,
+   "seconds": 2053,
    "finished": null
   },
   {
@@ -159,12 +151,37 @@
    "task": "[site] T-10712 fitting report graphs",
    "model": "opus",
    "started": "2026-12-22T03:06:44.327Z",
-   "seconds": 165,
+   "seconds": 352,
    "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] Promotion terms, Opus Max, Fable",
+   "model": "opus",
+   "started": "2026-12-22T03:10:57.930Z",
+   "seconds": 99,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11579 AI attachment sizes",
+   "model": "opus",
+   "started": "2026-12-22T03:12:36.249Z",
+   "seconds": 1,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Idris x3, Odalys, Pernille, Maren",
+ "who": "Idris x3, Odalys, Maren, Wrenna, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10082 T-10083 Code screen",
+   "model": "sonnet",
+   "started": "2026-12-22T03:04:59.875Z",
+   "seconds": null,
+   "finished": "2026-12-22T03:12:01.994000+00:00"
+  },
   {
    "name": "idris",
    "task": "[research] T-10720 Python to Builder",
@@ -198,19 +215,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 14.0,
+   "pct": 15.0,
    "resets_at": "2026-12-21T23:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T22:05:11.356297-05:00",
+   "read_at": "2026-12-21T22:10:13.526167-05:00",
    "source": "live",
-   "left": 86.0,
+   "left": 85.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 22.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T22:05:11.356297-05:00",
+   "read_at": "2026-12-21T22:10:13.526167-05:00",
    "source": "live",
    "left": 78.0,
    "left_words": "of your weekly allowance left"
@@ -222,7 +239,7 @@
    "read_at": "2026-12-21T21:57:10.793823-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T22:05:11.356297-05:00"
+  "read_at": "2026-12-21T22:10:13.526167-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -242,7 +259,7 @@
   "week_pct": 82.69,
   "usage_pct": 79.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T03:09:00+00:00",
+  "read_at": "2026-12-22T03:12:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -279,7 +296,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T22:09:00-05:00",
+  "at": "2026-12-21T22:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -312,14 +329,6 @@
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-10082 T-10083 Code screen",
-   "model": "sonnet",
-   "since": "2026-12-22T03:04:59.875Z",
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[site] T-10712 fitting report graphs",
@@ -329,11 +338,20 @@
   },
   {
    "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[research] Promotion terms, Opus Max, Fable",
+   "model": "opus",
+   "since": "2026-12-22T03:10:57.930Z",
    "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-11579 AI attachment sizes",
+   "model": "opus",
+   "since": "2026-12-22T03:12:36.249Z",
+   "next": [],
+   "effort": "max"
   },
   {
    "name": "Ines",
@@ -383,15 +401,6 @@
     "task": "T-10081"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Offer turning the Builder off only from Read Only",
-    "m": "sonnet",
-    "at": "2026-12-22T03:04:59.875Z",
-    "o": "c",
-    "task": "T-10082"
-   },
-   {
     "w": "Maren",
     "k": "site",
     "t": "Draw the report's metrics as fitting graphs, not bars",
@@ -399,6 +408,24 @@
     "at": "2026-12-22T03:06:44.327Z",
     "o": "c",
     "task": "T-10712"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Promotion terms, Opus Max, Fable",
+    "m": "opus",
+    "at": "2026-12-22T03:10:57.930Z",
+    "o": "i"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Keep attached file names from breaking the AI message",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T03:12:36.249Z",
+    "o": "c",
+    "task": "T-11579"
    }
   ],
   "src": "plan",
@@ -542,14 +569,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T03:09:10Z",
+  "at": "2026-12-22T03:12:37Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901630793
+    1797901597262
    ],
-   "T-10084": [
+   "T-10079": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -557,16 +584,16 @@
   },
   "nm": {
    "T-11597": "Find why account b took no work",
-   "T-10084": "Pick a layer's data from a searchable menu"
+   "T-10079": "Open a project to a list of its parts"
   },
   "wk": {
    "T-11597": "Odalys",
-   "T-10084": "Idris",
+   "T-10079": "Idris",
    "T-10720": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T03:09:10Z",
+  "at": "2026-12-22T03:12:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -575,16 +602,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 13
+    "parked": 12
    },
    "m": {
     "checking": null,
-    "inline": 122,
+    "inline": 126,
     "conflicted": null,
     "failed": null,
-    "held": 14709,
+    "held": 14712,
     "retry": null,
-    "parked": 1483
+    "parked": 1505
    },
    "cur": [],
    "ld": [
@@ -594,12 +621,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T03:08:25Z",
-    "ld": 1.24,
+    "at": "2026-12-22T03:12:04Z",
+    "ld": 3.04,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.0,
+     19.0,
      228.3
     ],
     "ss": [
@@ -611,17 +638,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T03:07:38Z",
-    "ld": 2.81,
+    "at": "2026-12-22T03:10:42Z",
+    "ld": 1.66,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     343.7,
+     347.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -652,15 +678,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T03:09:30+00:00"
+   "at": "2026-12-22T03:12:37+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T03:09:10+00:00"
+   "at": "2026-12-22T03:12:37+00:00"
   }
  },
  "fw": {
-  "at": 1797908944,
+  "at": 1797909072,
   "s": [
    [
     "main",
@@ -1107,7 +1133,7 @@
     1797907168,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1168,7 +1194,7 @@
     1797893871,
     [],
     2,
-    2
+    1
    ],
    [
     "main",
@@ -1288,26 +1314,26 @@
   "x": [
    "held",
    "T-7718",
-   11093,
+   11095,
    46
   ],
   "mn": 121
  },
  "ck": {
-  "at": 1797908950,
+  "at": 1797909157,
   "n": 4,
   "j": [
-   [
-    "T-10084",
-    2,
-    1,
-    1797906936
-   ],
    [
     "T-10079",
     2,
     0,
     1797908584
+   ],
+   [
+    "T-10081",
+    2,
+    1,
+    1797909042
    ]
   ],
   "wn": 0
@@ -1319,20 +1345,32 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-21T21:29:50-05:00"
+   "t": "Inbox \u2013 Jeremy's 10:10 PM Message on GitHub",
+   "at": "2026-12-21T22:10:31-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-22T02:08:23Z",
   "seconds": 899.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c7935330837",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "HUGE NEWS!! In addition to the..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1340,13 +1378,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 0,
-  "total": 6,
-  "at": "10:09 PM",
+  "total": 7,
+  "at": "10:12 PM",
   "why": "",
-  "at_iso": "2026-12-22T03:09:00+00:00",
+  "at_iso": "2026-12-22T03:12:00+00:00",
   "started": "9:29 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:09 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 7, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:12 PM ET</p></section>"
  }
 }

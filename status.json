@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T04:13:11.009286+00:00",
+ "at": "2026-12-22T04:16:10.006000+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -80,17 +80,6 @@
     ]
    },
    {
-    "t": "T-8351",
-    "name": "Fix the failed MacBook job for AIEditChatUITests",
-    "w": "Idris",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1797872040
-     }
-    ]
-   },
-   {
     "t": "T-10618",
     "steps": [
      {
@@ -119,7 +108,7 @@
    "task": "[ops] T-11698 effort switch",
    "model": "",
    "started": "2026-12-22T03:39:10.386Z",
-   "seconds": 2040,
+   "seconds": 2219,
    "finished": null,
    "effort": "max"
   },
@@ -128,7 +117,7 @@
    "task": "[ops] T-11699 merge queue cut",
    "model": "",
    "started": "2026-12-22T03:39:22.441Z",
-   "seconds": 2028,
+   "seconds": 2207,
    "finished": null,
    "effort": "max"
   },
@@ -137,7 +126,7 @@
    "task": "[build] T-11579 attachment refusals",
    "model": "",
    "started": "2026-12-22T03:39:57.355Z",
-   "seconds": 1993,
+   "seconds": 2172,
    "finished": null,
    "effort": "xhigh"
   },
@@ -146,25 +135,16 @@
    "task": "[build] T-10712 report graphs",
    "model": "",
    "started": "2026-12-22T03:40:03.220Z",
-   "seconds": 1987,
+   "seconds": 2166,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "idris",
-   "task": "[design] T-11691 code layer note",
-   "model": "",
-   "started": "2026-12-22T03:46:57.566Z",
-   "seconds": 1573,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "odalys",
    "task": "[ops] T-11707 stuck-session check",
    "model": "",
    "started": "2026-12-22T03:47:51.462Z",
-   "seconds": 1519,
+   "seconds": 1698,
    "finished": null,
    "effort": "max"
   },
@@ -173,7 +153,7 @@
    "task": "[build] T-10081 lost typing fix",
    "model": "",
    "started": "2026-12-22T03:48:43.474Z",
-   "seconds": 1467,
+   "seconds": 1646,
    "finished": null,
    "effort": "max"
   },
@@ -182,13 +162,21 @@
    "task": "[build] T-10079 parts list findings",
    "model": "",
    "started": "2026-12-22T03:52:39.475Z",
-   "seconds": 1231,
+   "seconds": 1410,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Odalys x3, Idris x4, Maren",
+ "who": "Odalys x3, Idris x3, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[design] T-11691 code layer note",
+   "model": "",
+   "started": "2026-12-22T03:46:57.566Z",
+   "seconds": null,
+   "finished": "2026-12-22T04:14:30.403000+00:00"
+  },
   {
    "name": "ines",
    "task": "[plan] T-11700 work ahead",
@@ -212,20 +200,12 @@
    "started": "2026-12-22T03:39:46.844Z",
    "seconds": null,
    "finished": "2026-12-22T04:11:46.488000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10079 Builder parts list",
-   "model": "",
-   "started": "2026-12-22T03:39:40.495Z",
-   "seconds": null,
-   "finished": "2026-12-22T03:51:33.233000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 548,
+  "runnable_count": 547,
   "blocked_count": 11
  },
  "meter": {
@@ -274,7 +254,7 @@
   "week_pct": 82.73,
   "usage_pct": 76.8,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T04:13:00+00:00",
+  "read_at": "2026-12-22T04:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -284,6 +264,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-21T23:08:22-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-11549",
+    "w": "Idris",
+    "k": "test",
+    "t": "Test reading app names from Home Screen screenshots",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:15:59-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -318,6 +310,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-21T23:09:58-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-11357",
+    "w": "Pernille",
+    "k": "build",
+    "t": "Let Edit with AI read a widget's web replies",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-21T23:14:52-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    }
@@ -357,7 +361,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T23:13:00-05:00",
+  "at": "2026-12-21T23:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -464,15 +468,6 @@
     "task": "T-10712"
    },
    {
-    "w": "Idris",
-    "k": "design",
-    "t": "Add a Builder layer that holds your code",
-    "e": "max",
-    "at": "2026-12-22T03:46:57.566Z",
-    "o": "c",
-    "task": "T-11691"
-   },
-   {
     "w": "Odalys",
     "k": "ops",
     "t": "Stop sessions when stuck, not on a clock",
@@ -575,6 +570,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "The four screen tests that failed in the nightly runs of 12-12 and 12-21 now pass together on...",
+    "at": "2026-12-21T23:13:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "Sessions on Evan's and Jeremy's accounts start without Claude Code's Advisor, whose new...",
     "at": "2026-12-21T23:04:00-05:00"
@@ -583,22 +583,21 @@
     "w": "Odalys",
     "t": "When the disk was too full for any new work to start, the dispatcher told the team that account...",
     "at": "2026-12-21T22:53:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "We measured how much of a hand-written widget the Builder could copy today: many simple ones...",
-    "at": "2026-12-21T22:08:00-05:00"
    }
   ],
   "count": {
-   "next": 548,
+   "next": 547,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 2,
+   "n": 3,
    "rows": [
+    [
+     "T-8351",
+     "Fix the failed MacBook job..."
+    ],
     [
      "T-11712",
      "Start personal accounts..."
@@ -649,18 +648,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T04:12:51Z",
+  "at": "2026-12-22T04:15:54Z",
   "s": {
-   "T-6705": [
-    "mergeq",
-    "1st to merge",
-    1797912711508
-   ],
-   "T-8351": [
-    "mergeq",
-    "2nd to merge",
-    1797912711508
-   ],
    "T-10084": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -686,30 +675,27 @@
    ]
   },
   "nm": {
-   "T-6705": "Archive the old app tasks Evan approved removing",
-   "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-10084": "Pick a layer's data from a searchable menu",
    "T-11288": "Show a pressed look on a widget at the touch",
    "T-11374": "Finish drawing 3D models in the Pattern layer",
    "T-10819": "Steady the paywall restore and links UI test"
   },
   "wk": {
-   "T-6705": "Odalys",
-   "T-8351": "Operator",
    "T-10084": "Idris",
    "T-11288": "Idris",
    "T-11374": "Idris",
    "T-10819": "Idris",
+   "T-8351": "Operator",
    "T-11712": "Odalys",
    "T-11597": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T04:12:51Z",
+  "at": "2026-12-22T04:15:54Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -718,12 +704,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 14772,
+    "held": 14775,
     "retry": null,
-    "parked": 1546
+    "parked": 1549
    },
    "cur": [],
    "ld": [
@@ -733,12 +719,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T04:12:34Z",
-    "ld": 2.85,
+    "at": "2026-12-22T04:15:26Z",
+    "ld": 2.77,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.0,
+     20.9,
      228.3
     ],
     "ss": [
@@ -750,12 +736,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T04:12:08Z",
-    "ld": 16.61,
+    "at": "2026-12-22T04:14:10Z",
+    "ld": 15.33,
     "c": 12,
     "sb": 2,
     "dk": [
-     351.9,
+     349.7,
      926.4
     ],
     "sn": [
@@ -791,15 +777,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T04:13:11+00:00"
+   "at": "2026-12-22T04:16:10+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T04:12:51+00:00"
+   "at": "2026-12-22T04:16:10+00:00"
   }
  },
  "ck": {
-  "at": 1797912771,
+  "at": 1797912954,
   "n": 4,
   "j": [
    [
@@ -809,13 +795,13 @@
     1797912515
    ],
    [
-    "T-10079",
-    2,
-    1,
-    1797912515
+    "T-10081",
+    0,
+    null,
+    1797912942
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -843,6 +829,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:15:59-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-21T23:11:57-05:00"
   },
   {
@@ -862,6 +857,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-21T23:09:58-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-21T23:14:52-05:00"
   }
  ],
  "reply": {
@@ -882,13 +886,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
-  "lanes": 4,
-  "total": 12,
-  "at": "11:13 PM",
+  "main": 7,
+  "lanes": 6,
+  "total": 13,
+  "at": "11:16 PM",
   "why": "",
-  "at_iso": "2026-12-22T04:13:00+00:00",
+  "at_iso": "2026-12-22T04:16:00+00:00",
   "started": "10:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 8, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 11:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 10:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:16 PM ET</p></section>"
  }
 }

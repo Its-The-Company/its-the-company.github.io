@@ -1070,6 +1070,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-21 10:29 PM ET** ((private)): Until January 3, 2027, 7 PM ET: raise app changes and usage each day as far as possible; the changes that do it go into the holiday plan (ops/plans/holiday-promo.md, "More each day").
 - **2026-12-21 10:42 PM ET** ((private)): Sessions on every account take very large batches (about ten or more steps that share no files with another session's) and merge them together; the 100-minute hand-in is replaced (T-11699).
 - **2026-12-21 10:44 PM ET** ((private)): The holiday prep (T-11638, T-11698, T-11699, T-11700 and T-11089) goes ahead of all other work on the board, in reviews, test slots and merges, until it is in use.
+- **2026-12-21 11:09 PM ET** ((private)): Each process change of the holiday sprint is checked against the company's records for an earlier try; one tried before is told to the Investors honestly with its result, and goes ahead only with a genuine reason, else it is cut or revised.
+- **2026-12-21 11:19 PM ET** ((private)): Standing: before any process change is planned, the company's records are read for an earlier try, and the task says what was tried, its result and what is different this time; a change that had no effect or was undone is not repeated without a new reason. T-11722 makes the board enforce it.
 {% endraw %}
 
 </div>

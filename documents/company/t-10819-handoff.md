@@ -15,29 +15,33 @@ Flake: `ProPaywallUITests/testRestoreAndLegalLinksReachableAtLargeAndAX5` failed
 
 ## Done
 
-- Commit 6c4be3631a on personal/b2 changes only the test. At AX5 in portrait it taps Restore only once Restore's
-  frame has stopped moving (two reads 0.3 s apart agree), lies in the window and ends above the pinned bar (buy top
-  less 12 pt). Short held swipes get it there (`clear(_:ofBarAt:)`, `scrollClear(_:ofBarAt:)`), and a miss prints the
-  frames. The commit also adds the docs section "Restore under the pinned buy bar" in documents/app/pro-screen.md and
-  the code-drawn documents/app/pro-restore-foot.svg (from pro_restore_foot_svg.py).
-- Cause, read from 2 first-try logs (J-20261219-1336-xc-test, J-20261220-0445-xc-test, joblogs refs): the AX5
-  portrait Restore tap did nothing, and the line stayed on the ready text for 20 s. In 1336 the loop stopped after
-  4 swipes and the tap came straight after. In 0445 Restore was swiped back down 1.4 s before the tap, so it may have
-  been under the bar or still gliding.
-- Class run on the MacBook: J-20261221-1358-land-chk-a5ab71-3-56776c, "9 executed, 1 skipped, 0 failures", no second
-  try. In that run the old loop stopped after 7 swipes; the new check needed one short swipe more, and the tap worked.
+- The fix is on main as d575eb02f3 (landed 5:32 PM 12-21); it changes only the test. At AX5 in portrait it taps Restore
+  only once Restore's frame has stopped moving, lies in the window and ends above the pinned bar.
+- documents/app/pro-screen.md, "Restore under the pinned buy bar", with the code-drawn pro-restore-foot.svg: the cause,
+  read from 6 of the 8 first-try logs (4 swipes, then a tap that did nothing, in all 6). The other 2 have no logs, so
+  their cause is unknown. Swipe counts and times were checked again against the logs on 12-21 at 23:20: the archived
+  draft (refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/b/20261221-200724-16460) gave the second tries' swipes as 7, 7, 8, 7, which counted the
+  swipe to Terms; the loop's own are 6, 6, 7, 7. Nothing else in that draft is needed.
+- One class run with the fix, on the MacBook: J-20261221-1358-land-chk-a5ab71-3-56776c, "9 executed, 1 skipped,
+  0 failures", no second try. It is not one of the two whole runs.
 
 ## Still owed
 
-1. Two whole `-only-testing:PyWidgetUITests` runs, each with no second try for this test. Two ways to get them:
-   - On the MacBook: once this has landed, through `tools/jobs.py create --command xc-test --only-testing
-     PyWidgetUITests` at the main commit. jobs.py takes main commits only.
-   - On the Mac mini: a Simulator slot. At 2:35 PM the queue was waiting behind a merge's host tests at 1-4% idle CPU,
-     and I stopped my run before it started.
-   A whole run takes 32-43 min on the MacBook (1909 s, 2559 s).
-2. Read the remaining 6 of the 8 first-try logs (run ids in ops/metrics/rerun_rate.md and log/board-archive.md). Grep
-   each for `ax5: the Restore tap did nothing`, and check that it is the same place before claiming the cause for all 8.
-3. Review (someone other than me), land:xc, done-note.
+1. Two whole `-only-testing:PyWidgetUITests` runs, each with no second try for this test. None exists yet: up to 11:11 PM
+   on 12-21 no MacBook job made after d575eb02f3 ran ProPaywallUITests (the evening's daily UI parts name other
+   classes).
+   - Asked at 11:13 PM with `tools/xc_run.sh T-10819 -- -scheme PyWidget test -only-testing:PyWidgetUITests`: exit 75,
+     "queued (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>)", ops/lane-outbox/b2-1797912746476252000-14997.json. When personal/b2 lands, main makes it a
+     full-suite MacBook job (unit and UI targets). Find it with `python3 tools/jobs.py list` and read its result for
+     "second try passed: ProPaywallUITests/testRestoreAndLegalLinksReachableAtLargeAndAX5" (there must be none) and its
+     log for the test's own "passed" line.
+   - That job may not finish: its limit is 5,400 s, and tools/xc_route.py (T-5920) records full suites stopped at that
+     limit on 11-25 and 11-26. A stopped run is evidence only if its log shows this test ran, and it is not a whole run.
+   - The second run: ask the same way once the first job has run and main has moved on. A branch queues one covering
+     run at a time, and a job on main covers any ask at its own commit.
+   - `tools/jobs.py create --only-testing PyWidgetUITests` is refused (the runner takes PyWidgetUITests/Class, never the
+     whole UI target). Don't list every class to get past it.
+2. Review of the docs text by someone other than Idris, land:xc, done-note. The last commit removes this note (git rm).
 {% endraw %}
 
 </div>

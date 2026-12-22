@@ -34,8 +34,9 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-10435 merged 12-21; owed T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
 
 - T-10731 12-21 (copy T-10731-idris/wt, 039f16f711 over 3e90a46671+bf68fc855d): Pernille M (ExtensionGrantMemory, last answer kept in extension Keychain) + L (animation gate test) + d-line probe in testF. Builds/tests unrun: disk 8.9 GB gate; units queued MacBook (xc_run --local, log /tmp/t10731-units.log). Owed: read result, UI test run, re-review, note's after numbers (images, ended-cold tap), land.
-- T-10101/T-9951/T-9953 12-21 (copy T-10101-idris/wt, f268e29dee, 110ba9d858, 33f7c96745; each 82-88/0 on runner): owed: review, land:xc, run_host --both (never got a slot), Photos picker in DeferredKit (PhotosUI refused at launch, T-7877), privacy draft sentence, iPhone run. xc_run needs -destination 'platform=iOS Simulator,name=iPhone 17e'; the run snapshots the tree at its "queued" line, so new files or edits before then are in it.
-- T-9840 (copy T-9840-idris/wt, 3773ce5e6f): N10 engine built. Owed: Swift units, review, N10 verdict at settle. Detail in archive.md.
+- T-10101/T-9951/T-9953 12-21 (copy T-10101-idris/wt, f268e29dee, 110ba9d858, 33f7c96745; each 82-88/0 on runner): owed: review, land:xc, run_host --both (never got a slot), Photos picker in DeferredKit (PhotosUI refused at launch, T-7877), privacy draft sentence, iPhone run. xc_run needs -destination 'platform=iOS Simulator,name=iPhone 17e'; xc_run snapshots HEAD+edits when launched, not when queued.
+- T-9840 (3773ce5e6f): owed units, review. See archive.md.
+- T-10084..86 12-21 (T-4477-pernille/wt, d41b2236eb partial, unbuilt): next runs in its body.
 - T-10709 12-20 (copy T-10709-idris/wt, 45db7336c7+72cdbbbaf9+cd6bd688cd card retitles/notes once on unpaired<->missing change): 132/0, jobs_loop 196/0; unpaired JSON assumed. Owed: re-review, land.
 - T-10581 12-20 (copy T-10581-idris/wt, tip 836c623192 = Pernille L1 guard closes runs parent + L2 words): Sim job J-20261220-0427-land-chk-a5ab71-5-12aaeb (at 3e115742, same code) was running on MacBook 4:54 AM; asks 75 x2. Owed: read that result, re-review, phone run --device (#568), land:xc.
 
@@ -53,6 +54,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.
 - T-10580 12-20 (T-10580-idris/wt, T-10580-fix 0a773a1565): owed Sim depth rerun, phone run, re-review, land:xc. See archive.md.
+- T-10819 12-21: ops/plans/T-10819-handoff.md; owed 2 whole UI runs. In a log, count swipes per element asked for.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T11:57:56.198488+00:00",
+ "at": "2026-12-22T12:04:46.888417+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,34 +118,16 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 4433,
+   "seconds": 4844,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "pernille",
-   "task": "[tools] T-8209 fix the review's findings",
-   "model": "opus",
-   "started": "2026-12-22T11:04:40.985Z",
-   "seconds": 3195,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10079 settle on main, UI run",
-   "model": "opus",
-   "started": "2026-12-22T09:47:24.540Z",
-   "seconds": 7831,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "idris",
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 1167,
+   "seconds": 1578,
    "finished": null,
    "effort": "xhigh"
   },
@@ -154,13 +136,57 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 26314,
+   "seconds": 26725,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "odalys",
+   "task": "[review] T-11914 suites wait for the MacBook",
+   "model": "opus",
+   "started": "2026-12-22T11:58:16.324Z",
+   "seconds": 390,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10084 to T-10086 last two commits",
+   "model": "opus",
+   "started": "2026-12-22T11:58:32.039Z",
+   "seconds": 374,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10079 settle on main, UI run",
+   "model": "opus",
+   "started": "2026-12-22T09:47:24.540Z",
+   "seconds": 8242,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-8209 second read and suites",
+   "model": "opus",
+   "started": "2026-12-22T12:02:20.453Z",
+   "seconds": 146,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Idris x4, Pernille",
+ "who": "Idris x5, Odalys, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[tools] T-8209 fix the review's findings",
+   "model": "opus",
+   "started": "2026-12-22T11:04:40.985Z",
+   "seconds": null,
+   "finished": "2026-12-22T12:02:05.061000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10084 to T-10086 re-read of fixes",
@@ -184,38 +210,30 @@
    "started": "2026-12-22T11:06:15.478Z",
    "seconds": null,
    "finished": "2026-12-22T11:33:26.024000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[plan] Board lines from the formulas note",
-   "model": "opus",
-   "started": "2026-12-22T11:26:05.282Z",
-   "seconds": null,
-   "finished": "2026-12-22T11:32:08.530000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 580,
+  "runnable_count": 582,
   "blocked_count": 11
  },
  "meter": {
   "five_hour": {
-   "pct": 45.0,
-   "resets_at": "2026-12-22T14:20:00+00:00",
+   "pct": 46.0,
+   "resets_at": "2026-12-22T09:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T06:56:50.212743-05:00",
-   "source": "usage",
-   "left": 55.0,
+   "read_at": "2026-12-22T07:04:06.621759-05:00",
+   "source": "live",
+   "left": 54.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 45.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T06:56:50.212743-05:00",
-   "source": "usage",
+   "read_at": "2026-12-22T07:04:06.621759-05:00",
+   "source": "live",
    "left": 55.0,
    "left_words": "of your weekly allowance left"
   },
@@ -226,7 +244,7 @@
    "read_at": "2026-12-22T06:56:50.212743-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T06:56:50.212743-05:00"
+  "read_at": "2026-12-22T07:04:06.621759-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -246,7 +264,7 @@
   "week_pct": 128.37,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T11:58:00+00:00",
+  "read_at": "2026-12-22T12:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -337,7 +355,7 @@
   }
  ],
  "disk": {
-  "free_gb": 50,
+  "free_gb": 47,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -346,14 +364,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T06:56:00-05:00",
+   "at": "2026-12-22T07:04:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T06:58:00-05:00",
+  "at": "2026-12-22T07:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -379,21 +397,22 @@
    "effort": "xhigh"
   },
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "running",
-   "task": "[tools] T-8209 fix the review's findings",
+   "task": "[review] T-11914 suites wait for the MacBook",
    "model": "opus",
-   "since": "2026-12-22T11:04:40.985Z",
+   "since": "2026-12-22T11:58:16.324Z",
    "next": [],
    "effort": "max"
   },
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-10945 (fix 4 of...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-10084 to T-10086 last two commits",
+   "model": "opus",
+   "since": "2026-12-22T11:58:32.039Z",
+   "next": [],
+   "effort": "max"
   },
   {
    "name": "Maren",
@@ -453,16 +472,6 @@
     "task": "T-10081"
    },
    {
-    "w": "Pernille",
-    "k": "tools",
-    "t": "Check the main folder before waiting for the app turn",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T11:04:40.985Z",
-    "o": "c",
-    "task": "T-8209"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Add a Builder layer that holds your code",
@@ -471,6 +480,36 @@
     "at": "2026-12-22T11:38:28.221Z",
     "o": "c",
     "task": "T-11691"
+   },
+   {
+    "w": "Odalys",
+    "k": "review",
+    "t": "Let merges wait longer for the MacBook's tests",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T11:58:16.324Z",
+    "o": "c",
+    "task": "T-11914"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Pick a layer's data from a searchable menu",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T11:58:32.039Z",
+    "o": "c",
+    "task": "T-10084"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Check the main folder before waiting for the app turn",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T12:02:20.453Z",
+    "o": "c",
+    "task": "T-8209"
    }
   ],
   "src": "plan",
@@ -560,7 +599,7 @@
    }
   ],
   "count": {
-   "next": 580,
+   "next": 582,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -634,27 +673,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T11:57:56Z",
+  "at": "2026-12-22T12:04:36Z",
   "s": {
    "T-11760": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797940076198
+    1797940056373
    ],
    "T-11441": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797940076198
+    1797940056373
    ],
    "T-11776": [
     "mergeq",
     "3rd to merge",
-    1797938696198
+    1797938676373
    ],
    "T-11357": [
     "mergeq",
     "4th to merge",
-    1797940016198
+    1797941016373
    ],
    "T-11691": [
     "merged",
@@ -699,7 +738,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T11:57:56Z",
+  "at": "2026-12-22T12:04:36Z",
   "mq": {
    "n": {
     "checking": 2,
@@ -711,13 +750,13 @@
     "parked": 12
    },
    "m": {
-    "checking": 10,
-    "inline": 22,
+    "checking": 17,
+    "inline": 20,
     "conflicted": null,
     "failed": null,
-    "held": 15237,
+    "held": 15244,
     "retry": null,
-    "parked": 1963
+    "parked": 1969
    },
    "cur": [
     [
@@ -726,7 +765,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     17
     ],
     [
      [
@@ -734,7 +773,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     10
+     17
     ]
    ],
    "ld": [
@@ -744,12 +783,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T11:57:11Z",
-    "ld": 5.55,
+    "at": "2026-12-22T12:04:38Z",
+    "ld": 2.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     49.8,
+     47.1,
      228.3
     ],
     "ss": [
@@ -803,15 +842,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T11:57:56+00:00"
+   "at": "2026-12-22T12:04:46+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T11:57:56+00:00"
+   "at": "2026-12-22T12:04:36+00:00"
   }
  },
  "ck": {
-  "at": 1797940676,
+  "at": 1797941076,
   "n": 4,
   "j": [
    [
@@ -925,13 +964,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 7,
   "lanes": 6,
-  "total": 11,
-  "at": "6:58 AM",
+  "total": 13,
+  "at": "7:04 AM",
   "why": "",
-  "at_iso": "2026-12-22T11:58:00+00:00",
+  "at_iso": "2026-12-22T12:04:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:04 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T03:21:48.677259+00:00",
+ "at": "2026-12-22T03:24:52.244839+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -116,23 +116,23 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-10079 last Gallery test",
-   "model": "opus",
-   "started": "2026-12-22T02:33:43.213Z",
-   "seconds": 2885,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-10082 settle merge conflict",
    "model": "opus",
    "started": "2026-12-22T03:13:21.075Z",
-   "seconds": 507,
+   "seconds": 691,
    "finished": null
   }
  ],
- "who": "Idris x2",
+ "who": "Idris",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10079 last Gallery test",
+   "model": "opus",
+   "started": "2026-12-22T02:33:43.213Z",
+   "seconds": null,
+   "finished": "2026-12-22T03:24:49.168000+00:00"
+  },
   {
    "name": "maren",
    "task": "[site] T-10712 fitting report graphs",
@@ -156,20 +156,12 @@
    "started": "2026-12-22T02:38:24.232Z",
    "seconds": null,
    "finished": "2026-12-22T03:16:57.925000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10084 layer panel runs",
-   "model": "opus",
-   "started": "2026-12-22T02:33:50.585Z",
-   "seconds": null,
-   "finished": "2026-12-22T03:16:15.880000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 541,
+  "runnable_count": 542,
   "blocked_count": 11
  },
  "meter": {
@@ -218,7 +210,7 @@
   "week_pct": 82.69,
   "usage_pct": 79.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T03:21:00+00:00",
+  "read_at": "2026-12-22T03:24:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -255,7 +247,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T22:21:00-05:00",
+  "at": "2026-12-21T22:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -274,9 +266,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-10079 last Gallery test",
+   "task": "[build] T-10082 settle merge conflict",
    "model": "opus",
-   "since": "2026-12-22T02:33:43.213Z",
+   "since": "2026-12-22T03:13:21.075Z",
    "next": []
   },
   {
@@ -322,15 +314,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Open a project to a list of its parts",
-    "m": "opus",
-    "at": "2026-12-22T02:33:43.213Z",
-    "o": "c",
-    "task": "T-10079"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -428,7 +411,7 @@
    }
   ],
   "count": {
-   "next": 541,
+   "next": 542,
    "wait": 2,
    "blocked": 9,
    "you": 6
@@ -482,12 +465,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T03:21:48Z",
+  "at": "2026-12-22T03:24:52Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901608677
+    1797901612244
    ],
    "T-10079": [
     "mergetest",
@@ -506,7 +489,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T03:21:48Z",
+  "at": "2026-12-22T03:24:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -519,12 +502,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 135,
+    "inline": 138,
     "conflicted": null,
     "failed": null,
-    "held": 14721,
+    "held": 14724,
     "retry": null,
-    "parked": 1514
+    "parked": 1517
    },
    "cur": [],
    "ld": [
@@ -534,8 +517,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T03:21:49Z",
-    "ld": 1.25,
+    "at": "2026-12-22T03:24:22Z",
+    "ld": 0.96,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -591,15 +574,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T03:21:48+00:00"
+   "at": "2026-12-22T03:24:52+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T03:21:42+00:00"
+   "at": "2026-12-22T03:24:46+00:00"
   }
  },
  "fw": {
-  "at": 1797909677,
+  "at": 1797909800,
   "s": [
    [
     "main",
@@ -1234,29 +1217,29 @@
   "x": [
    "held",
    "T-7718",
-   11105,
+   11107,
    48
   ],
   "mn": 121
  },
  "ck": {
-  "at": 1797909708,
+  "at": 1797909892,
   "n": 4,
   "j": [
-   [
-    "T-10079",
-    2,
-    0,
-    1797908584
-   ],
    [
     "T-10084",
     2,
     1,
     1797909407
+   ],
+   [
+    "T-10082",
+    0,
+    null,
+    1797909860
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1309,13 +1292,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 0,
-  "total": 2,
-  "at": "10:21 PM",
+  "total": 1,
+  "at": "10:24 PM",
   "why": "",
-  "at_iso": "2026-12-22T03:21:00+00:00",
+  "at_iso": "2026-12-22T03:24:00+00:00",
   "started": "9:29 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 1, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 10:24 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T23:24:55.653382+00:00",
+ "at": "2026-12-22T23:28:00.865506+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -70,7 +70,7 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 9146,
+   "seconds": 9331,
    "finished": null,
    "effort": "max"
   },
@@ -79,43 +79,25 @@
    "task": "[build] T-10081 join with T-11986 and run",
    "model": "opus",
    "started": "2026-12-22T22:27:34.580Z",
-   "seconds": 3441,
+   "seconds": 3626,
    "finished": null,
    "effort": "xhigh"
-  },
-  {
-   "name": "odalys",
-   "task": "[tools] T-12058 keep tests after one red",
-   "model": "opus",
-   "started": "2026-12-22T22:29:58.009Z",
-   "seconds": 3297,
-   "finished": null,
-   "effort": "max"
   },
   {
    "name": "pernille",
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 9534,
+   "seconds": 9719,
    "finished": null,
    "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-11637 taps in a got widget",
-   "model": "opus",
-   "started": "2026-12-22T22:40:54.450Z",
-   "seconds": 2641,
-   "finished": null,
-   "effort": "xhigh"
   },
   {
    "name": "odalys",
    "task": "[tools] T-12071 dsl tests in four parts",
    "model": "opus",
    "started": "2026-12-22T23:04:13.775Z",
-   "seconds": 1241,
+   "seconds": 1427,
    "finished": null,
    "effort": "xhigh"
   },
@@ -124,7 +106,7 @@
    "task": "[tools] T-12072 keep a passed half",
    "model": "opus",
    "started": "2026-12-22T23:18:38.699Z",
-   "seconds": 376,
+   "seconds": 562,
    "finished": null,
    "effort": "max"
   },
@@ -133,7 +115,7 @@
    "task": "[review] T-12041 part 2 long checks in parts",
    "model": "opus",
    "started": "2026-12-22T23:18:47.106Z",
-   "seconds": 368,
+   "seconds": 553,
    "finished": null,
    "effort": "max"
   },
@@ -142,7 +124,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 6385,
+   "seconds": 6570,
    "finished": null,
    "effort": "xhigh"
   },
@@ -151,13 +133,39 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 5181,
+   "seconds": 5367,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11637 taps in a got widget",
+   "model": "opus",
+   "started": "2026-12-22T22:40:54.450Z",
+   "seconds": 2826,
+   "finished": null,
+   "effort": "xhigh"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-12058 one red keeps the rest",
+   "model": "opus",
+   "started": "2026-12-22T23:27:55.211Z",
+   "seconds": 5,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Odalys x4, Idris x2, Pernille x3, Maren",
+ "who": "Odalys x3, Idris x3, Pernille x3, Maren",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[tools] T-12058 keep tests after one red",
+   "model": "opus",
+   "started": "2026-12-22T22:29:58.009Z",
+   "seconds": null,
+   "finished": "2026-12-22T23:27:47.363000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-7268 re-read of the corrections",
@@ -181,14 +189,6 @@
    "started": "2026-12-22T22:29:17.924Z",
    "seconds": null,
    "finished": "2026-12-22T22:51:10.167000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[fix] T-11637 taps in a got widget",
-   "model": "opus",
-   "started": "2026-12-22T22:40:38.264Z",
-   "seconds": null,
-   "finished": "2026-12-22T22:40:43.875Z"
   }
  ],
  "queue": {
@@ -249,7 +249,7 @@
    "of": 3,
    "read_at": "2026-12-22T17:53:13.896895-05:00"
   },
-  "read_at": "2026-12-22T23:24:00+00:00",
+  "read_at": "2026-12-22T23:28:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -289,7 +289,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T18:24:00-05:00",
+  "at": "2026-12-22T18:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -411,16 +411,6 @@
     "task": "T-10081"
    },
    {
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Keep the MacBook's other tests after one red",
-    "m": "opus",
-    "e": "max",
-    "at": "2026-12-22T22:29:58.009Z",
-    "o": "c",
-    "task": "T-12058"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Fix three premade UI tests that fail on the MacBook",
@@ -439,6 +429,16 @@
     "at": "2026-12-22T23:04:13.775Z",
     "o": "c",
     "task": "T-12071"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Keep half a merge's app tests when only records change",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T23:18:38.699Z",
+    "o": "c",
+    "task": "T-12072"
    }
   ],
   "src": "plan",
@@ -604,17 +604,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T23:24:31Z",
+  "at": "2026-12-22T23:28:00Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797980971771
+    1797981000865
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797981691771
+    1797981720865
    ],
    "T-11408": [
     "mergetest",
@@ -641,7 +641,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T23:24:31Z",
+  "at": "2026-12-22T23:28:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -654,12 +654,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 12,
     "conflicted": null,
     "failed": null,
-    "held": 15924,
+    "held": 15928,
     "retry": null,
-    "parked": 121
+    "parked": 124
    },
    "cur": [],
    "ld": [
@@ -669,12 +669,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T23:24:36Z",
-    "ld": 9.67,
+    "at": "2026-12-22T23:27:34Z",
+    "ld": 6.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     34.6,
+     34.4,
      228.3
     ],
     "ss": "na",
@@ -722,15 +722,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T23:24:55+00:00"
+   "at": "2026-12-22T23:28:00+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T23:24:55+00:00"
+   "at": "2026-12-22T23:28:00+00:00"
   }
  },
  "fw": {
-  "at": 1797981782,
+  "at": 1797982032,
   "s": [
    [
     "main",
@@ -753,13 +753,13 @@
    [
     "main",
     "T-10081",
-    "review",
-    1797981626,
+    "held",
+    1797981965,
     [
      [
       "T-11986",
-      2,
-      1797981626,
+      1,
+      1797981965,
       1,
       0
      ]
@@ -832,8 +832,8 @@
    [
     "main",
     "T-12019/Pernille",
-    "merging",
-    1797977838,
+    "waiting",
+    1797977779,
     [],
     0,
     0
@@ -936,7 +936,7 @@
   ],
   "mh": [
    1,
-   1797981701,
+   1797981965,
    0
   ],
   "pr": 1,
@@ -999,20 +999,16 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-4185",
-    [
-     "T-9960"
-    ],
-    0,
-    ""
    ]
   ],
   "t": [
    "T-10029",
    1797978968,
    [
+    [
+     "T-12019",
+     1797977779
+    ],
     [
      "T-11986",
      1797978943
@@ -1339,13 +1335,13 @@
   ],
   "x": [
    "wait",
-   "T-11986",
-   47,
-   2
+   "T-12019",
+   70,
+   3
   ]
  },
  "ck": {
-  "at": 1797981871,
+  "at": 1797982080,
   "n": 5,
   "j": [
    [
@@ -1402,10 +1398,10 @@
   "main": 10,
   "lanes": 0,
   "total": 10,
-  "at": "6:24 PM",
+  "at": "6:28 PM",
   "why": "",
-  "at_iso": "2026-12-22T23:24:00+00:00",
+  "at_iso": "2026-12-22T23:28:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:24 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:28 PM ET</p></section>"
  }
 }

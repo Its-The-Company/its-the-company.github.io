@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T16:09:04.445756+00:00",
+ "at": "2026-12-22T16:12:08.467862+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -91,7 +91,7 @@
    "task": "[build] T-11986 canvas draws own Pattern function",
    "model": "opus",
    "started": "2026-12-22T14:38:23.466Z",
-   "seconds": 5440,
+   "seconds": 5625,
    "finished": null,
    "effort": "xhigh"
   },
@@ -100,7 +100,7 @@
    "task": "[ops] T-11922 fix the review's three points",
    "model": "opus",
    "started": "2026-12-22T14:56:57.667Z",
-   "seconds": 4326,
+   "seconds": 4510,
    "finished": null,
    "effort": "max"
   },
@@ -109,7 +109,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 41382,
+   "seconds": 41566,
    "finished": null,
    "effort": "xhigh"
   },
@@ -118,7 +118,7 @@
    "task": "[ops] T-11395 fix the holds review's points",
    "model": "opus",
    "started": "2026-12-22T15:23:49.769Z",
-   "seconds": 2714,
+   "seconds": 2898,
    "finished": null,
    "effort": "max"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-11985 fix the key steps and copier",
    "model": "opus",
    "started": "2026-12-22T15:48:13.042Z",
-   "seconds": 1251,
+   "seconds": 1435,
    "finished": null,
    "effort": "max"
   },
@@ -136,7 +136,7 @@
    "task": "[design] T-11775 a setting's value at one size",
    "model": "opus",
    "started": "2026-12-22T15:50:28.734Z",
-   "seconds": 1115,
+   "seconds": 1299,
    "finished": null,
    "effort": "max"
   },
@@ -145,7 +145,7 @@
    "task": "[design] T-11777 several steps in one tap",
    "model": "opus",
    "started": "2026-12-22T15:50:36.400Z",
-   "seconds": 1108,
+   "seconds": 1292,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +154,7 @@
    "task": "[build] T-10081 settle with step 16, then its run",
    "model": "opus",
    "started": "2026-12-22T14:52:02.454Z",
-   "seconds": 4621,
+   "seconds": 4806,
    "finished": null,
    "effort": "xhigh"
   },
@@ -163,7 +163,7 @@
    "task": "[test] T-10497 owed checks on the company iPhone",
    "model": "opus",
    "started": "2026-12-22T13:11:15.569Z",
-   "seconds": 10668,
+   "seconds": 10852,
    "finished": null,
    "effort": "xhigh"
   }
@@ -261,7 +261,7 @@
    "of": 3,
    "read_at": "2026-12-22T10:22:20.246904-05:00"
   },
-  "read_at": "2026-12-22T16:09:00+00:00",
+  "read_at": "2026-12-22T16:12:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -369,7 +369,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T11:09:00-05:00",
+  "at": "2026-12-22T11:12:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -682,17 +682,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T16:09:04Z",
+  "at": "2026-12-22T16:11:54Z",
   "s": {
    "T-10073": [
     "mergeq",
     "1st to merge",
-    1797955084445
+    1797955074496
    ],
    "T-11412": [
     "mergeq",
     "2nd to merge",
-    1797953044445
+    1797953034496
+   ],
+   "T-11691": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-10497": [
     "testing",
@@ -709,12 +714,14 @@
   "nm": {
    "T-10073": "Show the failure mark only when a widget failed",
    "T-11412": "Fix the failed MacBook job for AppPicturesMoreUITests",
+   "T-11691": "Add a Builder layer that holds your code",
    "T-10497": "Survey both test suites on the company iPhone",
    "T-11407": "Fix a MacBook test job that failed"
   },
   "wk": {
    "T-10073": "Idris",
    "T-11412": "Operator",
+   "T-11691": "Idris",
    "T-10497": "Idris",
    "T-11407": "Odalys",
    "T-11374": "Idris",
@@ -732,7 +739,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T16:09:04Z",
+  "at": "2026-12-22T16:11:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -745,12 +752,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": 31,
     "conflicted": null,
     "failed": null,
-    "held": 15489,
+    "held": 15491,
     "retry": null,
-    "parked": 2198
+    "parked": 2201
    },
    "cur": [],
    "ld": [
@@ -760,8 +767,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T16:08:33Z",
-    "ld": 1.04,
+    "at": "2026-12-22T16:11:06Z",
+    "ld": 1.21,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -777,18 +784,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-22T16:00:46Z",
-    "ld": 22.73,
+    "at": "2026-12-22T16:08:39Z",
+    "ld": 42.95,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     367.1,
+     365.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -819,15 +825,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T16:09:04+00:00"
+   "at": "2026-12-22T16:12:08+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-22T16:09:04+00:00"
+   "at": "2026-12-22T16:12:08+00:00"
   }
  },
  "fw": {
-  "at": 1797955739,
+  "at": 1797955867,
   "s": [
    [
     "main",
@@ -1455,12 +1461,12 @@
   "x": [
    "wait",
    "T-11412",
-   11,
+   13,
    3
   ]
  },
  "ck": {
-  "at": 1797955744,
+  "at": 1797955914,
   "n": 4,
   "j": [
    [
@@ -1583,10 +1589,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "11:09 AM",
+  "at": "11:12 AM",
   "why": "",
-  "at_iso": "2026-12-22T16:09:00+00:00",
+  "at_iso": "2026-12-22T16:12:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:12 AM ET</p></section>"
  }
 }

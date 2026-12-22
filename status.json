@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T02:32:55.016992+00:00",
+ "at": "2026-12-22T02:36:01.563521+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -113,8 +113,57 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[review] T-10081 Test button fixes",
+   "model": "sonnet",
+   "started": "2026-12-22T02:33:36.447Z",
+   "seconds": 145,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10079 last Gallery test",
+   "model": "opus",
+   "started": "2026-12-22T02:33:43.213Z",
+   "seconds": 138,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10084 layer panel runs",
+   "model": "opus",
+   "started": "2026-12-22T02:33:50.585Z",
+   "seconds": 130,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10082 last red test",
+   "model": "opus",
+   "started": "2026-12-22T02:33:57.796Z",
+   "seconds": 123,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[research] T-10720 Python to Builder",
+   "model": "opus",
+   "started": "2026-12-22T02:34:07.377Z",
+   "seconds": 114,
+   "finished": null
+  },
+  {
+   "name": "odalys",
+   "task": "[tools] T-11638 single steps dealt",
+   "model": "opus",
+   "started": "2026-12-22T02:34:16.553Z",
+   "seconds": 105,
+   "finished": null
+  }
+ ],
+ "who": "Pernille, Idris x4, Odalys",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -127,7 +176,7 @@
    "pct": 10.0,
    "resets_at": "2026-12-21T23:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-21T21:29:58.376990-05:00",
+   "read_at": "2026-12-21T21:34:52.320362-05:00",
    "source": "live",
    "left": 90.0,
    "left_words": "of your 5-hour allowance left"
@@ -136,7 +185,7 @@
    "pct": 22.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-21T21:29:58.376990-05:00",
+   "read_at": "2026-12-21T21:34:52.320362-05:00",
    "source": "live",
    "left": 78.0,
    "left_words": "of your weekly allowance left"
@@ -148,7 +197,7 @@
    "read_at": "2026-12-21T21:22:49.618581-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-21T21:29:58.376990-05:00"
+  "read_at": "2026-12-21T21:34:52.320362-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -168,7 +217,7 @@
   "week_pct": 115.21,
   "usage_pct": 79.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T02:32:00+00:00",
+  "read_at": "2026-12-22T02:36:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -198,14 +247,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-21T21:28:00-05:00",
+   "at": "2026-12-21T21:34:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T21:32:00-05:00",
+  "at": "2026-12-21T21:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -222,27 +271,27 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-10945 (fix 4 of...",
-   "model": null,
-   "since": null,
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-10081 Test button fixes",
+   "model": "sonnet",
+   "since": "2026-12-22T02:33:36.447Z",
    "next": []
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-8090 (Investor an Investor c7587438843,...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-10079 last Gallery test",
+   "model": "opus",
+   "since": "2026-12-22T02:33:43.213Z",
    "next": []
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, Investor ask (an Investor, 11:04 AM ET...",
-   "model": null,
-   "since": null,
+   "name": "Odalys",
+   "state": "running",
+   "task": "[tools] T-11638 single steps dealt",
+   "model": "opus",
+   "since": "2026-12-22T02:34:16.553Z",
    "next": []
   },
   {
@@ -271,7 +320,62 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Test the widget from the Builder",
+    "m": "sonnet",
+    "at": "2026-12-22T02:33:36.447Z",
+    "o": "c",
+    "task": "T-10081"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open a project to a list of its parts",
+    "m": "opus",
+    "at": "2026-12-22T02:33:43.213Z",
+    "o": "c",
+    "task": "T-10079"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Pick a layer's data from a searchable menu",
+    "m": "opus",
+    "at": "2026-12-22T02:33:50.585Z",
+    "o": "c",
+    "task": "T-10084"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Offer turning the Builder off only from Read Only",
+    "m": "opus",
+    "at": "2026-12-22T02:33:57.796Z",
+    "o": "c",
+    "task": "T-10082"
+   },
+   {
+    "w": "Idris",
+    "k": "research",
+    "t": "How hard is converting Python widgets for the Builder",
+    "m": "opus",
+    "at": "2026-12-22T02:34:07.377Z",
+    "o": "i",
+    "task": "T-10720"
+   },
+   {
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Let every account take any open task, feature steps too",
+    "m": "opus",
+    "at": "2026-12-22T02:34:16.553Z",
+    "o": "c",
+    "task": "T-11638"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -407,12 +511,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T02:32:55Z",
+  "at": "2026-12-22T02:35:48Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901615016
+    1797901608645
    ]
   },
   "nm": {
@@ -423,7 +527,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T02:32:55Z",
+  "at": "2026-12-22T02:35:48Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -436,12 +540,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 86,
+    "inline": 89,
     "conflicted": null,
     "failed": null,
-    "held": 14672,
+    "held": 14675,
     "retry": null,
-    "parked": 1447
+    "parked": 1449
    },
    "cur": [],
    "ld": [
@@ -451,8 +555,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T02:32:30Z",
-    "ld": 0.47,
+    "at": "2026-12-22T02:35:19Z",
+    "ld": 0.53,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -506,15 +610,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T02:32:55+00:00"
+   "at": "2026-12-22T02:36:01+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T02:32:43+00:00"
+   "at": "2026-12-22T02:36:01+00:00"
   }
  },
  "fw": {
-  "at": 1797906717,
+  "at": 1797906838,
   "s": [
    [
     "main",
@@ -1152,16 +1256,23 @@
   "x": [
    "held",
    "T-7718",
-   11056,
+   11058,
    44
   ],
   "mn": 120
  },
  "ck": {
-  "at": 1797906775,
+  "at": 1797906948,
   "n": 4,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-10084",
+    0,
+    null,
+    1797906909
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -1190,13 +1301,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 6,
   "lanes": 0,
-  "total": 0,
-  "at": "9:32 PM",
-  "why": "Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.",
-  "at_iso": "2026-12-22T02:32:00+00:00",
+  "total": 6,
+  "at": "9:36 PM",
+  "why": "",
+  "at_iso": "2026-12-22T02:36:00+00:00",
   "started": "9:29 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>0</b> agents running now</p><p class=\"an-sub\">Main session 0, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:32 PM ET</p><p class=\"an-why\">Main's kept-running session (the coordinator) is running; no worker agent is at work in it now.</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 9:29 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 9:36 PM ET</p></section>"
  }
 }

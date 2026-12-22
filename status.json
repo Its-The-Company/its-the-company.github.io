@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T15:47:42.168110+00:00",
+ "at": "2026-12-22T15:50:43.812558+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -101,7 +101,7 @@
    "task": "[test] T-10497 owed checks on the company iPhone",
    "model": "opus",
    "started": "2026-12-22T13:11:15.569Z",
-   "seconds": 9386,
+   "seconds": 9568,
    "finished": null,
    "effort": "xhigh"
   },
@@ -110,7 +110,7 @@
    "task": "[build] T-11986 canvas draws own Pattern function",
    "model": "opus",
    "started": "2026-12-22T14:38:23.466Z",
-   "seconds": 4158,
+   "seconds": 4340,
    "finished": null,
    "effort": "xhigh"
   },
@@ -119,7 +119,7 @@
    "task": "[ops] T-11922 fix the review's three points",
    "model": "opus",
    "started": "2026-12-22T14:56:57.667Z",
-   "seconds": 3044,
+   "seconds": 3226,
    "finished": null,
    "effort": "max"
   },
@@ -128,7 +128,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 40100,
+   "seconds": 40282,
    "finished": null,
    "effort": "xhigh"
   },
@@ -137,16 +137,7 @@
    "task": "[ops] T-11395 fix the holds review's points",
    "model": "opus",
    "started": "2026-12-22T15:23:49.769Z",
-   "seconds": 1432,
-   "finished": null,
-   "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-11985 trains copier and key steps",
-   "model": "opus",
-   "started": "2026-12-22T15:30:52.934Z",
-   "seconds": 1009,
+   "seconds": 1614,
    "finished": null,
    "effort": "max"
   },
@@ -155,13 +146,48 @@
    "task": "[build] T-10081 settle with step 16, then its run",
    "model": "opus",
    "started": "2026-12-22T14:52:02.454Z",
-   "seconds": 3339,
+   "seconds": 3521,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-11985 fix the key steps and copier",
+   "model": "opus",
+   "started": "2026-12-22T15:48:13.042Z",
+   "seconds": 150,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[design] T-11775 a setting's value at one size",
+   "model": "opus",
+   "started": "2026-12-22T15:50:28.734Z",
+   "seconds": 15,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "idris",
+   "task": "[design] T-11777 several steps in one tap",
+   "model": "opus",
+   "started": "2026-12-22T15:50:36.400Z",
+   "seconds": 7,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Idris x4, Pernille, Odalys x2",
+ "who": "Idris x5, Pernille x2, Odalys x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-11985 trains copier and key steps",
+   "model": "opus",
+   "started": "2026-12-22T15:30:52.934Z",
+   "seconds": null,
+   "finished": "2026-12-22T15:48:00.416000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-7718 title spacing fix and look test",
@@ -185,14 +211,6 @@
    "started": "2026-12-22T14:34:35.935Z",
    "seconds": null,
    "finished": "2026-12-22T15:30:42.043000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-11986 canvas draws own Pattern function",
-   "model": "opus",
-   "started": "2026-12-22T15:12:16.148Z",
-   "seconds": null,
-   "finished": "2026-12-22T15:28:56.405000+00:00"
   }
  ],
  "queue": {
@@ -253,7 +271,7 @@
    "of": 3,
    "read_at": "2026-12-22T10:22:20.246904-05:00"
   },
-  "read_at": "2026-12-22T15:47:00+00:00",
+  "read_at": "2026-12-22T15:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -354,14 +372,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T10:44:00-05:00",
+   "at": "2026-12-22T10:48:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T10:47:00-05:00",
+  "at": "2026-12-22T10:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -492,14 +510,24 @@
     "task": "T-11395"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Prove New York train times fit through CloudKit",
     "m": "opus",
     "e": "max",
-    "at": "2026-12-22T15:30:52.934Z",
+    "at": "2026-12-22T15:48:13.042Z",
     "o": "c",
     "task": "T-11985"
+   },
+   {
+    "w": "Idris",
+    "k": "design",
+    "t": "Design a setting's own value at one widget size",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T15:50:28.734Z",
+    "o": "c",
+    "task": "T-11775"
    }
   ],
   "src": "plan",
@@ -664,22 +692,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T15:47:25Z",
+  "at": "2026-12-22T15:50:27Z",
   "s": {
    "T-10073": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797953245006
+    1797953247524
    ],
    "T-11374": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797953245006
+    1797953247524
    ],
    "T-11412": [
     "mergetest",
     "Xcode checks on the MacBook, 3rd to merge",
-    1797953245006
+    1797953247524
    ],
    "T-11408": [
     "mergetest",
@@ -728,7 +756,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T15:47:25Z",
+  "at": "2026-12-22T15:50:27Z",
   "mq": {
    "n": {
     "checking": 3,
@@ -740,13 +768,13 @@
     "parked": 6
    },
    "m": {
-    "checking": 20,
+    "checking": 23,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 15467,
+    "held": 15470,
     "retry": null,
-    "parked": 2177
+    "parked": 2180
    },
    "cur": [
     [
@@ -755,7 +783,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     20
+     23
     ],
     [
      [
@@ -763,7 +791,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     20
+     23
     ],
     [
      [
@@ -771,7 +799,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     20
+     23
     ]
    ],
    "ld": [
@@ -781,12 +809,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T15:47:26Z",
-    "ld": 2.4,
+    "at": "2026-12-22T15:49:41Z",
+    "ld": 2.26,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.5,
+     43.1,
      228.3
     ],
     "ss": [
@@ -840,15 +868,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T15:47:42+00:00"
+   "at": "2026-12-22T15:50:43+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-22T15:47:25+00:00"
+   "at": "2026-12-22T15:50:43+00:00"
   }
  },
  "fw": {
-  "at": 1797954381,
+  "at": 1797954622,
   "s": [
    [
     "main",
@@ -1129,8 +1157,8 @@
    [
     "main",
     "T-11985/Pernille",
-    "review",
-    1797953455,
+    "building",
+    1797954501,
     [],
     0,
     0
@@ -1158,6 +1186,24 @@
     "T-10079/Pernille",
     "merging",
     1797954343,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11775/Idris",
+    "building",
+    1797954583,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11777/Idris",
+    "building",
+    1797954605,
     [],
     0,
     0
@@ -1219,7 +1265,7 @@
   ],
   "mh": [
    1,
-   1797954344,
+   1797954605,
    0
   ],
   "pr": 1,
@@ -1248,40 +1294,6 @@
     "T-4186",
     [
      "T-4281"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4183",
-    [
-     "T-10127",
-     "T-8372",
-     "T-6827"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-0866"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4185",
-    [
-     "T-9960"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-4193",
-    [
-     "T-0556"
     ],
     0,
     ""
@@ -1491,12 +1503,12 @@
   "x": [
    "wait",
    "T-11691",
-   64,
+   68,
    4
   ]
  },
  "ck": {
-  "at": 1797954445,
+  "at": 1797954627,
   "n": 4,
   "j": [
    [
@@ -1616,13 +1628,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 9,
   "lanes": 6,
-  "total": 13,
-  "at": "10:47 AM",
+  "total": 15,
+  "at": "10:50 AM",
   "why": "",
-  "at_iso": "2026-12-22T15:47:00+00:00",
+  "at_iso": "2026-12-22T15:50:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:47 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:50 AM ET</p></section>"
  }
 }

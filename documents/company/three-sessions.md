@@ -258,6 +258,121 @@ Done-when asks for here, with the time.
 - **Account b** had used 73% of its week at 11:16 PM 11-23 (resets Sat 11-28 2:00 PM ET).
 - **A step that needs a real iPhone or an Investor's answer** stops its feature's session, as before.
 
+## Any account takes any open task, a feature's steps too (T-11638)
+
+an Investor, #503 c7931470451, 7:19 PM ET 12-21: "All accounts should be able to take any open task". That day ten P0
+Builder steps sat for hours: a feature went out only as a whole session, which started on the premade steps, and one
+account at work on one step of T-4477 kept every other step from the rest. The rule now, in `tools/dispatch.py`: **a
+session holds the steps it is on and the files those steps touch, and never a feature. No two sessions get the same step,
+and a feature's step never goes out on a file another session has.**
+
+### What was tried before, what it left, and what is different
+
+- **T-8006 (12-10)** ended the areas, so any account could take any feature. A feature in hand anywhere was still one
+  session's whole.
+- **T-8188 and T-8284 (12-11 to 12-13)** let a further session start on a feature beside the first, by reading which
+  steps and files each session has. Where that could not be read they kept the feature whole, and the everyday cases
+  were among those: an entry in main's record that names no step or no copy, one whose copy is gone, a <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> that waits
+  on something, a session that has not written down what it took. Main itself was refused a feature while an account
+  had any one step of it. And a step was never dealt by itself, so a P0 step waited for a whole feature session.
+- Neither try was measured (`log/optimizations.md` has no entry for either, by number or by words), and no test asked
+  for the outcome: that a step on a free file is dealt, whatever way its feature is in hand.
+- **Different now.** The thing dealt is the step, so there is no "whole feature" left to fall back to. What can't be read
+  holds only what is known of it. And the outcome is the test: `tests/dispatch_builder_steps_test.py`,
+  *NeverTheWholeFeature*, has 15 ways for a feature to be in hand, each with a feature that names no files (as T-4477)
+  and one that names a whole folder. The code of 12-21 kept the free step back in all 30; the first build of this
+  change, sent back by its review, still did in 14.
+
+### What holds a step
+
+- **Someone has the step**: a claim, a hand-out, a worker copy, a packet's take record, main's record, a branch that
+  waits to land, a kept piece. **Or someone has a file it names.** One holder is enough (`step_lift`, `step_sessions`).
+- **Main's record** (`ops/prompts/coordinator.md` says the same). An entry at work has its own line, every step its why
+  names, of any feature, and those its copy's commits carry. A held entry has no session: its why says what it waits
+  for and holds nothing. An earlier build of this change, run read-only on main's live record at about 1:40 AM ET 12-22,
+  kept six open steps from everyone by hold words alone; one was T-9892, a P0 Investor ask, because the hold on T-9961
+  read "merge once T-9892 lands". What a held entry does hold (its line, its commits' steps, the files its copy changed)
+  it lets go after six hours with no `--waits-on`, and at once while main is at its week or five-hour limit (T-8368).
+- **An entry of a feature that names no step is refused at its start** (`main-feature`, exit 2), since its steps would be
+  dealt to the other accounts. One already on record holds the files its copy changed, and the log names it. Main is
+  also refused a step, or a file of one, that another account or another of its own sessions at work has, whatever line
+  its entry is of (an entry of a line in no feature was recorded unchecked until the same review). And no account can
+  claim a step that main's entry at work names in its why (`personal_claims.py` start_refusal).
+- **A folder** that a building step names is held whole until the step is done; before, the first file changed in it
+  freed the rest. The exception is a folder more than ten open steps name files in, such as `pywidget/ios/App/Builder`:
+  held whole it would be the whole feature again, so only the files changed in it are held.
+- **A step without Targets** waits only while another step without Targets of the same feature is in hand, and never
+  because a step with named Targets is, nor for a file its own text mentions (`unnamed_in_hand`; main's start goes by the
+  same rule). Whoever is dealt one names its files first, with `board_tick.py targets`; if two then turn out to share a
+  file, the later one's rebase settles it, as it does today between features. Until its review of 12-22 this
+  change held it while any session worked in its feature, so one session kept all of T-4188 and 15 of T-4181's other 17
+  ready steps. Main's naming reaches the board at once. An account's waits for its branch to land, as its other board
+  writes do, so until then the feature's other steps without Targets wait for it.
+- **A step and any other line dealt in one pass** never share a file, a step without Targets aside.
+- **Not changed:** a line in no feature waits only for a file two sessions have (an Investor's "A plus C", 12-09, T-7944),
+  so it may still join a file a running step is in; pins, cooldowns, refusals, the freeze, the pause and the theme order.
+  A feature's own line still goes out as one session while none of its steps is ready.
+
+### How many steps one session gets
+
+One step a session would have made merges smaller than they are, and main takes one app change at a time. So a session is
+dealt a **batch**: several ready steps that share no file, each its own hand-out and its own claim, every other step left
+free (`fill_batches`; the test is *OneSessionSeveralSteps*). The rule, and why it is this one:
+
+- **Every session gets its first step before any gets a second**, and a step is left for each session elsewhere that has
+  nothing. A batch never takes the work of an idle account.
+- **The dispatcher picks the whole batch.** It alone reads every file in use, and it deals under one lock (main's batch is
+  checked again under that lock when it is recorded), so two accounts asking at once can't get the same step. An account
+  that gathered its own steps would need a second lock and that same read.
+- **The number is `tools/batch_size.py`'s**: eight app steps on 12-22, while merges wait in line. A Python runtime step's
+  batch is two; a gate or scheduler tool rides alone, as before.
+- **An account's session is dealt the part of it that it starts before its hand-in: three.** A step took 38 minutes at the
+  median, and a personal session starts nothing new after 100. Its steps are claimed as they are dealt, so a fourth would
+  sit in one account's hands unstarted, which is what this change ends.
+- **Main is shown all eight, and holds only what it starts.** `main-next` claims nothing. Main records the steps it starts
+  in its first 100 minutes, and each further one just before that step's agent starts; until then it is anyone's, main's
+  own other sessions included. Eight in a row take about five hours, so the first one done waits that long to merge
+  unless the coordinator merges sooner.
+- **One after another, each step tested and reviewed before the next, a bad one taken off** (an Investor, #503
+  c7936633000, conditions 3 and 5 of T-11717: two builders side by side only after one is measured). Then one merge.
+- **A step the session never started** goes back at its end with no failed try against it.
+- **A session cut off midway loses no commit.** At its own time limit the branch goes on to land. At a usage limit it is
+  parked whole: the half-done step goes back to everyone, its commits named on its line, and a finished one follows once
+  only the parked branch names it (T-6752). So a finished step then waits for one more session. In the ten days to 12-22,
+  22 of about 650 one-step sessions were parked for an unclean end, and a batch runs longer than those did.
+- **No whole-feature session while a step of the feature is ready.** Its packet could only pick from the same free steps.
+- **What this means for batches of ten (T-11699).** At 38 minutes a step, ten in a row take over six hours, and a personal
+  session is stopped at 225 minutes. So an account's ten steps in one merge have to come from several sessions. T-11699 is
+  building that end: a finished branch, however many steps are on it, waits to ride with the next app merge.
+
+Levers. `"step_batch"` in `ops/dispatch.json`: the most steps any session is dealt or shown (not set; 5 would shorten
+main's batches and leave an account's at three; 1 ends batches at the next tick). `"steps_alone": false` in the same file
+is the way back with no revert, read on each pass: a feature goes out as one whole session again, none of its ready steps
+alone and none in a batch, main's record keeps a feature it has from the accounts as before, and main's start is refused
+by the old rule. On 12-22 the dispatcher with it off and main's own code gave the same answer in 453 made-up cases (both
+deals, main's start, the hold check). Four things stay as this change made them: what a feature session's packet leaves
+out beside another session (`feature_session.py`), the claim check above, the words Home gives for a wait, and the two
+prompts. Missing or true: the steps one by one. `hand_in_after_min` in `ops/feature_sessions.json`: 155 gives an account's session five steps, the fifth
+started at about minute 152; a sixth would not be done by the 225-minute stop, so don't go higher. T-11699 counted on
+12-22 that the hand-in ended only 7 of 273 account sessions, and that a later one gave 2.2 steps a batch against 2.0. It
+was read by feature sessions alone then; every batch reads it now, so count again before moving it.
+
+### The numbers, and what to watch
+
+- Main's live board, 1:50 to 1:56 AM ET 12-22. Before: no step dealt alone, three features to start on. With this change:
+  54 of 176 ready steps have every file free, and 27 of them can start side by side with no file shared.
+- Finished steps an app merge carried, the ten days to 12-22: 2.07 on average, median 2, and 29 of 145 merges had four or
+  more. Over the last three days account a's merges averaged 1.45 (three at most), b's 1.86 (four at most) and main's
+  2.93 (nine at most). The numbers above, three and eight, are close to those largest ones, so what should rise is the
+  average; nothing here shows yet that it will.
+- **To compare on 12-24**, by the same count (`ops/metrics/merge.jsonl`, and the commits with a Plain: line in each
+  merge): steps for each app merge, app steps finished a day, and the usage for each. If merges carry fewer steps than
+  2.07 and the merge line is longer, count the batches the hand-in time cut short; if it was most, set it to 155.
+- **Lines that wait until their files are named** (`board_tick.py targets`), because they name a whole folder: T-10080 (P0,
+  an Investor ask) and T-8789 (P0) first; then T-6057, T-5830 and T-6732. 29 open steps have no Targets field at all, 13
+  of them in T-4181, so those go out one a feature until they are named. `targets` refused a line with no such field
+  until this change; now it writes one in.
+
 ## Leftover copies landed
 
 T-5788 (from T-5786): the 22 workers' copies holding app commits main lacked when the many-worker hand-out stopped

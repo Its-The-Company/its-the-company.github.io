@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T23:34:10.141761+00:00",
+ "at": "2026-12-22T23:37:11.678866+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -49,15 +49,6 @@
       "at": 1797901121
      }
     ]
-   },
-   {
-    "t": "T-11458",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1797896080
-     }
-    ]
    }
   ],
   "done": [],
@@ -70,25 +61,16 @@
    "task": "[tools] T-12041 merges before long checks",
    "model": "opus",
    "started": "2026-12-22T20:52:28.868Z",
-   "seconds": 9701,
+   "seconds": 9882,
    "finished": null,
    "effort": "max"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-10081 join with T-11986 and run",
-   "model": "opus",
-   "started": "2026-12-22T22:27:34.580Z",
-   "seconds": 3995,
-   "finished": null,
-   "effort": "xhigh"
   },
   {
    "name": "pernille",
    "task": "[build] T-12039 no weather in background",
    "model": "opus",
    "started": "2026-12-22T20:46:01.243Z",
-   "seconds": 10088,
+   "seconds": 10270,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +79,7 @@
    "task": "[tools] T-12071 dsl tests in four parts",
    "model": "opus",
    "started": "2026-12-22T23:04:13.775Z",
-   "seconds": 1796,
+   "seconds": 1977,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +88,7 @@
    "task": "[tools] T-12072 keep a passed half",
    "model": "opus",
    "started": "2026-12-22T23:18:38.699Z",
-   "seconds": 931,
+   "seconds": 1112,
    "finished": null,
    "effort": "max"
   },
@@ -115,7 +97,7 @@
    "task": "[review] T-12041 part 2 long checks in parts",
    "model": "opus",
    "started": "2026-12-22T23:18:47.106Z",
-   "seconds": 923,
+   "seconds": 1104,
    "finished": null,
    "effort": "max"
   },
@@ -124,7 +106,7 @@
    "task": "[build] T-11930 words for the empty card",
    "model": "opus",
    "started": "2026-12-22T21:38:30.134Z",
-   "seconds": 6940,
+   "seconds": 7121,
    "finished": null,
    "effort": "xhigh"
   },
@@ -133,7 +115,7 @@
    "task": "[review] T-11408 read and last six tests",
    "model": "opus",
    "started": "2026-12-22T21:58:33.755Z",
-   "seconds": 5736,
+   "seconds": 5917,
    "finished": null,
    "effort": "max"
   },
@@ -142,7 +124,7 @@
    "task": "[build] T-11637 taps in a got widget",
    "model": "opus",
    "started": "2026-12-22T22:40:54.450Z",
-   "seconds": 3195,
+   "seconds": 3377,
    "finished": null,
    "effort": "xhigh"
   },
@@ -151,13 +133,21 @@
    "task": "[review] T-12058 one red keeps the rest",
    "model": "opus",
    "started": "2026-12-22T23:27:55.211Z",
-   "seconds": 374,
+   "seconds": 556,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Odalys x3, Idris x3, Pernille x3, Maren",
+ "who": "Odalys x3, Pernille x3, Maren, Idris x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10081 join with T-11986 and run",
+   "model": "opus",
+   "started": "2026-12-22T22:27:34.580Z",
+   "seconds": null,
+   "finished": "2026-12-22T23:34:25.477000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[tools] T-12058 keep tests after one red",
@@ -181,39 +171,31 @@
    "started": "2026-12-22T22:17:39.844Z",
    "seconds": null,
    "finished": "2026-12-22T22:52:58.053000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12040 merge waits for running tests",
-   "model": "opus",
-   "started": "2026-12-22T22:29:17.924Z",
-   "seconds": null,
-   "finished": "2026-12-22T22:51:10.167000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 334,
+  "runnable_count": 336,
   "blocked_count": 13
  },
  "meter": {
   "five_hour": {
-   "pct": 68.0,
+   "pct": 70.0,
    "resets_at": "2026-12-22T19:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T18:28:15.003117-05:00",
+   "read_at": "2026-12-22T18:35:41.864087-05:00",
    "source": "live",
-   "left": 32.0,
+   "left": 30.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
-   "pct": 74.0,
+   "pct": 75.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T18:28:15.003117-05:00",
+   "read_at": "2026-12-22T18:35:41.864087-05:00",
    "source": "live",
-   "left": 26.0,
+   "left": 25.0,
    "left_words": "of your weekly allowance left"
   },
   "fable": {
@@ -223,7 +205,7 @@
    "read_at": "2026-12-22T18:01:01.390092-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T18:28:15.003117-05:00"
+  "read_at": "2026-12-22T18:35:41.864087-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -244,12 +226,12 @@
   "usage_pct": 53.0,
   "work_pct": 100.0,
   "all": {
-   "pct": 64.7,
+   "pct": 65.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-22T17:53:13.896895-05:00"
   },
-  "read_at": "2026-12-22T23:34:00+00:00",
+  "read_at": "2026-12-22T23:37:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -270,7 +252,7 @@
   }
  ],
  "disk": {
-  "free_gb": 34,
+  "free_gb": 35,
   "gate": "open",
   "ssd": {
    "mounted": false,
@@ -279,7 +261,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": false,
-   "at": "2026-12-22T18:28:00-05:00",
+   "at": "2026-12-22T18:35:00-05:00",
    "recovery": {
     "what": "failed",
     "at": "2026-12-22T18:23:00-05:00"
@@ -289,7 +271,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T18:34:00-05:00",
+  "at": "2026-12-22T18:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -335,9 +317,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-10081 join with T-11986 and run",
+   "task": "[build] T-11637 taps in a got widget",
    "model": "opus",
-   "since": "2026-12-22T22:27:34.580Z",
+   "since": "2026-12-22T22:40:54.450Z",
    "next": [],
    "effort": "xhigh"
   },
@@ -403,16 +385,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Test the widget from the Builder",
-    "m": "opus",
-    "e": "xhigh",
-    "at": "2026-12-22T22:27:34.580Z",
-    "o": "c",
-    "task": "T-10081"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Fix three premade UI tests that fail on the MacBook",
     "m": "opus",
     "e": "xhigh",
@@ -439,6 +411,16 @@
     "at": "2026-12-22T23:18:38.699Z",
     "o": "c",
     "task": "T-12072"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Let merges go before nightly tests and long checks",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T23:18:47.106Z",
+    "o": "c",
+    "task": "T-12041"
    }
   ],
   "src": "plan",
@@ -530,7 +512,7 @@
    }
   ],
   "count": {
-   "next": 334,
+   "next": 336,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -604,17 +586,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T23:33:59Z",
+  "at": "2026-12-22T23:36:49Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797980999816
+    1797980989891
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797981719816
+    1797981709891
    ],
    "T-11408": [
     "mergetest",
@@ -641,7 +623,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T23:33:59Z",
+  "at": "2026-12-22T23:36:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -654,12 +636,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 18,
+    "inline": 21,
     "conflicted": null,
     "failed": null,
-    "held": 15933,
+    "held": 15936,
     "retry": null,
-    "parked": 130
+    "parked": 133
    },
    "cur": [],
    "ld": [
@@ -669,12 +651,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T23:33:32Z",
-    "ld": 3.73,
+    "at": "2026-12-22T23:36:25Z",
+    "ld": 3.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.7,
+     35.4,
      228.3
     ],
     "ss": "na",
@@ -722,15 +704,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T23:34:10+00:00"
+   "at": "2026-12-22T23:37:11+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-22T23:33:59+00:00"
+   "at": "2026-12-22T23:37:11+00:00"
   }
  },
  "fw": {
-  "at": 1797982414,
+  "at": 1797982540,
   "s": [
    [
     "main",
@@ -1340,12 +1322,12 @@
   "x": [
    "wait",
    "T-12019",
-   77,
+   79,
    3
   ]
  },
  "ck": {
-  "at": 1797982439,
+  "at": 1797982609,
   "n": 5,
   "j": [
    [
@@ -1393,13 +1375,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 10,
+  "main": 9,
   "lanes": 0,
-  "total": 10,
-  "at": "6:34 PM",
+  "total": 9,
+  "at": "6:37 PM",
   "why": "",
-  "at_iso": "2026-12-22T23:34:00+00:00",
+  "at_iso": "2026-12-22T23:37:00+00:00",
   "started": "2:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 10, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:34 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 9, started 2:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:37 PM ET</p></section>"
  }
 }

@@ -1072,6 +1072,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-21 10:44 PM ET** ((private)): The holiday prep (T-11638, T-11698, T-11699, T-11700 and T-11089) goes ahead of all other work on the board, in reviews, test slots and merges, until it is in use.
 - **2026-12-21 11:09 PM ET** ((private)): Each process change of the holiday sprint is checked against the company's records for an earlier try; one tried before is told to the Investors honestly with its result, and goes ahead only with a genuine reason, else it is cut or revised.
 - **2026-12-21 11:19 PM ET** ((private)): Standing: before any process change is planned, the company's records are read for an earlier try, and the task says what was tried, its result and what is different this time; a change that had no effect or was undone is not repeated without a new reason. T-11722 makes the board enforce it.
+- **2026-12-22 12:01 AM ET** ((private)): The Builder's code layer (T-11691) aims to hold any project a person can write: a kind of widget it turns away needs a reason that it can't be done, not a choice to leave it out. #547 itself (options A, B, C) is still open for an Investor's pick.
+- **2026-12-22 12:10 AM ET** ((private)): Option A of #547: people can make AI pictures in the app with Apple's built-in picture maker only, no key, after the 1.0 release work (T-11737). Option B is not built. Testing (a stand-in picture, a person checks the real one) and leaving the feature out of the China App Store are the company's choice, told to the Investors, theirs to change.
+- **2026-12-22 12:20 AM ET** ((private)): For the night of 12-22 only: a progress summary goes on the main thread at about 5:15 AM ET, and all or nearly all of the holiday process changes are to be in use by then, so work turns to the app next.
 {% endraw %}
 
 </div>

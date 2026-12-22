@@ -49,6 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11246 12-21: a spec's claim about the record ("no such entry since") was wrong: grep the log for each rule's pattern before coding. A stale meter reading carries the old week's figure past a reset; only a pause makes it a limit.
 - T-11521 12-21 re-deal: my landed fix 74701d10ed had no Plain:/Evidence:/ws: lines, so the line never ticked and was dealt again. Before coding a re-dealt line, `git log --all --grep=T-NNNN`: if the fix is on main, the finishing commit is the paperwork.
 - T-11522/T-11597 12-21: a "machine limit" freeze line: read the tick's "machine room 0 (...)" reason first (disk gate both times), check other worktrees for a twin fix. Since T-11597 such spells get disk/machine-worded lines; the real open cause is what fills the disk (ssd_moves "nothing in scope", T-5964).
+- T-11699 12-22: four green tests that called a tool's functions hid faults the real commands show (a sent batch's slot took its commits again): test a state machine through packet/check/keep/gate. In a one-task lane session every commit counts as the dealt task's (personal_tick.sh NAMED), so a batch can merge under an ID it does not hold. tests/run.sh waited over 35 min behind app-host: queue the heavy suites first, run the light Python ones directly.
 {% endraw %}
 
 

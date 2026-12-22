@@ -50,6 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7924: hosted server plan ops/plans/hosted-server.md waits on approve (gate 3).
 - T-10725 (12-20): board sweep plan ops/plans/T-10725-board-sweep.md; T-10453 (mine) = its slice 6 P0 moves.
 - T-10607 (12-20): evening posts the next day's outcomes on #503 (marker <!-- outcomes: date -->); tools/outcomes_check.py prior/draft/posted is its check. Outcomes never reorder the board.
+- T-11288 (12-21): closed, nothing built; a probe without today's widget beside it has no baseline. T-8943 keeps the slow redraw.
 {% endraw %}
 
 

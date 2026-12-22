@@ -49,7 +49,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-11029 12-20 (copy T-11029-idris/wt, 6afdbb55f5+0b34b42c57): PyWidgetUIApp from .pywidget() waits out Game Center after launch; GameCenterLaunchUITests. Owed: Sim build, phone run result, review, app-side switch after pause.
 - T-10688 12-20 (copy T-10688-idris/wt, ecc4818b83): ui_table reads kept job logs; WKC 3,675 s, own part. Owed: review, land.
 
-- T-10081 12-21 (copy T-10081-idris/wt, 8ff0684c4b): Pernille's re-review fixed (function opens read-only under test; every writer gated); J-20261221-2210-land-chk-a5ab71-5-0738c6 100/0. Owed: re-review, land, #503 reply; Setup tab/Run-from-widget.py not done. Lesson: "editing off" means tracing every writer (data adds, find and replace, work in flight), not the controls.
+- T-10081 12-22 (copy T-10081-idris/wt, a5b6d0eec1): typed words kept before Test/Done/Back/a part; every refusing field reports BuilderHeld; J-20261222-0038-land-chk-a5ab71-2-42fa5c 228/0. Owed: row/parts UI suites (run-ui.log), re-review, land after T-10082 (settle BuilderCodeView: both fold args; disable Turn off in BuilderReadOnlyButton under test), #503 reply, a line for row fields with no onDisappear save. Lesson: "editing off" means tracing every writer, and a "refused" state every field that can refuse.
 
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.

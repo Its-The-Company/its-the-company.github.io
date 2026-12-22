@@ -1467,6 +1467,25 @@ counter say the look is not on every Toggle tap, so that line starts with a run 
 A screen recording was tried and gave no frames (the first could not write to the external disk; the second was stopped
 with TaskStop and left unfinalized).
 
+**Correction (Idris, 2026-12-21 11:48 PM ET, T-11288): the "about 0.68 s sooner" above is not a gain over today's widget.** It
+is the time from the look to the new drawing in the same Toggle taps. The probe drew the dice only as a Toggle and never
+tapped a plain `Button(intent:)` beside it, so it could not say what a plain Button shows. The text above stays as measured.
+
+T-11288's run tapped both, the dice only, on the iPhone 17e Simulator (exit 0; the Toggle with a 0.6-opacity stand-in, not
+the probe's 0.4). The times are from the run's own screen recording, ms from the touch, for the 3 taps per look (1 cold,
+2 warm) that began from an undimmed control (`ops/evidence/T-11288/ui-run-1221-night/`, film-times.txt):
+
+* **First visible change:** Toggle 278, 302, 333; plain Button 288, 327, 386. The ranges overlap, so with 3 taps each **the
+  Toggle is not shown to be sooner**. On all 6 the change came before iOS asked for the timeline (1,039 to 1,572).
+* **What changes:** a plain Button gets iOS's own highlight (the Roll capsule goes paler); the Toggle's stand-in pales the whole
+  control. The Toggle's Roll capsule then stayed pale after the new drawing, until the next tap; cause not known.
+* **Clock:** the recording's start is known only from its attachment's timestamp. The shots of 7 of the 8 taps could check it,
+  and fit an offset of -68 to +179 ms. It is one recording, so the offset is taken as the same for both looks: compare the
+  looks, and do not read the figures as exact times.
+
+**Still not known:** a phone; the counter and toggle widgets with both looks; Dot and Tic-tac-toe in film or stills; what a
+`perform()` that throws leaves on screen.
+
 **The seen run (item 4), the unpatched gate build: not run, it waits on a test slot.** The as-run patch is
 `seen-gate-1220.patch` with one test change: the tapped control's frame is read before the tap, not after it, so the probe's
 :217 failure cannot recur and the first shot is not held back by a query (`ops/evidence/T-8943/seen-gate-1221-asrun.patch`;

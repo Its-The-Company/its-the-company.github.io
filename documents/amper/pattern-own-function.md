@@ -154,9 +154,11 @@ second allowance would let one layer take most of the run's 1.5 s. Setting Frame
 
 * **Ready-made figures** (the fourteen kinds) stay as they are: Swift computes their loop frames from a few numbers, so
   they cost the tree almost nothing and loop to 300 frames on any widget. They are the first choice under Draws.
-* **3D models** (T-10414, a mesh from a model file in the project, turned and projected as the Solid kind is) are a
-  third choice under Draws when that line lands: their corners and edges come from a file, not from Python, and Swift
-  projects them, so they too cost the tree a few numbers a frame.
+* **3D models** (T-10414 and T-11374, a mesh from the person's own model file, turned and projected as the Solid kind
+  is; [`pattern-3d-model.md`](pattern-3d-model.html)) are one more kind under **A figure**, last in the grid, not a third choice under Draws:
+  every row of a kind (Tilt, Motion, Moment, the inks) is theirs too. Their corners and faces come from a file, not from
+  Python, and are in the tree once, up to 32 KB; Swift projects them for every frame. `draws` is read before `kind`: with
+  **My function** the function is drawn, and a model chosen before stays in the design for **A figure** again.
 * **My function** is the open end: anything that can be computed as points in Python, still or looping, at the cost
   of carrying its points. A function may itself project a mesh it builds, so anything T-10414 draws can also be drawn
   here, more dearly.

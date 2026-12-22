@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T10:00:23.863286+00:00",
+ "at": "2026-12-22T10:03:23.865256+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-11691 step 16 files reach the widget",
    "model": "opus",
    "started": "2026-12-22T08:24:08.703Z",
-   "seconds": 5775,
+   "seconds": 5955,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-10081 finish Test in the Builder",
    "model": "opus",
    "started": "2026-12-22T04:39:07.469Z",
-   "seconds": 19276,
+   "seconds": 19456,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +136,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 19262,
+   "seconds": 19442,
    "finished": null,
    "effort": "xhigh"
   },
@@ -145,7 +145,7 @@
    "task": "[tools] T-11802 fix three Mediums",
    "model": "opus",
    "started": "2026-12-22T09:37:02.472Z",
-   "seconds": 1401,
+   "seconds": 1581,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +154,7 @@
    "task": "[tools] T-11793 switch on the stuck-session check",
    "model": "opus",
    "started": "2026-12-22T09:45:11.754Z",
-   "seconds": 912,
+   "seconds": 1092,
    "finished": null,
    "effort": "max"
   },
@@ -163,7 +163,7 @@
    "task": "[tools] T-8209 merges save record files first",
    "model": "opus",
    "started": "2026-12-22T09:47:08.047Z",
-   "seconds": 795,
+   "seconds": 975,
    "finished": null,
    "effort": "max"
   },
@@ -172,12 +172,21 @@
    "task": "[build] T-10079 settle on main, UI run",
    "model": "opus",
    "started": "2026-12-22T09:47:24.540Z",
-   "seconds": 779,
+   "seconds": 959,
+   "finished": null,
+   "effort": "max"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10079 parts list, settled on main",
+   "model": "opus",
+   "started": "2026-12-22T10:01:43.674Z",
+   "seconds": 100,
    "finished": null,
    "effort": "max"
   }
  ],
- "who": "Idris x4, Odalys x2, Pernille",
+ "who": "Idris x4, Odalys x2, Pernille x2",
  "recent": [
   {
    "name": "idris",
@@ -220,19 +229,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 8.0,
+   "pct": 10.0,
    "resets_at": "2026-12-22T09:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T04:53:51.325978-05:00",
+   "read_at": "2026-12-22T05:03:17.222652-05:00",
    "source": "live",
-   "left": 92.0,
+   "left": 90.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 39.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T04:53:51.325978-05:00",
+   "read_at": "2026-12-22T05:03:17.222652-05:00",
    "source": "live",
    "left": 61.0,
    "left_words": "of your weekly allowance left"
@@ -244,7 +253,7 @@
    "read_at": "2026-12-22T04:37:55.818490-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T04:53:51.325978-05:00"
+  "read_at": "2026-12-22T05:03:17.222652-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -264,7 +273,7 @@
   "week_pct": 111.77,
   "usage_pct": 74.1,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T10:00:00+00:00",
+  "read_at": "2026-12-22T10:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -283,6 +292,17 @@
     "task": "T-11760",
     "t": "Make main pass its Xcode checks again",
     "at": "2026-12-22T03:06:47-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-10074",
+    "k": "fix",
+    "t": "Update online games when the opponent moves",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-22T05:03:12-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -339,7 +359,7 @@
   }
  ],
  "disk": {
-  "free_gb": 52,
+  "free_gb": 50,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -348,14 +368,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T05:00:00-05:00",
+   "at": "2026-12-22T05:03:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T05:00:00-05:00",
+  "at": "2026-12-22T05:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -492,6 +512,16 @@
     "m": "opus",
     "e": "max",
     "at": "2026-12-22T09:47:24.540Z",
+    "o": "c",
+    "task": "T-10079"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Open a project to a list of its parts",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-22T10:01:43.674Z",
     "o": "c",
     "task": "T-10079"
    }
@@ -659,22 +689,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T10:00:14Z",
+  "at": "2026-12-22T10:03:23Z",
   "s": {
    "T-11441": [
     "mergeq",
     "1st to merge",
-    1797933614030
+    1797933683865
    ],
    "T-11357": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1797932714030
+    1797932723865
    ],
    "T-11771": [
     "mergeq",
     "3rd to merge",
-    1797933614030
+    1797933683865
    ],
    "T-10127": [
     "mergetest",
@@ -716,7 +746,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-22T10:00:14Z",
+  "at": "2026-12-22T10:03:23Z",
   "mq": {
    "n": {
     "checking": 1,
@@ -728,13 +758,13 @@
     "parked": 14
    },
    "m": {
-    "checking": 15,
-    "inline": 0,
+    "checking": 18,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 15120,
+    "held": 15123,
     "retry": null,
-    "parked": 1845
+    "parked": 1848
    },
    "cur": [
     [
@@ -743,7 +773,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     15
+     18
     ]
    ],
    "ld": [
@@ -753,12 +783,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T10:00:05Z",
-    "ld": 2.85,
+    "at": "2026-12-22T10:03:26Z",
+    "ld": 2.88,
     "c": 8,
     "sb": 0,
     "dk": [
-     52.3,
+     49.5,
      228.3
     ],
     "ss": [
@@ -768,12 +798,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-22T09:56:24Z",
-    "ld": 24.2,
+    "at": "2026-12-22T10:03:08Z",
+    "ld": 15.06,
     "c": 12,
     "sb": 3,
     "dk": [
-     345.0,
+     344.7,
      926.4
     ],
     "sn": [
@@ -786,39 +816,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 14,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 3,
+   "parked": 11,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-22T10:01:02+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 10,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 7,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-22T10:00:23+00:00"
+   "at": "2026-12-22T10:03:23+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T10:00:23+00:00"
+   "at": "2026-12-22T10:03:12+00:00"
   }
  },
  "ck": {
-  "at": 1797933614,
+  "at": 1797933803,
   "n": 4,
   "j": [
    [
@@ -872,6 +902,15 @@
   },
   {
    "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "xhigh",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-22T05:03:12-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -917,13 +956,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
-  "lanes": 5,
-  "total": 12,
-  "at": "5:00 AM",
+  "main": 8,
+  "lanes": 6,
+  "total": 14,
+  "at": "5:03 AM",
   "why": "",
-  "at_iso": "2026-12-22T10:00:00+00:00",
+  "at_iso": "2026-12-22T10:03:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:00 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:03 AM ET</p></section>"
  }
 }

@@ -31,7 +31,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-10435 12-21 (copy T-10435-idris/wt, 3756e54a7b + 0545f52d78): widget side, schema "own", docs done; host 10706/0, Sim J-20261221-1830-land-chk-a5ab71-5-0945e4 17/0. Owed: review, land, T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
+- T-10435 merged 12-21; owed T-11441 Builder rows. New copy lacks PyWidget.xcodeproj: `cd pywidget/ios && xcodegen generate`. A new Animation pattern kind needs viewtree.schema.json too (widget checks it before drawing).
 
 - T-10731 12-21 (copy T-10731-idris/wt, 039f16f711 over 3e90a46671+bf68fc855d): Pernille M (ExtensionGrantMemory, last answer kept in extension Keychain) + L (animation gate test) + d-line probe in testF. Builds/tests unrun: disk 8.9 GB gate; units queued MacBook (xc_run --local, log /tmp/t10731-units.log). Owed: read result, UI test run, re-review, note's after numbers (images, ended-cold tap), land.
 - T-10101/T-9951/T-9953 12-21 (copy T-10101-idris/wt, f268e29dee, 110ba9d858, 33f7c96745; each 82-88/0 on runner): owed: review, land:xc, run_host --both (never got a slot), Photos picker in DeferredKit (PhotosUI refused at launch, T-7877), privacy draft sentence, iPhone run. xc_run needs -destination 'platform=iOS Simulator,name=iPhone 17e'; the run snapshots the tree at its "queued" line, so new files or edits before then are in it.
@@ -40,7 +40,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-10581 12-20 (copy T-10581-idris/wt, tip 836c623192 = Pernille L1 guard closes runs parent + L2 words): Sim job J-20261220-0427-land-chk-a5ab71-5-12aaeb (at 3e115742, same code) was running on MacBook 4:54 AM; asks 75 x2. Owed: read that result, re-review, phone run --device (#568), land:xc.
 
 - T-10028 (T-10028-reader 427741ad06): Xcode unrun; Sim run, review, held after T-10011.
-- T-10082/T-10083 12-21 (copy T-4477-idris wt old; rebased onto main 88b491c940 in copy T-10082-idris/wt, tip bdd5055cb0 (9ccd418300+bdd5055cb0 test fixes after a24bad4416)): 12-21 MacBook UI run of Builder{CompiledFiles,CodeView,Files}UITests all green (14/0); BuilderTextFit/testAPremadesLongTitleFitsItsBlock still red, stale since T-9428 (fails at line 114 'project not listed', not our change; verify on main). Owed: that test, unit run, review, land.
+- T-10082/T-10083 12-21 (copy T-10082-idris/wt, tip 9a0b191b37 on main 34d98fe95f; finishing commits now a2aea17ea2 + 930bf00228): replayed by cherry-pick (lane_settle refuses a detached copy); BuilderTextFit took main's text, so the patch lost that file and Pernille's record (39b6205f) won't carry. LaneReadoutUITests red on main too (T-10124). Owed: read J-20261221-2224-land-chk-a5ab71-5-204a47 (at 075027df, all but the docs commit), new review record, land, Maren on the hint words.
 
 - T-10786 12-20 (copy T-10786-idris/wt, 4ba996d646+6b88a27052): Home Not the app shows in-hand process lines. Owed: review, land, seen on published Home, #503 cause post.
 
@@ -48,7 +48,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 - T-11029 12-20 (copy T-11029-idris/wt, 6afdbb55f5+0b34b42c57): PyWidgetUIApp from .pywidget() waits out Game Center after launch; GameCenterLaunchUITests. Owed: Sim build, phone run result, review, app-side switch after pause.
 - T-10688 12-20 (copy T-10688-idris/wt, ecc4818b83): ui_table reads kept job logs; WKC 3,675 s, own part. Owed: review, land.
 
-- T-10081 12-21 (copy T-10081-idris/wt, d08ee4e738 over 079c635308): Sim unit run green 15/0 (BuilderTestRun, TypeDepth, Canvas) after fix: add/insert set selection under test. Owed: BuilderTestRunUITests, review, land, #503 reply; Setup tab/Run-from-widget.py not done.
+- T-10081 12-21 (copy T-10081-idris/wt, 8ff0684c4b): Pernille's re-review fixed (function opens read-only under test; every writer gated); J-20261221-2210-land-chk-a5ab71-5-0738c6 100/0. Owed: re-review, land, #503 reply; Setup tab/Run-from-widget.py not done. Lesson: "editing off" means tracing every writer (data adds, find and replace, work in flight), not the controls.
 
 ## Lessons
 - T-8042 setWidget paging patch, untested: see archive.md.

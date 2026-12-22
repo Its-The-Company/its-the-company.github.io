@@ -1065,6 +1065,11 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-21 7:51 PM ET** ((private)): A board change an Investor's message asks for (a priority, a queue place, a tick, a note, a block) reaches main's live board, and so every account, at once, from any session, a lane's included; it never waits for that lane's branch to land (T-11651).
 - **2026-12-21 7:55 PM ET** ((private)): Every account runs Opus 5.6 (claude-opus-5-6) wherever Opus is used, and Sonnet 5.6 (claude-sonnet-5-6) wherever a Sonnet agent is used, in place of the 5.5 models; the switch goes ahead of all other work (T-11653).
 - **2026-12-21 8:02 PM ET** ((private)): Standing approval for whatever the switch to Opus 5.6 and Sonnet 5.6 needs (#503 c7932296052, T-11653), the settings change through the applier included: no further approve is asked for it; human checks stay with the Investors.
+- **2026-12-21 10:19 PM ET** ((private)): Until January 3, 2027, 7 PM ET: Opus 5.6 at Max effort for designs, difficult builds, reviews and finding causes, Extra high for the rest; extra agents get the next features designed, tested and reviewed ahead; the merge queue is shortened; the Investors press each account's free reset when told, by December 24, 9 PM ET (ops/plans/holiday-promo.md).
+- **2026-12-21 10:25 PM ET** ((private)): Build steps 1 to 3 of the Python-to-Builder study (a Builder layer that holds code, lighter Builder designs, the missing settings), then repeat the study's test and ask the Investors how to go on; the converter (steps 4 to 6) waits for that answer.
+- **2026-12-21 10:29 PM ET** ((private)): Until January 3, 2027, 7 PM ET: raise app changes and usage each day as far as possible; the changes that do it go into the holiday plan (ops/plans/holiday-promo.md, "More each day").
+- **2026-12-21 10:42 PM ET** ((private)): Sessions on every account take very large batches (about ten or more steps that share no files with another session's) and merge them together; the 100-minute hand-in is replaced (T-11699).
+- **2026-12-21 10:44 PM ET** ((private)): The holiday prep (T-11638, T-11698, T-11699, T-11700 and T-11089) goes ahead of all other work on the board, in reviews, test slots and merges, until it is in use.
 {% endraw %}
 
 </div>

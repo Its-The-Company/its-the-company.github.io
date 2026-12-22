@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T01:12:23.616980+00:00",
+ "at": "2026-12-22T01:15:29.556129+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -82,7 +82,7 @@
    "task": "[build] T-10081 review fixes",
    "model": "",
    "started": "2026-12-21T21:14:34.826Z",
-   "seconds": 14268,
+   "seconds": 14454,
    "finished": null
   },
   {
@@ -90,7 +90,7 @@
    "task": "[build] T-10079 review fixes",
    "model": "",
    "started": "2026-12-21T21:50:54.062Z",
-   "seconds": 12089,
+   "seconds": 12275,
    "finished": null
   },
   {
@@ -98,7 +98,7 @@
    "task": "[build] T-10084 T-10085 T-10086 layers",
    "model": "",
    "started": "2026-12-21T22:59:59.593Z",
-   "seconds": 7944,
+   "seconds": 8129,
    "finished": null
   }
  ],
@@ -140,7 +140,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 541,
+  "runnable_count": 540,
   "blocked_count": 11
  },
  "meter": {
@@ -189,7 +189,7 @@
   "week_pct": 97.81,
   "usage_pct": 82.3,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T01:12:00+00:00",
+  "read_at": "2026-12-22T01:15:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -226,7 +226,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-21T20:12:00-05:00",
+  "at": "2026-12-21T20:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -389,6 +389,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "The page about code suggestions on the iPhone now lists every test that guards the fix,...",
+    "at": "2026-12-21T20:13:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "The widget now draws a figure from a person's own Python function: the still, the 12-frame loop...",
     "at": "2026-12-21T20:10:00-05:00"
    },
@@ -396,22 +401,21 @@
     "w": "Wrenna",
     "t": "The app-list research now states Apple's own limit for checking whether an app is installed (25...",
     "at": "2026-12-21T20:06:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A widget drawing check failed once because the iPhone simulator's image maker, under heavy load,...",
-    "at": "2026-12-21T19:57:00-05:00"
    }
   ],
   "count": {
-   "next": 541,
+   "next": 540,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 22,
+   "n": 23,
    "rows": [
+    [
+     "T-10683",
+     "Find why jedi completion..."
+    ],
     [
      "T-11507",
      "Draw a person's own Pattern..."
@@ -431,10 +435,6 @@
     [
      "T-11389",
      "Count a Gallery copy's days..."
-    ],
-    [
-     "T-10435",
-     "Let a person's own Python..."
     ]
    ]
   }
@@ -478,17 +478,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T01:12:15Z",
+  "at": "2026-12-22T01:15:18Z",
   "s": {
    "T-11597": [
     "mergeq",
     "1st to merge",
-    1797901635848
-   ],
-   "T-10683": [
-    "mergeq",
-    "2nd to merge",
-    1797900675848
+    1797901638294
    ],
    "T-10079": [
     "mergetest",
@@ -498,27 +493,26 @@
    "T-8351": [
     "testq",
     "1st for a Simulator",
-    1797900735848
+    1797900738294
    ],
    "T-11374": [
     "testq",
     "2nd for a Simulator",
-    1797901155848
+    1797901158294
    ]
   },
   "nm": {
    "T-11597": "Find why account b took no work",
-   "T-10683": "Find why jedi completion fails only on the company iPhone",
    "T-10079": "Open a project to a list of its parts",
    "T-8351": "Fix the failed MacBook job for AIEditChatUITests",
    "T-11374": "Finish drawing 3D models in the Pattern layer"
   },
   "wk": {
    "T-11597": "Odalys",
-   "T-10683": "Idris",
    "T-10079": "Idris",
    "T-8351": "Operator",
    "T-11374": "Idris",
+   "T-10683": "Idris",
    "T-11507": "Idris",
    "T-9425": "Wrenna",
    "T-10322": "Idris",
@@ -529,30 +523,29 @@
    "T-11336": "Idris",
    "T-11184": "Idris",
    "T-11348": "Idris",
-   "T-9953": "Idris",
-   "T-9951": "Idris"
+   "T-9953": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-22T01:12:15Z",
+  "at": "2026-12-22T01:15:18Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 15
+    "parked": 16
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 14592,
+    "held": 14595,
     "retry": null,
-    "parked": 1268
+    "parked": 1320
    },
    "cur": [],
    "ld": [
@@ -562,12 +555,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T01:11:51Z",
-    "ld": 1.81,
+    "at": "2026-12-22T01:15:18Z",
+    "ld": 1.01,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.0,
+     20.2,
      228.3
     ],
     "ss": [
@@ -620,15 +613,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T01:12:23+00:00"
+   "at": "2026-12-22T01:15:29+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T01:12:10+00:00"
+   "at": "2026-12-22T01:15:29+00:00"
   }
  },
  "fw": {
-  "at": 1797901861,
+  "at": 1797902112,
   "s": [
    [
     "main",
@@ -1265,8 +1258,8 @@
   ],
   "q": [],
   "t": [
-   "T-10683",
-   1797901288,
+   "",
+   0,
    [],
    null
   ],
@@ -1274,13 +1267,13 @@
   "x": [
    "held",
    "T-7718",
-   10975,
-   45
+   10979,
+   44
   ],
-  "mn": 119
+  "mn": 120
  },
  "ck": {
-  "at": 1797901935,
+  "at": 1797902118,
   "n": 4,
   "j": [
    [
@@ -1331,10 +1324,10 @@
   "main": 3,
   "lanes": 0,
   "total": 3,
-  "at": "8:12 PM",
+  "at": "8:15 PM",
   "why": "",
-  "at_iso": "2026-12-22T01:12:00+00:00",
+  "at_iso": "2026-12-22T01:15:00+00:00",
   "started": "1:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 1:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:15 PM ET</p></section>"
  }
 }

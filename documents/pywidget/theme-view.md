@@ -5,7 +5,7 @@ section: "documents"
 description: "Maren, Sun 12-20, from main at 2f7444f968. Mockups and analysis only. The build starts after the Investors pick an option."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/pywidget/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/pywidget/theme-view.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 60 · Sun Dec 20</span><span><code>pywidget/docs/design/site/theme-view.md</code></span></div><h1>Which themes are being worked on: a view beside the charts (T-10759)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/site/theme-view.md</code></span></div><h1>Which themes are being worked on: a view beside the charts (T-10759)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -27,6 +27,13 @@ build. **A and B add thirteen new colours and a new kind of chart to the site, s
 (<span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>). Option C uses only colours the site already has, needs no approve, and could be built today.
 
 ## Where it goes
+
+**Changed 12-22 (T-11864).** The view was built inside the Efficiency panel, which stays closed until its box is tapped,
+so an Investor could not find it on Home (#503 c7947454033). It is now a section of its own, **Themes**, open as the page
+loads, straight after the row of boxes and before the tasks. Efficiency has only its charts again. The words above the
+circles name the theme in focus, or say that none is set and how an Investor sets one, and list the order, numbered. On
+a phone each theme is one short row, two to a line, and a theme's tasks stay folded until it is tapped; they open under
+its own row. The rest of this part is the first plan, kept as it was.
 
 The charts are in Home's Flow panel (`tools/site/queue_charts.py`, through `home_look.chart_html`). They have a
 switch with "Waiting to merge" and "Task Queue", and a second switch for "24 h" and "7 days". The theme view adds a

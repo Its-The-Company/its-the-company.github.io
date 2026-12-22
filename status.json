@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-22T12:07:49.718948+00:00",
+ "at": "2026-12-22T12:08:57.048972+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -118,7 +118,7 @@
    "task": "[build] T-10081 fix third read, test on a copy",
    "model": "opus",
    "started": "2026-12-22T10:44:02.610Z",
-   "seconds": 5027,
+   "seconds": 5094,
    "finished": null,
    "effort": "xhigh"
   },
@@ -127,7 +127,7 @@
    "task": "[build] T-11691 step 16 fix the two Mediums",
    "model": "opus",
    "started": "2026-12-22T11:38:28.221Z",
-   "seconds": 1761,
+   "seconds": 1828,
    "finished": null,
    "effort": "xhigh"
   },
@@ -136,7 +136,7 @@
    "task": "[build] T-10084 finish the searchable data menu",
    "model": "opus",
    "started": "2026-12-22T04:39:21.561Z",
-   "seconds": 26908,
+   "seconds": 26975,
    "finished": null,
    "effort": "xhigh"
   },
@@ -145,7 +145,7 @@
    "task": "[review] T-11914 suites wait for the MacBook",
    "model": "opus",
    "started": "2026-12-22T11:58:16.324Z",
-   "seconds": 573,
+   "seconds": 640,
    "finished": null,
    "effort": "max"
   },
@@ -154,7 +154,7 @@
    "task": "[review] T-10084 to T-10086 last two commits",
    "model": "opus",
    "started": "2026-12-22T11:58:32.039Z",
-   "seconds": 557,
+   "seconds": 625,
    "finished": null,
    "effort": "max"
   },
@@ -163,7 +163,7 @@
    "task": "[build] T-10079 settle on main, UI run",
    "model": "opus",
    "started": "2026-12-22T09:47:24.540Z",
-   "seconds": 8425,
+   "seconds": 8492,
    "finished": null,
    "effort": "max"
   },
@@ -172,7 +172,7 @@
    "task": "[review] T-8209 second read and suites",
    "model": "opus",
    "started": "2026-12-22T12:02:20.453Z",
-   "seconds": 329,
+   "seconds": 396,
    "finished": null,
    "effort": "max"
   }
@@ -215,7 +215,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 583,
+  "runnable_count": 578,
   "blocked_count": 11
  },
  "meter": {
@@ -264,7 +264,7 @@
   "week_pct": 128.37,
   "usage_pct": 74.0,
   "work_pct": 100.0,
-  "read_at": "2026-12-22T12:07:00+00:00",
+  "read_at": "2026-12-22T12:09:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -359,7 +359,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T07:07:00-05:00",
+  "at": "2026-12-22T07:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -544,12 +544,6 @@
     "o": "i"
    },
    {
-    "k": "site",
-    "t": "Open Home on the Themes view",
-    "s": "next",
-    "o": "i"
-   },
-   {
     "k": "design",
     "t": "Show which themes are being worked on,...",
     "s": "next",
@@ -567,57 +561,63 @@
     "t": "Open a project to a list of its parts",
     "s": "next",
     "o": "i"
+   },
+   {
+    "k": "build",
+    "t": "Make Setup the Builder's third tab",
+    "s": "next",
+    "o": "i"
    }
   ],
   "done": [
    {
-    "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261222-0647-host-chk-a5ab71-1-0617bb) passed, so the...",
-    "at": "2026-12-22T06:55:00-05:00"
+    "w": "Maren",
+    "t": "Home now shows the app's themes as soon as it opens, in the Investors' order with their open and...",
+    "at": "2026-12-22T07:08:00-05:00"
    },
    {
     "w": "Maren",
-    "t": "The report's usage graph now says what its marks and colours mean, and a bar changes colour only...",
-    "at": "2026-12-22T06:30:00-05:00"
+    "t": "A second designer checked how swiping between a widget's sizes will work in the Builder and...",
+    "at": "2026-12-22T07:08:00-05:00"
    },
    {
     "w": "Pernille",
-    "t": "Once switched on, a finished, reviewed step from a personal account rides with the next app...",
-    "at": "2026-12-22T06:26:00-05:00"
+    "t": "The checked plan now also says how to prove that every list of sizes shows only the sizes a...",
+    "at": "2026-12-22T07:08:00-05:00"
    }
   ],
   "count": {
-   "next": 583,
+   "next": 578,
    "wait": 2,
    "blocked": 9,
    "you": 6
   },
   "fin": {
-   "n": 30,
+   "n": 35,
    "rows": [
+    [
+     "T-11864",
+     "Open Home on the Themes view"
+    ],
+    [
+     "T-11769",
+     "Design the smooth swipe..."
+    ],
+    [
+     "T-11770",
+     "Design refresh button names..."
+    ],
+    [
+     "T-11774",
+     "Design small formulas for..."
+    ],
+    [
+     "T-11778",
+     "Design how every code path..."
+    ],
     [
      "T-10712",
      "Draw the report's metrics as..."
-    ],
-    [
-     "T-11699",
-     "Cut the time app merges wait..."
-    ],
-    [
-     "T-11772",
-     "Design richer actions for..."
-    ],
-    [
-     "T-11802",
-     "Find what fills the disk and..."
-    ],
-    [
-     "T-11771",
-     "Decide how Builder widgets..."
-    ],
-    [
-     "T-11638",
-     "Let every account take any..."
     ]
    ]
   }
@@ -661,27 +661,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-22T12:07:39Z",
+  "at": "2026-12-22T12:08:37Z",
   "s": {
    "T-11760": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1797940059779
+    1797940057190
+   ],
+   "T-9181": [
+    "mergeq",
+    "2nd to merge",
+    1797941317190
    ],
    "T-11441": [
     "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1797940059779
+    "Xcode checks on the MacBook, 3rd to merge",
+    1797940057190
    ],
    "T-11776": [
     "mergeq",
-    "3rd to merge",
-    1797938679779
+    "4th to merge",
+    1797938677190
    ],
    "T-11357": [
     "mergeq",
-    "4th to merge",
-    1797941019779
+    "5th to merge",
+    1797941017190
    ],
    "T-11691": [
     "merged",
@@ -698,6 +703,7 @@
   },
   "nm": {
    "T-11760": "Make main pass its Xcode checks again",
+   "T-9181": "Show the message box when an AI chat resumes",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
    "T-11776": "Design linked components that update every copy",
    "T-11357": "Let Edit with AI read a widget's web replies",
@@ -706,45 +712,46 @@
   },
   "wk": {
    "T-11760": "Operator",
+   "T-9181": "Idris",
    "T-11441": "Idris",
    "T-11776": "Idris",
    "T-11357": "Pernille",
    "T-11691": "Idris",
    "T-11374": "Idris",
+   "T-11864": "Maren",
+   "T-11769": "Idris",
+   "T-11770": "Idris",
+   "T-11774": "Pernille",
+   "T-11778": "Idris",
    "T-10712": "Maren",
    "T-11699": "Odalys",
    "T-11772": "Idris",
    "T-11802": "Odalys",
    "T-11771": "Idris",
    "T-11638": "Odalys",
-   "T-11722": "Odalys",
-   "T-11234": "Odalys",
-   "T-11200": "Operator",
-   "T-11757": "Idris",
-   "T-10082": "Idris",
-   "T-10083": "Idris"
+   "T-11722": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-22T12:07:39Z",
+  "at": "2026-12-22T12:08:37Z",
   "mq": {
    "n": {
     "checking": 2,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 11
    },
    "m": {
-    "checking": 20,
-    "inline": 23,
+    "checking": 21,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 15247,
+    "held": 15248,
     "retry": null,
-    "parked": 1972
+    "parked": 1925
    },
    "cur": [
     [
@@ -753,7 +760,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     20
+     21
     ],
     [
      [
@@ -761,7 +768,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     20
+     21
     ]
    ],
    "ld": [
@@ -771,8 +778,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-22T12:07:11Z",
-    "ld": 2.11,
+    "at": "2026-12-22T12:08:07Z",
+    "ld": 2.03,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -830,15 +837,15 @@
      "open": true
     }
    },
-   "at": "2026-12-22T12:07:49+00:00"
+   "at": "2026-12-22T12:08:57+00:00"
   },
   "bl": {
    "n": 11,
-   "at": "2026-12-22T12:07:49+00:00"
+   "at": "2026-12-22T12:08:37+00:00"
   }
  },
  "ck": {
-  "at": 1797941259,
+  "at": 1797941317,
   "n": 4,
   "j": [
    [
@@ -946,10 +953,10 @@
   "main": 7,
   "lanes": 5,
   "total": 12,
-  "at": "7:07 AM",
+  "at": "7:09 AM",
   "why": "",
-  "at_iso": "2026-12-22T12:07:00+00:00",
+  "at_iso": "2026-12-22T12:09:00+00:00",
   "started": "11:35 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:35 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:09 AM ET</p></section>"
  }
 }

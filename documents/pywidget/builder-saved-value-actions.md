@@ -17,7 +17,7 @@ Idris, 2026-12-22. The design T-9934 is built from. Asked by an Investor (#503, 
 
 **In short:** a tap in a Builder widget can do more to a saved value without code: type with a board of buttons, tick one row of a list, clear, and start again each day.
 
-- 37 study designs ran a function behind a tap. 2 already work with today's actions, 9 more work with what this note adds, 9 wait for the three neighbour notes, and 17 stay functions.
+- 37 study designs ran a function behind a tap. 2 already work with today's actions, 9 more work with what this note adds, 7 wait for the three neighbour notes, and 19 stay functions.
 - New actions: **Add to the end**, **Remove the last** and **Clear**. "Set to a Number" becomes **Set to**: a number, words, a list, the tapped item, or the time now.
 - A saved value can hold one value for each row of a list, start at a number you choose, and start again each day.
 - All of it runs in the widget with no Python, as Add 1 does today.
@@ -57,7 +57,7 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 
 **The list.** A script walked every `pywidget/docs/research/widget-survey/*/*/design.json` and kept a design when any block, at any depth, has a `set.function` that isn't empty. At `b137c29f06`, where [`general-layers-plan.md`](general-layers-plan.html) counted, that gives 37 of 120, its number. Today it gives 36 of 121: `tally-counter` and `thinking-of-you` lost their function (T-9931) and `todo-note` came later (T-9864). The table has the 37 with their code as it is today, and `todo-note` as an extra row outside the totals. I read each `data.py` whole, helpers included.
 
-**The test.** After a rules tap Python doesn't run. The widget draws its last tree again with the new saved values, and Python runs only when it is due, never under 15 minutes after its last run (`LaneRerunRule.swift`). So a design works without its function only when everything the tap changes is drawn from the saved value itself; what `read()` works out from it stays old. A design that needs several things is counted once, at the hardest.
+**The test.** After a rules tap Python doesn't run, unless a formula reads what the tap changed (T-9946). The widget draws its last tree again with the new saved values, and Python runs only when it is due, never under 15 minutes after its last run (`LaneRerunRule.swift`). So a design works without its function only when everything the tap changes is drawn from the saved value itself; what `read()` works out from it stays old. A design that needs several things is counted once, at the hardest.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: 2. The 37 designs, scrolls sideways" style="--tw:958px" markdown="1">
@@ -82,17 +82,15 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 | *time/todo-note, the extra* | `tick`: strikes a line for today | as todays-three |
 | **Several steps or an "if" (T-9996): 1** | | |
 | play/pocket-pet | `go`, `feed`, `pat` | Set to the tapped item, then "if the leaf is there, eat it". Its hunger is worked out from hours passed, a formula too |
-| **A formula (T-9946): 5** | | |
+| **A formula (T-9946): 3** | | |
 | tools/bill-split | `change`, six Buttons | the Buttons are Add 1 with a start; each share, tip and total is worked out |
 | tools/days-since | `did_it`: saves now | Set to the time now; the number of days is worked out |
 | time/habit-streak | `done`: adds today | today's tick as in habit-checkins; the run of days is worked out |
-| play/signals | `next_signal` | writes a worked-out value to the person's own field in a shared box |
-| play/streak-duel | `checkin` | the same, and a run of days |
 | **The next item, or a random one (T-8082): 3** | | |
 | tools/decision-picker | `pick_again` | a random item |
 | play/d20-roll | `roll` | a random number, kept in a list of the last 20 |
 | time/journal-prompt | `another` | the next item, starting again each day |
-| **Stays a function: 17** | | |
+| **Stays a function: 19** | | |
 | play/bloom-grid | `plant` | the moves follow an online match's rules (`pywidget.match`) |
 | play/claim-many | `claim` | the same |
 | play/fence-lines | `draw_fence`, `quick_match`, `leave` | the same; the last two could be the ready-made online actions |
@@ -109,6 +107,8 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 | time/focus-timer | `start`, `pause`, `skip` | works out an end time from what is left, then changes several values |
 | play/shared-list | `tick` | writes a shared box, which saved-value rules never touch |
 | play/chore-board | `done` | the same, two fields at once |
+| play/signals | `next_signal` | writes a worked-out value to the person's own field in a shared box; a formula never saves (builder-formulas.md, decision 8) |
+| play/streak-duel | `checkin` | the same, and a run of days |
 | play/pixel-commons | `place`, `next_colour` | writes a public canvas, once a day |
 
 </div>
@@ -248,7 +248,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 - A look that follows a tick is two pieces, one shown when the row is on and one when it isn't, as saved-value looks are today. On a Board of plain words those two are the cell's ground, `picked` and its own (`board_cells`), with the words over them once.
 - Bars take `ui.saved(key, item=None, count=None)` (new) as their `value`. With How many of a list's rows, a full bar is all the rows counted; otherwise it is the bar's own `total` or `max`. Last step: only the bars of packing-list and todo-checklist and water-tally's Lock Screen ring need it.
 - For VoiceOver the `accessibilityValue` modifier may name a saved value and a row in place of its words, and reads "On" or "Off".
-- **What this asks of T-9946:** a formula on a saved value has to be worked out at the draw, as these are. One worked out in Python is a tap behind.
+- **With T-9946:** a formula on a saved value is worked out in Python: the tap saves, then the widget runs, so its answer comes with that run (builder-formulas.md, decision 5).
 
 ## 7. The <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>
 
@@ -278,7 +278,7 @@ Letters are code points, as in every text setting (`design.is_text`). The four n
 - **T-9996 (T-11777's note): a list of steps, and "if".** Also theirs: running a function or a refresh after a rule, and copying one saved value into another. A tap here does one thing; only Clear may name several values. On 12-15 F8 (several steps, with an "if") was recorded as folded into T-9934 (`log/rulings.md`, #503 c7755192748); since 12-16 it has a line of its own, T-9996 (#503 c7770468508). **That split holds.** Two things that seemed to need an "if" don't: Backspace, because Remove the last does nothing on an empty word, and water-tally, because "if it's a new day" is Starts again each day.
 - **T-8082 (T-11773's note): the next item of a list whose length changes, and a random one.** Next with a fixed number stays as it is.
 - **T-9946 (T-11774's note): anything worked out**, a sum, a run of days, a number of days since.
-- An "if", and a formula worked out at the draw, both go against L5 S2 ("No expressions, conditions, loops"), the sentence that lets us tell App Review that the extension runs no code a person wrote. Those two notes have to change it. This one doesn't.
+- An "if" goes against L5 S2 ("No expressions, conditions, loops"), the sentence that lets us tell App Review that the extension runs no code a person wrote. T-11777's note has to change it. T-11774's formulas run in Python, so they don't, and neither does this one.
 
 ## 9. The design file, older apps, Edit with AI, the Gallery
 
@@ -558,7 +558,7 @@ Idris
 
 ## 16. The review's decisions (Pernille, 2026-12-22)
 
-**Ready to build, from step 1.** The 37 stay as sorted: 2, 3, 3, 3, 1, 5, 3 and 17. What I changed in the note, and why:
+**Ready to build, from step 1.** The 37 are sorted 2, 3, 3, 3, 1, 3, 3 and 19. (This review left them at 5 for a formula and 17 functions; T-11774's note then moved signals and streak-duel to functions, the same day.) What I changed in the note, and why:
 
 1. **A row's name is made without an import** (section 4). The draft needed `unicodedata` and `hashlib`, and a widget that imports either no longer runs in the widget. *Checked:* the lane's own check (`lane.scan_source`) refuses both and passes the helper as it is now, which names 2,000 rows alike in 3 ms on the Mac.
 2. **The rules now cover every value** (section 3): empty words, null, entries that aren't words, a start, two operations in one tap, and the two ways of writing "é", which Swift's `==` calls equal. Section 5 used to put the starts in before the operations, which would have saved them. *Checked:* the 110 rows of section 15, 31 of them new, and today's 49 come out right in my own Python copy and in a Swift one. Of 60,000 random taps the two differed on one, by section 3's known gap.

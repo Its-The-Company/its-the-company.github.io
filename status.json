@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T21:29:07.409770+00:00",
+ "at": "2026-12-23T21:32:06.529750+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,27 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[release] T-12410 send Build 24",
+   "model": "opus",
+   "started": "2026-12-23T21:29:48.386Z",
+   "seconds": 138,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-12379 why was reverted",
+   "model": "opus",
+   "started": "2026-12-23T21:29:56.529Z",
+   "seconds": 130,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris, Odalys",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -30,7 +49,7 @@
    "pct": 11.0,
    "resets_at": "2026-12-23T18:40:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-23T16:26:07.029372-05:00",
+   "read_at": "2026-12-23T16:30:51.398503-05:00",
    "source": "live",
    "left": 89.0,
    "left_words": "of your 5-hour allowance left"
@@ -39,7 +58,7 @@
    "pct": 2.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-23T16:26:07.029372-05:00",
+   "read_at": "2026-12-23T16:30:51.398503-05:00",
    "source": "live",
    "left": 98.0,
    "left_words": "of your weekly allowance left"
@@ -51,7 +70,7 @@
    "read_at": "2026-12-23T16:24:45.899974-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-23T16:26:07.029372-05:00"
+  "read_at": "2026-12-23T16:30:51.398503-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -77,7 +96,7 @@
    "of": 3,
    "read_at": "2026-12-23T15:51:48.003914-05:00"
   },
-  "read_at": "2026-12-23T21:29:00+00:00",
+  "read_at": "2026-12-23T21:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -204,7 +223,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T16:26:00-05:00",
+   "at": "2026-12-23T16:32:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -214,7 +233,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T16:29:00-05:00",
+  "at": "2026-12-23T16:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -231,25 +250,27 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Idris",
+   "state": "running",
+   "task": "[release] T-12410 send Build 24",
+   "model": "opus",
+   "since": "2026-12-23T21:29:48.386Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7936127745, 10:46...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[ops] T-12379 why was reverted",
+   "model": "opus",
+   "since": "2026-12-23T21:29:56.529Z",
+   "next": [],
+   "effort": "high"
   },
   {
-   "name": "Idris",
+   "name": "Pernille",
    "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
+   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
    "model": null,
    "since": null,
    "next": []
@@ -280,7 +301,28 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "release",
+    "t": "Send Build 24 to internal TestFlight",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:29:48.386Z",
+    "o": "c",
+    "task": "T-12410"
+   },
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Let each account run five sessions at once",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:29:56.529Z",
+    "o": "c",
+    "task": "T-12379"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -418,17 +460,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T21:28:51Z",
+  "at": "2026-12-23T21:32:06Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059171616
+    1798059186529
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798060491616
+    1798060446529
    ],
    "T-12041": [
     "testing",
@@ -507,7 +549,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T21:28:51Z",
+  "at": "2026-12-23T21:32:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -520,12 +562,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 25,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
-    "held": 17248,
+    "held": 17252,
     "retry": null,
-    "parked": 838
+    "parked": 841
    },
    "cur": [],
    "ld": [
@@ -535,12 +577,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T21:28:29Z",
-    "ld": 4.76,
+    "at": "2026-12-23T21:31:41Z",
+    "ld": 4.5,
     "c": 8,
     "sb": 0,
     "dk": [
-     13.1,
+     13.0,
      228.3
     ],
     "ss": [
@@ -591,15 +633,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T21:29:07+00:00"
+   "at": "2026-12-23T21:32:06+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T21:28:51+00:00"
+   "at": "2026-12-23T21:32:06+00:00"
   }
  },
  "fw": {
-  "at": 1798061288,
+  "at": 1798061413,
   "s": [
    [
     "main",
@@ -1193,7 +1235,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798061331,
+  "at": 1798061526,
   "n": 5,
   "j": [
    [
@@ -1201,12 +1243,6 @@
     2,
     0,
     1798060117
-   ],
-   [
-    "T-12113",
-    2,
-    2,
-    1798060202
    ],
    [
     "T-10127",
@@ -1236,8 +1272,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T16:25:52-05:00"
+   "t": "Inbox \u2013 Evan's 4:28 PM Message on GitHub",
+   "at": "2026-12-23T16:29:31-05:00"
   },
   {
    "w": "Operator",
@@ -1322,13 +1358,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 6,
-  "total": 6,
-  "at": "4:29 PM",
+  "total": 8,
+  "at": "4:32 PM",
   "why": "",
-  "at_iso": "2026-12-23T21:29:00+00:00",
+  "at_iso": "2026-12-23T21:32:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:32 PM ET</p></section>"
  }
 }

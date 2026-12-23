@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T01:09:03.450134+00:00",
+ "at": "2026-12-23T01:11:22.245347+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -31,15 +31,6 @@
       "at": 1797913364
      }
     ]
-   },
-   {
-    "t": "T-11507",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1797901840
-     }
-    ]
    }
   ],
   "done": [],
@@ -52,7 +43,7 @@
    "task": "[build] T-11637 taps inside the widget extension",
    "model": "opus",
    "started": "2026-12-22T23:48:17.059Z",
-   "seconds": 4846,
+   "seconds": 4985,
    "finished": null,
    "effort": "xhigh"
   },
@@ -61,7 +52,7 @@
    "task": "[site] T-12085 finished app tasks as main number",
    "model": "opus",
    "started": "2026-12-22T23:54:25.841Z",
-   "seconds": 4477,
+   "seconds": 4616,
    "finished": null,
    "effort": "xhigh"
   },
@@ -70,7 +61,7 @@
    "task": "[review] T-12093 which merge tests are worth it",
    "model": "opus",
    "started": "2026-12-23T00:13:38.218Z",
-   "seconds": 3325,
+   "seconds": 3464,
    "finished": null,
    "effort": "max"
   },
@@ -79,7 +70,7 @@
    "task": "[review] T-12071 dsl tests in parts",
    "model": "opus",
    "started": "2026-12-23T00:17:58.631Z",
-   "seconds": 3064,
+   "seconds": 3203,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +79,7 @@
    "task": "[build] T-12039 weather only in use",
    "model": "opus",
    "started": "2026-12-22T23:48:22.735Z",
-   "seconds": 4840,
+   "seconds": 4979,
    "finished": null,
    "effort": "max"
   },
@@ -97,7 +88,7 @@
    "task": "[review] T-11930 what an empty widget says",
    "model": "opus",
    "started": "2026-12-23T01:03:30.043Z",
-   "seconds": 333,
+   "seconds": 472,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +97,7 @@
    "task": "[build] T-12036 say when games use Game Center",
    "model": "opus",
    "started": "2026-12-23T01:08:10.298Z",
-   "seconds": 53,
+   "seconds": 191,
    "finished": null,
    "effort": "high"
   }
@@ -149,7 +140,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 345,
+  "runnable_count": 346,
   "blocked_count": 13
  },
  "meter": {
@@ -204,8 +195,20 @@
    "of": 3,
    "read_at": "2026-12-22T20:01:32.188771-05:00"
   },
-  "read_at": "2026-12-23T01:09:00+00:00",
+  "read_at": "2026-12-23T01:13:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-0866",
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people when a sibling file leaves widgets stale",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-22T20:10:22-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-11014",
@@ -247,7 +250,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T20:08:00-05:00",
+   "at": "2026-12-22T20:12:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -257,7 +260,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T20:09:00-05:00",
+  "at": "2026-12-22T20:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -487,7 +490,7 @@
    }
   ],
   "count": {
-   "next": 345,
+   "next": 346,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -541,38 +544,45 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T01:09:03Z",
+  "at": "2026-12-23T01:11:22Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797987843450
+    1797988282245
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797988083450
+    1797988042245
    ],
    "T-10029": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-0866": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ]
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-10029": "Keep every timeline entry a premade design plans"
+   "T-10029": "Keep every timeline entry a premade design plans",
+   "T-0866": "Tell people when a sibling file leaves widgets stale"
   },
   "wk": {
    "T-10508": "Odalys",
    "T-11441": "Idris",
    "T-10029": "Pernille",
+   "T-0866": "Idris",
    "T-12095": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-23T01:09:03Z",
+  "at": "2026-12-23T01:11:22Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -585,12 +595,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 16029,
+    "held": 16031,
     "retry": null,
-    "parked": 1676
+    "parked": 1678
    },
    "cur": [],
    "ld": [
@@ -600,12 +610,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T01:08:37Z",
-    "ld": 9.03,
+    "at": "2026-12-23T01:11:43Z",
+    "ld": 7.93,
     "c": 8,
     "sb": 0,
     "dk": [
-     23.1,
+     23.0,
      228.3
     ],
     "ss": [
@@ -657,15 +667,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T01:09:03+00:00"
+   "at": "2026-12-23T01:11:22+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T01:09:03+00:00"
+   "at": "2026-12-23T01:11:22+00:00"
   }
  },
  "fw": {
-  "at": 1797987951,
+  "at": 1797988266,
   "s": [
    [
     "main",
@@ -903,10 +913,28 @@
     0
    ],
    [
-    "a",
-    "T-11216/Odalys",
+    "main",
+    "T-12088",
     "building",
+    1797988112,
+    [],
     0,
+    0
+   ],
+   [
+    "main",
+    "T-12089",
+    "building",
+    1797988114,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12090",
+    "building",
+    1797988117,
     [],
     0,
     0
@@ -923,7 +951,7 @@
   ],
   "mh": [
    1,
-   1797987852,
+   1797988117,
    0
   ],
   "pr": 1,
@@ -949,26 +977,6 @@
    null
   ],
   "m": [
-   [
-    "T-11700",
-    1797922008,
-    0
-   ],
-   [
-    "T-11691",
-    1797922151,
-    0
-   ],
-   [
-    "T-11707",
-    1797925408,
-    0
-   ],
-   [
-    "T-11472",
-    1797928023,
-    0
-   ],
    [
     "T-11579",
     1797928268,
@@ -1268,13 +1276,13 @@
   "x": [
    "wait",
    "T-11986",
-   150,
+   155,
    3
   ],
   "mn": 66
  },
  "ck": {
-  "at": 1797988143,
+  "at": 1797988282,
   "n": 5,
   "j": [
    [
@@ -1327,6 +1335,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-22T20:10:22-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-22T20:03:42-05:00"
   }
  ],
@@ -1349,12 +1366,12 @@
  ],
  "agents_now": {
   "main": 7,
-  "lanes": 1,
-  "total": 8,
-  "at": "8:09 PM",
+  "lanes": 2,
+  "total": 9,
+  "at": "8:13 PM",
   "why": "",
-  "at_iso": "2026-12-23T01:09:00+00:00",
+  "at_iso": "2026-12-23T01:13:00+00:00",
   "started": "6:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 7, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:09 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 7, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 8:13 PM ET</p></section>"
  }
 }

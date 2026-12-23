@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T21:35:40.140936+00:00",
+ "at": "2026-12-23T21:38:47.417698+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[release] T-12410 send Build 24",
    "model": "opus",
    "started": "2026-12-23T21:29:48.386Z",
-   "seconds": 351,
+   "seconds": 539,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[ops] T-12379 why was reverted",
    "model": "opus",
    "started": "2026-12-23T21:29:56.529Z",
-   "seconds": 343,
+   "seconds": 530,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-12506 Python layer runtime",
    "model": "opus",
    "started": "2026-12-23T21:34:02.873Z",
-   "seconds": 97,
+   "seconds": 284,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[test] owed MacBook runs, T-12025 first",
    "model": "opus",
    "started": "2026-12-23T21:35:10.437Z",
-   "seconds": 29,
+   "seconds": 216,
    "finished": null,
    "effort": "high"
   },
@@ -58,17 +58,26 @@
    "task": "[review] T-12333, T-10103 and T-0866 leftovers",
    "model": "opus",
    "started": "2026-12-23T21:35:16.548Z",
-   "seconds": 23,
+   "seconds": 210,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-12395 plan the Home Layout Designer",
+   "model": "opus",
+   "started": "2026-12-23T21:36:55.341Z",
+   "seconds": 112,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Odalys, Pernille x2",
+ "who": "Idris x2, Odalys, Pernille x2, Maren",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 413,
+  "runnable_count": 412,
   "blocked_count": 16
  },
  "meter": {
@@ -123,7 +132,7 @@
    "of": 3,
    "read_at": "2026-12-23T15:51:48.003914-05:00"
   },
-  "read_at": "2026-12-23T21:35:00+00:00",
+  "read_at": "2026-12-23T21:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,7 +259,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T16:32:00-05:00",
+   "at": "2026-12-23T16:37:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -260,7 +269,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T16:35:00-05:00",
+  "at": "2026-12-23T16:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -304,17 +313,18 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-12395 plan the Home Layout Designer",
+   "model": "opus",
+   "since": "2026-12-23T21:36:55.341Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -379,6 +389,16 @@
     "at": "2026-12-23T21:35:16.548Z",
     "o": "c",
     "task": "T-12333"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Plan the final Home Layout Designer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:36:55.341Z",
+    "o": "c",
+    "task": "T-12395"
    }
   ],
   "src": "plan",
@@ -453,6 +473,11 @@
   ],
   "done": [
    {
+    "w": "Maren+idris",
+    "t": "The app and the privacy page now say truly which run records Claude can read, and Claude reads...",
+    "at": "2026-12-23T16:37:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "After another change to widgets reached the app first, the Patterns widget was checked again: it...",
     "at": "2026-12-23T15:59:00-05:00"
@@ -461,22 +486,22 @@
     "w": "Idris",
     "t": "The twelve missing design options from the Builder stress test now have one plan, in five steps,...",
     "at": "2026-12-23T15:55:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "The Projects page no longer runs code from a project someone else made just to draw its card;...",
-    "at": "2026-12-23T15:45:00-05:00"
    }
   ],
   "count": {
-   "next": 413,
+   "next": 412,
    "wait": 2,
    "blocked": 14,
    "you": 9
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-12261",
+     "Say truly which run records..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -518,17 +543,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T21:35:40Z",
+  "at": "2026-12-23T21:38:47Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059220140
+    1798059167417
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798060480140
+    1798060487417
    ],
    "T-12041": [
     "testing",
@@ -603,11 +628,12 @@
    "T-12379": "Odalys",
    "T-12338": "Idris",
    "T-11969": "Idris",
-   "T-11407": "Odalys"
+   "T-11407": "Odalys",
+   "T-12261": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-23T21:35:40Z",
+  "at": "2026-12-23T21:38:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -620,12 +646,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 35,
     "conflicted": null,
     "failed": null,
-    "held": 17255,
+    "held": 17258,
     "retry": null,
-    "parked": 845
+    "parked": 848
    },
    "cur": [],
    "ld": [
@@ -635,12 +661,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T21:35:44Z",
-    "ld": 4.1,
+    "at": "2026-12-23T21:38:52Z",
+    "ld": 3.75,
     "c": 8,
     "sb": 0,
     "dk": [
-     13.0,
+     12.8,
      228.3
     ],
     "ss": [
@@ -690,15 +716,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T21:35:40+00:00"
+   "at": "2026-12-23T21:38:47+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T21:35:40+00:00"
+   "at": "2026-12-23T21:38:47+00:00"
   }
  },
  "fw": {
-  "at": 1798061677,
+  "at": 1798061802,
   "s": [
    [
     "main",
@@ -951,6 +977,15 @@
     0
    ],
    [
+    "main",
+    "T-12395",
+    "building",
+    1798061796,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-7015/Idris",
     "building",
@@ -963,7 +998,7 @@
     "a",
     "T-11969/Idris",
     "building",
-    1798060769,
+    0,
     [],
     0,
     0
@@ -972,7 +1007,7 @@
     "a",
     "T-11779/Idris",
     "building",
-    1798060769,
+    0,
     [],
     0,
     0
@@ -1025,7 +1060,7 @@
   ],
   "mh": [
    1,
-   1798061630,
+   1798061796,
    0
   ],
   "pr": 1,
@@ -1042,11 +1077,6 @@
    null
   ],
   "m": [
-   [
-    "T-12133",
-    1798004311,
-    0
-   ],
    [
     "T-12085",
     1798004998,
@@ -1297,7 +1327,7 @@
   "mn": 51
  },
  "ck": {
-  "at": 1798061740,
+  "at": 1798061927,
   "n": 5,
   "j": [
    [
@@ -1396,11 +1426,24 @@
   "sent": "2026-12-23T21:28:22Z",
   "seconds": 366.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8009775538",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Both of these (the main gaps, and..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1408,13 +1451,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 6,
-  "total": 11,
-  "at": "4:35 PM",
+  "total": 12,
+  "at": "4:39 PM",
   "why": "",
-  "at_iso": "2026-12-23T21:35:00+00:00",
+  "at_iso": "2026-12-23T21:39:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:35 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:39 PM ET</p></section>"
  }
 }

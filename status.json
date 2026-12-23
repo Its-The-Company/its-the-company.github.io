@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T22:23:33.292978+00:00",
+ "at": "2026-12-23T22:26:36.019467+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[release] T-12410 send Build 24",
    "model": "opus",
    "started": "2026-12-23T21:29:48.386Z",
-   "seconds": 3224,
+   "seconds": 3407,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[build] T-12506 Python layer runtime",
    "model": "opus",
    "started": "2026-12-23T21:34:02.873Z",
-   "seconds": 2970,
+   "seconds": 3153,
    "finished": null,
    "effort": "high"
   },
@@ -51,7 +51,7 @@
    "task": "[test] owed MacBook runs, T-12025 first",
    "model": "opus",
    "started": "2026-12-23T21:35:10.437Z",
-   "seconds": 2902,
+   "seconds": 3085,
    "finished": null,
    "effort": "high"
   }
@@ -149,7 +149,7 @@
    "of": 3,
    "read_at": "2026-12-23T17:08:02.572219-05:00"
   },
-  "read_at": "2026-12-23T22:23:00+00:00",
+  "read_at": "2026-12-23T22:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -184,18 +184,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T16:19:29-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-12505",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for AIEditBackgroundUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T17:08:52-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -271,12 +259,12 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 112
+   "free_gb": 111
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T17:21:00-05:00",
+   "at": "2026-12-23T17:26:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -286,7 +274,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T17:23:00-05:00",
+  "at": "2026-12-23T17:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -532,22 +520,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T22:23:21Z",
+  "at": "2026-12-23T22:26:26Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059201619
+    1798059206406
    ],
    "T-11089": [
     "mergeq",
     "2nd to merge",
-    1798063881619
+    1798063886406
    ],
    "T-12352": [
     "mergeq",
     "3rd to merge",
-    1798062321619
+    1798062266406
+   ],
+   "T-12505": [
+    "mergeq",
+    "4th to merge",
+    1798064786406
+   ],
+   "T-12332": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-12041": [
     "testing",
@@ -582,7 +580,7 @@
    "T-6271": [
     "testq",
     "1st for a Simulator",
-    1798064061619
+    1798064066406
    ],
    "T-12338": [
     "merged",
@@ -601,6 +599,8 @@
    "T-10127": "Set each placed widget's options in Edit Widget",
    "T-11089": "Cut the merge's Python host check to minutes",
    "T-12352": "Decide whether a refresh button may carry words",
+   "T-12505": "Fix the failed MacBook job for AIEditBackgroundUITests",
+   "T-12332": "Put Build 24 on internal TestFlight",
    "T-12041": "Let merges go before nightly tests and long checks",
    "T-12111": "Bring accounts back by themselves after a pause",
    "T-12112": "Never leave a work place without asking for work",
@@ -615,6 +615,8 @@
    "T-10127": "Idris",
    "T-11089": "Odalys",
    "T-12352": "Maren",
+   "T-12505": "Operator",
+   "T-12332": "Idris",
    "T-12041": "Odalys",
    "T-12111": "Odalys",
    "T-12112": "Odalys",
@@ -629,11 +631,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T22:23:21Z",
+  "at": "2026-12-23T22:26:26Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -642,12 +644,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 38,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
-    "held": 17303,
+    "held": 17306,
     "retry": null,
-    "parked": 901
+    "parked": 905
    },
    "cur": [],
    "ld": [
@@ -657,12 +659,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T22:22:56Z",
-    "ld": 3.46,
+    "at": "2026-12-23T22:26:19Z",
+    "ld": 2.51,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.3,
+     17.5,
      228.3
     ],
     "ss": [
@@ -672,12 +674,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T22:18:26Z",
-    "ld": 12.26,
+    "at": "2026-12-23T22:26:05Z",
+    "ld": 12.21,
     "c": 12,
     "sb": 1,
     "dk": [
-     370.5,
+     369.1,
      926.4
     ],
     "sn": [
@@ -712,15 +714,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T22:23:33+00:00"
+   "at": "2026-12-23T22:26:36+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T22:23:21+00:00"
+   "at": "2026-12-23T22:26:26+00:00"
   }
  },
  "fw": {
-  "at": 1798064509,
+  "at": 1798064754,
   "s": [
    [
     "main",
@@ -1324,7 +1326,7 @@
   "mn": 54
  },
  "ck": {
-  "at": 1798064601,
+  "at": 1798064786,
   "n": 5,
   "j": [
    [
@@ -1366,15 +1368,6 @@
    "e": "high",
    "t": "Work session \u2013 3 tasks",
    "at": "2026-12-23T16:19:29-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T17:08:52-05:00"
   },
   {
    "w": "Operator",
@@ -1432,12 +1425,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 6,
-  "total": 9,
-  "at": "5:23 PM",
+  "lanes": 5,
+  "total": 8,
+  "at": "5:26 PM",
   "why": "",
-  "at_iso": "2026-12-23T22:23:00+00:00",
+  "at_iso": "2026-12-23T22:26:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:23 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:26 PM ET</p></section>"
  }
 }

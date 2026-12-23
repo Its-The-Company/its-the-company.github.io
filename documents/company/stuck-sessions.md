@@ -5,7 +5,7 @@ section: "documents"
 description: "Work is time less the time the session&#x27;s app tests ran or waited."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/stuck-sessions.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 62 · Tue Dec 22</span><span><code>ops/plans/stuck-sessions.md</code></span></div><h1>T-11707: stop a session when it is stuck, not on a clock</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/stuck-sessions.md</code></span></div><h1>T-11707: stop a session when it is stuck, not on a clock</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -250,26 +250,29 @@ be one more change to the holder, which #606 doesn't cover.
 
 ## The first day
 
-To be filled in 24 hours after the switch, each number beside December's. Nothing is counted yet.
+Counted by the Operator, 12-23, 7:00 AM ET, from the switch at 6:58 AM ET 12-22: sessions that started after it and had
+ended. Six were still running, the longest for 4 hours 17 minutes (Jeremy's account, since 2:43 AM).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The first day, scrolls sideways" data-n="3" style="--tw:699px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The first day, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Counted | December 1 to 21, 225 minutes | The first day |
 |---|---|---|
-| Sessions of 5 minutes or more | 987, 47 a day | |
-| Sessions that ran 150 minutes or more | 149, 7 a day | |
-| Working sessions the clock stopped | 9 | |
-| Sessions past 225 minutes, and for each: how long after, its commits and passing tests after, how it ended | none, the clock ended them there | |
-| Stops for silence, each read: was it at work? | none would have come at a session's end (9 quiet minutes at most); mid-session is not on record | |
-| Told of a silence and moved again ("the notice stays up"), and how many read it ("the notice has been read") | not on record | |
-| Would stop: going in circles, each read | 0 | |
-| Would tell, then would stop: no result, each read | at most 8, then 5 | |
-| Stops at 480 minutes | no such clock | |
+| Sessions of 5 minutes or more | 987, 47 a day | 61 |
+| Sessions that ran 150 minutes or more | 149, 7 a day | 12 |
+| Working sessions the clock stopped | 9 | 0 |
+| Sessions past 225 minutes, and for each: how long after, its commits and passing tests after, how it ended | none, the clock ended them there | 7: T-8031 273 min, T-10075 333, T-10508 262, T-11441 297 and T-9936 318 ended by themselves (exit 0); T-11977 302 and T-9936 240 were ended with every other place at 6:22 PM 12-22, not by this check. Commits after minute 225: not read |
+| Stops for silence, each read: was it at work? | none would have come at a session's end (9 quiet minutes at most); mid-session is not on record | 0 |
+| Told of a silence and moved again ("the notice stays up"), and how many read it ("the notice has been read") | not on record | 0 told of a silence |
+| Would stop: going in circles, each read | 0 | 0; it would have told a session 5 times (9:09, 10:51 AM and 10:55 AM, 12:07 PM and 5:51 PM), and 4 of those are logged as over within 48 minutes |
+| Would tell, then would stop: no result, each read | at most 8, then 5 | 0, then 0 |
+| Stops at 480 minutes | no such clock | 0 |
 
 </div>
 
 
+- 37 of the 65 ended sessions were ended by a signal, in waves at the same minutes on several places (6:22, 7:49, 7:59, 8:45
+  and 10:42 PM, 11:49 PM, 1:44, 2:36 and 4:46 AM): the company's own pauses and restarts. None carries this check's words.
 - Where: `grep -hE 'session on |session ended|session progress:' ops/runs/personal-tick-*.log`. "Stopped by the
   stuck-check" is silence while the second value is false; "stopped by the limit" is the clock: at 480 minutes, or at 225
   for a session that wrote nothing at all.

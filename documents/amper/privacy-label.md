@@ -2,7 +2,7 @@
 layout: "default"
 title: "pywidget v1: App Privacy label draft"
 section: "documents"
-description: "(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hold for every build whose Release keeps the public canvas off. The first build that turns the canvas&#x27;s public writes on answers Yes, data is collected\u2026"
+description: "Decided 2026-12-23 (#618 and #619; the answers&#x27; words and links are in section 10). Not entered yet: the Investors enter it."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/app-store-drafts/' | relative_url }}">← App Store Drafts</a><a href="{{ '/documents/amper/privacy-label.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Draft</span><span>Day 4 · Sun Oct 25</span><span><code>pywidget/docs/release/privacy-label.md</code></span></div><h1>pywidget v1: App Privacy label draft</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
@@ -12,6 +12,8 @@ description: "(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hol
 
 {% raw %}
 **Draft, not approved.** Wrenna, 2026-10-25 7:29 PM ET. Board line "[release] Wrenna, P1, privacy policy and App Privacy label drafts". Entering these answers in App Store Connect is a human checkpoint and needs the membership (amendment 2026-10-22 1:09 AM). Nothing here is filed anywhere.
+
+**Status, 2026-12-23 (Ines, T-12203): the answers are decided and nothing has gone to Apple.** The label says Yes, data is collected, with five lines. Section 1 has them, and section 10 has the Investors' words. The Investors enter the label themselves in App Store Connect when they submit the app, and can still change it. Notes dated before that decision are kept as they were written; where one says a question is open, section 10 closes it.
 
 ## 0. What I could and could not read
 
@@ -41,18 +43,42 @@ What they settle:
 
 ## 1. The answers in brief
 
+**Decided 2026-12-23** (#618 and #619; the answers' words and links are in section 10). Not entered yet: the Investors enter it.
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1: 1. The answers in brief, scrolls sideways" style="--tw:960px" markdown="1">
 
-| App Store Connect question | Draft answer | Why (source) |
+| App Store Connect question | Answer | Why (source) |
 |---|---|---|
-| Do you or your third-party partners collect data from this app? | **No.** The product page would show "Data Not Collected". *(Open: the company recommends **Yes**, and the Investors decide. Section 10.)* | v1 has no account, no server, no analytics, no tracking [S5]. "Collect" means sending data off the device so that "you and/or your third-party partners" can read it for longer than it takes to service the request [S1; confirmed by Apple's current page, A1, s0a item 1]. Nothing v1 sends reaches us or a partner whose code we added [S4]. |
-| Data types (Contact Info, Location, Identifiers, Usage Data, Diagnostics, Purchases...) | **None.** *(Open: the company recommends **Location > Coarse Location**. Section 10.)* | Follows from the row above. Each condition in section 2 must still be true at submission. |
-| Data used to track you? | **No.** No App Tracking Transparency prompt is needed. | Tracking means linking user or device data with third-party data for advertising or ad measurement, or sharing it with a data broker [S4]. v1 does neither [S5]. |
+| Do you or your third-party partners collect data from this app? | **Yes.** The product page can't show "Data Not Collected". *(From 2026-10-25 to 2026-12-23 the draft here was "No".)* | Three services the app calls keep, or say they may keep, some of what they receive for longer than the request needs: MET Norway and GitHub (sections 9 and 10) and Anthropic (section 11). Apple's page doesn't settle whether they count as "third-party partners", so we declare. We ourselves receive nothing: v1 has no account, no server and no analytics [S5]. |
+| Data types | **Five**, in the table below. *(The draft was "None".)* | Sections 10 and 11d. Each condition in section 2 is read again at submission. |
+| Data used to track you? | **No.** No App Tracking Transparency prompt is needed. | Tracking means linking user or device data with third-party data for advertising or ad measurement, or sharing it with a data broker [S4]. v1 does neither [S5]. Not confirmed for what GitHub (section 10b) and Anthropic (section 11b, item 5) do with the internet address they see. |
 | Privacy policy URL | **Required**; the draft is pywidget/docs/release/privacy-policy-draft.md. It must be published at a public URL before submission (human checkpoint, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>). | Every app needs a privacy policy link in App Store Connect and in the app [Guideline 5.1.1(i), primary from #59; A1 lists "Privacy Policy (Required)", s0a item 8]; Commandment 6 asks for one regardless. |
 
 </div>
 
+
+The five data types. Each is **linked to the user**, for **App Functionality** only, and **not used for tracking**:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 1. The answers in brief, scrolls sideways" data-n="3" style="--tw:662px" markdown="1">
+
+| Data type (Apple's words) | What it covers | Decided on |
+|---|---|---|
+| Location > **Coarse Location** | The place picked for the weather, sent to MET Norway; and, as a looser fit, the general location GitHub works out from the internet address | #618 |
+| User Content > **Other User Content** | Edit with AI: the chat, names, project files, added PDFs and text files, what widgets printed | #619 |
+| User Content > **Photos or Videos** | Edit with AI: pictures the person adds | #619 |
+| Diagnostics > **Other Diagnostic Data** | Edit with AI: the records of how widgets ran | #619 |
+| Usage Data > **Product Interaction** | Edit with AI: the taps and app openings in those records, and what the person undid or answered in the chat | #619 |
+
+</div>
+
+
+- **The four Edit with AI lines** belong to a build that has Edit with AI in it (section 11a, last paragraph). All four stand after the company's decision of the same day on what Claude may read (Ines, T-12261, not built yet): in version 1.0, the run records of the project's own widgets, not of every widget the person has. Those records still hold run lengths, errors, taps and app openings.
+- **The public canvas** (section 5a), once a build switches it on, adds **User ID**. Its dots and reports come under Other User Content, already here.
+- **The app's own privacy file does not say this yet.** Its list of collected data is still empty, and its scan still requires that. T-12252 changes both to these five lines before a build is submitted.
+
+*(Everything from here to section 2 was written before the decision. "The answers above" in these notes are the old drafts, "No" and "None".)*
 
 *(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hold for every build whose Release keeps the public canvas off. The first build that turns the canvas's public writes on answers **Yes, data is collected**: User ID and Other User Content, both linked to the user, App Functionality only, no tracking. Section 5a has the rows, Apple's words and the manifest change. Condition 2 below ("No company server") stays true, since the canvas lives in Apple's CloudKit, but it no longer carries "Data Not Collected" in that build: the public database is the company's to read.)*
 
@@ -63,6 +89,8 @@ What they settle:
 ## 2. Conditions the "Data Not Collected" answer rests on
 
 Each is a fact about the build that the release checklist must confirm, not assume.
+
+*(2026-12-23, Ines, T-12203: that answer is no longer ours. Conditions 5 and 9 are not met, condition 4 follows the weather, and the label now declares all three: section 1. The other conditions still matter: if one stops being true, the label needs another line.)*
 
 1. **No third-party SDK that sends anything.** No analytics, no crash reporter, no ads, no remote config. The build brief's maintenance list says "Add privacy-respecting crash reporting" (build-brief.md, L10 list); any crash SDK would add Diagnostics (Crash Data) to the label and needs its own answer. Apple holds developers responsible for data collected by partners "whose code you have added to your app" [S4].
 2. **No company server.** ADR-001 3.1 Privacy [S5]. Web IDE and sync are Phase 3 [S5, table 3.2]; when they ship, the label changes before they do.
@@ -96,7 +124,7 @@ My reading of the label rules, from the sources I could read:
 
 Not a label question, but the same review pass. Since May 2024 every new or updated app, and some embedded SDKs, must carry a `PrivacyInfo.xcprivacy` file, and binaries that call "required reason" APIs without a declared reason are rejected (ITMS-91053) [S10, secondary]. Likely v1 entries, all **[recall + S10, unverified against Apple]** (the May 1, 2024 rule and the per-bundle rule are now Apple's words, A2, s0a item 9; the categories and codes below are still unread, s0a item 10):
 
-- `NSPrivacyTracking` false; `NSPrivacyCollectedDataTypes` empty (matches section 1).
+- `NSPrivacyTracking` false; `NSPrivacyCollectedDataTypes` empty (matches section 1). *(2026-12-23, T-12203: no longer matches. Section 1 now declares five data types; T-12252 adds them to the app's manifest.)*
 - File timestamp APIs: CPython's `os.stat` and the editor's file list.
 - Disk space APIs: the "Storage" premade widget [S5 C11; was "battery and storage" until the ADR-001 chair ruling, Ines, 2026-10-25 9:16 PM (09dc55c8)] and `shutil.disk_usage`.
 - System boot time APIs: monotonic clocks used by the runtime [recall: `mach_absolute_time` is in this category].
@@ -154,7 +182,7 @@ Cross-check against T-0036 (be590a2c, pywidget/ios/Privacy/): Python.framework d
 ## 5. Later versions, so nobody is surprised
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 5. Later versions, so nobody is surprised, scrolls sideways" style="--tw:640px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5. Later versions, so nobody is surprised, scrolls sideways" style="--tw:640px" markdown="1">
 
 | Change | Label effect |
 |---|---|
@@ -179,7 +207,7 @@ Source: the design note [`ops/plans/T-8747-public-canvas.md`](../company/t-8747-
 **Why the answer flips.** A1's "collect": "transmitting data off the device in a way that allows you and/or your third-party partners to access it for a period longer than what is necessary to service the transmitted request in real time." Shared boxes (T-7996) stay in the person's own iCloud, which we cannot read; the canvas uses the public database of `iCloud.app.pywidget`, which the company can read for as long as a record stays (up to 30 days for dots and reports, longer for a ban; design s5). CloudKit is Apple's, but the container is ours, so this is our collection, not "data collected by Apple".
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5a. The public canvas build (T-8767, Wrenna, Sun 2026-12-13 6:05 PM ET), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 5a. The public canvas build (T-8767, Wrenna, Sun 2026-12-13 6:05 PM ET), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
 
 | Label row (A1's words) | Canvas data | Linked to you | Tracking | Purpose |
 |---|---|---|---|---|
@@ -203,7 +231,7 @@ Source: the design note [`ops/plans/T-8747-public-canvas.md`](../company/t-8747-
 **The answer is "Yes, we collect" for the same reason as the canvas (5a):** what is shared and reported sits in the public database of `iCloud.app.pywidget`, which the company can read for as long as each record stays (design s8.1: up to 2 years for decisions). If the canvas has shipped, the label already says Yes, and the shelf adds no new row, only new data under the same two rows, plus one new recipient (Anthropic) that the label does not list by name.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 5b. The community shelf update (T-8869, Wrenna, Sun 2026-12-13), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 5b. The community shelf update (T-8869, Wrenna, Sun 2026-12-13), scrolls sideways" data-n="3 4" style="--tw:929px" markdown="1">
 
 | Label row (A1's words) | Gallery data | Linked | Tracking | Purpose |
 |---|---|---|---|---|
@@ -238,7 +266,7 @@ Source: the design note [`ops/plans/T-8747-public-canvas.md`](../company/t-8747-
 
 1. ~~Current wording of the "collect" definition and its examples (S1 is 2021).~~ Closed 2026-10-26 (A1, s0a item 1).
 2. Whether Apple's page now says anything about apps that run user-written code or reach user-chosen servers. Read 2026-10-26: it does not (A1, s0a item 6). Stays my reading; App Review could still ask.
-3. Whether a first-party widget calling an outside API with the user's own token (GitHub) needs any disclosure. Read 2026-10-26: A1 is silent (s0a item 6). Stays low-medium. *(2026-12-23, T-12203: goes to the Investors with the weather, section 10b.)*
+3. Whether a first-party widget calling an outside API with the user's own token (GitHub) needs any disclosure. Read 2026-10-26: A1 is silent (s0a item 6). Stays low-medium. *(2026-12-23, T-12203: goes to the Investors with the weather, section 10b. Answered the same day: it is declared, under the Coarse Location line, #618. Apple's page still doesn't settle it.)*
 4. ~~Whether crash reports and App Analytics that Apple shares from users who opted in are outside the label.~~ Closed 2026-10-26: "You are not responsible for disclosing data collected by Apple." (A1, s0a item 4).
 5. Required-reason API categories and reason codes for the manifest. Closed 2026-10-27 (T-0155, section 4a): values read from Apple's reasons page; T-0036's codes match.
 
@@ -257,7 +285,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 ### 8b. Every kind of data the app or its extensions touch
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 8b. Every kind of data the app or its extensions touch, scrolls sideways" style="--tw:1257px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8b. Every kind of data the app or its extensions touch, scrolls sideways" style="--tw:1257px" markdown="1">
 
 | Data | Where (file:line) | Can it leave the device? | Label row that covers it |
 |---|---|---|---|
@@ -265,7 +293,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 | Steps, distance, floors | App/Device/PedometerCall.swift:205-232 (CMPedometer); purpose string project.yml:209 | Only by the person's script | Condition 6, s3; steps.py has no network import |
 | Network fetch, app | Shared/NetFetch.swift:214-225 (ephemeral URLSession: no cookie, no cache, nothing logged, s1-12); called only from Shared/Bridge/NetCall.swift:15 for `pywidget.net.get`, registered at App/Device/DeviceRouter.swift:21; Python side App/Runtime/pywidget/net.py:10 and http.py (Python sockets, urllib, requests also usable, http.py:25-31) | **Yes**, to the URL the script names. Cross-host redirects drop Authorization, Cookie and Proxy-Authorization (NetFetch.swift:339-341; http.py:24) | s3 (the user's code), conditions 1, 2 and 7 (no SDK, no server of ours, no web view: WKWebView, SFSafariViewController grep 0) |
 | Network fetch, widget extension | Shared/Bridge/LaneDevice.swift:16 routes `net.get` to the same NetCall; since T-4494 the extension lane runs every sent script and every premade the build places in the widget (Runtime/premade/lane-app.json keeps the rest in the app: weather and GitHub fetch, so they stay there), and none of the premades it runs imports a network module *(2026-12-23, T-12125: the extension runs no Python in a build a person can get, ios/Shared/LaneGuard.swift:22. Were it on, weather, github and sites would stay in the app by the same scan, run again today, but day_phases would run there, and it asks the person's own server through pywidget.feed, day_phases.py:174)* | Only for a person's own lane script *(and Day phases, to the server the person typed, were the lane on)* | s3 |
-| Weather *(row added 2026-12-23, T-12125)* | widgets/premade/weather.py:200-201 and :524-525; widgets/premade/tiled/weather.py:192-193 (not offered); python/pywidget_builder/ready.py:228-229 (Weather colours) | **Yes**, to MET Norway (api.met.no): the chosen place's latitude and longitude, a line naming PyWidget, the IP address | None yet: condition 5 is not met. Section 9 |
+| Weather *(row added 2026-12-23, T-12125)* | widgets/premade/weather.py:200-201 and :524-525; widgets/premade/tiled/weather.py:192-193 (not offered); python/pywidget_builder/ready.py:228-229 (Weather colours) | **Yes**, to MET Norway (api.met.no): the chosen place's latitude and longitude, a line naming PyWidget, the IP address | None yet: condition 5 is not met. Section 9 *(since 2026-12-23: Coarse Location, section 1)* |
 | GitHub premade | widgets/premade/github.py:23 and :27 (api.github.com only), :36-38 (token from the Keychain as a Bearer header, optional), :64 and :84 (the two GETs) | **Yes**, to GitHub only: repo names, the optional token, the IP address | Condition 4 |
 | http cache | App/Runtime/pywidget/http.py:16-21: `cache_for` keeps the last good answer in the script's shared folder, never the request headers | No | Condition 6's on-device rule (s0a item 2). Not named in the policy (finding F5) |
 | Network status | App/Device/NetworkStatusCall.swift:65 (NWPathMonitor reads the link type) | No | s0a item 2 |
@@ -288,12 +316,12 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 ### 8c. Every label row, and the code that makes it true
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8c. Every label row, and the code that makes it true, scrolls sideways" style="--tw:860px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 8c. Every label row, and the code that makes it true, scrolls sideways" style="--tw:860px" markdown="1">
 
 | Label row (s1) | The code that makes it true at HEAD | Holds? |
 |---|---|---|
-| Data collected: **No** | Privacy/App/PrivacyInfo.xcprivacy and Privacy/Widget/PrivacyInfo.xcprivacy: `NSPrivacyCollectedDataTypes` and `NSPrivacyTrackingDomains` empty, enforced by scripts/privacy_scan.py:172-175. The only outbound path is NetFetch (8b), which carries only what a script asks for to the host it names; no SDK, no server of ours, no web view; premade traffic is github.py to GitHub only *(2026-12-23, T-12125: both halves have changed. Four premades ask a web server, the weather among them, and three Swift files make web requests, not one: section 9a)* | Yes on 2026-11-04. **Open since the weather: section 9c** |
-| Data types: **None** | Conditions 1-9 checked in 8b: 1 (no SDK: grep), 2 (no host of ours in Swift), 3 (ProStore.swift:13-19), 4 (github.py, KeychainCall.swift, NetFetch.swift:339-341), 5 (no WeatherKit, no weather premade *[2026-12-23, T-12125: still no WeatherKit, but there is a weather premade, so 5 is not met]*), 6 (LocationCall.swift:317, :437; PedometerCall.swift; no CLGeocoder or MapKit, prepublish grep 0), 7 (no web view), 8 (support email outside the app), 9 (run log local *[2026-12-23, T-12204: no longer; Edit with AI can send it to Anthropic, so 9 is not met]*) | Yes on 2026-11-04; condition 9 rewritten to match the build (F1, T-2111). **Location is open since the weather: section 9c. User Content, Diagnostics and Usage Data are open since Edit with AI: section 11d** |
+| Data collected: **No** | Privacy/App/PrivacyInfo.xcprivacy and Privacy/Widget/PrivacyInfo.xcprivacy: `NSPrivacyCollectedDataTypes` and `NSPrivacyTrackingDomains` empty, enforced by scripts/privacy_scan.py:172-175. The only outbound path is NetFetch (8b), which carries only what a script asks for to the host it names; no SDK, no server of ours, no web view; premade traffic is github.py to GitHub only *(2026-12-23, T-12125: both halves have changed. Four premades ask a web server, the weather among them, and three Swift files make web requests, not one: section 9a)* | Yes on 2026-11-04. **Open since the weather: section 9c** *(decided 2026-12-23: the answer is Yes, section 1; the manifests still say the old one until T-12252)* |
+| Data types: **None** | Conditions 1-9 checked in 8b: 1 (no SDK: grep), 2 (no host of ours in Swift), 3 (ProStore.swift:13-19), 4 (github.py, KeychainCall.swift, NetFetch.swift:339-341), 5 (no WeatherKit, no weather premade *[2026-12-23, T-12125: still no WeatherKit, but there is a weather premade, so 5 is not met]*), 6 (LocationCall.swift:317, :437; PedometerCall.swift; no CLGeocoder or MapKit, prepublish grep 0), 7 (no web view), 8 (support email outside the app), 9 (run log local *[2026-12-23, T-12204: no longer; Edit with AI can send it to Anthropic, so 9 is not met]*) | Yes on 2026-11-04; condition 9 rewritten to match the build (F1, T-2111). **Location is open since the weather: section 9c. User Content, Diagnostics and Usage Data are open since Edit with AI: section 11d** *(decided 2026-12-23: all are declared, five types, section 1)* |
 | Tracking: **No** | `NSPrivacyTracking` false in both manifests; no ATTrackingManager, no advertisingIdentifier (grep 0) | Yes |
 | Privacy policy URL: **Required** | App/LegalLinks.swift privacyPolicy nil until published; tests/privacy/test_check_legal_links.py fails a Release build without an https URL | Not yet true by design: blocked on the SLOT 2A address and publishing |
 
@@ -310,7 +338,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 
 ## 9. The weather and the Location row, read again (T-12125, Wrenna, Wed 2026-12-23, HEAD a8399b9a7a)
 
-**In one line:** the app sends the place a person picks for the weather to MET Norway, which keeps it with their IP address; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide. *(Ines, the same day: the company recommends it too. Section 10.)*
+**In one line:** the app sends the place a person picks for the weather to MET Norway, which keeps it with their IP address; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide. *(Ines, the same day: the company recommends it too. Section 10. **Decided later that day: it is declared, #618.**)*
 
 *(2026-12-23, T-12125: the sentences on WHEN the weather is asked for are left out here on purpose. T-12039, which has the app ask only while PyWidget is in use, is reviewed and not on main yet. Once it is, read this section and every weather sentence above again.)*
 
@@ -340,7 +368,7 @@ Paths are under pywidget/.
 ### 9c. What follows
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 9c. What follows, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 9c. What follows, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Question | Answer | How sure |
 |---|---|---|
@@ -354,13 +382,13 @@ Paths are under pywidget/.
 
 **Finding: the page does not settle whether we must declare it.** Its literal definition of a partner supports today's draft, "None". What it says the label is for, to "help your customers understand what data is collected from your app and how it is used", points the other way.
 
-**Proposed answer, not entered: declare it.** *(Taken as the company's recommendation in section 10; the label's answer still waits for the Investors.)* Location > **Coarse Location**; purpose App Functionality; **linked to the user**, because it is logged beside an IP address, which MET Norway itself files under "Personal data" (item 5 above); not used for tracking, since we use it for no advertising and give it to no data broker. Why:
+**Proposed answer, not entered: declare it.** *(Taken as the company's recommendation, and **decided 2026-12-23**: the label declares it, section 10. Not entered yet.)* Location > **Coarse Location**; purpose App Functionality; **linked to the user**, because it is logged beside an IP address, which MET Norway itself files under "Personal data" (item 5 above); not used for tracking, since we use it for no advertising and give it to no data broker. Why:
 
 - Section 0 says this reading may move an answer toward disclosure, never away from it.
 - "Data Not Collected" on the product page is hard to square with a widget whose own page says the place and the iPhone's address "are sent and logged there" (SettingsPage.swift:49).
 - Declaring more than the literal words ask costs us that badge. Declaring less risks an untrue label.
 
-**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike. *(Asked and read: section 10b.)*
+**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike. *(Asked and read: section 10b.)* *(2026-12-23, T-12203: the answer is yes. Section 1 is changed; the manifest, the scan and the other pages are T-12252's.)*
 
 **If the answer is no,** record that the Investors read "partner" literally, and keep the policy's sentence on MET Norway's logs, which is true either way.
 
@@ -369,16 +397,29 @@ Paths are under pywidget/.
 ### 9d. Found on the way, not changed here
 
 - **The app's location permission text is not true for a weather place.** ios/project.yml:304 and :848: "The last reading and the places you save stay on this device, and PyWidget never sends them anywhere." A place saved for the weather is sent. Apple's Guideline 5.1.1(ii) asks for purpose strings that "clearly and completely describe your use of the data". App code: a fix for Idris, in Maren's words, before submission.
-- **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above.
+- **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above. *(Decided: "Data Not Collected" is wrong now too. T-12252 corrects the line.)*
 - **"Colours for the weather where you are"** (ios/App/Builder/BuilderAddConnect.swift:176): it is the weather of the city picked, not of where the person is.
 
-## 10. Decided: what the company recommends (T-12203, Ines, Wed 2026-12-23)
+## 10. Decided: the label declares it (T-12203, Ines, Wed 2026-12-23)
 
-**Decided on 2026-12-23: the company recommends declaring it.** App Privacy would say Yes, data is collected: Location > **Coarse Location**, linked to the user, for App Functionality, not used for tracking. The one row covers the weather and, as a looser fit, the general location GitHub works out from the IP address (section 10b).
+**Decided on 2026-12-23.** The label says Yes, data is collected, with the five lines in section 1. Each is linked to the user, for App Functionality, not used for tracking.
 
-**Not decided: the label's own answer.** The Investors give it, because they enter it in App Store Connect. Until they do, section 1 keeps its drafts ("No" and "None"), and the app's manifest and ios/scripts/privacy_scan.py stay as they are.
 
-**The Investors' answer:** *waiting. They were asked on 2026-12-23 in (private) (the card is ops/requests/T-12203-privacy-label-card.md); the link to their answer goes here, with its date.*
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 10. Decided: the label declares it (T-12203, Ines, Wed 2026-12-23), scrolls sideways" style="--tw:1280px" markdown="1">
+
+| Question | The Investors' answer, word for word | How we read it | Our reply |
+|---|---|---|---|
+| **#618, weather places** (card: ops/requests/T-12203-privacy-label-card.md) | "sure" (an Investor, 2026-12-23 6:22 AM ET, (private)) | As A, our recommendation: declare Location > **Coarse Location**. The same line stands for GitHub | (private) It says how we read "sure", and to tell us there if they meant B |
+| **#619, Edit with AI** (card: ops/requests/T-12204-edit-with-ai-label-card.md) | "use your best judgement here" (an Investor, 2026-12-23 6:23 AM ET, (private)) | They left it to the company, so our recommendation, A, stands: **Other User Content**, **Photos or Videos**, **Other Diagnostic Data** and **Product Interaction** | (private) |
+
+</div>
+
+
+**Nothing has gone to Apple.** The Investors enter the label themselves in App Store Connect when they submit the app, and they see Apple's current words then. Both requests are closed; a reply on either reopens it.
+
+**What follows:** T-12252 brings the app's privacy file, its scan, the policy draft and the press kit into line with the five lines. Until then the app's file still declares nothing.
+
+**The recommendation, as made earlier the same day, before the answers:** App Privacy would say Yes, data is collected: Location > **Coarse Location**, linked to the user, for App Functionality, not used for tracking. The one row covers the weather and, as a looser fit, the general location GitHub works out from the IP address (section 10b). Sections 10a to 10d are the reasons, as written then.
 
 ### 10a. Why, for the weather
 
@@ -406,7 +447,7 @@ This is the company's reading of Apple's page, not legal advice, and App Review 
 ### 10c. What each answer changes
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 10c. What each answer changes, scrolls sideways" style="--tw:724px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 10c. What each answer changes, scrolls sideways" style="--tw:724px" markdown="1">
 
 | | Declare it (recommended) | Leave it out |
 |---|---|---|
@@ -430,6 +471,8 @@ The card the Investors accepted on #365 (2026-11-25) said the privacy text and t
 ## 11. Edit with AI, read against Apple's page (T-12204, Wrenna, Wed 2026-12-23, HEAD 9b71ce633b)
 
 **In one line:** Edit with AI sends what a person types, their files, added pictures and run records to Anthropic, which keeps them for up to 30 days and sometimes longer; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide.
+
+**Decided the same day (Ines, T-12203): it is declared, with the four rows in 11d.** The Investors were asked in #619 and answered "use your best judgement here", so our recommendation stands; section 10 has the links. Nothing is entered yet. What follows is Wrenna's reading as she wrote it, before the answer.
 
 This is my proposal, not yet the company's recommendation, and not in the card the Investors have (#618). It is a reading of public pages, not legal advice. One thing to weigh it with: the company's workers, me included, run on Claude, which Anthropic makes.
 
@@ -481,7 +524,7 @@ The fourth page (models with stricter retention) also says 30 days, and changes 
 ### 11c. What follows
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 11c. What follows, scrolls sideways" style="--tw:951px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 11c. What follows, scrolls sideways" style="--tw:951px" markdown="1">
 
 | Question | Answer | How sure |
 |---|---|---|
@@ -499,12 +542,14 @@ The fourth page (models with stricter retention) also says 30 days, and changes 
 - **For leaving it out:** Apple's literal words; the person has their own account and agreement with Anthropic; Anthropic handles the content on their behalf, not ours; and nothing goes until they paste a key and tap Send. MET Norway has none of the last three.
 - **For declaring:** we picked Anthropic, and the person can't pick another. Our code decides what goes along, including run records the person never chose. It is the app's own feature, not the open web. And the label is there to "help your customers understand what data is collected from your app and how it is used".
 
-### 11d. Proposed answer, not entered: declare it
+### 11d. Decided answer, not entered: declare it
+
+*(Proposed by Wrenna; decided 2026-12-23, #619, section 10. After the same day's decision on T-12261, the run records in the last two rows are those of the project's own widgets only, once it is built. Every row still stands.)*
 
 All rows: linked to the person, App Functionality, not used for tracking by us.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 11d. Proposed answer, not entered: declare it, scrolls sideways" style="--tw:909px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 11d. Decided answer, not entered: declare it, scrolls sideways" style="--tw:909px" markdown="1">
 
 | Label row | What it covers | How well it fits |
 |---|---|---|
@@ -525,7 +570,7 @@ Why declare: section 0 lets this reading move an answer only toward disclosure. 
 **Looked at and not proposed:**
 
 - **User ID, for the key.** It is a sign-in key for an account the person already has with Anthropic. Nothing I read says the copy sent with a request is kept.
-- **Coarse Location, from the IP address.** Section 10b's reading of GitHub would apply here too, and if #618 is answered A the row is already on the label. If it is answered B, this row stays off with it.
+- **Coarse Location, from the IP address.** Section 10b's reading of GitHub would apply here too, and if #618 is answered A the row is already on the label. If it is answered B, this row stays off with it. *(It was answered A: the row is on the label, and no separate one is added.)*
 
 **Still open:**
 
@@ -534,6 +579,8 @@ Why declare: section 0 lets this reading move an answer only toward disclosure. 
 - How long Anthropic keeps the IP address of an API request.
 
 ### 11e. What this changes elsewhere
+
+*(2026-12-23, Ines, T-12203: settled since this was written. Edit with AI had its own question, #619, and #618 and #619 were both answered in favour of declaring. T-12252 needs all five lines, with Apple's key names read first.)*
 
 - **The Investors' card, #618,** speaks of one "Coarse Location" line and says Edit with AI will come to them separately if it changes the label. It does, so it needs its own question. T-12252, which prepares the app's privacy file for "exactly that entry", would need these four rows too, with Apple's key names read first.
 - **The public canvas** (section 5a) already brings Other User Content, linked, for the same purpose. Once it is on, that row covers both; the other three are new.
@@ -547,7 +594,7 @@ The draft's list of what Edit with AI sends matches the code as I read it. I cha
 1. **"Anthropic's terms and privacy policy apply to what it receives"** is too loose. For the content, Anthropic says its privacy policy does not apply (11b, item 5); the Commercial Terms and their Data Processing Addendum do. Suggested: "Anthropic's Commercial Terms and Data Processing Addendum apply to what you send; its privacy policy covers your account with it."
 2. **It doesn't say how long Anthropic keeps it.** Suggested: "Anthropic says it deletes what it receives this way within 30 days, or keeps it longer in some cases, such as when its safety systems flag it."
 3. **"Your scripts, widgets and files stay on your device unless you choose to send one"** (the short version). After Send, Claude chooses which files it reads. The Edit with AI section says so; the short version doesn't.
-4. **If the rows are declared,** "pywidget does not collect your personal data" and "We share no data about you with anyone, because we hold none" would contradict the label, as section 10c already says for the weather.
+4. **If the rows are declared** *(they are, since 2026-12-23)*, "pywidget does not collect your personal data" and "We share no data about you with anyone, because we hold none" would contradict the label, as section 10c already says for the weather.
 
 **Found on the way, not changed here:**
 

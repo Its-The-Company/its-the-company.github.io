@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T16:21:36.626792+00:00",
+ "at": "2026-12-23T16:24:41.087222+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 4255,
+   "seconds": 4439,
    "finished": null,
    "effort": "high"
   }
@@ -65,7 +65,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 420,
+  "runnable_count": 418,
   "blocked_count": 14
  },
  "meter": {
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T16:21:00+00:00",
+  "read_at": "2026-12-23T16:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -256,7 +256,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T11:21:00-05:00",
+  "at": "2026-12-23T11:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -406,23 +406,23 @@
   ],
   "done": [
    {
-    "w": "Idris",
-    "t": "The app's build number goes from 23 to 24, so the next test build can be sent to the Investors'...",
-    "at": "2026-12-23T10:59:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "In the Builder you can now make a button that sends a score to a Game Center leaderboard, or add...",
-    "at": "2026-12-23T10:58:00-05:00"
+    "w": "Operator",
+    "t": "A later MacBook job for the same work (J-20261223-1059-host-all-chk-a5ab71-5-16b7fd) passed, so...",
+    "at": "2026-12-23T11:23:00-05:00"
    },
    {
     "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261223-1002-host-chk-a5ab71-4-32c9ce) passed, so the...",
-    "at": "2026-12-23T10:48:00-05:00"
+    "t": "A later MacBook job for the same work (J-20261223-1059-host-chk-a5ab71-1-17861b) passed, so the...",
+    "at": "2026-12-23T11:23:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "The app's build number goes from 23 to 24, so the next test build can be sent to the Investors'...",
+    "at": "2026-12-23T10:59:00-05:00"
    }
   ],
   "count": {
-   "next": 420,
+   "next": 418,
    "wait": 2,
    "blocked": 12,
    "you": 7
@@ -496,52 +496,53 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T16:21:14Z",
+  "at": "2026-12-23T16:24:20Z",
   "s": {
    "T-12158": [
     "mergeq",
     "1st to merge",
-    1798042634314
+    1798042640612
    ],
    "T-9282": [
     "mergeq",
     "1st to merge",
-    1798042634314
+    1798042640612
+   ],
+   "T-10081": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-10616": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12106": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-11660": [
     "testq",
     "1st for a Simulator",
-    1798042034314
+    1798042040612
    ]
   },
   "nm": {
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
+   "T-10081": "Test the widget from the Builder",
    "T-10616": "Run the size-ladder widgets on the company iPhone",
-   "T-12106": "Merge app changes after a quick check",
    "T-11660": "Fix the background run test in HoldProbeUITests"
   },
   "wk": {
    "T-12158": "Idris",
    "T-9282": "Idris",
+   "T-10081": "Idris",
    "T-10616": "Idris",
-   "T-12106": "Odalys",
    "T-11660": "Operator",
    "T-12332": "Idris",
    "T-9936": "Idris",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
+   "T-12106": "Odalys",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
@@ -551,7 +552,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T16:21:14Z",
+  "at": "2026-12-23T16:24:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -564,12 +565,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
-    "held": 16941,
+    "held": 16944,
     "retry": null,
-    "parked": 522
+    "parked": 526
    },
    "cur": [],
    "ld": [
@@ -579,8 +580,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T16:21:17Z",
-    "ld": 3.45,
+    "at": "2026-12-23T16:23:55Z",
+    "ld": 4.06,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -596,18 +597,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T16:21:02Z",
-    "ld": 53.26,
+    "at": "2026-12-23T16:22:10Z",
+    "ld": 47.39,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     356.4,
+     359.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -638,15 +638,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T16:21:36+00:00"
+   "at": "2026-12-23T16:24:41+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T16:21:28+00:00"
+   "at": "2026-12-23T16:24:30+00:00"
   }
  },
  "fw": {
-  "at": 1798042819,
+  "at": 1798043065,
   "s": [
    [
     "main",
@@ -1177,7 +1177,7 @@
     1798031785,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1218,11 +1218,6 @@
   ],
   "m": [
    [
-    "T-12106",
-    1798039182,
-    0
-   ],
-   [
     "T-12100",
     1798040039,
     0
@@ -1241,18 +1236,23 @@
     "T-12106",
     1798042042,
     0
+   ],
+   [
+    "T-12106",
+    1798042924,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12071",
-   802,
+   806,
    1
   ],
-  "mn": 26
+  "mn": 27
  },
  "ck": {
-  "at": 1798042874,
+  "at": 1798043060,
   "n": 5,
   "j": [
    [
@@ -1260,9 +1260,15 @@
     0,
     null,
     1798040721
+   ],
+   [
+    "T-11788",
+    0,
+    null,
+    1798042924
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1351,10 +1357,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "11:21 AM",
+  "at": "11:24 AM",
   "why": "",
-  "at_iso": "2026-12-23T16:21:00+00:00",
+  "at_iso": "2026-12-23T16:24:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:21 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:24 AM ET</p></section>"
  }
 }

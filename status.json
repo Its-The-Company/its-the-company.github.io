@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T17:04:20.397560+00:00",
+ "at": "2026-12-23T17:07:12.673492+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 6819,
+   "seconds": 6991,
    "finished": null,
    "effort": "high"
   }
@@ -65,7 +65,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 419,
+  "runnable_count": 418,
   "blocked_count": 14
  },
  "meter": {
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-23T09:20:41.540675-05:00"
   },
-  "read_at": "2026-12-23T17:04:00+00:00",
+  "read_at": "2026-12-23T17:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -232,7 +232,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T12:04:00-05:00",
+  "at": "2026-12-23T12:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -375,12 +375,17 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Test the widget from the Builder",
+    "t": "Swipe smoothly between widget sizes",
     "s": "next",
     "o": "i"
    }
   ],
   "done": [
+   {
+    "w": "Idris",
+    "t": "The Builder now has a Test button that runs your widget live, with the changes made so far,...",
+    "at": "2026-12-23T12:05:00-05:00"
+   },
    {
     "w": "Idris",
     "t": "The app's own tests can be built on the company's Mac mini again, not only on the MacBook, so a...",
@@ -390,22 +395,21 @@
     "w": "Odalys",
     "t": "Five of our widget tests no longer break the site tests that run after them.",
     "at": "2026-12-23T11:59:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The website-status widget's tests now always use their own test package, so another test running...",
-    "at": "2026-12-23T11:59:00-05:00"
    }
   ],
   "count": {
-   "next": 419,
+   "next": 418,
    "wait": 2,
    "blocked": 12,
    "you": 7
   },
   "fin": {
-   "n": 20,
+   "n": 21,
    "rows": [
+    [
+     "T-10081",
+     "Test the widget from the Builder"
+    ],
     [
      "T-12158",
      "Let the unit tests build on..."
@@ -425,10 +429,6 @@
     [
      "T-9936",
      "Post a game score from the..."
-    ],
-    [
-     "T-12203",
-     "Settle the privacy label's..."
     ]
    ]
   }
@@ -472,27 +472,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T17:04:12Z",
+  "at": "2026-12-23T17:07:12Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798044312428
+    1798044312673
    ],
    "T-11969": [
     "mergeq",
     "2nd to merge",
-    1798044792428
+    1798044792673
    ],
    "T-10581": [
     "mergeq",
     "2nd to merge",
-    1798044792428
+    1798044792673
    ],
    "T-9573": [
     "mergeq",
     "2nd to merge",
-    1798044792428
+    1798044792673
    ],
    "T-11788": [
     "mergetest",
@@ -528,6 +528,7 @@
    "T-11788": "Idris",
    "T-10616": "Idris",
    "T-11089": "Odalys",
+   "T-10081": "Idris",
    "T-12158": "Idris",
    "T-12271": "Odalys",
    "T-12315": "Odalys",
@@ -538,12 +539,11 @@
    "T-12041": "Odalys",
    "T-12106": "Odalys",
    "T-10029": "Pernille",
-   "T-11986": "Pernille",
-   "T-12036": "Pernille"
+   "T-11986": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-23T17:04:12Z",
+  "at": "2026-12-23T17:07:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -556,12 +556,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 14,
     "conflicted": null,
     "failed": null,
-    "held": 16984,
+    "held": 16987,
     "retry": null,
-    "parked": 565
+    "parked": 568
    },
    "cur": [],
    "ld": [
@@ -571,8 +571,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T17:03:36Z",
-    "ld": 2.08,
+    "at": "2026-12-23T17:07:17Z",
+    "ld": 1.64,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -588,17 +588,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T16:59:40Z",
-    "ld": 30.44,
+    "at": "2026-12-23T17:05:36Z",
+    "ld": 26.65,
     "c": 12,
     "sb": 2,
     "dk": [
-     351.0,
+     348.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -629,15 +629,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T17:04:20+00:00"
+   "at": "2026-12-23T17:07:12+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T17:04:12+00:00"
+   "at": "2026-12-23T17:07:12+00:00"
   }
  },
  "fw": {
-  "at": 1798045425,
+  "at": 1798045549,
   "s": [
    [
     "main",
@@ -664,7 +664,7 @@
     1798010671,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1128,11 +1128,6 @@
   ],
   "m": [
    [
-    "T-11089",
-    1798015302,
-    0
-   ],
-   [
     "T-12106",
     1798019578,
     0
@@ -1226,26 +1221,25 @@
     "T-12271",
     1798045143,
     0
+   ],
+   [
+    "T-10081",
+    1798045537,
+    0
    ]
   ],
   "x": [
    "held",
-   "T-12071",
-   845,
-   2
+   "T-11691",
+   1435,
+   6
   ],
-  "mn": 30
+  "mn": 31
  },
  "ck": {
-  "at": 1798045452,
+  "at": 1798045632,
   "n": 5,
   "j": [
-   [
-    "T-10081",
-    2,
-    3,
-    1798044585
-   ],
    [
     "T-11660",
     2,
@@ -1257,9 +1251,15 @@
     0,
     null,
     1798045192
+   ],
+   [
+    "T-10508",
+    0,
+    null,
+    1798045543
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1348,10 +1348,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "12:04 PM",
+  "at": "12:07 PM",
   "why": "",
-  "at_iso": "2026-12-23T17:04:00+00:00",
+  "at_iso": "2026-12-23T17:07:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:07 PM ET</p></section>"
  }
 }

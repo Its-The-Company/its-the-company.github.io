@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T12:15:06.211769+00:00",
+ "at": "2026-12-23T12:18:12.972944+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -30,26 +30,34 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[test] T-12271 tests that leave the path changed",
-   "model": "opus",
-   "started": "2026-12-23T12:08:13.356Z",
-   "seconds": 412,
-   "finished": null,
-   "effort": "medium"
-  },
-  {
    "name": "wrenna",
    "task": "[release] T-12262 release texts match",
    "model": "opus",
    "started": "2026-12-23T12:13:36.103Z",
-   "seconds": 90,
+   "seconds": 276,
+   "finished": null,
+   "effort": "medium"
+  },
+  {
+   "name": "odalys",
+   "task": "[test] T-12315 site tests load their package first",
+   "model": "opus",
+   "started": "2026-12-23T12:15:49.500Z",
+   "seconds": 143,
    "finished": null,
    "effort": "medium"
   }
  ],
- "who": "Odalys, Wrenna",
+ "who": "Wrenna, Odalys",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[test] T-12271 tests that leave the path changed",
+   "model": "opus",
+   "started": "2026-12-23T12:08:13.356Z",
+   "seconds": null,
+   "finished": "2026-12-23T12:15:27.512000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-12128 review points",
@@ -73,20 +81,12 @@
    "started": "2026-12-23T12:07:26.050Z",
    "seconds": null,
    "finished": "2026-12-23T12:09:30.249000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12128 last words",
-   "model": "opus",
-   "started": "2026-12-23T11:51:43.558Z",
-   "seconds": null,
-   "finished": "2026-12-23T12:07:14.470000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 383,
+  "runnable_count": 384,
   "blocked_count": 14
  },
  "meter": {
@@ -141,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-23T06:47:50.778297-05:00"
   },
-  "read_at": "2026-12-23T12:15:00+00:00",
+  "read_at": "2026-12-23T12:18:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +267,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T07:10:00-05:00",
+   "at": "2026-12-23T07:16:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -277,7 +277,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T07:15:00-05:00",
+  "at": "2026-12-23T07:18:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -294,20 +294,20 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[test] T-12271 tests that leave the path changed",
-   "model": "opus",
-   "since": "2026-12-23T12:08:13.356Z",
-   "next": [],
-   "effort": "medium"
-  },
-  {
    "name": "Wrenna",
    "state": "running",
    "task": "[release] T-12262 release texts match",
    "model": "opus",
    "since": "2026-12-23T12:13:36.103Z",
+   "next": [],
+   "effort": "medium"
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[test] T-12315 site tests load their package first",
+   "model": "opus",
+   "since": "2026-12-23T12:15:49.500Z",
    "next": [],
    "effort": "medium"
   },
@@ -347,16 +347,6 @@
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "test",
-    "t": "Stop five more widget tests breaking the site tests",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-23T12:08:13.356Z",
-    "o": "c",
-    "task": "T-12271"
-   },
-   {
     "w": "Wrenna",
     "k": "release",
     "t": "Match release texts to what Claude can read",
@@ -365,6 +355,16 @@
     "at": "2026-12-23T12:13:36.103Z",
     "o": "c",
     "task": "T-12262"
+   },
+   {
+    "w": "Odalys",
+    "k": "test",
+    "t": "Let the site tests load their own package first",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-23T12:15:49.500Z",
+    "o": "c",
+    "task": "T-12315"
    }
   ],
   "src": "plan",
@@ -456,7 +456,7 @@
    }
   ],
   "count": {
-   "next": 383,
+   "next": 384,
    "wait": 2,
    "blocked": 12,
    "you": 7
@@ -530,42 +530,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T12:14:49Z",
+  "at": "2026-12-23T12:18:12Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798025569989
+    1798025592972
    ],
    "T-12158": [
     "mergeq",
     "2nd to merge",
-    1798027609989
+    1798027632972
    ],
    "T-9282": [
     "mergeq",
     "2nd to merge",
-    1798027609989
+    1798027632972
    ],
    "T-12114": [
     "mergeq",
     "3rd to merge",
-    1798026049989
+    1798026012972
    ],
    "T-12245": [
     "mergeq",
     "4th to merge",
-    1798026589989
+    1798026612972
    ],
    "T-9936": [
     "mergeq",
     "5th to merge",
-    1798026649989
+    1798026612972
    ],
    "T-11977": [
     "mergeq",
     "6th to merge",
-    1798027069989
+    1798027032972
    ]
   },
   "nm": {
@@ -600,7 +600,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T12:14:49Z",
+  "at": "2026-12-23T12:18:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -613,12 +613,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 24,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
-    "held": 16694,
+    "held": 16698,
     "retry": null,
-    "parked": 471
+    "parked": 474
    },
    "cur": [],
    "ld": [
@@ -628,8 +628,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T12:14:51Z",
-    "ld": 2.45,
+    "at": "2026-12-23T12:18:14Z",
+    "ld": 2.49,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -670,15 +670,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T12:15:06+00:00"
+   "at": "2026-12-23T12:18:12+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T12:14:49+00:00"
+   "at": "2026-12-23T12:18:12+00:00"
   }
  },
  "fw": {
-  "at": 1798028052,
+  "at": 1798028173,
   "s": [
    [
     "main",
@@ -791,8 +791,8 @@
    [
     "main",
     "T-12100",
-    "building",
-    1797987621,
+    "waiting",
+    1798026241,
     [],
     0,
     0
@@ -917,8 +917,8 @@
    [
     "main",
     "T-12128",
-    "building",
-    1798027781,
+    "held",
+    1798028076,
     [],
     0,
     0
@@ -951,6 +951,24 @@
     0
    ],
    [
+    "main",
+    "T-12262",
+    "building",
+    1798028053,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12315",
+    "building",
+    1798028157,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12202/Idris",
     "building",
@@ -973,6 +991,15 @@
     "T-12263/Operator",
     "building",
     1798023119,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-12081/Idris",
+    "building",
+    1798028070,
     [],
     0,
     0
@@ -1016,7 +1043,7 @@
   ],
   "mh": [
    1,
-   1798028020,
+   1798028157,
    0
   ],
   "pr": 1,
@@ -1087,28 +1114,6 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-4193",
-    [
-     "T-9936",
-     "T-0556",
-     "T-12188",
-     "T-12189",
-     "T-12190",
-     "T-12134"
-    ],
-    0,
-    ""
-   ],
-   [
-    "T-5797",
-    [
-     "T-7015",
-     "T-11974"
-    ],
-    0,
-    ""
    ]
   ],
   "t": [
@@ -1158,6 +1163,10 @@
     [
      "T-11637",
      1798025047
+    ],
+    [
+     "T-12100",
+     1798026241
     ],
     [
      "?",
@@ -1251,12 +1260,12 @@
   "x": [
    "held",
    "T-12071",
-   556,
-   14
+   558,
+   15
   ]
  },
  "ck": {
-  "at": 1798028089,
+  "at": 1798028292,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1348,10 +1357,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "7:15 AM",
+  "at": "7:18 AM",
   "why": "",
-  "at_iso": "2026-12-23T12:15:00+00:00",
+  "at_iso": "2026-12-23T12:18:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:15 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:18 AM ET</p></section>"
  }
 }

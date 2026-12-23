@@ -132,7 +132,7 @@ All three places that get a premade add the design: the Gallery's Get (which wai
 
 The Builder widget is offered at all eight sizes, because the Builder compiles them all; it draws nothing at a size none of its layers names (Quote: the Lock Screen's circular and inline). Quote's premade has no Extra Large view, and the app draws a tree's Large view at Extra Large and Extra Large portrait when it has none of its own (`TreeTimeline.swift`, `ViewTreeEntry.root`, T-7409), so Quote's design shows its Large layers at both (`LIKE_LARGE`; `test_premade_builder.py` compares them with Large's picture).
 
-A design that is not held is still the copy's second widget, "<name> layers", beside the playable premade, and only in a test build; since T-9988 no design is left in that state (every one with a writer is held or waits: the five games on T-9955 and T-9959, the eight others on Setup's draw, T-10032; a waiting design is added in no build).
+A design that is not held is still the copy's second widget, "<name> layers", beside the playable premade, and only in a test build; since T-9988 no design is left in that state (every one with a writer is held or waits; a waiting design is added in no build). Since T-11637 (12-22) Chess is held too, so only Steps and Storage wait (T-10064).
 
 ## Open for a decision (not mine)
 

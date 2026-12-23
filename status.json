@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T11:30:54.624675+00:00",
+ "at": "2026-12-23T11:34:00.176810+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-11788 last review points",
    "model": "opus",
    "started": "2026-12-23T10:17:00.238Z",
-   "seconds": 4434,
+   "seconds": 4619,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-12128 Control Center words",
    "model": "opus",
    "started": "2026-12-23T10:33:25.447Z",
-   "seconds": 3449,
+   "seconds": 3634,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-0866 review points",
    "model": "opus",
    "started": "2026-12-23T10:33:34.210Z",
-   "seconds": 3440,
+   "seconds": 3625,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[plan] T-12203 and T-12261 privacy answers",
    "model": "opus",
    "started": "2026-12-23T11:27:46.862Z",
-   "seconds": 187,
+   "seconds": 373,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-8563 review points and words",
    "model": "opus",
    "started": "2026-12-23T11:29:15.524Z",
-   "seconds": 99,
+   "seconds": 284,
    "finished": null,
    "effort": "high"
   }
@@ -163,12 +163,12 @@
   "usage_pct": 49.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 74.3,
+   "pct": 74.7,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T11:31:00+00:00",
+  "read_at": "2026-12-23T11:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -297,7 +297,7 @@
   }
  ],
  "disk": {
-  "free_gb": 29,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -306,7 +306,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T06:27:00-05:00",
+   "at": "2026-12-23T06:33:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -316,7 +316,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T06:31:00-05:00",
+  "at": "2026-12-23T06:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -599,27 +599,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T11:30:37Z",
+  "at": "2026-12-23T11:33:44Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798024537032
+    1798025564857
    ],
    "T-12114": [
     "mergeq",
     "2nd to merge",
-    1798024957032
+    1798024964857
    ],
-   "T-9936": [
+   "T-12245": [
     "mergeq",
     "3rd to merge",
-    1798024537032
+    1798025624857
    ],
    "T-11977": [
     "mergeq",
     "4th to merge",
-    1798024897032
+    1798024904857
+   ],
+   "T-9936": [
+    "mergeq",
+    "5th to merge",
+    1798025564857
    ],
    "T-11969": [
     "testing",
@@ -646,8 +651,9 @@
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-12114": "Take the real clock out of a drawing test",
-   "T-9936": "Post a game score from the Builder",
+   "T-12245": "Stop one widget test breaking the dice tests",
    "T-11977": "Tap a value's number, not only its unit",
+   "T-9936": "Post a game score from the Builder",
    "T-11969": "Run every unit test on the new widget picker",
    "T-9573": "Make a Control's run redraw its widget on older iOS",
    "T-9960": "Run the launcher phone test on the test iPhone",
@@ -656,8 +662,9 @@
   "wk": {
    "T-10508": "Odalys",
    "T-12114": "Idris",
-   "T-9936": "Idris",
+   "T-12245": "Odalys",
    "T-11977": "Idris",
+   "T-9936": "Idris",
    "T-11969": "Idris",
    "T-9573": "Idris",
    "T-9960": "Idris",
@@ -677,11 +684,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T11:30:37Z",
+  "at": "2026-12-23T11:33:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 4,
+    "inline": 5,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -690,12 +697,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 16650,
+    "held": 16653,
     "retry": null,
-    "parked": 465
+    "parked": 468
    },
    "cur": [],
    "ld": [
@@ -705,12 +712,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T11:30:07Z",
-    "ld": 3.95,
+    "at": "2026-12-23T11:33:28Z",
+    "ld": 4.1,
     "c": 8,
     "sb": 0,
     "dk": [
-     28.4,
+     28.2,
      228.3
     ],
     "ss": [
@@ -758,15 +765,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T11:30:54+00:00"
+   "at": "2026-12-23T11:34:00+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T11:30:37+00:00"
+   "at": "2026-12-23T11:33:44+00:00"
   }
  },
  "fw": {
-  "at": 1798025382,
+  "at": 1798025508,
   "s": [
    [
     "main",
@@ -1040,30 +1047,6 @@
    ],
    [
     "a",
-    "T-12245/Odalys",
-    "building",
-    0,
-    [
-     [
-      "T-12271",
-      1,
-      0,
-      1,
-      0
-     ],
-     [
-      "T-12240",
-      1,
-      0,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-12263/Operator",
     "building",
     0,
@@ -1235,6 +1218,15 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-7015",
+     "T-11974"
+    ],
+    0,
+    ""
    ]
   ],
   "t": [
@@ -1380,12 +1372,12 @@
   "x": [
    "held",
    "T-12071",
-   511,
+   513,
    16
   ]
  },
  "ck": {
-  "at": 1798025437,
+  "at": 1798025624,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1468,10 +1460,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "6:31 AM",
+  "at": "6:34 AM",
   "why": "",
-  "at_iso": "2026-12-23T11:31:00+00:00",
+  "at_iso": "2026-12-23T11:34:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:34 AM ET</p></section>"
  }
 }

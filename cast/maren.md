@@ -45,7 +45,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
 - 12-22 T-10081 words and look read at f79808c343 (three must-fix: the test's line, the eight-tool row cutting Add under 420 pt, Stop at the largest text). Lessons: a new button in a full row is a width sum first (tools x 44 + gaps against the phone less 32); a finished run's failure digests in ops/runs/macbook-jobs give real frames without a Simulator; check a "nothing is kept" line against what the docs say is really written.
 - 12-22 T-7268 layer-order note, 050fd72587 (copy), ready to build: lessons, tick the review off after the last cut
-- 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 2003505d70 partial): pictures from the MacBook, no -resultBundlePath
+- 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 6cb31bbff0, Pernille reads it): pictures from the MacBook, look even when it's green
 - 12-22 T-11777 last look at the tap-steps note, e18c936d92: ready after one README line. Lessons: a rule cut to fit a word <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> goes back over the case that failed (my "right end" lost the Pro tag, so next_word() would break again); before dimming a choice, ask what is left once it's picked; a cell marked "as written" is spoken, so no directions in it.
 {% endraw %}
 

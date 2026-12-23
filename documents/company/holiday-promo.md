@@ -127,6 +127,9 @@ January 3 at 7 PM ET with no edit (the pattern of tools/review_trial.py). While 
 - Main's places go from 6 to 10; places 7 to 10 take only work that needs no Xcode run. Back to 6 when the switch ends or
   the machine's load or disk is over its line.
 
+**The <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> (12-22).** Investor an Investor, about 7 PM ET: Opus 5.6 on high effort for all sessions instead of max or
+xhigh. "cap" in the same file, "high", holds every effort above, on or off; main's 10 places and the reviews on Opus stay.
+
 **Built.** The file is ops/promo_effort.json, its one reader tools/promo_effort.py: `python3 -I tools/promo_effort.py
 status` says whether it is on; `off` turns it off early and `on` brings it back (then commit the file by path). `line <ID>
 [<ID> ...]` and `kind <tag>` print the model and the effort of one Agent call. Record-keeping stays on Sonnet to the

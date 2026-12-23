@@ -217,13 +217,53 @@ was the cause then, is not shown.
 One job, every red: both proof jobs ended at their first red, because the command sets RUN_STOP=1 for the merge checks, and
 50 of the 69 suites have no run on the MacBook in the logs kept (they go back to 7:57 PM 12-21). So tests/run.sh now runs to its end in a job
 queued by hand (tools/jobs.py names it J-<time>-host-suite; the name is in the log path the command sets) and says so in the
-log. A merge check's job (J-<time>-host-chk-...) still stops at its first red; none of the 332 on record has the other form of
-name. This needs no runner release, which a change to kinds.json would. A copy of a job must have a TMPDIR as long as the
-MacBook's and must run all its suites, or it proves less than it seems to.
+log. A merge check's job (J-<time>-host-chk-...) still stopped at its first red until T-12058 (below); none of the 332 on record
+has the other form of name. This needs no runner release, which a change to kinds.json would. A copy of a job must have a TMPDIR as
+long as the MacBook's and must run all its suites, or it proves less than it seems to.
 
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,
 result to verdict).
+
+## One red suite moves only itself (T-12058, Odalys, 2026-12-22)
+
+Before: a merge's suites job stopped at its first red, and every suite it had not reached went back to the Mac mini with it.
+Counted from ops/metrics/land_host.jsonl and the jobs' results, 12-20 6 PM to 12-22 5 PM: 145 jobs, 25 of them red. Those 25 held
+287 suites: 180 passed there, 25 were red, 82 never ran there. The Mac mini's answer on what came back took a median 796 s from
+the red (16 have one; 213 to 2,477 s, the wait for a place included; 15,533 s in all), and 14 of the 16 reds were the MacBook's alone.
+
+Now the job runs to its end and only the red suites come back. tools/land_host.py puts `all` in the job's name
+(J-<time>-host-all-chk-...), and tests/run.sh reads the name, as it does for a job queued by hand; no runner release. The switch
+is "suites_past_red" in ops/merge_macbook.json: anything but true, and the first red stops a merge's job again, from the next
+job on.
+
+What a merge must prove is the same: every suite passes on one of the two Macs, and a red on both stops it. A suite that ends
+with no summary is red there and runs again here. Three readings of a red are stricter, for a land's jobs and with the switch off
+too: when the red is the run's own (gradebook, robots-cache), or the output ends before run.sh's last line, every suite runs here;
+and a red in site_qa/test_additions.py beside another red is no longer dropped (run.sh names it with its folder). None of the 88
+red script-test jobs the MacBook has posted has one of the three.
+
+The price: a change that is really red hears it when the job ends, not at the first red. A green job took a median 5 s there,
+72 at p90 and 284 at most (120 jobs); one at 5:56 PM on 12-22, with the merge script's own long tests, took 827 s. The merge waits
+1,500 s from the push, the start (600 at most) included. A red job that runs past that now counts for nothing, as a green one
+always did, and every suite runs here; the first red used to end it sooner.
+
+What stays: the red suite still waits for a place on the Mac mini. At 4:36 PM on 12-22 that was 333 s of the 541. Only fewer reds
+of the MacBook's own save that (T-11915). How many of the 82 would have been red there too isn't known, since they never ran.
+
+That red's cause: T-12058's board line says the test's server gave no answer though the test had passed there twice that
+afternoon. That is wrong. The case (T-10508's, in tests/terms_guard_test.py) was in neither earlier run, nor on main that day at
+5:51 PM; it starts a server on 127.0.0.1, and a job's sandbox refuses every connection, localhost too, so it is red there each
+time. Shown on the Mac mini under the runner's own job profile, with the same two lines as the MacBook's. Every merge's job names
+that suite.
+
+The app's Python tests (merge host) don't have this fault: run_host.py runs every suite past a red and names the red ones. The
+six red jobs since 12-13 sent back `root`, plus ios/python-stubs, which no job may carry and which now goes with the Mac mini's share.
+Another gap there is open: a suite the job skips ("Skipped here:", when the MacBook's installed skip list is longer than main's)
+runs on the Mac mini after a green job, but after a red one nothing asks for it, so it has no result anywhere (tools/land_host.py
+_merge_host). None of the 97 app-host jobs on record since 11-24 skipped one. It is another fix, not made here.
+
+To read the effect: in land_host.jsonl, jobs with -host-all- in their name, the result's `rerun` against the queued row's `suites`.
 
 ## Open
 

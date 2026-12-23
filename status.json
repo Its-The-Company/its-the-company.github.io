@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T14:17:43.372546+00:00",
+ "at": "2026-12-23T14:20:52.705092+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -105,12 +105,12 @@
   "usage_pct": 49.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 76.3,
+   "pct": 77.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T14:17:00+00:00",
+  "read_at": "2026-12-23T14:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -194,18 +194,6 @@
     "at": "2026-12-23T08:44:53-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-11407",
-    "w": "Odalys",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T08:19:16-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -236,7 +224,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T09:17:00-05:00",
+   "at": "2026-12-23T09:19:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -246,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T09:17:00-05:00",
+  "at": "2026-12-23T09:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -476,37 +464,52 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T14:17:43Z",
+  "at": "2026-12-23T14:20:41Z",
   "s": {
    "T-12245": [
     "mergeq",
     "1st to merge",
-    1798026583372
+    1798026641341
    ],
    "T-9936": [
     "mergeq",
     "2nd to merge",
-    1798026643372
+    1798026641341
    ],
    "T-12158": [
     "mergeq",
     "3rd to merge",
-    1798034503372
+    1798035521341
    ],
    "T-9282": [
     "mergeq",
     "3rd to merge",
-    1798034503372
+    1798035521341
    ],
    "T-12114": [
     "mergeq",
     "4th to merge",
-    1798034503372
+    1798035521341
    ],
    "T-11977": [
     "mergeq",
     "5th to merge",
-    1798034503372
+    1798035521341
+   ],
+   "T-11407": [
+    "mergeq",
+    "6th to merge",
+    1798035581341
+   ],
+   "T-12100": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-12106": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
@@ -515,7 +518,10 @@
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
    "T-12114": "Take the real clock out of a drawing test",
-   "T-11977": "Tap a value's number, not only its unit"
+   "T-11977": "Tap a value's number, not only its unit",
+   "T-11407": "Fix a MacBook test job that failed",
+   "T-12100": "Rerun a skipped suite before its pass is kept",
+   "T-12106": "Merge app changes after a quick check"
   },
   "wk": {
    "T-12245": "Odalys",
@@ -524,26 +530,27 @@
    "T-9282": "Idris",
    "T-12114": "Idris",
    "T-11977": "Idris",
+   "T-11407": "Odalys",
+   "T-12100": "Odalys",
+   "T-12106": "Odalys",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
-   "T-12106": "Odalys",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
    "T-11930": "Idris",
    "T-12166": "Wrenna",
    "T-12085": "Maren",
-   "T-12089": "Odalys",
-   "T-12100": "Odalys"
+   "T-12089": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-23T14:17:43Z",
+  "at": "2026-12-23T14:20:41Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 6,
+    "inline": 7,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -552,12 +559,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 16,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 16817,
+    "held": 16820,
     "retry": null,
-    "parked": 556
+    "parked": 559
    },
    "cur": [],
    "ld": [
@@ -567,8 +574,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T14:17:45Z",
-    "ld": 2.48,
+    "at": "2026-12-23T14:20:23Z",
+    "ld": 2.47,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -584,18 +591,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T14:10:50Z",
-    "ld": 53.82,
+    "at": "2026-12-23T14:18:40Z",
+    "ld": 27.68,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     311.3,
+     314.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -603,39 +608,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 18,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 7,
+   "parked": 11,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-23T14:19:06+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 16,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 3,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-23T14:17:43+00:00"
+   "at": "2026-12-23T14:20:52+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T14:17:43+00:00"
+   "at": "2026-12-23T14:20:41+00:00"
   }
  },
  "fw": {
-  "at": 1798035381,
+  "at": 1798035627,
   "s": [
    [
     "main",
@@ -748,8 +753,8 @@
    [
     "main",
     "T-12100",
-    "merging",
-    1798033780,
+    "building",
+    1797987621,
     [],
     0,
     0
@@ -974,7 +979,15 @@
     "T-11969/Idris",
     "building",
     1798031799,
-    [],
+    [
+     [
+      "T-10581",
+      1,
+      1798031799,
+      1,
+      0
+     ]
+    ],
     0,
     1
    ],
@@ -1007,6 +1020,13 @@
       1798031799,
       1,
       1
+     ],
+     [
+      "T-10581",
+      1,
+      1798031799,
+      1,
+      0
      ]
     ],
     0,
@@ -1026,15 +1046,6 @@
     "T-12338/Idris",
     "building",
     1798033493,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-11407/Odalys",
-    "building",
-    1798031956,
     [],
     0,
     0
@@ -1122,24 +1133,21 @@
     ],
     0,
     ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-7015",
+     "T-11974"
+    ],
+    0,
+    ""
    ]
   ],
   "t": [
-   "T-12100",
-   1798033780,
+   "",
+   0,
    [
-    [
-     "T-12114",
-     1798017233
-    ],
-    [
-     "T-11977",
-     1798018436
-    ],
-    [
-     "?",
-     1798027629
-    ],
     [
      "T-12245",
      1798035255
@@ -1236,12 +1244,12 @@
   "x": [
    "held",
    "T-12071",
-   678,
-   7
+   682,
+   3
   ]
  },
  "ck": {
-  "at": 1798035463,
+  "at": 1798035641,
   "n": 5,
   "j": [
    [
@@ -1307,15 +1315,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-23T08:44:53-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T08:19:16-05:00"
   }
  ],
  "reply": {
@@ -1338,12 +1337,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "9:17 AM",
+  "lanes": 5,
+  "total": 5,
+  "at": "9:20 AM",
   "why": "",
-  "at_iso": "2026-12-23T14:17:00+00:00",
+  "at_iso": "2026-12-23T14:20:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:17 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:20 AM ET</p></section>"
  }
 }

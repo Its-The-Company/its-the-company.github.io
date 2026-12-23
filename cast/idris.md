@@ -36,6 +36,8 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-9840 (3773ce5e6f): owed units, review. See archive.md.
 
+- T-11988 12-22 (774fc1310b): Patterns' night sky at 9:36 AM was an old tree.json; a run now holds 24 hours of sky, Get copies too. Owed: review; the change seen on a Home Screen (my UI test was refused by the pre-commit source-text lint, never run). Lessons: read what the test read (the tree) before guessing at clocks; an -only-testing name that matches nothing is silent, so list the tests that ran (FirstOpenPassTests is an extension of BridgeTests); the 0.8 s wall budget for later entries cuts a day of skies on a busy Mac, hold `_screen_clock`; edit files with Edit, not a Bash script.
+
 - T-11637 12-22 (be8211e340): got Dice, Dot and Chess taps, built; review owed (Pernille's covers 80044c8872 only). Not tried: a <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-on Home Screen or a phone. Open: a placed copy with a Parameter rolls the default dice; a tap on Chess's headline with the keyboard up. Lessons: a tap in the app and one in the widget are two roads, test both; `timeout` isn't on the Mac mini, and with 2>/dev/null a search that never ran reads as "none".
 
 - T-11408 12-22 (a059889d25): all owed tests green; Pernille reads Dot's limit (1,200 s) and records. Lesson: a UI test with no limit of its own is cut at 600 s and the summary hides it; look for "exceeded execution time allowance" and each test's own line.

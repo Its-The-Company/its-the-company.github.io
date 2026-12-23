@@ -48,7 +48,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-11985 12-22, my second reading of Pernille's CloudKit copier and key card at 2bd5f156a5: PASS, the card may go up. Medium for the Operator's steps: the applier closes the issue when it applies, so the four lines go up with an ask and `requests_close.py reopen N` (transit-through-cloudkit.md:205). Lows in company-scratch/T-11985-pernille/review-idris-2.md. Nobody has tried the real Keychain, the real loop as asker, or Apple. Lessons: run a proposal's text through the applier's and the card tool's own functions before anyone approves it; ask of a signer what it can see; "no Claude above it" lets a detached program through, "the loop is above it" refuses it; a test row run inside a session can pass because of the session.
 
-- T-11788 12-23 (3D models past a widget's room say why; import memory down): partial in T-11788-idris/wt. Owed: Maren's five answers ("Proposed, for Maren" in pattern-3d-model.md), then build them and look on the 17e. Lessons: changed text of the AI rules needs edit_with_ai_reads.py, a new String(localized:) its line in Localizable.xcstrings; a session's check is `host_keep.py touched`, never the full run_host.
+- T-11788 12-23 (3D models: Maren's light, tip and words built, Pernille's five fixed): T-11788-idris/wt, 7e571e8c4a. Owed: the look, a tinted loop first (white on white?), a reader. Lessons: typecheck every changed TEST file too (a missing import cost a queue hour); when the view changes, a test's chosen phase can go stale: prove the drawing first; a session's check is `host_keep.py touched`.
 
 ## Lessons
 - A green shows its subject: read in the log that the thing tested was there; one probe, all variants.

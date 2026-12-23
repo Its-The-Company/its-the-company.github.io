@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T10:14:46.645864+00:00",
+ "at": "2026-12-23T10:16:38.688377+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-0866 tests of a save",
    "model": "opus",
    "started": "2026-12-23T08:16:15.733Z",
-   "seconds": 7110,
+   "seconds": 7222,
    "finished": null,
    "effort": "high"
   },
@@ -43,16 +43,7 @@
    "task": "[review] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T10:04:44.961Z",
-   "seconds": 601,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-11788 final read",
-   "model": "opus",
-   "started": "2026-12-23T10:05:49.143Z",
-   "seconds": 537,
+   "seconds": 713,
    "finished": null,
    "effort": "high"
   },
@@ -61,13 +52,21 @@
    "task": "[research] T-12204 corrections",
    "model": "opus",
    "started": "2026-12-23T10:12:05.972Z",
-   "seconds": 160,
+   "seconds": 272,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Pernille x2, Wrenna",
+ "who": "Idris, Pernille, Wrenna",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-11788 final read",
+   "model": "opus",
+   "started": "2026-12-23T10:05:49.143Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:16:38.919000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-12204 label and AI",
@@ -91,14 +90,6 @@
    "started": "2026-12-23T09:57:54.087Z",
    "seconds": null,
    "finished": "2026-12-23T10:06:38.510000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-11788 looks, words, copies",
-   "model": "opus",
-   "started": "2026-12-23T07:08:29.473Z",
-   "seconds": null,
-   "finished": "2026-12-23T10:05:38.936000+00:00"
   }
  ],
  "queue": {
@@ -159,7 +150,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T10:14:00+00:00",
+  "read_at": "2026-12-23T10:16:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -319,7 +310,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T05:14:00-05:00",
+  "at": "2026-12-23T05:16:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -408,16 +399,6 @@
     "at": "2026-12-23T10:04:44.961Z",
     "o": "c",
     "task": "T-8563"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Explain cubes and settle the 3D model's look",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T10:05:49.143Z",
-    "o": "c",
-    "task": "T-11788"
    },
    {
     "w": "Wrenna",
@@ -593,22 +574,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T10:14:35Z",
+  "at": "2026-12-23T10:16:27Z",
   "s": {
    "T-12114": [
     "mergeq",
     "1st to merge",
-    1798020755107
+    1798020747758
    ],
    "T-9936": [
     "mergeq",
     "2nd to merge",
-    1798020335107
+    1798020327758
    ],
    "T-11977": [
     "mergeq",
     "3rd to merge",
-    1798020755107
+    1798020747758
    ],
    "T-0866": [
     "mergetest",
@@ -650,7 +631,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T10:14:35Z",
+  "at": "2026-12-23T10:16:27Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -663,12 +644,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
-    "held": 16574,
+    "held": 16576,
     "retry": null,
-    "parked": 351
+    "parked": 352
    },
    "cur": [],
    "ld": [
@@ -678,8 +659,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T10:14:37Z",
-    "ld": 3.21,
+    "at": "2026-12-23T10:16:05Z",
+    "ld": 3.09,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -733,15 +714,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T10:14:46+00:00"
+   "at": "2026-12-23T10:16:38+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-23T10:14:46+00:00"
+   "at": "2026-12-23T10:16:27+00:00"
   }
  },
  "fw": {
-  "at": 1798020862,
+  "at": 1798020982,
   "s": [
    [
     "main",
@@ -837,7 +818,7 @@
     "main",
     "T-11408",
     "merging",
-    1798017334,
+    1797986528,
     [],
     0,
     2
@@ -854,8 +835,8 @@
    [
     "main",
     "T-12100",
-    "building",
-    1797987621,
+    "merging",
+    1798020936,
     [],
     0,
     0
@@ -1171,13 +1152,9 @@
    ]
   ],
   "t": [
-   "T-11408",
-   1798017334,
+   "T-12100",
+   1798020936,
    [
-    [
-     "?",
-     1798005665
-    ],
     [
      "T-7406",
      1798010223
@@ -1291,12 +1268,12 @@
   "x": [
    "held",
    "T-12071",
-   436,
-   13
+   438,
+   12
   ]
  },
  "ck": {
-  "at": 1798020875,
+  "at": 1798020987,
   "n": 5,
   "j": [
    [
@@ -1410,13 +1387,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 6,
-  "total": 10,
-  "at": "5:14 AM",
+  "total": 9,
+  "at": "5:16 AM",
   "why": "",
-  "at_iso": "2026-12-23T10:14:00+00:00",
+  "at_iso": "2026-12-23T10:16:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:14 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:16 AM ET</p></section>"
  }
 }

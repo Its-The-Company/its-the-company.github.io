@@ -46,8 +46,8 @@ What they settle:
 
 | App Store Connect question | Draft answer | Why (source) |
 |---|---|---|
-| Do you or your third-party partners collect data from this app? | **No.** The product page would show "Data Not Collected". | v1 has no account, no server, no analytics, no tracking [S5]. "Collect" means sending data off the device so that "you and/or your third-party partners" can read it for longer than it takes to service the request [S1; confirmed by Apple's current page, A1, s0a item 1]. Nothing v1 sends reaches us or a partner whose code we added [S4]. |
-| Data types (Contact Info, Location, Identifiers, Usage Data, Diagnostics, Purchases...) | **None.** | Follows from the row above. Each condition in section 2 must still be true at submission. |
+| Do you or your third-party partners collect data from this app? | **No.** The product page would show "Data Not Collected". *(Open: the company recommends **Yes**, and the Investors decide. Section 10.)* | v1 has no account, no server, no analytics, no tracking [S5]. "Collect" means sending data off the device so that "you and/or your third-party partners" can read it for longer than it takes to service the request [S1; confirmed by Apple's current page, A1, s0a item 1]. Nothing v1 sends reaches us or a partner whose code we added [S4]. |
+| Data types (Contact Info, Location, Identifiers, Usage Data, Diagnostics, Purchases...) | **None.** *(Open: the company recommends **Location > Coarse Location**. Section 10.)* | Follows from the row above. Each condition in section 2 must still be true at submission. |
 | Data used to track you? | **No.** No App Tracking Transparency prompt is needed. | Tracking means linking user or device data with third-party data for advertising or ad measurement, or sharing it with a data broker [S4]. v1 does neither [S5]. |
 | Privacy policy URL | **Required**; the draft is pywidget/docs/release/privacy-policy-draft.md. It must be published at a public URL before submission (human checkpoint, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>). | Every app needs a privacy policy link in App Store Connect and in the app [Guideline 5.1.1(i), primary from #59; A1 lists "Privacy Policy (Required)", s0a item 8]; Commandment 6 asks for one regardless. |
 
@@ -56,7 +56,7 @@ What they settle:
 
 *(Note 2026-12-13 6:05 PM ET, Wrenna, T-8767: the answers above hold for every build whose Release keeps the public canvas off. The first build that turns the canvas's public writes on answers **Yes, data is collected**: User ID and Other User Content, both linked to the user, App Functionality only, no tracking. Section 5a has the rows, Apple's words and the manifest change. Condition 2 below ("No company server") stays true, since the canvas lives in Apple's CloudKit, but it no longer carries "Data Not Collected" in that build: the public database is the company's to read.)*
 
-*(Note 2026-12-23, Wrenna, T-12125: **rows 1 and 2 are open again, because of the weather.** The app has asked MET Norway for forecasts since T-4707 (e661685a6a, 2026-11-25), so condition 5 below is not met and the Location row needs the fresh answer that condition asked for. It is read in section 9 against Apple's page as saved: the page does not settle it. The two answers above are left as they were drafted; the answer I propose instead (Location > Coarse Location, linked, App Functionality, no tracking) is in section 9c, for the Investors to decide before anything is entered.)*
+*(Note 2026-12-23, Wrenna, T-12125: **rows 1 and 2 are open again, because of the weather.** The app has asked MET Norway for forecasts since T-4707 (e661685a6a, 2026-11-25), so condition 5 below is not met and the Location row needs the fresh answer that condition asked for. It is read in section 9 against Apple's page as saved: the page does not settle it. The two answers above are left as they were drafted; the answer I propose instead (Location > Coarse Location, linked, App Functionality, no tracking) is in section 9c, for the Investors to decide before anything is entered. Ines, the same day, T-12203: the company now recommends that answer, section 10; it is still theirs to give.)*
 
 ## 2. Conditions the "Data Not Collected" answer rests on
 
@@ -65,7 +65,7 @@ Each is a fact about the build that the release checklist must confirm, not assu
 1. **No third-party SDK that sends anything.** No analytics, no crash reporter, no ads, no remote config. The build brief's maintenance list says "Add privacy-respecting crash reporting" (build-brief.md, L10 list); any crash SDK would add Diagnostics (Crash Data) to the label and needs its own answer. Apple holds developers responsible for data collected by partners "whose code you have added to your app" [S4].
 2. **No company server.** ADR-001 3.1 Privacy [S5]. Web IDE and sync are Phase 3 [S5, table 3.2]; when they ship, the label changes before they do.
 3. **Purchases stay with Apple.** StoreKit 2, one "Pro" purchase [S5 C12]. The app reads its own entitlement on the device and sends no receipt or transaction to any server of ours. If anyone adds server-side receipt checks, Purchases (Purchase History) enters the label.
-4. **The premade GitHub widget** calls GitHub's public API directly from the device with the user's own token, kept in the Keychain [S5 C11, S6 item 4]. The token, repository names and the device's IP address go to GitHub, never to us. GitHub is not a partner whose code we added [S4], and an auth token or IP address "sent on a server call and not retained" by us is not collection [S1]. **Reading, not certainty:** Apple's text speaks of "you and/or your third-party partners"; a reviewer could see a first-party feature that talks to a named outside service differently. Rated low-medium; on the person-read list.
+4. **The premade GitHub widget** calls GitHub's public API directly from the device with the user's own token, kept in the Keychain [S5 C11, S6 item 4]. The token, repository names and the device's IP address go to GitHub, never to us. GitHub is not a partner whose code we added [S4], and an auth token or IP address "sent on a server call and not retained" by us is not collection [S1]. **Reading, not certainty:** Apple's text speaks of "you and/or your third-party partners"; a reviewer could see a first-party feature that talks to a named outside service differently. Rated low-medium; on the person-read list. *(2026-12-23, Ines, T-12203: read again beside the weather. GitHub's privacy statement says it collects the IP address and keeps personal data as needed, so "not retained" does not cover it, and what we keep is not the whole test. It follows the weather's answer: section 10b.)*
 5. **No first-party weather or other web data source** in v1 unless a commercial-use, no-cost source is found [S5 C11]. A weather call from a premade widget would send location (precise or coarse) to a provider we chose. That provider would be our partner in substance, so the Location row would need a fresh answer before such a widget ships [S1 on IP-derived location; S6 WeatherKit row]. *(2026-12-23, Wrenna, T-12125: **this condition is not met.** Such a source was found (L16: MET Norway, free, commercial use allowed with credit) and is in the app: Next 24 hours (widgets/premade/weather.py:55, :200-201 and, for its Builder design, :524-525), its tiled version, bundled but not offered (widgets/premade/tiled/weather.py:39, :192-193), and the Builder's Weather colours (python/pywidget_builder/ready.py:177, :228-229). Each sends the latitude and longitude of the place chosen for it to api.met.no. Section 9 is the fresh answer's reading.)*
 6. **Location and motion stay on the device** in first-party code. "Distance to a saved place", sunrise and sunset, steps and floors are computed on the device [S5 C11]. If sunrise and sunset ever use a web API, condition 5 applies. Saved places come only from a location fix the person takes or text they type, are kept on the device, and are never sent for lookup: no MapKit or CLGeocoder in the build (grep, 2026-11-02, tools/privacy_prepublish_grep.py; chair ruling T-0063, 2026-11-02 9:00 AM). The review's "lookups go to Apple" applies only if a lookup is added. *(2026-12-23, Wrenna, T-12125: still true of the phone's own location, of steps, and of lookups: sun.py:271-272, distance.py:96 and altitude.py:85 read the location on the device and import nothing that connects, and a search of App, Shared and Widget still finds no MapKit, CLGeocoder or WeatherKit. Two corrections. A saved place is no longer always kept on the device: one chosen for the weather goes to MET Norway (condition 5). And a place comes from a location fix or from the city list inside the app (ios/Data/cities.tsv), not from typed text.)*
 7. **Built-in docs and examples ship in the binary** [S5 3.1]. If any screen loads a page from a server of ours, it is our collection; a link out to the open web is not (web views "for app functionality" count as the app, "unless you are enabling the user to navigate the open web") [S3; now Apple's own page, A1, s0a item 3].
@@ -236,7 +236,7 @@ Source: the design note [`ops/plans/T-8747-public-canvas.md`](../company/t-8747-
 
 1. ~~Current wording of the "collect" definition and its examples (S1 is 2021).~~ Closed 2026-10-26 (A1, s0a item 1).
 2. Whether Apple's page now says anything about apps that run user-written code or reach user-chosen servers. Read 2026-10-26: it does not (A1, s0a item 6). Stays my reading; App Review could still ask.
-3. Whether a first-party widget calling an outside API with the user's own token (GitHub) needs any disclosure. Read 2026-10-26: A1 is silent (s0a item 6). Stays low-medium.
+3. Whether a first-party widget calling an outside API with the user's own token (GitHub) needs any disclosure. Read 2026-10-26: A1 is silent (s0a item 6). Stays low-medium. *(2026-12-23, T-12203: goes to the Investors with the weather, section 10b.)*
 4. ~~Whether crash reports and App Analytics that Apple shares from users who opted in are outside the label.~~ Closed 2026-10-26: "You are not responsible for disclosing data collected by Apple." (A1, s0a item 4).
 5. Required-reason API categories and reason codes for the manifest. Closed 2026-10-27 (T-0155, section 4a): values read from Apple's reasons page; T-0036's codes match.
 
@@ -308,7 +308,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 
 ## 9. The weather and the Location row, read again (T-12125, Wrenna, Wed 2026-12-23, HEAD a8399b9a7a)
 
-**In one line:** the app sends the place a person picks for the weather to MET Norway, which keeps it with their IP address; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide.
+**In one line:** the app sends the place a person picks for the weather to MET Norway, which keeps it with their IP address; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide. *(Ines, the same day: the company recommends it too. Section 10.)*
 
 *(2026-12-23, T-12125: the sentences on WHEN the weather is asked for are left out here on purpose. T-12039, which has the app ask only while PyWidget is in use, is reviewed and not on main yet. Once it is, read this section and every weather sentence above again.)*
 
@@ -352,23 +352,78 @@ Paths are under pywidget/.
 
 **Finding: the page does not settle whether we must declare it.** Its literal definition of a partner supports today's draft, "None". What it says the label is for, to "help your customers understand what data is collected from your app and how it is used", points the other way.
 
-**Proposed answer, not entered and not decided: declare it.** Location > **Coarse Location**; purpose App Functionality; **linked to the user**, because it is logged beside an IP address, which MET Norway itself files under "Personal data" (item 5 above); not used for tracking, since we use it for no advertising and give it to no data broker. Why:
+**Proposed answer, not entered: declare it.** *(Taken as the company's recommendation in section 10; the label's answer still waits for the Investors.)* Location > **Coarse Location**; purpose App Functionality; **linked to the user**, because it is logged beside an IP address, which MET Norway itself files under "Personal data" (item 5 above); not used for tracking, since we use it for no advertising and give it to no data broker. Why:
 
 - Section 0 says this reading may move an answer toward disclosure, never away from it.
 - "Data Not Collected" on the product page is hard to square with a widget whose own page says the place and the iPhone's address "are sent and logged there" (SettingsPage.swift:49).
 - Declaring more than the literal words ask costs us that badge. Declaring less risks an untrue label.
 
-**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike.
+**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike. *(Asked and read: section 10b.)*
 
 **If the answer is no,** record that the Investors read "partner" literally, and keep the policy's sentence on MET Norway's logs, which is true either way.
 
-**A third road:** the terms suggest a proxy of our own, so that MET Norway never sees a person's IP address. That is a server, so it costs money and is the Investors' call, and the place would then reach us.
+**A third road:** the terms suggest a proxy of our own, so that MET Norway never sees a person's IP address. That is a server, so it costs money and is the Investors' call, and the place would then reach us. *(It would not settle this row by itself, and it is still open: section 10d.)*
 
 ### 9d. Found on the way, not changed here
 
 - **The app's location permission text is not true for a weather place.** ios/project.yml:304 and :848: "The last reading and the places you save stay on this device, and PyWidget never sends them anywhere." A place saved for the weather is sent. Apple's Guideline 5.1.1(ii) asks for purpose strings that "clearly and completely describe your use of the data". App code: a fix for Idris, in Maren's words, before submission.
 - **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above.
 - **"Colours for the weather where you are"** (ios/App/Builder/BuilderAddConnect.swift:176): it is the weather of the city picked, not of where the person is.
+
+## 10. Decided: what the company recommends (T-12203, Ines, Wed 2026-12-23)
+
+**Decided on 2026-12-23: the company recommends declaring it.** App Privacy would say Yes, data is collected: Location > **Coarse Location**, linked to the user, for App Functionality, not used for tracking. The one row covers the weather and, as a looser fit, the general location GitHub works out from the IP address (section 10b).
+
+**Not decided: the label's own answer.** The Investors give it, because they enter it in App Store Connect. Until they do, section 1 keeps its drafts ("No" and "None"), and the app's manifest and ios/scripts/privacy_scan.py stay as they are.
+
+**The Investors' answer:** *waiting. They were asked on 2026-12-23 in (private) (the card is ops/requests/T-12203-privacy-label-card.md); the link to their answer goes here, with its date.*
+
+### 10a. Why, for the weather
+
+I read section 9's quotes against A1 as saved and they hold. I agree with Wrenna's proposal. How I weigh it:
+
+- **For "None":** Apple's words. The page says it twice: partners "whose code you integrate into your app", and "external vendors whose code you’ve added to your app". MET Norway has no code in the app. This is a fair reading, and the strongest one against mine.
+- **For declaring, new here:** the page's own rule for web views. "Data collected via web traffic must be declared, unless you are enabling the user to navigate the open web." It is written for web views, which the app doesn't have, so it is a comparison, not a rule for us. But it draws the line at who picked the site, not at whose code it is. We picked MET Norway, and the person can't pick another.
+- **For declaring, the main reason:** the label is there to tell people what is collected, and we already know the place is logged with the iPhone's address. The app says so on the weather widget's own page (SettingsPage.swift:49). A store page saying "Data Not Collected" would contradict the app.
+- **What a mistake costs.** Declare when we needn't have, and the page carries one row too many. Leave it out when we should have declared it, and the label is untrue. Answers can be changed without an app update (A1: "you do not need to submit an app update in order to change your answers"), but the manifest is part of the app and needs a new build.
+- **The badge may go anyway.** The Investors put the public canvas in 1.0 (2026-12-13, #521), and the first Release build that turns it on answers Yes (section 5a). So declaring the weather costs the badge only in a build where the canvas is still off.
+
+This is the company's reading of Apple's page, not legal advice, and App Review could read it either way.
+
+### 10b. GitHub, read the same way
+
+- **What is sent** (widgets/premade/github.py:77 and :97, headers :46-52): the repository's name, in the address; a line naming PyWidget; the person's own GitHub token, if they saved one; and the iPhone's IP address, as with any request. A new copy asks about python/cpython until the person changes it. No location is sent.
+- **What GitHub says it keeps.** Its terms put API use under its privacy statement: "All use of the GitHub API is subject to these Terms of Service and the GitHub Privacy Statement" (saved in research/hunt/H235-raw/pages/). No copy of that statement was saved, so I read it once, signed out, on 2026-12-23 at 4:28 AM ET (research/inbound/t12203-github-privacy/, effective April 27, 2026). It collects "data about your interactions with the Services, such as IP address, device information, session details, date and time of requests"; it says "we infer your general geographic location based on your IP address"; and it keeps personal data "as long as your account is active and as needed" for the purposes it lists.
+- **What it does not say:** whether it keeps the repository's name or the token from an API request, or how long it keeps anything from a person with no account. The word API is not in it: it covers all of GitHub's services.
+- **What it says about advertising** (added in the fact check, Wrenna, 2026-12-23). Its California section says GitHub "shared" "identifiers/contact information, Internet or other electronic network activity information, and inferences drawn from the above" with "advertising networks, data analytics providers, and social networks", for "marketing, advertising, and audience measurement". It doesn't say whether API requests are part of that. A1 asks whether "you and/or your third-party partners use data from your app to track users", so if GitHub counts as a partner, "not used for tracking" is true of us and **not confirmed for GitHub**. "None" has the same gap. MET Norway's terms, as saved, mention no advertising.
+
+**So the same answer follows.** The partner question is the same one: our own code calls a service we picked. And GitHub says it collects the IP address and keeps personal data as long as it needs it, which is longer than one request, though not how long. For an address that is kept, A1 says to declare types "based on how you use IP address, such as precise location, coarse location, device ID, or diagnostics"; GitHub names a general location, so Coarse Location is the closest row. That is a reading: A1's sentence is about an address "you collect and store", the app sends GitHub no location, and GitHub lists other uses of personal data too, such as security. If the Investors choose "None" for the weather, GitHub is "None" for the same reason.
+
+**No second row is proposed for the repository's name or the token,** because nothing read says they are kept. The token belongs to the person's own GitHub account. Edit with AI raises the same question, a person's own key with a service, and T-12204 reads it; what it finds applies here too.
+
+### 10c. What each answer changes
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 10c. What each answer changes, scrolls sideways" style="--tw:724px" markdown="1">
+
+| | Declare it (recommended) | Leave it out |
+|---|---|---|
+| Label | Yes; Coarse Location, linked, App Functionality, no tracking | No; "Data Not Collected", until the canvas opens |
+| App | The app's manifest gains the entry, and privacy_scan.py:172-175 and its tests expect exactly that entry. One line of its own, after the answer, in the build that is submitted | Nothing |
+| Words | The policy draft's "pywidget does not collect your personal data" and "We share no data about you with anyone, because we hold none", and press-kit-draft.md:31 | press-kit-draft.md:31's first sentence, untrue either way (section 9d) |
+| Risk | One row more than Apple may ask for | An untrue label, if Apple counts a service the app calls |
+
+</div>
+
+
+**Not covered by either answer:** Site status and Day phases ask addresses the person can set, which is nearer to A1's "open web". Edit with AI is T-12204's.
+
+### 10d. Our own server between the app and MET Norway: still open
+
+The card the Investors accepted on #365 (2026-11-25) said the privacy text and this question would come to them separately. I searched the request cards, the rulings and the board on 2026-12-23, and neither has gone to them since. The privacy text goes with the policy, which waits for launch by their own word (#426). The server is not asked in this card, for two reasons:
+
+- **It isn't needed to settle the label, and may not change it.** MET Norway would no longer get the iPhone's address, but it would still log the place, and our server would receive both.
+- **There is no price to put in front of them yet.** The terms say mobile apps "should not contact the API directly, but instead use a local proxy", let "Low-volume websites and mobile apps" use "simple cross-origin Javascript requests and direct image links" (which is not quite what our app sends), and say an app "must" set up a proxy once it makes "a lot of traffic", with no number given. A server costs money, so it needs their approve, with a price and the number of users that calls for it.
 {% endraw %}
 
 </div>

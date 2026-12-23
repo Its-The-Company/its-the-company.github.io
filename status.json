@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T11:27:45.413844+00:00",
+ "at": "2026-12-23T11:30:54.624675+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -30,20 +30,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[review] T-8563 curved points",
-   "model": "opus",
-   "started": "2026-12-23T10:04:44.961Z",
-   "seconds": 4980,
-   "finished": null,
-   "effort": "high"
-  },
-  {
    "name": "idris",
    "task": "[build] T-11788 last review points",
    "model": "opus",
    "started": "2026-12-23T10:17:00.238Z",
-   "seconds": 4245,
+   "seconds": 4434,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[build] T-12128 Control Center words",
    "model": "opus",
    "started": "2026-12-23T10:33:25.447Z",
-   "seconds": 3259,
+   "seconds": 3449,
    "finished": null,
    "effort": "high"
   },
@@ -61,13 +52,39 @@
    "task": "[build] T-0866 review points",
    "model": "opus",
    "started": "2026-12-23T10:33:34.210Z",
-   "seconds": 3251,
+   "seconds": 3440,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-12203 and T-12261 privacy answers",
+   "model": "opus",
+   "started": "2026-12-23T11:27:46.862Z",
+   "seconds": 187,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8563 review points and words",
+   "model": "opus",
+   "started": "2026-12-23T11:29:15.524Z",
+   "seconds": 99,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille, Idris x3",
+ "who": "Idris x4, Ines",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8563 curved points",
+   "model": "opus",
+   "started": "2026-12-23T10:04:44.961Z",
+   "seconds": null,
+   "finished": "2026-12-23T11:28:16.215000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-12113 Gallery words",
@@ -91,14 +108,6 @@
    "started": "2026-12-23T10:41:58.569Z",
    "seconds": null,
    "finished": "2026-12-23T10:43:41.666000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-12050 Word duel score",
-   "model": "opus",
-   "started": "2026-12-23T10:33:38.354Z",
-   "seconds": null,
-   "finished": "2026-12-23T10:41:50.181000+00:00"
   }
  ],
  "queue": {
@@ -109,20 +118,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 4.0,
-   "resets_at": "2026-12-23T15:20:00+00:00",
+   "pct": 5.0,
+   "resets_at": "2026-12-23T10:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-23T06:12:37.950850-05:00",
-   "source": "usage",
-   "left": 96.0,
+   "read_at": "2026-12-23T06:29:36.564157-05:00",
+   "source": "live",
+   "left": 95.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 91.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-23T06:12:37.950850-05:00",
-   "source": "usage",
+   "read_at": "2026-12-23T06:29:36.564157-05:00",
+   "source": "live",
    "left": 9.0,
    "left_words": "of your weekly allowance left"
   },
@@ -133,7 +142,7 @@
    "read_at": "2026-12-23T06:12:37.950850-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-23T06:12:37.950850-05:00"
+  "read_at": "2026-12-23T06:29:36.564157-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T11:27:00+00:00",
+  "read_at": "2026-12-23T11:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -170,18 +179,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T05:05:16-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-12245",
-    "w": "Odalys",
-    "k": "tests",
-    "t": "Stop one widget test breaking the dice tests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T05:05:18-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -319,7 +316,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T06:27:00-05:00",
+  "at": "2026-12-23T06:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -336,15 +333,6 @@
  },
  "lanes": [
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-8563 curved points",
-   "model": "opus",
-   "since": "2026-12-23T10:04:44.961Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Idris",
    "state": "running",
    "task": "[build] T-11788 last review points",
@@ -352,6 +340,23 @@
    "since": "2026-12-23T10:17:00.238Z",
    "next": [],
    "effort": "high"
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-12203 and T-12261 privacy answers",
+   "model": "opus",
+   "since": "2026-12-23T11:27:46.862Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Odalys",
@@ -376,28 +381,10 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Add curves to a shape drawn point by point",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T10:04:44.961Z",
-    "o": "c",
-    "task": "T-8563"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -427,6 +414,26 @@
     "at": "2026-12-23T10:33:34.210Z",
     "o": "c",
     "task": "T-0866"
+   },
+   {
+    "w": "Ines",
+    "k": "plan",
+    "t": "Settle the privacy label's answer on weather places",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T11:27:46.862Z",
+    "o": "c",
+    "task": "T-12203"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Add curves to a shape drawn point by point",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T11:29:15.524Z",
+    "o": "c",
+    "task": "T-8563"
    }
   ],
   "src": "plan",
@@ -592,27 +599,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T11:27:45Z",
+  "at": "2026-12-23T11:30:37Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798024545413
+    1798024537032
    ],
    "T-12114": [
     "mergeq",
     "2nd to merge",
-    1798024965413
+    1798024957032
    ],
    "T-9936": [
     "mergeq",
     "3rd to merge",
-    1798024545413
+    1798024537032
    ],
    "T-11977": [
     "mergeq",
     "4th to merge",
-    1798024905413
+    1798024897032
    ],
    "T-11969": [
     "testing",
@@ -628,6 +635,12 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-12203": [
+    "merged",
+    "on main 4:54 AM ET",
+    1798019693000,
+    ""
    ]
   },
   "nm": {
@@ -637,7 +650,8 @@
    "T-11977": "Tap a value's number, not only its unit",
    "T-11969": "Run every unit test on the new widget picker",
    "T-9573": "Make a Control's run redraw its widget on older iOS",
-   "T-9960": "Run the launcher phone test on the test iPhone"
+   "T-9960": "Run the launcher phone test on the test iPhone",
+   "T-12203": "Settle the privacy label's answer on weather places"
   },
   "wk": {
    "T-10508": "Odalys",
@@ -647,6 +661,7 @@
    "T-11969": "Idris",
    "T-9573": "Idris",
    "T-9960": "Idris",
+   "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
    "T-12106": "Odalys",
@@ -662,7 +677,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T11:27:45Z",
+  "at": "2026-12-23T11:30:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -675,12 +690,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 12,
     "conflicted": null,
     "failed": null,
-    "held": 16647,
+    "held": 16650,
     "retry": null,
-    "parked": 462
+    "parked": 465
    },
    "cur": [],
    "ld": [
@@ -690,12 +705,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T11:27:47Z",
-    "ld": 4.46,
+    "at": "2026-12-23T11:30:07Z",
+    "ld": 3.95,
     "c": 8,
     "sb": 0,
     "dk": [
-     28.7,
+     28.4,
      228.3
     ],
     "ss": [
@@ -743,15 +758,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T11:27:45+00:00"
+   "at": "2026-12-23T11:30:54+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T11:27:45+00:00"
+   "at": "2026-12-23T11:30:37+00:00"
   }
  },
  "fw": {
-  "at": 1798025259,
+  "at": 1798025382,
   "s": [
    [
     "main",
@@ -963,8 +978,8 @@
    [
     "main",
     "T-8563",
-    "review",
-    1798020295,
+    "building",
+    1798025344,
     [],
     0,
     0
@@ -981,8 +996,8 @@
    [
     "main",
     "T-12113",
-    "merging",
-    1798023434,
+    "waiting",
+    1798023437,
     [],
     0,
     0
@@ -1138,7 +1153,7 @@
   ],
   "mh": [
    1,
-   1798025257,
+   1798025344,
    0
   ],
   "pr": 1,
@@ -1220,15 +1235,6 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-5797",
-    [
-     "T-7015",
-     "T-11974"
-    ],
-    0,
-    ""
    ]
   ],
   "t": [
@@ -1282,6 +1288,10 @@
     [
      "T-12050",
      1798022667
+    ],
+    [
+     "T-12113",
+     1798023437
     ],
     [
      "T-11637",
@@ -1370,12 +1380,12 @@
   "x": [
    "held",
    "T-12071",
-   509,
-   15
+   511,
+   16
   ]
  },
  "ck": {
-  "at": 1798025265,
+  "at": 1798025437,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1387,8 +1397,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 6:26 AM Message on GitHub",
-   "at": "2026-12-23T06:27:48-05:00"
+   "t": "Work session",
+   "at": "2026-12-23T06:28:54-05:00"
   },
   {
    "w": "Operator",
@@ -1398,15 +1408,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-23T05:05:16-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T05:05:18-05:00"
   },
   {
    "w": "Operator",
@@ -1446,28 +1447,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-23T11:23:13Z",
-  "seconds": 131.0
+  "sent": "2026-12-23T11:26:00Z",
+  "seconds": 114.0
  },
- "inbox": [
-  {
-   "id": "c7990731351",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "what needs to be done to fix this..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1476,13 +1465,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
-  "lanes": 6,
+  "main": 5,
+  "lanes": 5,
   "total": 10,
-  "at": "6:27 AM",
+  "at": "6:31 AM",
   "why": "",
-  "at_iso": "2026-12-23T11:27:00+00:00",
+  "at_iso": "2026-12-23T11:31:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:27 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:31 AM ET</p></section>"
  }
 }

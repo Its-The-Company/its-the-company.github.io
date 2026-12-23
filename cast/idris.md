@@ -54,7 +54,6 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-8563 12-23 (T-8563-idris/wt, 4 commits, partial): a line in a drawn Shape bends by a dot on it; catalog minor 44. Maren's words and Pernille's four points are in. Owed: one MacBook run (units, UI test never run), a reader, land:host, land:xc. Lessons: a `since` with no row goes in choices_since; "every k-th" of an alternating list drops one kind whole; before `xc_run --local` read the runner's check-in (origin/macbook-results:runner/checkin.json): silent for long, the run falls back to the Mac mini.
 
-- T-12093, T-12039, T-12071, T-12058 (12-22): see archive.md.
 
 - T-11634 12-23 (built): both UI tests were out of date, not the app. Lesson: before asking for a run, compare a finished job's tree with yours by `git diff --stat`; the same tree is the same proof.
 

@@ -5,7 +5,7 @@ section: "documents"
 description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 59 · Sat Dec 19</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -157,7 +157,13 @@ own sessions, not investors/billing.json).
   through the applier (Investor-owned: rules/) the narrowest exception: tools/ux_run.py alone may read this one item,
   only to hand it to the driver, never printing it. Evan approved exactly that in advance ("approve", Mac mini
   session 5:47 PM 12-19, log/rulings.md); a wider change needs its own approve. No tool reads the item any other way,
-  and the AI goals wait until the exception is applied.
+  and the AI goals wait until the exception is applied. Checking the key with Anthropic before each AI goal, and once more
+  after it (T-11993 adds that one), is wider than that approval (each is one request for one token, sent from the Mac):
+  the proposal asks for both as a new part, and without a yes to it the check is taken out. The check goes through
+  tools/terms_guard.py, as every request of ours to an outside host does, so the host's robots.txt is read first, once a
+  day and without the key. If that file bars the question or can't be read, nothing is sent and no AI goal runs (exit 75).
+  **To confirm on the first real check (T-11993): what that file says.** Nobody has read it for this; the tests use a
+  made-up one.
 - **How the phone gets it.** The run script reads it from the Keychain and the driver enters it into the app's key
   field in a step the tester does not see (or a development-build launch setting, whichever the driver step finds
   safer). The tester is told the key is already set up, as a person who has one would be.
@@ -179,6 +185,26 @@ own sessions, not investors/billing.json).
 1. **T-10496 lands** (device runs, the device lock).
 2. **The driver and the clean-room tester** (T-10508): the phone runner, tools/ux_run.py, the goal check against the
    string catalog, the evidence folder. Done when its own test drives a fixture app through a scripted goal.
+   **Built 12-22; nothing has run on a phone yet.** The phone runner is the company's own (pywidget/ios/UXDriver, not
+   WebDriverAgent). It has been compiled for the Simulator only (12-22, 12:27 PM ET, `tools/xc_run.sh T-10508 --
+   -scheme UXDriver build-for-testing`, exit 0): no signed build for a phone has been made, and it has
+   never been started on a real iPhone. It has no target app, so starting it leaves the build under test in place, and it
+   answers only commands that carry the run's one-time word. A run's record names the build it tested (version, build
+   number, commit), and a run where the phone, the phone tools or the tester failed is kept apart, with no verdict (the
+   tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives
+   a made-up phone on the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses
+   every run but that made-up phone's until ops/ux_runs.json says "on": true and names the Investors' go: an entry in
+   log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names T-10509. It checks which entry is named, not what it
+   says, so whoever switches it on reads the go first.
+   **To confirm on the first run on the phone (T-10509): how the real claude ends its phone tools.** That isn't known
+   here; only the stand-in has been tried. The phone tools leave a mark when they are asked to end (the end of their
+   input, an INT or a TERM), and a run without the mark is a harness fault with no verdict, because they may have been
+   killed under the tester. If the real claude ends them another way, every run says "the phone tools were killed, or
+   left no word that they were asked to end": then the mark is what to change, and no verdict is read from those runs.
+   AI goals (`--ai`)
+   check the key first, stop when Anthropic refuses it and prepare one request for a new one (section 7), all of it
+   tested against a made-up Anthropic; none can run yet, because reading the key waits on the guard's exception
+   (ops/requests/T-10508-ux-key-guard-card.md) and handing it to the app on the phone is T-11993.
 3. **The pilot** (T-10509): 3 goals x 3 personas on the Builder and the Gallery-to-Home-Screen flow, on the current
    internal build; the analyst's report; a comparison with the Investors' TestFlight findings; posted on #503 with a
    recommendation to keep, change or stop. Evan decides.

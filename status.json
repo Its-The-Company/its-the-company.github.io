@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T03:18:52.663996+00:00",
+ "at": "2026-12-23T03:21:55.075384+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[build] T-12034 Home Screen layout uses whole screen",
    "model": "opus",
    "started": "2026-12-23T01:46:32.228Z",
-   "seconds": 5540,
+   "seconds": 5722,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-11988 Patterns night sky in morning",
    "model": "opus",
    "started": "2026-12-23T01:46:39.888Z",
-   "seconds": 5532,
+   "seconds": 5715,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[review] T-11637 Gallery widgets' taps, final read",
    "model": "opus",
    "started": "2026-12-23T02:32:53.145Z",
-   "seconds": 2759,
+   "seconds": 2941,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[review] T-12085 finished app tasks on the site",
    "model": "opus",
    "started": "2026-12-23T02:59:57.738Z",
-   "seconds": 1134,
+   "seconds": 1317,
    "finished": null,
    "effort": "high"
   }
@@ -113,7 +113,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 356,
+  "runnable_count": 355,
   "blocked_count": 13
  },
  "meter": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-22T21:33:03.993443-05:00"
   },
-  "read_at": "2026-12-23T03:18:00+00:00",
+  "read_at": "2026-12-23T03:22:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -303,7 +303,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T22:18:00-05:00",
+  "at": "2026-12-22T22:22:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -488,6 +488,11 @@
   "done": [
    {
     "w": "Operator",
+    "t": "A later MacBook job for the same work (J-20261222-2206-host-all-chk-a5ab71-3-38591c) passed, so...",
+    "at": "2026-12-22T22:20:00-05:00"
+   },
+   {
+    "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261222-2110-host-all-chk-a5ab71-2-515129) passed, so...",
     "at": "2026-12-22T21:30:00-05:00"
    },
@@ -495,15 +500,10 @@
     "w": "Odalys",
     "t": "When a merge is stopped, the test place it held on the MacBook is free again right away, so the...",
     "at": "2026-12-22T21:25:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "When the computer is busy, a finished change that waits its turn is no longer left out of the...",
-    "at": "2026-12-22T21:25:00-05:00"
    }
   ],
   "count": {
-   "next": 356,
+   "next": 355,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -577,27 +577,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T03:17:59Z",
+  "at": "2026-12-23T03:21:34Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797995699556
+    1797995674025
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797994739556
+    1797994774025
    ],
    "T-11216": [
     "mergeq",
     "3rd to merge",
-    1797994619556
+    1797994654025
    ],
    "T-12049": [
     "mergeq",
     "4th to merge",
-    1797994679556
+    1797994654025
    ],
    "T-12025": [
     "testing",
@@ -656,7 +656,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T03:17:59Z",
+  "at": "2026-12-23T03:21:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,12 +669,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 23,
     "conflicted": null,
     "failed": null,
-    "held": 16157,
+    "held": 16161,
     "retry": null,
-    "parked": 1805
+    "parked": 1808
    },
    "cur": [],
    "ld": [
@@ -684,12 +684,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T03:18:04Z",
-    "ld": 5.64,
+    "at": "2026-12-23T03:21:40Z",
+    "ld": 5.43,
     "c": 8,
     "sb": 0,
     "dk": [
-     32.1,
+     32.0,
      228.3
     ],
     "ss": [
@@ -699,15 +699,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T03:15:36Z",
-    "ld": 20.86,
+    "at": "2026-12-23T03:19:08Z",
+    "ld": 19.72,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     341.2,
+     340.5,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -739,15 +740,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T03:18:52+00:00"
+   "at": "2026-12-23T03:21:55+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T03:17:59+00:00"
+   "at": "2026-12-23T03:21:34+00:00"
   }
  },
  "fw": {
-  "at": 1797995870,
+  "at": 1797996002,
   "s": [
    [
     "main",
@@ -1350,21 +1351,15 @@
   "x": [
    "wait",
    "T-10029",
-   282,
+   284,
    8
   ],
   "mn": 73
  },
  "ck": {
-  "at": 1797995879,
+  "at": 1797996094,
   "n": 5,
   "j": [
-   [
-    "T-11637",
-    2,
-    3,
-    1797995562
-   ],
    [
     "T-12106",
     0,
@@ -1390,7 +1385,7 @@
     1797995885
    ]
   ],
-  "wn": 5
+  "wn": 6
  },
  "operators": [
   {
@@ -1479,10 +1474,10 @@
   "main": 4,
   "lanes": 6,
   "total": 10,
-  "at": "10:18 PM",
+  "at": "10:22 PM",
   "why": "",
-  "at_iso": "2026-12-23T03:18:00+00:00",
+  "at_iso": "2026-12-23T03:22:00+00:00",
   "started": "6:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:18 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:22 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T15:09:25.281394+00:00",
+ "at": "2026-12-23T15:13:07.410611+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,22 +22,66 @@
    "task": "[tools] Prepare five sessions per account",
    "model": "opus",
    "started": "2026-12-23T14:39:01.732Z",
-   "seconds": 1823,
+   "seconds": 2045,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "idris",
-   "task": "[build] Edit with AI adds parts to projects",
+   "task": "[test] Phone looks and the size ladder",
    "model": "opus",
-   "started": "2026-12-23T14:48:14.329Z",
-   "seconds": 1270,
+   "started": "2026-12-23T15:10:41.315Z",
+   "seconds": 146,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] Open a layer on its content",
+   "model": "opus",
+   "started": "2026-12-23T15:10:46.589Z",
+   "seconds": 140,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[build] Tidy Projects and the Gallery",
+   "model": "opus",
+   "started": "2026-12-23T15:10:51.669Z",
+   "seconds": 135,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] Shorten Add Layer, fit the Code bar",
+   "model": "opus",
+   "started": "2026-12-23T15:10:57.047Z",
+   "seconds": 130,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] Read three app changes, fix one",
+   "model": "opus",
+   "started": "2026-12-23T15:11:04.407Z",
+   "seconds": 123,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Odalys, Idris",
+ "who": "Odalys, Idris x3, Maren, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] Edit with AI adds parts to projects",
+   "model": "opus",
+   "started": "2026-12-23T14:48:14.329Z",
+   "seconds": null,
+   "finished": "2026-12-23T15:10:20.544000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] Read the editor import fix",
@@ -61,14 +105,6 @@
    "started": "2026-12-23T14:38:52.931Z",
    "seconds": null,
    "finished": "2026-12-23T14:59:50.171000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] Plan a cleaner Builder and app",
-   "model": "opus",
-   "started": "2026-12-23T14:37:31.598Z",
-   "seconds": null,
-   "finished": "2026-12-23T14:54:57.558000+00:00"
   }
  ],
  "queue": {
@@ -129,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T15:10:00+00:00",
+  "read_at": "2026-12-23T15:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -255,7 +291,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T10:07:00-05:00",
+   "at": "2026-12-23T10:12:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -265,7 +301,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T10:10:00-05:00",
+  "at": "2026-12-23T10:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -293,32 +329,34 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] Edit with AI adds parts to projects",
+   "task": "[test] Phone looks and the size ladder",
    "model": "opus",
-   "since": "2026-12-23T14:48:14.329Z",
+   "since": "2026-12-23T15:10:41.315Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] Tidy Projects and the Gallery",
+   "model": "opus",
+   "since": "2026-12-23T15:10:51.669Z",
    "next": [],
    "effort": "high"
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] Read three app changes, fix one",
+   "model": "opus",
+   "since": "2026-12-23T15:11:04.407Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -345,11 +383,47 @@
    },
    {
     "w": "Idris",
-    "k": "build",
-    "t": "Edit with AI adds parts to projects",
+    "k": "test",
+    "t": "Phone looks and the size ladder",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-23T14:48:14.329Z",
+    "at": "2026-12-23T15:10:41.315Z",
+    "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open a layer on its content",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T15:10:46.589Z",
+    "o": "c"
+   },
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "Tidy Projects and the Gallery",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T15:10:51.669Z",
+    "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Shorten Add Layer, fit the Code bar",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T15:10:57.047Z",
+    "o": "c"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Read three app changes, fix one",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T15:11:04.407Z",
     "o": "c"
    }
   ],
@@ -516,27 +590,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T15:09:25Z",
+  "at": "2026-12-23T15:13:07Z",
   "s": {
    "T-9936": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1798036165281
+    1798036147410
    ],
    "T-12158": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1798036165281
+    1798036207410
    ],
    "T-9282": [
     "mergetest",
     "Xcode checks on the MacBook, 2nd to merge",
-    1798036165281
-   ],
-   "T-11977": [
-    "mergeq",
-    "3rd to merge",
-    1798035565281
+    1798036207410
    ],
    "T-10581": [
     "testing",
@@ -558,7 +627,6 @@
    "T-9936": "Post a game score from the Builder",
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
-   "T-11977": "Tap a value's number, not only its unit",
    "T-10581": "Let the AI preview write its project copy on phones",
    "T-11969": "Run every unit test on the new widget picker",
    "T-9573": "Make a Control's run redraw its widget on older iOS"
@@ -567,7 +635,6 @@
    "T-9936": "Idris",
    "T-12158": "Idris",
    "T-9282": "Idris",
-   "T-11977": "Idris",
    "T-10581": "Idris",
    "T-11969": "Idris",
    "T-9573": "Idris",
@@ -586,11 +653,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T15:09:25Z",
+  "at": "2026-12-23T15:13:07Z",
   "mq": {
    "n": {
     "checking": 3,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -598,13 +665,13 @@
     "parked": 16
    },
    "m": {
-    "checking": 40,
-    "inline": 50,
+    "checking": 43,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 16869,
+    "held": 16873,
     "retry": null,
-    "parked": 459
+    "parked": 462
    },
    "cur": [
     [
@@ -613,7 +680,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     40
+     44
     ],
     [
      [
@@ -621,7 +688,7 @@
      ],
      "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     40
+     43
     ],
     [
      [
@@ -629,7 +696,7 @@
      ],
      "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     40
+     43
     ]
    ],
    "ld": [
@@ -639,8 +706,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T15:09:35Z",
-    "ld": 5.64,
+    "at": "2026-12-23T15:13:01Z",
+    "ld": 6.95,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -656,17 +723,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T15:07:21Z",
-    "ld": 35.64,
+    "at": "2026-12-23T15:12:07Z",
+    "ld": 30.89,
     "c": 12,
     "sb": 2,
     "dk": [
-     307.8,
+     304.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -697,15 +764,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T15:09:25+00:00"
+   "at": "2026-12-23T15:13:07+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T15:09:25+00:00"
+   "at": "2026-12-23T15:13:07+00:00"
   }
  },
  "fw": {
-  "at": 1798038483,
+  "at": 1798038629,
   "s": [
    [
     "main",
@@ -1309,13 +1376,13 @@
   "x": [
    "held",
    "T-12071",
-   730,
+   732,
    2
   ],
   "mn": 20
  },
  "ck": {
-  "at": 1798038565,
+  "at": 1798038787,
   "n": 5,
   "j": [
    [
@@ -1335,9 +1402,15 @@
     0,
     null,
     1798038182
+   ],
+   [
+    "T-10127",
+    0,
+    null,
+    1798038702
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1346,8 +1419,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:07 AM Message on GitHub",
-   "at": "2026-12-23T10:08:59-05:00"
+   "t": "Inbox \u2013 Evan's 10:10 AM Message on GitHub",
+   "at": "2026-12-23T10:13:49-05:00"
   },
   {
    "w": "Operator",
@@ -1405,19 +1478,19 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-23T14:58:25Z",
-  "seconds": 118.0
+  "sent": "2026-12-23T15:07:49Z",
+  "seconds": 144.0
  },
  "inbox": [
   {
-   "id": "c7997575530",
+   "id": "c7997653164",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Plan both of these in deep..."
+   "title": "Also, both investors will be away..."
   }
  ],
  "trimmed": [
@@ -1435,13 +1508,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 6,
   "lanes": 6,
-  "total": 8,
-  "at": "10:10 AM",
+  "total": 12,
+  "at": "10:14 AM",
   "why": "",
-  "at_iso": "2026-12-23T15:10:00+00:00",
+  "at_iso": "2026-12-23T15:14:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:10 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:14 AM ET</p></section>"
  }
 }

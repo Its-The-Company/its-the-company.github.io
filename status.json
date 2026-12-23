@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T17:41:42.972675+00:00",
+ "at": "2026-12-23T17:44:37.194727+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 9061,
+   "seconds": 9235,
    "finished": null,
    "effort": "high"
   }
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-23T12:12:23.986966-05:00"
   },
-  "read_at": "2026-12-23T17:41:00+00:00",
+  "read_at": "2026-12-23T17:44:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -232,7 +232,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T12:41:00-05:00",
+  "at": "2026-12-23T12:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -472,42 +472,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T17:41:25Z",
+  "at": "2026-12-23T17:44:37Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798044325915
+    1798044337194
    ],
    "T-12385": [
     "mergeq",
     "2nd to merge",
-    1798047565915
+    1798047577194
    ],
    "T-11969": [
     "mergeq",
     "3rd to merge",
-    1798044805915
+    1798044757194
    ],
    "T-10581": [
     "mergeq",
     "3rd to merge",
-    1798044805915
+    1798044757194
    ],
    "T-9573": [
     "mergeq",
     "3rd to merge",
-    1798044805915
+    1798044757194
    ],
    "T-12338": [
     "mergeq",
     "4th to merge",
-    1798045825915
+    1798047817194
    ],
-   "T-12333": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+   "T-10497": [
+    "testq",
+    "1st for a Simulator",
+    1798047877194
    ],
    "T-11089": [
     "merged",
@@ -523,7 +523,7 @@
    "T-10581": "Let the AI preview write its project copy on phones",
    "T-9573": "Make a Control's run redraw its widget on older iOS",
    "T-12338": "Move a small group where Align says",
-   "T-12333": "Check every new build on the company iPhone first",
+   "T-10497": "Survey both test suites on the company iPhone",
    "T-11089": "Cut the merge's Python host check to minutes"
   },
   "wk": {
@@ -532,7 +532,7 @@
    "T-10581": "Idris",
    "T-9573": "Idris",
    "T-12338": "Idris",
-   "T-12333": "Idris",
+   "T-10497": "Idris",
    "T-11089": "Odalys",
    "T-10081": "Idris",
    "T-12158": "Idris",
@@ -549,7 +549,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T17:41:25Z",
+  "at": "2026-12-23T17:44:37Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,12 +562,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 48,
+    "inline": 52,
     "conflicted": null,
     "failed": null,
-    "held": 17021,
+    "held": 17024,
     "retry": null,
-    "parked": 603
+    "parked": 606
    },
    "cur": [],
    "ld": [
@@ -577,12 +577,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T17:41:00Z",
-    "ld": 1.4,
+    "at": "2026-12-23T17:44:38Z",
+    "ld": 1.76,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.3,
+     21.7,
      228.3
     ],
     "ss": [
@@ -594,17 +594,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T17:37:37Z",
-    "ld": 39.39,
+    "at": "2026-12-23T17:42:12Z",
+    "ld": 60.45,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     343.4,
+     340.6,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-5"
     ]
    }
@@ -636,15 +637,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T17:41:42+00:00"
+   "at": "2026-12-23T17:44:37+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T17:41:35+00:00"
+   "at": "2026-12-23T17:44:37+00:00"
   }
  },
  "fw": {
-  "at": 1798047671,
+  "at": 1798047798,
   "s": [
    [
     "main",
@@ -1233,13 +1234,13 @@
   "x": [
    "held",
    "T-12071",
-   883,
+   885,
    1
   ],
   "mn": 32
  },
  "ck": {
-  "at": 1798047685,
+  "at": 1798047877,
   "n": 5,
   "j": [
    [
@@ -1253,21 +1254,9 @@
     2,
     0,
     1798047330
-   ],
-   [
-    "T-12106",
-    0,
-    null,
-    1798047424
-   ],
-   [
-    "T-12106",
-    2,
-    2,
-    1798047457
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1356,10 +1345,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "12:41 PM",
+  "at": "12:44 PM",
   "why": "",
-  "at_iso": "2026-12-23T17:41:00+00:00",
+  "at_iso": "2026-12-23T17:44:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:41 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:44 PM ET</p></section>"
  }
 }

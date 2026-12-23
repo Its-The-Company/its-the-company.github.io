@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T12:18:12.972944+00:00",
+ "at": "2026-12-23T12:21:20.177439+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -30,26 +30,25 @@
  },
  "workers": [
   {
-   "name": "wrenna",
-   "task": "[release] T-12262 release texts match",
-   "model": "opus",
-   "started": "2026-12-23T12:13:36.103Z",
-   "seconds": 276,
-   "finished": null,
-   "effort": "medium"
-  },
-  {
    "name": "odalys",
    "task": "[test] T-12315 site tests load their package first",
    "model": "opus",
    "started": "2026-12-23T12:15:49.500Z",
-   "seconds": 143,
+   "seconds": 330,
    "finished": null,
    "effort": "medium"
   }
  ],
- "who": "Wrenna, Odalys",
+ "who": "Odalys",
  "recent": [
+  {
+   "name": "wrenna",
+   "task": "[release] T-12262 release texts match",
+   "model": "opus",
+   "started": "2026-12-23T12:13:36.103Z",
+   "seconds": null,
+   "finished": "2026-12-23T12:21:19.460000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[test] T-12271 tests that leave the path changed",
@@ -73,14 +72,6 @@
    "started": "2026-12-23T12:04:21.809Z",
    "seconds": null,
    "finished": "2026-12-23T12:13:20.565000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12128 Control Center words",
-   "model": "opus",
-   "started": "2026-12-23T12:07:26.050Z",
-   "seconds": null,
-   "finished": "2026-12-23T12:09:30.249000+00:00"
   }
  ],
  "queue": {
@@ -141,7 +132,7 @@
    "of": 3,
    "read_at": "2026-12-23T06:47:50.778297-05:00"
   },
-  "read_at": "2026-12-23T12:18:00+00:00",
+  "read_at": "2026-12-23T12:21:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +258,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T07:16:00-05:00",
+   "at": "2026-12-23T07:20:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -277,7 +268,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T07:18:00-05:00",
+  "at": "2026-12-23T07:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -293,15 +284,6 @@
   "at": "2026-12-22T23:33:11.373242-05:00"
  },
  "lanes": [
-  {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[release] T-12262 release texts match",
-   "model": "opus",
-   "since": "2026-12-23T12:13:36.103Z",
-   "next": [],
-   "effort": "medium"
-  },
   {
    "name": "Odalys",
    "state": "running",
@@ -328,6 +310,14 @@
    "next": []
   },
   {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
@@ -346,16 +336,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Wrenna",
-    "k": "release",
-    "t": "Match release texts to what Claude can read",
-    "m": "opus",
-    "e": "medium",
-    "at": "2026-12-23T12:13:36.103Z",
-    "o": "c",
-    "task": "T-12262"
-   },
    {
     "w": "Odalys",
     "k": "test",
@@ -530,42 +510,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T12:18:12Z",
+  "at": "2026-12-23T12:21:08Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798025592972
+    1798025588708
    ],
    "T-12158": [
     "mergeq",
     "2nd to merge",
-    1798027632972
+    1798027628708
    ],
    "T-9282": [
     "mergeq",
     "2nd to merge",
-    1798027632972
+    1798027628708
    ],
    "T-12114": [
     "mergeq",
     "3rd to merge",
-    1798026012972
+    1798026008708
    ],
    "T-12245": [
     "mergeq",
     "4th to merge",
-    1798026612972
+    1798026608708
    ],
    "T-9936": [
     "mergeq",
     "5th to merge",
-    1798026612972
+    1798026608708
    ],
    "T-11977": [
     "mergeq",
     "6th to merge",
-    1798027032972
+    1798027028708
    ]
   },
   "nm": {
@@ -600,7 +580,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T12:18:12Z",
+  "at": "2026-12-23T12:21:08Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -613,12 +593,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": 31,
     "conflicted": null,
     "failed": null,
-    "held": 16698,
+    "held": 16701,
     "retry": null,
-    "parked": 474
+    "parked": 477
    },
    "cur": [],
    "ld": [
@@ -628,8 +608,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T12:18:14Z",
-    "ld": 2.49,
+    "at": "2026-12-23T12:20:55Z",
+    "ld": 2.59,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -670,15 +650,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T12:18:12+00:00"
+   "at": "2026-12-23T12:21:20+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T12:18:12+00:00"
+   "at": "2026-12-23T12:21:08+00:00"
   }
  },
  "fw": {
-  "at": 1798028173,
+  "at": 1798028422,
   "s": [
    [
     "main",
@@ -1260,12 +1240,12 @@
   "x": [
    "held",
    "T-12071",
-   558,
+   562,
    15
   ]
  },
  "ck": {
-  "at": 1798028292,
+  "at": 1798028468,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1354,13 +1334,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 6,
-  "total": 8,
-  "at": "7:18 AM",
+  "total": 7,
+  "at": "7:21 AM",
   "why": "",
-  "at_iso": "2026-12-23T12:18:00+00:00",
+  "at_iso": "2026-12-23T12:21:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:18 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:21 AM ET</p></section>"
  }
 }

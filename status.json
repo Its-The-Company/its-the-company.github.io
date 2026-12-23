@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T16:49:08.569046+00:00",
+ "at": "2026-12-23T16:52:04.324310+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 5907,
+   "seconds": 6083,
    "finished": null,
    "effort": "high"
   }
@@ -120,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-23T09:20:41.540675-05:00"
   },
-  "read_at": "2026-12-23T16:49:00+00:00",
+  "read_at": "2026-12-23T16:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -141,42 +141,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T11:48:33-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-11969",
-    "w": "Idris",
-    "k": "test",
-    "t": "Run every unit test on the new widget picker",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T08:16:39-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-10581",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Let the AI preview write its project copy on phones",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T08:16:39-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-9573",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Make a Control's run redraw its widget on older iOS",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T08:16:39-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -236,7 +200,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 22,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -245,7 +209,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T11:46:00-05:00",
+   "at": "2026-12-23T11:51:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -255,7 +219,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T11:49:00-05:00",
+  "at": "2026-12-23T11:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -495,47 +459,61 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T16:48:52Z",
+  "at": "2026-12-23T16:52:04Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798044352554
+    1798044304324
+   ],
+   "T-11969": [
+    "mergeq",
+    "2nd to merge",
+    1798044724324
+   ],
+   "T-10581": [
+    "mergeq",
+    "2nd to merge",
+    1798044724324
+   ],
+   "T-9573": [
+    "mergeq",
+    "2nd to merge",
+    1798044724324
    ],
    "T-12158": [
     "mergeq",
-    "2nd to merge",
-    1798042672554
+    "3rd to merge",
+    1798042684324
    ],
    "T-9282": [
     "mergeq",
-    "2nd to merge",
-    1798042672554
+    "3rd to merge",
+    1798042684324
    ],
    "T-10616": [
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-12271": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
    ]
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
+   "T-11969": "Run every unit test on the new widget picker",
+   "T-10581": "Let the AI preview write its project copy on phones",
+   "T-9573": "Make a Control's run redraw its widget on older iOS",
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
-   "T-10616": "Run the size-ladder widgets on the company iPhone",
-   "T-12271": "Stop five more widget tests breaking the site tests"
+   "T-10616": "Run the size-ladder widgets on the company iPhone"
   },
   "wk": {
    "T-10508": "Odalys",
+   "T-11969": "Idris",
+   "T-10581": "Idris",
+   "T-9573": "Idris",
    "T-12158": "Idris",
    "T-9282": "Idris",
    "T-10616": "Idris",
-   "T-12271": "Odalys",
    "T-12332": "Idris",
    "T-9936": "Idris",
    "T-12203": "Ines",
@@ -551,11 +529,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T16:48:52Z",
+  "at": "2026-12-23T16:52:04Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 6,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -564,12 +542,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 16968,
+    "held": 16972,
     "retry": null,
-    "parked": 558
+    "parked": 561
    },
    "cur": [],
    "ld": [
@@ -579,12 +557,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T16:48:53Z",
-    "ld": 4.22,
+    "at": "2026-12-23T16:51:39Z",
+    "ld": 3.49,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.3,
+     22.0,
      228.3
     ],
     "ss": [
@@ -596,16 +574,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T16:47:13Z",
-    "ld": 13.62,
+    "at": "2026-12-23T16:50:46Z",
+    "ld": 13.91,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     353.5,
+     352.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -636,15 +615,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T16:49:08+00:00"
+   "at": "2026-12-23T16:52:04+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T16:48:52+00:00"
+   "at": "2026-12-23T16:52:04+00:00"
   }
  },
  "fw": {
-  "at": 1798044423,
+  "at": 1798044674,
   "s": [
    [
     "main",
@@ -1089,6 +1068,15 @@
    ],
    [
     "a",
+    "T-12385",
+    "building",
+    1798044513,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-11969/Idris",
     "building",
     1798031799,
@@ -1207,16 +1195,6 @@
   ],
   "m": [
    [
-    "T-12100",
-    1798040039,
-    0
-   ],
-   [
-    "T-9936",
-    1798041497,
-    863
-   ],
-   [
     "T-12332",
     1798041534,
     0
@@ -1245,13 +1223,13 @@
   "x": [
    "held",
    "T-12071",
-   829,
+   833,
    1
   ],
   "mn": 29
  },
  "ck": {
-  "at": 1798044532,
+  "at": 1798044724,
   "n": 5,
   "j": [
    [
@@ -1262,9 +1240,9 @@
    ],
    [
     "T-10081",
-    0,
-    null,
-    1798043677
+    2,
+    3,
+    1798044585
    ],
    [
     "T-11660",
@@ -1273,7 +1251,7 @@
     1798044028
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1302,15 +1280,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-23T11:48:32-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 3 tasks",
-   "at": "2026-12-23T08:16:39-05:00"
   },
   {
    "w": "Operator",
@@ -1360,12 +1329,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "11:49 AM",
+  "lanes": 5,
+  "total": 6,
+  "at": "11:52 AM",
   "why": "",
-  "at_iso": "2026-12-23T16:49:00+00:00",
+  "at_iso": "2026-12-23T16:52:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:49 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:52 AM ET</p></section>"
  }
 }

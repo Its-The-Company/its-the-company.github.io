@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T09:44:15.149346+00:00",
+ "at": "2026-12-23T09:51:14.327611+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-11788 looks, words, copies",
    "model": "opus",
    "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 9345,
+   "seconds": 9764,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T08:15:58.003Z",
-   "seconds": 5297,
+   "seconds": 5716,
    "finished": null,
    "effort": "high"
   },
@@ -52,12 +52,21 @@
    "task": "[build] T-0866 tests of a save",
    "model": "opus",
    "started": "2026-12-23T08:16:15.733Z",
-   "seconds": 5279,
+   "seconds": 5698,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12019 red widget tests",
+   "model": "opus",
+   "started": "2026-12-23T09:48:32.197Z",
+   "seconds": 162,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3",
+ "who": "Idris x3, Pernille",
  "recent": [
   {
    "name": "idris",
@@ -100,20 +109,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 19.0,
-   "resets_at": "2026-12-23T10:20:00+00:00",
+   "pct": 20.0,
+   "resets_at": "2026-12-23T05:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-23T04:25:11.652916-05:00",
-   "source": "usage",
-   "left": 81.0,
+   "read_at": "2026-12-23T04:48:40.717801-05:00",
+   "source": "live",
+   "left": 80.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 90.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-23T04:25:11.652916-05:00",
-   "source": "usage",
+   "read_at": "2026-12-23T04:48:40.717801-05:00",
+   "source": "live",
    "left": 10.0,
    "left_words": "of your weekly allowance left"
   },
@@ -124,7 +133,7 @@
    "read_at": "2026-12-23T04:25:11.652916-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-23T04:25:11.652916-05:00"
+  "read_at": "2026-12-23T04:48:40.717801-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -148,9 +157,9 @@
    "pct": 74.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-23T04:20:04.967655-05:00"
+   "read_at": "2026-12-23T04:48:40.717801-05:00"
   },
-  "read_at": "2026-12-23T09:48:00+00:00",
+  "read_at": "2026-12-23T09:51:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -227,7 +236,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T04:48:00-05:00",
+  "at": "2026-12-23T04:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -254,11 +263,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-12019 red widget tests",
+   "model": "opus",
+   "since": "2026-12-23T09:48:32.197Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Odalys",
@@ -324,6 +334,16 @@
     "at": "2026-12-23T08:16:15.733Z",
     "o": "c",
     "task": "T-0866"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Show each city's own time on Builder clocks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T09:48:32.197Z",
+    "o": "c",
+    "task": "T-12019"
    }
   ],
   "src": "plan",
@@ -489,55 +509,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T09:44:15Z",
+  "at": "2026-12-23T09:51:04Z",
   "s": {
    "T-12203": [
     "mergeq",
     "1st to merge",
-    1798018875149
+    1798018864133
    ],
    "T-12114": [
     "mergeq",
     "2nd to merge",
-    1798018155149
+    1798019224133
    ],
    "T-9936": [
     "mergeq",
     "3rd to merge",
-    1798018275149
+    1798019284133
    ],
    "T-11977": [
     "mergeq",
     "4th to merge",
-    1798018455149
-   ],
-   "T-12019": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-8031": [
-    "merged",
-    "on main 4:57 PM ET",
-    1797976667000,
-    "Idris"
+    1798019404133
    ]
   },
   "nm": {
    "T-12203": "Settle the privacy label's answer on weather places",
    "T-12114": "Take the real clock out of a drawing test",
    "T-9936": "Post a game score from the Builder",
-   "T-11977": "Tap a value's number, not only its unit",
-   "T-12019": "Show each city's own time on Builder clocks",
-   "T-8031": "Put a value inside a Builder gauge"
+   "T-11977": "Tap a value's number, not only its unit"
   },
   "wk": {
    "T-12203": "Ines",
    "T-12114": "Idris",
    "T-9936": "Idris",
    "T-11977": "Idris",
-   "T-12019": "Pernille",
-   "T-8031": "Idris",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
@@ -552,7 +557,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T09:44:15Z",
+  "at": "2026-12-23T09:51:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -561,16 +566,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 14
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": 3,
     "conflicted": null,
     "failed": null,
-    "held": 16544,
+    "held": 16551,
     "retry": null,
-    "parked": 320
+    "parked": 289
    },
    "cur": [],
    "ld": [
@@ -580,8 +585,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T09:45:56Z",
-    "ld": 7.49,
+    "at": "2026-12-23T09:51:05Z",
+    "ld": 7.23,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -595,39 +600,35 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T09:34:20Z",
-    "ld": 47.48,
+    "at": "2026-12-23T09:49:13Z",
+    "ld": 5.67,
     "c": 12,
-    "sb": 3,
+    "sb": 0,
     "dk": [
-     306.4,
+     314.9,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-5"
-    ]
+    "sn": []
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 13,
+   "n": 14,
    "limit": 20,
-   "in_line": 3,
+   "in_line": 4,
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-23T09:34:03+00:00",
+   "counted": "2026-12-23T09:49:08+00:00",
    "by": {
     "app": {
-     "n": 13,
+     "n": 14,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -637,15 +638,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T09:44:15+00:00"
+   "at": "2026-12-23T09:51:14+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T09:44:15+00:00"
+   "at": "2026-12-23T09:51:14+00:00"
   }
  },
  "fw": {
-  "at": 1798018981,
+  "at": 1798019419,
   "s": [
    [
     "main",
@@ -704,8 +705,8 @@
    [
     "main",
     "T-12019/Pernille",
-    "merging",
-    1797977838,
+    "building",
+    1798019402,
     [],
     0,
     0
@@ -775,7 +776,7 @@
      ]
     ],
     0,
-    2
+    0
    ],
    [
     "main",
@@ -913,33 +914,6 @@
     0
    ],
    [
-    "a",
-    "T-10508/Odalys",
-    "building",
-    1798011867,
-    [],
-    0,
-    1
-   ],
-   [
-    "a",
-    "T-11634/Operator",
-    "building",
-    1798017698,
-    [],
-    0,
-    1
-   ],
-   [
-    "a",
-    "T-9863",
-    "building",
-    1798011812,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-12158/Idris",
     "building",
@@ -981,20 +955,11 @@
     ],
     0,
     0
-   ],
-   [
-    "b",
-    "T-8031/Idris",
-    "building",
-    1798018601,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1798014379,
+   1798019402,
    0
   ],
   "pr": 1,
@@ -1124,16 +1089,8 @@
      1798014382
     ],
     [
-     "T-12114",
-     1798017233
-    ],
-    [
      "T-9936",
      1798017314
-    ],
-    [
-     "T-11977",
-     1798018436
     ]
    ],
    null
@@ -1198,26 +1155,14 @@
   "x": [
    "held",
    "T-12041",
-   568,
-   14
+   575,
+   12
   ]
  },
  "ck": {
-  "at": 1798019055,
+  "at": 1798019464,
   "n": 5,
   "j": [
-   [
-    "T-11408",
-    2,
-    0,
-    1798017954
-   ],
-   [
-    "T-11408",
-    2,
-    1,
-    1798018339
-   ],
    [
     "T-11788",
     0,
@@ -1272,13 +1217,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 1,
-  "total": 4,
-  "at": "4:48 AM",
+  "total": 5,
+  "at": "4:51 AM",
   "why": "",
-  "at_iso": "2026-12-23T09:48:00+00:00",
+  "at_iso": "2026-12-23T09:51:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:48 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 4:51 AM ET</p></section>"
  }
 }

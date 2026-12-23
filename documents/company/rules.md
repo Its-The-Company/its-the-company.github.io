@@ -1097,6 +1097,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-22 8:37 PM ET** ((private)): The manual session on the Mac mini researches what one finished task costs in usage and how work is assigned, and builds every change that saves usage and speeds up merges; adding work places stays a question for the Investors.
 - **2026-12-23 7:38 AM ET** ((private)): The merge rework goes into use at once: its combined change takes the next app turn, and the quick check is switched on when that change is merged, without waiting for a first green full test run on main; no TestFlight build until such a run is green.
 - **2026-12-23 7:59 AM ET** ((private)): Builder and app work goes to general ability and a cleaner UI. For the time being, an individual widget is built or changed only as a test, or to develop or understand an ability; new lines that improve one premade wait, and a premade's fault is taken when it shows a fault in the Builder or in all widgets.
+- **2026-12-23 9:34 AM ET** ((private)): Evan's and Jeremy's accounts may go from three sessions to five. The change to the safety settings is posted in its exact text for approval first; both accounts are raised only when a full run on main has passed and a day of real numbers, posted on #624 first, shows workers' test runs do not pile up.
 {% endraw %}
 
 </div>

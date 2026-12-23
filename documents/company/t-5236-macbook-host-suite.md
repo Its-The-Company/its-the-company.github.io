@@ -221,6 +221,21 @@ log. A merge check's job (J-<time>-host-chk-...) still stopped at its first red 
 has the other form of name. This needs no runner release, which a change to kinds.json would. A copy of a job must have a TMPDIR as
 long as the MacBook's and must run all its suites, or it proves less than it seems to.
 
+The third proof job, J-20261222-1412-host-suite (69 suites, 12-22 2:39 PM, 838 s), was the first to run them all: 68 green, one
+red, lane_landcheck_test.py, one row of its 21 (test_green_quick_check). The row asks that the quick app check runs at nice 19,
+and looked for just that number. The runner's launchd job is at nice 10 (tools/macbook-runner/install.sh) and so is all it
+starts; `nice -n 19` adds to the level it is started from, and macOS stops at 20, so there the check runs at 20. The job's log
+names the row, not the number it saw; on the Mac mini the old row is green at nice 0 and red at nice 10, with the tool right both
+times. A fault of the test alone. Fix: the row works out the level from its own (own + 19, at most 20). It is green at nice 0,
+10 and 20; with the nice taken out of the tool it is red at 0 and 10. At 20 it can't tell, since nothing is above 20.
+The same trap was in one more suite, ps_standin_test.py, which is not on the job's list but can be named by a merge's MacBook
+job: it started a child with `nice -n 7` and looked for 7, so it was red at nice 10 (17). Fixed the same way. No other suite in
+tests/ looks for a fixed level of a running process. So a copy of a job must also run at nice 10.
+Run on 12-23 on the Mac mini: both suites green through tests/run.sh (21 and 20 rows) and each green at nice 10; in the copy,
+in the job's sandbox at nice 10, lane_landcheck 21 of 21, and ps_standin 15 of 16: its last row splits a line at spaces, and
+the copy's folder is on a disk with a space in its name (the same red comes outside the sandbox with such a TMPDIR), so that
+red is the copy's own. The other 67 suites were not run again. Green on the MacBook is not shown until a fourth job passes.
+
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,
 result to verdict).

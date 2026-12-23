@@ -40,14 +40,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 - 12-22 T-12085 finished app tasks as the site's main number (copy): one count, one function for site and report
-- 12-22 T-11864 Themes section on Home 9920ddb670 (copy; tools/site/theme_view.py, its own open section, not a switch in Efficiency). Lessons: "it's on Home" is only true of what shows as the page loads, so check for a closed `.lk-p` first; the public build carries no private-repo link (`span.lk-iss[data-iss]`, look.js links it for a token holder); a dense grid opens a cell's details under its own row; index.md is built in about 2 minutes, shoot it alone.
+- 12-22 T-11864 Themes section on Home 9920ddb670 (copy; tools/site/theme_view.py, its own open section, not a switch in Efficiency). Lessons: "it's on Home" is only true of what shows as the page loads, so check for a closed `.lk-p` first; the public build carries no private-repo link (`span.lk-iss[data-iss]`, look.js links it for a token holder); a dense grid opens a cell's details under its own row; shoot index.md alone.
 - 12-22 T-11769 second reader of Idris's size-swipe note, 1d83a187dd (copy; pywidget/docs/design/builder-size-swipe.md): ready to build; quick swipe on the ringed layer 24 pt in 0.16 s. Lessons: a time limit on a finger must be checked against the phone's report rate (17 ms at 60 Hz); ask what the finger hits inside a chosen container; read the neighbour copies' file lists before trusting "after T-NNNN".
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
 - 12-22 T-10081 words and look read at f79808c343 (three must-fix: the test's line, the eight-tool row cutting Add under 420 pt, Stop at the largest text). Lessons: a new button in a full row is a width sum first (tools x 44 + gaps against the phone less 32); a finished run's failure digests in ops/runs/macbook-jobs give real frames without a Simulator; check a "nothing is kept" line against what the docs say is really written.
 - 12-22 T-7268 layer-order note, 050fd72587 (copy), ready to build: lessons, tick the review off after the last cut
 - 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 6cb31bbff0, Pernille reads it): pictures from the MacBook, look even when it's green
-- 12-22 T-11777 last look at the tap-steps note, e18c936d92: ready after one README line. Lessons: a rule cut to fit a word <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> goes back over the case that failed (my "right end" lost the Pro tag, so next_word() would break again); before dimming a choice, ask what is left once it's picked; a cell marked "as written" is spoken, so no directions in it.
+- 12-22 T-11777 last look at the tap-steps note, e18c936d92: lessons
+- 12-23 T-8908 39 designs scored against the Builder, pictures left: style coverage
 - 12-23 T-12113 Gallery words for the five online games, fc91c48b94 (copy). Lesson: when a send can fail, say what a score is "for", not that it arrives.
 - 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
 {% endraw %}

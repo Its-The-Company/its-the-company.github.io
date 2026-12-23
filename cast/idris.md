@@ -28,11 +28,13 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 # Idris's memory
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
+- T-12332 12-23 (T-12332-idris/wt, detached, e5db10e643 bump + 0846362418 partial; ../upload-steps.md): Build 24 prepared, not uploaded. Owed: T-12158 on main, a green full run, the upload, the notes' final range. Lesson: before an upload, ask what on main can't build on the machine that uploads; a check in a script that asks nothing today is not a pass.
+
 - T-12261 12-23 (T-12261-idris/wt, branch T-12261-reads, 3bb66f6409 + e43656e84c, partial): Claude reads only the project's own widgets' records; Maren's words and Pernille's points in. Owed: the MacBook run (never run), a reader. Lessons: before trusting "only this project's", ask where the key comes from; with no index it is text Claude can write. "Sent only when you tap X" is false if another tool reads the same file. ../check.sh app|tests|ui typechecks all three.
 
-- T-12128 12-23 (T-12128-idris/wt, branch T-12128-tile, afba2ec5e8, partial): Maren's words and Pernille's points 1 and 2 in; 3 (before first unlock) is a board line. Swift not type-checked (command refused; don't retry). Owed: one MacBook run of six test classes, the tiles seen (Python Switch cut: "Make a switch"), a reader. Lessons: when words depend on a list, find every change that must reload them, also one that leaves the list as it was; sendDeciding is the one door for every send.
+- T-12333 12-23 (T-12333-idris/wt, detached, ab900b2929 + 4ed17fbda9, partial): BuildPhoneCheckUITests, one test a step on the iPhone SE, Release through the EditorBench scheme (no unit target); command in documents/app/testing.md. Never run. Owed: the first phone run (on the Operator's word), then a reader. Lesson: before a UI test names a thing on a widget, read what draws it: the Die's button shows an arrow, its word is only spoken.
 
-- T-11988 12-23 (T-11988-idris/wt, branch T-11988-settle, 800c004113): Patterns' day of sky settled on T-10029. Owed: a new review, land:xc, the change seen on a Home Screen. Lesson: a page's measured numbers go stale when another task lands first; keep the probe (../probe_worst.py) and run it again.
+- T-12128 (afba2ec5e8, partial) and T-11988 (800c004113), 12-23: still owed runs and readers, see archive.md.
 
 - T-12034 12-23 (T-12034-idris/wt, 2844120686, built; state.md): the layout screen without its tab bar. Owed: the 17e look (Operator), land:xc, a reader. Lessons: before a UI test asks for a button, read when the app draws it; "N executed" counts second tries.
 

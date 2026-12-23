@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T04:40:33.822693+00:00",
+ "at": "2026-12-23T04:43:40.871257+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -28,13 +28,68 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "maren",
+   "task": "[build] T-12085 finished tasks count",
+   "model": "opus",
+   "started": "2026-12-23T04:40:38.189Z",
+   "seconds": 182,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11988 Patterns night sky",
+   "model": "opus",
+   "started": "2026-12-23T04:40:43.387Z",
+   "seconds": 177,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12025 website limit leftovers",
+   "model": "opus",
+   "started": "2026-12-23T04:40:48.998Z",
+   "seconds": 171,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11788 explain cubes",
+   "model": "opus",
+   "started": "2026-12-23T04:40:55.273Z",
+   "seconds": 165,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "wrenna",
+   "task": "[build] T-12133 iCloud rejection replies",
+   "model": "opus",
+   "started": "2026-12-23T04:41:00.044Z",
+   "seconds": 160,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-11998 outside project samples",
+   "model": "opus",
+   "started": "2026-12-23T04:41:04.558Z",
+   "seconds": 156,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Maren, Idris x3, Wrenna, Pernille",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 355,
+  "runnable_count": 359,
   "blocked_count": 13
  },
  "meter": {
@@ -89,7 +144,7 @@
    "of": 3,
    "read_at": "2026-12-22T22:53:52.594672-05:00"
   },
-  "read_at": "2026-12-23T04:40:00+00:00",
+  "read_at": "2026-12-23T04:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -182,7 +237,7 @@
   }
  ],
  "disk": {
-  "free_gb": 28,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -191,7 +246,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-22T23:39:00-05:00",
+   "at": "2026-12-22T23:42:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -201,7 +256,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T23:40:00-05:00",
+  "at": "2026-12-22T23:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -218,41 +273,45 @@
  },
  "lanes": [
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] T-12085 finished tasks count",
+   "model": "opus",
+   "since": "2026-12-23T04:40:38.189Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-11988 Patterns night sky",
+   "model": "opus",
+   "since": "2026-12-23T04:40:43.387Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[build] T-12133 iCloud rejection replies",
+   "model": "opus",
+   "since": "2026-12-23T04:41:00.044Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-11998 outside project samples",
+   "model": "opus",
+   "since": "2026-12-23T04:41:04.558Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7936127745, 10:46...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, from T-7268 (Idris's second read, 12-22; read...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -267,7 +326,68 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "Show finished app tasks merged as the main number",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:40:38.189Z",
+    "o": "i",
+    "task": "T-12085"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Find why Patterns drew its night sky in the morning",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:40:43.387Z",
+    "o": "c",
+    "task": "T-11988"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Clear two leftovers of the widget's website limits",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:40:48.998Z",
+    "o": "c",
+    "task": "T-12025"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Explain cubes and settle the 3D model's look",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:40:55.273Z",
+    "o": "c",
+    "task": "T-11788"
+   },
+   {
+    "w": "Wrenna",
+    "k": "build",
+    "t": "Stop denying iCloud sharing in the rejection replies",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:41:00.044Z",
+    "o": "c",
+    "task": "T-12133"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Ask who made a project before its card draws",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T04:41:04.558Z",
+    "o": "c",
+    "task": "T-11998"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -357,7 +477,7 @@
    }
   ],
   "count": {
-   "next": 355,
+   "next": 359,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -406,27 +526,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T04:40:24Z",
+  "at": "2026-12-23T04:43:03Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797995664614
+    1797995703156
    ],
    "T-11216": [
     "mergeq",
     "2nd to merge",
-    1797994644614
+    1797994623156
    ],
    "T-12049": [
     "mergeq",
     "3rd to merge",
-    1797994704614
+    1797994683156
    ],
    "T-11441": [
     "mergeq",
     "4th to merge",
-    1797994764614
+    1797994743156
    ],
    "T-12088": [
     "testing",
@@ -448,11 +568,6 @@
     "MacBook \u00b7 test",
     null
    ],
-   "T-9936": [
-    "testq",
-    "1st for a Simulator",
-    1798000044614
-   ],
    "T-8031": [
     "merged",
     "on main 4:57 PM ET",
@@ -469,7 +584,6 @@
    "T-12089": "Free a worker's place once its work is finished",
    "T-12100": "Rerun a skipped suite before its pass is kept",
    "T-12112": "Never leave a work place without asking for work",
-   "T-9936": "Post a game score from the Builder",
    "T-8031": "Put a value inside a Builder gauge"
   },
   "wk": {
@@ -481,12 +595,11 @@
    "T-12089": "Odalys",
    "T-12100": "Odalys",
    "T-12112": "Odalys",
-   "T-9936": "Idris",
    "T-8031": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-23T04:40:24Z",
+  "at": "2026-12-23T04:43:03Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -499,12 +612,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 101,
+    "inline": 104,
     "conflicted": null,
     "failed": null,
-    "held": 16240,
+    "held": 16243,
     "retry": null,
-    "parked": 1237
+    "parked": 1240
    },
    "cur": [],
    "ld": [
@@ -514,12 +627,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T04:40:26Z",
-    "ld": 3.07,
+    "at": "2026-12-23T04:42:46Z",
+    "ld": 3.22,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.4,
+     27.2,
      228.3
     ],
     "ss": [
@@ -569,15 +682,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T04:40:33+00:00"
+   "at": "2026-12-23T04:43:40+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T04:40:24+00:00"
+   "at": "2026-12-23T04:43:40+00:00"
   }
  },
  "fw": {
-  "at": 1798000731,
+  "at": 1798000977,
   "s": [
    [
     "main",
@@ -672,8 +785,8 @@
    [
     "main",
     "T-11637",
-    "review",
-    1797993195,
+    "held",
+    1798000880,
     [],
     0,
     0
@@ -864,6 +977,42 @@
     0
    ],
    [
+    "main",
+    "T-12025",
+    "building",
+    1798000805,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11788",
+    "building",
+    1798000811,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12133",
+    "building",
+    1798000820,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-11998",
+    "building",
+    1798000827,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-7406/Idris",
     "building",
@@ -920,7 +1069,7 @@
   ],
   "mh": [
    1,
-   1798000478,
+   1798000880,
    0
   ],
   "pr": 1,
@@ -966,41 +1115,6 @@
    null
   ],
   "m": [
-   [
-    "T-10074",
-    1797951614,
-    0
-   ],
-   [
-    "T-11408",
-    1797954061,
-    0
-   ],
-   [
-    "T-11374",
-    1797955112,
-    332
-   ],
-   [
-    "T-11691",
-    1797956459,
-    0
-   ],
-   [
-    "T-11412",
-    1797956461,
-    1414
-   ],
-   [
-    "T-10079",
-    1797957620,
-    875
-   ],
-   [
-    "T-10085",
-    1797959393,
-    0
-   ],
    [
     "T-10073",
     1797959400,
@@ -1165,13 +1279,13 @@
   "x": [
    "wait",
    "T-10029",
-   363,
+   367,
    9
   ],
   "mn": 73
  },
  "ck": {
-  "at": 1798000824,
+  "at": 1798000983,
   "n": 5,
   "j": [
    [
@@ -1270,13 +1384,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 6,
   "lanes": 6,
-  "total": 6,
-  "at": "11:40 PM",
+  "total": 12,
+  "at": "11:43 PM",
   "why": "",
-  "at_iso": "2026-12-23T04:40:00+00:00",
+  "at_iso": "2026-12-23T04:43:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:40 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:43 PM ET</p></section>"
  }
 }

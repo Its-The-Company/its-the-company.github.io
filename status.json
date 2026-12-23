@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T04:53:55.368085+00:00",
+ "at": "2026-12-23T04:57:31.965137+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-12085 finished tasks count",
    "model": "opus",
    "started": "2026-12-23T04:40:38.189Z",
-   "seconds": 797,
+   "seconds": 1013,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-11988 Patterns night sky",
    "model": "opus",
    "started": "2026-12-23T04:40:43.387Z",
-   "seconds": 791,
+   "seconds": 1008,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-12025 website limit leftovers",
    "model": "opus",
    "started": "2026-12-23T04:40:48.998Z",
-   "seconds": 786,
+   "seconds": 1002,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +61,7 @@
    "task": "[build] T-11788 explain cubes",
    "model": "opus",
    "started": "2026-12-23T04:40:55.273Z",
-   "seconds": 780,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "wrenna",
-   "task": "[build] T-12133 iCloud rejection replies",
-   "model": "opus",
-   "started": "2026-12-23T04:41:00.044Z",
-   "seconds": 775,
+   "seconds": 996,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,22 @@
    "task": "[build] T-11998 outside project samples",
    "model": "opus",
    "started": "2026-12-23T04:41:04.558Z",
-   "seconds": 770,
+   "seconds": 987,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Maren, Idris x3, Wrenna, Pernille",
- "recent": [],
+ "who": "Maren, Idris x3, Pernille",
+ "recent": [
+  {
+   "name": "wrenna",
+   "task": "[build] T-12133 iCloud rejection replies",
+   "model": "opus",
+   "started": "2026-12-23T04:41:00.044Z",
+   "seconds": null,
+   "finished": "2026-12-23T04:57:31.513000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -139,12 +139,12 @@
   "usage_pct": 49.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 70.0,
+   "pct": 70.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-22T22:53:52.594672-05:00"
+   "read_at": "2026-12-22T23:44:36.223087-05:00"
   },
-  "read_at": "2026-12-23T04:54:00+00:00",
+  "read_at": "2026-12-23T04:57:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -208,7 +208,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T23:54:00-05:00",
+  "at": "2026-12-22T23:57:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -243,15 +243,6 @@
    "effort": "high"
   },
   {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[build] T-12133 iCloud rejection replies",
-   "model": "opus",
-   "since": "2026-12-23T04:41:00.044Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Pernille",
    "state": "running",
    "task": "[build] T-11998 outside project samples",
@@ -264,6 +255,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7936127745, 10:46...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -318,16 +317,6 @@
     "at": "2026-12-23T04:40:55.273Z",
     "o": "c",
     "task": "T-11788"
-   },
-   {
-    "w": "Wrenna",
-    "k": "build",
-    "t": "Stop denying iCloud sharing in the rejection replies",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T04:41:00.044Z",
-    "o": "c",
-    "task": "T-12133"
    },
    {
     "w": "Pernille",
@@ -478,27 +467,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T04:53:55Z",
+  "at": "2026-12-23T04:57:31Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797995695368
+    1797995671965
    ],
    "T-11216": [
     "mergeq",
     "2nd to merge",
-    1797994615368
+    1797994651965
    ],
    "T-12049": [
     "mergeq",
     "3rd to merge",
-    1797994675368
+    1797994651965
    ],
    "T-11441": [
     "mergeq",
     "4th to merge",
-    1797994735368
+    1797994771965
    ],
    "T-12034": [
     "mergetest",
@@ -522,7 +511,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T04:53:55Z",
+  "at": "2026-12-23T04:57:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -531,16 +520,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 10
    },
    "m": {
     "checking": null,
-    "inline": 115,
+    "inline": 119,
     "conflicted": null,
     "failed": null,
-    "held": 16253,
+    "held": 16257,
     "retry": null,
-    "parked": 390
+    "parked": 854
    },
    "cur": [],
    "ld": [
@@ -550,12 +539,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T04:53:37Z",
-    "ld": 9.59,
+    "at": "2026-12-23T04:57:33Z",
+    "ld": 6.38,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.6,
+     28.4,
      228.3
     ],
     "ss": [
@@ -582,16 +571,16 @@
  },
  "hc": {
   "wait": {
-   "n": 11,
+   "n": 12,
    "limit": 20,
    "in_line": 4,
-   "parked": 7,
+   "parked": 8,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T23:33:11-05:00",
+   "counted": "2026-12-23T04:54:12+00:00",
    "by": {
     "app": {
-     "n": 10,
+     "n": 11,
      "limit": 20,
      "open": true
     },
@@ -606,15 +595,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T04:53:55+00:00"
+   "at": "2026-12-23T04:57:31+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T04:53:55+00:00"
+   "at": "2026-12-23T04:57:31+00:00"
   }
  },
  "fw": {
-  "at": 1798001342,
+  "at": 1798001747,
   "s": [
    [
     "main",
@@ -938,15 +927,6 @@
    ],
    [
     "a",
-    "T-7406/Idris",
-    "building",
-    1797998082,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-9936",
     "building",
     1797998165,
@@ -959,33 +939,6 @@
     "T-11089/Odalys",
     "building",
     1797998166,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-8031/Idris",
-    "building",
-    1797998250,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-9181/Idris",
-    "building",
-    1797998198,
-    [],
-    0,
-    1
-   ],
-   [
-    "b",
-    "T-11779/Idris",
-    "building",
-    1797998260,
     [],
     0,
     0
@@ -1002,7 +955,7 @@
    1,
    1796285079
   ],
-  "q": null,
+  "q": [],
   "t": [
    "T-10508",
    1798001213,
@@ -1035,6 +988,46 @@
    null
   ],
   "m": [
+   [
+    "T-8998",
+    1797951084,
+    0
+   ],
+   [
+    "T-10074",
+    1797951614,
+    0
+   ],
+   [
+    "T-11408",
+    1797954061,
+    0
+   ],
+   [
+    "T-11374",
+    1797955112,
+    332
+   ],
+   [
+    "T-11691",
+    1797956459,
+    0
+   ],
+   [
+    "T-11412",
+    1797956461,
+    1414
+   ],
+   [
+    "T-10079",
+    1797957620,
+    875
+   ],
+   [
+    "T-10085",
+    1797959393,
+    0
+   ],
    [
     "T-10073",
     1797959400,
@@ -1199,13 +1192,13 @@
   "x": [
    "wait",
    "T-10029",
-   373,
+   380,
    8
   ],
   "mn": 73
  },
  "ck": {
-  "at": 1798001635,
+  "at": 1798001851,
   "n": 5,
   "j": [
    [
@@ -1292,13 +1285,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 2,
-  "total": 8,
-  "at": "11:54 PM",
+  "total": 7,
+  "at": "11:57 PM",
   "why": "",
-  "at_iso": "2026-12-23T04:54:00+00:00",
+  "at_iso": "2026-12-23T04:57:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:54 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 11:57 PM ET</p></section>"
  }
 }

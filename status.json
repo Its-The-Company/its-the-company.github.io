@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T23:24:59.623232+00:00",
+ "at": "2026-12-23T23:28:30.206115+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] owed MacBook runs, T-12025 first",
    "model": "opus",
    "started": "2026-12-23T21:35:10.437Z",
-   "seconds": 6589,
+   "seconds": 6799,
    "finished": null,
    "effort": "high"
   },
@@ -42,15 +42,7 @@
    "task": "[test] Mac mini and iPhone runs owed",
    "model": "opus",
    "started": "2026-12-23T22:48:11.567Z",
-   "seconds": 2208,
-   "finished": null
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-12506 Python layer, runtime half",
-   "model": "opus",
-   "started": "2026-12-23T22:49:13.160Z",
-   "seconds": 2146,
+   "seconds": 2418,
    "finished": null
   },
   {
@@ -58,12 +50,28 @@
    "task": "[build] T-12546 fix Apple's refusal of Build 24",
    "model": "opus",
    "started": "2026-12-23T22:57:25.409Z",
-   "seconds": 1654,
+   "seconds": 1864,
+   "finished": null
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12506 mend the review's seven points",
+   "model": "opus",
+   "started": "2026-12-23T23:27:30.074Z",
+   "seconds": 60,
    "finished": null
   }
  ],
- "who": "Idris x4",
+ "who": "Idris x3, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-12506 Python layer, runtime half",
+   "model": "opus",
+   "started": "2026-12-23T22:49:13.160Z",
+   "seconds": null,
+   "finished": "2026-12-23T23:27:03.468000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-12506 Python layer runtime",
@@ -87,14 +95,6 @@
    "started": "2026-12-23T22:15:52.358Z",
    "seconds": null,
    "finished": "2026-12-23T22:17:13.658000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-12395 mend the layout plan",
-   "model": "opus",
-   "started": "2026-12-23T22:10:40.910Z",
-   "seconds": null,
-   "finished": "2026-12-23T22:15:44.940000+00:00"
   }
  ],
  "queue": {
@@ -155,7 +155,7 @@
    "of": 3,
    "read_at": "2026-12-23T18:07:53.935843-05:00"
   },
-  "read_at": "2026-12-23T23:25:00+00:00",
+  "read_at": "2026-12-23T23:28:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -268,7 +268,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T18:25:00-05:00",
+  "at": "2026-12-23T18:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -295,10 +295,10 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
+   "state": "running",
+   "task": "[build] T-12506 mend the review's seven points",
+   "model": "opus",
+   "since": "2026-12-23T23:27:30.074Z",
    "next": []
   },
   {
@@ -356,21 +356,21 @@
    },
    {
     "w": "Idris",
-    "k": "review",
-    "t": "Run a project's own Python inside a Builder layer",
-    "m": "opus",
-    "at": "2026-12-23T22:49:13.160Z",
-    "o": "c",
-    "task": "T-12506"
-   },
-   {
-    "w": "Idris",
     "k": "build",
     "t": "Fix the Shortcuts text Apple refused in Build 24",
     "m": "opus",
     "at": "2026-12-23T22:57:25.409Z",
     "o": "c",
     "task": "T-12546"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Run a project's own Python inside a Builder layer",
+    "m": "opus",
+    "at": "2026-12-23T23:27:30.074Z",
+    "o": "c",
+    "task": "T-12506"
    }
   ],
   "src": "plan",
@@ -531,72 +531,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T23:24:59Z",
+  "at": "2026-12-23T23:28:09Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059179623
+    1798059189969
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798062299623
-   ],
-   "T-11089": [
-    "mergeq",
-    "3rd to merge",
-    1798067699623
-   ],
-   "T-12477": [
-    "mergeq",
-    "4th to merge",
-    1798065779623
-   ],
-   "T-11014": [
-    "mergeq",
-    "5th to merge",
-    1798067099623
+    1798062309969
    ],
    "T-12505": [
     "mergeq",
+    "3rd to merge",
+    1798064829969
+   ],
+   "T-11089": [
+    "mergeq",
+    "4th to merge",
+    1798067649969
+   ],
+   "T-12477": [
+    "mergeq",
+    "5th to merge",
+    1798065729969
+   ],
+   "T-11014": [
+    "mergeq",
     "6th to merge",
-    1798064879623
+    1798067109969
    ],
-   "T-10616": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-12041": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
-   "T-12111": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
-   "T-12112": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
-   "T-12116": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
-   "T-5964": [
-    "testing",
-    "MacBook \u00b7 test",
+   "T-12388": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-6271": [
     "testq",
     "1st for a Simulator",
-    1798064039623
+    1798064049969
    ],
    "T-12539": [
     "merged",
@@ -614,16 +589,11 @@
   "nm": {
    "T-10127": "Set each placed widget's options in Edit Widget",
    "T-12352": "Decide whether a refresh button may carry words",
+   "T-12505": "Fix the failed MacBook job for AIEditBackgroundUITests",
    "T-11089": "Cut the merge's Python host check to minutes",
    "T-12477": "Let phone tests read the widgets' shared folder",
    "T-11014": "Re-apply the approved P1 guard change",
-   "T-12505": "Fix the failed MacBook job for AIEditBackgroundUITests",
-   "T-10616": "Run the size-ladder widgets on the company iPhone",
-   "T-12041": "Let merges go before nightly tests and long checks",
-   "T-12111": "Bring accounts back by themselves after a pause",
-   "T-12112": "Never leave a work place without asking for work",
-   "T-12116": "Make each finished task cost less usage",
-   "T-5964": "Keep the Mac mini disk free for good",
+   "T-12388": "Shorten Add Layer and fit the Code bar",
    "T-6271": "Fix a MacBook test job that failed",
    "T-12539": "Draw the other premade scenes after Align",
    "T-9282": "Say in the code comments where a refresh tap runs"
@@ -631,16 +601,11 @@
   "wk": {
    "T-10127": "Idris",
    "T-12352": "Maren",
+   "T-12505": "Operator",
    "T-11089": "Odalys",
    "T-12477": "Idris",
    "T-11014": "Odalys",
-   "T-12505": "Operator",
-   "T-10616": "Idris",
-   "T-12041": "Odalys",
-   "T-12111": "Odalys",
-   "T-12112": "Odalys",
-   "T-12116": "Odalys",
-   "T-5964": "Odalys",
+   "T-12388": "Idris",
    "T-6271": "Operator",
    "T-12539": "Idris",
    "T-9282": "Idris",
@@ -652,7 +617,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T23:24:59Z",
+  "at": "2026-12-23T23:28:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -665,12 +630,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 49,
+    "inline": 53,
     "conflicted": null,
     "failed": null,
-    "held": 17364,
+    "held": 17368,
     "retry": null,
-    "parked": 946
+    "parked": 949
    },
    "cur": [],
    "ld": [
@@ -680,12 +645,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T23:25:09Z",
-    "ld": 6.02,
+    "at": "2026-12-23T23:28:13Z",
+    "ld": 5.01,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.4,
+     16.3,
      228.3
     ],
     "ss": [
@@ -695,18 +660,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T23:08:44Z",
-    "ld": 19.99,
+    "at": "2026-12-23T23:27:38Z",
+    "ld": 0.92,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     362.9,
+     388.9,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -736,15 +698,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T23:24:59+00:00"
+   "at": "2026-12-23T23:28:30+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T23:24:59+00:00"
+   "at": "2026-12-23T23:28:09+00:00"
   }
  },
  "fw": {
-  "at": 1798068166,
+  "at": 1798068436,
   "s": [
    [
     "main",
@@ -998,12 +960,30 @@
    ],
    [
     "a",
+    "T-9282/Idris",
+    "building",
+    1798068295,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-11779/Idris",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-10497/Idris",
     "building",
     1798066150,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1021,7 +1001,7 @@
     1798054921,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1052,26 +1032,6 @@
    null
   ],
   "m": [
-   [
-    "T-12133",
-    1798004311,
-    0
-   ],
-   [
-    "T-12085",
-    1798004998,
-    0
-   ],
-   [
-    "T-12166",
-    1798006813,
-    0
-   ],
-   [
-    "T-10029",
-    1798009999,
-    98
-   ],
    [
     "T-11986",
     1798010006,
@@ -1347,15 +1307,9 @@
   "mn": 59
  },
  "ck": {
-  "at": 1798068299,
+  "at": 1798068489,
   "n": 5,
   "j": [
-   [
-    "T-9181",
-    2,
-    1,
-    1798066927
-   ],
    [
     "T-10127",
     0,
@@ -1381,7 +1335,7 @@
     1798067142
    ]
   ],
-  "wn": 5
+  "wn": 6
  },
  "operators": [
   {
@@ -1460,10 +1414,10 @@
   "main": 4,
   "lanes": 5,
   "total": 9,
-  "at": "6:25 PM",
+  "at": "6:28 PM",
   "why": "",
-  "at_iso": "2026-12-23T23:25:00+00:00",
+  "at_iso": "2026-12-23T23:28:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:25 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:28 PM ET</p></section>"
  }
 }

@@ -441,7 +441,7 @@ if(sw){sw.hidden=false;show()}});
 // tools/site_live.py writes beside status.json during a session, at most every 15 minutes, with the function and the
 // steps the build draws it with (work_panel.panel_html, build.written_text). With a status, at most every 5 minutes, the
 // file is read; once its read time is newer than the page's, the graphs (#mx-done, #mx-usd; T-5925: #mx-cm, #mx-cmusd; T-8290: the App tiles #mx-ap, #mx-apusd),
-// their read line and the Work bubble's 24-hour figure are replaced by its own. A failed or older read leaves them as they are.
+// their read line and the Work bubble's figure (T-12085: #mx-today, today's finished app tasks) are replaced by its own. A failed or older read leaves them as they are.
 document.addEventListener('DOMContentLoaded',function(){var S=window.CompanySite,sec=document.getElementById('bottlenecks'),np=document.getElementById('now-panel'),bx=document.getElementById('lk-run'),B=0,T=0,busy=0,url;
 if(!S||!S.onStatus||!sec||!np||!window.fetch||!window.DOMParser)return;
 try{B=JSON.parse(bx&&bx.getAttribute('data-life')||'{}').at||0}catch(e){}
@@ -451,7 +451,7 @@ function swap(d){var at=Date.parse(d&&d.at),f,a,b;if(!(at>B)||typeof d.html!=='s
 f=new DOMParser().parseFromString(d.html,'text/html').getElementById('bottlenecks');if(!f||!f.querySelector('#mx-done'))return;
 ['mx-done','mx-usd','mx-cm','mx-cmusd','mx-ap','mx-apusd'].forEach(function(id){var o=document.getElementById(id),x=f.querySelector('#'+id);if(o&&x)o.replaceWith(document.importNode(x,true))});
 a=rl(sec);b=rl(f);if(a&&b)a.replaceWith(document.importNode(b,true));
-if(typeof d.n24==='number')[].forEach.call(document.querySelectorAll('.lk-bub a[href="#bottlenecks"] .lk-f > span'),function(s){var e=s.querySelector('b');if(e&&s.lastChild&&s.lastChild.nodeValue==='merged, 24 h')e.textContent=d.n24.toLocaleString('en-US')});
+a=document.getElementById('mx-today');if(a&&typeof d.today==='number')a.textContent=d.today.toLocaleString('en-US');
 B=at}
 function read(){if(busy||Date.now()-T<3e5)return;busy=1;T=Date.now();fetch(url,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(swap).catch(function(){}).then(function(){busy=0})}
 S.onStatus.push(read);if(S.status&&S.status())read()});

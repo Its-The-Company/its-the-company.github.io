@@ -34,6 +34,8 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
+- T-7406 12-23 (T-7406-idris/wt, faa935f0ee): <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work settled in L2b "T-7406. The parked work against main". Owed: GameKit patch after T-9936 (unbuilt), quiet-Mac pair by tap_pair.sh (never run). Lesson: xc_run --out keeps only xc.sh's short log; the taps are in the "full log" it names.
+
 - T-9840 (3773ce5e6f): owed units, review. See archive.md.
 
 - T-11985 12-22, my second reading of Pernille's CloudKit copier and key card at 2bd5f156a5: PASS, the card may go up. Medium for the Operator's steps: the applier closes the issue when it applies, so the four lines go up with an ask and `requests_close.py reopen N` (transit-through-cloudkit.md:205). Lows in company-scratch/T-11985-pernille/review-idris-2.md. Nobody has tried the real Keychain, the real loop as asker, or Apple. Lessons: run a proposal's text through the applier's and the card tool's own functions before anyone approves it; ask of a signer what it can see; "no Claude above it" lets a detached program through, "the loop is above it" refuses it; a card with a second step needs to know what closes its issue after the first; a test row that runs inside a session can pass because of the session; run suites in the copy the brief names.

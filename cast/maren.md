@@ -48,6 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-22 T-7268 layer-order note, 050fd72587 (copy), ready to build: lessons, tick the review off after the last cut
 - 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 6cb31bbff0, Pernille reads it): pictures from the MacBook, look even when it's green
 - 12-22 T-11777 last look at the tap-steps note, e18c936d92: ready after one README line. Lessons: a rule cut to fit a word <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> goes back over the case that failed (my "right end" lost the Pro tag, so next_word() would break again); before dimming a choice, ask what is left once it's picked; a cell marked "as written" is spoken, so no directions in it.
+- 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
 {% endraw %}
 
 

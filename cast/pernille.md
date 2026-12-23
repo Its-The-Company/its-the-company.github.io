@@ -38,7 +38,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-12133 review 12-23 (Wrenna, rejection replies), bf2f7e17f7: NOT passed on two sentences of the 2.5.19 reply (test hooks, "two more parts"); a second read is owed. Detail and lessons: reviews-2026-12-23.
+- T-11988 review 12-23 (Idris, Patterns writes 24 hours of skies), 774fc1310b: PASS, recorded 12:42 AM (ebf3a8f3b2 in the line's copy). For the board: Sky (3 h), Day progress (4 h) and Word duel (one entry) go silently out of date after their last entry. Lesson: try a copy at every hour of a season's eve, not two hours of one day; the run's 4 MB memory limit dropped the 13th entry there. My mistake: a probe of 16 million clock conversions, stopped unread; size a sweep before starting it.
+- T-12133 second read 12-23 (Wrenna, rejection replies), fba2aa9625: PASS; no record, for merge.sh takes none for a change with no app code. Next: the merge; Ines rules on 2.5.19-2, -5 and -6. Detail and lessons: reviews-2026-12-23.
 - 11-15..11-17 threads (T-4468, T-4542, T-4550, T-3970, T-4701, T-4601, T-4602, T-0289, T-4604) T-4807/T-4612/T-4759 and reviews T-4831, T-5469 are in archive.md; so are T-1766 and T-7318 (12-04/05). Still open: my T-4612 view on the 26.0 handoff awaits Ines. (T-4673's feed reads: #479 answered A on 12-07, test runs only.)
 - 12-11..12-13 reviews (T-7910, T-8031, T-7990, T-4186 x2, T-8111/T-4183, T-7197 x2) moved to archive.md 12-13.
 - 12-16 threads (T-4184, T-9811, T-8301/T-10010, T-9955/T-9959, T-9990, T-9887, T-9863, T-10009, T-9958/T-10012) are in archive.md. Lessons kept: trace what a premade's path really keeps before building a hook; grep every caller before widening a shared list; run the whole PyWidgetTests target; `git merge-tree --write-tree` before trusting "settled"; xc_run by absolute path; draw data bars with a Chart.

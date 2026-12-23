@@ -11,7 +11,7 @@ description: "The list turns round. On 12-04 we told him &quot;a piece further d
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, 2026-12-22. **Status: ready to build; read by Idris.** Swift was only read, on main at 7a13b89998; "tried" means its Python. Bare names are in `pywidget/ios/App/Builder/`, short paths in `pywidget/ios/`.
+Maren, 2026-12-22. **Status: ready to build; read by Idris**, "Resting over a background" too (2026-12-23). Swift was only read, on main at 7a13b89998; "tried" means its Python. Bare names are in `pywidget/ios/App/Builder/`, short paths in `pywidget/ios/`.
 
 ## What the Investor asked
 
@@ -77,7 +77,7 @@ Turned down: reversing every group (a Column reads upside down).
 | 2. One step | Past the next layer shown at this size | Else nothing visible happens |
 | 3. Its place | "2 of 3 from the front" (the top, the left; "Frame 2 of 3") starts the open layer's line. None when alone | Its neighbours aren't on screen |
 | 4. Its ring | Dashed where a layer in front lies over it, gaps in the surface colour. A layer's frame decides: a Text's empty edges and layers inside a group count; a Space or a group with no background doesn't. "Behind Sea" names the nearest | Outlines of what's in front would look chosen too |
-| 5. On the widget | A tap takes what is drawn in front, corners too; any other finger in the ring, but never the widget's own, counts as on the chosen layer, covered or not ([`builder-size-swipe.md`](builder-size-swipe.html)). Whatever is in front of it where the finger goes down takes no drop and starts no Row until the finger has left it: a group with all it holds, background or not. Dragged in its own stack (nested too) or Animation, a layer rests where it's let go and keeps its order; in another it lands in front, placed as today. In a Row, a Column or a List's item laid out like one, the middles decide | You take what you see; what is ringed moves |
+| 5. On the widget | A tap takes what is drawn in front, corners too; any other finger in the ring, but never the widget's own, counts as on the chosen layer, covered or not ([`builder-size-swipe.md`](builder-size-swipe.html)). Whatever is in front of it where the finger goes down takes no drop and starts no Row until the finger has left it: a group with all it holds, background or not. Dragged in its own stack (nested too) or Animation, a layer rests where it's let go and keeps its order; in another it lands in front, placed as today. In a Row, a Column or a List's item laid out like one, the middles decide; the finger's rest makes a Row only in a Column, or in a List's item laid out as one (next section) | You take what you see; what is ringed moves |
 | 6. Groups | Front means of its group; Move out of this Layers lands just in front of it. A linked copy moves as one; inside it, no grips or moves ([`linked-components.md`](linked-components.html)) | Drawn as one |
 | 7. List, Board, Animation from a list | A move changes every item, cell or frame | They share one set of layers |
 | 8. One size | One order at every size; the menu and drag say so | `by_size` refuses `children` (tried) |
@@ -86,10 +86,38 @@ Turned down: reversing every group (a Column reads upside down).
 </div>
 
 
+## Resting over a background
+
+A rest is a finger still for 0.6 s with a layer on it. Today it makes a Row of that layer and any other under the finger, a background too (`BuilderDrop.swift:95`).
+
+**A rest makes a Row only in a Column** (or a List's item laid out as one). Everywhere else it changes nothing. T-12092 builds this, as step 6.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Resting over a background, scrolls sideways" style="--tw:960px" markdown="1">
+
+| The finger rests over | What lights | Let go |
+|---|---|---|
+| A layer in a Column, wherever the dragged one is from | At 0.6 s that layer, whole, in place of the bar across; past 4 points, the bar again | A Row of the two, the dragged one on the finger's side |
+| A layer in a stack: a background, a card, a second Text | No change: the whole stack, or a corner | As without the rest (5) |
+| A layer in a Row | No change: the upright bar | Beside it; today, a Row in the Row |
+
+</div>
+
+
+So the bar across is the sign. A Button or another group under the finger takes the layer in, and its own kind decides. A Button never takes a Button or a Board: held over a Button in a Column, either goes beside it, as today.
+
+**Why.** A rest is for what moving can't say. In a Column that is "beside"; in a Row, moving says it; in a stack, where a layer can be let go anywhere (T-7107, step 1), the finger shows the place and stops there to aim. The Row made there also comes out wrong: it goes to the middle, and a layer that had been moved stays off its place by as much (tried).
+
+No size is measured, so every widget size and text size gives one answer. Turned down: a limit on size, which nobody could see coming; sparing only Shapes and Pictures, since a dot beside a Text is wanted.
+
+**A Row on purpose in a stack,** as today: Move, "Wrap in a new row" on one layer, then drag the other onto it. VoiceOver needs no rest: it does both with its moves.
+
+**Today's tests.** `testHoldingOverAPieceWrapsTheTwoInANewRow` (`Tests/Core/BuilderDropTests.swift:116`) rests in a Column and stays as written. `testASlowDragNeverHoldsAndAStillFingerDoes` (`Tests/BuilderCanvasTests.swift:246`) changes: over a Text on the widget its still finger makes no Row; once both Texts are in a Column, it makes one. Do its slow drag in the Column too: on the widget no drag can make a Row any more, so a check there could never fail. New: the same rest in a List's item laid out as a Column makes a Row, and in one laid out otherwise makes none; after a rest over a Shape that fills the widget, one that fills its Layers, a card, a second Text, or a layer in a Row or a Button, the layer lands as without it; so it does at every point of the grid test (`:183`) outside a Column.
+
 ## What a person sees and does
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: What a person sees and does, scrolls sideways" data-n="1 2 3" style="--tw:198px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: What a person sees and does, scrolls sideways" data-n="1 2 3" style="--tw:198px" markdown="1">
 
 | 01 The list | 02 Dragging | 03 Behind |
 |---|---|---|
@@ -99,7 +127,7 @@ Turned down: reversing every group (a Column reads upside down).
 
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: What a person sees and does, scrolls sideways" data-n="1 2 3" style="--tw:198px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: What a person sees and does, scrolls sideways" data-n="1 2 3" style="--tw:198px" markdown="1">
 
 | 04 In front | 05 In a Column | 06 Largest text |
 |---|---|---|
@@ -131,10 +159,10 @@ Nothing new: `children` keeps its order. An older app lists it back first.
 
 ## Steps to build
 
-Session A takes 1, 2, 3; B takes 5, then 4. Testers get 1 and 2 in one build. **2 is never built beside T-11475, T-9994, T-11845 or T-12003**: the same files.
+Session A takes 1, 6, 2, 3; B takes 5, then 4. Testers get 1 and 2 in one build, with 6 if it is ready. **2 is never built beside T-11475, T-9994, T-11845 or T-12003**: the same files.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Steps to build, scrolls sideways" style="--tw:816px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: Steps to build, scrolls sideways" style="--tw:830px" markdown="1">
 
 | Board line | Files | After |
 |---|---|---|
@@ -143,12 +171,14 @@ Session A takes 1, 2, 3; B takes 5, then 4. Testers get 1 and 2 in one build. **
 | 3. Drag a layer's row | `BuilderListDrop.swift` (new) and its link `Core/Sources/PyWidgetCore/BuilderListDrop.swift` (new), `BuilderListDrag.swift` (new), `BuilderLayerRow.swift`, `BuilderCanvasModel.swift`, `BuilderCanvasView.swift`, `Localization/Localizable.xcstrings`; `Tests/Core/BuilderListDropTests.swift` (new), `UITests/BuilderLayerOrderUITests.swift` (new); `documents/app/builder-canvas.md` | 2, 4 |
 | 4. Dash a covered layer's ring (4) | `BuilderRing.swift` (new), `BuilderCanvasView.swift`; `Tests/BuilderRingTests.swift` (new) | 1 |
 | 5. Tell Edit with AI the order | `App/AIEdit/AIEditBuilder.swift`, [`documents/app/edit-with-ai-reads.md`](edit-with-ai-reads.html), `pywidget/tests/dsl/test_ai_edit_builder.py` | T-10088 |
+| 6. Make a Row by resting only in a Column | `BuilderDrop.swift`, `BuilderCanvasModel.swift`; `Tests/Core/BuilderDropTests.swift`, `Tests/BuilderCanvasTests.swift`; `scripts/builder_canvas_svg.py`, `documents/app/builder-canvas.svg`, `documents/app/builder-canvas.md` | 1 |
 
 </div>
 
 
 - **1** also says what lies over a layer, for 2 and 4, and lets an Animation from a list take layers.
 - **2** is one change, else Move forward sends a row down. Names in code, identifiers and "In the Row" stay.
+- **6** asks step 1's `BuilderStackOrder` which groups run top to bottom.
 
 ## Test plan
 
@@ -157,7 +187,7 @@ All run as `land:xc` on the MacBook, 5 as `land:host` too. Merges run no UI test
 - **1:** each kind's order; the back layer, dragged on the widget, inside a Layers and wholly covered, moves but keeps its order. `Tests/BuilderResizeSettleTests.swift:246` reorders by a named move, not a drag. UI: BuilderSizeSwipeUITests, BuilderCanvasUITests, BuilderLayoutUITests.
 - **2, the likeliest mistake: one place still the other way round** (`Tests/BuilderCanvasTests.swift`). Two layers overlap; a corner is written first. After each of the four moves the row has gone the way its word says, drawing and number agree, and a tap takes the front one. UI: BuilderAddConnectUITests, BuilderCanvasUITests, and `UITests/BuilderLayerListUITests.swift:367` and `UITests/BuilderLayoutUITests.swift:374`, whose list now ends with the first Text.
 - **3:** every drop above; a group into itself. UI: the five steps, a drag, its Undo, at usual and largest text.
-- **4 and 5:** in their board lines.
+- **4 and 5:** in their board lines. **6:** in its section; no UI test of the Builder rests longer than 0.3 s.
 
 ## Open questions
 

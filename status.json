@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T00:10:15.734802+00:00",
+ "at": "2026-12-23T00:14:01.823522+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -61,7 +61,7 @@
    "task": "[build] T-11637 taps inside the widget extension",
    "model": "opus",
    "started": "2026-12-22T23:48:17.059Z",
-   "seconds": 1318,
+   "seconds": 1544,
    "finished": null,
    "effort": "xhigh"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-12039 weather only in use",
    "model": "opus",
    "started": "2026-12-22T23:48:22.735Z",
-   "seconds": 1312,
+   "seconds": 1539,
    "finished": null,
    "effort": "max"
   },
@@ -79,7 +79,7 @@
    "task": "[review] T-12058 one red keeps the rest",
    "model": "opus",
    "started": "2026-12-22T23:48:29.074Z",
-   "seconds": 1306,
+   "seconds": 1532,
    "finished": null,
    "effort": "max"
   },
@@ -88,7 +88,7 @@
    "task": "[tools] T-12071 builder tests in parts",
    "model": "opus",
    "started": "2026-12-22T23:48:34.757Z",
-   "seconds": 1300,
+   "seconds": 1527,
    "finished": null,
    "effort": "xhigh"
   },
@@ -97,7 +97,7 @@
    "task": "[build] T-11929 empty widget card run and pictures",
    "model": "opus",
    "started": "2026-12-22T23:49:24.728Z",
-   "seconds": 1251,
+   "seconds": 1477,
    "finished": null,
    "effort": "xhigh"
   },
@@ -106,7 +106,7 @@
    "task": "[test] T-11408 Dot test's time limit",
    "model": "opus",
    "started": "2026-12-22T23:49:56.048Z",
-   "seconds": 1219,
+   "seconds": 1445,
    "finished": null,
    "effort": "xhigh"
   },
@@ -115,12 +115,21 @@
    "task": "[site] T-12085 finished app tasks as main number",
    "model": "opus",
    "started": "2026-12-22T23:54:25.841Z",
-   "seconds": 949,
+   "seconds": 1175,
    "finished": null,
    "effort": "xhigh"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12093 which merge tests are worth it",
+   "model": "opus",
+   "started": "2026-12-23T00:13:38.218Z",
+   "seconds": 23,
+   "finished": null,
+   "effort": "max"
   }
  ],
- "who": "Idris x3, Pernille, Odalys, Maren x2",
+ "who": "Idris x3, Pernille x2, Odalys, Maren x2",
  "recent": [
   {
    "name": "odalys",
@@ -142,7 +151,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 340,
+  "runnable_count": 341,
   "blocked_count": 13
  },
  "meter": {
@@ -197,7 +206,7 @@
    "of": 3,
    "read_at": "2026-12-22T18:51:14.470394-05:00"
   },
-  "read_at": "2026-12-23T00:12:00+00:00",
+  "read_at": "2026-12-23T00:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -343,7 +352,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T19:12:00-05:00",
+  "at": "2026-12-22T19:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -354,8 +363,8 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 10 (cut a step: load 31.0 a core is over 10)",
-  "n": 10,
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 9 (cut a step: load 44.5 a core is over 10)",
+  "n": 9,
   "at": "2026-12-22T18:43:47.892897-05:00"
  },
  "lanes": [
@@ -483,6 +492,16 @@
     "at": "2026-12-22T23:54:25.841Z",
     "o": "c",
     "task": "T-12085"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Review which merge tests are worth their time",
+    "m": "opus",
+    "e": "max",
+    "at": "2026-12-23T00:13:38.218Z",
+    "o": "c",
+    "task": "T-12093"
    }
   ],
   "src": "plan",
@@ -574,7 +593,7 @@
    }
   ],
   "count": {
-   "next": 340,
+   "next": 341,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -623,22 +642,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T00:10:15Z",
+  "at": "2026-12-23T00:14:01Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797984555734
+    1797984781823
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797984555734
-   ],
-   "T-12019": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1797984721823
    ],
    "T-11407": [
     "merged",
@@ -656,20 +670,18 @@
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-12019": "Show each city's own time on Builder clocks",
    "T-11407": "Fix a MacBook test job that failed",
    "T-11408": "Fix the failed MacBook job for AIEditEntryUITests"
   },
   "wk": {
    "T-10508": "Odalys",
    "T-11441": "Idris",
-   "T-12019": "Pernille",
    "T-11407": "Odalys",
    "T-11408": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-23T00:10:15Z",
+  "at": "2026-12-23T00:14:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -685,9 +697,9 @@
     "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 15970,
+    "held": 15974,
     "retry": null,
-    "parked": 2268
+    "parked": 2272
    },
    "cur": [],
    "ld": [
@@ -697,12 +709,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T00:11:01Z",
-    "ld": 45.76,
+    "at": "2026-12-23T00:14:25Z",
+    "ld": 42.74,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.4,
+     28.2,
      228.3
     ],
     "ss": [
@@ -712,57 +724,56 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T00:09:10Z",
-    "ld": 25.71,
+    "at": "2026-12-23T00:13:00Z",
+    "ld": 30.47,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     347.0,
+     353.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-2"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 7,
+   "n": null,
    "limit": 20,
-   "in_line": 2,
-   "parked": 5,
+   "in_line": null,
+   "parked": null,
    "open": true,
    "mq": false,
-   "counted": "2026-12-22T18:43:47-05:00",
+   "counted": null,
    "by": {
     "app": {
-     "n": 6,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": null,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-23T00:10:15+00:00"
+   "at": "2026-12-23T00:14:01+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T00:10:15+00:00"
+   "at": "2026-12-23T00:14:01+00:00"
   }
  },
  "fw": {
-  "at": 1797984466,
+  "at": 1797984719,
   "s": [
    [
     "main",
@@ -882,7 +893,7 @@
      ]
     ],
     0,
-    2
+    0
    ],
    [
     "main",
@@ -911,7 +922,7 @@
       1,
       1797971411,
       1,
-      1
+      0
      ]
     ],
     0,
@@ -995,7 +1006,7 @@
     0,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1380,35 +1391,35 @@
   "x": [
    "wait",
    "T-10029",
-   92,
+   96,
    3
   ],
   "mn": 64
  },
  "ck": {
-  "at": 1797984615,
+  "at": 1797984841,
   "n": 5,
   "j": [
-   [
-    "T-12019",
-    2,
-    2,
-    1797983301
-   ],
-   [
-    "T-11408",
-    2,
-    4,
-    1797983608
-   ],
    [
     "T-12055",
     2,
     0,
     1797984680
+   ],
+   [
+    "T-11999",
+    2,
+    2,
+    1797984780
+   ],
+   [
+    "T-11637",
+    0,
+    null,
+    1797984858
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1417,8 +1428,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 7:07 PM Message on GitHub",
-   "at": "2026-12-22T19:08:38-05:00"
+   "t": "Work session",
+   "at": "2026-12-22T19:12:28-05:00"
   },
   {
    "w": "Operator",
@@ -1435,7 +1446,7 @@
    "sr": 1,
    "m": "opus",
    "e": "xhigh",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-22T18:52:08-05:00"
   },
   {
@@ -1476,26 +1487,14 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-22T23:39:09Z",
-  "seconds": 422.0
+  "sent": "2026-12-23T00:07:08Z",
+  "seconds": 306.0
  },
- "inbox": [
-  {
-   "id": "c7972831027",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Perform a review on the merge test..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1503,13 +1502,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "7:12 PM",
+  "total": 14,
+  "at": "7:15 PM",
   "why": "",
-  "at_iso": "2026-12-23T00:12:00+00:00",
+  "at_iso": "2026-12-23T00:15:00+00:00",
   "started": "6:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:15 PM ET</p></section>"
  }
 }

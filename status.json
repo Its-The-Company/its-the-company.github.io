@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T07:08:07.875992+00:00",
+ "at": "2026-12-23T07:11:14.850015+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-11998 outside project samples",
    "model": "opus",
    "started": "2026-12-23T04:41:04.558Z",
-   "seconds": 8823,
+   "seconds": 9010,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-12034 Home Screen layout",
    "model": "opus",
    "started": "2026-12-23T05:11:59.170Z",
-   "seconds": 6968,
+   "seconds": 7155,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-0866 stale sibling widgets",
    "model": "opus",
    "started": "2026-12-23T06:08:12.258Z",
-   "seconds": 3595,
+   "seconds": 3782,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +61,7 @@
    "task": "[build] T-12025 Maren's sentence",
    "model": "opus",
    "started": "2026-12-23T06:42:15.296Z",
-   "seconds": 1552,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-11788 cubes and models",
-   "model": "opus",
-   "started": "2026-12-23T06:54:44.260Z",
-   "seconds": 803,
+   "seconds": 1739,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,30 @@
    "task": "[build] T-7406 review fixes",
    "model": "opus",
    "started": "2026-12-23T07:05:20.177Z",
-   "seconds": 167,
+   "seconds": 354,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11788 looks, words, copies",
+   "model": "opus",
+   "started": "2026-12-23T07:08:29.473Z",
+   "seconds": 165,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x2, Idris x4",
+ "who": "Pernille, Idris x5",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-11788 cubes and models",
+   "model": "opus",
+   "started": "2026-12-23T06:54:44.260Z",
+   "seconds": null,
+   "finished": "2026-12-23T07:08:16.538000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-11788 3D model looks",
@@ -109,14 +117,6 @@
    "started": "2026-12-23T05:35:21.562Z",
    "seconds": null,
    "finished": "2026-12-23T07:01:16.605000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-11788 explain cubes",
-   "model": "opus",
-   "started": "2026-12-23T04:40:55.273Z",
-   "seconds": null,
-   "finished": "2026-12-23T06:54:28.551000+00:00"
   }
  ],
  "queue": {
@@ -177,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-23T01:53:29.367811-05:00"
   },
-  "read_at": "2026-12-23T07:08:00+00:00",
+  "read_at": "2026-12-23T07:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -312,7 +312,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T02:08:00-05:00",
+  "at": "2026-12-23T02:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -422,16 +422,6 @@
     "task": "T-12025"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Explain cubes and settle the 3D model's look",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T06:54:44.260Z",
-    "o": "c",
-    "task": "T-11788"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Shorten the wait after a widget tap on iOS 27",
@@ -440,6 +430,16 @@
     "at": "2026-12-23T07:05:20.177Z",
     "o": "c",
     "task": "T-7406"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Explain cubes and settle the 3D model's look",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T07:08:29.473Z",
+    "o": "c",
+    "task": "T-11788"
    }
   ],
   "src": "plan",
@@ -605,27 +605,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T07:07:57Z",
+  "at": "2026-12-23T07:11:01Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797995697661
+    1797995701022
    ],
    "T-11216": [
     "mergeq",
     "2nd to merge",
-    1797994617661
+    1797994621022
    ],
    "T-12049": [
     "mergeq",
     "3rd to merge",
-    1797994677661
+    1797994681022
    ],
    "T-12126": [
     "mergeq",
     "4th to merge",
-    1798009437661
+    1798009441022
    ],
    "T-12034": [
     "mergetest",
@@ -656,7 +656,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T07:07:57Z",
+  "at": "2026-12-23T07:11:01Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,12 +669,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 241,
+    "inline": 244,
     "conflicted": null,
     "failed": null,
-    "held": 16387,
+    "held": 16391,
     "retry": null,
-    "parked": 524
+    "parked": 527
    },
    "cur": [],
    "ld": [
@@ -684,12 +684,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T07:07:58Z",
-    "ld": 2.65,
+    "at": "2026-12-23T07:10:35Z",
+    "ld": 2.11,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.5,
+     26.4,
      228.3
     ],
     "ss": [
@@ -699,16 +699,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T07:06:43Z",
-    "ld": 7.72,
+    "at": "2026-12-23T07:08:48Z",
+    "ld": 7.21,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     338.5,
+     335.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -739,15 +740,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T07:08:07+00:00"
+   "at": "2026-12-23T07:11:14+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T07:07:57+00:00"
+   "at": "2026-12-23T07:11:08+00:00"
   }
  },
  "fw": {
-  "at": 1798009664,
+  "at": 1798009789,
   "s": [
    [
     "main",
@@ -1307,12 +1308,12 @@
   "x": [
    "wait",
    "T-11986",
-   512,
+   514,
    10
   ]
  },
  "ck": {
-  "at": 1798009677,
+  "at": 1798009861,
   "n": 5,
   "j": [
    [
@@ -1417,10 +1418,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "2:08 AM",
+  "at": "2:11 AM",
   "why": "",
-  "at_iso": "2026-12-23T07:08:00+00:00",
+  "at_iso": "2026-12-23T07:11:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:08 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:11 AM ET</p></section>"
  }
 }

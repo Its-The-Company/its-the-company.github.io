@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T07:56:37.084416+00:00",
+ "at": "2026-12-23T07:59:51.046522+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -30,20 +30,11 @@
  },
  "workers": [
   {
-   "name": "pernille",
-   "task": "[build] T-11998 outside project samples",
-   "model": "opus",
-   "started": "2026-12-23T04:41:04.558Z",
-   "seconds": 11732,
-   "finished": null,
-   "effort": "high"
-  },
-  {
    "name": "idris",
    "task": "[build] T-0866 stale sibling widgets",
    "model": "opus",
    "started": "2026-12-23T06:08:12.258Z",
-   "seconds": 6504,
+   "seconds": 6698,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[build] T-12025 Maren's sentence",
    "model": "opus",
    "started": "2026-12-23T06:42:15.296Z",
-   "seconds": 4461,
+   "seconds": 4655,
    "finished": null,
    "effort": "high"
   },
@@ -61,12 +52,21 @@
    "task": "[build] T-11788 looks, words, copies",
    "model": "opus",
    "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 2887,
+   "seconds": 3081,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-11998 outside project samples",
+   "model": "opus",
+   "started": "2026-12-23T04:41:04.558Z",
+   "seconds": 11926,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille, Idris x3",
+ "who": "Idris x3, Pernille",
  "recent": [
   {
    "name": "pernille",
@@ -104,7 +104,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 364,
+  "runnable_count": 365,
   "blocked_count": 13
  },
  "meter": {
@@ -159,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-23T02:42:29.299648-05:00"
   },
-  "read_at": "2026-12-23T07:57:00+00:00",
+  "read_at": "2026-12-23T08:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -275,7 +275,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -284,7 +284,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T02:53:00-05:00",
+   "at": "2026-12-23T02:59:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -294,7 +294,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T02:57:00-05:00",
+  "at": "2026-12-23T03:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -493,7 +493,7 @@
    }
   ],
   "count": {
-   "next": 364,
+   "next": 365,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -567,12 +567,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T07:56:37Z",
+  "at": "2026-12-23T07:59:24Z",
   "s": {
    "T-11089": [
     "mergeq",
     "1st to merge",
-    1798011217084
+    1798011204426
    ],
    "T-12041": [
     "testing",
@@ -629,7 +629,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T07:56:37Z",
+  "at": "2026-12-23T07:59:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -642,12 +642,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 23,
+    "inline": 26,
     "conflicted": null,
     "failed": null,
-    "held": 16436,
+    "held": 16439,
     "retry": null,
-    "parked": 251
+    "parked": 253
    },
    "cur": [],
    "ld": [
@@ -657,12 +657,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T07:56:36Z",
-    "ld": 6.92,
+    "at": "2026-12-23T07:59:01Z",
+    "ld": 6.22,
     "c": 8,
     "sb": 0,
     "dk": [
-     27.6,
+     27.4,
      228.3
     ],
     "ss": [
@@ -713,15 +713,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T07:56:37+00:00"
+   "at": "2026-12-23T07:59:51+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T07:56:37+00:00"
+   "at": "2026-12-23T07:59:51+00:00"
   }
  },
  "fw": {
-  "at": 1798012434,
+  "at": 1798012734,
   "s": [
    [
     "main",
@@ -827,7 +827,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -940,8 +940,8 @@
    [
     "main",
     "T-12034",
-    "merging",
-    1798010583,
+    "waiting",
+    1798010588,
     [],
     0,
     0
@@ -962,7 +962,7 @@
     1798008153,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -980,7 +980,7 @@
     1798000827,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1183,6 +1183,10 @@
      1798010223
     ],
     [
+     "T-12034",
+     1798010588
+    ],
+    [
      "T-10081",
      1798010681
     ],
@@ -1252,12 +1256,12 @@
   "x": [
    "held",
    "T-12041",
-   459,
-   9
+   464,
+   10
   ]
  },
  "ck": {
-  "at": 1798012597,
+  "at": 1798012764,
   "n": 5,
   "j": [
    [
@@ -1267,10 +1271,10 @@
     1798011871
    ],
    [
-    "T-11998",
+    "T-12025",
     2,
     0,
-    1798012383
+    1798012745
    ]
   ],
   "wn": 0
@@ -1362,10 +1366,10 @@
   "main": 4,
   "lanes": 6,
   "total": 10,
-  "at": "2:57 AM",
+  "at": "3:00 AM",
   "why": "",
-  "at_iso": "2026-12-23T07:57:00+00:00",
+  "at_iso": "2026-12-23T08:00:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:57 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:00 AM ET</p></section>"
  }
 }

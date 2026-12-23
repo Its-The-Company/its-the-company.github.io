@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T09:11:40.029331+00:00",
+ "at": "2026-12-23T09:14:44.354928+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-11788 looks, words, copies",
    "model": "opus",
    "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 7390,
+   "seconds": 7574,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T08:15:58.003Z",
-   "seconds": 3342,
+   "seconds": 3526,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-0866 tests of a save",
    "model": "opus",
    "started": "2026-12-23T08:16:15.733Z",
-   "seconds": 3324,
+   "seconds": 3508,
    "finished": null,
    "effort": "high"
   }
@@ -95,7 +95,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 371,
+  "runnable_count": 372,
   "blocked_count": 13
  },
  "meter": {
@@ -145,12 +145,12 @@
   "usage_pct": 49.7,
   "work_pct": 100.0,
   "all": {
-   "pct": 73.7,
+   "pct": 74.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-23T02:42:29.299648-05:00"
   },
-  "read_at": "2026-12-23T09:11:00+00:00",
+  "read_at": "2026-12-23T09:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -161,17 +161,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T02:44:27-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-9936",
-    "k": "build",
-    "t": "Post a game score from the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-22T22:56:05-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -233,18 +222,6 @@
     "at": "2026-12-23T02:46:28-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-12114",
-    "w": "Idris",
-    "k": "tests",
-    "t": "Take the real clock out of a drawing test",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T02:01:54-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -285,7 +262,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T04:11:00-05:00",
+  "at": "2026-12-23T04:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -473,7 +450,7 @@
    }
   ],
   "count": {
-   "next": 371,
+   "next": 372,
    "wait": 1,
    "blocked": 12,
    "you": 6
@@ -547,19 +524,33 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T09:11:30Z",
+  "at": "2026-12-23T09:14:44Z",
   "s": {
-   "T-11788": [
+   "T-12114": [
+    "mergeq",
+    "1st to merge",
+    1798017224354
+   ],
+   "T-9936": [
+    "mergeq",
+    "2nd to merge",
+    1798017284354
+   ],
+   "T-9863": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-11788": "Explain cubes and settle the 3D model's look"
+   "T-12114": "Take the real clock out of a drawing test",
+   "T-9936": "Post a game score from the Builder",
+   "T-9863": "Open the study's widgets in Layers"
   },
   "wk": {
-   "T-11788": "Idris",
+   "T-12114": "Idris",
+   "T-9936": "Idris",
+   "T-9863": "Idris",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
@@ -574,25 +565,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T09:11:30Z",
+  "at": "2026-12-23T09:14:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 13
+    "parked": 12
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 16511,
+    "held": 16514,
     "retry": null,
-    "parked": 325
+    "parked": 291
    },
    "cur": [],
    "ld": [
@@ -602,12 +593,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T09:10:59Z",
+    "at": "2026-12-23T09:14:46Z",
     "ld": 3.11,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.0,
+     26.3,
      228.3
     ],
     "ss": [
@@ -617,55 +608,55 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T09:05:53Z",
-    "ld": 1.85,
+    "at": "2026-12-23T09:10:57Z",
+    "ld": 11.85,
     "c": 12,
     "sb": 1,
     "dk": [
-     321.0,
+     317.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 12,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 1,
+   "parked": 11,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-23T09:13:31+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 12,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-23T09:11:40+00:00"
+   "at": "2026-12-23T09:14:44+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T09:11:30+00:00"
+   "at": "2026-12-23T09:14:44+00:00"
   }
  },
  "fw": {
-  "at": 1798017070,
+  "at": 1798017194,
   "s": [
    [
     "main",
@@ -1031,23 +1022,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-12114/Idris",
-    "building",
-    1798009314,
-    [
-     [
-      "T-12220",
-      1,
-      1798009314,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1246,12 +1220,12 @@
   "x": [
    "held",
    "T-12041",
-   536,
+   538,
    12
   ]
  },
  "ck": {
-  "at": 1798017090,
+  "at": 1798017284,
   "n": 5,
   "j": [
    [
@@ -1262,12 +1236,24 @@
    ],
    [
     "T-0866",
+    2,
+    0,
+    1798017057
+   ],
+   [
+    "T-12019",
     0,
     null,
-    1798017038
+    1798017279
+   ],
+   [
+    "T-12019",
+    0,
+    null,
+    1798017283
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1287,15 +1273,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-23T02:44:27-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-22T22:58:28-05:00"
   },
   {
    "w": "Operator",
@@ -1323,15 +1300,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-23T02:46:28-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T02:01:54-05:00"
   }
  ],
  "reply": {
@@ -1354,12 +1322,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 6,
-  "total": 9,
-  "at": "4:11 AM",
+  "lanes": 4,
+  "total": 7,
+  "at": "4:14 AM",
   "why": "",
-  "at_iso": "2026-12-23T09:11:00+00:00",
+  "at_iso": "2026-12-23T09:14:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:14 AM ET</p></section>"
  }
 }

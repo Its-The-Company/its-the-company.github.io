@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T06:05:42.063550+00:00",
+ "at": "2026-12-23T06:08:47.056515+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-12025 website limit leftovers",
    "model": "opus",
    "started": "2026-12-23T04:40:48.998Z",
-   "seconds": 5093,
+   "seconds": 5278,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-11788 explain cubes",
    "model": "opus",
    "started": "2026-12-23T04:40:55.273Z",
-   "seconds": 5086,
+   "seconds": 5271,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-11998 outside project samples",
    "model": "opus",
    "started": "2026-12-23T04:41:04.558Z",
-   "seconds": 5077,
+   "seconds": 5262,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12034 Home Screen layout",
    "model": "opus",
    "started": "2026-12-23T05:11:59.170Z",
-   "seconds": 3222,
+   "seconds": 3407,
    "finished": null,
    "effort": "high"
   },
@@ -70,12 +70,21 @@
    "task": "[build] T-7406 widget tap wait",
    "model": "opus",
    "started": "2026-12-23T05:35:21.562Z",
-   "seconds": 1820,
+   "seconds": 2005,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-0866 stale sibling widgets",
+   "model": "opus",
+   "started": "2026-12-23T06:08:12.258Z",
+   "seconds": 34,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille",
+ "who": "Idris x5, Pernille",
  "recent": [
   {
    "name": "wrenna",
@@ -168,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-22T23:56:49.722290-05:00"
   },
-  "read_at": "2026-12-23T06:05:00+00:00",
+  "read_at": "2026-12-23T06:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -302,7 +311,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T01:05:00-05:00",
+  "at": "2026-12-23T01:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -420,6 +429,16 @@
     "at": "2026-12-23T05:35:21.562Z",
     "o": "i",
     "task": "T-7406"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people when a sibling file leaves widgets stale",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T06:08:12.258Z",
+    "o": "c",
+    "task": "T-0866"
    }
   ],
   "src": "plan",
@@ -585,22 +604,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T06:05:42Z",
+  "at": "2026-12-23T06:08:31Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797995682063
+    1797995671284
    ],
    "T-11216": [
     "mergeq",
     "2nd to merge",
-    1797994602063
+    1797994651284
    ],
    "T-12049": [
     "mergeq",
     "3rd to merge",
-    1797994662063
+    1797994651284
    ],
    "T-12106": [
     "testing",
@@ -636,7 +655,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T06:05:42Z",
+  "at": "2026-12-23T06:08:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -649,12 +668,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 188,
+    "inline": 191,
     "conflicted": null,
     "failed": null,
-    "held": 16325,
+    "held": 16328,
     "retry": null,
-    "parked": 522
+    "parked": 525
    },
    "cur": [],
    "ld": [
@@ -664,8 +683,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T06:05:16Z",
-    "ld": 2.39,
+    "at": "2026-12-23T06:08:04Z",
+    "ld": 2.55,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -673,7 +692,7 @@
      228.3
     ],
     "ss": [
-     136.9,
+     134.1,
      953.7
     ],
     "sn": []
@@ -717,15 +736,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T06:05:42+00:00"
+   "at": "2026-12-23T06:08:47+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T06:05:42+00:00"
+   "at": "2026-12-23T06:08:31+00:00"
   }
  },
  "fw": {
-  "at": 1798005887,
+  "at": 1798006015,
   "s": [
    [
     "main",
@@ -1118,7 +1137,7 @@
     0,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1290,20 +1309,14 @@
   "x": [
    "wait",
    "T-11986",
-   449,
+   451,
    10
   ]
  },
  "ck": {
-  "at": 1798005942,
+  "at": 1798006111,
   "n": 5,
   "j": [
-   [
-    "T-8861",
-    2,
-    3,
-    1798004196
-   ],
    [
     "T-10508",
     0,
@@ -1329,7 +1342,7 @@
     1798004848
    ]
   ],
-  "wn": 4
+  "wn": 5
  },
  "operators": [
   {
@@ -1414,13 +1427,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 6,
-  "total": 11,
-  "at": "1:05 AM",
+  "total": 12,
+  "at": "1:08 AM",
   "why": "",
-  "at_iso": "2026-12-23T06:05:00+00:00",
+  "at_iso": "2026-12-23T06:08:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:08 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T08:03:06.816126+00:00",
+ "at": "2026-12-23T08:06:17.764474+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,16 +34,7 @@
    "task": "[build] T-0866 stale sibling widgets",
    "model": "opus",
    "started": "2026-12-23T06:08:12.258Z",
-   "seconds": 6894,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12025 Maren's sentence",
-   "model": "opus",
-   "started": "2026-12-23T06:42:15.296Z",
-   "seconds": 4851,
+   "seconds": 7085,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[build] T-11788 looks, words, copies",
    "model": "opus",
    "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 3277,
+   "seconds": 3468,
    "finished": null,
    "effort": "high"
   },
@@ -61,13 +52,30 @@
    "task": "[build] T-11998 outside project samples",
    "model": "opus",
    "started": "2026-12-23T04:41:04.558Z",
-   "seconds": 12122,
+   "seconds": 12313,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12025 last sentence",
+   "model": "opus",
+   "started": "2026-12-23T08:05:08.905Z",
+   "seconds": 68,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Pernille",
+ "who": "Idris x2, Pernille x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12025 Maren's sentence",
+   "model": "opus",
+   "started": "2026-12-23T06:42:15.296Z",
+   "seconds": null,
+   "finished": "2026-12-23T08:04:59.717000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-11988 sky on new main",
@@ -91,14 +99,6 @@
    "started": "2026-12-23T07:18:38.061Z",
    "seconds": null,
    "finished": "2026-12-23T07:28:54.963000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10081 Test button on main",
-   "model": "opus",
-   "started": "2026-12-23T07:18:44.161Z",
-   "seconds": null,
-   "finished": "2026-12-23T07:24:15.562000+00:00"
   }
  ],
  "queue": {
@@ -159,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-23T02:42:29.299648-05:00"
   },
-  "read_at": "2026-12-23T08:03:00+00:00",
+  "read_at": "2026-12-23T08:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -275,7 +275,7 @@
   }
  ],
  "disk": {
-  "free_gb": 28,
+  "free_gb": 27,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -284,7 +284,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T03:01:00-05:00",
+   "at": "2026-12-23T03:04:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -294,7 +294,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T03:03:00-05:00",
+  "at": "2026-12-23T03:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -386,22 +386,22 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Clear two leftovers of the widget's website limits",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T06:42:15.296Z",
-    "o": "c",
-    "task": "T-12025"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Explain cubes and settle the 3D model's look",
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T07:08:29.473Z",
     "o": "c",
     "task": "T-11788"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Clear two leftovers of the widget's website limits",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T08:05:08.905Z",
+    "o": "c",
+    "task": "T-12025"
    }
   ],
   "src": "plan",
@@ -567,12 +567,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T08:02:44Z",
+  "at": "2026-12-23T08:06:17Z",
   "s": {
    "T-11089": [
     "mergeq",
     "1st to merge",
-    1798011164288
+    1798011197764
    ],
    "T-12019": [
     "testing",
@@ -601,7 +601,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T08:02:44Z",
+  "at": "2026-12-23T08:06:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -614,12 +614,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 30,
+    "inline": 33,
     "conflicted": null,
     "failed": null,
-    "held": 16442,
+    "held": 16446,
     "retry": null,
-    "parked": 257
+    "parked": 260
    },
    "cur": [],
    "ld": [
@@ -629,8 +629,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T08:02:52Z",
-    "ld": 5.27,
+    "at": "2026-12-23T08:05:56Z",
+    "ld": 4.8,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -644,12 +644,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T07:59:05Z",
-    "ld": 7.53,
+    "at": "2026-12-23T08:04:42Z",
+    "ld": 5.18,
     "c": 12,
     "sb": 1,
     "dk": [
-     329.2,
+     328.1,
      926.4
     ],
     "sn": [
@@ -684,15 +684,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T08:03:06+00:00"
+   "at": "2026-12-23T08:06:17+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T08:02:44+00:00"
+   "at": "2026-12-23T08:05:58+00:00"
   }
  },
  "fw": {
-  "at": 1798012876,
+  "at": 1798013152,
   "s": [
    [
     "main",
@@ -929,11 +929,11 @@
    [
     "main",
     "T-12025",
-    "building",
-    1798008153,
+    "review",
+    1798013112,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -942,7 +942,7 @@
     1798010535,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1046,7 +1046,7 @@
   ],
   "mh": [
    1,
-   1798011934,
+   1798013112,
    0
   ],
   "pr": 1,
@@ -1227,12 +1227,12 @@
   "x": [
    "held",
    "T-12041",
-   466,
+   471,
    10
   ]
  },
  "ck": {
-  "at": 1798012964,
+  "at": 1798013177,
   "n": 5,
   "j": [
    [
@@ -1242,10 +1242,10 @@
     1798011871
    ],
    [
-    "T-12025",
+    "T-11788",
     2,
     0,
-    1798012745
+    1798013082
    ]
   ],
   "wn": 0
@@ -1311,7 +1311,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-23T02:01:54-05:00"
   }
  ],
@@ -1337,10 +1337,10 @@
   "main": 4,
   "lanes": 6,
   "total": 10,
-  "at": "3:03 AM",
+  "at": "3:06 AM",
   "why": "",
-  "at_iso": "2026-12-23T08:03:00+00:00",
+  "at_iso": "2026-12-23T08:06:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:06 AM ET</p></section>"
  }
 }

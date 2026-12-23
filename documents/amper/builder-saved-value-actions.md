@@ -195,7 +195,7 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 </div>
 
 
-**Limits.** A list in a saved value holds at most 32 KiB, counted alike in both languages: its words' bytes in UTF-8, and 3 for each entry. A tick past that pushes out the oldest ones; an added piece past it changes nothing. Without a limit, a list that changes daily, such as headlines read, would fill the 64 KiB a widget's saved values have in all (`WidgetStateFile.scopesLimit`), and past that every tap that saves is refused. 32 KiB is 1,820 ticks like "Read 2026-12-22", over a year of four habits. Numbers and times have no limit of their own: they grow only with rows someone tapped, and dropping one in silence is worse than the red mark a refused tap leaves today.
+**Limits.** A list in a saved value holds at most 32 KiB, counted alike in both languages: its words' bytes in UTF-8, and 3 for each entry. A tick past that pushes out the oldest ones; an added piece past it changes nothing. Without a limit, a list that changes daily, such as headlines read, would fill the 64 KiB a widget's saved values have in all (`WidgetStateFile.scopesLimit`), and past that every tap that saves is refused. 32 KiB is 1,820 ticks like "Read 2026-12-22", over a year of four habits. Numbers and times have no limit of their own: they grow only with rows someone tapped. If they fill the 64 KiB, the tap is refused: the tapped row stays as it was and Activity gets a line, with no mark on the widget (states/state-spec.md s11, "A Button tap that was refused"). That is better than dropping another row's number, which nobody would see go.
 
 **Outside a row**, "This row's own value" works on the one value, and an action that needs the tapped item draws its face with no tap, as a rules Button with no saved value does today. One value used both for ticks and for numbers keeps whichever the last tap wrote; the Builder says so under Saved value.
 
@@ -261,7 +261,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 | One operation | 1,024 bytes | stays | the tapped item isn't in it. It is in the tap's args, which have 1,024 of their own |
 | A saved value's name | 32 letters | stays | a row's name is in the value, not in the key |
 | A list that Set to writes | 64 pieces | stays | what fits in 1,024 bytes |
-| A widget's saved values | 64 KiB | stays | the last word: past it nothing is saved and the tap shows the red mark |
+| A widget's saved values | 64 KiB | stays | the last word: past it nothing is saved, the widget stays as it was and Activity gets a line. No red mark (state-spec s11); T-12056 makes the next tap open PyWidget and say why |
 | Buttons of one name | 2,048 | stays | rows past it draw with no tap, as a function's do |
 | A list in one saved value | none | **32 KiB** | half of the 64, so one full list leaves room for the widget's other values (section 4) |
 | A row's name | none | **60 letters** | the tree holds it several times for each row, and a tree has 512 KiB |

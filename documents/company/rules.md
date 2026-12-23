@@ -1086,6 +1086,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-22 12:24 PM ET** ((private)): The exact edit on #612 that takes the 97% check on the 5-hour window out of rules/personal_lane.py may be put in; the applier does it between two of the main account's sessions. Right after it, the company runs tests/personal_five_hour_test.py, posts the result on #612 and merges the site's matching sentence.
 - **2026-12-22 1:55 PM ET** ((private)): The edit on #613 to the security guard may be put in. tools/ux_run.py, once committed, may read the one Anthropic key Evan saved for the app's AI tests, to hand it to the app on the company iPhone, and to check it with Anthropic in one very small paid request before and after each test of Edit with AI. The key is never printed, logged or stored. No test runs on the iPhone until an Investor says so (Evan, December 20).
 - **2026-12-22 3:45 PM ET** ((private)): Merging app changes faster comes before other process work, and the company fixes the causes at once, tools included. Whenever the Mac mini holds up merge work, more of it goes to the MacBook.
+- **2026-12-22 6:39 PM ET** ((private)): The site's main number of work done becomes the finished app tasks merged to main, with commits and design pages left out of it (on December 22 at 6:09 PM that read 16, not 150). It answers the offer in #503 c7971265042.
 {% endraw %}
 
 </div>

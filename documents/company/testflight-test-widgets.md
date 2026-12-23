@@ -122,7 +122,7 @@ the step sensor says "steps: not on this device"). The test notification arrives
 button, and the refresh button with its age line. The whole widget's tap follows its project's When tapped setting
 (open the app, open a link, run a function, or open an app from the launcher slots). Rows: the counter; the last
 tap ("+1 at 12:20 AM, ran in the widget, 0.6 s"); taps counted against run log rows ("12 taps, 12 rows"); refused
-taps with their badge.
+taps, listed in Activity with no mark on the widget (since 12-22, T-10073 and T-11962; this said "with their badge").
 
 **Proves.** The buttons lines: T-4548 (read one action value strictly), T-4549 (actions in the manifest), T-4550
 (the Python contract), T-4552 (route a tap by its action), T-4553 (signed links), T-4554 (one state commit across
@@ -133,7 +133,7 @@ run); T-4185 (launcher widgets open the chosen apps); T-4581 (taps in iPad windo
 **Pass or fail on the phone.** Pass: each "+1" tap raises the counter by exactly one within about 2 s without
 opening the app; the toggle flips once per tap; each When tapped choice opens what it names; taps counted equals
 run log rows. Fail: a tap that opens the app when it should not, a counter that jumps by two or not at all, a
-count that differs from the rows, or a refused tap with no badge.
+count that differs from the rows, or a refused tap with no line in Activity.
 
 ### 2.3 Test: Python in the widget
 

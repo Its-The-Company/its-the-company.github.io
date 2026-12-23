@@ -937,12 +937,13 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `deferred`, `lane_outcome=late`, `reason=gave_way` | as above | `o.waited` | no | `d.wait.turn`, `d.noran` |
    | `deferred`, `lane_outcome=closed` | as above | `o.waited` | no | `d.wait.stop`, `d.noran` |
    | `busy` | as above | `o.waited` | no | `d.wait.busy`, `d.noran` |
-   | `deferred` or `busy`, trigger `widget_action` (a Button tap in the widget, never queued: ADR-011 s7; T-4478 L3) | as above | `o.tapnorun` | no | `d.noran` |
-   | `oom_guard`, `lane_outcome=oom_guard` | `clock`, `text.secondary` | `o.lowmem` | no | `d.mem.skip`, `d.noran` (frame 14) |
+   | `deferred` or `busy`, trigger `widget_action` (a Button tap in the widget, never queued: ADR-011 s7; T-4478 L3) | as above | `o.tapnorun` | no | `d.tap.busy`, `d.tap.closed` with `lane_outcome=closed`, `d.tap.moved` for `deferred`; `d.noran` |
+   | `error`, `error_type` `TapNotRun` (every tap that ran nothing for another reason, both lanes; T-11962) | as above | `o.tapnorun` | no | the `d.tap.*` line its `reason` names (12.12), `d.noran`. Built today as a failure: red cross, the raw word, counted in Failed (T-12055) |
+   | `oom_guard`, `lane_outcome=oom_guard` | `clock`, `text.secondary` | `o.lowmem` | no | `d.mem.skip`, or `d.tap.mem` with trigger `widget_action`; `d.noran` (frame 14) |
    | `oom_guard`, `lane_outcome=demoted`, `reason=refused` | as above | `o.moved` | no | `d.moved.mem`, `d.noran`, the 12.4.3 card (frame 18, AX5) |
    | any word with `lane_outcome=deadline` | the word's own | the word's own | the word's | `d.late.show` first (frame 17) |
    | `expired` | `clock`, `text.secondary` | `o.expired` | no | **never written at HEAD**: `recordExpiry` has no caller (T2 not built) |
-   | `conflict` | | | | **never written**: reserved word only |
+   | `conflict` (a button's function whose save came second to another change; written since ADR-011) | `clock`, `text.secondary` | `o.second` | no | `d.tap.second`, output |
    | `entitlement_lost` | no row: not a run (a locked premade logs nothing) | | | |
 
 </div>
@@ -950,7 +951,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    **The oom_guard badge (T-1714).** From the second skip in a row, `status.json` badges a stale picture, but no oom_guard row is in Failed (nothing in the script failed). So while `last_outcome` is `oom_guard` with the badge, the strip reads `st.mem` · `st.mem.d` in `status.warning`, and `show=failed` opens **All**, so the badge's screen always holds the rows that set it (frame 13). Every other state keeps 12.2's route. Idris: confirm in T-0048. *T-10073, 2026-12-22 (an Investor, #503 c7793162139):* the strip still turns to `st.mem` from the second skip in a row, but the widget draws the badge for it only when the run before the skips had failed (`failing_since` set; state-spec s11). After a good run the strip alone says it.
 
-   **12.4.1 Triggers** (line 2 and Started by). Written at HEAD: `app_foreground` → `t.open`; `editor_save` → `t.save`; `settings_saved` (T-4468: a premade's settings Page saved its file, so the premade runs; foreground, never a background trigger; Export reads "After a settings change"); `shortcut` → `t.sc` (T-1716, the Refresh Widgets intent); `system` → `t.sys` (every in-widget turn, and a run whose bridge info has none); no trigger → `t.draw` (too-big rows only). Recovery rows carry the crashed run's trigger. **Never written at HEAD:** `bg_refresh` (`t.bg`, T2 only; since T-2234 no frame shows it: frames 2-11 use the app lane's `t.open`, `t.save` and `t.sc`, so they hold with the lane flag off, and the in-widget `t.sys` rows are frames 13-18), `intent`, `location_wake`, `push`, `widget_action`, `control`, `deep_link`.
+   **12.4.1 Triggers** (line 2 and Started by). Written at HEAD: `app_foreground` → `t.open`; `editor_save` → `t.save`; `settings_saved` (T-4468: a premade's settings Page saved its file, so the premade runs; foreground, never a background trigger; Export reads "After a settings change"); `shortcut` → `t.sc` (T-1716, the Refresh Widgets intent); `system` → `t.sys` (every in-widget turn, and a run whose bridge info has none); no trigger → `t.draw` (too-big rows only). Recovery rows carry the crashed run's trigger. **Never written at HEAD:** `bg_refresh` (`t.bg`, T2 only; since T-2234 no frame shows it: frames 2-11 use the app lane's `t.open`, `t.save` and `t.sc`, so they hold with the lane flag off, and the in-widget `t.sys` rows are frames 13-18), `intent`, `location_wake`, `push`, `widget_action`, `control`, `deep_link`. *2026-12-22 (T-11962):* two of these are written now. `intent` is the widget's Refresh button, `t.tap` (states/state-spec.md s10 d). `widget_action` is a tap that runs something: a button, a whole widget set to run a function, or a Control; its words are `t.tapped`, and until T-12055 the screen prints the raw word.
 
    **12.4.2 In-widget rows.** The extension writes `deferred`, `killed`, `oom_guard`, its runs' own words, and `lane_outcome=deadline`. Each carries `lane.widget` on line 2 and `d.where.w` as Ran in. The lane flag is off in Release (LaneGuard.swift:16), so v1 shows none of them.
 
@@ -1050,12 +1051,14 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `o.big` | Too big to draw | row reason, tree_too_large | DRAFT |
    | `o.expired` | Cut short by iOS | row reason, outcome expired (not a failure) | DRAFT |
    | `o.waited` | Waited for the next run | row reason, outcome deferred or busy (not a failure) | DRAFT |
-   | `o.tapnorun` | Didn't run | row reason, outcome deferred or busy with trigger widget_action (a tap is never queued; not a failure) | DRAFT (Maren, T-4478 L3) |
+   | `o.tapnorun` | Didn't run | row reason, outcome deferred or busy with trigger widget_action (a tap is never queued; not a failure), and error type TapNotRun (T-11962) | DRAFT (Maren, T-4478 L3) |
+   | `o.second` | Not saved | row reason, outcome conflict (not a failure) | DRAFT |
    | `o.lowmem` | Skipped: memory was low | row reason, outcome oom_guard (not a failure) | DRAFT |
    | `t.open` | When [appname] opened | trigger app_foreground (T1) | DRAFT |
    | `t.save` | After a save | trigger editor_save (T1 from the editor's save) | DRAFT |
    | `t.bg` | Background refresh | trigger bg_refresh (T2 only: never written at HEAD, so no frame shows it) | DRAFT |
    | `t.sc` | From Shortcuts | trigger shortcut (T3 Refresh Widgets, T4 Run Script) | DRAFT |
+   | `t.tapped` | From a tap | trigger widget_action: a button, a whole widget that runs a function, or a Control (T-11962) | DRAFT |
    | `lane.widget` | In widget | chip on a row that ran in the extension lane; only when the lane flag is on | DRAFT |
    | `clear` | Clear Activity | last row of the list, status.danger | DRAFT |
    | `clear.t` | Clear Activity? | alert title | DRAFT |
@@ -1121,6 +1124,18 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `d.moved.kill` | Its last run never finished. It runs in [appname] from now on. | killed, lane_outcome demoted, reason marker | DRAFT |
    | `d.nostart` | Python could not start in the widget, so your script did not run. The widget kept its last picture; opening [appname] updates it. | error, lane_outcome start_failed | DRAFT |
    | `d.late.show` | This finished after the widget had to show a picture. The new one shows at the next update. | any row with lane_outcome deadline | DRAFT |
+   | `d.tap.busy` | Another run was still going. Tap again. | busy, trigger widget_action (this and the d.tap rows below: T-11962, the run detail's line under the header) | DRAFT |
+   | `d.tap.closed` | A run in the widget would not stop, so the widget had to start again. Tap again. | busy, trigger widget_action, lane_outcome closed | DRAFT |
+   | `d.tap.moved` | This widget runs in [appname] now, and the button had not been drawn again yet. Tap again. | deferred, trigger widget_action; TapNotRun, reason `not in the widget lane` | DRAFT |
+   | `d.tap.mem` | There was not enough free memory to run it safely. Tap again. | oom_guard, trigger widget_action | DRAFT |
+   | `d.tap.changed` | This button changed after the widget was last drawn. It's up to date now, so tap it again. | TapNotRun, reason `changed since drawn` | DRAFT |
+   | `d.tap.gone` | “[function]” isn't in this widget's script any more. Choose another in the widget's settings. | TapNotRun, reason `not declared: [function]` (N2's words) | DRAFT |
+   | `d.tap.unsaved` | The tap could not be saved just then. Tap again. | TapNotRun, reason `state not saved:` with conflict, stateLockTimeout or writeFailed; `no snapshot: stateLockTimeout` | DRAFT |
+   | `d.tap.full` | This widget's saved values are full, so the tap was not saved. | TapNotRun, reason `state not saved: tooLarge` | DRAFT |
+   | `d.tap.unread` | This widget's saved values could not be read, so the tap was not saved. | TapNotRun, a reason that ends `unreadable` or `notAnObject` | DRAFT |
+   | `d.tap.stopped` | iOS stopped this tap before it ran. Tap again. | TapNotRun, reason `cancelled` | DRAFT |
+   | `d.tap.second` | Another change was saved while this ran, so this one was dropped. Tap again. | outcome conflict | DRAFT |
+   | `d.tap.other` | [reason] | TapNotRun with any other reason: the row's own words, as written (a Control's `control: …` without its first word) | DRAFT |
    | `lift.t` | Runs in [appname] for now | T-1643 card: under the strip while the widget is moved, and on the row that moved it | DRAFT |
    | `lift.b` | It ran without a problem in [appname]. If it fails in the widget again, it moves back. | T-1643 card body after an ok run in [appname] | DRAFT |
    | `lift.wait` | Once it runs without a problem here, you can try it in the widget again. | T-1643 card body before that ok run; no button | DRAFT |

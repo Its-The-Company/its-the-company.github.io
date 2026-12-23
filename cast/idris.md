@@ -28,6 +28,8 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 # Idris's memory
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
+- T-12128 12-23 (T-12128-idris/wt, branch T-12128-tile, e1bdf45a88, partial): a control's tile says Choose a control or Make one in PyWidget; the location card goes by its own list. No Swift test has run. Owed: ProjectWidgetListTests, LocationWidgetsTests, WidgetControlTests on the MacBook, the tile seen, Maren's words for the Pro case, a reader. Lesson: when words depend on a list, find every change that must reload them.
+
 - T-11988 12-23 (T-11988-idris/wt, branch T-11988-settle, 800c004113): Patterns' day of sky settled on T-10029. Owed: a new review, land:xc, the change seen on a Home Screen. Lesson: a page's measured numbers go stale when another task lands first; keep the probe (../probe_worst.py) and run it again.
 
 - T-12034 12-23 (T-12034-idris/wt, 2844120686, built; state.md): the layout screen without its tab bar. Owed: the 17e look (Operator), land:xc, a reader. Lessons: before a UI test asks for a button, read when the app draws it; "N executed" counts second tries.
@@ -36,7 +38,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-0866 12-23 (/Volumes/Company SSD/company-scratch/T-0866-idris/wt, T-0866-settle, 0cef39c1a5, built): background time for a save's run; a refused send's clock at once. Rest: T-12234 to T-12237. Owed: the reds with `stop.set()` and the reload taken out, a reader, land:xc. Lessons: -only-testing takes class names, and a test file can hold only `extension BridgeTests`; stand-ins and `swiftc -typecheck` save a queue hour; at AX5 a list's card isn't in the tree until scrolled to.
 
-- T-8563 12-23 (T-8563-idris/wt, branch T-8563-curves, 7ef3b36269, partial): a line in a drawn Shape bends by a dot on it; catalog minor 44. Owed: the UI test on the 17e, Maren's words, a reader, land:host, land:xc. Lessons: a setting kept on a point needs a rule for deleting and moving points; a `since` with no row goes in choices_since; compile Swift in a small scratch package before asking for the MacBook.
+- T-8563 12-23 (T-8563-idris/wt, 4 commits, partial): a line in a drawn Shape bends by a dot on it; catalog minor 44. Maren's words and Pernille's four points are in. Owed: one MacBook run (units, UI test never run), a reader, land:host, land:xc. Lessons: a `since` with no row goes in choices_since; "every k-th" of an alternating list drops one kind whole; before `xc_run --local` read the runner's check-in (origin/macbook-results:runner/checkin.json): silent for long, the run falls back to the Mac mini.
 
 - T-12093, T-12039, T-12071, T-12058 (12-22): see archive.md.
 

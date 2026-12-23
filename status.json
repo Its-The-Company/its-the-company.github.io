@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T13:54:35.581003+00:00",
+ "at": "2026-12-23T14:02:26.571135+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -122,7 +122,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:41:16.432100-05:00"
   },
-  "read_at": "2026-12-23T13:54:00+00:00",
+  "read_at": "2026-12-23T14:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -248,7 +248,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T08:53:00-05:00",
+   "at": "2026-12-23T09:02:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -258,7 +258,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T08:54:00-05:00",
+  "at": "2026-12-23T09:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -488,42 +488,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T13:54:35Z",
+  "at": "2026-12-23T14:02:16Z",
   "s": {
    "T-12245": [
     "mergeq",
     "1st to merge",
-    1798026635581
+    1798026616412
    ],
    "T-9936": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1798029755581
+    "mergeq",
+    "2nd to merge",
+    1798026616412
    ],
    "T-12263": [
     "mergeq",
     "3rd to merge",
-    1798030415581
+    1798030396412
    ],
    "T-12158": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1798029755581
+    1798029736412
    ],
    "T-9282": [
     "mergetest",
     "Xcode checks on the MacBook, 4th to merge",
-    1798029755581
+    1798029736412
    ],
    "T-12114": [
     "mergeq",
     "5th to merge",
-    1798033535581
+    1798034536412
    ],
    "T-11977": [
-    "mergetest",
-    "Xcode checks on the MacBook, 6th to merge",
-    1798029755581
+    "mergeq",
+    "6th to merge",
+    1798034536412
    ],
    "T-12100": [
     "testing",
@@ -534,6 +534,21 @@
     "testing",
     "MacBook \u00b7 test",
     null
+   ],
+   "T-10581": [
+    "testq",
+    "1st for a Simulator",
+    1798034476412
+   ],
+   "T-11969": [
+    "testq",
+    "1st for a Simulator",
+    1798034476412
+   ],
+   "T-9573": [
+    "testq",
+    "1st for a Simulator",
+    1798034476412
    ]
   },
   "nm": {
@@ -545,7 +560,10 @@
    "T-12114": "Take the real clock out of a drawing test",
    "T-11977": "Tap a value's number, not only its unit",
    "T-12100": "Rerun a skipped suite before its pass is kept",
-   "T-12106": "Merge app changes after a quick check"
+   "T-12106": "Merge app changes after a quick check",
+   "T-10581": "Let the AI preview write its project copy on phones",
+   "T-11969": "Run every unit test on the new widget picker",
+   "T-9573": "Make a Control's run redraw its widget on older iOS"
   },
   "wk": {
    "T-12245": "Odalys",
@@ -557,6 +575,9 @@
    "T-11977": "Idris",
    "T-12100": "Odalys",
    "T-12106": "Odalys",
+   "T-10581": "Idris",
+   "T-11969": "Idris",
+   "T-9573": "Idris",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
@@ -570,42 +591,34 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T13:54:35Z",
+  "at": "2026-12-23T14:02:16Z",
   "mq": {
    "n": {
-    "checking": 4,
-    "inline": 3,
+    "checking": 2,
+    "inline": 5,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 17
+    "parked": 11
    },
    "m": {
-    "checking": 72,
-    "inline": 61,
+    "checking": 80,
+    "inline": 69,
     "conflicted": null,
     "failed": null,
-    "held": 16794,
+    "held": 16802,
     "retry": null,
-    "parked": 376
+    "parked": 541
    },
    "cur": [
-    [
-     [
-      "T-9936"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     72
-    ],
     [
      [
       "T-12158"
      ],
      "iPhone app tests",
      "MacBook",
-     72
+     80
     ],
     [
      [
@@ -613,15 +626,7 @@
      ],
      "iPhone app tests",
      "MacBook",
-     72
-    ],
-    [
-     [
-      "T-11977"
-     ],
-     "iPhone app tests",
-     "MacBook",
-     72
+     80
     ]
    ],
    "ld": [
@@ -631,12 +636,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T13:53:48Z",
-    "ld": 4.68,
+    "at": "2026-12-23T14:02:17Z",
+    "ld": 3.71,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.5,
+     27.2,
      228.3
     ],
     "ss": [
@@ -648,17 +653,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T13:41:13Z",
-    "ld": 33.49,
+    "at": "2026-12-23T13:58:28Z",
+    "ld": 12.93,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     315.8,
+     316.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4",
+     "itsthecompany-runner",
      "itsthecompany-runner-5"
     ]
    }
@@ -690,15 +694,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T13:54:35+00:00"
+   "at": "2026-12-23T14:02:26+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T13:54:35+00:00"
+   "at": "2026-12-23T14:02:16+00:00"
   }
  },
  "fw": {
-  "at": 1798034006,
+  "at": 1798034507,
   "s": [
    [
     "main",
@@ -1046,7 +1050,15 @@
     "T-10581/Idris",
     "building",
     1798031799,
-    [],
+    [
+     [
+      "T-11969",
+      1,
+      1798031799,
+      1,
+      1
+     ]
+    ],
     0,
     0
    ],
@@ -1055,7 +1067,15 @@
     "T-9573/Idris",
     "building",
     1798031799,
-    [],
+    [
+     [
+      "T-11969",
+      1,
+      1798031799,
+      1,
+      1
+     ]
+    ],
     0,
     0
    ],
@@ -1183,20 +1203,7 @@
   "t": [
    "T-12100",
    1798033780,
-   [
-    [
-     "T-12114",
-     1798017233
-    ],
-    [
-     "T-11977",
-     1798018436
-    ],
-    [
-     "?",
-     1798027629
-    ]
-   ],
+   [],
    null
   ],
   "m": [
@@ -1284,26 +1291,14 @@
   "x": [
    "held",
    "T-12071",
-   655,
-   5
+   663,
+   2
   ]
  },
  "ck": {
-  "at": 1798034075,
+  "at": 1798034536,
   "n": 5,
   "j": [
-   [
-    "T-9936",
-    2,
-    3,
-    1798032460
-   ],
-   [
-    "T-11977",
-    2,
-    2,
-    1798032465
-   ],
    [
     "T-11969",
     0,
@@ -1406,10 +1401,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "8:54 AM",
+  "at": "9:02 AM",
   "why": "",
-  "at_iso": "2026-12-23T13:54:00+00:00",
+  "at_iso": "2026-12-23T14:02:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:54 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:02 AM ET</p></section>"
  }
 }

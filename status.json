@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T21:32:06.529750+00:00",
+ "at": "2026-12-23T21:35:40.140936+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[release] T-12410 send Build 24",
    "model": "opus",
    "started": "2026-12-23T21:29:48.386Z",
-   "seconds": 138,
+   "seconds": 351,
    "finished": null,
    "effort": "high"
   },
@@ -31,17 +31,44 @@
    "task": "[ops] T-12379 why was reverted",
    "model": "opus",
    "started": "2026-12-23T21:29:56.529Z",
-   "seconds": 130,
+   "seconds": 343,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12506 Python layer runtime",
+   "model": "opus",
+   "started": "2026-12-23T21:34:02.873Z",
+   "seconds": 97,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[test] owed MacBook runs, T-12025 first",
+   "model": "opus",
+   "started": "2026-12-23T21:35:10.437Z",
+   "seconds": 29,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12333, T-10103 and T-0866 leftovers",
+   "model": "opus",
+   "started": "2026-12-23T21:35:16.548Z",
+   "seconds": 23,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Odalys",
+ "who": "Idris x2, Odalys, Pernille x2",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 412,
+  "runnable_count": 413,
   "blocked_count": 16
  },
  "meter": {
@@ -96,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-23T15:51:48.003914-05:00"
   },
-  "read_at": "2026-12-23T21:32:00+00:00",
+  "read_at": "2026-12-23T21:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -233,7 +260,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T16:32:00-05:00",
+  "at": "2026-12-23T16:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -269,11 +296,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-12506 Python layer runtime",
+   "model": "opus",
+   "since": "2026-12-23T21:34:02.873Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
@@ -321,6 +349,36 @@
     "at": "2026-12-23T21:29:56.529Z",
     "o": "c",
     "task": "T-12379"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Run a project's own Python inside a Builder layer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:34:02.873Z",
+    "o": "c",
+    "task": "T-12506"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Clear two leftovers of the widget's website limits",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:35:10.437Z",
+    "o": "c",
+    "task": "T-12025"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Check every new build on the company iPhone first",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T21:35:16.548Z",
+    "o": "c",
+    "task": "T-12333"
    }
   ],
   "src": "plan",
@@ -411,7 +469,7 @@
    }
   ],
   "count": {
-   "next": 412,
+   "next": 413,
    "wait": 2,
    "blocked": 14,
    "you": 9
@@ -460,17 +518,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T21:32:06Z",
+  "at": "2026-12-23T21:35:40Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059186529
+    1798059220140
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798060446529
+    1798060480140
    ],
    "T-12041": [
     "testing",
@@ -549,7 +607,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T21:32:06Z",
+  "at": "2026-12-23T21:35:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,12 +620,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": 31,
     "conflicted": null,
     "failed": null,
-    "held": 17252,
+    "held": 17255,
     "retry": null,
-    "parked": 841
+    "parked": 845
    },
    "cur": [],
    "ld": [
@@ -577,8 +635,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T21:31:41Z",
-    "ld": 4.5,
+    "at": "2026-12-23T21:35:44Z",
+    "ld": 4.1,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -592,17 +650,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T21:25:33Z",
-    "ld": 19.05,
+    "at": "2026-12-23T21:32:36Z",
+    "ld": 16.14,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     347.9,
+     372.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -633,15 +690,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T21:32:06+00:00"
+   "at": "2026-12-23T21:35:40+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T21:32:06+00:00"
+   "at": "2026-12-23T21:35:40+00:00"
   }
  },
  "fw": {
-  "at": 1798061413,
+  "at": 1798061677,
   "s": [
    [
     "main",
@@ -756,7 +813,7 @@
     1798023434,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -885,6 +942,15 @@
     0
    ],
    [
+    "main",
+    "T-12506",
+    "building",
+    1798061630,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-7015/Idris",
     "building",
@@ -959,7 +1025,7 @@
   ],
   "mh": [
    1,
-   1798061174,
+   1798061630,
    0
   ],
   "pr": 1,
@@ -976,11 +1042,6 @@
    null
   ],
   "m": [
-   [
-    "T-12080",
-    1798003915,
-    0
-   ],
    [
     "T-12133",
     1798004311,
@@ -1232,10 +1293,11 @@
     0
    ]
   ],
-  "x": null
+  "x": null,
+  "mn": 51
  },
  "ck": {
-  "at": 1798061526,
+  "at": 1798061740,
   "n": 5,
   "j": [
    [
@@ -1272,8 +1334,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 4:28 PM Message on GitHub",
-   "at": "2026-12-23T16:29:31-05:00"
+   "t": "Work session",
+   "at": "2026-12-23T16:34:29-05:00"
   },
   {
    "w": "Operator",
@@ -1331,26 +1393,14 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-23T21:21:16Z",
-  "seconds": 107.0
+  "sent": "2026-12-23T21:28:22Z",
+  "seconds": 366.0
  },
- "inbox": [
-  {
-   "id": "c8009503617",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "What is the progress on the request..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1358,13 +1408,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 5,
   "lanes": 6,
-  "total": 8,
-  "at": "4:32 PM",
+  "total": 11,
+  "at": "4:35 PM",
   "why": "",
-  "at_iso": "2026-12-23T21:32:00+00:00",
+  "at_iso": "2026-12-23T21:35:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:35 PM ET</p></section>"
  }
 }

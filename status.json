@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T11:08:01.744325+00:00",
+ "at": "2026-12-23T11:11:06.013882+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[review] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T10:04:44.961Z",
-   "seconds": 3796,
+   "seconds": 3981,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-11788 last review points",
    "model": "opus",
    "started": "2026-12-23T10:17:00.238Z",
-   "seconds": 3061,
+   "seconds": 3245,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-12128 Control Center words",
    "model": "opus",
    "started": "2026-12-23T10:33:25.447Z",
-   "seconds": 2076,
+   "seconds": 2260,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-0866 review points",
    "model": "opus",
    "started": "2026-12-23T10:33:34.210Z",
-   "seconds": 2067,
+   "seconds": 2251,
    "finished": null,
    "effort": "high"
   }
@@ -109,19 +109,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 3.0,
+   "pct": 4.0,
    "resets_at": "2026-12-23T10:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-23T05:54:14.989542-05:00",
+   "read_at": "2026-12-23T06:09:24.191884-05:00",
    "source": "live",
-   "left": 97.0,
+   "left": 96.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 91.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-23T05:54:14.989542-05:00",
+   "read_at": "2026-12-23T06:09:24.191884-05:00",
    "source": "live",
    "left": 9.0,
    "left_words": "of your weekly allowance left"
@@ -133,7 +133,7 @@
    "read_at": "2026-12-23T05:37:12.943159-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-23T05:54:14.989542-05:00"
+  "read_at": "2026-12-23T06:09:24.191884-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T11:08:00+00:00",
+  "read_at": "2026-12-23T11:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -319,7 +319,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T06:08:00-05:00",
+  "at": "2026-12-23T06:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -592,48 +592,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T11:08:01Z",
+  "at": "2026-12-23T11:10:54Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798023541744
+    1798023534965
    ],
    "T-12114": [
     "mergeq",
     "2nd to merge",
-    1798023901744
+    1798023894965
    ],
    "T-9936": [
     "mergeq",
     "3rd to merge",
-    1798023421744
+    1798023414965
    ],
    "T-11977": [
     "mergeq",
     "4th to merge",
-    1798023841744
-   ],
-   "T-11969": [
-    "merged",
-    "on main 6:09 PM ET",
-    1797980959000,
-    "Idris"
+    1798023834965
    ]
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-12114": "Take the real clock out of a drawing test",
    "T-9936": "Post a game score from the Builder",
-   "T-11977": "Tap a value's number, not only its unit",
-   "T-11969": "Run every unit test on the new widget picker"
+   "T-11977": "Tap a value's number, not only its unit"
   },
   "wk": {
    "T-10508": "Odalys",
    "T-12114": "Idris",
    "T-9936": "Idris",
    "T-11977": "Idris",
-   "T-11969": "Idris",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
    "T-12106": "Odalys",
@@ -649,7 +641,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T11:08:01Z",
+  "at": "2026-12-23T11:10:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -662,12 +654,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 6,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
-    "held": 16628,
+    "held": 16630,
     "retry": null,
-    "parked": 442
+    "parked": 445
    },
    "cur": [],
    "ld": [
@@ -677,8 +669,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T11:07:28Z",
-    "ld": 3.48,
+    "at": "2026-12-23T11:10:30Z",
+    "ld": 3.57,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -730,15 +722,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T11:08:01+00:00"
+   "at": "2026-12-23T11:11:06+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-23T11:07:52+00:00"
+   "at": "2026-12-23T11:11:06+00:00"
   }
  },
  "fw": {
-  "at": 1798024011,
+  "at": 1798024141,
   "s": [
    [
     "main",
@@ -1343,12 +1335,12 @@
   "x": [
    "held",
    "T-12071",
-   488,
+   490,
    15
   ]
  },
  "ck": {
-  "at": 1798024081,
+  "at": 1798024254,
   "n": 5,
   "j": [
    [
@@ -1447,10 +1439,10 @@
   "main": 4,
   "lanes": 6,
   "total": 10,
-  "at": "6:08 AM",
+  "at": "6:11 AM",
   "why": "",
-  "at_iso": "2026-12-23T11:08:00+00:00",
+  "at_iso": "2026-12-23T11:11:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:08 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:11 AM ET</p></section>"
  }
 }

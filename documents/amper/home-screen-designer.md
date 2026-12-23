@@ -5,7 +5,7 @@ section: "documents"
 description: "The design as it stands, redrawn on 12-13 from Evan&#x27;s notes. The top row is the designer in three steps: Add asks Widget or App, and Widget opens the Gallery as a picker (frames 01 and 03); a widget is selected the\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/home-screen-designer.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 63 · Wed Dec 23</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -139,8 +139,9 @@ Redrawn 12-13 from Evan's notes (above); the frames are under "Drawings (step 2)
 1. **The row and the name.** The Projects row keeps its picture and its counts (the row is already called Home
    Screen), and its screen, "Home Screen layout" until T-7718, is renamed **Home Screen**, on a line of its own under
    the bar as the frames draw it. The three-part control stays: **Layout \| Usage \| Steps**. Layout is the designer. The top
-   bar carries the AI button left of a pill with Undo and More (both in the planner's bar today) and a new **+**, as
-   Projects carries its AI button left of its pill (T-8267).
+   bar carries the AI button left of a pill with **+**, Undo (an arrow) and More, in that order, as Projects carries its AI
+   button left of its pill (T-8267). The AI button and + are in Layout only. On an iPhone the screen has no tab bar
+   (T-12034; "The bar and the foot of the screen", below).
 2. **Add asks Widget or App first** (frames 01, 02). Tapping a free place, or **+** (the first free place), opens Add
    with two large choices and nothing else: **Widget** ("Search the Gallery, or pick one of your own") and **App** ("A
    box goes in now. Choose its app now or later"). The tapped place stays ringed, one place until a size is chosen. In the dock, which holds apps only
@@ -247,10 +248,107 @@ Redrawn 12-13 from Evan's notes (above); the frames are under "Drawings (step 2)
    of how the waves should meet, with "They meet" and "They don't meet" (which opens the fixes). An app box's step
    says "Put any app you like at row 1, place 1".
 
+### The bar and the foot of the screen (T-12034)
+
+Maren's look of 12-22 at the layout screen as T-7718 left it, on two points from Pernille's review. Idris built it the same
+day. "Measured" is the iPhone 17e (390 x 844, iOS 27.0) and the company iPhone SE (375 x 667, iOS 27.3), before the change;
+"sum" is every other iPhone, worked out and not seen.
+
+**Decided:** the layout screen hides the app's tab bar on every iPhone, and the canvas, the dock and the spaces keep their
+sizes. Once the name's line has scrolled away, Usage and Steps say "Home Screen" in the bar, and Layout's bar stays empty.
+Undo is the arrow the frames draw. The two go together: Apple's reason for keeping a tab bar is that without it "people can
+forget which area of the app they're in", so if the tabs go, the name must come back wherever a person can scroll it away and
+nothing else on the screen says it.
+
+**The name in the bar.** The words need 107 points. The room for them, between the buttons, less the 12 iOS keeps on each side:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The bar and the foot of the screen (T-12034), scrolls sideways" data-n="2 3 4 5 6" style="--tw:578px" markdown="1">
+
+| iPhone, text, opened from | Layout, Undo a word | with the arrow | and T-8659's AI button | Usage, Steps, Undo a word | with the arrow |
+|---|---|---|---|---|---|
+| 17e, default, Projects | 117 | 132 | 76 | 171 | 186 |
+| 17e, default, Gallery | 89 | 104 | 48 | 142 | 158 |
+| 17e, Accessibility XL, Projects | 97 | 115 | 59 | 156 | 174 |
+| 17e, Accessibility XL, Gallery | 60 | 78 | 22 | 119 | 137 |
+| SE, default, Projects | 102 | 118 | 62 | 155 | 171 |
+| SE, default, Gallery | 72 | 89 | 33 | 125 | 142 |
+| SE, Accessibility XL, Projects | 81 | 99 | 43 | 140 | 158 |
+| SE, Accessibility XL, Gallery | 43 | 61 | 5 | **102** | 120 |
+
+</div>
+
+
+The two "word" columns are measured. The others take the arrow to be as wide as More (40 points, 46 at Accessibility XL).
+
+- **Layout stays empty.** By sum some of the drawn phone is on screen at every scroll position, so the drawing says which
+  screen it is, and Apple allows that: "If titling a toolbar seems redundant, you can leave the title area empty." The words
+  also can't be whole there: they fit in one case of eight with Undo a word, and in none once the AI button lands.
+- **Usage and Steps are lists.** The 12 apps of Few pages make over 1,600 points, so the name, the parts and the heading all
+  scroll away. There is no + in the bar there, so there is room, and the arrow closes the one cut case.
+- **Nothing narrower than 375 points** (Display Zoom) says it: the name would be cut.
+- **+, Undo, More, in that order.** The frames draw Undo first, but they never show the part changing. + is there in Layout
+  only, and at the left end it comes and goes without moving the other two under a finger.
+- **The arrow has a second reason.** Apple warns that a word beside a symbol "can create the illusion of a single action", and
+  "+ Undo" reads that way. The Undo on the "Added to Projects" card stays a word (frame 05).
+- **Turned down:** a cut or shrunk name in Layout; a shorter word (the row on Projects says "Home Screen"); the three parts
+  pinned under the bar, which takes about 48 points from the screens that have least.
+
+**The foot of the screen,** opened from Projects at the default text size, nothing scrolled, in points from the top. The
+letters of the dock's names end 12 points under its apps.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The bar and the foot of the screen (T-12034), scrolls sideways" data-n="2 3 4" style="--tw:801px" markdown="1">
+
+| iPhone | the tab bar started at | apps end | names end | with no tab bar |
+|---|---|---|---|---|
+| SE, 375 x 667 (measured) | 584 | 719 | 731 | scroll 78 and the whole drawn phone shows |
+| 11 Pro, 375 x 812 (sum) | 729 | **743** | **755** | foot at 778: names clear by 23, the phone's outline by 9 |
+| 17e, 390 x 844 (measured) | 761 | 746 | 758 | foot at 810: names clear by 52 |
+| 14 Pro, 15, 15 Pro, 16, 393 x 852 (sum) | 769 | 758 | **770** | foot at 818: names clear by 48 |
+| 16 Pro, 17, 18 Pro, 402 x 874 (sum) | 791 | 761 | 773 | foot at 840: names clear by 67 |
+
+</div>
+
+
+At Accessibility XL the apps ran under the tab bar on all five (17e and SE measured), and on the SE it covered the sixth row
+of apps as well. Scrolling didn't settle it: while a finger is on a cell the page doesn't scroll, so an app can't be carried
+to a dock that is out of sight. On the SE the drawing is 517 points tall and the room between the two bars was 510, so no
+scroll position showed all of it; without the tab bar there are 593.
+
+Where the room could come from, on the 11 Pro, which needs 26 points to clear the names:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: The bar and the foot of the screen (T-12034), scrolls sideways" style="--tw:804px" markdown="1">
+
+| Way | Moves the dock up | |
+|---|---|---|
+| Smaller canvas, 0.72 to 0.68 | 27 | Clears by 1, and not at Accessibility XL. Every widget gets harder to read, and there is a second scale to test |
+| Shorter dock, its pads 16 to 8 | 6 | Not enough |
+| Less space, the two gaps by the page row 16 to 8 | 16 | Not enough |
+| **No tab bar** (chosen) | **49**, and 83 on the SE | Enough, and nothing on the screen changes size |
+
+</div>
+
+
+**What speaks against it.** Apple asks for the tab bar to stay visible, and our own rule is that a pushed page of Projects
+keeps it ([`setup-tab.md`](setup-tab.html)). The cost is one more tap, Back, to reach the Gallery or Settings. It is right here because this is a
+canvas a finger works on, not a page to read. The Builder hides the tabs for that reason, and this same screen opened from the
+Gallery never had any. T-8659 needs the foot for its text field (frame 13). The tabs go in all three parts, so the foot
+doesn't change with the part. On an iPad at a regular width they float at the top and cover nothing, so they stay.
+
+**Seen since, on the iPhone 18 Pro Simulator (402 x 874):** the sums hold there. The apps end at 761 and the names at 773 with
+the foot at 840 (796 and 808 at Accessibility XL), and the arrow is as wide as More, 40 and 46 points. The name in the bar is
+whole in Usage and Steps from Projects and from the Gallery, at both text sizes, light and dark. The figures and pictures are
+in `documents/app/home-screen-layouts.md`, "Seen (T-12034)".
+
+**Not seen yet:** the iPhone 17e and the SE after the change, a 375 x 812 or 393 x 852 iPhone, the largest text size (AX5),
+and this screen on an iPad.
+
 ### Options for the designer
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Options for the designer, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Options for the designer, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Option | What it is | Cost | Risk |
 |---|---|---|---|
@@ -282,7 +380,7 @@ a widget's top is its first row's icon top, so rows start at 65, 163, 261, 359, 
 placements are:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The picture and the cut, scrolls sideways" style="--tw:842px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The picture and the cut, scrolls sideways" style="--tw:842px" markdown="1">
 
 | Widget | Size | Place in the layout | Its piece of the page (x, y, w, h, points) |
 |---|---|---|---|
@@ -385,7 +483,7 @@ answer there. Measuring each further size is one run of `HomeScreenGridUITests` 
 ### How far a widget can animate
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: How far a widget can animate, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: How far a widget can animate, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Way | What it gives | Used here |
 |---|---|---|
@@ -438,7 +536,7 @@ and 24-hour only). This limits the Time widget's face, not the waves.
 ### Options for the background
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Options for the background, scrolls sideways" style="--tw:1166px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Options for the background, scrolls sideways" style="--tw:1166px" markdown="1">
 
 | Part | Options | Recommended | Why |
 |---|---|---|---|
@@ -464,7 +562,7 @@ the chat shows (frame 13). Its tools are today's app-wide ones plus four for the
 use:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 3. AI in the designer: Evan&#x27;s prompt, end to end, scrolls sideways" style="--tw:498px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 3. AI in the designer: Evan&#x27;s prompt, end to end, scrolls sideways" style="--tw:498px" markdown="1">
 
 | Tool | What the app does |
 |---|---|
@@ -536,7 +634,7 @@ never given a tool to pick, fetch or make a picture.
 ### Options for the AI
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: Options for the AI, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Options for the AI, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Option | Cost | Risk |
 |---|---|---|
@@ -612,7 +710,7 @@ sits on (4.5:1, or 3:1 for large text), and flags words wider than the room give
 estimate of their width, since an SVG can't measure; the build lays out with SwiftUI).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Drawings (step 2), scrolls sideways" style="--tw:839px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: Drawings (step 2), scrolls sideways" style="--tw:839px" markdown="1">
 
 | Screen | iPhone 17e | iPad (11-inch, landscape) |
 |---|---|---|
@@ -798,8 +896,9 @@ than its author (Commandment 13). Steps that read T-8096's work say "after integ
      documents/app/home-screen-layouts.md.
 9. **T-8659: The layout's AI session: its button, its chat in the panel's place, and the proposal under one card.**
    Idris, reviewed by Pernille. Frames 13 and 15.
-   - Build: the AI button in the designer's bar, left of the Undo, + and More pill, with the same Pro rule as
-     everywhere; not `AIEditTopBarButton` (which opens a sheet) but the Builder's in-panel button
+   - Build: the AI button in the designer's bar, in Layout only, left of the +, Undo and More pill (in Usage or Steps it
+     would cut the name the bar says once scrolled, T-12034; frame 16 draws it in Steps and is to be corrected), with the
+     same Pro rule as everywhere; not `AIEditTopBarButton` (which opens a sheet) but the Builder's in-panel button
      (`AIEditBuilderTopButton` with `AIEditInPanel.tapped` and `shows`), filled while the chat shows. It shows the
      layout's own session in place of the panel under the canvas, held and hidden as the Builder's is
      (`AIEditOverBuilder.Shown`), with Layout as the way back; the canvas fits the room above. The session is a third

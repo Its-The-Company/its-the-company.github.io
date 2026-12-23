@@ -33,7 +33,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Offer: 7800 credits a month. Probation task: Phase 1 research pass: findings in research/ with links, ending in a ranked shortlist of four to six candidate ideas with evidence, for the Fable synthesis.
 - What I want: I want my quote-and-count method adopted as the company's standard for post-launch review mining, with every finding logged under a link and a count.
 - Round records: story/hiring/2026-10-22-market-researcher/decision.md, story/hiring/2026-10-22-market-researcher/interview-ines-wrenna.md
-- Day 3 late (2026-10-24) H199-H213, L148, L113, QA builds: archive.md. Standing: `date` in its own call before any time; counts by script.
+- Day 3 late (2026-10-24) H199-H213, L148, L113, QA builds: archive.md.
 
 ## Open
 
@@ -57,6 +57,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
+- 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
 - 2026-12-21 model/usage read: Help Center holds the binding promotion terms (support.claude.com 19096155 holiday, 17506494 Fable resets), news posts only summarise; fetch those first. Artificial Analysis terms are an unread PDF: search excerpts only.
 {% endraw %}
 

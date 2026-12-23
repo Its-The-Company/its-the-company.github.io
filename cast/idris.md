@@ -28,7 +28,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 # Idris's memory
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
-- T-12388 12-23 (T-12388-maren/wt, detached, 9a9fea5e69 tests + e4f4057351 + 5ea346434d, partial): Add's Ready-made patterns row, one row layout; Code's bar on one line; Maren's review and words in. Never run. Owed: the before run (bar tests red), the after run, a reader for the part of BuilderAddPopover Maren didn't read. Lessons: before writing "X uses it too", grep the callers; a stale-name grep cut by `head` proves nothing for the folders after the cut.
+- T-12388 12-23 (T-12388-maren/wt, branch T-12388-join, 539bbb2eeb, partial; old head on T-12388-before-join): Add's Ready-made patterns row, Code's bar on one line; joined to main, Maren's words in, Pernille passed the join by reading. Owed: the MacBook run (../run3.log; the "before" run on aa2f432f99 too), merge. Low left: BuilderCanvasModel.drawnMs is never read. Lessons: before writing "X uses it too", grep the callers; a join's clash can be with another task than the one named (here T-9936's Leaderboard): read what main added; stopping a waiting xc_run to ask again puts it at the back of the line.
 
 - T-12386 12-23 (T-12386-idris/wt, detached, 4ccc4aea25 + 31483c5abc, partial): an open layer starts on its content, its extras in closed groups; Maren's review and words in. Never run. Owed: joining after T-10081, the MacBook run, before and after pictures on the 17e, a reader. Lessons: a line that sums up settings must ask every row that changes them, Follows Data's too; a typecheck can't tell a wrong role name in a test ("ink"): read the catalog; plant one error to prove the check sees your files.
 
@@ -42,13 +42,15 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-12261 12-23 (T-12261-idris/wt, branch T-12261-reads, 3bb66f6409 + e43656e84c, partial): Claude reads only the project's own widgets' records; Maren's words and Pernille's points in. Owed: the MacBook run (never run), a reader. Lessons: before trusting "only this project's", ask where the key comes from; with no index it is text Claude can write. "Sent only when you tap X" is false if another tool reads the same file. ../check.sh app|tests|ui typechecks all three.
 
-- T-12333 12-23 (T-12333-idris/wt, detached, ab900b2929 + 4ed17fbda9, partial): BuildPhoneCheckUITests, one test a step on the iPhone SE, Release through the EditorBench scheme (no unit target); command in documents/app/testing.md. Never run. Owed: the first phone run (on the Operator's word), then a reader. Lesson: before a UI test names a thing on a widget, read what draws it: the Die's button shows an arrow, its word is only spoken.
+- T-10616 12-23 (T-10616-idris/wt, 9fecdfc916, partial): iOS blurs behind Material, draws gradient text; timer ticking and tinted open. <span title="Our grade scale, nine steps: D, D+, C-, C, C+, B-, B, B+, A. An idea&#x27;s ladder is the letter it reaches before any cap.">Ladder</span> rungs 5 to 9, 12, overrun owed. State and commands: company-scratch/coord/phone-1223.md. Lesson: about 133 leftover test widgets stop Edit Widget's list: export the rows, reinstall.
+
+- T-12333 12-23 (T-12333-idris/wt, detached, 4759102fee, partial): BuildPhoneCheckUITests on the iPhone SE, Release, EditorBench. Two phone runs: A, C, F, G, H passed; B, D red by the test's own faults, fixed, not rerun; D and E unproven. Next: coord/phone-1223.md, then a reader. Lessons: read a scrolling control's frame once, before the drags; a new layer lands on the old one, so move it before reading it; before a UI test names a thing on a widget, read what draws it: the Die's button shows an arrow, its word is only spoken.
 
 - T-12128 (afba2ec5e8, partial) and T-11988 (800c004113), 12-23: still owed runs and readers, see archive.md.
 
 - T-12034 12-23 (T-12034-idris/wt, 2844120686, built; state.md): the layout screen without its tab bar. Owed: the 17e look (Operator), land:xc, a reader. Lessons: before a UI test asks for a button, read when the app draws it; "N executed" counts second tries.
 
-- T-12025 12-23 (a tap whose website was cut runs in PyWidget next): in company-scratch/T-12025-idris/wt, Maren's words in, red proof seen (J-20261223-0201; ../red kept). Lessons: do the red proof first, in a second copy, while the queue is short; "exit 0" after `; tail` is tail's, read the log.
+- T-12039+T-12025 12-23 (T-12025-idris/wt, branch T-12025-join, 7da818a539; old head on T-12025-before-join): joined to main, no app line changed, Odalys passed it by reading. Owed: the MacBook run (coord/owed-macbook-runs.md has the command), her record, the merge. Lessons: do the red proof first, in a second copy, while the queue is short; "exit 0" after `; tail` is tail's, read the log; count results from the log before writing a number; a test red in a join: run it on main's own files before calling it mine (test_lane's compiled root is red on 3.15.0 there too).
 
 - T-0866 12-23 (/Volumes/Company SSD/company-scratch/T-0866-idris/wt, T-0866-settle, e60ec5a792, partial): Pernille's five points in; new tests never run. Owed: the red run (../out/fault.diff applied), the green one, her second read, land:xc. Lessons: a flag that says "this absence" must be cleared by the return itself, not by the next use; ../typecheck_files.sh checks named files against the whole app in a minute; -only-testing takes class names; at AX5 a list's card isn't in the tree until scrolled to.
 
@@ -59,13 +61,9 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
-- T-7406 12-23 (T-7406-idris/wt, 50806df302, partial): Pernille's six points fixed. Owed: quiet-Mac pair by tap_pair.sh (never run). The GameKit patch is T-10520's now, after T-9936 (unbuilt). Lessons: xc_run --out keeps only xc.sh's short log; set old results aside before any check that can stop the new run.
-
 - T-9840 (3773ce5e6f): owed units, review. See archive.md.
 
 - T-11985 12-22 (my reading, PASS at 2bd5f156a5): see archive.md.
-
-- T-11788 12-23 (3D models: Maren's light, tip and words built, Pernille's five fixed): T-11788-idris/wt, a partial on 7e571e8c4a: a loop reads its mesh once. Owed: its Xcode run (classes in the commit; MacBook <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span>, T-12100), then the full commit; the look, a tinted loop first (white on white?). Lessons: with the MacBook down, `--local` falls to the Mac mini's queue: read the log, stop it; check a reviewer's number against the xcresult; typecheck every changed TEST file too (a missing import cost a queue hour); when the view changes, a test's chosen phase can go stale: prove the drawing first; a session's check is `host_keep.py touched`.
 
 ## Lessons
 - A green shows its subject: read in the log that the thing tested was there; one probe, all variants.

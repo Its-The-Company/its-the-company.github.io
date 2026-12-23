@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T12:21:20.177439+00:00",
+ "at": "2026-12-23T12:24:24.985749+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,12 +34,21 @@
    "task": "[test] T-12315 site tests load their package first",
    "model": "opus",
    "started": "2026-12-23T12:15:49.500Z",
-   "seconds": 330,
+   "seconds": 515,
+   "finished": null,
+   "effort": "medium"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12262 release texts on Claude's reading",
+   "model": "opus",
+   "started": "2026-12-23T12:22:37.189Z",
+   "seconds": 107,
    "finished": null,
    "effort": "medium"
   }
  ],
- "who": "Odalys",
+ "who": "Odalys, Pernille",
  "recent": [
   {
    "name": "wrenna",
@@ -132,7 +141,7 @@
    "of": 3,
    "read_at": "2026-12-23T06:47:50.778297-05:00"
   },
-  "read_at": "2026-12-23T12:21:00+00:00",
+  "read_at": "2026-12-23T12:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -268,7 +277,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T07:21:00-05:00",
+  "at": "2026-12-23T07:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -295,11 +304,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-12262 release texts on Claude's reading",
+   "model": "opus",
+   "since": "2026-12-23T12:22:37.189Z",
+   "next": [],
+   "effort": "medium"
   },
   {
    "name": "Idris",
@@ -345,6 +355,16 @@
     "at": "2026-12-23T12:15:49.500Z",
     "o": "c",
     "task": "T-12315"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Match release texts to what Claude can read",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-23T12:22:37.189Z",
+    "o": "c",
+    "task": "T-12262"
    }
   ],
   "src": "plan",
@@ -510,42 +530,42 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T12:21:08Z",
+  "at": "2026-12-23T12:24:16Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798025588708
+    1798025596661
    ],
    "T-12158": [
     "mergeq",
     "2nd to merge",
-    1798027628708
+    1798028536661
    ],
    "T-9282": [
     "mergeq",
     "2nd to merge",
-    1798027628708
+    1798028536661
    ],
    "T-12114": [
     "mergeq",
     "3rd to merge",
-    1798026008708
+    1798026016661
    ],
    "T-12245": [
     "mergeq",
     "4th to merge",
-    1798026608708
+    1798026616661
    ],
    "T-9936": [
     "mergeq",
     "5th to merge",
-    1798026608708
+    1798026616661
    ],
    "T-11977": [
     "mergeq",
     "6th to merge",
-    1798027028708
+    1798027036661
    ]
   },
   "nm": {
@@ -580,7 +600,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T12:21:08Z",
+  "at": "2026-12-23T12:24:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -593,12 +613,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 31,
+    "inline": 34,
     "conflicted": null,
     "failed": null,
-    "held": 16701,
+    "held": 16704,
     "retry": null,
-    "parked": 477
+    "parked": 480
    },
    "cur": [],
    "ld": [
@@ -608,8 +628,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T12:20:55Z",
-    "ld": 2.59,
+    "at": "2026-12-23T12:24:17Z",
+    "ld": 2.47,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -650,15 +670,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T12:21:20+00:00"
+   "at": "2026-12-23T12:24:24+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T12:21:08+00:00"
+   "at": "2026-12-23T12:24:16+00:00"
   }
  },
  "fw": {
-  "at": 1798028422,
+  "at": 1798028548,
   "s": [
    [
     "main",
@@ -933,8 +953,8 @@
    [
     "main",
     "T-12262",
-    "building",
-    1798028053,
+    "review",
+    1798028548,
     [],
     0,
     0
@@ -1006,7 +1026,7 @@
     "b",
     "T-11969/Idris",
     "building",
-    0,
+    1798019689,
     [],
     0,
     0
@@ -1015,7 +1035,7 @@
     "b",
     "T-9573/Idris",
     "building",
-    0,
+    1798019689,
     [],
     0,
     0
@@ -1023,7 +1043,7 @@
   ],
   "mh": [
    1,
-   1798028157,
+   1798028548,
    0
   ],
   "pr": 1,
@@ -1147,10 +1167,6 @@
     [
      "T-12100",
      1798026241
-    ],
-    [
-     "?",
-     1798027629
     ]
    ],
    null
@@ -1240,12 +1256,12 @@
   "x": [
    "held",
    "T-12071",
-   562,
-   15
+   564,
+   14
   ]
  },
  "ck": {
-  "at": 1798028468,
+  "at": 1798028656,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1334,13 +1350,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 2,
   "lanes": 6,
-  "total": 7,
-  "at": "7:21 AM",
+  "total": 8,
+  "at": "7:24 AM",
   "why": "",
-  "at_iso": "2026-12-23T12:21:00+00:00",
+  "at_iso": "2026-12-23T12:24:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:21 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:24 AM ET</p></section>"
  }
 }

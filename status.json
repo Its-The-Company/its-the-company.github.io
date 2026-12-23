@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T02:34:54.596346+00:00",
+ "at": "2026-12-23T02:36:50.318472+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[site] T-12085 finished app tasks as main number",
    "model": "opus",
    "started": "2026-12-22T23:54:25.841Z",
-   "seconds": 9628,
+   "seconds": 9744,
    "finished": null,
    "effort": "xhigh"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-12034 Home Screen layout uses whole screen",
    "model": "opus",
    "started": "2026-12-23T01:46:32.228Z",
-   "seconds": 2902,
+   "seconds": 3018,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-11988 Patterns night sky in morning",
    "model": "opus",
    "started": "2026-12-23T01:46:39.888Z",
-   "seconds": 2894,
+   "seconds": 3010,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[review] T-12071 two holes closed, dsl on MacBook",
    "model": "opus",
    "started": "2026-12-23T02:30:48.390Z",
-   "seconds": 246,
+   "seconds": 361,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[review] T-11637 Gallery widgets' taps, final read",
    "model": "opus",
    "started": "2026-12-23T02:32:53.145Z",
-   "seconds": 121,
+   "seconds": 237,
    "finished": null,
    "effort": "high"
   }
@@ -177,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-22T21:26:59.016768-05:00"
   },
-  "read_at": "2026-12-23T02:36:00+00:00",
+  "read_at": "2026-12-23T02:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -299,7 +299,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T21:36:00-05:00",
+  "at": "2026-12-22T21:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -583,17 +583,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T02:34:54Z",
+  "at": "2026-12-23T02:36:50Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797989334596
+    1797989330318
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797991854596
+    1797991850318
    ],
    "T-12025": [
     "testing",
@@ -635,7 +635,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T02:34:54Z",
+  "at": "2026-12-23T02:36:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -648,12 +648,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 45,
+    "inline": 47,
     "conflicted": null,
     "failed": null,
-    "held": 16114,
+    "held": 16116,
     "retry": null,
-    "parked": 1762
+    "parked": 1764
    },
    "cur": [],
    "ld": [
@@ -720,15 +720,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T02:34:54+00:00"
+   "at": "2026-12-23T02:36:50+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T02:34:54+00:00"
+   "at": "2026-12-23T02:36:50+00:00"
   }
  },
  "fw": {
-  "at": 1797993230,
+  "at": 1797993369,
   "s": [
    [
     "main",
@@ -1065,9 +1065,36 @@
    ],
    [
     "a",
+    "T-11999",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8861",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-8031/Idris",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-7015/Idris",
     "building",
-    1797992732,
+    0,
     [],
     0,
     0
@@ -1075,6 +1102,24 @@
    [
     "a",
     "T-12025/Idris",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-11216/Odalys",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-12049",
     "building",
     0,
     [],
@@ -1093,7 +1138,7 @@
    1,
    1796285079
   ],
-  "q": [],
+  "q": null,
   "t": [
    "T-10508",
    1797992153,
@@ -1126,46 +1171,6 @@
    null
   ],
   "m": [
-   [
-    "T-11760",
-    1797950130,
-    0
-   ],
-   [
-    "T-8998",
-    1797951084,
-    0
-   ],
-   [
-    "T-10074",
-    1797951614,
-    0
-   ],
-   [
-    "T-11408",
-    1797954061,
-    0
-   ],
-   [
-    "T-11374",
-    1797955112,
-    332
-   ],
-   [
-    "T-11691",
-    1797956459,
-    0
-   ],
-   [
-    "T-11412",
-    1797956461,
-    1414
-   ],
-   [
-    "T-10079",
-    1797957620,
-    875
-   ],
    [
     "T-10085",
     1797959393,
@@ -1335,13 +1340,13 @@
   "x": [
    "wait",
    "T-11986",
-   238,
+   240,
    8
   ],
   "mn": 73
  },
  "ck": {
-  "at": 1797993294,
+  "at": 1797993410,
   "n": 5,
   "j": [
    [
@@ -1455,10 +1460,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "9:36 PM",
+  "at": "9:40 PM",
   "why": "",
-  "at_iso": "2026-12-23T02:36:00+00:00",
+  "at_iso": "2026-12-23T02:40:00+00:00",
   "started": "6:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:40 PM ET</p></section>"
  }
 }

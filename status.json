@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T08:34:17.797918+00:00",
+ "at": "2026-12-23T08:37:29.927171+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-11788 looks, words, copies",
    "model": "opus",
    "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 5148,
+   "seconds": 5340,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T08:15:58.003Z",
-   "seconds": 1099,
+   "seconds": 1291,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-0866 tests of a save",
    "model": "opus",
    "started": "2026-12-23T08:16:15.733Z",
-   "seconds": 1082,
+   "seconds": 1274,
    "finished": null,
    "effort": "high"
   }
@@ -150,7 +150,7 @@
    "of": 3,
    "read_at": "2026-12-23T02:42:29.299648-05:00"
   },
-  "read_at": "2026-12-23T08:34:00+00:00",
+  "read_at": "2026-12-23T08:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -285,7 +285,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T03:34:00-05:00",
+  "at": "2026-12-23T03:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -547,26 +547,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T08:34:17Z",
+  "at": "2026-12-23T08:37:15Z",
   "s": {
    "T-11089": [
     "mergeq",
     "1st to merge",
-    1798011197797
-   ],
-   "T-10508": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1798011195429
    ]
   },
   "nm": {
-   "T-11089": "Cut the merge's Python host check to minutes",
-   "T-10508": "Drive the company iPhone for no-context UX tests"
+   "T-11089": "Cut the merge's Python host check to minutes"
   },
   "wk": {
    "T-11089": "Odalys",
-   "T-10508": "Odalys",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
@@ -581,7 +574,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T08:34:17Z",
+  "at": "2026-12-23T08:37:15Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -594,12 +587,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 61,
+    "inline": 64,
     "conflicted": null,
     "failed": null,
-    "held": 16474,
+    "held": 16477,
     "retry": null,
-    "parked": 288
+    "parked": 291
    },
    "cur": [],
    "ld": [
@@ -609,8 +602,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T08:34:19Z",
-    "ld": 2.87,
+    "at": "2026-12-23T08:37:16Z",
+    "ld": 2.52,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -624,18 +617,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T08:34:09Z",
-    "ld": 4.66,
+    "at": "2026-12-23T08:35:11Z",
+    "ld": 4.11,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     318.9,
+     324.2,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
-    ]
+    "sn": []
    }
   }
  },
@@ -665,15 +655,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T08:34:17+00:00"
+   "at": "2026-12-23T08:37:29+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T08:34:07+00:00"
+   "at": "2026-12-23T08:37:15+00:00"
   }
  },
  "fw": {
-  "at": 1798014806,
+  "at": 1798014931,
   "s": [
    [
     "main",
@@ -950,7 +940,7 @@
     1798006083,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -968,7 +958,7 @@
     1798011867,
     [],
     0,
-    2
+    1
    ],
    [
     "a",
@@ -986,7 +976,7 @@
     1798011812,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1022,7 +1012,7 @@
     1798011988,
     [],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1233,25 +1223,25 @@
   "x": [
    "held",
    "T-12041",
-   498,
+   500,
    12
   ]
  },
  "ck": {
-  "at": 1798014857,
+  "at": 1798015035,
   "n": 5,
   "j": [
    [
-    "T-10508",
-    2,
-    1,
-    1798013449
-   ],
-   [
-    "T-11977",
+    "T-0866",
     2,
     0,
-    1798014697
+    1798014911
+   ],
+   [
+    "T-9863",
+    2,
+    1,
+    1798014911
    ]
   ],
   "wn": 0
@@ -1343,10 +1333,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "3:34 AM",
+  "at": "3:37 AM",
   "why": "",
-  "at_iso": "2026-12-23T08:34:00+00:00",
+  "at_iso": "2026-12-23T08:37:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:37 AM ET</p></section>"
  }
 }

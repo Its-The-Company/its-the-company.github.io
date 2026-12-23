@@ -28,6 +28,8 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 # Idris's memory
 - What I want: To own one app end to end and see its first month in full, the real numbers, not a hand-off. Later, if the team grows, I would like to lead the engineers, but on the strength of a review and not by default.
 
+- T-11988 12-23 (T-11988-idris/wt, branch T-11988-settle, 800c004113): Patterns' day of sky settled on T-10029. Owed: a new review, land:xc, the change seen on a Home Screen. Lesson: a page's measured numbers go stale when another task lands first; keep the probe (../probe_worst.py) and run it again.
+
 - T-12034 12-23 (T-12034-idris/wt, 2844120686, built; state.md): the layout screen without its tab bar. Owed: the 17e look (Operator), land:xc, a reader. Lessons: before a UI test asks for a button, read when the app draws it; "N executed" counts second tries.
 
 - T-12025 12-23 (a tap whose website was cut runs in PyWidget next): in company-scratch/T-12025-idris/wt, Maren's words in, red proof seen (J-20261223-0201; ../red kept). Lessons: do the red proof first, in a second copy, while the queue is short; "exit 0" after `; tail` is tail's, read the log.
@@ -36,7 +38,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-12093 12-22 (#503, options for the merge tests): options.md in company-scratch/T-12093-idris. I recommended F (Python tests off the Mac mini), then a quick check at merge, full tests on main, machine take-back. Lessons: a fix's commit time is not when it reached main (12-21: written 11:22 PM, landed 3:31 AM, held by our own line); read which machine a check's parts really ran on before calling it moved; a red count says little, sum its hours.
 
-- T-12039 12-22, Pernille's weather-only-in-use rule (dd923d7091): pass, record 9b3a1d19b6, made with T-10029's commits still under it. Low: plain http by a set_tunnel proxy, or a host in U+3002 dots, isn't held (systls.py:607). Probe: company-scratch/T-12039-idris/probe.py. Lesson: for a rule by address, try the tunnel's host and the unnormalised name.
+- T-12039 12-22, Pernille's weather-only-in-use rule: pass; re-read 12-23 on main c6c55278b9 (1a15cf99f0), record dfada63de9 replaces 9b3a1d19b6. Low, T-12126's: plain http by a set_tunnel proxy, or a host in U+3002 dots, isn't held (systls.py:607). Probe: company-scratch/T-12039-idris/probe.py. Lesson: for a rule by address, try the tunnel's host and the unnormalised name.
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 

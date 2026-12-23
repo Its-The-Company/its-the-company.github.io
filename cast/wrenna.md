@@ -55,6 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-22 T-10712 report graphs review: find the report's own clock first; ask what 100% is on each row; dry-run the next report too.
 - 2026-12-22 T-11700 work-ahead review: test a batch plan for circles between batches; file lists come from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work.
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
+- 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-21 model/usage read: Help Center holds the binding promotion terms (support.claude.com 19096155 holiday, 17506494 Fable resets), news posts only summarise; fetch those first. Artificial Analysis terms are an unread PDF: search excerpts only.
 {% endraw %}
 

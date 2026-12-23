@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T10:05:28.286018+00:00",
+ "at": "2026-12-23T10:08:32.940631+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -31,28 +31,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-11788 looks, words, copies",
-   "model": "opus",
-   "started": "2026-12-23T07:08:29.473Z",
-   "seconds": 10618,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-0866 tests of a save",
    "model": "opus",
    "started": "2026-12-23T08:16:15.733Z",
-   "seconds": 6552,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] T-12204 privacy label AI",
-   "model": "opus",
-   "started": "2026-12-23T09:57:54.087Z",
-   "seconds": 454,
+   "seconds": 6737,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +43,7 @@
    "task": "[review] T-8563 curved points",
    "model": "opus",
    "started": "2026-12-23T10:04:44.961Z",
-   "seconds": 43,
+   "seconds": 227,
    "finished": null,
    "effort": "high"
   },
@@ -70,13 +52,47 @@
    "task": "[design] T-8563 bend words",
    "model": "opus",
    "started": "2026-12-23T10:04:50.924Z",
-   "seconds": 37,
+   "seconds": 222,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11788 final read",
+   "model": "opus",
+   "started": "2026-12-23T10:05:49.143Z",
+   "seconds": 163,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-12204 label and AI",
+   "model": "opus",
+   "started": "2026-12-23T10:06:56.914Z",
+   "seconds": 96,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Wrenna, Pernille, Maren",
+ "who": "Idris x2, Pernille x2, Maren",
  "recent": [
+  {
+   "name": "wrenna",
+   "task": "[research] T-12204 privacy label AI",
+   "model": "opus",
+   "started": "2026-12-23T09:57:54.087Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:06:38.510000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11788 looks, words, copies",
+   "model": "opus",
+   "started": "2026-12-23T07:08:29.473Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:05:38.936000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-8563 curved points",
@@ -92,22 +108,6 @@
    "started": "2026-12-23T09:48:32.197Z",
    "seconds": null,
    "finished": "2026-12-23T09:54:35.983000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-11998 outside projects",
-   "model": "opus",
-   "started": "2026-12-23T08:23:26.133Z",
-   "seconds": null,
-   "finished": "2026-12-23T08:26:11.975000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-11998 outside project samples",
-   "model": "opus",
-   "started": "2026-12-23T04:41:04.558Z",
-   "seconds": null,
-   "finished": "2026-12-23T08:23:17.649000+00:00"
   }
  ],
  "queue": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T10:05:00+00:00",
+  "read_at": "2026-12-23T10:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -328,7 +328,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T05:05:00-05:00",
+  "at": "2026-12-23T05:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -347,18 +347,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-11788 looks, words, copies",
+   "task": "[build] T-0866 tests of a save",
    "model": "opus",
-   "since": "2026-12-23T07:08:29.473Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[research] T-12204 privacy label AI",
-   "model": "opus",
-   "since": "2026-12-23T09:57:54.087Z",
+   "since": "2026-12-23T08:16:15.733Z",
    "next": [],
    "effort": "high"
   },
@@ -389,6 +380,14 @@
    "next": []
   },
   {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Ines",
    "state": "next",
    "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
@@ -402,32 +401,12 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Explain cubes and settle the 3D model's look",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T07:08:29.473Z",
-    "o": "c",
-    "task": "T-11788"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Tell people when a sibling file leaves widgets stale",
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T08:16:15.733Z",
     "o": "c",
     "task": "T-0866"
-   },
-   {
-    "w": "Wrenna",
-    "k": "research",
-    "t": "Read what Edit with AI means for the privacy label",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T09:57:54.087Z",
-    "o": "c",
-    "task": "T-12204"
    },
    {
     "w": "Pernille",
@@ -448,6 +427,26 @@
     "at": "2026-12-23T10:04:50.924Z",
     "o": "c",
     "task": "T-8563"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Explain cubes and settle the 3D model's look",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:05:49.143Z",
+    "o": "c",
+    "task": "T-11788"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Read what Edit with AI means for the privacy label",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:06:56.914Z",
+    "o": "c",
+    "task": "T-12204"
    }
   ],
   "src": "plan",
@@ -613,22 +612,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T10:05:09Z",
+  "at": "2026-12-23T10:08:13Z",
   "s": {
    "T-12114": [
     "mergeq",
     "1st to merge",
-    1798019229290
-   ],
-   "T-9936": [
-    "mergeq",
-    "2nd to merge",
-    1798019289290
+    1798019233871
    ],
    "T-11977": [
     "mergeq",
+    "2nd to merge",
+    1798019353871
+   ],
+   "T-9936": [
+    "mergeq",
     "3rd to merge",
-    1798019349290
+    1798020373871
    ],
    "T-0866": [
     "mergetest",
@@ -644,15 +643,15 @@
   },
   "nm": {
    "T-12114": "Take the real clock out of a drawing test",
-   "T-9936": "Post a game score from the Builder",
    "T-11977": "Tap a value's number, not only its unit",
+   "T-9936": "Post a game score from the Builder",
    "T-0866": "Tell people when a sibling file leaves widgets stale",
    "T-11969": "Run every unit test on the new widget picker"
   },
   "wk": {
    "T-12114": "Idris",
-   "T-9936": "Idris",
    "T-11977": "Idris",
+   "T-9936": "Idris",
    "T-0866": "Idris",
    "T-11969": "Idris",
    "T-12041": "Odalys",
@@ -670,7 +669,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T10:05:09Z",
+  "at": "2026-12-23T10:08:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -683,12 +682,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 17,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
-    "held": 16565,
+    "held": 16568,
     "retry": null,
-    "parked": 341
+    "parked": 344
    },
    "cur": [],
    "ld": [
@@ -698,8 +697,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T10:05:11Z",
-    "ld": 3.55,
+    "at": "2026-12-23T10:07:49Z",
+    "ld": 3.18,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -753,15 +752,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T10:05:28+00:00"
+   "at": "2026-12-23T10:08:32+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-23T10:05:20+00:00"
+   "at": "2026-12-23T10:08:32+00:00"
   }
  },
  "fw": {
-  "at": 1798020244,
+  "at": 1798020488,
   "s": [
    [
     "main",
@@ -937,8 +936,8 @@
    [
     "main",
     "T-11788",
-    "building",
-    1798010535,
+    "review",
+    1798020356,
     [],
     0,
     0
@@ -973,8 +972,8 @@
    [
     "main",
     "T-8563",
-    "building",
-    1798013493,
+    "review",
+    1798020295,
     [],
     0,
     0
@@ -982,8 +981,26 @@
    [
     "main",
     "T-12204",
+    "review",
+    1798020420,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-12202/Idris",
     "building",
-    1798019833,
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-12245/Odalys",
+    "building",
+    0,
     [],
     0,
     0
@@ -1079,7 +1096,7 @@
   ],
   "mh": [
    1,
-   1798019890,
+   1798020420,
    0
   ],
   "pr": 1,
@@ -1293,12 +1310,12 @@
   "x": [
    "held",
    "T-12071",
-   426,
+   430,
    13
   ]
  },
  "ck": {
-  "at": 1798020309,
+  "at": 1798020493,
   "n": 5,
   "j": [
    [
@@ -1362,7 +1379,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-23T04:53:20-05:00"
   },
   {
@@ -1415,10 +1432,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "5:05 AM",
+  "at": "5:08 AM",
   "why": "",
-  "at_iso": "2026-12-23T10:05:00+00:00",
+  "at_iso": "2026-12-23T10:08:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:08 AM ET</p></section>"
  }
 }

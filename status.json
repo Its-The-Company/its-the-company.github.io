@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T16:33:53.627155+00:00",
+ "at": "2026-12-23T16:36:54.766466+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,22 +22,21 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 4992,
+   "seconds": 5173,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] Re-read two files after a rebase",
    "model": "opus",
    "started": "2026-12-23T16:33:08.147Z",
-   "seconds": 45,
-   "finished": null,
-   "effort": "low"
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-23T16:34:11.681000+00:00"
+  },
   {
    "name": "maren",
    "task": "[build] Put in the Gallery's honest words",
@@ -61,14 +60,6 @@
    "started": "2026-12-23T14:39:01.732Z",
    "seconds": null,
    "finished": "2026-12-23T16:09:19.029000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] Read Projects and Gallery, and two rests",
-   "model": "opus",
-   "started": "2026-12-23T15:48:21.600Z",
-   "seconds": null,
-   "finished": "2026-12-23T15:57:23.063000+00:00"
   }
  ],
  "queue": {
@@ -129,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T16:33:00+00:00",
+  "read_at": "2026-12-23T16:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -255,7 +246,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T11:30:00-05:00",
+   "at": "2026-12-23T11:35:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -265,7 +256,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T11:33:00-05:00",
+  "at": "2026-12-23T11:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -292,12 +283,11 @@
   },
   {
    "name": "Pernille",
-   "state": "running",
-   "task": "[review] Re-read two files after a rebase",
-   "model": "opus",
-   "since": "2026-12-23T16:33:08.147Z",
-   "next": [],
-   "effort": "low"
+   "state": "next",
+   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Odalys",
@@ -341,15 +331,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T15:10:41.315Z",
-    "o": "c"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Re-read two files after a rebase",
-    "m": "opus",
-    "e": "low",
-    "at": "2026-12-23T16:33:08.147Z",
     "o": "c"
    }
   ],
@@ -515,17 +496,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T16:33:38Z",
+  "at": "2026-12-23T16:36:54Z",
   "s": {
    "T-12158": [
     "mergeq",
     "1st to merge",
-    1798042658645
+    1798042674766
    ],
    "T-9282": [
     "mergeq",
     "1st to merge",
-    1798042658645
+    1798042674766
    ],
    "T-10127": [
     "mergetest",
@@ -564,7 +545,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T16:33:38Z",
+  "at": "2026-12-23T16:36:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -577,12 +558,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 16,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
-    "held": 16953,
+    "held": 16956,
     "retry": null,
-    "parked": 535
+    "parked": 538
    },
    "cur": [],
    "ld": [
@@ -592,12 +573,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T16:33:14Z",
-    "ld": 5.1,
+    "at": "2026-12-23T16:36:12Z",
+    "ld": 6.43,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.1,
+     19.4,
      228.3
     ],
     "ss": [
@@ -650,15 +631,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T16:33:53+00:00"
+   "at": "2026-12-23T16:36:54+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T16:33:46+00:00"
+   "at": "2026-12-23T16:36:54+00:00"
   }
  },
  "fw": {
-  "at": 1798043561,
+  "at": 1798043801,
   "s": [
    [
     "main",
@@ -685,7 +666,7 @@
     1798010671,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1258,13 +1239,13 @@
   "x": [
    "held",
    "T-12071",
-   814,
+   818,
    1
   ],
   "mn": 28
  },
  "ck": {
-  "at": 1798043618,
+  "at": 1798043814,
   "n": 5,
   "j": [
    [
@@ -1272,9 +1253,15 @@
     0,
     null,
     1798042924
+   ],
+   [
+    "T-10081",
+    0,
+    null,
+    1798043677
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1360,13 +1347,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 6,
-  "total": 8,
-  "at": "11:33 AM",
+  "total": 7,
+  "at": "11:36 AM",
   "why": "",
-  "at_iso": "2026-12-23T16:33:00+00:00",
+  "at_iso": "2026-12-23T16:36:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:36 AM ET</p></section>"
  }
 }

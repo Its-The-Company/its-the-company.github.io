@@ -1092,6 +1092,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-22 7:30 PM ET** ((private)): The review of the merge tests (T-12093) goes first on the board. It recommends the biggest cut the evidence supports; a cautious answer only where the results say so.
 - **2026-12-22 7:33 PM ET** (typed into a Claude session on the Mac mini (12-22 evening, tests off the Mac mini)): Only tests that need the Mac mini run on it; everything else runs on the MacBook, no full test suite on the Mac mini holds up a merge, and a check keeps it so.
 - **2026-12-22 8:11 PM ET** (typed into a Claude session on the Mac mini (12-22 evening, trains now, quick check next)): The merge trains go in at once. If the test review (T-12093) shows real promise for a quick check before the merge with the full tests after it, that session builds it itself, ahead of other work, and posts on the main thread who owns the merge improvements and which path is recommended. An approval it needs is asked on the main thread or in an issue, never in the session.
+- **2026-12-22 8:22 PM ET** ((private)): The causes of idle work places named on #503 at 8:17 PM ET (too little disk space, no new work asked for, tasks someone already had; the accounts at no sessions was Evan's own pause) are fixed by the manual session on the Mac mini, the one that owns the other merge and process fixes. No other session takes them.
+- **2026-12-22 8:32 PM ET** ((private)): How work is assigned changes to suit the faster merges: a finished task's files are free for the next task once its review has passed (T-12115, the Mac mini session).
+- **2026-12-22 8:37 PM ET** ((private)): The manual session on the Mac mini researches what one finished task costs in usage and how work is assigned, and builds every change that saves usage and speeds up merges; adding work places stays a question for the Investors.
 {% endraw %}
 
 </div>

@@ -39,6 +39,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Detail: Probation (b)
 
 
+- 12-22 T-12085 finished app tasks as the site's main number (copy): one count, one function for site and report
 - 12-22 T-11864 Themes section on Home 9920ddb670 (copy; tools/site/theme_view.py, its own open section, not a switch in Efficiency). Lessons: "it's on Home" is only true of what shows as the page loads, so check for a closed `.lk-p` first; the public build carries no private-repo link (`span.lk-iss[data-iss]`, look.js links it for a token holder); a dense grid opens a cell's details under its own row; index.md is built in about 2 minutes, shoot it alone.
 - 12-22 T-11769 second reader of Idris's size-swipe note, 1d83a187dd (copy; pywidget/docs/design/builder-size-swipe.md): ready to build; quick swipe on the ringed layer 24 pt in 0.16 s. Lessons: a time limit on a finger must be checked against the phone's report rate (17 ms at 60 Hz); ask what the finger hits inside a chosen container; read the neighbour copies' file lists before trusting "after T-NNNN".
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T12:48:50.510432+00:00",
+ "at": "2026-12-23T12:51:57.902592+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[design] T-8908 Builder stress test pictures and verdicts",
    "model": "opus",
    "started": "2026-12-23T12:36:10.137Z",
-   "seconds": 760,
+   "seconds": 947,
    "finished": null,
    "effort": "high"
   }
@@ -132,7 +132,7 @@
    "of": 3,
    "read_at": "2026-12-23T06:47:50.778297-05:00"
   },
-  "read_at": "2026-12-23T12:48:00+00:00",
+  "read_at": "2026-12-23T12:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -155,18 +155,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T06:49:31-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-12263",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T05:51:59-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -249,7 +237,7 @@
   }
  ],
  "disk": {
-  "free_gb": 23,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -258,7 +246,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T07:46:00-05:00",
+   "at": "2026-12-23T07:51:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -268,7 +256,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T07:48:00-05:00",
+  "at": "2026-12-23T07:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -510,42 +498,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T12:48:50Z",
+  "at": "2026-12-23T12:51:38Z",
   "s": {
    "T-10508": [
     "mergetest",
     "Xcode checks on the MacBook, 1st to merge",
-    1798029770510
-   ],
-   "T-12158": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1798029770510
-   ],
-   "T-9282": [
-    "mergetest",
-    "Xcode checks on the MacBook, 2nd to merge",
-    1798029770510
+    1798029758566
    ],
    "T-12245": [
     "mergeq",
-    "3rd to merge",
-    1798026590510
-   ],
-   "T-12114": [
-    "mergeq",
-    "4th to merge",
-    1798029710510
+    "2nd to merge",
+    1798026638566
    ],
    "T-9936": [
     "mergetest",
-    "Xcode checks on the MacBook, 5th to merge",
-    1798029770510
+    "Xcode checks on the MacBook, 3rd to merge",
+    1798029758566
+   ],
+   "T-12158": [
+    "mergetest",
+    "Xcode checks on the MacBook, 4th to merge",
+    1798029758566
+   ],
+   "T-9282": [
+    "mergetest",
+    "Xcode checks on the MacBook, 4th to merge",
+    1798029758566
+   ],
+   "T-12114": [
+    "mergeq",
+    "5th to merge",
+    1798029758566
    ],
    "T-11977": [
     "mergetest",
     "Xcode checks on the MacBook, 6th to merge",
-    1798029770510
+    1798029758566
+   ],
+   "T-12263": [
+    "mergeq",
+    "7th to merge",
+    1798030298566
    ],
    "T-8031": [
     "mergetest",
@@ -555,22 +548,24 @@
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
+   "T-12245": "Stop one widget test breaking the dice tests",
+   "T-9936": "Post a game score from the Builder",
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
-   "T-12245": "Stop one widget test breaking the dice tests",
    "T-12114": "Take the real clock out of a drawing test",
-   "T-9936": "Post a game score from the Builder",
    "T-11977": "Tap a value's number, not only its unit",
+   "T-12263": "Fix a MacBook test job that failed",
    "T-8031": "Put a value inside a Builder gauge"
   },
   "wk": {
    "T-10508": "Odalys",
+   "T-12245": "Odalys",
+   "T-9936": "Idris",
    "T-12158": "Idris",
    "T-9282": "Idris",
-   "T-12245": "Odalys",
    "T-12114": "Idris",
-   "T-9936": "Idris",
    "T-11977": "Idris",
+   "T-12263": "Operator",
    "T-8031": "Idris",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
@@ -587,11 +582,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T12:48:50Z",
+  "at": "2026-12-23T12:51:38Z",
   "mq": {
    "n": {
     "checking": 5,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -599,13 +594,13 @@
     "parked": 10
    },
    "m": {
-    "checking": 6,
-    "inline": 33,
+    "checking": 9,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
-    "held": 16728,
+    "held": 16731,
     "retry": null,
-    "parked": 505
+    "parked": 508
    },
    "cur": [
     [
@@ -614,23 +609,7 @@
      ],
      "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     6
-    ],
-    [
-     [
-      "T-12158"
-     ],
-     "iPhone app tests, sent and waiting its turn",
-     "MacBook",
-     6
-    ],
-    [
-     [
-      "T-9282"
-     ],
-     "iPhone app tests, sent and waiting its turn",
-     "MacBook",
-     6
+     9
     ],
     [
      [
@@ -638,7 +617,23 @@
      ],
      "iPhone app tests, sent and waiting its turn",
      "MacBook",
-     6
+     9
+    ],
+    [
+     [
+      "T-12158"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     9
+    ],
+    [
+     [
+      "T-9282"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     9
     ]
    ],
    "ld": [
@@ -648,12 +643,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T12:48:26Z",
-    "ld": 2.52,
+    "at": "2026-12-23T12:51:10Z",
+    "ld": 2.67,
     "c": 8,
     "sb": 0,
     "dk": [
-     22.5,
+     25.4,
      228.3
     ],
     "ss": [
@@ -706,15 +701,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T12:48:50+00:00"
+   "at": "2026-12-23T12:51:57+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T12:48:43+00:00"
+   "at": "2026-12-23T12:51:49+00:00"
   }
  },
  "fw": {
-  "at": 1798030035,
+  "at": 1798030284,
   "s": [
    [
     "main",
@@ -980,8 +975,8 @@
    [
     "main",
     "T-12271",
-    "review",
-    1798028768,
+    "merging",
+    1798030070,
     [],
     0,
     0
@@ -998,8 +993,8 @@
    [
     "main",
     "T-12315",
-    "review",
-    1798028769,
+    "merging",
+    1798030071,
     [],
     0,
     0
@@ -1027,15 +1022,6 @@
     "T-12029/Idris",
     "building",
     1798026571,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-12263/Operator",
-    "building",
-    1798023119,
     [],
     0,
     0
@@ -1071,7 +1057,7 @@
     "b",
     "T-11969/Idris",
     "building",
-    0,
+    1798019689,
     [],
     0,
     0
@@ -1080,7 +1066,7 @@
     "b",
     "T-9573/Idris",
     "building",
-    0,
+    1798019689,
     [],
     0,
     0
@@ -1088,7 +1074,7 @@
   ],
   "mh": [
    1,
-   1798029395,
+   1798030071,
    0
   ],
   "pr": 1,
@@ -1305,12 +1291,12 @@
   "x": [
    "held",
    "T-12071",
-   589,
+   593,
    15
   ]
  },
  "ck": {
-  "at": 1798030130,
+  "at": 1798030298,
   "n": 5,
   "j": [
    [
@@ -1370,15 +1356,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T05:51:59-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1425,12 +1402,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "7:48 AM",
+  "lanes": 5,
+  "total": 6,
+  "at": "7:52 AM",
   "why": "",
-  "at_iso": "2026-12-23T12:48:00+00:00",
+  "at_iso": "2026-12-23T12:52:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:48 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:52 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T23:05:38.963420+00:00",
+ "at": "2026-12-23T23:13:03.370904+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] owed MacBook runs, T-12025 first",
    "model": "opus",
    "started": "2026-12-23T21:35:10.437Z",
-   "seconds": 5428,
+   "seconds": 5872,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[test] Mac mini and iPhone runs owed",
    "model": "opus",
    "started": "2026-12-23T22:48:11.567Z",
-   "seconds": 1047,
+   "seconds": 1491,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[review] T-12506 Python layer, runtime half",
    "model": "opus",
    "started": "2026-12-23T22:49:13.160Z",
-   "seconds": 985,
+   "seconds": 1430,
    "finished": null
   },
   {
@@ -58,7 +58,7 @@
    "task": "[build] T-12546 fix Apple's refusal of Build 24",
    "model": "opus",
    "started": "2026-12-23T22:57:25.409Z",
-   "seconds": 493,
+   "seconds": 937,
    "finished": null
   }
  ],
@@ -150,12 +150,12 @@
   "usage_pct": 49.0,
   "work_pct": 100.0,
   "all": {
-   "pct": 37.3,
+   "pct": 37.7,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-23T17:48:10.863587-05:00"
   },
-  "read_at": "2026-12-23T23:05:00+00:00",
+  "read_at": "2026-12-23T23:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,6 +218,18 @@
     "src": "plan-a"
    },
    {
+    "lane": "b",
+    "task": "T-12539",
+    "w": "Idris",
+    "k": "test",
+    "t": "Draw the other premade scenes after Align",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T18:08:43-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b2",
     "task": "T-9181",
     "w": "Idris",
@@ -261,7 +273,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -270,7 +282,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T18:04:00-05:00",
+   "at": "2026-12-23T18:12:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -280,7 +292,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T18:05:00-05:00",
+  "at": "2026-12-23T18:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -543,37 +555,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T23:05:15Z",
+  "at": "2026-12-23T23:12:41Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059195916
+    1798059221037
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798062315916
+    1798062281037
    ],
    "T-11089": [
     "mergeq",
     "3rd to merge",
-    1798065735916
+    1798065761037
    ],
    "T-12477": [
     "mergeq",
     "4th to merge",
-    1798065735916
+    1798065761037
    ],
    "T-11014": [
     "mergeq",
     "5th to merge",
-    1798067055916
+    1798067081037
    ],
    "T-12505": [
     "mergeq",
     "6th to merge",
-    1798064835916
+    1798064861037
    ],
    "T-10616": [
     "testing",
@@ -608,7 +620,13 @@
    "T-6271": [
     "testq",
     "1st for a Simulator",
-    1798064115916
+    1798064081037
+   ],
+   "T-12539": [
+    "merged",
+    "on main 5:46 PM ET",
+    1798065993000,
+    "Operator"
    ],
    "T-11969": [
     "merged",
@@ -631,6 +649,7 @@
    "T-12116": "Make each finished task cost less usage",
    "T-5964": "Keep the Mac mini disk free for good",
    "T-6271": "Fix a MacBook test job that failed",
+   "T-12539": "Draw the other premade scenes after Align",
    "T-11969": "Run every unit test on the new widget picker"
   },
   "wk": {
@@ -647,6 +666,7 @@
    "T-12116": "Odalys",
    "T-5964": "Odalys",
    "T-6271": "Operator",
+   "T-12539": "Idris",
    "T-11969": "Idris",
    "T-11634": "Operator",
    "T-12338": "Idris",
@@ -656,7 +676,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T23:05:15Z",
+  "at": "2026-12-23T23:12:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,12 +689,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 30,
+    "inline": 37,
     "conflicted": null,
     "failed": null,
-    "held": 17345,
+    "held": 17352,
     "retry": null,
-    "parked": 943
+    "parked": 951
    },
    "cur": [],
    "ld": [
@@ -684,12 +704,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T23:04:48Z",
-    "ld": 4.09,
+    "at": "2026-12-23T23:12:43Z",
+    "ld": 3.07,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.5,
+     13.8,
      228.3
     ],
     "ss": [
@@ -699,12 +719,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T23:03:52Z",
-    "ld": 14.55,
+    "at": "2026-12-23T23:08:44Z",
+    "ld": 19.99,
     "c": 12,
     "sb": 2,
     "dk": [
-     366.2,
+     362.9,
      926.4
     ],
     "sn": [
@@ -740,15 +760,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T23:05:38+00:00"
+   "at": "2026-12-23T23:13:03+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T23:05:29+00:00"
+   "at": "2026-12-23T23:12:41+00:00"
   }
  },
  "fw": {
-  "at": 1798067068,
+  "at": 1798067446,
   "s": [
    [
     "main",
@@ -863,7 +883,7 @@
     1798063225,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1013,7 +1033,7 @@
     "a",
     "T-7015/Idris",
     "building",
-    1798060769,
+    0,
     [],
     0,
     0
@@ -1022,12 +1042,12 @@
     "a",
     "T-11969/Idris",
     "building",
-    1798060769,
+    0,
     [
      [
       "T-7015",
       1,
-      1798060769,
+      0,
       1,
       0
      ]
@@ -1039,12 +1059,12 @@
     "a",
     "T-11779/Idris",
     "building",
-    1798060769,
+    0,
     [
      [
       "T-7015",
       1,
-      1798060769,
+      0,
       1,
       0
      ]
@@ -1056,7 +1076,7 @@
     "a",
     "T-12202/Idris",
     "building",
-    1798065893,
+    0,
     [],
     0,
     0
@@ -1065,7 +1085,16 @@
     "a",
     "T-10497/Idris",
     "building",
-    1798066150,
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-12539/Idris",
+    "building",
+    0,
     [],
     0,
     0
@@ -1074,7 +1103,7 @@
     "b",
     "T-9181/Idris",
     "building",
-    1798054921,
+    0,
     [],
     0,
     1
@@ -1083,7 +1112,7 @@
     "b",
     "T-11408/Operator",
     "building",
-    1798059189,
+    0,
     [],
     0,
     0
@@ -1108,6 +1137,16 @@
    null
   ],
   "m": [
+   [
+    "T-12126",
+    1798011528,
+    0
+   ],
+   [
+    "T-12125",
+    1798011558,
+    0
+   ],
    [
     "T-11089",
     1798015302,
@@ -1353,7 +1392,7 @@
   "mn": 58
  },
  "ck": {
-  "at": 1798067115,
+  "at": 1798067561,
   "n": 5,
   "j": [
    [
@@ -1385,9 +1424,15 @@
     0,
     null,
     1798066571
+   ],
+   [
+    "T-12333",
+    0,
+    null,
+    1798067142
    ]
   ],
-  "wn": 3
+  "wn": 4
  },
  "operators": [
   {
@@ -1433,6 +1478,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-23T18:08:43-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-23T14:42:01-05:00"
   },
   {
@@ -1464,12 +1518,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 5,
-  "total": 9,
-  "at": "6:05 PM",
+  "lanes": 6,
+  "total": 10,
+  "at": "6:13 PM",
   "why": "",
-  "at_iso": "2026-12-23T23:05:00+00:00",
+  "at_iso": "2026-12-23T23:13:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:13 PM ET</p></section>"
  }
 }

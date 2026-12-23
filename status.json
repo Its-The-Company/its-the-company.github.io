@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-23T10:49:10.281246+00:00",
+ "at": "2026-12-23T10:50:09.420550+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-23T05:31:13-05:00",
+  "kind": "coord",
+  "started": "2026-12-22T23:34:22-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -28,16 +28,86 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
- "recent": [
+ "workers": [
   {
    "name": "pernille",
-   "task": "[report] morning",
+   "task": "[review] T-8563 curved points",
    "model": "opus",
-   "started": "2026-12-23T10:31:57.855Z",
+   "started": "2026-12-23T10:04:44.961Z",
+   "seconds": 2724,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11788 last review points",
+   "model": "opus",
+   "started": "2026-12-23T10:17:00.238Z",
+   "seconds": 1989,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12128 Control Center words",
+   "model": "opus",
+   "started": "2026-12-23T10:33:25.447Z",
+   "seconds": 1003,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-0866 review points",
+   "model": "opus",
+   "started": "2026-12-23T10:33:34.210Z",
+   "seconds": 995,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-12113 Gallery words for online games",
+   "model": "opus",
+   "started": "2026-12-23T10:33:42.995Z",
+   "seconds": 986,
+   "finished": null,
+   "effort": "medium"
+  }
+ ],
+ "who": "Pernille, Idris x3, Maren",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-12050 Word duel score",
+   "model": "opus",
+   "started": "2026-12-23T10:41:58.569Z",
    "seconds": null,
-   "finished": "2026-12-23T10:33:23.670Z"
+   "finished": "2026-12-23T10:43:41.666000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12050 Word duel score",
+   "model": "opus",
+   "started": "2026-12-23T10:33:38.354Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:41:50.181000+00:00"
+  },
+  {
+   "name": "maren",
+   "task": "[fix] T-12113 Gallery words for online games",
+   "model": "opus",
+   "started": "2026-12-23T10:33:19.875Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:33:19.934Z"
+  },
+  {
+   "name": "pernille",
+   "task": "[fix] T-12050 Word duel score",
+   "model": "opus",
+   "started": "2026-12-23T10:33:14.186Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:33:14.346Z"
   }
  ],
  "queue": {
@@ -98,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T10:49:00+00:00",
+  "read_at": "2026-12-23T10:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -246,7 +316,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T05:49:00-05:00",
+  "at": "2026-12-23T05:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -256,15 +326,38 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-22T23:33:11.373242-05:00"
+ },
  "lanes": [
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-8563 curved points",
+   "model": "opus",
+   "since": "2026-12-23T10:04:44.961Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-11788 last review points",
+   "model": "opus",
+   "since": "2026-12-23T10:17:00.238Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] T-12113 Gallery words for online games",
+   "model": "opus",
+   "since": "2026-12-23T10:33:42.995Z",
+   "next": [],
+   "effort": "medium"
   },
   {
    "name": "Odalys",
@@ -275,25 +368,9 @@
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -308,7 +385,59 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add curves to a shape drawn point by point",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:04:44.961Z",
+    "o": "c",
+    "task": "T-8563"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Explain cubes and settle the 3D model's look",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:17:00.238Z",
+    "o": "c",
+    "task": "T-11788"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people why Control Center has nothing to choose",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:33:25.447Z",
+    "o": "c",
+    "task": "T-12128"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people when a sibling file leaves widgets stale",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:33:34.210Z",
+    "o": "c",
+    "task": "T-0866"
+   },
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "Say in the Gallery what Claims and Word duel send",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-23T10:33:42.995Z",
+    "o": "c",
+    "task": "T-12113"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Pernille",
@@ -403,11 +532,31 @@
    "you": 8
   },
   "fin": {
-   "n": 1,
+   "n": 14,
    "rows": [
     [
      "T-12204",
      "Read what Edit with AI means..."
+    ],
+    [
+     "T-12041",
+     "Let merges go before nightly..."
+    ],
+    [
+     "T-12106",
+     "Merge app changes after a..."
+    ],
+    [
+     "T-10029",
+     "Keep every timeline entry a..."
+    ],
+    [
+     "T-11986",
+     "Draw your own function's..."
+    ],
+    [
+     "T-12036",
+     "Say which Gallery games can..."
     ]
    ]
   }
@@ -451,27 +600,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T10:49:10Z",
+  "at": "2026-12-23T10:49:54Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1798022650281
+    1798022634686
    ],
    "T-12114": [
     "mergeq",
     "2nd to merge",
-    1798022830281
+    1798022814686
    ],
    "T-9936": [
     "mergeq",
     "3rd to merge",
-    1798022410281
+    1798022394686
    ],
    "T-11977": [
     "mergeq",
     "4th to merge",
-    1798022830281
+    1798022814686
    ],
    "T-11969": [
     "merged",
@@ -493,11 +642,22 @@
    "T-9936": "Idris",
    "T-11977": "Idris",
    "T-11969": "Idris",
-   "T-12204": "Wrenna"
+   "T-12204": "Wrenna",
+   "T-12041": "Odalys",
+   "T-12106": "Odalys",
+   "T-10029": "Pernille",
+   "T-11986": "Pernille",
+   "T-12036": "Pernille",
+   "T-11930": "Idris",
+   "T-12166": "Wrenna",
+   "T-12085": "Maren",
+   "T-12089": "Odalys",
+   "T-12100": "Odalys",
+   "T-12133": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-12-23T10:49:10Z",
+  "at": "2026-12-23T10:49:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -510,12 +670,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 3,
+    "inline": 4,
     "conflicted": null,
     "failed": null,
     "held": 16609,
     "retry": null,
-    "parked": 423
+    "parked": 424
    },
    "cur": [],
    "ld": [
@@ -525,12 +685,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T10:48:47Z",
-    "ld": 4.01,
+    "at": "2026-12-23T10:49:59Z",
+    "ld": 4.1,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.3,
+     25.4,
      228.3
     ],
     "ss": [
@@ -578,11 +738,11 @@
      "open": true
     }
    },
-   "at": "2026-12-23T10:49:10+00:00"
+   "at": "2026-12-23T10:50:09+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-23T10:49:10+00:00"
+   "at": "2026-12-23T10:49:54+00:00"
   }
  },
  "fw": {
@@ -1192,7 +1352,7 @@
   ]
  },
  "ck": {
-  "at": 1798022950,
+  "at": 1798022994,
   "n": 5,
   "j": [
    [
@@ -1225,9 +1385,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-23T05:31:13-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-22T23:34:22-05:00"
   },
   {
    "w": "Operator",
@@ -1283,22 +1446,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 5,
   "lanes": 5,
-  "total": 5,
-  "at": "5:49 AM",
+  "total": 10,
+  "at": "5:50 AM",
   "why": "",
-  "at_iso": "2026-12-23T10:49:00+00:00",
-  "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:49 AM ET</p></section>"
+  "at_iso": "2026-12-23T10:50:00+00:00",
+  "started": "11:34 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:50 AM ET</p></section>"
  }
 }

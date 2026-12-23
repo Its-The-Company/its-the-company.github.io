@@ -34,11 +34,13 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-12025 12-23 (a tap whose website was cut runs in PyWidget next): in company-scratch/T-12025-idris/wt, Maren's words in, red proof seen (J-20261223-0201; ../red kept). Lessons: do the red proof first, in a second copy, while the queue is short; "exit 0" after `; tail` is tail's, read the log.
 
-- T-0866 12-23 (/Volumes/Company SSD/company-scratch/T-0866-idris/wt, 638a2c70ae, partial): SaveHold gives a save's widget run iOS background time; the refused send's clock at once; the promise table ends project-save.md. Owed: the reds with `stop.set()` and markRefused's reload taken out, a second reader, Maren's two console lines (07cf6ebe65, PyWidgetApp.swift). Lessons: a packet's "likely rest" can be long built, check main first; no property read inside a withLock closure from a main-actor test; send waits one at a time, so a refusal stops the next.
+- T-0866 12-23 (/Volumes/Company SSD/company-scratch/T-0866-idris/wt, T-0866-settle, 0cef39c1a5, built): background time for a save's run; a refused send's clock at once. Rest: T-12234 to T-12237. Owed: the reds with `stop.set()` and the reload taken out, a reader, land:xc. Lessons: -only-testing takes class names, and a test file can hold only `extension BridgeTests`; stand-ins and `swiftc -typecheck` save a queue hour; at AX5 a list's card isn't in the tree until scrolled to.
 
 - T-8563 12-23 (T-8563-idris/wt, branch T-8563-curves, 7ef3b36269, partial): a line in a drawn Shape bends by a dot on it; catalog minor 44. Owed: the UI test on the 17e, Maren's words, a reader, land:host, land:xc. Lessons: a setting kept on a point needs a rule for deleting and moving points; a `since` with no row goes in choices_since; compile Swift in a small scratch package before asking for the MacBook.
 
 - T-12093, T-12039, T-12071, T-12058 (12-22): see archive.md.
+
+- T-11634 12-23 (built): both UI tests were out of date, not the app. Lesson: before asking for a run, compare a finished job's tree with yours by `git diff --stat`; the same tree is the same proof.
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 

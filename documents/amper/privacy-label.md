@@ -58,6 +58,8 @@ What they settle:
 
 *(Note 2026-12-23, Wrenna, T-12125: **rows 1 and 2 are open again, because of the weather.** The app has asked MET Norway for forecasts since T-4707 (e661685a6a, 2026-11-25), so condition 5 below is not met and the Location row needs the fresh answer that condition asked for. It is read in section 9 against Apple's page as saved: the page does not settle it. The two answers above are left as they were drafted; the answer I propose instead (Location > Coarse Location, linked, App Functionality, no tracking) is in section 9c, for the Investors to decide before anything is entered. Ines, the same day, T-12203: the company now recommends that answer, section 10; it is still theirs to give.)*
 
+*(Note 2026-12-23, Wrenna, T-12204: **Edit with AI opens rows 1 and 2 as well.** It sends a person's words, files, added pictures and run records to Anthropic, which keeps them for up to 30 days and sometimes longer. The page does not settle whether that must be declared. Section 11 proposes four more rows; the drafts above are unchanged.)*
+
 ## 2. Conditions the "Data Not Collected" answer rests on
 
 Each is a fact about the build that the release checklist must confirm, not assume.
@@ -70,7 +72,7 @@ Each is a fact about the build that the release checklist must confirm, not assu
 6. **Location and motion stay on the device** in first-party code. "Distance to a saved place", sunrise and sunset, steps and floors are computed on the device [S5 C11]. If sunrise and sunset ever use a web API, condition 5 applies. Saved places come only from a location fix the person takes or text they type, are kept on the device, and are never sent for lookup: no MapKit or CLGeocoder in the build (grep, 2026-11-02, tools/privacy_prepublish_grep.py; chair ruling T-0063, 2026-11-02 9:00 AM). The review's "lookups go to Apple" applies only if a lookup is added. *(2026-12-23, Wrenna, T-12125: still true of the phone's own location, of steps, and of lookups: sun.py:271-272, distance.py:96 and altitude.py:85 read the location on the device and import nothing that connects, and a search of App, Shared and Widget still finds no MapKit, CLGeocoder or WeatherKit. Two corrections. A saved place is no longer always kept on the device: one chosen for the weather goes to MET Norway (condition 5). And a place comes from a location fix or from the city list inside the app (ios/Data/cities.tsv), not from typed text.)*
 7. **Built-in docs and examples ship in the binary** [S5 3.1]. If any screen loads a page from a server of ours, it is our collection; a link out to the open web is not (web views "for app functionality" count as the app, "unless you are enabling the user to navigate the open web") [S3; now Apple's own page, A1, s0a item 3].
 8. **Support email** is outside the app. Data a user sends us by email is covered by the privacy policy, not by the label [recall; on the person-read list]. *(2026-10-26, T-0035: A1 gives "customer service requests" as an example of data that may meet the optional-disclosure criteria, s0a item 7; and email we receive is not sent by the app. The answer stands.)*
-9. **The run log stays on the device** (T-1150; ADR-007 chair line 2026-11-02 5:15 PM, item 6; rewritten 2026-11-04, Wrenna, T-2111, at HEAD 152648a8f). Built: since 94f1203da (T-1669 slice 2, T-1140 items 1-3) the app writes each widget's runs, output and error text, and a row for each console run, into the App Group (Shared/RunLog/RunLogRecorder.swift:31; App/PyWidgetApp.swift:260; App/Bridge/WidgetWriter.swift:58), under the 14-day age and byte <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> of Shared/RunLog/RunLogRetention.swift:7-12. It is in the person's own backups, like any App Group file. No code of ours reads it for sending: the only URLSession in our Swift is NetFetch, which carries only what a person's own script asks for (8b). A person's own script can read the log as it can any file in the container (s3). Export is not reachable: Shared/RunLog/RunLogExport.swift builds the text, but nothing in App, Shared or Widget calls it, and there is no Activity screen (T-1140, T-0048). When export ships it must be the person's own tap on the share sheet, to wherever they choose. If any code of ours sends the log or any part of it to us, Diagnostics or Other Data enters the label first.
+9. **The run log stays on the device** (T-1150; ADR-007 chair line 2026-11-02 5:15 PM, item 6; rewritten 2026-11-04, Wrenna, T-2111, at HEAD 152648a8f). Built: since 94f1203da (T-1669 slice 2, T-1140 items 1-3) the app writes each widget's runs, output and error text, and a row for each console run, into the App Group (Shared/RunLog/RunLogRecorder.swift:31; App/PyWidgetApp.swift:260; App/Bridge/WidgetWriter.swift:58), under the 14-day age and byte <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> of Shared/RunLog/RunLogRetention.swift:7-12. It is in the person's own backups, like any App Group file. No code of ours reads it for sending: the only URLSession in our Swift is NetFetch, which carries only what a person's own script asks for (8b). A person's own script can read the log as it can any file in the container (s3). Export is not reachable: Shared/RunLog/RunLogExport.swift builds the text, but nothing in App, Shared or Widget calls it, and there is no Activity screen (T-1140, T-0048). When export ships it must be the person's own tap on the share sheet, to wherever they choose. If any code of ours sends the log or any part of it to us, Diagnostics or Other Data enters the label first. *(2026-12-23, Wrenna, T-12204: **this condition is not met.** The log is still never sent to us, but it no longer stays on the device: after a message in a project's chat, Edit with AI sends Anthropic the parts Claude asks for, every widget's rows included (section 11a). So "No code of ours reads it for sending" is out of date, and so is the same claim in the T-1150 note below. The Activity page now exists too, with Export on the person's own tap, App/WidgetActivityView.swift:335-372. What this does to the label is section 11d.)*
 
 *(Note 2026-11-02, Wrenna, T-1150: the label does not change. Apple's definition, quoted in s0a item 1 from the saved copy A1, counts data as collected when it is transmitted off the device so that we or a partner can access it; s0a item 2 says data processed only on the device need not be disclosed. The run log is written and read on the device, no code of ours sends it, and export is the person's tap on the share sheet to wherever they choose, which is not us reading it. A backup the person makes is their own, under Apple's service, as for scripts. So `NSPrivacyCollectedDataTypes` stays empty and the answer stays "No". No fresh Apple page was fetched. Condition 9 is the line that would break it. The feature is true from the build that ships T-1140.)*
 
@@ -272,7 +274,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 | Files and bookmarks | App/Device/FilesCall.swift:379 (document picker, asCopy false), :302 and :313 (security-scoped bookmarks, kept in Application Support, :181 and :233); App/Projects/ProjectsView.swift:81 and :233 (fileImporter for .zip and .py), :52, :213, :225 (ShareLink export); App/Projects/ProjectTransfer.swift:182 | Export only by the person's tap on the share sheet | s0a item 2, s3. Manifest caveat s4a item 2 is now live (finding F3) |
 | Keychain secrets | App/Device/KeychainCall.swift:108-109 (kSecAttrSynchronizable false), :135 (AfterFirstUnlockThisDeviceOnly), :125-172 SecItem calls | Only where the person's script sends a secret (github.py sends its token to GitHub). Never synced to iCloud Keychain | Condition 4, s3 |
 | Crash marker | Shared/Bridge/CrashMarker.swift:3-5 and :40 (a file in Caches, plus faulthandler's file, only while a run is in Python); read back at launch by Shared/RunLog/RunLogRecorder.swift:153 and App/PyWidgetApp.swift:596 | No. No crash SDK; Apple's own crash reports are Apple's (s0a item 4) | Condition 1 and s1 row 2 (no Diagnostics) |
-| App Group run log | App/PyWidgetApp.swift:260 (`runLog = .appGroup`), :790 (console rows); App/Bridge/WidgetWriter.swift:66 (widget rows); Shared/RunLog/RunLogRecorder.swift:31 (App Group container), :162 (prune). Shared/RunLog/RunLogExport.swift:21 builds the export text, but nothing in App calls it, and there is no Activity screen | No: no network code reads it, and export is not reachable yet | Condition 9 (its text "not built at this HEAD" is stale: finding F1) |
+| App Group run log | App/PyWidgetApp.swift:260 (`runLog = .appGroup`), :790 (console rows); App/Bridge/WidgetWriter.swift:66 (widget rows); Shared/RunLog/RunLogRecorder.swift:31 (App Group container), :162 (prune). Shared/RunLog/RunLogExport.swift:21 builds the export text, but nothing in App calls it, and there is no Activity screen | No: no network code reads it, and export is not reachable yet *(2026-12-23, T-12204: **now yes**, to Anthropic, when Claude reads it in a project's chat, App/AIEdit/AIEditFindings.swift:88-112 and section 11a; and by the person's own Export on the Activity page. Console rows still stay)* | Condition 9 (its text "not built at this HEAD" is stale: finding F1) *(not met since Edit with AI reads the log)* |
 | UserDefaults | App/PyWidgetApp.swift:449 and App/SceneFile.swift:43 (notices seen); App/RatingFactsLedger.swift:202 (rating facts: session days and last outcome). `requestReview` is named only in comments (App/RatingRequestRule.swift), so no rating sheet is asked for at HEAD. *(2026-11-27, Idris, T-0273: App/RatingPrompt.swift now writes the rating facts and is the one requestReview call; still UserDefaults, still on the device only, so this row's answer holds and CA92.1 covers it)* | No | s0a item 2. Rating facts are on-device usage facts; the policy draft names them since T-0273 ("When to ask for a rating") |
 | Purchase entitlement | App/Store/ProStore.swift:13-19 (Transaction.currentEntitlements and Transaction.updates on the device) | No; payment is Apple's | Condition 3 |
 | App Shortcuts | App/Intents/RunScriptIntents.swift:205-217 (AppShortcutsProvider: Run Script, Run Script with Input, Refresh Widgets) | Apple may extract anonymized phrases and titles (Apple's AppShortcutsProvider page, policy-draft held row) | s0a item 4 (Apple's own collection): no label change. Policy finding F2 |
@@ -291,7 +293,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 | Label row (s1) | The code that makes it true at HEAD | Holds? |
 |---|---|---|
 | Data collected: **No** | Privacy/App/PrivacyInfo.xcprivacy and Privacy/Widget/PrivacyInfo.xcprivacy: `NSPrivacyCollectedDataTypes` and `NSPrivacyTrackingDomains` empty, enforced by scripts/privacy_scan.py:172-175. The only outbound path is NetFetch (8b), which carries only what a script asks for to the host it names; no SDK, no server of ours, no web view; premade traffic is github.py to GitHub only *(2026-12-23, T-12125: both halves have changed. Four premades ask a web server, the weather among them, and three Swift files make web requests, not one: section 9a)* | Yes on 2026-11-04. **Open since the weather: section 9c** |
-| Data types: **None** | Conditions 1-9 checked in 8b: 1 (no SDK: grep), 2 (no host of ours in Swift), 3 (ProStore.swift:13-19), 4 (github.py, KeychainCall.swift, NetFetch.swift:339-341), 5 (no WeatherKit, no weather premade *[2026-12-23, T-12125: still no WeatherKit, but there is a weather premade, so 5 is not met]*), 6 (LocationCall.swift:317, :437; PedometerCall.swift; no CLGeocoder or MapKit, prepublish grep 0), 7 (no web view), 8 (support email outside the app), 9 (run log local) | Yes on 2026-11-04; condition 9 rewritten to match the build (F1, T-2111). **Location is open since the weather: section 9c** |
+| Data types: **None** | Conditions 1-9 checked in 8b: 1 (no SDK: grep), 2 (no host of ours in Swift), 3 (ProStore.swift:13-19), 4 (github.py, KeychainCall.swift, NetFetch.swift:339-341), 5 (no WeatherKit, no weather premade *[2026-12-23, T-12125: still no WeatherKit, but there is a weather premade, so 5 is not met]*), 6 (LocationCall.swift:317, :437; PedometerCall.swift; no CLGeocoder or MapKit, prepublish grep 0), 7 (no web view), 8 (support email outside the app), 9 (run log local *[2026-12-23, T-12204: no longer; Edit with AI can send it to Anthropic, so 9 is not met]*) | Yes on 2026-11-04; condition 9 rewritten to match the build (F1, T-2111). **Location is open since the weather: section 9c. User Content, Diagnostics and Usage Data are open since Edit with AI: section 11d** |
 | Tracking: **No** | `NSPrivacyTracking` false in both manifests; no ATTrackingManager, no advertisingIdentifier (grep 0) | Yes |
 | Privacy policy URL: **Required** | App/LegalLinks.swift privacyPolicy nil until published; tests/privacy/test_check_legal_links.py fails a Release build without an https URL | Not yet true by design: blocked on the SLOT 2A address and publishing |
 
@@ -321,7 +323,7 @@ Paths are under pywidget/.
 - **How exact the place is.** Two decimals, about a kilometre. A weather place is a city from the list inside the app: the list holds two decimals (ios/Data/cities.tsv, 7,342 cities, counted) and the app rounds a city to two (ios/App/Pages/PremadeSettings.swift:642). The code writes it out to four, so 51.51 goes as 51.5100, which adds nothing.
 - **Never the phone's own location today.** Use Current Location is shown only for a place inside a list (ios/App/Pages/SettingsPage.swift:1068-1076; PlacePicker.swift:108); the weather's place is a single field, which has no such button (SettingsPage.swift:549, :828). A fix would be kept to three decimals (PremadeSettings.swift:642), and three is Apple's line for Precise Location. **If that button ever comes to the weather, the row below becomes Precise Location.**
 - **A place nobody picked.** A new copy of Next 24 hours starts with London (ios/App/Pages/PremadeSamples.swift:110).
-- **The other premades that ask a web server:** github.py:77 and :97 (condition 4), sites.py:178 and day_phases.py:174 (addresses the person can set). None sends a location. In Swift, three files make web requests: ios/Shared/NetFetch.swift:271, ios/App/Builder/BuilderImageSection.swift:152 (a picture's address) and ios/App/AIEdit/AnthropicEditClient.swift:182 (Edit with AI). **What the last one means for the label is not read here**; the policy draft already asks for that reading before publishing.
+- **The other premades that ask a web server:** github.py:77 and :97 (condition 4), sites.py:178 and day_phases.py:174 (addresses the person can set). None sends a location. In Swift, three files make web requests: ios/Shared/NetFetch.swift:271, ios/App/Builder/BuilderImageSection.swift:152 (a picture's address) and ios/App/AIEdit/AnthropicEditClient.swift:182 (Edit with AI). **What the last one means for the label is not read here**; the policy draft already asks for that reading before publishing. *(Read the same day, T-12204: section 11.)*
 
 ### 9b. What the two sources say
 
@@ -399,7 +401,7 @@ This is the company's reading of Apple's page, not legal advice, and App Review 
 
 **So the same answer follows.** The partner question is the same one: our own code calls a service we picked. And GitHub says it collects the IP address and keeps personal data as long as it needs it, which is longer than one request, though not how long. For an address that is kept, A1 says to declare types "based on how you use IP address, such as precise location, coarse location, device ID, or diagnostics"; GitHub names a general location, so Coarse Location is the closest row. That is a reading: A1's sentence is about an address "you collect and store", the app sends GitHub no location, and GitHub lists other uses of personal data too, such as security. If the Investors choose "None" for the weather, GitHub is "None" for the same reason.
 
-**No second row is proposed for the repository's name or the token,** because nothing read says they are kept. The token belongs to the person's own GitHub account. Edit with AI raises the same question, a person's own key with a service, and T-12204 reads it; what it finds applies here too.
+**No second row is proposed for the repository's name or the token,** because nothing read says they are kept. The token belongs to the person's own GitHub account. Edit with AI raises the same question, a person's own key with a service, and T-12204 reads it; what it finds applies here too. *(Found: a person's own key adds no row by itself, section 11e.)*
 
 ### 10c. What each answer changes
 
@@ -416,7 +418,7 @@ This is the company's reading of Apple's page, not legal advice, and App Review 
 </div>
 
 
-**Not covered by either answer:** Site status and Day phases ask addresses the person can set, which is nearer to A1's "open web". Edit with AI is T-12204's.
+**Not covered by either answer:** Site status and Day phases ask addresses the person can set, which is nearer to A1's "open web". Edit with AI is T-12204's *(section 11)*.
 
 ### 10d. Our own server between the app and MET Norway: still open
 
@@ -424,6 +426,134 @@ The card the Investors accepted on #365 (2026-11-25) said the privacy text and t
 
 - **It isn't needed to settle the label, and may not change it.** MET Norway would no longer get the iPhone's address, but it would still log the place, and our server would receive both.
 - **There is no price to put in front of them yet.** The terms say mobile apps "should not contact the API directly, but instead use a local proxy", let "Low-volume websites and mobile apps" use "simple cross-origin Javascript requests and direct image links" (which is not quite what our app sends), and say an app "must" set up a proxy once it makes "a lot of traffic", with no number given. A server costs money, so it needs their approve, with a price and the number of users that calls for it.
+
+## 11. Edit with AI, read against Apple's page (T-12204, Wrenna, Wed 2026-12-23, HEAD 9b71ce633b)
+
+**In one line:** Edit with AI sends what a person types, their files, added pictures and run records to Anthropic, which keeps them for up to 30 days and sometimes longer; Apple's page does not say plainly whether that counts, so I propose we declare it, and the Investors decide.
+
+This is my proposal, not yet the company's recommendation, and not in the card the Investors have (#618). It is a reading of public pages, not legal advice. One thing to weigh it with: the company's workers, me included, run on Claude, which Anthropic makes.
+
+*(Corrected the same day, Wrenna, after Idris checked it against the code. The proposal is now four rows, not three: I had written that taps on a widget's Buttons are recorded only in a test build, and that is untrue. 11a also names more of what is sent.)*
+
+### 11a. What the code sends
+
+Paths are under pywidget/ios/App/AIEdit/ unless another is given.
+
+- **Where it goes.** One address, Anthropic's (AnthropicEditClient.swift:182), sent at :268 from one loop (AIEditSession.swift:838-844). Nothing passes through us.
+- **When.** Only after the person taps Send, or one of three buttons that send for them (the policy draft lists them). One tap can start up to 30 requests (AnthropicEditClient.swift:192), and each carries the whole chat so far (:226-235).
+- **What the person writes or adds.** Their words, up to 4,096 characters a message (AnthropicEditClient.swift:189). Up to three pictures, PDFs or text files a message (AIEditAttachment.swift:53-60, :173-197), picked in a Files sheet (AIEditChatView.swift:279). A picture is made smaller and loses its place, camera and time (AIEditAttachment.swift:77-106); a PDF goes as it is (:118-125). The files' names go too (:179, :186, :190-193).
+- **Their projects.** The project's name and file list (AIEditSession.swift:819-827), and the text of any file they attach (:559-578) or Claude asks for (:965-969). The chat over all projects sends every project's and folder's name, their file names, and any file Claude asks for (AIEditAppWide.swift:207-225).
+- **Run records.** Any message in a project's chat, or on Edit with AI's page in Settings, is enough. Claude decides whether to read them, and the app asks no question first. The chat over all projects has none of these steps (AIEditSession.swift:835-836). There are three:
+  - **A report on one of this project's widgets:** its five newest failed runs, with errors, what the widget printed, and the start of what websites answered (AIEditRunReport.swift:109-127; WidgetErrorReport, :29-31, :43-56).
+  - **The 30 newest rows of one of this project's widgets,** successes too (AIEditMeasureTool.swift:23, :69-101).
+  - **The 40 newest rows of any widget the person has,** other projects' and premades included (AIEditFindings.swift:36, :64-114).
+- **What a row holds** (ios/Shared/RunLog/RunRow.swift:107-135): the widget, the time, what started the run, how long it took, the memory it used, how it ended and, for an error, its type, file and line. It holds no printed output and no error message; some rows add a short reason in the app's own words (ios/Shared/Bridge/WidgetRunLog.swift:25-27).
+- **What started the run can be the person.** Every build writes a row for a tap on a widget's Button (`widget_action`, ios/Shared/WidgetButtonRun.swift:181), for a refresh button's tap that iOS runs in the app (`intent`, ios/App/Bridge/WidgetWriter.swift:424), and for widgets run because the app was opened (`app_foreground`, ios/App/PyWidgetApp.swift:198). The row says that a Button was tapped and when, not which one.
+- **Clear Activity doesn't reach the chat.** It deletes the widget's log folder (ios/Shared/RunLog/RunLogStore.swift:143-149). What Claude already read stays in the kept chat (AIEditSaved.swift:31) and goes again with each later message in it.
+- **Console runs can't be read.** Their rows, and those of scripts run from Shortcuts, are in a file of their own (`log/console.jsonl`, ios/Shared/RunLog/RunLogStore.swift:36) that none of the three steps opens.
+- **What the person did in the chat:** changes they undid and answers they gave (AIEditSession.swift:682, :1239-1240), and whether a widget they just added is on their Home Screen (AIEditRegister.swift:140-149).
+- **Tap timings.** Claude can ask for a tap on a Button, and the card's Send to Claude sends how long that tap took (AIEditLiveTest.swift:102-113, :180-193). The timings come from a file that only a test build writes (ios/Shared/ButtonRoutes.swift:38, ios/Shared/LaneGuard.swift:19-23), so an App Store build has none to send today.
+- **Three editor settings,** in the chat over all projects (AIEditAppSettings.swift:41-57).
+- **With every request:** the person's key, in a header (AnthropicEditClient.swift:252), and, as with any request, the iPhone's IP address and what iOS adds by itself: the app and system versions and the person's preferred languages. (No line of ours sets the languages. A plain request from the same Apple networking code on a Mac carried them, 2026-12-23; I haven't seen one from an iPhone.)
+- **Not sent:** the phone's own location as such, though a file or a run's output can hold one. The Home Screen plan isn't sent either (nothing in AIEdit/ names it; T-8659 and T-8660 would change that).
+
+If nothing is for sale in a build, Edit with AI isn't in it (AIEditAccess.swift:17-20) and this section doesn't apply. T-10025 is to take that rule out.
+
+### 11b. What the sources say
+
+**Apple [A1]**, as saved 2026-10-26; no fresh fetch. Section 9b has its words on collecting, partners, optional disclosure and "linked". These are added here:
+
+1. On free text: "Mark "Other User Content" to represent generic free form text fields". And: "You’re not responsible for disclosing all possible data that users may manually enter in the app through free-form fields".
+2. The same answer goes on: "if you have a feature that enables users to upload a particular media type, such as photos or videos, then you’ll need to disclose the specific type of data."
+3. Linked means linked to the person's identity "(via their account, device, or other details) by you and/or your third-party partners".
+4. On practices that differ between people: "disclose all data collected from your app, unless it meets all of the criteria outlined in the Optional Disclosure section."
+
+**Anthropic.** Its Commercial Terms (effective Jun 17, 2025, saved 2026-11-01, research/inbound/t0845/) "govern Customer’s use of Anthropic API keys", and its Consumer Terms say those terms cover "any Anthropic API key" (research/inbound/T-8869/law-excerpts.md). So they apply to a private person's key too. The saved terms don't say how long anything is kept, so I read four pages, once each, signed out, on 2026-12-23 at 4:59 and 5:01 AM ET, after tools/terms_guard.py allowed them (research/inbound/t12204-anthropic/):
+
+1. **How long** (Privacy Center, dated July 1, 2026): "For Anthropic API users, we automatically delete inputs and outputs on our backend within 30 days of receipt or generation, except" in four cases, among them a no-retention agreement and keeping them longer to enforce its Usage Policy. If a chat is flagged: "up to 2 years", and safety scores "up to 7 years".
+2. **For whom** (Data Processing Addendum, effective Feb 24, 2025, part of the Commercial Terms), B.1: "Customer is the controller and Anthropic is Customer’s processor." Here the customer is the person whose key it is.
+3. **What it may not do with it.** B.3.a: it will not "“sell” or “share” Customer Personal Data". Commercial Terms, B: "Anthropic may not train models on Customer Content from Services."
+4. **Whose data it is.** Schedule 2, H: "Customer Data associated with a specific customer is easily identifiable."
+5. **Its Privacy Policy** (effective Dec 10, 2026) "does not apply to content that we process on behalf of customers of our business offerings". It does list the IP address, "including information about the location of the device derived from your IP address", among what it receives when its services are used. It gives no fixed time for keeping that, and speaks of "sharing your personal data for targeted advertising to promote our products and services", which people can opt out of. It does not say whether that reaches API requests.
+
+The fourth page (models with stricter retention) also says 30 days, and changes nothing here.
+
+### 11c. What follows
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 11c. What follows, scrolls sideways" style="--tw:951px" markdown="1">
+
+| Question | Answer | How sure |
+|---|---|---|
+| Is it kept longer than the request needs? | **Yes.** Up to 30 days as a rule, longer if flagged. Some accounts have a no-retention agreement, but item 4 of Apple's words asks for all data, not the most private case | Settled by Anthropic's own words |
+| Is it kept by us or by a partner? | **By Apple's literal words, no**, as with the weather: we never receive it, and Anthropic has no code in the app | **Not settled** |
+| Does optional disclosure let us leave it out? | **No.** It needs every criterion, and two fail: no name or account name is shown beside what is sent, and after one Send files and run reports go without a new choice each time | Settled by the page |
+| If declared, is it linked to the person? | **Yes.** The key ties each request to their Anthropic account | Settled, if Anthropic counts as a partner |
+| Is it used for tracking? | **No** for the content (item 3 above). **Not confirmed** for the IP address (item 5) | As stated |
+
+</div>
+
+
+**The partner question is closer here than for the weather.** An Investor could fairly declare the weather and not this.
+
+- **For leaving it out:** Apple's literal words; the person has their own account and agreement with Anthropic; Anthropic handles the content on their behalf, not ours; and nothing goes until they paste a key and tap Send. MET Norway has none of the last three.
+- **For declaring:** we picked Anthropic, and the person can't pick another. Our code decides what goes along, including run records the person never chose. It is the app's own feature, not the open web. And the label is there to "help your customers understand what data is collected from your app and how it is used".
+
+### 11d. Proposed answer, not entered: declare it
+
+All rows: linked to the person, App Functionality, not used for tracking by us.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 11d. Proposed answer, not entered: declare it, scrolls sideways" style="--tw:909px" markdown="1">
+
+| Label row | What it covers | How well it fits |
+|---|---|---|
+| User Content > **Other User Content** | The chat, names, project files, added PDFs and text files, what widgets printed | Good: Apple's own answer on free text |
+| User Content > **Photos or Videos** | Pictures the person adds | Good: Apple's own answer on uploads |
+| Diagnostics > **Other Diagnostic Data** | Run records: when, how long, memory used, how it ended, errors | Looser. They measure the person's widgets as much as the app. Performance Data ("launch time, hang rate, or energy use") fits less well |
+| Usage Data > **Product Interaction** | The same run records, for what they say about the person: that they tapped a Button or a refresh button, or opened the app, and when. Also what they undid or answered in the chat | Good on the words: "Such as app launches, taps, clicks, scrolling information, [...] or other information about how the user interacts with the app". But we send the records to find faults, not to study what people do |
+
+</div>
+
+
+**Why Product Interaction is on the list.** Every build records these taps, and Claude can read them (11a). Apple's words name taps and app launches outright. One record can be two types: its time and what started it are about the person, and its length, memory and errors are about the run. The case against is that Apple's page doesn't say whether a tap that shows only as the start of a widget's run counts. If the Investors declare Edit with AI, I would declare this row too.
+
+Why declare: section 0 lets this reading move an answer only toward disclosure. The app's own screen already says these things go "straight to Anthropic" (AIEditView.swift:19-23). And declaring too much costs extra rows, while declaring too little makes the label untrue. **How sure:** that the content is kept, certain; that Apple requires the rows, not settled.
+
+**This replaces my note of 2026-11-01** (docs/research/T-0845-byok-ai-scope-note.md, section 3), which proposed one row, not linked, "we hold nothing". Apple's page asks about partners too, so what we hold is not the test.
+
+**Looked at and not proposed:**
+
+- **User ID, for the key.** It is a sign-in key for an account the person already has with Anthropic. Nothing I read says the copy sent with a request is kept.
+- **Coarse Location, from the IP address.** Section 10b's reading of GitHub would apply here too, and if #618 is answered A the row is already on the label. If it is answered B, this row stays off with it.
+
+**Still open:**
+
+- The partner question, which only Apple can settle.
+- A place, a calendar event or a health figure inside a file or a run's output. Apple's exemption is for what people "manually enter"; a widget's printed output is not quite that. I count it as Other User Content.
+- How long Anthropic keeps the IP address of an API request.
+
+### 11e. What this changes elsewhere
+
+- **The Investors' card, #618,** speaks of one "Coarse Location" line and says Edit with AI will come to them separately if it changes the label. It does, so it needs its own question. T-12252, which prepares the app's privacy file for "exactly that entry", would need these four rows too, with Apple's key names read first.
+- **The public canvas** (section 5a) already brings Other User Content, linked, for the same purpose. Once it is on, that row covers both; the other three are new.
+- **GitHub's key** (section 10b asked): a person's own key does not by itself add a row, and it does not by itself take one away. It ties the request to their account, so what is declared is "linked". What makes Anthropic's case closer is that it handles the content on the person's behalf. GitHub's statement, as read in 10b, says it keeps personal data as needed for the purposes it lists.
+- **If the answer is to leave it out,** record that the Investors read "partner" literally. The policy's section on Edit with AI stays, since App Review Guideline 5.1.2(i) asks for that disclosure whatever the label says.
+
+### 11f. Against the privacy policy draft
+
+The draft's list of what Edit with AI sends matches the code as I read it. I changed nothing in it: no sentence there is plainly untrue today. Four things to settle:
+
+1. **"Anthropic's terms and privacy policy apply to what it receives"** is too loose. For the content, Anthropic says its privacy policy does not apply (11b, item 5); the Commercial Terms and their Data Processing Addendum do. Suggested: "Anthropic's Commercial Terms and Data Processing Addendum apply to what you send; its privacy policy covers your account with it."
+2. **It doesn't say how long Anthropic keeps it.** Suggested: "Anthropic says it deletes what it receives this way within 30 days, or keeps it longer in some cases, such as when its safety systems flag it."
+3. **"Your scripts, widgets and files stay on your device unless you choose to send one"** (the short version). After Send, Claude chooses which files it reads. The Edit with AI section says so; the short version doesn't.
+4. **If the rows are declared,** "pywidget does not collect your personal data" and "We share no data about you with anyone, because we hold none" would contradict the label, as section 10c already says for the weather.
+
+**Found on the way, not changed here:**
+
+- **The Activity page's note** says runs "stay on this" iPhone "unless you ask Edit with AI to look into a run" (Shared/RunLog/ActivityList.swift:310), and that "that run's report" then goes to Anthropic. That is untrue: after any message in a project's chat Claude can read the runs without being asked to, successes too, and every widget's. The policy draft has it right. The sentence gets a task of its own; nothing in the app is changed here.
+- **The note under the key field** (AIEditView.swift:19-23) leaves out added pictures and files, and the other run records. docs/release/review-notes-draft.md already lists this as due before a build is submitted.
+- **press-kit-draft.md:31 and store-page-draft.md:225** say nothing leaves the device "unless a script you run sends it". Edit with AI makes that untrue, as the weather does (section 9d).
 {% endraw %}
 
 </div>

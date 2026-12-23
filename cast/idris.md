@@ -36,9 +36,9 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-0866 12-23 (/Volumes/Company SSD/company-scratch/T-0866-idris/wt, 638a2c70ae, partial): SaveHold gives a save's widget run iOS background time; the refused send's clock at once; the promise table ends project-save.md. Owed: the reds with `stop.set()` and markRefused's reload taken out, a second reader, Maren's two console lines (07cf6ebe65, PyWidgetApp.swift). Lessons: a packet's "likely rest" can be long built, check main first; no property read inside a withLock closure from a main-actor test; send waits one at a time, so a refusal stops the next.
 
-- T-12093 12-22 (#503, options for the merge tests): options.md in company-scratch/T-12093-idris. I recommended F (Python tests off the Mac mini), then a quick check at merge, full tests on main, machine take-back. Lessons: a fix's commit time is not when it reached main (12-21: written 11:22 PM, landed 3:31 AM, held by our own line); read which machine a check's parts really ran on before calling it moved; a red count says little, sum its hours.
+- T-8563 12-23 (T-8563-idris/wt, branch T-8563-curves, 7ef3b36269, partial): a line in a drawn Shape bends by a dot on it; catalog minor 44. Owed: the UI test on the 17e, Maren's words, a reader, land:host, land:xc. Lessons: a setting kept on a point needs a rule for deleting and moving points; a `since` with no row goes in choices_since; compile Swift in a small scratch package before asking for the MacBook.
 
-- T-12039 12-22, Pernille's weather-only-in-use rule: pass; re-read 12-23 on main c6c55278b9 (1a15cf99f0), record dfada63de9 replaces 9b3a1d19b6. Low, T-12126's: plain http by a set_tunnel proxy, or a host in U+3002 dots, isn't held (systls.py:607). Probe: company-scratch/T-12039-idris/probe.py. Lesson: for a rule by address, try the tunnel's host and the unnormalised name.
+- T-12093, T-12039, T-12071, T-12058 (12-22): see archive.md.
 
 ## Open (mine), copies under /Volumes/SANDISK SSD/company-scratch/<task>-idris/wt
 
@@ -46,13 +46,9 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 - T-9840 (3773ce5e6f): owed units, review. See archive.md.
 
-- T-11985 12-22, my second reading of Pernille's CloudKit copier and key card at 2bd5f156a5: PASS, the card may go up. Medium for the Operator's steps: the applier closes the issue when it applies, so the four lines go up with an ask and `requests_close.py reopen N` (transit-through-cloudkit.md:205). Lows in company-scratch/T-11985-pernille/review-idris-2.md. Nobody has tried the real Keychain, the real loop as asker, or Apple. Lessons: run a proposal's text through the applier's and the card tool's own functions before anyone approves it; ask of a signer what it can see; "no Claude above it" lets a detached program through, "the loop is above it" refuses it; a card with a second step needs to know what closes its issue after the first; a test row that runs inside a session can pass because of the session; run suites in the copy the brief names.
+- T-11985 12-22, my second reading of Pernille's CloudKit copier and key card at 2bd5f156a5: PASS, the card may go up. Medium for the Operator's steps: the applier closes the issue when it applies, so the four lines go up with an ask and `requests_close.py reopen N` (transit-through-cloudkit.md:205). Lows in company-scratch/T-11985-pernille/review-idris-2.md. Nobody has tried the real Keychain, the real loop as asker, or Apple. Lessons: run a proposal's text through the applier's and the card tool's own functions before anyone approves it; ask of a signer what it can see; "no Claude above it" lets a detached program through, "the loop is above it" refuses it; a test row run inside a session can pass because of the session.
 
-- T-11788 12-23 (3D models past a widget's room say why; import memory down): partial in T-11788-idris/wt. Owed: Maren's five answers ("Proposed, for Maren" in pattern-3d-model.md), then build them and look on the 17e. Lessons: changed text of the AI rules needs edit_with_ai_reads.py, a new String(localized:) its line in Localizable.xcstrings; a session's check is `host_keep.py touched`, never the full run_host; ask for the MacBook first, write docs while it queues.
-
-- T-12071 12-22, Odalys's dsl in four parts (7c50df1e23): pass. Open, needs a task: a test class made at run time or imported into a class-split file is in no part (run_host.py:261). T-12114: test_pattern_own.py's 0.5 s clock. Lessons: before calling a test "never run", look for another test that runs the whole folder; the MacBook's app-host job is 3.13 only; a test of a size limit holds the clock.
-
-- T-12058 12-22: pass. Open: a suite a red app-host job skipped runs on neither Mac, yet its pass is kept (land_host.py:1169-1171). Lesson: break a copy on purpose, so the probe can fail.
+- T-11788 12-23 (3D models past a widget's room say why; import memory down): partial in T-11788-idris/wt. Owed: Maren's five answers ("Proposed, for Maren" in pattern-3d-model.md), then build them and look on the 17e. Lessons: changed text of the AI rules needs edit_with_ai_reads.py, a new String(localized:) its line in Localizable.xcstrings; a session's check is `host_keep.py touched`, never the full run_host.
 
 ## Lessons
 - A green shows its subject: read in the log that the thing tested was there; one probe, all variants.

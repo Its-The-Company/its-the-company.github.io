@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T01:42:02.679216+00:00",
+ "at": "2026-12-23T01:52:06.513688+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[build] T-11637 taps inside the widget extension",
    "model": "opus",
    "started": "2026-12-22T23:48:17.059Z",
-   "seconds": 6825,
+   "seconds": 7429,
    "finished": null,
    "effort": "xhigh"
   },
@@ -52,7 +52,7 @@
    "task": "[site] T-12085 finished app tasks as main number",
    "model": "opus",
    "started": "2026-12-22T23:54:25.841Z",
-   "seconds": 6456,
+   "seconds": 7060,
    "finished": null,
    "effort": "xhigh"
   },
@@ -61,12 +61,30 @@
    "task": "[tools] T-12071 two holes from the review",
    "model": "opus",
    "started": "2026-12-23T01:24:07.934Z",
-   "seconds": 1074,
+   "seconds": 1678,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12034 Home Screen layout uses whole screen",
+   "model": "opus",
+   "started": "2026-12-23T01:46:32.228Z",
+   "seconds": 334,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11988 Patterns night sky in morning",
+   "model": "opus",
+   "started": "2026-12-23T01:46:39.888Z",
+   "seconds": 326,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Maren, Odalys",
+ "who": "Idris x3, Maren, Odalys",
  "recent": [
   {
    "name": "idris",
@@ -109,19 +127,19 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 17.0,
+   "pct": 18.0,
    "resets_at": "2026-12-23T00:20:00-05:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-22T20:42:25.303430-05:00",
+   "read_at": "2026-12-22T20:49:39.870585-05:00",
    "source": "live",
-   "left": 83.0,
+   "left": 82.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 80.0,
    "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-22T20:42:25.303430-05:00",
+   "read_at": "2026-12-22T20:49:39.870585-05:00",
    "source": "live",
    "left": 20.0,
    "left_words": "of your weekly allowance left"
@@ -133,7 +151,7 @@
    "read_at": "2026-12-22T20:13:19.637071-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-22T20:42:25.303430-05:00"
+  "read_at": "2026-12-22T20:49:39.870585-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -159,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-22T20:28:53.247693-05:00"
   },
-  "read_at": "2026-12-23T01:51:00+00:00",
+  "read_at": "2026-12-23T01:56:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -199,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-22T20:51:00-05:00",
+  "at": "2026-12-22T20:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -298,6 +316,26 @@
     "at": "2026-12-23T01:24:07.934Z",
     "o": "c",
     "task": "T-12071"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give the Home Screen layout the whole screen",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T01:46:32.228Z",
+    "o": "c",
+    "task": "T-12034"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Find why Patterns drew its night sky in the morning",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T01:46:39.888Z",
+    "o": "c",
+    "task": "T-11988"
    }
   ],
   "src": "plan",
@@ -443,38 +481,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T01:42:02Z",
+  "at": "2026-12-23T01:52:06Z",
   "s": {
    "T-10508": [
     "mergeq",
     "1st to merge",
-    1797989342679
+    1797989346513
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1797989942679
-   ],
-   "T-12019": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1797989946513
    ]
   },
   "nm": {
    "T-10508": "Drive the company iPhone for no-context UX tests",
-   "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-12019": "Show each city's own time on Builder clocks"
+   "T-11441": "Pick your own drawing function in the Builder's Pattern rows"
   },
   "wk": {
    "T-10508": "Odalys",
    "T-11441": "Idris",
-   "T-12019": "Pernille",
    "T-12095": "Odalys"
   }
  },
  "ln": {
-  "at": "2026-12-23T01:42:02Z",
+  "at": "2026-12-23T01:52:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -483,16 +514,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 8
+    "parked": 9
    },
    "m": {
     "checking": null,
-    "inline": 8,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
-    "held": 16062,
+    "held": 16072,
     "retry": null,
-    "parked": 1709
+    "parked": 268
    },
    "cur": [],
    "ld": [
@@ -502,12 +533,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T01:41:28Z",
-    "ld": 4.87,
+    "at": "2026-12-23T01:52:46Z",
+    "ld": 13.77,
     "c": 8,
     "sb": 0,
     "dk": [
-     30.2,
+     30.9,
      228.3
     ],
     "ss": [
@@ -517,679 +548,73 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-23T01:22:40Z",
-    "ld": 15.4,
+    "at": "2026-12-23T01:48:13Z",
+    "ld": 0.58,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     335.9,
+     343.8,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-5"
-    ]
+    "sn": []
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 8,
+   "n": null,
    "limit": 20,
-   "in_line": 2,
-   "parked": 6,
+   "in_line": null,
+   "parked": null,
    "open": true,
    "mq": false,
-   "counted": "2026-12-23T01:39:14+00:00",
+   "counted": null,
    "by": {
     "app": {
-     "n": 7,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 2,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": null,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-23T01:42:02+00:00"
+   "at": "2026-12-23T01:52:06+00:00"
   },
   "bl": {
    "n": 13,
-   "at": "2026-12-23T01:42:02+00:00"
+   "at": "2026-12-23T01:52:06+00:00"
   }
  },
- "fw": {
-  "at": 1797990105,
-  "s": [
-   [
-    "main",
-    "T-10497",
-    "held",
-    1797962451,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11287",
-    "held",
-    1797858554,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-10081",
-    "held",
-    1797981965,
-    [
-     [
-      "T-11986",
-      1,
-      1797981965,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11691",
-    "held",
-    1797959412,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11793",
-    "review",
-    1797959707,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11887",
-    "held",
-    1797940834,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11986/Pernille",
-    "waiting",
-    1797978943,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-10029/Pernille",
-    "merging",
-    1797986835,
-    [
-     [
-      "T-11986",
-      4,
-      1797986835,
-      1,
-      0
-     ],
-     [
-      "T-11408",
-      4,
-      1797986835,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11408/Idris",
-    "waiting",
-    1797986801,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12019/Pernille",
-    "merging",
-    1797977838,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11637",
-    "building",
-    1797982980,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-11930",
-    "waiting",
-    1797989905,
-    [
-     [
-      "T-11931",
-      3,
-      1797989905,
-      1,
-      0
-     ],
-     [
-      "T-11929",
-      3,
-      1797989905,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12039",
-    "review",
-    1797989198,
-    [
-     [
-      "T-10029",
-      2,
-      1797989198,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12041",
-    "held",
-    1797984873,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12071",
-    "building",
-    1797989226,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12072",
-    "held",
-    1797984197,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11408",
-    "waiting",
-    1797986801,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12085",
-    "building",
-    1797983656,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12093",
-    "building",
-    1797984910,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12012",
-    "building",
-    1797987620,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12100",
-    "building",
-    1797987621,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12088",
-    "building",
-    1797988112,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12089",
-    "building",
-    1797988114,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12090",
-    "building",
-    1797988117,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12036",
-    "merging",
-    1797989188,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12106",
-    "building",
-    1797988582,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12111",
-    "building",
-    1797989350,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12112",
-    "building",
-    1797989351,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-5964",
-    "building",
-    1797989352,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11988",
-    "building",
-    1797989583,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12034",
-    "building",
-    1797989591,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12115",
-    "building",
-    1797989783,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-0866/Idris",
-    "building",
-    1797988222,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-11014/Odalys",
-    "building",
-    1797987822,
-    [],
-    0,
-    0
-   ]
-  ],
-  "mh": [
-   1,
-   1797989783,
-   0
-  ],
-  "pr": 1,
-  "co": [
-   1,
-   1,
-   1796285079
-  ],
-  "q": null,
-  "t": [
-   "T-10029",
-   1797986835,
-   [
-    [
-     "T-11986",
-     1797978943
-    ],
-    [
-     "T-11408",
-     1797986801
-    ],
-    [
-     "?",
-     1797989905
-    ]
-   ],
-   null
-  ],
-  "m": [
-   [
-    "T-11923",
-    1797946410,
-    0
-   ],
-   [
-    "T-10793",
-    1797946436,
-    0
-   ],
-   [
-    "T-9181",
-    1797946725,
-    0
-   ],
-   [
-    "T-11441",
-    1797948608,
-    0
-   ],
-   [
-    "T-10609",
-    1797949122,
-    0
-   ],
-   [
-    "T-11959",
-    1797949992,
-    0
-   ],
-   [
-    "T-11760",
-    1797950130,
-    0
-   ],
-   [
-    "T-8998",
-    1797951084,
-    0
-   ],
-   [
-    "T-10074",
-    1797951614,
-    0
-   ],
-   [
-    "T-11408",
-    1797954061,
-    0
-   ],
-   [
-    "T-11374",
-    1797955112,
-    332
-   ],
-   [
-    "T-11691",
-    1797956459,
-    0
-   ],
-   [
-    "T-11412",
-    1797956461,
-    1414
-   ],
-   [
-    "T-10079",
-    1797957620,
-    875
-   ],
-   [
-    "T-10085",
-    1797959393,
-    0
-   ],
-   [
-    "T-10073",
-    1797959400,
-    94
-   ],
-   [
-    "T-11922",
-    1797960362,
-    0
-   ],
-   [
-    "T-11773",
-    1797960473,
-    0
-   ],
-   [
-    "T-11407",
-    1797960918,
-    0
-   ],
-   [
-    "T-11992",
-    1797962737,
-    0
-   ],
-   [
-    "T-8031",
-    1797963074,
-    0
-   ],
-   [
-    "T-11395",
-    1797963664,
-    0
-   ],
-   [
-    "T-11937",
-    1797965165,
-    0
-   ],
-   [
-    "T-10075",
-    1797965219,
-    0
-   ],
-   [
-    "T-7996",
-    1797965734,
-    0
-   ],
-   [
-    "T-11407",
-    1797966735,
-    0
-   ],
-   [
-    "T-11775",
-    1797972439,
-    0
-   ],
-   [
-    "T-11985",
-    1797972508,
-    905
-   ],
-   [
-    "T-11922",
-    1797974316,
-    0
-   ],
-   [
-    "T-7718",
-    1797974503,
-    314
-   ],
-   [
-    "T-11960",
-    1797974506,
-    2428
-   ],
-   [
-    "T-11356",
-    1797974669,
-    0
-   ],
-   [
-    "T-8031",
-    1797976669,
-    0
-   ],
-   [
-    "T-11777",
-    1797978352,
-    0
-   ],
-   [
-    "T-11969",
-    1797981031,
-    0
-   ],
-   [
-    "T-12040",
-    1797981077,
-    0
-   ],
-   [
-    "T-11962",
-    1797981155,
-    0
-   ],
-   [
-    "T-7268",
-    1797982158,
-    0
-   ],
-   [
-    "T-12095",
-    1797986116,
-    0
-   ],
-   [
-    "T-12058",
-    1797987690,
-    0
-   ],
-   [
-    "T-12088",
-    1797989245,
-    0
-   ]
-  ],
-  "x": [
-   "wait",
-   "T-11986",
-   186,
-   4
-  ],
-  "mn": 67
- },
  "ck": {
-  "at": 1797990122,
+  "at": 1797990726,
   "n": 5,
   "j": [],
   "wn": 0
  },
- "operators": [],
- "reply": {
-  "sent": "2026-12-23T01:37:00Z",
-  "seconds": 114.0
- },
- "inbox": [
+ "operators": [
   {
-   "id": "c7975209075",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "mac mini manual account session"
+   "w": "Operator",
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-22T20:45:12-05:00"
   }
  ],
+ "reply": {
+  "sent": "2026-12-23T01:38:48Z",
+  "seconds": 6.0
+ },
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1203,13 +628,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 5,
   "lanes": 0,
-  "total": 3,
-  "at": "8:51 PM",
+  "total": 5,
+  "at": "8:56 PM",
   "why": "",
-  "at_iso": "2026-12-23T01:51:00+00:00",
+  "at_iso": "2026-12-23T01:56:00+00:00",
   "started": "6:44 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 5, started 6:44 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 8:56 PM ET</p></section>"
  }
 }

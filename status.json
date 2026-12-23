@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T23:21:13.646943+00:00",
+ "at": "2026-12-23T23:24:59.623232+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[test] owed MacBook runs, T-12025 first",
    "model": "opus",
    "started": "2026-12-23T21:35:10.437Z",
-   "seconds": 6363,
+   "seconds": 6589,
    "finished": null,
    "effort": "high"
   },
@@ -42,7 +42,7 @@
    "task": "[test] Mac mini and iPhone runs owed",
    "model": "opus",
    "started": "2026-12-23T22:48:11.567Z",
-   "seconds": 1982,
+   "seconds": 2208,
    "finished": null
   },
   {
@@ -50,7 +50,7 @@
    "task": "[review] T-12506 Python layer, runtime half",
    "model": "opus",
    "started": "2026-12-23T22:49:13.160Z",
-   "seconds": 1920,
+   "seconds": 2146,
    "finished": null
   },
   {
@@ -58,7 +58,7 @@
    "task": "[build] T-12546 fix Apple's refusal of Build 24",
    "model": "opus",
    "started": "2026-12-23T22:57:25.409Z",
-   "seconds": 1428,
+   "seconds": 1654,
    "finished": null
   }
  ],
@@ -155,8 +155,32 @@
    "of": 3,
    "read_at": "2026-12-23T18:07:53.935843-05:00"
   },
-  "read_at": "2026-12-23T23:21:00+00:00",
+  "read_at": "2026-12-23T23:25:00+00:00",
   "running": [
+   {
+    "lane": "a2",
+    "task": "T-9282",
+    "w": "Idris",
+    "k": "build",
+    "t": "Say in the code comments where a refresh tap runs",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T18:24:55-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a2",
+    "task": "T-11779",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Keep typed text when a Builder row closes",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T18:24:55-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a3",
     "task": "T-10497",
@@ -225,7 +249,7 @@
   }
  ],
  "disk": {
-  "free_gb": 13,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -234,7 +258,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T18:18:00-05:00",
+   "at": "2026-12-23T18:23:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -244,7 +268,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T18:21:00-05:00",
+  "at": "2026-12-23T18:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -507,37 +531,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T23:21:13Z",
+  "at": "2026-12-23T23:24:59Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059193646
+    1798059179623
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798062313646
+    1798062299623
    ],
    "T-11089": [
     "mergeq",
     "3rd to merge",
-    1798067653646
+    1798067699623
    ],
    "T-12477": [
     "mergeq",
     "4th to merge",
-    1798065733646
+    1798065779623
    ],
    "T-11014": [
     "mergeq",
     "5th to merge",
-    1798067113646
+    1798067099623
    ],
    "T-12505": [
     "mergeq",
     "6th to merge",
-    1798064833646
+    1798064879623
    ],
    "T-10616": [
     "testing",
@@ -572,12 +596,18 @@
    "T-6271": [
     "testq",
     "1st for a Simulator",
-    1798064053646
+    1798064039623
    ],
    "T-12539": [
     "merged",
     "on main 5:46 PM ET",
     1798065993000,
+    "Operator"
+   ],
+   "T-9282": [
+    "merged",
+    "on main 11:59 AM ET",
+    1798045179000,
     "Operator"
    ]
   },
@@ -595,7 +625,8 @@
    "T-12116": "Make each finished task cost less usage",
    "T-5964": "Keep the Mac mini disk free for good",
    "T-6271": "Fix a MacBook test job that failed",
-   "T-12539": "Draw the other premade scenes after Align"
+   "T-12539": "Draw the other premade scenes after Align",
+   "T-9282": "Say in the code comments where a refresh tap runs"
   },
   "wk": {
    "T-10127": "Idris",
@@ -612,6 +643,7 @@
    "T-5964": "Odalys",
    "T-6271": "Operator",
    "T-12539": "Idris",
+   "T-9282": "Idris",
    "T-11634": "Operator",
    "T-12338": "Idris",
    "T-12410": "Idris",
@@ -620,7 +652,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T23:21:13Z",
+  "at": "2026-12-23T23:24:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -633,12 +665,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 46,
+    "inline": 49,
     "conflicted": null,
     "failed": null,
-    "held": 17361,
+    "held": 17364,
     "retry": null,
-    "parked": 942
+    "parked": 946
    },
    "cur": [],
    "ld": [
@@ -648,12 +680,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T23:21:24Z",
-    "ld": 8.12,
+    "at": "2026-12-23T23:25:09Z",
+    "ld": 6.02,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.0,
+     16.4,
      228.3
     ],
     "ss": [
@@ -704,15 +736,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T23:21:13+00:00"
+   "at": "2026-12-23T23:24:59+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-23T23:21:13+00:00"
+   "at": "2026-12-23T23:24:59+00:00"
   }
  },
  "fw": {
-  "at": 1798068032,
+  "at": 1798068166,
   "s": [
    [
     "main",
@@ -1315,7 +1347,7 @@
   "mn": 59
  },
  "ck": {
-  "at": 1798068073,
+  "at": 1798068299,
   "n": 5,
   "j": [
    [
@@ -1360,6 +1392,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-23T16:25:52-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 2 tasks",
+   "at": "2026-12-23T18:24:55-05:00"
   },
   {
    "w": "Operator",
@@ -1417,12 +1458,12 @@
  ],
  "agents_now": {
   "main": 4,
-  "lanes": 4,
-  "total": 8,
-  "at": "6:21 PM",
+  "lanes": 5,
+  "total": 9,
+  "at": "6:25 PM",
   "why": "",
-  "at_iso": "2026-12-23T23:21:00+00:00",
+  "at_iso": "2026-12-23T23:25:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 6:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:25 PM ET</p></section>"
  }
 }

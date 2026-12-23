@@ -1023,7 +1023,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `nav.title` | Activity | nav title; the back button carries the widget's file name | DRAFT |
    | `nav.export` | Export | accessibility label of the share button, top right; opens the share sheet | DRAFT |
    | `menu.activity` | Activity | row in the widget editor's ⋯ menu and in a Widget row's long-press menu | DRAFT |
-   | `note` | Runs from the last 14 days. They stay on this [device] unless you ask Edit with AI to look into a run. Then that run's report, with what it printed and the start of what websites answered it, goes to Anthropic with your key. | under the filter; [device] is iPhone or iPad | DRAFT |
+   | `note` | Runs from the last 14 days, kept on this [device]. If you use Edit with AI on this widget's project, Claude can read them, Button taps included, without asking first. What it reads goes to Anthropic with your key. For a failed run, that includes what it printed and the start of what websites answered. | under the filter; [device] is iPhone or iPad | DRAFT |
    | `f.all` | All | filter | DRAFT |
    | `f.failed` | Failed | filter; the count follows in the segment, e.g. Failed 5 | DRAFT |
    | `f.menu` | Showing: [view] | the filter at AX1 and up (menu button), as s5.11's f.menu | DRAFT |
@@ -1062,7 +1062,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `lane.widget` | In widget | chip on a row that ran in the extension lane; only when the lane flag is on | DRAFT |
    | `clear` | Clear Activity | last row of the list, status.danger | DRAFT |
    | `clear.t` | Clear Activity? | alert title | DRAFT |
-   | `clear.m` | Every run of [widget] and its output is deleted from this [device]. The widget keeps what it shows. | alert message | DRAFT |
+   | `clear.m` | Every run of [widget] and its output is deleted from this [device]. The widget keeps what it shows. If Claude read any of them in Edit with AI, that chat keeps its copy and sends it to Anthropic again with each message, until you start a new chat. | alert message | DRAFT |
    | `clear.ok` | Clear | alert, destructive | DRAFT |
    | `clear.no` | Cancel | alert | DRAFT |
    | `empty.t` | No runs yet | empty state title (All) | DRAFT |

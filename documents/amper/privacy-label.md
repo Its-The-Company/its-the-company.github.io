@@ -600,6 +600,7 @@ The draft's list of what Edit with AI sends matches the code as I read it. I cha
 
 - **The Activity page's note** says runs "stay on this" iPhone "unless you ask Edit with AI to look into a run" (Shared/RunLog/ActivityList.swift:310), and that "that run's report" then goes to Anthropic. That is untrue: after any message in a project's chat Claude can read the runs without being asked to, successes too, and every widget's. The policy draft has it right. The sentence gets a task of its own; nothing in the app is changed here.
 - **The note under the key field** (AIEditView.swift:19-23) leaves out added pictures and files, and the other run records. docs/release/review-notes-draft.md already lists this as due before a build is submitted.
+- *(2026-12-23, T-12261, Idris: both notes above are corrected in the app's code, in Maren's words. Claude's steps now read only the run records of the project's own widgets, so "every widget's" above describes builds made before that change. The policy draft still says "every widget you have"; T-12252 corrects it.)*
 - **press-kit-draft.md:31 and store-page-draft.md:225** say nothing leaves the device "unless a script you run sends it". Edit with AI makes that untrue, as the weather does (section 9d).
 {% endraw %}
 

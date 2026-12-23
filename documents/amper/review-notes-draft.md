@@ -152,8 +152,9 @@ Send. Code: `pywidget/ios/App/AIEdit/`; docs: `documents/app/ai-edit.md`.
 **What it sends**, from the device straight to Anthropic, nothing through the company: the chat so far, the project's
 name and file list, the text of each file Claude reads or writes, the pictures, PDFs and text files the person adds, a
 run report of a widget that failed (its message, its traceback, what it printed, what websites answered it) and the
-other run records, which are every widget's and not only the project's. The bracket's "widgets' run records" stands for
-the last two. The policy's "Edit with AI" section has the whole list, and the two must say the same.
+other run records of that project's widgets, Button taps included. Claude can read both after any message in a project's
+chat, with no question first; its steps can't open another project's. The chat over all projects reads none. The bracket's
+"widgets' run records" stands for the last two. The policy's "Edit with AI" section has the whole list, and the two must say the same.
 
 **What it changes.** A change is written as Claude makes it, and its card shows the line diff with Undo (T-7444,
 an Investor #325 c7450315202, item 1). There is no Keep any more. Until T-11356 the bracket still said "kept only on
@@ -173,9 +174,9 @@ Open, not decided here:
   including with third-party AI, and obtain explicit permission before doing so." (Apple's page, last updated October 16,
   2026, saved 2026-11-12, `research/inbound/apple/developer.apple.com/(email withheld)`.) For us: the
   policy, the note under the field where the key is pasted (`AIEditView.swift:19-24`, drawn at `:539`), the person's own
-  key, and nothing sent before a tap on Send. Two weak points. That note doesn't name the pictures and files a person
-  adds, or that Claude can read every widget's run records; it must say what the policy says before a build is
-  submitted. And a run report goes when Claude asks for it, with no question of its own.
+  key, and nothing sent before a tap on Send. One weak point: run records, a failed run's report included, go when
+  Claude asks for them, with no question of their own. The note now says so, and names the pictures and files a person
+  adds (T-12261); the Activity page says it too.
 - A reviewer needs an Anthropic key to see an edit. The company cannot give one without spending money (the Investors'
   "approve", the charter's third gate); without a key the chat shows one line and Open Settings, and nothing is sent.
   Whoever fills the notes decides with the Investors whether a demo key is offered, or whether the notes say the feature

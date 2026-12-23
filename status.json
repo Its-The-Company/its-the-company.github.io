@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T14:26:50.459351+00:00",
+ "at": "2026-12-23T14:29:54.899444+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -55,7 +55,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 407,
+  "runnable_count": 406,
   "blocked_count": 14
  },
  "meter": {
@@ -110,7 +110,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T14:27:00+00:00",
+  "read_at": "2026-12-23T14:30:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 28,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -236,7 +236,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T09:25:00-05:00",
+   "at": "2026-12-23T09:29:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -246,7 +246,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T09:27:00-05:00",
+  "at": "2026-12-23T09:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -386,6 +386,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "A later MacBook job for the same work (J-20261223-0920-host-all-chk-a5ab71-1-44b242) passed, so...",
+    "at": "2026-12-23T09:27:00-05:00"
+   },
+   {
     "w": "Ines",
     "t": "The App Store privacy label is decided: it will list a rough location, which the Investors...",
     "at": "2026-12-23T07:00:00-05:00"
@@ -394,15 +399,10 @@
     "w": "Wrenna",
     "t": "The paper behind the App Store privacy label now proposes declaring widget taps too, because the...",
     "at": "2026-12-23T05:42:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261223-0441-host-all-chk-a5ab71-4-487bf0) passed, so...",
-    "at": "2026-12-23T04:58:00-05:00"
    }
   ],
   "count": {
-   "next": 407,
+   "next": 406,
    "wait": 2,
    "blocked": 12,
    "you": 7
@@ -476,61 +476,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T14:26:50Z",
+  "at": "2026-12-23T14:29:54Z",
   "s": {
-   "T-12245": [
-    "mergeq",
-    "1st to merge",
-    1798026590459
-   ],
    "T-9936": [
-    "mergeq",
-    "2nd to merge",
-    1798026650459
+    "mergetest",
+    "Xcode checks on the MacBook, 1st to merge",
+    1798036194899
    ],
    "T-12158": [
-    "mergeq",
-    "3rd to merge",
-    1798035530459
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1798036194899
    ],
    "T-9282": [
-    "mergeq",
-    "3rd to merge",
-    1798035530459
+    "mergetest",
+    "Xcode checks on the MacBook, 2nd to merge",
+    1798036194899
    ],
    "T-12114": [
     "mergeq",
-    "4th to merge",
-    1798035530459
+    "3rd to merge",
+    1798035534899
    ],
    "T-11977": [
     "mergeq",
-    "5th to merge",
-    1798035530459
-   ],
-   "T-10127": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    "4th to merge",
+    1798035534899
    ]
   },
   "nm": {
-   "T-12245": "Stop one widget test breaking the dice tests",
    "T-9936": "Post a game score from the Builder",
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
    "T-12114": "Take the real clock out of a drawing test",
-   "T-11977": "Tap a value's number, not only its unit",
-   "T-10127": "Set each placed widget's options in Edit Widget"
+   "T-11977": "Tap a value's number, not only its unit"
   },
   "wk": {
-   "T-12245": "Odalys",
    "T-9936": "Idris",
    "T-12158": "Idris",
    "T-9282": "Idris",
    "T-12114": "Idris",
    "T-11977": "Idris",
-   "T-10127": "Idris",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
@@ -546,27 +532,52 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T14:26:50Z",
+  "at": "2026-12-23T14:29:54Z",
   "mq": {
    "n": {
-    "checking": 0,
-    "inline": 6,
+    "checking": 3,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 14
    },
    "m": {
-    "checking": null,
-    "inline": 8,
+    "checking": 0,
+    "inline": 11,
     "conflicted": null,
     "failed": null,
-    "held": 16826,
+    "held": 16829,
     "retry": null,
-    "parked": 565
+    "parked": 498
    },
-   "cur": [],
+   "cur": [
+    [
+     [
+      "T-9936"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     0
+    ],
+    [
+     [
+      "T-12158"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     0
+    ],
+    [
+     [
+      "T-9282"
+     ],
+     "iPhone app tests, sent and waiting its turn",
+     "MacBook",
+     0
+    ]
+   ],
    "ld": [
     0,
     null
@@ -574,12 +585,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T14:26:54Z",
-    "ld": 2.53,
+    "at": "2026-12-23T14:29:57Z",
+    "ld": 2.68,
     "c": 8,
     "sb": 1,
     "dk": [
-     27.9,
+     27.8,
      228.3
     ],
     "ss": [
@@ -591,17 +602,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T14:25:46Z",
-    "ld": 10.3,
+    "at": "2026-12-23T14:28:02Z",
+    "ld": 7.06,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     313.0,
+     318.5,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner"
-    ]
+    "sn": []
    }
   }
  },
@@ -631,15 +640,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T14:26:50+00:00"
+   "at": "2026-12-23T14:29:54+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T14:26:50+00:00"
+   "at": "2026-12-23T14:29:54+00:00"
   }
  },
  "fw": {
-  "at": 1798035995,
+  "at": 1798036122,
   "s": [
    [
     "main",
@@ -971,7 +980,7 @@
      ]
     ],
     0,
-    1
+    2
    ],
    [
     "a",
@@ -1144,18 +1153,9 @@
    ]
   ],
   "t": [
-   "",
-   0,
-   [
-    [
-     "T-12245",
-     1798035255
-    ],
-    [
-     "T-9936",
-     1798035256
-    ]
-   ],
+   "T-9936",
+   1798036119,
+   [],
    null
   ],
   "m": [
@@ -1243,24 +1243,29 @@
     "T-11407",
     1798035714,
     0
+   ],
+   [
+    "T-12106",
+    1798036089,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12071",
-   688,
-   3
+   690,
+   2
   ]
  },
  "ck": {
-  "at": 1798036010,
+  "at": 1798036194,
   "n": 5,
   "j": [
    [
     "T-11977",
+    2,
     0,
-    null,
-    1798035653
+    1798036051
    ],
    [
     "T-10081",
@@ -1273,6 +1278,18 @@
     0,
     null,
     1798035931
+   ],
+   [
+    "T-10508",
+    2,
+    4,
+    1798036082
+   ],
+   [
+    "T-9936",
+    0,
+    null,
+    1798036145
    ]
   ],
   "wn": 3
@@ -1285,7 +1302,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-23T08:29:18-05:00"
+   "at": "2026-12-23T09:28:48-05:00"
   },
   {
    "w": "Operator",
@@ -1343,8 +1360,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-23T13:28:23Z",
-  "seconds": 49.0
+  "sent": "2026-12-23T14:27:20Z",
+  "seconds": 87.0
  },
  "inbox": [],
  "trimmed": [
@@ -1364,10 +1381,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "9:27 AM",
+  "at": "9:30 AM",
   "why": "",
-  "at_iso": "2026-12-23T14:27:00+00:00",
+  "at_iso": "2026-12-23T14:30:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:27 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:30 AM ET</p></section>"
  }
 }

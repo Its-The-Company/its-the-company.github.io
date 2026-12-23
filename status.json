@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-23T16:05:35.458012+00:00",
+ "at": "2026-12-23T16:09:12.063885+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[tools] Prepare five sessions per account",
    "model": "opus",
    "started": "2026-12-23T14:39:01.732Z",
-   "seconds": 5193,
+   "seconds": 5410,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] Phone looks and the size ladder",
    "model": "opus",
    "started": "2026-12-23T15:10:41.315Z",
-   "seconds": 3294,
+   "seconds": 3510,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] Settle two Builder reviews",
    "model": "opus",
    "started": "2026-12-23T15:48:15.614Z",
-   "seconds": 1039,
+   "seconds": 1256,
    "finished": null,
    "effort": "medium"
   },
@@ -49,7 +49,7 @@
    "task": "[build] Put in the Gallery's honest words",
    "model": "opus",
    "started": "2026-12-23T15:57:42.286Z",
-   "seconds": 473,
+   "seconds": 689,
    "finished": null,
    "effort": "medium"
   }
@@ -147,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-23T08:42:04.963107-05:00"
   },
-  "read_at": "2026-12-23T16:06:00+00:00",
+  "read_at": "2026-12-23T16:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -283,7 +283,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T11:06:00-05:00",
+  "at": "2026-12-23T11:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -552,45 +552,46 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T16:05:35Z",
+  "at": "2026-12-23T16:09:12Z",
   "s": {
    "T-12158": [
     "mergeq",
     "1st to merge",
-    1798040735458
+    1798040712063
    ],
    "T-9282": [
     "mergeq",
     "1st to merge",
-    1798040735458
+    1798040712063
    ],
    "T-10616": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12106": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
+   "T-11660": [
+    "testq",
+    "1st for a Simulator",
+    1798042032063
    ]
   },
   "nm": {
    "T-12158": "Let the unit tests build on the Mac mini again",
    "T-9282": "Say in the code comments where a refresh tap runs",
    "T-10616": "Run the size-ladder widgets on the company iPhone",
-   "T-12106": "Merge app changes after a quick check"
+   "T-11660": "Fix the background run test in HoldProbeUITests"
   },
   "wk": {
    "T-12158": "Idris",
    "T-9282": "Idris",
    "T-10616": "Idris",
-   "T-12106": "Odalys",
+   "T-11660": "Operator",
    "T-12332": "Idris",
    "T-9936": "Idris",
    "T-12203": "Ines",
    "T-12204": "Wrenna",
    "T-12041": "Odalys",
+   "T-12106": "Odalys",
    "T-10029": "Pernille",
    "T-11986": "Pernille",
    "T-12036": "Pernille",
@@ -600,7 +601,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-23T16:05:35Z",
+  "at": "2026-12-23T16:09:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -613,12 +614,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 20,
+    "inline": 24,
     "conflicted": null,
     "failed": null,
-    "held": 16925,
+    "held": 16929,
     "retry": null,
-    "parked": 507
+    "parked": 510
    },
    "cur": [],
    "ld": [
@@ -628,12 +629,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T16:05:44Z",
-    "ld": 6.52,
+    "at": "2026-12-23T16:09:17Z",
+    "ld": 5.28,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.2,
+     22.3,
      228.3
     ],
     "ss": [
@@ -645,12 +646,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-23T15:31:38Z",
-    "ld": 30.47,
+    "at": "2026-12-23T16:07:54Z",
+    "ld": 1.49,
     "c": 12,
     "sb": 0,
     "dk": [
-     349.1,
+     368.1,
      926.4
     ],
     "sn": []
@@ -683,15 +684,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T16:05:35+00:00"
+   "at": "2026-12-23T16:09:12+00:00"
   },
   "bl": {
    "n": 14,
-   "at": "2026-12-23T16:05:35+00:00"
+   "at": "2026-12-23T16:09:12+00:00"
   }
  },
  "fw": {
-  "at": 1798041924,
+  "at": 1798042070,
   "s": [
    [
     "main",
@@ -1263,11 +1264,6 @@
   ],
   "m": [
    [
-    "T-12203",
-    1798027237,
-    0
-   ],
-   [
     "T-11407",
     1798035714,
     0
@@ -1311,18 +1307,23 @@
     "T-12332",
     1798041534,
     0
+   ],
+   [
+    "T-12106",
+    1798042042,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12071",
-   787,
+   789,
    1
   ],
-  "mn": 25
+  "mn": 26
  },
  "ck": {
-  "at": 1798041935,
+  "at": 1798042152,
   "n": 5,
   "j": [
    [
@@ -1421,10 +1422,10 @@
   "main": 4,
   "lanes": 6,
   "total": 10,
-  "at": "11:06 AM",
+  "at": "11:09 AM",
   "why": "",
-  "at_iso": "2026-12-23T16:06:00+00:00",
+  "at_iso": "2026-12-23T16:09:00+00:00",
   "started": "11:34 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:09 AM ET</p></section>"
  }
 }

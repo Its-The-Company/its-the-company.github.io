@@ -250,9 +250,9 @@ Idris, 2026-10-28 (the four picker strings, in `pywidget/ios/Shared/WidgetPlacem
 | ID | String (DRAFT) | Chars | One line at | Budget | Where it lives | Was |
 |---|---|---|---|---|---|---|
 | `kind.name` | Python widget | 13 | 120.9 pt (17 pt semibold) | 1 line in 335 pt | `Widget/PyWidget.swift` `.configurationDisplayName`; Add Widget gallery, Lock Screen picker, Edit Widget header | same |
-| `kind.description` | Shows a widget from your projects. | 34 | 249.2 pt (15 pt) | 2 lines in 335 pt; fits on 1 | `Widget/PyWidget.swift` `.description(`; under the name in the gallery and the Lock Screen picker | "Shows one of your widgets or a premade." until T-10075 (12-22: the picker lists the projects' widgets alone), "Draws your script's widget." before |
+| `kind.description` | Shows a widget from your projects. | 34 | 249.2 pt (15 pt) | 2 lines in 335 pt; fits on 1 | `Widget/PyWidget.swift` `.description(`; under the name in the gallery, the Lock Screen picker and the Edit Widget sheet | "Shows one of your widgets or a premade." until T-10075 (12-22: the picker lists the projects' widgets alone), "Draws your script's widget." before |
 | `picker.intent.title` | Choose a widget | 15 | 139.0 pt | 1 line in 335 pt | `Shared/WidgetPlacement.swift` `ChooseWidgetIntent.title` | "Choose widget" |
-| `picker.intent.description` | Pick a widget from your projects. | 33 | 232.8 pt (15 pt) | 2 lines in 335 pt; fits on 1 | `ChooseWidgetIntent.description`, under the name in the Edit Widget sheet | "Pick one of your widgets or a premade widget." until T-10075, "Pick which of your widgets or premades this widget shows." before |
+| `picker.intent.description` | Pick a widget from your projects. | 33 | 232.8 pt (15 pt) | 2 lines in 335 pt; fits on 1 | `ChooseWidgetIntent.description`; not seen on any screen (the settled note below) | "Pick one of your widgets or a premade widget." until T-10075, "Pick which of your widgets or premades this widget shows." before |
 | `picker.param.widget` | Widget | 6 | 57.3 pt | 1 line in 150 pt | `@Parameter(title: "Widget")`, the row label in Edit Widget | same |
 | `picker.entity.type` | Widget | 6 | 57.3 pt | 1 line in 150 pt | `WidgetChoiceEntity.typeDisplayRepresentation` (Shortcuts, Siri) | same |
 | `refresh.title` | Refresh Widgets | 15 | 138.6 pt | 1 line in 335 pt | `Shared/RefreshWidgetsIntent.swift` `title` | same |
@@ -288,7 +288,9 @@ The second phrases are new so each shortcut has the two ways a person says it th
 
 **Reasons, once each.** *Choose a widget* gains its "a": the Choose a widget card says it (ruling 2026-10-31 12:25 PM), and the card's headline follows this string, so the two must be one. *Python widget* stays: it names what the kind draws, and renaming a kind buys nothing. *Gallery description* no longer says "script's": a person who places a premade has no script. *Premade* stays the word (the store page draft uses it). *"your widgets"* in the Refresh text is honest: T-0512 runs every placed widget's script before the reload. *"PyWidget"* leaves the two descriptions: see The name.
 
-**Open (Idris, Simulator, under the build line).** Which of `kind.description` and `picker.intent.description` the Edit Widget sheet shows, and whether `picker.intent.title` shows anywhere there [recall: both uncertain]; if iOS shows only one, the mock's Edit sheet is redrawn to match. Whether the Lock Screen picker shows the gallery's description. The tile's real width.
+**The two descriptions, settled (Maren, T-11929, 2026-12-22).** Both stay as T-10075 wrote them. `kind.description` is the line that matters: Evan's own recording of build 10 (`pywidget/docs/research/build10-412-0184-picker-shows-keys.png`) shows Edit Widget's sheet headed "Python widget" with a line that begins "Show" above the Widget row. Build 10's `kind.description` began "Shows"; its `picker.intent.description` began "Pick". So "Shows a widget from your projects." stands over the list when it is empty too, and it says where the choices come from. `picker.intent.description` has been seen nowhere; it is true, so it stays. The mock's Edit sheet still draws that one, and is not redrawn.
+
+**Open (Idris, Simulator, under the build line).** Whether `picker.intent.title` shows anywhere in the Edit Widget sheet [recall: uncertain]. Whether the Lock Screen picker shows the gallery's description. The tile's real width.
 
 **Proposed build line (for Ines to place; queued on the board as T-1442):** swap the strings in the table in `Widget/PyWidget.swift`, `Shared/WidgetPlacement.swift`, `Shared/RefreshWidgetsIntent.swift`, `App/Intents/RunScriptIntents.swift`; add the two phrases; no other change. Test: a unit test reads `COPY` from `system-strings-qa.json` or the table and fails if a Swift string differs, or if any of the four files holds "PyWidget" in a user-facing literal. WidgetKit Simulator shots of the Add Widget sheet, Edit Widget sheet and Shortcuts tiles beside the mock.
 
@@ -594,6 +596,33 @@ Ines, CEO
 - **Cost, stated plainly:** one drawn card, six layouts (small, medium, large and extra large share words). No file, no Python, no timeline entry. Redrawing is a sheet for the check scripts (`states-unset.png`), not done in this ruling.
 
 **As built (Idris, 2026-10-31, T-0684).** `square.dashed` is a real symbol (unit test). A shipped build decides from the configuration alone and reads no file, as ruled. One difference, Debug only: the `-widget-run` and `-widget-install` test hooks write `widgets/new_widget`, and the WidgetKit checks place unset widgets to draw those trees, so in Debug an unset widget with a tree there draws it; no shipped path writes that folder. WidgetKit needs a timeline, so the card is one entry that never reloads, with no tree. Words are in `state-tokens.json` (`unset.*`, voiceover `unset`) and `check_states.py` carries the rules asked for above. Lock Screen families are checked by a rendered unit test, not on a device Lock Screen.
+
+### Ruling, 2026-12-22 (Maren, T-11929): the same card while there is no widget to choose
+
+Edit Widget lists only the widgets in a person's projects (T-10075), so with no project it opens on an empty list, and the card above sent people there. **The card now has a second set of words, used whenever that list would be empty.** Same card, same symbol, same tap.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 15: Ruling, 2026-12-22 (Maren, T-11929): the same card while there is no widget to…, scrolls sideways" style="--tw:804px" markdown="1">
+
+| ID (`unset.none.*`) | Family | Copy (inside the approved voice, `creative/approved.md` item 8) |
+|---|---|---|
+| `small` | systemSmall | glyph, "No widgets yet", "Make or get one in PyWidget" |
+| `medium` | systemMedium, systemLarge, both extra large | glyph, "No widgets yet", "Make one in PyWidget, or get one from its Gallery." |
+| `circular` | accessoryCircular | glyph above "No widgets yet" |
+| `rect` | accessoryRectangular | glyph + "No widgets yet", then "Make or get one in PyWidget" |
+| `inline` | accessoryInline | glyph + "No widgets yet" (14 chars) |
+| `voiceover.unset_none` | every family | "PyWidget. No widgets yet. Double-tap to open PyWidget, then make or get one." |
+
+</div>
+
+
+- **One step, not two.** It never mentions Edit Widget: the card turns to "Choose a widget" by itself once there is one to choose, and that is when the second step is said. "Its Gallery", because iOS has a widget gallery too.
+- **The Lock Screen does get a line here.** The reason it has none above is that a Lock Screen widget is not edited by touch and hold. Making a widget is the same from anywhere.
+- **What it reads.** The 2026-10-31 ruling's "never reads a file" now holds for whether the card is drawn, not for its words: those come from the list Edit Widget itself uses (`WidgetChoiceQuery.offersNone`). No list written yet does not count as none: then the widgets PyWidget has sent count, as they do in Edit Widget.
+- **When it changes.** The card's timeline still asks for nothing. PyWidget reloads the widgets when its projects get their first widget and when they lose their last (`ProjectStore.publishWidgets`).
+- **The largest text.** The system symbol gives way before the words do (`ViewThatFits`), in both sets of words: at the largest text a widget sees, a small one has no room for both.
+- **The round one's words stay inside the circle.** Two lines at most, 5 pt in from each side, in both sets of words. Without that, "No widgets" at the largest text was as wide as the circle and touched its edge (seen in the pictures of J-20261222-1850-land-chk-a5ab71-3-28d691). `ChooseCardPicturesTests` measures it: nothing lit within 2 pt of the edge.
+- **Not covered.** "Python location widget" lists only the widgets that ask for location. With projects but none of those, its list is empty and its card still says "Choose a widget".
 
 **View on New Project (not part of this ruling, no change now).** It should stop writing `print("Hello from main.py")` and write a short widget template that declares `Widget()` with the project's own id, so the first save, place and choose shows something on the Home Screen. `templates/new_widget.py` is the likely source, with its refused `new_widget` id replaced; it stays unbundled for now. The script content is Pernille's API and the copy is for the Investors (C51), so this needs its own line. Until then the Hello line stays. I did not read the template file for this ruling.
 

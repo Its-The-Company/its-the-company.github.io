@@ -99,14 +99,16 @@ the rest of the widget draws. The words (DRAFT, for Maren) name the function:
   line's length before its points are read, so a result of millions of points is its message at once, not after
   seconds of reading; every point returned counts here, a line too short to draw included (an empty one as one).
 * **Bytes, the <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> that binds in practice.** A built-in loop costs the tree a few numbers; a function's frames are
-  carried in the tree, about 12 bytes a point as flat lists, once in every size the widget draws, and the runtime
-  holds the whole tree to 512 KiB (`MAX_WIDGET_TREE_BYTES`). 30,000 points would be some 360 KB in each size. So one
+  carried in the tree, about 12 bytes a point as flat lists, once in every size the widget draws (since T-10029, 12-22,
+  only where the view's code asks which size it is drawing for; else once in all, and the figures below are one size's),
+  and the runtime holds the whole tree to 512 KiB (`MAX_WIDGET_TREE_BYTES`). 30,000 points would be some 360 KB in each size. So one
   layer's frames are also held to `OWN_BYTES_MOST`, 96 KB of stored points (about 8,000 points), measured as written:
   one such layer in all four sizes stays under 400 KB. Two layers at their most in a four-size widget can still pass
   512 KiB; that run then ends with the runtime's tree-size error and the widget keeps its last drawing, as any
   code-drawn tree too large does. In the Builder the layer will take its share of `PATTERN_TREE_MOST` like a still
   figure (section 4), which closes that case there.
-* **Once a run.** The view is drawn once for each size and each timeline entry, so a layer's result (or its message)
+* **Once a run.** The view is drawn for each timeline entry (and, when its code asks which size it is drawing for, for
+  each size; T-10029), so a layer's result (or its message)
   is kept for `OWN_KEEP_SECONDS` (2 s, the widget lane's whole run), keyed by the function object itself and its
   arguments: the function runs once a frame for the run, not once a size, and a slow function's 0.5 s is spent once.
   A function defined inside `render` is a new object each time, so it is called each time.

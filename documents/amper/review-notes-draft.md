@@ -13,6 +13,8 @@ description: "[App Name] is a Python IDE for iPhone and iPad. Users write and ru
 {% raw %}
 Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span title="The starting recipe a lane uses to look for ideas. G2, for example, starts from public datasets.">G10</span> package sentence; G5 now strips every premade mention). Revised 2026-10-30 (T-0812) against the code at HEAD 01af3633 (app code unchanged since 6f3cade5): section HEAD CHECK below lists each claim. Draft, not approved. Pasting it into App Store Connect, submitting, and any reply to App Review are human checkpoints. Matrix and sources: app-review-matrix.md (same folder). Every guideline reading behind this text is provisional until a person reads Apple's page (matrix section 0).
 
+**Read again on 2026-12-23, 12:46 AM ET (`date`), for T-12166 (Wrenna), at commit 62aedef2f1** (the app's code at main's dc87bd6b85 is the same): what the notes say of iCloud sharing, controls, hidden features, servers and the widget extensions. The notes said nothing in the app was hidden or dormant and never named iCloud sharing; both are put right. The other sentences are as T-11356 read them on 2026-12-22. **Ines has decided about the parts that are off: "Ines's decision" below.** Read in the code only; no build was run.
+
 ## How to use this draft
 
 - The notes field holds 4,000 (one guide says 4,000 bytes; matrix section 1). The text between the markers below is plain ASCII, so characters and bytes are the same. Count it with the command at the end before pasting.
@@ -35,26 +37,26 @@ DEVICE FEATURES
 Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked the first time a script needs them; the app stays usable if any is refused. Photos access is add only. No HealthKit or contacts.
 
 WIDGETS
-A script can describe a widget with our Python view library. Python runs in the main app (foreground, background refresh or the Refresh Widgets action) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension only draws it and runs no code.] Background refresh only updates the user's widgets. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
+Python runs in the main app (open, background refresh, actions, buttons and controls) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extensions draw it and run no Python.] Background refresh only updates the user's widgets. Controls: Run Python, Open and Run Python, Python Switch. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
 
 [T-8662: HOME SCREEN DESIGNER
-Projects > Home Screen: the user draws a plan of their Home Screen. The app can't change the real one and sees only which of its own widgets are on it; the user moves the icons by hand, from steps and guide pictures the app draws. Its App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open.]
+Projects > Home Screen: the user draws a plan of their Home Screen. The app can't change the real one and sees only which of its own widgets are on it; the user moves icons by hand, from steps and guide pictures it draws. Its App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open.]
+
+ICLOUD SHARING
+A user can share a widget's data with people they invite, by Apple's sharing screen. It is kept in the owner's iCloud (CloudKit) and copied to each device. Scripts and projects are not synced.
 
 SHORTCUTS
 App Intents: Run Script, Run Script with Input and Refresh Widgets run the user's own scripts; input is data, not code. Open Page opens a user's page.
 
 IN-APP PURCHASE
-One non-consumable, "[Pro name]", unlocks [G6]. The free app is complete for the user's own Python.
+One non-consumable, "[Pro name]", unlocks [G6].
 
 PRIVACY
-No account, sign-in, server, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or asks Edit with AI].
-
-NO HIDDEN FEATURES
-There are no hidden, dormant or server-enabled features. [G8: lane out of the Release extension: The build has no code paths for features not described here.]
+No account, sign-in or server of ours, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or asks Edit with AI]. Shared widget data goes to iCloud; game moves and scores to Game Center. No server turns a feature on or off.
 
 DEMO
-1. Projects tab > Examples > Tip splitter > Run. It asks for the bill, tip and number of people.
-2. Projects tab > + > Script > Create. In the editor type print("hello") and tap Run.
+1. Projects tab > Examples > Tip splitter > Run.
+2. Projects tab > + > Script > Create. Type print("hello") and tap Run.
 3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion when asked.]
 4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Python widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
 5. Settings tab > PyWidget Pro: the purchase, and Restore purchase.
@@ -79,7 +81,9 @@ DEMO
 | Background refresh clause in WIDGETS | T-0795 (Ines): left as it was, not checked here |
 | Pro name and contents | G6 Investors (PROPOSAL-001, PROPOSAL-002 s6). Undecided on purpose until close to launch, and no feature is called a paid one until then (an Investor #503 c7778992550, 2026-12-16), so [G6] holds no proposal since T-11356 |
 | IN-APP PURCHASE section at all | G7 App Store Connect product exists. If 1.0 sells nothing, the section and demo step 5 go whole |
-| "no code paths for features not described" (bracket G8: lane out of the Release extension; Ines ruling T-2309, R1) | G8 Release-extension symbol check passes with the lane and its Shared/ bridge code compiled out (HEAD today: `pywidget/ios/Shared/LaneGuard.swift:13-17`, `pywidget/ios/project.yml:329-331`, `:341`). Fallback if Python must stay linked there: replace the sentence with "Nothing is switched on at runtime or from a server." |
+| "There are no hidden, dormant or server-enabled features." and "The build has no code paths for features not described here." (was bracket G8; Ines ruling T-2309, R1) | **Out of the notes since 2026-12-23 (T-12166).** At 62aedef2f1 both are false, and G8 passing would not make them true: the parts in "Ines's decision" below are in the build too, and so is the code that runs Python in the widget extensions, behind a constant (`pywidget/ios/Shared/LaneGuard.swift:19-23`). They come back only when a Release archive is seen to hold none of these. The ruled fallback, "Nothing is switched on at runtime or from a server.", is false as well, because a launch argument opens test screens at runtime; it isn't used. In their place PRIVACY says "No server turns a feature on or off." (rejection-replies-draft.md, 2.5.19-1). If the public canvas goes live, that sentence comes out: its off switch is a record in iCloud (`pywidget/ios/Shared/SharedData/SharedCanvas.swift:96-98`) |
+| ICLOUD SHARING, and "Shared widget data goes to iCloud" (no bracket, on purpose) | Before a submission: the record types are live in CloudKit's production database (an Investor step) and two people on two iCloud accounts have shared a widget (`documents/app/shared-data.md`: not done). **Fails: don't submit.** The paragraph is never dropped to get round it while the code is in the build; that would be the old denial again (2.5.19, 2.3.1) |
+| Controls (WIDGETS) | G4, passed: `RunPythonControl`, `OpenAndRunPythonControl` and `PythonSwitchControl` are in the widget extension (`pywidget/ios/Widget/PyWidget.swift:329-331`, read at 62aedef2f1). Fails, if one is taken out: its name comes out |
 | Demo step 3 wording | G9 purpose strings final |
 | T-6859 brackets (source (3) and the Edit with AI sentence in HOW CODE RUNS; the PRIVACY exception) | Edit with AI is in the submitted build and the published privacy policy has its "Edit with AI" section (privacy-policy-draft.md). Fails: all three brackets go whole. On main today the app asks for the purchase before it sends anything, and shows no Edit with AI at all when nothing is for sale (`pywidget/ios/App/AIEdit/AIEditAccess.swift:17-20`); T-10025 takes that out. A build with nothing for sale and without T-10025 has no Edit with AI, and all three go |
 | T-8662 bracket (the Home Screen designer) | The plan, its steps, the guide pictures and the three actions are in the submitted build (all on main at HEAD 15d7870dcb; section "Home Screen Designer" below). Fails: what is missing comes out by name, or the sentence goes whole. If Claude's part (T-8659, T-8660), a widget's Place setting (T-8655) or tiled backgrounds for a person's own plan (T-8653) ship, the sentence names them first (2.3.1 (a)) |
@@ -88,7 +92,22 @@ DEMO
 </div>
 
 
-G3 (packages) and G4 (Control Center) are decided for 1.0: not in this version, and their sentences are gone (store page draft, section 7 rows 5, 24, 25). G10 (install from file) is in 1.0, so its sentence stays (2026-12-10, T-8098; ops/v1_scope.json "install-from-file"); the table rows below that call it failed are the 2026-10-30 reading.
+G3 (packages) is decided for 1.0: not in this version, and its sentence is gone (store page draft, section 7 rows 5, 24, 25). This line used to say the same of G4 (Control Center); that is no longer so, and WIDGETS names the three controls (T-12166). G10 (install from file) is in 1.0, so its sentence stays (2026-12-10, T-8098; ops/v1_scope.json "install-from-file"); the table rows below that call it failed are the 2026-10-30 reading.
+
+## Ines's decision: at submission a part is on or out (T-12166, 2026-12-23)
+
+Nothing is named to Apple as switched off. What is in the build today and not offered (evidence: rejection-replies-draft.md,
+2.5.19-2 and 2.5.19-6):
+
+- **Out of App Store builds:** the study widgets the Gallery doesn't offer, the Layers designs of Chess, Steps and Storage,
+  and the tiled Weather, Time and Sunset (T-12188); the launcher editor and the preview sandbox (T-12189); the test launches
+  (T-12190). All three board lines are open, so all of it is still in the build.
+- **The public canvas stays in,** because the Investors put it in 1.0 (#521 c7681404405). Nothing is submitted while it is
+  off, and Settings hides its Public Canvas group until it is on (T-12188; today the group shows,
+  `pywidget/ios/App/Settings/SettingsView.swift:153`). So the notes Apple gets must describe the canvas, and "No server turns
+  a feature on or off." comes out (gate table above). Neither is done in this draft.
+- **Python in the widget extensions stays in,** under the Investors' rulings. T-8358 carries it (its App Store limits, which
+  wait on the Investors). Until it is on, the notes say the extensions run no Python.
 
 ## Animation (T-5831, Idris, 2026-12-01; draft)
 
@@ -167,9 +186,9 @@ Open, not decided here:
 - Guideline 4.7 names chatbots among "software that is not embedded in the binary" and asks for filtering and reporting
   (4.7.1). Whether a chat with the person's own key counts is not settled; a person reads the page before submission
   (matrix section 0).
-- **2.5.19 and "no hidden, dormant" features.** T-10025 will keep the purchase code in the app but dormant. A build like
-  that can't be sent with the NO HIDDEN FEATURES sentence as it stands: the code comes out of the Release build, or the
-  sentence changes.
+- **2.5.19 and "no hidden, dormant" features.** T-10025 will keep the purchase code in the app but dormant. The NO HIDDEN
+  FEATURES sentences are out of the notes since T-12166, and they don't come back while that code is dormant in the build.
+  It isn't among the parts "Ines's decision" above names, so whether it can stay at submission is still open.
 
 ## Home Screen Designer (T-8662, folded into T-11356; Ines, 2026-12-22, at HEAD 15d7870dcb; draft)
 
@@ -216,6 +235,8 @@ the Home Screen (2.3.1, 2.5.8), and names no other app.
 so. The label gains nothing from them: none of it is sent off the device.
 
 ## HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run)
+
+**This table is history: the code of 2026-10-30, not today's build** (T-12166, 2026-12-23, at 62aedef2f1). Don't answer App Review from it. Rows that deny something the build now has: G4 (three Control Center controls are in it), G10 (install from file is in it), "No HealthKit, contacts, photos, calendar" (the calendar can be read and pictures can be added to Photos; HealthKit and Contacts are still not imported), "Settings" and "Examples" (both screens exist), "the only in-app gallery" (the Gallery exists), and "Twelve premades" (the Gallery lists 23).
 
 Method as in store-page-draft.md section 7: **Confirmed** means I read the code at HEAD 01af3633 (pywidget/ios and pywidget/runtime unchanged since 6f3cade5, per T-0789). **Failed** means the sentence was untrue at HEAD; it is now fixed or carries the task that makes it true. No Simulator or device run in this task.
 
@@ -340,7 +361,27 @@ characters of headroom.
   named, and neither are a widget's Buttons; 2.3.1 (a) asks for every new feature. Whoever fills the notes names them when
   the brackets come off, and reads HOW CODE RUNS again: the script the Builder writes from the user's design is code too.
 
+Recount 2026-12-23 (T-12166, Wrenna, at 62aedef2f1), tools/store_copy_check.py --notes, every bracket in: 3992 characters,
+3992 bytes, of 4,000 (3982 before). Eight characters of headroom.
+- **Added:** the ICLOUD SHARING paragraph; in PRIVACY, where shared widget data and game moves and scores go, and "No server
+  turns a feature on or off."; the three controls in WIDGETS.
+- **Out, because it was false:** both NO HIDDEN FEATURES sentences, with their heading (the gate table says why).
+- **Put right:** "the widget extension only draws it and runs no code" is now "the widget extensions draw it and run no
+  Python": there are two, and they do save a switch's or a Button's value.
+- **Cut to make room:** "A script can describe a widget with our Python view library." (the first paragraph says a script can
+  draw a widget); what the Tip splitter asks; "In the editor" in demo step 2; and "The free app is complete for the user's
+  own Python." That last one is a claim, and it needs gate G6 first: on iOS 27 the Run Python control asks for Pro
+  (`pywidget/ios/Widget/PyWidgetControls.swift:191-194`). Whoever fills G6 puts it back if it is true then.
+- **Still not named, for lack of room:** the Builder, as the 2026-12-22 entry says; and that a script can read values we
+  publish in iCloud (`pywidget.shared.public`), which the 2.5.2 reply does say.
+- **Changed after Pernille's review, the same day:** 3997 characters, 3997 bytes, of 4,000; three of headroom. WIDGETS left
+  out Python started by a widget's Button, a control or a Shortcuts action, which also runs in the app. PRIVACY denied any
+  sign-in, but Game Center's own sign-in screen can appear (`pywidget/ios/App/Device/GameCenterCall.swift:500-516`), so the
+  denial is now of an account, sign-in or server of ours.
+
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
+
+**This table is history: the scope and code of 2026-11-04, not today's build** (T-12166, 2026-12-23, at 62aedef2f1). The row "Moved out of 1.0" says "not in the build" of the Builder, own AI keys (Edit with AI), widget buttons and Control Center: all four are in it. The row "NO HIDDEN FEATURES" and the 2026-11-05 note under the table give the fallback "Nothing is switched on at runtime or from a server.", which is false (the gate table above). iCloud sharing, Game Center and the Home Screen designer came later and have no row.
 
 Form as store-page-draft.md section 10. Scope is the B-staged re-plan (#142; ops/plans/pywidget/plan.md chair note 2026-11-04, Ines T-2354; ops/v1_scope.json as_of 2026-11-04T22:03). "Open line" is from `grep "^- \[.\]" ops/board.md` at 10:10 PM ET; "done" means the row is done and no line is needed, with the path. Source read at HEAD 858c96cfe, no build run. Where HEAD and a row disagree, HEAD is written here and the row goes to Ines (T-2381, T-2396). Freeze is 2026-11-30. A bracket whose line misses is deleted whole, never softened. This replaces the 2026-11-03 table, which was read against the old scope.
 

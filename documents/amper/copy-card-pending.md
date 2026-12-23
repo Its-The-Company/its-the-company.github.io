@@ -224,6 +224,31 @@ Source: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s11.13 (`st.main`) a
 
 **For Idris, with the code.** In `WidgetScriptSaveTests.swift`, the assertions at lines 811 and 842 quote the old `con.refresh.fail` words, and line 743 quotes the old `st.main` console words. The prefix checks at 738, 862, 883 and 887 ("imports main.") still hold. Once the words are in, `documents/app/project-save.md` changes with them. I heard no line read aloud and ran nothing: this is a reading of the docs and the Swift at bd18d6edc6.
 
+## T-11929: the words around a widget nobody has made yet (Maren, 2026-12-22)
+
+The card's own words are in `states/state-tokens.json` (`unset.none.*`) and ruled on in [`states/state-spec.md`](state-spec.html), "Ruling, 2026-12-22 (Maren, T-11929)", with the two widget descriptions in its s9. Three more strings were settled in the same step. Each follows `creative/approved.md` entry 8, so none needs an Investor card.
+
+**1. "Widget · Home", the second line in Shortcuts: approved as built.** It says what kind of thing the row is, then which project it's in, with the "·" Edit Widget puts between a widget and its project. The project comes in only when the title alone doesn't say which widget it is. `ScriptNames.widgetSubtitle` (`pywidget/ios/App/Intents/RunScriptIntents.swift`) carries no DRAFT mark now.
+
+**2. The console line when a file becomes another widget: words settled, not built.** `ConsoleModel.idChangeLine` (`pywidget/ios/App/PyWidgetApp.swift`) still says the widget's key, which starts with a project's long ID. Five open copies were editing that file on 12-22, so the change waits for a line of its own. [file] is the file's name; [was] and [now] are `WidgetNames.named(id).title` for the old and the new widget.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: T-11929: the words around a widget nobody has made yet (Maren, 2026-12-22), scrolls sideways" style="--tw:488px" markdown="1">
+
+| Outcome | Names | Words |
+|---|---|---|
+| `moved` | differ | [file] is now the widget [now], not [was]. If [was] is on your Home Screen, touch and hold it, tap Edit Widget and choose [now]. |
+| `moved` | the same | [file] is now a new widget, also called [now]. If [now] is already on your Home Screen, touch and hold it, tap Edit Widget and choose [now] again. |
+| `left` | differ | [file] is now the widget [now]. The widget [was] keeps the script it had. |
+| `left` | the same | [file] is now a new widget, also called [now]. The [was] from before keeps the script it had. |
+
+</div>
+
+
+A moved widget leaves a placed copy with no script, so its line says what to do, in the order a person does it. "Has no script until" said why and left the steps out.
+
+**3. The control in Control Center with nothing to choose: it needs words, and they belong on the tile.** iOS draws the picker's empty list and takes no words from us. The tile before a choice says "Choose in PyWidget" (`ControlFace.unset`, `pywidget/ios/Widget/PyWidgetControls.swift`). That is wrong both ways: the choosing is done in iOS, not in PyWidget, and with no control made there is nothing to choose. Proposed: **Choose a control** when there is one to choose, **Make one in PyWidget** when there is none. Not approved and not built: I haven't seen either on a tile, and a control's title has little room. **Run Python** and **Python Switch** can also list nothing because of Pro (`WidgetControl.proAllows`), where "Make one" would be untrue, so that case needs its own words. It needs a line of its own, with the tile seen at its sizes.
+
 ## Held (not cleared, not breaking)
 
 - `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.

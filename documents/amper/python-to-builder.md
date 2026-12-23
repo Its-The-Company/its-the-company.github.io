@@ -212,6 +212,8 @@ A converted widget is heavier today than its script. For one update, the 38 scri
 
 T-10029 also decides whether updates are lost. A design is so large that the app keeps only one planned update of a run: Habits loses its change at midnight, and Day progress keeps 1 of its 17.
 
+*Measured again on 22 December, with T-10029 built (Pernille; the same two scripts, on the Mac):* the copies' views come to 874 KB in all, none over the 512 KB. One redraw of Habits takes 16 ms from the design (96 KB) and 4 ms from the script (26 KB), so about four times as much where it was 25. Habits keeps its change at midnight and Day progress all 17 updates. A tap on an iPhone is still not measured.
+
 ## The <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>
 
 - **One way** (#325 c7142863083, then c7149027427 A): the Builder writes Python and never reads hand edits back. **This can stand.** The proposal is a one-time copy into a *new* design, on the person's tap, with the script left as it was. After that the design is the Builder's, one way as today.

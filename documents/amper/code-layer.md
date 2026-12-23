@@ -11,7 +11,7 @@ description: "Reviewed by Pernille, 2026-12-22, and widened that night by an Inv
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Idris, 2026-12-21. Asked by an Investor, #503 (c7935666134): steps 1 to 3 of `docs/research/python-to-builder.md`. ADR-008 section 10 planned this block and never built it. No app code is written yet.
+Idris, 2026-12-21. Asked by an Investor, #503 (c7935666134): steps 1 to 3 of `docs/research/python-to-builder.md`. ADR-008 section 10 planned this block and never built it. Of section 8's steps, step 1 (T-10029) is built; the block itself is not.
 
 Reviewed by Pernille, 2026-12-22, and widened that night by an Investor's word that "anything should be supported using the proposed Code Block layer" (#547, c7937778690).
 
@@ -104,7 +104,7 @@ A function is called by the names of its arguments. `ctx` carries the size, the 
 - All eight families. A function is called at every size the widget offers and must handle it. A whole widget is called only at sizes it declares; elsewhere the layer is empty and its row reads "Draws on: Small, Medium, Large".
 - The code is told the widget's size, not the layer's box. A small box in a large widget still gets "large". The row says so.
 - Lock Screen sizes follow the same rules. A message there is the short form (section 6).
-- **The canvas** runs the view as text, and today that text has no `__file__` (`BuilderCompile.swift:119-141`, `runner.py:1565-1579`), so the path line stops the whole drawing: `NameError: name '__file__' is not defined` (tried; a working folder alone doesn't help). Step 14 lets a text run name the file it stands for (`source.path`); tried that way, the canvas drew the same bytes as the file on disk. It then finds the project's folder, the code's own files and its saved pictures, as the widget does.
+- **The canvas** runs the view as text, and that text had no `__file__`, so the path line stopped the whole drawing: `NameError: name '__file__' is not defined` (tried; a working folder alone doesn't help). Step 14, built on 22 December (T-11986), lets a text run name the file it stands for (`source.path`); that way the canvas draws the same bytes as the file on disk. It then finds the project's folder, the code's own files and its saved pictures, as the widget does.
 - **When the design holds this layer**, a canvas run has the network off (`noNetwork`, which refuses `net`, `http`, `urllib` and plain sockets alike: tried), the widget's own key, so its settings show, and the app's 5 seconds, not the canvas's 30, so code that never ends stops soon. It draws the last saved code. A design without the layer keeps today's run.
 - **The network is off** because the canvas draws again at every change: moving a text would send the person's request, on their key, each time. **Run it now**, a row of the layer, runs the whole widget live once (`BuilderWholeRun`) and shows that drawing until the next change.
 - A preview that may run blocks only (`builder_run.py`, imports limited to `pywidget_ui`) gets no loader and a plain "Python" box. The Projects page's sample drawings leave a design with this layer out, as they do any code widget (`ProjectSampleRuns.swift:8-10`).
@@ -199,14 +199,16 @@ One commit each. The numbers are the draft's, so 9 to 13 stay T-11692's; 14 to 1
 
 **B** `pywidget/python/pywidget_builder/` · **U** `pywidget/python/pywidget_ui/` · **R** `pywidget/ios/App/Runtime/_pywidget_runtime/` · **A** `pywidget/ios/App/` · **S** `pywidget/ios/Shared/Bridge/` · **C** `pywidget/ios/Core/Sources/PyWidgetCore/` · **T** `pywidget/tests/` · **X** `pywidget/ios/Tests/` · **D** `documents/app/` · **P** `pywidget/docs/design/`
 
-**Step 1 (T-10029): a drawing is made once an update, not once a size.** `Widget.entry` draws for the first size. If that drawing never asked which size it is for (`ctx.family`), it serves them all and is written once, as the entry's `view`. A widget that names fewer than the eight sizes (T-9428) writes them beside it (`families`), and the app gives the `view` to each of those as it reads the entry (`ViewTreeEntry.init(from:)`, `TreeTimeline.swift:162`, about four lines). So every reader after that, and "No view for this size" elsewhere, stay as they are. A drawing that asks is made for each size, as today. The compiler, the goldens and `bound.py` don't change, and `premades-in-builder.md:116`'s plan to change every compiled design is not needed.
+**Step 1 (T-10029): a drawing is made once an update, not once a size. Built, 12-22.** `Widget.entry` draws for the first size. If that drawing never asked which size it is for (`ctx.family`), it serves them all and is written once, as the entry's `view`. A widget that names fewer than the eight sizes (T-9428) writes them beside it (`families`). A drawing that asks is made for each size, as before. The compiler and the goldens don't change. `bound.py` does in one thing: a design that keeps a day of updates would also have asked for its next run a day later, so one that reads outside data now asks 15 minutes on (`bound.reads`; `documents/app/timed-screens.md`, "When a widget made of blocks asks to run again"). `premades-in-builder.md:116`'s plan to change every compiled design is not needed.
 
-Tried on the Mac, the updates a design keeps:
+*Built another way than the draft in one place, the app's reader.* The draft gave the `view` to each named size as the entry is read (`ViewTreeEntry.init(from:)`), so that no later reader changes. `ViewTreeEntry` keeps `families` instead and answers by it when it is asked for a size (`root(for:)`): a later update writes only what differs from the first, and those parts are put back after the entry is read, so a view given to eight sizes there would be put back eight times in every update. A size the entry does not name still has no view, and an extra-large one takes Large's. Code that took a size out of the raw file reads either form now: in Python `pywidget_ui._same.by_size`, in the Swift tests `BridgeTests.views`.
+
+The updates a design keeps, measured on the Mac with the built code, the drawing clock counting processor time:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8. Build steps, scrolls sideways" data-n="2" style="--tw:782px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8. Build steps, scrolls sideways" data-n="2" style="--tw:740px" markdown="1">
 
-| Design | Planned | Today, at 8, 7 and 3 sizes | Then, at any number of sizes |
+| Design | Planned | Before, at 8, 7 and 3 sizes | Now, at 8, 7, 3 and 1 |
 |---|---|---|---|
 | Day progress | 17 | 1, 1, 8 | 17 |
 | Sun | 13 | 1, 1, 2 | 13 |
@@ -218,13 +220,17 @@ Tried on the Mac, the updates a design keeps:
 </div>
 
 
-All 317 drawings compared, size by size, are the same as today's. One update of the study's 37 whole copies falls from 7,004 KB to 874 KB (the scripts write 659 KB), and the three too large to draw now fit. One run of the study's Habits took 69 to 74 ms of the Mac's processor time, was 396 to 550. Sun only just fits: inside a design with a text over it, its 13 updates hold 4,172,251 of the 4,194,304 bytes a run may. A rule for all eight sizes only was tried and dropped: take one size off Day progress and it fell back from 17 updates to 1.
+All 317 drawings compared, size by size, are the same as before. One update of the study's 37 whole copies falls from 7,004 KB to 874 KB (the scripts write 659 KB), and the three too large to draw now fit; so do the three survey designs `study_layers.py` left out for their size (76, 94 and 111 KB). One redraw of the study's Habits takes 16 ms of the Mac's processor time and writes 96 KB, where the script takes 4 ms and writes 26 KB; it was about 120 ms and 765 KB.
 
-*Not measured:* the whole host suite with this rule. A near version (drawn once, but still written once a size below eight) ran on 113 host files; 8 tests in 4 files went red that are green today, and all 8 pin today's way: `test_bound.py` 3, `test_timeline_t7930.py` 1, `test_timeline.py` 1, `test_study_layers.py` 3. (A timing test, `test_ready_web.py`, also ran over its 1 second on the busy Mac.) The step's own `land:host` run settles it; the Swift lines were not written.
+**Not every design keeps every update.** The run's limits did not change (480 KiB written, 4 MiB held, 0.8 s of drawing), and the updates farthest ahead go first. Sun only just fits: by itself, with a saved place, its 13 updates hold 4,068,971 of the 4,194,304 bytes a run may, and inside a design with a text over it 4,172,251 (the trial's figure, not measured again). Weather with a forecast keeps 12 of 13 in Fahrenheit, 51,643 bytes over at the last, and all 13 in Celsius. Clocks with no next shared hour keeps 37 or 47 of 61, 58 of which draw nothing new: its data steps a hidden date every minute ([`premades-in-builder.md`](premades-in-builder.html), Clocks). A design inside a code layer has less room than these by whatever stands around it.
+
+A rule for all eight sizes only was tried and dropped: take one size off Day progress and it fell back from 17 updates to 1.
+
+*Not measured:* the 0.8 seconds of drawing on an iPhone, which is slower than the Mac and may leave more of the farthest updates out. *Not changed, and now stricter than they need be:* the Builder's own limits that count a copy of the tree for each size (a Pattern's and a Shape's share of the points, a Board's cells, the 500 rows How many counts), and the study's sample drawings, still written once for each size.
 
 - Files: U`__init__.py` (`RenderContext`, `Widget.entry`, `Entry`; `_check_trees` reads a shared tree once), `_validate.py`, `API.md`; `pywidget/ios/Shared/TreeTimeline.swift`; P`viewtree.schema.json`; `pywidget/tools/study_layers.py` (three widgets leave `LEFT_OUT`: they fit); D`timed-screens.md`, D`gallery.md:194`, P`premades-in-builder.md:52, 54, 116`, which describe the fault as it is today; one sentence in D`builder-blocks.md`.
 - Tests: T`dsl/test_timeline.py` (never asked, asked, fewer sizes), T`bridge/test_bound.py`, `test_timeline_t7930.py`, T`test_viewtree.py`, T`widgets/test_study_layers.py`; the table's counts pinned in T`widgets/test_premade_builder.py` (its Clocks test pins 1 today), whose helper T`widgets/premade_builder.py:280, 308` must read either form. X`TreeTimelineTests.swift`: the named sizes get the view, others none, extra large takes Large's. By reading, these take a size out of the raw file and must read either form too: X`BuilderCompileRunTests.swift:86, 136`, `BuilderBindingsTests.swift:84`, `BuilderListBlockTests.swift:50`, `BuilderSavedStateTests.swift:44`, `BuilderTimelineTests.swift:235`, `PremadeDesignsTests.swift:101`.
-- T-11702 repeats the study with `copy_trees.py:599` and `by_hand.py:159`, which read `views` too: add both files to its Targets.
+- T-11702 repeats the study with `copy_trees.py` and `by_hand.py`; both read either form since this step.
 
 **Step 2: the helper.** `ui.python_file`, `layer`, `ground`; the code's dates as one more value; the size and the date for functions; a widget that holds code runs with no data function.
 - Files: new U`_layer.py`; U`__init__.py` (one lazy function: about 1,100 of the file's 32,000 tokens are left), `__init__.pyi`, `API.md`, `_time.py`; R`bound.py`, `widget_tree.py`.
@@ -256,7 +262,7 @@ All 317 drawings compared, size by size, are the same as today's. One update of 
 
 **Steps 9 to 13 are T-11692's**, in hand in another session: keep a piece to a shape, a text at full size, a timer between two dates, VoiceOver, hide while locked, then `copy_trees.py` again. Build none of them here.
 
-**Step 14 (new): a text run may name the file it stands for** (`source.path`). The run gets `__file__`, and the file's folder first on `sys.path` when it has no working folder.
+**Step 14 (new; built on 22 December, T-11986): a text run may name the file it stands for** (`source.path`). The run gets `__file__`, and the file's folder first on `sys.path` when it has no working folder.
 - Files: R`runner.py`; S`PyBridge.swift`; A`Editor/EditorPreview.swift`; A`AIEdit/AIEditPreview.swift`; P[`bridge-contract.md`](bridge-contract.html).
 - Tests: T`bridge/test_preview.py`; T`bridge/test_lane_t0727_odalys.py` and `test_lane_t0731_odalys.py` stay green; X`EditorPreviewTests.swift`.
 
@@ -330,7 +336,7 @@ Who holds what was read from the <span title="One numbered piece of research int
 ## 11. The review's decisions (Pernille, 2026-12-22)
 
 1. **An older app: build nothing for it.** No public version of PyWidget exists, only test builds. An older one says "The block “a block” is not one the Builder has." and leaves the file alone, and an update reads it again. *Checked:* today's reader, run on a design with this block. *Read only:* the screen that opens instead.
-2. **The project folder on the canvas: the text run names its file** (step 14). *Checked:* today the path line stops the drawing with `NameError: name '__file__' is not defined`, with or without a working folder; with the file named, the canvas run wrote the same 1,632 bytes as the file on disk, and with the person's file gone the design's other layers still drew. T-11441 has the same fault: its Pattern builds the path outside its `try`, so a design with the person's own figure won't draw on the canvas until step 14, though the placed widget draws (its <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> compiler was run, its present code read).
+2. **The project folder on the canvas: the text run names its file** (step 14, built on 22 December, T-11986). *Checked before it was built:* the path line stopped the drawing with `NameError: name '__file__' is not defined`, with or without a working folder; with the file named, the canvas run wrote the same 1,632 bytes as the file on disk, and with the person's file gone the design's other layers still drew. T-11441 landed with the same fault: its Pattern built the path outside its `try`, so a design with the person's own figure didn't draw on the canvas, though the placed widget drew. T-11986 mended both.
 3. **The 1 second limit: dropped** (section 6). *Checked:* one tester's iPhone log, 12 of 21 background runs over 1 second, all of them drawn; and a function that never returns can't be stopped from inside the drawing. The limits that hold are the run's: 2 seconds in the widget, 5 in PyWidget and on the canvas.
 4. **Pro: free, no mark,** the layer and its buttons (an Investor, #503 c7778992550). *Read:* the Button's function row asks `BuilderFunctionAccess`; this picker must not.
 5. **Safety: both rules hold.** The person's code runs only in their own project, where the app already runs it: in Run, in the editor's preview, in the widget and in PyWidget's redraws. It never runs before Make It Mine, in a shared design, or to picture a project nobody opened. The canvas is the one new place, so it has the network off. The Builder writes the design file and its own view and never the held file; it reads that file's `def` and widget lines to list them, and never turns code into layers.

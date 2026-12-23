@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-23T10:39:54.216845+00:00",
+ "at": "2026-12-23T10:42:39.088940+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-23T05:31:13-05:00",
+  "kind": "coord",
+  "started": "2026-12-22T23:34:22-05:00",
   "coord": {
    "active": true,
    "started": 1796285079,
@@ -28,22 +28,101 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8563 curved points",
+   "model": "opus",
+   "started": "2026-12-23T10:04:44.961Z",
+   "seconds": 2274,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-11788 last review points",
+   "model": "opus",
+   "started": "2026-12-23T10:17:00.238Z",
+   "seconds": 1538,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12128 Control Center words",
+   "model": "opus",
+   "started": "2026-12-23T10:33:25.447Z",
+   "seconds": 553,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-0866 review points",
+   "model": "opus",
+   "started": "2026-12-23T10:33:34.210Z",
+   "seconds": 544,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[build] T-12113 Gallery words for online games",
+   "model": "opus",
+   "started": "2026-12-23T10:33:42.995Z",
+   "seconds": 536,
+   "finished": null,
+   "effort": "medium"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-12050 Word duel score",
+   "model": "opus",
+   "started": "2026-12-23T10:41:58.569Z",
+   "seconds": 40,
+   "finished": null,
+   "effort": "medium"
+  }
+ ],
+ "who": "Pernille, Idris x4, Maren",
  "recent": [
   {
    "name": "pernille",
-   "task": "[report] morning",
+   "task": "[build] T-12050 Word duel score",
    "model": "opus",
-   "started": "2026-12-23T10:31:57.855Z",
+   "started": "2026-12-23T10:33:38.354Z",
    "seconds": null,
-   "finished": "2026-12-23T10:33:23.670Z"
+   "finished": "2026-12-23T10:41:50.181000+00:00"
+  },
+  {
+   "name": "maren",
+   "task": "[fix] T-12113 Gallery words for online games",
+   "model": "opus",
+   "started": "2026-12-23T10:33:19.875Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:33:19.934Z"
+  },
+  {
+   "name": "pernille",
+   "task": "[fix] T-12050 Word duel score",
+   "model": "opus",
+   "started": "2026-12-23T10:33:14.186Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:33:14.346Z"
+  },
+  {
+   "name": "idris",
+   "task": "[fix] T-0866 review points",
+   "model": "opus",
+   "started": "2026-12-23T10:33:09.168Z",
+   "seconds": null,
+   "finished": "2026-12-23T10:33:09.377Z"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 377,
+  "runnable_count": 376,
   "blocked_count": 15
  },
  "meter": {
@@ -98,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-23T04:53:23.944746-05:00"
   },
-  "read_at": "2026-12-23T10:40:00+00:00",
+  "read_at": "2026-12-23T10:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -121,18 +200,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-23T05:05:18-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-10508",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Drive the company iPhone for no-context UX tests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T04:53:20-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -248,7 +315,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T05:37:00-05:00",
+   "at": "2026-12-23T05:40:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-22T18:40:00-05:00"
@@ -258,7 +325,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T05:40:00-05:00",
+  "at": "2026-12-23T05:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -268,15 +335,38 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-22T23:33:11.373242-05:00"
+ },
  "lanes": [
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille with Idris, P0, from T-11356 (found by Ines,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-8563 curved points",
+   "model": "opus",
+   "since": "2026-12-23T10:04:44.961Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-11788 last review points",
+   "model": "opus",
+   "since": "2026-12-23T10:17:00.238Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[build] T-12113 Gallery words for online games",
+   "model": "opus",
+   "since": "2026-12-23T10:33:42.995Z",
+   "next": [],
+   "effort": "medium"
   },
   {
    "name": "Odalys",
@@ -287,25 +377,9 @@
    "next": []
   },
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -320,7 +394,69 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add curves to a shape drawn point by point",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:04:44.961Z",
+    "o": "c",
+    "task": "T-8563"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Explain cubes and settle the 3D model's look",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:17:00.238Z",
+    "o": "c",
+    "task": "T-11788"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people why Control Center has nothing to choose",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:33:25.447Z",
+    "o": "c",
+    "task": "T-12128"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Tell people when a sibling file leaves widgets stale",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T10:33:34.210Z",
+    "o": "c",
+    "task": "T-0866"
+   },
+   {
+    "w": "Maren",
+    "k": "build",
+    "t": "Say in the Gallery what Claims and Word duel send",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-23T10:33:42.995Z",
+    "o": "c",
+    "task": "T-12113"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Send an unanswered Word duel score again",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-23T10:41:58.569Z",
+    "o": "c",
+    "task": "T-12050"
+   }
+  ],
+  "src": "plan",
   "open": [
    {
     "w": "Pernille",
@@ -393,6 +529,11 @@
   ],
   "done": [
    {
+    "w": "Wrenna",
+    "t": "The paper behind the App Store privacy label now proposes declaring widget taps too, because the...",
+    "at": "2026-12-23T05:42:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261223-0441-host-all-chk-a5ab71-4-487bf0) passed, so...",
     "at": "2026-12-23T04:58:00-05:00"
@@ -401,22 +542,42 @@
     "w": "Odalys",
     "t": "The full test runs that slowed our merges move to the MacBook, and two outdated tests of our...",
     "at": "2026-12-23T04:53:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "A test of the full test run no longer fails when the computer is busy.",
-    "at": "2026-12-23T04:53:00-05:00"
    }
   ],
   "count": {
-   "next": 377,
+   "next": 376,
    "wait": 1,
    "blocked": 14,
    "you": 8
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 14,
+   "rows": [
+    [
+     "T-12204",
+     "Read what Edit with AI means..."
+    ],
+    [
+     "T-12041",
+     "Let merges go before nightly..."
+    ],
+    [
+     "T-12106",
+     "Merge app changes after a..."
+    ],
+    [
+     "T-10029",
+     "Keep every timeline entry a..."
+    ],
+    [
+     "T-11986",
+     "Draw your own function's..."
+    ],
+    [
+     "T-12036",
+     "Say which Gallery games can..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -458,22 +619,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-23T10:39:43Z",
+  "at": "2026-12-23T10:42:39Z",
   "s": {
-   "T-12114": [
+   "T-10508": [
     "mergeq",
     "1st to merge",
-    1798021783611
+    1798022559088
+   ],
+   "T-12114": [
+    "mergeq",
+    "2nd to merge",
+    1798021779088
    ],
    "T-11977": [
     "mergeq",
-    "2nd to merge",
-    1798021783611
+    "3rd to merge",
+    1798021779088
    ],
    "T-9936": [
     "mergeq",
-    "3rd to merge",
-    1798022383611
+    "4th to merge",
+    1798022379088
    ],
    "T-11969": [
     "merged",
@@ -483,38 +649,52 @@
    ]
   },
   "nm": {
+   "T-10508": "Drive the company iPhone for no-context UX tests",
    "T-12114": "Take the real clock out of a drawing test",
    "T-11977": "Tap a value's number, not only its unit",
    "T-9936": "Post a game score from the Builder",
    "T-11969": "Run every unit test on the new widget picker"
   },
   "wk": {
+   "T-10508": "Odalys",
    "T-12114": "Idris",
    "T-11977": "Idris",
    "T-9936": "Idris",
-   "T-11969": "Idris"
+   "T-11969": "Idris",
+   "T-12204": "Wrenna",
+   "T-12041": "Odalys",
+   "T-12106": "Odalys",
+   "T-10029": "Pernille",
+   "T-11986": "Pernille",
+   "T-12036": "Pernille",
+   "T-11930": "Idris",
+   "T-12166": "Wrenna",
+   "T-12085": "Maren",
+   "T-12089": "Odalys",
+   "T-12100": "Odalys",
+   "T-12133": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-12-23T10:39:43Z",
+  "at": "2026-12-23T10:42:39Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 3,
+    "inline": 4,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 12
+    "parked": 11
    },
    "m": {
     "checking": null,
-    "inline": 10,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 16599,
+    "held": 16602,
     "retry": null,
-    "parked": 376
+    "parked": 417
    },
    "cur": [],
    "ld": [
@@ -524,12 +704,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-23T10:39:16Z",
-    "ld": 3.47,
+    "at": "2026-12-23T10:42:43Z",
+    "ld": 3.19,
     "c": 8,
     "sb": 0,
     "dk": [
-     25.4,
+     25.3,
      228.3
     ],
     "ss": [
@@ -577,15 +757,15 @@
      "open": true
     }
    },
-   "at": "2026-12-23T10:39:54+00:00"
+   "at": "2026-12-23T10:42:39+00:00"
   },
   "bl": {
    "n": 15,
-   "at": "2026-12-23T10:39:54+00:00"
+   "at": "2026-12-23T10:42:39+00:00"
   }
  },
  "fw": {
-  "at": 1798022378,
+  "at": 1798022502,
   "s": [
    [
     "main",
@@ -1124,6 +1304,10 @@
      1798017233
     ],
     [
+     "T-9936",
+     1798017314
+    ],
+    [
      "T-11977",
      1798018436
     ],
@@ -1204,12 +1388,12 @@
   "x": [
    "held",
    "T-12071",
-   461,
-   12
+   463,
+   13
   ]
  },
  "ck": {
-  "at": 1798022383,
+  "at": 1798022559,
   "n": 5,
   "j": [
    [
@@ -1242,9 +1426,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Morning report",
-   "at": "2026-12-23T05:31:13-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-22T23:34:22-05:00"
   },
   {
    "w": "Operator",
@@ -1263,15 +1450,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-23T05:05:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-23T04:53:20-05:00"
   },
   {
    "w": "Operator",
@@ -1309,21 +1487,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "5:40 AM",
+  "main": 6,
+  "lanes": 5,
+  "total": 11,
+  "at": "5:43 AM",
   "why": "",
-  "at_iso": "2026-12-23T10:40:00+00:00",
-  "started": "5:31 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:31 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:40 AM ET</p></section>"
+  "at_iso": "2026-12-23T10:43:00+00:00",
+  "started": "11:34 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:34 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:43 AM ET</p></section>"
  }
 }

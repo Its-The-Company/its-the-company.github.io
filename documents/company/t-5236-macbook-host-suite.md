@@ -236,6 +236,74 @@ in the job's sandbox at nice 10, lane_landcheck 21 of 21, and ps_standin 15 of 1
 the copy's folder is on a disk with a space in its name (the same red comes outside the sandbox with such a TMPDIR), so that
 red is the copy's own. The other 67 suites were not run again. Green on the MacBook is not shown until a fourth job passes.
 
+The fourth proof job, J-20261223-0921-host-suite (69 suites, 12-23 9:42 AM, 1,260 s, load up to 953 on 12 cores), had five red.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: What a MacBook job can&#x27;t run (T-11407, Odalys, 2026-12-22), scrolls sideways" style="--tw:1066px" markdown="1">
+
+| suite | what was red | cause | fix |
+|---|---|---|---|
+| board_notes_readers | land_host.py reads the board and is on no list | red on main too: slow_line (new 12-22) finds its own line by the mark it wrote into the task text, before any note | on the list, with that reason |
+| merge_limit_split | row 1t, ops/issue-cards.json | red on main too: ab9cafa706 made that file a round's record, tools/merge_limit.py did not know it | on merge_limit.py's list of records |
+| lane_landcheck | the two tests that wait for a slot, and an error whose test the log did not name | a read of the whole process table that did not end | the ps stand-in, below |
+| machine_load | record, over 30 s, though its three commands have 4.5 s together | the same | the same |
+| inbox_watch | the four rows that need a status push within 90 s | the same | the same |
+
+</div>
+
+
+What points to that read: of the 69, these three suites lost minutes in single calls while their other rows kept their usual pace
+(lane_landcheck 271 s against 29 and 39 s in two jobs that night; inbox_watch 319 s against 111 s, two times 90 s and a little).
+Each call reads every process with its arguments through tests/ps_standin.py, and the tools give ps 2, 10 or 60 s. A limit of 2 s
+that does not end a call in 30 fits a process that can't be killed because the kernel holds its read; the tool then waits for it.
+Shown on the Mac mini, old code: with that read made to hang, lane_landcheck is red in the same two tests; with the first two
+reads of tools/site/live_stage.py held 100 s, in the copy, inbox_watch is red in the same four rows and no other. The hang itself
+was not caught here: in 25 minutes (1,092 passes over every process, load 15 to 78) the longest single read took 0.35 s. But one
+whole run of the old stand-in took 33 s at a load of about 200, where the others took 2 to 6; which part of it was slow is not
+known, and 698 more runs at a load of 95 to 160 had none over 4 s. Not shown: that a read hung on the MacBook, at which process,
+or that it was the read and not the start of the process.
+Fix: the stand-in reads the arguments in a child of its own that holds none of the caller's files. A process that gives no answer
+in 5 s shows by its name, as one whose arguments can't be read, and a new child reads the rest; so ps always ends, and can be
+killed. It also keeps one buffer instead of a new one of a megabyte for each process (1.1 to 1.7 s a run against 1.6 to 4.6,
+run in turn at a load of about 200). Since the cause is not proven, lane_landcheck and machine_load now wait longer before they
+give a process up as hung (600 and 300 s, from 60 to 120 and 30); no row of theirs is about that time. inbox_watch keeps the
+watcher's own 90 s, so a stall outside the arguments' read would turn it red again. tests/run.sh now says at its end how often
+that happened and at which process, so the next job's log shows whether this was it. It also names a unittest suite's errors and reasons when the suite prints a PASS line of
+its own; for want of that, this log named two of lane_landcheck's three reds and no reason.
+The same trap elsewhere: every suite of a job gets the stand-in, so the fix covers all that read the table. Three more were found:
+- gen_yield gave its site build 600 s; the suite took 540 s in the fourth job, and in the copy that limit ended it (110 s on the
+  Mac mini as a rule). It is 1,800 s now; tests/run.sh still ends a build that hangs.
+- machine_load's row on the real machine was red in the copy at a load of 45: the tool gives ps 2 s and rightly writes null past
+  it. The row takes up to 20 readings and needs one with every figure; with a ps that never answers in time it is still red.
+- inbox_watch: three fixed waits (2, 13 and 15 s) in its restart rows were red on the Mac mini at a load of 70. The
+  rows now wait for the thing itself, 300 s at most; the row that an edit restarts nothing waits for two whole cycles of the watcher.
+
+Run on the Mac mini, 12-23 3:53 to 4:55 PM, on the finished change (what the paragraphs above say was shown before is from the
+session that ended at 3:48 PM and was not run again, except the planted hang).
+- Through tests/run.sh: ps_standin 22 rows, run_names 31, merge_limit_split 63, merge_limit 89, board_notes_readers 52,
+  lane_landcheck 21, machine_load 75, gen_yield 61, inbox_watch 55, run_progress 16, run_stop 23, suite_limit 17, suite_stall 17,
+  ux_run 209, xc_route_local 330, run_sh_git_env 4, mutant_loops 16, heavy_slot and merge_capacity: all green. known_red had one
+  row red ("the same content again is the same tree"), then was green alone three times and once more through tests/run.sh. This
+  change touches neither it nor its tool, and it is not one of the 69. A likely cause, a fault of tools/known_red.py: tree()
+  reads through a copy of git's index that has a new time, so an edit of the same size in the same second as the index is taken
+  for no edit (made to happen: 6 of 6 wrong when read 1.2 s later, 0 of 6 at once). Not fixed here.
+- In the copy, the job's sandbox at nice 10, Python 3.13: lane_landcheck 21, machine_load 75, merge_limit_split 63 and gen_yield 61
+  green. inbox_watch had 12 rows red and board_notes_readers one (personal_tick_waits). Both are the copy's own: its disk has a
+  space in its name. With the TMPDIR reached through a link without a space inbox_watch is 55 of 55; board_notes_readers' row
+  stays red there, and outside the sandbox it is red with a TMPDIR that has a space and green without. So that suite was not seen
+  whole and green in the sandbox.
+- With a read that never ends planted at pid 1, in the copy: the old code is red in lane_landcheck (the same two tests, and an
+  error), in one row of inbox_watch and in machine_load's row on the real machine; the new code has lane_landcheck 21 of 21 and
+  inbox_watch 55 of 55, with 22 such reads named at the end of the log. machine_load's row on the real machine is red with both:
+  each ps then takes over 5 s and the tool allows 2. So a read that hangs once is covered there, one that hangs every time is not.
+- All 69 suites as one job in that copy (4:37 to 4:51 PM, 831 s, load 17 to 22), the TMPDIR through the link: 67 green. Red:
+  board_notes_readers in the row above, and upload_test.sh in one of 202 rows ("H2: ledger written to the main checkout"), which
+  compares a path with the real one. That row is green in the same copy without the link (where 82 others are red, the space
+  again), and the suite is 202 of 202 through tests/run.sh. No read passed 5 s in that run.
+Not run: the app's own host suites, whose runner uses the stand-in where ps can't start (a run of two of its test classes in the
+sandbox was refused by the session's guard and not tried again). Not shown: that a hung read was the MacBook's fault, or green on
+the MacBook, until a fifth job passes.
+
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,
 result to verdict).

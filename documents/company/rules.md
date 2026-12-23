@@ -1104,6 +1104,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-23 4:21 PM ET** ((private)): Premades are proofs of concept that the Builder can build any conceivable app. A fault a premade shows is fixed in the Builder's settings, layers and components, so everyone gets the fix, not by a simple change to the premade itself.
 - **2026-12-23 4:37 PM ET** ((private)): Two things are top priority on every account: the gaps the Builder stress test found (16 tasks), and the layer that holds a person's own Python. Their open lines are P0 and stand ahead of other new app work.
 - **2026-12-23 4:38 PM ET** ((private)): What is left of Jeremy's eleven Builder requests (#503 c7792628734) is top priority too, and so are the changes those three wait on.
+- **2026-12-23 5:40 PM ET** ((private)): A TestFlight build keeps the Mac mini's Xcode place through a silent step for as long as its compiler really uses the processor, checked every few minutes; a frozen one still loses it after 10 minutes. For Build 24 and later TestFlight builds; nothing else about the 10-minute rule changes (T-12410, T-12527).
+- **2026-12-23 5:42 PM ET** ((private)): The company may add its UI test program (app.pywidget.PyWidgetUITests.xctrunner) to the Investors' Apple developer account and join it to the App Group group.app.pywidget, through Xcode's own signing, for tests on the company iPhone. The test program alone; no app change. A sign-in or a price stops the work and goes to the Investors.
+- **2026-12-23 5:54 PM ET** ((private)): Apple refused Builds 15 and 24 because an App Intent's description said iPhone (ITMS-90626). It must not happen again: no text for Shortcuts or Siri names an Apple product, a test holds that before a merge, and the upload stops on it before anything is sent.
 {% endraw %}
 
 </div>

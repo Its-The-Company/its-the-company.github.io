@@ -58,6 +58,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
 - 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
+- 2026-12-23 wrote report 117: the facts file's "done" row for Build 24 was only its number; read the live state (testflight-internal.tsv, #503) last, just before handing back.
 - 2026-12-21 model/usage read: Help Center holds the binding promotion terms (support.claude.com 19096155 holiday, 17506494 Fable resets), news posts only summarise; fetch those first. Artificial Analysis terms are an unread PDF: search excerpts only.
 {% endraw %}
 

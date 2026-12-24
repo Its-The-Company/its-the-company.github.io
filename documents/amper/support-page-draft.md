@@ -81,7 +81,7 @@ Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptW
 
 Nothing of yours goes to us. There is no account, no sign-in, no server of ours, no analytics, no ads and no tracking. Your scripts and widgets stay on your device. Two things to know. A script you write or paste can use the internet and send data wherever that script says; that is the script's doing, and it is your call to run it. And the Python packages and the editor run on your device and send nothing. Apple may share crash data if you chose to share analytics with app developers, in iOS settings.
 
-Source: privacy policy draft v3 (`pywidget/docs/release/privacy-policy-draft.md`, "The short version", "Your scripts and the network"); `ios/Privacy/App/PrivacyInfo.xcprivacy` (tracking false, no tracking domains, no collected data types). The Apple analytics line is [recall] in that draft, not confirmed. Run history (T-1150, 2026-11-02): this answer stays true as written. Once T-1140 ships, add after "stay on your device": "Each widget's recent runs, with what they printed and any error, are kept on your device for 14 days and never sent to us." Held, not in the answer today, because no build keeps a run history yet.
+Source: privacy policy draft v3 (`pywidget/docs/release/privacy-policy-draft.md`, "The short version", "Your scripts and the network"); `ios/Privacy/App/PrivacyInfo.xcprivacy` (tracking false, no tracking domains; since 2026-12-24, T-12252, it declares the label's five data types, for what the weather sends to MET Norway and Edit with AI to Anthropic). The Apple analytics line is [recall] in that draft, not confirmed. Run history (T-1150, 2026-11-02): this answer stays true as written. Once T-1140 ships, add after "stay on your device": "Each widget's recent runs, with what they printed and any error, are kept on your device for 14 days and never sent to us." Held, not in the answer today, because no build keeps a run history yet.
 
 ### 11. How do I write and run my first script? (DRAFT, T-1760, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>)
 
@@ -121,7 +121,7 @@ A small clock means the picture is older than your script allowed (`stale_after`
 | 7 | Eight pure packages; three native are 1.1 | `AppPackagesLayoutTests.swift`, ADR-003 S1 trigger | code and ADR |
 | 8 | 3.15.1, iOS 18.0 | `manifest.toml`, `project.yml` | file |
 | 9 | Three Shortcuts actions | `RunScriptIntents.swift`, `AppIntentsTests.swift` | code and test |
-| 10 | No tracking, no collected types | `PrivacyInfo.xcprivacy`, privacy policy draft v3 | file |
+| 10 | No tracking; nothing goes to us, and five data types are declared for what the weather and Edit with AI send to others | `PrivacyInfo.xcprivacy`, privacy policy draft v3 | file |
 
 </div>
 

@@ -76,7 +76,7 @@ The five data types. Each is **linked to the user**, for **App Functionality** o
 
 - **The four Edit with AI lines** belong to a build that has Edit with AI in it (section 11a, last paragraph). All four stand after the company's decision of the same day on what Claude may read (Ines, T-12261, not built yet): in version 1.0, the run records of the project's own widgets, not of every widget the person has. Those records still hold run lengths, errors, taps and app openings.
 - **The public canvas** (section 5a), once a build switches it on, adds **User ID**. Its dots and reports come under Other User Content, already here.
-- **The app's own privacy file does not say this yet.** Its list of collected data is still empty, and its scan still requires that. T-12252 changes both to these five lines before a build is submitted.
+- **The app's own privacy file does not say this yet.** Its list of collected data is still empty, and its scan still requires that. T-12252 changes both to these five lines before a build is submitted. *(2026-12-24, T-12252: done. `ios/Privacy/App/PrivacyInfo.xcprivacy` declares exactly these five, and `pywidget/ios/scripts/privacy_scan.py` refuses any other list; the widget's file stays empty.)*
 
 *(Everything from here to section 2 was written before the decision. "The answers above" in these notes are the old drafts, "No" and "None".)*
 
@@ -124,7 +124,7 @@ My reading of the label rules, from the sources I could read:
 
 Not a label question, but the same review pass. Since May 2024 every new or updated app, and some embedded SDKs, must carry a `PrivacyInfo.xcprivacy` file, and binaries that call "required reason" APIs without a declared reason are rejected (ITMS-91053) [S10, secondary]. Likely v1 entries, all **[recall + S10, unverified against Apple]** (the May 1, 2024 rule and the per-bundle rule are now Apple's words, A2, s0a item 9; the categories and codes below are still unread, s0a item 10):
 
-- `NSPrivacyTracking` false; `NSPrivacyCollectedDataTypes` empty (matches section 1). *(2026-12-23, T-12203: no longer matches. Section 1 now declares five data types; T-12252 adds them to the app's manifest.)*
+- `NSPrivacyTracking` false; `NSPrivacyCollectedDataTypes` empty (matches section 1). *(2026-12-23, T-12203: no longer matches. Section 1 now declares five data types; T-12252 adds them to the app's manifest. 2026-12-24: added; the widget's manifest stays empty.)*
 - File timestamp APIs: CPython's `os.stat` and the editor's file list.
 - Disk space APIs: the "Storage" premade widget [S5 C11; was "battery and storage" until the ADR-001 chair ruling, Ines, 2026-10-25 9:16 PM (09dc55c8)] and `shutil.disk_usage`.
 - System boot time APIs: monotonic clocks used by the runtime [recall: `mach_absolute_time` is in this category].
@@ -320,7 +320,7 @@ No label row changes here (that is a decision; the findings went to Ines as one 
 
 | Label row (s1) | The code that makes it true at HEAD | Holds? |
 |---|---|---|
-| Data collected: **No** | Privacy/App/PrivacyInfo.xcprivacy and Privacy/Widget/PrivacyInfo.xcprivacy: `NSPrivacyCollectedDataTypes` and `NSPrivacyTrackingDomains` empty, enforced by scripts/privacy_scan.py:172-175. The only outbound path is NetFetch (8b), which carries only what a script asks for to the host it names; no SDK, no server of ours, no web view; premade traffic is github.py to GitHub only *(2026-12-23, T-12125: both halves have changed. Four premades ask a web server, the weather among them, and three Swift files make web requests, not one: section 9a)* | Yes on 2026-11-04. **Open since the weather: section 9c** *(decided 2026-12-23: the answer is Yes, section 1; the manifests still say the old one until T-12252)* |
+| Data collected: **No** | Privacy/App/PrivacyInfo.xcprivacy and Privacy/Widget/PrivacyInfo.xcprivacy: `NSPrivacyCollectedDataTypes` and `NSPrivacyTrackingDomains` empty, enforced by scripts/privacy_scan.py:172-175. The only outbound path is NetFetch (8b), which carries only what a script asks for to the host it names; no SDK, no server of ours, no web view; premade traffic is github.py to GitHub only *(2026-12-23, T-12125: both halves have changed. Four premades ask a web server, the weather among them, and three Swift files make web requests, not one: section 9a)* | Yes on 2026-11-04. **Open since the weather: section 9c** *(decided 2026-12-23: the answer is Yes, section 1; the app's manifest says so since T-12252, 2026-12-24)* |
 | Data types: **None** | Conditions 1-9 checked in 8b: 1 (no SDK: grep), 2 (no host of ours in Swift), 3 (ProStore.swift:13-19), 4 (github.py, KeychainCall.swift, NetFetch.swift:339-341), 5 (no WeatherKit, no weather premade *[2026-12-23, T-12125: still no WeatherKit, but there is a weather premade, so 5 is not met]*), 6 (LocationCall.swift:317, :437; PedometerCall.swift; no CLGeocoder or MapKit, prepublish grep 0), 7 (no web view), 8 (support email outside the app), 9 (run log local *[2026-12-23, T-12204: no longer; Edit with AI can send it to Anthropic, so 9 is not met]*) | Yes on 2026-11-04; condition 9 rewritten to match the build (F1, T-2111). **Location is open since the weather: section 9c. User Content, Diagnostics and Usage Data are open since Edit with AI: section 11d** *(decided 2026-12-23: all are declared, five types, section 1)* |
 | Tracking: **No** | `NSPrivacyTracking` false in both manifests; no ATTrackingManager, no advertisingIdentifier (grep 0) | Yes |
 | Privacy policy URL: **Required** | App/LegalLinks.swift privacyPolicy nil until published; tests/privacy/test_check_legal_links.py fails a Release build without an https URL | Not yet true by design: blocked on the SLOT 2A address and publishing |
@@ -389,7 +389,7 @@ Paths are under pywidget/.
 - "Data Not Collected" on the product page is hard to square with a widget whose own page says the place and the iPhone's address "are sent and logged there" (SettingsPage.swift:49).
 - Declaring more than the literal words ask costs us that badge. Declaring less risks an untrue label.
 
-**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike. *(Asked and read: section 10b.)* *(2026-12-23, T-12203: the answer is yes. Section 1 is changed; the manifest, the scan and the other pages are T-12252's.)*
+**If the answer is yes, these change in the same build:** rows 1 and 2 of section 1; the app's privacy manifest, which gains a Coarse Location entry (its exact key is still to be read on Apple's page); ios/scripts/privacy_scan.py:172-175 and its tests, which today fail any manifest whose list is not empty; and every page that says "Data Not Collected". **The same question is then asked of GitHub** (condition 4), since the literal words cover both alike. *(Asked and read: section 10b.)* *(2026-12-23, T-12203: the answer is yes. Section 1 is changed; the manifest, the scan and the other pages are T-12252's. 2026-12-24: done; the key is `NSPrivacyCollectedDataTypeCoarseLocation`, read on Apple's page.)*
 
 **If the answer is no,** record that the Investors read "partner" literally, and keep the policy's sentence on MET Norway's logs, which is true either way.
 
@@ -398,7 +398,7 @@ Paths are under pywidget/.
 ### 9d. Found on the way, not changed here
 
 - **The app's location permission text is not true for a weather place.** ios/project.yml:304 and :848: "The last reading and the places you save stay on this device, and PyWidget never sends them anywhere." A place saved for the weather is sent. Apple's Guideline 5.1.1(ii) asks for purpose strings that "clearly and completely describe your use of the data". App code: a fix for Idris, in Maren's words, before submission.
-- **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above. *(Decided: "Data Not Collected" is wrong now too. T-12252 corrects the line.)*
+- **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above. *(Decided: "Data Not Collected" is wrong now too. T-12252 corrected the line on 2026-12-24.)*
 - **"Colours for the weather where you are"** (ios/App/Builder/BuilderAddConnect.swift:176): it is the weather of the city picked, not of where the person is.
 
 ## 10. Decided: the label declares it (T-12203, Ines, Wed 2026-12-23)
@@ -418,7 +418,7 @@ Paths are under pywidget/.
 
 **Nothing has gone to Apple.** The Investors enter the label themselves in App Store Connect when they submit the app, and they see Apple's current words then. Both requests are closed; a reply on either reopens it.
 
-**What follows:** T-12252 brings the app's privacy file, its scan, the policy draft and the press kit into line with the five lines. Until then the app's file still declares nothing.
+**What follows:** T-12252 brings the app's privacy file, its scan, the policy draft and the press kit into line with the five lines. Until then the app's file still declares nothing. *(2026-12-24, T-12252: done in the app's file, its scan and these drafts.)*
 
 **The recommendation, as made earlier the same day, before the answers:** App Privacy would say Yes, data is collected: Location > **Coarse Location**, linked to the user, for App Functionality, not used for tracking. The one row covers the weather and, as a looser fit, the general location GitHub works out from the IP address (section 10b). Sections 10a to 10d are the reasons, as written then.
 
@@ -602,7 +602,7 @@ The draft's list of what Edit with AI sends matches the code as I read it. I cha
 - **The Activity page's note** says runs "stay on this" iPhone "unless you ask Edit with AI to look into a run" (Shared/RunLog/ActivityList.swift:310), and that "that run's report" then goes to Anthropic. That is untrue: after any message in a project's chat Claude can read the runs without being asked to, successes too, and every widget's. The policy draft has it right. The sentence gets a task of its own; nothing in the app is changed here.
 - **The note under the key field** (AIEditView.swift:19-23) leaves out added pictures and files, and the other run records. docs/release/review-notes-draft.md already lists this as due before a build is submitted.
 - *(2026-12-23, T-12261, Idris: both notes above are corrected in the app's code, in Maren's words. Claude's steps now read only the run records of the project's own widgets, so "every widget's" above describes builds made before that change. The policy draft still says "every widget you have"; T-12252 corrects it.)*
-- **press-kit-draft.md:31 and store-page-draft.md:225** say nothing leaves the device "unless a script you run sends it". Edit with AI makes that untrue, as the weather does (section 9d).
+- **press-kit-draft.md:31 and store-page-draft.md:225** say nothing leaves the device "unless a script you run sends it". Edit with AI makes that untrue, as the weather does (section 9d). *(2026-12-24, T-12252: both lines are corrected.)*
 {% endraw %}
 
 </div>

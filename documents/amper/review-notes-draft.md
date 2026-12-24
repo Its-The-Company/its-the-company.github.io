@@ -181,9 +181,10 @@ Open, not decided here:
   "approve", the charter's third gate); without a key the chat shows one line and Open Settings, and nothing is sent.
   Whoever fills the notes decides with the Investors whether a demo key is offered, or whether the notes say the feature
   needs the user's own key and nothing else.
-- **The store description says otherwise.** store-page-draft.md:225 ends "Nothing leaves the device unless a script you run
-  sends it.", and the page doesn't mention Edit with AI. With Edit with AI in the build that is untrue (2.3.1). Its
-  owner changes it before the text is used; T-11356 left that file alone.
+- **The store description said otherwise** *(put right 2026-12-24, T-12252: it now says that scripts, some built-in
+  widgets and Edit with AI can send data)*. store-page-draft.md:225 ended "Nothing leaves the device unless a script you run
+  sends it.", which is untrue with Edit with AI in the build (2.3.1). Beyond that sentence the page still doesn't
+  describe Edit with AI.
 - Guideline 4.7 names chatbots among "software that is not embedded in the binary" and asks for filtering and reporting
   (4.7.1). Whether a chat with the person's own key counts is not settled; a person reads the page before submission
   (matrix section 0).

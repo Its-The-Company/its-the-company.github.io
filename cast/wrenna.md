@@ -59,6 +59,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
 - 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
 - 2026-12-23 wrote report 117: the facts file's "done" row for Build 24 was only its number; read the live state (testflight-internal.tsv, #503) last, just before handing back.
+- 2026-12-24 T-12669 AI design tools: Figma and Framer use policies and MakeUseOf's robots bar automated reads, Canva's terms page answers 403: excerpts only. nngroup.com asks 60 s between requests. Match each claim to its own article; search summaries mix them.
 - 2026-12-21 model/usage read: Help Center holds the binding promotion terms (support.claude.com 19096155 holiday, 17506494 Fable resets), news posts only summarise; fetch those first. Artificial Analysis terms are an unread PDF: search excerpts only.
 {% endraw %}
 

@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, Mon 12-07, 12:15 PM ET. Card: board T-6663 (an Investor, #325 c7316167582, 12-01 10:35 AM ET). It was due 12-03 and is late; written before the phone arrives this afternoon. A plan only: no tool, test or Handbook\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/T-6663-device-tests.md</code></span></div><h1>T-6663: automatic tests on the company's iPhone SE (plan)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -121,6 +121,8 @@ preparation.
 - **Then every night:** a "device suite" job in the jobs loop (tools/jobs_loop.py) on the Mac mini, after the daily
   full suite. It has its own lock and time limit and runs a kept list of device tests. A missing or locked phone, or a
   low battery, gives a "skipped, why" row and no red. Once a week it runs both whole suites.
+  Built as tools/device_suite.py (T-10498), the one nightly phone run: its KEPT is the list, and its docstring says when it
+  runs, how the week's suites are spread over the nights, and where the pictures and step logs are.
 - **Evidence instead of recordings:** each step saves a screenshot (an XCTAttachment kept always) and writes a line to
   the step log: the step, the time, what was seen, and the app's own event rows. This is the run-lines.txt shape the
   Simulator checks already use. Both are taken from the result bundle with xcresulttool and filed beside the run.

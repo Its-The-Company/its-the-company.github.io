@@ -140,7 +140,7 @@ For the coordinator; a worker only reports it. The Simulator's id is in the fold
 - Moving a writer to an SSD: OPT-071 (11-03) moved task scratch there. Its prediction (a daily low of 15 GB or more)
   was missed and its verdict was "inconclusive", because other writers moved the low. So the land checks' copies were
   not moved. Their leftovers are also cleaned only in the temp folder (tools/check_wt.py), so a move would bring back
-  the leak of T-3709.
+  the leak of T-3709. Part 3 moves both.
 
 ### Left as it is: the gate (closes under 10 GB, opens at 20)
 
@@ -186,6 +186,58 @@ week with no cause that this page names.
 - The land check now makes its copy while it holds the test slot, so it holds the slot longer. By how much was not
   measured; `held_s` in the slots' record (waits.jsonl) will show it.
 - tools/merge_queue.py also makes its copy before its checks wait for a slot, one copy for a whole run. Not changed.
+
+## Part 3. T-5964, T-10943 and T-11783 (Odalys, 2026-12-22 evening)
+
+### The three closings of 12-20 6 PM to 12-22 7 PM
+
+From ops/metrics/machine.jsonl, by the gate's rule (closed under 10 GB, open again at 20): 4.2 hours; by the tick's own
+rows in disk.jsonl, 3.9. With three to four places empty that is the 15 place-hours asked about.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: The three closings of 12-20 6 PM to 12-22 7 PM, scrolls sideways" data-n="2" style="--tw:520px" markdown="1">
+
+| Closed | Hours | Lowest | The film of Part 1 by then |
+|---|---|---|---|
+| 12-21 2:41 to 3:58 PM | 1.3 | 7.2 GB | about 13 GB |
+| 12-21 5:40 to 7:38 PM | 2.0 | 7.0 GB | about 18 GB |
+| 12-22 2:05 to 3:01 AM | 0.9 | 2.9 GB | about 31 GB |
+
+</div>
+
+
+The film's size in between is worked out as even growth from its start to its 33.4 GB, not read. On that footing the same
+two days without it never close the gate; the lowest point is 11.3 GB. So the film was the cause, and what stood beside
+it (land-check copies of 2.7 GB each, device support 6.7, build folders 5 to 8) left no room for it.
+
+After the window, 12-22 8:17 to 8:27 PM: a fourth closing, 0.2 hours, 9.4 GB at the lowest. One session had made about
+35 GB of whole code copies in the scratch folder Claude Code gives it, which no tool here read.
+
+### Built
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Built, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Cause | Fix |
+|---|---|
+| Check copies on the internal disk, up to four at 2.7 GB | They stand on the SanDisk (then the Company SSD); with neither, on the internal disk only while it has 20 GB free, else no check runs and the tool says so. tools/check_wt.py make, for the land check, the merge queue, main's check and the proposal check. The sweeps read both places |
+| A stopped land check left its suites running | tools/lane_landcheck.py and tools/with_timeout.py end them |
+| Agents' copies in the harness's scratch folder | The command guard refuses a new whole copy there, in sessions that load this repository's settings. The packet sentence names the place |
+| Xcode device support, 6.7 GB at each connect | Under 30 GB free it goes after one quiet day, not 14. Behind a link it was not tried: that needs a test with Xcode |
+| Build folders quiet for 4 to 12 hours | Under 30 GB free, 4 hours are enough to move one |
+| An abandoned film | The keeper can end one by itself: {"end_films": true} in ops/disk_keeper.json. Off, as proposal 1 of Part 2 is the Operator's decision |
+| The make-up record went blank at each fall (8 of 12 readings) | One du a folder, so what was measured before the time limit is kept |
+
+</div>
+
+
+Tried and dropped: moving agents' quiet copies to the SanDisk behind a link. The review showed it could lose work written
+in the last second before the source went, and it broke on a stop half way, a renamed link and links or worktrees inside.
+
+### Not moved: the test suites' own temp folders
+
+About 3 GB, bounded by the sweeps at 3 to 12 hours. The SanDisk's path has a space in it, and some suites do not take
+one: with the temp folder there, rows of main_folder_guard_test.py go red on main's own code.
 {% endraw %}
 
 </div>

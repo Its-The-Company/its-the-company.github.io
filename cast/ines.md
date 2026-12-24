@@ -58,6 +58,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11700 (12-22): ops/plans/work-ahead.md; "free" lines are often built or overtaken: read notes first. Before closing a line, relink those that need it; `add` refuses "waits until" in any sense.
 - T-11774 (12-22): Builder formulas run in Python after the tap saves; steps T-9946, T-11891..T-11896. When one design note overrules another, fix both and recount the table by script.
 - T-11777 (12-22): an `if` in a tap is allowed; S2 (L5-interactivity.md:757, chair line at the end of section 15) holds the limits: no loops, nesting or formulas. A finished task's scratch folder is deleted within the hour (saved on Company SSD, disk-saves/): hand files over in coord/.
+- T-12669 (12-24): AI plan reviewed (ai-across-the-app.md). When a plan maps steps to lines, check no line waits for itself; compute file clashes by script, never by hand; walk each drawn frame to a build step.
 {% endraw %}
 
 

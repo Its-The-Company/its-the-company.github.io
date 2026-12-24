@@ -1115,6 +1115,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-23 11:38 PM ET** ((private)): The company's own leftover test programs listed in tonight's clean may be stopped, once, by their process IDs: 15 processes ended at 11:39 PM ET; the Xcode helper whose starter is unknown was left.
 - **2026-12-24 12:01 AM ET** ((private)): Home layouts get a tab of their own, as many layouts as a person wants, for themselves or to share, one marked Current; the pinned row in Projects goes. Adding an app has a plain text search and, where counts exist, a sort by most opened. The layout's AI may edit the whole layout from any prompt and any files or images.
 - **2026-12-24 12:03 AM ET** ((private)): The Train times Component also covers Boston, the San Francisco Bay Area, Finland and Norway, after New York; those four services may be used under their published terms.
+- **2026-12-24 12:12 AM ET** ((private)): Arrange for Me is replaced by the layout's Edit with AI chat, which takes any prompt. A deep investigation answers how several new widgets are made at once, how the chat offers Gallery pieces or new ones, and how the layout's, a project's and the app-wide AI sessions work together.
+- **2026-12-24 12:18 AM ET** ((private)): The investigation of the AI across the app (T-12669) runs at once with as many helpers as it needs, and first gathers how Edit with AI works today in every scope of the app; the plan comes after.
 {% endraw %}
 
 </div>

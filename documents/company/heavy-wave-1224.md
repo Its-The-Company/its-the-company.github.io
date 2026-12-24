@@ -1,11 +1,11 @@
 ---
 layout: "default"
-title: "Three heavy sessions on Evan&#x27;s account, from December 24"
+title: "Five heavy sessions on Evan&#x27;s account, from December 24"
 section: "documents"
-description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795."
+description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/heavy-wave-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Three heavy sessions on Evan's account, from December 24</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -18,9 +18,10 @@ about the long chain of connected tasks (c8041492127, 12:44 PM). New app work co
 new abilities before polish (c8040874830). His account's week resets Saturday 12-26, 10:00 AM ET. Nobody is at the Mac
 mini, so no step may need a person there.
 
-One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795.
+One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795,
+part 4 is T-12835, part 5 is T-12836.
 
-## Rules for all three
+## Rules for all of them
 
 - **You lead; helpers do the work, many at once.** Up to 12 helpers for each session while the Mac mini's load average
   (`uptime`) is under 40; over that, start no new ones until it falls. Opus for every builder, reviewer and drawer; name
@@ -108,6 +109,45 @@ Drawing, trying and new Python files. No Swift, no Xcode, no Simulator. Three le
 Mockups are drawn by code, light and dark, with made-up content, inside creative/approved.md. No AI-made pictures. New
 folders only: pages-screens and python-pieces in pywidget/docs/design. Someone who drew none of it
 tries each mockup and says where they got stuck.
+
+## Part 4. The Home Screen designer's next abilities (T-12835)
+
+Added at 3:30 PM ET for an Investor's #503 c8045312281, 3:23 PM ("Adding more agents per account, or heavier sessions that
+take on way more tasks comes to mind"). Everything for designing a whole Home Screen that is ready to build. Read each
+task's own line and its notes first; the designs are home-screen-designer.md and icon-sets.md in pywidget/docs/design.
+
+1. At the same time, by different helpers: **T-9422**, a swipe between pages that moves as the real Home Screen does;
+   **T-9274**, the icon set's file, all new files; **T-8659**, the tools and the file for asking the AI for a whole Home
+   Screen, with nothing on screen yet (start from branch T-8659-settle2, as its note says); **T-11549**, the test of
+   reading app names from screenshots (earlier work: refs/archive/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>/a2/20261222-030256-94791).
+2. **T-8653**, tile sets kept in the layout file (six tasks wait on it), and **T-11548**, find an app by its first letters.
+3. **T-9275**, icon sets added and deleted in a project.
+4. With room left: **T-12678** and **T-12682**, and **T-11550** only if T-11549's reading test passes.
+
+What to wait for: T-12673 (the Layouts tab) and T-12674 (layouts in the backup) before joining T-8653, T-9275 and T-12678;
+T-10080 (the Setup tab) too before ProjectsView.swift is touched; T-12692 (the AI key) before T-8659 merges, for
+AIEditAppWide.swift. LayoutDesignerUITests.swift is changed by several: add to it last. Three or four merges. Owed on the
+iPhone and written down, not run: T-11549's one real screenshot. T-8777 waits for T-12759 and is not in this part.
+
+## Part 5. A person's own Python as a layer (T-12836)
+
+The same message asked for it; the wish is older: "anything should be supported using the proposed Code Block layer"
+(an Investor #547 c7937778690). Most of it is on main, but nobody can add the layer yet: this session opens it. Read
+pywidget/docs/design/code-layer.md, section 8 above all: it gives each step's files and tests. Steps 1 to 7 and 14 are built.
+
+1. At the same time: **T-12750** (say it when the layer's Python file is gone; it must be in before the layer can be
+   added), what section 8 asks for before step 8 (the tap link settled size by size, in Python; Edit with AI holds the
+   layer; Maren's answer on the background), the watch on another player's move in a layer's own saved state (T-11691's
+   note from T-10074), and the rows, the file picker and the words of step 8 in new files.
+2. **Step 8, a person adds their own Python as a layer**: the Add menu, the rows, Run it now, the documents. This closes
+   T-12506's last owed page. Its shared Builder files (BuilderAddPopover, BuilderCanvasView, BuilderLayerRow,
+   BuilderRowFacts, BuilderMoves, AIEditBuilder) are joined last, after T-10080 (the Setup tab) and the charts (T-12346).
+3. **T-12664**, step 15: a chosen widget's settings come along. Then step 16, if it isn't on main yet.
+4. With room left: **step 17**, a person's Python in a List row, a Board cell, a Button's face or an Animation's frame,
+   and **T-6856**, button functions that any widget or page of the project may use.
+
+Steps 9 to 13 are T-11692's: not here. Parts 1, 2 and 5 share compiler.py, catalog.py and design.py: the one that is
+ready first merges first. Maren is a helper of this session for the words and the pictures, light and dark, on the 17e.
 
 ## The hand-back
 

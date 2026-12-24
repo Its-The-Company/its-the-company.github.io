@@ -1,50 +1,49 @@
 ---
 layout: "default"
-title: "Colours by hand, and palettes in Setup (T-12793)"
+title: "Any look, by hand; palettes only if a maker adds one (T-12793)"
 section: "documents"
-description: "Colour is picked by hand, on the layer, as today. A Palette setting is an extra a maker may add, so that people can change the look without editing the widget."
+description: "A person has complete freedom over how a widget looks."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/palettes-in-setup.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/palettes-in-setup.md</code></span></div><h1>Colours by hand, and palettes in Setup (T-12793)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/palettes-in-setup.md</code></span></div><h1>Any look, by hand; palettes only if a maker adds one (T-12793)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, 2026-12-24, with Pernille's second reading. Nothing here is built. It replaces the first themes plan (T-12772).
+Maren, 2026-12-24, changed the same afternoon to follow an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> on #643. Nothing here is built.
 
-Evan's words (an Investor, #503). At 12:39 PM (c8041352505):
+## The rule
 
-> A note on this: a widget's colors can be manually selected, they don't NEED to come from Setup. Setup just provides a way for a user to change theming without editing the widget itself
+**A person has complete freedom over how a widget looks.**
 
-At 12:31 PM (c8041144138), in part:
+- Every layer's look is set by hand: colours, typeface, corners, backgrounds, pictures, and what shows.
+- PyWidget supplies one starting look, close to blank, in light and dark. It ships no preset palettes or themes to choose from.
+- A palette exists only when a maker adds that setting to their own widget. A widget may have none, one or several.
+- Anyone may match a widget to their Home Screen.
+- PyWidget may point out words that are hard to read. It never refuses a look.
 
-> For example, a user could set a "Palette" setting in Setup, with one option changing the colors of several elements to one color, and other elements to different colors.
+**The test for every task below: does this take away a choice?** If it does, it needs a reason the iPhone forces on us, with the
+number written down. If there is none, the limit goes.
 
-> TLDR: arbitrary Setup settings are preferred over set Theme options
+an Investor (#643, c8044856215, 3:03 PM), in part:
 
-At 12:35 PM (c8041237377):
+> Besides just the “default” palette (light and dark theme, essentially blank) for each widget/Page, the theme should be completely customizable and steerable into however the User wants. There shouldn’t be preset options (such as Harbor and Clay).
 
-> I agree with the recommendations, and Paper as the default theme for new widgets
+> Widgets shouldn’t be put into a box defined by a Palette (although a widget could certainly include a Palette setting or a set of Palette settings if they so choose […])
 
-## What we recommend, and why
+> someone should absolutely be able to match their widget appearance with their home screen or add whatever kinds of visual elements that they like.
 
-**Colour is picked by hand, on the layer, as today. A Palette setting is an extra a maker may add, so that people can change
-the look without editing the widget.**
+> Ensure that we emphasize the lack of restrictiveness and complete freedom over visual design as a key tenet of the theme design.
 
-- **By hand comes first,** with the same taps. Nothing asks for a setting.
-- **A Palette is optional.** The maker names a few colours (Board, Pieces, Words) and gives each option (Harbor, Clay) its own
-  set. One pick in Setup or Edit Widget changes them all.
-- **A new palette never restarts a game or a count.** The phone changes the colours as it draws.
-- **The theme button goes.** A new widget still starts on Paper, our plain starting look.
+an Investor (#503, c8041352505, 12:39 PM), in part:
 
-Why a Palette, when a setting can already hold a colour? Today such a setting has one colour per option, the same in light and
-dark, and changing it on a placed copy starts that copy's game again. Edit Widget has room for six settings; a palette uses one,
-however many colours it has.
+> a widget's colors can be manually selected, they don't NEED to come from Setup. Setup just provides a way for a user to change theming without editing the widget itself
 
 ## The drawings
 
-A made-up widget and palettes, drawn by `palettes-in-setup/draw.py`.
+**The names (Mine, Dad's, Nana's) and their colours are invented by the maker in this example. PyWidget ships none of them.**
+Drawn by `palettes-in-setup/draw.py`.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1: The drawings, scrolls sideways" data-n="1 2" style="--tw:139px" markdown="1">
@@ -82,143 +81,147 @@ Light: 01, 02,
 03, 04,
 05, 07.
 
-## What the maker does
+## How it works
 
-1. **By hand.** Open a layer, tap Colour, pick.
-2. **To let people change it**, tap **Let people change it in Setup**. The layer's colour becomes the first colour of a new
-   Palette, or joins one the widget has. Colour and Background are tied one at a time: the button is for the row last tapped.
-3. **Add an option** with +. It starts as a copy of the one on screen. Change its colours, light and dark.
-4. **Tie another layer** the same way, choosing Board, Pieces or Words. **Pick by hand instead** unties it and keeps the colour.
+**The maker**
 
-A palette can also be added on the widget's top row in Layers. At most 8 options of 8 colours, and colours only: words or
-pictures need a Choice setting.
+1. **By hand:** open a layer, tap Colour, pick.
+2. **To let people change it,** tap **Let people change it in Setup**. The colour starts a new palette, or joins one the widget
+   has; the maker chooses which, and names it. **Pick by hand instead** unties it and keeps the colour.
+3. **Add an option** with +. It starts as a copy of the one on screen. The Option row opens a list, so any number fits.
 
-**In Python**, a widget gets the same thing:
+**The person using it** picks an option in Setup, and the widget above changes at once. Edit Widget's row reads "Palette: Dad's".
+The copy's own pick wins, then Setup's, then the first option. VoiceOver reads "Dad's, selected"; the maker's wells read "Pieces,
+dark".
+
+**In Python** (after T-9950, which gives Python widgets their Setup):
 
 ```python
-look = ui.Palette("Palette", {"Harbor": {"board": ui.Color.hex("#dce8f2", dark="#13283a")},
-                              "Clay": {"board": ui.Color.hex("#f6e3d8", dark="#33190f")}})
+look = ui.Palette("Palette", {"Mine": {"board": ui.Color.hex("#dce8f2", dark="#13283a")},
+                              "Dad's": {"board": ui.Color.hex("#f6e3d8", dark="#33190f")}})
 ui.Text("Your turn").background(look.board)
 ```
 
-This waits for T-9950, which gives Python widgets their Setup.
+## What a setting can change, and what starts again
 
-## What the person using it sees
+A pick in the app's **Setup** never restarts a game or a count. A pick in **Edit Widget** can, because that copy then gets its own
+folder, and its saved data lives there.
 
-- **Setup:** the palette's options by name, each with its colours. The widget above changes at once.
-- **Edit Widget:** a Setting row reads "Palette: Clay", in words. Task 7 tries swatches in its list.
-- **Which palette wins:** the copy's own pick, then Setup's, then the first option.
-- **Two copies that differ only in palette share one game**, as two plain copies do today.
-- **Contrast:** the maker's page checks each layer against what it is drawn on, for every option, light and dark. That includes
-  words picked by hand on a palette's Board. It offers a colour that is easier to read, and never refuses.
-- **VoiceOver** reads "Clay, selected"; swatches are silent. The maker's wells read "Pieces, dark". **At the largest text**, names
-  go under their colours.
 
-**Limits**
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: What a setting can change, and what starts again, scrolls sideways" style="--tw:879px" markdown="1">
 
-- **A colour setting that the widget's code reads still starts a copy's saved data again.** That falls short of Evan's rule. A
-  palette never does it.
-- A copy's palette isn't handed to its code or conditions: a picture that Python paints follows Setup's palette, at its next run.
-- On Tinted and Clear Home Screens and the Lock Screen, all palettes look alike, because the app draws every picked colour as
-  white there. A solid panel inside a widget can hide its words (T-12592 mends it).
-- A location widget has no Setting rows until T-6827, so its copies follow Setup. Animations have no dark colours today.
+| A setting changes | When | Picked in Edit Widget |
+|---|---|---|
+| Colours, backgrounds among them, light and dark | Tasks 1 to 4 | Never restarts, if only colours hang on it |
+| What is shown, and which of your pictures | Today, with a Choice setting | Restarts that copy |
+| Corners and sizes | After T-11896 (Number settings) | Restarts that copy |
+| Typeface: the iPhone's four designs | After T-11476 (Follows) | Restarts that copy |
 
-## New widgets, and widgets already made
+</div>
 
-- **A new layer** wears Paper until its colour is picked. "From the theme" becomes "Paper's colour", and "Use the theme's"
-  becomes "Use Paper's colour".
-- **The file keeps its Paper line though the button goes.** Without it, a Gauge, a Progress bar and a refresh button offer no
-  colour at all. Designs with no theme have that gap now; task 9 closes it.
-- **Widgets on a theme** look exactly as they do. "No theme" stays plain greys.
-- **Typeface and corners** stay on each layer. The whole widget's typeface moves to its top row.
+
+- **One palette pick may change all of these.** The maker turns on **Let it change more than colours**, and Follows, conditions
+  and code can then read the pick. The switch says first that a pick in Edit Widget will start that copy's data again. While it
+  is off, a picture that Python paints follows Setup's pick, not a copy's own.
+- **The restart is our limit, not the iPhone's.** A copy's drawing and its saved data share one folder. Keeping them apart would
+  end it; that isn't planned or checked yet.
+- **Two copies that differ only in a colours-only palette share one game.** That follows from what was recorded with an Investor's
+  answer at 12:35 PM (#503, c8041237377): a colour change must not restart saved data.
+- Your own font files wait for approval (T-8763).
+
+## Limits, from the code
+
+**There is no limit on the number of options, colours or palettes;** the iPhone doesn't force one. What remains is size:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Limits, from the code, scrolls sideways" style="--tw:711px" markdown="1">
+
+| Limit | Where | What it means |
+|---|---|---|
+| 256 KiB for the whole design | `catalog.py:114` | Held in memory at once |
+| 256 KiB for `setup-fields.json` | `WidgetSetup.swift:22` | 50 options of 50 colours, written as planned, took 107 KiB. Over the limit, Edit Widget loses every setting and says nothing, so task 3 says it in words before that |
+| 512 KiB for a drawing | `limits.py:29` | Holds one option's colours and small tags, so more options don't grow it |
+| 12 settings in a widget | `catalog.py:299` | Protects the memory of a run. A palette's pick is a short key, so palettes won't count (task 3) |
+| 6 settings in Edit Widget | `WidgetSetup.swift:24` | iOS fixes the rows when the app is built; the six is ours. The rest follow Setup |
+
+</div>
+
+
+Limits of ours that fail the test:
+
+- A Choice's saved value is cut to 40 characters (`BuilderSettingsFields.swift:256`), which can break a picture's path. Task 4.
+- Follows is planned with 16 table entries, 8 colour stops and 16 steps. Past 16, a setting's options can only share "Otherwise".
+  T-11476 and T-11805 should drop the <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> or give the reason.
+- A blend between two palette colours was to be refused. Now the phone mixes them as it draws (task 2).
+- **"Every look by hand" isn't true yet.** A Divider has no colour or background. A refresh button has no background or corners.
+  A Gauge and a Progress bar have no corners. The last three have no colour without a theme. Task 9 closes these.
+- Animations have no dark colours (not rechecked), and none of these tasks covers it.
+- A location widget has no Setting rows until T-6827.
+
+What the iPhone decides: iOS drops every colour on Tinted and Clear Home Screens (`builder-blocks.md`, T-12560), so all palettes look
+alike there. T-12592 mends solid panels.
+
+## The starting look, and widgets already made
+
+- **Paper is the start.** Its accent is blue in light only; in dark it is grey. It also sets corners of 10, and its own typefaces
+  only in large words. How plain it should be is question 4. A change would reach new widgets only.
+- **The theme button goes,** and with it the list of ready-made themes. "From the theme" becomes "Paper's colour". The file keeps
+  its Paper line, and the whole widget's typeface moves to its top row.
+- **Widgets already on a theme** look exactly as they do.
 
 ## How it is stored
 
-- **The design file** gets a `palette` setting: its colours' names, and each option's key, name and colours. A tied layer says
-  which palette and colour it uses. Renaming an option loses nobody's pick, because picks keep its key.
-- **The drawn widget** keeps an ordinary colour, the first option's, with a small tag beside it. One pass swaps tagged colours
-  before drawing, so fades, charts and shapes need no change. It works on each copy's own drawing, never on the decoded one
-  that copies share. The tree checker lets the tag through (run on six sample trees).
-- **Where the phone finds the colours:** every option's go in `setup-fields.json`, and Setup's pick is in `premade.json`. The
-  widget reads both today. If a palette or colour is missing there, the drawing keeps its own.
-- **The copy's saved folder** is named from its picks. A palette pick is always left out. A colour setting's pick is left out
-  only when the setting is tied straight to layers, no condition or Follows reads it, and no data function takes `settings`
-  (such a function gets every setting, so nobody can tell which it uses). If any of those is so, the pick keeps its own folder,
-  as today. This is worked out for each setting when the widget is sent (task 3), and `setup-fields.json` carries the answer. A
-  widget built before this works as today until built again.
-- **An older app** won't open the design in the Builder: "This design's settings fields are not ones the Builder can use." A
-  widget already drawn should show its first option.
+- **The design file** gets a `palette` setting: its colours' names, each option's key, name and colours, and the switch. Renaming
+  an option keeps everyone's pick.
+- **The drawn widget** keeps the first option's colour with a small tag beside it; a blend's tag names both colours and the share.
+  One pass fills tagged colours before drawing, on each copy's own drawing, never on the decoded one that copies share.
+- **The phone finds the colours** in `setup-fields.json`, and Setup's pick in `premade.json`. If one is missing, the drawing keeps
+  its own.
+- **A copy's folder** is named from its picks. A pick is left out only when nothing but colour hangs on it: for a palette, the
+  switch is off; for a colour setting, no condition, Follows or data function that takes `settings` reads it. The send works this
+  out and writes the answer in `setup-fields.json`. Older widgets work as today until built again.
+- **An older app** won't open such a design in the Builder. A widget already drawn should show its first option.
 
-## Follows, and the tasks this touches
+## Tasks
 
-Follows changes a colour with a *value*, in a run. A palette changes it with a *person's choice*, without one. The two can be
-built side by side, but they share files, so the order of merging matters.
-
-- **T-11476** edits the same four files as task 3, and goes first. Task 3 then lets its steps and
-  tables take a palette's colour; the compiler's check (`BOUND_PAINT`) refuses one today. A blend between two palette colours is
-  refused in plain words, because a run works out the mix and a palette change has no run.
-- **T-11805:** a line's colour can be one of the palette's. The old Colour row reads "As it is" only when it follows data; a
-  palette's is named. It shares `BuilderBindings.swift` with task 6, so they merge one at a time.
-- **T-12633 and T-6827** (Setup's settings in Edit Widget; "top priority", Evan, 12:32 PM) stay ahead: task 1 edits the same files.
-- **T-10080:** Setup's tool row loses its palette button. Task 9 edits the same file, after it.
-- **T-9950** gives Python widgets their Setup, before task 8. **T-8714** (style options in Python) gives its colours to
-  task 8. The rest of it (sizes, typefaces, our own Weather and Clocks) overlaps T-9950 and is still to be decided.
-- **T-8715:** rewritten as "Match my Home Screen", an option a palette may offer. The theme named `screen` goes.
-- **T-8716:** the Home Screen's colours are still picked in the designer, but reach only widgets set to match. Task 12 is these
-  two lines, not a new one.
-- **T-8717 and T-8718** (theme styles, AI themes) fill in palettes instead. Evan's "give everything red theming" (12:12 AM)
-  still stands.
-- These four wait for question 1. So do four that build on themes: T-8719, T-9278, T-9279 and T-12705.
-
-## Tasks, new abilities first
+Each task's files are in its board line.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Tasks, new abilities first, scrolls sideways" data-n="1 3" style="--tw:1181px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Tasks, scrolls sideways" data-n="1 3" style="--tw:889px" markdown="1">
 
-| # | Task | Size | Files | After | Shown done by |
-|---|---|---|---|---|---|
-| 1 | A colour pick stays out of a copy's saved folder | S | `WidgetSetup.swift`, `WidgetPlacement.swift` | T-12633, T-6827 | Test: a marked pick keeps the folder; any other works as today, and so does a colour both tied to a layer and read by code. The mark must be a field of `Choice`, whose id drops unknown keys |
-| 2 | Fill tagged colours while drawing | M | `TreePalette.swift` (new), `TreeView.swift`, `PyWidget.swift`, `LocationWidget.swift`, `TreePictures.swift`, `ProjectListing.swift`, `TreePictureWarmUp.swift` | 1 | Test: text, fade, chart and shape change with no run, from the same folder; so does the still picture in Projects, which is kept by its tree alone today. Likeliest mistake: filling after `guard key != id` in `drawn`, which skips a palette-only copy |
-| 3 | The Palette setting in the design file; colour settings get a dark colour; both write the tag | L | `catalog.py`, `design.py`, `compiler.py`, `BuilderDesignReader.swift`, `pywidget_ui/__init__.py`, `viewtree.schema.json`, `PremadeSettings.swift`, `WidgetSetupFile.swift` | T-11476 | Test: designs without colour settings compile to the same bytes; `setup-fields.json` holds every option's colours. An app that doesn't know the new kind of field reads no Setup at all, so the kind goes in here |
-| 4 | Pick a palette in Setup and Edit Widget | M | `BuilderSettingsFields.swift`, `PremadeSettings.swift`, `WidgetSetup.swift`, `WidgetPlacement.swift` | 1, 2, 3 | UI test: a pick changes the widget. The Setting row's help says any change starts the copy's game again; it is one text for all picks, so it must say which do |
-| 5 | The maker's palette page | M | `BuilderPalettePage.swift` (new; `BuilderPalette.swift` is something else), `BuilderSettingsFields.swift` | 3, 4 | UI test: add an option, change its dark colour |
-| 6 | "Let people change it in Setup" on a layer | M | `BuilderThemePanel.swift`, `BuilderBindings.swift` | 5 | UI test: tie and untie Colour, then Background; by hand takes the same taps as today |
-| 7 | See two copies on a real Home Screen | S | `ops/runs` | 4 | Film: two palettes, one count that never restarts, and the seconds taken |
-| 8 | Palettes in Python widgets | M | `pywidget_ui/__init__.py`, `WidgetSetup.swift` | 4, T-9950 | Test: the code above shows in Setup |
-| 9 | The theme button goes; new words; every layer gets a colour | S | `BuilderCanvasView.swift`, `BuilderThemePanel.swift` | 6, T-10080 | UI test: a Gauge's colour is picked by hand with no theme |
-| 10 | Edit with AI colours by hand, and adds a palette only when asked | S | `AIEditBuilder.swift` | 6 | Test: "make it red" adds no setting |
-| 11 | Contrast on the palette page | S | `BuilderPalettePage.swift`, `ScreenTheme.swift` (its `ratio`) | 5 | Test: a pale option gets an offer that passes; so do words picked by hand on a palette's Board |
-| 12 | Match my Home Screen (T-8715, T-8716) | L | `LayoutThemeSheet.swift` (new), `TreePalette.swift` | 4, question 1 | UI test: a matching widget changes, its neighbour doesn't |
+| # | Task | Size | After | Shown done by |
+|---|---|---|---|---|
+| 1 | A colour-only pick stays out of a copy's folder (T-12800) | S | T-12633, T-6827 | Test: a marked pick keeps the folder; any other works as today. The mark must be a field of `Choice`, whose id drops unknown keys |
+| 2 | Fill tagged colours while drawing (T-12801) | M | 1 | Test: text, fade, chart, shape and a blend change with no run, and so does the still picture in Projects. Likeliest mistake: filling after `guard key != id` in `drawn`, which skips a palette-only copy |
+| 3 | The Palette setting and its switch in the design file; colour settings get a dark colour (T-12802) | L | T-11476 | Test: designs without colour settings compile to the same bytes; 50 options of 50 colours arrive; too big is said in words; 13 palettes are allowed. An app that doesn't know the new kind of field reads no Setup at all, so the kind goes in here |
+| 4 | Pick a palette in Setup and Edit Widget (T-12803) | M | 1, 2, 3 | UI test: a pick changes the widget. The row's help says which picks start again. A saved value over 40 characters stays whole |
+| 5 | The maker's palette page (T-12804) | M | 3, 4 | UI test: add an option, change its dark colour, turn on the switch |
+| 6 | "Let people change it in Setup" on a layer (T-12805) | M | 5 | UI test: tie to a new palette and to a second one; by hand takes the same taps as today |
+| 7 | Two copies on a real Home Screen (T-12806) | S | 4 | Film: two palettes, one count, the seconds taken, and a list of 50 options in Edit Widget |
+| 8 | Palettes in Python widgets (T-12807) | M | 4, T-9950 | Test: the code above shows in Setup. How Python turns the switch on is settled here |
+| 9 | The theme button goes; the gaps above close (T-12808) | M | 6, T-10080 | UI test: a Gauge's and a Divider's colour are picked by hand with no theme |
+| 10 | Edit with AI colours by hand (T-12809) | S | 6 | Test: "make it red" adds no setting |
+| 11 | Point out words that are hard to read (T-12810) | S | 5 | Test: a pale option gets an offer, and can be kept as it is |
+| 12 | Match my Home Screen (T-8715, T-8716) | L | 4, questions 1 to 3 | UI test: a matched widget changes, its neighbour doesn't, and undo brings it back |
 
 </div>
 
 
-**Tasks 4, 5, 6, 9, 11 and 12 are also looked at** on a Simulator: light, dark and the largest text, with 5 on an iPad too.
-
-**Tasks 1, 2 and 3 reach testers together; the next build doesn't wait for them.** With task 1 alone, a copy with a new colour
-would share the widget's folder and draw its old colour. A tester's copy with a colour pick may start again once when they
-arrive. Tasks 1, 2 and 4 suit one long session, 3, 5 and 6 another; 4 waits for 3, and 5 for 4.
-
-## Other ways we looked at
-
-
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Other ways we looked at, scrolls sideways" style="--tw:638px" markdown="1">
-
-| Way | Why not |
-|---|---|
-| Several colour settings | Uses up the six rows, and people must match colours themselves |
-| Choices through Follows | Every layer repeats every option; restarts the copy's data |
-| The first plan: one theme for every widget | Evan ruled it out, and with it November's "many pre-built themes" (#291) |
-
-</div>
-
+- **Tasks 1, 2 and 3 reach testers together.** With task 1 alone, a copy with a new colour would draw its old one. A tester's copy
+  with a colour pick may start again once when they arrive.
+- **Tasks 4, 5, 6, 9, 11 and 12 are also looked at** on a Simulator in light, dark and the largest text, with 5 on an iPad too.
+- **Order:** T-11476 edits task 3's files and goes first. T-11805 shares `BuilderBindings.swift` with task 6. T-8714 (style options
+  in Python) gives its colours to task 8.
+- **Task 12 needs its own design** if question 3 is a yes: a widget with no palette has no tagged colours for the phone to fill.
+- **T-8717 and T-8718** (theme styles, AI themes) change the layers' own looks and add no preset.
 
 ## What was not checked
 
-- Nothing ran on a phone or Simulator. The app was read in code, twice; only the drawings were seen.
-- How long a redraw takes, and how the real Edit Widget card looks (task 7).
-- Whether one pass reaches the Home Screen, location widget, canvas, preview, Gallery and Projects' still pictures (task 2).
-- The palette page with 8 options, which won't fit in the row of names as drawn (task 5).
+- Nothing ran on a phone or Simulator. The app was read in code; only the drawings were seen. This version had no second reading.
+- How a Page takes its starting look: this plan covers widgets, and an Investor named Pages too.
+- How long a redraw takes, and how Edit Widget shows a very long list (task 7).
+- Whether one pass reaches every place a widget is drawn, and whether the phone can mix a blend's two colours there (task 2).
+- The switch in task 5 and Divider's colour in task 9 are not drawn here.
 {% endraw %}
 
 </div>

@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-24T22:34:34.730416+00:00",
+ "at": "2026-12-24T22:37:34.265208+00:00",
  "session": {
   "active": true,
-  "kind": "evening",
-  "started": "2026-12-24T17:31:52-05:00",
+  "kind": "coord",
+  "started": "2026-12-24T11:09:23-05:00",
   "coord": {
    "active": true,
    "started": 1798061206,
@@ -79,21 +79,153 @@
  },
  "workers": [
   {
-   "name": "ines",
-   "task": "[report] evening",
+   "name": "idris",
+   "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
-   "started": "2026-12-24T22:32:15.257Z",
-   "seconds": 139,
+   "started": "2026-12-24T18:58:13.653Z",
+   "seconds": 13160,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10581 AI preview on the iPhone",
+   "model": "opus",
+   "started": "2026-12-24T19:02:09.252Z",
+   "seconds": 12925,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12692 AI key mends",
+   "model": "opus",
+   "started": "2026-12-24T19:15:32.862Z",
+   "seconds": 12121,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12673 Layouts tab test runs",
+   "model": "opus",
+   "started": "2026-12-24T19:15:45.078Z",
+   "seconds": 12109,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12399 test run and planted faults",
+   "model": "opus",
+   "started": "2026-12-24T20:02:22.131Z",
+   "seconds": 9312,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12633 Edit Widget options reach the tap",
+   "model": "opus",
+   "started": "2026-12-24T19:59:44.164Z",
+   "seconds": 9470,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12346 charts: mend two red Python suites",
+   "model": "opus",
+   "started": "2026-12-24T21:20:57.927Z",
+   "seconds": 4596,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-12759: the look at the Gallery sections",
+   "model": "opus",
+   "started": "2026-12-24T21:27:53.188Z",
+   "seconds": 4181,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12842 numpy and Pillow built into the app",
+   "model": "opus",
+   "started": "2026-12-24T21:41:32.167Z",
+   "seconds": 3362,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12850 draw at once after Edit Widget",
+   "model": "opus",
+   "started": "2026-12-24T22:25:15.177Z",
+   "seconds": 739,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12851 fill in Edit Widget settings",
+   "model": "opus",
+   "started": "2026-12-24T22:32:25.533Z",
+   "seconds": 308,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-12850 ruling on the app-only list",
+   "model": "opus",
+   "started": "2026-12-24T22:35:41.371Z",
+   "seconds": 112,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Ines",
- "recent": [],
+ "who": "Idris x9, Pernille x2, Ines",
+ "recent": [
+  {
+   "name": "ines",
+   "task": "[plan] T-12842 two licence rulings for Pillow",
+   "model": "opus",
+   "started": "2026-12-24T22:05:38.221Z",
+   "seconds": null,
+   "finished": "2026-12-24T22:28:56.859000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-6827 mend reading and record",
+   "model": "opus",
+   "started": "2026-12-24T22:26:16.129Z",
+   "seconds": null,
+   "finished": "2026-12-24T22:28:53.950000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10080 mend and join reading",
+   "model": "opus",
+   "started": "2026-12-24T22:15:20.757Z",
+   "seconds": null,
+   "finished": "2026-12-24T22:24:21.392000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-6827 setup rows: code reading",
+   "model": "opus",
+   "started": "2026-12-24T22:05:31.757Z",
+   "seconds": null,
+   "finished": "2026-12-24T22:12:16.774000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 489,
+  "runnable_count": 490,
   "blocked_count": 16
  },
  "meter": {
@@ -139,7 +271,7 @@
    "of": 3,
    "read_at": "2026-12-24T17:00:14.306925-05:00"
   },
-  "read_at": "2026-12-24T22:34:00+00:00",
+  "read_at": "2026-12-24T22:37:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -281,7 +413,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T17:34:00-05:00",
+  "at": "2026-12-24T17:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -291,14 +423,36 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-24T11:08:51.934344-05:00"
+ },
  "lanes": [
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-10080 Setup tab mends",
+   "model": "opus",
+   "since": "2026-12-24T18:58:13.653Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-12842 numpy and Pillow built into the app",
+   "model": "opus",
+   "since": "2026-12-24T21:41:32.167Z",
+   "next": [],
+   "effort": "high"
+  },
   {
    "name": "Ines",
    "state": "running",
-   "task": "[report] evening",
+   "task": "[plan] T-12850 ruling on the app-only list",
    "model": "opus",
-   "since": "2026-12-24T22:32:15.257Z",
+   "since": "2026-12-24T22:35:41.371Z",
    "next": [],
    "effort": "high"
   },
@@ -306,22 +460,6 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P0, from Investor an Investor c7440477678 (10:29...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-12657 (Idris's last reading,...",
    "model": null,
    "since": null,
    "next": []
@@ -346,15 +484,87 @@
  "tasks": {
   "run": [
    {
-    "w": "Ines",
-    "k": "report",
-    "t": "Evening",
+    "w": "Idris",
+    "k": "build",
+    "t": "Make Setup the Builder's third tab",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-24T22:32:15.257Z",
-    "o": "c"
+    "at": "2026-12-24T18:58:13.653Z",
+    "o": "c",
+    "task": "T-10080"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let the AI preview write its project copy on phones",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:02:09.252Z",
+    "o": "c",
+    "task": "T-10581"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Ask for the AI key only at Send",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:15:32.862Z",
+    "o": "c",
+    "task": "T-12692"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give Home Screen layouts their own tab",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:15:45.078Z",
+    "o": "c",
+    "task": "T-12673"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give a tap the copy's own Setup options",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:59:44.164Z",
+    "o": "i",
+    "task": "T-12633"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Carry pictures and icons in backups, name what's skipped",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T20:02:22.131Z",
+    "o": "c",
+    "task": "T-12399"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Add stacked and side-by-side bars to charts",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T21:20:57.927Z",
+    "o": "c",
+    "task": "T-12346"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Give study widgets their own Gallery section",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T21:27:53.188Z",
+    "o": "c",
+    "task": "T-12759"
    }
   ],
+  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -439,14 +649,39 @@
    }
   ],
   "count": {
-   "next": 489,
+   "next": 490,
    "wait": 1,
    "blocked": 15,
    "you": 8
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 25,
+   "rows": [
+    [
+     "T-12570",
+     "Send Build 25 to internal..."
+    ],
+    [
+     "T-12058",
+     "Keep the MacBook's other..."
+    ],
+    [
+     "T-12633",
+     "Give a tap the copy's own..."
+    ],
+    [
+     "T-12825",
+     "Plan the Home and music..."
+    ],
+    [
+     "T-12674",
+     "Keep Home Screen layouts in..."
+    ],
+    [
+     "T-12019",
+     "Show each city's own time on..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -488,16 +723,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T22:33:58Z",
+  "at": "2026-12-24T22:37:34Z",
   "s": {
    "T-11924": [
     "mergeq",
     "1st to merge",
-    1798150858102
+    1798150894265
    ],
    "T-10080": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-12835": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-12633": [
@@ -534,6 +774,7 @@
   "nm": {
    "T-11924": "Fix the wallpaper check in the Home Screen edit test",
    "T-10080": "Make Setup the Builder's third tab",
+   "T-12835": "Build the Home Screen designer's next abilities",
    "T-12633": "Give a tap the copy's own Setup options",
    "T-12399": "Carry pictures and icons in backups, name what's skipped",
    "T-11890": "Fix six Builder UI tests that fail on the MacBook",
@@ -543,15 +784,27 @@
   "wk": {
    "T-11924": "Operator",
    "T-10080": "Idris",
+   "T-12835": "Idris",
    "T-12633": "Idris",
    "T-12399": "Idris",
    "T-11890": "Operator",
    "T-11969": "Idris",
-   "T-12742": "Operator"
+   "T-12742": "Operator",
+   "T-12570": "Idris",
+   "T-12058": "Odalys",
+   "T-12825": "Maren",
+   "T-12674": "Idris",
+   "T-12019": "Pernille",
+   "T-11833": "Idris",
+   "T-12783": "Odalys",
+   "T-12159": "Idris",
+   "T-12132": "Ines",
+   "T-12134": "Ines",
+   "T-12793": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-24T22:33:58Z",
+  "at": "2026-12-24T22:37:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -564,12 +817,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
-    "held": 18753,
+    "held": 18757,
     "retry": null,
-    "parked": 1546
+    "parked": 1549
    },
    "cur": [],
    "ld": [
@@ -579,12 +832,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T22:33:17Z",
-    "ld": 6.09,
+    "at": "2026-12-24T22:37:09Z",
+    "ld": 6.01,
     "c": 8,
     "sb": 1,
     "dk": [
-     35.4,
+     35.3,
      228.3
     ],
     "ss": [
@@ -636,15 +889,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T22:34:34+00:00"
+   "at": "2026-12-24T22:37:34+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T22:33:58+00:00"
+   "at": "2026-12-24T22:37:34+00:00"
   }
  },
  "fw": {
-  "at": 1798151588,
+  "at": 1798151847,
   "s": [
    [
     "main",
@@ -1019,7 +1272,7 @@
   ],
   "mh": [
    1,
-   1798151555,
+   1798151620,
    0
   ],
   "pr": 1,
@@ -1291,7 +1544,7 @@
   "mn": 52
  },
  "ck": {
-  "at": 1798151638,
+  "at": 1798151854,
   "n": 6,
   "j": [
    [
@@ -1324,9 +1577,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Evening report",
-   "at": "2026-12-24T17:31:52-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-24T11:09:23-05:00"
   },
   {
    "w": "Operator",
@@ -1400,21 +1656,24 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 12,
   "lanes": 7,
-  "total": 8,
-  "at": "5:34 PM",
+  "total": 19,
+  "at": "5:37 PM",
   "why": "",
-  "at_iso": "2026-12-24T22:34:00+00:00",
-  "started": "5:31 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:31 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 5:34 PM ET</p></section>"
+  "at_iso": "2026-12-24T22:37:00+00:00",
+  "started": "11:09 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>19</b> agents running now</p><p class=\"an-sub\">Main session 12, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 5:37 PM ET</p></section>"
  }
 }

@@ -26,8 +26,8 @@ This replaces two statements below: that no command has run on the real folders,
 | step | state at 9:15 AM |
 |---|---|
 | 1 settings (#626) | In since 12-23 4:16 PM (773ae0f8c1). 17 deny lines by link and 17 by real place for each of a4, a5, b4, b5. `tools/test_personal_lane.py`: 256 tests, 2 failures, 3 skipped; 2 failures were recorded before the change too. |
-| 2 proof | Passed 9:14 AM, below. Not posted yet; #626 promises it there before a fourth session opens. |
-| 3 guard (#629) | In since 3:33 AM (fcfceef508), not reverted. **Its tests after the change have not passed yet**: the first run was stopped at its 3-hour limit (353 suites recorded: 332 green, 21 red) and a second has run since 6:57 AM. It runs the rest, then the red ones on the commit before the change, and those green there alone on the change. Only one red with the change and green without it counts as a failure, and that takes the change out by itself. #629 promises no fourth session until they pass. |
+| 2 proof | Passed 9:14 AM, below. Posted on #626 at 2:33 PM. |
+| 3 guard (#629) | In since 3:33 AM (fcfceef508), not reverted. **Its tests passed at 2:28 PM** (posted on #629). At 9:15 AM they had not passed yet: the first run was stopped at its 3-hour limit (353 suites recorded: 332 green, 21 red) and a second has run since 6:57 AM. It runs the rest, then the red ones on the commit before the change, and those green there alone on the change. Only one red with the change and green without it counts as a failure, and that takes the change out by itself. #629 promises no fourth session until they pass. |
 | 4 scripts | On main: cad78fd1a5, e83cfd4392, 86c26bbf92, 5789f17472, 5d60be4013. |
 | 5 folders | Done 9:05 to 9:12 AM, below. |
 | 6 numbers | Measured, drafted for #624, not posted. |

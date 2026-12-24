@@ -97,16 +97,16 @@ Drawing, trying and new Python files. No Swift, no Xcode, no Simulator. Three le
    functions, the tests, what can go wrong. No app code: building Pages waits for the Investors' answers.
 2. **Python scripts as Layers** (any-python-to-layers.md). Build its tasks **1, 2 and 3** as new Python files with their
    tests: each piece's place recorded only when asked, the five settings put on a finished drawing, a change found again
-   after the code is edited. Don't change the design file's format (task 4): that waits for the Investors. Write the 40
+   after the code is edited. The design file's format (task 4) was approved on #639 at 2:48 PM ET 12-24: do it last, as T-12826. Write the 40
    fresh scripts and their edits, by helpers who haven't read the matching code. Then run the parts of the repeated test
    that need no iPhone, and report the numbers as they are, against the limits already set. Check first what T-11691,
    the layer that holds a person's code, has on main; where a step needs more than that, stop there and say so.
-3. **The first ten minutes** (first-ten-minutes.md). Draw iPad, the largest text size, and each failure in place. One
-   mockup that can be tried in a browser for each of the three first runs. Then work out tasks 3 to 14 so far that a
-   builder needs no more questions.
+3. **Not the first ten minutes.** Jeremy, #642, 3:13 PM ET 12-24: "Postpone these newcomer design features by like a
+   month." No drawing, building or testing of first-run screens before about 2027-01-24. The time goes to 2 instead, and
+   on to T-12826 (the changes kept in the design file: Jeremy answered "A" on #639 at 2:48 PM ET, so task 4 may be built).
 
 Mockups are drawn by code, light and dark, with made-up content, inside creative/approved.md. No AI-made pictures. New
-folders only: pages-screens, python-pieces and first-run-screens in pywidget/docs/design. Someone who drew none of it
+folders only: pages-screens and python-pieces in pywidget/docs/design. Someone who drew none of it
 tries each mockup and says where they got stuck.
 
 ## The hand-back

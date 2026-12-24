@@ -5,7 +5,7 @@ section: "documents"
 description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -157,16 +157,75 @@ own sessions, not investors/billing.json).
   through the applier (Investor-owned: rules/) the narrowest exception: tools/ux_run.py alone may read this one item,
   only to hand it to the driver, never printing it. Evan approved exactly that in advance ("approve", Mac mini
   session 5:47 PM 12-19, log/rulings.md); a wider change needs its own approve. No tool reads the item any other way,
-  and the AI goals wait until the exception is applied. Checking the key with Anthropic before each AI goal, and once more
-  after it (T-11993 adds that one), is wider than that approval (each is one request for one token, sent from the Mac):
-  the proposal asks for both as a new part, and without a yes to it the check is taken out. The check goes through
-  tools/terms_guard.py, as every request of ours to an outside host does, so the host's robots.txt is read first, once a
-  day and without the key. If that file bars the question or can't be read, nothing is sent and no AI goal runs (exit 75).
-  **To confirm on the first real check (T-11993): what that file says.** Nobody has read it for this; the tests use a
-  made-up one.
-- **How the phone gets it.** The run script reads it from the Keychain and the driver enters it into the app's key
-  field in a step the tester does not see (or a development-build launch setting, whichever the driver step finds
-  safer). The tester is told the key is already set up, as a person who has one would be.
+  and the AI goals wait until the exception is applied. The proposal, #613, asked for a second part too: asking Anthropic
+  about the key from the Mac, one request for one token, before and after each AI goal. **Evan approved both parts on #613
+  (12-22 1:55 PM ET, log/rulings.md).** The change was applied at 2:33 PM that day and taken back by the applier at
+  11:29 PM, because its tests did not finish. It was sent again as #636, which Evan approved on 12-24 at 9:41 AM; its
+  named tests passed at 11:08 AM, and it goes in when main's work session closes. Nothing reads the key before it is on
+  main.
+- **What is left of T-11993: the read itself.** Start only when `git log main --grep="proposal #636"` shows it applied and
+  nothing after it takes it back; #636 being closed on GitHub doesn't say so. In this order:
+  1. In tools/ux_run.py, read_key() runs the one command the guard names (UX_KEY_READ in
+     ops/requests/T-10508-ux-key-guard-card.md), copied exactly, on one line, once, through subprocess.run with its output
+     captured, no input and a 30-second limit. It answers what came back when the exit is 0, else None. OSError, ValueError
+     and subprocess.SubprocessError answer None too, and nothing of the output or the error is ever printed or passed on.
+  2. The words that say it can't be read yet: read_key()'s docstring, the --ai part of the file's docstring, and the
+     message for exit 6 in run(), which then says the key "could not be read from this Mac's login Keychain".
+  3. The tests: `git apply ops/plans/T-11993-read-key-tests.patch`, then delete that file. They take read_key() out of the
+     file and give it a stand-in for the command, so none can reach the real key. Tried on 12-24 in a copy with a command
+     that doesn't exist: only the three rows that ask for the approved command were red.
+  4. **Commit before running anything.** The guard refuses to run a tools/ux_run.py that holds the read until it is
+     committed. Then tests/ux_key_test.py, ux_run_test.py and terms_guard_test.py, a few deliberate breaks, and a read by
+     someone who didn't write it. Never the real command, and no AI goal: the Investors' hold stands.
+- **The two checks** (T-11993). Before: refused means the goal is not run. After: refused means the run has no verdict and
+  is kept as a fault of ours, because credit that ran out on the way looks like a broken app; the AI goals stop as above.
+  No answer after the run is only recorded. Both go through tools/terms_guard.py, as every request of ours to an outside
+  host does, so the host's robots.txt is read first, once a day and without the key. If that file bars the question or
+  can't be read, nothing is sent and no AI goal runs (exit 75).
+  **Open: what that file says.** Nobody has read it for this; the tests use a made-up one. On 12-24 the security guard
+  refused the command with which T-11993 was going to ask tools/terms_guard.py about it ("this command calls the
+  Anthropic API directly"); nothing was sent, and it was not tried another way. The guard reads the words of a command,
+  and for a script inside the checkout it looks at the file for Keychain reads only, so by reading it (not by trying)
+  it would let tools/ux_run.py's own check start. The first AI goal shows both.
+- **How the phone gets it** (T-11993, built 12-24). The run script hands the key to the phone's runner over the same
+  link and with the same one-time word as every command, before there is a tester; the runner saves it in the app's
+  own Keychain item, where the app looks for a key a person typed. Nothing is typed, launched or photographed for it.
+  If it fails, no tester starts. The tester is told a key is already set up, as a person who has one would know.
+  - *Why not the two ways first written here.* Typing it into the app's key field makes XCTest write the typed text into
+    its result bundle and xcodebuild's log, both on the Mac's disk. A development-build launch setting needs new code in
+    the app, puts the key in the app's environment, and can't take the key out again without one more launch.
+  - *What it needs.* The runner reaches the app's Keychain items through a Keychain group, in
+    pywidget/ios/UXDriver/UXDriver.entitlements; the UXDriver target alone has it. The shipped app, its extensions and
+    its test target are unchanged.
+  - *Taking it out.* The item carries a mark of ours. The runner deletes only an item with that mark whose key is still
+    the one handed over: at the end of the run, at its time limit, after 5 minutes without a word from the Mac, and for
+    a runner that was killed, at the next run's start, before anything else (iOS keeps Keychain items when an app is
+    deleted). A key the app already holds that isn't ours may be a person's: it is left, and the run ends. run.json says
+    what became of the key, never the key. When the runner can't reach the app's items it deletes the copy it saved in its
+    own; if that fails it tries again at the end and at the next start. An earlier run's key that would not go at the
+    start is tried again at the end too. A hand-over that fails keeps no evidence, unless our key may still be on the
+    phone, or an earlier run's was there at the start: then run.json is kept, as a fault of ours.
+  - *The tests' fake phone never gets it.* The fake phone skips the Investors' hold, so tools/ux_run.py settles that before
+    it asks for the key, and gives it a made-up one (goal_key). No test calls the function that will read the real key, and
+    tests/ux_key_test.py checks both.
+  - *Where it can go.* Only to this Mac's own loopback addresses or an address of the phone's cable tunnel (IPv6, fd00::/8),
+    each written as a plain number and a port. Any other form is refused before anything is sent.
+  - *What the tester can see: the last four characters.* The app's key screen shows them for a saved key, as it does for
+    everyone. They are taken out of the run's texts (the steps, the notes, the tester's last words, run.json), after a scan
+    for the whole key. **They can still be in a screenshot**, which is committed with the evidence, and the texts miss them
+    when the tester writes them another way, with spaces between them for instance. They also go to Anthropic in the
+    tester's session, as every screenshot does. **Evan is told this before the first AI goal runs.**
+  - *Not proven yet.* **None of this has run on a phone**, and a Simulator run of it has not been tried either. It
+    compiles for the Simulator (12-24, 9:43 AM ET, and with the review's fixes 10:35 AM; exit 0). The first build's log shows Xcode signing the runner app itself, not
+    only the test bundle, with this target's entitlements file, and it filled in our team's prefix. But a Simulator build
+    gets the group in a separate list and its signature holds none, so `codesign -d --entitlements` reads back empty.
+    **Open:** read it back from UXDriver-Runner.app in the first signed build for a phone. Without the group the runner
+    answers "unreachable", and no tester starts.
+  - *The first build for the phone* must show that the Keychain group needs no new entry in the Investors' Apple developer
+    account. It is under our own team's prefix, so none is expected, but nobody has checked. #631's approve covers another
+    test program and the App Group only. If the build asks for a sign-in, a new entry or a price, the work stops there and
+    goes to the Investors. So that build must not pass `-allowProvisioningUpdates`, which lets Xcode change the account;
+    `tools/xc_run.sh --device` passes it today, so it can't be used for this as it is.
 - **No key in any picture or record.** The key field is masked; the run script takes no screenshot of the key step,
   and before a run's evidence is kept it scans every note and the app's log for the key (and for "sk-ant-") and drops
   the run if it appears. The evidence is committed only after that scan.
@@ -202,9 +261,10 @@ own sessions, not investors/billing.json).
    killed under the tester. If the real claude ends them another way, every run says "the phone tools were killed, or
    left no word that they were asked to end": then the mark is what to change, and no verdict is read from those runs.
    AI goals (`--ai`)
-   check the key first, stop when Anthropic refuses it and prepare one request for a new one (section 7), all of it
-   tested against a made-up Anthropic; none can run yet, because reading the key waits on the guard's exception
-   (ops/requests/T-10508-ux-key-guard-card.md) and handing it to the app on the phone is T-11993.
+   check the key first and again after the tester, hand it to the app through the runner, stop when Anthropic refuses it
+   and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone
+   (tests/ux_key_test.py); none can run yet, because reading the key waits on the guard's exception
+   (ops/requests/T-10508-ux-key-guard-card.md), which T-11993 finishes with.
 3. **The pilot** (T-10509): 3 goals x 3 personas on the Builder and the Gallery-to-Home-Screen flow, on the current
    internal build; the analyst's report; a comparison with the Investors' TestFlight findings; posted on #503 with a
    recommendation to keep, change or stop. Evan decides.

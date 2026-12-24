@@ -79,7 +79,7 @@ Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptW
 
 ### 10. What does pywidget send, and to whom?
 
-Nothing of yours goes to us. There is no account, no sign-in, no server of ours, no analytics, no ads and no tracking. Your scripts, your widgets and each widget's recent runs are kept on your device. The main things that can leave it:
+Nothing of yours goes to us. There is no account or sign-in of ours, no server of ours, no analytics, no ads and no tracking. Your scripts, your widgets and each widget's recent runs are kept on your device. The main things that can leave it:
 
 - **Your scripts.** A script you write or paste can use the internet and send data wherever that script says; that is the script's doing, and it is your call to run it.
 - **The weather.** Next 24 hours and Weather colours send the city you pick to MET Norway, the Norwegian weather service, to get its forecast.

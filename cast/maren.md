@@ -53,6 +53,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-8716 a, b, chart words: coord/maren-words-1224-b.md. Lesson: a dark well leaves a band; use offer, not nearest
 - 12-24 T-12692 AI key words read at 54fea99d39, pictures owed. Lesson: an error can come midway; "didn't run" must hold then too
 - 12-24 T-12759 kept "More widgets" (18de6ee948, code read only); look owed. Lesson: a new head needs more room above than below
+- 12-24 T-12399 export and backup words, 8 of 17 changed. Lesson: a line shown on several screens must be true on each
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
 {% endraw %}

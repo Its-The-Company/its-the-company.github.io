@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T12:06:42.827419+00:00",
+ "at": "2026-12-24T12:09:52.049775+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,6 +12,16 @@
    "last_handoff": 1798100985
   },
   "flow": [
+   {
+    "t": "T-12706",
+    "w": "Odalys",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1798114019
+     }
+    ]
+   },
    {
     "t": "T-11969",
     "name": "Run every unit test on the new widget picker",
@@ -83,7 +93,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 11276,
+   "seconds": 11465,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +102,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 11257,
+   "seconds": 11446,
    "finished": null,
    "effort": "high"
   },
@@ -101,16 +111,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 11251,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-8713 smaller theme value",
-   "model": "opus",
-   "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 11245,
+   "seconds": 11441,
    "finished": null,
    "effort": "high"
   },
@@ -119,7 +120,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 6546,
+   "seconds": 6735,
    "finished": null,
    "effort": "high"
   },
@@ -128,13 +129,30 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 2564,
+   "seconds": 2754,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[release] Leaderboard and weather release texts",
+   "model": "opus",
+   "started": "2026-12-24T12:09:35.039Z",
+   "seconds": 17,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille",
+ "who": "Idris x4, Pernille, Ines",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-8713 smaller theme value",
+   "model": "opus",
+   "started": "2026-12-24T08:59:17.307Z",
+   "seconds": null,
+   "finished": "2026-12-24T12:07:37.829000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[test] T-12240 host part 4 twice",
@@ -158,20 +176,12 @@
    "started": "2026-12-24T11:29:45.903Z",
    "seconds": null,
    "finished": "2026-12-24T11:42:38.891000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-9809 and T-9810, second reading",
-   "model": "opus",
-   "started": "2026-12-24T11:29:53.110Z",
-   "seconds": null,
-   "finished": "2026-12-24T11:35:29.909000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 456,
+  "runnable_count": 454,
   "blocked_count": 18
  },
  "meter": {
@@ -217,7 +227,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T12:06:00+00:00",
+  "read_at": "2026-12-24T12:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -397,7 +407,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T07:06:00-05:00",
+  "at": "2026-12-24T07:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -432,6 +442,15 @@
    "effort": "high"
   },
   {
+   "name": "Ines",
+   "state": "running",
+   "task": "[release] Leaderboard and weather release texts",
+   "model": "opus",
+   "since": "2026-12-24T12:09:35.039Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -451,14 +470,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
    "model": null,
    "since": null,
    "next": []
@@ -499,16 +510,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Let widgets draw in any theme",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T08:59:17.307Z",
-    "o": "c",
-    "task": "T-8713"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Give Home Screen layouts their own tab",
     "m": "opus",
     "e": "high",
@@ -523,6 +524,15 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-24T11:23:57.979Z",
+    "o": "c"
+   },
+   {
+    "w": "Ines",
+    "k": "release",
+    "t": "Leaderboard and weather release texts",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T12:09:35.039Z",
     "o": "c"
    }
   ],
@@ -597,30 +607,38 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The land suite no longer fails on the MacBook for lack of a git history: the two parts that need...",
+    "at": "2026-12-24T07:07:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "When a tap on a widget's button does nothing, Activity now says \"Didn't run\" with the reason and...",
+    "at": "2026-12-24T07:07:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261224-0658-host-all-chk-a5ab71-3-46b1a7) passed, so...",
     "at": "2026-12-24T07:03:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "The website-status widget's tests now pass when they run right beside the test that used to...",
-    "at": "2026-12-24T07:01:00-05:00"
-   },
-   {
-    "w": "Idris+pernille",
-    "t": "On a Tinted or Clear Home Screen, a widget with a photo now shows the photo in greys with its...",
-    "at": "2026-12-24T05:53:00-05:00"
    }
   ],
   "count": {
-   "next": 456,
+   "next": 454,
    "wait": 2,
    "blocked": 16,
    "you": 11
   },
   "fin": {
-   "n": 9,
+   "n": 11,
    "rows": [
+    [
+     "T-10565",
+     "Fix the land suite pin on..."
+    ],
+    [
+     "T-12055",
+     "Say in Activity why a button..."
+    ],
     [
      "T-12240",
      "Make the Site status tests..."
@@ -636,14 +654,6 @@
     [
      "T-12726",
      "Hold each app text once"
-    ],
-    [
-     "T-12735",
-     "Mend the test for a typed..."
-    ],
-    [
-     "T-12665",
-     "Keep several Home Screen layouts"
     ]
    ]
   }
@@ -687,22 +697,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T12:06:12Z",
+  "at": "2026-12-24T12:09:52Z",
   "s": {
-   "T-12706": [
-    "mergeq",
-    "1st to merge",
-    1798106952121
-   ],
    "T-8861": [
     "mergeq",
-    "2nd to merge",
-    1798110552121
+    "1st to merge",
+    1798110532049
    ],
    "T-12387": [
     "testing",
     "MacBook \u00b7 test",
     null
+   ],
+   "T-12706": [
+    "testq",
+    "3rd for a Simulator",
+    1798114072049
    ],
    "T-11969": [
     "merged",
@@ -718,18 +728,20 @@
    ]
   },
   "nm": {
-   "T-12706": "Fix a MacBook test job that failed",
    "T-8861": "Keep the Gallery's community store in iCloud",
    "T-12387": "Tidy Projects and the Gallery's first screens",
+   "T-12706": "Fix a MacBook test job that failed",
    "T-11969": "Run every unit test on the new widget picker",
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
-   "T-12706": "Operator",
    "T-8861": "Idris",
    "T-12387": "Idris",
+   "T-12706": "Operator",
    "T-11969": "Idris",
    "T-12388": "Idris",
+   "T-10565": "Odalys",
+   "T-12055": "Idris",
    "T-12240": "Pernille",
    "T-12560": "Idris",
    "T-12600": "Idris",
@@ -742,11 +754,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T12:06:12Z",
+  "at": "2026-12-24T12:09:52Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -755,12 +767,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 87,
+    "inline": 61,
     "conflicted": null,
     "failed": null,
-    "held": 18126,
+    "held": 18129,
     "retry": null,
-    "parked": 1724
+    "parked": 1728
    },
    "cur": [],
    "ld": [
@@ -770,12 +782,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T12:05:57Z",
-    "ld": 7.06,
+    "at": "2026-12-24T12:09:54Z",
+    "ld": 5.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.3,
+     41.1,
      228.3
     ],
     "ss": [
@@ -829,15 +841,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T12:06:42+00:00"
+   "at": "2026-12-24T12:09:52+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T12:06:12+00:00"
+   "at": "2026-12-24T12:09:44+00:00"
   }
  },
  "fw": {
-  "at": 1798113906,
+  "at": 1798114153,
   "s": [
    [
     "main",
@@ -981,7 +993,7 @@
     1798086766,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1051,15 +1063,6 @@
    ],
    [
     "main",
-    "T-12240/Pernille",
-    "merging",
-    1798113507,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12019/Pernille",
     "held",
     1798106715,
@@ -1072,6 +1075,15 @@
     "T-12673/Idris",
     "building",
     1798107377,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12049/Ines",
+    "building",
+    1798114150,
     [],
     0,
     0
@@ -1219,7 +1231,7 @@
   ],
   "mh": [
    1,
-   1798113507,
+   1798114150,
    0
   ],
   "pr": 1,
@@ -1416,25 +1428,24 @@
     "T-12240",
     1798113658,
     0
+   ],
+   [
+    "T-12706",
+    1798114016,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12019/Pernille",
-   119,
+   123,
    1
   ]
  },
  "ck": {
-  "at": 1798113972,
+  "at": 1798114192,
   "n": 5,
   "j": [
-   [
-    "T-12657",
-    0,
-    null,
-    1798112128
-   ],
    [
     "T-8713",
     2,
@@ -1446,6 +1457,12 @@
     0,
     null,
     1798113555
+   ],
+   [
+    "T-8861",
+    0,
+    null,
+    1798114158
    ]
   ],
   "wn": 2
@@ -1537,10 +1554,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "7:06 AM",
+  "at": "7:09 AM",
   "why": "",
-  "at_iso": "2026-12-24T12:06:00+00:00",
+  "at_iso": "2026-12-24T12:09:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:09 AM ET</p></section>"
  }
 }

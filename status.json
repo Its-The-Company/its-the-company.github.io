@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T09:39:42.508766+00:00",
+ "at": "2026-12-24T09:42:43.683947+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 2456,
+   "seconds": 2637,
    "finished": null,
    "effort": "high"
   },
@@ -82,7 +82,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 2437,
+   "seconds": 2618,
    "finished": null,
    "effort": "high"
   },
@@ -91,7 +91,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 2431,
+   "seconds": 2612,
    "finished": null,
    "effort": "high"
   },
@@ -100,7 +100,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 2425,
+   "seconds": 2606,
    "finished": null,
    "effort": "high"
   },
@@ -109,7 +109,7 @@
    "task": "[build] T-12386 red rename test",
    "model": "opus",
    "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 2111,
+   "seconds": 2293,
    "finished": null,
    "effort": "high"
   },
@@ -118,7 +118,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 1684,
+   "seconds": 1865,
    "finished": null,
    "effort": "high"
   },
@@ -127,12 +127,21 @@
    "task": "[build] charts: grown pie keeps numbers",
    "model": "opus",
    "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 1459,
+   "seconds": 1641,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12726 one entry per text",
+   "model": "opus",
+   "started": "2026-12-24T09:42:40.022Z",
+   "seconds": 3,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x2",
+ "who": "Idris x6, Pernille x2",
  "recent": [
   {
    "name": "maren",
@@ -170,7 +179,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 458,
+  "runnable_count": 459,
   "blocked_count": 18
  },
  "meter": {
@@ -216,7 +225,7 @@
    "of": 3,
    "read_at": "2026-12-24T02:22:40.738465-05:00"
   },
-  "read_at": "2026-12-24T09:39:00+00:00",
+  "read_at": "2026-12-24T09:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -340,7 +349,7 @@
   }
  ],
  "disk": {
-  "free_gb": 38,
+  "free_gb": 42,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -349,14 +358,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T04:38:00-05:00",
+   "at": "2026-12-24T04:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T04:39:00-05:00",
+  "at": "2026-12-24T04:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -493,6 +502,16 @@
     "e": "high",
     "at": "2026-12-24T09:15:22.658Z",
     "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Hold each app text once",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T09:42:40.022Z",
+    "o": "c",
+    "task": "T-12726"
    }
   ],
   "src": "plan",
@@ -582,7 +601,7 @@
    }
   ],
   "count": {
-   "next": 458,
+   "next": 459,
    "wait": 2,
    "blocked": 16,
    "you": 11
@@ -636,22 +655,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T09:39:16Z",
+  "at": "2026-12-24T09:42:25Z",
   "s": {
    "T-12111": [
     "mergeq",
     "1st to merge",
-    1798105156382
+    1798105225737
    ],
    "T-11890": [
     "mergeq",
     "2nd to merge",
-    1798104676382
+    1798104685737
    ],
    "T-12387": [
     "testq",
     "2nd for a Simulator",
-    1798102936382
+    1798102945737
    ],
    "T-12386": [
     "merged",
@@ -683,7 +702,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T09:39:16Z",
+  "at": "2026-12-24T09:42:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -696,12 +715,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 4,
+    "inline": 6,
     "conflicted": null,
     "failed": null,
-    "held": 17979,
+    "held": 17982,
     "retry": null,
-    "parked": 1577
+    "parked": 1580
    },
    "cur": [],
    "ld": [
@@ -711,12 +730,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T09:38:41Z",
-    "ld": 4.44,
+    "at": "2026-12-24T09:41:57Z",
+    "ld": 5.38,
     "c": 8,
     "sb": 1,
     "dk": [
-     38.2,
+     41.6,
      228.3
     ],
     "ss": [
@@ -728,15 +747,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T09:38:18Z",
-    "ld": 34.18,
+    "at": "2026-12-24T09:40:15Z",
+    "ld": 28.76,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     335.7,
+     334.2,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-5"
     ]
    }
@@ -768,15 +788,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T09:39:42+00:00"
+   "at": "2026-12-24T09:42:43+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T09:39:16+00:00"
+   "at": "2026-12-24T09:42:25+00:00"
   }
  },
  "fw": {
-  "at": 1798105108,
+  "at": 1798105286,
   "s": [
    [
     "main",
@@ -852,23 +872,6 @@
    ],
    [
     "main",
-    "T-12604/Pernille",
-    "merging",
-    1798090417,
-    [
-     [
-      "T-12351",
-      4,
-      1798090417,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12610/Idris",
     "building",
     1798079026,
@@ -881,15 +884,6 @@
     "T-10581/Idris",
     "held",
     1798102668,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12351/Pernille",
-    "held",
-    1798102651,
     [],
     0,
     0
@@ -997,7 +991,7 @@
     1798097674,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1163,15 +1157,6 @@
    ],
    [
     "b",
-    "T-12111/Odalys",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
     "T-10074",
     "building",
     0,
@@ -1216,7 +1201,7 @@
   ],
   "mh": [
    1,
-   1798104176,
+   1798105266,
    0
   ],
   "pr": 1,
@@ -1321,10 +1306,7 @@
    "",
    0,
    [],
-   [
-    "T-12665",
-    1798105117
-   ]
+   null
   ],
   "m": [
    [
@@ -1396,7 +1378,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798105156,
+  "at": 1798105345,
   "n": 5,
   "j": [
    [
@@ -1413,9 +1395,15 @@
    ],
    [
     "T-11890",
+    2,
+    1,
+    1798105098
+   ],
+   [
+    "T-12665",
     0,
     null,
-    1798104721
+    1798105180
    ]
   ],
   "wn": 3
@@ -1454,7 +1442,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 2 tasks",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-24T02:28:24-05:00"
   },
   {
@@ -1494,13 +1482,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 5,
-  "total": 12,
-  "at": "4:39 AM",
+  "total": 13,
+  "at": "4:42 AM",
   "why": "",
-  "at_iso": "2026-12-24T09:39:00+00:00",
+  "at_iso": "2026-12-24T09:42:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:39 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:42 AM ET</p></section>"
  }
 }

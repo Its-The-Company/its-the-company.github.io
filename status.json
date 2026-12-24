@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T14:31:55.180894+00:00",
+ "at": "2026-12-24T14:35:10.444757+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 19989,
+   "seconds": 20184,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 19970,
+   "seconds": 20165,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 15258,
+   "seconds": 15453,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 8333,
+   "seconds": 8529,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 6840,
+   "seconds": 7036,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-12759 study section in Gallery",
    "model": "opus",
    "started": "2026-12-24T12:45:02.367Z",
-   "seconds": 6412,
+   "seconds": 6608,
    "finished": null
   },
   {
@@ -156,7 +156,7 @@
    "task": "[build] T-12346 charts Points ends mend",
    "model": "opus",
    "started": "2026-12-24T14:07:09.975Z",
-   "seconds": 1485,
+   "seconds": 1680,
    "finished": null
   },
   {
@@ -164,7 +164,7 @@
    "task": "[build] T-10080 Setup tab",
    "model": "opus",
    "started": "2026-12-24T14:11:46.225Z",
-   "seconds": 1208,
+   "seconds": 1404,
    "finished": null
   },
   {
@@ -172,7 +172,7 @@
    "task": "[build] T-12264 and T-12262 privacy texts",
    "model": "opus",
    "started": "2026-12-24T14:27:18.634Z",
-   "seconds": 276,
+   "seconds": 471,
    "finished": null
   },
   {
@@ -180,7 +180,7 @@
    "task": "[plan] Board lines from this morning's reviews",
    "model": "opus",
    "started": "2026-12-24T14:27:27.301Z",
-   "seconds": 267,
+   "seconds": 463,
    "finished": null
   }
  ],
@@ -222,7 +222,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 461,
+  "runnable_count": 464,
   "blocked_count": 16
  },
  "meter": {
@@ -268,7 +268,7 @@
    "of": 3,
    "read_at": "2026-12-24T06:58:45.054151-05:00"
   },
-  "read_at": "2026-12-24T14:32:00+00:00",
+  "read_at": "2026-12-24T14:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -303,18 +303,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-24T07:00:58-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-12742",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for WidgetKitCheckTests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T06:06:43-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -418,14 +406,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T09:26:00-05:00",
+   "at": "2026-12-24T09:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T09:32:00-05:00",
+  "at": "2026-12-24T09:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -656,7 +644,7 @@
    }
   ],
   "count": {
-   "next": 461,
+   "next": 464,
    "wait": 2,
    "blocked": 14,
    "you": 9
@@ -730,27 +718,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T14:31:55Z",
+  "at": "2026-12-24T14:35:10Z",
   "s": {
+   "T-12742": [
+    "mergeq",
+    "1st to merge",
+    1798122910444
+   ],
    "T-12610": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-9573": [
+   "T-12759": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12759": [
+   "T-11993": [
     "testq",
     "1st for a Simulator",
-    1798121875180
+    1798122850444
    ],
    "T-10074": [
     "testq",
     "2nd for a Simulator",
-    1798120435180
+    1798120390444
    ],
    "T-12657": [
     "merged",
@@ -784,9 +777,10 @@
    ]
   },
   "nm": {
+   "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests",
    "T-12610": "Show a Gallery Dice's new face after a roll",
-   "T-9573": "Make a Control's run redraw its widget on older iOS",
    "T-12759": "Give study widgets their own Gallery section",
+   "T-11993": "Give the UX tests the key for AI goals",
    "T-10074": "Update online games when the opponent moves",
    "T-12657": "Find a project's Python files for a Builder layer",
    "T-11969": "Run every unit test on the new widget picker",
@@ -795,9 +789,10 @@
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
+   "T-12742": "Operator",
    "T-12610": "Idris",
-   "T-9573": "Idris",
    "T-12759": "Idris",
+   "T-11993": "Odalys",
    "T-10074": "Idris",
    "T-12657": "Pernille",
    "T-11969": "Idris",
@@ -818,11 +813,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T14:31:55Z",
+  "at": "2026-12-24T14:35:10Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -831,12 +826,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
-    "held": 18271,
+    "held": 18275,
     "retry": null,
-    "parked": 894
+    "parked": 897
    },
    "cur": [],
    "ld": [
@@ -846,16 +841,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T14:31:14Z",
-    "ld": 5.18,
+    "at": "2026-12-24T14:35:20Z",
+    "ld": 4.66,
     "c": 8,
     "sb": 1,
     "dk": [
-     38.0,
+     37.7,
      228.3
     ],
     "ss": [
-     106.7,
+     98.6,
      953.7
     ],
     "sn": [
@@ -863,15 +858,20 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T14:26:07Z",
-    "ld": 5.63,
+    "at": "2026-12-24T14:34:49Z",
+    "ld": 59.72,
     "c": 12,
-    "sb": 0,
+    "sb": 4,
     "dk": [
-     382.7,
+     372.7,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
+    ]
    }
   }
  },
@@ -901,15 +901,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T14:31:55+00:00"
+   "at": "2026-12-24T14:35:10+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T14:31:55+00:00"
+   "at": "2026-12-24T14:35:10+00:00"
   }
  },
  "fw": {
-  "at": 1798122708,
+  "at": 1798122860,
   "s": [
    [
     "main",
@@ -1539,12 +1539,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   266,
+   269,
    1
   ]
  },
  "ck": {
-  "at": 1798122715,
+  "at": 1798122910,
   "n": 5,
   "j": [
    [
@@ -1606,15 +1606,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-24T06:06:43-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-24T06:11:03-05:00"
   },
   {
@@ -1665,12 +1656,12 @@
  ],
  "agents_now": {
   "main": 10,
-  "lanes": 6,
-  "total": 16,
-  "at": "9:32 AM",
+  "lanes": 5,
+  "total": 15,
+  "at": "9:35 AM",
   "why": "",
-  "at_iso": "2026-12-24T14:32:00+00:00",
+  "at_iso": "2026-12-24T14:35:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:32 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:35 AM ET</p></section>"
  }
 }

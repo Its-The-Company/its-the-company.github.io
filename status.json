@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T09:11:33.696948+00:00",
+ "at": "2026-12-24T09:14:38.714465+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 767,
+   "seconds": 952,
    "finished": null,
    "effort": "high"
   },
@@ -82,7 +82,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 748,
+   "seconds": 933,
    "finished": null,
    "effort": "high"
   },
@@ -91,7 +91,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 742,
+   "seconds": 927,
    "finished": null,
    "effort": "high"
   },
@@ -100,7 +100,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 736,
+   "seconds": 921,
    "finished": null,
    "effort": "high"
   },
@@ -109,7 +109,7 @@
    "task": "[review] charts last diff",
    "model": "opus",
    "started": "2026-12-24T08:59:22.720Z",
-   "seconds": 730,
+   "seconds": 915,
    "finished": null,
    "effort": "high"
   },
@@ -118,7 +118,7 @@
    "task": "[review] six gaps joined",
    "model": "opus",
    "started": "2026-12-24T08:59:28.693Z",
-   "seconds": 725,
+   "seconds": 910,
    "finished": null,
    "effort": "high"
   },
@@ -127,22 +127,30 @@
    "task": "[build] T-12386 red rename test",
    "model": "opus",
    "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 423,
+   "seconds": 608,
    "finished": null,
    "effort": "high"
   },
+  {
+   "name": "pernille",
+   "task": "[test] T-12240 host part 4 twice",
+   "model": "opus",
+   "started": "2026-12-24T09:11:37.688Z",
+   "seconds": 181,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris x4, Pernille x4",
+ "recent": [
   {
    "name": "idris",
    "task": "[test] T-12560 close out pictures",
    "model": "opus",
    "started": "2026-12-24T09:04:36.768Z",
-   "seconds": 416,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x5, Pernille x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-24T09:12:02.757000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-12610 second reading",
@@ -209,7 +217,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T09:11:00+00:00",
+  "read_at": "2026-12-24T09:14:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -354,14 +362,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T04:11:00-05:00",
+   "at": "2026-12-24T04:13:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T04:11:00-05:00",
+  "at": "2026-12-24T04:14:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -499,14 +507,14 @@
     "task": "T-12386"
    },
    {
-    "w": "Idris",
+    "w": "Pernille",
     "k": "test",
-    "t": "Keep pictures visible on a Tinted Home Screen",
+    "t": "Make the Site status tests pass beside others",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-24T09:04:36.768Z",
+    "at": "2026-12-24T09:11:37.688Z",
     "o": "c",
-    "task": "T-12560"
+    "task": "T-12240"
    }
   ],
   "src": "plan",
@@ -645,24 +653,18 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T09:11:33Z",
+  "at": "2026-12-24T09:14:20Z",
   "s": {
    "T-12387": [
     "testq",
     "2nd for a Simulator",
-    1798102953696
+    1798102940032
    ],
    "T-12386": [
     "merged",
     "on main 2:38 AM ET",
     1798097926000,
     "Pernille"
-   ],
-   "T-12560": [
-    "merged",
-    "on main 12:03 AM ET",
-    1798088621000,
-    ""
    ],
    "T-9181": [
     "merged",
@@ -674,18 +676,16 @@
   "nm": {
    "T-12387": "Tidy Projects and the Gallery's first screens",
    "T-12386": "Open a layer on its options, extras in groups",
-   "T-12560": "Keep pictures visible on a Tinted Home Screen",
    "T-9181": "Show the message box when an AI chat resumes"
   },
   "wk": {
    "T-12387": "Idris",
    "T-12386": "Idris",
-   "T-12560": "Idris",
    "T-9181": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-24T09:11:33Z",
+  "at": "2026-12-24T09:14:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -701,9 +701,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 17951,
+    "held": 17954,
     "retry": null,
-    "parked": 1550
+    "parked": 1552
    },
    "cur": [],
    "ld": [
@@ -713,12 +713,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T09:11:37Z",
-    "ld": 5.42,
+    "at": "2026-12-24T09:14:24Z",
+    "ld": 5.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     41.8,
+     41.6,
      228.3
     ],
     "ss": [
@@ -730,16 +730,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T09:06:30Z",
-    "ld": 35.44,
+    "at": "2026-12-24T09:13:29Z",
+    "ld": 29.5,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     340.7,
+     338.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -770,15 +771,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T09:11:33+00:00"
+   "at": "2026-12-24T09:14:38+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T09:11:33+00:00"
+   "at": "2026-12-24T09:14:38+00:00"
   }
  },
  "fw": {
-  "at": 1798103437,
+  "at": 1798103584,
   "s": [
    [
     "main",
@@ -1054,15 +1055,6 @@
    ],
    [
     "main",
-    "T-12388/Idris",
-    "building",
-    1798102701,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12560/Idris",
     "building",
     1798103019,
@@ -1075,6 +1067,15 @@
     "T-12240/Pernille",
     "building",
     1798103153,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12735/Idris",
+    "building",
+    1798103453,
     [],
     0,
     0
@@ -1204,7 +1205,7 @@
   ],
   "mh": [
    1,
-   1798103340,
+   1798103471,
    0
   ],
   "pr": 1,
@@ -1376,7 +1377,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798103493,
+  "at": 1798103660,
   "n": 5,
   "j": [
    [
@@ -1387,12 +1388,12 @@
    ],
    [
     "T-12672",
-    0,
-    null,
-    1798102594
+    2,
+    2,
+    1798103609
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1478,10 +1479,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "4:11 AM",
+  "at": "4:14 AM",
   "why": "",
-  "at_iso": "2026-12-24T09:11:00+00:00",
+  "at_iso": "2026-12-24T09:14:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:11 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:14 AM ET</p></section>"
  }
 }

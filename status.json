@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T19:01:06.683024+00:00",
+ "at": "2026-12-24T19:04:00.999986+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -90,19 +90,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-12692 AI key page",
-   "model": "opus",
-   "started": "2026-12-24T16:12:51.782Z",
-   "seconds": 10094,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 9131,
+   "seconds": 9305,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +102,7 @@
    "task": "[build] T-12399 backups keep pictures",
    "model": "opus",
    "started": "2026-12-24T18:21:14.569Z",
-   "seconds": 2392,
+   "seconds": 2566,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +111,7 @@
    "task": "[release] T-12134 privacy label scores row mends",
    "model": "opus",
    "started": "2026-12-24T18:55:10.845Z",
-   "seconds": 355,
+   "seconds": 530,
    "finished": null,
    "effort": "high"
   },
@@ -129,13 +120,48 @@
    "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
    "started": "2026-12-24T18:58:13.653Z",
-   "seconds": 173,
+   "seconds": 347,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-10581 AI preview on the iPhone",
+   "model": "opus",
+   "started": "2026-12-24T19:02:09.252Z",
+   "seconds": 111,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12692 AI key only at Send reading",
+   "model": "opus",
+   "started": "2026-12-24T19:03:28.417Z",
+   "seconds": 32,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-12692 AI key page words and look",
+   "model": "opus",
+   "started": "2026-12-24T19:03:33.968Z",
+   "seconds": 27,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Ines",
+ "who": "Idris x4, Ines, Pernille, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12692 AI key page",
+   "model": "opus",
+   "started": "2026-12-24T16:12:51.782Z",
+   "seconds": null,
+   "finished": "2026-12-24T19:02:31.840000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-10080 Setup tab reading",
@@ -159,14 +185,6 @@
    "started": "2026-12-24T18:42:37.575Z",
    "seconds": null,
    "finished": "2026-12-24T18:54:40.816000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12134 privacy label scores reading",
-   "model": "opus",
-   "started": "2026-12-24T18:46:31.025Z",
-   "seconds": null,
-   "finished": "2026-12-24T18:53:22.380000+00:00"
   }
  ],
  "queue": {
@@ -218,7 +236,7 @@
    "of": 3,
    "read_at": "2026-12-24T13:12:07.289772-05:00"
   },
-  "read_at": "2026-12-24T19:01:00+00:00",
+  "read_at": "2026-12-24T19:04:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -350,7 +368,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T14:01:00-05:00",
+  "at": "2026-12-24T14:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -369,9 +387,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-12692 AI key page",
+   "task": "[build] T-12346 chart settings test red",
    "model": "opus",
-   "since": "2026-12-24T16:12:51.782Z",
+   "since": "2026-12-24T16:28:55.373Z",
    "next": [],
    "effort": "high"
   },
@@ -385,17 +403,27 @@
    "effort": "high"
   },
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] T-12692 AI key only at Send reading",
+   "model": "opus",
+   "since": "2026-12-24T19:03:28.417Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-12692 AI key page words and look",
+   "model": "opus",
+   "since": "2026-12-24T19:03:33.968Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-12657 (Idris's last reading,...",
    "model": null,
    "since": null,
    "next": []
@@ -407,28 +435,10 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Ask for the AI key only at Send",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T16:12:51.782Z",
-    "o": "c",
-    "task": "T-12692"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -468,6 +478,36 @@
     "at": "2026-12-24T18:58:13.653Z",
     "o": "c",
     "task": "T-10080"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let the AI preview write its project copy on phones",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:02:09.252Z",
+    "o": "c",
+    "task": "T-10581"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Ask for the AI key only at Send",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:03:28.417Z",
+    "o": "c",
+    "task": "T-12692"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Ask for the AI key only at Send",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:03:33.968Z",
+    "o": "c",
+    "task": "T-12692"
    }
   ],
   "src": "plan",
@@ -628,17 +668,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T19:00:51Z",
+  "at": "2026-12-24T19:04:00Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798134831455
-   ],
-   "T-12346": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1798134840999
    ],
    "T-7406": [
     "testing",
@@ -648,22 +683,22 @@
    "T-11969": [
     "testq",
     "1st for a Simulator",
-    1798138371455
+    1798138380999
    ],
    "T-12721": [
     "testq",
     "1st for a Simulator",
-    1798138371455
+    1798138380999
    ],
    "T-12722": [
     "testq",
     "1st for a Simulator",
-    1798138371455
+    1798138380999
    ],
    "T-12610": [
     "testq",
     "3rd for a Simulator",
-    1798138551455
+    1798138500999
    ],
    "T-12399": [
     "merged",
@@ -680,7 +715,6 @@
   },
   "nm": {
    "T-11993": "Give the UX tests the key for AI goals",
-   "T-12346": "Add stacked and side-by-side bars to charts",
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-11969": "Run every unit test on the new widget picker",
    "T-12721": "Keep one-time animations small enough to show",
@@ -691,7 +725,6 @@
   },
   "wk": {
    "T-11993": "Odalys",
-   "T-12346": "Pernille",
    "T-7406": "Idris",
    "T-11969": "Idris",
    "T-12721": "Idris",
@@ -713,7 +746,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T19:00:51Z",
+  "at": "2026-12-24T19:04:00Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -726,12 +759,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 67,
+    "inline": 70,
     "conflicted": null,
     "failed": null,
-    "held": 18540,
+    "held": 18544,
     "retry": null,
-    "parked": 1333
+    "parked": 1336
    },
    "cur": [],
    "ld": [
@@ -741,12 +774,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T19:00:23Z",
-    "ld": 5.0,
+    "at": "2026-12-24T19:03:40Z",
+    "ld": 4.42,
     "c": 8,
     "sb": 1,
     "dk": [
-     30.7,
+     30.6,
      228.3
     ],
     "ss": [
@@ -758,16 +791,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T18:53:07Z",
-    "ld": 71.44,
+    "at": "2026-12-24T19:03:20Z",
+    "ld": 78.56,
     "c": 12,
     "sb": 4,
     "dk": [
-     349.9,
+     344.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
@@ -801,15 +834,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T19:01:06+00:00"
+   "at": "2026-12-24T19:04:00+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T19:00:51+00:00"
+   "at": "2026-12-24T19:04:00+00:00"
   }
  },
  "fw": {
-  "at": 1798138814,
+  "at": 1798138938,
   "s": [
    [
     "main",
@@ -948,15 +981,6 @@
    ],
    [
     "main",
-    "T-12673",
-    "building",
-    1798128724,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12346",
     "building",
     1798128727,
@@ -1014,7 +1038,15 @@
     "T-12134/Ines",
     "review",
     1798137998,
-    [],
+    [
+     [
+      "T-12132",
+      2,
+      1798137998,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1023,6 +1055,15 @@
     "T-12673/Idris",
     "held",
     1798138762,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-10581/Idris",
+    "building",
+    1798138918,
     [],
     0,
     0
@@ -1102,7 +1143,7 @@
   ],
   "mh": [
    1,
-   1798138764,
+   1798138918,
    0
   ],
   "pr": 1,
@@ -1130,9 +1171,7 @@
    [
     "T-4186",
     [
-     "T-10581",
-     "T-4281",
-     "T-7274"
+     "T-4281"
     ],
     0,
     ""
@@ -1399,7 +1438,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798138851,
+  "at": 1798139040,
   "n": 6,
   "j": [
    [
@@ -1513,13 +1552,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 7,
   "lanes": 6,
-  "total": 11,
-  "at": "2:01 PM",
+  "total": 13,
+  "at": "2:04 PM",
   "why": "",
-  "at_iso": "2026-12-24T19:01:00+00:00",
+  "at_iso": "2026-12-24T19:04:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:04 PM ET</p></section>"
  }
 }

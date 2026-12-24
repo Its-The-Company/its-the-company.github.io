@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T07:46:29.252802+00:00",
+ "at": "2026-12-24T07:49:41.430066+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 27903,
+   "seconds": 28095,
    "finished": null
   },
   {
@@ -51,7 +51,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 20998,
+   "seconds": 21190,
    "finished": null,
    "effort": "high"
   },
@@ -60,7 +60,7 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 20241,
+   "seconds": 20433,
    "finished": null,
    "effort": "high"
   },
@@ -69,7 +69,7 @@
    "task": "[build] Six Builder gaps: mend eight points and join",
    "model": "opus",
    "started": "2026-12-24T05:30:18.192Z",
-   "seconds": 8171,
+   "seconds": 8363,
    "finished": null,
    "effort": "high"
   },
@@ -78,16 +78,7 @@
    "task": "[build] T-9809 then T-9810: new widgets from the chat",
    "model": "opus",
    "started": "2026-12-24T05:45:31.019Z",
-   "seconds": 7258,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12346: mend the new chart kinds",
-   "model": "opus",
-   "started": "2026-12-24T06:30:05.928Z",
-   "seconds": 4583,
+   "seconds": 7450,
    "finished": null,
    "effort": "high"
   },
@@ -96,7 +87,7 @@
    "task": "[build] T-8713: finish themes with the design's answers",
    "model": "opus",
    "started": "2026-12-24T06:35:52.228Z",
-   "seconds": 4237,
+   "seconds": 4429,
    "finished": null,
    "effort": "high"
   },
@@ -105,13 +96,39 @@
    "task": "[review] T-10581: previews that keep files in memory",
    "model": "opus",
    "started": "2026-12-24T07:40:40.007Z",
-   "seconds": 349,
+   "seconds": 541,
    "finished": null,
    "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-12346: second reading of the charts",
+   "model": "opus",
+   "started": "2026-12-24T07:49:45.013Z",
+   "seconds": 0,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-12346: seven short chart sentences",
+   "model": "opus",
+   "started": "2026-12-24T07:49:49.601Z",
+   "seconds": 0,
+   "finished": null,
+   "effort": "medium"
   }
  ],
- "who": "Idris x6, Pernille x2",
+ "who": "Idris x5, Pernille x3, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12346: mend the new chart kinds",
+   "model": "opus",
+   "started": "2026-12-24T06:30:05.928Z",
+   "seconds": null,
+   "finished": "2026-12-24T07:49:34.847000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-10581 let Claude run a preview on iPhones",
@@ -135,14 +152,6 @@
    "started": "2026-12-24T07:27:23.950Z",
    "seconds": null,
    "finished": "2026-12-24T07:29:11.862000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12665: two mends and final words",
-   "model": "opus",
-   "started": "2026-12-24T06:25:39.704Z",
-   "seconds": null,
-   "finished": "2026-12-24T07:27:02.122000+00:00"
   }
  ],
  "queue": {
@@ -194,7 +203,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T07:46:00+00:00",
+  "read_at": "2026-12-24T07:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -339,14 +348,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T02:42:00-05:00",
+   "at": "2026-12-24T02:47:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T02:46:00-05:00",
+  "at": "2026-12-24T02:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -380,6 +389,15 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-12346: seven short chart sentences",
+   "model": "opus",
+   "since": "2026-12-24T07:49:49.601Z",
+   "next": [],
+   "effort": "medium"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -391,14 +409,6 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -464,16 +474,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Add stacked and side-by-side bars to charts",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T06:30:05.928Z",
-    "o": "c",
-    "task": "T-12346"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Let widgets draw in any theme",
     "m": "opus",
     "e": "high",
@@ -490,6 +490,16 @@
     "at": "2026-12-24T07:40:40.007Z",
     "o": "c",
     "task": "T-10581"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Add stacked and side-by-side bars to charts",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T07:49:45.013Z",
+    "o": "c",
+    "task": "T-12346"
    }
   ],
   "src": "plan",
@@ -653,17 +663,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T07:46:29Z",
+  "at": "2026-12-24T07:49:41Z",
   "s": {
    "T-11441": [
     "mergeq",
     "1st to merge",
-    1798092269252
+    1798092221430
    ],
    "T-10415": [
     "mergeq",
     "2nd to merge",
-    1798096469252
+    1798096481430
    ],
    "T-9181": [
     "testing",
@@ -702,7 +712,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T07:46:29Z",
+  "at": "2026-12-24T07:49:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -715,12 +725,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 67,
+    "inline": 70,
     "conflicted": null,
     "failed": null,
-    "held": 17866,
+    "held": 17869,
     "retry": null,
-    "parked": 1251
+    "parked": 1254
    },
    "cur": [],
    "ld": [
@@ -730,8 +740,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T07:46:07Z",
-    "ld": 7.98,
+    "at": "2026-12-24T07:49:17Z",
+    "ld": 7.0,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -747,12 +757,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T07:45:35Z",
-    "ld": 12.32,
+    "at": "2026-12-24T07:47:21Z",
+    "ld": 10.0,
     "c": 12,
     "sb": 2,
     "dk": [
-     357.1,
+     357.7,
      926.4
     ],
     "sn": [
@@ -788,15 +798,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T07:46:29+00:00"
+   "at": "2026-12-24T07:49:41+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T07:46:29+00:00"
+   "at": "2026-12-24T07:49:41+00:00"
   }
  },
  "fw": {
-  "at": 1798098346,
+  "at": 1798098521,
   "s": [
    [
     "main",
@@ -1293,7 +1303,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -1395,7 +1405,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798098389,
+  "at": 1798098581,
   "n": 5,
   "j": [
    [
@@ -1406,9 +1416,9 @@
    ],
    [
     "T-10415",
-    0,
-    null,
-    1798098001
+    2,
+    3,
+    1798098441
    ],
    [
     "T-12672",
@@ -1423,7 +1433,7 @@
     1798098401
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1509,13 +1519,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 9,
   "lanes": 6,
-  "total": 14,
-  "at": "2:46 AM",
+  "total": 15,
+  "at": "2:50 AM",
   "why": "",
-  "at_iso": "2026-12-24T07:46:00+00:00",
+  "at_iso": "2026-12-24T07:50:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:50 AM ET</p></section>"
  }
 }

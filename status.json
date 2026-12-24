@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T21:28:42.051430+00:00",
+ "at": "2026-12-24T21:31:47.861022+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
    "started": "2026-12-24T18:58:13.653Z",
-   "seconds": 9028,
+   "seconds": 9214,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-10581 AI preview on the iPhone",
    "model": "opus",
    "started": "2026-12-24T19:02:09.252Z",
-   "seconds": 8792,
+   "seconds": 8978,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[release] T-12570 Build 25 upload, ready and waiting",
    "model": "opus",
    "started": "2026-12-24T19:04:21.903Z",
-   "seconds": 8660,
+   "seconds": 8845,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +120,7 @@
    "task": "[build] T-12692 AI key mends",
    "model": "opus",
    "started": "2026-12-24T19:15:32.862Z",
-   "seconds": 7989,
+   "seconds": 8174,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +129,7 @@
    "task": "[build] T-12673 Layouts tab test runs",
    "model": "opus",
    "started": "2026-12-24T19:15:45.078Z",
-   "seconds": 7976,
+   "seconds": 8162,
    "finished": null,
    "effort": "high"
   },
@@ -138,7 +138,7 @@
    "task": "[build] T-12399 test run and planted faults",
    "model": "opus",
    "started": "2026-12-24T20:02:22.131Z",
-   "seconds": 5179,
+   "seconds": 5365,
    "finished": null,
    "effort": "high"
   },
@@ -147,7 +147,7 @@
    "task": "[build] T-12633 Edit Widget options reach the tap",
    "model": "opus",
    "started": "2026-12-24T19:59:44.164Z",
-   "seconds": 5337,
+   "seconds": 5523,
    "finished": null,
    "effort": "high"
   },
@@ -156,7 +156,7 @@
    "task": "[build] T-12346 charts: mend two red Python suites",
    "model": "opus",
    "started": "2026-12-24T21:20:57.927Z",
-   "seconds": 464,
+   "seconds": 649,
    "finished": null,
    "effort": "high"
   },
@@ -165,13 +165,21 @@
    "task": "[test] T-12759: the look at the Gallery sections",
    "model": "opus",
    "started": "2026-12-24T21:27:53.188Z",
-   "seconds": 48,
+   "seconds": 234,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Idris x9",
  "recent": [
+  {
+   "name": "web-fetch",
+   "task": "[research] Usage figures for Python libraries",
+   "model": "opus",
+   "started": "2026-12-24T21:30:46.728Z",
+   "seconds": null,
+   "finished": "2026-12-24T21:31:42.117Z"
+  },
   {
    "name": "pernille",
    "task": "[review] Pernille: Home and music plan",
@@ -195,20 +203,12 @@
    "started": "2026-12-24T20:47:35.836Z",
    "seconds": null,
    "finished": "2026-12-24T21:14:30.224000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12346 charts, last mends and run",
-   "model": "opus",
-   "started": "2026-12-24T19:27:55.972Z",
-   "seconds": null,
-   "finished": "2026-12-24T21:08:52.901000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 481,
+  "runnable_count": 480,
   "blocked_count": 16
  },
  "meter": {
@@ -254,7 +254,7 @@
    "of": 3,
    "read_at": "2026-12-24T14:54:05.211812-05:00"
   },
-  "read_at": "2026-12-24T21:28:00+00:00",
+  "read_at": "2026-12-24T21:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -372,7 +372,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T16:28:00-05:00",
+  "at": "2026-12-24T16:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -383,7 +383,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 12.1 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-24T11:08:51.934344-05:00"
  },
@@ -590,6 +590,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "The plan for music widgets now says that Apple bans uploading its music content, that we can't...",
+    "at": "2026-12-24T16:30:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261224-1553-host-chk-a5ab71-4-1683c7) passed, so the...",
     "at": "2026-12-24T16:14:00-05:00"
@@ -598,22 +603,21 @@
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261224-1553-host-all-chk-a5ab71-3-16b982) passed, so...",
     "at": "2026-12-24T16:03:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "A backup now keeps every Home Screen layout you made, and restoring it brings them back with...",
-    "at": "2026-12-24T15:40:00-05:00"
    }
   ],
   "count": {
-   "next": 481,
+   "next": 480,
    "wait": 1,
    "blocked": 15,
    "you": 8
   },
   "fin": {
-   "n": 21,
+   "n": 22,
    "rows": [
+    [
+     "T-12825",
+     "Plan the Home and music..."
+    ],
     [
      "T-12674",
      "Keep Home Screen layouts in..."
@@ -633,10 +637,6 @@
     [
      "T-12159",
      "Save a tap's result for the..."
-    ],
-    [
-     "T-12132",
-     "Confirm two age rating..."
     ]
    ]
   }
@@ -680,8 +680,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T21:28:01Z",
+  "at": "2026-12-24T21:31:33Z",
   "s": {
+   "T-12692": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-10581": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -707,16 +712,19 @@
    ]
   },
   "nm": {
+   "T-12692": "Ask for the AI key only at Send",
    "T-10581": "Let the AI preview write its project copy on phones",
    "T-12399": "Carry pictures and icons in backups, name what's skipped",
    "T-12796": "Build the chain behind the Follows rule together",
    "T-11890": "Fix six Builder UI tests that fail on the MacBook"
   },
   "wk": {
+   "T-12692": "Idris",
    "T-10581": "Idris",
    "T-12399": "Idris",
    "T-12796": "Pernille",
    "T-11890": "Operator",
+   "T-12825": "Maren",
    "T-12674": "Idris",
    "T-12019": "Pernille",
    "T-11833": "Idris",
@@ -727,12 +735,11 @@
    "T-12793": "Maren",
    "T-12769": "Maren",
    "T-12770": "Maren",
-   "T-12771": "Pernille",
-   "T-12772": "Maren"
+   "T-12771": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-24T21:28:01Z",
+  "at": "2026-12-24T21:31:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -748,9 +755,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 18688,
+    "held": 18691,
     "retry": null,
-    "parked": 1953
+    "parked": 1956
    },
    "cur": [],
    "ld": [
@@ -760,12 +767,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T21:27:30Z",
-    "ld": 8.26,
+    "at": "2026-12-24T21:30:52Z",
+    "ld": 6.74,
     "c": 8,
     "sb": 1,
     "dk": [
-     38.2,
+     37.7,
      228.3
     ],
     "ss": [
@@ -777,12 +784,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T21:25:33Z",
-    "ld": 1.2,
+    "at": "2026-12-24T21:27:53Z",
+    "ld": 0.87,
     "c": 12,
     "sb": 0,
     "dk": [
-     337.2,
+     368.0,
      926.4
     ],
     "sn": []
@@ -815,15 +822,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T21:28:42+00:00"
+   "at": "2026-12-24T21:31:47+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T21:28:42+00:00"
+   "at": "2026-12-24T21:31:33+00:00"
   }
  },
  "fw": {
-  "at": 1798147585,
+  "at": 1798147851,
   "s": [
    [
     "main",
@@ -949,7 +956,7 @@
     1798138724,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1177,21 +1184,6 @@
      "T-8372"
     ],
     0,
-    ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-12127",
-     "T-12225",
-     "T-12226",
-     "T-12235",
-     "T-12236",
-     "T-12237",
-     "T-12311",
-     "T-12405"
-    ],
-    1,
     ""
    ]
   ],
@@ -1441,31 +1433,36 @@
     "T-12106",
     1798145572,
     0
+   ],
+   [
+    "T-12825",
+    1798147795,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798147681,
+  "at": 1798147893,
   "n": 6,
   "j": [
    [
     "T-12692",
+    2,
     0,
-    null,
-    1798144219
+    1798147675
    ],
    [
     "T-12692",
-    0,
-    null,
-    1798145597
+    2,
+    1,
+    1798147675
    ],
    [
     "T-12633",
-    0,
-    null,
-    1798145985
+    2,
+    3,
+    1798147675
    ],
    [
     "T-11924",
@@ -1474,7 +1471,7 @@
     1798147417
    ]
   ],
-  "wn": 4
+  "wn": 1
  },
  "operators": [
   {
@@ -1483,8 +1480,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-24T16:27:03-05:00"
+   "t": "Inbox \u2013 Evan's 4:29 PM Message on GitHub",
+   "at": "2026-12-24T16:30:14-05:00"
   },
   {
    "w": "Operator",
@@ -1554,13 +1551,35 @@
   "sent": "2026-12-24T21:24:06Z",
   "seconds": 175.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8046872250",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "numpy and Pillow should be in 1.0,..."
+  },
+  {
+   "id": "c8046926660",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Is there a way to support pip (or a..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1572,10 +1591,10 @@
   "main": 9,
   "lanes": 7,
   "total": 16,
-  "at": "4:28 PM",
+  "at": "4:31 PM",
   "why": "",
-  "at_iso": "2026-12-24T21:28:00+00:00",
+  "at_iso": "2026-12-24T21:31:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 4:28 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 4:31 PM ET</p></section>"
  }
 }

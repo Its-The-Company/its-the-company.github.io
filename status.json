@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T10:50:10.910346+00:00",
+ "at": "2026-12-24T10:53:24.591359+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 6684,
+   "seconds": 6878,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 6665,
+   "seconds": 6859,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 6659,
+   "seconds": 6853,
    "finished": null,
    "effort": "high"
   },
@@ -110,16 +110,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 6653,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12386 red rename test",
-   "model": "opus",
-   "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 6340,
+   "seconds": 6847,
    "finished": null,
    "effort": "high"
   },
@@ -128,7 +119,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 5913,
+   "seconds": 6106,
    "finished": null,
    "effort": "high"
   },
@@ -137,7 +128,7 @@
    "task": "[build] charts: grown pie keeps numbers",
    "model": "opus",
    "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 5688,
+   "seconds": 5881,
    "finished": null,
    "effort": "high"
   },
@@ -146,22 +137,29 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 1954,
+   "seconds": 2148,
    "finished": null,
    "effort": "high"
+  }
+ ],
+ "who": "Idris x5, Pernille x2",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12386 red rename test",
+   "model": "opus",
+   "started": "2026-12-24T09:04:30.611Z",
+   "seconds": null,
+   "finished": "2026-12-24T10:52:35.918000+00:00"
   },
   {
    "name": "pernille",
    "task": "[review] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T10:40:49.864Z",
-   "seconds": 561,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x6, Pernille x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-24T10:52:18.486000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-12610 Dice, third reading",
@@ -177,28 +175,12 @@
    "started": "2026-12-24T09:55:03.510Z",
    "seconds": null,
    "finished": "2026-12-24T10:00:17.414000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12726 one entry per text",
-   "model": "opus",
-   "started": "2026-12-24T09:42:40.022Z",
-   "seconds": null,
-   "finished": "2026-12-24T09:54:27.599000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] words for cut and chat",
-   "model": "opus",
-   "started": "2026-12-24T09:19:21.445Z",
-   "seconds": null,
-   "finished": "2026-12-24T09:21:46.976000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 455,
+  "runnable_count": 454,
   "blocked_count": 18
  },
  "meter": {
@@ -244,7 +226,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T10:50:00+00:00",
+  "read_at": "2026-12-24T10:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -407,7 +389,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T05:50:00-05:00",
+  "at": "2026-12-24T05:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -517,16 +499,6 @@
     "task": "T-8713"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Open a layer on its options, extras in groups",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T09:04:30.611Z",
-    "o": "c",
-    "task": "T-12386"
-   },
-   {
     "w": "Pernille",
     "k": "test",
     "t": "Make the Site status tests pass beside others",
@@ -627,30 +599,38 @@
   ],
   "done": [
    {
+    "w": "Idris+pernille",
+    "t": "On a Tinted or Clear Home Screen, a widget with a photo now shows the photo in greys with its...",
+    "at": "2026-12-24T05:53:00-05:00"
+   },
+   {
+    "w": "Idris+pernille",
+    "t": "The preview in the app now shows a photo in greys and a drawn mark in white when you look at how...",
+    "at": "2026-12-24T05:53:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Guard refusals per day stayed within its limit of 10.86 refusals for a full day, so the...",
     "at": "2026-12-24T05:46:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The app's list of texts held ten words twice, which stopped our tool from adding any new text;...",
-    "at": "2026-12-24T05:38:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The check that a layer name you type is kept when you tap another layer now follows the name to...",
-    "at": "2026-12-24T05:38:00-05:00"
    }
   ],
   "count": {
-   "next": 455,
+   "next": 454,
    "wait": 2,
    "blocked": 16,
    "you": 11
   },
   "fin": {
-   "n": 6,
+   "n": 8,
    "rows": [
+    [
+     "T-12560",
+     "Keep pictures visible on a..."
+    ],
+    [
+     "T-12600",
+     "Show pictures in the..."
+    ],
     [
      "T-12726",
      "Hold each app text once"
@@ -666,14 +646,6 @@
     [
      "T-12604",
      "Add the Builder block that..."
-    ],
-    [
-     "T-12111",
-     "Bring accounts back by..."
-    ],
-    [
-     "T-12672",
-     "Test reading a Screen Time..."
     ]
    ]
   }
@@ -717,12 +689,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T10:50:10Z",
+  "at": "2026-12-24T10:53:24Z",
   "s": {
    "T-12706": [
     "mergeq",
     "1st to merge",
-    1798106950910
+    1798106904591
    ],
    "T-8713": [
     "testing",
@@ -731,19 +703,13 @@
    ],
    "T-12387": [
     "testq",
-    "2nd for a Simulator",
-    1798102930910
+    "1st for a Simulator",
+    1798102944591
    ],
    "T-11969": [
     "testq",
-    "3rd for a Simulator",
-    1798108630910
-   ],
-   "T-12386": [
-    "merged",
-    "on main 2:38 AM ET",
-    1798097926000,
-    "Pernille"
+    "2nd for a Simulator",
+    1798108644591
    ],
    "T-9181": [
     "merged",
@@ -763,7 +729,6 @@
    "T-8713": "Let widgets draw in any theme",
    "T-12387": "Tidy Projects and the Gallery's first screens",
    "T-11969": "Run every unit test on the new widget picker",
-   "T-12386": "Open a layer on its options, extras in groups",
    "T-9181": "Show the message box when an AI chat resumes",
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
@@ -772,9 +737,10 @@
    "T-8713": "Idris",
    "T-12387": "Idris",
    "T-11969": "Idris",
-   "T-12386": "Idris",
    "T-9181": "Idris",
    "T-12388": "Idris",
+   "T-12560": "Idris",
+   "T-12600": "Idris",
    "T-12726": "Idris",
    "T-12735": "Idris",
    "T-12665": "Idris",
@@ -784,7 +750,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T10:50:10Z",
+  "at": "2026-12-24T10:53:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -797,12 +763,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 41,
+    "inline": 45,
     "conflicted": null,
     "failed": null,
-    "held": 18050,
+    "held": 18053,
     "retry": null,
-    "parked": 1648
+    "parked": 1651
    },
    "cur": [],
    "ld": [
@@ -812,12 +778,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T10:50:14Z",
-    "ld": 6.88,
+    "at": "2026-12-24T10:52:58Z",
+    "ld": 6.12,
     "c": 8,
     "sb": 1,
     "dk": [
-     42.6,
+     42.4,
      228.3
     ],
     "ss": [
@@ -829,17 +795,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T10:48:37Z",
-    "ld": 5.0,
+    "at": "2026-12-24T10:50:45Z",
+    "ld": 3.52,
     "c": 12,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     333.2,
+     341.3,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner-5"
-    ]
+    "sn": []
    }
   }
  },
@@ -869,15 +833,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T10:50:10+00:00"
+   "at": "2026-12-24T10:53:24+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T10:50:10+00:00"
+   "at": "2026-12-24T10:53:24+00:00"
   }
  },
  "fw": {
-  "at": 1798109365,
+  "at": 1798109510,
   "s": [
    [
     "main",
@@ -1459,12 +1423,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   44,
+   46,
    1
   ]
  },
  "ck": {
-  "at": 1798109410,
+  "at": 1798109604,
   "n": 5,
   "j": [
    [
@@ -1561,17 +1525,18 @@
   "task_title",
   "done_text",
   "task_open",
+  "fin_six",
   "lane_task",
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 7,
   "lanes": 6,
-  "total": 15,
-  "at": "5:50 AM",
+  "total": 13,
+  "at": "5:53 AM",
   "why": "",
-  "at_iso": "2026-12-24T10:50:00+00:00",
+  "at_iso": "2026-12-24T10:53:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:50 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:53 AM ET</p></section>"
  }
 }

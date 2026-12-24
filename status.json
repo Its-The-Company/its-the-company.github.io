@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T08:02:37.531762+00:00",
+ "at": "2026-12-24T08:05:20.751924+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -54,7 +54,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 28871,
+   "seconds": 29034,
    "finished": null
   },
   {
@@ -62,7 +62,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 21966,
+   "seconds": 22129,
    "finished": null,
    "effort": "high"
   },
@@ -71,7 +71,7 @@
    "task": "[review] T-12657: your own Python on the canvas",
    "model": "opus",
    "started": "2026-12-24T07:58:08.522Z",
-   "seconds": 269,
+   "seconds": 432,
    "finished": null,
    "effort": "high"
   },
@@ -80,7 +80,7 @@
    "task": "[build] T-12340: star, one doc line, three notes",
    "model": "opus",
    "started": "2026-12-24T07:59:57.811Z",
-   "seconds": 159,
+   "seconds": 322,
    "finished": null,
    "effort": "high"
   },
@@ -89,7 +89,7 @@
    "task": "[build] T-9809: two mends and Maren's words",
    "model": "opus",
    "started": "2026-12-24T08:00:24.796Z",
-   "seconds": 132,
+   "seconds": 295,
    "finished": null,
    "effort": "high"
   }
@@ -132,7 +132,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 458,
+  "runnable_count": 459,
   "blocked_count": 18
  },
  "meter": {
@@ -178,7 +178,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T08:02:00+00:00",
+  "read_at": "2026-12-24T08:05:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -330,7 +330,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T03:02:00-05:00",
+  "at": "2026-12-24T03:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -533,7 +533,7 @@
    }
   ],
   "count": {
-   "next": 458,
+   "next": 459,
    "wait": 2,
    "blocked": 16,
    "you": 11
@@ -607,39 +607,39 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T08:02:37Z",
+  "at": "2026-12-24T08:05:20Z",
   "s": {
    "T-10415": [
     "mergeq",
     "1st to merge",
-    1798096477531
+    1798096520751
+   ],
+   "T-12672": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-9181": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12379": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-12570": [
     "testq",
     "1st for a Simulator",
-    1798098757531
+    1798098800751
    ]
   },
   "nm": {
    "T-10415": "Loop a Pattern on the widget's own background, no box",
+   "T-12672": "Test reading a Screen Time screenshot",
    "T-9181": "Show the message box when an AI chat resumes",
-   "T-12379": "Let each account run five sessions at once",
    "T-12570": "Send Build 25 to internal TestFlight"
   },
   "wk": {
    "T-10415": "Idris",
+   "T-12672": "Idris",
    "T-9181": "Idris",
-   "T-12379": "Odalys",
    "T-12570": "Idris",
    "T-12669": "Maren",
    "T-12039": "Pernille",
@@ -656,7 +656,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T08:02:37Z",
+  "at": "2026-12-24T08:05:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,12 +669,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 48,
+    "inline": 50,
     "conflicted": null,
     "failed": null,
-    "held": 17882,
+    "held": 17885,
     "retry": null,
-    "parked": 1481
+    "parked": 1483
    },
    "cur": [],
    "ld": [
@@ -684,12 +684,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T08:02:31Z",
-    "ld": 3.06,
+    "at": "2026-12-24T08:04:47Z",
+    "ld": 3.28,
     "c": 8,
     "sb": 1,
     "dk": [
-     44.2,
+     42.1,
      228.3
     ],
     "ss": [
@@ -701,15 +701,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T07:59:51Z",
-    "ld": 14.52,
+    "at": "2026-12-24T08:04:12Z",
+    "ld": 18.41,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     353.4,
+     353.3,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -741,15 +742,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T08:02:37+00:00"
+   "at": "2026-12-24T08:05:20+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T08:02:28+00:00"
+   "at": "2026-12-24T08:05:20+00:00"
   }
  },
  "fw": {
-  "at": 1798099287,
+  "at": 1798099458,
   "s": [
    [
     "main",
@@ -1369,7 +1370,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798099357,
+  "at": 1798099520,
   "n": 5,
   "j": [
    [
@@ -1380,15 +1381,27 @@
    ],
    [
     "T-12055",
+    2,
     0,
-    null,
-    1798098401
+    1798099411
    ],
    [
     "T-11890",
+    2,
+    2,
+    1798099452
+   ],
+   [
+    "T-10415",
     0,
     null,
-    1798098839
+    1798099458
+   ],
+   [
+    "T-12665",
+    0,
+    null,
+    1798099487
    ]
   ],
   "wn": 2
@@ -1480,10 +1493,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "3:02 AM",
+  "at": "3:05 AM",
   "why": "",
-  "at_iso": "2026-12-24T08:02:00+00:00",
+  "at_iso": "2026-12-24T08:05:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:05 AM ET</p></section>"
  }
 }

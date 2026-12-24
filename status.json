@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T21:41:08.931968+00:00",
+ "at": "2026-12-24T21:44:22.041749+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
    "started": "2026-12-24T18:58:13.653Z",
-   "seconds": 9775,
+   "seconds": 9968,
    "finished": null,
    "effort": "high"
   },
@@ -102,16 +102,7 @@
    "task": "[build] T-10581 AI preview on the iPhone",
    "model": "opus",
    "started": "2026-12-24T19:02:09.252Z",
-   "seconds": 9539,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[release] T-12570 Build 25 upload, ready and waiting",
-   "model": "opus",
-   "started": "2026-12-24T19:04:21.903Z",
-   "seconds": 9407,
+   "seconds": 9732,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +111,7 @@
    "task": "[build] T-12692 AI key mends",
    "model": "opus",
    "started": "2026-12-24T19:15:32.862Z",
-   "seconds": 8736,
+   "seconds": 8929,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +120,7 @@
    "task": "[build] T-12673 Layouts tab test runs",
    "model": "opus",
    "started": "2026-12-24T19:15:45.078Z",
-   "seconds": 8723,
+   "seconds": 8916,
    "finished": null,
    "effort": "high"
   },
@@ -138,7 +129,7 @@
    "task": "[build] T-12399 test run and planted faults",
    "model": "opus",
    "started": "2026-12-24T20:02:22.131Z",
-   "seconds": 5926,
+   "seconds": 6119,
    "finished": null,
    "effort": "high"
   },
@@ -147,7 +138,7 @@
    "task": "[build] T-12633 Edit Widget options reach the tap",
    "model": "opus",
    "started": "2026-12-24T19:59:44.164Z",
-   "seconds": 6084,
+   "seconds": 6277,
    "finished": null,
    "effort": "high"
   },
@@ -156,7 +147,7 @@
    "task": "[build] T-12346 charts: mend two red Python suites",
    "model": "opus",
    "started": "2026-12-24T21:20:57.927Z",
-   "seconds": 1211,
+   "seconds": 1404,
    "finished": null,
    "effort": "high"
   },
@@ -165,13 +156,39 @@
    "task": "[test] T-12759: the look at the Gallery sections",
    "model": "opus",
    "started": "2026-12-24T21:27:53.188Z",
-   "seconds": 795,
+   "seconds": 988,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12842 numpy and Pillow built into the app",
+   "model": "opus",
+   "started": "2026-12-24T21:41:32.167Z",
+   "seconds": 169,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-12844 install a library by name",
+   "model": "opus",
+   "started": "2026-12-24T21:41:58.074Z",
+   "seconds": 143,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x9",
+ "who": "Idris x8, Pernille, Ines",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[release] T-12570 Build 25 upload, ready and waiting",
+   "model": "opus",
+   "started": "2026-12-24T19:04:21.903Z",
+   "seconds": null,
+   "finished": "2026-12-24T21:43:13.877000+00:00"
+  },
   {
    "name": "web-fetch",
    "task": "[research] Usage figures for Python libraries",
@@ -195,14 +212,6 @@
    "started": "2026-12-24T20:58:33.806Z",
    "seconds": null,
    "finished": "2026-12-24T21:16:27.989000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[research] Pernille: Rust or other languages",
-   "model": "opus",
-   "started": "2026-12-24T20:47:35.836Z",
-   "seconds": null,
-   "finished": "2026-12-24T21:14:30.224000+00:00"
   }
  ],
  "queue": {
@@ -252,9 +261,9 @@
    "pct": 44.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-24T14:54:05.211812-05:00"
+   "read_at": "2026-12-24T15:43:58.593336-05:00"
   },
-  "read_at": "2026-12-24T21:41:00+00:00",
+  "read_at": "2026-12-24T21:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -323,18 +332,6 @@
     "at": "2026-12-24T14:55:40-05:00",
     "n": "Jeremy",
     "src": "plan-b"
-   },
-   {
-    "lane": "b3",
-    "task": "T-7406",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Shorten the wait after a widget tap on iOS 27",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T13:03:22-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    }
   ]
  },
@@ -365,14 +362,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T16:37:00-05:00",
+   "at": "2026-12-24T16:43:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T16:41:00-05:00",
+  "at": "2026-12-24T16:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -398,17 +395,27 @@
    "effort": "high"
   },
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-12842 numpy and Pillow built into the app",
+   "model": "opus",
+   "since": "2026-12-24T21:41:32.167Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-12844 install a library by name",
+   "model": "opus",
+   "since": "2026-12-24T21:41:58.074Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P1, from T-12657 (Idris's last reading,...",
    "model": null,
    "since": null,
    "next": []
@@ -425,14 +432,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
    "model": null,
    "since": null,
    "next": []
@@ -459,16 +458,6 @@
     "at": "2026-12-24T19:02:09.252Z",
     "o": "c",
     "task": "T-10581"
-   },
-   {
-    "w": "Idris",
-    "k": "release",
-    "t": "Send Build 25 to internal TestFlight",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T19:04:21.903Z",
-    "o": "c",
-    "task": "T-12570"
    },
    {
     "w": "Idris",
@@ -519,6 +508,16 @@
     "at": "2026-12-24T21:20:57.927Z",
     "o": "c",
     "task": "T-12346"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Give study widgets their own Gallery section",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T21:27:53.188Z",
+    "o": "c",
+    "task": "T-12759"
    }
   ],
   "src": "plan",
@@ -680,8 +679,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T21:41:08Z",
+  "at": "2026-12-24T21:44:22Z",
   "s": {
+   "T-7406": [
+    "mergeq",
+    "1st to merge",
+    1798148602041
+   ],
    "T-12692": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -712,6 +716,7 @@
    ]
   },
   "nm": {
+   "T-7406": "Shorten the wait after a widget tap on iOS 27",
    "T-12692": "Ask for the AI key only at Send",
    "T-10581": "Let the AI preview write its project copy on phones",
    "T-12399": "Carry pictures and icons in backups, name what's skipped",
@@ -719,6 +724,7 @@
    "T-11890": "Fix six Builder UI tests that fail on the MacBook"
   },
   "wk": {
+   "T-7406": "Idris",
    "T-12692": "Idris",
    "T-10581": "Idris",
    "T-12399": "Idris",
@@ -739,11 +745,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T21:41:08Z",
+  "at": "2026-12-24T21:44:22Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -752,12 +758,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
-    "held": 18701,
+    "held": 18704,
     "retry": null,
-    "parked": 1966
+    "parked": 1969
    },
    "cur": [],
    "ld": [
@@ -767,8 +773,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T21:41:21Z",
-    "ld": 5.59,
+    "at": "2026-12-24T21:44:04Z",
+    "ld": 6.82,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -798,39 +804,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 3,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 1,
+   "parked": 2,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-24T21:42:58+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-24T21:41:08+00:00"
+   "at": "2026-12-24T21:44:22+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T21:41:08+00:00"
+   "at": "2026-12-24T21:44:22+00:00"
   }
  },
  "fw": {
-  "at": 1798148359,
+  "at": 1798148651,
   "s": [
    [
     "main",
@@ -1022,6 +1028,15 @@
     1
    ],
    [
+    "main",
+    "T-12842/Pernille",
+    "building",
+    1798148480,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12794",
     "building",
@@ -1045,6 +1060,13 @@
      ],
      [
       "T-11549",
+      1,
+      0,
+      1,
+      0
+     ],
+     [
+      "T-9274",
       1,
       0,
       1,
@@ -1089,6 +1111,13 @@
       0,
       1,
       0
+     ],
+     [
+      "T-11846",
+      1,
+      0,
+      1,
+      0
      ]
     ],
     0,
@@ -1111,20 +1140,11 @@
     [],
     0,
     1
-   ],
-   [
-    "b",
-    "T-7406/Idris",
-    "building",
-    0,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
    1,
-   1798148044,
+   1798148480,
    0
   ],
   "pr": 1,
@@ -1455,7 +1475,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798148468,
+  "at": 1798148662,
   "n": 6,
   "j": [
    [
@@ -1492,8 +1512,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-24T16:38:49-05:00"
+   "t": "Inbox \u2013 Evan's 4:41 PM Message on GitHub",
+   "at": "2026-12-24T16:44:25-05:00"
   },
   {
    "w": "Operator",
@@ -1548,28 +1568,31 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-24T14:55:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-24T13:03:21-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-24T21:35:00Z",
   "seconds": 227.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8047159616",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "What will numpy and Pillow unlock..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1578,13 +1601,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
-  "lanes": 7,
+  "main": 10,
+  "lanes": 6,
   "total": 16,
-  "at": "4:41 PM",
+  "at": "4:45 PM",
   "why": "",
-  "at_iso": "2026-12-24T21:41:00+00:00",
+  "at_iso": "2026-12-24T21:45:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 4:41 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:45 PM ET</p></section>"
  }
 }

@@ -1108,6 +1108,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-23 5:42 PM ET** ((private)): The company may add its UI test program (app.pywidget.PyWidgetUITests.xctrunner) to the Investors' Apple developer account and join it to the App Group group.app.pywidget, through Xcode's own signing, for tests on the company iPhone. The test program alone; no app change. A sign-in or a price stops the work and goes to the Investors.
 - **2026-12-23 5:54 PM ET** ((private)): Apple refused Builds 15 and 24 because an App Intent's description said iPhone (ITMS-90626). It must not happen again: no text for Shortcuts or Siri names an Apple product, a test holds that before a merge, and the upload stops on it before anything is sent.
 - **2026-12-23 7:07 PM ET** ((private)): The update on #503 stays every 30 minutes, but never repeats what an earlier update said: each one brings really new information, or is brief when little is new.
+- **2026-12-23 9:21 PM ET** ((private)): If the Dice fault is in the app, Build 25 is held and gets no new full test run; the MacBook goes to app work first. The Dice fix merges as an ordinary app change and goes into the next build.
 {% endraw %}
 
 </div>

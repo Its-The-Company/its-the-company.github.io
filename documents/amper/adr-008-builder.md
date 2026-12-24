@@ -462,6 +462,8 @@ Today a placed widget is an `AppIntentConfiguration` with one parameter, which w
 
 So, by an Investor's 2:14 PM ruling (#325 c7355832862), Edit Widget is not built for 1.0: T-6826, T-6827, T-6828 and T-6830 are dropped, and frame 4 of the drawing is not built. Placing a widget still uses today's one-row card (Choose a widget); a widget's settings are changed in the app only. Nothing is built around it.
 
+**2026-12-22 (T-10127, Idris): Edit Widget now carries a widget's settings, for one placed copy.** an Investor's ask of 17 December (#503 c7813096031) is for values that belong to the placed copy, which the 2 December ruling had ruled out and which this section says there is no way to do. There is one now: a value picked in the card is that copy's own, so the app holds no second value for the card to fall out of step with, and the app's Setup is the default for what a copy does not set. The spike's finding stands (the app cannot rewrite what a card stored) and is why it is built this way. Rows: Widget, up to six Setting rows whose lists come from the chosen widget's Setup, and Parameter. Tap and button choices are still not in the card. How it works and its limits: `documents/app/widget-setup.md`.
+
 ### 23.6 What this changes in other records (dated lines added in this commit)
 
 - [`pywidget/docs/design/premade-inputs.md`](premade-inputs.html): s1, s2.1, s2.5 and s2.6. The settings Page becomes the widget's Settings section (23.2); its fields, saving, lock, place picker, privacy and strings stand.

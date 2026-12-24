@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T07:24:02.815479+00:00",
+ "at": "2026-12-24T07:27:04.246121+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 26556,
+   "seconds": 26738,
    "finished": null
   },
   {
@@ -51,7 +51,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 19651,
+   "seconds": 19833,
    "finished": null,
    "effort": "high"
   },
@@ -60,7 +60,7 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 18894,
+   "seconds": 19076,
    "finished": null,
    "effort": "high"
   },
@@ -69,7 +69,7 @@
    "task": "[build] T-10581 let Claude run a preview on iPhones",
    "model": "opus",
    "started": "2026-12-24T02:35:01.571Z",
-   "seconds": 17341,
+   "seconds": 17522,
    "finished": null,
    "effort": "high"
   },
@@ -78,7 +78,7 @@
    "task": "[build] Six Builder gaps: mend eight points and join",
    "model": "opus",
    "started": "2026-12-24T05:30:18.192Z",
-   "seconds": 6824,
+   "seconds": 7006,
    "finished": null,
    "effort": "high"
   },
@@ -87,16 +87,7 @@
    "task": "[build] T-9809 then T-9810: new widgets from the chat",
    "model": "opus",
    "started": "2026-12-24T05:45:31.019Z",
-   "seconds": 5911,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12665: two mends and final words",
-   "model": "opus",
-   "started": "2026-12-24T06:25:39.704Z",
-   "seconds": 3503,
+   "seconds": 6093,
    "finished": null,
    "effort": "high"
   },
@@ -105,7 +96,7 @@
    "task": "[build] T-12346: mend the new chart kinds",
    "model": "opus",
    "started": "2026-12-24T06:30:05.928Z",
-   "seconds": 3236,
+   "seconds": 3418,
    "finished": null,
    "effort": "high"
   },
@@ -114,13 +105,21 @@
    "task": "[build] T-8713: finish themes with the design's answers",
    "model": "opus",
    "started": "2026-12-24T06:35:52.228Z",
-   "seconds": 2890,
+   "seconds": 3072,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x8, Pernille",
+ "who": "Idris x7, Pernille",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12665: two mends and final words",
+   "model": "opus",
+   "started": "2026-12-24T06:25:39.704Z",
+   "seconds": null,
+   "finished": "2026-12-24T07:27:02.122000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-12672: read the mends, record",
@@ -144,14 +143,6 @@
    "started": "2026-12-24T06:31:44.239Z",
    "seconds": null,
    "finished": "2026-12-24T07:12:24.129000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-10103: the lost Page's mend, record",
-   "model": "opus",
-   "started": "2026-12-24T07:10:01.211Z",
-   "seconds": null,
-   "finished": "2026-12-24T07:12:20.679000+00:00"
   }
  ],
  "queue": {
@@ -203,7 +194,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T07:24:00+00:00",
+  "read_at": "2026-12-24T07:27:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -316,7 +307,7 @@
   }
  ],
  "disk": {
-  "free_gb": 46,
+  "free_gb": 45,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -325,14 +316,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T02:23:00-05:00",
+   "at": "2026-12-24T02:27:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T02:24:00-05:00",
+  "at": "2026-12-24T02:27:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -460,22 +451,22 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Keep several Home Screen layouts",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T06:25:39.704Z",
-    "o": "c",
-    "task": "T-12665"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Add stacked and side-by-side bars to charts",
     "m": "opus",
     "e": "high",
     "at": "2026-12-24T06:30:05.928Z",
     "o": "c",
     "task": "T-12346"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let widgets draw in any theme",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T06:35:52.228Z",
+    "o": "c",
+    "task": "T-8713"
    }
   ],
   "src": "plan",
@@ -640,22 +631,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T07:23:22Z",
+  "at": "2026-12-24T07:27:04Z",
   "s": {
    "T-12159": [
     "mergeq",
     "1st to merge",
-    1798091062127
+    1798091044246
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1798092262127
+    1798092244246
    ],
    "T-10415": [
     "mergeq",
     "3rd to merge",
-    1798096522127
+    1798096504246
    ],
    "T-12025": [
     "mergetest",
@@ -722,7 +713,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T07:23:22Z",
+  "at": "2026-12-24T07:27:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -735,12 +726,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 79,
+    "inline": 83,
     "conflicted": null,
     "failed": null,
-    "held": 17843,
+    "held": 17847,
     "retry": null,
-    "parked": 1511
+    "parked": 1515
    },
    "cur": [],
    "ld": [
@@ -750,12 +741,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T07:23:30Z",
-    "ld": 7.38,
+    "at": "2026-12-24T07:27:09Z",
+    "ld": 7.79,
     "c": 8,
     "sb": 1,
     "dk": [
-     45.7,
+     45.1,
      228.3
     ],
     "ss": [
@@ -809,15 +800,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T07:24:02+00:00"
+   "at": "2026-12-24T07:27:04+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T07:24:02+00:00"
+   "at": "2026-12-24T07:27:04+00:00"
   }
  },
  "fw": {
-  "at": 1798096918,
+  "at": 1798097179,
   "s": [
    [
     "main",
@@ -1419,7 +1410,7 @@
   "mn": 7
  },
  "ck": {
-  "at": 1798097002,
+  "at": 1798097224,
   "n": 5,
   "j": [
    [
@@ -1524,13 +1515,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 8,
   "lanes": 5,
-  "total": 14,
-  "at": "2:24 AM",
+  "total": 13,
+  "at": "2:27 AM",
   "why": "",
-  "at_iso": "2026-12-24T07:24:00+00:00",
+  "at_iso": "2026-12-24T07:27:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:27 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T12:28:18.348795+00:00",
+ "at": "2026-12-24T12:31:26.582922+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 12572,
+   "seconds": 12760,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 12553,
+   "seconds": 12741,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 12547,
+   "seconds": 12735,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +120,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 7841,
+   "seconds": 8030,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +129,7 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 3860,
+   "seconds": 4048,
    "finished": null,
    "effort": "high"
   },
@@ -138,7 +138,7 @@
    "task": "[build] T-12674 layouts in the backup",
    "model": "opus",
    "started": "2026-12-24T12:09:53.434Z",
-   "seconds": 1104,
+   "seconds": 1293,
    "finished": null,
    "effort": "high"
   },
@@ -147,7 +147,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 916,
+   "seconds": 1105,
    "finished": null,
    "effort": "high"
   },
@@ -156,7 +156,7 @@
    "task": "[review] T-12049 + T-12125 release texts",
    "model": "opus",
    "started": "2026-12-24T12:22:46.968Z",
-   "seconds": 331,
+   "seconds": 519,
    "finished": null,
    "effort": "high"
   }
@@ -199,7 +199,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 454,
+  "runnable_count": 453,
   "blocked_count": 18
  },
  "meter": {
@@ -245,7 +245,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T12:28:00+00:00",
+  "read_at": "2026-12-24T12:31:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -418,14 +418,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T07:26:00-05:00",
+   "at": "2026-12-24T07:31:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T07:28:00-05:00",
+  "at": "2026-12-24T07:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -645,6 +645,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Widgets can now be drawn in the colors and lettering of any theme file, so one theme can later...",
+    "at": "2026-12-24T07:31:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "The land suite no longer fails on the MacBook for lack of a git history: the two parts that need...",
     "at": "2026-12-24T07:07:00-05:00"
@@ -653,22 +658,21 @@
     "w": "Idris",
     "t": "When a tap on a widget's button does nothing, Activity now says \"Didn't run\" with the reason and...",
     "at": "2026-12-24T07:07:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261224-0658-host-all-chk-a5ab71-3-46b1a7) passed, so...",
-    "at": "2026-12-24T07:03:00-05:00"
    }
   ],
   "count": {
-   "next": 454,
+   "next": 453,
    "wait": 2,
    "blocked": 16,
    "you": 11
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-8713",
+     "Let widgets draw in any theme"
+    ],
     [
      "T-10565",
      "Fix the land suite pin on..."
@@ -688,10 +692,6 @@
     [
      "T-12600",
      "Show pictures in the..."
-    ],
-    [
-     "T-12726",
-     "Hold each app text once"
     ]
    ]
   }
@@ -735,12 +735,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T12:27:53Z",
+  "at": "2026-12-24T12:31:07Z",
   "s": {
    "T-8861": [
     "mergeq",
     "1st to merge",
-    1798110533643
+    1798110547402
    ],
    "T-12387": [
     "testing",
@@ -750,7 +750,7 @@
    "T-12706": [
     "testq",
     "3rd for a Simulator",
-    1798114073643
+    1798114087402
    ],
    "T-11969": [
     "merged",
@@ -786,6 +786,7 @@
    "T-11969": "Idris",
    "T-9863": "Idris",
    "T-12388": "Idris",
+   "T-8713": "Idris",
    "T-10565": "Odalys",
    "T-12055": "Idris",
    "T-12240": "Pernille",
@@ -800,7 +801,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T12:27:53Z",
+  "at": "2026-12-24T12:31:07Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -813,12 +814,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 79,
+    "inline": 82,
     "conflicted": null,
     "failed": null,
-    "held": 18147,
+    "held": 18151,
     "retry": null,
-    "parked": 1746
+    "parked": 1749
    },
    "cur": [],
    "ld": [
@@ -828,8 +829,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T12:27:56Z",
-    "ld": 6.7,
+    "at": "2026-12-24T12:30:17Z",
+    "ld": 7.78,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -887,15 +888,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T12:28:18+00:00"
+   "at": "2026-12-24T12:31:26+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T12:27:53+00:00"
+   "at": "2026-12-24T12:31:16+00:00"
   }
  },
  "fw": {
-  "at": 1798115152,
+  "at": 1798115422,
   "s": [
    [
     "main",
@@ -958,7 +959,7 @@
     1798108413,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1511,28 +1512,15 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   140,
+   145,
    1
   ]
  },
  "ck": {
-  "at": 1798115273,
+  "at": 1798115467,
   "n": 5,
-  "j": [
-   [
-    "T-12610",
-    0,
-    null,
-    1798113555
-   ],
-   [
-    "T-8861",
-    2,
-    2,
-    1798114206
-   ]
-  ],
-  "wn": 1
+  "j": [],
+  "wn": 0
  },
  "operators": [
   {
@@ -1621,10 +1609,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "7:28 AM",
+  "at": "7:31 AM",
   "why": "",
-  "at_iso": "2026-12-24T12:28:00+00:00",
+  "at_iso": "2026-12-24T12:31:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:28 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:31 AM ET</p></section>"
  }
 }

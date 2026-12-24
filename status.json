@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T18:47:59.331100+00:00",
+ "at": "2026-12-24T18:51:15.532984+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -90,19 +90,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-10080 Setup tab proof",
-   "model": "opus",
-   "started": "2026-12-24T16:12:45.494Z",
-   "seconds": 9313,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-12692 AI key page",
    "model": "opus",
    "started": "2026-12-24T16:12:51.782Z",
-   "seconds": 9307,
+   "seconds": 9503,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +102,7 @@
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 8343,
+   "seconds": 8540,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +111,7 @@
    "task": "[build] T-12399 backups keep pictures",
    "model": "opus",
    "started": "2026-12-24T18:21:14.569Z",
-   "seconds": 1604,
+   "seconds": 1800,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +120,7 @@
    "task": "[review] T-12019 city clocks reading and record",
    "model": "opus",
    "started": "2026-12-24T18:42:37.575Z",
-   "seconds": 321,
+   "seconds": 517,
    "finished": null,
    "effort": "high"
   },
@@ -138,13 +129,39 @@
    "task": "[review] T-12134 privacy label scores reading",
    "model": "opus",
    "started": "2026-12-24T18:46:31.025Z",
-   "seconds": 88,
+   "seconds": 284,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-10080 Setup tab reading",
+   "model": "opus",
+   "started": "2026-12-24T18:50:08.562Z",
+   "seconds": 66,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-10080 Setup tab words and differences",
+   "model": "opus",
+   "started": "2026-12-24T18:50:15.400Z",
+   "seconds": 60,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille",
+ "who": "Idris x4, Pernille x2, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-10080 Setup tab proof",
+   "model": "opus",
+   "started": "2026-12-24T16:12:45.494Z",
+   "seconds": null,
+   "finished": "2026-12-24T18:49:59.337000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-12759 Gallery sections mends",
@@ -168,14 +185,6 @@
    "started": "2026-12-24T18:21:20.367Z",
    "seconds": null,
    "finished": "2026-12-24T18:46:21.171000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-12019 finish the city clocks merge",
-   "model": "opus",
-   "started": "2026-12-24T18:16:37.719Z",
-   "seconds": null,
-   "finished": "2026-12-24T18:42:21.512000+00:00"
   }
  ],
  "queue": {
@@ -227,7 +236,7 @@
    "of": 3,
    "read_at": "2026-12-24T13:12:07.289772-05:00"
   },
-  "read_at": "2026-12-24T18:48:00+00:00",
+  "read_at": "2026-12-24T18:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -352,14 +361,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T13:47:00-05:00",
+   "at": "2026-12-24T13:50:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T13:48:00-05:00",
+  "at": "2026-12-24T13:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -378,9 +387,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-10080 Setup tab proof",
+   "task": "[build] T-12692 AI key page",
    "model": "opus",
-   "since": "2026-12-24T16:12:45.494Z",
+   "since": "2026-12-24T16:12:51.782Z",
    "next": [],
    "effort": "high"
   },
@@ -390,6 +399,15 @@
    "task": "[review] T-12134 privacy label scores reading",
    "model": "opus",
    "since": "2026-12-24T18:46:31.025Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-10080 Setup tab words and differences",
+   "model": "opus",
+   "since": "2026-12-24T18:50:15.400Z",
    "next": [],
    "effort": "high"
   },
@@ -410,14 +428,6 @@
    "next": []
   },
   {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Ines",
    "state": "next",
    "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
@@ -428,16 +438,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Make Setup the Builder's third tab",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T16:12:45.494Z",
-    "o": "c",
-    "task": "T-10080"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -487,6 +487,26 @@
     "at": "2026-12-24T18:46:31.025Z",
     "o": "c",
     "task": "T-12134"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Make Setup the Builder's third tab",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T18:50:08.562Z",
+    "o": "c",
+    "task": "T-10080"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Make Setup the Builder's third tab",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T18:50:15.400Z",
+    "o": "c",
+    "task": "T-10080"
    }
   ],
   "src": "plan",
@@ -647,12 +667,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T18:47:59Z",
+  "at": "2026-12-24T18:50:53Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798134839331
+    1798134833490
    ],
    "T-12346": [
     "mergetest",
@@ -713,7 +733,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T18:47:59Z",
+  "at": "2026-12-24T18:50:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -726,12 +746,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 54,
+    "inline": 57,
     "conflicted": null,
     "failed": null,
-    "held": 18527,
+    "held": 18530,
     "retry": null,
-    "parked": 824
+    "parked": 827
    },
    "cur": [],
    "ld": [
@@ -741,8 +761,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T18:47:28Z",
-    "ld": 5.64,
+    "at": "2026-12-24T18:50:21Z",
+    "ld": 5.26,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -800,15 +820,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T18:47:59+00:00"
+   "at": "2026-12-24T18:51:15+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T18:47:59+00:00"
+   "at": "2026-12-24T18:50:53+00:00"
   }
  },
  "fw": {
-  "at": 1798138020,
+  "at": 1798138163,
   "s": [
    [
     "main",
@@ -1092,7 +1112,7 @@
   ],
   "mh": [
    1,
-   1798137998,
+   1798138159,
    0
   ],
   "pr": 1,
@@ -1389,15 +1409,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798138079,
+  "at": 1798138253,
   "n": 6,
   "j": [
-   [
-    "T-1033",
-    2,
-    3,
-    1798137361
-   ],
    [
     "T-11993",
     0,
@@ -1415,9 +1429,15 @@
     0,
     null,
     1798137406
+   ],
+   [
+    "T-12695",
+    0,
+    null,
+    1798138221
    ]
   ],
-  "wn": 3
+  "wn": 4
  },
  "operators": [
   {
@@ -1503,13 +1523,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 6,
-  "total": 12,
-  "at": "1:48 PM",
+  "total": 13,
+  "at": "1:51 PM",
   "why": "",
-  "at_iso": "2026-12-24T18:48:00+00:00",
+  "at_iso": "2026-12-24T18:51:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:51 PM ET</p></section>"
  }
 }

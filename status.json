@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T14:25:26.437213+00:00",
+ "at": "2026-12-24T14:28:36.984332+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 19600,
+   "seconds": 19790,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 19581,
+   "seconds": 19771,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 14869,
+   "seconds": 15060,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 7945,
+   "seconds": 8135,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 6452,
+   "seconds": 6642,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-12759 study section in Gallery",
    "model": "opus",
    "started": "2026-12-24T12:45:02.367Z",
-   "seconds": 6024,
+   "seconds": 6214,
    "finished": null
   },
   {
@@ -156,7 +156,7 @@
    "task": "[build] T-12346 charts Points ends mend",
    "model": "opus",
    "started": "2026-12-24T14:07:09.975Z",
-   "seconds": 1096,
+   "seconds": 1287,
    "finished": null
   },
   {
@@ -164,11 +164,27 @@
    "task": "[build] T-10080 Setup tab",
    "model": "opus",
    "started": "2026-12-24T14:11:46.225Z",
-   "seconds": 820,
+   "seconds": 1010,
+   "finished": null
+  },
+  {
+   "name": "wrenna",
+   "task": "[build] T-12264 and T-12262 privacy texts",
+   "model": "opus",
+   "started": "2026-12-24T14:27:18.634Z",
+   "seconds": 78,
+   "finished": null
+  },
+  {
+   "name": "ines",
+   "task": "[plan] Board lines from this morning's reviews",
+   "model": "opus",
+   "started": "2026-12-24T14:27:27.301Z",
+   "seconds": 69,
    "finished": null
   }
  ],
- "who": "Idris x7, Pernille",
+ "who": "Idris x7, Pernille, Wrenna, Ines",
  "recent": [
   {
    "name": "odalys",
@@ -252,7 +268,7 @@
    "of": 3,
    "read_at": "2026-12-24T06:58:45.054151-05:00"
   },
-  "read_at": "2026-12-24T14:25:00+00:00",
+  "read_at": "2026-12-24T14:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -360,6 +376,18 @@
     "at": "2026-12-24T04:44:01-05:00",
     "n": "Jeremy",
     "src": "plan-b"
+   },
+   {
+    "lane": "b3",
+    "task": "T-11993",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Give the UX tests the key for AI goals",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T09:26:48-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -381,23 +409,23 @@
   }
  ],
  "disk": {
-  "free_gb": 39,
+  "free_gb": 38,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 100
+   "free_gb": 107
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T09:21:00-05:00",
+   "at": "2026-12-24T09:26:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T09:25:00-05:00",
+  "at": "2026-12-24T09:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -432,6 +460,22 @@
    "effort": "high"
   },
   {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[build] T-12264 and T-12262 privacy texts",
+   "model": "opus",
+   "since": "2026-12-24T14:27:18.634Z",
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] Board lines from this morning's reviews",
+   "model": "opus",
+   "since": "2026-12-24T14:27:27.301Z",
+   "next": []
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -440,25 +484,9 @@
    "next": []
   },
   {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
    "model": null,
    "since": null,
    "next": []
@@ -702,8 +730,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T14:25:26Z",
+  "at": "2026-12-24T14:28:36Z",
   "s": {
+   "T-12610": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-9573": [
     "testing",
     "Mac Mini \u00b7 test",
@@ -712,12 +745,12 @@
    "T-12759": [
     "testq",
     "1st for a Simulator",
-    1798121786437
+    1798121796984
    ],
    "T-10074": [
     "testq",
     "2nd for a Simulator",
-    1798120406437
+    1798120356984
    ],
    "T-12657": [
     "merged",
@@ -751,6 +784,7 @@
    ]
   },
   "nm": {
+   "T-12610": "Show a Gallery Dice's new face after a roll",
    "T-9573": "Make a Control's run redraw its widget on older iOS",
    "T-12759": "Give study widgets their own Gallery section",
    "T-10074": "Update online games when the opponent moves",
@@ -761,6 +795,7 @@
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
+   "T-12610": "Idris",
    "T-9573": "Idris",
    "T-12759": "Idris",
    "T-10074": "Idris",
@@ -783,7 +818,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T14:25:26Z",
+  "at": "2026-12-24T14:28:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -799,9 +834,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 18265,
+    "held": 18268,
     "retry": null,
-    "parked": 887
+    "parked": 891
    },
    "cur": [],
    "ld": [
@@ -811,12 +846,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T14:25:33Z",
-    "ld": 4.69,
+    "at": "2026-12-24T14:28:48Z",
+    "ld": 4.49,
     "c": 8,
     "sb": 1,
     "dk": [
-     38.6,
+     38.2,
      228.3
     ],
     "ss": [
@@ -828,12 +863,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T14:23:25Z",
-    "ld": 9.09,
+    "at": "2026-12-24T14:26:07Z",
+    "ld": 5.63,
     "c": 12,
     "sb": 0,
     "dk": [
-     356.7,
+     382.7,
      926.4
     ],
     "sn": []
@@ -866,30 +901,21 @@
      "open": true
     }
    },
-   "at": "2026-12-24T14:25:26+00:00"
+   "at": "2026-12-24T14:28:36+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T14:25:26+00:00"
+   "at": "2026-12-24T14:28:36+00:00"
   }
  },
  "fw": {
-  "at": 1798122303,
+  "at": 1798122447,
   "s": [
    [
     "main",
     "T-11287",
     "held",
     1797858554,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11887",
-    "held",
-    1797940834,
     [],
     0,
     0
@@ -1132,21 +1158,12 @@
    ],
    [
     "main",
-    "T-11985/Pernille",
-    "held",
-    1798120860,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12252/Idris",
     "review",
     1798120695,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1274,7 +1291,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1290,6 +1307,15 @@
       0
      ]
     ],
+    0,
+    0
+   ],
+   [
+    "b",
+    "T-11993/Odalys",
+    "building",
+    0,
+    [],
     0,
     0
    ]
@@ -1512,35 +1538,41 @@
   ],
   "x": [
    "held",
-   "T-11887",
-   3024,
-   2
+   "T-12019/Pernille",
+   262,
+   1
   ]
  },
  "ck": {
-  "at": 1798122326,
+  "at": 1798122516,
   "n": 5,
   "j": [
    [
     "T-12757",
-    0,
-    null,
-    1798121369
+    2,
+    1,
+    1798122345
    ],
    [
     "T-12610",
+    2,
     0,
-    null,
-    1798122037
+    1798122345
    ],
    [
     "T-12252",
     0,
     null,
     1798122335
+   ],
+   [
+    "T-12703",
+    0,
+    null,
+    1798122427
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1550,7 +1582,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-24T09:23:42-05:00"
+   "at": "2026-12-24T09:28:52-05:00"
   },
   {
    "w": "Operator",
@@ -1596,19 +1628,40 @@
    "e": "high",
    "t": "Work session \u2013 3 tasks",
    "at": "2026-12-24T04:44:01-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-24T09:26:48-05:00"
   }
  ],
  "reply": {
   "sent": "2026-12-24T14:20:59Z",
   "seconds": 160.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8036143480",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Will these investigations use as..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1617,13 +1670,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
-  "lanes": 5,
-  "total": 13,
-  "at": "9:25 AM",
+  "main": 10,
+  "lanes": 6,
+  "total": 16,
+  "at": "9:29 AM",
   "why": "",
-  "at_iso": "2026-12-24T14:25:00+00:00",
+  "at_iso": "2026-12-24T14:29:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 9:25 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:29 AM ET</p></section>"
  }
 }

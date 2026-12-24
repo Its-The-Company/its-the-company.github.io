@@ -38,6 +38,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-12610 third read 12-24 (Idris, Dice's tap within 30 MB), 93f412e866: PASS by reading. Next: the phone check, the join, then my record. Lessons: reviews-2026-12-24.
+- T-8713 second read 12-24 (Idris, any theme file), 4ecf9dbab1: PASS by reading. Next: its MacBook run green, the join, then my record. T-12340's replay must pass the theme in TreeLetters.swift. Lessons: reviews-2026-12-24.
 - T-12340 join, third read 12-24 (Idris, 11ba20d0b6): sound, no record yet; next is the replay over T-12604, then a reader. Lessons: reviews-2026-12-24.
 - T-12351 build 12-23 (the Builder says when a List hides rows), 3a1e6fe2d5: merging with T-12604. After it: the words in builder-blocks.md, the look on the Simulator. Lessons: builds-2026-12-23.
 - Python layer (code-layer.md), 12-24: T-12506 (steps 2, 3) is on main; T-12604 (4, 5) is merging; T-12657 (6, 7) is built in its own copy, partial. Its first Swift run: 70 of 71; the canvas draws a person's own Python; the red one is mended, not yet seen green. Next for T-12657, in state.md beside its copy: that run's result, the rebase once T-12604 is in, a reader, the look on the iPhone 17e Simulator. Before step 8: `ground`'s tap links and long lists, and what Edit with AI may do to such a layer. Lessons: builds-2026-12-23.

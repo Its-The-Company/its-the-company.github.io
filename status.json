@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T14:48:28.167149+00:00",
+ "at": "2026-12-24T14:52:00.562759+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 20982,
+   "seconds": 21194,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 20963,
+   "seconds": 21175,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 16251,
+   "seconds": 16464,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 9326,
+   "seconds": 9539,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 7833,
+   "seconds": 8046,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-12759 study section in Gallery",
    "model": "opus",
    "started": "2026-12-24T12:45:02.367Z",
-   "seconds": 7405,
+   "seconds": 7618,
    "finished": null
   },
   {
@@ -156,7 +156,7 @@
    "task": "[build] T-12346 charts Points ends mend",
    "model": "opus",
    "started": "2026-12-24T14:07:09.975Z",
-   "seconds": 2478,
+   "seconds": 2690,
    "finished": null
   },
   {
@@ -164,7 +164,7 @@
    "task": "[build] T-10080 Setup tab",
    "model": "opus",
    "started": "2026-12-24T14:11:46.225Z",
-   "seconds": 2201,
+   "seconds": 2414,
    "finished": null
   },
   {
@@ -172,7 +172,7 @@
    "task": "[build] T-12264 and T-12262 privacy texts",
    "model": "opus",
    "started": "2026-12-24T14:27:18.634Z",
-   "seconds": 1269,
+   "seconds": 1481,
    "finished": null
   },
   {
@@ -180,7 +180,7 @@
    "task": "[design] Theme contrast and chart message words",
    "model": "opus",
    "started": "2026-12-24T14:38:09.699Z",
-   "seconds": 618,
+   "seconds": 830,
    "finished": null
   }
  ],
@@ -222,7 +222,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 464,
+  "runnable_count": 463,
   "blocked_count": 16
  },
  "meter": {
@@ -268,7 +268,7 @@
    "of": 3,
    "read_at": "2026-12-24T09:25:45.486061-05:00"
   },
-  "read_at": "2026-12-24T14:49:00+00:00",
+  "read_at": "2026-12-24T14:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -424,7 +424,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T09:49:00-05:00",
+  "at": "2026-12-24T09:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -639,6 +639,11 @@
   ],
   "done": [
    {
+    "w": "Odalys",
+    "t": "The nightly checks of our home-screen widgets took too long for one run and were cut off; they...",
+    "at": "2026-12-24T09:49:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "Ask the app's AI chat for a widget and it now makes one you can edit in the Builder and opens a...",
     "at": "2026-12-24T09:41:00-05:00"
@@ -647,22 +652,21 @@
     "w": "Operator",
     "t": "A later MacBook job for the same work (J-20261224-0817-host-suite) passed, so the failed job...",
     "at": "2026-12-24T09:09:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The New York train trial now sends one record alone after a failed round, and keeps iCloud's own...",
-    "at": "2026-12-24T08:57:00-05:00"
    }
   ],
   "count": {
-   "next": 464,
+   "next": 463,
    "wait": 2,
    "blocked": 14,
    "you": 9
   },
   "fin": {
-   "n": 18,
+   "n": 19,
    "rows": [
+    [
+     "T-12498",
+     "Split the widget checks over..."
+    ],
     [
      "T-9809",
      "Open a new project's AI..."
@@ -682,10 +686,6 @@
     [
      "T-12049",
      "Name the Leaderboard part in..."
-    ],
-    [
-     "T-8861",
-     "Keep the Gallery's community..."
     ]
    ]
   }
@@ -729,13 +729,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T14:48:28Z",
+  "at": "2026-12-24T14:52:00Z",
   "s": {
-   "T-12742": [
-    "mergeq",
-    "1st to merge",
-    1798122928167
-   ],
    "T-12757": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -744,7 +739,7 @@
    "T-12657": [
     "testq",
     "1st for a Simulator",
-    1798123708167
+    1798123740562
    ],
    "T-11969": [
     "merged",
@@ -772,7 +767,6 @@
    ]
   },
   "nm": {
-   "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests",
    "T-12757": "Reach every setting in an open Builder layer",
    "T-12657": "Find a project's Python files for a Builder layer",
    "T-11969": "Run every unit test on the new widget picker",
@@ -781,13 +775,13 @@
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
-   "T-12742": "Operator",
    "T-12757": "Idris",
    "T-12657": "Pernille",
    "T-11969": "Idris",
    "T-11890": "Operator",
    "T-9863": "Idris",
    "T-12388": "Idris",
+   "T-12498": "Odalys",
    "T-9809": "Idris",
    "T-11985": "Pernille",
    "T-10074": "Idris",
@@ -798,16 +792,15 @@
    "T-10565": "Odalys",
    "T-12055": "Idris",
    "T-12240": "Pernille",
-   "T-12560": "Idris",
-   "T-12600": "Idris"
+   "T-12560": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-24T14:48:28Z",
+  "at": "2026-12-24T14:52:00Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -816,12 +809,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 18288,
+    "held": 18292,
     "retry": null,
-    "parked": 911
+    "parked": 914
    },
    "cur": [],
    "ld": [
@@ -831,8 +824,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T14:48:44Z",
-    "ld": 5.13,
+    "at": "2026-12-24T14:52:08Z",
+    "ld": 4.88,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -848,12 +841,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T14:46:39Z",
-    "ld": 55.61,
+    "at": "2026-12-24T14:50:39Z",
+    "ld": 45.05,
     "c": 12,
     "sb": 3,
     "dk": [
-     369.2,
+     367.3,
      926.4
     ],
     "sn": [
@@ -890,15 +883,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T14:48:28+00:00"
+   "at": "2026-12-24T14:52:00+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T14:48:28+00:00"
+   "at": "2026-12-24T14:52:00+00:00"
   }
  },
  "fw": {
-  "at": 1798123646,
+  "at": 1798123914,
   "s": [
    [
     "main",
@@ -1505,17 +1498,22 @@
     "T-12657",
     1798121326,
     0
+   ],
+   [
+    "T-12742",
+    1798123787,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12019/Pernille",
-   282,
+   286,
    1
   ]
  },
  "ck": {
-  "at": 1798123708,
+  "at": 1798123920,
   "n": 5,
   "j": [
    [
@@ -1532,12 +1530,12 @@
    ],
    [
     "T-12703",
+    2,
     0,
-    null,
-    1798122427
+    1798123839
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1591,8 +1589,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 9:47 AM Message on GitHub",
-   "at": "2026-12-24T09:47:38-05:00"
+   "t": "Work session \u2013 3 tasks",
+   "at": "2026-12-24T09:49:21-05:00"
   },
   {
    "w": "Operator",
@@ -1605,38 +1603,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-24T14:46:19Z",
-  "seconds": 77.0
+  "sent": "2026-12-24T14:47:03Z",
+  "seconds": 134.0
  },
- "inbox": [
-  {
-   "id": "c8036747773",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Is there any way to run such a test..."
-  },
-  {
-   "id": "c8036755613",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "It looks like only 2 slots are..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1648,10 +1624,10 @@
   "main": 10,
   "lanes": 6,
   "total": 16,
-  "at": "9:49 AM",
+  "at": "9:52 AM",
   "why": "",
-  "at_iso": "2026-12-24T14:49:00+00:00",
+  "at_iso": "2026-12-24T14:52:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:49 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:52 AM ET</p></section>"
  }
 }

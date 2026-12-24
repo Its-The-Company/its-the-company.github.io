@@ -5,7 +5,7 @@ section: "documents"
 description: "The Pattern layer&#x27;s solid kind turns one of the five regular solids and draws its corners&#x27; edges as lines (PatternFigure.solid()). A model generalises it: a 3D file the person adds to the project is read once, at\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/pattern-3d-model.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/pattern-3d-model.md</code></span></div><h1>Pattern: draw a 3D model (T-10414)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/pattern-3d-model.md</code></span></div><h1>Pattern: draw a 3D model (T-10414)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -109,7 +109,7 @@ refuses.
 
 **The budget is by the measure a model is drawn with.** A face costs its corners and a close, so a closed mesh of
 triangles costs a third more as faces than as edges. `draw` says which is counted; nil counts the larger, which is what
-the Builder's import asks, so the Draw row can change without the file. A mesh is fitted to the frames the block has
+the Builder's import asks, so the Draw as row can change without the file. A mesh is fitted to the frames the block has
 when it is imported. If the loop is made longer later, the compiler gives it fewer frames, and choosing the file again
 simplifies it for the longer loop.
 
@@ -187,7 +187,7 @@ figures under the Draws row's *A figure*. With `draws` `function` the person's f
 the tree's budget, since it is not in the tree. Both readers of the design file take such a design as it is, and the
 model's settings stay in it: Draws back to *A figure* draws the model again. `BuilderPattern.changeDraws` clears `a`, `b`,
 `c` and `detail` either way, so the model's Tilt (`b`) is not handed to the function, nor a function's `b` read as a
-Tilt; the mesh, the file's name, Draw and Up are not touched. In a widget that holds both a model and a function layer,
+Tilt; the mesh, the file's name, Draw as and Up are not touched. In a widget that holds both a model and a function layer,
 the mesh takes its own bytes of `PATTERN_TREE_MOST` first and the function's points share what is left (`own_share`);
 when both loop they halve `PATTERN_DRAWN_MOST` (`drawn_share`). The two names that met are kept apart: `PATTERN_DRAWS` is
 the setting `draws` (figure, function), `PATTERN_MODEL_DRAWS` the setting `draw` (edges, faces).
@@ -200,7 +200,7 @@ the setting `draws` (figure, function), `PATTERN_MODEL_DRAWS` the setting `draw`
 - **Edit with AI never changes a mesh.** Its rules say so, and `AIEditBuilder.modelProblem` refuses a design whose model
   is not, number for number, one the earlier design held, or whose Pattern still of the kind model lost its own. Such a
   Pattern may be restyled, moved, copied, made another kind or deleted (review, 12-22).
-- **Draw** (`draw`) Edges or Faces, and **Up** (`up`) Y or Z.
+- **Draw as** (`draw`; Maren, 12-22: not "Draw", one letter from the row Draws) Edges or Faces, and **Up** (`up`) Y or Z.
 - **Tilt** is the `b` row, as for `solid`. Motion, frames, seconds, ink, line width and ground are the block's own rows.
   One colour, `stroke`, is both drawings' ink; the width row is hidden for Faces.
 - The mesh counts in the widget's shared tree budget for every copy of the layer, still or looping. A copy past its

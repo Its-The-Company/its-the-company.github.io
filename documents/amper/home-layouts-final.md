@@ -25,7 +25,7 @@ app was run for it. Step 1 of section 7 is being built (T-12665).
 4. **A new layout is blank,** or comes from the Gallery, or from a file somebody shared.
 5. **Adding apps is a search,** with a sort by most opened when there are counts.
 6. **The layout's Edit with AI chat can change anything on it,** and replaces every kind of automatic arranging. How it
-   works is its own page, ai-across-the-app.md.
+   works is its own page, [ai-across-the-app.md](ai-across-the-app.html).
 
 
 
@@ -144,8 +144,8 @@ the foot; that has to be seen on an iPhone SE Simulator before it is called done
 ### The AI's button
 
 The AI button is left of + on the page, and the tab has one in the same place. On the page it opens the layout's own chat,
-which may change the whole layout from any prompt, files or pictures, with Undo; ai-across-the-app.md
-says how (being written on 12-24 as its own page). The AI needs Pro and the person's own key. So Fill from Screenshots stays in More: it is free and works on the phone alone.
+which may change the whole layout from any prompt, files or pictures, with Undo; [ai-across-the-app.md](ai-across-the-app.html)
+says how ([its own page](ai-across-the-app.html)). The AI needs the person's own key. So Fill from Screenshots stays in More: it is free and works on the phone alone.
 
 ## 3. A new layout: blank, or from the Gallery
 

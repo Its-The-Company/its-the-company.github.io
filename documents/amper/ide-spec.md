@@ -551,9 +551,9 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `pro:e.live` | Live with Pro | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.live.on` | Live | owned by s5.7 (T-0333); used here | DRAFT |
    | `about.countdown` | Days to a date you choose. / The clock and the dates you save. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.sun` | Sunrise and sunset for a place you save. / A saved place; worked out on this iPhone. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.steps` | Today’s steps and floors. / Motion & Fitness, asked once. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.distance` | How far you are from a saved place. / Your location while PyWidget is open, asked once. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.sun` | Sunrise and sunset for a place you save. / A saved place, or your location if you turn that on; worked out on this iPhone. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.steps` | Today’s steps and floors. / Your steps, floors and distance from Motion & Fitness, asked once. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.distance` | How far you are from a saved place. / Your location while PyWidget is open, asked once, and the places you save. | detail sheet, What it shows / Uses | DRAFT |
    | `about.altitude` | Your altitude, with its accuracy. / Your location while PyWidget is open, asked once. | detail sheet, What it shows / Uses | DRAFT |
    | `about.habits` | A week of the habits you log. / What you log in PyWidget. | detail sheet, What it shows / Uses | DRAFT |
    | `about.shortcuts` | Your shortcuts, one tap away. / The shortcut names you pick. | detail sheet, What it shows / Uses | DRAFT |
@@ -561,7 +561,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `about.progress` | How much of the day has gone. / The clock. | detail sheet, What it shows / Uses | DRAFT |
    | `about.quote` | A public-domain quote each day. / A list inside PyWidget. | detail sheet, What it shows / Uses | DRAFT |
    | `about.clocks` | The time in the places you pick. / The clock and time zones. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.github` | Stars, issues and checks for a repository. / GitHub, over the network; your token if you add one. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.github` | Stars, issues and checks for a repository. / The repository you name, asked of GitHub, with your token if you add one. Until you name one, python/cpython. | detail sheet, What it shows / Uses | DRAFT |
 
 </div>
 

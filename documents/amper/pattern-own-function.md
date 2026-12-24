@@ -68,7 +68,7 @@ its phase as `frame / numbers["frames"]`, so its last frame runs into its first.
 ## 3. Limits, and the plain message
 
 Every failure is drawn, never raised: the layer shows one plain line in the secondary ink, in place of the figure, and
-the rest of the widget draws. The words (DRAFT, for Maren) name the function:
+the rest of the widget draws. The words (Maren's, 12-22) name the function:
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1: 3. Limits, and the plain message, scrolls sideways" style="--tw:640px" markdown="1">
@@ -79,9 +79,10 @@ the rest of the widget draws. The words (DRAFT, for Maren) name the function:
 | it runs past its time | `figure() took longer than 0.5 s` |
 | its points are too many | `figure() drew more than the 30,000 points this layer holds` |
 | they take too much of the tree | `figure() drew more points than fit this layer's 96 KB of the widget` |
-| it returns something else | `figure() must return points: a list of (x, y), or a list of such lists` |
+| it returns something else | `figure() must return points, such as [(0, 0), (100, 100)]` |
 | a number is not finite | `figure() returned a point that is not a finite number` |
 | the Builder names a function the project no longer has | `figure() is not in this project` |
+| the Builder has none chosen yet | `No function chosen yet` |
 
 </div>
 
@@ -137,8 +138,12 @@ My function, the Kind row and the figure's own numbers give way to:
 * **Function**: the name of a top-level `def <name>(frame, size, numbers):` in one of the project's own Python files
   (beside the view, never a view file), picked from a list the app finds as it finds a Button's functions; the
   design holds only the name, never the module, so renaming the file never breaks the design (the compiled view names
-  the file, so it draws `stopped: FileNotFoundError` until it is compiled again). A name the project no longer has draws the plain message "figure() is not in this project".
-* **a, b, c**: the numbers handed to it, 0 by default (any number within the catalog's limit).
+  the file, so it draws `stopped: FileNotFoundError` until it is compiled again). A name the project no longer has
+  draws the plain message "figure() is not in this project", and with none picked yet "No function chosen yet". A
+  project with no such function shows how to write one, with two lines of code that work
+  (`BuilderPatternWords.example`, a line from corner to corner).
+* **a, b, c**: the numbers handed to it, 0 by default (any number within the catalog's limit), and a line under them
+  saying how the function reads one.
 * **Motion**, **Frames**, **Seconds**, the inks, **Line width** and **Label**: as for a figure.
 
 The compiled view runs the function's file once per run by its path (as `RUN_ACTION` does) and hands the function to

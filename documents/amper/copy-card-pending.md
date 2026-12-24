@@ -62,6 +62,7 @@ File: `pywidget/widgets/premade/catalog.json` (`caption`, `uses`, `empty_line`);
 
 - `st.empty` / `empty_line` (tile line when nothing is saved yet): "No data yet, so this shows sample data." Approved 2026-11-16.
 - **Fixed (T-1147):** the five uses lines read "while PyWidget is open", "in PyWidget", "gives PyWidget", "inside PyWidget"; catalog.json regenerated, host tests green on both interpreters. *T-4671:* until today this table still showed the five old lines with "the app"; it now shows catalog.json's text, read 2026-11-17, which is what s9.11 lists.
+- **Changed since (T-12387, 2026-12-23):** the table above is the wording as approved. The Uses lines of sun, steps, distance and github now say all their code reads and sends, in the same voice; today's words are in `draw_gallery.py` ABOUT and s9.11.
 
 ## 2. Gallery, rest of s9.11: approved 2026-11-16, except six add steps
 
@@ -220,9 +221,36 @@ Source: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s11.13 (`st.main`) a
 - **No line:** "... but the refresh failed: [Error]. The widget keeps ..." (the rest as above).
 - **No type:** "[file] reached its widget, but the refresh failed in [path], line [n]." or, with no line either, "... but the refresh failed." Never "An error" (the Swift's stand-in today, which puts a capital after the colon) and never a bare status word (row 32's reason).
 - **`InternalError`** (ADR-007 am. 4: `start_failed`, so the script never ran; `WidgetBadge.couldNotRun`): "[file] reached its widget, but the refresh didn't start. The widget keeps its last picture." It stops there. Nothing in the person's code caused it, so "Fix the error" would be untrue, as with row 32's `internal_error`.
-- **`timeout`:** as the main line, with [Error] "TimeoutError" and the line the run was in when it was stopped (`WidgetStatus.timeout`).
+- **`timeout`:** *changed 2026-12-22, see "Second reading" below.* It was: as the main line, with [Error] "TimeoutError" and the line the run was in when it was stopped (`WidgetStatus.timeout`).
 
 **For Idris, with the code.** In `WidgetScriptSaveTests.swift`, the assertions at lines 811 and 842 quote the old `con.refresh.fail` words, and line 743 quotes the old `st.main` console words. The prefix checks at 738, 862, 883 and 887 ("imports main.") still hold. Once the words are in, `documents/app/project-save.md` changes with them. I heard no line read aloud and ran nothing: this is a reading of the docs and the Swift at bd18d6edc6.
+
+### Second reading: `con.part.notsent`, and the timeout form of `con.refresh.fail` (Maren, 2026-12-22)
+
+Both follow the voice rule (`creative/approved.md` entry 8), so neither needs an Investor card. [file], [path], [n] and [reason] are filled in; every other character is as written.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Second reading: con.part.notsent, and the timeout form of con.refresh.fail…, scrolls sideways" style="--tw:1563px" markdown="1">
+
+| Key | Where | Draft | Decision | Words now | Reason |
+|---|---|---|---|---|---|
+| `con.part.notsent` | Console, once per file and reason: a widget file other than the open one was refused at a boundary, or a refused one was retried | [file] didn't reach its widget [id] with its project's changes. [reason] | rewrite | [file] didn't reach its widget with this project's latest files. [reason] | [id] came out, as in `con.refresh.fail`: [file] already says which widget, the id can be the long "[project ID].[output]" key, and the reasons that are about an id name it themselves. "This project's ... files" is the Page's phrase ("The widget didn't get this project's files."), and it ends the two uses of "its" that meant two things. "Latest" says the widget is behind, and it stays true on a first send, where nothing has "changed". |
+| `con.refresh.fail`, `timeout` | Console, the outcome `timeout` only | [file] reached its widget, but the refresh failed: TimeoutError in [path], line [n]. The widget keeps its last picture. Fix the error, then run or close the file to try again. | rewrite | [file] reached its widget, but the refresh ran out of time in [path], line [n]. The widget keeps its last picture. Make the code faster, then run or close the file to try again. | Ines is right that "Fix the error" reads oddly here. PyWidget stopped the run at its time limit (`RunResultSink`: "interrupted" with the budget's stop sent), so the code raised nothing and there is no error to fix. "Fix the cause" would leave the person to guess the cause. "Ran out of time" says it, and "Make the code faster" is what to do. "The code", not "that line": the line is where the run was when it stopped, and the slow part may be earlier. |
+
+</div>
+
+
+**`con.part.notsent`, no variants.** One sentence, then the reason as it comes. I read it with the reasons in `WidgetScriptSave.swift`, `ProjectSendPlan.Refusal`, `WidgetIDProblem` and `ProjectIndex` (`sameWidgetLine`, `widgetOwnerUnknown`).
+
+- **[file] stays the subject.** Many reasons begin "Its project ...", "Its widget's folder ..." or "It keeps the New widget id ...", and there "it" is the file. "[file]'s widget didn't get ...", or a clause about the widget before the reason, would make "Its widget" mean the widget's widget.
+- **Nothing about what the widget shows meanwhile.** "Keeps its last picture" is not true of every refusal: a widget never sent has no picture, and one with an older copy can still run that copy. "Didn't reach ... with this project's latest files" is true of all of them, and the Page doesn't say it either.
+- **No next step of its own.** Where there is something to fix, most reasons say it ("rename it", "Pick another id") or make it plain ("over 1000 files"). A rename or a delete in PyWidget is itself a boundary, and so is leaving a file after an edit, so the send goes again without being asked. A general "then run or close the file" would also contradict `widgetOwnerUnknown` ("Close PyWidget, open it again, then try again.") and repeat `busyWhy` ("The next save sends it again.").
+
+**`con.refresh.fail`, `timeout`, with no line:** "[file] reached its widget, but the refresh ran out of time. The widget keeps its last picture. Make the code faster, then run or close the file to try again."
+
+**An `error` whose type is TimeoutError** (the script's own, from a slow `net.get` for example) keeps the main line and "Fix the error": there the code did raise it. So the Swift chooses by the outcome, `.timeout`, not by the type's name. The main line and its other variants do not change.
+
+**For Idris, with the code.** `testAnUnlistableProjectSaysWhyAtADelete` and the "side.py didn't reach its widget tide" assertion in `WidgetScriptSaveTests.swift` quote the old `con.part.notsent`, and `testTheRefreshFailedLineNamesTheFileAndOnlyAScriptsFailure` quotes the old timeout line. With no [id], the same file refused for the same reason under a new id is not said again, which is what "once per file and reason" already promised. This is a reading of the docs and the Swift at d7e92afdbf; I built nothing and heard nothing read aloud.
 
 ## T-11929: the words around a widget nobody has made yet (Maren, 2026-12-22)
 
@@ -233,7 +261,7 @@ The card's own words are in `states/state-tokens.json` (`unset.none.*`) and rule
 **2. The console line when a file becomes another widget: words settled, not built.** `ConsoleModel.idChangeLine` (`pywidget/ios/App/PyWidgetApp.swift`) still says the widget's key, which starts with a project's long ID. Five open copies were editing that file on 12-22, so the change waits for a line of its own. [file] is the file's name; [was] and [now] are `WidgetNames.named(id).title` for the old and the new widget.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: T-11929: the words around a widget nobody has made yet (Maren, 2026-12-22), scrolls sideways" style="--tw:488px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: T-11929: the words around a widget nobody has made yet (Maren, 2026-12-22), scrolls sideways" style="--tw:488px" markdown="1">
 
 | Outcome | Names | Words |
 |---|---|---|

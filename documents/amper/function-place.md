@@ -101,8 +101,8 @@ widget placed yet, only states 1, 2, 3 and 9 can show.
 | 2 | The function's own file has a refused import (save-time `scan_source`, the first `Refusal.name`) | Runs in PyWidget: it imports {module}, which a widget can't load | In PyWidget |
 | 3 | The widget's view or one of its data functions has one (`SendLane.runs` misfit) | Runs in PyWidget: this widget imports {module}, which a widget can't load | In PyWidget |
 | 4 | Chosen "Always run in PyWidget" | Runs in PyWidget: you chose this | In PyWidget |
-| 5 | The widget was moved out of the lane (`lane-moved` / LaneChoice reason) | memory: Runs in PyWidget: this widget needs more memory than a widget has. time: Runs in PyWidget: this widget takes too long to draw. killed or refused: Runs in PyWidget: iOS stopped this widget | In PyWidget |
-| 6 | `WhyNot.moved(word)` | timeout, stuck: Runs in PyWidget: a tap ran out of time. oom_guard, killed: Runs in PyWidget: a tap ran short of memory | In PyWidget |
+| 5 | The widget was moved out of the lane (`lane-moved` / LaneChoice reason) | memory: Runs in PyWidget: this widget needs more room to run than a widget has. time: Runs in PyWidget: this widget takes too long to draw. killed or refused: Runs in PyWidget: iOS stopped this widget | In PyWidget |
+| 6 | `WhyNot.moved(word)` | timeout, stuck, time: Runs in PyWidget: a tap ran out of time. oom_guard, killed: Runs in PyWidget: a tap ran short of memory. size: Runs in PyWidget: in a tap, a website's answer was larger than a widget can take | In PyWidget |
 | 7 | `WhyNot.tooSlow` with a measured tap | Runs in PyWidget: its taps take up to {s} s, and the limit is 1 s | In PyWidget |
 | 8 | `WhyNot.tooSlow` before any measured tap, or `.notMeasured` with no lane run yet | Not measured yet: runs in PyWidget first | Not measured yet |
 | 9 | Fits (`whyNot` nil) | Runs in the widget | In the widget |
@@ -134,6 +134,8 @@ widget placed yet, only states 1, 2, 3 and 9 can show.
 
 ## 4. Words (DRAFT for <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>, inside the approved voice)
 
+`fp.memory` and `fp.tapAnswer` are no longer drafts: words by Maren, 12-23 (T-12025).
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: 4. Words (DRAFT for C51, inside the approved voice), scrolls sideways" style="--tw:547px" markdown="1">
 
@@ -143,11 +145,12 @@ widget placed yet, only states 1, 2, 3 and 9 can show.
 | `fp.module` | Runs in PyWidget: it imports {module}, which a widget can't load |
 | `fp.widgetModule` | Runs in PyWidget: this widget imports {module}, which a widget can't load |
 | `fp.chosen` | Runs in PyWidget: you chose this |
-| `fp.memory` | Runs in PyWidget: this widget needs more memory than a widget has |
+| `fp.memory` | Runs in PyWidget: this widget needs more room to run than a widget has (T-12025: also after a website's answer too large for the widget; "to run", as "room" alone is space on screen in the Builder) |
 | `fp.draw` | Runs in PyWidget: this widget takes too long to draw |
 | `fp.stopped` | Runs in PyWidget: iOS stopped this widget |
 | `fp.tapTime` | Runs in PyWidget: a tap ran out of time |
 | `fp.tapMemory` | Runs in PyWidget: a tap ran short of memory |
+| `fp.tapAnswer` | Runs in PyWidget: in a tap, a website's answer was larger than a widget can take (T-12025) |
 | `fp.slow` | Runs in PyWidget: its taps take up to {s} s, and the limit is 1 s |
 | `fp.new` | Not measured yet: runs in PyWidget first |
 | `fp.untilSave` | Until you change its code. |

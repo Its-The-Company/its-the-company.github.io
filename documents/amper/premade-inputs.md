@@ -783,9 +783,11 @@ rain says "Dry all day" and draws no band. Small and Medium carry the credit lin
 Maren) at caption2; Large adds High, Low and Rain rows; Lock Screen rectangular and inline carry none (see Open).
 
 **Where it fetches.** In PyWidget's run, never in the widget: the script uses `pywidget.http`, which the lane scan
-keeps out of the widget lane, so the premade is placed in the app lane and runs when PyWidget is open. That is also
-what the terms ask ("Applications on mobile devices must not retrieve new data as long as the application is not in
-use"). The widget draws what the last run saved: a timeline entry each hour moves the dot and the window with no run.
+keeps out of the widget lane, so the premade is placed in the app lane. PyWidget also runs it with nobody using the app
+(a background refresh, a Shortcut), which the terms do not allow to ask ("Applications on mobile devices must not
+retrieve new data as long as the application is not in use"): since T-12039 (2026-12-22) MET Norway is asked only while
+PyWidget is in front of the person, whatever started the run (documents/app/gallery.md). The widget draws what the last
+answer saved, with its time: a timeline entry each hour moves the dot and the window with no run.
 
 **L16's conditions, where each is held** (`weather.py`, tests in `tests/widgets/test_premade_weather.py`):
 
@@ -819,7 +821,7 @@ has, the premade should not ship. (2) The Lock Screen families have no room for 
 widget": say whether the system families and the app are enough (frames gap 7). (3) The privacy text must say that the
 saved place's coordinates and the phone's IP address go to MET Norway's servers in Oslo and are logged there (L16,
 terms "Personal data"). (4) At real volume the terms ask for our own caching proxy: a server, the Investors' call (L16
-ceiling). (5) 12-hour times only, as the frames draw. (6) When T-0793's background refresh lands, each wake would run this premade with no one using the app: the terms' "must not retrieve new data as long as the application is not in use" then needs a fresh answer from the Investors before the premade is allowed in a background run; the floor and backoffs above hold either way.
+ceiling). (5) 12-hour times only, as the frames draw. (6) When T-0793's background refresh lands, each wake would run this premade with no one using the app: the terms' "must not retrieve new data as long as the application is not in use" then needs a fresh answer from the Investors before the premade is allowed in a background run; the floor and backoffs above hold either way. It landed, and each wake did ask, until T-12039 (2026-12-22): a wake still runs the premade, and asks MET Norway nothing.
 
 ### 3.9 Site status (`sites.py`; T-4710, Pernille, 2026-11-28)
 
@@ -885,6 +887,7 @@ once. The requests go out together, one thread each: a widget run has 5 seconds 
 | a certificate or App Transport Security refusal | down ("not secure") | |
 | a redirect `pywidget.http` will not follow (https to http, more than five), or any other failure | down ("failed") | |
 | a request still running when the wait ends | nothing | the run moves on; the address waits its 5 minutes |
+| MET Norway's address while PyWidget isn't open (`errors.NotInUse`, T-12039) | nothing | nothing left the phone; the next run with PyWidget open asks at once |
 
 </div>
 
@@ -911,7 +914,8 @@ capitals or autocorrect, and the check on Save above. Both are keyed on the Site
 "Invalid", "Not yet", "Address not valid", "1 of 2 up", "No sites" and the two footers are DRAFT for Maren, as is the
 slow bar's height and the 1,000 ms line. (3) A server slower than the wait (4 s at most) reads "down"; a status widget
 in a 5-second run cannot wait longer. (4) When T-0793's background refresh lands, each wake would ask these servers
-with no one using the app, on cellular data too; whether Site status takes part is a decision for then. (5) Not seen
+with no one using the app, on cellular data too; whether Site status takes part is a decision for then. It landed and
+Site status takes part; since T-12039 its footer and its Gallery line say "also in the background". (5) Not seen
 on a real iPhone: the threads, the 5-second run with four real servers and the Range header are host and Simulator
 checks only. (6) An https address that redirects to http reads "down" ("failed"), since `pywidget.http` will not
 follow it; whether the widget should say so in other words, or count it otherwise, is DRAFT for Maren.
@@ -1302,8 +1306,8 @@ mixed already (straight in the four "couldn't" lines, curly in "hasn’t", "can�
 | `page.hb.del` | Delete “{name}”? Its check-ins are deleted too. | confirmation |
 | `page.gh.bad` | Enter it as owner/name, like python/cpython. | refusal |
 | `page.gh.foot` | Public repositories only. The widget asks GitHub for this repository’s numbers about every 15 minutes. | GitHub footer |
-| `page.wx.foot` | The widget asks MET Norway for this place’s forecast, when PyWidget is open. Its coordinates and this iPhone’s address are sent and logged there. | Next 24 hours footer (DRAFT, T-4707) |
-| `page.st.foot` | Up to four. PyWidget asks each one at most every 5 minutes, when PyWidget is open, and keeps 24 hours of answers on this iPhone. | Site status footer (DRAFT, T-4710) |
+| `page.wx.foot` | The widget asks MET Norway for this place’s forecast only while PyWidget is open. Its coordinates and this iPhone’s address are sent and logged there. | Next 24 hours footer (DRAFT, T-4707, T-12039) |
+| `page.st.foot` | Up to four. PyWidget asks each one at most every 5 minutes, also in the background, and keeps 24 hours of answers on this iPhone. | Site status footer (DRAFT, T-4710, T-12039) |
 | `page.st.addr` | A web address, like example.com. Without http:// or https:// in front, https:// is used. | under Address, in a site's sheet (DRAFT, T-4710) |
 | `page.st.bad` | Enter a web address, like example.com. | refusal under Address, in a site's sheet (DRAFT for Maren, T-6058) |
 | `page.sc.foot` | Type the name exactly as it is in Shortcuts. PyWidget can’t see your shortcuts to check it. | Shortcuts footer |

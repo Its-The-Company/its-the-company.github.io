@@ -33,6 +33,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Goal: own the company's measurements; a cost-per-finished-task line that falls week over week, method beside it. Later run operations, if the numbers earn it.
 - Ines's conditions: by task kind first, each worker sees own numbers first; a quality number beside every cost change; blocker check before cost if blocked hours are large.
 - Site chat plan facts: measured floors behind #24
+- Deep clean 12-23: what the sweeps miss, what may not go
 - Archive: dated task notes and older lessons (11-07 T-3221 moved the rest there; 11-14 T-4213, T-4232 too; 12-15 T-8131, T-8362; nothing deleted).
 
 ## Open (2026-11-17)
@@ -40,6 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
+- T-12025 join 12-23: a range-diff of all "=" says the patches are the same, not that they work on the new main. Read what main gained in the files both touch: T-12039's `bound.reads()` broke T-12506, which had landed 20 minutes before.
 - T-11014 12-23: run a new test on the old code first: mine passed there, on a file that wasn't guarded. "Probably cured" in a handoff: read the last job's log; it wasn't.
 - T-11407 12-23, part 8: a tool's timeout does not end a child the kernel holds; it waits for it. Put such a read in a child of its own. Copy of a MacBook job: the scratch disk's name has a space, so give it a TMPDIR through a link without one (scratch copyjob8.py --link), and prove each leftover red is the copy's own. Plant the fault in old and new code side by side.
 (12-20 T-10968: memory_archive --limit 2 moved 12 lessons to archive.md, T-9503..T-10946; read there.)

@@ -15,7 +15,7 @@ Idris, 2026-12-21. Asked by an Investor, #503 (c7935666134): steps 1 to 3 of `do
 
 Reviewed by Pernille, 2026-12-22, and widened that night by an Investor's word that "anything should be supported using the proposed Code Block layer" (#547, c7937778690).
 
-**Status: ready to build**, in the order of section 8. Section 11 holds the review's decisions, how each was checked and what was not. "Tried" below means run on the Mac, through the app's own runtime or a rough prototype of the helper; nothing here was run on an iPhone. The words a person reads are drafts for Maren.
+**Status: being built**, in the order of section 8. Steps 2 and 3, the helper and what it says when the code goes wrong, are in the runtime since 23 December (T-12506). Nobody can add the layer yet, so `documents/app/builder-blocks.md` says nothing of it; once step 8 shows it, that page should say what section 1 does, section 6's table, and that a picture is a PNG of at most 1 MB and 1.5 million pixels, named from the project ("art/moon.png"). Section 11 holds the review's decisions, how each was checked and what was not. "Tried" below means run on the Mac, through the app's own runtime or a rough prototype of the helper; nothing here was run on an iPhone. The words a person reads are drafts for Maren.
 
 ## 1. What a person sees
 
@@ -29,9 +29,9 @@ Reviewed by Pernille, 2026-12-22, and widened that night by an Investor's word t
 
 The design stores only which code, never the code:
 
-    {"id": "b7", "block": "python", "set": {"file": "habits.py", "function": ""}}
+    {"id": "b7", "block": "python", "set": {"file": "habits.py", "function": "widget"}}
 
-`file` is the file's path inside the project (`habits.py`, `widgets/my clock.py`). It is loaded by path, so it needs no module name, and a file called `random.py` hides nothing. `function` names a top-level function or widget in it; `""` is the file's only widget. The reader refuses any other shape and a path that leaves the project (`bad_setting`). The compiler writes into the view only a pair the app found in the project (as `compile_design`'s `functions` does for Buttons, `compiler.py:1951`), never text copied from the document. A pair that is gone compiles to the "isn't in this project" message.
+`file` is the file's path inside the project (`habits.py`, `widgets/my clock.py`). It is loaded by path, so it needs no module name, and a file called `random.py` hides nothing. `function` names a top-level function or widget in it; `""`, which the list never writes (section 4), is the file's only widget. The reader refuses any other shape and a path that leaves the project (`bad_setting`). The compiler writes into the view only a pair the app found in the project (as `compile_design`'s `functions` does for Buttons, `compiler.py:1951`), never text copied from the document. A pair that is gone compiles to the "isn't in this project" message.
 
 The view loads the file when it runs, as a Button's function is run today (`compiler.py:843-851`). The path is written in that same form, so the send and the Where It Runs scan follow it once their pattern takes any path the compiler writes (`BuilderButtonFunctions.swift:132` takes only `[a-z_][a-z0-9_]*.py` today). One new `pywidget_ui` helper does the rest:
 
@@ -40,11 +40,18 @@ The view loads the file when it runs, as a Button's function is run today (`comp
     def draw(data):
         return habits.ground(ui.ZStack(habits.layer(data), ui.Text("Over")))
 
+What the compiler writes, as built (step 2):
+
+- `ui.python_file(path, widget, function, bind=…, output=…)`, below the design's own actions. `function` is the design's: a function or a widget by its name in the file, or `""`. `bind` is `{the file's name for a value: this design's}`, for a file drawn by `draw(data)` or `SCREENS`; without it the file gets every value under its own name. `output` is the name of the widget the file itself draws, left out when it draws none.
+- `layer(data, boxed=True)` for a layer with a size of its own, `layer(data)` for one that fills the widget. The rows of the layer (frame, padding, corners) go on what it answers. Layers are written from the back to the front, as now: the first that fills the widget gives the background.
+- `ground(view, theme=paint)` round the whole view, once, from any one of the design's Python layers. The person's own background is a `.container_background(…)` on `view`; a theme's goes in `theme`, never on `view`.
+- When the file is drawn by `draw(data)` and its data function takes settings, the design needs the file's `SETTINGS` fields too: a data function gets the settings of the view it runs for. Without them Sun's layer drew almost nothing (tried), so steps 5 and 15 add them with its values.
+
 **One compiled form**, alone or among other layers, so there is one path to test:
 
-- **`layer(data)`** is the code's drawing at the date being drawn. Code that is told its size is drawn once a size, each in a `ui.When("family", …)` branch the helper writes; sizes that come out the same share one. Code that is told no size (`draw(data)`, `ui.Screens`) is drawn once for all its sizes. Drawn once a size it brings T-10029's fault back: tried with Sun, 1 of its 13 planned times was kept that way, and 13 of 13 drawn once.
+- **`layer(data)`** is the code's drawing at the date being drawn. Code that is told its size is drawn once a size, each in a `ui.When("family", …)` branch the helper writes, side by side in one `ZStack` (a later entry shares with the first what is the same in each; it could not in an `otherwise`); sizes that come out the same share one. Code that is told no size (`draw(data)`, `ui.Screens`) is drawn once for all its sizes. Drawn once a size it brings T-10029's fault back: tried with Sun, 1 of its 13 planned times was kept that way, and 13 of 13 drawn once.
 - **`ground(view)`** gives the widget what only its root may carry (`container_background`, `content_margins_disabled`, `invisible_background`) from the code. The code's tap link stays in its branch, unless the design has one. This note first dropped all four. All 38 scripts of the study set a background and none changes it between Home Screen sizes (tried), so that rule would have taken the background off every one of them.
-- **Whose background is drawn:** the one the person set on the widget, else the code's, else the theme's. The compiler writes the root's own background or the theme's in the same place (`compiler.py:38`), and a new widget starts on the theme Paper, so it must tell the two apart: the person's is written as today, and a theme's is handed to `ground` to use only when the code sets none. With several Python layers, the backmost one that fills the widget gives the background. A Python layer with a size of its own, or in front of another, keeps its background in its own box, as an ordinary one. `ground` never asks for the size, or step 1 would go back to a drawing a size: a script whose background differs by size gets its first Home Screen size's here, and the others inside those sizes' branches. Decided by reading, not tried.
+- **Whose background is drawn:** the one the person set on the widget, else the code's, else the theme's. The compiler writes the root's own background or the theme's in the same place (`compiler.py:38`), and a new widget starts on the theme Paper, so it must tell the two apart: the person's is written as today, and a theme's is handed to `ground` to use only when the code sets none. With several Python layers, the backmost one that fills the widget gives the background. A Python layer with a size of its own, or in front of another, keeps its background in its own box, as an ordinary one. `ground` never asks for the size, or step 1 would go back to a drawing a size: a script whose background differs by size gets its first Home Screen size's here, and the others inside those sizes' branches. Built and tried in step 2. In a box the widget's card and Tiles, which only a root may carry, are the card's plain surface (`bg.surface`), and a Lock Screen size has no box, as iOS draws no background there. One `invisible_background` can be on a root, so a script that sets one for each size keeps its first Home Screen size's.
 - A design with this layer always compiles to `draw(data)` or `SCREENS`, with or without data. `bound.settings_only` already runs such a view with no data function; it also takes a widget that holds code.
 - The helper loads the file once a run, after the design's own actions are declared, with `__file__` set and the file's folder on `sys.path`. The code runs the way a data function does (`bound._as_user`), so Stop reaches it. The helper catches the code's errors (section 6) but never `KeyboardInterrupt`, and passes on an import the widget itself refuses (`lane.LaneImportError`), so that widget moves to PyWidget instead of drawing a message.
 
@@ -87,17 +94,44 @@ A function is called by the names of its arguments. `ctx` carries the size, the 
 </div>
 
 
-**Every kind is held one way.** The helper asks the code two things: the dates its drawing changes at, and its drawing at a date and a size. Tried with eight widgets inside a design under a text: Habits, Quote, Countdown and Dice (scripts), Day phases (several displays), Sun and Day progress (`draw(data)`), and a small `SCREENS` file whose rules read a value. Every planned date was kept (up to 29), and all 489 drawings were the same as the widget draws alone, once section 2's root settings were taken off both and the buttons' new names allowed for. `ground`, which puts the root settings back, was not tried.
+**Every kind is held one way.** The helper asks the code two things: the dates its drawing changes at, and its drawing at a date and a size. Tried with eight widgets inside a design under a text: Habits, Quote, Countdown and Dice (scripts), Day phases (several displays), Sun and Day progress (`draw(data)`), and a small `SCREENS` file whose rules read a value. Every planned date was kept (up to 29), and all 489 drawings were the same as the widget draws alone, once section 2's root settings were taken off both and the buttons' new names allowed for. That was the prototype. The built helper is held to the same eight in `tests/bridge/test_python_layer.py`: alone and with a text over it, with no theme and on Paper, every date, size, reload, "stale after" and root setting, 2,328 drawings compared and none different.
 
-**Planned updates.** The helper plans the code's timeline once a run and gives the dates to the design as one more value that changes by time (T-7930's `{"from", "value"}` steps). So `_timed_timeline` and a design's own `Screens.timeline` plan them as they plan any other, with no change to either (tried: Day phases' 29 dates inside a design with two displays). In a design with one display, a script's dates past 24 hours are kept too (Quote plans 7 midnights). In a design with several, only the next 24 hours are, because the design's own switches are planned no further; the next run adds more. The byte, memory and entry budgets drop the farthest first. The reload asked for is the earlier of the two ("never" only if both say never). The design's "stale after" wins; if it has none, the script's is used.
+**Planned updates.** The helper plans the code's timeline once a run and gives the dates to the design as one more value that changes by time (T-7930's `{"from", "value"}` steps). So `_timed_timeline` and a design's own `Screens.timeline` plan them as they plan any other (tried: Day phases' 29 dates inside a design with two displays). In a design with one display, a script's dates past 24 hours are kept too (Quote plans 7 midnights). *That needed a change this note said it didn't:* a value's changes stop at 24 hours, so Quote kept 1 of its 7. `_time.py` now lets this one value's dates past, and hands an entry the Smart Stack score the code gives. In a design with several, only the next 24 hours are, because the design's own switches are planned no further; the next run adds more. The byte, memory and entry budgets drop the farthest first. The reload asked for is the earlier of the two ("never" only if both say never). A widget with one entry and no policy asks for nothing, so it doesn't make the other ask now. The design's "stale after" wins; if it has none, the script's is used, from the time the script says its values were read. What a single function reads outside is asked for again in 15 minutes, as a data function's is; a whole widget says when by its own timeline.
+
+*A limit:* a script's drawings are made as the design's timeline comes to them, after its timeline is planned. One whose timeline provider changes a value of the file between two entries, and whose render reads that value, draws every entry with the last one's. Such a script should put the value in the entry's state (`widget.entry(date, state)`).
 
 **A widget drawn by `draw(data)`** needs the values its output binds in `pywidget.json`. Choosing it adds each of them to this design's own values, by the same reference, under its name or the next free one (`temp`, `temp_2`). The compile request carries the file's own `bind`, the compiler writes which of the design's values each name is, and the helper hands them over under the file's names. So saved samples, kept data, network rules and times work as they do for any value, and the bridge does not change. A field of the file's `SETTINGS` takes the design's setting of that name, else its default. Past 64 values or 16 sources (`app_manifest.py:387-390`) the choice is refused, naming the limit.
 
-**Settings.** A script finds its settings by its widget's key (`_premade.py:474`, `ProjectSetup.swift:1-40`). The compiler writes the name of the widget the file itself draws, taken from the app's list of the project's outputs, so a Get copy's Setup page keeps working. When the layer is first drawn, the helper gives the script's widget the run's key with that name as its last part. It can't do this on load: the run's key is set only after the view has executed (`widget_tree.py:438-445`). If the file draws no widget of its own, the script gets the layer widget's key, and only then do the design's fields and the script's settings share one `premade.json` (`BuilderSettingsFields.swift:11`): one key, one value, last save wins.
+**Settings.** A script finds its settings by its widget's key (`_premade.py:474`, `ProjectSetup.swift:1-40`). The compiler writes the name of the widget the file itself draws, taken from the app's list of the project's outputs, so a Get copy's Setup page keeps working. Before a tap's action, the plan and the drawing, the helper gives the script's widget the run's key with that name as its last part (this note first said "when the layer is first drawn"; a script reads its settings while it plans, and Dice in its Roll). It can't do this on load: the run's key is set only after the view has executed (`widget_tree.py:438-445`). If the file draws no widget of its own, the script gets the layer widget's key, and only then do the design's fields and the script's settings share one `premade.json` (`BuilderSettingsFields.swift:11`): one key, one value, last save wins.
 
-**Saved values** live with the widget the layer is in (`widget_tree.py:438-445`). A whole widget's values are one entry of the widget's, under the file's name (`"habits.py": {...}`), so two files that both keep `count` never mix; a design's own names have no dot, so none can clash. A new Builder widget starts empty, so a counter that had reached 12 in the script's own widget starts again. Keeping the old widget's name so its values stay is a follow-on, not this line.
+**Saved values** live with the widget the layer is in (`widget_tree.py:438-445`). A whole widget's values are one entry of the widget's, named by the file's path from the view that holds it, as the view writes it, and the widget's own name in the file (`"habits.py/widget": {...}`, `"art/shapes.py/circle"`). For a design at the project's top, where the Builder puts it, that is the path in the project; the widget by itself runs a copy of the view and its files in another folder, with nothing always there to say where the project begins, and gets the same names this way. So two files that both keep `count` never mix; a design's own names have no dot, so none can clash. The widget's name is always there, also when it is the file's only one: a second widget written beside it tomorrow leaves the first's values where they are. No design was ever saved under the shorter name this note first gave (`"habits.py"`), so nothing is moved. A file that is renamed starts empty. A new Builder widget starts empty, so a counter that had reached 12 in the script's own widget starts again. Keeping the old widget's name so its values stay is a follow-on, not this line.
 
-**Buttons.** An action must exist when the view file is executed, because actions run before anything is drawn (`widget_tree.py:660`). So the helper adopts the file widget's actions as it loads, at the top of the view, each as `habits.<name>` (`habits` is what the view calls the file; past 64 characters the name is cut and numbered), and gives the code's buttons those names as it draws them. The design's own names have no dot, so none can clash, and no message is needed. `pywidget.refresh` keeps its name (tried: renaming it fails the run). A `state_action`, which the widget applies without running Python, only reaches the top level of the saved values, so inside a layer it runs as an ordinary action: the tap still works, and takes a run. Tried on the Mac: two files that both keep `count`, in a design with a `count` of its own; each tap changed only its own.
+**The widget's name in the file,** which its values and its buttons go by, is the one the design chose it by, and nothing else in the file has a say. A phone keeps both, so this is settled once:
+
+- The values and the buttons stay when the widget is moved up or down in the file, when another is written beside it, and when it gets a second name, above or below (`main = circle = ui.Widget(…)`).
+- A widget that is renamed and keeps its old name too (`circle = disc`) is still the one the design names. Renamed without it, the design's widget is gone: the layer says so, and chosen again by the new name it starts empty.
+- A name that comes to hold another widget gives that one the values. Two layers that chose one widget by two names keep a set of values each.
+- A design that names none (`""`) has the first name the file gives its one widget to go by, and a second name written above that one moves it. So the list writes the widget's name also when the file has only one (step 8), and `""` is only read.
+- A single function's file has its buttons under the file's name alone. Where two of its widgets both declare `go`, the first in the file is the one that runs.
+
+**Buttons.** An action must exist when the view file is executed, because actions run before anything is drawn (`widget_tree.py:660`). So the helper adopts the file widget's actions as it loads, at the top of the view, and gives the code's buttons the same names as it draws them. A name says whose the button is and nothing else, so it stays the same whatever else the design holds and in whatever order its layers load; a tap may come from a drawing made before either changed.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 4. What the layer carries, scrolls sideways" style="--tw:640px" markdown="1">
+
+| The button `go` of | Its name in the design |
+|---|---|
+| a whole widget, `widget` in `habits.py` | `habits-widget.go` |
+| a function of `habits.py` | `habits.go` |
+| a whole widget of a file in a folder, or of one whose name has more than a–z, 0–9 and _ in it (`art/habits.py`, `my clock.py`) | `habits-1829253408-widget.go`, the number made from that same path |
+| any of these past 64 characters, or taken (an action `Go` beside `go`) | the file's name cut to 16 letters, a number for its path, a number for the widget and the action, and as much of `go` as fits |
+
+</div>
+
+
+The design's own names have no dot, so none can clash. A tap on a button whose file is broken or gone, whose layer was taken out, or that the file no longer has runs nothing and changes no saved value. The widget is drawn again as it is now, with the layer's own words where its file is broken, and the log says "The tap on 'go' ran nothing: habits.py stopped: SyntaxError on line 12". A design that no longer holds any Python treats such a tap as it does one on any button taken out of it: the run ends with "no action", and the widget keeps its drawing. `pywidget.refresh` keeps its name (tried: renaming it fails the run). A `state_action`, which the widget applies without running Python, only reaches the top level of the saved values, so inside a layer it runs as an ordinary action: the tap still works, and takes a run. For the same reason a whole widget's `ui.Text.state` and `ui.WhenState` are read as the layer is drawn, not by the widget, and its `ui.set_link` can't work there. A single function keeps the widget's own values, so its file's rules, texts and links stay as they are. Tried on the Mac: two files that both keep `count`, in a design with a `count` of its own; each tap changed only its own.
+
+**Each file is on its own,** as it is when it is a widget by itself. Its layer is given the design's values and saved values as copies, made for each drawing, so code that sorts a list in place or takes one out changes nothing for the next size, the next layer, the next update or the design. A list or an object is copied when the code first reads it, and once however often it is held, so data that points back at itself does so in the copy too. Its additions to `sys.path` and the project's modules it imports are its own too, put in place while its code runs and taken away after, also when it fails: two folders that each have a `helper.py` get the one beside them. The standard library, the packages and PyWidget's own modules are shared by all the files of a run. This holds where PyWidget draws the widget; the widget by itself refuses a file of the project as an import, as it always has, and is moved to PyWidget (section 6's last row).
 
 ## 5. Sizes, Lock Screen, preview
 
@@ -112,7 +146,7 @@ A function is called by the names of its arguments. `ctx` carries the size, the 
 **Code that needs the app**, such as a script that asks a web service for a picture with the person's own key, saves the PNG and draws it. It works, and this is what the person sees:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 5. Sizes, Lock Screen, preview, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 5. Sizes, Lock Screen, preview, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Where | What runs | What the person sees |
 |---|---|---|
@@ -137,25 +171,41 @@ What a widget can do by itself: ask a web address for text with `pywidget.net`, 
 The message is drawn in the layer's place in secondary ink. The rest of the widget draws as usual. The full traceback goes to the log. It replaces whatever the layer drew before.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 6. When it goes wrong, scrolls sideways" style="--tw:640px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 6. When it goes wrong, scrolls sideways" style="--tw:640px" markdown="1">
 
 | What happens | What the person reads |
 |---|---|
-| The function raises | face() stopped: KeyError: 'temp' |
+| The function raises, whatever kind of error it is (a cancelled `asyncio` task too) | face() stopped: KeyError: 'temp'; face() stopped: ValueError on line 12 |
 | The file fails to load | habits.py stopped: SyntaxError on line 12 |
 | Returns nothing, or not a view | face() didn't return a view |
 | The file or function is gone | face() isn't in this project |
 | No widget in the file, or several and none chosen | habits.py has no widget; shapes.py has 2 widgets: choose one |
-| Returns a view a widget can't show (unknown button action, two tap links, two buttons of one name, too large) | face() drew something a widget can't show: (the rule's own words) |
+| Returns a view a widget can't show (unknown button action, two tap links, one name both for a button that runs something and one that opens something, more than 2,048 buttons of one name, too large) | face() drew something a widget can't show: (the rule's own words) |
 | Draws a picture file that is missing, isn't a PNG or is too large | art.png is 2.1 MB. A widget's picture can be 1 MB at most |
 | Asks the web on the canvas | habits.py uses the web. Tap Run it now to see it |
 | Never returns | On the Home Screen, no message: the run is ended and the widget keeps its last drawing. On the canvas: habits.py didn't finish in 5 seconds |
-| Imports something the widget itself can't use | No message: PyWidget runs the widget instead (section 5) |
+| Imports something the widget itself can't use, calls what only PyWidget has, or its web request is cut short by a limit only the widget has | No message: PyWidget runs the widget instead (section 5) |
 
 </div>
 
 
-Inline sizes read "face() error"; the circle reads "Error". The returned tree is checked before it is placed: these checks would otherwise fail the whole widget (`pywidget_ui/__init__.py:3677-3705`).
+Inline sizes read "face() error"; the circle reads "Error". The returned tree is checked before it is placed: these checks would otherwise fail the whole widget (`Widget._check_trees` and `ui.validate` in `pywidget_ui`).
+
+**Decided as it was built (step 3).**
+- *The last row was imports alone.* A widget moves to PyWidget for all three, but for a cut request only when its run hands over no drawing (`LaneChoice.judge`, T-11960). A message is a drawing, so it would have kept a slow website's layer in the widget for good. Such a run ends with the code's own error: the widget keeps its last drawing, and the message is PyWidget's to draw.
+- *A failure is drawn where it happens.* A function that fails at one size gives that size the words and the others their drawing. The backmost layer stays the backmost when it fails, so nothing over it changes.
+- *A message a website's bad answer left is not left standing.* The run asks to go again in 15 minutes, also for a whole widget, whose own timeline would have asked and now can't, and also when the file read it as it loaded.
+- *The words:* at most 240 characters: the kind of error, then its text or its line. Anyone sees a Home Screen, an error's text may quote what the code read or was given, and no rule tells a password from a word (`'hunter2' is not a valid password`). So the text is said for three kinds only: the errors PyWidget defines, `ViewTreeError` and those of `pywidget.errors` (a `ValueError` that `pywidget.net` raises is not one); Python's `AttributeError`, `ImportError`, `IndexError`, `ModuleNotFoundError`, `NameError`, `RecursionError`, `TypeError`, `UnboundLocalError` and `ZeroDivisionError`, whose words name the code; and an error whose whole text stands word for word in the held file's function that failed, as in "KeyError: 'temp'" or a sentence the code raises. Any other is its kind and the line of the held file it came through, "ValueError on line 12", or its kind alone where it came through none. The log has all of it, as it does for any widget's error.
+- *What such a text leaves out:* it is said as far as the first thing in it that may be private. A web address is its host and nothing after it ("GET api.example.com..."), and none at all when it may hold a login. The text also ends at a path, with or without an address before it, and at any other slash or # inside a word with three characters after it, so "km/h" stays; at a query; at a word such as token, password, header or Bearer, or key, pass, pw or pin before a colon or an equals sign; and at a long run of letters and digits. Where a secret ends can't be told, so nothing after one is said, and some harmless words go too. Only the first 400 characters are looked at, so a page-long text costs a drawing nothing.
+- *What can still show:* any of those errors may quote a value, and one that nothing marks is then said. For example: a value handed to a view that can't take it; one used as the name of an attribute, an argument or a module ("'int' object has no attribute 'hunter2'", tried); one the code puts into a `TypeError` of its own; one typed into the very function that failed.
+- *Lines and names:* an error of PyWidget's own views is said with its line: "face() stopped: line 3: …". A file imported by the held one is named: "habits.py stopped: SyntaxError in helper.py on line 1". A button's name reads as the file has it, 'go'.
+- *Every kind of error is said,* also those Python does not count as ordinary: a cancelled `asyncio` task, `GeneratorExit`, a class of the code's own. Only a stop of the run is passed on, by itself or in a group of errors, and `SystemExit` with nothing wrong at the end of a file is no error.
+- *One failure is logged once a run,* with its traceback, however many sizes and updates it is drawn at: the same kind of error from the same line is the same failure, whatever date or size its text names.
+- *Button names are held to one rule over the whole widget:* a name both runs and opens in no two layers or updates, and the layer drawn later gets the words. A tree can have 2,048 buttons of one name, and all sizes and layers are one tree. The sizes or the layer that pass it say so. As with the bytes, the design's own buttons are not counted.
+- *A picture* that isn't a PNG, is named by its whole path or has too many pixels has words of its own beside the two in the table. The widget by itself never says one is missing: it runs from a copy of the project, and a picture made since is only in PyWidget.
+- *Too large* is for each drawing: the layers of a design share the 480 KB a widget may write, in the order they are drawn, and the one that passes it says how much was left. Sizes that draw the same count once. What the design draws besides is not counted, so a design at the very edge can still fail as a whole.
+- *"Uses the web"* is said when the run has no network and the file asked for it at any time before it failed, by `net` or by a socket: as it loaded, as it planned or as it drew, and also when it caught the refusal and then had no widget, no view or no picture to show. Code that draws without the answer is drawn.
+- *A whole widget's `ui.set_link`* only opens its address, and the log says so. Left as it was, the app would have applied the design's own rule of that name.
 
 **No time limit of the layer's own.** A drawing that came back is always shown. The 1 second share this note first proposed would have put "took too long" over good drawings: on a tester's iPhone, 12 of 21 widget runs PyWidget made in the background took over 1 second (the slowest 1.46) and every one drew. Nor could it stop code that never returns; only the run's own limit can: 2 seconds in the widget, 5 when PyWidget runs it. The one clock the layer shares is the timeline's: later dates stop being drawn at 0.8 seconds.
 
@@ -168,7 +218,7 @@ Inline sizes read "face() error"; the circle reads "Error". The returned tree is
   - An imported project: a design it can't read is not taken as a design file (`ProjectTransfer.swift:197-204`).
   - The compiled view itself needs `ui.python_file`; an app without it fails the widget's run, naming it.
 - The catalog minor is the next free one when step 4 is built. Lines that take the same next number at the same time are no clash (`catalog.py`, T-7956).
-- **Rename.** `rename.py` follows Button functions and Controls only (`rename.py:893, 929`); step 6 makes it follow this block's function name too. A renamed file shows "isn't in this project", and choosing it again mends it.
+- **Rename.** `rename.py` follows Button functions and Controls only (`rename.py:893, 929`); step 6 makes it follow this block's function name too. A renamed file shows "isn't in this project", and choosing it again mends it. Its saved values start again then, and a renamed widget's do too, for both names are in the entry they are kept under (section 4). Step 6 decides whether a rename made in the app moves them.
 - **Pro.** The layer, its buttons and its rows are free, with no mark (an Investor, #503 c7778992550, 12-16: "please don't refer to anything as a Pro feature from now on"). The picker must not ask `BuilderFunctionAccess`, which the Button's function row does.
 - **ADR-008 s10** says the block compiles to "one import and one call". Since T-7985 project code is run by path. Proposed dated line for that section: "The block loads its file by path through `ui.python_file` and may carry a whole widget (docs/design/code-layer.md)." Not edited here.
 
@@ -177,7 +227,7 @@ Inline sizes read "face() error"; the circle reads "Error". The returned tree is
 **What it can't hold, and why.** Nothing else in this note is turned away.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 7. Old designs, older apps, places it can&#x27;t go, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 7. Old designs, older apps, places it can&#x27;t go, scrolls sideways" style="--tw:960px" markdown="1">
 
 | | What the person reads | Why it can't be done |
 |---|---|---|
@@ -206,7 +256,7 @@ One commit each. The numbers are the draft's, so 9 to 13 stay T-11692's; 14 to 1
 The updates a design keeps, measured on the Mac with the built code, the drawing clock counting processor time:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 8. Build steps, scrolls sideways" data-n="2" style="--tw:740px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 8. Build steps, scrolls sideways" data-n="2" style="--tw:740px" markdown="1">
 
 | Design | Planned | Before, at 8, 7 and 3 sizes | Now, at 8, 7, 3 and 1 |
 |---|---|---|---|
@@ -232,31 +282,37 @@ A rule for all eight sizes only was tried and dropped: take one size off Day pro
 - Tests: T`dsl/test_timeline.py` (never asked, asked, fewer sizes), T`bridge/test_bound.py`, `test_timeline_t7930.py`, T`test_viewtree.py`, T`widgets/test_study_layers.py`; the table's counts pinned in T`widgets/test_premade_builder.py` (its Clocks test pins 1 today), whose helper T`widgets/premade_builder.py:280, 308` must read either form. X`TreeTimelineTests.swift`: the named sizes get the view, others none, extra large takes Large's. By reading, these take a size out of the raw file and must read either form too: X`BuilderCompileRunTests.swift:86, 136`, `BuilderBindingsTests.swift:84`, `BuilderListBlockTests.swift:50`, `BuilderSavedStateTests.swift:44`, `BuilderTimelineTests.swift:235`, `PremadeDesignsTests.swift:101`.
 - T-11702 repeats the study with `copy_trees.py` and `by_hand.py`; both read either form since this step.
 
-**Step 2: the helper.** `ui.python_file`, `layer`, `ground`; the code's dates as one more value; the size and the date for functions; a widget that holds code runs with no data function.
-- Files: new U`_layer.py`; U`__init__.py` (one lazy function: about 1,100 of the file's 32,000 tokens are left), `__init__.pyi`, `API.md`, `_time.py`; R`bound.py`, `widget_tree.py`.
+**Step 2 (T-12506): the helper. Built, 12-23.** `ui.python_file`, `layer`, `ground`; the code's dates as one more value; the size and the date for functions; a widget that holds code runs with no data function. A held file may itself be a Builder view that holds Python (tried).
+- Files: new U`_layer.py`; U`__init__.py` (one lazy function: 751 of the file's 32,000 tokens are left), `__init__.pyi`, `API.md`, `_time.py`; R`bound.py`, `widget_tree.py`.
 - Tests: new T`dsl/test_python_layer.py` and T`bridge/test_python_layer.py`; T`dsl/test_module_size.py`.
 
-**Step 3: failures in place.** The tree and its picture files are checked before the drawing is placed, and a run says whether it has the network.
+**Step 3 (T-12506): failures in place. Built, 12-23.** The tree and its picture files are checked before the drawing is placed, and a run says whether it has the network (`data_test.net_refused`). What section 6 left open and how it was settled is there. On the Mac the checks take about 0.2 ms a drawing: 7 ms of Quote's 32 drawings, in a run of 35. Keeping each file on its own (section 4) adds about a tenth to a run that draws much: two functions, each with a helper of its own, at 8 sizes and 30 updates, took 159 and 167 ms of the Mac's processor time before it and 182 and 176 after. A function that reads a long list pays for a copy of it at each size and update: one that asks its size, at 60 updates, took 0.33 s of the Mac's processor time for 500 rows, 1.5 s for 2,000 and 6.4 s for 10,000, and by the real clock 43 of the 60 updates were kept at 2,000 rows and 9 at 10,000 (second review, at e14eb32233; not measured again, though one copy now costs about the same). Whether to spare it is settled before step 8.
 - Files: U`_layer.py`; R`bound.py`, `data_test.py`.
-- Tests: the same two new files, a case for each row of section 6.
+- Tests: the same two new files, a case for each row of section 6 (the canvas's "didn't finish in 5 seconds" is the app's to say: step 7).
 
 **Step 4: the block.** The catalog's row, both readers, the compiler (`compile_design(…, code=…)`), goldens, and the reworded "is not one the Builder has". Refused in shared designs, and in a List row, Board cell, Button face or Animation until step 17. A Button and a Board already have a list of what they refuse; for a List and an Animation the refusal is a new rule in both readers.
+
+*The path is this step's to check, and nobody else's.* `ui.python_file` runs whatever path the view hands it: tried, `../out.py`, a whole path and a link to a file outside the project all run. So both readers refuse (`bad_setting`) a `file` that begins with "/" or "~", has a part that is empty, "." or "..", holds a backslash or a control character, or doesn't end in ".py". A link inside the project may still lead out of it, and only the app sees the disk: the finder that lists what the compiler may write (step 7) leaves out a file whose real path is outside the project's folder, so the compiler writes the "isn't in this project" message for it. Both rules want a test of their own. A Button's own function can only name a file beside the view (`_check_functions`), but one that is a link out of the project runs there too (`RUN_ACTION`, by reading), and the finder's check covers it.
 - Files: new B`blocks/python.py`; B`blocks/button.py`, `blocks/board.py` (those two lists); B`catalog.py`, `checks.py` (its random designs are drawn with no project, so they leave this block out), `compiler.py`, `design.py`, `goldens.json`, `community.py`; C`BuilderDesignReader.swift`; `pywidget/docs/guide/builder-limits.md`.
 - Tests: T`builder/test_compiler.py`, `test_design.py`, `test_community.py`, `test_limits.py`, `test_theme.py`; T`dsl/test_ai_edit_builder.py`; T`fixtures/builder_blocks_split.json` (from T`test_builder_blocks_split.py --write`); T`bridge/fixtures/builder_blocks/cases.expect.json`; X`BuilderCompileRunTests.swift` (counts the goldens), `AIEditBuilderTests.swift` (quotes the old sentence), `Core/BuilderDesignReaderTests.swift`, `Core/BuilderThemeTests.swift`.
 
-**Step 5: whole widgets.** Timeline, displays, `draw(data)` values, the settings key, buttons, saved values.
-- Files: U`_layer.py`; R`bound.py`; B`compiler.py`.
-- Tests: T`bridge/test_python_layer.py`: section 9's parity, a design with displays of its own, a tap and what it saves, two files that both keep `count`.
+**Step 5: whole widgets.** The runtime's half came with steps 2 and 3: the timeline, the displays, the `draw(data)` values, the settings key, the buttons and the saved values, with the tests this step first named (section 9's parity, a design with displays of its own, a tap and what it saves, two files that both keep `count`). What is left is the compiler's: writing `bind` and `output`, and the file's `SETTINGS` fields into the design (section 2).
+- Files: B`compiler.py`.
+- Tests: T`builder/test_compiler.py`; T`bridge/test_python_layer.py`: the parity again, with the views the compiler writes in place of the test's own.
 
 **Step 6: rename follows the layer.**
 - Files: B`rename.py`; A`Builder/BuilderRename.swift`.
 - Tests: T`builder/test_rename.py`; X`BuilderFunctionScreenTests.swift`.
 
-**Step 7: finding the code, and the canvas.** The finder, the compile request, the wider scan pattern, a canvas run that names its file with the network off and 5 seconds, and the Projects page leaving the layer out. Run on a file in a folder names its file too (`PyWidgetApp.swift:1886`), or a picture "beside the file" could not be saved from there.
-- Files: new A`Builder/BuilderPythonCode.swift`; A`Builder/BuilderButtonFunctions.swift`, `BuilderKeep.swift`, `BuilderCompile.swift`, `BuilderCanvasModel.swift`, `BuilderWholeRun.swift`, `BuilderPreviewView.swift`, `BuilderFunctionScreen.swift`; A`Projects/ProjectSampleRuns.swift`; A`PyWidgetApp.swift`; S`BuilderRunRequest.swift`; R`builder_run.py`; P[`bridge-contract.md`](bridge-contract.html).
+**Step 7: finding the code, and the canvas.** The finder (it leaves out a file whose real path is outside the project: step 4), the compile request, the wider scan pattern, a canvas run that names its file with the network off and 5 seconds, and the Projects page leaving the layer out. Run on a file in a folder names its file too (`PyWidgetApp.swift:1886`), or a picture "beside the file" could not be saved from there.
+
+*By this step the runtime also has to know an import that is not made yet* (found in T-12506's second review). In the widget by itself every import is lazy (`-X lazy_imports=all`), so a held file that imports its view from another file (`from base import widget`, a function, `SCREENS` or `draw`) reads as if it had none, and draws false words such as "habits.py has no widget" where it should move to PyWidget. `_File.widgets`, `choose` and `planned` are to treat such a name as the import it is, with a test that runs lazy. For a file at the project's top the send's own scan already keeps the widget in PyWidget; a file in a folder is scanned from this step on.
+- Files: U`_layer.py`; new A`Builder/BuilderPythonCode.swift`; A`Builder/BuilderButtonFunctions.swift`, `BuilderKeep.swift`, `BuilderCompile.swift`, `BuilderCanvasModel.swift`, `BuilderWholeRun.swift`, `BuilderPreviewView.swift`, `BuilderFunctionScreen.swift`; A`Projects/ProjectSampleRuns.swift`; A`PyWidgetApp.swift`; S`BuilderRunRequest.swift`; R`builder_run.py`; P[`bridge-contract.md`](bridge-contract.html).
 - Tests: new X`BuilderPythonCodeTests.swift`; X`BuilderButtonFunctionsTests.swift`, `BuilderCanvasTests.swift`, `ProjectSampleRunsTests.swift`, `SendLaneTests.swift`, `ProjectStoreTests.swift`; T`bridge/test_builder_run.py`.
 
-**Step 8: what the person sees.** Rows, picker, **Run it now**, the Add menu, Edit with AI's rules, the docs.
+**Step 8: what the person sees.** Rows, picker, **Run it now**, the Add menu, Edit with AI's rules, the docs. The list writes a widget's name in `function` also when it is the file's only one (section 4).
+
+*Before this step* `ground` has to settle the tap link size by size, with a test (found in T-12506's second review; until the layer can be added, nobody has it). Today a link is kept or taken off whole. Where the backmost layer links at Small only and the next layer's one drawing links at every size, Medium and Large have no link, and should have the next layer's; the same when the backmost layer puts its link in a `When` of its own. A design with its own link at Large only takes the code's off at every size.
 - Files: a new rows file beside A`Builder/BuilderPatternSection.swift`; A`Builder/BuilderPalette.swift`, `BuilderRowFacts.swift`, `BuilderAddPopover.swift`, `BuilderMoves.swift`, `BuilderCanvasView.swift`, `BuilderLayerRow.swift`; A`AIEdit/AIEditBuilder.swift`; `pywidget/ios/Localization/Localizable.xcstrings`; D`builder-blocks.md`, `builder-canvas.md`, `edit-with-ai-reads.md`.
 - Tests: X`BuilderAddConnectTests.swift`, `Core/BuilderRowFactsTests.swift`; a UI test; the screenshots of section 9.
 
@@ -283,7 +339,7 @@ A rule for all eight sizes only was tried and dropped: take one size off Day pro
 Who holds what was read from the <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lanes</span>' copies at 1:04 AM on 12-22.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: Build order, scrolls sideways" style="--tw:669px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Build order, scrolls sideways" style="--tw:669px" markdown="1">
 
 | Step | Can start when | Why |
 |---|---|---|
@@ -316,7 +372,7 @@ Who holds what was read from the <span title="One numbered piece of research int
 ## 10. Choices that could have gone the other way
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 10. Choices that could have gone the other way, scrolls sideways" style="--tw:951px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 10. Choices that could have gone the other way, scrolls sideways" style="--tw:951px" markdown="1">
 
 | Chosen | Instead | Why |
 |---|---|---|
@@ -345,10 +401,10 @@ Who holds what was read from the <span title="One numbered piece of research int
 8. **Nothing is turned away without a reason a person can read** (an Investor, #547 c7937778690). The draft's three refusals are gone: several displays, `draw(data)` and "The Builder can't hold this widget yet". *Checked:* eight widgets, 489 drawings, none different once the root settings were taken off (section 4). What is left is the table in section 7.
 9. **Code that needs the app** works, with a drawing in every place once it has saved one (section 5). *Checked:* with the network off, `net`, `http`, `urllib` and a plain socket all fail at once as offline, and code that saved its picture draws the saved one; a widget by itself gives a request about 1 second.
 
-**Not measured, and the one run that settles each.** Nothing ran on an iPhone or a Simulator, no Xcode test ran, and Swift was read, not run. The helper exists only as a prototype, with no failure messages and with its files already loaded.
+**Not measured, and the one run that settles each.** Nothing ran on an iPhone or a Simulator, no Xcode test ran, and Swift was read, not run. The helper was only a prototype then, with no failure messages and with its files already loaded; steps 2 and 3 are the real one (12-23), held by their own two test files on the Mac.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 11. The review&#x27;s decisions (Pernille, 2026-12-22), scrolls sideways" style="--tw:640px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 11. The review&#x27;s decisions (Pernille, 2026-12-22), scrolls sideways" style="--tw:640px" markdown="1">
 
 | What is open | The run that settles it |
 |---|---|

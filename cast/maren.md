@@ -40,7 +40,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 
 - 12-22 T-12085 finished app tasks as the site's main number (copy): one count, one function for site and report
-- 12-23 T-12373 plan of 15 changes, d03ff8cca4 (copy): plan checks, look up who asked first
+- 12-23 T-12373 plan, now 16 drawn changes (no number 16): plan checks, copy quotes, search words
 - 12-22 T-11769 second reader of Idris's size-swipe note, 1d83a187dd (copy). Lessons: a time limit on a finger must be checked against the phone's report rate (17 ms at 60 Hz); ask what the finger hits inside a chosen container; read the neighbour copies' file lists before trusting "after T-NNNN".
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first

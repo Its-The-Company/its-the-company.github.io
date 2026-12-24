@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T16:40:38.148799+00:00",
+ "at": "2026-12-24T16:43:41.638953+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[test] T-12759 Gallery sections tests",
    "model": "opus",
    "started": "2026-12-24T16:12:39.077Z",
-   "seconds": 1679,
+   "seconds": 1862,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-10080 Setup tab proof",
    "model": "opus",
    "started": "2026-12-24T16:12:45.494Z",
-   "seconds": 1672,
+   "seconds": 1856,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-12692 AI key page",
    "model": "opus",
    "started": "2026-12-24T16:12:51.782Z",
-   "seconds": 1666,
+   "seconds": 1849,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +120,7 @@
    "task": "[test] T-12673 Layouts tab proof",
    "model": "opus",
    "started": "2026-12-24T16:12:58.600Z",
-   "seconds": 1659,
+   "seconds": 1843,
    "finished": null,
    "effort": "high"
   },
@@ -129,12 +129,21 @@
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 702,
+   "seconds": 886,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[review] T-12766 Apple letter corrections",
+   "model": "opus",
+   "started": "2026-12-24T16:41:03.750Z",
+   "seconds": 157,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5",
+ "who": "Idris x5, Ines",
  "recent": [
   {
    "name": "wrenna",
@@ -172,8 +181,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 460,
-  "blocked_count": 15
+  "runnable_count": 459,
+  "blocked_count": 16
  },
  "meter": {
   "weekly": {
@@ -218,20 +227,8 @@
    "of": 3,
    "read_at": "2026-12-24T10:34:40.576452-05:00"
   },
-  "read_at": "2026-12-24T16:40:00+00:00",
+  "read_at": "2026-12-24T16:44:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-12742",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for WidgetKitCheckTests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T10:35:40-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-12769",
@@ -292,6 +289,42 @@
     "src": "plan-b"
    },
    {
+    "lane": "b2",
+    "task": "T-1033",
+    "w": "Idris",
+    "k": "fix",
+    "t": "Correct small unit tests that check too little",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-12-24T11:43:08-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-12082",
+    "w": "Pernille",
+    "k": "fix",
+    "t": "Keep reading a 3D model when its row is closed",
+    "m": "opus",
+    "e": "xhigh",
+    "at": "2026-12-24T11:43:08-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-9282",
+    "w": "Idris",
+    "k": "build",
+    "t": "Say in the code comments where a refresh tap runs",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T11:43:08-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
     "lane": "b3",
     "task": "T-11993",
     "w": "Odalys",
@@ -332,14 +365,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T11:38:00-05:00",
+   "at": "2026-12-24T11:43:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T11:40:00-05:00",
+  "at": "2026-12-24T11:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -361,6 +394,15 @@
    "task": "[test] T-12759 Gallery sections tests",
    "model": "opus",
    "since": "2026-12-24T16:12:39.077Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Ines",
+   "state": "running",
+   "task": "[review] T-12766 Apple letter corrections",
+   "model": "opus",
+   "since": "2026-12-24T16:41:03.750Z",
    "next": [],
    "effort": "high"
   },
@@ -392,14 +434,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
    "model": null,
    "since": null,
    "next": []
@@ -456,6 +490,16 @@
     "at": "2026-12-24T16:28:55.373Z",
     "o": "c",
     "task": "T-12346"
+   },
+   {
+    "w": "Ines",
+    "k": "review",
+    "t": "Ask the Investors to send the letter to Apple",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T16:41:03.750Z",
+    "o": "c",
+    "task": "T-12766"
    }
   ],
   "src": "plan",
@@ -541,9 +585,9 @@
    }
   ],
   "count": {
-   "next": 460,
+   "next": 459,
    "wait": 1,
-   "blocked": 14,
+   "blocked": 15,
    "you": 8
   },
   "fin": {
@@ -603,55 +647,49 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T16:40:19Z",
+  "at": "2026-12-24T16:43:41Z",
   "s": {
    "T-12388": [
     "mergeq",
     "1st to merge",
-    1798130119281
+    1798130141638
    ],
    "T-12021": [
     "mergeq",
     "1st to merge",
-    1798130119281
-   ],
-   "T-12742": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
-   "T-9181": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    1798130141638
    ],
    "T-11969": [
     "merged",
     "on main 10:59 AM ET",
     1798127942000,
     "Idris"
+   ],
+   "T-9181": [
+    "merged",
+    "on main 6:02 AM ET",
+    1798110122000,
+    "Operator"
    ]
   },
   "nm": {
    "T-12388": "Shorten Add Layer and fit the Code bar",
    "T-12021": "Mark no widget that reads two web services",
-   "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests",
-   "T-9181": "Show the message box when an AI chat resumes",
-   "T-11969": "Run every unit test on the new widget picker"
+   "T-11969": "Run every unit test on the new widget picker",
+   "T-9181": "Show the message box when an AI chat resumes"
   },
   "wk": {
    "T-12388": "Idris",
    "T-12021": "Idris",
-   "T-12742": "Operator",
-   "T-9181": "Idris",
    "T-11969": "Idris",
+   "T-9181": "Idris",
    "T-12757": "Idris",
    "T-0046": "Wrenna",
    "T-12387": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-24T16:40:19Z",
+  "at": "2026-12-24T16:43:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -660,16 +698,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 5
+    "parked": 6
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
-    "held": 18400,
+    "held": 18403,
     "retry": null,
-    "parked": 1192
+    "parked": 1026
    },
    "cur": [],
    "ld": [
@@ -679,8 +717,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T16:40:22Z",
-    "ld": 3.66,
+    "at": "2026-12-24T16:43:30Z",
+    "ld": 3.8,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -696,17 +734,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T16:36:19Z",
-    "ld": 44.77,
+    "at": "2026-12-24T16:41:49Z",
+    "ld": 33.19,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     348.7,
+     352.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -737,15 +774,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T16:40:38+00:00"
+   "at": "2026-12-24T16:43:41+00:00"
   },
   "bl": {
-   "n": 15,
-   "at": "2026-12-24T16:40:38+00:00"
+   "n": 16,
+   "at": "2026-12-24T16:43:41+00:00"
   }
  },
  "fw": {
-  "at": 1798130391,
+  "at": 1798130520,
   "s": [
    [
     "main",
@@ -998,13 +1035,22 @@
     1
    ],
    [
+    "main",
+    "T-12766/Wrenna",
+    "review",
+    1798130453,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12742/Operator",
     "building",
     0,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -1099,7 +1145,7 @@
   ],
   "mh": [
    1,
-   1798130078,
+   1798130453,
    0
   ],
   "pr": 1,
@@ -1171,21 +1217,6 @@
      "T-9960"
     ],
     0,
-    ""
-   ],
-   [
-    "T-4193",
-    [
-     "T-12333",
-     "T-0556",
-     "T-12134",
-     "T-12188",
-     "T-12189",
-     "T-12190",
-     "T-12438",
-     "T-12262"
-    ],
-    2,
     ""
    ]
   ],
@@ -1360,25 +1391,24 @@
     "T-12757",
     1798129998,
     0
+   ],
+   [
+    "T-12132",
+    1798130522,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12019/Pernille",
-   394,
+   396,
    1
   ]
  },
  "ck": {
-  "at": 1798130419,
+  "at": 1798130621,
   "n": 6,
   "j": [
-   [
-    "T-12742",
-    2,
-    2,
-    1798129211
-   ],
    [
     "T-12759",
     0,
@@ -1399,12 +1429,12 @@
    ],
    [
     "T-12610",
-    0,
-    null,
-    1798130237
+    2,
+    2,
+    1798130500
    ]
   ],
-  "wn": 4
+  "wn": 3
  },
  "operators": [
   {
@@ -1415,15 +1445,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-24T11:39:31-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-24T10:58:09-05:00"
   },
   {
    "w": "Operator",
@@ -1458,6 +1479,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 3 tasks",
+   "at": "2026-12-24T11:43:08-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-24T10:23:03-05:00"
   }
@@ -1480,13 +1510,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 5,
-  "total": 10,
-  "at": "11:40 AM",
+  "total": 11,
+  "at": "11:44 AM",
   "why": "",
-  "at_iso": "2026-12-24T16:40:00+00:00",
+  "at_iso": "2026-12-24T16:44:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 11:44 AM ET</p></section>"
  }
 }

@@ -304,6 +304,43 @@ Not run: the app's own host suites, whose runner uses the stand-in where ps can'
 sandbox was refused by the session's guard and not tried again). Not shown: that a hung read was the MacBook's fault, or green on
 the MacBook, until a fifth job passes.
 
+The fifth proof job, J-20261223-1713-host-suite (69 suites, 12-23 6:27 to 6:49 PM, 1,070 s), had two red. Neither is red on main
+for a reason of its own. The full log (ops/runs/macbook-jobs/ in the main checkout) says:
+- board_notes_readers (195.4 s): the live_status reader gave no answer in the 180 s the test allows.
+- disk_ssd_trees (37.1 s), one row of 55: tools/disk_ssd_moves.py's own reading of ps was None, which it gives when a ps takes over 30 s.
+- At its end, five calls of the ps stand-in that waited 5.8 to 204.3 s for the whole process table (one read of
+  kern.proc.all), with 0.0 s for the arguments.
+So part 8 made the wrong read safe: it blamed the arguments. The three other long jobs since then whose log has these lines
+(J-20261223-2349, J-20261224-0025, J-20261224-0312) say the same: 37 slow calls in the four jobs, 29 of them printed, all of them
+the table, the arguments at most 0.2 s. 19 of the 29 ended in the same second as another that had begun at another time, so they
+waited for one thing and were let go together.
+What one such thing is was caught on the Mac mini on 12-24, with one probe reading the table and another each process's own record:
+from 5:29:41.95 to 5:29:50.42 AM the table was held (8.46 s), and from 5:29:42.04 to 5:29:50.43 so was the record of one process,
+pairedsyncd, 31 s old. So one process can hold every reader of the whole table, while the others' own records can be read. Why the
+kernel held that one, and which process it was on the MacBook, is not known. (A program's slow first start, 2.4 s, held nothing.)
+The cause of the two reds is likely, not proven: the log doesn't say which call belonged to which suite. Planted in the copy
+(sandbox, nice 10): with the table held 240 s, and a <span title="A test written in advance. If it fires, we drop the idea.">kill</span> that doesn't end the held ps for live_status, the old code is red in the
+same two places with the same two messages, after 194.6 and 35.3 s. A held ps that a kill does end costs that reader 32.8 s, no
+red. The new code is green under the same plant with pid 1's own record held as well (52 and 55 rows; 9 such reads named in the log).
+Fix: tests/ps_standin.py reads the table in a child of its own too. When it has not come in 2 s, each process is read by itself
+(kern.proc.pid), and one whose read does not end is left out and named in the log; when nothing answers, it waits as before, but
+a kill ends it. If the MacBook holds those reads as well, a suite can still be red there, and the log will say so. The two tests
+keep every row: board_notes_readers takes a command for hung at 600 s, not 180, and disk_ssd_trees takes up to 5 readings and needs
+one with the rows. Two tests also no longer split at a space in the copy's folder name (board_notes_readers' personal_tick_waits,
+ps_standin's ensure() row), so both can be seen whole and green in the copy.
+All 69 suites were then run as one job in the copy (Mac mini, sandbox, nice 10, Python 3.13, 5:12 to 5:37 AM 12-24, 1,496 s): 67
+green, both of the fifth job's reds among them. The 5:29 hold above fell inside that run, and the new stand-in came through it: "the whole
+table did not come in 2 s; 1075 processes read one by one, 4.4 s in all; left out, no answer: pid 86348". The two red:
+- heavy_slot_test.py, one row (test_an_ordinary_start_is_idle_and_on_record). Red on main too, for a reason of its own: the row is
+  newer than the fifth job (T-12041) and was red on the MacBook in J-20261223-2349 and J-20261224-0025. The record keeps 200
+  characters of a caller, and python's path with a job's long TMPDIR passes that before the script's name. The test now starts the
+  script by its short name and checks the same. Green in the copy.
+- upload_test.sh, one row of 215 ("H2: ledger written to the main checkout"): a path compared through the copy's own link, as in part 8.
+Through tests/run.sh in the worktree: board_notes_readers 52, disk_ssd_trees 55, ps_standin 28 and run_names 33 rows, all green.
+heavy_slot_test.py's own run there got no test slot in 45 minutes and was stopped; it is whole and green in the copy's tests/run.sh.
+Not run: board_notes_readers on main's code outside the sandbox (that command was refused by the session's guard and not tried
+again). Not shown: green on the MacBook, until a sixth job passes.
+
 What the same reds cost merges: from 12-21 to 6:56 AM 12-22, 11 of the 13 MacBook reds with a verdict were overturned on the
 Mac mini, and those 11 second runs took 11,416 s (213 to 2,184 s each, the wait for a slot included; land_host.jsonl,
 result to verdict).

@@ -223,7 +223,7 @@ distance instead.
 | P1 | **Built (T-11985).** Made-up trains for 496 stations as signed records, tried on a stand-in: `pywidget/relay/cloud_copy.py`, its test | 45 min | |
 | P2 | **Built, switched off.** The job and its log: `tools/jobs_loop.py`, `tests/jobs_loop_test.py`; the signer, as a proposal, and its test: [`ops/plans/new-york-trains-key.md`](../company/new-york-trains-key.html), `tests/cloudkit_sign_test.py` | 45 min | |
 | P3 | The approve, then the key | 7 min | An Investor |
-| P4 | `cloud_copy` switched on: a round a minute for 24 hours, in CloudKit's development side, read back with `cloud_copy.py report` | None of ours | The Mac mini |
+| P4 | `cloud_copy` switched on: a round a minute for 24 hours, in CloudKit's development side, read back with `cloud_copy.py report`. Two rounds on December 24 saved nothing: step 6 below | None of ours | The Mac mini |
 | P5 | PyWidget reads one record by name: `SharedCall.swift`, `SharedCloudKit.swift`, their tests | 45 min | MacBook |
 | P6 | 20 timed reads signed out in the Simulator, then on an iPhone on Wi-Fi and on mobile data | 45 min | MacBook, iPhone |
 | P7 | A real read: the B, D, F and M feed by the test relay, as #479 allows, made into records and drawn on the Mac mini alone | 45 min | |
@@ -250,6 +250,19 @@ whether CloudKit's live side has the same limits, whether the key works there, a
    key yet, `ops/runs/jobs.log` has the signer's reason: post that on the issue instead, and switch the job off.
 4. **With the Key ID:** the same command with `--id` and the ID. The next minute sends the first round.
 5. **After ten minutes, and after a day:** `python3 -I pywidget/relay/cloud_copy.py report --log ops/runs/cloud_copy.jsonl`.
+6. **If it says NOT_FOUND,** as both rounds of December 24 did, `PWTrains` is most likely missing on the development side.
+   Apple says an app's first save makes a record type there, and doesn't say whether a save with a server's key does. So
+   after a failed round the copier sends one record alone. If that is saved, the type is there and nobody clicks anything.
+   If it is refused and CloudKit's words name the record type, ask an Investor for this, on their own computer:
+   1. icloud.developer.apple.com > CloudKit Database > `iCloud.app.pywidget` > **Development**.
+   2. Schema > Record Types > "+". Name: `PWTrains`. Create Record Type.
+   3. Add, next to Record Fields. Name: `value`. Type: String. Save Changes.
+
+   While its job is on, the copier tries again by itself, at most 15 minutes later unless CloudKit names a longer wait. If
+   the words don't name the record type, ask nobody yet: read the row's `reasons` first. PyWidget reads a record by its
+   name, which needs no index. If the refusal is ACCESS_DENIED instead, the type most likely lacks a permission: Apple's
+   schema page lists World read, Authenticated create and Creator write for a public type. No page we have read says where the Console shows them, or whether a new type
+   has them.
 
 For a new key, once an Investor has deleted the old one in Keychain Access: remove `cloud_copy.public.pem` and
 `cloud_copy.key_id` in `.git/company-jobs/`, and go on from step 3.

@@ -685,14 +685,14 @@ These are proposed. The exact role names and permissions are checked against App
 (not read for this plan).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 10.2 Record types and who may do what, scrolls sideways" style="--tw:940px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 10.2 Record types and who may do what, scrolls sideways" style="--tw:1045px" markdown="1">
 
 | Record type | Written by | Read by | Holds |
 |---|---|---|---|
 | `PWSubmission` | Its creator (the maker); the desk writes its state | Its creator; the desk | The item as sent; state and reason |
 | `PWItem` | The desk only | Everyone | A listed item: designs, words, random maker ID, maker name, catalog version, dates |
 | `PWIndex` | The desk only | Everyone | One compact file (a CKAsset) listing every listed item's search facts (T-8774's format) |
-| `PWGalleryReport` | Any signed-in person | The desk only | Item ID, reason |
+| `PWGalleryReport` | Any signed-in person; the desk writes its outcome | Its creator (the reporter); the desk | Item ID, reason, outcome (11.1) |
 | `PWRemoved` | The desk only | Everyone | Item ID, reason, date (11.3) |
 | `PWGalleryBan` | The desk only | The desk only | Random maker ID, reason, date |
 | `PWMakerKey` | The desk only | The desk only | Random maker ID to iCloud user record ID |
@@ -704,6 +704,10 @@ These are proposed. The exact role names and permissions are checked against App
 A listed item is a **copy the desk writes**, so its maker can't change it after it is read. Changes go through review
 again. The listing shows a random maker ID, never the iCloud ID, which improves on the canvas (T-8747 s5 lets readers
 see `creatorUserRecordID`).
+
+**Changed 12-23 (T-8861, Idris; Pernille agreed in review):** a reporter may read their own report, which this table
+first gave to the desk only. 11.1 shows the reporter "We looked at your report" with the outcome, and the outcome is on
+that record. No other person can read a report.
 
 **Beside the canvas.** The public canvas (T-8747) uses the same container with its own `PWReport` and `PWBan`, so
 the Gallery's types are named `PWGalleryReport` and `PWGalleryBan` and keep their own permissions. Their retention

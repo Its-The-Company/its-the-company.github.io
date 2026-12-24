@@ -74,6 +74,8 @@ here differs from the design's draft words, the row says why.
 | Removed after a copyright notice | If you think this removal is a mistake, you can send a counter-notice. See Legal notices. | Design 11.4: the maker is told the way to send a counter-notice |
 | Banned | You can't share to the Gallery: `<reason>`. You can ask for a review. | Design 11.3 |
 | Busy | The Gallery is busy. Try again in a few minutes. | CloudKit's rate or quota answer (design 10.3) |
+| Can't reach iCloud | Can't reach iCloud. Check your connection and try again. | **DRAFT, added 12-23 (T-8861), not approved.** The phone is offline or iCloud doesn't answer |
+| iCloud refuses it | The Gallery couldn't take this. Try again later. | **DRAFT, added 12-23 (T-8861), not approved.** iCloud won't take the record from this person |
 
 </div>
 

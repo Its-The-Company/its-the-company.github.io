@@ -31,9 +31,9 @@ Source: `ios/Widget/PyWidget.swift` ("Python widget", "Draws your script's widge
 
 ### 2. How fresh is my widget?
 
-It depends on what the widget shows. Clocks and countdowns count by themselves and stay live, with no help from the app. Anything that needs new facts (a step count, a weather feed, a delay) is only as new as the last time the app ran your script. Python runs in the app. The widget only draws the picture the app saved. In 1.0 there is no background refresh, so opening the app is the sure way to update. Nothing except time is live.
+It depends on what the widget shows. Clocks and countdowns count by themselves and stay live, with no help from the app. Anything that needs new facts (a step count, the forecast, a delay) is only as new as the last time the app ran the widget's script. Opening the app is the sure way to update. iOS may also let the app run your widgets in the background now and then, when iOS chooses. The built-in weather is the exception: its forecast, from MET Norway, is read only while pywidget is open in front of you.
 
-Source: app guide 4.3 (added in `ed65b220`) and 3.2; ADR-007 (`docs/decisions/ADR-007-execution-architecture.md`, option b); `widgets/premade/clocks.py` and `countdown.py` with `tests/widgets/test_clocks_after_horizon.py`. No background-task code exists at this commit (search for BGTaskScheduler in `ios/App`, `ios/Shared`, `ios/Widget` finds nothing).
+Source: app guide 4.3 (added in `ed65b220`) and 3.2; ADR-007 (`docs/decisions/ADR-007-execution-architecture.md`, option b); `widgets/premade/clocks.py` and `countdown.py` with `tests/widgets/test_clocks_after_horizon.py`. Background runs: `ios/App/Bridge/BackgroundRefreshTask.swift` (T-0793).
 
 ### 3. Can a widget update without opening the app?
 

@@ -2,7 +2,7 @@
 layout: "default"
 title: "Five sessions an account: the folders, and what must come first (T-12379)"
 section: "documents"
-description: "The six slots&#x27; copies are 3.2 to 4.1 GB (du); a fresh one was 2.7 GB. Four: 11 to 16.4 GB."
+description: "This replaces two statements below: that no command has run on the real folders, and that the shell guard is still open."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/five-sessions.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/five-sessions.md</code></span></div><h1>Five sessions an account: the folders, and what must come first (T-12379)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
@@ -16,10 +16,45 @@ the commands below has run on the real folders. It replaces steps 0 and 3 of com
 copies on the Mac mini's disk and emptied the spares. The settings text is in
 `ops/requests/T-12379-five-sessions-settings-card.md`.
 
+## Done on 12-24 (Odalys; times ET from `date`)
+
+This replaces two statements below: that no command has run on the real folders, and that the shell guard is still open.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Done on 12-24 (Odalys; times ET from date), scrolls sideways" style="--tw:463px" markdown="1">
+
+| step | state at 9:15 AM |
+|---|---|
+| 1 settings (#626) | In since 12-23 4:16 PM (773ae0f8c1). 17 deny lines by link and 17 by real place for each of a4, a5, b4, b5. `tools/test_personal_lane.py`: 256 tests, 2 failures, 3 skipped, the same 2 as before the change. |
+| 2 proof | Passed 9:14 AM, below. Not posted yet; #626 promises it there before a fourth session opens. |
+| 3 guard (#629) | In since 3:33 AM (fcfceef508), not reverted. **Its tests after the change have not passed yet**: the first run was stopped at its 3-hour limit (353 suites recorded, none red) and it was queued again. A failure takes the change out by itself. #629 promises no fourth session until they pass. |
+| 4 scripts | On main: cad78fd1a5, e83cfd4392, 86c26bbf92, 5789f17472, 5d60be4013. |
+| 5 folders | Done 9:05 to 9:12 AM, below. |
+| 6 numbers | Measured, drafted for #624, not posted. |
+| 7 the number | Not changed: a 3, b 3. |
+
+</div>
+
+
+**The folders.** Tips, links and counts matched the plan first. A second bundle, `spares-20261224.bundle`, was made and
+verified beside the first. Then, for each id, the rename to `kept/T-12379-<id>`, the new locked folder from main, and the
+link. After: the kept tips are unchanged, the counts are 38, 7, 0 and 32, the four new folders are clean, and the old four
+are still listed and locked. Nothing was deleted. The Company SSD has 107 GB free (118 before).
+
+**The proof.** One `claude -p` session on main's account (2.1.354) in a throwaway folder,
+`/Volumes/Company SSD/company-sessions-proof-T12379`, with a link to it and two deny lines of the same form on one file.
+The edit by link and the edit by real place were both refused ("File is in a directory that is denied by your permission
+settings."); an unnamed file was edited by both names. The lines came from a file given with `--settings`, not from the
+folder's own settings file, and it covers the Edit tool only; commands are the guard's part.
+
+**Before a fourth session:** the guard's tests pass; the proof is posted on #626; the account's loop starts again on the
+new `personal_tick.sh` (the running ones, a since 12-22 6:44 PM and b since 8:44 PM, predate it; stopping a loop stops
+its sessions too); then the number.
+
 ## The folders
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The folders, scrolls sideways" data-n="1" style="--tw:835px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The folders, scrolls sideways" data-n="1" style="--tw:835px" markdown="1">
 
 | id | link (stays) | real place (new, fixed) | where the link points today |
 |---|---|---|---|
@@ -43,7 +78,7 @@ copies on the Mac mini's disk and emptied the spares. The settings text is in
 The six slots' copies are 3.2 to 4.1 GB (`du`); a fresh one was 2.7 GB. Four: 11 to 16.4 GB.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Room (df and du, 1:59 PM ET 12-23), scrolls sideways" style="--tw:526px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Room (df and du, 1:59 PM ET 12-23), scrolls sideways" style="--tw:526px" markdown="1">
 
 | disk | free | with four copies |
 |---|---|---|

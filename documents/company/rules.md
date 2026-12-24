@@ -1117,6 +1117,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-24 12:03 AM ET** ((private)): The Train times Component also covers Boston, the San Francisco Bay Area, Finland and Norway, after New York; those four services may be used under their published terms.
 - **2026-12-24 12:12 AM ET** ((private)): Arrange for Me is replaced by the layout's Edit with AI chat, which takes any prompt. A deep investigation answers how several new widgets are made at once, how the chat offers Gallery pieces or new ones, and how the layout's, a project's and the app-wide AI sessions work together.
 - **2026-12-24 12:18 AM ET** ((private)): The investigation of the AI across the app (T-12669) runs at once with as many helpers as it needs, and first gathers how Edit with AI works today in every scope of the app; the plan comes after.
+- **2026-12-24 8:47 AM ET** ((private)): The ten real requests to Claude run on the company iPhone with Evan's test key, up to about $10 of its credit. An empty chat is an open text box: no style tiles, no color row, and picking a ready-made theme there is skipped for now. AI-made pictures are allowed for people using Edit with AI; the ban holds for the app's own visual elements and the company's own work.
 {% endraw %}
 
 </div>

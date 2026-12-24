@@ -90,7 +90,7 @@ not written into each widget; style options declared as data beside each widget;
 | A theme value dresses only the rows a layer has no value of its own for; the person's own value always wins | [`themes.md`](themes.html) s2; `compiler.py` `themed` | The order of precedence below starts from this rule |
 | The compiler writes the theme's values into the compiled Python as fixed colours | `compiler.py` `themed` and `look` (`_const(look[k])`) | A Builder widget can't change theme today without being compiled again. This is the real constraint behind question 3 |
 | The renderer draws a tree's semantic colours (`text.primary`, `accent`, the widget card) from a theme it chooses: `TreeTheme.tokens` for a person's widget, `.paperStudio` for premades | `pywidget/ios/Shared/Premades.swift` `TreeTheme`; `TreePaint.swift` `TreeInk` | A theme can be applied at drawing time, with no run of the widget, for anything drawn in semantic colours |
-| Every premade draws only semantic colours, and a test holds it to that | `pywidget/widgets/premade/_premade.py` (`THEME`); `test_premade_theme` | Every premade can take any theme as soon as the renderer can |
+| 21 of the 23 premades draw only semantic colors, and a test holds them to that; Claims and Patterns also draw fixed ones (section 2) | `pywidget/widgets/premade/_premade.py` (`THEME`); `test_premade_theme` | Those 21 can take any theme as soon as the renderer can |
 | A widget is never told where it is; the designer's layout is the record, written for the widgets as `home-screen/tiles.json` in the App Group, with a Place setting when a widget can't tell | [`home-screen-designer.md`](home-screen-designer.html) s2; T-8636, T-8653, T-8655 (Place) | A page's theme reaches a widget through the same record and the same lookup |
 | Edit Widget has a Parameter field the run reads as `pywidget.context.parameter` | `documents/app/widget-parameter.md` | The way a placed widget's choices reach its run already exists |
 | The project file is written only by the app; it already records where a project came from (`origin`: the Gallery item, its release, a fingerprint per file) | `documents/app/project-manifest.md` | Credit for a remix can follow the same pattern |
@@ -117,7 +117,7 @@ today's three themes is one such file with the same values, so no saved design c
 | **Colours** (each a paint, `{"color": light, "dark": dark}`; one colour = both modes) | `background` (the widget's ground), `foreground` (text), `accent` (symbols, gauges, progress, buttons), `well` (tracks, wells, the refresh disc) | `themes.json` today |
 | **Second colours**, optional | `secondary`, `tertiary`, `on_accent`, `soft`, `raised`, `hairline`, `mark`, and the three status colours. When left out, the app works each one out from the four above by contrast (the way `themes-pro/themes_pro.py` solves a role's lightness to its target ratio), so a person sets four colours, not fifteen | [`themes.md`](themes.html) s2.2 roles |
 | **Corners** | 0 to 64 points, on any layer with a background | `themes.json` |
-| **Typeface** | One of the system designs: `default`, `rounded`, `serif`, `monospaced`, or `display` (New York in light, Rounded in dark). The theme's face is used at display sizes only (Title 3 and up, and values), as today | `themes.json`, [`themes.md`](themes.html) s2.3 item 2 |
+| **Typeface** | One of the system designs: `default`, `rounded`, `serif`, `monospaced`, or `display` (New York in light, Rounded in dark). The theme's face is used at display sizes only (Title 3 and up, and values), as today. A large number with no weight of its own takes its face's weight, the same in light and dark: `serif` medium; `default`, `rounded` and `monospaced` semibold. `display` stays as it is (New York medium in light, Rounded semibold in dark). A weight the widget sets wins | `themes.json`, [`themes.md`](themes.html) s2.3 item 2 |
 | **Ground** | `solid` (the background colour), `gradient` (two paints and an angle), `tiles` (a tile set, exactly as T-8653's layout key holds it: a kind such as `waves`, its light and dark palettes and its numbers), or later `sky` (T-8096's colours that follow the time of day, after `integrate2` lands) | T-8635, T-8096 |
 | **Kit** | The four kit values [`themes.md`](themes.html) s2.3 item 3 left open: `edge` (none or hairline), `symbols` (outline or fill), `buttons` (pill or plain), `shadow` (none or soft, light only) | [`themes.md`](themes.html) s2.3 |
 | **Option values for any widget** | `options`: values for widely used style option names (`seconds`, `density`), which a widget that declares that name takes (section 2) | New |
@@ -137,14 +137,58 @@ them. A theme can never change an icon already on the Home Screen, which iOS kee
 **Light and dark** follow [`theme-modes.md`](theme-modes.html): one theme, two looks; a person may mix one theme's light with another's dark
 on a page, as a Builder widget can today.
 
-**Checked on save.** Every text colour must reach 4.5:1 on every ground it can sit on (each band of a tile set
-included), marks 3:1, and 7:1 in Increase Contrast, derived by `appearance.py`'s rule as the shipped sets are. A theme
-that fails is not refused: the app shows which pair fails and offers the nearest colours that pass.
+**Checked, never refused.** The app checks a theme's colors when it is made, changed or opened. A theme that fails still opens, saves and draws: the colors are the person's to choose. The app lists each pair that is hard to read and offers the nearest color that passes. The renderer draws the file's colors as written and never swaps one. The one exception is Increase Contrast, which the person turns on in iOS: there, text and the accent move in lightness to 7:1, and marks to 4.5:1, by `appearance.py`'s rule. Themes PyWidget ships must pass with nothing listed. When the AI writes a theme, the failing pairs go back to it before the person sees the theme.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 1. What a theme holds, scrolls sideways" style="--tw:596px" markdown="1">
+
+| Color | On | At least |
+|---|---|---|
+| `foreground`, `secondary` | every ground (each gradient end and tile band), `well`, `soft`, `raised` | 4.5:1 |
+| `tertiary` | every ground | 4.5:1 |
+| `success`, `warning`, `danger` | every ground | 4.5:1 |
+| `success`, `warning`, `danger` | `well`, where they are rings and arcs, not words | 3:1 |
+| `accent` | every ground, `well` | 3:1 |
+| `accent` | `soft`, because New Game and the other small buttons set words in it | 4.5:1 |
+| `mark` | every ground | 3:1 |
+| `on_accent` | `accent` | 4.5:1 |
+
+</div>
+
+
+`tertiary` and `mark` are not checked on a well: no ready-made widget draws them there.
+
+Each color gets one offer in each mode, which meets all its floors at once. `soft` is mixed from the accent, so taking an offer can move another pair: the app checks again after each one.
+
+The screen works out each accent it offers together with the soft button color that accent would make, so taking the offer can't undo it. On some backgrounds of middle brightness no lightness of the accent passes: there the screen says "This icon color can't be made easy to read on this background." and offers the nearest lighter or darker background, together with the icon and text colors that pass on it, as one change that one Undo takes back. The person can keep their colors instead, and a gradient or tile background gets the sentence and no offer. The buttons: **Use These Colors** and **Keep Mine**.
+
+**The failure mark.** On a theme's own ground, the red mark is drawn with no disc behind it in dark. The disc was added for Paper's dark card. In a theme it would lower the red from 4.5:1 to between 3.3 and 3.7:1 in most of the drawn themes. Paper, and a widget with a ground of its own, keep the disc.
+
+**A file that can't be opened.** Under "This file can't be opened", one of these. They replace the words drawn in screens 07 and 08. They repeat nothing from the file, whose keys can be any text.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 1. What a theme holds, scrolls sideways" style="--tw:640px" markdown="1">
+
+| When | Words |
+|---|---|
+| Unreadable, not an ordinary file, or over 64 KB | PyWidget can't read this file, or it's too big to be a theme. Choose another file, or get a new copy of the theme. |
+| Not JSON, not an object, or its `format` is wrong or missing | This isn't a theme file, or it's damaged. Check that you chose the right file, or get a new copy of the theme. |
+| Another `version` | This version of PyWidget can't read this theme. Update PyWidget, then open the file again. |
+| An unknown key | This file has something a theme can't hold. A theme holds only colors and settings. Check that you chose the right file, or get a new copy of the theme. |
+| A part is missing | This theme is missing its {part}. Get a new copy of the theme, or fix the file and open it again. |
+| A part has a bad value | PyWidget can't use this theme's {part}. Get a new copy of the theme, or fix the file and open it again. |
+
+</div>
+
+
+The parts, in the Builder's names where it has one:
+- **Colors:** `background` background color, `foreground` text color, `accent` icon color, `well` well color, `secondary` second text color, `tertiary` third text color, `on_accent` filled button text color, `soft` soft button color, `raised` raised background color, `hairline` thin line color, `mark` line color, `success` success color, `warning` warning color, `danger` failure color. `colors` itself, or a color the reader doesn't know: colors.
+- **The rest:** `id` ID, `name` name, `version` and `revision` version number, `by` and `based_on` credit, `corners` corner size, `typeface` typeface, `ground` background style, `kit` edge, symbol, button or shadow setting, `options` widget options. Anything else: settings.
 
 ### Options for the theme's shape
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Options for the theme&#x27;s shape, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Options for the theme&#x27;s shape, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Option | Cost | Risk |
 |---|---|---|
@@ -159,7 +203,7 @@ that fails is not refused: the app shows which pair fails and offers the nearest
 
 **Step one costs nothing: draw in the theme's colours.** A widget that draws only semantic colours (`text.primary`,
 `accent`, the widget card) already takes any theme, because the renderer picks those colours at drawing time
-(`TreeTheme`). Every premade is like this today. The change is in the renderer: `TreeTheme` gains a third case, a
+(`TreeTheme`). Of the 23 premades, 21 are like this today. The change is in the renderer: `TreeTheme` gains a third case, a
 theme's values, so it can draw any theme, not only Paper and the tokens (build step 2). A colour a widget writes as
 `#ff8800` is the widget's own and stays, as a Builder layer's own value does.
 
@@ -196,7 +240,7 @@ it ever runs, including a widget from someone else.
 last saved drawing (the preview cache, else its saved sample), with no run:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2. How a Python widget declares its style options, scrolls sideways" style="--tw:839px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 2. How a Python widget declares its style options, scrolls sideways" style="--tw:839px" markdown="1">
 
 | State | Rule | What the designer shows |
 |---|---|---|
@@ -207,10 +251,16 @@ last saved drawing (the preview cache, else its saved sample), with no run:
 </div>
 
 
+**The two premades with colors of their own.** T-8713 changes neither.
+- **Claims** keeps its four player colors in every theme, because they tell the players apart. Its ground, words and buttons follow the theme.
+- **Patterns** keeps the sky's colors in Sky ridges and Day rose, because the color is what they show. Its other five patterns hold Paper's ground and accent as fixed values. A later step gives them the theme's `background` and `accent` by name, with Paper's pixels unchanged. A moving pattern needs a flat, opaque ground, so that step must also keep a gradient theme from showing a seam round the figure.
+
+The other 21 need no change. Amber for the sun, moon and stars is `warning`, which a theme may set.
+
 ### Options for declaring style options
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Options for declaring style options, scrolls sideways" style="--tw:937px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: Options for declaring style options, scrolls sideways" style="--tw:937px" markdown="1">
 
 | Option | Cost | Risk |
 |---|---|---|
@@ -227,7 +277,7 @@ Today a design names its theme (`"theme": {"name": "paper_studio", "look": {...}
 values into the compiled Python as fixed colours. So the question is where the theme is applied.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 3. How a Builder design takes a theme, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 3. How a Builder design takes a theme, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Option | What it means | Cost | Risk |
 |---|---|---|---|
@@ -281,7 +331,7 @@ typed when they shared; nothing else about them is in the file. The widget's own
 ### Options for publishing
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: Options for publishing, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: Options for publishing, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Option | What it is | Fits the recorded decisions? | Needs |
 |---|---|---|---|
@@ -320,7 +370,7 @@ first, then newest first.
 The designer's AI session (T-8635 section 3) gains four tools, each through the same code as the buttons:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 6. AI: making a themed version, scrolls sideways" style="--tw:435px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 6. AI: making a themed version, scrolls sideways" style="--tw:435px" markdown="1">
 
 | Tool | What the app does |
 |---|---|
@@ -355,7 +405,7 @@ Waves red version of Weather with thin hands", "Which widgets don't take this th
 ## 7. What needs the Investors (Gate 2 and the rest)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 7. What needs the Investors (Gate 2 and the rest), scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 7. What needs the Investors (Gate 2 and the rest), scrolls sideways" style="--tw:960px" markdown="1">
 
 | Part | Needs an approve? | Why |
 |---|---|---|
@@ -397,7 +447,7 @@ themes. The script loads `home-screen-designer/draw.py` for its frame, buttons a
 when a change there would move these files.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: The screens, drawn (T-8720), scrolls sideways" data-n="2" style="--tw:536px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: The screens, drawn (T-8720), scrolls sideways" data-n="2" style="--tw:536px" markdown="1">
 
 | Screen | iPhone 17e | iPad |
 |---|---|---|
@@ -427,7 +477,7 @@ as credited style files, shared by file until the Investors decide on a shelf.**
    a ground (solid, gradient, or a T-8653 tile set), the four kit values, and option values. Never a picture, a font
    file, a size or code. Today's three Builder themes become three such files unchanged.
 2. **The renderer applies it.** `TreeTheme` grows from two fixed cases to any theme's values, so every widget drawn in
-   semantic colours, every premade included, takes a theme with no run. Builder designs get **Follow the Home
+   semantic colours, 21 of the 23 premades included, takes a theme with no run. Builder designs get **Follow the Home
    Screen**, compiled to theme references with a fallback theme. The theme in force reaches each placed widget through
    T-8635's App Group record and its lookup.
 3. **Style options are a data file beside each widget** (`<output>.style.json`), read without running it; the run
@@ -484,7 +534,7 @@ than its author.
    pywidget/docs/design/screen-themes/ (new). Drawn 12-14: see "The screens, drawn" above; the card is
    `ops/requests/t8720-screen-themes-card.md`.
 
-Not in these steps, named so they aren't forgotten: icon sets that take a theme's colours ([`icon-sets.md`](icon-sets.html), T-9194: its steps 7 and 8 sit after T-8716 and T-8719); the shelf itself (waits on step 9's answers); `sky` grounds
+Not in these steps, named so they aren't forgotten: Patterns' five fixed-color patterns in a theme, with Claims' green square made dark enough for its white letter (section 2; needs a board line); icon sets that take a theme's colours ([`icon-sets.md`](icon-sets.html), T-9194: its steps 7 and 8 sit after T-8716 and T-8719); the shelf itself (waits on step 9's answers); `sky` grounds
 (after `integrate2` lands); a person's own photo as a ground (T-8635 left it for later; never chosen by the AI).
 
 ## What would make this fail
@@ -493,8 +543,7 @@ Not in these steps, named so they aren't forgotten: icon sets that take a theme'
   says so. If it is most widgets, the editor's completion should offer semantic colours first.
 - **Theme references slow the Builder's compiled code or confuse the code view.** The code view's note covers the
   reading; a host timing check in step 4 covers the cost.
-- **A theme's colours fail on a tile set's bands.** The check reads every band; a theme whose ground fails doesn't
-  save until the person picks passing colours.
+- **A theme's colours fail on a tile set's bands.** The check reads every band and lists each pair that fails, with the nearest color that passes. The theme still saves (section 1).
 - **The placement record is wrong** (a widget moved by hand). Then a widget may draw another page's theme; the same
   three fixes as T-8635's (put it back, tell the designer, Place) apply.
 

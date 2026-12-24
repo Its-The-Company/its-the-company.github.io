@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T08:59:00.501441+00:00",
+ "at": "2026-12-24T09:01:53.553719+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -12,6 +12,16 @@
    "last_handoff": 1798100985
   },
   "flow": [
+   {
+    "t": "T-12387",
+    "name": "Tidy Projects and the Gallery's first screens",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1798102899
+     }
+    ]
+   },
    {
     "t": "T-11441",
     "name": "Pick your own drawing function in the Builder's Pattern rows",
@@ -63,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 14,
+   "seconds": 187,
    "finished": null,
    "effort": "high"
   },
@@ -72,7 +82,7 @@
    "task": "[review] T-12610 second reading",
    "model": "opus",
    "started": "2026-12-24T08:58:52.426Z",
-   "seconds": 8,
+   "seconds": 181,
    "finished": null,
    "effort": "high"
   },
@@ -81,17 +91,62 @@
    "task": "[test] T-12388 owed test run",
    "model": "opus",
    "started": "2026-12-24T08:58:58.499Z",
-   "seconds": 2,
+   "seconds": 175,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-12657 cancelled redraw mend",
+   "model": "opus",
+   "started": "2026-12-24T08:59:05.161Z",
+   "seconds": 168,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-9809 replay onto main",
+   "model": "opus",
+   "started": "2026-12-24T08:59:11.029Z",
+   "seconds": 162,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8713 smaller theme value",
+   "model": "opus",
+   "started": "2026-12-24T08:59:17.307Z",
+   "seconds": 156,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] charts last diff",
+   "model": "opus",
+   "started": "2026-12-24T08:59:22.720Z",
+   "seconds": 150,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] six gaps joined",
+   "model": "opus",
+   "started": "2026-12-24T08:59:28.693Z",
+   "seconds": 144,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Pernille",
+ "who": "Idris x4, Pernille x4",
  "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 458,
+  "runnable_count": 457,
   "blocked_count": 18
  },
  "meter": {
@@ -137,7 +192,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T08:59:00+00:00",
+  "read_at": "2026-12-24T09:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -289,7 +344,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T03:59:00-05:00",
+  "at": "2026-12-24T04:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -387,6 +442,54 @@
     "at": "2026-12-24T08:58:58.499Z",
     "o": "i",
     "task": "T-12388"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Find a project's Python files for a Builder layer",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T08:59:05.161Z",
+    "o": "c",
+    "task": "T-12657"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open a new project's AI session and fix its attachments",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T08:59:11.029Z",
+    "o": "c",
+    "task": "T-9809"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Let widgets draw in any theme",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T08:59:17.307Z",
+    "o": "c",
+    "task": "T-8713"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Charts last diff",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T08:59:22.720Z",
+    "o": "c"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Six gaps joined",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T08:59:28.693Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -460,6 +563,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "A later MacBook job for the same work (J-20261224-0348-host-all-chk-a5ab71-2-50a86c) passed, so...",
+    "at": "2026-12-24T04:01:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "the change the promised Setup tab waits for gets the next free test place.",
     "at": "2026-12-24T03:45:00-05:00"
@@ -468,15 +576,10 @@
     "w": "Idris",
     "t": "A moving pattern is now drawn on the widget's own background colour, and the Patterns widget...",
     "at": "2026-12-24T03:32:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A later MacBook job for the same work (J-20261224-0304-host-all-chk-a5ab71-1-18624e) passed, so...",
-    "at": "2026-12-24T03:18:00-05:00"
    }
   ],
   "count": {
-   "next": 458,
+   "next": 457,
    "wait": 2,
    "blocked": 16,
    "you": 11
@@ -525,24 +628,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T08:58:43Z",
+  "at": "2026-12-24T09:01:53Z",
   "s": {
    "T-9181": [
     "merged",
     "on main 11:01 PM ET",
     1798084867000,
     "Idris"
+   ],
+   "T-12388": [
+    "merged",
+    "on main 11:00 PM ET",
+    1798084829000,
+    "Idris"
    ]
   },
   "nm": {
-   "T-9181": "Show the message box when an AI chat resumes"
+   "T-9181": "Show the message box when an AI chat resumes",
+   "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
-   "T-9181": "Idris"
+   "T-9181": "Idris",
+   "T-12388": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-24T08:58:43Z",
+  "at": "2026-12-24T09:01:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -558,9 +669,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 17938,
+    "held": 17941,
     "retry": null,
-    "parked": 1537
+    "parked": 1540
    },
    "cur": [],
    "ld": [
@@ -570,16 +681,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T08:58:10Z",
-    "ld": 2.46,
+    "at": "2026-12-24T09:01:14Z",
+    "ld": 2.71,
     "c": 8,
     "sb": 1,
     "dk": [
-     41.1,
+     42.6,
      228.3
     ],
     "ss": [
-     120.0,
+     119.4,
      953.7
     ],
     "sn": [
@@ -587,16 +698,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T08:56:31Z",
-    "ld": 19.8,
+    "at": "2026-12-24T09:00:47Z",
+    "ld": 30.19,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     344.8,
+     341.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -627,15 +739,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T08:59:00+00:00"
+   "at": "2026-12-24T09:01:53+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T08:58:43+00:00"
+   "at": "2026-12-24T09:01:53+00:00"
   }
  },
  "fw": {
-  "at": 1798102678,
+  "at": 1798102808,
   "s": [
    [
     "main",
@@ -865,13 +977,6 @@
     1798102654,
     [
      [
-      "T-10103",
-      1,
-      1798102654,
-      1,
-      0
-     ],
-     [
       "T-9809",
       1,
       1798102654,
@@ -905,13 +1010,6 @@
     1798090788,
     [
      [
-      "T-10103",
-      1,
-      1798090788,
-      1,
-      0
-     ],
-     [
       "T-12685",
       1,
       1798090788,
@@ -939,10 +1037,19 @@
     1
    ],
    [
+    "main",
+    "T-12388/Idris",
+    "building",
+    1798102701,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12706",
     "building",
-    1798093761,
+    0,
     [],
     0,
     0
@@ -951,7 +1058,7 @@
     "a",
     "T-9181/Idris",
     "building",
-    1798088960,
+    0,
     [],
     0,
     0
@@ -960,7 +1067,7 @@
     "a",
     "T-8861",
     "building",
-    1798097304,
+    0,
     [],
     0,
     1
@@ -969,7 +1076,7 @@
     "a",
     "T-1033/Idris",
     "building",
-    1798097304,
+    0,
     [],
     0,
     0
@@ -978,12 +1085,12 @@
     "b",
     "T-11969/Idris",
     "building",
-    1798093455,
+    0,
     [
      [
       "T-12055",
       1,
-      1798093455,
+      0,
       1,
       0
      ]
@@ -995,12 +1102,12 @@
     "b",
     "T-12055/Idris",
     "building",
-    1798093455,
+    0,
     [
      [
       "T-11969",
       1,
-      1798093455,
+      0,
       1,
       0
      ]
@@ -1012,7 +1119,7 @@
     "b",
     "T-11890/Operator",
     "building",
-    1798093447,
+    0,
     [],
     0,
     0
@@ -1021,7 +1128,7 @@
     "b",
     "T-10074",
     "building",
-    1798093751,
+    0,
     [],
     0,
     0
@@ -1030,12 +1137,12 @@
     "b",
     "T-9282/Idris",
     "building",
-    1798093751,
+    0,
     [
      [
       "T-10074",
       1,
-      1798093751,
+      0,
       1,
       0
      ]
@@ -1047,12 +1154,12 @@
     "b",
     "T-12405/Idris",
     "building",
-    1798093751,
+    0,
     [
      [
       "T-10074",
       1,
-      1798093751,
+      0,
       1,
       0
      ]
@@ -1063,7 +1170,7 @@
   ],
   "mh": [
    1,
-   1798102669,
+   1798102701,
    0
   ],
   "pr": 1,
@@ -1235,7 +1342,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798102723,
+  "at": 1798102913,
   "n": 5,
   "j": [
    [
@@ -1243,12 +1350,6 @@
     2,
     1,
     1798102173
-   ],
-   [
-    "T-8861",
-    0,
-    null,
-    1798100428
    ],
    [
     "T-12665",
@@ -1261,9 +1362,15 @@
     0,
     null,
     1798102594
+   ],
+   [
+    "T-12106",
+    2,
+    0,
+    1798102847
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1346,13 +1453,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 8,
   "lanes": 6,
-  "total": 9,
-  "at": "3:59 AM",
+  "total": 14,
+  "at": "4:02 AM",
   "why": "",
-  "at_iso": "2026-12-24T08:59:00+00:00",
+  "at_iso": "2026-12-24T09:02:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:02 AM ET</p></section>"
  }
 }

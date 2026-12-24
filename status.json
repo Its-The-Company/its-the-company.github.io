@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T02:58:26.925222+00:00",
+ "at": "2026-12-24T03:01:43.674937+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 10621,
+   "seconds": 10817,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] owed MacBook runs, T-12388 first",
    "model": "opus",
    "started": "2026-12-24T00:48:11.220Z",
-   "seconds": 7815,
+   "seconds": 8012,
    "finished": null,
    "effort": "medium"
   },
@@ -50,7 +50,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 3715,
+   "seconds": 3912,
    "finished": null,
    "effort": "high"
   },
@@ -59,7 +59,7 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 2959,
+   "seconds": 3155,
    "finished": null,
    "effort": "high"
   },
@@ -68,7 +68,7 @@
    "task": "[test] Mac mini runs owed: T-4182's walk, T-12386's pictures",
    "model": "opus",
    "started": "2026-12-24T02:23:30.014Z",
-   "seconds": 2096,
+   "seconds": 2293,
    "finished": null,
    "effort": "medium"
   },
@@ -77,7 +77,7 @@
    "task": "[build] T-10581 let Claude run a preview on iPhones",
    "model": "opus",
    "started": "2026-12-24T02:35:01.571Z",
-   "seconds": 1405,
+   "seconds": 1602,
    "finished": null,
    "effort": "high"
   }
@@ -125,20 +125,20 @@
  },
  "meter": {
   "five_hour": {
-   "pct": 14.0,
-   "resets_at": "2026-12-23T23:40:00-05:00",
+   "pct": 15.0,
+   "resets_at": "2026-12-24T04:40:00+00:00",
    "used_words": "of your 5-hour allowance used",
-   "read_at": "2026-12-23T21:54:43.845684-05:00",
-   "source": "live",
-   "left": 86.0,
+   "read_at": "2026-12-23T22:00:54.488075-05:00",
+   "source": "usage",
+   "left": 85.0,
    "left_words": "of your 5-hour allowance left"
   },
   "weekly": {
    "pct": 7.0,
-   "resets_at": "2026-12-27T02:00:00-05:00",
+   "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-23T21:54:43.845684-05:00",
-   "source": "live",
+   "read_at": "2026-12-23T22:00:54.488075-05:00",
+   "source": "usage",
    "left": 93.0,
    "left_words": "of your weekly allowance left"
   },
@@ -146,10 +146,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-23T21:25:58.008390-05:00",
+   "read_at": "2026-12-23T22:00:54.488075-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-23T21:54:43.845684-05:00"
+  "read_at": "2026-12-23T22:00:54.488075-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -175,7 +175,7 @@
    "of": 3,
    "read_at": "2026-12-23T19:02:29.440604-05:00"
   },
-  "read_at": "2026-12-24T02:58:00+00:00",
+  "read_at": "2026-12-24T03:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -303,7 +303,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -312,14 +312,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T21:54:00-05:00",
+   "at": "2026-12-23T22:00:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T21:58:00-05:00",
+  "at": "2026-12-23T22:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -608,22 +608,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T02:58:26Z",
+  "at": "2026-12-24T03:01:43Z",
   "s": {
    "T-10497": [
     "mergeq",
     "1st to merge",
-    1798079426925
+    1798079443674
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1798069586925
+    1798069603674
    ],
    "T-12220": [
     "mergeq",
     "3rd to merge",
-    1798070546925
+    1798070563674
+   ],
+   "T-10581": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-12041": [
     "testing",
@@ -650,11 +655,6 @@
     "MacBook \u00b7 test",
     null
    ],
-   "T-10581": [
-    "testq",
-    "1st for a Simulator",
-    1798080026925
-   ],
    "T-12373": [
     "merged",
     "on main 3:32 PM ET",
@@ -666,24 +666,24 @@
    "T-10497": "Survey both test suites on the company iPhone",
    "T-9181": "Show the message box when an AI chat resumes",
    "T-12220": "Take the real clock out of the Builder's drawing test",
+   "T-10581": "Let the AI preview write its project copy on phones",
    "T-12041": "Let merges go before nightly tests and long checks",
    "T-12111": "Bring accounts back by themselves after a pause",
    "T-12112": "Never leave a work place without asking for work",
    "T-12116": "Make each finished task cost less usage",
    "T-5964": "Keep the Mac mini disk free for good",
-   "T-10581": "Let the AI preview write its project copy on phones",
    "T-12373": "Plan a cleaner, simpler Builder and app"
   },
   "wk": {
    "T-10497": "Idris",
    "T-9181": "Idris",
    "T-12220": "Idris",
+   "T-10581": "Idris",
    "T-12041": "Odalys",
    "T-12111": "Odalys",
    "T-12112": "Odalys",
    "T-12116": "Odalys",
    "T-5964": "Odalys",
-   "T-10581": "Idris",
    "T-12373": "Maren",
    "T-12352": "Maren",
    "T-10127": "Idris",
@@ -699,7 +699,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T02:58:26Z",
+  "at": "2026-12-24T03:01:43Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -712,12 +712,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 176,
+    "inline": 179,
     "conflicted": null,
     "failed": null,
-    "held": 17578,
+    "held": 17581,
     "retry": null,
-    "parked": 1317
+    "parked": 1320
    },
    "cur": [],
    "ld": [
@@ -727,10 +727,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T02:58:32Z",
-    "ld": 7.7,
+    "at": "2026-12-24T03:01:53Z",
+    "ld": 6.42,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
      13.9,
      228.3
@@ -739,9 +739,7 @@
      121.5,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-24T02:45:37Z",
@@ -762,39 +760,39 @@
  },
  "hc": {
   "wait": {
-   "n": 13,
+   "n": null,
    "limit": 20,
-   "in_line": 4,
-   "parked": 9,
+   "in_line": null,
+   "parked": null,
    "open": true,
    "mq": false,
-   "counted": "2026-12-24T02:30:24+00:00",
+   "counted": null,
    "by": {
     "app": {
-     "n": 11,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 3,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": null,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-24T02:58:26+00:00"
+   "at": "2026-12-24T03:01:43+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T02:58:26+00:00"
+   "at": "2026-12-24T03:01:43+00:00"
   }
  },
  "fw": {
-  "at": 1798081087,
+  "at": 1798081250,
   "s": [
    [
     "main",
@@ -1414,7 +1412,7 @@
   "mn": 72
  },
  "ck": {
-  "at": 1798081106,
+  "at": 1798081303,
   "n": 5,
   "j": [
    [
@@ -1531,10 +1529,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "9:58 PM",
+  "at": "10:02 PM",
   "why": "",
-  "at_iso": "2026-12-24T02:58:00+00:00",
+  "at_iso": "2026-12-24T03:02:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:02 PM ET</p></section>"
  }
 }

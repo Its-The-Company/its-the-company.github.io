@@ -41,6 +41,7 @@ Companion file: [press-kit-draft.md](press-kit-draft.html). **store-page-draft.m
 | **F13** | The 3 themes are in the build, free to everyone (#410 C, 2026-11-30; T-2987, T-2988) | Feature freeze | No Pro sentence names a theme, pass or fail (#410 C); F13 removes no words |
 | **F17** | Native prompts, Swift half (T-0447) | Feature freeze | The words go |
 | **S** | A person's own saved script can be picked in the Run Script actions (T-0510; see section 8, row 14) | Feature freeze | The Shortcuts sentences about "your scripts" go; Refresh Widgets stays under W |
+| **AI** | Edit with AI is in the submitted build. Added 2026-12-23, T-12262 | The submitted build | The sentences about Edit with AI go |
 
 </div>
 
@@ -100,7 +101,7 @@ What is missing from this table, and I want it said: no subreddit, newsletter or
 
 ## 2. Positioning and the one-line pitch (options for the Investors, C51)
 
-**Positioning (v1 only).** For people who already write Python and carry an iPhone, NAME is a place to write and run current Python on the phone, free to run[[W: , where a script can put what it makes on the Home Screen and Lock Screen as a widget]]. It is maintained, it asks for no account, and nothing leaves the device unless a script you run sends it.
+**Positioning (v1 only).** For people who already write Python and carry an iPhone, NAME is a place to write and run current Python on the phone, free to run[[W: , where a script can put what it makes on the Home Screen and Lock Screen as a widget]]. It is maintained, it asks for no account, and your projects are kept on the device. Your scripts[[W:  and some built-in widgets]] can use the internet.[[W:  The city you pick for a weather widget goes to MET Norway, and the repository you pick for the GitHub widget goes to GitHub.]][[AI:  If you use Edit with AI, what you ask and what Claude reads go to Anthropic with your own key; Claude can read your projects' files, and the runs of the widgets in the project you're working on, without asking first.]]
 
 Public copy names no rival. It leads with current Python and free to run, the two pulls we have counted, and puts widgets second (PROPOSAL-002 s1).
 
@@ -264,13 +265,13 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 
 > Show HN: NAME – Python 3.15 on iPhone, and your scripts on the Home Screen
 >
-> NAME is an iPhone and iPad app for writing and running Python. It ships CPython 3.15 from python.org's own iOS build, with the standard library minus what iOS can't run or our build removes (ctypes, tkinter, curses, venv and a few more), and requests built in. There is a code editor with syntax colours and a key row for the characters a phone hides[[E: , with completion and inline errors]], and a console with input(). Everything runs on the device, and it works offline.
+> NAME is an iPhone and iPad app for writing and running Python. It ships CPython 3.15 from python.org's own iOS build, with the standard library minus what iOS can't run or our build removes (ctypes, tkinter, curses, venv and a few more), and requests built in. There is a code editor with syntax colours and a key row for the characters a phone hides[[E: , with completion and inline errors]], and a console with input(). Your code runs on the device, and the editor and Python work offline.
 >
 > Scripts can use the clipboard, files, notifications, location while the app is in use, step counts and the Keychain[[F17: , and can show native alerts, prompts and forms]]. [[S: Two Shortcuts actions, Run Script and Run Script with Input, run your scripts from your own shortcuts and hand back what they print.]]
 >
 > [[W: A script can also save a widget for the Home Screen, the Lock Screen or StandBy. It saves a description of the widget (stacks, text, gauges), and the widget extension draws it. [[LANE-OFF: The extension runs no Python: your script runs in the app, so a widget is as fresh as its last run, which is when you open the app or when a Shortcuts automation runs the Refresh Widgets action.]][[LANE-ON: A script can also declare that it runs inside the extension, with the app closed, each time iOS wakes the widget. It gets 2 seconds and a short list of modules (json, datetime, math, re and a few more), plus pywidget.net for a network call. Anything heavier runs in the app.]] A widget shows its script's last run, not a live feed. Clocks, countdowns and progress bars tick by themselves. The [[N: 12]] built-in widgets[[F6:  are Python you can open and change, the Pro ones once bought]][[not-F6:  come with the app]].]]
 >
-> Writing and running your own code is free, with no paywall on Run. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] more premade widgets]]. No account, no analytics; nothing leaves the device unless a script you run sends it.
+> Writing and running your own code is free, with no paywall on Run. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] more premade widgets]]. No account, no analytics. Your projects are kept on the device; your scripts[[W:  and some built-in widgets]] can use the internet.[[W:  The city you pick for a weather widget goes to MET Norway, and the repository you pick for the GitHub widget goes to GitHub.]][[AI:  If you use Edit with AI, what you ask and what Claude reads go to Anthropic with your own key; Claude can read your projects' files, and the runs of the widgets in the project you're working on, without asking first.]]
 >
 > Not in this version: widgets with buttons or toggles, pip or any online package installer, numpy, Pillow, matplotlib or any other compiled package, and sharing widgets between users.
 >
@@ -494,12 +495,12 @@ Each row is a checkable claim in D1-D6 or the press kit. **Confirmed** means I r
 | 26 | $14.99 one-time, no subscription, no trial, Family Sharing off | PROPOSAL-001 card "Decided". Build still has the test price; `family_sharing: false` in pro-flags.json. T-0769, T-0771 pending | Confirmed as decided |
 | 27 | 3 themes, free to everyone, not in Pro | #93; #410 C (2026-11-30) took them out of #87's Pro; `entitlements.themes.on` false, picker in Settings for every user (T-2987, T-2988) | Gated F13 (in the build); never a Pro claim |
 | 28 | No account, no analytics, no tracking | [privacy-label.md](privacy-label.html); `NSPrivacyTracking` false in `ios/Privacy/App/PrivacyInfo.xcprivacy` | Confirmed |
-| 29 | Nothing leaves the device unless a script you run sends it | The GitHub premade calls api.github.com (`widgets/premade/github.py`), which is shipped code, so the first draft's "your own code" was wrong | Confirmed in the new wording |
+| 29 | Your projects are kept on the device; your scripts and some built-in widgets can use the internet: the city picked for a weather widget goes to MET Norway, the repository picked for the GitHub widget to GitHub; with Edit with AI, what you ask and what Claude reads go to Anthropic with your own key, and Claude can read your projects' files, and the runs of the widgets in the project you're working on, without asking first | The old claim, "Nothing leaves the device unless a script you run sends it", is **Cut** (T-12262, 2026-12-23): built-in widgets ask GitHub, MET Norway and other addresses, and Edit with AI sends to Anthropic. Evidence: privacy-policy-draft.md, source rows "What connects to the internet" and "Edit with AI" | **Gated W** and **Gated AI**. "The widgets in the project you're working on" has been true since T-12261; before it, Claude could read every widget's |
 | 30 | No image generator used | Commandment 9; no image files in App, Shared or Widget at HEAD | Confirmed. "Every image is drawn by code" **Cut**: the app shows Apple's SF Symbols, and store screenshots are captures of the app (PROPOSAL-003 card) |
 | 31 | iOS 18.0 or later | `ios/project.yml` | Confirmed |
 | 32 | iPad: one file per window | T-0478, `App/PyWidgetApp.swift` | Confirmed, Simulator |
 | 33 | iPad: sidebar, split editor, keyboard shortcuts | No `NavigationSplitView` at HEAD; only indent and outdent commands in the shipping editor | **Gated F4** |
-| 34 | Works offline | Python is embedded (App Guide 3.6); scripts that fetch and Pro need a connection | Confirmed; D1 says it of the app, not of those |
+| 34 | The editor and Python work offline | Python is embedded (App Guide 3.6); scripts that fetch, the forecast and GitHub widgets, online games, Edit with AI and Pro need a connection | Confirmed; D1 says it of the editor and Python only *(2026-12-24, T-12264; until then "Everything runs on the device, and it works offline")* |
 | 35 | 10 example scripts; word_count's output in D3 | 10 files in `pywidget/examples`; row A6ii, 11 of 11; output run by me on the Mac with `python3 -I`. A person reaches them only on iPad ("Open in New Window", `App/PyWidgetApp.swift:671`); on iPhone the one path is `PW_EXAMPLE`, UI tests only (`App/SceneFile.swift:16`), and the T-0355 branch adds no list (read at 6f3cade5, T-0789) | Files and output confirmed, not yet in Shortcuts. **Gated X** on the store page; D3's worked example needs the same path, and the Day 24 sweep carries it |
 | 36 | Public log at its-the-company.github.io | `site.json` | Confirmed. "Code anyone can read" **Cut**: the company repository is private |
 | 37 | Comparison 2, none, 3.14 | Recount of L7-raw/lookup-us-2026-10-25.json, 2026-10-30; PythonIDE says "widgets", Pyto says Home Screen | Confirmed for the saved file only; refilled on the day |

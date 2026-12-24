@@ -1124,6 +1124,11 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-24 9:10 AM ET** ((private)): The Investors are away from the Mac mini for a couple of days: changes are carried out without any step that needs a person there.
 - **2026-12-24 9:59 AM ET** ((private)): The number of jobs the MacBook runs at once is chosen by total merges a day (finished work), not by how long one test takes; slower single tests are fine while the total rises.
 - **2026-12-24 10:18 AM ET** ((private)): A finished app change merges before new work is started, whatever its priority, so it does not go out of date while it waits; set-aside finished changes included.
+- **2026-12-24 12:21 PM ET** ((private)): New abilities and the best way to build them come before polish and small bug fixes. A fault that loses someone's work or stops a new feature still goes first.
+- **2026-12-24 12:31 PM ET** ((private)): Settings a maker sets up freely in Setup, a Palette among them, are preferred over set themes; settled in full by the 12:35 PM and 12:39 PM rulings of the same day.
+- **2026-12-24 12:32 PM ET** ((private)): Showing a widget's Setup settings under Edit Widget is top priority: T-12633 (a tap uses the copy's own options) and T-6827 (its tests on the Home Screen) are P0.
+- **2026-12-24 12:35 PM ET** ((private)): A widget's maker may pick any layer's colour by hand; a colour or Palette setting in Setup is optional and lets a person change the look without editing the widget. No set themes, no theme button. Paper is the starting look of new widgets. A colour change on a placed copy must not restart its saved data. Matching a whole Home Screen is an optional choice of a palette setting, asked on the reworked plan's card; nothing from the first themes plan is built.
+- **2026-12-24 12:39 PM ET** ((private)): A widget's maker may pick any layer's colour by hand; a colour or Palette setting in Setup is optional and lets a person change the look without editing the widget. No set themes, no theme button. Paper is the starting look of new widgets. A colour change on a placed copy must not restart its saved data. Matching a whole Home Screen is an optional choice of a palette setting, asked on the reworked plan's card; nothing from the first themes plan is built.
 {% endraw %}
 
 </div>

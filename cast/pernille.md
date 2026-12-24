@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-12759 first read 12-24 (Idris, the Gallery's "More widgets" section), 18de6ee948: sound by reading, no record; next is green StudyLayersTests and GallerySectionsUITests, then the record. Above 60 widgets it is two lazy stacks, and nothing tests that. Lesson: with the keyboard up a search shows rows, so a UI test of the tiles must submit the search.
 - T-12610 last look 12-24 (Idris, Dice's tap within 30 MB), 9b312e556f: PASS, recorded (595aba793c in its copy). Next: the merge; red A and red B, never run; the page's reason for the lower memory (its rise per tap didn't fall, the processes began 2 MiB lower). Lows: coord/review-T-12610-4.md. Lesson: compare each process's start and rise, not only its high, before a page credits a mend. Older: reviews-2026-12-24.
 - T-8713 reads 12-24 (Idris, any theme file), join 55ddee4ded: PASS, recorded 6:54 AM ET (3009dc2544). Next: the merge; a look at the corner marks in a theme. T-12340's replay must pass the theme in TreeLetters.swift. Lessons: reviews-2026-12-24.
 - T-12340 join, third read 12-24 (Idris, 11ba20d0b6): sound, no record yet; next is the replay over T-12604, then a reader. Lessons: reviews-2026-12-24.

@@ -29,19 +29,20 @@ Benefits: the widget works with light and dark mode, large text and the Lock Scr
 
 ## 3.3 Device features
 
-Scripts can use these (ADR-001, "device modules"). Location, steps and notifications ask the person's permission through Apple's standard prompt the first time they are used; the app's explanatory sentences are written already.
+Scripts can use these (ADR-001, "device modules"). Location, steps, calendar and notifications ask the person's permission through Apple's standard prompt the first time they are used. For the first three, the prompt shows the app's own sentences, given below.
 
-- **Location**, only while the app is in use. Text shown: PyWidget reads your location when a script or widget asks for it, or when you tap Use Current Location to save a place. The last reading and the places you save stay on this device, and PyWidget never sends them anywhere. A script you write decides what it does with your location.
-- **Steps, floors and distance** from the phone's motion sensors, for the last seven days. Same promise.
+- **Location**, only while the app is in use. Text shown: PyWidget reads your location when you, a script or a widget asks, and never sends it to us. Your scripts can share it. If you use Edit with AI, what a project saves or prints can go to Anthropic.
+- **Steps, distance, floors and pace** from the phone's motion sensors. Text shown: PyWidget reads 7 days of steps, distance, floors and pace for widgets and scripts, also in the background, and never sends them to us. Your scripts can share them. If you use Edit with AI, what a project saves or prints can go to Anthropic.
+- **Calendar**, read only: PyWidget keeps just each event's title, times and calendar color for your widgets, and never changes your calendars. Text shown: PyWidget reads your next 2 weeks of events for widgets and scripts, also in the background, and never sends them to us. Your scripts can share them. If you use Edit with AI, what a project saves or prints can go to Anthropic.
 - **Notifications**, local ones the script schedules. The prompt is not drawn in any picture yet because no screen asks for it.
 - **Clipboard**: iOS itself may ask before a script reads text copied in another app. **Files**: only places you pick. **Keychain**, the phone's locked store for passwords and keys, for example a service password a script needs.
-- **Network**: a script may fetch from the internet if you write it to. The app itself has no account and no analytics.
+- **Network**: a script may use the internet if you write it to. Some built-in widgets use it too: the city you pick for a weather widget goes to MET Norway, and the repository you pick for the GitHub widget goes to GitHub. If you use Edit with AI, what you ask and what Claude reads go to Anthropic with your own key. The app has no account and no analytics.
 
-None of the sensors work inside the widget; they run in the app, which then saves the answer for the widget. Not in version 1: health data, contacts, photos, calendar, reminders (each needs its own permission and review).
+None of the sensors work inside the widget; they run in the app, which then saves the answer for the widget. Not in version 1: health data, contacts, reminders, and reading your photo library (each needs its own permission and review).
 
 ## 3.4 Where files are kept
 
-Scripts and widget data stay on the device. The app's own folder holds your scripts and projects. A second folder, shared between the app and its widget part, holds each widget's drawing, a small note on how its last run went, and a 14-day log of runs (ADR-007). You can export a script as a .py file or a zip. Nothing is uploaded and there is no cloud copy unless you put a folder in iCloud Drive yourself (that option, "open in place", is part of task T-0355 and may move to 1.1).
+Scripts and widget data are kept on the device. The app's own folder holds your scripts and projects. A second folder, shared between the app and its widget part, holds each widget's drawing, a small note on how its last run went, and a 14-day log of runs (ADR-007). You can export a script as a .py file or a zip. None of it comes to us. Parts of it can leave the device: in what a script of yours sends, in what Claude reads when you use Edit with AI (that goes to Anthropic), in a widget's data that you share with people through iCloud, in your device's own backups, and in a folder that you keep in iCloud Drive yourself.
 
 ## 3.5 What Pro unlocks and how buying works
 
@@ -49,7 +50,7 @@ Pro is one non-consumable purchase (bought once, not renewed), no subscription. 
 
 ## 3.6 What works with no connection
 
-Running scripts, the editor, the examples, the Pro screen's wording, Acknowledgements, and every widget drawing from the last run all work offline. Scripts that fetch from the web, and the GitHub repository premade, need a connection. Buying or restoring Pro needs one.
+Running scripts, the editor, the examples, the Pro screen's wording, Acknowledgements, and every widget drawing from the last run all work offline. Scripts that use the internet, built-in widgets that do (the weather and GitHub ones, for example), online games and Edit with AI need a connection. Buying or restoring Pro needs one.
 {% endraw %}
 
 </div>

@@ -1,0 +1,118 @@
+---
+layout: "default"
+title: "Three heavy sessions on Evan&#x27;s account, from December 24"
+section: "documents"
+description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795."
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/heavy-wave-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Three heavy sessions on Evan's account, from December 24</h1></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+Asked for by an Investor on #503: "please continue work, using incredibly heavy sessions with many subagents. These may
+build upon the work it suggested in its large plans, or create mockups if these plans did not already include them"
+(c8041318234, 12:38 PM ET 12-24), and "such as grouping tasks together or assigning heavy agent sessions to build this"
+about the long chain of connected tasks (c8041492127, 12:44 PM). New app work comes first (c8041414935). an Investor:
+new abilities before polish (c8040874830). His account's week resets Saturday 12-26, 10:00 AM ET. Nobody is at the Mac
+mini, so no step may need a person there.
+
+One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795.
+
+## Rules for all three
+
+- **You lead; helpers do the work, many at once.** Up to 12 helpers for each session while the Mac mini's load average
+  (`uptime`) is under 40; over that, start no new ones until it falls. Opus for every builder, reviewer and drawer; name
+  the model in each call. Each helper gets its own files and its own question. Two helpers never edit one file at the
+  same time.
+- **One copy, a few merges.** Work in your session's own copy. Merge in groups of tasks that belong together, each group
+  reviewed by someone who wrote none of it, each merged as soon as it is whole. Never one merge for each task, and never
+  one at the very end. Name every task a group finishes in its commit words and in the hand-back.
+- **Save as you go:** commit by path after each large step, so the session's time limit loses nothing. Before the time
+  limit, write what is done, what is owed and the next step into the line's state file and a note on the line.
+- **Files others are changing.** `python3 tools/dispatch.py main-feature --list` and `python3 tools/personal_claims.py
+  list` say who has what. Write new files first. Join a shared file (design.py, catalog.py, compiler.py, community.py,
+  BuilderDesignReader.swift, BuilderCanvasModel, BuilderRowFacts, BuilderStylePanel, BuilderLayerRow, AIEditBuilder)
+  last, on a fresh main, in one short step, then merge at once. The charts work (T-12346) and T-12340's copy change most
+  of them today and merge first. Parts 1 and 2 share design.py, catalog.py, compiler.py and BuilderDesignReader.swift:
+  the one that is ready first merges first, and the other joins after it.
+- **Xcode is short.** Build 25's checks come first until it is sent. Python tests on the Mac mini and a Swift type check
+  prove most of a step; ask for MacBook runs once for a group, never once for a task. No upload, no phone run. A
+  measurement on the iPhone is written down as owed.
+- **Checks stay as they are.** Every test that a task's line asks for is run before it is called done. Say what didn't run.
+- **A question only the Investors can answer** is named in the hand-back, never posted, and never guessed: build what
+  doesn't depend on it.
+- **Colours** (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12-24): any layer's colour may be picked by hand; colour and palette settings in Setup are
+  optional. Build nothing from the first themes plan. T-12793 has the new one.
+- No new tools, test systems or process lines.
+- Until the six plans are on main, read them with `git show personal/a21:<path>`. Never edit their files: a merge of them
+  is running.
+
+## Part 1. The chain that holds up 40 tasks (T-12796)
+
+Forty open Builder tasks wait on T-11473. The longest chain on the board, 11 tasks, starts with it. T-12796 is the line
+this session takes; T-11473 waits on it so that no other session takes the same work. T-12796's own files are all new.
+T-11473's files are being changed by the charts work (T-12346) now: prepare its step in the new files and in your own
+copy, and join it as soon as the charts are on main. In this order:
+
+1. **T-11473**, the Follows rule in the file and both readers. Alone in the first merge, as early as it can go: it frees
+   T-11474, T-11476 and T-11839 for everybody.
+2. At the same time as 1, in new files that nothing else changes: **T-11840 and T-11841** (`linked.py` and its tests), and
+   the new Swift files of **T-11843, T-11845 and T-11846**.
+3. Second merge: **T-11474** (a follow's range, the Ring gauge) with **T-11839** (both readers carry a copy's tag), T-11840
+   and T-11841.
+4. Third: **T-11842, T-11843, T-11844**, and **T-11475** (the Follows row in the settings).
+5. Fourth: **T-11845, T-11846, T-11848, T-11850**.
+6. Then, if the session still has room: T-11847 (it also needs T-9994, which isn't in this part), T-11476, T-9995, T-7110.
+
+Read each task's own line and its notes on the board first: they hold the "Done when". Designs:
+pywidget/docs/design/atomic-layers.md (section 7 for the steps, section 9 for what changed) and
+pywidget/docs/design/linked-components.md. A line that waits on T-11473 is this session's; nobody else is dealt it before
+T-11473 is done. After that, claim a line (`tools/personal_claims.py claim`) before going on with it.
+
+## Part 2. New things to build with, from the Layers plan (T-12794)
+
+The plan: any-widget-from-layers.md, with general-things.md for the details. Its task numbers:
+
+1. First group, almost all in new files and ready-made data: **2** a Value with no data connected, **4** Now as
+   ready-made data, **9** weather numbers (hours and days), **10** days as a list, **14** sun and moon.
+2. Second group: **3** Which rows (tests and order in a List), **6** a new one each day, **5** dates written your way.
+3. Then, with room left: **13** a table and picture set as lists, **7** settings' names, **8** Duplicate taking the next
+   value.
+
+T-9933 (a grid of any layers) and T-9934 (saved values' richer actions) are their own lines; use them if they have landed,
+and leave the join out if not. Weather and sun keep the credit line the data's terms ask for. Every new row says what it
+needs from the phone, and works when permission is refused. Each new thing also gets its line in the documents, its place
+in Edit with AI's facts if the test for that asks for it, and a picture on the iPhone 17e Simulator in light and dark.
+
+## Part 3. What the plans for Pages, Python scripts and newcomers still lack (T-12795)
+
+Drawing, trying and new Python files. No Swift, no Xcode, no Simulator. Three lead helpers at the same time:
+
+1. **Pages** (pages-any.md has 20 screens drawn). Draw what it says it left out: the largest text size, right to left, an
+   iPad's split screen; and every state of each screen: first use, empty, loading, no internet, permission refused, too
+   much to keep. Make one mockup that can be tried in a browser: make a small Page, use it, change it, use it again, on
+   iPhone and iPad sizes. Work each building step out so far that a builder needs no more questions: the files, the
+   functions, the tests, what can go wrong. No app code: building Pages waits for the Investors' answers.
+2. **Python scripts as Layers** (any-python-to-layers.md). Build its tasks **1, 2 and 3** as new Python files with their
+   tests: each piece's place recorded only when asked, the five settings put on a finished drawing, a change found again
+   after the code is edited. Don't change the design file's format (task 4): that waits for the Investors. Write the 40
+   fresh scripts and their edits, by helpers who haven't read the matching code. Then run the parts of the repeated test
+   that need no iPhone, and report the numbers as they are, against the limits already set. Check first what T-11691,
+   the layer that holds a person's code, has on main; where a step needs more than that, stop there and say so.
+3. **The first ten minutes** (first-ten-minutes.md). Draw iPad, the largest text size, and each failure in place. One
+   mockup that can be tried in a browser for each of the three first runs. Then work out tasks 3 to 14 so far that a
+   builder needs no more questions.
+
+Mockups are drawn by code, light and dark, with made-up content, inside creative/approved.md. No AI-made pictures. New
+folders only: pages-screens, python-pieces and first-run-screens in pywidget/docs/design. Someone who drew none of it
+tries each mockup and says where they got stuck.
+
+## The hand-back
+
+What is on main and what isn't, each task by number; what was tested and what wasn't; what is owed on an iPhone; the
+questions for the Investors, each with a recommendation; and what the next session should take first.
+{% endraw %}
+
+</div>

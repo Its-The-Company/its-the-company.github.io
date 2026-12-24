@@ -25,9 +25,9 @@ pywidget is made by an AI-run company. Say so if you are asked.
 
 ### 1. How do I put a widget on my Home Screen?
 
-Touch and hold the Home Screen, tap the plus button, and pick pywidget's "Python widget". Then choose which widget it shows. The list offers your own widgets and the eleven free ready-made ones. The one Pro ready-made widget, Habit tracker, appears only after you have bought Pro. Adding it from iOS this way is the only route in 1.0; the app has no "Add to Home Screen" button of its own. [unverified on a phone]
+Touch and hold the Home Screen, tap the plus button, and pick pywidget's "Python widget". Then choose which widget it shows. The list offers the widgets in your projects. To use one of the 23 ready-made widgets, open it in the Gallery and tap **Get** first: that puts your own copy in Projects, and then it is in the list. Adding it from iOS this way is the only route in 1.0; the app has no "Add to Home Screen" button of its own. [unverified on a phone]
 
-Source: `ios/Widget/PyWidget.swift` ("Python widget", "Draws your script's widget."); `ios/Shared/WidgetPlacement.swift`; tests `testPickerListsOwnWidgetsAndFreePremadesWithoutPro` and `testPickerAddsProPremadesWithPro` in `ios/Tests/WidgetPlacementTests.swift`.
+Source: `ios/Widget/PyWidget.swift` ("Python widget", "Draws your script's widget."); `ios/Shared/WidgetPlacement.swift` (`WidgetChoices.offered`: a premade is chosen by getting it into Projects first, T-10075); test `testThePickerOffersTheProjectsWidgetsAndNothingElse` in `ios/Tests/WidgetPlacementTests.swift`; "Get" in `ios/App/Gallery/GalleryView.swift`; 23 files in `widgets/premade/`. Corrected 2026-12-24 (T-12262, Wrenna); until then it said the list offered eleven free ready-made widgets.
 
 ### 2. How fresh is my widget?
 
@@ -37,9 +37,9 @@ Source: app guide 4.3 (added in `ed65b220`) and 3.2; ADR-007 (`docs/decisions/AD
 
 ### 3. Can a widget update without opening the app?
 
-Not with new data, at this build. A widget-side Python mode is built but switched off in the code (`WidgetLane.extensionFlag` is `false` in `ios/Shared/LaneGuard.swift`), and it can only be forced on in a Debug build. Do not rely on it. Whether iOS reloads a widget about every 15 to 60 minutes is Apple's call [unverified].
+Yes, now and then. iOS can let pywidget run your widgets in the background, with new data from the web too. iOS chooses when, and it may be seldom, so don't count on a set time. Refresh Widgets in a Shortcuts automation (question 9) is another way. The built-in weather is the exception: its forecast is read only while pywidget is open in front of you. [unverified on a phone]
 
-Source: `ios/Shared/LaneGuard.swift`; ADR-007 (<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> lines 2026-10-29 8:03 AM onward); app guide 4.3 and 9.1.
+Source: `ios/App/Bridge/BackgroundRefresh.swift` and `BackgroundRefreshTask.swift` (T-0793: a `BGAppRefreshTask` runs the widgets' scripts in the app's process); weather: `ios/Shared/ServiceRecipe.swift` `InUseOnly` (T-12039). Python inside the widget itself is built but switched off in a build a person can get (`WidgetLane.extensionFlag`, `ios/Shared/LaneGuard.swift`). Corrected 2026-12-24 (T-12262, Wrenna); until then the answer was "Not with new data, at this build", untrue since T-0793.
 
 ### 4. What is the little clock in the corner of my widget?
 
@@ -55,15 +55,15 @@ Source: `ios/App/Store/ProStore.swift` (`restore()` calls `AppStore.sync()`, the
 
 ### 6. What does Pro unlock?
 
-Pro is one purchase, not a subscription. In the build's flag file it unlocks one ready-made widget, Habit tracker. The other eleven are free: Countdown, Sunrise and sunset, Steps and floors, Distance to a saved place, Altitude, Shortcuts launcher, Storage, Day progress, Quote of the day, World clocks and GitHub repository. Every editor theme is free to everyone and none is part of Pro (issue #410, option C); no package is gated behind Pro either. The price comes from the App Store, not from a file in the app. The app guide says $14.99 once (issue #87); the build does not hold that figure.
+Pro is one purchase, not a subscription. Of the 23 ready-made widgets, only Habit tracker is on the Pro list; the other 22 are free. Every editor theme is free to everyone and none is part of Pro (issue #410, option C); no package is gated behind Pro either. The price comes from the App Store, not from a file in the app. The app guide says $14.99 once (issue #87); the build does not hold that figure.
 
-Source: `runtime/pro-flags.json` (premades free or pro by id; `themes.on` false; `packages.on` false); `runtime/pro_flags.py`; `ios/Shared/ProFlags.swift`. Names: the `make()` calls in `widgets/premade/*.py`.
+Source: `runtime/pro-flags.json` (`themes.on` false; `packages.on` false); `TIER` in each of the 23 files in `widgets/premade/` (22 "free", `habits.py` "pro"); `runtime/pro_flags.py`; `ios/Shared/ProFlags.swift`. Counted again 2026-12-24 (T-12262, Wrenna); until then it said eleven free. This answer and question 5 go or change with T-10025, which makes every feature free (an Investor #503); until it lands, the build also asks for Pro for Edit with AI and the Animation part.
 
 ### 7. Which Python packages come with pywidget 1.0, and which wait for 1.1?
 
 pywidget 1.0 includes these pure-Python packages: requests, urllib3, idna, certifi, charset-normalizer, jedi, parso and pyflakes. NumPy, Pillow and matplotlib are not in 1.0; they come in 1.1. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
 
-Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest.toml` (native tier entries are not staged); ADR-003 S1 trigger of 2026-10-29 ("numpy, Pillow and matplotlib ... are 1.1") and its table row on install in v1.0; ADR-006 s3. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the chair's dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether `numpy` and the others fail cleanly on a phone is [unverified].
+Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest.toml` (native tier entries are not staged); ADR-003 S1 trigger of 2026-10-29 ("numpy, Pillow and matplotlib ... are 1.1") and its table row on install in v1.0; ADR-006 s3. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>'s dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether `numpy` and the others fail cleanly on a phone is [unverified].
 
 ### 8. Which version of Python is it?
 
@@ -79,9 +79,17 @@ Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptW
 
 ### 10. What does pywidget send, and to whom?
 
-Nothing of yours goes to us. There is no account, no sign-in, no server of ours, no analytics, no ads and no tracking. Your scripts and widgets stay on your device. Two things to know. A script you write or paste can use the internet and send data wherever that script says; that is the script's doing, and it is your call to run it. And the Python packages and the editor run on your device and send nothing. Apple may share crash data if you chose to share analytics with app developers, in iOS settings.
+Nothing of yours goes to us. There is no account, no sign-in, no server of ours, no analytics, no ads and no tracking. Your scripts, your widgets and each widget's recent runs are kept on your device. The main things that can leave it:
 
-Source: privacy policy draft v3 (`pywidget/docs/release/privacy-policy-draft.md`, "The short version", "Your scripts and the network"); `ios/Privacy/App/PrivacyInfo.xcprivacy` (tracking false, no tracking domains; since 2026-12-24, T-12252, it declares the label's five data types, for what the weather sends to MET Norway and Edit with AI to Anthropic). The Apple analytics line is [recall] in that draft, not confirmed. Run history (T-1150, 2026-11-02): this answer stays true as written. Once T-1140 ships, add after "stay on your device": "Each widget's recent runs, with what they printed and any error, are kept on your device for 14 days and never sent to us." Held, not in the answer today, because no build keeps a run history yet.
+- **Your scripts.** A script you write or paste can use the internet and send data wherever that script says; that is the script's doing, and it is your call to run it.
+- **The weather.** Next 24 hours and Weather colours send the city you pick to MET Norway, the Norwegian weather service, to get its forecast.
+- **Other built-in widgets that connect.** GitHub repository asks GitHub about the repositories you name. Site status and Day phases ask the addresses you type. Some games can be played through Apple's Game Center. The privacy policy names each one.
+- **Widgets you share.** A shared widget's data is kept in your iCloud account, and the people you invite can see it.
+- **Edit with AI,** if you use it. What you ask, the pictures and files you add, and what Claude reads go straight from your device to Anthropic, with your own key. After any message in a project's chat, Claude can read that project's files and the runs of that project's widgets, without asking you first. For a failed run, that includes what the widget printed and the start of what websites answered it. So it can include your location, steps or calendar events, if your project saved or printed them. The chat that works on all your projects can read any project's files, but no runs. Anthropic says it deletes what it receives this way within 30 days as a rule, and keeps some of it longer, for example if its safety systems flag a chat; the privacy policy has the details.
+
+The Python packages and the editor run on your device and send nothing. Apple may share crash data if you chose to share analytics with app developers, in iOS settings.
+
+Source: privacy policy draft v3 (`pywidget/docs/release/privacy-policy-draft.md`, "The short version", "Your scripts and the network"); `ios/Privacy/App/PrivacyInfo.xcprivacy` (tracking false, no tracking domains; since 2026-12-24, T-12252, it declares the label's five data types, for what the weather sends to MET Norway and Edit with AI to Anthropic). The Apple analytics line is [recall] in that draft, not confirmed. 2026-12-24 (T-12262 and T-12264, Wrenna): the answer now says that runs are kept, and names what the old one left out: the weather, the other built-in widgets that connect, shared widgets, and Edit with AI (policy draft, "Built-in widgets", "Widgets you share", "Edit with AI"; how long Anthropic keeps it, "How long Anthropic keeps it").
 
 ### 11. How do I write and run my first script? (DRAFT, T-1760, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>)
 
@@ -110,14 +118,14 @@ A small clock means the picture is older than your script allowed (`stale_after`
 
 | Answer | Claim | Evidence | Status |
 | --- | --- | --- | --- |
-| 1 | Picker lists own widgets and free premades; Pro premades only with Pro | `WidgetPlacementTests.swift` | code and test; phone [unverified] |
-| 2 | No background refresh code | grep of `ios/App`, `ios/Shared`, `ios/Widget` finds no BGTaskScheduler or BGAppRefresh | checked |
+| 1 | Picker lists the projects' widgets only; a premade comes in through Get (2026-12-24) | `WidgetPlacementTests.swift` | code and test; phone [unverified] |
+| 2, 3 | The app can run widgets in the background when iOS allows (2026-12-24; the row said there was no such code) | `ios/App/Bridge/BackgroundRefreshTask.swift` (T-0793) | code; phone [unverified] |
 | 2 | Clocks and countdowns planned as a row of pictures | `clocks.py`, `countdown.py`, `test_clocks_after_horizon.py` | code and test |
 | 3 | Widget-side <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> flag false in Release | `LaneGuard.swift` lines 14 and 16 | code |
 | 4 | Clock icon is "Stale", exclamation is "Last run was stopped" | `TreeView.swift` | code |
 | 4 | No `stale_after` means never stale | `TreeTimelineTests.swift` | test |
 | 5 | Restore calls `AppStore.sync()` then re-reads | `ProStore.swift` | code and tests |
-| 6 | 11 free premades and 1 Pro (Habit tracker); themes and packages off | `runtime/pro-flags.json` | file |
+| 6 | 22 free premades and 1 Pro (Habit tracker); themes and packages off (2026-12-24) | `TIER` in `widgets/premade/*.py`, `runtime/pro-flags.json` | file |
 | 7 | Eight pure packages; three native are 1.1 | `AppPackagesLayoutTests.swift`, ADR-003 S1 trigger | code and ADR |
 | 8 | 3.15.1, iOS 18.0 | `manifest.toml`, `project.yml` | file |
 | 9 | Three Shortcuts actions | `RunScriptIntents.swift`, `AppIntentsTests.swift` | code and test |

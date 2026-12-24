@@ -397,9 +397,9 @@ Paths are under pywidget/.
 
 ### 9d. Found on the way, not changed here
 
-- **The app's location permission text is not true for a weather place.** ios/project.yml:304 and :848: "The last reading and the places you save stay on this device, and PyWidget never sends them anywhere." A place saved for the weather is sent. Apple's Guideline 5.1.1(ii) asks for purpose strings that "clearly and completely describe your use of the data". App code: a fix for Idris, in Maren's words, before submission.
+- **The app's location permission text is not true for a weather place.** ios/project.yml:304 and :848: "The last reading and the places you save stay on this device, and PyWidget never sends them anywhere." A place saved for the weather is sent. Apple's Guideline 5.1.1(ii) asks for purpose strings that "clearly and completely describe your use of the data". App code: a fix for Idris, in Maren's words, before submission. *(Fixed 2026-12-24, T-12264: the location, motion and calendar texts now say that nothing goes to us, that a script decides what it does with the data, and that Edit with AI can send what a project saved or printed to Anthropic. The motion and calendar texts also say that the app reads them in the background. The five entries of the label are the same.)*
 - **press-kit-draft.md:31** says "Nothing leaves the device unless a script you run sends it", and gives the label as "Data Not Collected". The first is untrue since the weather; the second waits for the decision above. *(Decided: "Data Not Collected" is wrong now too. T-12252 corrected the line on 2026-12-24.)*
-- **"Colours for the weather where you are"** (ios/App/Builder/BuilderAddConnect.swift:176): it is the weather of the city picked, not of where the person is.
+- **"Colours for the weather where you are"** (ios/App/Builder/BuilderAddConnect.swift:176): it is the weather of the city picked, not of where the person is. *(Fixed 2026-12-24, T-12264: "Colours for the weather in a city you pick".)*
 
 ## 10. Decided: the label declares it (T-12203, Ines, Wed 2026-12-23)
 

@@ -27,14 +27,14 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) the example scripts and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. There is no store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Users' scripts may make network requests. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
+Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) the example scripts and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Users' scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
 
 RUNTIME
 CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
 [T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. The ctypes module and the Objective-C runtime bridge are removed from the build, so scripts cannot call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked the first time a script needs them; the app stays usable if any is refused. Photos access is add only. No HealthKit or contacts.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked when a script first needs them; the app stays usable if any is refused. Photos access is add only. No HealthKit or contacts.
 
 WIDGETS
 Python runs in the main app (open, background refresh, actions, buttons and controls) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extensions draw it and run no Python.] Background refresh only updates the user's widgets. Controls: Run Python, Open and Run Python, Python Switch. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
@@ -52,7 +52,7 @@ IN-APP PURCHASE
 One non-consumable, "[Pro name]", unlocks [G6].
 
 PRIVACY
-No account, sign-in or server of ours, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or asks Edit with AI]. Shared widget data goes to iCloud; game moves and scores to Game Center. No server turns a feature on or off.
+No account, sign-in or server of ours, analytics or tracking. Scripts, widgets and logs stay on the device unless the user sends them[T-6859: or uses Edit with AI; Claude can read the project's widget logs unasked]. Game moves and scores go to Game Center. No server turns a feature on or off.
 
 DEMO
 1. Projects tab > Examples > Tip splitter > Run.
@@ -183,8 +183,9 @@ Open, not decided here:
   needs the user's own key and nothing else.
 - **The store description said otherwise** *(put right 2026-12-24, T-12252: it now says that scripts, some built-in
   widgets and Edit with AI can send data)*. store-page-draft.md:225 ended "Nothing leaves the device unless a script you run
-  sends it.", which is untrue with Edit with AI in the build (2.3.1). Beyond that sentence the page still doesn't
-  describe Edit with AI.
+  sends it.", which is untrue with Edit with AI in the build (2.3.1). Later the same day (T-12264) it was made to name
+  the places: MET Norway for the city, GitHub for the repository, and Anthropic for Edit with AI. The page still
+  doesn't list Edit with AI among the features.
 - Guideline 4.7 names chatbots among "software that is not embedded in the binary" and asks for filtering and reporting
   (4.7.1). Whether a chat with the person's own key counts is not settled; a person reads the page before submission
   (matrix section 0).
@@ -380,6 +381,15 @@ Recount 2026-12-23 (T-12166, Wrenna, at 62aedef2f1), tools/store_copy_check.py -
   out Python started by a widget's Button, a control or a Shortcuts action, which also runs in the app. PRIVACY denied any
   sign-in, but Game Center's own sign-in screen can appear (`pywidget/ios/App/Device/GameCenterCall.swift:500-516`), so the
   denial is now of an account, sign-in or server of ours.
+
+Recount 2026-12-23 (T-12262, Wrenna), tools/store_copy_check.py --notes, every bracket in: 3997 characters, 3997 bytes, of
+4,000 (3997 before). Three characters of headroom.
+- **Put right:** PRIVACY's [T-6859] bracket said logs leave when the user "asks Edit with AI". Claude can read the run records
+  of the project's own widgets by itself, after any message in the project's chat, so it now says "unasked", and whose.
+  True since T-12261; before it, Claude could read every widget's.
+- **Cut to make room, no claim lost:** "Shared widget data goes to iCloud" in PRIVACY (ICLOUD SHARING says it); "There is" before
+  "no store, feed"; "may make network requests" to "can use the network"; "the first time a script needs them" to "when a script
+  first needs them".
 
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 

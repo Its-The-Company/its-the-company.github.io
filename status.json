@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T03:20:26.828130+00:00",
+ "at": "2026-12-24T03:24:01.793598+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 11941,
+   "seconds": 12155,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] owed MacBook runs, T-12388 first",
    "model": "opus",
    "started": "2026-12-24T00:48:11.220Z",
-   "seconds": 9135,
+   "seconds": 9350,
    "finished": null,
    "effort": "medium"
   },
@@ -50,7 +50,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 5035,
+   "seconds": 5250,
    "finished": null,
    "effort": "high"
   },
@@ -59,7 +59,7 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 4278,
+   "seconds": 4493,
    "finished": null,
    "effort": "high"
   },
@@ -68,7 +68,7 @@
    "task": "[test] Mac mini runs owed: T-4182's walk, T-12386's pictures",
    "model": "opus",
    "started": "2026-12-24T02:23:30.014Z",
-   "seconds": 3416,
+   "seconds": 3631,
    "finished": null,
    "effort": "medium"
   },
@@ -77,7 +77,7 @@
    "task": "[build] T-10581 let Claude run a preview on iPhones",
    "model": "opus",
    "started": "2026-12-24T02:35:01.571Z",
-   "seconds": 2725,
+   "seconds": 2940,
    "finished": null,
    "effort": "high"
   }
@@ -120,7 +120,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 426,
+  "runnable_count": 427,
   "blocked_count": 16
  },
  "meter": {
@@ -173,10 +173,22 @@
    "pct": 31.3,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-23T21:33:15.705083-05:00"
+   "read_at": "2026-12-23T22:10:34.206941-05:00"
   },
-  "read_at": "2026-12-24T03:21:00+00:00",
+  "read_at": "2026-12-24T03:24:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-12619",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-23T22:24:08-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-12390",
@@ -223,18 +235,6 @@
     "at": "2026-12-23T21:34:04-05:00",
     "n": "Evan",
     "src": "plan-a"
-   },
-   {
-    "lane": "b",
-    "task": "T-12505",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix the failed MacBook job for AIEditBackgroundUITests",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-23T22:19:40-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
    },
    {
     "lane": "b2",
@@ -296,7 +296,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T22:21:00-05:00",
+  "at": "2026-12-23T22:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -511,7 +511,7 @@
    }
   ],
   "count": {
-   "next": 426,
+   "next": 427,
    "wait": 2,
    "blocked": 14,
    "you": 9
@@ -585,48 +585,47 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T03:20:26Z",
+  "at": "2026-12-24T03:23:17Z",
   "s": {
    "T-10497": [
     "mergeq",
     "1st to merge",
-    1798079426828
+    1798079417284
    ],
    "T-9181": [
     "mergeq",
     "2nd to merge",
-    1798069586828
+    1798069577284
    ],
    "T-12220": [
     "mergeq",
     "3rd to merge",
-    1798070546828
+    1798070537284
    ],
    "T-9863": [
     "mergeq",
     "4th to merge",
-    1798082426828
+    1798082477284
    ],
    "T-12373": [
     "mergeq",
     "4th to merge",
-    1798082426828
+    1798082477284
    ],
    "T-12207": [
     "mergeq",
     "5th to merge",
-    1798082006828
+    1798081997284
+   ],
+   "T-12505": [
+    "mergeq",
+    "6th to merge",
+    1798082597284
    ],
    "T-10581": [
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-12505": [
-    "merged",
-    "on main 9:35 PM ET",
-    1798079713000,
-    "Idris"
    ]
   },
   "nm": {
@@ -636,8 +635,8 @@
    "T-9863": "Open the study's widgets in Layers",
    "T-12373": "Plan a cleaner, simpler Builder and app",
    "T-12207": "Bring the shown widget into view on the layout",
-   "T-10581": "Let the AI preview write its project copy on phones",
-   "T-12505": "Fix the failed MacBook job for AIEditBackgroundUITests"
+   "T-12505": "Fix the failed MacBook job for AIEditBackgroundUITests",
+   "T-10581": "Let the AI preview write its project copy on phones"
   },
   "wk": {
    "T-10497": "Idris",
@@ -646,8 +645,8 @@
    "T-9863": "Idris",
    "T-12373": "Maren",
    "T-12207": "Idris",
-   "T-10581": "Idris",
    "T-12505": "Operator",
+   "T-10581": "Idris",
    "T-12352": "Maren",
    "T-10127": "Idris",
    "T-11089": "Odalys",
@@ -662,11 +661,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T03:20:26Z",
+  "at": "2026-12-24T03:23:17Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 6,
+    "inline": 7,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -675,12 +674,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": 10,
     "conflicted": null,
     "failed": null,
-    "held": 17600,
+    "held": 17603,
     "retry": null,
-    "parked": 1339
+    "parked": 1342
    },
    "cur": [],
    "ld": [
@@ -690,12 +689,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T03:19:51Z",
-    "ld": 5.13,
+    "at": "2026-12-24T03:23:34Z",
+    "ld": 4.86,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.1,
+     18.7,
      228.3
     ],
     "ss": [
@@ -705,17 +704,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-24T03:17:17Z",
-    "ld": 20.75,
+    "at": "2026-12-24T03:20:58Z",
+    "ld": 41.05,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     373.3,
+     370.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -747,15 +747,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T03:20:26+00:00"
+   "at": "2026-12-24T03:24:01+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T03:20:26+00:00"
+   "at": "2026-12-24T03:24:01+00:00"
   }
  },
  "fw": {
-  "at": 1798082417,
+  "at": 1798082538,
   "s": [
    [
     "main",
@@ -1360,7 +1360,7 @@
   "mn": 72
  },
  "ck": {
-  "at": 1798082426,
+  "at": 1798082597,
   "n": 5,
   "j": [
    [
@@ -1431,15 +1431,6 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-23T22:19:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
    "at": "2026-12-23T18:49:09-05:00"
   },
   {
@@ -1456,7 +1447,18 @@
   "sent": "2026-12-24T02:21:19Z",
   "seconds": 51.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8018976178",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "ETA for build 25??"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1474,10 +1476,10 @@
   "main": 6,
   "lanes": 5,
   "total": 11,
-  "at": "10:21 PM",
+  "at": "10:24 PM",
   "why": "",
-  "at_iso": "2026-12-24T03:21:00+00:00",
+  "at_iso": "2026-12-24T03:24:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:24 PM ET</p></section>"
  }
 }

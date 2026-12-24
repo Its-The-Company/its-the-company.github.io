@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T19:13:24.522949+00:00",
+ "at": "2026-12-24T19:16:31.225954+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 9869,
+   "seconds": 10055,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-12399 backups keep pictures",
    "model": "opus",
    "started": "2026-12-24T18:21:14.569Z",
-   "seconds": 3129,
+   "seconds": 3316,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
    "started": "2026-12-24T18:58:13.653Z",
-   "seconds": 910,
+   "seconds": 1097,
    "finished": null,
    "effort": "high"
   },
@@ -120,16 +120,7 @@
    "task": "[build] T-10581 AI preview on the iPhone",
    "model": "opus",
    "started": "2026-12-24T19:02:09.252Z",
-   "seconds": 675,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12692 AI key only at Send reading",
-   "model": "opus",
-   "started": "2026-12-24T19:03:28.417Z",
-   "seconds": 596,
+   "seconds": 861,
    "finished": null,
    "effort": "high"
   },
@@ -138,13 +129,57 @@
    "task": "[release] T-12570 Build 25 upload, ready and waiting",
    "model": "opus",
    "started": "2026-12-24T19:04:21.903Z",
-   "seconds": 542,
+   "seconds": 729,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12692 AI key mends",
+   "model": "opus",
+   "started": "2026-12-24T19:15:32.862Z",
+   "seconds": 58,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12759 Gallery test run and look",
+   "model": "opus",
+   "started": "2026-12-24T19:15:39.301Z",
+   "seconds": 51,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12673 Layouts tab test runs",
+   "model": "opus",
+   "started": "2026-12-24T19:15:45.078Z",
+   "seconds": 46,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[review] T-12692 credit sentence, App Review reading",
+   "model": "opus",
+   "started": "2026-12-24T19:15:50.992Z",
+   "seconds": 40,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille",
+ "who": "Idris x8, Ines",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-12692 AI key only at Send reading",
+   "model": "opus",
+   "started": "2026-12-24T19:03:28.417Z",
+   "seconds": null,
+   "finished": "2026-12-24T19:14:19.968000+00:00"
+  },
   {
    "name": "web-fetch",
    "task": "[research] Anthropic's key page address and credit",
@@ -168,14 +203,6 @@
    "started": "2026-12-24T18:55:10.845Z",
    "seconds": null,
    "finished": "2026-12-24T19:07:13.883000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12692 AI key page",
-   "model": "opus",
-   "started": "2026-12-24T16:12:51.782Z",
-   "seconds": null,
-   "finished": "2026-12-24T19:02:31.840000+00:00"
   }
  ],
  "queue": {
@@ -227,7 +254,7 @@
    "of": 3,
    "read_at": "2026-12-24T13:12:07.289772-05:00"
   },
-  "read_at": "2026-12-24T19:13:00+00:00",
+  "read_at": "2026-12-24T19:17:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -359,7 +386,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T14:13:00-05:00",
+  "at": "2026-12-24T14:17:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -385,11 +412,11 @@
    "effort": "high"
   },
   {
-   "name": "Pernille",
+   "name": "Ines",
    "state": "running",
-   "task": "[review] T-12692 AI key only at Send reading",
+   "task": "[review] T-12692 credit sentence, App Review reading",
    "model": "opus",
-   "since": "2026-12-24T19:03:28.417Z",
+   "since": "2026-12-24T19:15:50.992Z",
    "next": [],
    "effort": "high"
   },
@@ -397,6 +424,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P1, from T-12657 (Idris's last reading,...",
    "model": null,
    "since": null,
    "next": []
@@ -413,14 +448,6 @@
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P1, Investor ask (an Investor c7774105088, 9:26 AM...",
    "model": null,
    "since": null,
    "next": []
@@ -469,16 +496,6 @@
     "task": "T-10581"
    },
    {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Ask for the AI key only at Send",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T19:03:28.417Z",
-    "o": "c",
-    "task": "T-12692"
-   },
-   {
     "w": "Idris",
     "k": "release",
     "t": "Send Build 25 to internal TestFlight",
@@ -487,6 +504,36 @@
     "at": "2026-12-24T19:04:21.903Z",
     "o": "c",
     "task": "T-12570"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Ask for the AI key only at Send",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:15:32.862Z",
+    "o": "c",
+    "task": "T-12692"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give study widgets their own Gallery section",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:15:39.301Z",
+    "o": "c",
+    "task": "T-12759"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give Home Screen layouts their own tab",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T19:15:45.078Z",
+    "o": "c",
+    "task": "T-12673"
    }
   ],
   "src": "plan",
@@ -647,22 +694,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T19:12:48Z",
+  "at": "2026-12-24T19:16:31Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798134828596
+    1798134811225
    ],
    "T-7406": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12610": [
+   "T-12570": [
     "testq",
-    "2nd for a Simulator",
-    1798138548596
+    "1st for a Simulator",
+    1798139611225
    ],
    "T-12399": [
     "merged",
@@ -686,7 +733,7 @@
   "nm": {
    "T-11993": "Give the UX tests the key for AI goals",
    "T-7406": "Shorten the wait after a widget tap on iOS 27",
-   "T-12610": "Show a Gallery Dice's new face after a roll",
+   "T-12570": "Send Build 25 to internal TestFlight",
    "T-12399": "Carry pictures and icons in backups, name what's skipped",
    "T-11969": "Run every unit test on the new widget picker",
    "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests"
@@ -694,7 +741,7 @@
   "wk": {
    "T-11993": "Odalys",
    "T-7406": "Idris",
-   "T-12610": "Idris",
+   "T-12570": "Idris",
    "T-12399": "Idris",
    "T-11969": "Idris",
    "T-12742": "Operator",
@@ -706,13 +753,14 @@
    "T-12774": "Pernille",
    "T-12262": "Wrenna",
    "T-12264": "Wrenna",
+   "T-12610": "Idris",
    "T-12418": "Odalys",
    "T-12757": "Idris",
    "T-0046": "Wrenna"
   }
  },
  "ln": {
-  "at": "2026-12-24T19:12:48Z",
+  "at": "2026-12-24T19:16:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -725,12 +773,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 79,
+    "inline": 83,
     "conflicted": null,
     "failed": null,
-    "held": 18552,
+    "held": 18556,
     "retry": null,
-    "parked": 1344
+    "parked": 1348
    },
    "cur": [],
    "ld": [
@@ -740,8 +788,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T19:12:14Z",
-    "ld": 3.68,
+    "at": "2026-12-24T19:16:10Z",
+    "ld": 3.89,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -757,12 +805,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T19:10:53Z",
-    "ld": 57.91,
+    "at": "2026-12-24T19:12:38Z",
+    "ld": 48.98,
     "c": 12,
     "sb": 3,
     "dk": [
-     343.4,
+     344.9,
      926.4
     ],
     "sn": [
@@ -799,15 +847,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T19:13:24+00:00"
+   "at": "2026-12-24T19:16:31+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T19:13:24+00:00"
+   "at": "2026-12-24T19:16:31+00:00"
   }
  },
  "fw": {
-  "at": 1798139559,
+  "at": 1798139699,
   "s": [
    [
     "main",
@@ -1404,20 +1452,19 @@
     "T-12106",
     1798139572,
     0
+   ],
+   [
+    "T-12766",
+    1798139595,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798139568,
+  "at": 1798139791,
   "n": 6,
   "j": [
-   [
-    "T-12793",
-    2,
-    0,
-    1798138387
-   ],
    [
     "T-12674",
     2,
@@ -1426,9 +1473,9 @@
    ],
    [
     "T-12695",
-    0,
-    null,
-    1798138221
+    2,
+    2,
+    1798139688
    ],
    [
     "T-12794",
@@ -1443,7 +1490,7 @@
     1798139481
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1529,13 +1576,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 9,
   "lanes": 6,
-  "total": 12,
-  "at": "2:13 PM",
+  "total": 15,
+  "at": "2:17 PM",
   "why": "",
-  "at_iso": "2026-12-24T19:13:00+00:00",
+  "at_iso": "2026-12-24T19:17:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:13 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:17 PM ET</p></section>"
  }
 }

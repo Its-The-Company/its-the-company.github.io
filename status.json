@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T15:49:01.977754+00:00",
+ "at": "2026-12-24T15:52:13.447986+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 19885,
+   "seconds": 20076,
    "finished": null,
    "effort": "high"
   },
@@ -112,12 +112,20 @@
    "task": "[build] T-12346 charts Points ends mend",
    "model": "opus",
    "started": "2026-12-24T14:07:09.975Z",
-   "seconds": 6112,
+   "seconds": 6303,
    "finished": null
   }
  ],
  "who": "Idris x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-12610 Dice last look, record",
+   "model": "opus",
+   "started": "2026-12-24T15:49:14.050Z",
+   "seconds": null,
+   "finished": "2026-12-24T15:51:59.241000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-12610 Dice last tests",
@@ -141,20 +149,12 @@
    "started": "2026-12-24T15:13:54.282Z",
    "seconds": null,
    "finished": "2026-12-24T15:36:14.406000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12264 permission texts, second read",
-   "model": "opus",
-   "started": "2026-12-24T15:31:36.394Z",
-   "seconds": null,
-   "finished": "2026-12-24T15:36:07.830000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 462,
+  "runnable_count": 463,
   "blocked_count": 16
  },
  "meter": {
@@ -200,7 +200,7 @@
    "of": 3,
    "read_at": "2026-12-24T09:25:45.486061-05:00"
   },
-  "read_at": "2026-12-24T15:49:00+00:00",
+  "read_at": "2026-12-24T15:52:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -332,7 +332,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T10:49:00-05:00",
+  "at": "2026-12-24T10:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -503,7 +503,7 @@
    }
   ],
   "count": {
-   "next": 462,
+   "next": 463,
    "wait": 2,
    "blocked": 14,
    "you": 9
@@ -577,22 +577,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T15:49:01Z",
+  "at": "2026-12-24T15:51:59Z",
   "s": {
    "T-11969": [
     "mergeq",
     "1st to merge",
-    1798126381977
+    1798126379377
    ],
    "T-12443": [
     "mergeq",
     "1st to merge",
-    1798126381977
+    1798126379377
    ],
    "T-9573": [
     "mergeq",
     "1st to merge",
-    1798126381977
+    1798126379377
    ],
    "T-12742": [
     "merged",
@@ -651,7 +651,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T15:49:01Z",
+  "at": "2026-12-24T15:51:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -664,12 +664,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 16,
+    "inline": 19,
     "conflicted": null,
     "failed": null,
-    "held": 18349,
+    "held": 18351,
     "retry": null,
-    "parked": 1141
+    "parked": 1144
    },
    "cur": [],
    "ld": [
@@ -679,16 +679,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T15:48:38Z",
-    "ld": 2.38,
+    "at": "2026-12-24T15:51:37Z",
+    "ld": 2.12,
     "c": 8,
     "sb": 1,
     "dk": [
-     39.7,
+     39.6,
      228.3
     ],
     "ss": [
-     106.7,
+     106.6,
      953.7
     ],
     "sn": [
@@ -738,15 +738,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T15:49:01+00:00"
+   "at": "2026-12-24T15:52:13+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T15:49:01+00:00"
+   "at": "2026-12-24T15:51:59+00:00"
   }
  },
  "fw": {
-  "at": 1798127322,
+  "at": 1798127446,
   "s": [
    [
     "main",
@@ -1040,12 +1040,12 @@
     "b",
     "T-12021/Idris",
     "building",
-    1798105441,
+    0,
     [
      [
       "T-12388",
       1,
-      1798105441,
+      0,
       1,
       0
      ]
@@ -1057,12 +1057,12 @@
     "b",
     "T-12082/Pernille",
     "building",
-    1798105441,
+    0,
     [
      [
       "T-12388",
       1,
-      1798105441,
+      0,
       1,
       0
      ]
@@ -1338,12 +1338,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   343,
+   345,
    1
   ]
  },
  "ck": {
-  "at": 1798127341,
+  "at": 1798127519,
   "n": 6,
   "j": [
    [
@@ -1466,10 +1466,10 @@
   "main": 2,
   "lanes": 6,
   "total": 8,
-  "at": "10:49 AM",
+  "at": "10:52 AM",
   "why": "",
-  "at_iso": "2026-12-24T15:49:00+00:00",
+  "at_iso": "2026-12-24T15:52:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:49 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:52 AM ET</p></section>"
  }
 }

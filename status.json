@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T01:04:54.433645+00:00",
+ "at": "2026-12-24T01:07:59.125350+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 3808,
+   "seconds": 3993,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] owed MacBook runs, T-12388 first",
    "model": "opus",
    "started": "2026-12-24T00:48:11.220Z",
-   "seconds": 1003,
+   "seconds": 1187,
    "finished": null,
    "effort": "medium"
   },
@@ -50,7 +50,7 @@
    "task": "[review] T-12506 last short read of the mend",
    "model": "opus",
    "started": "2026-12-24T01:02:58.405Z",
-   "seconds": 116,
+   "seconds": 300,
    "finished": null,
    "effort": "high"
   }
@@ -148,7 +148,7 @@
    "of": 3,
    "read_at": "2026-12-23T19:02:29.440604-05:00"
   },
-  "read_at": "2026-12-24T01:04:00+00:00",
+  "read_at": "2026-12-24T01:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T20:04:00-05:00",
+  "at": "2026-12-23T20:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -526,57 +526,57 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T01:04:54Z",
+  "at": "2026-12-24T01:07:49Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059174433
+    1798059169640
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798062294433
+    1798062289640
    ],
    "T-12505": [
     "mergeq",
     "3rd to merge",
-    1798064874433
+    1798064869640
    ],
    "T-12477": [
     "mergeq",
     "4th to merge",
-    1798065774433
+    1798065769640
    ],
    "T-11089": [
     "mergeq",
     "5th to merge",
-    1798067694433
+    1798067689640
    ],
    "T-9181": [
     "mergeq",
     "6th to merge",
-    1798069554433
+    1798069609640
    ],
    "T-12220": [
     "mergeq",
     "7th to merge",
-    1798070574433
+    1798070569640
+   ],
+   "T-12106": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-12560": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12395": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-12332": [
     "testq",
     "1st for a Simulator",
-    1798074114433
+    1798074109640
    ],
    "T-12373": [
     "merged",
@@ -593,8 +593,8 @@
    "T-11089": "Cut the merge's Python host check to minutes",
    "T-9181": "Show the message box when an AI chat resumes",
    "T-12220": "Take the real clock out of the Builder's drawing test",
+   "T-12106": "Merge app changes after a quick check",
    "T-12560": "Keep pictures visible on a Tinted Home Screen",
-   "T-12395": "Plan the final Home Layout Designer",
    "T-12332": "Put Build 24 on internal TestFlight",
    "T-12373": "Plan a cleaner, simpler Builder and app"
   },
@@ -606,6 +606,7 @@
    "T-11089": "Odalys",
    "T-9181": "Idris",
    "T-12220": "Idris",
+   "T-12106": "Odalys",
    "T-12560": "Idris",
    "T-12332": "Idris",
    "T-12373": "Maren",
@@ -622,7 +623,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T01:04:54Z",
+  "at": "2026-12-24T01:07:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -635,12 +636,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 142,
+    "inline": 145,
     "conflicted": null,
     "failed": null,
-    "held": 17464,
+    "held": 17467,
     "retry": null,
-    "parked": 1203
+    "parked": 1206
    },
    "cur": [],
    "ld": [
@@ -650,8 +651,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T01:04:24Z",
-    "ld": 1.16,
+    "at": "2026-12-24T01:07:02Z",
+    "ld": 0.99,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -665,12 +666,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-24T01:03:08Z",
-    "ld": 8.09,
+    "at": "2026-12-24T01:05:15Z",
+    "ld": 8.23,
     "c": 12,
     "sb": 1,
     "dk": [
-     364.4,
+     365.6,
      926.4
     ],
     "sn": [
@@ -681,39 +682,39 @@
  },
  "hc": {
   "wait": {
-   "n": 17,
+   "n": null,
    "limit": 20,
-   "in_line": 8,
-   "parked": 9,
+   "in_line": null,
+   "parked": null,
    "open": true,
    "mq": false,
-   "counted": "2026-12-24T00:35:10+00:00",
+   "counted": null,
    "by": {
     "app": {
-     "n": 15,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 4,
+     "n": null,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": null,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-24T01:04:54+00:00"
+   "at": "2026-12-24T01:07:59+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T01:04:54+00:00"
+   "at": "2026-12-24T01:07:49+00:00"
   }
  },
  "fw": {
-  "at": 1798074283,
+  "at": 1798074404,
   "s": [
    [
     "main",
@@ -1322,7 +1323,7 @@
   "mn": 66
  },
  "ck": {
-  "at": 1798074294,
+  "at": 1798074469,
   "n": 5,
   "j": [
    [
@@ -1439,10 +1440,10 @@
   "main": 3,
   "lanes": 6,
   "total": 9,
-  "at": "8:04 PM",
+  "at": "8:08 PM",
   "why": "",
-  "at_iso": "2026-12-24T01:04:00+00:00",
+  "at_iso": "2026-12-24T01:08:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:08 PM ET</p></section>"
  }
 }

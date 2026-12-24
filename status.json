@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T17:53:27.868170+00:00",
+ "at": "2026-12-24T17:56:34.726763+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[test] T-12759 Gallery sections tests",
    "model": "opus",
    "started": "2026-12-24T16:12:39.077Z",
-   "seconds": 6048,
+   "seconds": 6235,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-10080 Setup tab proof",
    "model": "opus",
    "started": "2026-12-24T16:12:45.494Z",
-   "seconds": 6042,
+   "seconds": 6229,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-12692 AI key page",
    "model": "opus",
    "started": "2026-12-24T16:12:51.782Z",
-   "seconds": 6036,
+   "seconds": 6222,
    "finished": null,
    "effort": "high"
   },
@@ -120,22 +120,21 @@
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 5072,
+   "seconds": 5259,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x4",
+ "recent": [
   {
    "name": "maren",
    "task": "[design] T-12793 palettes as Setup settings",
    "model": "opus",
    "started": "2026-12-24T17:38:51.858Z",
-   "seconds": 876,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x4, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-24T17:55:57.791000+00:00"
+  },
   {
    "name": "idris",
    "task": "[test] T-12673 Layouts tab proof",
@@ -159,20 +158,12 @@
    "started": "2026-12-24T16:41:03.750Z",
    "seconds": null,
    "finished": "2026-12-24T16:48:05.821000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] T-12766 Apple letter card",
-   "model": "opus",
-   "started": "2026-12-24T16:16:36.027Z",
-   "seconds": null,
-   "finished": "2026-12-24T16:34:53.528000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 463,
+  "runnable_count": 464,
   "blocked_count": 16
  },
  "meter": {
@@ -213,12 +204,12 @@
   "usage_pct": 45.6,
   "work_pct": 100.0,
   "all": {
-   "pct": 40.0,
+   "pct": 41.0,
    "read": 3,
    "of": 3,
    "read_at": "2026-12-24T11:56:52.335097-05:00"
   },
-  "read_at": "2026-12-24T17:53:00+00:00",
+  "read_at": "2026-12-24T17:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -356,14 +347,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T12:50:00-05:00",
+   "at": "2026-12-24T12:54:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T12:53:00-05:00",
+  "at": "2026-12-24T12:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -389,15 +380,6 @@
    "effort": "high"
   },
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-12793 palettes as Setup settings",
-   "model": "opus",
-   "since": "2026-12-24T17:38:51.858Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -417,6 +399,14 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -471,20 +461,16 @@
     "at": "2026-12-24T16:28:55.373Z",
     "o": "c",
     "task": "T-12346"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Plan colours as settings the maker adds",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T17:38:51.858Z",
-    "o": "i",
-    "task": "T-12793"
    }
   ],
   "src": "plan",
   "open": [
+   {
+    "k": "build",
+    "t": "Build the chain behind the Follows rule together",
+    "s": "next",
+    "o": "i"
+   },
    {
     "k": "build",
     "t": "Read and save the Follows rule in both readers",
@@ -538,13 +524,6 @@
     "t": "Plan animations that use less memory",
     "s": "next",
     "o": "i"
-   },
-   {
-    "w": "Odalys",
-    "k": "process",
-    "t": "Tell the Investors when to press each free reset",
-    "s": "next",
-    "o": "i"
    }
   ],
   "done": [
@@ -565,7 +544,7 @@
    }
   ],
   "count": {
-   "next": 463,
+   "next": 464,
    "wait": 1,
    "blocked": 15,
    "you": 8
@@ -635,12 +614,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T17:53:08Z",
+  "at": "2026-12-24T17:56:34Z",
   "s": {
    "T-12769": [
     "mergeq",
     "1st to merge",
-    1798131128324
+    1798131094726
+   ],
+   "T-11993": [
+    "mergeq",
+    "2nd to merge",
+    1798134814726
    ],
    "T-12159": [
     "testing",
@@ -655,7 +639,7 @@
    "T-12610": [
     "testq",
     "1st for a Simulator",
-    1798131848324
+    1798131754726
    ],
    "T-11969": [
     "merged",
@@ -672,6 +656,7 @@
   },
   "nm": {
    "T-12769": "Plan Pages that can be anything a person thinks of",
+   "T-11993": "Give the UX tests the key for AI goals",
    "T-12159": "Save a tap's result for the widget that was tapped",
    "T-11788": "Explain cubes and settle the 3D model's look",
    "T-12610": "Show a Gallery Dice's new face after a roll",
@@ -680,6 +665,7 @@
   },
   "wk": {
    "T-12769": "Maren",
+   "T-11993": "Odalys",
    "T-12159": "Idris",
    "T-11788": "Idris",
    "T-12610": "Idris",
@@ -692,25 +678,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T17:53:08Z",
+  "at": "2026-12-24T17:56:34Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 6
+    "parked": 5
    },
    "m": {
     "checking": null,
-    "inline": 61,
+    "inline": 34,
     "conflicted": null,
     "failed": null,
-    "held": 18473,
+    "held": 18476,
     "retry": null,
-    "parked": 1095
+    "parked": 1268
    },
    "cur": [],
    "ld": [
@@ -720,16 +706,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T17:52:26Z",
-    "ld": 3.12,
+    "at": "2026-12-24T17:56:41Z",
+    "ld": 2.58,
     "c": 8,
     "sb": 0,
     "dk": [
-     34.1,
+     34.0,
      228.3
     ],
     "ss": [
-     98.0,
+     106.6,
      953.7
     ],
     "sn": []
@@ -749,39 +735,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 6,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 2,
+   "parked": 4,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-24T17:53:35+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 5,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-24T17:53:27+00:00"
+   "at": "2026-12-24T17:56:34+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T17:53:20+00:00"
+   "at": "2026-12-24T17:56:34+00:00"
   }
  },
  "fw": {
-  "at": 1798134764,
+  "at": 1798134886,
   "s": [
    [
     "main",
@@ -824,15 +810,6 @@
     "T-12570/Idris",
     "held",
     1798079027,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-10581/Idris",
-    "held",
-    1798102668,
     [],
     0,
     0
@@ -896,15 +873,6 @@
     "T-12343/Idris",
     "held",
     1798102653,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12019/Pernille",
-    "held",
-    1798106715,
     [],
     0,
     0
@@ -1105,15 +1073,6 @@
     [],
     0,
     0
-   ],
-   [
-    "b",
-    "T-11993/Odalys",
-    "building",
-    0,
-    [],
-    0,
-    0
    ]
   ],
   "mh": [
@@ -1146,7 +1105,9 @@
    [
     "T-4186",
     [
-     "T-4281"
+     "T-10581",
+     "T-4281",
+     "T-7274"
     ],
     0,
     ""
@@ -1188,6 +1149,30 @@
     "T-4185",
     [
      "T-9960"
+    ],
+    0,
+    ""
+   ],
+   [
+    "T-4193",
+    [
+     "T-12333",
+     "T-0556",
+     "T-12134",
+     "T-12188",
+     "T-12189",
+     "T-12190",
+     "T-12438",
+     "T-12262"
+    ],
+    2,
+    ""
+   ],
+   [
+    "T-5797",
+    [
+     "T-7015",
+     "T-11974"
     ],
     0,
     ""
@@ -1379,12 +1364,12 @@
   "x": [
    "held",
    "T-12570/Idris",
-   928,
-   3
+   930,
+   1
   ]
  },
  "ck": {
-  "at": 1798134788,
+  "at": 1798134994,
   "n": 6,
   "j": [
    [
@@ -1488,13 +1473,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 5,
-  "total": 10,
-  "at": "12:53 PM",
+  "total": 9,
+  "at": "12:58 PM",
   "why": "",
-  "at_iso": "2026-12-24T17:53:00+00:00",
+  "at_iso": "2026-12-24T17:58:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:53 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:58 PM ET</p></section>"
  }
 }

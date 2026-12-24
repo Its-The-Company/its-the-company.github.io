@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T09:33:14.545876+00:00",
+ "at": "2026-12-24T09:36:34.767477+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 2068,
+   "seconds": 2268,
    "finished": null,
    "effort": "high"
   },
@@ -82,7 +82,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 2049,
+   "seconds": 2249,
    "finished": null,
    "effort": "high"
   },
@@ -91,7 +91,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 2043,
+   "seconds": 2243,
    "finished": null,
    "effort": "high"
   },
@@ -100,7 +100,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 2037,
+   "seconds": 2237,
    "finished": null,
    "effort": "high"
   },
@@ -109,7 +109,7 @@
    "task": "[build] T-12386 red rename test",
    "model": "opus",
    "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 1723,
+   "seconds": 1924,
    "finished": null,
    "effort": "high"
   },
@@ -118,7 +118,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 1296,
+   "seconds": 1497,
    "finished": null,
    "effort": "high"
   },
@@ -127,7 +127,7 @@
    "task": "[build] charts: grown pie keeps numbers",
    "model": "opus",
    "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 1071,
+   "seconds": 1272,
    "finished": null,
    "effort": "high"
   }
@@ -216,7 +216,7 @@
    "of": 3,
    "read_at": "2026-12-24T02:22:40.738465-05:00"
   },
-  "read_at": "2026-12-24T09:33:00+00:00",
+  "read_at": "2026-12-24T09:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -282,6 +282,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-24T01:24:15-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
+   },
+   {
+    "lane": "b2",
+    "task": "T-12111",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Bring accounts back by themselves after a pause",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T04:35:06-05:00",
     "n": "Jeremy",
     "src": "plan-b"
    },
@@ -356,7 +368,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T04:33:00-05:00",
+  "at": "2026-12-24T04:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -636,12 +648,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T09:33:14Z",
+  "at": "2026-12-24T09:36:34Z",
   "s": {
    "T-11890": [
     "mergeq",
     "1st to merge",
-    1798104674545
+    1798104694767
    ],
    "T-12604": [
     "mergetest",
@@ -656,7 +668,7 @@
    "T-12387": [
     "testq",
     "2nd for a Simulator",
-    1798102994545
+    1798102954767
    ],
    "T-12386": [
     "merged",
@@ -690,7 +702,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T09:33:14Z",
+  "at": "2026-12-24T09:36:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -703,12 +715,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
-    "held": 17973,
+    "held": 17976,
     "retry": null,
-    "parked": 1571
+    "parked": 1575
    },
    "cur": [],
    "ld": [
@@ -718,8 +730,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T09:32:37Z",
-    "ld": 4.42,
+    "at": "2026-12-24T09:36:25Z",
+    "ld": 4.17,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -776,15 +788,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T09:33:14+00:00"
+   "at": "2026-12-24T09:36:34+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T09:33:14+00:00"
+   "at": "2026-12-24T09:36:34+00:00"
   }
  },
  "fw": {
-  "at": 1798104736,
+  "at": 1798104988,
   "s": [
    [
     "main",
@@ -1171,6 +1183,15 @@
    ],
    [
     "b",
+    "T-12111/Odalys",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "b",
     "T-10074",
     "building",
     0,
@@ -1392,7 +1413,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798104794,
+  "at": 1798104994,
   "n": 5,
   "j": [
    [
@@ -1474,6 +1495,15 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-24T04:35:06-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Jeremy's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
    "t": "Work session \u2013 3 tasks",
    "at": "2026-12-24T01:29:11-05:00"
   }
@@ -1497,12 +1527,12 @@
  ],
  "agents_now": {
   "main": 7,
-  "lanes": 5,
-  "total": 12,
-  "at": "4:33 AM",
+  "lanes": 6,
+  "total": 13,
+  "at": "4:36 AM",
   "why": "",
-  "at_iso": "2026-12-24T09:33:00+00:00",
+  "at_iso": "2026-12-24T09:36:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:33 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:36 AM ET</p></section>"
  }
 }

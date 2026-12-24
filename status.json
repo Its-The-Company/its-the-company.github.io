@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T10:05:06.289612+00:00",
+ "at": "2026-12-24T10:08:35.397585+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 3980,
+   "seconds": 4189,
    "finished": null,
    "effort": "high"
   },
@@ -82,7 +82,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 3961,
+   "seconds": 4170,
    "finished": null,
    "effort": "high"
   },
@@ -91,7 +91,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 3955,
+   "seconds": 4164,
    "finished": null,
    "effort": "high"
   },
@@ -100,7 +100,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 3948,
+   "seconds": 4158,
    "finished": null,
    "effort": "high"
   },
@@ -109,7 +109,7 @@
    "task": "[build] T-12386 red rename test",
    "model": "opus",
    "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 3635,
+   "seconds": 3844,
    "finished": null,
    "effort": "high"
   },
@@ -118,7 +118,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 3208,
+   "seconds": 3417,
    "finished": null,
    "effort": "high"
   },
@@ -127,7 +127,7 @@
    "task": "[build] charts: grown pie keeps numbers",
    "model": "opus",
    "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 2983,
+   "seconds": 3192,
    "finished": null,
    "effort": "high"
   }
@@ -211,21 +211,13 @@
   "usage_pct": 46.8,
   "work_pct": 100.0,
   "all": {
-   "pct": 39.7,
+   "pct": 40.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-24T02:22:40.738465-05:00"
+   "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T10:05:00+00:00",
+  "read_at": "2026-12-24T10:08:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-12706",
-    "t": "Fix a MacBook test job that failed",
-    "at": "2026-12-24T01:29:21-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-9181",
@@ -379,7 +371,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T05:05:00-05:00",
+  "at": "2026-12-24T05:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -667,22 +659,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T10:05:06Z",
+  "at": "2026-12-24T10:08:16Z",
   "s": {
    "T-11969": [
     "mergeq",
     "1st to merge",
-    1798105566289
+    1798105576920
    ],
    "T-12055": [
     "mergeq",
     "1st to merge",
-    1798105566289
+    1798105576920
+   ],
+   "T-12706": [
+    "mergeq",
+    "2nd to merge",
+    1798106896920
    ],
    "T-12387": [
     "testq",
     "2nd for a Simulator",
-    1798102926289
+    1798102936920
    ],
    "T-12386": [
     "merged",
@@ -712,6 +709,7 @@
   "nm": {
    "T-11969": "Run every unit test on the new widget picker",
    "T-12055": "Say in Activity why a button did nothing",
+   "T-12706": "Fix a MacBook test job that failed",
    "T-12387": "Tidy Projects and the Gallery's first screens",
    "T-12386": "Open a layer on its options, extras in groups",
    "T-9181": "Show the message box when an AI chat resumes",
@@ -721,6 +719,7 @@
   "wk": {
    "T-11969": "Idris",
    "T-12055": "Idris",
+   "T-12706": "Operator",
    "T-12387": "Idris",
    "T-12386": "Idris",
    "T-9181": "Idris",
@@ -732,11 +731,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T10:05:06Z",
+  "at": "2026-12-24T10:08:16Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 3,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -745,12 +744,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 22,
     "conflicted": null,
     "failed": null,
-    "held": 18005,
+    "held": 18008,
     "retry": null,
-    "parked": 1603
+    "parked": 1606
    },
    "cur": [],
    "ld": [
@@ -760,12 +759,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T10:04:47Z",
-    "ld": 9.36,
+    "at": "2026-12-24T10:07:52Z",
+    "ld": 7.8,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.6,
+     43.0,
      228.3
     ],
     "ss": [
@@ -818,15 +817,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T10:05:06+00:00"
+   "at": "2026-12-24T10:08:35+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T10:05:06+00:00"
+   "at": "2026-12-24T10:08:16+00:00"
   }
  },
  "fw": {
-  "at": 1798106577,
+  "at": 1798106847,
   "s": [
    [
     "main",
@@ -1092,6 +1091,15 @@
     0
    ],
    [
+    "main",
+    "T-12019/Pernille",
+    "held",
+    1798106715,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12706",
     "building",
@@ -1217,7 +1225,7 @@
   ],
   "mh": [
    1,
-   1798106483,
+   1798106715,
    0
   ],
   "pr": 1,
@@ -1401,10 +1409,15 @@
     0
    ]
   ],
-  "x": null
+  "x": [
+   "held",
+   "T-12019/Pernille",
+   2,
+   1
+  ]
  },
  "ck": {
-  "at": 1798106706,
+  "at": 1798106896,
   "n": 5,
   "j": [],
   "wn": 0
@@ -1418,15 +1431,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-24T03:50:40-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-24T01:29:21-05:00"
   },
   {
    "w": "Operator",
@@ -1493,12 +1497,12 @@
  ],
  "agents_now": {
   "main": 7,
-  "lanes": 6,
-  "total": 13,
-  "at": "5:05 AM",
+  "lanes": 5,
+  "total": 12,
+  "at": "5:08 AM",
   "why": "",
-  "at_iso": "2026-12-24T10:05:00+00:00",
+  "at_iso": "2026-12-24T10:08:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:05 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:08 AM ET</p></section>"
  }
 }

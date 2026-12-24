@@ -145,8 +145,7 @@ becomes: "Widgets can play a short animation on a tap with WidgetKit's update an
 
 What the three [T-6859] brackets cover. Edit with AI is a chat with Claude over one project, with the person's own
 Anthropic API key; opened from the top bar of the Projects page, the Gallery or Settings, it works over all their
-projects. Settings has a page of its own too, where the person picks one project; Claude gets the same steps there as in
-that project's chat. Claude asks the app to list, read and write files, step after step, up to 30 requests after one
+projects. Settings holds only the page for the key (T-12692). Claude asks the app to list, read and write files, step after step, up to 30 requests after one
 Send. Code: `pywidget/ios/App/AIEdit/`; docs: `documents/app/ai-edit.md`.
 
 **What it sends**, from the device straight to Anthropic, nothing through the company: the chat so far, the project's
@@ -173,19 +172,33 @@ Open, not decided here:
 - **5.1.2(i), third-party AI.** "You must clearly disclose where personal data will be shared with third parties,
   including with third-party AI, and obtain explicit permission before doing so." (Apple's page, last updated October 16,
   2026, saved 2026-11-12, `research/inbound/apple/developer.apple.com/(email withheld)`.) For us: the
-  policy, the note under the field where the key is pasted (`AIEditView.swift:19-24`, drawn at `:539`), the person's own
+  policy, the note under Save Key on the key page (`AIEditCopy.note` in `AIEditView.swift`), the person's own
   key, and nothing sent before a tap on Send. One weak point: run records, a failed run's report included, go when
   Claude asks for them, with no question of their own. The note now says so, and names the pictures and files a person
   adds (T-12261); the Activity page says it too.
 - A reviewer needs an Anthropic key to see an edit. The company cannot give one without spending money (the Investors'
-  "approve", the charter's third gate); without a key the chat shows one line and Open Settings, and nothing is sent.
-  Whoever fills the notes decides with the Investors whether a demo key is offered, or whether the notes say the feature
+  "approve", the charter's third gate); without a key the chat opens and takes a message, and Send sends nothing and shows
+  a card with Add a Key (T-12692). Whoever fills the notes decides with the Investors whether a demo key is offered, or whether the notes say the feature
   needs the user's own key and nothing else.
 - **The store description said otherwise** *(put right 2026-12-24, T-12252: it now says that scripts, some built-in
   widgets and Edit with AI can send data)*. store-page-draft.md:225 ended "Nothing leaves the device unless a script you run
   sends it.", which is untrue with Edit with AI in the build (2.3.1). Later the same day (T-12264) it was made to name
   the places: MET Norway for the city, GitHub for the repository, and Anthropic for Edit with AI. The page still
   doesn't list Edit with AI among the features.
+- **3.1.1(a) and 3.1.3, the button to Anthropic's website (T-12692; Ines's reading, 2026-12-24, not Apple's answer).**
+  Outside the United States an app may not have buttons or calls to action that lead to buying elsewhere (the same saved
+  page). The key page's button opens Anthropic's page of the person's API keys, never a billing or price page. The page
+  says as facts that Anthropic charges the person's own account and that the AI answers only while it has credit; it
+  gives no price, no step for adding credit and nothing to buy. The card for a billing problem has no link to Anthropic,
+  only Change Key and, once some of the work is done, Send Again. If App Review asks: "Edit with AI sends requests to the
+  user's own Anthropic account, using a key the user makes there. PyWidget sells no Anthropic credit and receives no money
+  from Anthropic. The website button opens Anthropic's API keys page; the words about charges and credit only say who
+  bills and why a request can fail." Open, not settled:
+  - What a person with a new account sees at that page. Only an Investor can sign in and look, before submission.
+  - Whether App Review takes the key as a "license key" (3.1.1), since Pro sells a feature that also needs an account
+    paid for elsewhere.
+  - If App Review objects to the billing card, its second line becomes "The Anthropic account this key belongs to may have
+    no credit left. You can use a key from another account."
 - Guideline 4.7 names chatbots among "software that is not embedded in the binary" and asks for filtering and reporting
   (4.7.1). Whether a chat with the person's own key counts is not settled; a person reads the page before submission
   (matrix section 0).

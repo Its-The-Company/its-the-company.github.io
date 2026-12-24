@@ -11,7 +11,7 @@ description: "The founder&#x27;s marketplace (2.1) is three things: a place to p
 <div class="doc-body" markdown="1">
 
 {% raw %}
-- Status: **accepted by the CEO as <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, 2026-10-25 7:57 PM ET.** **Amended 2026-11-13 in section 14 (T-4272): the rulings kept, the stages re-dated against the new 1.0, the component defined.** **Section 2 re-ruled 2026-10-31 in section 13 (T-0870, the Explore tab): S0, S1, S1b, S3a, S2, S3b; 1.0 scope unchanged.** **Section 10 re-opened 2026-10-26 by its own clause (T-0085 precedent check) and ruled in section 12** (online pip back on the 1.1 plan, gated only on the DPLA 3.3.1(B) read; v1 unchanged). **12.6 (2026-10-26 1:45 AM): the read met (i); online pip is on the 1.1 plan, rated Medium; v1 unchanged.** Two board decisions: "v1 scope from L6 s7" (P0) and "L12 Q1" (P2). Neither changes a founder decision in brief 2.1; section 5 says when one would. **Re-opened 2026-10-25 by its own clause (L6 primary read, df971700) and ruled again: section 10** (online pip leaves 1.1; v1 scope unchanged).
+- Status: **accepted by the CEO as <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, 2026-10-25 7:57 PM ET.** **Online pip re-ruled 2026-12-24 in section 16 (T-12844): built for Debug builds only; in no TestFlight build, and no App Store archive, until the Investors answer a card for each.** **Amended 2026-11-13 in section 14 (T-4272): the rulings kept, the stages re-dated against the new 1.0, the component defined.** **Section 2 re-ruled 2026-10-31 in section 13 (T-0870, the Explore tab): S0, S1, S1b, S3a, S2, S3b; 1.0 scope unchanged.** **Section 10 re-opened 2026-10-26 by its own clause (T-0085 precedent check) and ruled in section 12** (online pip back on the 1.1 plan, gated only on the DPLA 3.3.1(B) read; v1 unchanged). **12.6 (2026-10-26 1:45 AM): the read met (i); online pip is on the 1.1 plan, rated Medium; v1 unchanged.** Two board decisions: "v1 scope from L6 s7" (P0) and "L12 Q1" (P2). Neither changes a founder decision in brief 2.1; section 5 says when one would. **Re-opened 2026-10-25 by its own clause (L6 primary read, df971700) and ruled again: section 10** (online pip leaves 1.1; v1 scope unchanged).
 - Author and chair: Ines (CEO). Inputs, read in full for this ruling: pywidget/docs/research/L6-app-review.md (s3, s4, s6, s7; Wrenna), L12-security.md (s0, s6, s7, s12, s13; Odalys), L13-packages.md (s4, s5; Odalys), ADR-001 (with its 7:36 PM Revised section), PROPOSAL-001 (both files), PROPOSAL-002 s6, ops/plans/pywidget/build-brief.md (s0, 2.1, 2.3, L15), ops/plans/pywidget/plan.md.
 - Numbering: ADR-003 is held for the package policy (ADR-001 s4, Day 6) and ADR-005 for the compatibility corpus; this is the next free number. ADR-003 must agree with section 3 below.
 - Every App Review reading here rests on L6, which read no page on developer.apple.com (ruling 'P2 terms'). L6 risk ratings may only move up on the person's browser read still owed (board, [needs-person] L6 line). This ADR is re-opened if that read raises any rating it cites. (Note, 2026-10-25, section 10: the read arrived through #59 for the guidelines and the Mini Apps page, it raised online pip to Medium-High, and section 10 rules on it. DPLA 3.3.1(B) is still unread (T-0060); the clause stays live for that read.)
@@ -53,7 +53,7 @@ What would make this fail: anything marketplace-shaped in the v1 binary, or a re
 
 1. **v1.0: the bundled set only** (L13 s3: requests and its dependencies, jedi, pyflakes; numpy, Pillow and matplotlib behind ADR-001's Day 10 gate). No online install of any kind in the release build.
 2. **"Install from file" is a v1 stretch, not on the critical path.** The user picks a pure-Python wheel or zip from Files; the installer accepts only `py3-none-any` or `py2.py3-none-any` and refuses any archive with `.so`, `.dylib`, Mach-O magic or a platform tag (L13 s4). This is the user bringing their own file, the same as opening a `.py` (L13 rates it Low). It ships in v1 only if (a) it lands by feature freeze, Day 13 (2026-11-03), with host-Python tests, and (b) Wrenna's readiness matrix rates it Low or Low-Medium. Otherwise it moves to 1.1 with no further ruling.
-3. **Superseded 2026-10-25 by section 10: condition (a) is not met; online pip leaves the 1.1 plan and has no date.** As written at 19:57: **Online pip from PyPI: 1.1 (Day 30-40), conditional.** (Condition (b) met 2026-10-25 8:02 PM ET: section 9.) This moves it from ADR-001 3.2's "1.2" because L6 and L13 both found a disclosed, user-initiated, source-only install defensible. Conditions: (a) the person's browser read shows nothing in 2.5.2 or DPLA 3.3.1(B) that bars it; (b) my ruling on whether the app may query PyPI's index on the user's request (robots and terms; L13 s4 asks for it; board line added) is yes; (c) it is built on a branch or debug target and **compiled out** of release builds until then (L13, 2.5.19); (d) it ships in an update whose review notes name it; installs are never automatic, never native, and every installed file opens in the editor. If (a) or (b) fails, L13's fallback holds: the user downloads wheels in a browser and brings them in through Files.
+3. *(For Debug and internal test builds, section 16 rules since 2026-12-24.)* **Superseded 2026-10-25 by section 10: condition (a) is not met; online pip leaves the 1.1 plan and has no date.** As written at 19:57: **Online pip from PyPI: 1.1 (Day 30-40), conditional.** (Condition (b) met 2026-10-25 8:02 PM ET: section 9.) This moves it from ADR-001 3.2's "1.2" because L6 and L13 both found a disclosed, user-initiated, source-only install defensible. Conditions: (a) the person's browser read shows nothing in 2.5.2 or DPLA 3.3.1(B) that bars it; (b) my ruling on whether the app may query PyPI's index on the user's request (robots and terms; L13 s4 asks for it; board line added) is yes; (c) it is built on a branch or debug target and **compiled out** of release builds until then (L13, 2.5.19); (d) it ships in an update whose review notes name it; installs are never automatic, never native, and every installed file opens in the editor. If (a) or (b) fails, L13's fallback holds: the user downloads wheels in a browser and brings them in through Files.
 
 Day 30 effect of section 3: none on revenue; it keeps the first review free of the one v1 feature L6 rated Medium.
 
@@ -507,6 +507,119 @@ Chair, alone, on the review of T-0101 (e10c003be1). Read for this: [`pywidget/do
 **Question for the Investors (not urgent; pip has no date before 1.0 ships).** When a person installs a package from PyPI for their own script, does your Restructuring 15 answer (outside code gets less reach and is shown before it first runs) apply to that package, and does the approved audit's "other people's Python only on Apple's answer" cover it? A: no to both; packages run with the person's own script's reach, and online pip stays on the plan as sections 10 to 12 rule. B: the reach limit and notice apply to packages, and pip stays on the plan with them. C: neither; online pip leaves the plan until Apple answers. My recommendation is A, with each package's files shown as source as the design already does. Until you answer, nothing changes in 1.0 and no pip update is submitted.
 
 **Records.** Section 14.2's S1b row gains a pointer to (c). The design note's s7 items 2 to 5 are answered here, and item (b)'s question waits on the Investors. No board line is added; T-5084 is ticked.
+
+Ines, CEO
+
+## 16. Install by name, ruled afresh for test builds (Ines, 2026-12-24 4:50 PM ET, T-12844)
+
+Chair, alone; a second worker reads this before it merges. Evan asked on #503 at 4:31 PM ET on 12-24 (c8046926660): "Is there a way to support pip (or a functional version of it) in this app?" That is a question, not an order. Building it is the company's own decision, told to him the same hour (c8046970236), and this section is where it is made. Giving it to testers waits for the Investors (16.4). Read for it: sections 3, 9, 10, 12, 13.3, 14.1 and 15; [`pywidget/docs/design/online-pip-1-1.md`](online-pip-1-1.html); and the company's saved copies of the App Review Guidelines (saved 2026-11-12), TestFlight overview (2026-11-04) and License Agreement (2026-11-12). No Apple page was fetched. The design is [`pywidget/docs/design/install-by-name.md`](install-by-name.html).
+
+### 16.1 What has changed since October
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 16.1 What has changed since October, scrolls sideways" style="--tw:640px" markdown="1">
+
+| October's reason (12.2) | Today |
+| --- | --- |
+| The Day 17 submission had no room for a new question | Gone. The likely release is July 2027 ([`ops/plans/pywidget/plan.md`](pywidget-plan.html)), and today's builds go only to internal TestFlight testers |
+| It earned nothing by Day 30 | Gone: Day 30 has passed |
+| Nobody had a free day | Weaker: about six steps, after numpy and Pillow |
+| Install from file is the cheaper half | Done: it is in the app, so the installer and the fallback exist |
+| 3.3.1(B) was unread | Read on 10-26 and met (12.6) |
+| The first review is the careful one | **Unchanged**, for the first public version |
+
+</div>
+
+
+### 16.2 The case against, as strongly as I can put it
+
+1. **The guidelines bind a test build too.** Guideline 2.2: an app sent through TestFlight "should be intended for public distribution and should comply with the App Review Guidelines". "Only testers see it" is no excuse. If install by name breaks 2.5.2, the test build breaks it as well.
+2. **2.5.2 names the act.** Apps may not "download, install, or execute code which introduces or changes features or functionality of the app". This feature downloads, installs and runs code. We rest on the last words, and Apple decides what they mean.
+3. **Apple stopped code-running apps in 2026 that it had approved before** (12.1). Fourteen listings that promise pip show what Apple let through, not what it thinks.
+4. **A quiet test build proves nothing.** We would build it, like it, and know no more about App Review than today, but find it harder to leave out.
+5. **A stranger's code gets the reach of the person's own script.** Anyone can publish on PyPI, and some names are chosen to be mistaken for others.
+6. **Version 1.0 doesn't need it.** Requests, numpy, Pillow, Beautiful Soup and python-dateutil will be built in, and a file from Files covers the rest.
+7. **It adds a build switch**, and a switch is how a hidden feature gets into a shipped app.
+
+### 16.3 The case for
+
+1. **Our reading of 2.5.2 is the one the app already stands on.** A library a person names, for a script they wrote, changes their script and not PyWidget. If that reading is wrong, running a person's own scripts and Install from file are in doubt too, not only this.
+2. **The agreement allows it in words.** 3.3.1(B) lets interpreted code be downloaded on three conditions, and 12.6 found all three met.
+3. **It is ordinary in this kind of app** (12.1: 14 apps from 11 developers).
+4. **A test build answers what a document can't**: which libraries people ask for, how many are refused, how many requests one press makes, and whether the feature earns its place in the first public version.
+5. **It is cheap now.** The installer, its checks, its messages and the Packages screen exist. What is new is a fetcher, a planner and a sheet.
+
+### 16.4 Ruling
+
+**Build it, for Debug builds only.** Objection 1 is the one that could have stopped it. It doesn't, because we hold that the feature complies, and we intend it for the public; if I believed otherwise it could not go to testers either. Objections 3 and 4 are why this ruling stops short of the public. Objections 5 and 7 are met by the conditions below.
+
+**No TestFlight build carries it, internal or external, until the Investors say yes on a card** that shows them the first real install (step 6 of the design). Corrected 2026-12-24 5:15 PM ET: this section first let internal test builds have it from step 1. But card #646, as posted, says letting people install libraries by name would be a new question, so it is theirs to answer first.
+
+**The rating for a public version stays Medium** (12.6). Nothing here lowers it, and time in TestFlight will not. The saved TestFlight page speaks of review only for external testers ("If you invite external testers, your beta build may require review"); that internal builds go unreviewed is my inference from it.
+
+**External TestFlight testers count as the App Store.** A yes to internal test builds doesn't reach them: they wait for the second card (16.7).
+
+### 16.5 The conditions of 9.4 and 12.6
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 16.5 The conditions of 9.4 and 12.6, scrolls sideways" data-n="1" style="--tw:680px" markdown="1">
+
+| # | Condition | Ruling |
+| --- | --- | --- |
+| 1 | Only on a press, in the main app | **Stands.** The Install button on a failed import opens the sheet and downloads nothing; the press is in the sheet. `pip` inside a script stays unavailable in every build |
+| 2 | One named project, never the list | **Stands.** A link that opens that project's own PyPI page in the person's browser is allowed: the person goes there, not the app |
+| 3 | 25 index requests, 25 files, one at a time | **Stands.** A failed attempt and its retry both count |
+| 4 | No prefetch, no update checks, no catalogue | **Stands.** A short table from import names to project names (`dotenv` is `python-dotenv`) is not a catalogue while it is only used to fill in the name after a failed import, and is never shown, ranked or searched |
+| 5 | User-Agent that names us | **Stands** |
+| 6 | Only pure wheels, checked by sha256 | **Stands** |
+| 7 | The privacy line | **Stands in the sheet, in Debug and test builds too.** The public texts change only on the second card's yes (16.7) |
+| 8 | The Files route in the same sheet | **Stands** |
+| 9 | Re-opened if PyPI's rules or our counts change | **Stands, and wider:** also if Apple questions the feature in any build, or a public text of Apple's changes 2.2, 2.5.2 or 3.3.1(B) |
+| 10 | No package unlocks a feature of the app | **Stands** |
+| 11 | Off on the Mac | **Stands as a gate on submission.** It does not hold up Debug or internal test builds: 3.3.1(D) speaks of applications "submitted to Apple for distribution on the App Store" |
+
+</div>
+
+
+Section 3 item 3 (d) stands: named in the review notes, never automatic, never native, every file readable in the app.
+
+**Section 15 (b) stands, and applies here:** a library imported by another person's project runs with that project's lesser reach. What the code enforces today is stricter: the app shows another person's project and refuses to run it (`ProjectStore.isOutside`, `ProjectTransfer.swift`), so no added library runs inside one. After Make It Mine it is the person's own project, and an added library there has its full reach. There is no lesser reach in the code yet. The version that brings it must apply it to added libraries as well, and until then a test holds the refusal.
+
+**Superseded, for Debug builds, and for internal test builds after the first card's yes:** section 3 item 1's "No online install of any kind in the release build"; section 3 item 3 (c) and the design of 11-19's "on a branch only" (the code may now be on `main`, behind its own switch). **For an App Store archive both still hold**, until the second card is answered. Section 12.3's "its own update" and 15 (a)'s order also hold until then; that card may change them. Section 13.3 item 6 stands: never in the same submission as Explore.
+
+### 16.6 What "compiled out" means
+
+Guideline 2.5.19: "Don't include any hidden, dormant, or undocumented features in your app". So off is not enough. In an App Store archive, and until the first card's yes in a TestFlight one, the feature is **absent**, and the upload proves it.
+
+1. **Its own switch**, `PYWIDGET_INSTALL_BY_NAME`, not the tester switch, so that a yes can turn on this and nothing else. It is set for Debug builds, nowhere else. After the first card's yes, `tools/upload.sh --internal --upload` sets it too.
+2. **Swift**: the fetcher, the sheet, the field and the Install button are compiled only under it.
+3. **Files**: a Swift switch does not remove a file. `online.py`, the name table and the feature's words are copied into the app only when the switch is on, and a stale copy is removed when it is off, as the test widgets already are. The feature's words never go into the app's string catalogue or `messages.py`, which ship in every build.
+4. **Proof, not intention.** The build holds a mark. The upload refuses any archive with the mark, or with any of item 3's three files, on every path. After the first card's yes, `--internal --upload` alone accepts them, and refuses an internal archive that should have them and doesn't. The app's own executable is also read for `files.pythonhosted.org`, the address only the fetcher needs; not for bare `pypi.org`, which help for Install from file may name. The whole archive is not searched: a bundled library's own papers may name PyPI.
+5. **Every other text is true in both kinds of build.** No sentence in an App Store build may hint at a feature that isn't there.
+6. **In a test build it is in plain sight**, and the test notes name it.
+
+After the second card there are three ends and no fourth. **Yes:** the switch goes away and the feature is on for everybody. **Later:** absent, as above, until its update. **No:** the code is deleted.
+
+### 16.7 What the two cards must ask
+
+**The first card, before any TestFlight build carries it:** may internal test builds have install by name? It shows the first real install's result and says whether Flask worked. Until they answer, the feature stays in Debug builds. A no deletes the code, as in 16.6.
+
+**The second card, before the first App Store submission,** with a recommendation:
+
+1. **Does the first public version have it, or a later update?** With the rating, what Apple could do (refuse the version, or stop the app later), and what a refusal would cost in days.
+2. **Section 15's question, which is still open.** I found no record that it was ever put to the Investors. Does a library a person installs run with the reach of the person's own script, or with less? And does the audit's "other people's Python only on Apple's answer" cover it? **It does not hold up Debug builds, or internal test builds once the first card allows them**, where the testers install for themselves. **It does hold up any submission with the feature**, as section 15 says.
+3. **Free or Pro** (12.2 left it to the Investors).
+4. **The Mac**: a person turns Mac availability off in App Store Connect first (condition 11).
+5. **What we saw in test builds**: which libraries were asked for, how many were refused and why, the most requests one press made, and any fault. The counts stay on the tester's phone; a tester reads them out to us.
+6. **The texts a yes changes together**: the review notes, the privacy policy and label, the store page, and rows 36 and 37 of the review matrix.
+
+My view today, to be tested against item 5: **a later update**. The feature is worth having, but a refusal of the first version holds back everything else, and one of an update holds back only this.
+
+### 16.8 What would make this fail
+
+The switch leaks into an archive for TestFlight or the App Store (16.6 item 4 is the guard). A tester installs a library that does harm, because its name looked right (the sheet's name check is a help, not a wall). Too many popular libraries need a compiled part, so most presses end in a refusal; then the card should say so and the answer may be no.
+
+**Records.** Section 3 item 3 and the status line point here. ADR-003 section 0 carries the matching rows. T-12844 builds it after T-12842.
 
 Ines, CEO
 {% endraw %}

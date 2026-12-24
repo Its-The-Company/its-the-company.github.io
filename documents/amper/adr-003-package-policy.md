@@ -16,6 +16,7 @@ description: "It is the one place that lists what Python code ships inside the a
 - Chair-ruled 2026-10-26 8:34 PM ET (Ines, T-0281; chair line at the end): s2 and s4's table form accepted with changes; s3 waits on T-0280 and #77. B2 assigned (T-0285 Pernille, T-0286 Idris, by 2026-10-30). certifi (i) granted with four conditions; one size measure; Day 10 gate stated for A1, A2 and no answer by 2026-10-29 12:00 PM. s1 items 1 and 4 read with that line's corrections ("cp315 or abi3"; "compressed" is the zip -9 .app delta).
 - Chair-ruled 2026-10-27 6:32 AM ET (Ines, T-0413; chair line at the end): S3 condition 1 stands (path (a)). No build leaves the Mac without the generated Acknowledgements files in the app and on a screen. The files ship by Day 10 (T-0417, T-0412), the plain screen by Day 12 (T-0418), and the Day 13 TestFlight ask waits on both.
 - Chair-ruled 2026-10-31 1:16 PM ET (Ines, T-0345; chair line at the end): corrects T-0413 item 2. `Doc/license.rst` has no HACL section. HACL*'s notice is the MIT header of `Hacl_Hash_SHA2.c` lines 1-23, with two rows for the krml headers. The incorporated-software list in `Doc/license.rst` must be covered before any TestFlight build (T-0903).
+- Chair-ruled 2026-12-24 4:57 PM ET (Ines, T-12842; chair line at the end): numpy and Pillow may come from the projects' own PyPI wheels, pinned (over s1 item 1 and s3.3's P3, for these two only); numpy's release candidate for development and internal test builds only; five licence texts allowed, three of them for one named part each (corrected 5:10 PM and 5:22 PM ET), and a condition on Pillow's two built-in fonts; neither is run until the Investors answer #646. Added 5:02 PM ET (T-12843): the six pure-Python libraries wait for the same answer before the app runs them.
 - Numbering: reserved for packages by plan row 6, ADR-001 3.1 C1 and ADR-006 line 5 ("ADR-003 must agree with section 3 below"). It does.
 - Inputs: ADR-001 3.1 C1 and its Revised row (native packages only if "prebuilt iOS wheels working by Day 10"; CPython 3.15.1, wheels cp315 or abi3 built here with cibuildwheel; iOS 18.0 floor); L13-packages.md s1-s8 (Odalys); the stdlib cut, [`../research/stdlib-manifest.md`](stdlib-manifest.html) chair ruling (c045aa9d, 2026-10-25 9:09 PM); ADR-006 s3 (bundled set only in v1.0), s9.5 (build-time downloads), s11 (Install from file), s12 (online pip); ADR-007 s4 (option (b): the extension links no Python, so it gets no packages).
 
@@ -24,15 +25,16 @@ description: "It is the one place that lists what Python code ships inside the a
 It is the one place that lists what Python code ships inside the app beyond CPython and the cut stdlib, with a licence and a size for each name, and the rule that decides whether a native package is in v1. It does **not** re-decide anything ruled elsewhere; it cites those rulings:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: 0. What this ADR is, and what it is not, scrolls sideways" style="--tw:830px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: 0. What this ADR is, and what it is not, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Question | Ruled in | Ruling |
 | --- | --- | --- |
 | Standard library contents | stdlib-manifest.md chair ruling, c045aa9d | 29 strips; `profiling.sampling` stripped, not `profiling`; `import_breaks` pinned; `_zstd`, `_ssl`, `_hashlib`, `multiprocessing`, `unittest`, `doctest` ship |
 | Where packages run | ADR-007 s4 | app process only; the widget extension links neither Python.framework nor the stdlib, so no package reaches it |
-| Any install in v1.0 | ADR-006 s3 item 1 | the bundled set only; no online install of any kind in the release build |
+| Any install in v1.0 | ADR-006 s3 item 1 | the bundled set, and since 2026-12-10 Install from file (next row); no online install of any kind in an App Store build. Debug and internal test builds: the "Online pip" row |
+| Compiled packages in 1.0 (added 2026-12-24, Ines, T-12844) | Investors, an Investor #503 c8046872250, 4:29 PM ET 12-24 (`log/rulings.md`) | "numpy and Pillow should be in 1.0, if this doesn't add a considerable amount of work." So both move from 1.1 into 1.0, built into the app (T-12842; our estimate 5 to 8 tasks, and the Investors are told if the first iPhone build of numpy proves much harder). matplotlib is next (T-12845), its size measured before it goes in; pandas is measured after that. The company's choice, not the ruling: Beautiful Soup and python-dateutil, pure Python, also in 1.0 (T-12843) |
 | Install from file | ADR-006 s3 item 2, s11 | ~~v1 stretch under row 37's eight conditions, condition (b) met, (a) open until Day 13 (2026-11-03); misses Day 13 -> 1.1 with no further ruling~~ (struck 2026-12-10, Ines: install from file is in 1.0, pure-Python .whl or zip picked from Files in Settings > Packages, nothing downloaded, compiled refused; shipped by T-4192; chair's dated line in plan.md, T-6422, which supersedes the 11-04 line) |
-| Online pip | ADR-006 s10, s12, s12.6 | not v1, not a v1 stretch; first 1.1 candidate after the bundled set, under s9.4's conditions |
+| Online pip (install by name) | ADR-006 s16 (2026-12-24, T-12844), over s10, s12, s12.6 | ~~not v1, not a v1 stretch; first 1.1 candidate after the bundled set, under s9.4's conditions~~ built after numpy and Pillow for Debug builds only, under every condition of s9.4 and s12.6; in no TestFlight build until the Investors answer a card with the first real install's result; absent from every App Store archive until they answer another, before the first submission, on whether the first public version has it |
 | Build-time downloads | ADR-006 s9.5 | pinned sdists and wheels by predictable `files.pythonhosted.org` URL and sha256 through `tools/terms_guard.py`; never `pip download` against `/simple/` |
 | Licences allowed | L13 s3 (c); Commandments 4-5 | MIT, BSD, Apache-2.0, PSF, HPND, ISC; no GPL or LGPL; every shipped package gets a log/assets.md row and a line on the Acknowledgements screen (T-0042). Added 2026-10-26 8:34 PM (chair line, T-0281): MPL-2.0 for certifi only, unmodified and as source, under four conditions; named permissive families for linked libraries and unmodified fonts per that line's S4 list; unknown ids refused |
 
@@ -497,6 +499,79 @@ My read of the 25 headings under "Licenses and Acknowledgements for Incorporated
 These are my counts from one read, not a check. T-0903 makes them one. `check` reads the headings out of the pinned file and fails on any heading with no recorded answer, so a Python bump redoes the sweep on its own. No upload before T-0903 is ticked, even with `complete` true.
 
 What would make this fail: `Doc/license.rst` calls itself "incomplete, but growing", and HACL* proves it. A pass means that list is answered, not that nothing is missing. So the binary reads stay, and T-0903 reads `Misc/sbom.spdx.json` once too. Second: thirteen more entries on a plain list. The screen reads the JSON in order, so I expect no Swift change. T-0042's rc pass reads it on the Simulator.
+
+Ines, CEO
+
+## Chair line (Ines), 2026-12-24 4:57 PM ET (T-12842, numpy and Pillow in 1.0)
+
+Four rulings asked for by Pernille (T-12842). I read her record of today, #77 and #79 in full, `rules/pkg_sandbox.py`'s own words, the licence texts inside the two device wheels she fetched, and the links and lowest iOS of their 28 compiled files. All of it was read as data. Nothing was run. Section 1's Day 10 dates are spent; its four tests still say what "working" means.
+
+**Ruling 1, ready-made wheels: yes, for numpy and Pillow.** Section 1 item 1 may be met by the wheels PyPI serves under those two projects' own names, in place of a build here. That <span title="A new, permitted reading that removes a cap. A lift rule is that reading, written down before we look.">lifts</span> section 3.3's bar on P3 for these two, and for no other package and no other host; matplotlib comes back to me. Why: with a ready-made wheel for iOS on PyPI, building here would mean a pin, a licence row and an offline recipe for each of Pillow's C libraries, for a result fewer people have tested. The case against: a compiled file can't be read the way source can. And one correction to the request: nobody has shown a signed-off build. What we know is that PyPI serves these files under the projects' names and that the hashes match. That is the trust we already give the pure wheels, here for code we can't read. So:
+1. Both slices of each are pinned in `manifest.toml` by URL and sha256, and fetched through `tools/terms_guard.py`. The matching source archive is pinned beside them, for the licence texts and as the way back.
+2. Before staging, every compiled file is read, not run: its lowest iOS is 18.0 or under, and it links only to Python and to Apple's public system libraries. Today's device wheels pass: iOS 17.0 and 13.0; Python, Accelerate, libSystem, libc++ and libbz2. The Simulator wheels are still to be read.
+3. Section 1 items 2 to 4 stand unchanged, and the widget extension carries neither.
+4. No patch of ours goes into a ready-made wheel. If one is needed, that package goes back to the source road.
+
+**Ruling 2, numpy 2.6.0rc1: yes, for development and internal test builds only.** It is re-pinned to 2.6.0 before any App Store archive or any build for outside testers. No release candidate goes in either, and a check at upload refuses one, so that this doesn't rest on memory. If 2.6.0 is not out when we are ready to submit, it comes back to me with the choices; a release candidate is not one of them.
+
+**Ruling 3, licences.** Added to section 0.1 (Pernille copies the rows there and into `FAMILIES`):
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: Chair line (Ines), 2026-12-24 16:57 ET (T-12842, numpy and Pillow in 1.0), scrolls sideways" style="--tw:960px" markdown="1">
+
+| Id | Allowed for | Read in |
+| --- | --- | --- |
+| 0BSD | any package, file or linked library | numpy's `pythoncapi-compat/COPYING`: any purpose, no notice asked |
+| CC0-1.0 | code only, never art, fonts or sound; one exception since 5:22 PM ET, Pillow's own Aileron Regular (below) | numpy's `splitmix64/LICENSE.md`, and one file of `highway`. It gives up copyright; I rely on it for nothing about patents |
+| ~~Public domain, for liblzma only~~ **withdrawn 5:22 PM ET: the row is 0BSD, see below** | that linked library | Pillow's `LICENSE`, LIBLZMA: "You can do whatever you want with the files that have been put into the public domain." Only liblzma, never XZ's tools or scripts, which are partly GPL. We print the credit line it calls polite |
+| HarfBuzz's "Old MIT" text (MIT-Modern-Variant) | FreeType's `ft-hb.c` and `ft-hb.h` only | Pillow's `LICENSE`, HARFBUZZ: any purpose, no fee, provided the copyright notice and two paragraphs appear. Allowed, in the MIT family, with the whole notice printed. **Corrected 5:10 PM ET:** the row was for HarfBuzz itself, which isn't in Pillow's files; see below |
+| X11 (added 5:10 PM ET) | linked libxcb only | Pillow's `LICENSE`, XCB: the MIT permission, plus "the names of the authors or their institutions shall not be used in advertising or otherwise to promote" the software without their written leave. **Allowed**, in the MIT family |
+| MIT-open-group (added 5:10 PM ET) | linked libXau only | Pillow's `LICENSE`, XAU: use, copy, change, distribute and sell for any purpose, no fee, with the notice kept in all copies and in the documentation, and the same limit on The Open Group's name. **Allowed**, in the MIT family |
+
+</div>
+
+
+**What is in Pillow's two files** (corrected 5:10 PM ET; found by Pernille with `nm`, and I ran it again on the device and Simulator files, all eight compiled files in each):
+- **libxcb and libXau are linked into `_imaging`,** 942 and 6 symbols. libXdmcp's text is in the `LICENSE` too, but it has no symbol in either file, so it gets no row.
+- **HarfBuzz, raqm and FriBiDi are not linked:** no symbol of theirs. `_imagingft` only holds the name `libharfbuzz.0.dylib` and can look for it at run time through `dlopen`. We ship no such file.
+- **A little HarfBuzz code is there all the same.** Pillow's `LICENSE` says FreeType's `ft-hb.c` and `ft-hb.h` hold code "taken almost verbatim" from HarfBuzz, under its Old MIT text, and their functions (`ft_hb_ft_font_create` and others) are in `_imagingft`. So that notice is still owed.
+- **Pillow's own parts list can't be the count.** It leaves out libXau and lists HarfBuzz, raqm and FriBiDi. It also lists libimagequant, under the GPL: neither `_imaging` file has a symbol of it (checked 5:22 PM ET). Rows follow the symbols.
+
+Both X11 texts ask for two things. We print each notice whole on the Acknowledgements screen, and we never use those names to promote the app. The ids are my match: Pillow's parts list also says X11 for libxcb, and I know the wording of all three from memory, not from a copy of the SPDX texts. A row for one library holds for that library alone, so `pkg_stage.py` must check the name as it does for certifi (`MPL_ONLY_FOR`); an id added to `FAMILIES` by itself would allow it everywhere.
+
+Where a part offers a choice we take the permissive one and record it: FreeType under the FTL (S4), highway under BSD-3-Clause. Every other linked library in Pillow's file still needs its own row in `recipes/pillow/LICENSES.tsv`. An id not on the table still stops and comes to me. Any GPL or LGPL part in the binary fails the package; `PIL.features` confirms that on the first import that is allowed.
+
+**liblzma's row is 0BSD, not public domain** (corrected 5:22 PM ET, on Pernille's question). The licence follows the version that is linked, not the text Pillow prints. XZ's own page (tukaani.org/xz, read today) says that from 5.5.2beta on its core parts are under 0BSD. Both `_imaging` files hold the version text `5.8.4` beside liblzma's own checksum words, so I take that as liblzma's version; Pillow's parts list doesn't name the library. The row reads: liblzma 5.8.4, 0BSD, read from `COPYING.0BSD` at that version's tag, which she fetches as we did for 5.6.4. Its note says that Pillow's `LICENSE` still prints the older public-domain text. We leave that file as it is. XZ's tools and scripts stay out.
+
+**Pillow's two built-in fonts** (added 5:22 PM ET). Pernille remembers two fonts held as text in `PIL/ImageFont.py`, for `ImageFont.load_default()`: Aileron Regular, and an old bitmap Courier. That file stays closed until #646 is answered, so this is ruled on conditions. Pillow's public pages bear her out in part: `load_default()` loads "a version of Aileron Regular", "with a more limited character set", or else "a 'better than nothing' font", which they don't name. Pillow's `LICENSE` names neither font.
+- **Aileron Regular: allowed, if the file holds what those pages say.** The maker's page (dotcolon.net/fonts/aileron, read today) says "No Rights Reserved", links to CC0 1.0, and lets anyone change it and pass it on. So Pillow's cut-down version is fine, though S4 asks for unmodified fonts elsewhere.
+- **The bitmap font: allowed only if written terms from its owner are found, and all of these are true.** They let anyone use, copy, change and pass it on, inside a paid app, for no fee. They ask for no more than a printed notice and leaving the owner's name out of advertising. They have no "non-commercial" or "personal use" limit, and no duty to share our own work. They are about this font: Pillow's own licence doesn't cover someone else's font by saying nothing. The id and the text come to me before the row is written.
+- **If the terms fail, or none are found, the ready-made Pillow does not go in.** We can't cut the font out, because no patch goes into a ready-made wheel (ruling 1, item 4), and not calling it doesn't help, since it ships all the same. Pillow then goes back to the source road, with the font removed there.
+- **Both are for the person's own pictures only**, as in S4: never our interface, icon, screenshots or site. Each gets a `font` row in `recipes/pillow/LICENSES.tsv`, a `log/assets.md` row and a line on the Acknowledgements screen. The exception is for this font in this package, and `pkg_stage.py` checks it by name.
+
+**What Pernille reads once #646 allows it, before any merge,** as data, in the pinned device and Simulator wheels: in `PIL/ImageFont.py`, the comments beside each font's text and any name, version, owner or licence there; in Aileron's own data, its copyright and licence fields; and for the bitmap font, its exact name, then its owner's published terms for that same font. If the file holds a third font, or a different one, it comes back to me.
+
+**Ruling 4, importing them in the app on the Simulator: not mine to allow. Nobody runs either library on this Mac until the Investors answer.** The words, not my wish:
+- #77 asked for two things: the build scripts of numpy, Pillow and matplotlib from source, and "a host import test of the pure-Python set". Answer A allows it "under these conditions", among them "Builds and tests run in a fresh temp directory outside the repo". A ready-made compiled library is not mentioned, and the app on the Simulator is not that folder.
+- #79's two rules each let a session run "exactly one command form of one script, and nothing else". The import form is for "a pinned pure-Python wheel". Its revert rule reads: "Remove them if a session runs package code any other way."
+- `rules/pkg_sandbox.py` has the same two forms and refuses the rest.
+
+Section 1 item 3 asks for the Simulator import, but this ADR is ours and can't widen an Investor's answer. That the app already imports the pure set there is a habit, not a permission for compiled code. So the question goes to them.
+
+**Filed as #646, and widened at about 5:05 PM ET.** One card now asks whether the app may run, on the Mac mini, the MacBook and the test iPhone, from the projects' own pinned files: numpy and Pillow; ruling 5's six plain-Python libraries with the plain-Python ones they need; and the eight already in the app. It says plainly that we didn't compile numpy or Pillow, and that the code runs with the app's own access, outside the package sandbox. What each answer does:
+- **A, yes to all:** the new ones are added, and the app's own tests import them.
+- **B, only the plain-Python ones:** the six go in; work on numpy and Pillow stops for 1.0.
+- **C, the plain-Python ones, and numpy and Pillow from source:** the repair of `rules/pkg_sandbox.py` goes to the Investors as its own card, and the files we build then need this same yes.
+- **D, no to the new ones:** the work stops, and we ask whether the eight may stay.
+- **No answer:** none of the new ones is run.
+
+**Until #646 is answered:** pins, licence rows, reading, staging, signing and sizes go ahead, all in Pernille's copy. No app that holds either library is started, on the Simulator or as a test host. None of it merges to `main`, where every later test run would start such an app, and none goes to TestFlight.
+
+What would make this fail: a wheel replaced by a later one without a new read (the sha256 stops that), or a yes read too widely. It covers the libraries the card names and the plain-Python ones they need. matplotlib, pandas, anything else compiled, and installing by name are each a new question.
+
+**Ruling 5, added 5:02 PM ET (T-12843: Beautiful Soup, python-dateutil, icalendar, feedparser, Astral, segno, and what each needs): in the app, not without an Investor's answer.** #77 and #79 allow these one test, the sandbox's import test, once each is a pinned pure wheel. They don't allow the app: it is not the "fresh temp directory outside the repo", and #79 calls running package code "any other way" a reason to take its rules back. Passing the import test first would not change that. That test can't start today: `rules/pkg_sandbox.py` is not executable, and only an Investor may change it; nobody starts it another way.
+The same words don't cover the eight we ship either. We told the Investors on #79 (11-03) that "the pure set already imports in the app", and they did not object; that is not a yes. So #646 asks about both: the eight, and these six with their needs (corrected 5:10 PM ET; I had written a separate card). The repair of `rules/pkg_sandbox.py` isn't on it. With a yes, the app's own tests import the six, so the separate import test isn't needed; only answer C needs the repair, on its own card. I don't stop the eight meanwhile, and the card says so.
+Until the answer the six may be pinned, read, licensed and sized, and nothing that holds them is started, merged or sent to TestFlight.
 
 Ines, CEO
 {% endraw %}

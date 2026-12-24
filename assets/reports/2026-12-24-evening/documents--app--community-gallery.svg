@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="760" viewBox="0 0 780 760" role="img" aria-label="The Gallery's community store: its parts, a report's answers, two looks that overlap">
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .q { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .on { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .off { fill: #f6f7f9; stroke: #8a9099; stroke-width: 1.5; stroke-dasharray: 5 4; }
+    .bad { fill: #fdecec; stroke: #c53030; stroke-width: 1.5; }
+    .l { stroke: #4a4f57; stroke-width: 1.5; fill: none; marker-end: url(#a); }
+    .t { stroke: #8a9099; stroke-width: 1.5; fill: none; }
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+  <rect width="780" height="760" fill="#ffffff"/>
+  <text class="h" x="30" y="34">The parts</text>
+  <text class="s" x="30" y="52">Green is built. Dashed is not built. None of it is in a Release build.</text>
+  <rect class="off" x="30" y="70" width="150" height="76" rx="8"/>
+  <text class="b" x="42" y="91">The screens</text>
+  <text class="s" x="42" y="108">share, search,</text>
+  <text class="s" x="42" y="124">report, block</text>
+  <rect class="on" x="220" y="70" width="200" height="76" rx="8"/>
+  <text class="b" x="232" y="91">GalleryStore</text>
+  <text class="s" x="232" y="108">the phone's rules: limits,</text>
+  <text class="s" x="232" y="124">waits, kept copies, reports</text>
+  <rect class="on" x="460" y="70" width="290" height="46" rx="8"/>
+  <text class="b" x="472" y="91">GalleryStandIn</text>
+  <text class="s" x="472" y="108">iCloud and a small desk, in memory, for tests</text>
+  <rect class="off" x="460" y="130" width="290" height="46" rx="8"/>
+  <text class="b" x="472" y="151">The iCloud half (T-12175)</text>
+  <text class="s" x="472" y="168">waits for the letter to Apple</text>
+  <path class="l" d="M180,108 L220,108"/>
+  <path class="l" d="M420,100 L460,94"/>
+  <path class="l" d="M420,120 L460,150"/>
+  <line x1="30" y1="200" x2="750" y2="200" stroke="#c9ccd2" stroke-width="1"/>
+  <text class="h" x="30" y="230">What a report is answered</text>
+  <text class="s" x="30" y="248">The item is hidden on this phone first, whatever the answer. Only what iCloud took is called sent.</text>
+  <rect class="q" x="30" y="264" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="283">iCloud took it</text>
+  <path class="l" d="M250,278 L282,278"/>
+  <rect class="on" x="282" y="264" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="283">sent</text>
+  <text class="s" x="458" y="283">counts in the day's 20</text>
+  <rect class="q" x="30" y="300" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="319">iCloud can't be asked now</text>
+  <path class="l" d="M250,314 L282,314"/>
+  <rect class="q" x="282" y="300" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="319">later</text>
+  <text class="s" x="458" y="319">kept, and tried when the Gallery opens</text>
+  <rect class="q" x="30" y="336" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="355">iCloud refuses it</text>
+  <path class="l" d="M250,350 L282,350"/>
+  <rect class="bad" x="282" y="336" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="355">hiddenOnly(refused)</text>
+  <text class="s" x="458" y="355">dropped, not counted; may be reported again</text>
+  <rect class="q" x="30" y="372" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="391">Signed out, or 20 sent today</text>
+  <path class="l" d="M250,386 L282,386"/>
+  <rect class="bad" x="282" y="372" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="391">hiddenOnly(why)</text>
+  <text class="s" x="458" y="391">not sent, not counted</text>
+  <rect class="q" x="30" y="408" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="427">Delete my data came first</text>
+  <path class="l" d="M250,422 L282,422"/>
+  <rect class="bad" x="282" y="408" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="427">takenBack</text>
+  <text class="s" x="458" y="427">dropped, not counted; may be reported again</text>
+  <rect class="q" x="30" y="444" width="220" height="28" rx="8"/>
+  <text class="b" x="42" y="463">Sent or kept before</text>
+  <path class="l" d="M250,458 L282,458"/>
+  <rect class="q" x="282" y="444" width="160" height="28" rx="8"/>
+  <text class="b" x="294" y="463">already</text>
+  <text class="s" x="458" y="463">nothing more is sent</text>
+  <line x1="30" y1="500" x2="750" y2="500" stroke="#c9ccd2" stroke-width="1"/>
+  <text class="h" x="30" y="530">Two looks at iCloud that overlap</text>
+  <text class="s" x="30" y="548">The order they began in doesn't say which was read last, so the second to answer looks again.</text>
+  <text class="b" x="30" y="592">Look A</text>
+  <path class="t" d="M100,588 L420,588"/>
+  <text class="b" x="30" y="652">Look B</text>
+  <path class="t" d="M150,648 L500,648"/>
+  <path class="t" d="M320,566 L320,674"/>
+  <text class="s" x="326" y="576">an item is removed</text>
+  <circle cx="100" cy="588" r="4" fill="#4a4f57"/>
+  <text class="s" x="100" y="608">begins</text>
+  <circle cx="380" cy="588" r="4" fill="#4a4f57"/>
+  <text class="s" x="350" y="608">reads</text>
+  <circle cx="420" cy="588" r="4" fill="#4a4f57"/>
+  <text class="s" x="420" y="608">answers</text>
+  <circle cx="150" cy="648" r="4" fill="#4a4f57"/>
+  <text class="s" x="150" y="668">begins</text>
+  <circle cx="230" cy="648" r="4" fill="#4a4f57"/>
+  <text class="s" x="230" y="668">reads: still listed</text>
+  <circle cx="500" cy="648" r="4" fill="#4a4f57"/>
+  <text class="s" x="500" y="668">answers</text>
+  <rect class="on" x="560" y="566" width="190" height="46" rx="8"/>
+  <text class="b" x="572" y="587">A is shown</text>
+  <text class="s" x="572" y="604">the item is gone</text>
+  <rect class="bad" x="560" y="626" width="190" height="62" rx="8"/>
+  <text class="b" x="572" y="647">B is not shown</text>
+  <text class="s" x="572" y="664">it would bring the item</text>
+  <text class="s" x="572" y="680">back; it looks again</text>
+  <path class="l" d="M424,588 L560,588"/>
+  <path class="l" d="M504,648 L560,648"/>
+  <text class="s" x="30" y="718">An item found gone while a look is on its way stays gone when that look answers.</text>
+  <text class="s" x="30" y="736">If looking again fails, the next opening asks, unless the app closed first (mend: T-12738).</text>
+</svg>

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T11:06:51.318234+00:00",
+ "at": "2026-12-24T11:15:34.369383+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 7685,
+   "seconds": 8208,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 7666,
+   "seconds": 8189,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 7660,
+   "seconds": 8183,
    "finished": null,
    "effort": "high"
   },
@@ -110,7 +110,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 7654,
+   "seconds": 8177,
    "finished": null,
    "effort": "high"
   },
@@ -119,16 +119,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 6913,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] charts: grown pie keeps numbers",
-   "model": "opus",
-   "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 6688,
+   "seconds": 7436,
    "finished": null,
    "effort": "high"
   },
@@ -137,13 +128,30 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 2954,
+   "seconds": 3477,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] charts, fourth reading",
+   "model": "opus",
+   "started": "2026-12-24T11:15:13.337Z",
+   "seconds": 21,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x2",
+ "who": "Idris x4, Pernille x3",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] charts: grown pie keeps numbers",
+   "model": "opus",
+   "started": "2026-12-24T09:15:22.658Z",
+   "seconds": null,
+   "finished": "2026-12-24T11:14:53.713000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-12386 red rename test",
@@ -167,14 +175,6 @@
    "started": "2026-12-24T10:33:05.053Z",
    "seconds": null,
    "finished": "2026-12-24T10:45:38.885000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12726 with T-12735",
-   "model": "opus",
-   "started": "2026-12-24T09:55:03.510Z",
-   "seconds": null,
-   "finished": "2026-12-24T10:00:17.414000+00:00"
   }
  ],
  "queue": {
@@ -188,7 +188,7 @@
    "pct": 19.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-24T05:38:18.862320-05:00",
+   "read_at": "2026-12-24T06:08:32.412339-05:00",
    "source": "usage",
    "left": 81.0,
    "left_words": "of your weekly allowance left"
@@ -197,10 +197,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-24T05:38:18.862320-05:00",
+   "read_at": "2026-12-24T06:08:32.412339-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-24T05:38:18.862320-05:00"
+  "read_at": "2026-12-24T06:08:32.412339-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -226,7 +226,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T11:07:00+00:00",
+  "read_at": "2026-12-24T11:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,24 +250,13 @@
    },
    {
     "lane": "a3",
-    "task": "T-8861",
-    "k": "build",
-    "t": "Keep the Gallery's community store in iCloud",
+    "task": "T-11651",
+    "w": "Odalys",
+    "k": "process",
+    "t": "Make every board change reach all accounts at once",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-24T02:28:24-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-1033",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Correct small unit tests that check too little",
-    "m": "sonnet",
-    "e": "medium",
-    "at": "2026-12-24T02:28:24-05:00",
+    "at": "2026-12-24T06:11:03-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -382,14 +371,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T06:05:00-05:00",
+   "at": "2026-12-24T06:15:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T06:07:00-05:00",
+  "at": "2026-12-24T06:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -511,21 +500,21 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Charts: grown pie keeps numbers",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T09:15:22.658Z",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Give Home Screen layouts their own tab",
     "m": "opus",
     "e": "high",
     "at": "2026-12-24T10:17:36.510Z",
     "o": "c",
     "task": "T-12673"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Charts, fourth reading",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T11:15:13.337Z",
+    "o": "c"
    }
   ],
   "src": "plan",
@@ -689,17 +678,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T11:06:32Z",
+  "at": "2026-12-24T11:15:18Z",
   "s": {
    "T-12706": [
     "mergeq",
     "1st to merge",
-    1798106912111
+    1798106958204
    ],
-   "T-8713": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+   "T-8861": [
+    "mergeq",
+    "2nd to merge",
+    1798110498204
    ],
    "T-12387": [
     "testing",
@@ -709,7 +698,7 @@
    "T-11969": [
     "testq",
     "2nd for a Simulator",
-    1798108652111
+    1798108638204
    ],
    "T-12388": [
     "merged",
@@ -720,14 +709,14 @@
   },
   "nm": {
    "T-12706": "Fix a MacBook test job that failed",
-   "T-8713": "Let widgets draw in any theme",
+   "T-8861": "Keep the Gallery's community store in iCloud",
    "T-12387": "Tidy Projects and the Gallery's first screens",
    "T-11969": "Run every unit test on the new widget picker",
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
    "T-12706": "Operator",
-   "T-8713": "Idris",
+   "T-8861": "Idris",
    "T-12387": "Idris",
    "T-11969": "Idris",
    "T-12388": "Idris",
@@ -742,11 +731,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T11:06:32Z",
+  "at": "2026-12-24T11:15:18Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -755,12 +744,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 58,
+    "inline": 36,
     "conflicted": null,
     "failed": null,
-    "held": 18066,
+    "held": 18075,
     "retry": null,
-    "parked": 1451
+    "parked": 1459
    },
    "cur": [],
    "ld": [
@@ -770,12 +759,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T11:06:37Z",
-    "ld": 5.04,
+    "at": "2026-12-24T11:14:55Z",
+    "ld": 6.4,
     "c": 8,
     "sb": 1,
     "dk": [
-     42.3,
+     41.9,
      228.3
     ],
     "ss": [
@@ -787,12 +776,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T11:02:48Z",
-    "ld": 14.51,
+    "at": "2026-12-24T11:14:37Z",
+    "ld": 11.16,
     "c": 12,
     "sb": 2,
     "dk": [
-     374.5,
+     373.7,
      926.4
     ],
     "sn": [
@@ -828,15 +817,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T11:06:51+00:00"
+   "at": "2026-12-24T11:15:34+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T11:06:32+00:00"
+   "at": "2026-12-24T11:15:18+00:00"
   }
  },
  "fw": {
-  "at": 1798110280,
+  "at": 1798110802,
   "s": [
    [
     "main",
@@ -1086,7 +1075,7 @@
    ],
    [
     "a",
-    "T-8861",
+    "T-12742/Operator",
     "building",
     0,
     [],
@@ -1095,18 +1084,10 @@
    ],
    [
     "a",
-    "T-1033/Idris",
+    "T-11651/Odalys",
     "building",
     0,
-    [
-     [
-      "T-8861",
-      1,
-      0,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -1405,12 +1386,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   59,
+   68,
    1
   ]
  },
  "ck": {
-  "at": 1798110392,
+  "at": 1798110918,
   "n": 5,
   "j": [
    [
@@ -1421,12 +1402,12 @@
    ],
    [
     "T-12106",
-    0,
-    null,
-    1798110392
+    2,
+    2,
+    1798110732
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1463,7 +1444,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
-   "at": "2026-12-24T02:28:24-05:00"
+   "at": "2026-12-24T06:11:03-05:00"
   },
   {
    "w": "Operator",
@@ -1515,10 +1496,10 @@
   "main": 7,
   "lanes": 6,
   "total": 13,
-  "at": "6:07 AM",
+  "at": "6:15 AM",
   "why": "",
-  "at_iso": "2026-12-24T11:07:00+00:00",
+  "at_iso": "2026-12-24T11:15:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:07 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:15 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T11:57:14.738861+00:00",
+ "at": "2026-12-24T12:00:16.985124+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 10708,
+   "seconds": 10890,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 10689,
+   "seconds": 10871,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 10683,
+   "seconds": 10865,
    "finished": null,
    "effort": "high"
   },
@@ -110,16 +110,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 10677,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[test] T-12240 host part 4 twice",
-   "model": "opus",
-   "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 9937,
+   "seconds": 10859,
    "finished": null,
    "effort": "high"
   },
@@ -128,7 +119,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 5978,
+   "seconds": 6160,
    "finished": null,
    "effort": "high"
   },
@@ -137,13 +128,21 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 1996,
+   "seconds": 2179,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x2",
+ "who": "Idris x5, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[test] T-12240 host part 4 twice",
+   "model": "opus",
+   "started": "2026-12-24T09:11:37.688Z",
+   "seconds": null,
+   "finished": "2026-12-24T11:58:14.027000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-8713 record on the join",
@@ -167,14 +166,6 @@
    "started": "2026-12-24T11:29:53.110Z",
    "seconds": null,
    "finished": "2026-12-24T11:35:29.909000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] charts, fourth reading",
-   "model": "opus",
-   "started": "2026-12-24T11:15:13.337Z",
-   "seconds": null,
-   "finished": "2026-12-24T11:22:58.597000+00:00"
   }
  ],
  "queue": {
@@ -226,7 +217,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T11:57:00+00:00",
+  "read_at": "2026-12-24T12:00:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -370,7 +361,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T06:57:00-05:00",
+  "at": "2026-12-24T07:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -381,7 +372,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 11.0 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 10.0 a core is over 10)",
   "n": 8,
   "at": "2026-12-24T03:49:03.417691-05:00"
  },
@@ -478,16 +469,6 @@
     "at": "2026-12-24T08:59:17.307Z",
     "o": "c",
     "task": "T-8713"
-   },
-   {
-    "w": "Pernille",
-    "k": "test",
-    "t": "Make the Site status tests pass beside others",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T09:11:37.688Z",
-    "o": "c",
-    "task": "T-12240"
    },
    {
     "w": "Idris",
@@ -670,17 +651,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T11:56:38Z",
+  "at": "2026-12-24T12:00:16Z",
   "s": {
    "T-12706": [
     "mergeq",
     "1st to merge",
-    1798106918156
+    1798106956985
    ],
    "T-8861": [
     "mergeq",
     "2nd to merge",
-    1798110518156
+    1798110496985
    ],
    "T-12387": [
     "testing",
@@ -716,7 +697,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T11:56:38Z",
+  "at": "2026-12-24T12:00:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -729,12 +710,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 78,
+    "inline": 81,
     "conflicted": null,
     "failed": null,
-    "held": 18116,
+    "held": 18120,
     "retry": null,
-    "parked": 1501
+    "parked": 1504
    },
    "cur": [],
    "ld": [
@@ -744,12 +725,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T11:56:49Z",
-    "ld": 10.26,
+    "at": "2026-12-24T11:59:53Z",
+    "ld": 8.89,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.7,
+     40.4,
      228.3
     ],
     "ss": [
@@ -761,17 +742,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T11:54:39Z",
-    "ld": 16.93,
+    "at": "2026-12-24T11:59:24Z",
+    "ld": 20.94,
     "c": 12,
     "sb": 2,
     "dk": [
-     365.7,
+     360.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -802,15 +783,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T11:57:14+00:00"
+   "at": "2026-12-24T12:00:16+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T11:57:14+00:00"
+   "at": "2026-12-24T12:00:16+00:00"
   }
  },
  "fw": {
-  "at": 1798113389,
+  "at": 1798113522,
   "s": [
    [
     "main",
@@ -1025,8 +1006,8 @@
    [
     "main",
     "T-12240/Pernille",
-    "building",
-    1798103153,
+    "merging",
+    1798113507,
     [],
     0,
     0
@@ -1165,7 +1146,7 @@
   ],
   "mh": [
    1,
-   1798113305,
+   1798113507,
    0
   ],
   "pr": 1,
@@ -1362,12 +1343,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   111,
+   113,
    1
   ]
  },
  "ck": {
-  "at": 1798113398,
+  "at": 1798113616,
   "n": 5,
   "j": [
    [
@@ -1377,19 +1358,25 @@
     1798112128
    ],
    [
-    "T-12106",
-    2,
-    2,
-    1798113209
-   ],
-   [
     "T-8713",
     0,
     null,
     1798113410
+   ],
+   [
+    "T-12610",
+    0,
+    null,
+    1798113555
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798113592
    ]
   ],
-  "wn": 2
+  "wn": 4
  },
  "operators": [
   {
@@ -1466,13 +1453,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 5,
-  "total": 12,
-  "at": "6:57 AM",
+  "total": 11,
+  "at": "7:00 AM",
   "why": "",
-  "at_iso": "2026-12-24T11:57:00+00:00",
+  "at_iso": "2026-12-24T12:00:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:57 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:00 AM ET</p></section>"
  }
 }

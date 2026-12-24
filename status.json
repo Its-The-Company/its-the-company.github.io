@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T12:40:45.587094+00:00",
+ "at": "2026-12-24T12:43:50.633038+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 13319,
+   "seconds": 13504,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 13300,
+   "seconds": 13485,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 13294,
+   "seconds": 13479,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 8589,
+   "seconds": 8774,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 4607,
+   "seconds": 4792,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-12674 layouts in the backup",
    "model": "opus",
    "started": "2026-12-24T12:09:53.434Z",
-   "seconds": 1852,
+   "seconds": 2037,
    "finished": null,
    "effort": "high"
   },
@@ -157,7 +157,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 1664,
+   "seconds": 1849,
    "finished": null,
    "effort": "high"
   },
@@ -166,7 +166,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 171,
+   "seconds": 356,
    "finished": null,
    "effort": "high"
   }
@@ -209,7 +209,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 454,
+  "runnable_count": 452,
   "blocked_count": 18
  },
  "meter": {
@@ -255,7 +255,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T12:40:00+00:00",
+  "read_at": "2026-12-24T12:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -419,7 +419,7 @@
   }
  ],
  "disk": {
-  "free_gb": 41,
+  "free_gb": 40,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -428,14 +428,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T07:36:00-05:00",
+   "at": "2026-12-24T07:41:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T07:40:00-05:00",
+  "at": "2026-12-24T07:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -655,30 +655,38 @@
   ],
   "done": [
    {
+    "w": "Ines",
+    "t": "The privacy drafts and the Gallery page now say the weather is asked for only while PyWidget is...",
+    "at": "2026-12-24T07:42:00-05:00"
+   },
+   {
+    "w": "Ines",
+    "t": "The draft privacy policy and age rating sheet now name the Leaderboard part, any button that...",
+    "at": "2026-12-24T07:42:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "The part of the shared Gallery that decides what a phone may send, hide and show is built and...",
     "at": "2026-12-24T07:32:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "Widgets can now be drawn in the colors and lettering of any theme file, so one theme can later...",
-    "at": "2026-12-24T07:31:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The land suite no longer fails on the MacBook for lack of a git history: the two parts that need...",
-    "at": "2026-12-24T07:07:00-05:00"
    }
   ],
   "count": {
-   "next": 454,
+   "next": 452,
    "wait": 2,
    "blocked": 16,
    "you": 11
   },
   "fin": {
-   "n": 13,
+   "n": 15,
    "rows": [
+    [
+     "T-12125",
+     "Make the weather pages say..."
+    ],
+    [
+     "T-12049",
+     "Name the Leaderboard part in..."
+    ],
     [
      "T-8861",
      "Keep the Gallery's community..."
@@ -694,14 +702,6 @@
     [
      "T-12055",
      "Say in Activity why a button..."
-    ],
-    [
-     "T-12240",
-     "Make the Site status tests..."
-    ],
-    [
-     "T-12560",
-     "Keep pictures visible on a..."
     ]
    ]
   }
@@ -745,12 +745,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T12:40:23Z",
+  "at": "2026-12-24T12:43:35Z",
   "s": {
+   "T-12443": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-12049": [
+    "testing",
+    "MacBook \u00b7 test",
+    null
+   ],
+   "T-12125": [
+    "testing",
+    "MacBook \u00b7 test",
+    null
+   ],
    "T-12706": [
     "testq",
     "1st for a Simulator",
-    1798114043697
+    1798114055738
    ],
    "T-11969": [
     "merged",
@@ -772,12 +787,18 @@
    ]
   },
   "nm": {
+   "T-12443": "Open files in a project's folders on iPhones",
+   "T-12049": "Name the Leaderboard part in the release texts",
+   "T-12125": "Make the weather pages say what the app does",
    "T-12706": "Fix a MacBook test job that failed",
    "T-11969": "Run every unit test on the new widget picker",
    "T-9863": "Open the study's widgets in Layers",
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
+   "T-12443": "Idris",
+   "T-12049": "Ines",
+   "T-12125": "Wrenna",
    "T-12706": "Operator",
    "T-11969": "Idris",
    "T-9863": "Idris",
@@ -791,13 +812,11 @@
    "T-12600": "Idris",
    "T-12726": "Idris",
    "T-12735": "Idris",
-   "T-12665": "Idris",
-   "T-12604": "Pernille",
-   "T-12111": "Odalys"
+   "T-12665": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-24T12:40:23Z",
+  "at": "2026-12-24T12:43:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -806,16 +825,16 @@
     "failed": 0,
     "held": 1,
     "retry": 0,
-    "parked": 7
+    "parked": 6
    },
    "m": {
     "checking": null,
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 18160,
+    "held": 18163,
     "retry": null,
-    "parked": 1758
+    "parked": 1428
    },
    "cur": [],
    "ld": [
@@ -825,12 +844,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T12:40:26Z",
-    "ld": 5.24,
+    "at": "2026-12-24T12:43:41Z",
+    "ld": 4.82,
     "c": 8,
     "sb": 1,
     "dk": [
-     40.5,
+     39.9,
      228.3
     ],
     "ss": [
@@ -842,8 +861,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T12:39:15Z",
-    "ld": 5.8,
+    "at": "2026-12-24T12:41:54Z",
+    "ld": 5.11,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -880,15 +899,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T12:40:45+00:00"
+   "at": "2026-12-24T12:43:50+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T12:40:45+00:00"
+   "at": "2026-12-24T12:43:35+00:00"
   }
  },
  "fw": {
-  "at": 1798115945,
+  "at": 1798116199,
   "s": [
    [
     "main",
@@ -1114,15 +1133,7 @@
     "T-12049/Ines",
     "review",
     1798114967,
-    [
-     [
-      "T-12125",
-      2,
-      1798114967,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -1131,15 +1142,7 @@
     "T-12125/Ines",
     "held",
     1798115502,
-    [
-     [
-      "T-12049",
-      1,
-      1798115502,
-      1,
-      0
-     ]
-    ],
+    [],
     0,
     0
    ],
@@ -1345,7 +1348,7 @@
   ],
   "mh": [
    1,
-   1798115859,
+   1798116193,
    0
   ],
   "pr": 1,
@@ -1410,6 +1413,14 @@
      "T-12405"
     ],
     1,
+    ""
+   ],
+   [
+    "T-4185",
+    [
+     "T-9960"
+    ],
+    0,
     ""
    ]
   ],
@@ -1529,12 +1540,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   153,
-   1
+   158,
+   2
   ]
  },
  "ck": {
-  "at": 1798116023,
+  "at": 1798116215,
   "n": 5,
   "j": [
    [
@@ -1553,8 +1564,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 7:40 AM Message on GitHub",
-   "at": "2026-12-24T07:40:36-05:00"
+   "t": "Work session",
+   "at": "2026-12-24T07:42:32-05:00"
   },
   {
    "w": "Operator",
@@ -1612,28 +1623,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-24T12:23:38Z",
-  "seconds": 117.0
+  "sent": "2026-12-24T12:40:15Z",
+  "seconds": 136.0
  },
- "inbox": [
-  {
-   "id": "c8033205145",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "can we have the study widgets as a..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1645,10 +1644,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "7:40 AM",
+  "at": "7:43 AM",
   "why": "",
-  "at_iso": "2026-12-24T12:40:00+00:00",
+  "at_iso": "2026-12-24T12:43:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:43 AM ET</p></section>"
  }
 }

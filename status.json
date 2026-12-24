@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T14:05:50.761048+00:00",
+ "at": "2026-12-24T14:08:51.584584+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 18424,
+   "seconds": 18605,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 18405,
+   "seconds": 18586,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 13694,
+   "seconds": 13875,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 6769,
+   "seconds": 6950,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 5276,
+   "seconds": 5457,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-12759 study section in Gallery",
    "model": "opus",
    "started": "2026-12-24T12:45:02.367Z",
-   "seconds": 4848,
+   "seconds": 5029,
    "finished": null
   },
   {
@@ -156,7 +156,7 @@
    "task": "[ops] T-12379 session folders",
    "model": "opus",
    "started": "2026-12-24T13:57:55.907Z",
-   "seconds": 474,
+   "seconds": 655,
    "finished": null
   },
   {
@@ -164,7 +164,7 @@
    "task": "[design] AI plan after Evan's answers",
    "model": "opus",
    "started": "2026-12-24T13:58:04.468Z",
-   "seconds": 466,
+   "seconds": 647,
    "finished": null
   },
   {
@@ -172,11 +172,19 @@
    "task": "[review] T-12252 privacy file",
    "model": "opus",
    "started": "2026-12-24T13:58:39.434Z",
-   "seconds": 431,
+   "seconds": 612,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12346 charts Points ends mend",
+   "model": "opus",
+   "started": "2026-12-24T14:07:09.975Z",
+   "seconds": 101,
    "finished": null
   }
  ],
- "who": "Idris x5, Pernille x2, Odalys, Maren",
+ "who": "Idris x6, Pernille x2, Odalys, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -260,7 +268,7 @@
    "of": 3,
    "read_at": "2026-12-24T06:58:45.054151-05:00"
   },
-  "read_at": "2026-12-24T14:06:00+00:00",
+  "read_at": "2026-12-24T14:09:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -417,7 +425,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T09:06:00-05:00",
+  "at": "2026-12-24T09:09:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -724,17 +732,28 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T14:05:50Z",
+  "at": "2026-12-24T14:08:51Z",
   "s": {
-   "T-6271": [
-    "testing",
-    "MacBook \u00b7 test",
+   "T-12021": [
+    "mergetest",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-12759": [
     "testq",
     "1st for a Simulator",
-    1798120910761
+    1798120911584
+   ],
+   "T-10074": [
+    "testq",
+    "2nd for a Simulator",
+    1798120371584
+   ],
+   "T-12657": [
+    "merged",
+    "on main 9:08 AM ET",
+    1798121318000,
+    "Pernille"
    ],
    "T-11969": [
     "merged",
@@ -768,8 +787,10 @@
    ]
   },
   "nm": {
-   "T-6271": "Fix a MacBook test job that failed",
+   "T-12021": "Mark no widget that reads two web services",
    "T-12759": "Give study widgets their own Gallery section",
+   "T-10074": "Update online games when the opponent moves",
+   "T-12657": "Find a project's Python files for a Builder layer",
    "T-11969": "Run every unit test on the new widget picker",
    "T-11890": "Fix six Builder UI tests that fail on the MacBook",
    "T-12379": "Let each account run five sessions at once",
@@ -777,15 +798,16 @@
    "T-12388": "Shorten Add Layer and fit the Code bar"
   },
   "wk": {
-   "T-6271": "Operator",
+   "T-12021": "Idris",
    "T-12759": "Idris",
+   "T-10074": "Idris",
+   "T-12657": "Pernille",
    "T-11969": "Idris",
    "T-11890": "Operator",
    "T-12379": "Odalys",
    "T-9863": "Idris",
    "T-12388": "Idris",
    "T-11985": "Pernille",
-   "T-10074": "Idris",
    "T-12125": "Wrenna",
    "T-12049": "Ines",
    "T-8861": "Idris",
@@ -799,7 +821,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T14:05:50Z",
+  "at": "2026-12-24T14:08:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -815,9 +837,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 18245,
+    "held": 18248,
     "retry": null,
-    "parked": 1038
+    "parked": 1041
    },
    "cur": [],
    "ld": [
@@ -827,8 +849,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T14:05:36Z",
-    "ld": 6.03,
+    "at": "2026-12-24T14:09:03Z",
+    "ld": 5.95,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -836,7 +858,7 @@
      228.3
     ],
     "ss": [
-     117.8,
+     112.4,
      953.7
     ],
     "sn": [
@@ -844,16 +866,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T14:01:37Z",
-    "ld": 10.81,
+    "at": "2026-12-24T14:08:37Z",
+    "ld": 13.6,
     "c": 12,
     "sb": 1,
     "dk": [
-     351.9,
+     352.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -884,15 +906,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T14:05:50+00:00"
+   "at": "2026-12-24T14:08:51+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T14:05:50+00:00"
+   "at": "2026-12-24T14:08:51+00:00"
   }
  },
  "fw": {
-  "at": 1798121076,
+  "at": 1798121244,
   "s": [
    [
     "main",
@@ -1374,28 +1396,16 @@
     ],
     0,
     ""
-   ],
-   [
-    "T-4184",
-    [
-     "T-12127",
-     "T-12225",
-     "T-12226",
-     "T-12235",
-     "T-12236",
-     "T-12237",
-     "T-12311",
-     "T-12405"
-    ],
-    1,
-    ""
    ]
   ],
   "t": [
    "",
    0,
    [],
-   null
+   [
+    "T-12657",
+    1798121175
+   ]
   ],
   "m": [
    [
@@ -1527,28 +1537,22 @@
   "x": [
    "held",
    "T-11887",
-   3004,
+   3006,
    2
   ]
  },
  "ck": {
-  "at": 1798121150,
+  "at": 1798121331,
   "n": 5,
   "j": [
    [
-    "T-12021",
-    2,
-    0,
-    1798120897
-   ],
-   [
     "T-12673",
-    0,
-    null,
-    1798120205
+    2,
+    1,
+    1798121252
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1557,8 +1561,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 9:04 AM Message on GitHub",
-   "at": "2026-12-24T09:05:45-05:00"
+   "t": "Work session",
+   "at": "2026-12-24T09:08:56-05:00"
   },
   {
    "w": "Operator",
@@ -1616,28 +1620,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-24T14:01:46Z",
-  "seconds": 191.0
+  "sent": "2026-12-24T14:06:24Z",
+  "seconds": 60.0
  },
- "inbox": [
-  {
-   "id": "c8035473569",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Is there anything else that could..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1646,13 +1638,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 10,
   "lanes": 6,
-  "total": 15,
-  "at": "9:06 AM",
+  "total": 16,
+  "at": "9:09 AM",
   "why": "",
-  "at_iso": "2026-12-24T14:06:00+00:00",
+  "at_iso": "2026-12-24T14:09:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:06 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:09 AM ET</p></section>"
  }
 }

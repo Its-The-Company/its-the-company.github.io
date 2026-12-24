@@ -48,10 +48,18 @@ own: the system tints it). How it is built:
   same way from its own dark set.
 - A premade names only semantic tokens and the widget card, never a colour of its own (`_premade.THEME`), so the
   theme decides every colour it draws. `pywidget/tests/widgets/test_premade_theme.py` checks that over every view,
-  family and state; `PremadeThemeTests` checks the colours each appearance resolves to.
-- On the Home Screen, `WidgetKitCheckTests/testTPremadeDrawsPaperInLightAndStudioGreyInDark` places Countdown and
-  reads its card in each appearance (iPhone 17e Simulator, 2026-11-23): light 94 % Paper white; dark 95 % dark and no
-  hued pixel. It reads the card only: the placed widget's frame also holds its label and some wallpaper.
+  family and state of Maren's twelve; `PremadeThemeTests` checks the colours each appearance resolves to. Two later
+  premades have colours of their own, the same in light and dark, and their catalog files say so (`follows_theme`
+  false): **Patterns** draws its own sky and line over the whole card, and **Claims** gives each of its four seats a
+  colour on the theme's card.
+- On the Home Screen, two tests of `WidgetKitCheckTests`, `testTPremadeDrawsPaperInLight` and
+  `testTPremadeDrawsStudioGreyInDark`, place each of the 22 free premades and read its card (iPhone 18 Pro Simulator,
+  2026-12-22). In light, the 21 on the theme's card are 76 % or more Paper white and its well. In dark they are 55 % or
+  more dark and under 0.1 % hued, but for Claims' four seat colours (6 %). Patterns is held to its own sky (79 %) and
+  line (5 %) in both. The tests read the card only: the placed widget's frame also holds its label and some wallpaper.
+  The dark test passed again on 2026-12-23, with Storage 1.4 % hued and Patterns' sky 72 % of its card.
+  **Word duel's own look is not tested there**, though it is one of the 21: its one size is Medium, and the tests place
+  a premade with no Small at Large, where it has nothing to draw. What they read is an empty card in the right colour.
 - The Page's frames named at the top were drawn before this answer; their Studio is still the purple one.
 
 ## 0. The 1.0 showcase set (T-4672, Ines, 2026-11-17)

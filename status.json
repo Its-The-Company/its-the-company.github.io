@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T12:09:52.049775+00:00",
+ "at": "2026-12-24T12:13:01.506667+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 11465,
+   "seconds": 11655,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 11446,
+   "seconds": 11636,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 11441,
+   "seconds": 11630,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +120,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 6735,
+   "seconds": 6924,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +129,7 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 2754,
+   "seconds": 2943,
    "finished": null,
    "effort": "high"
   },
@@ -138,12 +138,30 @@
    "task": "[release] Leaderboard and weather release texts",
    "model": "opus",
    "started": "2026-12-24T12:09:35.039Z",
-   "seconds": 17,
+   "seconds": 206,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12674 layouts in the backup",
+   "model": "opus",
+   "started": "2026-12-24T12:09:53.434Z",
+   "seconds": 188,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-9863 study play and tools",
+   "model": "opus",
+   "started": "2026-12-24T12:13:01.407Z",
+   "seconds": 0,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille, Ines",
+ "who": "Idris x6, Pernille, Ines",
  "recent": [
   {
    "name": "idris",
@@ -227,7 +245,7 @@
    "of": 3,
    "read_at": "2026-12-24T04:48:18.293827-05:00"
   },
-  "read_at": "2026-12-24T12:09:00+00:00",
+  "read_at": "2026-12-24T12:13:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -391,7 +409,7 @@
   }
  ],
  "disk": {
-  "free_gb": 40,
+  "free_gb": 41,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -400,14 +418,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T07:06:00-05:00",
+   "at": "2026-12-24T07:11:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T07:09:00-05:00",
+  "at": "2026-12-24T07:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -534,6 +552,26 @@
     "e": "high",
     "at": "2026-12-24T12:09:35.039Z",
     "o": "c"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Keep Home Screen layouts in the backup",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T12:09:53.434Z",
+    "o": "c",
+    "task": "T-12674"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open the study's widgets in Layers",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-24T12:13:01.407Z",
+    "o": "c",
+    "task": "T-9863"
    }
   ],
   "src": "plan",
@@ -697,12 +735,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T12:09:52Z",
+  "at": "2026-12-24T12:12:49Z",
   "s": {
    "T-8861": [
     "mergeq",
     "1st to merge",
-    1798110532049
+    1798110529415
    ],
    "T-12387": [
     "testing",
@@ -712,7 +750,7 @@
    "T-12706": [
     "testq",
     "3rd for a Simulator",
-    1798114072049
+    1798114069415
    ],
    "T-11969": [
     "merged",
@@ -754,7 +792,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T12:09:52Z",
+  "at": "2026-12-24T12:12:49Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -767,12 +805,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 61,
+    "inline": 64,
     "conflicted": null,
     "failed": null,
-    "held": 18129,
+    "held": 18132,
     "retry": null,
-    "parked": 1728
+    "parked": 1731
    },
    "cur": [],
    "ld": [
@@ -782,8 +820,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T12:09:54Z",
-    "ld": 5.56,
+    "at": "2026-12-24T12:12:51Z",
+    "ld": 4.52,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -799,18 +837,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T12:03:25Z",
-    "ld": 27.03,
+    "at": "2026-12-24T12:10:06Z",
+    "ld": 46.67,
     "c": 12,
     "sb": 3,
     "dk": [
-     359.4,
+     358.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -841,15 +879,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T12:09:52+00:00"
+   "at": "2026-12-24T12:13:01+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T12:09:44+00:00"
+   "at": "2026-12-24T12:13:01+00:00"
   }
  },
  "fw": {
-  "at": 1798114153,
+  "at": 1798114279,
   "s": [
    [
     "main",
@@ -1089,6 +1127,32 @@
     0
    ],
    [
+    "main",
+    "T-12125/Ines",
+    "building",
+    1798114160,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-12674/Idris",
+    "building",
+    1798114181,
+    [
+     [
+      "T-12657",
+      1,
+      1798114181,
+      1,
+      0
+     ]
+    ],
+    0,
+    0
+   ],
+   [
     "a",
     "T-11969/Idris",
     "building",
@@ -1231,7 +1295,7 @@
   ],
   "mh": [
    1,
-   1798114150,
+   1798114181,
    0
   ],
   "pr": 1,
@@ -1438,12 +1502,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   123,
+   126,
    1
   ]
  },
  "ck": {
-  "at": 1798114192,
+  "at": 1798114369,
   "n": 5,
   "j": [
    [
@@ -1460,9 +1524,15 @@
    ],
    [
     "T-8861",
+    2,
+    2,
+    1798114206
+   ],
+   [
+    "T-12106",
     0,
     null,
-    1798114158
+    1798114245
    ]
   ],
   "wn": 2
@@ -1551,13 +1621,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 8,
   "lanes": 6,
-  "total": 12,
-  "at": "7:09 AM",
+  "total": 14,
+  "at": "7:13 AM",
   "why": "",
-  "at_iso": "2026-12-24T12:09:00+00:00",
+  "at_iso": "2026-12-24T12:13:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:13 AM ET</p></section>"
  }
 }

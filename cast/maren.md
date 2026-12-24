@@ -51,7 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-23 T-12113 Gallery words for the five online games, fc91c48b94 (copy). Lesson: when a send can fail, say what a score is "for", not that it arrives.
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-24 words for four joins, coord/words-1224.md. Lesson: when a message says "Tap X", grep that X is a button today.
-- 12-24 T-12669 AI across the app, f9a0647c66 (copy): plan checks, last two points
+- 12-24 T-12669, T-12703 AI plan, 82431de9cb (copy): plan checks. Lesson: our own ban isn't a user's limit; say what the tool can't do
+- 12-24 T-8716 a, b, chart words: coord/maren-words-1224-b.md. Lesson: a dark well leaves a band; use offer, not nearest
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
 {% endraw %}

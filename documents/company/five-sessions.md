@@ -25,9 +25,9 @@ This replaces two statements below: that no command has run on the real folders,
 
 | step | state at 9:15 AM |
 |---|---|
-| 1 settings (#626) | In since 12-23 4:16 PM (773ae0f8c1). 17 deny lines by link and 17 by real place for each of a4, a5, b4, b5. `tools/test_personal_lane.py`: 256 tests, 2 failures, 3 skipped, the same 2 as before the change. |
+| 1 settings (#626) | In since 12-23 4:16 PM (773ae0f8c1). 17 deny lines by link and 17 by real place for each of a4, a5, b4, b5. `tools/test_personal_lane.py`: 256 tests, 2 failures, 3 skipped; 2 failures were recorded before the change too. |
 | 2 proof | Passed 9:14 AM, below. Not posted yet; #626 promises it there before a fourth session opens. |
-| 3 guard (#629) | In since 3:33 AM (fcfceef508), not reverted. **Its tests after the change have not passed yet**: the first run was stopped at its 3-hour limit (353 suites recorded, none red) and it was queued again. A failure takes the change out by itself. #629 promises no fourth session until they pass. |
+| 3 guard (#629) | In since 3:33 AM (fcfceef508), not reverted. **Its tests after the change have not passed yet**: the first run was stopped at its 3-hour limit (353 suites recorded: 332 green, 21 red) and a second has run since 6:57 AM. It runs the rest, then the red ones on the commit before the change, and those green there alone on the change. Only one red with the change and green without it counts as a failure, and that takes the change out by itself. #629 promises no fourth session until they pass. |
 | 4 scripts | On main: cad78fd1a5, e83cfd4392, 86c26bbf92, 5789f17472, 5d60be4013. |
 | 5 folders | Done 9:05 to 9:12 AM, below. |
 | 6 numbers | Measured, drafted for #624, not posted. |
@@ -50,6 +50,20 @@ folder's own settings file, and it covers the Edit tool only; commands are the g
 **Before a fourth session:** the guard's tests pass; the proof is posted on #626; the account's loop starts again on the
 new `personal_tick.sh` (the running ones, a since 12-22 6:44 PM and b since 8:44 PM, predate it; stopping a loop stops
 its sessions too); then the number.
+
+**A restart that stops no session (by reading, not tried).** Only the loop is old: each session's own tick is a new process
+on today's script. The loop ends by itself when no session runs, none is dealt and no branch waits to land. The
+coordinator takes every step; the loop is never killed, and `tools/install-launchd.sh --personal` (an Investor's step) is
+not needed.
+
+1. `"a": 0` under "sessions" in `ops/dispatch.json`. The sessions at work go on; no new one is dealt.
+2. Wait until pid 16274 is gone (`ps -p 16274`).
+3. Then the number: 4 if the guard's tests have passed and the proof is on #626, else back to 3. launchd starts the script
+   again within 15 minutes (`StartInterval` 900), and the new loop reads the number on every pass, so a later raise from 3
+   to 4 needs no second restart.
+4. `ps -Ao pid,lstart,command | grep "personal_tick.sh a"`: the line with no slot number has a new start time.
+
+Way back at any point: `"a": 3`. The cost: places that come free stand idle until the last session has ended and landed.
 
 ## The folders
 

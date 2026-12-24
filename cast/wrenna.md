@@ -56,6 +56,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
+- 2026-12-24 T-12264 permission texts: "never to us" holds, "never sent anywhere" doesn't; sweep for the meaning.
 - 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
 {% endraw %}
 

@@ -2,7 +2,7 @@
 layout: "default"
 title: "The six large investigations of December 24"
 section: "documents"
-description: "It lands as documents only, one landing for each investigation."
+description: "It lands as documents only, each investigation in its own commits under its own ID."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/investigations-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/investigations-1224.md</code></span></div><h1>The six large investigations of December 24</h1></div>
@@ -20,9 +20,16 @@ for a couple of days, so no step may need a person there.
 
 - **Read, think, write, draw. Nothing else.** No app code, no Xcode, no Simulator, no MacBook job, no phone run, no app
   merge. Where only a measurement can answer, write down the measurement as a task and go on.
-- **Many helpers at once,** each with its own question and its own file. Start with four; go to eight while the Mac
-  mini's load average stays under 40 (`uptime`). A helper that only reads and writes hardly loads it; rendering many
-  drawings at once does.
+- **One session runs all six** (an Investor #503 c8036143480, 9:25 AM ET 12-24: "If they can all be handled by the same
+  session and each investigation sent to a subagent, that would be great"). The session that takes T-12769 takes the
+  other five with it. It starts one lead helper for each investigation, all six at the same time, and each lead starts
+  its own helpers, each with its own question and its own file.
+- **Many helpers at once:** up to 18 in all, the six leads counted, while the Mac mini's load average stays under 40
+  (`uptime`); over that, start no new ones until it falls. A helper that only reads and writes hardly loads it; rendering
+  many drawings at once does, so render one set at a time. Opus for every lead and for judging and drawing; name the
+  model in each call. When a lead finishes, its places go to the others.
+- **Save as you go.** Commit each investigation's files by path under its own ID after each large step, so a stop at the
+  session's time limit loses nothing. Pages (T-12769) is finished first if anything has to give.
 - **One or two helpers try to prove the plan wrong** before it is called finished: someone who wrote none of it.
 - **Start from what we have.** Read the papers named below before searching. Don't redo a finished investigation: say
   what still holds, what the app has changed since, and what is new.
@@ -47,7 +54,7 @@ for a couple of days, so no step may need a person there.
    account's session adds them once the Investors have answered. At most 15 for each investigation; join small ones.
 6. What was not checked.
 
-It lands as documents only, one landing for each investigation.
+It lands as documents only, each investigation in its own commits under its own ID.
 
 ## The six, in order
 

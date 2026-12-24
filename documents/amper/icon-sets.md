@@ -61,8 +61,10 @@ picture iOS keeps. To change it, save the new picture and add it again. A theme 
 picture has only one.
 
 **Whose they are.** A set you make is your own content. A set the company ships is creative identity and goes to the
-Investors for an approve (`creative/approved.md`; gate 2). Every picture is drawn by code from PyWidget's own shapes;
-nothing is made by an image model.
+Investors for an approve (`creative/approved.md`; gate 2), and nothing in it is made by an image model. That ban is for
+the app's own look and the company's work, not for you: people using Edit with AI may use pictures made with AI
+(an Investor, #633, 2026-12-24). A set of this kind holds none because of its format: it is a list of shapes that
+PyWidget draws by code.
 
 **What I recommend.** One new kind of project part, `icons`, holding a strictly read data file; the pictures drawn by the
 renderer T-8853 already plans; handing over by T-8854's saving and T-8855's steps; the colours taken from a theme and
@@ -346,8 +348,8 @@ No line here touches T-8857. Tests are written first and seen red.
    pywidget/ios/App/Layouts/ThemeShare.swift, pywidget/ios/Tests/ThemeShareTests.swift.
 9. Title: Ask the AI to make an icon set. Owner: Idris, reviewed by Pernille. Priority: P2. Needs: steps 3 and 7;
    T-8718 landed. Done when: test: land:xc (`propose_icons` writes only a set file that the strict reader accepts: names,
-   shape ids, colours, `leads_to`; it never makes or picks a picture; the change is shown and has one Undo; a refused file
-   changes nothing). Targets: pywidget/ios/App/AIEdit/AIEditLayoutTools.swift, pywidget/ios/App/AIEdit/AIEditAppChanges.swift,
+   a drawing, a shape id or letters, colours, `leads_to`; a picture file in place of a drawing goes back to Claude, because
+   the set's file can't hold one; the change is shown and has one Undo; a refused file changes nothing). Targets: pywidget/ios/App/AIEdit/AIEditLayoutTools.swift, pywidget/ios/App/AIEdit/AIEditAppChanges.swift,
    pywidget/ios/Tests/AIEditIconSetTests.swift (new).
 10. Title: Add icon sets to the phone check. Owner: Wrenna. Priority: P2. Needs: steps 5 and 6 in a TestFlight build; T-8856.
     Done when: file: documents/app/designer-phone-check.md (made by T-8856) gets an "Icon sets" part that lists, for a set

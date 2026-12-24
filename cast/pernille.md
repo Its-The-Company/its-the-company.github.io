@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-12252 second read 12-24 (Idris, the app's privacy file), f2299d52f6: PASS, recorded (b64dada012 in its copy). Next: the merge; new words for the location permission before App Review. Rest: coord/review-T-12252.md. Lesson: a scan of what we declare can't see a new sender (planted one, all green); check the build flag before calling an extension a sender.
 - T-12757 second read 12-24 (Idris, four Builder screen tests red on main), b067d03cbb: PASS by reading, no run yet. Next: the three classes green on the merging head, then my record when asked. Lows A to E: coord/review-T-12757.md (E is the app's: a group's line under VoiceOver, untested). Lesson: a control off the screen can be in the tree with a null frame, printed (inf, inf, 0, 0); measure the card that holds it.
 - T-12049/T-12125 review 12-24 (Ines, release texts), 1ff3452641: the first passes, the second once one label sentence changes; no record needed. Lesson: pywidget/docs/release is published but for the HOLD list in tools/site/documents.py, documents/app mostly isn't; check before a page names a limit.
 - T-12240 proof 12-24 (Site status tests beside others), 0f627f60b7: waits for the merge. Lesson: a green run proves a mend only if the same run is red without it; 11 merge runs held both files and would have passed either way.

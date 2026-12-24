@@ -313,6 +313,39 @@ is then 59.
 A freed place cannot always take the next job: launch.py ends a poll with everything in it, and a release cannot change
 launch.py. It would take a new launch.py (an Investor's install) and jobs that outlive their poll. The last row says that
 is worth under half a minute a job, so it is not proposed.
+
+## The most merges a day: six places, then seven and eight (T-11922, 2026-12-24)
+
+Odalys. an Investor #503 c8036891990) (9:52 AM ET):
+add places, and make the number easy to change. an Investor #503
+c8037079028) (9:59 AM ET): "As long as the
+total merge/day output increases, it's fine if individual tests take longer. Let me know what the maximum number if slots is that
+allows for the most merges/day". Six places since 9:53 AM ET 12-24 (7fc1b8c6d6), three of them in-work.
+
+**The rule is finished work an hour, not the length of a run.** The measure is `unit_work` of
+`python3 tools/test_queue_measure.py --since ... --until ... --json`: passing app test work an hour by the jobs at once; 1 is one
+job alone, always passing. Beside it, merge checks finished an hour while every place was in use.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: The most merges a day: six places, then seven and eight (T-11922, 2026-12-24), scrolls sideways" data-n="1 3" style="--tw:446px" markdown="1">
+
+| Places in use | Work an hour | Runs | Window |
+|---|---|---|---|
+| 3 | 1.33 | 35 | 1 PM 12-22 to 9:53 AM 12-24 |
+| 4 | 1.97 | 36 | the same |
+| 5 | 2.60 | 167 | the same |
+| 6 | not known yet | 0 | since 9:53 AM 12-24 |
+
+</div>
+
+
+- **Up:** six stays, and seven comes next, once at least 20 app runs with about six at once give more than 2.60. Seven to eight the
+  same way, against the step before. The number that gave the most is the answer to an Investor.
+- **Back one:** 20 runs give less than the step before, or runs end without a result because of the load.
+- **Not today:** a seventh place while Build 25's screen tests run. A run stopped there costs the build more than a place gives.
+- **Eight is the top:** the runner counts 8 GB a job (GB_PER_JOB) and the MacBook has 64. More would need a new runner.
+- **Before the seventh:** tools/land_xc.py CHECK_SLOTS, six app checks of this clone in the line at once, has to go up.
+- A higher rate at five than at four may partly come from what ran in those hours; the groups at three and four are small.
 {% endraw %}
 
 </div>

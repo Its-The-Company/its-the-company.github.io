@@ -13,7 +13,9 @@ description: "The one rule for Undo and Build. A change to a piece you have happ
 {% raw %}
 Maren, 2026-12-24, with Idris (the code and the screens), Pernille (what Claude is told, and what went wrong) and Wrenna
 (other apps). Evan asked for this on #633) at 12:12 PM and
-12:18 AM ET. **Nothing here is built. It is a plan and drawings.** "Guess" marks what nobody has tried or measured.
+12:18 AM ET, and answered our two questions at 8:47 AM; his answers are in the plan now, and in his words
+[at the end](#what-the-investors-decided). **Nothing here is built. It is a plan and drawings.** "Guess" marks what nobody has
+tried or measured.
 
 ## The answer in ten lines
 
@@ -25,7 +27,7 @@ Maren, 2026-12-24, with Idris (the code and the screens), Pernille (what Claude 
 6. **Every piece says Yours, Gallery or New.** The app writes that, never the AI. Tap a piece to swap it.
 7. **If one piece fails, the rest stays.** Try that one again, or build without it.
 8. **"Give everything red theming" is one theme on the layout,** set by the app. It isn't the AI rewriting each widget.
-9. **Icons are drawn from shapes the AI writes,** never pictures it makes. You put them on the Home Screen by hand.
+9. **Icons are drawn from shapes the AI writes.** Claude writes drawings, not photos. You put the icons on the Home Screen by hand.
 10. **No key? You can look around and write your wish first.** The key is asked for when you tap Send.
 
 ## How it works today
@@ -87,7 +89,8 @@ back the last change, yours or the AI's; Undo All in the chat takes back everyth
 
 **Three people each choice was held against, on paper only**
 
-- **Ana, first day, wants a pretty screen.** No widgets, no key. She gets styles and colors to tap, and one Build.
+- **Ana, first day, wants a pretty screen.** No widgets, no key. She can ask for any style in her own words, or tap a short thing to ask for, and
+  gets one Build.
 - **Ben has ten widgets.** The plan uses his before the Gallery's, and never changes one he didn't name.
 - **Chloe writes Python.** Nothing opens by itself, nothing is suggested over her code, and a layout's chat can't touch her files.
 
@@ -180,13 +183,16 @@ app with a clear pattern for "library or new", so this one is ours to test.
 |---|---|---|
 | Six shapes of ours, in your colors (today's plan) | Least work. No flowers | |
 | **Claude writes a small drawing: circles, curves, colors, and a sign we drew, such as a camera** | The icon file must hold a drawing, and the app must draw it | **Pick** |
-| Your own pictures | No AI. Already planned | **Also** |
+| Your own pictures, made with AI or not | No request to Claude. Already planned | **Also** |
 
 </div>
 
 
 - It is the same kind of drawing as a Builder widget, so there is one way to draw. **One difference:** no Apple symbols, whose
-  terms bar them from icons. No logos, and no picture is made by AI.
+  terms bar them from icons. No logos.
+- **Pictures made with AI are allowed for you.** The app's own look and the company's own work have none. The limit is what Claude can
+  do: it writes drawings from shapes and code, not photos or paintings. A picture comes from Photos or a file, and it may be one you
+  made with AI somewhere else. Making one inside the app, with Apple's Image Playground, is a line for after 1.0 (T-11737).
 - **The six shapes are no longer the AI's only choice.** They stay, approved for now on #524. What a person's AI draws for them is that
   person's own, not PyWidget's look, so we don't ask for a new approval.
 - **Said before the work, not after:** you add each icon by hand in Shortcuts, and it shows no red badge. So you choose which
@@ -233,24 +239,30 @@ app with a clear pattern for "library or new", so this one is ours to test.
 Always the same symbol, at the top right, left of +. The head of the chat says what it works on.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 5. The AI button, scrolls sideways" style="--tw:825px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 5. The AI button, scrolls sideways" style="--tw:888px" markdown="1">
 
-| Screen | What it opens | What it offers first |
+| Screen | What it opens | What an empty chat offers |
 |---|---|---|
-| Projects | The app's chat | "A widget that shows…", "A Home Screen" |
-| A project | Its chat | "Change its colors", "Add a widget" |
-| Builder | The project's chat, under the widget, as today | The same, for the widget in view |
+| Projects | The app's chat | "A widget that shows…", "A new Home Screen", "Put my projects in folders" |
+| A project | Its chat | "Change its colors to…", "Make the text bigger", "Add a widget that shows…" |
+| Builder | The project's chat, under the widget, as today | The same three, for the widget in view |
 | Code editor | The project's chat | Nothing. The button only |
-| Gallery | The app's chat | An empty search offers "Make It with AI", with your words |
-| A Gallery widget's page | None. After Get, the note has Change with AI: your copy's chat | "Change its colors" |
-| Layouts | The app's chat | "A new Home Screen" |
-| A layout | The layout's chat, below the page | Styles and colors |
-| A Page | The project's chat, from the Page's Builder | "Change this Page" |
-| An icon set | The project's chat | Styles and colors |
-| Settings | The app's chat, as Evan ruled for every main screen | "Change a setting" |
+| Gallery | The app's chat | "Find a widget that shows…", "Make a widget that shows…". An empty search has "Make It with AI", with your words |
+| A Gallery widget's page | None. After Get, the note has Change with AI: your copy's chat | The same three as a project |
+| Layouts | The app's chat | "A new Home Screen", "A Home Screen for work" |
+| A layout with nothing on it | The layout's chat, below the page | "My widgets on one page" (once you have one), "A page for work", "A page for mornings" |
+| A layout with things on it | The same chat | "Move the widgets to the bottom", "Make room for one more widget" |
+| A Page | The project's chat, from the Page's Builder | "Add a button that…", "Make the text bigger" |
+| An icon set, once they are built | The project's chat | "Icons for the apps in my dock", "Make the signs bigger" |
+| Settings | The app's chat, as Evan ruled for every main screen | "Turn off line numbers", "Let widgets update in the background" |
 
 </div>
 
+
+**An empty chat is an open box.** You can ask for any style, so there are no styles or colors to pick from (Evan, 12-24). Under
+"Or tap one of these to start" are two or three short things that can be asked for on that screen. A tap writes the words in the box, a
+second tap takes them out, what you typed yourself stays, and nothing is sent. Where the words end in "…", you finish them. They go
+away with your first message and come back with New Chat. Each is shown only once the AI can do it.
 
 **Where it should not be:** over a Page or game while you use it, on Place It on My iPhone, or over Python code as a suggestion. It
 never opens by itself. In Settings the older form goes, and its row opens the key and the choice of model.
@@ -260,19 +272,19 @@ never opens by itself. In Settings the older form goes, and its row opens the ke
 
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. No key, or no idea what to type, scrolls sideways" style="--tw:669px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 6. No key, or no idea what to type, scrolls sideways" style="--tw:846px" markdown="1">
 
 | Question | Options and cost | Pick |
 |---|---|---|
 | When is the key asked for? | Before the chat (today): people may leave before they have tried it. **At Send:** they have written a wish, and it is kept | **At Send** |
-| No idea what to type? | An empty box. Sample sentences: they cover only what we thought of. **Styles and colors to tap** | **Styles and colors** |
+| No idea what to type? | Styles and colors to tap: they limit you to ours. Only an empty box: nothing to start from. **An open box, with two or three short things to ask for** | **The open box.** Evan: "no need to limit ourselves" |
 | Don't want to pay? | **Use a Free Gallery Layout,** beside Add a Key | **Always offered** |
 
 </div>
 
 
-Styles to tap is the one idea here with a study behind it: 52 people, choosing aspects against a plain text box. They were designing
-chairs, not phones.
+**Picking one of the app's ready-made themes in the chat** isn't necessary, Evan says, and is left out for now to keep this simple. The
+Investors are thinking of moving themes into a setting in a widget's Setup. That is not decided, so no theme step here changes for it.
 
 **What it costs, at Anthropic's list prices.** All estimates:
 
@@ -358,7 +370,8 @@ The older form in Settings falls away; the key and the choice of model stay. No 
 
 ## The order to build in
 
-Each step is one build of up to 45 minutes, a guess. "HL" is a step in home-layouts-final.md. "New" has no line on the board yet.
+Each step is one build of up to 45 minutes, a guess. "HL" is a step in home-layouts-final.md. "New" had no line on the board
+when this was written; T-12691 to T-12704 came after.
 
 **These come first.** Steps 4 and 14 can start at once, side by side. Steps 1 and 10 start when two changes now in work are on main
 (T-12351, and HL 1). The others share the chat's files, with each other and with work already open, so they go in one after another.
@@ -390,11 +403,11 @@ Each step is one build of up to 45 minutes, a guess. "HL" is a step in home-layo
 **These wait for others.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: The order to build in, scrolls sideways" data-n="1" style="--tw:721px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: The order to build in, scrolls sideways" data-n="1" style="--tw:814px" markdown="1">
 
 | Step | What | Line | Waits for |
 |---|---|---|---|
-| 16 | **Measure:** ten requests on a real key, floral among them. Time, cost, and pictures of what came out | New | 1, 2, the Investors' answer 1 |
+| 16 | **Measure:** ten requests on the company iPhone with Evan's test key, floral among them. Time, cost, and pictures of what came out | T-12697 | 1, 2, and the key's hand-over to the app (T-11993, with the guard change of #613), all on main |
 | 17 | A chat hands work to a project's chat, with your words; Change with AI after Get in the Gallery | New | 3 |
 | 18 | One word "chat", one symbol, and a row in the list opens the project with its chat showing | New | 17 |
 | 19 | A layout's chat opens under the page and is saved with that layout; the app's chat can start a layout | New | 7, 10, HL 2 and 8 |
@@ -415,7 +428,7 @@ Each step is one build of up to 45 minutes, a guess. "HL" is a step in home-layo
 | 34 | Claude draws a set of icons in the plan | T-9280 | 27, 33 |
 | 35 | Choose which apps get one; your own pictures | T-9275, T-9276 | 33 |
 | 36 | Icons as placing cards, after the widgets and apps | T-8855, T-9277 | 33, HL 3 |
-| 37 | Styles and colors to tap in an empty chat | New | 19, the Investors' answer 2 |
+| 37 | Two or three short things to ask for in an empty chat, in the words of question 5's table | T-12703 | 2, 19, 24 |
 | 38 | Apps by use, from a Screen Time picture, tried with a real one | New | 5, 20 |
 
 </div>
@@ -427,27 +440,29 @@ Each step is one build of up to 45 minutes, a guess. "HL" is a step in home-layo
 - **Before step 26,** someone checks whether iOS lets the drawing go on after you leave the app. Newer versions have a way for long tasks a
   person starts; that is from memory, and not checked.
 
-## What only the Investors can decide
+## What the Investors decided
 
-**1. How do we get one real test?** Every time, price and picture on this page is a guess until Claude has been asked. It takes ten
-requests that we write, a floral one and a Screen Time picture among them, and up to about $10 of AI credit (a guess). The layout's chat
-isn't built yet, so this tests one new widget at a time, not a whole Home Screen.
+We asked two things on 12-24: how to get one real test, and whether to offer style tiles and a row of colors in an empty chat. Evan
+answered at 8:47 AM):
 
-- **A. One of you sends them from your own phone, with your own key,** once steps 1 and 2 are in a build. Your key goes only to
-  Anthropic; we never see it. You send us only the chats you choose, after a look at them: the app blanks keys and passwords it recognizes, and it can miss one.
-  Keep the Screen Time chat, and tell us only how many apps it read right. (My pick: it is the soonest, and needs nothing else built.)
-- B. We send them from the company iPhone with the test key given on 12-19. That needs your word that phone tests may run again, and work
-  of ours first: Evan approved how the key is read (#613)), but that change
-  was taken out again when its checks didn't finish.
-- C. No test. We build without knowing how good it looks.
+> 1. B
+> 2. Building with AI can make any style imaginable, so no need to limit ourselves. The user should be able to pick a theme from the pre-made themes that the app offers, if they want, but this is not necessary. We are considering reworking themes soon (moving them to a configurable setting in a widget's Setup) so this may be skipped for simplicity
+>
+> Also, AI imagery is allowed for users using Edit With AI. It's just not allowed for any visual elements of the app itself
 
-**2. Do you approve the four style tiles in frame 2: Floral, Shapes, Plain and Night?** They would be a new part of PyWidget's look.
+What that means here:
 
-- **A. Yes, these four, with the row of colors.** (My pick. A first-time user has something to tap.)
-- B. Colors only.
-- C. Only a text box.
+- **The real test, step 16.** We send ten requests of our own from the company iPhone with Evan's test key, a floral one and a Screen Time
+  picture among them, for up to about $10 of its credit (a guess). Every time, price and picture on this page is a guess until then. The
+  layout's chat isn't built yet, so this tests one new widget at a time, not a whole Home Screen.
+- **What it waits for.** Steps 1 and 2, and the part that hands the key to the app (T-11993). Evan approved how the key is read
+  (#613)), but that change was taken out again on 12-22 when its checks
+  didn't finish, so it has to go back in first.
+- **An empty chat, step 37.** No style tiles, no colors, and no theme picker for now. It is an open box with two or three short things to
+  ask for (question 5).
+- **Pictures made with AI** are allowed for people using Edit with AI, and not for the app's own look (question 3).
 
-Only steps 16 and 37 wait for an answer. Everything else goes on.
+No step waits for an Investor's answer now.
 {% endraw %}
 
 </div>

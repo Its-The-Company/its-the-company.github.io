@@ -76,7 +76,7 @@ would run. That is why the upload is the place that decides.
 
 **The layers on this Mac.** Each still holds, with T-2851's change stated.
 
-1. **Host test** `pywidget/tests/widgets/test_lane_gate_flag.py` (mutants in `pywidget/tests/widgets/mutants-t1853.json`,
+1. **Host test** `pywidget/tests/app_sources/test_lane_gate_flag.py` (mutants in `pywidget/tests/app_sources/mutants-t1853.json`,
    `mutants-t2662.json`, `mutants-t2851.json`). It scans `pywidget/ios` (project.yml, the .pbxproj, every .xcscheme,
    xcconfigs, scripts, sources; not Vendor/ or build/), `tools/` (xc.sh, upload.sh) and `.github/`. The condition may
    appear only:
@@ -227,7 +227,7 @@ reader can put each `runs-<id>.jsonl` beside what that rung was asked to do.
 - `WidgetPlacementTests` (Swift; `--test` runs the class): with the condition on, the picker lists every gate premade
   after the shipping ones, with Pro, without it and with the Pro table missing, and each gate premade's title is
   `GatePremade.titles`' and in no title table. Without it, the picker adds nothing.
-- `tests/widgets/test_gate_premade.py` (host): the shipping files name no rung, and the copy script puts them in.
+- `tests/app_sources/test_gate_premade.py` (host): the shipping files name no rung, and the copy script puts them in.
 - The same file runs `ladder1`'s provider on a temp `Store`: the climb (the MiB it holds, the time it works), the tree
   checked with `doc_errors`, its text and the record it leaves in the folder. Then the preview check runs on an empty
   folder (T-5022): a preview carries the premade's file in its request, so it must open no `Store` at all; the test

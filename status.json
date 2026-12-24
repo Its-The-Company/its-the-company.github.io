@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T02:21:08.670853+00:00",
+ "at": "2026-12-24T02:24:10.871447+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -33,7 +33,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 8382,
+   "seconds": 8565,
    "finished": null
   },
   {
@@ -41,7 +41,7 @@
    "task": "[test] owed MacBook runs, T-12388 first",
    "model": "opus",
    "started": "2026-12-24T00:48:11.220Z",
-   "seconds": 5577,
+   "seconds": 5759,
    "finished": null,
    "effort": "medium"
   },
@@ -50,7 +50,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 1477,
+   "seconds": 1659,
    "finished": null,
    "effort": "high"
   },
@@ -59,12 +59,21 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 720,
+   "seconds": 903,
    "finished": null,
    "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[test] Mac mini runs owed: T-4182's walk, T-12386's pictures",
+   "model": "opus",
+   "started": "2026-12-24T02:23:30.014Z",
+   "seconds": 40,
+   "finished": null,
+   "effort": "medium"
   }
  ],
- "who": "Idris x3, Pernille",
+ "who": "Idris x4, Pernille",
  "recent": [
   {
    "name": "idris",
@@ -102,7 +111,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 422,
+  "runnable_count": 423,
   "blocked_count": 16
  },
  "meter": {
@@ -157,7 +166,7 @@
    "of": 3,
    "read_at": "2026-12-23T19:02:29.440604-05:00"
   },
-  "read_at": "2026-12-24T02:21:00+00:00",
+  "read_at": "2026-12-24T02:24:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -261,7 +270,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -270,14 +279,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-23T21:18:00-05:00",
+   "at": "2026-12-23T21:22:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-23T21:21:00-05:00",
+  "at": "2026-12-23T21:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -382,6 +391,16 @@
     "at": "2026-12-24T02:09:07.854Z",
     "o": "c",
     "task": "T-12604"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "See a failing widget say so and recover",
+    "m": "opus",
+    "e": "medium",
+    "at": "2026-12-24T02:23:30.014Z",
+    "o": "c",
+    "task": "T-4182"
    }
   ],
   "src": "plan",
@@ -472,7 +491,7 @@
    }
   ],
   "count": {
-   "next": 422,
+   "next": 423,
    "wait": 2,
    "blocked": 14,
    "you": 9
@@ -546,37 +565,37 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T02:21:08Z",
+  "at": "2026-12-24T02:24:10Z",
   "s": {
    "T-10127": [
     "mergeq",
     "1st to merge",
-    1798059188670
+    1798059190871
    ],
    "T-12352": [
     "mergeq",
     "2nd to merge",
-    1798062308670
+    1798062310871
    ],
    "T-12505": [
     "mergeq",
     "3rd to merge",
-    1798064828670
+    1798064830871
    ],
    "T-12477": [
     "mergeq",
     "4th to merge",
-    1798065728670
+    1798065730871
    ],
    "T-9181": [
     "mergeq",
     "5th to merge",
-    1798069568670
+    1798069570871
    ],
    "T-12220": [
     "mergeq",
     "6th to merge",
-    1798070588670
+    1798070590871
    ],
    "T-12570": [
     "testing",
@@ -658,7 +677,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T02:21:08Z",
+  "at": "2026-12-24T02:24:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -671,12 +690,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 226,
+    "inline": 229,
     "conflicted": null,
     "failed": null,
-    "held": 17541,
+    "held": 17544,
     "retry": null,
-    "parked": 1280
+    "parked": 1283
    },
    "cur": [],
    "ld": [
@@ -686,12 +705,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T02:20:53Z",
-    "ld": 1.15,
+    "at": "2026-12-24T02:24:12Z",
+    "ld": 1.13,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.4,
+     14.6,
      228.3
     ],
     "ss": [
@@ -739,15 +758,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T02:21:08+00:00"
+   "at": "2026-12-24T02:24:10+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T02:21:08+00:00"
+   "at": "2026-12-24T02:24:10+00:00"
   }
  },
  "fw": {
-  "at": 1798078836,
+  "at": 1798078959,
   "s": [
    [
     "main",
@@ -1370,7 +1389,7 @@
   "mn": 68
  },
  "ck": {
-  "at": 1798078868,
+  "at": 1798079050,
   "n": 5,
   "j": [
    [
@@ -1420,7 +1439,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-23T21:03:26-05:00"
+   "at": "2026-12-23T21:22:11-05:00"
   },
   {
    "w": "Operator",
@@ -1478,8 +1497,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-24T02:02:42Z",
-  "seconds": 44.0
+  "sent": "2026-12-24T02:21:19Z",
+  "seconds": 51.0
  },
  "inbox": [],
  "trimmed": [
@@ -1496,13 +1515,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 5,
   "lanes": 6,
-  "total": 10,
-  "at": "9:21 PM",
+  "total": 11,
+  "at": "9:24 PM",
   "why": "",
-  "at_iso": "2026-12-24T02:21:00+00:00",
+  "at_iso": "2026-12-24T02:24:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:21 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:24 PM ET</p></section>"
  }
 }

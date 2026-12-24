@@ -58,6 +58,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
 - 2026-12-24 T-12264 permission texts: "never to us" holds, "never sent anywhere" doesn't; sweep for the meaning.
 - 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
+- 2026-12-24 T-12766 letter card: read the newest rulings before writing a request; one had answered part of it.
 {% endraw %}
 
 

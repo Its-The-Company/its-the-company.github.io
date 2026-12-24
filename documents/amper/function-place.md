@@ -102,7 +102,7 @@ widget placed yet, only states 1, 2, 3 and 9 can show.
 | 3 | The widget's view or one of its data functions has one (`SendLane.runs` misfit) | Runs in PyWidget: this widget imports {module}, which a widget can't load | In PyWidget |
 | 4 | Chosen "Always run in PyWidget" | Runs in PyWidget: you chose this | In PyWidget |
 | 5 | The widget was moved out of the lane (`lane-moved` / LaneChoice reason) | memory: Runs in PyWidget: this widget needs more room to run than a widget has. time: Runs in PyWidget: this widget takes too long to draw. killed or refused: Runs in PyWidget: iOS stopped this widget | In PyWidget |
-| 6 | `WhyNot.moved(word)` | timeout, stuck, time: Runs in PyWidget: a tap ran out of time. oom_guard, killed: Runs in PyWidget: a tap ran short of memory. size: Runs in PyWidget: in a tap, a website's answer was larger than a widget can take | In PyWidget |
+| 6 | `WhyNot.moved(word)` | timeout, stuck, time: Runs in PyWidget: a tap ran out of time. oom_guard, killed: Runs in PyWidget: a tap ran short of memory. size: Runs in PyWidget: in a tap, a website's answer was larger than a widget can take. count (T-12021): Runs in PyWidget: a tap asked for web data more than once, which a widget can't do | In PyWidget |
 | 7 | `WhyNot.tooSlow` with a measured tap | Runs in PyWidget: its taps take up to {s} s, and the limit is 1 s | In PyWidget |
 | 8 | `WhyNot.tooSlow` before any measured tap, or `.notMeasured` with no lane run yet | Not measured yet: runs in PyWidget first | Not measured yet |
 | 9 | Fits (`whyNot` nil) | Runs in the widget | In the widget |
@@ -151,6 +151,7 @@ widget placed yet, only states 1, 2, 3 and 9 can show.
 | `fp.tapTime` | Runs in PyWidget: a tap ran out of time |
 | `fp.tapMemory` | Runs in PyWidget: a tap ran short of memory |
 | `fp.tapAnswer` | Runs in PyWidget: in a tap, a website's answer was larger than a widget can take (T-12025) |
+| `fp.tapCount` | Runs in PyWidget: a tap asked for web data more than once, which a widget can't do (T-12021; Idris's draft, for Maren) |
 | `fp.slow` | Runs in PyWidget: its taps take up to {s} s, and the limit is 1 s |
 | `fp.new` | Not measured yet: runs in PyWidget first |
 | `fp.untilSave` | Until you change its code. |

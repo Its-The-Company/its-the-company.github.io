@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T17:06:02.670001+00:00",
+ "at": "2026-12-24T17:07:12.321789+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -93,7 +93,7 @@
    "task": "[test] T-12759 Gallery sections tests",
    "model": "opus",
    "started": "2026-12-24T16:12:39.077Z",
-   "seconds": 3203,
+   "seconds": 3273,
    "finished": null,
    "effort": "high"
   },
@@ -102,7 +102,7 @@
    "task": "[build] T-10080 Setup tab proof",
    "model": "opus",
    "started": "2026-12-24T16:12:45.494Z",
-   "seconds": 3197,
+   "seconds": 3266,
    "finished": null,
    "effort": "high"
   },
@@ -111,7 +111,7 @@
    "task": "[build] T-12692 AI key page",
    "model": "opus",
    "started": "2026-12-24T16:12:51.782Z",
-   "seconds": 3190,
+   "seconds": 3260,
    "finished": null,
    "effort": "high"
   },
@@ -120,7 +120,7 @@
    "task": "[test] T-12673 Layouts tab proof",
    "model": "opus",
    "started": "2026-12-24T16:12:58.600Z",
-   "seconds": 3184,
+   "seconds": 3253,
    "finished": null,
    "effort": "high"
   },
@@ -129,7 +129,7 @@
    "task": "[build] T-12346 chart settings test red",
    "model": "opus",
    "started": "2026-12-24T16:28:55.373Z",
-   "seconds": 2227,
+   "seconds": 2296,
    "finished": null,
    "effort": "high"
   }
@@ -218,7 +218,7 @@
    "of": 3,
    "read_at": "2026-12-24T11:39:13.696285-05:00"
   },
-  "read_at": "2026-12-24T17:06:00+00:00",
+  "read_at": "2026-12-24T17:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -375,7 +375,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T12:06:00-05:00",
+  "at": "2026-12-24T12:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -647,12 +647,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T17:05:46Z",
+  "at": "2026-12-24T17:07:12Z",
   "s": {
    "T-12769": [
     "mergeq",
     "1st to merge",
-    1798131106697
+    1798131132321
+   ],
+   "T-12610": [
+    "testq",
+    "2nd for a Simulator",
+    1798131732321
    ],
    "T-11969": [
     "merged",
@@ -669,14 +674,15 @@
   },
   "nm": {
    "T-12769": "Plan Pages that can be anything a person thinks of",
+   "T-12610": "Show a Gallery Dice's new face after a roll",
    "T-11969": "Run every unit test on the new widget picker",
    "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests"
   },
   "wk": {
    "T-12769": "Maren",
+   "T-12610": "Idris",
    "T-11969": "Idris",
    "T-12742": "Operator",
-   "T-12610": "Idris",
    "T-12418": "Odalys",
    "T-12757": "Idris",
    "T-0046": "Wrenna",
@@ -684,7 +690,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T17:05:46Z",
+  "at": "2026-12-24T17:07:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -697,12 +703,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 14,
+    "inline": 15,
     "conflicted": null,
     "failed": null,
-    "held": 18425,
+    "held": 18427,
     "retry": null,
-    "parked": 1048
+    "parked": 1049
    },
    "cur": [],
    "ld": [
@@ -712,16 +718,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T17:05:15Z",
-    "ld": 6.43,
+    "at": "2026-12-24T17:07:13Z",
+    "ld": 4.95,
     "c": 8,
     "sb": 1,
     "dk": [
-     35.2,
+     34.7,
      228.3
     ],
     "ss": [
-     106.6,
+     96.9,
      953.7
     ],
     "sn": [
@@ -769,15 +775,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T17:06:02+00:00"
+   "at": "2026-12-24T17:07:12+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T17:05:46+00:00"
+   "at": "2026-12-24T17:07:12+00:00"
   }
  },
  "fw": {
-  "at": 1798131854,
+  "at": 1798131983,
   "s": [
    [
     "main",
@@ -1013,6 +1019,15 @@
     0
    ],
    [
+    "main",
+    "T-12789/Idris",
+    "building",
+    1798131948,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12742/Operator",
     "building",
@@ -1105,7 +1120,7 @@
   ],
   "mh": [
    1,
-   1798131734,
+   1798131948,
    0
   ],
   "pr": 1,
@@ -1177,21 +1192,6 @@
      "T-9960"
     ],
     0,
-    ""
-   ],
-   [
-    "T-4193",
-    [
-     "T-12333",
-     "T-0556",
-     "T-12134",
-     "T-12188",
-     "T-12189",
-     "T-12190",
-     "T-12438",
-     "T-12262"
-    ],
-    2,
     ""
    ]
   ],
@@ -1381,12 +1381,12 @@
   "x": [
    "held",
    "T-12570/Idris",
-   880,
+   882,
    3
   ]
  },
  "ck": {
-  "at": 1798131946,
+  "at": 1798132032,
   "n": 6,
   "j": [
    [
@@ -1502,10 +1502,10 @@
   "main": 5,
   "lanes": 6,
   "total": 11,
-  "at": "12:06 PM",
+  "at": "12:07 PM",
   "why": "",
-  "at_iso": "2026-12-24T17:06:00+00:00",
+  "at_iso": "2026-12-24T17:07:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:07 PM ET</p></section>"
  }
 }

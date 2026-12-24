@@ -59,6 +59,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-24 T-12264 permission texts: "never to us" holds, "never sent anywhere" doesn't; sweep for the meaning.
 - 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
 - 2026-12-24 T-12766 letter card: read the newest rulings before writing a request; one had answered part of it.
+- 2026-12-24 T-12773 first ten minutes: search rulings per screen before drawing; show the "if it fails" total too.
 {% endraw %}
 
 

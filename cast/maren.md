@@ -41,7 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-23 T-12373 plan, now 16 drawn changes (no number 16): plan checks, copy quotes, search words
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
-- 12-22 T-10081 words and look read at f79808c343 (three must-fix). Lessons: a new button in a full row is a width sum first (tools x 44 + gaps against the phone less 32); a finished run's failure digests in ops/runs/macbook-jobs give real frames without a Simulator; check a "nothing is kept" line against what the docs say is really written.
 - 12-22 T-7268 layer-order note, 050fd72587 (copy), ready to build: lessons, tick the review off after the last cut
 - 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 6cb31bbff0, Pernille reads it): pictures from the MacBook, look even when it's green
 - 12-22 T-11777 last look at the tap-steps note, e18c936d92: lessons
@@ -52,6 +51,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12669, T-12703 AI plan, 82431de9cb (copy): plan checks. Lesson: our own ban isn't a user's limit; say what the tool can't do
 - 12-24 T-12264 permission texts, 01cb41ef95 (copy), her record next. Lesson: say when it's read, background too
 - 12-24 T-8716 a, b, chart words: coord/maren-words-1224-b.md. Lesson: a dark well leaves a band; use offer, not nearest
+- 12-24 T-12692 AI key words read at 54fea99d39, pictures owed. Lesson: an error can come midway; "didn't run" must hold then too
+- 12-24 T-12759 kept "More widgets" (18de6ee948, code read only); look owed. Lesson: a new head needs more room above than below
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
 {% endraw %}

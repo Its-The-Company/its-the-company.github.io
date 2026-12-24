@@ -1109,6 +1109,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-23 5:54 PM ET** ((private)): Apple refused Builds 15 and 24 because an App Intent's description said iPhone (ITMS-90626). It must not happen again: no text for Shortcuts or Siri names an Apple product, a test holds that before a merge, and the upload stops on it before anything is sent.
 - **2026-12-23 7:07 PM ET** ((private)): The update on #503 stays every 30 minutes, but never repeats what an earlier update said: each one brings really new information, or is brief when little is new.
 - **2026-12-23 9:21 PM ET** ((private)): If the Dice fault is in the app, Build 25 is held and gets no new full test run; the MacBook goes to app work first. The Dice fix merges as an ordinary app change and goes into the next build.
+- **2026-12-23 10:37 PM ET** ((private)): New app work is built at full speed on every account, and five sessions an account stay the aim, after #626's protections as he approved them. Merges go as fast as possible on the quick checks; the full test run on main happens less often and covers several merges at once, and app checks go before it.
+- **2026-12-23 10:51 PM ET** ((private)): The company deep-cleans the Mac mini by hand now: everything nothing running uses goes, and work that isn't on main is kept.
 {% endraw %}
 
 </div>

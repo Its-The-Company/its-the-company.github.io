@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, 12-19 evening. The board line (an Investor #561 c7875661940) asks for both suites to run once each on the phone with tools/xc_run.sh --device (T-10496), with every failure sorted into either a real bug (a new\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-survey.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 61 · Mon Dec 21</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -22,9 +22,23 @@ scheme's test configuration).
 
 ## Survey
 
-Status: **partial**. The unit suite ran on the phone. On 12-20 the UI suite began to run (section 3a). On 12-19 it did not: both UI tries stopped before their first
-test (section 3), and that needs a person at the phone. No test was fixed or skipped tonight; the fixes are on board
-lines (section 4). Counts are run / passed / failed / skipped, and a skip is not a pass.
+Status, 12-23 evening: **the survey is closed, but the UI suite has not wholly run on the phone.** T-12476 carries the rest.
+
+- **Run once, whole: the unit suite, PyWidgetTests**, on 12-19, 12-21 and 12-22. The last time, 5,564 run, 5,498 passed, 10
+  failed, 55 skipped and 1 expected failure: 8 are T-10581's, and the other two tests were changed and have passed on the
+  phone since (sections 3c and 3d).
+- **Run in part: the UI suite, PyWidgetUITests.** 102 of its 116 classes have started on the phone, one of them
+  (SizeLadderDeviceUITests) under T-10616 and not here. Some only skip there, since the test runner can't read the App Group.
+- **Never run on the phone: 14 UI classes, 73 tests.** ProPaywallUITests, the nine of group 9, and four that came later.
+- **Owed a rerun: 42 more classes.** Their last run was before a change to the app or to the test, or left a failure that
+  nobody has explained yet. Section 3e names each class of both kinds, with the commands.
+- **Sorted:** the failures of 12-22 and 12-23 each have a board line or a changed test. Of the 12-20 and 12-21 ones, those
+  that section 3e lists as "not settled" or "rerun owed" are not called app faults or test faults until they run again.
+- **Each owed check** has its own line in section 1a: its result, or why there is none and which board line has it now.
+
+The newest phone results are 12-23's (section 3d); sections 0 to 3c stay as they were written, corrections marked. On 12-19 no
+UI test could start (section 3); a person's step at the phone fixed that by 12-20. Counts are run / passed / failed /
+skipped, and a skip is not a pass.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1: Survey, scrolls sideways" data-n="4 5" style="--tw:947px" markdown="1">
@@ -43,7 +57,16 @@ lines (section 4). Counts are run / passed / failed / skipped, and a skip is not
 | PyWidgetUITests (UI), 12-20 shard 7 (group 7): HomeScreen*, ImportHint, Input*, KeyRow, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">Lane</span>*, Launcher*, Layout*, NewProject*, NewWidgetLanding and others | 44 | 18 | 14 | 12 | 8:55 PM to 9:23 PM ET; section 3a |
 | PyWidgetUITests (UI), 12-20 shard 10 (group 10): ShotPixels, TestAnimationRate, TokenRead | 15 | 14 | 1 | 0 | 9:24 PM to 9:30 PM ET; section 3a |
 | PyWidgetUITests (UI), 12-20 shard 11 (group 11): ZZDeleteControlUITests | 1 | 0 | 0 | 1 | 9:48 PM ET, after 17 min waiting for another xcodebuild; section 3a |
-| PyWidgetUITests (UI), the classes not yet run (groups 3, 8, 9) | 0 | 0 | 0 | 0 | not run yet; section 3a and ops/plans/T-10497-handoff.md |
+| PyWidgetUITests (UI), 12-21 run A: the open-cause failures again, with T-11029's launch wait | 56 | 18 | 38 | 0 | 12:26 AM to 1:06 AM ET; section 3b |
+| 12-22 run 1: BuilderAnimationLayersTests (unit), BuilderChartUITests | 6 | 5 | 1 | 0 | 8:25 AM to 8:31 AM ET; section 3c |
+| 12-22 run 2: LayoutDesignerUITests | 20 | 20 | 0 | 0 | 8:32 AM to 8:40 AM ET; section 3c |
+| 12-22 run 3: the new chart test, ColdTapDeviceUITests/testZColdTapOnThePhone | 2 | 1 | 1 | 0 | 8:49 AM to 9:08 AM ET; section 3c |
+| 12-22 PyWidgetTests (unit), whole | 5,564 | 5,498 | 10 | 55 | 9:08 AM to 9:33 AM ET, and 1 expected failure; section 3c |
+| 12-22 run 3a (group 3): the new chart test, AppPictures, BuilderAddConnect, AddOneSeen, AnimationPro, Appearance, Bindings | 20 | 15 | 3 | 2 | 9:36 AM to 10:03 AM ET; section 3c |
+| 12-22 run 3b (group 3): BuilderButtonFunction, Canvas, CodeDisplay, CodeView, Columns, CompiledFiles | 18 | 14 | 3 | 1 | 10:10 AM to 10:36 AM ET; section 3c |
+| 12-22 run 3c: AIEditRegisterTests, RunLogRecorderTests, five fixed UI tests, and the rest of group 3 | 94 | 83 | 10 | 1 | 11:06 AM to 11:43 AM ET; section 3c |
+| 12-23 run 1: RunLogRecorderTests (unit), the six UI classes fixed on 12-22, and group 8 without ProPaywallUITests | 127 | 103 | 7 | 17 | 1:25 PM to 2:19 PM ET; section 3d |
+| PyWidgetUITests (UI), group 9 (9 classes), ProPaywallUITests, and 4 classes new since the groups were made | 0 | 0 | 0 | 0 | not run; section 3e |
 
 </div>
 
@@ -66,11 +89,11 @@ executed, 37 failures") counts only the test process's last launch. The process 
 
 | Line | Test on main | Result on the phone |
 | --- | --- | --- |
-| T-8657 | PyWidgetUITests/LayoutDesignerUITests | 12-20 9:12 AM ET: 20 of 21 passed. testADoubleTapFromProjectsOpensTheBuilderOnARealDesign: the app crashed on the double tap that opens the Builder canvas, twice (section 3a) |
+| T-8657 | PyWidgetUITests/LayoutDesignerUITests | **12-22 8:32 AM ET: 20 of 20 passed.** The 12-20 failure (the app crashed on the double tap that opens the Builder canvas, section 3a) is gone with T-10580's fix; the same test passed in 84 s |
 | T-8088 | WidgetKitCheckTests/testYZDiceRollRunsInTheWidgetOnIOS27 (also needs the PYWIDGET_LANE_GATE build) | 12-20 9:24 AM ET: failed at its start, "no group.app.pywidget folder on this Simulator" (the app group finder, section 3a) |
 | T-8943 | WidgetKitCheckTests/testT2TapStagesOnScreen (skips without TAP_STAGES) | 12-20 9:24 AM ET: skipped (no TAP_STAGES); behind the app group finder too |
-| T-8025 | PyWidgetTests/BuilderAnimationLayersTests/testABuilderDieRollsOnAPress (a unit test that draws the die in a window and keeps 25 frames, "T-8025 nn") | ran, failed: all 25 frames are blank white, because the test app never came to the front (section 2, F). Not a verdict on the roll |
-| T-7718 | HomeScreenGuideLookUITests (main's version; the fixed one is only on branch T-7718-idris, b6e50dc76c) | 12-20 9:12 AM ET: 5 of 5 passed (main's version) |
+| T-8025 | PyWidgetTests/BuilderAnimationLayersTests/testABuilderDieRollsOnAPress (a unit test that draws the die in a window and keeps 25 frames, "T-8025 nn") | **12-22 8:25 AM ET: passed.** The 25 frames show the die at rest, tumbling for about half a second and landing. That is the app's own window, not a tap on the Home Screen. (12-19: 25 blank frames, section 2, F) |
+| T-7718 | HomeScreenGuideLookUITests | 12-20 9:12 AM ET: 5 of 5 passed (main's version then). 12-22: the fixed version's four looks passed from its own copy, and it landed on main that day (section 1a) |
 
 </div>
 
@@ -85,44 +108,65 @@ app group by climbing from the test runner's home to a Simulator's `Shared/AppGr
 path, so T-8088's and T-8943's tests (and every Home Screen widget test) will stop at "no group.app.pywidget folder on
 this Simulator" until they read it another way. To be confirmed by the first UI run, then put on a line.
 
-### 1a. Every check the line owes, one line each (12-20 evening)
+### 1a. Every check the line owes, one line each (12-20 evening, brought up to date 12-23)
 
 The line's Links name only T-10496 (the `--device` path, which works). The checks come from its text and the
-Operator's list in ops/board_notes/T-10497.md. "Not yet run" means no test or step for it has run on the phone.
+Operator's list in ops/board_notes/T-10497.md. "Not yet run" means no test or step for it has run on the phone. Several of
+their lines were closed or combined on 12-22; each entry names the line that has the check now. "The App Group" is section 5:
+the Investors said yes on 12-23, it isn't built yet, and T-12477 builds it.
 
 - T-10496 (`--device`): works. Builds, installs and runs every shard here.
-- T-8657: LayoutDesignerUITests, 20 of 21 passed (12-20 9:12 AM). The double tap into the Builder crashed (cause A, T-10580).
-- T-8088: WidgetKitCheckTests/testYZDiceRollRunsInTheWidgetOnIOS27 failed at its start (the app group finder; the reader is to be filed).
-- T-8943: WidgetKitCheckTests/testT2TapStagesOnScreen skipped (no TAP_STAGES), and it is behind the app group finder too.
-- T-8025: the unit test ran and failed with blank frames (cause F, the phone's 12-19 state). Not run again yet.
-- T-7718: HomeScreenGuideLookUITests, 5 of 5 passed (main's version). The fixed version on T-7718-idris has not been run yet.
-- T-9892: the unit BuilderChartBlockTests is not among the unit run's 518 failures, so it was not seen failing
-  (the per-test pass list was not kept). BuilderChartUITests (group 3) has not been run yet.
-- T-7598: not yet run. It needs Day progress placed on the Home Screen at extra large, which is a person's step.
-- T-7808: not yet run. There is no BuilderShotsUITests in this copy's UI target.
-- T-4477: not yet run. It needs a person: building by blocks, placing on the Home Screen, VoiceOver.
-- T-7406: not yet run (the timing of a widget tap on the Home Screen).
+- T-8657: done. LayoutDesignerUITests, 20 of 20 passed (12-22 8:32 AM), the double tap into the Builder among them.
+- T-8088: no result on the phone. WidgetKitCheckTests/testYZDiceRollRunsInTheWidgetOnIOS27 failed at its start on 12-20,
+  before it reached a widget, because the runner can't read the App Group; it skips there now. The line closed on 12-20 on
+  its Simulator run. The phone's run is with T-12477.
+- T-8943: no result on the phone. WidgetKitCheckTests/testT2TapStagesOnScreen skipped (no TAP_STAGES), and it needs the App
+  Group too: T-12477. The line is open.
+- T-8025: passed (12-22 8:25 AM); the die is seen tumbling and landing in the app's window. A press on the Home Screen
+  needs section 5's App Group, or a person.
+- T-7718: its own copy (0459cbe749) ran 12-22, 10:41 AM to about 11:05 AM ET: 216 of 218 passed (4 looks, LayoutDesignerUITests'
+  20, six unit classes). The name is whole on its own line at both text sizes. The two default-size looks failed on one
+  check: the dock's first app is at y 670 to 719, the tab bar starts at 584, and the screen ends at 667. The new line moves
+  the page down 30.5 points (measured between the two pictures), so by that sum main's dock doesn't clear the bar on an
+  SE either; the check wasn't run on main. The test then changed: on a phone this short it scrolls. Run again at eb2f78f309
+  (12:17 PM to 12:27 PM ET): the four looks passed, and the dock scrolls clear of the tab bar at both text sizes, light and dark.
+  It landed on 12-22 with its iPhone 17e pictures (pywidget/docs/evidence/T-7718/), and the line is closed. Its test has
+  changed on main since (T-12034), so that version has not run on the phone (section 3e).
+- T-9892, T-9961: passed on the canvas and in the code (12-22, runs 1 and 3c): BuilderChartUITests' older test and the new
+  one for the Advanced settings, bars, line and ring. Not run: such a chart as a widget on the Home Screen. T-9961 is open and
+  has that look.
+- T-7598: not yet run: Day progress placed on the Home Screen at extra large. Now a step of T-7552, which asks for it on the
+  Simulators.
+- T-7808: not yet run. Its test, BuilderShotsUITests, is not in main's UI target. The line is open.
+- T-4477: not yet run. It needs a person: building by blocks, placing on the Home Screen, VoiceOver. The line is open.
+- T-7406: measured without a person (12-22, ColdTapDeviceUITests/testZColdTapOnThePhone, a plain Debug build, no lane
+  flag): a tap on a cold widget 2,000 ms (one tap), warm 1,261 to 1,328 ms, median 1,297 of five. Each counts from the
+  start of the test's tap call, whose own touch takes about 0.85 to 0.9 s, so a person's wait is shorter. 12-21 with
+  PYWIDGET_LANE_FORCED: cold 1,784, warm median 1,352. How a tap feels still needs a person.
 - T-9119: closed on the board. Its research file asks for no phone run from this line.
-- T-4203: not yet run. The device test of each https host has no UI class in the shards.
-- T-3554: not yet run.
-- T-0703: not yet run (the extension's time zone read on a phone; behind the app group finder).
-- T-4282: not yet run. SizeLadderDeviceUITests is on T-10616's branch, not on this copy.
-- T-4280: closed on the board. Shard 7: LaneWarmWindowTests 6 of 6 passed. LaneReadoutUITests failed with no lane strip (not yet read).
-- T-7015: not yet run. It needs the timer widget on the Home Screen.
-- T-7042: TestAnimationRateUITests ran (shard 10). It failed at its first line on the app group finder (Simulator-only), so it is behind the app group reader.
-- T-6739: not yet run. It needs an internal TestFlight build on an Investor's phone.
-- T-7137: not yet run (the refresh routes; ColdTapDeviceUITests is on T-10618's branch).
+- T-4203: not yet run. No UI test asks each https host on a phone. The line is open.
+- T-3554: not yet run. The line is closed; its one measured time is with T-11973, which looks on the Simulator.
+- T-0703: not yet run (the extension's time zone read on a phone; it needs the App Group). Now a step of T-10613.
+- T-4282: not run from this line. SizeLadderDeviceUITests is on main since T-10616, which owns its runs and its rows.
+- T-4280: closed on the board. Shard 7: LaneWarmWindowTests 6 of 6 passed. LaneReadoutUITests failed with no lane strip, on
+  12-20 and again on 12-21; why is not known (section 3e).
+- T-7015: not run from this line. It needs the timer widget on the Home Screen. The line is open.
+- T-7042: no result on the phone. TestAnimationRateUITests stopped at its first line on 12-20 because the runner can't read
+  the App Group, and skips there now (T-12477). The line is closed; its phone figures are with T-7015.
+- T-6739: not yet run from this line. Now a step of T-11974, on the company iPhone.
+- T-7137: not yet run (the refresh routes; ColdTapDeviceUITests measures taps only). Now a step of T-10613.
 - T-4185: the in-app part is in shard 7. LauncherTapUITests 2 of 2 and LauncherEditorUITests 1 of 1 passed. LauncherWindowsUITests 8 skipped (iPad only). The Home Screen taps are not yet run and need a person.
 - T-4188: not yet run. Allow prompts for location and notifications are a person's step (Commandment 53).
-- T-5462: not yet run (the spike's own UI tests, outside this scheme).
+- T-5462: not run, and closed on 12-22 without it: this version runs no outside Python, which is what the spike measured.
 - T-4183: shard 6 ran it in the app. GallerySearchUITests 5 of 5 passed, GalleryUITests 9 of 15 (section 3a). The Home Screen part is not yet run.
-- T-8656: HomeScreenGridUITests ran (shard 7). It measured the iPhone SE's grid (375x667@2), which the table does not have yet, so the test failed. The measurement is in the log, ready for the table.
+- T-8656: HomeScreenGridUITests ran (shard 7). It failed because the table had no row for the iPhone SE's grid (375x667@2). T-10544 added the row on 12-21, read from this phone; the test itself has not run on the phone since (T-12476).
 - T-0479, the automated part (text sizes): AcknowledgementsUITests/testAccessibilitySizeSheets passed (shard 3).
   KeyRowLargeContentUITests 3 of 3 run passed (shard 7; 1 skipped, iPad). LargeContentViewerUITests 2 skipped (no shots
-  folder). PromptFormAX5UITests (group 9) has not run yet. VoiceOver on a real iPhone needs a person, not yet run.
+  folder). PromptFormAX5UITests (group 9) has not run yet (T-12476). VoiceOver on a real iPhone needs a person, not yet run.
 - T-4191, the automated part (large text on every screen): the same runs as T-0479 cover it so far. Group 9's
-  PromptFormAX5UITests and SettingsUITests have not run yet. VoiceOver on every screen needs a person, not yet run.
-- ops/plans/build-15-phone-test.md, its phone steps: not yet run. Each needs a person at the phone.
+  PromptFormAX5UITests and SettingsUITests have not run yet (T-12476). VoiceOver on every screen needs a person, not yet run.
+- ops/plans/build-15-phone-test.md, its phone steps: not run as that list. The steps tagged SE-auto there could be a UI test on
+  this phone; the others need a person. T-10613 sorts what is still open.
 
 ### 2. PyWidgetTests (unit), whole suite: the 518 failures sorted
 
@@ -154,7 +198,9 @@ smaller stack than a Simulator's, which runs on the Mac. Seen in a Debug build o
 (TestFlight's) crashes the same way is T-10580's first step; if it does, opening the Builder canvas crashes the app on
 a phone.
 
-**E: AI preview sandbox (8 tests, AIPreviewSandboxTests).** "The preview sandbox could not write the project's copy."
+**E: AI preview sandbox (8 tests, AIPreviewSandboxTests).** (Corrected 12-23, from T-10581's phone run: this cause is 7 of the
+8. The eighth, testAProjectNearTheSizeCapCrossesTheSessionWhole, fails with "The preview sandbox didn't answer", and why is
+not known.) "The preview sandbox could not write the project's copy."
 PreviewSandbox/PreviewSandboxRun.swift fails to create `temporaryDirectory/ai-preview/<id>/<project>` inside the
 PyWidgetPreviewSandbox extension on the phone. The Simulator allows it. If this holds, AI Edit's preview cannot run on
 a phone at all. T-10581.
@@ -390,23 +436,338 @@ rebuilt for the phone at 8:38 AM to 8:55 AM ET (`build-for-testing`, exit 0), th
   app group finder: Simulator-only. Log: logs/s10.log and ops/runs/xcodebuild-20261220-212438.log in scratch.
 - **Shard 11 (group 11, 9:48 PM ET):** ZZDeleteControlUITests, 1 run, 0 passed, 0 failed, 1 skipped by its own guard (a
   control run, set by an environment variable). xc.sh exits 65 on a run where every test skipped. Not a pass.
-- Still to run: group 3 (about 44 tests), group 8 (9 classes) and group 9 (9 classes). ops/plans/T-10497-handoff.md
-  names them. One shard per call in the foreground
-  (`runone.sh N` in scratch), never a chain.
+- Still to run on 12-20: group 3 (about 44 tests), group 8 (9 classes) and group 9 (9 classes). Groups 3 and 8 have run since
+  (sections 3c and 3d); section 3e has what is left.
+
+### 3b. The failures run again with the Game Center wait (12-21, T-11029)
+
+Evan signed the phone in to Game Center and wrote at 8:26 PM ET on 12-20 (#503 c7898619078) that the tests were tapping
+its "Signed in as" banner. When he signed in is not known, only that it was before 8:26 PM. Shards 4 and 5 ran from 10:23 AM
+to 11:06 AM that morning, and no 12-20 log mentions Game Center. So the banner is not shown to be the cause of any one
+12-20 failure. What is known is what the same tests do when every launch waits 5 s first.
+
+This copy is branch T-10497-guard: personal/a79 (53c6e21605) plus T-11029's four test-only commits (6afdbb55f5,
+0b34b42c57, 9c1ed4699c, 90d2a3fb00). On a phone, each `launch()` from `.pywidget()` waits 5 s and prints "T-11029 Game
+Center: settled 5 s after launch". Rebuilt for the phone 12:04 AM to 12:25 AM ET (`build-for-testing`, exit 0), then run with
+`test-without-building`. Each run's log has the settle line on every launch, so the wait was in force.
+
+**Run A (12:26 AM to 1:06 AM ET): the failures whose cause was open.** 56 tests (every 12-20 failure from shards 4 to 7
+and 10 except the known-cause ones, plus InputHoldUITests). 18 passed on their first try, none passed only on a retry,
+and 38 failed both tries. 91 settle lines. Log: ops/runs/xcodebuild-20261221-002610.log in scratch.
+
+- **T-11022 did not come back: 28 of 28.** On 12-20 these 28 tests never got the New Project sheet from +. Now every
+  one got it, typed a name, tapped Create, and then "app.pywidget crashed" while waiting for the Builder
+  (`builder.leave` or `builder.canvas`). That is cause A, T-10580, the crash already seen in shards 1, 4, 5 and 7. The
+  28 are BuilderFiles 2, BuilderLayerList 8, BuilderLayout 6, BuilderReadyMade 1, BuilderRowSettings 2, BuilderTextFit
+  1 and BuilderTheme 8. So "+ opens no sheet on a phone" is not shown to be an app fault. A tap made soon after launch
+  was lost, whether to the banner or to the app still starting. T-11022 can close as a test-timing cause if its owner
+  agrees. These 28 now count with T-10580.
+- **T-11044 did not come back: 18 of 18.** These tests tapped Run within about half a second of "ready" on 12-20, and
+  the run did nothing. Now all passed on their first try: ExamplesUITests 13 of 13 (the 10 replays and the 3 T4187Seen
+  tests), HUDHitTestUITests 1, InputHoldUITests 2, ImportHintUITests/testImportNumpy... 1, and
+  ConsoleEditorUITests/testFailedRunShowsAFoldedTraceback... 1. So "Run does nothing on a phone" is not shown to be an
+  app fault either. With the launch wait, the early Run tap is no longer lost. T-11044 can close the same way.
+- **Still failing, the same as 12-20 (10 tests). None is the banner, and each stays as it was read:**
+  - ChessDesignUITests and ChessLayersPlayUITests: "the copy has no Chess layers widget".
+  - GalleryUITests: testGetPutsTheItemInProjects ("no countdown.py in the copy"), testGetTwiceMakesNoSilentSecondCopy
+    ("not the Countdown copy's page") and testAGotCopyRunsAnEditAndSurvivesARelaunch (a 10 s wait). With the Chess
+    two, that makes five tests where the Gallery's Get copy on the phone looks short of files. This is now the likeliest
+    real fault left from the survey; it needs one screenshot and its own line.
+  - GalleryUITests/testLargeTextGivesMenusAndOneTileARow: after 12 drags the Countdown tile (390 points tall) is at y 404
+    to 794, and the visible part is y 208 to 667. It would fit if scrolled further, so the likely reading is still the
+    test's drag count, set on a taller Simulator. Not yet confirmed.
+  - EditorThemeMakerUITests: "no Editor theme row" (`settings.theme`). SettingsUITests (group 9) is still to tell.
+  - HomeScreenEditModeUITests, 2: "the Home Screen did not enter edit mode" (light and dark).
+  - LaneReadoutUITests: no `editor.lane` strip under the widget's script, with the Builder's toolbar on screen.
+    It is not cause R after all, since Run now starts.
+
+**Time on the phone and in the Simulator.** CompletionUITests' 10 tests took 173.5 s on the phone on 12-20, with no
+wait, and 186.7 s in the MacBook's Simulator (job J-20261219-1336-xc-test). The tests themselves run about as fast on
+the phone. What the phone adds is a full build of about 20 minutes per change (12:04 AM to 12:25 AM tonight, with the mini's
+load at 24 to 40), one phone at a time, and now 5 s per launch, about 8 minutes over run A's 91 launches.
+
+### 3c. The phone again on today's main (12-22)
+
+Evan, 8:07 AM ET (#503): use the phone for anything helpful. Copy settled on main 9bc4a10f42, which has T-10580's stack
+fix, T-11029's launch wait and T-10582's first part. Built for the phone 8:16 AM to 8:24 AM ET (exit 0), and once more 8:41 AM to
+8:49 AM with the test fixes below; every run after that is `test-without-building`.
+
+**What a phone result is.** One iPhone SE (3rd generation), iOS 27.3, 375 x 667 points at 2x, a Debug build started by
+XCTest. It shows what Python, the app and iOS do on real hardware. It isn't a Release build, a person's tap, or a check of
+a larger iPhone. A layout that differs from the iPhone 17e's isn't a bug by itself; words cut or broken are.
+
+**The test assumptions fixed (ccb4437af5).** The UI tests now carry a copy of the repository files they read, under
+repo/ in their bundle (TestRepo, as T-10582 did for the unit tests), and on a phone write their pictures to a temporary
+folder. 63 App Group lookups in 26 files go through one `WidgetKitCheckTests.appGroup()`, which skips on a phone with its
+reason until section 5 is decided. Eight Builder test files kept 34 points clear for a home indicator the SE doesn't
+have, so a list's last row could never be reached: `XCUIApplication.listFloor`. Five of them also dragged by half of a
+short list at a time and gave up too soon (905f54811a).
+
+**The unit suite, whole (9:08 AM to 9:33 AM ET, ccb4437af5): 5,564 run, 5,498 passed, 10 failed, 55 skipped, 1 expected
+failure.** 24 failed on 12-21, 518 on 12-19. The 10:
+
+- AIPreviewSandboxTests, 8: T-10581, still open. The preview can't make its folder in Library/Caches (errno 1).
+- AIEditRegisterTests, 1: a test assumption, new since T-9951. It reads the Gallery's source, which a phone doesn't
+  have. That comparison is now its own test and skips on a phone; the rest of the old test runs there.
+- RunLogRecorderTests/testTheBreakerReadsOnlyTheNewestRows, 1: the system killed the test app as this test began, 20
+  minutes into the run. The run left no crash or memory report, so the reason isn't known. Not run again alone yet.
+
+**Run 1 (8:25 AM), run 2 (8:32 AM), run 3 (8:49 AM).** BuilderChartUITests' older test passed (92 s): the Builder opens and
+draws bars, a line and a ring. LayoutDesignerUITests passed whole. The new chart test failed twice on its own reach
+(the two fixes above) before run 3a.
+
+**Run 3a (9:36 AM to 10:03 AM ET, 905f54811a): 20 run, 15 passed, 3 failed, 2 skipped** (one iPad only, one App Group).
+AppPicturesUITests, 11 of 11: the acknowledgements, editor, console, prompts and Pro pages, also at the largest text size,
+are whole on the SE's screen.
+
+- **A real fault: the + panel in the Builder is cut off on the iPhone SE.** Its title, the line that says where a layer
+  goes and its Layers and Connect tabs are above the visible part, and the test could not reach Connect
+  (BuilderAddConnectUITests/testALayerIsAddedFromEachGroupWhereThePopoverSays, twice). The panel is always 470 points
+  tall (`BuilderAddPopover.swift`), and the SE leaves about 311 under the +. The Theme panel is built the same way, 440
+  points tall. Section 4 has the line.
+- BuilderBindingsUITests: a test assumption. Once Date as is reached, the drawing has left the SE's short list, and the
+  test read it there. It now goes back up first. Units, the note and the icon changed the drawing before that.
+- The new chart test: bars with a gap, room above and the goal behind, then a dashed line edge to edge, all drew and
+  held (T-9961, T-9892; looked at). The ring wasn't reached: the test typed its goal after the one kept from the bars.
+  It now clears the field first.
+- BuilderAddConnectUITests/testConnectingANewDataFileShowsItsValue passed on its second try. The first tapped Make Data
+  File while the form was still moving. It now waits for the form to rest.
+
+**Run 3b (10:10 AM to 10:36 AM ET, 905f54811a): 18 run, 14 passed, 3 failed, 1 skipped** (iPad only).
+
+- **A real fault: Run breaks into "Ru / n" in Code's file bar** when the Read only tag is beside it (every shot of a
+  locked widget.py, light and dark). The two-line button makes the bar 6.5 points taller, and that is what
+  BuilderCodeViewUITests/testT10083FoldedSharedStageTheLockedWidgetPyTakesTheScreen measured as "something sits between
+  the file bar and the code". The same check on a file without the tag passed. The test stays as it is and should pass
+  with the fix. Section 4 has the line.
+- BuilderCodeViewUITests/testLayersAndCodeTheFileMenuAndDiscardPutsACodeEditBack: **not settled.** The tap on
+  sources/rain.py in the file menu closed the menu and opened nothing, both tries. The run doesn't show whether the tap
+  missed the row or the app ignored it. The test now says where the row was and what the bar held. Not run since.
+- BuilderCanvasUITests/testEveryMoveByAccessibilityElementsAlone: a test assumption. The Move menu is longer than the
+  SE's screen, and Move to… is below its visible part. The test now scrolls the menu. Not run since.
+
+**Run 3c (11:06 AM to 11:43 AM ET, 6d457d9aea): 94 run, 83 passed, 10 failed, 1 skipped.** Two unit classes, the tests fixed
+after 3a and 3b, and the rest of group 3.
+
+- **T-9961 and T-9892 are settled: the new chart test passed** (395 s), bars, line and ring, on the canvas and in the code.
+  Looked at: the ring is wider and smaller after its two settings. The Home Screen widget isn't part of it.
+- **The cut Add panel again, in three tests:** BuilderConnectSheetUITests/testAReadyMadeRowIsConnectedFromTheConnectTab (the
+  tabs), BuilderComponentsUITests (the last entry, Online game, never comes whole into view: the panel is cut at its foot
+  too) and BuilderEditingRoomUITests/testRowsAtTheDefaultTextSize (the Row entry, at y 688 on a 667-point screen, counts as
+  shown and can't be tapped). They stay as they are and should pass with that fix.
+- **A real fault, not explained: the file menu loses the tap.** The same BuilderCodeViewUITests test, both tries again. The
+  sources/rain.py row was at y 204 to 246, could be tapped, and the tap landed on it; the menu closed and the bar still
+  says widget.py. The same test passed on the MacBook's iPhone 18 Pro Simulator (402 x 874) in three jobs of 12-21 and
+  12-22, so it is this screen or a real phone, and the runs don't tell which. The test now tries the other file and this one again, to tell a lost tap from a file that won't open.
+- **A small real fault: a data file's failed test is out of sight.** In Connect a data file, at the sheet's first height on the
+  SE, the refusal and its Open in Code are under the pinned Run Test Again button, so after a failed test only the button's
+  words change (BuilderConnectStepsUITests). The test now scrolls to them.
+- RunLogRecorderTests/testTheBreakerReadsOnlyTheNewestRows: the system killed the test app in it again, so it is this test
+  and not the long run. No reason is in the run. Its loop now frees what it reads at each turn, which tests one guess.
+- Test assumptions, fixed and not run since: BuilderBindingsUITests (Ground has been a menu since T-8552, on every device; the
+  scroll fix of 3a worked), BuilderCanvasUITests (Delete is also below the visible part of the Move menu),
+  BuilderConnectSheetUITests at the largest text size (its drag began off the screen), and BuilderEditingRoomUITests at the
+  largest size (no row fits under the unfolded stage on 667 points; the app opens with it folded, and that is counted now).
+- Passed: BuilderDisplaysAndSizes, BuilderValueZoneSeen (a clock in Tokyo time, looked at), AppOpenCountSeen, GameCenterLaunch,
+  AIEditRegisterTests, BuilderAddConnect's data file on its first try, and two of BuilderEditingRoom's four.
+
+### 3d. The seven fixed classes and group 8 (12-23)
+
+Built for the phone 12:44 PM to 12:58 PM ET on 506aac42f5 with the test edits of 94e048d743 (exit 0), then one run, 1:25 PM to 2:19 PM
+ET: 127 run, 103 passed, 7 failed, 17 skipped. A failure here failed both its tries. The session was stopped just after the last test, so the result
+bundle has no summary and the counts are read from Xcode's own log of that run, which ends with every suite closed. The whole
+unit suite on the Simulator (the MacBook's J-20261223-1309-land-chk-a5ab71-3-595b50) at 94e048d743: 5,783 run, 0 failed, 6
+skipped.
+
+**The seven classes.**
+
+- RunLogRecorderTests (unit), 72 of 72 passed, testTheBreakerReadsOnlyTheNewestRows among them (10 s). The system had killed
+  the app in it on both 12-22 runs; emptying the pool each turn was a guess, and it held.
+- Passed: BuilderBindingsUITests; BuilderConnectStepsUITests; three of BuilderEditingRoomUITests' four, the largest text size
+  among them; BuilderCanvasUITests' refresh button; seven of BuilderCodeViewUITests' nine.
+- **A real fault, its cause found: a file in a project's folder doesn't open on a phone (T-12443).** After sources/rain.py
+  failed again (both tries), the test picked rain_words.py from the same menu and it opened, then sources/rain.py, and it
+  didn't: no tap is lost, the file is refused. `ProjectStore.namesUnderRoot` looks for the root's path at the front of the
+  file's. On a phone the root is /var/mobile/... and a listed project [local folder], and Foundation's resolving
+  drops the /private, so neither spelling matches and the store takes the folder for one outside the project. The same
+  function run on the Mac with /tmp and /private/tmp gives nothing too. The refusal's own words weren't seen on the phone. By
+  the code, saving such a file is refused the same way; that was not run.
+- Known faults, still there: Run's word broken in Code's file bar (6.5 points, T-12388), and the cut Add panel (T-12003) in
+  BuilderConnectSheetUITests/testAReadyMadeRowIsConnectedFromTheConnectTab and
+  BuilderEditingRoomUITests/testRowsAtTheDefaultTextSize.
+- Test assumptions, fixed: BuilderCanvasUITests' Move menu (its drag began under the screen's edge) and
+  BuilderConnectSheetUITests at the largest text size (the half-height sheet has less than one row of room under its tabs;
+  the test now opens it fully by its grabber). Not run on the phone since (section 3e).
+
+**Group 8.**
+
+- PremadePageUITests, 19: 6 passed, 13 skipped (11 on the App Group, 2 because only a person answers the location question).
+  Its setup used to stop the whole class on the App Group; now only the tests that read it skip.
+- PackagesFilesUITests, 2: skipped. Both put files into the Files app through the Simulator's own folder.
+- ProPremadeCopyUITests 2, ProjectConsolesUITests 1, ProjectLastRunsUITests 2, ProjectPageUITests 2: all passed.
+- ProjectSetupUITests, 7: 5 passed, 2 skipped on the App Group. Each held premade got from the Gallery drew on Setup and
+  opened on Layers (one test, 9 min 41 s).
+- ProjectBrowserUITests, 1: failed, a test assumption. With a folder's row on top, the Notes card is below the SE's
+  screen and the lazy grid doesn't hold it. The test now scrolls to each card. Not run on the phone since (section 3e).
+
+### 3e. What has not run on the phone, or is owed a rerun (12-23)
+
+Nothing here is a pass, and nothing here is filed as an app fault. "Rerun owed" means the last run was before T-11029's
+Game Center wait or before T-10580's stack fix, so its failures aren't trusted. Counts are the tests in each class today.
+T-12476 carries this section, with the exact runs; T-12477 carries what is blocked on the App Group.
+
+**The commands**, from the root of the work copy (`xcodegen generate` in pywidget/ios first). One build, then one line a run,
+the classes of each run as T-12476 lists them:
+
+```
+tools/xc_run.sh T-12476 --device --by Idris --out LOG -- -project PyWidget.xcodeproj -scheme PyWidget build-for-testing
+tools/xc_run.sh T-12476 --device --by Idris --out LOG -- -project PyWidget.xcodeproj -scheme PyWidget -resultBundlePath BUNDLE -only-testing:PyWidgetUITests/CLASS [one for each class] test-without-building
+```
+
+**Tried on 12-23, nothing ran.** The app and tests were built for the phone 2:38 PM to 2:47 PM ET (469b929cff, exit 0). The run of
+group 9 and the three fixed tests was then asked for from 2:48 PM on; it waited for the phone and the Mac's one Xcode slot
+behind other tasks' phone runs, and ended at 3:38 PM with exit 75, "phone busy ... not run". Asked again at 3:38 PM, behind the
+new build's phone check (T-12333), and taken back unrun.
+
+**Never run on the phone: 14 classes, 73 tests.**
+
+- ProPaywallUITests, 9: last and alone, since StoreKit could leave a sign-in sheet up. That sheet is a person's to answer.
+- Group 9: ProjectsTransferUITests 1, ProjectsUITests 1, PromptFormAX5UITests 2, RatingRequestUITests 1, RunLogUITests 5 (all
+  should skip on the App Group), SceneWindowsUITests 6 (iPad windows; 5 should skip), ScrollSmoothnessUITests 1,
+  SettingsUITests 15, ShellUITests 9.
+- Classes that came to main after the groups were made: BuilderLayerPanelUITests 10, BuilderTestRunUITests 5,
+  ProjectPartsListUITests 4, GallerySeenUITests 4 (skips without TEST_RUNNER_GALLERY_SEEN=1).
+
+**Test fixes written on 12-23 and not run on the phone since** (type-checked for it):
+
+- BuilderCanvasUITests/testEveryMoveByAccessibilityElementsAlone (the Move menu's drag stays on the screen).
+- BuilderConnectSheetUITests/testTheTabsAndTheConnectEntriesAtTheLargestTextSize (the sheet opened to its full height).
+- ProjectBrowserUITests (each card scrolled to).
+- SettingsUITests and EditorThemeMakerUITests: Settings' Editor theme row. On the SE it starts under the fold, below the Pro
+  and Developer mode groups, and the theme maker's test looked for it only upwards. This is the likely reason
+  `settings.theme` was not found in shards 3 and 5; it is read from the code, not seen.
+
+**Rerun owed.**
+
+- Group 4, all 18 classes: BuilderFilesUITests 2, BuilderFunctionScreen 1, BuilderGaugeValue 1, BuilderLayerData 1,
+  BuilderLayerList 8, BuilderLayout 6, BuilderList 1, BuilderOutline 1, BuilderParts 2, BuilderReadyMade 1,
+  BuilderRowSettings 2, BuilderSavedState 1, BuilderShape 2, BuilderTextFit 1, BuilderTheme 8, BuilderValueFormat 1,
+  ChessDesign 1 and ChessLayersPlay 1. All but the Chess tests last ended in T-10580's crash, which is fixed; the Chess
+  tests are below. BuilderShape's second test, the bent line (T-8563), came to main on 12-23 and has never run on the phone.
+- Shard 3 (shards.txt group 2): AIEditApply 1, AIEditBackground 1, AIEditChat 3, AIEditEntry 5, AIEditEverywhere 5,
+  AIEditNoChange 2, AIEditPanel 1, AIEditSettings 3, Acknowledgements 5, AddWidgetTests 10 and AppPicturesMore 9. Its 26 failures
+  are from 12-20 morning. Run A of 12-21 took its failures from shards 4 to 7 and 10 only. The nine that read repository files
+  have had their fix since 12-22.
+- Crashed in T-10580 on 12-20 and not run since: DataTestUITests 2, NewProjectLayersUITests 2, NewWidgetLandingUITests 3.
+- HomeScreenGridUITests, 1: it failed because the table had no row for this screen. The row is there since 12-21.
+- Repository files, fixed 12-22 and not run since: GalleryUITests/testScrollingTheWholeGalleryRunsNoTile.
+- HomeScreenGuideLookUITests, 9: its older versions passed on the phone (12-20 and, in T-7718's copy, 12-22). T-12034 has since
+  changed the screen and these tests.
+
+- BuilderBindingsUITests, 1: passed on 12-23. Its colour step was rewritten on main that evening (T-11634).
+
+**On the Simulator, 12-23 evening.** The whole unit suite passed with these changes joined to that evening's main (the
+MacBook's J-20261223-2034-land-chk-a5ab71-2-3815e4 at 75f395e258): 5,812 run, 0 failed, 5 skipped, two of BridgeTests on a
+second try. That job built the UI tests and ran none of them. So the changed UI tests have not run on the Simulator in their
+last form.
+
+**Failed with the Game Center wait too (12-21), and not settled.**
+
+- The Gallery's Get copy: GalleryUITests/testGetPutsTheItemInProjects, testGetTwiceMakesNoSilentSecondCopy and
+  testAGotCopyRunsAnEditAndSurvivesARelaunch, ChessDesignUITests and ChessLayersPlayUITests. The copy looks whole now: on 12-23
+  one test of ProjectSetupUITests got 16 premades from the Gallery on the phone, Countdown and Chess among them, and each
+  copy drew on Setup and opened on Layers. T-10079 (the parts list) and T-11637 (Chess is one widget) have also changed what
+  these five look for since. So no app line is filed; they run again first.
+- GalleryUITests/testLargeTextGivesMenusAndOneTileARow: likely too few drags for this screen.
+- HomeScreenEditModeUITests, 2 (light and dark): the Home Screen did not enter edit mode after the test's long press.
+- LaneReadoutUITests, 1: no lane strip under a code widget's script.
+
+**Failed on 12-23 on an app fault that has a line; each runs again with its fix.** BuilderCodeViewUITests: the file menu test
+(T-12443) and the locked widget.py test (T-12388). BuilderConnectSheetUITests/testAReadyMadeRowIsConnectedFromTheConnectTab and
+BuilderEditingRoomUITests/testRowsAtTheDefaultTextSize (T-12003). BuilderAddConnectUITests' group test and
+BuilderComponentsUITests failed on T-12003's fault on 12-22.
+
+**Blocked.**
+
+- On the App Group (section 5): WidgetKitCheckTests, ControlCenterTests, FailedBuilderMarkUITests, HabitsFocusUITests,
+  HoldProbeUITests, NewProjectChooserTests, TestAnimationRateUITests, RunLogUITests, 11 tests of PremadePageUITests, 2 of
+  ProjectSetupUITests, and one each of BuilderAddOneSeenTests
+  (testABuilderMadeAddOneCountsUpOnTheHomeScreen) and ImportHintUITests
+  (testPackagesFromSettingsActivityGoesBackToActivity). ExtensionMemoryTests needs it too, but skips first, since its script
+  starts it.
+- On a person at the phone: the lines in section 1a that say so, and the location question in 2 tests of PremadePageUITests.
 
 ### 4. Board lines from this survey
 
-- T-10580 (fix, P0): Stop the Builder canvas overflowing its stack on phones (A).
-- T-10581 (fix, P1): Let the AI preview write its project copy on phones (E).
-- T-10582 (tests, P2): Make the unit suite read true on a phone (B, C, D, H, and reading the 13).
-- Proposed (tests, P1): a phone-capable app group reader for the UI tests (WidgetKitCheckTests.appGroupFolders and the
-  files that copy it), for example the app writing its group path where the runner can read it, or devicectl's
-  appGroup domain. Until then no Home Screen widget check can run on the phone.
-- T-11022 (fix, P1): Make + on Projects open its sheet on phones (shard 4, 28 tests; section 3a).
-- T-11044 (fix, P1): Make Run start every time on phones (cause R, shard 6 and others; section 3a).
-- The Investors' step in section 3 is done (automation works on 12-20). T-10497 stays open for the UI classes not yet run (section 3a).
+- **T-12003 (fix, P1; filed 12-22): Reach every tab of Add on a small iPhone.** On the iPhone SE the Builder's + panel opens
+  with its title, its "after ..." line and its Layers and Connect tabs above the visible part, so ready-made data can't be
+  reached (section 3c, run 3a). BuilderAddButton gives the panel a fixed 470 points, and `roomNeeded` (320) is measured to
+  the screen's edge, not to the room the panel gets. BuilderThemeButton has the same shape at 440; look at it too.
+- **T-12388 (its change 12, the Code bar on a small iPhone) covers this one: Run's word breaks in Code's file bar.** At 375 points the Read only tag
+  leaves Run too little width, and it breaks as "Ru / n" (sections 3c, runs 1 and 3b). Keep EditorRunMenu's label
+  (EditorPanel.swift) on one line at its own width and let the file's name shorten. "Not measured yet" is also drawn twice
+  in the strip under it. T-10081, done since, changed the same bar.
+- **T-12443 (fix, P1; filed 12-23): Open files in a project's folders on iPhones.** Code's file menu opens rain_words.py
+  on the phone and never sources/rain.py: the store refuses a file in a project's folder there (section 3d).
+- **In T-12003's notes since 12-22: bring a data file's failed test into view on small iPhones.** In Connect a data file, the
+  refusal is under Run Test Again at the sheet's medium height (section 3c, run 3c). Scroll to it, or raise the sheet.
+- T-10580 (fix, P0): Stop the Builder canvas overflowing its stack on phones (A). 12-22: fixed on main; the double tap that
+  crashed passes, and no Builder test has crashed since (sections 1 and 3c). A Release build opened the canvas on this phone
+  on 12-23, in Build 24's phone check (T-12333, steps A and B, both passed). The line is still open on the board.
+- T-10581 (fix, P1): Let the AI preview write its project copy on phones (E). 12-22, and 12-23 in its own run: still
+  failing, 8 unit tests.
+- T-10582 (tests, P2): Make the unit suite read true on a phone (B, C, D, H, and reading the 13). 12-22: 10 failures left, 8
+  of them T-10581's; the other two tests have passed on the phone since.
+- **T-12477 (test, P2; filed 12-23): Let phone tests read the widgets' shared folder.** Its design is section 5. The
+  Investors said yes on 12-23, 5:42 PM ET (an Investor #631), so it can start; it isn't built. Until it is, no test that puts a
+  widget's files there itself, or reads what the widget wrote, can run on the phone.
+- **T-12476 (test, P1; filed 12-23): Run the phone survey's leftover tests.** Everything in section 3e that has not run or is
+  owed a rerun.
+- T-11022 (fix, P1): Make + on Projects open its sheet on phones (shard 4, 28 tests; section 3a). 12-21: not reproduced
+  with the launch wait; all 28 opened the sheet and then crashed into cause A (section 3b). Closed 12-22.
+- T-11044 (fix, P1): Make Run start every time on phones (cause R, shard 6 and others; section 3a). 12-21: not
+  reproduced with the launch wait; 18 of 18 passed on their first try (section 3b). Closed 12-22.
+- The Investors' step in section 3 is done (automation works on 12-20).
+
+### 5. How the UI tests can read the App Group on a phone (design, 12-22, not built)
+
+**The gap.** 63 lookups in 26 UI test files need `group.app.pywidget`: they put a widget's files there first, then read
+its run rows and drawn trees while the Home Screen is up. The Simulator's runner finds it as a host folder. A phone's
+runner can't: it is signed with "iOS Team Provisioning Profile: *" and holds no App Group (read from the 12-22 build).
+
+**The smallest design: give the test runner the App Group.** Xcode signs PyWidgetUITests-Runner.app with the UI test
+target's own entitlements file (12-22 build log, the codesign line of the runner), so it takes three small edits, all in
+the test target:
+
+1. project.yml, PyWidgetUITests: `entitlements` with `com.apple.security.application-groups: [group.app.pywidget]`.
+2. `WidgetKitCheckTests.appGroupFolders()`: on a phone, the one folder
+   `FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: "group.app.pywidget")`.
+3. `WidgetKitCheckTests.appGroup()`: its phone skip goes (added 12-22, so every lookup now has this one door).
+
+First check: BuilderAddOneSeenTests/testABuilderMadeAddOneCountsUpOnTheHomeScreen on the phone, which writes, places,
+taps and reads. Not shipped code: no app target changes.
+
+**Asked and answered yes on 12-23** (#631, asked 5:40 PM ET; an Investor c8011685328, 5:42 PM): the test program alone, no app
+change; a sign-in or a price stops the work and goes to the Investors. T-12477 builds it. The need, as written on 12-22:
+
+**What it needs from the Investors.** A yes to one change in the Apple developer account: the runner's App ID
+(`app.pywidget.PyWidgetUITests.xctrunner`) registered with the App Group `group.app.pywidget`. As far as I know it costs
+nothing. `xc_run.sh --device` passes `-allowProvisioningUpdates`, so Xcode may make that change by itself on the first
+build with the entitlement. That is why it isn't built or tried: T-6663's plan says a run makes no account change, and
+the account is the Investors'.
+
+**If the answer is no.** The app carries the files for the test, in Debug only: launched with a list of files to write or
+read, it does so and shows the contents in an accessibility value. It needs new app code, and an answer only while the
+app is in front, so a check that polls while the Home Screen is up would have to be rewritten. More work, and in the
+app's own code, so the second choice.
+
+**Ruled out.** `devicectl device copy from --domain-type appGroupDataContainer`: refused for the folders we use, error
+11007, only Library, Documents and tmp may be copied (T-10618, 12-21). Export measurements (the gate build) still gets the
+tap and run rows off the phone after a run, but a test can't read them while it runs.
 
 ## Evidence
+
+- 12-23's run: ops/evidence/T-10497/phone-1223.tsv, one line a test, taken from Xcode's log. No device ID is in it.
 
 - ops/evidence/T-10497/unit-failures.tsv: the 518 failures of the whole run, each with its cause.
 - Result bundles and logs, kept outside the repository because they carry the phone's UDID:

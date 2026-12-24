@@ -316,7 +316,7 @@ also changes its page, `documents/app/home-screen-layouts.md`.
 | 7 | Deleted, renamed and resized widgets | `App/Layouts/LayoutWidgetLibrary.swift`, `HomeScreenLayout.swift`, `HomeScreenLayoutReader.swift`, `App/Projects/ProjectStore.swift` | A test for each row of section 5's table but the last; a look at a placed widget after its project is deleted | After 2 and T-8653 |
 | 9 | The Background… screen, frames 11 and 12 of [`home-screen-designer.md`](home-screen-designer.html) | `App/Layouts/LayoutBackgroundSheet.swift` (new) | Seen: a background chosen and cut on the page | After T-8653 and 2 |
 | 12 | The layout's AI chat | ai-across-the-app.md gives its steps and lines | There | There |
-| 13 | Test whether a Screen Time screenshot can be read | `App/Layouts/ScreenTimeRead.swift` (new), `Tests/ScreenTimeReadTests.swift` (new), `pywidget/docs/research/screen-time-reading.md` (new) | At least 9 in 10 names read, in order, on code-drawn pictures; then one real picture on the company iPhone, only the counts written down | **Now** |
+| 13 | Test whether a Screen Time screenshot can be read | `App/Layouts/ScreenTimeRead.swift` (new), `Tests/ScreenTimeReadTests.swift` (new), [`pywidget/docs/research/screen-time-reading.md`](screen-time-reading.html) (new) | At least 9 in 10 names read, in order, on code-drawn pictures; then one real picture on the company iPhone, only the counts written down | **Now** |
 
 </div>
 

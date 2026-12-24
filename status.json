@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T06:46:15.685883+00:00",
+ "at": "2026-12-24T06:49:51.441947+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[release] T-12570 check and send Build 25",
    "model": "opus",
    "started": "2026-12-24T00:01:25.821Z",
-   "seconds": 24289,
+   "seconds": 24505,
    "finished": null
   },
   {
@@ -51,7 +51,7 @@
    "task": "[build] Keep a Gallery widget's tap from dying of memory",
    "model": "opus",
    "started": "2026-12-24T01:56:31.004Z",
-   "seconds": 17384,
+   "seconds": 17600,
    "finished": null,
    "effort": "high"
   },
@@ -60,7 +60,7 @@
    "task": "[build] T-12604 the Builder block that holds your code",
    "model": "opus",
    "started": "2026-12-24T02:09:07.854Z",
-   "seconds": 16627,
+   "seconds": 16843,
    "finished": null,
    "effort": "high"
   },
@@ -69,7 +69,7 @@
    "task": "[build] T-10581 let Claude run a preview on iPhones",
    "model": "opus",
    "started": "2026-12-24T02:35:01.571Z",
-   "seconds": 15074,
+   "seconds": 15289,
    "finished": null,
    "effort": "high"
   },
@@ -78,7 +78,7 @@
    "task": "[review] T-10103: one-word mend; do four test sets compile?",
    "model": "opus",
    "started": "2026-12-24T05:11:01.041Z",
-   "seconds": 5714,
+   "seconds": 5930,
    "finished": null,
    "effort": "high"
   },
@@ -87,7 +87,7 @@
    "task": "[build] Six Builder gaps: mend eight points and join",
    "model": "opus",
    "started": "2026-12-24T05:30:18.192Z",
-   "seconds": 4557,
+   "seconds": 4773,
    "finished": null,
    "effort": "high"
   },
@@ -96,7 +96,7 @@
    "task": "[build] T-9809 then T-9810: new widgets from the chat",
    "model": "opus",
    "started": "2026-12-24T05:45:31.019Z",
-   "seconds": 3644,
+   "seconds": 3860,
    "finished": null,
    "effort": "high"
   },
@@ -105,7 +105,7 @@
    "task": "[build] T-12665: two mends and final words",
    "model": "opus",
    "started": "2026-12-24T06:25:39.704Z",
-   "seconds": 1235,
+   "seconds": 1451,
    "finished": null,
    "effort": "high"
   },
@@ -114,7 +114,7 @@
    "task": "[build] T-12346: mend the new chart kinds",
    "model": "opus",
    "started": "2026-12-24T06:30:05.928Z",
-   "seconds": 969,
+   "seconds": 1185,
    "finished": null,
    "effort": "high"
   },
@@ -123,7 +123,7 @@
    "task": "[build] T-10103: two red tests, find and mend",
    "model": "opus",
    "started": "2026-12-24T06:31:44.239Z",
-   "seconds": 871,
+   "seconds": 1087,
    "finished": null,
    "effort": "high"
   },
@@ -132,7 +132,7 @@
    "task": "[build] T-8713: finish themes with the design's answers",
    "model": "opus",
    "started": "2026-12-24T06:35:52.228Z",
-   "seconds": 623,
+   "seconds": 839,
    "finished": null,
    "effort": "high"
   },
@@ -141,7 +141,7 @@
    "task": "[build] T-12672: small mends from the review",
    "model": "opus",
    "started": "2026-12-24T06:45:58.084Z",
-   "seconds": 17,
+   "seconds": 233,
    "finished": null,
    "effort": "medium"
   }
@@ -230,7 +230,7 @@
    "of": 3,
    "read_at": "2026-12-24T01:26:23.889741-05:00"
   },
-  "read_at": "2026-12-24T06:46:00+00:00",
+  "read_at": "2026-12-24T06:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -395,7 +395,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T01:46:00-05:00",
+  "at": "2026-12-24T01:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -703,55 +703,49 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T06:46:15Z",
+  "at": "2026-12-24T06:49:51Z",
   "s": {
    "T-12159": [
     "mergeq",
     "1st to merge",
-    1798091055685
+    1798091031441
    ],
    "T-11441": [
     "mergeq",
     "2nd to merge",
-    1798092255685
-   ],
-   "T-12570": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
+    1798092231441
    ],
    "T-12248": [
     "testing",
     "MacBook \u00b7 test",
     null
    ],
-   "T-9181": [
-    "testq",
-    "1st for a Simulator",
-    1798094115685
-   ],
    "T-10103": [
     "merged",
     "on main 11:48 PM ET",
     1798087717000,
     ""
+   ],
+   "T-9181": [
+    "merged",
+    "on main 11:01 PM ET",
+    1798084867000,
+    "Idris"
    ]
   },
   "nm": {
    "T-12159": "Save a tap's result for the widget that was tapped",
    "T-11441": "Pick your own drawing function in the Builder's Pattern rows",
-   "T-12570": "Send Build 25 to internal TestFlight",
    "T-12248": "Cut the wait for the test runner",
-   "T-9181": "Show the message box when an AI chat resumes",
-   "T-10103": "Let Edit with AI add parts to any project"
+   "T-10103": "Let Edit with AI add parts to any project",
+   "T-9181": "Show the message box when an AI chat resumes"
   },
   "wk": {
    "T-12159": "Idris",
    "T-11441": "Idris",
-   "T-12570": "Idris",
    "T-12248": "Odalys",
-   "T-9181": "Idris",
    "T-10103": "Idris",
+   "T-9181": "Idris",
    "T-12025": "Idris",
    "T-12390": "Pernille",
    "T-10498": "Odalys",
@@ -766,7 +760,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T06:46:15Z",
+  "at": "2026-12-24T06:49:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -779,12 +773,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 52,
+    "inline": 56,
     "conflicted": null,
     "failed": null,
-    "held": 17806,
+    "held": 17809,
     "retry": null,
-    "parked": 1190
+    "parked": 1194
    },
    "cur": [],
    "ld": [
@@ -794,12 +788,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T06:46:37Z",
-    "ld": 7.7,
+    "at": "2026-12-24T06:49:26Z",
+    "ld": 6.78,
     "c": 8,
     "sb": 1,
     "dk": [
-     43.6,
+     46.4,
      228.3
     ],
     "ss": [
@@ -849,15 +843,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T06:46:15+00:00"
+   "at": "2026-12-24T06:49:51+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-24T06:46:15+00:00"
+   "at": "2026-12-24T06:49:51+00:00"
   }
  },
  "fw": {
-  "at": 1798094667,
+  "at": 1798094941,
   "s": [
    [
     "main",
@@ -1315,8 +1309,8 @@
    [
     "main",
     "T-12672/Idris",
-    "review",
-    1798094132,
+    "building",
+    1798094816,
     [],
     0,
     0
@@ -1439,7 +1433,7 @@
   ],
   "mh": [
    1,
-   1798094132,
+   1798094816,
    0
   ],
   "pr": 1,
@@ -1460,7 +1454,7 @@
   "mn": 5
  },
  "ck": {
-  "at": 1798094775,
+  "at": 1798094991,
   "n": 5,
   "j": [
    [
@@ -1471,9 +1465,9 @@
    ],
    [
     "T-12657",
-    0,
-    null,
-    1798093803
+    2,
+    1,
+    1798094976
    ],
    [
     "T-11441",
@@ -1482,7 +1476,7 @@
     1798094547
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1571,10 +1565,10 @@
   "main": 12,
   "lanes": 6,
   "total": 18,
-  "at": "1:46 AM",
+  "at": "1:50 AM",
   "why": "",
-  "at_iso": "2026-12-24T06:46:00+00:00",
+  "at_iso": "2026-12-24T06:50:00+00:00",
   "started": "4:25 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>18</b> agents running now</p><p class=\"an-sub\">Main session 12, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:46 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>18</b> agents running now</p><p class=\"an-sub\">Main session 12, started 4:25 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:50 AM ET</p></section>"
  }
 }

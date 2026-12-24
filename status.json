@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T13:19:03.555014+00:00",
+ "at": "2026-12-24T13:23:05.347806+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -103,7 +103,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 15617,
+   "seconds": 15859,
    "finished": null,
    "effort": "high"
   },
@@ -112,7 +112,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 15598,
+   "seconds": 15840,
    "finished": null,
    "effort": "high"
   },
@@ -121,7 +121,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 15592,
+   "seconds": 15834,
    "finished": null,
    "effort": "high"
   },
@@ -130,7 +130,7 @@
    "task": "[build] T-12673 Layouts tab",
    "model": "opus",
    "started": "2026-12-24T10:17:36.510Z",
-   "seconds": 10887,
+   "seconds": 11128,
    "finished": null,
    "effort": "high"
   },
@@ -139,7 +139,7 @@
    "task": "[build] charts: three small mends, run",
    "model": "opus",
    "started": "2026-12-24T11:23:57.979Z",
-   "seconds": 6905,
+   "seconds": 7147,
    "finished": null,
    "effort": "high"
   },
@@ -148,7 +148,7 @@
    "task": "[build] T-9863 study play and tools",
    "model": "opus",
    "started": "2026-12-24T12:13:01.407Z",
-   "seconds": 3962,
+   "seconds": 4203,
    "finished": null,
    "effort": "high"
   },
@@ -157,7 +157,7 @@
    "task": "[build] T-12757 Builder panel settings",
    "model": "opus",
    "started": "2026-12-24T12:37:54.274Z",
-   "seconds": 2469,
+   "seconds": 2711,
    "finished": null,
    "effort": "high"
   },
@@ -166,15 +166,7 @@
    "task": "[build] T-12759 study section in Gallery",
    "model": "opus",
    "started": "2026-12-24T12:45:02.367Z",
-   "seconds": 2041,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-11985 train trial saves nothing",
-   "model": "opus",
-   "started": "2026-12-24T13:06:26.662Z",
-   "seconds": 756,
+   "seconds": 2282,
    "finished": null
   },
   {
@@ -182,12 +174,28 @@
    "task": "[build] T-12252 privacy file and label words",
    "model": "opus",
    "started": "2026-12-24T13:11:30.042Z",
-   "seconds": 453,
+   "seconds": 695,
+   "finished": null
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-11985 train trial, lone record first",
+   "model": "opus",
+   "started": "2026-12-24T13:21:57.497Z",
+   "seconds": 67,
    "finished": null
   }
  ],
- "who": "Idris x8, Pernille x2",
+ "who": "Idris x9, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-11985 train trial saves nothing",
+   "model": "opus",
+   "started": "2026-12-24T13:06:26.662Z",
+   "seconds": null,
+   "finished": "2026-12-24T13:21:47.412000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-12757 Builder panel tests",
@@ -211,20 +219,12 @@
    "started": "2026-12-24T12:09:53.434Z",
    "seconds": null,
    "finished": "2026-12-24T13:05:23.231000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12610 Dice, fourth reading",
-   "model": "opus",
-   "started": "2026-12-24T12:55:51.612Z",
-   "seconds": null,
-   "finished": "2026-12-24T13:02:50.934000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 455,
+  "runnable_count": 456,
   "blocked_count": 18
  },
  "meter": {
@@ -270,7 +270,7 @@
    "of": 3,
    "read_at": "2026-12-24T06:58:45.054151-05:00"
   },
-  "read_at": "2026-12-24T13:20:00+00:00",
+  "read_at": "2026-12-24T13:23:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -408,14 +408,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T08:18:00-05:00",
+   "at": "2026-12-24T08:23:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T08:20:00-05:00",
+  "at": "2026-12-24T08:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -650,7 +650,7 @@
    }
   ],
   "count": {
-   "next": 455,
+   "next": 456,
    "wait": 2,
    "blocked": 16,
    "you": 11
@@ -724,12 +724,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T13:19:03Z",
+  "at": "2026-12-24T13:23:05Z",
   "s": {
    "T-10074": [
     "mergeq",
     "1st to merge",
-    1798118283555
+    1798118285347
+   ],
+   "T-8866": [
+    "mergeq",
+    "2nd to merge",
+    1798118585347
    ],
    "T-12657": [
     "testing",
@@ -744,12 +749,12 @@
    "T-9573": [
     "testq",
     "1st for a Simulator",
-    1798117803555
+    1798117865347
    ],
    "T-12757": [
     "testq",
     "3rd for a Simulator",
-    1798115943555
+    1798115945347
    ],
    "T-11969": [
     "merged",
@@ -778,6 +783,7 @@
   },
   "nm": {
    "T-10074": "Update online games when the opponent moves",
+   "T-8866": "Run the Gallery's review desk on the Mac mini",
    "T-12657": "Find a project's Python files for a Builder layer",
    "T-12706": "Fix a MacBook test job that failed",
    "T-9573": "Make a Control's run redraw its widget on older iOS",
@@ -789,6 +795,7 @@
   },
   "wk": {
    "T-10074": "Idris",
+   "T-8866": "Odalys",
    "T-12657": "Pernille",
    "T-12706": "Operator",
    "T-9573": "Idris",
@@ -812,11 +819,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T13:19:03Z",
+  "at": "2026-12-24T13:23:05Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 2,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -825,12 +832,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 18199,
+    "held": 18203,
     "retry": null,
-    "parked": 991
+    "parked": 995
    },
    "cur": [],
    "ld": [
@@ -840,8 +847,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T13:19:21Z",
-    "ld": 9.87,
+    "at": "2026-12-24T13:22:39Z",
+    "ld": 8.72,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -857,15 +864,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T13:17:38Z",
-    "ld": 21.24,
+    "at": "2026-12-24T13:21:27Z",
+    "ld": 30.27,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     359.7,
+     359.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -897,15 +906,15 @@
      "open": true
     }
    },
-   "at": "2026-12-24T13:19:03+00:00"
+   "at": "2026-12-24T13:23:05+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T13:19:03+00:00"
+   "at": "2026-12-24T13:23:05+00:00"
   }
  },
  "fw": {
-  "at": 1798118331,
+  "at": 1798118464,
   "s": [
    [
     "main",
@@ -1524,12 +1533,12 @@
   "x": [
    "held",
    "T-12019/Pernille",
-   193,
+   195,
    1
   ]
  },
  "ck": {
-  "at": 1798118343,
+  "at": 1798118585,
   "n": 5,
   "j": [
    [
@@ -1549,9 +1558,15 @@
     2,
     2,
     1798118258
+   ],
+   [
+    "T-10074",
+    0,
+    null,
+    1798118442
    ]
   ],
-  "wn": 2
+  "wn": 3
  },
  "operators": [
   {
@@ -1631,10 +1646,10 @@
   "main": 10,
   "lanes": 5,
   "total": 15,
-  "at": "8:20 AM",
+  "at": "8:23 AM",
   "why": "",
-  "at_iso": "2026-12-24T13:20:00+00:00",
+  "at_iso": "2026-12-24T13:23:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:23 AM ET</p></section>"
  }
 }

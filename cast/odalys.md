@@ -40,6 +40,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Open threads of 11-15..11-17 (T-4539 to T-4743) moved to archive.md 11-17 by memory_archive; read there.
 
 ## Lessons
+- T-11014 12-23: run a new test on the old code first: mine passed there, on a file that wasn't guarded. "Probably cured" in a handoff: read the last job's log; it wasn't.
 - T-11407 12-23, part 8: a tool's timeout does not end a child the kernel holds; it waits for it. Put such a read in a child of its own. Copy of a MacBook job: the scratch disk's name has a space, so give it a TMPDIR through a link without one (scratch copyjob8.py --link), and prove each leftover red is the copy's own. Plant the fault in old and new code side by side.
 (12-20 T-10968: memory_archive --limit 2 moved 12 lessons to archive.md, T-9503..T-10946; read there.)
 - T-12071 12-22: exit 0 with an empty log was no pass: pywidget/tests/runner/test_run_host.py has no unittest.main(), so run by path it runs nothing. Read the "Ran N tests" line, never the exit code alone. Before splitting a slow suite, look for a test that runs the suite again (dsl did, 15 times).

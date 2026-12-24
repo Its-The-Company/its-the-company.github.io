@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-24T09:27:37.837559+00:00",
+ "at": "2026-12-24T09:33:14.545876+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -73,7 +73,7 @@
    "task": "[build] T-12610 Dice last tests",
    "model": "opus",
    "started": "2026-12-24T08:58:46.133Z",
-   "seconds": 1731,
+   "seconds": 2068,
    "finished": null,
    "effort": "high"
   },
@@ -82,7 +82,7 @@
    "task": "[build] T-12657 cancelled redraw mend",
    "model": "opus",
    "started": "2026-12-24T08:59:05.161Z",
-   "seconds": 1712,
+   "seconds": 2049,
    "finished": null,
    "effort": "high"
   },
@@ -91,7 +91,7 @@
    "task": "[build] T-9809 replay onto main",
    "model": "opus",
    "started": "2026-12-24T08:59:11.029Z",
-   "seconds": 1706,
+   "seconds": 2043,
    "finished": null,
    "effort": "high"
   },
@@ -100,7 +100,7 @@
    "task": "[build] T-8713 smaller theme value",
    "model": "opus",
    "started": "2026-12-24T08:59:17.307Z",
-   "seconds": 1700,
+   "seconds": 2037,
    "finished": null,
    "effort": "high"
   },
@@ -109,7 +109,7 @@
    "task": "[build] T-12386 red rename test",
    "model": "opus",
    "started": "2026-12-24T09:04:30.611Z",
-   "seconds": 1387,
+   "seconds": 1723,
    "finished": null,
    "effort": "high"
   },
@@ -118,7 +118,7 @@
    "task": "[test] T-12240 host part 4 twice",
    "model": "opus",
    "started": "2026-12-24T09:11:37.688Z",
-   "seconds": 960,
+   "seconds": 1296,
    "finished": null,
    "effort": "high"
   },
@@ -127,7 +127,7 @@
    "task": "[build] charts: grown pie keeps numbers",
    "model": "opus",
    "started": "2026-12-24T09:15:22.658Z",
-   "seconds": 735,
+   "seconds": 1071,
    "finished": null,
    "effort": "high"
   }
@@ -211,12 +211,12 @@
   "usage_pct": 46.8,
   "work_pct": 100.0,
   "all": {
-   "pct": 37.3,
+   "pct": 39.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-24T01:26:23.889741-05:00"
+   "read_at": "2026-12-24T02:22:40.738465-05:00"
   },
-  "read_at": "2026-12-24T09:27:00+00:00",
+  "read_at": "2026-12-24T09:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -286,18 +286,6 @@
     "src": "plan-b"
    },
    {
-    "lane": "b2",
-    "task": "T-11890",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix six Builder UI tests that fail on the MacBook",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-24T01:24:07-05:00",
-    "n": "Jeremy",
-    "src": "plan-b"
-   },
-   {
     "lane": "b3",
     "task": "T-10074",
     "k": "fix",
@@ -361,14 +349,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T04:23:00-05:00",
+   "at": "2026-12-24T04:33:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T04:27:00-05:00",
+  "at": "2026-12-24T04:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -648,9 +636,19 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-24T09:27:20Z",
+  "at": "2026-12-24T09:33:14Z",
   "s": {
-   "T-8861": [
+   "T-11890": [
+    "mergeq",
+    "1st to merge",
+    1798104674545
+   ],
+   "T-12604": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
+   "T-12351": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -658,7 +656,7 @@
    "T-12387": [
     "testq",
     "2nd for a Simulator",
-    1798102940677
+    1798102994545
    ],
    "T-12386": [
     "merged",
@@ -674,13 +672,17 @@
    ]
   },
   "nm": {
-   "T-8861": "Keep the Gallery's community store in iCloud",
+   "T-11890": "Fix six Builder UI tests that fail on the MacBook",
+   "T-12604": "Add the Builder block that holds your code",
+   "T-12351": "Say when a List hides rows",
    "T-12387": "Tidy Projects and the Gallery's first screens",
    "T-12386": "Open a layer on its options, extras in groups",
    "T-9181": "Show the message box when an AI chat resumes"
   },
   "wk": {
-   "T-8861": "Idris",
+   "T-11890": "Operator",
+   "T-12604": "Pernille",
+   "T-12351": "Pernille",
    "T-12387": "Idris",
    "T-12386": "Idris",
    "T-9181": "Idris",
@@ -688,11 +690,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-24T09:27:20Z",
+  "at": "2026-12-24T09:33:14Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 1,
@@ -701,12 +703,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
-    "held": 17967,
+    "held": 17973,
     "retry": null,
-    "parked": 1565
+    "parked": 1571
    },
    "cur": [],
    "ld": [
@@ -716,8 +718,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-24T09:27:22Z",
-    "ld": 5.16,
+    "at": "2026-12-24T09:32:37Z",
+    "ld": 4.42,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -733,56 +735,56 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-24T09:23:53Z",
-    "ld": 21.35,
+    "at": "2026-12-24T09:29:30Z",
+    "ld": 31.97,
     "c": 12,
     "sb": 2,
     "dk": [
-     340.7,
+     336.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 9,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 1,
+   "parked": 8,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-24T09:32:00+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 8,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 1,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-24T09:27:37+00:00"
+   "at": "2026-12-24T09:33:14+00:00"
   },
   "bl": {
    "n": 18,
-   "at": "2026-12-24T09:27:20+00:00"
+   "at": "2026-12-24T09:33:14+00:00"
   }
  },
  "fw": {
-  "at": 1798104361,
+  "at": 1798104736,
   "s": [
    [
     "main",
@@ -1087,7 +1089,7 @@
     1798103453,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -1121,7 +1123,15 @@
     "T-1033/Idris",
     "building",
     0,
-    [],
+    [
+     [
+      "T-8861",
+      1,
+      0,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1156,15 +1166,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-11890/Operator",
-    "building",
-    0,
-    [],
     0,
     0
    ],
@@ -1391,7 +1392,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798104440,
+  "at": 1798104794,
   "n": 5,
   "j": [
    [
@@ -1405,9 +1406,21 @@
     0,
     null,
     1798104159
+   ],
+   [
+    "T-12735",
+    0,
+    null,
+    1798104554
+   ],
+   [
+    "T-11890",
+    0,
+    null,
+    1798104721
    ]
   ],
-  "wn": 1
+  "wn": 3
  },
  "operators": [
   {
@@ -1461,15 +1474,6 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-24T01:24:07-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
    "t": "Work session \u2013 3 tasks",
    "at": "2026-12-24T01:29:11-05:00"
   }
@@ -1493,12 +1497,12 @@
  ],
  "agents_now": {
   "main": 7,
-  "lanes": 6,
-  "total": 13,
-  "at": "4:27 AM",
+  "lanes": 5,
+  "total": 12,
+  "at": "4:33 AM",
   "why": "",
-  "at_iso": "2026-12-24T09:27:00+00:00",
+  "at_iso": "2026-12-24T09:33:00+00:00",
   "started": "3:50 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:27 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 3:50 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:33 AM ET</p></section>"
  }
 }

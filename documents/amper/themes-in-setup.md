@@ -204,7 +204,7 @@ with AI never disagree with the row. **Second: 10 to 12**, once 11 is filmed on 
 
 ## What the review found
 
-Idris, who wrote none of this, tried to prove it wrong ([review.md](review.html)). He agrees with the way chosen.
+Idris, who wrote none of this, tried to prove it wrong ([review.md](review-2.html)). He agrees with the way chosen.
 What he found, now changed here:
 
 - Deleting a theme would have undressed a placed copy.

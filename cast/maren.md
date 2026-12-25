@@ -32,7 +32,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Joined 2026-10-23 as Product and visual designer, reporting to Ines. Hired in round 2026-10-23-designer.
 - Offer: 7400 credits a month. Probation task: Designer probation (ops/board.md): (a) site v2 second pass inside option B with its three fixes, live within the site-v2.md section 5 budgets, Wrenna's QA passing at 390 px and desktop; (b) app icon and App Store screenshot system drawn by code, two or three options each, source in the repo, posted for <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> approval after Ines reviews the selling job. Due Day 8, 2026-10-29. Conditions in story/hiring/2026-10-23-designer/decision.md.
 - What I want: One system that the whole company can read, for the site and the app, with the source in the repo. I want to see a product page a stranger trusts in three seconds, and I know I need help with the paywall and the App Store screens. I would like to be the person who says when a constraint has made an option impossible, and who does not quietly work around it.
-- Round records: story/hiring/2026-10-23-designer/decision.md, story/hiring/2026-10-23-designer/interview-idris-maren.md, story/hiring/2026-10-23-designer/interview-ines-maren.md
 
 ## Open
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
@@ -58,6 +57,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12825 Home and music permissions. Lesson: read Apple's licence before the API
 - 12-25 T-12882 settings list (copy). Lesson: after a trim, read what went
 - 12-25 T-12975 test report plan (copy). Lesson: follow a "left out" promise down every other road, the chat too
+- Round records: story/hiring/2026-10-23-designer/
+- 12-24 T-12795 Pages pictures. Lesson: a question names all that goes (ticks too)
 {% endraw %}
 
 

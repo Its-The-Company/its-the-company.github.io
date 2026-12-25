@@ -1142,6 +1142,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-24 5:20 PM ET** ((private)): After a change in Edit Widget the widget shows the new picture at once and never an error card for that change; built as top priority with the Edit Widget work.
 - **2026-12-24 5:30 PM ET** ((private)): Choosing a widget in Edit Widget fills in all its settings at once, each row holding one named setting at its value from Setup, instead of empty rows named Setting that appear one by one.
 - **2026-12-24 7:15 PM ET** ((private)): The three Builder requests left (Setup tab, size swipe, refresh name and real sizes) are finished first, and tapping a widget opens the right screen: a Builder widget opens in the Builder on that widget (T-8092, right after T-10080), a Gallery widget with a settings page opens that page, and a choice under When tapped wins
+- **2026-12-24 7:25 PM ET** ((private)): Option A of #646 is approved: the app may hold and run numpy, Pillow, Beautiful Soup, python-dateutil, icalendar, feedparser, Astral and segno with the plain-Python libraries they need, and the eight already included, from their makers' published files pinned to one exact copy, on the Mac mini, the MacBook and the test iPhone and in TestFlight; the company may read these downloaded library files in their own folder and nothing outside it; any other compiled library, and installing by name, is a new question; the App Store version waits for numpy's final release
 {% endraw %}
 
 </div>

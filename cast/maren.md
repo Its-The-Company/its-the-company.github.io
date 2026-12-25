@@ -61,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-25 T-10080 Setup tab look: nearly, 7 must mends (coord/T-10080-maren-look.md). Lesson: look for the button that is in the code but not in the picture
 - 12-25 T-12830 where a move is set, draft in coord/T-12830-maren (no copy). Lesson: ask what the number means at the next count
 - 12-25 T-13111 one code editor, answers in coord/T-13111-maren.md. Lesson: count the taps on the way back; a line only some files have moves the code
+- 12-25 T-13135 thirty looks as Weather and Time, 390fd4645d (copy). Lesson: check a drawn chart against its numbers; a blended bar looks fine and lies
 {% endraw %}
 
 

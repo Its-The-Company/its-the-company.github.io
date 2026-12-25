@@ -36,7 +36,7 @@ screen it ends on must show names only. See "## Recommendation".
   measured against. The person adds **one tile at a time**: tap a free place, App, Choose app, pick a kind (Chat,
   Mail, Camera, Maps, Music, Notes, Shop, Fitness, Phone, Browser, Shortcut, Other; `LayoutAppKind`), and type a name.
   The tile is that kind's SF Symbol and the name, never the app's icon ("Its symbol and your name. PyWidget can't
-  show other apps' icons.", `LayoutAddWords.appFooter`). Nothing is read from the phone. Re-creating a full first
+  show other apps' icons."; T-11548 has since removed this screen and its words). Nothing is read from the phone. Re-creating a full first
   page (about 20 apps and a 4-app dock) this way takes about 24 rounds of tap, pick and type.
 - **Kept as it is:** no other company's icon is ever drawn (ADR-013 s1.5; designer doc s1 "Apps"). Every option below
   gives **names** only. An option that would show real icons, or a screenshot behind the grid, goes back to ADR-013's

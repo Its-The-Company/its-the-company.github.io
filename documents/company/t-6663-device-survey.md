@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, 12-19 evening. The board line (an Investor #561 c7875661940) asks for both suites to run once each on the phone with tools/xc_run.sh --device (T-10496), with every failure sorted into either a real bug (a new\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-survey.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 63 · Wed Dec 23</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -113,7 +113,7 @@ this Simulator" until they read it another way. To be confirmed by the first UI 
 The line's Links name only T-10496 (the `--device` path, which works). The checks come from its text and the
 Operator's list in ops/board_notes/T-10497.md. "Not yet run" means no test or step for it has run on the phone. Several of
 their lines were closed or combined on 12-22; each entry names the line that has the check now. "The App Group" is section 5:
-the Investors said yes on 12-23, it isn't built yet, and T-12477 builds it.
+the Investors said yes on 12-23, and on 12-25 it stopped at a step in the Apple account that Xcode doesn't make (T-12477).
 
 - T-10496 (`--device`): works. Builds, installs and runs every shard here.
 - T-8657: done. LayoutDesignerUITests, 20 of 20 passed (12-22 8:32 AM), the double tap into the Builder among them.
@@ -719,8 +719,9 @@ BuilderComponentsUITests failed on T-12003's fault on 12-22.
 - T-10582 (tests, P2): Make the unit suite read true on a phone (B, C, D, H, and reading the 13). 12-22: 10 failures left, 8
   of them T-10581's; the other two tests have passed on the phone since.
 - **T-12477 (test, P2; filed 12-23): Let phone tests read the widgets' shared folder.** Its design is section 5. The
-  Investors said yes on 12-23, 5:42 PM ET (an Investor #631), so it can start; it isn't built. Until it is, no test that puts a
-  widget's files there itself, or reads what the widget wrote, can run on the phone.
+  Investors said yes on 12-23, 5:42 PM ET (an Investor #631). Tried on 12-25: Xcode doesn't join the group to the test
+  runner's App ID, so it waits for that step in the account (section 5). Until then, no test that puts a widget's files
+  there itself, or reads what the widget wrote, can run on the phone.
 - **T-12476 (test, P1; filed 12-23): Run the phone survey's leftover tests.** Everything in section 3e that has not run or is
   owed a rerun.
 - T-11022 (fix, P1): Make + on Projects open its sheet on phones (shard 4, 28 tests; section 3a). 12-21: not reproduced
@@ -729,7 +730,7 @@ BuilderComponentsUITests failed on T-12003's fault on 12-22.
   reproduced with the launch wait; 18 of 18 passed on their first try (section 3b). Closed 12-22.
 - The Investors' step in section 3 is done (automation works on 12-20).
 
-### 5. How the UI tests can read the App Group on a phone (design, 12-22, not built)
+### 5. How the UI tests can read the App Group on a phone (design, 12-22; tried 12-25, waits for one account step)
 
 **The gap.** 63 lookups in 26 UI test files need `group.app.pywidget`: they put a widget's files there first, then read
 its run rows and drawn trees while the Home Screen is up. The Simulator's runner finds it as a host folder. A phone's
@@ -752,9 +753,33 @@ change; a sign-in or a price stops the work and goes to the Investors. T-12477 b
 
 **What it needs from the Investors.** A yes to one change in the Apple developer account: the runner's App ID
 (`app.pywidget.PyWidgetUITests.xctrunner`) registered with the App Group `group.app.pywidget`. As far as I know it costs
-nothing. `xc_run.sh --device` passes `-allowProvisioningUpdates`, so Xcode may make that change by itself on the first
-build with the entitlement. That is why it isn't built or tried: T-6663's plan says a run makes no account change, and
-the account is the Investors'.
+nothing. `xc_run.sh --device` passes `-allowProvisioningUpdates`; on 12-22 we thought that Xcode might then make the
+change by itself on the first build with the entitlement. It didn't (below).
+
+**What happened on 12-25: half of it is there, and Xcode doesn't finish it.** Four phone builds, none of which passed
+(each exit 65). No sign-in, terms or price was shown.
+
+1. Two builds of the tests with the entitlement on PyWidgetUITests (10:49 AM and 10:59 AM ET) were refused: "Entitlement
+   com.apple.security.application-groups not found and could not be included in profile." Xcode made no entry for the
+   runner, only its wildcard profile again. Why is not settled. Xcode 27.1's own list of capabilities doesn't name UI test
+   targets among the kinds App Groups is for, but it doesn't name app extensions either, and ours have the group.
+2. A stand-in app target with the runner's App ID and this group (11:09 AM), built once in a scratch folder, never installed
+   and not in the repository. After it, Xcode had a development profile for `app.pywidget.PyWidgetUITests.xctrunner`, with
+   App Groups in it and the list of groups empty. So the entry came from the stand-in, not from the tests' own build.
+3. The tests' own build again (11:12 AM): "Provisioning profile ... doesn't match the entitlements file's value for the
+   com.apple.security.application-groups entitlement." Xcode made the profile again, and its list was still empty.
+
+**Phone runs without the entitlement still work.** The unchanged project was then built for the phone and ran one UI test
+(11:22 AM to 12:03 PM): BuilderEditingRoomUITests/testRowsAndTheTopLineAtTheLargestTextSize passed. Xcode signs the test
+runner with the new profile now, not the wildcard one.
+
+What is missing is one step in the account, by an Investor (asked on #654, 12-25): join `group.app.pywidget`, and no other group, to the App ID
+`app.pywidget.PyWidgetUITests.xctrunner`. We make no further account change. The three edits are written and kept out of
+the repository, because with the entitlement every phone build of the UI tests is refused. No finished build has compiled
+them yet: their Simulator run (the first check and RunLogUITests) waited for a runner twice on 12-25 and never started, so
+it is owed before they go in. They are in
+/Volumes/SANDISK SSD/company-scratch/T-12477-idris/app-group.patch; when the group is joined, apply it, run
+`xcodegen generate`, build for the phone, and read in the runner's profile that it names the group.
 
 **If the answer is no.** The app carries the files for the test, in Debug only: launched with a list of files to write or
 read, it does so and shows the contents in an accessibility value. It needs new app code, and an answer only while the
@@ -764,6 +789,25 @@ app's own code, so the second choice.
 **Ruled out.** `devicectl device copy from --domain-type appGroupDataContainer`: refused for the folders we use, error
 11007, only Library, Documents and tmp may be copied (T-10618, 12-21). Export measurements (the gate build) still gets the
 tap and run rows off the phone after a run, but a test can't read them while it runs.
+
+### 6. App Group runs (12-25)
+
+**None has run on the phone.** No build that holds the App Group could be signed, so every check below is "not run", none of
+them is a pass or a failure, and each waits for the account step in section 5. T-12477 has them all, except where a line says
+otherwise.
+
+- First check, BuilderAddOneSeenTests/testABuilderMadeAddOneCountsUpOnTheHomeScreen: not run.
+- T-8088, WidgetKitCheckTests/testYZDiceRollRunsInTheWidgetOnIOS27: not run. It also needs a build with the widget's own
+  Python on (PYWIDGET_LANE_FORCED); in a plain Debug build it skips.
+- T-8943, WidgetKitCheckTests/testT2TapStagesOnScreen: not run. It also needs `--env TEST_RUNNER_TAP_STAGES=log`.
+- T-7042, TestAnimationRateUITests: not run.
+- T-0703, the extension's time zone read on a phone: not run. No UI test does it; T-10613 has it.
+- The rest of WidgetKitCheckTests, ControlCenterTests, FailedBuilderMarkUITests, HabitsFocusUITests, HoldProbeUITests,
+  NewProjectChooserTests: not run.
+- RunLogUITests: not run. One of its tests, testEditorSaveFailedRunAndAKilledRunAfterRelaunch, will skip on a phone even with
+  the group, since it reads the app's own folder, which no other program can open there.
+- 11 tests of PremadePageUITests, 2 of ProjectSetupUITests, and
+  ImportHintUITests/testPackagesFromSettingsActivityGoesBackToActivity: not run.
 
 ## Evidence
 

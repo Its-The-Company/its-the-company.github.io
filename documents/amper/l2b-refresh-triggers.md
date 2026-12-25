@@ -451,12 +451,12 @@ Reading: inside the app a cold tap now waits about **190 ms less** (300 to 112, 
 </div>
 
 
-Same Simulator (kept up since 3:48 PM, rebooted once at 5:14 PM), each run begun at 1-min load 9.5 / 10.1 / 7.7 (12-08 4:29 PM, 5:20 PM, 5:25 PM) after the gate's checks; during the runs load went 6.3-13.7, 7.4-26.2 and 5.8-14.2 [load.log in each folder]. Reading: the part after the app's own start fell by about 127 ms (697 to 570, 18%), a cold tap by about 146 ms in the median (3210 to 3064, 4.5%), and the spread between taps (the pre-`init` second, 1.8 to 2.8 s) is bigger than either, so the whole-tap figure alone does not show it. Warm taps did not change, as expected (their median moves 26 ms, inside the noise). The before has one run of 4 taps; a second would narrow it. **Checks still to run (T-7406 is a partial):** the whole PyWidgetTests target ran once on the private Simulator at 12-08 5:45 PM (ops/runs/xcodebuild-20261208-174531.log): 4521 run, 5 skipped, EarlyPythonStartTests and LaunchWarmupsTests passed, and 12 ProStoreTests failed twice each with "StoreKit did not answer within 30.0 s" (the StoreKit test daemon on that Simulator; the change does not run in the unit-test host, which has no early start). Their rerun on the shared Simulator got exit 75 (load) and was not made; a second "before" run and the phone figure (M1) are also still to run.
+Same Simulator (kept up since 3:48 PM, rebooted once at 5:14 PM), each run begun at 1-min load 9.5 / 10.1 / 7.7 (12-08 4:29 PM, 5:20 PM, 5:25 PM) after the gate's checks; during the runs load went 6.3-13.7, 7.4-26.2 and 5.8-14.2 [load.log in each folder]. Reading: the part after the app's own start fell by about 127 ms (697 to 570, 18%), a cold tap by about 146 ms in the median (3210 to 3064, 4.5%), and the spread between taps (the pre-`init` second, 1.8 to 2.8 s) is bigger than either, so the whole-tap figure alone does not show it. Warm taps did not change, as expected (their median moves 26 ms, inside the noise). The before has one run of 4 taps; a second would narrow it. **Checks as they stood on 12-08:** the whole PyWidgetTests target ran once on the private Simulator at 12-08 5:45 PM (ops/runs/xcodebuild-20261208-174531.log): 4521 run, 5 skipped, EarlyPythonStartTests and LaunchWarmupsTests passed, and 12 ProStoreTests failed twice each with "StoreKit did not answer within 30.0 s" (the StoreKit test daemon on that Simulator; the change does not run in the unit-test host, which has no early start). Their rerun on the shared Simulator got exit 75 (load) and was not made; a second "before" run was not made on this Simulator either. The phone's figures came on 12-24 (the iPhone SE rows below).
 
 **The dice and the Builder's Add 1, before and after the fixes built (T-7406, 12-16, Idris).** Method: T-8943's `TapStagesTests` (the touch is XCTest's own "Synthesize event" line, joined by `ops/evidence/T-9119/touch_times.py`; the first change is the first screenshot that differs from the rest picture, so it is the start of the tumble, good to about plus or minus 85 ms, Evan's bar of #530), the plain build (no lane: the App Store's path, iOS 27 runs the dice's Python in the app in the background), the MacBook runner's iPhone 17e Simulator, iOS 27.2, Debug, Dice and the rules counter, 3 cold taps (app stopped first) and 3 warm ones each. **It was not an idle Mac:** the runner works up to 4 jobs at once (`parallel: 4` in each job's result.json) and the two jobs below started at 1:43 AM and 1:44 AM ET on 12-16, so they ran side by side; the order of the rows is a comparison on the same runner and the same tree but not a measurement made alone. The figures are in `bench/t7406-tap-wait/2026-12-16/` (`taps.jsonl`, `summary.txt`, `touch.txt` of each).
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:1521px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 6. Tap speed: where the 1 to 2 seconds go, and what would shorten them, scrolls sideways" style="--tw:1600px" markdown="1">
 
 | After (T-7406) | Dice, warm: touch to first change | Dice, cold: touch to first change | Dice, cold: app process age when `perform()` returns | Dice, cold: age at Python ready |
 |---|---|---|---|---|
@@ -466,17 +466,24 @@ Same Simulator (kept up since 3:48 PM, rebooted once at 5:14 PM), each run begun
 | Before fix 3 (with an extension already running, as the after row's was: the first cold tap of J-20261216-0212-land-chk-a5ab71-1-32f8a8, the "After, fix 1 and fix 2" tree, main 0390bce6b3, plus a Debug-only mark; the Roll through the app in the plain build, the App Store's path; that tree has T-8943's check cut (49bd9cf49d) as the job below does, while T-8943's own 12-14 Before run, J-20261214-0228-land-chk-a5ab71-1-321b27, came before that cut, so it is not the before of fix 3. **One tap**, another job and day than the after) | 968 ms (956 to 979; the row above) | **3,049 ms** (one tap: the app stopped, the extension 394 s old) | 2,281 ms | 2,100 ms |
 | After fix 3 (12-14: T-8088's lane, the Roll's Python runs inside the widget; **the gate (TestFlight) build only**, the lane is off in the App Store build, which still takes the row above; T-9119's J-20261214-0654-land-chk-a5ab71-1-1372f1, the same runner, Simulator and method, section T-9119 step 4) | **954 ms** (953 to 968) | **950 ms** (949, 952: the app stopped, the widget's extension already running, 173 and 183 s old; a tap on a new extension **not measured**, so the 5,200 ms of a new extension above has no after) | the app plays no part | not recorded |
 | Fix 3, T-8088's own seen run (main 324b2c2276, 12-19 11:25 AM, the Mac mini's iPhone 17e Simulator with iOS 27.0, `gate_session_build.sh --seen`; another Mac, iOS and test, so not a row to compare with the ones above; its evidence file is on main, not yet in this branch) | Roll 1,083 and 1,355 ms, Flip 1,515 ms (every tap in the widget, in a running extension; warm and cold not told apart) | (as warm) | - | - |
+| Before fix 1, 12-24, iPhone SE, side `off` (**marks, not pictures: from the touch to the widget's new drawing returned to iOS, not what a person sees**; method, load and what `on` is not: "The pair" below; iOS 27.3, commit 872053f348, 24 taps) | 1,523 ms (1,428 to 1,663; 12 taps; the second Roll, 11 to 17 s after the cold one: PyWidget still running from it, suspended, and the extension new, under 0.1 s old) | extension running 1,871 ms (1,762 to 1,963; 3 taps); extension new 1,860 ms (1,786 to 2,001; 9 taps) | running 553 ms (471 to 603; 3); new 488 ms (459 to 641; 9) | running 284 ms (241 to 333; 3); new 259 ms (241 to 376; 9) |
+| After (T-7406), fix 1, and before fix 3, 12-24, iPhone SE, side `on` (the same run, build and marks; 24 taps) | 1,511 ms (1,475 to 1,557; 12 taps; PyWidget and the extension as in the row above) | extension running, about 22 s old, 1,749 ms (1,687 to 1,803; 3 taps, and 1 left out whose dice never changed); extension new 1,846 ms (1,754 to 1,962; 8 taps) | running 449 ms (432 to 508; 3); new 471 ms (436 to 512; 8) | running 230 ms (214 to 254; 3); new 229 ms (217 to 240; 8) |
+| After (T-7406), fix 3, 12-24, iPhone SE, side `lane` (the same run, build and marks; TestFlight builds only; 24 taps) | 1,030 ms (987 to 1,058; 11 taps, and 1 left out whose dice never changed; the second Roll, 11 to 17 s after the cold one: **PyWidget not running, as for all 24 taps of this side**, and the extension running, 17 to 93 s old) | extension running, about 22 s old, **1,194 ms** (1,184 to 1,241; 3 taps); extension running, 32 to 82 s old, 1,015 ms (1,007 to 1,206; 8 taps); extension new 1,242 ms (**one tap**) | the app plays no part | the app plays no part |
 | Fix 4 (iOS 26 only) | built only in the held patch 00494d4ec7, **not in this build** and not measured; it waits on `WK_OS=26 testWholeWidgetTapRunsWithoutOpeningPyWidget` passing on an iOS 26.0 Simulator, and it does not touch an iOS 27 tap | | | |
 | Fixes 5, 6 and 7 | not built: 5 is Guideline 2.5.4's question (the Investors'), 6 buys nothing on these taps (Python is ready before the tap arrives), 7 is iOS's own step (reasons below) | | | |
 
 </div>
 
 
-Reading, said plainly. **Fix 1 shortens what our code can reach on a cold tap, by about 0.35 to 0.4 s; the whole-tap figures are too few to say whether a person sees it.** The app's side, from the process's creation to Python being ready for the tap and to `perform()` returning, is 348 ms and 391 ms shorter in the median with the early start (three of three taps each side, non-overlapping: 2,080 to 2,305 against 2,446 to 2,561, and 2,253 to 2,493 against 2,632 to 2,794). The touch to first change cannot be set side by side as two medians: the before's two taps met extensions of different ages (3,712 ms with one 189 s old, 6,258 ms with a new one), and the after's three all met a new extension (4,960 to 5,811, median 5,200). Taken by extension age there is one before tap each way: with a new extension 6,258 against 4,960 to 5,811; with a running one 3,712 against the 3,049 of the next job's first tap (the same tree plus a Debug mark, 394 s old extension). Both point the same way as the app side, but one tap a side, across jobs, in a cold tap whose larger part is iOS's and varies by 0.85 s from tap to tap even with the same extension age (4,960 to 5,811 here), shows nothing; a fair pair is still to run. **Warm taps did not improve** (968 against 1,092 ms; fix 1 does not touch them, and the 124 ms is the two jobs' noise). **Fix 2 cannot move the dice** (its roll is Python; it changes a Builder rules Button's tap, which runs no Python): the counter rows of the same two jobs, a rules widget written for the test with the same `state_action`, are 372 ms warm (368 to 380) and 665 ms cold (594 to 1,343) after, 377 and 384 ms in the other job, against the dice's 968 warm: a Builder-made Add 1 now answers about 2.6 times as fast as the dice when warm (both with a running extension: the counter's 140 to 157 s old, the dice's 11 to 30 s). Cold, the counter's taps met an extension 112 to 131 s old and the dice's 5,200 a new one, so the two are not compared; against the one cold dice tap with a running extension (3,049 ms, the next job) the counter is about 4.6 times as fast, one tap across two jobs. Before fix 2 a Builder Button ran its function through the app, the dice's path. The figure of the Builder-made file itself on the Home Screen is the seen check below.
+**On the iPhone SE (12-24, the three rows above, one run), from the touch to the new drawing returned to iOS.** **Fix 3 shows a gain on a cold tap: about 0.55 s** with the extension running and about 22 s old on both sides (1,749 to 1,194 ms, 3 taps each, no overlap). The other 8 cold taps in the widget met an extension 32 to 82 s old (median 1,015 ms), and no tap through the app met one that old, so they are compared with nothing; with a new extension fix 3 has one tap. **A second Roll 11 to 17 s after the first** took 1,511 ms through the app and 1,030 ms in the widget, about 0.5 s less, no overlap. That compares the two routes each in the state its own first Roll leaves, not one state on both: through the app PyWidget was still running and the extension was new; in the widget PyWidget was not running and the extension was. **A Roll in the widget while PyWidget runs was never measured,** so nothing here says what fix 3 gives then. **Fix 1 shows no gain a person could notice:** warm 1,523 against 1,511 ms; cold with a new extension 1,860 against 1,846, the spreads lying over each other; with the extension running 1,871 against 1,749, but three taps each and overlapping. What it does move is Python being ready, about 30 ms earlier in the app's life (259 to 229 ms, new extension), not the 0.35 s of the Simulator: on this phone the app's whole start to `init` took 37 ms, not 1.7 s. The time to the first change on the screen has not been measured on a phone for these sides.
+
+Reading, said plainly (12-16, the Simulator). **Fix 1 shortens what our code can reach on a cold tap, by about 0.35 to 0.4 s; the whole-tap figures are too few to say whether a person sees it.** The app's side, from the process's creation to Python being ready for the tap and to `perform()` returning, is 348 ms and 391 ms shorter in the median with the early start (three of three taps each side, non-overlapping: 2,080 to 2,305 against 2,446 to 2,561, and 2,253 to 2,493 against 2,632 to 2,794). The touch to first change cannot be set side by side as two medians: the before's two taps met extensions of different ages (3,712 ms with one 189 s old, 6,258 ms with a new one), and the after's three all met a new extension (4,960 to 5,811, median 5,200). Taken by extension age there is one before tap each way: with a new extension 6,258 against 4,960 to 5,811; with a running one 3,712 against the 3,049 of the next job's first tap (the same tree plus a Debug mark, 394 s old extension). Both point the same way as the app side, but one tap a side, across jobs, in a cold tap whose larger part is iOS's and varies by 0.85 s from tap to tap even with the same extension age (4,960 to 5,811 here), shows nothing; a fair pair was never run on a Mac, and the iPhone SE's (above) stands in for it. **Warm taps did not improve** (968 against 1,092 ms; fix 1 does not touch them, and the 124 ms is the two jobs' noise). **Fix 2 cannot move the dice** (its roll is Python; it changes a Builder rules Button's tap, which runs no Python): the counter rows of the same two jobs, a rules widget written for the test with the same `state_action`, are 372 ms warm (368 to 380) and 665 ms cold (594 to 1,343) after, 377 and 384 ms in the other job, against the dice's 968 warm: a Builder-made Add 1 now answers about 2.6 times as fast as the dice when warm (both with a running extension: the counter's 140 to 157 s old, the dice's 11 to 30 s). Cold, the counter's taps met an extension 112 to 131 s old and the dice's 5,200 a new one, so the two are not compared; against the one cold dice tap with a running extension (3,049 ms, the next job) the counter is about 4.6 times as fast, one tap across two jobs. Before fix 2 a Builder Button ran its function through the app, the dice's path. The figure of the Builder-made file itself on the Home Screen is the seen check below.
 
 **What a cold dice tap's 5.2 s is made of now (found in these taps, not yet cut).** Of the 5,200 ms: 600 ms until `tap()` returns (the test's own call), about 1,850 ms until the app's intent begins (the app's process, 1,685 to 1,947 ms old when `PyWidgetApp.init` begins: the loader on this Simulator, T-7406 12-09), about 0.2 s of our own work in `perform()`, and then **1,885 ms from `perform()` returning to iOS asking the widget extension for its timeline, while the app is idle** (no mark of ours falls in it). In all three cold taps that timeline call went to a **freshly created extension process**, 1,767 to 2,050 ms old when its first timeline began (a new pid each time; the warm taps and the counter's taps reached an extension 11 to 157 s old). So on a cold tap the extension's own start, the same kind of loader cost the app showed in 12-09 (it links WidgetKit, SwiftUI and `Python.xcframework`; this job took no count of its loaded images, the next job did: 810, below), is about as long as the app's. It is iOS's to start; what is ours is what the extension links and runs before `getTimeline`. **Measured in the next job** (12-16, J-20261216-0212-land-chk-a5ab71-1-32f8a8, the same plain build with a Debug-only mark `ext: bundle init` in `PyWidgets.init`, the extension's first line of ours; `bench/t7406-tap-wait/2026-12-16/extension-probe-and-seen/`): in the 3 cold dice taps whose extension was new, `PyWidgets.init` ran at **1,620, 1,637 and 1,751 ms** of the process's age with **810 dyld images loaded, Python's among them**, and the first timeline began 79 to 102 ms after it. The fourth cold tap (the first of the job) met an extension 394 s old and its touch to first change was 3,049 ms against 5,040 to 5,215 (median 5,071) for the three with a new extension (1.6 to 1.75 s old at our first line): **the extension's cold start is about 2 s of a cold dice tap**, the app's about as much. So 1.6 to 1.75 s of an extension's cold start is **before any line of ours**: the loader, the same cost the app showed (the cold dice touch to first change in that job: 3,049, 5,071, 5,040, 5,215 ms, median 5,055; the warm tap 997 ms). A lighter link might cut part of it (Python loaded on first use, as T-7877 did for StoreKit), but Python is one image of 810, so the gain is not shown and is not claimed; the other 800 are SwiftUI's and WidgetKit's and the system's. Not built.
 
-**Found (12-19): GameKit brings StoreKit and PhotosUI back into the app's launch; the test scheme does not.** The app's `dyld images` mark in the jobs above (the "After" tree, main 0390bce6b3) reads `dyld images 1200 (StoreKit loaded, PhotosUI loaded)` at `app init begins`, 1,685 to 2,026 ms after the process was created, though T-7877 (12-09, iOS 27.0 Simulator) had brought that to 394 ms and 599 images by loading both on first use. The cause is `import GameKit` in App/Device/GameCenterCall.swift (T-7993's Game Center carrier, on main from 282893f675, 12-14), the app's only GameKit import: on the iOS 27.0 Simulator a one-file app that links GameKit and nothing else of ours loads **1,195 images with StoreKit and PhotosUI among them** at its first line, against 504 for UIKit alone; none of the other 22 system frameworks the app links loads either (504 to 574 images), and all 23 together give the same 1,195 as GameKit alone (`bench/t7406-tap-wait/2026-12-19/gamekit-probe/results.txt`, 6:36 PM to 6:45 PM ET, Mac mini, load 35 to 57; the image counts do not depend on the load, the milliseconds do: 1,885 to 2,282 ms with GameKit; without it, UIKit alone took 276 and 339 ms and each of the other 22 alone 260 to 409 ms). The dates agree: the 12-14 lane job (daddd094, before 282893f675) has the app at 597 images with neither loaded and `app init begins` at 358 to 412 ms on the same MacBook runner, iOS 27.2 and the same scheme (`ops/evidence/T-8943/lane-before/`); every plain run since 12-16 has 1,198 to 1,200 with both loaded, on iOS 27.2 (MacBook) and 27.0 (Mac mini, 12-19, taps 4:34 PM to 4:42 PM). The scheme's StoreKit configuration (`PyWidget.storekit`) is not it: the probe has no scheme and no XCTest. A Release build links GameKit too, so it loads the same frameworks; the cost on a phone is not measured (the 1.5 to 2 s is a Simulator figure). `scripts/check_deferred_links.py` missed it because it follows only the app's own `@rpath` frameworks, not what a system framework loads. **The extension's lead:** StoreKit alone gives 809 images (1,826 ms at the first line under that load; WidgetKit, SwiftUI and StoreKit together also 809, at 1,808 ms), the widget extension's 810 at `PyWidgets.init` in the 12-16 probe above; the 12-19 `PyWidgetExtension.appex` links StoreKit (Shared/ProEntitlement.swift and Shared/TesterPro.swift read it there). So a cold tap that meets a new extension likely waits about 1.5 s for StoreKit's images in the extension too. Not built in this slice. **The fix and its pair (12-19 evening, not done):** the fix is T-7877's pattern again: GameKit's own calls move into DeferredKit, behind plain values in DeferredKitAPI, and `check_deferred_links.py` bans GameKit. It is written but not in the app's tree (ops/plans/T-7406-gamekit-deferred.patch). On the Mac mini its one build (7:03 PM ET) compiled the app and DeferredKit and then failed the new link check (`PyWidget.debug.dylib links ... GameKit`). The cause is the patch itself: it left `- sdk: GameKit.framework  # T-7993` in project.yml's app target, so that build's link line passed `-framework GameKit`, with no `-dead_strip_dylibs`, and the app links GameKit whatever its objects import (Pernille's review, 12-19). I first put the failure down to stale object files compiled at 10:15 AM ET still carrying GameKit's autolink; no committed record shows that, and the link line explains the failure alone, so that reading is withdrawn: a fresh DerivedData would fail the same way. The patch, regenerated on 12-19 evening, now removes that line too; after applying it, `xcodegen generate`, then a clean build. A build passing the check is not yet shown. **12-20 (lane a2, Idris):** with the patch applied and `xcodegen generate`, a build-for-testing on the Mac mini's existing DerivedData (1:12 AM ET, iPhone 17e Simulator, exit 0, ops/runs/xcodebuild-20261220-011235.log on the Mac mini) ran the Deferred links check and passed it; `otool -L` of the built `PyWidget` and `PyWidget.debug.dylib` lists no GameKit, StoreKit or PhotosUI, and only the embedded, unlinked DeferredKit.framework links GameKit. The whole PyWidgetTests run on it is still owed (two tries queued behind the Mac mini's idle gate and its merge host tests from 1:21 AM to 3:00 AM ET, CPU 0 to 1% idle, 1-min load 6 to 35; neither started), so the patch is still not in the app's tree. No tap run before or after the fix has run since. From 6:43 PM to 7:55 PM ET every other try was refused by xc.sh's idle gate (exit 75; Mac mini CPU 0 to 37% idle, 1-min load 7 to 109). The MacBook runner was not alone either: at its 7:15 PM check-in it was running J-20261219-1914-land-chk (1-min load 5.5); it runs up to 4 jobs at once (`parallel_jobs` in ops/runner_slots.json). The runner's way in for TapStagesTests (`armedOnRunner` flipped in the working tree, as the 12-14 and 12-16 jobs did) was not tried. So the before figure is still the 12-19 seen run above (taps 4:34 PM to 4:42 PM ET) (personal/a3 at 5b1ee8a825, Mac mini, iOS 27.0, 1,198 images, `app init begins` at 1,922 and 2,797 ms, cold dice 5.73 and 6.69 s, not idle). The after figure and the idle-Mac pair the done-when asks for are owed. **12-21 and 12-23: still not on main.** The change without its review fixes (2b02ae84f5) passed the whole PyWidgetTests in a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> copy on 12-21. The file kept now under the patch's name is that change with the review fixes added, and in that form it has never been built: the 12-19 and 12-20 builds above were of the earlier form. What is owed, and why it waits, is in the section "T-7406. The parked work against main" below.
+**Found (12-19): GameKit brings StoreKit and PhotosUI back into the app's launch; the test scheme does not.** The app's `dyld images` mark in the jobs above (the "After" tree, main 0390bce6b3) reads `dyld images 1200 (StoreKit loaded, PhotosUI loaded)` at `app init begins`, 1,685 to 2,026 ms after the process was created, though T-7877 (12-09, iOS 27.0 Simulator) had brought that to 394 ms and 599 images by loading both on first use. The cause is `import GameKit` in App/Device/GameCenterCall.swift (T-7993's Game Center carrier, on main from 282893f675, 12-14), the app's only GameKit import: on the iOS 27.0 Simulator a one-file app that links GameKit and nothing else of ours loads **1,195 images with StoreKit and PhotosUI among them** at its first line, against 504 for UIKit alone; none of the other 22 system frameworks the app links loads either (504 to 574 images), and all 23 together give the same 1,195 as GameKit alone (`bench/t7406-tap-wait/2026-12-19/gamekit-probe/results.txt`, 6:36 PM to 6:45 PM ET, Mac mini, load 35 to 57; the image counts do not depend on the load, the milliseconds do: 1,885 to 2,282 ms with GameKit; without it, UIKit alone took 276 and 339 ms and each of the other 22 alone 260 to 409 ms). The dates agree: the 12-14 lane job (daddd094, before 282893f675) has the app at 597 images with neither loaded and `app init begins` at 358 to 412 ms on the same MacBook runner, iOS 27.2 and the same scheme (`ops/evidence/T-8943/lane-before/`); every plain run since 12-16 has 1,198 to 1,200 with both loaded, on iOS 27.2 (MacBook) and 27.0 (Mac mini, 12-19, taps 4:34 PM to 4:42 PM). The scheme's StoreKit configuration (`PyWidget.storekit`) is not it: the probe has no scheme and no XCTest. A Release build links GameKit too, so it loads the same frameworks; the cost on a phone is not measured (the 1.5 to 2 s is a Simulator figure). `scripts/check_deferred_links.py` missed it because it follows only the app's own `@rpath` frameworks, not what a system framework loads. **The extension's lead:** StoreKit alone gives 809 images (1,826 ms at the first line under that load; WidgetKit, SwiftUI and StoreKit together also 809, at 1,808 ms), the widget extension's 810 at `PyWidgets.init` in the 12-16 probe above; the 12-19 `PyWidgetExtension.appex` links StoreKit (Shared/ProEntitlement.swift and Shared/TesterPro.swift read it there). So a cold tap that meets a new extension likely waits about 1.5 s for StoreKit's images in the extension too. Not built in this slice. **The fix and its pair (12-19 evening, not done):** the fix is T-7877's pattern again: GameKit's own calls move into DeferredKit, behind plain values in DeferredKitAPI, and `check_deferred_links.py` bans GameKit. It is written but not in the app's tree (ops/plans/T-7406-gamekit-deferred.patch). On the Mac mini its one build (7:03 PM ET) compiled the app and DeferredKit and then failed the new link check (`PyWidget.debug.dylib links ... GameKit`). The cause is the patch itself: it left `- sdk: GameKit.framework  # T-7993` in project.yml's app target, so that build's link line passed `-framework GameKit`, with no `-dead_strip_dylibs`, and the app links GameKit whatever its objects import (Pernille's review, 12-19). I first put the failure down to stale object files compiled at 10:15 AM ET still carrying GameKit's autolink; no committed record shows that, and the link line explains the failure alone, so that reading is withdrawn: a fresh DerivedData would fail the same way. The patch, regenerated on 12-19 evening, now removes that line too; after applying it, `xcodegen generate`, then a clean build. A build passing the check is not yet shown. **12-20 (lane a2, Idris):** with the patch applied and `xcodegen generate`, a build-for-testing on the Mac mini's existing DerivedData (1:12 AM ET, iPhone 17e Simulator, exit 0, ops/runs/xcodebuild-20261220-011235.log on the Mac mini) ran the Deferred links check and passed it; `otool -L` of the built `PyWidget` and `PyWidget.debug.dylib` lists no GameKit, StoreKit or PhotosUI, and only the embedded, unlinked DeferredKit.framework links GameKit. The whole PyWidgetTests run on it is still owed (two tries queued behind the Mac mini's idle gate and its merge host tests from 1:21 AM to 3:00 AM ET, CPU 0 to 1% idle, 1-min load 6 to 35; neither started), so the patch is still not in the app's tree. No tap run before or after the fix has run since. From 6:43 PM to 7:55 PM ET every other try was refused by xc.sh's idle gate (exit 75; Mac mini CPU 0 to 37% idle, 1-min load 7 to 109). The MacBook runner was not alone either: at its 7:15 PM check-in it was running J-20261219-1914-land-chk (1-min load 5.5); it runs up to 4 jobs at once (`parallel_jobs` in ops/runner_slots.json). The runner's way in for TapStagesTests (`armedOnRunner` flipped in the working tree, as the 12-14 and 12-16 jobs did) was not tried. So the before figure is still the 12-19 seen run above (taps 4:34 PM to 4:42 PM ET) (personal/a3 at 5b1ee8a825, Mac mini, iOS 27.0, 1,198 images, `app init begins` at 1,922 and 2,797 ms, cold dice 5.73 and 6.69 s, not idle). The after figure of this change is owed, by T-10520 now. **12-21 and 12-23: still not on main.** The change without its review fixes (2b02ae84f5) passed the whole PyWidgetTests in a <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> copy on 12-21. The file kept now under the patch's name is that change with the review fixes added, and in that form it has never been built: the 12-19 and 12-20 builds above were of the earlier form. What is owed, and why it waits, is in the section "T-7406. The parked work against main" below.
+
+**Added 12-24:** on the iPhone SE fix 3 takes about 0.55 s off a cold tap, to the new drawing returned to iOS (3 taps each side at the same extension age), and about 0.5 s off a second Roll seconds later, each route in the state its own first Roll leaves; fix 1 gives nothing a person could notice (the 12-24 rows and their reading above); the pairs on an idle Mac were not made, and T-7406 closes on the phone's pair (Operator, 12-24).
 
 **Each fix, as it stands on 12-19 (T-7406, settled on main; the rows above).** **1** (Python first, editor warm-ups after a window) is built and on main: on the same tree, with and without it, a cold tap's app side is 0.35 to 0.4 s shorter; the whole-tap figures have one before tap for each extension age, so they neither show nor rule out a change a person would see. **2** (Builder rules buttons with no Python, the red mark) merged 12-11 in 89b51a1ad4 and is seen on the Home Screen (12-16); it cannot move the dice, whose roll is Python, and makes a Builder-made Add 1 about 0.37 s warm and 0.67 s cold from the touch in the counter rows. **3** (a Button's Python inside the widget on iOS 27) is T-8088's lane, in the gate (TestFlight) build only: there the dice's first change comes about 0.95 s after the touch, warm or with the app stopped, with the extension already running (173 to 211 s old). Through the app on a tree with the same T-8943 check cut it is 968 ms warm and, with the app stopped and the extension running (394 s old), 3,049 ms (one tap, another job and day): so it does not move a warm tap (14 ms, inside the plus or minus 85 ms of a shot) and takes about 2.1 s off a cold one while the extension is running. The 5,200 ms cold taps through the app met a new extension (1.8 to 2.1 s old) and are not comparable with the 950; the App Store build keeps the app's path, and a tap in the gate build that meets a new extension is not measured. **4** (iOS 26) is built only in the held patch 00494d4ec7 and is not in this build: it waits on `WK_OS=26 testWholeWidgetTapRunsWithoutOpeningPyWidget` passing on an iOS 26.0 Simulator (its own board line, T-10436). **5**, **6** and **7** keep their reasons: 5 is Guideline 2.5.4's question and the Investors' call, 6 buys nothing on a tap here because Python's early start is finished before the tap arrives, and 7 is iOS's step. **Not on an idle Mac:** the fix 1 pair ran side by side on the MacBook runner (four jobs at once) on 12-16, and the fix 3 pair are one 12-16 tap and two 12-14 taps on the same runner and Simulator; neither pair was measured alone on an idle Mac, and the 12-16 tree (0390bce6b3) has T-8943's check cut but not its decode cut (57380fbc8f, 1ed3acf356), which came later and cut about 0.3 s of ours from every dice tap (section T-8943).
 
@@ -720,7 +727,7 @@ Apple page requests today: 4, all saved. Left unread on purpose: Apple's Shortcu
 ruling; M8 checks on a phone instead), CloudKit pricing and web services, Game Center's terms (each named "unchecked"
 above).
 
-## T-7406. The parked work against main, and the pair still owed
+## T-7406. The parked work against main, and the pair
 
 Idris, 2026-12-23, against main db97f700c1. T-7406's work was spread over eleven parked refs. This is what each holds, so
 nobody has to compare them again. How: each commit's patch was matched with the commits on main (`git patch-id`, and
@@ -794,10 +801,106 @@ Owed by T-10520, in this order, once T-9936 is on main:
 
 T-10520's board line still names this finding by its old heading, "A lead, not a finding".
 
-### The pair, ready for a quiet hour
+### The pair: half run on the iPhone SE on 12-24, not run on an idle Mac
 
-**Not run. No figure here is new.** T-7406 asks for the dice's warm and cold tap before and after each fix built, on the
-same idle Mac. Fix 2 cannot move the dice (their roll is Python), so there are two pairs: fix 1 and fix 3.
+T-7406 first asked for the dice's warm and cold tap before and after each fix built, on the same idle Mac. Fix 2 cannot move
+the dice (their roll is Python), so there are two pairs: fix 1 (`off` against `on`) and fix 3 (`on` against `lane`).
+
+**How T-7406 closes.** The pairs on an idle Mac were not made: by the Operator's decision of 12-24, T-7406 closes on the
+iPhone SE's pair below. The run for the time to the first change on the screen is T-10617's now: its notes
+(`ops/board_notes/T-10617.md`, 12-24) name the script to run and what it leaves on the phone.
+
+**What has run, and what hasn't (12-24, Idris).** On the company iPhone SE, which is where a person meets the wait:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 20: The pair: half run on the iPhone SE on 12-24, not run on an idle Mac, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Part | State |
+|---|---|
+| Both pairs' time marks, from the touch to the new drawing returned to iOS (72 taps, 2:14 to 2:43 PM ET) | run once; the "12-24, iPhone SE" rows of section 6 |
+| The time to the first change on the screen, **with the crop put right** | **never run on a phone.** The test with the right crop has been built and skips itself on the Simulator, as it should there (by T-7406's board note of 12-24; the log is not kept here); no tap has been made with it |
+| The one command below | its parts have run by hand (switch, build, taps, marks, reader); the command itself only on a made-up tree and phone (`tests/test_tap_pair_summary.py`) |
+| The pairs on one idle Mac, as T-7406 first asked | never run, and no longer asked for: the Mac mini was not idle (its load was read by hand, 24 to 35, while the phone's taps ran; the phone did the work, the Mac only drove it) |
+
+</div>
+
+
+**How the phone's pair is made.** One Release gate build (EditorBench scheme) serves all three sides, so nothing differs
+between them but the switch: `bench/t7406-tap-wait/2026-12-24/phone-pair.patch` lets the app be opened with `T7406_SIDE`,
+and `off` leaves Python's early start out, `on` keeps it and sends the Roll to the app, `lane` sends it to the widget. The
+patch also turns the tap's time marks on in Release, which are otherwise in Debug builds only. It is never committed as
+app code. **`on` is the App Store's route, not its build:** the App Store build has no Python in the widget compiled in, so
+its Button's action goes to the app; here the same action goes to the app because the switch is off, in an extension that
+still carries the lane's code. `UITests/TapPairPhoneUITests.swift` takes the sides in the order off, on, lane, lane, on,
+off, and skips itself unless asked for. **Run alone without `T7406_PAIR=1` it ends with exit 65,** as every test it has
+skips and `xc.sh` counts that as no test run; that is not a failure of the app and no P0. So a command that only names
+the class, in the PyWidget scheme, carries `-only-testing:PyWidgetTests/EarlyPythonStartTests` beside it. The command below
+needs no such companion: it sets the switch, and its EditorBench scheme holds no unit tests.
+
+**The next run (T-10617's), in one command**, from the root, in the background, with OUT a new folder outside the repository:
+
+```
+pywidget/ios/scripts/tap_pair_phone.sh OUT
+```
+
+It puts the switch in, builds, makes the 72 taps on the iPhone SE, copies the marks and pictures off the phone, takes the
+switch out of the app files again, and prints the figures. **It needs** the iPhone SE (connected, unlocked, no Medium
+widget of ours on its first page) and the Mac's one Xcode slot, both free. From then it takes about 31 minutes when
+`T7406_DD` names a DerivedData that holds this build already; from an empty one the build alone took about 45 minutes more
+(the 12-24 trial: started 1:15 PM, first test step 2:00 PM ET). It waits up to 90
+minutes for each, and exits 75 if it gets neither. Before a first change is used, open a few taps' `-before` and `-change`
+pictures of each side and kind. The reader also says how much later the old crop would have read each tap.
+
+**What a run leaves behind, and the reset.** The script says this at its start, and looks at the phone at its end.
+
+- **The measuring app stays on the phone** after every run, a green one too, until another build is installed over it.
+- **A run cut short can leave `widget-python-ios27.off` in the App Group.** The file survives a new build, and every later
+  build with Python in the widget then sends a Roll through the app without a word, so its taps read as the app's.
+- **A SIGKILL (`kill -9`, a Mac that goes down) leaves the switch in this copy's app files.** No script can answer one. Any
+  other end takes it out. By hand, from the root:
+  `git apply -R pywidget/ios/bench/t7406-tap-wait/2026-12-24/phone-pair.patch`
+
+The phone's reset, with it unlocked and no run on it (the launch is the test's own last step; by hand it has never run):
+
+1. Only if another build is over the measuring app already, put the measuring app back:
+   `xcrun devicectl device install app --device "Company iPhone SE" OUT/dd/Build/Products/Release-iphoneos/PyWidget.app`
+2. `xcrun devicectl device process launch --device "Company iPhone SE" --terminate-existing --environment-variables '{"T7406_SIDE":"clear"}' app.pywidget`
+3. `xcrun devicectl device info files --device "Company iPhone SE" --domain-type appGroupDataContainer --domain-identifier group.app.pywidget --no-recurse --search widget-python-ios27.off`
+   A file listed means it is still there. None listed is no proof (next paragraph).
+4. Install a normal build over the measuring app. By eye: the test's Medium widget and its project "Dice and coin" may be
+   left too.
+
+**After the 12-24 run:** its last step, the app opened with the switch set to `clear`, ran at 2:42 PM ET. That step is
+what says `widget-python-ios27.off` is gone. A listing of the App Group half an hour later, and another at 11:22 PM, did not
+show the file, but neither is proof: the 11:22 PM listing showed only `Library`, though the app keeps `widgets/` and `log/`
+in the same folder. The measuring app itself was replaced by 4:53 PM: from then on the phone's time marks hold a line only a
+Debug build writes ("at-rest reading done").
+
+**The run that never started, 12-24, 10:54 AM to 11:21 PM ET:** the command was started, waited for the phone behind another
+session's run, and was stopped by hand; nothing was built or installed. On its stop the switch came out of the app files.
+
+**The first run's first-change times were thrown out: it looked at the wrong part of the picture.** The test cut
+the dice out of each screenshot by its frame in points, but a screenshot on the iPhone comes in pixels, two to a point, so it compared a strip just above the dice: the widget's top left corner with its DICE heading, and a sliver of wallpaper at its left. That strip changes only when a tumbling die
+pokes into it: 13 of the 72 taps read as "never changed", and the kept pictures show the dice changed in 11 of them. The
+other 59 can have read late, never early, by an amount that run can't tell. Its marks don't come from pictures and stand:
+`bench/t7406-tap-wait/2026-12-24/run-1-taps.log`, `run-1-stages.jsonl` and `run-1-summary.txt`, whose figures the reader
+now gives without a first change. **The older rows of section 6 are not marked:** `TapStagesTests` cuts the dice out the
+same way, but on the Simulator, where the size of its change differs from tap to tap (0.46 to 2.79 in the rows kept) as
+the dice's own does, while the strip gave the same 1.04 each time; the Simulator's picture size itself was not printed.
+
+**The two taps whose dice really stayed the same** are in no figure and are two single taps. At 2:33:03 PM ET a warm Roll in
+the widget (`lane`) began, had Python ready, handed its request to Python 0.9 s after the tap's call began, and left no
+further mark: no answer, no saved value, no new drawing. The next marks, 9 s after the call, come from new processes. Why
+is unknown (T-10514 has it); it is one of the 24 taps this run made inside the widget. At 2:33:41 PM ET a cold Roll through the app (`on`) ran, saved and was drawn
+again; the dice read 2 and 2 before and after, so most likely it rolled the same faces.
+
+Other things to know about that run: every widget the phone held was drawn again after a Roll through the app (a few test
+widgets were left on it), the same for `off` and `on`; and each cold tap's app was ended by the test, not by a person's swipe.
+
+That run's summary is made again by `scripts/tap_pair_summary.py se=run-1-taps.log --stages run-1-stages.jsonl --still
+1798140783.11,1798140821.22`; the two numbers are those two taps' calls.
+
+The rest of this section is the Mac's pair, which has not run. No task owes it; the steps are kept for whoever wants it.
 
 **Conditions.** The Mac mini, because the MacBook takes none of these test settings and may run four jobs at once. No merge,
 no host tests, no other Xcode run and no agent working on it, from ten minutes before the build to the last tap. My own
@@ -874,7 +977,7 @@ Shared/TesterPro.swift; the app is built with that flag).
 Why this way (the options the task named, each tried on a probe first, bench/t7877-deferred/2026-12-09/probe/results.txt):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 20: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:1206px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 21: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:1206px" markdown="1">
 
 | Option | At launch | Launch, ms (3 rounds, interleaved) | Verdict |
 |---|---|---|---|
@@ -911,7 +1014,7 @@ side, run in the order before, after, before, after (12-09 6:51 AM, 7:08 AM, 8:0
 before-run2/, after-run2/; summary.txt, taps.jsonl and the app's LaunchTimeline lines in applog.txt]:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 21: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 22: T-7877. StoreKit and PhotosUI loaded on first use, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Cold tap, 8 taps a side | Before (main) | After (T-7877) |
 |---|---|---|
@@ -943,8 +1046,8 @@ without XCUITest, loaded no such images in its first 2.4 s and kept the whole ga
 2620, above). So: in the tap_cost harness the change is worth about a quarter of a second; for a person who does not
 use an accessibility feature that loads those bundles it should be worth most of the 1.5 to 2 s, which **no run here
 measures** (it needs a tap without XCUITest: a phone, or the Simulator tapped by hand, reading LaunchTimeline's lines).
-A person who does use one pays the graph either way. Whether a phone pays any of this at all is still T-7406's open
-question (M1).
+A person who does use one pays the graph either way. T-7406's marks on the iPhone SE (12-24, section 6) say what a phone
+pays before `init`: 37 ms for the whole of it, with StoreKit and PhotosUI loaded; no accessibility feature was tried there.
 
 **Tests.** The links check passed in every after build ("deferred links: StoreKit and PhotosUI are not in the
 launch set") and the built app's `otool -L` shows it [measure bench/t7877-deferred/2026-12-09/links.txt]; every tap-cost
@@ -1088,7 +1191,7 @@ Investors' lane decision for the store build (6a.5).
 **5. What it would cost, if built anyway** (one engineer; each step is app code, reviewed before TestFlight):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 22: Random pick in the widget, scrolls sideways" data-n="1" style="--tw:683px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 23: Random pick in the widget, scrolls sideways" data-n="1" style="--tw:683px" markdown="1">
 
 | Step | Work | Hours |
 |---|---|---|
@@ -1149,7 +1252,7 @@ to "a tap whose effect is a saved value".
 ### Before: where a tap's time goes (medians, ms after the touch call, J-20261214-0228, iOS 27.2 Simulator)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 23: Before: where a tap&#x27;s time goes (medians, ms after the touch call…, scrolls sideways" style="--tw:1419px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 24: Before: where a tap&#x27;s time goes (medians, ms after the touch call…, scrolls sideways" style="--tw:1419px" markdown="1">
 
 | Stage | Counter (rules, extension), 10 taps | Toggle (rules, extension), 10 taps | Dice, app path, warm, 6 taps | Dice, app path, cold, 4 taps |
 |---|---|---|---|---|
@@ -1193,7 +1296,7 @@ What this shows:
    load 100 to 150, best of 3; ops/evidence/T-8943/schema-validate-bench.txt):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 24: What was built, in order of gain, scrolls sideways" style="--tw:493px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 25: What was built, in order of gain, scrolls sideways" style="--tw:493px" markdown="1">
 
    | Premade tree | Size | Before | After |
    |---|---|---|---|
@@ -1238,7 +1341,7 @@ What this shows:
    ops/evidence/T-8943/tree-decode-bench.txt, its source beside it):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 25: What was built, in order of gain, scrolls sideways" style="--tw:822px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 26: What was built, in order of gain, scrolls sideways" style="--tw:822px" markdown="1">
 
    | Premade tree | Size | Before, -O | After, -O | Before, -Onone | After, -Onone |
    |---|---|---|---|---|---|
@@ -1295,7 +1398,7 @@ for the tapped widget's own id (the summary script's first ask can be another pl
 appeared (WidgetKitCheckTests.swift:4082 and :4095, twice; plain-after-1216-placement-failed.log), so it gave no figures.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 26: What was built, in order of gain, scrolls sideways" data-n="6 8" style="--tw:1853px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 27: What was built, in order of gain, scrolls sideways" data-n="6 8" style="--tw:1853px" markdown="1">
 
 | After (T-8943) | Dice warm, Before | Dice warm, After | Dice cold, Before | Dice cold, After | Counter, Before | Counter, After | Toggle, Before | Toggle, After |
 |---|---|---|---|---|---|---|---|---|
@@ -1327,7 +1430,7 @@ appeared (WidgetKitCheckTests.swift:4082 and :4095, twice; plain-after-1216-plac
 Our own stretches of the dice's tap, Before to After (warm; cold in brackets):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 27: What was built, in order of gain, scrolls sideways" style="--tw:644px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 28: What was built, in order of gain, scrolls sideways" style="--tw:644px" markdown="1">
 
 | Stretch | Before | After | The cut |
 |---|---|---|---|
@@ -1370,7 +1473,7 @@ screenshot that shows the new drawing; the recording's own first change after th
 0.2 s. Every figure includes the 0.5 s the test's `tap()` takes to return.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 28: What was built, in order of gain, scrolls sideways" style="--tw:858px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 29: What was built, in order of gain, scrolls sideways" style="--tw:858px" markdown="1">
 
 | Seen, 12-19 | Cold | Warm |
 |---|---|---|
@@ -1418,7 +1521,7 @@ The waits left, and the line or card that owns each:
 1. **A cold tap that wakes the app** (every Python tap in the App Store build; in the TestFlight build, a function that does not
    fit the lane): two starts before any line of ours, the app's (1.7 to 1.95 s in the 12-16 jobs, with StoreKit and
    PhotosUI loaded: "Found (12-19)" in section 6 says why) and, when iOS makes one, a new extension's (1.6
-   to 1.75 s, 810 images). T-7406 (open) holds the fixes measured so far and owes idle-Mac pairs; reading both starts
+   to 1.75 s, 810 images). T-7406 holds the fixes measured so far, on the iPhone SE too (12-24); reading both starts
    outside the test's setup, in a Release build, and cutting what the numbers show is **T-10520** (added 12-19).
 2. **Python in the widget for the App Store build** (the lane decision): card **#533**, answered **B** by Evan at 12:22 PM
    ET 12-14 (c7707694478): the stricter App Store limits are approved and go on only after a phone export replaces the
@@ -1440,7 +1543,7 @@ now takes the tapped widget's own (`scripts/tap_stages_summary.py`, the line's i
 Mac mini splits like this (medians of 3 taps, ms; ranges in brackets):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 29: What was built, in order of gain, scrolls sideways" style="--tw:1269px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 30: What was built, in order of gain, scrolls sideways" style="--tw:1269px" markdown="1">
 
 | Warm tap, App Store configuration | Dice, Mac mini (iOS 27.0) | Counter, Mac mini | Toggle, Mac mini | Dice, MacBook After (27.2) | Counter, MacBook | Toggle, MacBook |
 |---|---|---|---|---|---|---|
@@ -1658,7 +1761,7 @@ that passes is drawn as `WidgetButtonIntent`, which iOS 27 runs **in the widget'
 tap there is the app's.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 30: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 31: Step 1. Which path each premade&#x27;s tap takes in the build the Investors have, scrolls sideways" style="--tw:1600px" markdown="1">
 
 | Premade, function (declared `timeout`) | Lane placement (`premade_lanes.py`) | Path in the TestFlight build | Why | Seen |
 |---|---|---|---|---|
@@ -1757,7 +1860,7 @@ each shot is 160 to 180 ms wide, so a figure is good to about plus or minus 85 m
 **Before (T-9119 start: T-8943's code on the gate configuration), J-20261214-0654-land-chk-a5ab71-1-1372f1.** "Cold" below means the app was stopped first; on the in-widget path the app plays no part, and all 25 taps of this job ran in **one already-running extension process** (pid 89851, 173 s to 1,062 s old). **A tap after the extension has been ended (a phone ends it between taps) pays the extension's own launch and Python's start and was not measured; it is the likeliest remaining multi-second path in this build on a phone.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 31: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 32: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1485px" markdown="1">
 
 | Premade, tap | Path, rows | Touch to first change, cold taps | Touch to first change, warm taps | Touch to `perform()` | `perform()` to first change |
 |---|---|---|---|---|---|
@@ -1797,7 +1900,7 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 (`routes-<id>.jsonl`, T-8204 and T-8212). One export taken right after a Roll tap names the path and the stretch.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 32: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1210px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 33: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1210px" markdown="1">
 
 | After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter | Toggle |
 |---|---|---|---|---|---|

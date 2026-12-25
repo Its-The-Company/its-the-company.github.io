@@ -53,9 +53,8 @@ functionality".
 `project_code.py` for a design's Python layer, turn `SETUP` into that shape. Only a plain
 list of entries with key and kind counts; otherwise the script runs and Setup says why. A `ui.Palette` (T-12807) joins the end.
 
-**Before T-9950, no bundled widget may hold the name `SETUP`,** or Edit with AI could edit the wrong one. Six study widgets on
-main do (`study_layers.py:229`); T-9863 renames it. Check: `git grep -nw SETUP -- pywidget/widgets pywidget/tools` prints
-nothing.
+**Before T-9950, no bundled widget may hold the name `SETUP`,** or Edit with AI could edit the wrong one. None does since
+T-9863 (December 25). Check: `git grep -nw SETUP -- pywidget/widgets pywidget/tools` prints nothing.
 
 ## 2. Changing the list
 

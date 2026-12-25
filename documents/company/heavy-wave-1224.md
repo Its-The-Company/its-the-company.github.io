@@ -21,13 +21,36 @@ mini, so no step may need a person there.
 One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795,
 part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877.
 Parts 9 and 10, for the night of December 25: T-12995, T-12991.
+Parts 11 to 20, for the week's end, by the standing rule of December 25: T-12883, T-13119, T-12673, T-12691, T-12926,
+T-6737, T-9934, T-9946, T-12698, T-12891.
 
 ## Rules for all of them
 
-- **You lead; helpers do the work, many at once.** Up to 12 helpers for each session while the Mac mini's load average
-  (`uptime`) is under 40; over that, start no new ones until it falls. Opus for every builder, reviewer and drawer; name
-  the model in each call. Each helper gets its own files and its own question. Two helpers never edit one file at the
-  same time.
+- **You lead; helpers do the work, up to thirty at once.** an Investor, 12:47 PM ET December 25 (#503 c8072657497):
+  "Evan's wccount particularly needs to hit 100% usage by the end of the day. Go crazy with the subagents, i'm not
+  kidding". Before that, an Investor's standing rule (#503 c8069662158,
+  10:16 AM ET: "as many subagents as possible, and keep reassigning heavy work when it finishes tasks"); it holds for
+  every part until the week resets.
+  - **This number replaces the pool line in your session's opening instruction** ("at most 8 agents run at once: a
+    ceiling, never a number to fill"): an Investor's word goes before it, until that account's week resets.
+  - **Up to 30 helpers at the same time on Evan's account, 20 on Jeremy's, whatever the load is**, as long as they read,
+    write, review or draw. A session already at work changes to this at once. Start the whole part's groups side by side,
+    not one after the other. Where the best design or the best way to build isn't clear, two or three helpers each make
+    their own answer without seeing the others', and a fresh one picks. The next free part here may be started beside your
+    own once every group of yours has a helper. The Mac
+    mini's load stands at 50 to 60, and a helper that thinks and types adds little to it. Python tests, type checks and
+    builds are what add to it.
+  - **One helper in each session runs things.** Only that one runs Python tests or a type check, one small batch at a
+    time (12 files at most). The others hand it the names of the tests they need and go on.
+  - **One MacBook run for each group, once the group is reviewed**, never one for each task. The MacBook has five places,
+    and merges come first. While you wait for a place, the helpers go on with the next group.
+  - **Never wait with an empty place.** The moment a helper hands back, start the next: first a check of what just came
+    back, then the next free line of your part. When your part is done, or all of it waits, take the next free part here.
+  - **Two rounds of review for each group.** A fresh helper that wrote none of it reads the whole group and tries to break
+    it. After the mends, a second fresh helper reads it again. Neither is told the builder's reasons, only what the
+    lines ask for.
+  - Opus for every builder, reviewer and drawer; name the model in each call. Each helper gets its own files and its own
+    question. Two helpers never edit one file at the same time.
 - **One copy, a few merges.** Work in your session's own copy. Merge in groups of tasks that belong together, each group
   reviewed by someone who wrote none of it, each merged as soon as it is whole. Never one merge for each task, and never
   one at the very end. Name every task a group finishes in its commit words and in the hand-back.
@@ -154,10 +177,7 @@ ready first merges first. Maren is a helper of this session for the words and th
 
 Asked for by an Investor on #503, 9:05 PM ET (c8052934892): "Evan's account is stalling in usage. USE IT ALL AS FAST AS
 POSSIBLE!" The first five parts were written by about 8 PM and then waited for the MacBook. These three need no Xcode,
-no Simulator and no MacBook run, so none of them can wait for a test place. For these parts only, the helper rule is:
-start all 12 helpers at once, whatever the load average is, because they read, write and draw. Python tests: one small
-batch at a time in each session (12 files at most). When a helper hands back, start the next one straight away. A second,
-separate helper tries or checks everything a first one made. When a part is done and the session has time, take the next
+no Simulator and no MacBook run, so none of them can wait for a test place. When a part is done and the session has time, take the next
 free part of these three. No app code (nothing under pywidget/ios): the steps that need it go in the plan and, reviewed,
 on the board.
 
@@ -219,7 +239,7 @@ feeds read and shown, sun and shadow, codes to scan. Made-up content, original l
 
 an Investor, #503, 1:19 AM ET 12-25 (c8058232029: "How we handle these widgets is top priority") and 2:37 AM (c8059918561:
 "Use the heaviest possible sessions on all accounts tonight, get as much done as possible per session"). The plan is
-pywidget/docs/design/many-looks.md with its drawings; read it first. Up to 12 helpers. Each part is one session's: it
+pywidget/docs/design/many-looks.md with its drawings; read it first. Helpers: as in the rules above. Each part is one session's: it
 claims every line of its part at the start (`tools/personal_claims.py claim`), so no other session is dealt one. The
 rules at the top hold: merge in groups, a reader who wrote none of it, MacBook runs once for a group. The Mac mini's
 type check has a line of over an hour: a group headed straight for its merge skips it, because the merge compiles the app
@@ -238,6 +258,380 @@ project); **T-12998, T-12999, T-13000** (one Patterns card, search, Get All). Ga
 they help every widget. Then **T-12994** (Dice from one repeated piece, 12 layers in place of 242). The roll itself,
 T-12731, belongs to T-12829's iPhone measurement on the main account: don't change how a roll is drawn, and write down
 what Dice needs from it.
+
+## Parts 11 to 20, added on December 25: ten whole features for the week's end
+
+an Investor, #503, 10:16 AM ET 12-25 (c8069662158): "We need to be using usage faster, particularly on Evan's account.
+Dedicate its 5 sessions to the heaviest possible work with as many subagents as possible, and keep reassigning heavy work
+when it finishes tasks. Do the same for the other accounts to. This is a standing rule until the week resets". Evan's
+week resets Saturday 10:00 AM ET, Jeremy's Saturday 2:00 PM, the main account's Sunday 2:00 AM.
+
+**How to take one.** A session that finishes takes the next free part, in the order below. Claim the leading line first
+(`python3 tools/personal_claims.py claim T-X --owner lane-<id>`), then every line of the part that is open and that nobody
+holds. Some lines of parts 11 to 15 wait on their leading line only so that no other session is dealt them; the session
+that holds the leading line may claim and build them. A real wait still holds: build the line it waits on first.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Parts 11 to 20, added on December 25: ten whole features for the week&#x27;s end, scrolls sideways" style="--tw:808px" markdown="1">
+
+| Part | Leads | Best for | When it can start |
+|---|---|---|---|
+| 11. Keys: kept safely, and the Keys screen | T-12883 | a | now |
+| 12. Fifteen patterns in the Gallery | T-13119 | a, or b | now |
+| 13. The Layout Designer, finished | T-12673 | a | now |
+| 14. The AI knows the Gallery and makes real designs | T-12691 | a, or b | now |
+| 15. Any colour, fade and effect by hand | T-12926 | a | now |
+| 16. Web data, tables and grids | T-6737 | a, or b | now in new files; its shared files after part 15's |
+| 17. Buttons that run several steps | T-9934 | a, or b | when seven tasks that hold its files have landed |
+| 18. Formulas | T-9946 | a | when T-11473 is ticked (part 1's) |
+| 19. The layout's own AI | T-12698 | a | when part 13's T-12676 and T-12678 are ticked |
+| 20. Keys used by widgets, Python and the AI | T-12891 | a, or b | when part 11's T-12890 is ticked |
+
+</div>
+
+
+**Shared files.** Parts 11 to 14 stay out of the Builder's shared files (design.py, catalog.py, compiler.py,
+BuilderDesignReader.swift, BuilderCanvasModel.swift, BuilderRowFacts.swift). Parts 15, 16, 18 and 17 need them, and join
+them in that order, one at a time: a part joins when the one before has merged, or has said in a note on its leading line
+that it isn't ready. AIEditBuilder.swift goes to part 14 first, then 15, 18 and 17. BuilderStylePanel.swift waits for
+T-12881. The Gallery's files (GalleryView, GalleryFilters, GalleryGet, BuilderParts) go to part 12, then 13, then 14's
+T-12695; AppShell.swift and ProjectsView.swift to part 13, then 14's T-12695. SettingsView.swift and project.yml take a
+few lines each from parts 11 and 13: whoever is ready first. Every part names its new files below: those are written first, and the shared ones are joined last, on a fresh
+main, in one short step.
+
+**Rulings that hold for all ten.** No preset looks and no ready-made themes (an Investor, #643, 12-24): a person picks and
+steers every look. Colour settings in a widget's Setup are optional. The lines that wait on an Investor's answer stay
+untouched (#628, #640, #643: T-8715 to T-8719, T-9278, T-9279, T-12705), and so does the postponed newcomer design (#642).
+
+### Part 11. Keys: kept safely, and the Keys screen (T-12883 leads)
+
+A person saves a service's key once, in one place called Keys, and says which project may use it at which site. This part
+builds the store, the permissions and the screen. Part 20 lets widgets use them. **The switch stays off:** nothing of it
+shows in a build until all of it is reviewed and a person has tried it on an iPhone.
+
+Lines: **T-12883, T-12889, T-12890, T-12897, T-12899.** The plan isn't on main yet. Read it with
+`git show refs/archive/parked/a/20261225-004300-11093:ops/plans/secrets.md`; the same commit holds
+`pywidget/docs/design/service-keys/plan-review.md`, the screens beside it and `documents/app/secrets.md`. Where a line's
+notes and the plan differ, the later one wins.
+
+Merges, in this order:
+1. The plan's documents with **T-12883**. That one is a fault on main today: a key in a header of its own is sent on when
+   a site passes the request to another site.
+2. **T-12890** with the code of **T-12889**'s probe (behind its own compile flag, never in an upload).
+3. **T-12897** and **T-12899**.
+
+The first hour: (1) T-12883 in Python; (2) T-12883 in Swift; (3) the store itself, against a made-up Keychain; (4) the
+record of what each project may do; (5) the probe; (6) `pywidget.json`'s new member in Python; (7) the same in Swift, from
+one set of example files; (8) the Keys list and the empty page; (9) the form for a new key; (10) Maren on the words, light
+and dark, largest text; (11) tests for a save cut short halfway; (12) someone who tries to get a key out on paper.
+
+New files: `pywidget/ios/Shared/Keys/`, `pywidget/ios/App/Keys/` and their tests. Joined last: project.yml (T-12477 has
+it now), the Settings screen, ProjectTransfer.swift.
+
+The separate reviewer tries: a key found in a log, a crash report, an export, a backup, a message to Claude or an
+accessibility label; a second reader of the value; half a key left after the app is stopped mid-save; an old yes that
+comes back after a site was taken off; "library" and "Library" as two names; anything on screen while the switch is off.
+
+Owed: T-12889's probe needs a person to lock and restart an iPhone. Build only what holds whichever way it ends: if it
+fails, the app alone uses keys and part 20 gets smaller. T-12889 stays open and T-12890's own tick says so.
+
+### Part 12. Fifteen patterns in the Gallery (T-13119 leads)
+
+Takes what is left of part 9. Seven patterns are built (T-12995). This part makes the other eight, puts all fifteen behind
+one Patterns card, and lets a person add one or all of them to a single project.
+
+Lines: **T-12996, T-12993, T-12997, T-12998, T-12999, T-13000, T-13007**, and the leading line's own check that all
+fifteen can be found, got, drawn and kept together. Designs: [`pywidget/docs/design/many-looks.md`](../amper/many-looks.html), sections 1 to 4 and its
+drawings 01, 02, 08 and 09.
+
+Merges, in this order:
+1. **T-12996** (eight patterns, 3D Model included), with **T-13007** (each starts at the smoothest rate its memory allows)
+   as far as it goes without a phone.
+2. **T-12993** (Get everywhere; a got widget opens its Preview) with **T-12997** (several widgets in one project).
+3. **T-12998, T-12999, T-13000** (the card, search, Get All) with the leading line's check. This is the merge that puts
+   the fifteen on the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>.
+
+The first hour: (1 to 4) two patterns each; (5) memory and drawing size of all fifteen in every size; (6) the Preview's
+buttons; (7) each widget's own origin, and old projects opened with it; (8) the card and its page; (9) search and filters;
+(10) Get All, with a stop halfway; (11) Maren on the fifteen pictures side by side, light, dark and tinted; (12) the
+leading line's check. Settle early the three names the study also uses: Snowflake, Harmonograph, Gravel (T-12998's note).
+
+This part has the Gallery's files: GalleryView, GalleryFilters, GalleryGet, BuilderParts, PremadeDesigns. Part 13's T-8777
+changes GalleryView between merges 1 and 2, or after 3; its Layouts chip comes after merge 3. Leave T-12991's, T-12992's and T-12994's refresh code alone.
+
+The separate reviewer tries: Get All stopped halfway and tapped again; a pattern changed by hand and then Get All; a
+project deleted and got again; a project from before this change; "rose" with a filter on; every pattern in the smallest
+and the largest size on the iPhone SE.
+
+Owed: how the moving ones look and what they weigh on a real iPhone.
+
+### Part 13. The Layout Designer, finished (T-12673 leads)
+
+The Layouts tab is on main (5b3c33c90b). This part ends it: one page in place of three modes, opening a widget and coming
+back to the same spot, Gallery widgets placed where you tap, Share, Place It on My iPhone, and a background.
+
+Lines: **T-12673, T-12675, T-12677, T-8777, T-8653, T-12678, T-12676, T-12679, T-12681, T-12682**, and T-12680 if there is
+room. Designs: [`pywidget/docs/design/home-layouts-final.md`](../amper/home-layouts-final.html) (sections 4, 5 and 7, with its drawings) and
+`home-screen-designer.md` (frames 11 and 12). Read [`ops/plans/T-12835-handoff.md`](t-12835-handoff.html) too.
+
+Merges, in this order:
+1. **T-12673's end**: its four small mends (in `/Volumes/SANDISK SSD/company-scratch/T-12673-idris/side`), its UI tests,
+   the pictures on the iPhone 17e and SE, Maren's look. Tick it: seven lines wait on it.
+2. **T-12675** and **T-12677** with **T-8777** (between part 12's first and second merges, or after its third) and **T-8653**.
+3. **T-12678** with **T-12679**.
+4. **T-12676** (after part 12's third merge), **T-12681, T-12682**, and T-12680. T-12676 and T-12678 free part 19.
+
+The first hour: (1) the four mends; (2) T-12673's pictures and words with Maren; (3) opening a widget inside the tab;
+(4) the Share sheet and its switches; (5) the picture the other person gets; (6) the Gallery as a picker; (7) tile sets in
+the file; (8) the one page's top, + and More; (9) the one line under the page; (10) the placing steps; (11) what a layout
+says when a project is deleted or loses a size; (12) the Background screen. Files kept apart: one screen each.
+
+New files: a screen of its own for each line in `pywidget/ios/App/Layouts/`. Joined last: GalleryView.swift, and the
+layout's model, which one helper owns for the whole part.
+
+Two things to get right first. `HomeScreenLayout.holdsSomething` must count a page's tile set before any screen can set a
+background: today such a layout is deleted on leaving. And each new key raises the layout file's version by one, in the
+order they land (T-8653's note).
+
+The separate reviewer tries: a layout shared with every switch off, and what is still in the file; a widget opened,
+renamed and deleted while its layout is open; Undo across pages; a layout from build 25; VoiceOver through one whole page;
+the largest text on the iPhone SE.
+
+Owed: placing a real page behind real icons on an iPhone.
+
+### Part 14. The AI knows the Gallery and makes real designs (T-12691 leads)
+
+Edit with AI finds the right Gallery widget when there is one, and makes a new widget out of layers that a person can go
+on changing in the Builder, not a plain script.
+
+Lines: **T-12691, T-9810, T-11999, T-12694, T-12695, T-12809.** Designs: [`pywidget/docs/design/ai-across-the-app.md`](../amper/ai-across-the-app.html)
+(steps 1, 2, 4, 8, 17 and 18), `builder-next-and-again.md` (sections 7, 8 and 12) and, for T-12809, what is left of
+`palettes-in-setup.md` step 10 after the later rulings.
+
+Merges, in this order:
+1. **T-12691**. Each answer says which of a widget's colours can be changed, not whether it follows a theme (its note).
+2. **T-11999** with **T-12809** (its parked copy: `refs/archive/parked/a5/20261225-082845-949`), once T-12351 has landed.
+3. **T-9810**.
+4. **T-12694** and **T-12695** (parked copy: `refs/archive/parked/a2/20261224-144520-43324`), once T-9181 has landed. T-12695
+   also joins GalleryView, GalleryGet, BuilderParts, AppShell and ProjectsView, so it goes in last, after part 12's third
+   merge and part 13's second.
+
+The first hour: (1) the Gallery's answers; (2) the drawings beside the premades; (3) what Claude is told about Next and
+Again; (4) sizes in points and the short part on good design; (5) the same rules in the refusals people see, in plain
+words; (6) T-12809 from its copy; (7) the app-wide chat makes a design; (8) a data function when layers can't say it;
+(9) the cost line and its price table, with its date; (10) the card "Go on in Weather"; (11) twenty made-up requests in
+plain words, with what a good answer is for each; (12) someone who reads every word sent to Claude for a rule that
+contradicts another. No live calls: answers are made up.
+
+This part has AIEditBuilder.swift first. AIEditSession.swift and AIEditChatView.swift are T-9181's until it lands. Until
+T-12695's turn, read the Gallery's Swift files and don't change them.
+
+The separate reviewer tries: each of the twenty requests against the finished rules; a widget that ends up as a script
+although layers could draw it; "make it red" that adds a palette nobody asked for; a chat that moves to another project
+with a picture in the box; a cost line after a call that failed; a request inside a web page's text that tells Claude what
+to do.
+
+Owed: one real chat with the Investors' own key.
+
+### Part 15. Any colour, fade and effect by hand (T-12926 leads)
+
+"However the User wants" (an Investor, #643). Every layer takes any colour, see-through or not, or a fade with as many
+colours as the person adds; shadows, blending, mirror and stretch become rows in the Builder. No ready looks.
+
+Lines: **T-12926, T-12928, T-11480, T-12930, T-12935, T-12929, T-12931, T-12927**; T-12934, T-12936 and T-12944 only if
+there is room (T-12936 also needs part 16's T-12354). Designs: [`pywidget/docs/design/free-look.md`](../amper/free-look.html),
+`free-look/reach.md` and `free-look/palette-plan-checked.md` (steps E1, E2, E3, P and Q).
+
+Merges, in this order:
+1. **T-12926** (try first whether the fade behind a widget already shows) with **T-12928**.
+2. **T-11480, T-12930, T-12935**: what the file can say, in both readers.
+3. **T-12929, T-12931, T-12927**: the screens.
+
+T-12341's code is on main and only its pictures are owed, so T-11480 and T-12930 may start while that line is open. Look
+at what it left before you write a second paint.
+
+The first hour: (1) the fade behind a widget; (2) the whole widget's own rows; (3) fades in Python; (4) fades in Swift's
+reader; (5) shadows and blending in Python; (6) the same in Swift; (7) the Text rows; (8) the one colour sheet, as a view
+with no model behind it; (9) the effect rows, the same way; (10) Gauge, Progress bar, Divider and refresh button without a
+theme; (11) one set of example files both readers must agree on; (12) Maren with the sheet in light, dark and tinted, on
+the 17e and SE.
+
+New files first: the colour sheet, the effect rows, their tests, and the Python half in modules of its own. Joined last,
+and first of all ten parts: design.py, catalog.py, compiler.py, BuilderDesignReader.swift. BuilderStylePanel.swift after
+T-12881; AIEditBuilder.swift after part 14's second merge.
+
+The separate reviewer tries: every old design's bytes unchanged; a fade with one colour, or thirty; the tinted and the
+clear Home Screen; a see-through colour on a see-through ground; an effect on a layer inside a repeated list, against the
+drawing limit; every row undone once.
+
+Owed: tinted and clear looks on a real iPhone.
+
+### Part 16. Web data, tables and grids (T-6737 leads)
+
+A person types a web address, sees the answer, taps the value they want, and draws it: one value, a list, or a grid. Their
+own table or set of pictures works the same way.
+
+Lines: **T-6737, T-12822, T-12354, T-12820** (after T-12794), **T-9933, T-11478** (after T-9933, T-11473 and T-11474).
+Designs: [`pywidget/docs/design/any-widget-from-layers.md`](../amper/any-widget-from-layers.html) (tasks 2, 8, 12, 13 and the web address form),
+`general-layers-plan.md` (step 3 of 7.3) and `atomic-layers.md` (section 7). For T-6737 its notes win over its text: the
+form is an entry in Connect, not a block.
+
+Merges, in this order:
+1. **T-6737** with **T-12354**.
+2. **T-12822**, its two halves as its line says, with **T-12820**.
+3. **T-9933**, then **T-11478**.
+
+The first hour: (1) the form; (2) the answer as a tree to tap in; (3) the question about which sites a project from
+someone else may reach; (4) ten answers of real services, made up from their published descriptions, some broken; (5) many
+places in one go (the wind map's case); (6) one picture used three times, written once; (7) a table read and measured:
+how many rows fit; (8) a set of pictures as data; (9) Add, Value with no data; (10) the rows people use most, each made of
+layers; (11) the grid in Python; (12) Maren on the form's words and an empty, a slow and a failed answer.
+
+New files first: `BuilderWebDataForm.swift` with its tests, the table reader, the grid's own module. Joined last, after
+part 15: design.py, catalog.py, compiler.py, BuilderDesignReader.swift.
+
+The separate reviewer tries: an answer of 20 MB, of nothing, of a web page in place of data; an address on the home
+network; a value that is gone at the next refresh; a shared project that reaches a site nobody allowed; a key typed into
+the address, and where it then shows; a table of one row more than fits; a grid of 1 by 1 and of 20 by 20.
+
+Owed: none on an iPhone. Services that need a key wait for part 20.
+
+### Part 17. Buttons that run several steps (T-9934 leads)
+
+A button can add one, check a limit, set back to 0, go to the next page and refresh, without a line of Python.
+
+Lines: **T-9934, T-9996, T-10028, T-12045, T-12060, T-12061, T-12062** (after part 18's T-11891) and **T-12819** (after
+T-12794). Designs: [`pywidget/docs/design/builder-tap-steps.md`](../amper/builder-tap-steps.html) with its frames, `builder-saved-value-actions.md`,
+`builder-next-and-again.md` (section 14) and `builder-size-settings.md`.
+
+T-9934 touches 73 files. **It is dealt only when T-11441, T-12351, T-12794, T-12826, T-12978, T-12991 and T-12992 have
+landed.** Before that, a session may take the part by its number and write the new files, with nothing joined.
+
+Merges, in this order:
+1. **T-10028** with **T-12045** (a tap of its own for each size).
+2. **T-9934**, with the study designs that no longer need a function.
+3. **T-9996** with **T-12060** (the rules and the file, both readers).
+4. **T-12061, T-12062, T-12819**.
+
+The first hour: (1) the saved values' operations in Python; (2) the same in Swift; (3) the list of steps with an If, in
+Python; (4) in Swift; (5) one set of rows that both must answer alike; (6) the sizes' own taps; (7) renames; (8) the panel
+Add a Step; (9 and 10) the study designs, five each; (11) the days a value remembers; (12) Maren on the panel's words. An
+If holds no loop, no nesting and no formula.
+
+New files first: `_saved_values.py`, `WidgetSavedValues.swift`, their tests and the panel. Joined last, and last of the
+four: the Builder's shared files, and AIEditBuilder.swift.
+
+The separate reviewer tries: ten taps in two seconds; a tap while the widget is being drawn; Python and Swift on 500
+random lists of steps; words that look like numbers ("007", "1e3"); a saved value at its limit; a design from today's
+build, opened and saved.
+
+Owed: quick taps on a real iPhone.
+
+### Part 18. Formulas (T-9946 leads)
+
+Days until a trip, percent of a goal, the sum of a list: made by tapping, used in any layer, worked out again after a tap.
+
+Lines: **T-9946, T-11896, T-11891, T-11892, T-11894, T-11895, T-11893, T-12821** (after part 16's T-6737). Design:
+[`pywidget/docs/design/builder-formulas.md`](../amper/builder-formulas.html). Starts when **T-11473** is ticked; T-9946 changes many of the same files.
+
+Merges, in this order:
+1. **T-9946** (it settles its two open points in its first commit: what an unset saved value is, and which words count as a
+   number, one pattern shared with T-9996).
+2. **T-11896** (a number or a date in Setup) with **T-11891** (the answer after a tap). T-11891 frees part 17's T-12062.
+3. **T-11892** (the screen), **T-11894** (on every row of a list), **T-11895** (a week of midnights).
+4. **T-11893** (the AI's rule, after parts 14 and 15 in that file) and **T-12821**.
+
+The first hour: (1) the reader of a formula; (2) its arithmetic, dates and choices; (3) its words when something is wrong;
+(4) the four study designs; (5) 300 random formulas against a slow, plain second version; (6) the clock and the time
+zones; (7) the screen, as a view with no model; (8) Number and Date rows; (9) a row's own answer in a list; (10) midnight;
+(11) the AI's rule and ten requests; (12) Maren on the screen and its examples, "the item with the oldest date" among them.
+
+New files first: `pywidget_builder/formula.py`, `pywidget_ui/_formula.py`, their tests and four example designs. Joined
+last, after parts 15 and 16: the Builder's shared files.
+
+The separate reviewer tries: division by 0; an empty list; a date in another time zone, a leap day, the day the clocks
+change; a formula that uses itself; a very long one; a formula in a project from someone else (refused, as the Operator
+settled); an answer cut off in the smallest size.
+
+Owed: the answer after a quick tap on a real iPhone (iOS 26 and before).
+
+### Part 19. The layout's own AI (T-12698 leads)
+
+Ask for a Home Screen in your own words, see the plan drawn on the page, and build it, with one Undo for all of it.
+
+Lines: **T-12698, T-12699** (after part 14's T-12695), **T-12700, T-8660, T-12701** (after part 14's T-9810 and T-11999),
+**T-12702** (after T-12694). Design: [`pywidget/docs/design/ai-across-the-app.md`](../amper/ai-across-the-app.html), steps 19 to 28 and drawings 10 to 15.
+Starts when part 13's **T-12676 and T-12678** are ticked.
+
+Merges, in this order:
+1. **T-12698** with **T-12699** (the chat under the page; move, resize, swap, remove).
+2. **T-12700** with **T-8660** (the plan drawn on the page; Build).
+3. **T-12701** with **T-12702** (one look first, then new widgets in it, drawn one after another).
+
+The first hour: (1) the chat's place under the page; (2) the first time it opens; (3) the tools that move things; (4) one
+Undo for a whole request; (5) the plan's drawing; (6) Build; (7) the look Claude writes first; (8) new widgets in their
+places, and Stop; (9) twenty requests with a stand-in AI that answers well, badly and never; (10) what is sent, read word
+by word; (11) VoiceOver; (12) Maren on the small page and the cards, 17e and SE.
+
+New files first: the layout chat, its tools and the plan's drawing in `pywidget/ios/App/Layouts/`. Joined last: the
+layout's model and AIEditSession.swift. The person says the look; the app offers none of its own.
+
+The separate reviewer tries: a request with two readings; a page that is full; Stop at each moment, and what is left;
+Undo after a change by hand; Build with no network; two requests at once; a plan for a layout that isn't the Current one.
+
+Owed: one real request with the Investors' own key, on an iPhone.
+
+### Part 20. Keys used by widgets, Python and the AI (T-12891 leads)
+
+The other half of part 11: a widget reads a service with the person's own key, code never holds it, and Claude never sees
+it. **The switch stays off.**
+
+Lines: **T-12891, T-12892, T-12893, T-12894, T-12895, T-12896, T-12898, T-12900, T-12901**; T-12953, T-12954 and T-12902
+if there is room. T-12903, the trial with the switch on, needs a person and isn't in this part. The plan: as in part 11
+(on main once part 11's first merge is). Starts when part 11's **T-12890** is ticked. T-12891 also waits for T-12991's
+branch, which holds one of its files now.
+
+Merges, in this order:
+1. **T-12891** with **T-12892** (which project is asking; when a request may carry a key).
+2. **T-12893, T-12894, T-12895, T-12896** (the requests themselves, in Swift and Python, and the kept answers).
+3. **T-12898** (nothing secret goes to Claude) with **T-12900** (a key's own page).
+4. **T-12901**, then T-12953 and T-12954, then T-12902's words. The Investors approve the privacy policy itself.
+
+The first hour: (1) every place that starts a run; (2) the rule for a request, with no network; (3) redirects; (4) the key
+taken out of an answer; (5) `key=` in Python; (6) the errors' words; (7) the names of kept answers; (8) the marks in
+messages to Claude; (9) a key's page; (10) the three questions; (11) a made-up server that misbehaves in every way the
+plan lists; (12) someone who only attacks.
+
+New files first, in part 11's two folders and the tests. Joined last: NetFetch.swift, http.py, the runner and Setup.
+
+The separate reviewer tries: a key sent to a site it isn't for, by redirect, by post, by a widget Claude asked to preview;
+a copy of a widget placed on the Home Screen by another project; the key in an answer, in a picture, in an error, in a
+kept answer after the account changed; a shared project that arrives with its yes already given. No trouble with a key is
+ever written over a widget's picture.
+
+Owed: everything on the widget's side rests on T-12889's probe on an iPhone. If the probe fails, merge 2 stays with the
+app alone, and T-12954 matters more.
+
+**After these ten:** steering a whole look (T-13058 to T-13064), once T-13056, part 1 and part 15 have landed; then what is
+left of Follows (T-11476 to T-11485) and pieces of a person's own script (T-13106, T-12827, T-12828).
+
+## Part 21, added at 12:58 PM ET on December 25: Evan's thirty looks as premades
+
+an Investor, #503, 12:31 PM ET (c8072342369): "please make all of these as premades– use the same styles, but build them as
+Weather and Time widgets– not Tide. Address the gaps as you come across them. Make mockups for these first before
+implementing." The mockups are T-13135, made on the main account now. **No premade is built before its mockup is posted on
+#503**; the lines for the premades come with the mockups. **The gaps can be closed now**, and that is this part, in the
+order of how many of the thirty looks each opens:
+
+1. Fonts (T-8763; Patrick Hand and Oswald are approved on #523), 24 looks. Its check on an iPhone stays owed.
+2. Gauges and rings (T-11483, T-11479), 12 looks.
+3. A picture as paint (T-12354), charts (T-11484, T-11476), a layer held to another (T-12944), styled runs of text
+   (T-11482), 10 looks each.
+4. Shadows, blends and fades (T-12926 leads part 15), 9 looks.
+5. Rough edges (T-12945), few colors or squares (T-12946), guides (T-12947).
+
+Claim only what `personal_claims.py list` and `dispatch.py main-feature --list` show as free: T-11476 to T-11485 wait for
+part 1's third group. What the study found is in pywidget/docs/design/free-look.md, sections 2 and 3: don't study it again.
 
 ## The hand-back
 

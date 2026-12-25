@@ -82,7 +82,8 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
    screen ([`builder-code-and-parts.md`](builder-code-and-parts.html) frame 05, unchanged). A tap on a file opens Code with that file open. Each kind's
    rule is in "What a tap on each kind does".
 6. **The Builder has three tabs, chosen with the view button that holds Layers and Code today: Setup, Layers, Code.** On
-   the iPhone it stays a menu, with only its icon and chevron, because the title needs the room (T-9428 decision 3). The icon is
+   the iPhone it stays a menu, with only its icon and chevron, because the title needs the room (T-9428 decision 3), and with the tab's word where a short title leaves the room
+   *(changed 2026-12-25, Maren's look)*. The icon is
    the tab on screen. On the iPad it becomes three segments in the top line, one tap each, because there is room. A script has
    no Layers, so its menu lists only Setup and Code. A Page's Layers is greyed with its reason until Pages get blocks
    (T-4478). *(Open item C.)*
@@ -122,7 +123,8 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
 10. **On Setup the tool row shows only Displays, Light or Dark and Test. Preview, Undo, Redo and Add are hidden, not
     dimmed.** *(Made plain 2026-12-25, Maren's question: Displays shows on Setup only when the design has more than one
     display, since here it only picks which one to look at; with one there is nothing to pick. Test, the triangle, is on
-    Setup too, by decision 13.)* *(Changed 2026-12-24: Theme stood here too. an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12:31 PM and 12:39 PM ET that day end the
+    Setup too, by decision 13, with its word beside it and in the text's colour, so red is left to Done. On Layers, whose
+    row is full, it is the triangle alone.)* *(Changed 2026-12-24: Theme stood here too. an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12:31 PM and 12:39 PM ET that day end the
     set themes: a colour is picked by hand, or by a setting the maker adds. So Setup has no Theme button.)* The rest is
     what Jeremy's mockup keeps. His "hide" is the eye at the row's left, which the app calls **Preview**: the row has no Hide button, and his mockup crosses out the eye with Undo, Redo and Add. Hidden rather than dimmed,
     because these never work on Setup: four dimmed buttons would read as broken, and VoiceOver would read each one out
@@ -283,6 +285,9 @@ The size is not a Setup row: the sizes are the stage's pages on every tab. The B
 
 
 
+*(Changed 2026-12-25, Maren's look: the words under the Page are "Scrolls if it's long", not the frame's "Page · scrolls ·
+no sizes".)*
+
 **A Page** (frame 11): **PAGE** with its **Title** (typed in place; it joins the draft; with none, its short name in grey
 and, under the group, "Without a title, lists show “page”.") and **Open Page**, which shows it
 full screen where its buttons work. That is what a tap on its row did before. **OPENED BY** lists each widget whose When
@@ -431,6 +436,9 @@ Simulator and no picture has shown them. Take a line out once a run or a picture
 - The menus of symbols and colours: that they show the pictures, and that VoiceOver says each one's name.
 - The settings as one list, a setting's name and its segments on one line, and the menu in their place at large text.
 - The thin line round a white widget in light, the grey words of an empty field, and the lock's small badge.
+- Maren's small points (her look, 8 to 20): the word beside Test on Setup, the word beside a short title, the line in a
+  script's empty console, the Page's outline and its light and dark button, the outlines round the sparkles and Done, the
+  darker headings, and the list that runs to the screen's foot.
 - All of it on the iPhone SE, on an iPad and at the largest text size.
 {% endraw %}
 

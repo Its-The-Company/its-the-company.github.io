@@ -250,14 +250,46 @@ slice reports the exact lines it needs there and edits none of them.
   6,167 run, 0 failed, 7 skipped, all 124 tests of the task's eleven classes passed. Of the task's 71 files under pywidget/, only
   a Python test fixture differs between that tree and this branch at 52201f2b3e. Main has since changed four of the app files
   (BuilderCanvasModel, BuilderLayerRow, ProjectsView, the strings) with other tasks.
-- Not run, still: the five UI test classes, so there are no pictures. The picture run waited its full 3,602 s in the Mac mini's
-  Simulator queue (exit 75, 7:25 AM); it needs a result bundle, which the MacBook doesn't send back while
-  ops/runner_options.json is off. The other three classes waited 1,190 s for the MacBook and got no place (exit 75, 7:46 AM).
-- Both are queued as jobs for the MacBook (tools/jobs.py) and made on main when this branch lands: "the
-  ready-made data pictures" and "the connect sheet's screen tests" (ops/lane-outbox/, task T-12794).
-- When the first job ends: `python3 tools/xcresult_shots.py <its .xcresult> <folder> --match t12794-`, look at every picture, the
-  good ones into documents/app/builder-ready-made-data-seen/, then Maren's words on the page, then the finishing commit.
-- Read in the code, not yet seen: the data menu of "Show when" shows an item's field by its stored name, so `thismonth`.
+- The UI tests and the pictures: see the next section.
+
+## State at 10:20 AM ET, December 25 (Idris; what is owed now)
+
+- **Green:** the connect sheet's three classes, 5 run, 0 failed (J-20261225-0817-xc-test-2 at 1869be7717, 8:56 AM). Done; don't
+  run them again.
+- **Red:** the picture job, 17 tests, 1 passed, 16 failed, each twice (J-20261225-0817-xc-test at 1869be7717, 9:28 AM).
+  - The 13 of BuilderListWhichSeenUITests: the test was wrong. A project's card opens its page since T-10079 and the
+    Builder opens on Setup since T-10080. `open` now goes that way. No test in it has got past `open` yet, so later steps
+    may have faults of their own.
+  - Mended after Odalys's reading (10:20 AM, type-checked, not run): at the largest text `open` scrolls down to the project's
+    card and the widget's row, and leaves the drawing folded to one line, as the app opens it, so the settings have the
+    room; its first picture is `which-three-tests-layers-largest`. `reach` drags the scroll view that holds builder.layers (the
+    tool row's came first in a tree from J-20261224-0255-xc-test). The Written menu's choice is found by "Weekday: ", and
+    the menu's button must say Thursday after the pick: before, a menu that only closed was enough.
+  - 3 of BuilderValueNoDataSeenUITests: the app didn't answer at line 51, as the new widget opened in the Builder. Likely cause, not
+    proven: files read on the main thread, mended on main in dfcd48ca48 (T-12836), which the tested commit didn't have.
+- **No picture came back**, not even the passed test's four: the runner returns at most 120 attachment files
+  (tools/macbook-runner/runner.py, ATTACH_MAX_FILES), and the red tests' debug texts filled them.
+- **Tried, not run:** three of the red tests on main 9782882b1d with the test mend (the copy is
+  "/Volumes/SANDISK SSD/company-scratch/T-12794-idris/try"). The MacBook's queue gave no place in 1,195 s (exit 75, 10:00 AM);
+  the second ask was stopped at about 10:10 AM with ten ahead of it.
+- **Queued:** the same 17 tests as four small jobs with a result bundle, "the ready-made data pictures, 1 of 4" to "4 of 4"
+  (ops/lane-outbox/). They are made on main when this branch lands, so with the freeze mend and the test mends.
+- **The iPhone 17e is still owed.** The four jobs' pictures come from an iPhone 18 Pro on iOS 27.2: every Simulator the runner
+  lists is one (runner/checkin.json, "simulators_own", 10:13 AM, version 67). A job's `device` field doesn't help: the runner makes
+  no device for a job, and runs one that names a 17e on the 18 Pro as "closest" (runner.py, device_match). The Mac mini
+  has a 17e, so the board line's look needs a run there (`XC_LOCAL=here XC_TASK=T-12794 tools/xc.sh ...`; it can still be sent to the
+  MacBook, tools/xc_route.py's head says when, so read in its log where it ran), best after the four are green.
+- **Expect lost pictures if two tests or more fail in one job.** The red run left 953 files for its 16 red tests, about 60 a
+  test (each is tried twice), and the runner sends the first 120 by file name, which is random. One red test leaves room for
+  the pictures; two lose some, four more than half. Not split further: a job took about 15 minutes to build and start before its
+  first test (J-20261225-0817-xc-test-2). Run again only the tests whose pictures are missing.
+- **Next:** read the four jobs. A job made by tools/jobs.py leaves its pictures in
+  ops/runs/macbook-jobs/<job>/attachments/, and tools/xcresult_shots.py reads that
+  folder only when it holds a macbook-job.json: copy it to a scratch folder and add one holding `{}` there, then
+  `python3 tools/xcresult_shots.py <the copy> <folder> --match t12794-`. Look at every picture, the good ones into
+  documents/app/builder-ready-made-data-seen/, then the page, then the finishing commit (this note removed).
+- A change to app code needs a new review record. None was made on December 25: only the test file changed.
+- T-13101 is the raw field names in the menus (`thismonth`), read in the code and not seen.
 {% endraw %}
 
 </div>

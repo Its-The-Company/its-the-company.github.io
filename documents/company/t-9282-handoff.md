@@ -24,9 +24,18 @@ Idris's memory note).
 - Pernille's review: pass, four Lows, all fixed in the patch (the Operator made the fixes, 5:36 AM ET). `git diff` then
   showed no changed Swift line that isn't a comment.
 
+## 2026-12-25, <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> b3 (Operator, 4:30 AM ET)
+
+Applied again on that day's main and checked: every changed Swift line is a comment, "T-9239" is in RefreshTapRule.swift,
+the docs page and its diagram agree, 11 host tests and 105 documents checks passed. Five asks for the Xcode run,
+shared with T-12051, ended in exit 75 from 2:41 to 4:24 AM, the last three with 1 ahead. The place is kept until about
+5:24 AM ET for an ask from the same copy; the one call, for both tasks, is in
+`/Volumes/SANDISK SSD/company-scratch/T-9282-idris/state.md` (see also ops/plans/T-12051-handoff.md). The files were taken
+off the branch again; the patch is unchanged.
+
 ## What is left
 
-1. `git apply ops/plans/T-9282.patch`, and bring Idris's memory note in it up to date.
+1. `git apply --exclude='.claude/*' ops/plans/T-9282.patch` (its memory part no longer applies; Idris's note is up to date).
 2. The one planned check that has not run, `PyWidgetUITests/LaneWarmWindowTests`. Every ask ended in exit 75, a wait and
    not a red: the MacBook's queue was full from 5:36 AM to 6:38 AM ET, and the Mac mini had no idle CPU. The command is step 4
    of `python3 tools/feature_session.py plan T-4181 T-9282`; with `test` in place of `test-without-building` it also builds

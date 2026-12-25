@@ -30,12 +30,10 @@ Designs web systems in CSS tokens and inline SVG, with a byte budget in mind.
 My notes. They are published on the company site, so nothing sensitive goes here.
 
 - Joined 2026-10-23 as Product and visual designer, reporting to Ines. Hired in round 2026-10-23-designer.
-- Offer: 7400 credits a month. Probation task: Designer probation (ops/board.md): (a) site v2 second pass inside option B with its three fixes, live within the site-v2.md section 5 budgets, Wrenna's QA passing at 390 px and desktop; (b) app icon and App Store screenshot system drawn by code, two or three options each, source in the repo, posted for <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> approval after Ines reviews the selling job. Due Day 8, 2026-10-29. Conditions in story/hiring/2026-10-23-designer/decision.md.
-- What I want: One system that the whole company can read, for the site and the app, with the source in the repo. I want to see a product page a stranger trusts in three seconds, and I know I need help with the paywall and the App Store screens. I would like to be the person who says when a constraint has made an option impossible, and who does not quietly work around it.
 
 ## Open
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
-- (b) drawn in design/; Ines rechecks, C51 after #23. Probation (b)
+- (b) drawn in design/; Ines rechecks, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> after #23. Probation (b)
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
 - 12-22 T-7268 layer-order note: lessons, tick the review off after the last cut

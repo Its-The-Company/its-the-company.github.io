@@ -14,7 +14,9 @@ description: "T-12374, Idris, 2026-12-23. One design for twelve lines (T-12339 t
 T-12374, Idris, 2026-12-23. One design for twelve lines (T-12339 to T-12349, and T-12351) from Maren's Builder stress
 test (T-8908). They change the same files, so they are planned here as five steps and not twelve.
 
-**Nothing here is built.** Each claim is marked:
+**Written since, on 24 December:** the letters (T-12340 to T-12342, T-12339), the cut (T-12343) and the picture's colours
+(T-12344), as `documents/app/builder-blocks.md` tells. Where a number differs, that page and the code are right. The rest
+is a plan. Each claim is marked:
 
 - **Settled**: read in the code at 3b8a828201, or tried by a small program on the Mac. The program is named;
   the three (`letters.swift`, `tone.swift`, `schema_try.py`) are in the task's scratch folder, not in the repository.
@@ -159,7 +161,7 @@ These share one new Swift file, because both need the letters as shapes.
 - "Outline": Off, or a colour, then "Thickness" and "Fill inside" (off gives hollow letters).
 - "Curve": Straight, Round a circle, or Bend; then "Starts at" (degrees), "Bend" (degrees) and "Letters face" (Out, In).
 
-**Data**, all none by default: `letter_outline` (colour), `letter_outline_width` (0.5 to 20 points, 1 when unset),
+**Data**, all none by default: `letter_outline` (colour), `letter_outline_width` (0.5 to 1,000 points, 1 when unset),
 `letter_outline_fill` (yes or no); `curve` (`circle`, `bend`), `curve_start`, `curve_bend` (-360 to 360), `curve_face`.
 The circle's size comes from the piece's frame, so it needs no radius row.
 
@@ -173,8 +175,12 @@ colour or gradient of T-12341.
 A new file, `ios/Shared/TreeLetters.swift`, builds a SwiftUI `Shape` from Core Text glyph outlines:
 
 - It draws paths, which are on Apple's list. It is not a UIKit view.
-- It reads the font, bold, italic and tracking from the node's own modifiers, as `TreeImage` does for its own. A SwiftUI
-  `Font` can't be turned into glyph outlines.
+- On iOS 26 and later it asks iOS which font SwiftUI would draw a Text with there (`Font.resolve`), bold, italic and an
+  inherited font included. Before iOS 26 a SwiftUI `Font` can't be turned into glyph outlines, so the font is made from
+  the node's own modifiers, by SwiftUI's rules as measured. UIKit's bold and italic traits don't follow them: they lose
+  the letters' width and a serif's weight.
+- A text style's font has space between lines (2 points at body). A Text puts it between its lines and none under the
+  last, and so do the letters.
 - Letters are laid along the arc by each glyph's own width.
 - **Outlines are normalized before stroking.** Glyph shapes overlap themselves, so a plain stroke shows lines inside
   the letter. That affected 11 of the characters I tried in the System face, 17 in Serif, 5 in Monospaced and 1 in
@@ -210,7 +216,7 @@ normalized path. Then one rendered picture of each, and the live timer fallback.
 **A person sees:** on every block that has Corners, a row "Cut to": None, Circle, Capsule, Polygon (with "Sides"),
 Star (with "Points"), Arch, My own points. The last opens the Shape block's point editor.
 
-**Data:** `cut` (choice, default none), `cut_sides` (3 to 24, 6 when unset), `cut_points` (type `points`, as on a
+**Data:** `cut` (choice, default none), `cut_sides` (3 to 1,000, 6 when unset), `cut_points` (type `points`, as on a
 Shape). `cut_sides` is also a star's number of points. When `cut` is set, `corners` is not drawn, and neither are the
 corners a theme adds.
 

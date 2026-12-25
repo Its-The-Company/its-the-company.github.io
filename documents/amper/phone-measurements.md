@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12774, part c. Pernille, 12-24-2026. To run after Build 25 is sent, on the company&#x27;s iPhone SE at its cable. Nobody has to touch the phone: it is the same way of working as T-12610&#x27;s five phone runs of last night\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/phone-measurements.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -247,6 +247,44 @@ first changed picture in the film.
 
 
 (Worked out from last night's times, without the build and without waiting for the phone.) The first run matters most: if only one can be done, do that one.
+
+## Results so far
+
+Filmed on the company iPhone SE with iOS 27.3, 12-25, 2:56 to 3:39 AM ET, from T-12829's test copy, which isn't on main yet. This part holds the films only. Measurement 0, the
+memory, gave no reading that counts, so nothing here says yet whether a play that iOS moves saves memory.
+
+*Measurement 1.* Photos about 50 thousandths of a second apart. "On the way" is how many photos in a row differ from each other, from the start and from the end.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Results so far, scrolls sideways" data-n="2" style="--tw:672px" markdown="1">
+
+| Try | Tries | On the way | What the film shows |
+|---|---|---|---|
+| 1j the control, six steps | 3 | 7, 6, 6 | plays |
+| 1a turn | 3 | 28, 29, 30 | turns smoothly |
+| 1b three thirds | 2 | 19, 19 | turns, but in 1.0 s and not 1.5: about 240 degrees in the first half second, then 120 |
+| 1c hop | 3 | 0, 0, 0 | stands still. Whether its tap was counted was not printed |
+| 1d flip | 2 | 29, 28 | one side closes, then the other opens |
+| 1e slide | 2 | 27, 28 | goes the 40 points |
+| 1f growth | 2 | 9, 9 | grows evenly from 72 to 100 points, in about 29 sizes. The count is low because most steps are under its 1 point |
+| 1g fade in a turn | 3 | 26, 27, 28 | turns, and the face fades |
+| 1h turn by our renderer | 3 | 29, 28, 29 | turns smoothly |
+| 1i three taps | 2 | 30, 29 | not answered: the taps came a second apart, and only the last turn is on the film. It ended upright |
+
+</div>
+
+
+Of the row "1a, 1c, 1g and 1h move", three do and 1c doesn't, so that row isn't met. Why the hop stood still isn't known.
+
+*Today's Dice.* Two rolls and two flips were filmed. A roll showed one tilted picture for about 0.6 s, then the result: the limit of 7 frames for a whole picture
+(`FlipbookFrames`) leaves two for each die, one tilted and the result. A flip showed four pictures of the coin within 0.6 s; in the second it is seen from its edge, so for about
+0.1 s it is nearly gone. The first change in a roll came 1.65 s after the tap. Python most likely ran in the app for these taps and not in the widget, as it does normally, so that
+wait doesn't stand for the normal one.
+
+*The films*, in `pywidget/docs/evidence/T-12829/`: `1-dice-roll-today.mp4`, `2-dice-flip-today.mp4`, `3-turn-in-six-steps-today.mp4` (1j) and `4-turn-moved-by-ios.mp4` (1h),
+the first try of each. They are the photos put one after another, each for as long as it stood, with the time after the tap under it; about 19 photos a second is all this way of
+filming gives. On 1h every photo during the 1.5 s shows another angle, so iOS drew at least that many; whether it draws 30 or 60 can't be read from them. On 1j each picture stands
+for about 0.25 s, and twice one photo shows two of them at once.
 
 **What one phone can't say.** A newer iPhone has three pixels to a point, not two, so measurement 6 may read otherwise there. Always On needs an iPhone that has it. Both stay open.
 {% endraw %}

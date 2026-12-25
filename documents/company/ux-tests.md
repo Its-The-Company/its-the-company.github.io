@@ -5,7 +5,7 @@ section: "documents"
 description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -102,7 +102,9 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
 - **Recorded per run** (ops/evidence/ux/<date>/<run>/): every screenshot with its action, the tester's notes, the
   verdict, and the device's own numbers: time to finish, actions, back-steps, dead ends (a screen left with no change),
   error messages shown, and every wait over 1 s between a tap and the screen's change. Screenshots are the app's own
-  screens: no generated images anywhere.
+  screens: no generated images anywhere. The folder is in .gitignore, so no sweep commits a run before anyone has
+  looked at it: whoever has looked at a file adds it by its name and commits it at once (`git add -f <file>`, one file
+  each, never a folder; the day's report.md too).
 
 ## 5. How often
 
@@ -253,7 +255,7 @@ own sessions, not investors/billing.json).
    tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives
    a made-up phone on the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses
    every run but that made-up phone's until ops/ux_runs.json says "on": true and names the Investors' go: an entry in
-   log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names T-10509. It checks which entry is named, not what it
+   log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests (T-10509, T-12022, or words such as "blind iPhone tests"). It checks which entry is named, not what it
    says, so whoever switches it on reads the go first.
    **To confirm on the first run on the phone (T-10509): how the real claude ends its phone tools.** That isn't known
    here; only the stand-in has been tried. The phone tools leave a mark when they are asked to end (the end of their

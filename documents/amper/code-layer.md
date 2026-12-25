@@ -5,7 +5,7 @@ section: "documents"
 description: "Reviewed by Pernille, 2026-12-22, and widened that night by an Investor&#x27;s word that &quot;anything should be supported using the proposed Code Block layer&quot; (#547, c7937778690)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/code-layer.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 61 · Mon Dec 21</span><span><code>pywidget/docs/design/code-layer.md</code></span></div><h1>A Builder layer that holds your code (T-11691)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 61 · Mon Dec 21</span><span><code>pywidget/docs/design/code-layer.md</code></span></div><h1>A Builder layer that holds your code (T-11691)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -15,12 +15,12 @@ Idris, 2026-12-21. Asked by an Investor, #503 (c7935666134): steps 1 to 3 of `do
 
 Reviewed by Pernille, 2026-12-22, and widened that night by an Investor's word that "anything should be supported using the proposed Code Block layer" (#547, c7937778690).
 
-**Status: being built**, in the order of section 8. Steps 2 and 3, the helper and what it says when the code goes wrong, were built on 23 December (T-12506), and so were step 4, the block in a design, and step 5, whole widgets in it (T-12604). Nobody can add the layer yet, so `documents/app/builder-blocks.md` says nothing of it; once step 8 shows it, that page should say what section 1 does, section 6's table, and that a picture is a PNG of at most 1 MB and 1.5 million pixels, named from the project ("art/moon.png"). Section 11 holds the review's decisions, how each was checked and what was not. "Tried" below means run on the Mac, through the app's own runtime or a rough prototype of the helper; nothing here was run on an iPhone. The words a person reads are drafts for Maren.
+**Status: being built**, in the order of section 8. Steps 2 and 3, the helper and what it says when the code goes wrong, were built on 23 December (T-12506), and so were step 4, the block in a design, and step 5, whole widgets in it (T-12604). Steps 6, 7 and 14 are built too, and step 8, which lets a person add the layer, is in hand (T-12836, 24 December). The page for readers is `documents/app/builder-blocks.md`, "Your own Python, as a layer". Section 11 holds the review's decisions, how each was checked and what was not. "Tried" below means run on the Mac, through the app's own runtime or a rough prototype of the helper; nothing here was run on an iPhone. The words a person reads are settled in [`code-layer-words.md`](code-layer-words.html) (Maren, 24 December); where this note quotes an earlier draft, that one holds.
 
 ## 1. What a person sees
 
-- Add, then **Python** (the name is a draft; "Code" is taken by the Builder's Code tab).
-- The row **Function** opens a list of the project's own views. Choosing one draws it in the preview, where the layer sits.
+- Add, then **Python**, the last in Content ("Code" is taken by the Builder's Code tab).
+- The row **Draws** opens a list of the project's own widgets and drawing functions. Choosing one draws it in the preview, where the layer sits.
 - Layers go over and under it. It takes the same place and size rows as any layer, plus padding, background, corners and opacity.
 - A tap on it in the preview chooses the whole layer. Nothing inside it can be chosen or changed here: the Builder never reads the code back.
 - A Python layer fills the widget until you size it, and looks as the code draws it. Adding a text over it changes nothing under it: the code's own background stays, unless the person sets one on the widget. A theme's background gives way to it.
@@ -101,7 +101,7 @@ Found by reading lines only, never by running or importing (as `BuilderButtonFun
 
 A function is called by the names of its arguments. `ctx` carries the size, the date and the saved values (`ctx.family`, `ctx.date`, `ctx.state`); `data` is the design's data. A function with a decorator above it (`@widget.render`, a timeline provider, an action) is not listed, so an ordinary script shows its widget once, not its `render` too. One that needs something else, such as `def city(name):`, isn't listed, because the app can't know what to give it; a one-line function that calls it is. That is also why a premade shows as its file's widget, not as `draw(f, data)`. A widget made in the Builder is a `draw(data)` file, so it is held as one, and stays editable on its own screen.
 
-**Nothing qualifies:** the list says "No Python views in this project yet. A view is a function that starts `def name(ctx):` and returns what to draw." with **New function**, which writes a starter file (`def face(ctx): return ui.Text("Hello")`) and chooses it. Maren decides the words and whether the button stays.
+**Nothing qualifies:** the list says "Nothing here draws yet. A drawing function takes ctx and returns what to show. This one shows a word:", with the starter's two lines (`def face(ctx):`, `return ui.Text("Hello")`) and **New function**, which writes them to a file and chooses it. The button stays, and stands at the foot of the list also when the list isn't empty.
 
 ## 4. What the layer carries
 
@@ -162,7 +162,7 @@ The design's own names have no dot, so none can clash. A tap on a button whose f
 
 ## 5. Sizes, Lock Screen, preview
 
-- All eight families. A function is called at every size the widget offers and must handle it. A whole widget is called only at sizes it declares; elsewhere the layer is empty and its row reads "Draws on: Small, Medium, Large".
+- All eight families. A function is called at every size the widget offers and must handle it. A whole widget is called only at sizes it declares; elsewhere the layer is empty, and a line under its row says so: "Draws only at Small, Medium and Large. At other sizes this layer is empty."
 - The code is told the widget's size, not the layer's box. A small box in a large widget still gets "large". The row says so.
 - Lock Screen sizes follow the same rules. A message there is the short form (section 6).
 - **The canvas** runs the view as text, and that text had no `__file__`, so the path line stopped the whole drawing: `NameError: name '__file__' is not defined` (tried; a working folder alone doesn't help). Step 14, built on 22 December (T-11986), lets a text run name the file it stands for (`source.path`); that way the canvas draws the same bytes as the file on disk. It then finds the project's folder, the code's own files and its saved pictures, as the widget does.
@@ -179,7 +179,7 @@ The design's own names have no dot, so none can clash. A tap on a button whose f
 |---|---|---|
 | Run, in the editor | All of it, with no time limit | The picture is made and saved in the project, and the widget gets it when the run ends, also when the run failed or was stopped. If they typed in a file of the project while it ran, it goes when they leave that file |
 | A button on the project's Page | All of it, for up to 30 seconds | The same, with the Page still open. Taps that wait for each other go once, after the last. If the widget can't take the file, the Page says why |
-| The canvas | All but the request | The picture it saved last; with none, whatever the code draws for that, or "habits.py uses the web. Tap Test to see it." |
+| The canvas | All but the request | The picture it saved last; with none, whatever the code draws for that, or "habits.py uses the web. Tap Run it now to see it." |
 | Run it now | All of it, for up to 5 seconds | The live drawing, or the words that it ran out of time |
 | PyWidget redraws the widget (it is open, or iOS lets it refresh in the background) | All of it, for up to 5 seconds, about 4 of them for the request | The new picture if the service answers in time, else the one saved last |
 | The widget by itself | None of it. A widget can't read the person's keys, send a request with a body or save files (`lane.py`), so the send gives the whole widget to PyWidget | The last drawing, until PyWidget redraws it. The design's other layers wait too, and Where It Runs says why |
@@ -209,7 +209,7 @@ The message is drawn in the layer's place in secondary ink. The rest of the widg
 | No widget in the file, or several and none chosen | habits.py has no widget; shapes.py has 2 widgets: choose one |
 | Returns a view a widget can't show (unknown button action, two tap links, one name both for a button that runs something and one that opens something, more than 2,048 buttons of one name, too large) | face() drew something a widget can't show: (the rule's own words) |
 | Draws a picture file that is missing, isn't a PNG or is too large | art.png is 2.1 MB. A widget's picture can be 1 MB at most |
-| Asks the web on the canvas | habits.py uses the web. Tap Test to see it |
+| Asks the web on the canvas | habits.py uses the web. Tap Run it now to see it (from step 8; "Tap Test" before it) |
 | Never returns | On the Home Screen, no message: the run is ended and the widget keeps its last drawing. On the canvas: habits.py didn't finish in 5 seconds |
 | Imports something the widget itself can't use, calls what only PyWidget has, or its web request is cut short by a limit only the widget has | No message: PyWidget runs the widget instead (section 5) |
 
@@ -352,7 +352,19 @@ The plan was: the catalog's row, both readers, the compiler (`compile_design(…
 
 *Before this step* `ground` has to settle the tap link size by size, with a test (found in T-12506's second review; until the layer can be added, nobody has it). Today a link is kept or taken off whole. Where the backmost layer links at Small only and the next layer's one drawing links at every size, Medium and Large have no link, and should have the next layer's; the same when the backmost layer puts its link in a `When` of its own. A design with its own link at Large only takes the code's off at every size.
 
-*Also before this step, from the review of step 4:* Edit with AI takes a design that holds this layer, so a request may change it, drop it or add one unasked (`personMediaProblem` guards only an Animation): hold the layer as it holds an Animation, or say why not. The limits of the one background (section 2) are looked at on a phone. And Maren says whether a background the person gives a layer that fills the widget should show the code's own in the margins and at the rounded corners round it, as it does now.
+*Also before this step, from the review of step 4:* Edit with AI takes a design that holds this layer, so a request may change it, drop it or add one unasked (`personMediaProblem` guards only an Animation): hold the layer as it holds an Animation, or say why not. The limits of the one background (section 2) are looked at on a phone.
+
+*The person's background on a layer that fills the widget (decided by Maren, 24 December. Built, 12-24, T-12836; not seen on a phone yet).* It fills the widget to its edges, and the code's own shows nowhere. As step 4 had built it, the person's colour was a box inside the margins, and the code's stayed round it as a rim 16 points wide.
+
+
+
+- *Why.* The code's background stands behind the whole widget, so a colour that takes its place stands there too. Drawn from two compiled designs, the rim reads as a mistake in light and in dark: a square box fights the widget's round corners, nobody who picks green asked for a blue frame, and no row says where it comes from. Whoever wants a frame can still have one: a colour on the widget and another on the layer.
+- *What stays.* A background on the widget is the widget's, and the layer's colour is then a box inside it, for the person chose both. A layer with a size, corners, an outline, a shadow or a turn keeps its colour in its box; so does one shown at some sizes only (`grounds`), and one in front of another Python layer that fills the widget (`place`). The code's margins setting stays the code's. A colour from data that is no colour leaves the code's.
+- *How it is built.* U`_layer.py`: `layer(background=)` also takes a paint, or None for the code's own. `place` gives that paint to the layer's drawing at each size in place of the code's: it is the widget's when the layer fills the widget and is the backmost, and in its box when another fills behind it. It holds at every Home Screen size, also where the code fails or draws nothing. B`blocks/python.py`, `paints`: when `grounds` is true and the widget has no background of its own, fixed or from data, `make` writes the layer's colour or fade in the call, `background=<w.fill(…)>`, and with one from data `background=bound_ink(data['tint'], <the layer's own, or None>)`, instead of `background=False`. B`compiler.py`, `look`: the layer's look leaves that colour out (`own_look`), or it would be drawn twice; so the theme's rounded corners no longer cut it.
+- *What to know.* On the Lock Screen such a colour is not drawn, as iOS draws no widget's background there. A widget with Lock Screen sizes only keeps the colour in the layer's box.
+- *Its tests.* T`bridge/test_python_layer.py`: `test_a_layer_that_fills_gives_the_widget_its_background_and_one_with_a_size_keeps_it` (one paint, the widget's, in the person's green; with a background on the widget as well, both are drawn), `test_a_background_from_data_takes_the_place_of_the_codes_only_when_it_is_a_colour`, and two that begin `test_a_colour_given_to_a_layer`. T`builder/test_compiler.py`: `test_a_colour_given_to_a_layer_that_fills_is_the_widgets_unless_the_widget_has_one`. No golden design has such a layer, so none changed.
+
+*The words* are in [`code-layer-words.md`](code-layer-words.html), a table for each place. Two built sentences changed for this step (T-12836): "Tap Test to see it" is now "Tap Run it now to see it" (U`_layer.py`, `web()`, and its tests), for Test is a play sign with no word on it; and the community's refusal is now "“Habits” draws your own Python. A shared design can't hold it. You can share the project as a file instead." (B`community.py`, `PYTHON_WORDS`).
 - Files: a new rows file beside A`Builder/BuilderPatternSection.swift`; A`Builder/BuilderPalette.swift`, `BuilderRowFacts.swift`, `BuilderAddPopover.swift`, `BuilderMoves.swift`, `BuilderCanvasView.swift`, `BuilderLayerRow.swift`; A`AIEdit/AIEditBuilder.swift`; `pywidget/ios/Localization/Localizable.xcstrings`; D`builder-blocks.md`, `builder-canvas.md`, `edit-with-ai-reads.md`.
 - Tests: X`BuilderAddConnectTests.swift`, `Core/BuilderRowFactsTests.swift`; a UI test; the screenshots of section 9.
 
@@ -458,7 +470,7 @@ Who holds what was read from the <span title="One numbered piece of research int
 </div>
 
 
-**Maren's:** the words, the name "Python", the empty list and **New function**.
+**Maren's, answered on 24 December (T-12836):** the words, the name "Python", the empty list and **New function** are in [`code-layer-words.md`](code-layer-words.html); the background of a layer that fills the widget is in section 8, step 8.
 {% endraw %}
 
 </div>

@@ -2,25 +2,26 @@
 layout: "default"
 title: "Icon sets as a Project deliverable, and how they join whole-screen themes (T-9194)"
 section: "documents"
-description: "A project can hold an icon set: icons PyWidget draws from its own shapes and a theme&#x27;s colours and saves as pictures, which the person then adds to the Home Screen by hand in Shortcuts, because iOS allows nothing else\u2026"
+description: "A project can hold an icon set: icons made of PyWidget&#x27;s own shapes, letters, a small drawing or the person&#x27;s own picture, in a theme&#x27;s colours, saved as pictures, which the person then adds to the Home Screen by hand\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/icon-sets.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 54 · Mon Dec 14</span><span><code>pywidget/docs/design/icon-sets.md</code></span></div><h1>Icon sets as a Project deliverable, and how they join whole-screen themes (T-9194)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/icon-sets.md</code></span></div><h1>Icon sets as a Project deliverable, and how they join whole-screen themes (T-9194)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-A project can hold an icon set: icons PyWidget draws from its own shapes and a theme's colours and saves as pictures,
-which the person then adds to the Home Screen by hand in Shortcuts, because iOS allows nothing else. This is the plan.
+A project can hold an icon set: icons made of PyWidget's own shapes, letters, a small drawing or the person's own
+picture, in a theme's colours, saved as pictures, which the person then adds to the Home Screen by hand in Shortcuts,
+because iOS allows nothing else. This is the plan. Section 1, what the file holds, is built (T-9274, 2026-12-24).
 
 Maren, 2026-12-14, from 12:10 PM ET, with Idris (iOS) named on the line. Asked by Evan (an Investor, #503 c7702181017,
 9:23 AM ET 12-14): "put "Icon sets as a Project deliverable" on the board. integrate this with themes if it makes
 sense". It sits beside the Project and deliverable model (ADR-008 section 23 and ADR-012 section 4), the designer plan
 (T-8635, [`home-screen-designer.md`](home-screen-designer.html)), the whole-screen themes (T-8699, [`screen-themes.md`](screen-themes.html)) and the findings on Shortcuts
-and app icons (T-8779, [`pywidget/docs/research/designer-shortcuts-icons.md`](designer-shortcuts-icons.html)). This page is a plan: **nothing here is
-built.** Idris has not read it yet; his read comes before the build lines he owns. PyWidget's own alternate app icon is
-a separate line (T-8857) and this page leaves it alone.
+and app icons (T-8779, [`pywidget/docs/research/designer-shortcuts-icons.md`](designer-shortcuts-icons.html)). This page began as a plan and the screens
+it plans are not built; section 1 now says what the reader does, and where the two differ from 12-14 it says so.
+PyWidget's own alternate app icon is a separate line (T-8857) and this page leaves it alone.
 
 The drawing is on the docs page, `documents/app/icon-sets.md`, as `documents/app/icon-sets.svg`, written by
 `documents/app/icon_sets_svg.py` as rectangles, paths and words (no generated image, no outside asset;
@@ -37,7 +38,8 @@ the phone check and no text in the app relies on it until then.
 ## In two minutes
 
 **What you will be able to do.** In a project, tap **+** and choose **Icon set**. You get a short list of icons. Each
-has a name, one of PyWidget's own shapes, colours, and a place it leads to: a Page or a Script in the same project, or
+has a name, a face (one of PyWidget's own shapes, up to two letters, a small drawing, or a picture of your own),
+colours, and a place it leads to: a Page or a Script in the same project, or
 an app or a shortcut whose name you type. PyWidget draws each as a 1024 by 1024 picture, and saves all of them to Files
 or Photos in one go. It then lists, for each icon, the steps you do in Shortcuts to put it on your Home Screen. The
 project page shows the set as its own group, **Icon sets**, beside Widgets and Pages.
@@ -63,8 +65,9 @@ picture has only one.
 **Whose they are.** A set you make is your own content. A set the company ships is creative identity and goes to the
 Investors for an approve (`creative/approved.md`; gate 2), and nothing in it is made by an image model. That ban is for
 the app's own look and the company's work, not for you: people using Edit with AI may use pictures made with AI
-(an Investor, #633, 2026-12-24). A set of this kind holds none because of its format: it is a list of shapes that
-PyWidget draws by code.
+(an Investor, #633, 2026-12-24). So an icon of yours may be your own picture, made with AI or not, and PyWidget treats
+both the same and asks neither. The AI in the app never makes a picture: it writes a small drawing, which is data the
+reader checks ([`ai-across-the-app.md`](ai-across-the-app.html), question 3).
 
 **What I recommend.** One new kind of project part, `icons`, holding a strictly read data file; the pictures drawn by the
 renderer T-8853 already plans; handing over by T-8854's saving and T-8855's steps; the colours taken from a theme and
@@ -88,7 +91,8 @@ remembered; the theme file itself left unchanged. Ten board-sized steps, listed 
 | Themes are applied where a widget is drawn, with no run. A picture on the Home Screen is not redrawn by anything | [`screen-themes.md`](screen-themes.html) s3, s4; research s2 [repo] | A theme change reaches widgets live and icons never. This is the limit above |
 | Themes are shared by file with credit and a card on opening (T-8719); the Theme sheet is T-8716. Both on the board, not built | [`screen-themes.md`](screen-themes.html) Build steps [repo] | A set rides the same share and shows on the same sheet |
 | 1.0's Gallery holds only the company's own items, plus sharing by file; no <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> of other people's work | [`ops/plans/pywidget/plan.md`](pywidget-plan.html) (#274 A) [repo] | A set is shared by file only. No shelf of everyone's sets |
-| Other people's Python never runs in the app's own process; a shared item is data | ADR-006 s4 [repo] | A set is data (shape ids, colours, names), never code |
+| Other people's Python never runs in the app's own process; a shared item is data | ADR-006 s4 [repo] | A set is data (shape ids, colours, names, a drawing's numbers, the name of a picture file beside it), never code |
+| People may use their own pictures, made with AI or not; the AI writes a drawing, never a picture | [`ai-across-the-app.md`](ai-across-the-app.html) question 3; an Investor #633 c8034978580 [repo] | The file can name a person's own picture and hold a drawing (T-9274) |
 
 </div>
 
@@ -97,50 +101,154 @@ remembered; the theme file itself left unchanged. Ten board-sized steps, listed 
 
 A **set** is one small file, `pywidget.icons` version 1, kept in the project folder (for example `icons/tide.icons.json`)
 and named by an output of kind `icons`. It is read strictly: a key the reader does not know refuses the file, so there is
-no place in it for a picture, a web address or code. Numbers below are proposals for the build to confirm.
+no place in it for a web address or code. The reader is `IconSetReader.swift`, the drawing's is `IconDrawing.swift` (both
+in `pywidget/ios/Core/Sources/PyWidgetCore/`), and every row below has its test in `IconSetReaderTests.swift` (T-9274).
+
+```json
+{"schema":"pywidget.icons","version":1,"name":"Tide icons","look":"light","ground":"#a8322d","mark":"#ffffff",
+ "from_theme":{"id":"waves_red","name":"Waves red","revision":2},
+ "icons":[
+  {"id":"0b8e6f0a-1c1d-4a52-9f43-5a7be1a0c001","name":"Tides","shape":"other","leads_to":{"kind":"page","output":"tides"}},
+  {"id":"0b8e6f0a-1c1d-4a52-9f43-5a7be1a0c002","name":"Beach","picture":"icons/beach.jpg","leads_to":{"kind":"app","name":"Photos"}},
+  {"id":"0b8e6f0a-1c1d-4a52-9f43-5a7be1a0c003","name":"Sun","drawing":{"pieces":[
+    {"kind":"circle","x":0.5,"y":0.5,"r":0.2,"fill":"mark"},
+    {"kind":"path","points":[[0.2,0.8],[0.8,0.8,0.5,0.7]],"stroke":"#ffd9a0","width":0.05}]}}]}
+```
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: 1. What an icon set is, scrolls sideways" style="--tw:404px" markdown="1">
 
 | Part | What it holds |
 |---|---|
-| **Name** | 1 to 40 scalars, no hidden characters (the Shortcuts name rule T-8779 proposed for Try it) |
-| **Look** | `light` or `dark`: the look every picture in the set is drawn in. One look, because a saved picture has one |
-| **Colours** | The ground (one plain colour, `#rrggbb`) and the mark. Each icon may override them |
-| **Credit** | `from_theme`: the theme's id, version and `by`, if the colours were taken from one. Only for the "older than this theme" mark. The set never needs the theme file to be read or drawn |
-| **Icons** | At most 24 (a proposal, [recalled]: a Home Screen page; no source read, and the Investors may move it). Each: `id` (made once, never changed), `name` (1 to 40 scalars: the name the person types in Shortcuts), `shape` (an id from PyWidget's shape list: for now the designer's stand-in `SHAPES` in `pywidget/docs/design/home-screen-designer/draw.py`), optional `letters` (at most 2 scalars), optional colour overrides, and `leads_to` |
-| **Leads to** | `page` or `script` with an output name of this project (a Page or a run output has a name, no key: ADR-012 section 4); Run Script picks a project script by file; `app` or `shortcut` with a typed name. It is a note that writes the steps. PyWidget never opens it, and never learns whether an app or shortcut of that name exists |
+| **Name** | `name`, 1 to 40 scalars, no hidden characters, not only spaces |
+| **Look** | `look`, `light` or `dark`: the look every picture in the set is drawn in. One look, because a saved picture has one |
+| **Colours** | `ground` (one plain colour, `#rrggbb` in lower case) and `mark`. Each icon may hold its own `ground`, `mark` or both |
+| **Typeface** | `typeface`, optional, for letters: a theme's word (`default`, `rounded`, `serif`, `monospaced`, `display`). It names a system face; no font file |
+| **Credit** | `from_theme`, optional: the theme's `id`, `name`, `revision` (the theme file's own word for its counting version, 1 to 1,000,000) and `by` when it has one. For the "older than this theme" mark, and `name` so the project page can say which theme with no theme file on the phone. The set never needs the theme file to be read or drawn. `name` and `by` follow the theme file's own rule for them, not a set's (see "Hidden characters") |
+| **Icons** | `icons`, a list in the person's order. It may be empty: a set just made. No limit of its own (see "Bounds") |
+| **An icon** | `id` (a lower-case UUID, made once, never changed, no two the same), `name` (1 to 40 scalars: the name the person types in Shortcuts), **exactly one face**, its own colours if it has them, and `leads_to` |
+| **Leads to** | `{"kind":"page","output":…}` with an output name of this project (ADR-012 section 4); `{"kind":"script","file":…}` with a project script's file, as Run Script picks it; `{"kind":"app","name":…}` or `{"kind":"shortcut","name":…}` with a typed name. Left out while the person has not chosen, which the app shows as "Choose one". It is a note that writes the steps. PyWidget never opens it, and never learns whether an app or shortcut of that name exists |
 
 </div>
 
 
-**What a set never holds:** a picture, a font file, a web address, code, a real app's icon or logo, an SF Symbol, or a
-name list of other companies' apps. The person types an app's name; PyWidget ships none.
+**The four faces.** An icon has exactly one of these keys; none or two is refused (`bad_icon`).
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 1. What an icon set is, scrolls sideways" style="--tw:404px" markdown="1">
+
+| Key | What it holds |
+|---|---|
+| `shape` | An id from PyWidget's shape list: `chat`, `mail`, `camera`, `music`, `fitness`, `other`. The list and each shape's lines live in `IconShape` (IconDrawing.swift); they are approved for now (`creative/approved.md` item 11) |
+| `letters` | 1 or 2 scalars, each a letter, a digit or a mark that belongs to a letter. No emoji (nor "ℹ", which Unicode calls a letter), no selector that asks for one (U+FE0E, U+FE0F) and no private-use scalar (Apple's logo is one): `bad_letters` |
+| `drawing` | Pieces drawn in order, in a square that runs from 0 to 1 across and down. See "A drawing" |
+| `picture` | The name of a picture file inside the project's folder: the person's own, made with AI or not. See "A person's own picture" |
+
+</div>
+
+
+**A person's own picture (T-9274; Ines 12-24, from an Investor #633 c8034978580).** The set's file never holds the
+picture's bytes. It holds a **path from the project's folder** (`"picture":"icons/beach.jpg"`), and the picture is a
+file beside the set, so the set stays small and readable, a backup or a share carries the picture as any project file,
+and two icons may use one picture.
+
+- **It is never an address.** Anything that starts like one (`https://`, `www.`, `data:`, `file:`) is refused as
+  `picture_address`. A path must be relative, with no `..`, no backslash and no hidden character, at most 1,024 scalars,
+  and end in `.png`, `.jpg` or `.jpeg` (`bad_picture`). A photo from an iPhone is often HEIC: the app turns it into one of
+  these when the person picks it, so a set opens the same wherever it goes.
+- **The file is looked at apart from the set.** Reading a set does not touch its pictures, so one lost picture never costs
+  the person the other icons. `IconSetReader.pictureProblems(_:projectPath:)` then says, for each icon, what is wrong:
+  `missing`; `outside` (the path leaves the folder or passes through a link); `not_a_file`; `too_large` (over 16 MiB);
+  `too_many_pixels` (over 4,096 on a side); `unreadable` (not a PNG or JPEG, or cut short).
+- **Why those bounds.** The renderer draws 1,024 pixels, so 4,096 is already four times what it can use, and a
+  4,096 by 4,096 picture opened to draw takes 64 MB of memory, which the app can afford one at a time. 16 MiB is above any
+  JPEG of that size and most PNGs. The app makes a bigger photo smaller when the person picks it; it is not refused there.
+- **What the check does not do.** It reads the file's structure (its start, its size and its end), not every pixel. A
+  picture damaged in the middle passes here and fails when it is drawn; T-8853's renderer must say so then.
+- A picture need not be square: the renderer fills the square with its middle. Its colours are the person's, so the
+  contrast check leaves it alone.
+
+**A drawing.** What the AI writes for an icon, and the Builder may one day: `{"pieces":[…]}`, each piece one of three.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 1. What an icon set is, scrolls sideways" style="--tw:404px" markdown="1">
+
+| Piece | Keys |
+|---|---|
+| `circle` | `x`, `y` (its middle), `r`, and `fill`, `stroke` or both |
+| `path` | `points`, `closed` (optional; true joins the end to the start), and `fill`, `stroke` or both. A point is `[x, y]`, or `[x, y, bx, by]` when the line that arrives at it is a curve through (bx, by) at its middle: the Builder's Shape writes its points the same way (T-8563) |
+| `sign` | `sign` (an id from the shape list), `x`, `y` (its middle), `size` (the side of its box), `stroke`. Its line keeps the shape's own thickness |
+
+</div>
+
+
+- `fill` and `stroke` are a colour: `"mark"` or `"ground"`, which follow the icon's own and so change with **Redraw in this
+  theme**, or `#rrggbb`. `stroke` on a circle or path needs `width`, and `width` needs `stroke`. Lines end and turn round.
+- `x`, `y` and points go from -1 to 2, so a circle may hang over the edge, which cuts it. `r` and `size` are over 0 and at
+  most 2; `width` is over 0 and at most 1.
+- There is no text, gradient, see-through colour or turning yet. Each is a new key, so an older app refuses it and says so.
+- **What a drawing can't be, each with its own reason:** one that names an Apple symbol (`apple_symbol`), a picture
+  (`picture_in_drawing`), a font file (`font_in_drawing`), an address (`address_in_drawing`) or code (`code_in_drawing`).
+  All of them are refused by the strict keys in any case; the reason is there so that Claude is told what to write
+  instead (T-9280).
+
+**Bounds, and why.** A set has no limit on icons; what can be too much is what one picture or one file costs.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 1. What an icon set is, scrolls sideways" style="--tw:575px" markdown="1">
+
+| Bound | Number | Why |
+|---|---|---|
+| Points in one path | 2 to 100 | A path that crosses itself costs the cube of its points. Measured on the Mac mini, the worst path we could make at 1,024 pixels, filled and stroked: 0.05 s for 100 points, 0.22 s for 200, 7.2 s for 500 |
+| Points in one drawing | 2,000 | The worst drawing within all three bounds took under 1 s there; an ordinary one of the same size 0.01 to 0.1 s. Not measured on an iPhone |
+| Pieces in one drawing | 1 to 200 | The same measure |
+| The file | 4 MiB | A plain icon is about 150 bytes, and the largest drawing about 80 KB, so this is thousands of plain icons or some fifty of the largest drawings; it is there so a file that is no set is refused before it is read. The person meets it as "too large", never as a number of icons |
+
+</div>
+
+
+**What a set never holds:** a picture's bytes, a font file, a web address, code, an SF Symbol, or a name list of other
+companies' apps. The person types an app's name; PyWidget ships none. PyWidget can't tell what a person's own picture
+shows, and doesn't look.
+
+**Hidden characters.** A control character, or one that takes no space and shows nothing (a zero-width space, a
+direction change, a filler), is refused as `hidden_character` in every name the set gives and in letters, so a name shows
+all it holds. The rule is a little wider than a project name's; like that one, it refuses the joiner inside some emoji (a
+family), while plain emoji pass. **A credit is the exception:** `from_theme`'s `name` and `by` are the theme's words, so
+they take what the theme file's reader takes, joiners and all (Persian and Hindi spell with one), and a set can credit any
+theme there is. Only a control character that reader refuses (U+0000 to U+001F, U+007F) is `hidden_character` there; an
+empty one, one over 40 scalars, or one with `://` or `www.` in it is `bad_name`.
+
+**The bytes.** `IconSetReader.write` has one way to write a set (this order of keys, no spaces, numbers as short as they
+go, one line end), and reads back what it wrote before handing it over, so the app can't write a set it would refuse. A
+set the app wrote is read and written to the same bytes. One written by hand is read, and comes out in this form.
 
 **Checked on save.** The shape keeps 3:1 against its ground and any letters 4.5:1, as T-8853 checks. A set that fails is
-not refused: the app shows which icon fails and offers the nearest colours that pass. A "piece of the screen's waves" as a
-ground is not in a set: it depends on where a tile sits on a page, so it stays a designer-tile feature (T-8853).
+not refused: `IconSetFile.contrastFindings` says which icon fails and offers the nearest mark and the nearest ground that
+pass. A drawing fails only when none of its colours reaches 3:1, because one soft colour beside a clear one is a choice.
+A "piece of the screen's waves" as a ground is not in a set: it depends on where a tile sits on a page, so it stays a
+designer-tile feature (T-8853).
 
-**Pictures.** Drawn by `LayoutIconPicture` (T-8853): 1024 by 1024, no alpha, no text or EXIF chunk, the same bytes twice.
-Letters are drawn by the system font at runtime; no font file ships. The theme's typeface applies to them when the
-colours come from a theme.
+**Pictures out.** Drawn by `LayoutIconPicture` (T-8853): 1024 by 1024, no alpha, no text or EXIF chunk (so a photo's place
+and date don't travel with an icon), the same bytes twice. Letters are drawn by the system font at runtime; no font file
+ships. The theme's typeface applies to them when the colours come from a theme.
 
 ### Options for what an icon is made of
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Options for what an icon is made of, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Options for what an icon is made of, scrolls sideways" style="--tw:960px" markdown="1">
 
 | Option | Cost | Risk |
 |---|---|---|
-| **A. Data only: PyWidget's shapes, colours, letters** (recommended) | One strict reader; reuses T-8853's renderer | Fewer looks than a free drawing. A set stays safe to open from anyone |
+| **A. Data only: PyWidget's shapes, colours, letters, a small drawing, or the name of a person's own picture** (recommended; built in T-9274) | One strict reader; reuses T-8853's renderer | A set stays safe to open from anyone: a drawing is numbers and colours, and a picture is a file the project already holds |
 | B. An icon drawn in the Builder, on a square canvas | A new canvas kind in the Builder, its checker and its compiler | The largest cost. A shared set would then carry designs, which is a bigger thing to read strictly |
 | C. An icon drawn by a person's Python | A run to make each picture; the same run for a shared set | Other people's code to run for a picture, against ADR-006 s4. Not proposed |
 
 </div>
 
 
-A is built first. B is left open: the set's file keeps `shape` as an id, so a later version can let it name a Builder
-design without changing what exists.
+A is built. B is left open: a later version can add a fifth face that names a Builder design without changing the four
+that exist.
 
 ## 2. How a project holds a set
 
@@ -153,7 +261,7 @@ design without changing what exists.
 - **Where it sits among the deliverables.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2. How a project holds a set, scrolls sideways" style="--tw:926px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 2. How a project holds a set, scrolls sideways" style="--tw:926px" markdown="1">
 
 | Deliverable | What the person makes | How it is handed over | Who puts it in place |
 |---|---|---|---|
@@ -167,22 +275,23 @@ design without changing what exists.
 
 ## 3. Handing a set over
 
-1. **Make it.** Add an icon: a name, a shape, colours, letters, and where it leads. For a Page or Script of the project,
+1. **Make it.** Add an icon: a name, a face (a shape, letters, a drawing or a picture of your own), colours, and where it leads. For a Page or Script of the project,
    the app picks from its own list (a Page by its output name, a Script by its file). The sheet looks like the designer's Icon sheet, with a grid.
 2. **Save the pictures.** **Save all** sends every picture to a Files folder, named by icon, or to Photos with add-only
-   access, as T-8854 does for one. One save, not twenty-four.
+   access, as T-8854 does for one. One save for the whole set.
 3. **Do the steps.** The set's steps, for each icon: make a shortcut with Open App, Open Page or Run Script (the action
    named from `leads_to`); choose Add to Home Screen; pick the saved picture; type the name; tap Add. Each step has the
    person's own **I added it**. PyWidget cannot tell when it is done [recalled; T-8779 s2c]. The recipe names the action,
    not the screen path, which moves between iOS releases.
 4. **Share it.** As a file through the share sheet, to another PyWidget. The opening card shows the name, `by`, which
    theme it took its colours from, and the icons. Targets that point at parts of the sender's project (`page`,
-   `script`) become "choose one" on the receiver's phone. No shelf of other people's sets in 1.0.
+   `script`) become "choose one" on the receiver's phone. A set that names pictures of the person's own is shared with
+   those files beside it, or the receiver sees which icons lack theirs. No shelf of other people's sets in 1.0.
 
 ### Options for how a person gets icons on the Home Screen
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Options for how a person gets icons on the Home Screen, scrolls sideways" style="--tw:1278px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: Options for how a person gets icons on the Home Screen, scrolls sideways" style="--tw:1278px" markdown="1">
 
 | Option | What it is | Cost | Risk and limits |
 |---|---|---|---|
@@ -204,7 +313,7 @@ icon after it was added.
 ### Options for the join
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Options for the join, scrolls sideways" style="--tw:1280px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: Options for the join, scrolls sideways" style="--tw:1280px" markdown="1">
 
 | Option | What it means | Cost | Risk |
 |---|---|---|---|
@@ -218,7 +327,8 @@ icon after it was added.
 **B in practice.**
 
 - **Taking colours.** In a set, **Take colours from a theme** copies the theme's background, its accent (or foreground, whichever
-  keeps 3:1) and its typeface for letters, in the set's look. It records `from_theme` (id, version, `by`). The theme in force
+  keeps 3:1) and its typeface for letters, in the set's look. It records `from_theme` (id, name, revision and `by`,
+  each as the theme file has it). The theme in force
   for the Home Screen is the first one offered. The contrast check of section 1 runs. A theme with a tiled or gradient ground gives
   its first colour: a piece of the waves belongs to a place, not a set.
 - **When the theme changes.** The set shows "older than Waves red, version 3". **Redraw in this theme** is one tap and has
@@ -236,7 +346,7 @@ icon after it was added.
 ## 5. What needs the Investors (gate 2 and the rest)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 5. What needs the Investors (gate 2 and the rest), scrolls sideways" style="--tw:916px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 5. What needs the Investors (gate 2 and the rest), scrolls sideways" style="--tw:916px" markdown="1">
 
 | Part | Needs an approve? | Why |
 |---|---|---|
@@ -263,7 +373,8 @@ icon after it was added.
 - **4.2.** A set is part of an app that builds widgets and Pages; it needs no Shortcuts to be useful.
 - **Privacy.** A set stays on the phone. A shared file holds a `by` name only if the person types one. Photos access stays
   add-only (T-8854). Nothing is sent anywhere. With the AI (step 9), the set goes to Anthropic with the person's own key, on
-  Send, as the layout does.
+  Send, as the layout does. The set only names a picture of the person's own; the picture itself goes only when the
+  person adds it to the message. Saving an icon writes a new picture, so a photo's place and date stay behind.
 
 ## Recommendation
 
@@ -308,13 +419,14 @@ No line here touches T-8857. Tests are written first and seen red.
    pywidget/tests/bridge/app_manifest_mutants.json, pywidget/tests/bridge/fixtures/app_manifest/cases.expect.json,
    pywidget/tests/bridge/test_app_manifest.py, pywidget/docs/decisions/ADR-012-project-manifest.md,
    pywidget/docs/design/bridge-contract.md, documents/app/project-manifest.md.
-3. Title: Read and write an icon set file strictly. Owner: Idris. Priority: P1. Needs: step 2; T-8853 landed (the shape list is read from the file where T-8853 puts it: its Targets do not name one, so
-   it is expected in LayoutIconPicture.swift, to be confirmed when T-8853 lands; today the stand-in list is `SHAPES` in
-   pywidget/docs/design/home-screen-designer/draw.py).
-   Done when: test: land:xc (reader cases: every key and bound of section 1, an unknown key, a hidden character, 25 icons,
-   a shape id that is not in the list, a letters value over two scalars each refused with its own reason; a write then read
-   gives the same bytes; the contrast check offers the nearest passing colours). Targets:
-   pywidget/ios/Core/Sources/PyWidgetCore/IconSetReader.swift (new), pywidget/ios/Tests/Core/IconSetReaderTests.swift (new).
+3. Title: Read and write an icon set file strictly. Owner: Idris. Priority: P1. Needs: step 2 (the shape list and the drawing's reader
+   live here, and T-8853 uses them). Done when: test: land:xc (reader cases: every key and bound of section 1; the four
+   faces; a person's own picture read back the same, and a missing or unreadable one named; a drawing read back the same,
+   and one that names an Apple symbol, a picture, a font file, an address or code refused with its own reason; an unknown
+   key, a hidden character, a shape id that is not in the list, a letters value over two scalars each refused with its own
+   reason; a write then read gives the same bytes; the contrast check offers the nearest passing colours). Targets:
+   pywidget/ios/Core/Sources/PyWidgetCore/IconSetReader.swift (new), pywidget/ios/Core/Sources/PyWidgetCore/IconDrawing.swift
+   (new), pywidget/ios/Tests/Core/IconSetReaderTests.swift (new). Written 2026-12-24 (T-9274).
 4. Title: Show icon sets on the project page. Owner: Idris. Priority: P1. Needs: steps 1 and 2. Done when: test:
    land:xc (ProjectPartsTests: `icons` outputs make an Icon sets group after Pages and before Scripts; an empty group has no
    heading; a set's `.icons.json` file belongs to its set and never falls into Shared; a project with no set is
@@ -349,7 +461,7 @@ No line here touches T-8857. Tests are written first and seen red.
 9. Title: Ask the AI to make an icon set. Owner: Idris, reviewed by Pernille. Priority: P2. Needs: steps 3 and 7;
    T-8718 landed. Done when: test: land:xc (`propose_icons` writes only a set file that the strict reader accepts: names,
    a drawing, a shape id or letters, colours, `leads_to`; a picture file in place of a drawing goes back to Claude, because
-   the set's file can't hold one; the change is shown and has one Undo; a refused file changes nothing). Targets: pywidget/ios/App/AIEdit/AIEditLayoutTools.swift, pywidget/ios/App/AIEdit/AIEditAppChanges.swift,
+   Claude writes drawings and only the person adds a picture; the change is shown and has one Undo; a refused file changes nothing). Targets: pywidget/ios/App/AIEdit/AIEditLayoutTools.swift, pywidget/ios/App/AIEdit/AIEditAppChanges.swift,
    pywidget/ios/Tests/AIEditIconSetTests.swift (new).
 10. Title: Add icon sets to the phone check. Owner: Wrenna. Priority: P2. Needs: steps 5 and 6 in a TestFlight build; T-8856.
     Done when: file: documents/app/designer-phone-check.md (made by T-8856) gets an "Icon sets" part that lists, for a set

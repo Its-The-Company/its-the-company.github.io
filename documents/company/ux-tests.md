@@ -23,7 +23,8 @@ A plan only. It builds on the device runs (T-10496, plan ops/plans/T-6663-device
 ## In short
 
 1. A **tester** with no knowledge of the app gets a person's goal ("make a widget that counts down to my trip and put
-   it on my Home Screen"), sees only the phone's screen, and uses the app by tapping and typing, thinking aloud.
+   it on my Home Screen"), sees only the phone's screen, and uses the app by tapping and typing, keeping a
+   tester's notes.
 2. An **analyst** with full knowledge (the code, the design guide, the board) reads what happened and proposes fixes,
    from a label change up to a whole new design for the feature.
 3. Fixes become board lines; whole redesigns become a decision card for the Investors. Every fix names the runs that
@@ -86,8 +87,9 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
   so no goal can teach the UI.
 - **Personas.** Each goal runs under a few short personas: never written code; knows Python; in a hurry on the bus;
   careful and slow; uses large text. The persona changes what it tries and how long it persists, not what it knows.
-- **Think aloud.** At each step it writes one `note`: what it expects to happen, what it tries, what surprised or
-  confused it. It may give up, as a person would, after a time limit or when it says it is stuck.
+- **A tester's notes.** After each action it writes one `note`: what it did, what the screen then showed, which words or
+  buttons were unclear, what it expected instead. We don't ask for its thinking (#651). It may give up, as a person
+  would, after a time limit or when it says it is stuck.
 - **Limits.** At most 60 actions or 20 minutes a run; the run ends with the tester's verdict (done, gave up, unsure) and
   a short "what would have helped".
 

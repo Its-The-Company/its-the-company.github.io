@@ -116,9 +116,13 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
    Shortcuts, Edit with AI), that place. Back goes to the same place.
    Back with no changes leaves at once. With changes it asks **Save your changes?** once, naming the parts and where
    the changes are ("1 on Setup, 1 on Layers"), with **Save**, **Throw Away Changes** in red, and **Keep Editing**.
-   *(Open item D.)*
-10. **On Setup the tool row shows only Displays and Light or Dark. Preview, Undo, Redo and Add are hidden, not
-    dimmed.** *(Changed 2026-12-24: Theme stood here too. an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12:31 PM and 12:39 PM ET that day end the
+   *(Open item D.)* *(Changed 2026-12-25, Maren's look: the question is an alert, so all three buttons always show. An
+   iPhone draws a confirmation dialog as a popover and leaves its Cancel out, and Keep Editing was missing. Save is in
+   the text's colour, not the accent, so only Throw Away Changes is red.)*
+10. **On Setup the tool row shows only Displays, Light or Dark and Test. Preview, Undo, Redo and Add are hidden, not
+    dimmed.** *(Made plain 2026-12-25, Maren's question: Displays shows on Setup only when the design has more than one
+    display, since here it only picks which one to look at; with one there is nothing to pick. Test, the triangle, is on
+    Setup too, by decision 13.)* *(Changed 2026-12-24: Theme stood here too. an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12:31 PM and 12:39 PM ET that day end the
     set themes: a colour is picked by hand, or by a setting the maker adds. So Setup has no Theme button.)* The rest is
     what Jeremy's mockup keeps. His "hide" is the eye at the row's left, which the app calls **Preview**: the row has no Hide button, and his mockup crosses out the eye with Undo, Redo and Add. Hidden rather than dimmed,
     because these never work on Setup: four dimmed buttons would read as broken, and VoiceOver would read each one out
@@ -266,7 +270,12 @@ surprise. With several parts changed it is today's "Leave the Builder?" with Sav
 1. A note while one applies: the Builder's kept-from-outside note or its off banner, with its buttons (from the old
    page's Builder section).
 2. **SETTINGS**: a copy's settings fields (`SettingsPage`, embedded as today), or a Builder design's own settings fields
-   (T-7929). There is no group when the widget has none.
+   (T-7929). There is no group when the widget has none. Every single setting is a row of this one group, its name at
+   the left and its choice at the right: two or three choices as segments, more as a menu, and as a menu too where the
+   name and the segments don't fit on one line. A list (Habits' habits) has a group of its own after it, with Reorder in
+   its heading. A symbol setting shows the symbol and a colour setting a dot of the colour; an option its author gave no
+   words is only that picture, and VoiceOver says its name ("light green"). An empty text setting says **Type here**.
+   *(Changed 2026-12-25, Maren's look at the built tab.)*
 3. **WHEN TAPPED** and **BUTTONS**: today's `WidgetActionSections`, unchanged.
 4. **LAST RUNS**: from the old page (`ProjectLastRunsRow`), each run opening Activity.
 
@@ -274,7 +283,8 @@ The size is not a Setup row: the sizes are the stage's pages on every tab. The B
 
 
 
-**A Page** (frame 11): **PAGE** with its **Title** (typed in place; it joins the draft) and **Open Page**, which shows it
+**A Page** (frame 11): **PAGE** with its **Title** (typed in place; it joins the draft; with none, its short name in grey
+and, under the group, "Without a title, lists show “page”.") and **Open Page**, which shows it
 full screen where its buttons work. That is what a tap on its row did before. **OPENED BY** lists each widget whose When
 tapped opens this Page, read from the same tap settings. It is words only, with a line saying where to change it. A copy's Page with
 settings fields shows them first, as a widget's do. Layers on a Page stays greyed until T-4478, with its reason.
@@ -410,6 +420,18 @@ One question for #503, in five parts. Each has the choice this plan makes, and "
 - The Test button's look and place (T-10081), the Read Only pop-up (T-10082), and the layer panel's changes (T-10084 to
   T-10086). This plan only says how Setup behaves with them.
 - An icon set's own screen (T-9276) and Pages' blocks (T-4478).
+
+## Not shown yet
+
+Written 2026-12-25, for the changes of that day from Maren's look. They compile, and nothing more is known: no test on a
+Simulator and no picture has shown them. Take a line out once a run or a picture has.
+
+- The alert of decision 9: that Save and Keep Editing are in the text's colour and only Throw Away Changes is red, and
+  that its buttons keep their identifiers.
+- The menus of symbols and colours: that they show the pictures, and that VoiceOver says each one's name.
+- The settings as one list, a setting's name and its segments on one line, and the menu in their place at large text.
+- The thin line round a white widget in light, the grey words of an empty field, and the lock's small badge.
+- All of it on the iPhone SE, on an iPad and at the largest text size.
 {% endraw %}
 
 </div>

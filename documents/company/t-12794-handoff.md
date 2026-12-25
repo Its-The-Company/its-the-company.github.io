@@ -242,6 +242,22 @@ slice reports the exact lines it needs there and edits none of them.
 - Closing landcheck, 9:05 to 9:53 PM ET, on 831c0130 (this branch on main 5bcd8a6d4c): owned ok, rebase clean, then "red" only because it ran
   out of time after waiting for the MacBook and for a slot here; no suite finished, none failed. The MacBook job
   J-20261224-2105-host-<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span>-831c0130-h-48b70b kept its place and may still give the Python result. Run landcheck again.
+
+## State at 7:50 AM ET, December 25 (Idris; replaces the "Owed" list above)
+
+- The code is on main (through ee26733d23).
+- The unit classes are green on the landed code: J-20261225-0621-land-chk-a5ab71-2-58d6e7 at d9a084fa84, the whole unit target,
+  6,167 run, 0 failed, 7 skipped, all 124 tests of the task's eleven classes passed. Of the task's 71 files under pywidget/, only
+  a Python test fixture differs between that tree and this branch at 52201f2b3e. Main has since changed four of the app files
+  (BuilderCanvasModel, BuilderLayerRow, ProjectsView, the strings) with other tasks.
+- Not run, still: the five UI test classes, so there are no pictures. The picture run waited its full 3,602 s in the Mac mini's
+  Simulator queue (exit 75, 7:25 AM); it needs a result bundle, which the MacBook doesn't send back while
+  ops/runner_options.json is off. The other three classes waited 1,190 s for the MacBook and got no place (exit 75, 7:46 AM).
+- Both are queued as jobs for the MacBook (tools/jobs.py) and made on main when this branch lands: "the
+  ready-made data pictures" and "the connect sheet's screen tests" (ops/lane-outbox/, task T-12794).
+- When the first job ends: `python3 tools/xcresult_shots.py <its .xcresult> <folder> --match t12794-`, look at every picture, the
+  good ones into documents/app/builder-ready-made-data-seen/, then Maren's words on the page, then the finishing commit.
+- Read in the code, not yet seen: the data menu of "Show when" shows an item's field by its stored name, so `thismonth`.
 {% endraw %}
 
 </div>

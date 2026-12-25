@@ -378,6 +378,76 @@ T-11550 touch `LayoutAddSheet.swift`, so they need T-8657 and T-10428 first.
   already saved (no change-watching), so the saved copy was read instead.
 - iOS 27.1 SDK: `AppIntents.framework/.../arm64e-apple-ios.swiftinterface` (`SystemShortcut` lines 5112-5151;
   `RunSystemShortcutIntent` line 3638; no other app-reference type).
+
+## Reading test result
+
+T-11549, Idris, 2026-12-22 (Tue); the first version of the reader and its tests is Wrenna's (a6b8614283). This is build
+order step 2. **On drawn pages the reader meets the pass mark, narrowly. No real Home Screen screenshot has been read.**
+
+The reader is `App/Layouts/LayoutScreenshotRead.swift` (Vision's `RecognizeTextRequest`, then the label-band rule on
+`HomeScreenGridTable`'s places); nothing in the app calls it yet. The counts are the "T-11549 READ" lines of
+`LayoutScreenshotReadTests` in job J-20261221-2350-land-chk-a5ab71-1-085e42 on the MacBook runner's iPhone 17e
+Simulator, 11 tests, 0 failures. The whole unit target then passed with the same code (5,566 run, 5 skipped, 0 failures,
+J-20261222-0104-land-chk-a5ab71-3-513179); two gallery tests this change doesn't touch, Distance and Progress in
+`BridgeTests`, passed there only on their second try (T-7904). "Named" means spelled exactly right. Every count in the
+table was measured then. The two jobs' logs are no longer on GitHub; their results are (branch `macbook-results`).
+
+**2026-12-24:** the same two files, unchanged, were put on that day's main. The grid measures they use hadn't changed,
+and the files type check. The 11 tests passed in a small Mac Catalyst program on the Mac mini (macOS 27.0.1), with the
+Mac's own Vision: 19 of 19 named and placed on each of the three pages, no widget text taken. That is the Mac's reading,
+not an iPhone's, so the lower counts in the table stay the result. Three faults planted in the rules each turned at least
+one test red. The same evening the 11 tests ran again in the Simulator on the Mac mini, joined with the other new layout
+work: 0 failures, and every count in the table came out the same, "Find Mv" and the unread "TV" included.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Reading test result, scrolls sideways" data-n="4" style="--tw:948px" markdown="1">
+
+| Drawn page | Apps named | In the right place | Widget text taken as an app | Folder's name |
+|---|---|---|---|---|
+| 390 x 844 at 3x | 18 of 19 ("Find My" read as "Find Mv") | 18 of 19 | 0 | read, in place |
+| 402 x 874 at 3x | 18 of 19 ("TV" not read at all) | 18 of 19 | 0 | read, in place |
+| 375 x 667 at 2x (extra: the company iPhone SE's size) | 19 of 19 | 19 of 19 | 0 | read, in place |
+| 390 x 844, names hidden | none to read; none made up | - | 0 | - |
+
+</div>
+
+
+- **The mark:** at least 9 in 10 named and placed, no widget text taken. The two sizes asked for give 36 of 38. With 19
+  apps on a page 18 is the fewest that passes, so one more miss on either page would have failed it.
+- **Each page** has 19 apps, a Small widget with four lines of its own text and its name under it, a folder, a badge,
+  the clock, the Search pill and an empty dock. The hidden-names page reads as "no labels", as option A needs.
+- **One fault found and fixed.** In an early check on the Mac, Vision read the white discs on two neighbouring icons of
+  the 375 x 667 page as one line, "• •". The rules took that for a widget and dropped both apps. Text with no letter or
+  digit no longer marks a widget. Real icons carry far more shapes and words than these, so more of this is likely.
+
+**What the drawn pages prove:** Vision reads 12-pt names at these sizes, and the reader's rules put them in the right
+cells of the measured grid and keep this widget's text out. The pages are drawn from the same `HomeScreenGridTable` the
+reader uses, so right placement here does not show that the grid matches a real iPhone's page.
+
+**What they don't prove:** anything about a real page. The ground is one flat dark colour, not a wallpaper; the icons are
+plain squares with a disc; the names are the system font at 12 pt, white, with no shadow; all are in English, and none
+is cut short with "…". Only one widget was drawn, a Small one. A two-letter name can go unread.
+
+**A known hole in the widget rule** (Pernille's review). The reader marks a widget row by row, only where it sees text
+that can't be a name. So any widget row whose only text is name-sized and centred under a column is taken as apps, even
+when the widget has a title or other text in another row. The middle rows of a Large widget are the likely case. The
+drawn Small widget has other text in both its rows, so the 0 above does not cover this.
+
+**Owed, not run:** the check on one real Home Screen screenshot on the company iPhone. It needs a person with the phone
+and a way to hand the reader a picked screenshot, which step 3's screen gives; since 12-22 it is a step of T-11550's
+line. The screenshot stays on the phone; only its counts will ever be written here.
+
+**For step 3 (T-11550):** the drawn pages support building it; whether real pages pass is not known. 2 of the 38 names
+were wrong or missing even on clean drawn pages, so the review screen, where every name can be fixed and a missed app
+added, is a needed part of it. Pernille's review of 12-22 left four more points, each still true of the reader:
+
+1. A screenshot taken sideways has the same two pixel counts as an upright one, so it is read as an upright page and the
+   places come out wrong. Refuse it.
+2. The reader doesn't look at the iOS version. `HomeScreenGuide` refuses a version the grid was not measured on; do the
+   same here.
+3. Two long names side by side that Vision joins into one line, with a gap no wider than the text is tall, are not cut
+   apart. Both are lost, and their places are marked as a widget's.
+4. The page's `dropped` hands back all the other text on the screen. Throw it away; never keep or log it.
 {% endraw %}
 
 </div>

@@ -118,6 +118,7 @@ Elsewhere:
 | The same, in an Animation's frame | as above | A whole widget can't repeat. Choose a function that draws one frame. |
 | A drawing with a button, in a Button's face | in the layer's place, from step 17 | A button can't hold another button |
 | Any Python layer in a List, a Board, a Button or an Animation, until step 17 | the Builder's refusal (built) | The block “Days” can't hold a Python layer. Move it out, or draw the whole list in your Python. |
+| Python added with a layer in one of these chosen | the stage's problem line (built) | Python can't go in this List. Choose a layer outside it, then add it again. (The outermost of them is named.) |
 | Code that waits for an answer | in the layer's place (built) | the error's own words, as for any error |
 | On the community canvas | the share's refusal (built, one word changed) | “Clock” draws your own Python. A shared design can't hold it. You can share the project as a file instead. |
 | Video, sound, scrolling, typing | nowhere | none |

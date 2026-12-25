@@ -650,6 +650,11 @@ New Page in its picker writes 22.1's frame and the `builder` entry at that momen
 words of 12-01 ("only a project started from scratch never offers the Builder", c7330984689): a project from scratch,
 with no part, still opens in the code editor and never offers the Builder. Built by T-8416.
 
+*Changed 2026-12-25 (T-8092), after the Investors' answer on #608 (A, yes):* a project with no part opens in the Builder
+too, on Code, each Python file as a Script. Nothing is written into its `pywidget.json` for that, and it still has no
+`builder` entry and no Layers. Every way into a project's Python now opens the Builder on Code
+([`pywidget/docs/design/builder-code-paths.md`](builder-code-paths.html)).
+
 ### 26.7 What this changes elsewhere
 
 - Section 9 and 22.2: as 26.1 says. 22.2's first table row (ordinary Python is free) stands.

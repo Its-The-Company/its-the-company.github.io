@@ -48,7 +48,7 @@ Not changed: the search field (people search when the list is long; it is a seco
 | N4 | **Open in the Builder** | The only filled button on the sheet, full width, 54 pt tall, at 610 pt from the top: in the thumb's zone | The one obvious next step (rule 2). |
 | N5 | **Other ways**: From the Gallery, From scratch | Two half-width, grey, 44 pt buttons under the main one, with a line saying what From scratch means ("an empty project: you write every file yourself") | friesevan asked for From scratch to stay, smaller and less prominent. From the Gallery belongs here too, because it is a way to make a project and the Projects page no longer shows it. |
 
-Open question for the Investors: **does a plain script also open in the Builder?** The sheet says the Builder opens whatever is picked; if only widgets and pages have blocks, a script-only project should open in the editor instead, and the button's words would change with the checks ("Open in the editor"). I drew the simple version.
+Open question for the Investors: **does a plain script also open in the Builder?** The sheet says the Builder opens whatever is picked; if only widgets and pages have blocks, a script-only project should open in the editor instead, and the button's words would change with the checks ("Open in the editor"). I drew the simple version. *Answered: yes (#608, answer A), and built so (T-8092, 2026-12-25).*
 
 What the app would need: a `NewProjectSheet` (SwiftUI `.sheet` with a medium-to-large detent), a `ProductKind` set on the project, and a starter file per kind written by the runtime before the Builder opens. Idris sizes this; it is an app slot, not a design one.
 

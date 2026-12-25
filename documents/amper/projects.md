@@ -63,7 +63,7 @@ Not changed: the search field (people search when the list is long; it is a seco
 </div>
 
 
-Open question for the Investors: **does a plain script also open in the Builder?** The sheet says the Builder opens whatever is picked; if only widgets and pages have blocks, a script-only project should open in the editor instead, and the button's words would change with the checks ("Open in the editor"). I drew the simple version.
+Open question for the Investors: **does a plain script also open in the Builder?** The sheet says the Builder opens whatever is picked; if only widgets and pages have blocks, a script-only project should open in the editor instead, and the button's words would change with the checks ("Open in the editor"). I drew the simple version. *Answered: yes (#608, answer A), and built so (T-8092, 2026-12-25).*
 
 What the app would need: a `NewProjectSheet` (SwiftUI `.sheet` with a medium-to-large detent), a `ProductKind` set on the project, and a starter file per kind written by the runtime before the Builder opens. Idris sizes this; it is an app slot, not a design one.
 

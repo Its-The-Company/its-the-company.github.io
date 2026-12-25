@@ -33,7 +33,7 @@ QA (`qa.json`, re-run 2026-11-17 after Pernille's review, T-4765): 70 frames, 0 
 ## 1. The widget's settings (frames 1, 2, 19, 30)
 
 Pushed from the project page: Projects › project › Outputs › the widget's row. Inline title is the output's name. A caption line ("Widget · views/today.py") sits above the groups.
-- **When tapped**: one row, title left, the current choice right in `text.secondary`, chevron. Choice words: "Opens its Page", "Opens {Page name}", "Opens its code", "Opens Projects", "Opens {host}", "Opens {app}", "Runs {function}". With nothing stored the row shows the default's words.
+- **When tapped**: one row, title left, the current choice right in `text.secondary`, chevron. Choice words: "Opens its Page", "Opens {Page name}", "Opens its code", "Opens Projects", "Opens {host}", "Opens {app}", "Runs {function}". With nothing stored the row shows the default's words; for a widget made in the Builder they are "Opens in the Builder" (T-8092).
 - **A stored `app` action whose slot is gone**: the choice reads "App not set up" in `status.warning` with the warning glyph (frame 2). Colour never alone: the words carry it.
 - **Buttons**: header, then one row per button **name**, in depth-first draw order, titled by the first drawn instance's text (the name, in its own words, when it has none: "help", "check"). Sub-lines in footnote, one each, in this priority: "Not in the widget" (`text.tertiary`; a stored action for a name the tree no longer draws, still tappable), "{n} buttons" (a name drawn more than once), "Not shown in {family}: {<span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span>} buttons at most" (the smallest family whose cap drops it). No Buttons section when the tree draws none. Toggles and Refresh are never listed.
 - Rows are 44 pt at least; separators are hairlines inside the card, so the card's fill carries the grouping (design-system s2.2).
@@ -41,7 +41,7 @@ Pushed from the project page: Projects › project › Outputs › the widget's 
 ## 2. The picker (frames 3-7, 31)
 
 Pushed, titled "When tapped" (a button's picker is titled by its row title). Four inset groups, so each footer sits under its own choices:
-1. The default row alone: "Default: opens its Page" (premade) or "Default: opens its code" (script widget). A button's default names the script's own action ("Default: runs check", "Default: opens example.com").
+1. The default row alone: "Default: opens its Page" (premade), "Default: opens in the Builder" (a widget made in the Builder, T-8092) or "Default: opens its code" (script widget). A button's default names the script's own action ("Default: runs check", "Default: opens example.com").
 2. Open its Page (hidden when the project has no Page, frame 6), Open its code, Open Projects.
 3. Open a web page, Open an app (hidden until the launcher path ships, frame 4). Footer: "PyWidget opens first, then the page or app."
 4. Run a function. Footer, the tap's picker: "A tap on the widget opens PyWidget to run it. To run it without opening PyWidget, use a button." A button's picker: "Runs in the widget when it can. If it can't, PyWidget opens to run it." (new words; section 4's behaviour).
@@ -148,6 +148,7 @@ Printed by `python3 draw_when_tapped.py --strings`.
 | `c.page` | Opens its Page | row choice: page with no page id, or the only Page | ADR-011, DRAFT |
 | `c.page.n` | Opens {page} | row choice: page naming a Page | new, DRAFT |
 | `c.code` | Opens its code | row choice: code with no file (the file the widget runs) | ADR-011, DRAFT |
+| `c.builder` | Opens in the Builder | row choice: nothing stored, a widget made in the Builder | T-8092, DRAFT |
 | `c.code.n` | Opens {file} | row choice: code with a chosen file; its last path part; Idris's notes F1 | new, DRAFT |
 | `c.home` | Opens Projects | row choice: home | ADR-011, DRAFT |
 | `c.link` | Opens {host} | row choice: link; host only | ADR-011, DRAFT |
@@ -155,6 +156,7 @@ Printed by `python3 draw_when_tapped.py --strings`.
 | `c.run` | Runs {fn} | row choice: run | ADR-011, DRAFT |
 | `p.def.page` | Default: opens its Page | picker's first row, a premade | ADR-011, DRAFT |
 | `p.def.code` | Default: opens its code | picker's first row, a person's script widget | ADR-011, DRAFT |
+| `p.def.builder` | Default: opens in the Builder | picker's first row, a widget made in the Builder | T-8092, DRAFT |
 | `p.def.run` | Default: runs {fn} | a button picker's first row when the script's own default runs a function | new, DRAFT |
 | `p.def.link` | Default: opens {host} | a button picker's first row when the script's default is ui.Open.link | new, DRAFT |
 | `p.page` | Open its Page | choice; hidden when the project has no Page | ADR-011, DRAFT |

@@ -171,8 +171,8 @@ not in this plan (see "Not covered").
 
 
 **06 Empty.** A project with no parts and no files shows the Projects page's empty state, with one way to make each kind
-of part. Today such a project opens in the code editor. That still happens from **New file…**. Once a project has
-a file, the list shows it under Files.
+of part. **New file…** makes a file and opens nothing. Once a project has a file, the list shows it under Files, and a
+tap opens it in the Builder on Code (T-8092).
 
 ### What each row says
 
@@ -204,8 +204,8 @@ are under Functions now and its other files under Files.
 | Widget | the Builder on it, editing, on **Setup** (frame 07) | a Pro-locked copy: Setup works (its settings are the person's); Layers and Code say "Opens with Pro" and link to the Pro screen, as its files' rows do today |
 | Page | the Builder on it, on **Setup** (frame 11); **Open Page** there shows it full screen, where its buttons work | — |
 | Script | the Builder on it, on **Setup** (frame 12) | — |
-| Function | the function screen (frame 13, [`builder-code-and-parts.md`](builder-code-and-parts.html) 05) over the Builder on the first widget that uses it (a Value bound to it, or a Button that runs it); its "Builder" button goes to that widget's Setup | no widget uses it: over the first widget; no widget at all: the Builder on the first part, Code, the file open; no part: the code editor |
-| File, Python | the Builder on the first part that imports it, on **Code**, the file open | none imports it: the first part; no part: the code editor |
+| Function | the function screen (frame 13, [`builder-code-and-parts.md`](builder-code-and-parts.html) 05) over the Builder on the first widget that uses it (a Value bound to it, or a Button that runs it); its "Builder" button goes to that widget's Setup | no widget uses it: over the first widget; no widget at all: the Builder on the first part, Code, the file open; no part: the Builder on Code, the file as a Script. The function screen isn't built for this row: today every Function row opens the Builder on Code at its file (T-8092) |
+| File, Python | the Builder on the first part that imports it, on **Code**, the file open | none imports it: the first part; no part: the Builder on Code, the file as a Script (T-8092) |
 | File, not Python | nothing opens; a note says today's words, "This file isn't Python, so it doesn't open in the editor." | Share… from the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> menu |
 | Icon set | nothing yet (T-9276) | — |
 

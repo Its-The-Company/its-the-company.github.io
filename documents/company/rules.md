@@ -1152,6 +1152,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 1:51 AM ET** ((private)): On #648 (option A): three blind tests on Build 25 on the company iPhone SE on Friday, December 25, one made-up user each (a ready-made widget onto the Home Screen; a short script into a widget; a simple widget with blocks), then the nine on Build 26. The hold of 12-20 8:47 PM is lifted for these twelve runs only. Findings are marked new, already planned or against the plan; those against the plan go to the Investors first.
 - **2026-12-25 1:56 AM ET** ((private)): Jeremy's account goes from three sessions to five now, without waiting for the test line to shorten or for the answer asked of Jeremy on #624. Evan's account already runs five. Jeremy's old account loop has to end first (it can hold three only), so it takes no new session until then.
 - **2026-12-25 2:18 AM ET** ((private)): The plan and dates of 2:12 AM are approved. The two merge fixes (rerun only the corrected test; reuse the built app) come first, and Evan is told on #503 when each is merged.
+- **2026-12-25 2:37 AM ET** ((private)): Tonight (12-25) every account runs the heaviest sessions it can, whole groups of connected tasks at a time. A merge or test that runs longer than expected or has to be repeated is looked into without asking: the merge-speed session takes merges, the coordinator takes app tests.
 {% endraw %}
 
 </div>

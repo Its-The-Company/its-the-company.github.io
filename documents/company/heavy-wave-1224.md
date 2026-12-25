@@ -2,10 +2,10 @@
 layout: "default"
 title: "Five heavy sessions on Evan&#x27;s account, from December 24"
 section: "documents"
-description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877."
+description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877. Parts 9\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/heavy-wave-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -20,6 +20,7 @@ mini, so no step may need a person there.
 
 One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795,
 part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877.
+Parts 9 and 10, for the night of December 25: T-12995, T-12991.
 
 ## Rules for all of them
 
@@ -213,6 +214,30 @@ feeds read and shown, sun and shadow, codes to scan. Made-up content, original l
 - Another helper who wrote none of it reads each one as a person new to Python would, and says where they got stuck.
 - Rank them: the best ten become proposed Gallery widgets (a step each, reviewed before it is on the board); what couldn't
   be done becomes a list of what the app lacks, each with the smallest change that would allow it.
+
+## Parts 9 and 10, added at 2:50 AM ET on December 25: Evan's Patterns and Dice, two whole groups
+
+an Investor, #503, 1:19 AM ET 12-25 (c8058232029: "How we handle these widgets is top priority") and 2:37 AM (c8059918561:
+"Use the heaviest possible sessions on all accounts tonight, get as much done as possible per session"). The plan is
+pywidget/docs/design/many-looks.md with its drawings; read it first. Up to 12 helpers. Each part is one session's: it
+claims every line of its part at the start (`tools/personal_claims.py claim`), so no other session is dealt one. The
+rules at the top hold: merge in groups, a reader who wrote none of it, MacBook runs once for a group. The Mac mini's
+type check has a line of over an hour: a group headed straight for its merge skips it, because the merge compiles the app
+and its tests on the MacBook.
+
+### Part 9. The patterns (T-12995 leads)
+
+In this order, in three merges: **T-12995** (seven patterns, each its own widget) with **T-12996** (eight more, the 3D
+model included); **T-12993** (Get everywhere, a got widget opens its Preview) with **T-12997** (several widgets in one
+project); **T-12998, T-12999, T-13000** (one Patterns card, search, Get All). Gallery files are changing under T-9863
+(fifteen widgets, merging now): start on a main that has it.
+
+### Part 10. Dice, and the extra reloads (T-12991 leads)
+
+**T-12991** with **T-12992** first, in one merge: they are the likeliest causes of the blinking that an Investor reports, and
+they help every widget. Then **T-12994** (Dice from one repeated piece, 12 layers in place of 242). The roll itself,
+T-12731, belongs to T-12829's iPhone measurement on the main account: don't change how a roll is drawn, and write down
+what Dice needs from it.
 
 ## The hand-back
 

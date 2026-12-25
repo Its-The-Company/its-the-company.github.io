@@ -288,7 +288,7 @@ steps/README.md has them, one file for each step.
 - **520 points for a column and 26 for code** are my judgement from these drawings, not a test with a reader.
 - **Whether Python's drawing can be told the reader's text size** was not asked of an engineer.
 - **"Can't happen" in the table** is reasoning about a plan, not a test. A builder should doubt each one.
-- **Odalys looked at the first 29 sheets** and read these pages; [what she found](tried.html) is mended here, but for the mockup's part.
+- **Odalys looked at the first 29 sheets** and read these pages; [what she found](tried-2.html) is mended here, but for the mockup's part.
 - **Ines tried it a second time, cold.** She looked at 17 of the 36 sheets there were, 30 to 36 among them, and [found](tried-again.html) four that said too little or something untrue about what is lost: 17, 30, 32 with 33, and 35. They are mended here, and 37 to 39 are new. What became of her points about the mockup is in its own README. She also missed a delete key on the keyboard in 36; it still isn't drawn.
 - **Nobody but me has looked at the mended ones or at 37 to 39,** and nobody has tried any of it on a person.
 {% endraw %}

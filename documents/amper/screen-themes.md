@@ -2,7 +2,7 @@
 layout: "default"
 title: "Whole-screen themes in the Home Screen Designer: themes, style options, remixes and AI (T-8699)"
 section: "documents"
-description: "Jeremy&#x27;s words, as he wrote them: &quot;Would it make sense to have the option to choose between preset or user-created visual themes for all of the widgets directly in the home screen designer? I imagine that each Python\u2026"
+description: "Overruled in part (December 24, 2026). an Investor on #643 (c8044856215): no ready-made themes. So the ready-made set and the Gallery shelf on this page won&#x27;t be built. What takes their place is in\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/screen-themes.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 53 · Sun Dec 13</span><span><code>pywidget/docs/design/screen-themes.md</code></span></div><h1>Whole-screen themes in the Home Screen Designer: themes, style options, remixes and AI (T-8699)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
@@ -11,6 +11,9 @@ description: "Jeremy&#x27;s words, as he wrote them: &quot;Would it make sense t
 <div class="doc-body" markdown="1">
 
 {% raw %}
+**Overruled in part (December 24, 2026).** an Investor on #643 (c8044856215): no ready-made themes. So the ready-made set and the
+Gallery <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> on this page won't be built. What takes their place is in [`free-look/palette-plan-checked.md`](palette-plan-checked.html) (T-12876).
+
 Maren, 2026-12-13, from 4:03 PM ET, with Pernille (Python runtime) and Idris (iOS) named on the line. Asked by Jeremy
 (an Investor, #503 c7679856959, 3:33 PM ET 12-13). It builds on the designer plan (T-8635,
 [`home-screen-designer.md`](home-screen-designer.html)), the Builder's themes (`pywidget/python/pywidget_builder/themes.json`, T-7108 and
@@ -64,7 +67,7 @@ thin"), a switch ("Seconds"), a colour, a number. A theme can set them, and a pe
 one widget in one theme is a **style**. A style is a small file of values, never code, so you can make one for anyone's
 widget, keep it, share it as a file, and see who made the one it came from.
 
-**Publishing to other people.** The file can be shared today's way, by file (the share sheet). A <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> in the Gallery
+**Publishing to other people.** The file can be shared today's way, by file (the share sheet). A shelf in the Gallery
 where anyone's styles and themes show to everyone is a different thing: it needs a server, sign-in, and Apple's rules
 for content people post (report, block, filtering, a contact, age). The Investors ruled that 1.0 has no shelf of other
 people's work (#274 A); whether and when themes and styles get one, and under which licence, is theirs to decide.

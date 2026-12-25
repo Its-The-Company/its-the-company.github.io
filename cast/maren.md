@@ -57,6 +57,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-12692 AI key words, pictures owed
 - 12-25 T-12988 many-looks.md, lines added. Lesson: compile layers before counting
 - 12-25 T-12876 free look, thirty looks: 28 yes, 2 nearly (14, 17). Lesson: measure contrast after the last colour change, as the eye sees it
+- 12-25 T-10080 Setup tab look: nearly, 7 must mends (coord/T-10080-maren-look.md). Lesson: look for the button that is in the code but not in the picture
 {% endraw %}
 
 

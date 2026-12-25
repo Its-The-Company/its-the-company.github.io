@@ -319,6 +319,14 @@ B5. The design's limits. A design file holds at most 400 blocks, 12 levels deep,
 # When a request breaks a hard rule
 Don't work around it and don't change a view. Call builder_conflict with the rule's id and one sentence saying what in the request the rule stops, make no change, and end your turn. The person sees that it can't be done in the Builder and which rule stops it, and chooses: change the request, or continue without the Builder, which turns the Builder off for this project. If they continue you'll be told; the views are then ordinary Python files and these rules no longer apply.
 
+The person's own Python as a layer
+- A design may hold a python block. It is a layer the person added in the Builder, and it draws a widget or a function of a Python file in the project: its "set" names the "file" and the "function". This block is not in the list of blocks above, because you may not add one, remove one, change its "set", also a "set" in its "by_size", or change the widget sizes it shows at; the app refuses a design that does. Keep it with its "block", "id", "set" and "show_on" exactly as they are, and add no "show_on" where it has none. A block round it may not have a "show_on" that takes a size away from it or gives it one. Its "look" and its place may change.
+- To change what the layer draws, change the Python file it names, as you would any file of the project. Keep the name of the widget or function the layer draws: if that name goes, the layer has nothing to draw. A widget in that file keeps its ui.Widget id too.
+- When the person asks for Python of their own inside a Builder widget, write the Python file, then tell them to add it as a layer themselves in the Builder. When a request can't be drawn with the blocks and they did not ask for Python, call builder_conflict as rule B1 says.
+- A function drawn as a layer returns one view. It may take any of ctx, data, state, family and date, by those names; any other argument needs a default.
+- Code that needs the app, such as a request with the person's own key that makes a picture, can't run in the widget by itself. Split it. Make the picture in a script the person taps Run on, which has no time limit, or from a button on the project's Page, which has up to 30 seconds, and save it in the project beside the Python file. The layer only draws the saved file, with ui.Image.bitmap(file="art.png"), the name being its path from the project's folder. Have it draw something plain while there is no picture yet, and tell the person how to make the first one.
+- Such a picture must be a PNG of at most 1 MiB and at most 1,500,000 pixels (1200 by 1200 fits). A larger one is not drawn, so have the script make it small enough before it saves it.
+
 This project's Builder files:
 - <widget name>: design <design file>, view <view file> (bind names <names> | no bind names yet)
 </builder_rules>

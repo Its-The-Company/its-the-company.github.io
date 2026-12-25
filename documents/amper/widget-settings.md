@@ -11,7 +11,8 @@ description: "Jeremy (#503) wants Settings &quot;implemented in the best and mos
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, 2026-12-25, third pass. Nothing here is built. Pictures: `widget-settings/index.html`.
+Maren, 2026-12-25, third pass. Pictures: `widget-settings/index.html`. **On main by 25 December:** the redraw at once
+(T-12850) and section 2, changing the list in Setup (T-12978). The rest follows in section 7's order.
 
 Jeremy (#503) wants Settings "implemented in the best and most natural way before tying it into the Edit With AI
 functionality".
@@ -89,23 +90,24 @@ gets a row, up to a widget's 12.
 (`WidgetPlacement.swift:624`). An empty row between lists nothing
 when no setting is left.
 
-**First choice: a row's value carries its setting's key.**
+**The send stores each setting's row in `setup-fields.json`** (T-12851, 25 December). The first choice, rows that work out
+their setting from what the rows hold, can't be built: the rows fill, then every list stays at "Loading..." and the widget
+never gets its values (seen in the iPhone 17e Simulator). A row reads only the Widget row.
 
-- A row with a value lists only that setting, unless free. An old Fahrenheit pick in row 1 makes it Units' row; Place moves
-  to row 2.
-- Free rows take the settings left, in Setup's order. A row is free if it is empty, or holds a key this widget lacks, today's
-  keyless "As in the App", or the lower of two picks for one setting. An old pick in a free row says "(not used)".
-- A value is **filled in** by iOS, **a pick**, or **a chosen "As in the App"**. Each has its own id, with the key.
-- The highest row a person set for a setting decides, never a filled one.
+- A setting keeps its row, whatever Setup's order. A new one takes the next row; with all 12 given out, the first row whose
+  setting is gone.
+- A removed setting's row says "Not used" while a row below it has a setting. The last rows hide.
+- A value is **filled in** by iOS, **a pick**, or **a chosen "As in PyWidget"**. Each has its own id, with the key. A pick has
+  its setting's kind too, and counts only while the setting is of that kind.
+- What a person sets in a setting's own row, "As in PyWidget" included, beats an old pick elsewhere, never a filled one. Of two
+  old picks, the higher row's counts.
 - Words are looked up by key and value, so a rename shows.
+- Known, and left: on a card placed before this, two rows can name one setting until the person sets one of them.
+- Known, and left: a new setting avoids a removed one's key only while that key has a row. Once 12 rows have been given out, a
+  new setting takes the removed one's row and the key is free again. A later setting of the same name and kind then meets the
+  old pick on a card placed before.
 
-**Fallback, if a row can't read the rows' values:** the send stores each setting's row in `setup-fields.json`.
-
-- A setting keeps its row while any copy is placed, or if reading the copies fails or is late.
-- What a person sets in a setting's own row, "As in the App" included, beats an old pick elsewhere. While one may exist, the
-  filled row says "Units: not picked here".
-
-**The build must prove that no card shows a wrong value.** T-12851's probe, with no result yet, must show:
+**The build must prove that no card shows a wrong value.** What T-12851's probes had to show, and what each "no" means:
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 4: 3. The Edit Widget card, scrolls sideways" style="--tw:640px" markdown="1">
@@ -115,8 +117,8 @@ when no setting is left.
 | Does iOS ask each row's default again when the widget changes, and on an old card? | Fixed defaults, if iOS asks for their words again; else one "Settings" row with several picks, after telling Jeremy |
 | Can a row's list and default read its own value, and the other rows'? | The fallback |
 | Can empty rows be hidden, and do 12 fit? Can a shown row follow an empty one? Does a filled-in default count as a value? | Six rows; spare ones say "Not used" |
-| Are a filled row's words new after Setup changes? | "Place: as in the app" |
-| Is a filled row's "As in the App" ticked? Does a picked "Paris" read "Place: Paris"? | No tick. The list says "Place: Paris" too |
+| Are a filled row's words new after Setup changes? | "Place: as in PyWidget" |
+| Is a filled row's "As in PyWidget" ticked? Does a picked "Paris" read "Place: Paris"? | No tick. The list says "Place: Paris" too |
 | Does an untouched row give the widget its filled id? | It gives nothing. Both follow the app |
 
 </div>
@@ -128,8 +130,8 @@ when no setting is left.
 
 - An untouched row follows the app, also after Setup changes: "Place: Paris (app)".
 - A pick is that copy's own, **also when it equals the app's value today**. It starts that copy's own game or count, unless
-  only colours hang on it. "As in the App" brings the first back.
-- "As in the App" comes first, with "Paris now" under it.
+  only colours hang on it. "As in PyWidget" brings the first back.
+- "As in PyWidget" comes first, with "Paris now" under it.
 - Another widget keeps a pick only for the same key and kind.
 
 ## 5. What is a setting
@@ -226,7 +228,7 @@ Any other line naming one of these files, like T-11896, goes between.
 
 **T-12804 adds a palette from Setup's Add a Setting, not Layers,** so it needs the new Setup line.
 
-**Checks.** "As in the App" clears an old Units pick in row 1. Place a copy with Paris, move Units first, change Units: Place is
+**Checks.** "As in PyWidget" clears an old Units pick in row 1. Place a copy with Paris, move Units first, change Units: Place is
 still Paris. Remove row 2's setting: row 3 still shows. An untouched card uses the widget's own folder. VoiceOver can reorder.
 
 **For the Investors:** nothing.

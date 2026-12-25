@@ -228,7 +228,7 @@ most likely the reloads around it.
 
 | | Cause | How we know | What we do |
 |---|---|---|---|
-| A | A moving copy of Patterns, and a copy of Dice, asks iOS for a new picture **every 15 minutes**, though nothing in it changes: up to 96 asks a day. Dot, Distance, Steps, Storage and the five games ask as often | Read, and in the table of `documents/app/timed-screens.md` | One that can't change by itself asks for nothing. A tap or a new setting still runs it |
+| A | A moving copy of Patterns, and a copy of Dice, asks iOS for a new picture **every 15 minutes**, though nothing in it changes: up to 96 asks a day. Dot, Distance, Steps, Storage and the five games ask as often | Read, and in the table of `documents/app/timed-screens.md` | One that can't change by itself asks for nothing. A tap or a new setting still runs it. **Built 25 December (T-12992):** a moving pattern, Dice, Dot and the games played on one phone; Distance, Steps, Storage and online games still ask |
 | B | **A tap on one widget, or an update PyWidget makes, reloads the others too.** iOS reloads by kind and ours share one. A widget that iOS updates by itself in the background does *not* do this | Read: `ios/App/Bridge/WidgetWriter.swift:60`; `ios/Shared/ExtensionLane.swift:321` | Ask for no reload when the picture is the same |
 | C | **Opening PyWidget runs every placed widget, one after another, and each asks for its own reload** of them all. At most once in 30 seconds | Read: `ios/Shared/Bridge/RunResultSink.swift:149`; `WidgetWriter.swift:1178` | One ask at the end, and none if nothing changed |
 | D | The pattern looks choppy because **we chose 8 to 10 pictures a second** for six of the seven. Solid has 15 | Read: `patterns.py` | Raise it after the weight is measured |

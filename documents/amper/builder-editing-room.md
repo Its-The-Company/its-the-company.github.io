@@ -145,8 +145,9 @@ Small and Medium, so the dots are two dots and a plus. The list keeps the last s
 **Why.** Each page is a size, and the list follows the page. The swipe and a piece's drag share the stage, so the rule
 is:
 
-- **A drag that starts on a piece moves the piece**, as today.
-- **A horizontal swipe that starts on the empty stage turns the page.**
+- **The layer with the ring moves; everywhere else, a swipe turns the page** (changed on 25 December 2026, T-10087, for
+  Jeremy's request on #503; before, any piece moved under a drag). The numbers and the reasons are in
+  [a swipe between sizes that starts anywhere](builder-size-swipe.html).
 - **Zoomed in past <span title="Whether we may and can build it: our rules and banned areas, and a first version Idris can finish by Day 22. A subject off the Investors&#x27; list is noted, not dropped.">Fit</span>**, a drag on the empty stage pans first. At the edge, the next swipe turns the page, as Photos
   does with a zoomed photo.
 - **The dots are a page control.** A tap on either side turns the page.

@@ -428,15 +428,15 @@ until close to release. Every Builder status below therefore stops at the Simula
 
 ### Size, place, resize handles, Keep proportions, zoom
 
-- **What it holds:** a piece's exact size in points, resized by its corners with a **Keep proportions** chip over the
-  handles; a piece on the widget's own layer, or a corner piece, rests where it is let go, on a one-point grid; two
-  fingers zoom the preview.
+- **What it holds:** a piece's exact size in points, typed or resized by its corners, with a **Keep proportions** switch
+  under its width and height; a piece on the widget's own layer, or a corner piece, rests where it is let go, on a
+  one-point grid; two fingers zoom the preview.
 - **Solutions considered:** snapping only (ADR-008 as accepted); free placement on the widget's own layer added by the
   Investors on 12-03 (#325 c7397144921), with snapping into rows and columns kept.
 - **Status:** **works in the Simulator.** BuilderLayoutUITests passed on the MacBook runner (12-04), confirmed through
   the Layers list's spoken values; its screenshots were not looked at.
 - **Evidence:** documents/app/builder-canvas.md, "Size, place and text style" and "Zoom, and Keep proportions".
-- **Board lines:** T-7107, T-7458 (done), T-7450 (done).
+- **Board lines:** T-7107, T-7458 (done), T-7450 (done), T-12881 (Keep proportions as a switch).
 
 ### A free canvas of loose blocks
 

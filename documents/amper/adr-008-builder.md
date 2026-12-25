@@ -730,7 +730,7 @@ that size (`design.at_size`):
 
 The reference check and a rename read every `bind` in a `follow`, a record's and an end's, at every size.
 `design.data_slots` is the one walk over a block's bound names, and both use it: a new place for a name is added there
-and nowhere else (T-11839's tag on a linked copy is the next). A List's or a Board's cell names are the item's fields
+and nowhere else (T-11839's tag on a linked copy was the next). A List's or a Board's cell names are the item's fields
 and are still not walked (T-7931).
 
 ### 27.6 An older app
@@ -743,11 +743,20 @@ adds it, as `by_size` is.
 
 ### 27.7 What this step leaves
 
-- T-11474 draws the range. Until then a record that is not an old row's form (a range, or a value as it is on a row with
-  no old one, such as `opacity`) stays on the drawn block's `follow` (`compiler.by_size_roots`) and its fixed setting is
-  drawn. No screen offers a follow: the Builder's Follows row is step 4 of the design.
-- A `corners` follow on the widget's own block (the root) is accepted and draws the fixed corners, though `corners` has
-  an old row: the root never took `corners_from`.
+- This step held the range and T-11474 draws it. A record that is not an old row's form (a range, or a value as it is on
+  a row with no old one, such as `opacity`) stays on the drawn block's `follow` (`compiler.by_size_roots`), and the view
+  draws it with `bound_map(...)`, its fixed setting where the value is no number (`_Writer.follow`). What the compiler
+  decides from a fixed row it decides from a follow of that row too: a piece with a followed size or place is placed
+  (`compiler.placed`), a Python layer with followed corners or rotation keeps its background in its box
+  (`blocks/python.py`, `spreads`), and a picture that fills its layer is cut at the layer's edge when a range
+  brings its corners to 0. The old row `corners_from` keeps the bytes it had, so there a picture whose value is 0 is
+  still drawn past its layer.
+- No screen offers a follow of its own: the Builder's Follows row is step 4 of the design (T-11475). The old menus
+  (Follows Data, Corners from, Width from and the rest) show the value a record of their row follows, and a pick there,
+  "Its own" too, takes the record's place, for the reader refuses one setting with two values (`dropFollow`). A range in
+  such a record goes with it. A record of any other row (`opacity`, `padding`) has no menu until T-11475.
+- A `corners` follow on the widget's own block (the root) is drawn like any other, through `bound_map`. The root never
+  took the old row `corners_from`, and still refuses it.
 - The caps (16 entries a block, 8 stops, 16 steps) come with T-11476, which adds the lists they hold.
 - `json_depth` stays 32. A follow with a value for an end, inside a `by_size` part, on a block at the twelfth level of a
   version 2 design nests 33 deep and is `too_deep`. A ramp or a table at that depth would be deeper: T-11476 measures it.

@@ -33,20 +33,48 @@ shared with T-12051, ended in exit 75 from 2:41 to 4:24 AM, the last three with 
 `/Volumes/SANDISK SSD/company-scratch/T-9282-idris/state.md` (see also ops/plans/T-12051-handoff.md). The files were taken
 off the branch again; the patch is unchanged.
 
+## 2026-12-25, lane b3 again (Idris, 11:55 AM ET)
+
+Applied and checked once more on this branch: every changed Swift line is a comment, "T-9239" is in RefreshTapRule.swift,
+the diagram's `--check` exits 0, 105 documents checks passed, and `host_keep.py touched` has no Python test to run. The
+words agree with T-4774's 24 taps, the T-9239 decision and the feed's limit of 3 requests a run in the app.
+
+No Xcode test had run by then. Five asks from this worktree for T-9282's own classes alone, 10:06 AM to 11:51 AM ET, each waited its 20
+minutes and ended in exit 75 with 1 to 3 ahead. T-12051 is no longer part of the run. The four files are back at HEAD and
+the patch is unchanged.
+
+## 2026-12-25, lane b3, third time (Idris, 1:02 PM ET)
+
+The run has its place now and is waiting on the MacBook: job J-20261225-1218-land-chk-a5ab71-5-14af89, queued 12:18 PM ET.
+No result yet, neither green nor red: at 1:00 PM it had 4 jobs ahead, and the ask ended in exit 75 after its 2,400 s.
+Its commit, 4aaee87e8b, is e1c15484b3 with the patch's three Swift files (checked: only the docs page differs).
+The host checks passed again on the final text: 105 documents checks, the diagram's `--check`, no Python test to run.
+The four files are back at HEAD and the patch is unchanged.
+
 ## What is left
 
-1. `git apply --exclude='.claude/*' ops/plans/T-9282.patch` (its memory part no longer applies; Idris's note is up to date).
-2. The one planned check that has not run, `PyWidgetUITests/LaneWarmWindowTests`. Every ask ended in exit 75, a wait and
-   not a red: the MacBook's queue was full from 5:36 AM to 6:38 AM ET, and the Mac mini had no idle CPU. The command is step 4
-   of `python3 tools/feature_session.py plan T-4181 T-9282`; with `test` in place of `test-without-building` it also builds
-   the final text.
-3. The commit, with `Plain:`, `Evidence:` and `ws:` lines, and the branch's review record. Remove this note and the patch
-   in that commit.
+1. Read that job's result first; don't queue a second run while it waits:
+   `git fetch -q origin +refs/heads/macbook-results:refs/remotes/origin/macbook-results`, then
+   `git show origin/macbook-results:ops/jobs/J-20261225-1218-land-chk-a5ab71-5-14af89/result.json`. A repeated ask finds a
+   job by its whole commit tree, so an ask from this branch, which has moved since e1c15484b3, would queue a new run. To
+   ask again for the same job, use a detached copy at e1c15484b3 with the patch applied, before about 2:18 PM ET (from
+   then on another run may take its slot).
+2. `git apply --exclude='.claude/*' ops/plans/T-9282.patch` (its memory part no longer applies; Idris's note is up to date).
+3. Only if that job was dropped with no result: `xcodegen generate` in pywidget/ios, then the run on the final text,
+   `PyWidgetUITests/LaneWarmWindowTests` above all, which has never run for this change. One call, in the background, from
+   the worktree's root, with a new --out log:
+   `tools/xc_run.sh T-9282 --local --by Idris --out "/Volumes/SANDISK SSD/company-scratch/T-9282-idris/xc-b3-8.log" -- -project PyWidget.xcodeproj -scheme PyWidget -destination 'platform=iOS Simulator,name=iPhone 17e' ENABLE_DEBUG_DYLIB=NO -only-testing:PyWidgetTests/RefreshTapRuleTests -only-testing:PyWidgetTests/ExtensionLaneTests -only-testing:PyWidgetTests/ExtensionBridgeTests -only-testing:PyWidgetTests/ExtensionRuntimeTests -only-testing:PyWidgetTests/TreeNodesTests -only-testing:PyWidgetTests/LaneRestBenchTests -only-testing:PyWidgetUITests/LaneWarmWindowTests test`
+4. The commit, with `Plain:`, `Evidence:` and `ws:` lines, and the branch's review record. Remove this note and the patch
+   in that commit. A draft of its message is in `/Volumes/SANDISK SSD/company-scratch/T-9282-idris/commit.txt`; its
+   Evidence line still says JOBLINE, for the job's id and real counts.
 
 ## Found on the way
 
 - The 11-16 run did not remove `supportedModes`, as the board line says; it declared it from iOS 27 only. The comment says so.
 - T-5522 was closed undone on 12-02, so the comments no longer cite it.
+- Pernille read the patch again on 12-25 (before noon ET): pass by reading. One optional Low, not made because the run was
+  already asked for: RefreshWidgetIntent.swift:17 says "its script failed", and the log shows only `app/intent/error`;
+  "its run ended in `error`" is what was seen. If that line changes, Pernille reads it before the review record.
 {% endraw %}
 
 </div>

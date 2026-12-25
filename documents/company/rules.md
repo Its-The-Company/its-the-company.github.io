@@ -1159,6 +1159,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 12:31 PM ET** ((private)): All thirty looks of the free-look study become Gallery premades in the same styles, built with Layers in the Builder as Weather and Time widgets, not Tide. The study answers which can be made and what the gaps are; it isn't repeated. Mockups come first, before any is built. Gaps are closed as the looks need them.
 - **2026-12-25 12:46 PM ET** ((private)): Build 26 isn't started, and nothing is prepared for it, until an Investor says so; the test places go to app work, the largest unblocking tasks and the requested features first.
 - **2026-12-25 12:47 PM ET** ((private)): Until the account's week resets, a session on Evan's account runs up to 30 helpers at once and one on Jeremy's up to 20; this replaces the pool line of 8 in the session's opening instruction. The rules are at the top of ops/plans/heavy-wave-1224.md.
+- **2026-12-25 2:02 PM ET** ((private)): The Builder plan in ops/plans/builder-ready.md (17 rows) is the next main milestone until every row is done: its tasks go ahead of other new work and first in the merge line, and each report and #503 update says how many rows are done, what is next and which aim moved.
 {% endraw %}
 
 </div>

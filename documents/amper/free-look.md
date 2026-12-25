@@ -17,7 +17,7 @@ It is for an Investor's words there: "the theme should be completely customizabl
 
 ## 1. What this is
 
-A page with three made-up widgets: a tide clock, a reading <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> and a walk. You can change every part of them by hand, and nothing is refused. We also made thirty very different looks with it, for thirty made-up people, to learn what the app can't do yet. **It is a drawing, not the app.** Nothing here runs in PyWidget yet. The thirty looks are tests, never choices to offer.
+A page with three made-up widgets: a tide clock, a reading <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> and a walk. You can change every part of them by hand, and nothing is refused. We also made thirty very different looks with it, for thirty made-up people, to learn what the app can't do yet. **It is a drawing, not the app.** Nothing here runs in PyWidget yet. The thirty looks were made as tests, never choices to offer; on December 25 an Investor ruled that all of them become premades, in the same styles, as Weather and Time widgets (#503), 12:31 PM ET). Their drawings are in [look-premades.md](look-premades.html).
 
 **To open it:** in a copy of the repository, open `pywidget/docs/design/free-look/index.html` in Chrome. It needs no internet.
 

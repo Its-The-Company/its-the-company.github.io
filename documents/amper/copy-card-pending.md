@@ -277,6 +277,85 @@ A moved widget leaves a placed copy with no script, so its line says what to do,
 
 **3. The control in Control Center with nothing to choose: it needs words, and they belong on the tile.** iOS draws the picker's empty list and takes no words from us. The tile before a choice says "Choose in PyWidget" (`ControlFace.unset`, `pywidget/ios/Widget/PyWidgetControls.swift`). That is wrong both ways: the choosing is done in iOS, not in PyWidget, and with no control made there is nothing to choose. Proposed: **Choose a control** when there is one to choose, **Make one in PyWidget** when there is none. Not approved and not built: I haven't seen either on a tile, and a control's title has little room. **Run Python** and **Python Switch** can also list nothing because of Pro (`WidgetControl.proAllows`), where "Make one" would be untrue, so that case needs its own words. It needs a line of its own, with the tile seen at its sizes. *Settled and built since (Maren's final words, built by Idris, T-12128, 2026-12-23): both strings stay, in `WidgetControl.Unset`. On iOS 18 to 26, Run Python, and Python Switch when the only switches run a function, say **Needs iOS 27**. Where only Pro is the reason the tile keeps "Choose in PyWidget": T-10025 ends that case. Nobody has seen any of them on a tile; if Python Switch's cuts "Make one in PyWidget", it is to say **Make a switch** (not built). The location widget's card, with its own list empty, says **No location widgets**; its rows are `unset.location.*` in `states/state-tokens.json`.*
 
+## T-12237: three more widget problems on a project's screen: approved, not built (Maren, 2026-12-25)
+
+`st.notsent`, `st.clash` and `st.fail` (spec s11.13) take the place and the badge `st.main` has (spec s11.4, "`st.main` on today's widget cards"). Each follows `creative/approved.md` entry 8, so none needs an Investor card. "The row" is the widget's Last runs row; "the card" is its row in the parts list, which carries the badge. This is a reading of the docs and the Swift at 487f225ca1; I built nothing, and heard and saw nothing.
+
+**1. The words, on the row.** [file] is the widget's own file by its name, [other] the other file's, and [path] the file under the project. A `main.py` in status.json's `file` is [file], as in the console. Apostrophes are straight, as in the console and in the reasons.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: T-12237: three more widget problems on a project&#x27;s screen: approved, not built…, scrolls sideways" style="--tw:1281px" markdown="1">
+
+| Key | Draft | Words now | Glyph and colour | A tap opens |
+|---|---|---|---|---|
+| `st.notsent` | Not sent: [reason] | [file] didn't reach its widget with this project's latest files. [reason] | `exclamationmark.triangle.fill`, `statusWarning` | [file] |
+| `st.notsent`, no reason | (none) | [file] didn't reach its widget with this project's latest files. Open [file], then close it to try again. | the same | [file] |
+| `st.clash` | Same id as [file] in [project]; the later save wins | [other] has the same widget id, so it can replace this widget's code. Give Widget() in [other] an id of its own. | the same | [other] |
+| `st.fail` | Last refresh failed: [Error], line [n] | The last refresh failed: [Error] in [path], line [n]. Fix the error, then run or close the file to try again. | `xmark.circle.fill`, `statusDanger` | [path] at line [n] |
+
+</div>
+
+
+`st.fail` shows exactly when the card says "Failing" (`ProjectListing.failure`), unless a line above it in section 2 shows. Its forms, by status.json:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: T-12237: three more widget problems on a project&#x27;s screen: approved, not built…, scrolls sideways" style="--tw:690px" markdown="1">
+
+| status.json | Words | A tap opens |
+|---|---|---|
+| `error`, no line | The last refresh failed: [Error]. Fix the error, then run or close the file to try again. | [file] |
+| `error`, no type | The last refresh failed in [path], line [n]. Fix the error, then run or close the file to try again. | [path] at line [n] |
+| `error`, neither | The last refresh failed. Fix the error, then run or close the file to try again. | [file] |
+| `error`, `NoTree` | The last refresh failed: it drew no widget. Fix the code, then run or close the file to try again. | [file] |
+| `error`, `schema_error` | The last refresh failed: PyWidget couldn't read what it drew. Fix the code, then run or close the file to try again. | [file] |
+| `timeout` or `stuck` | The last refresh ran out of time in [path], line [n]. Make the code faster, then run or close the file to try again. | [path] at line [n] |
+| `timeout` or `stuck`, no line | The last refresh ran out of time. Make the code faster, then run or close the file to try again. | [file] |
+| `error`, `InternalError` | The last refresh didn't start. | the widget's Activity |
+| `killed` | The last refresh was cut off before it finished. | the widget's Activity |
+
+</div>
+
+
+- **`st.notsent` is the console's sentence,** `con.part.notsent`, letter for letter, so the two can share one string. "Not sent: Its project has over 1000 files." put a capital after a colon, and the reasons need [file] before them: their "It" and "Its" are the file. The console's two sources are the same refusals (`widgetRefused`, `partRefusals`).
+- **No reason:** the reason lives in memory only, and status.json keeps just the time (`send_refused_at`). After a relaunch the line shows when that time is there **and** the widget's folder is behind the file (`isBehind`). Both, because either alone can be true of a widget that has its latest files or was never refused. Closing [file] is a boundary, so the send goes again; if it is refused again, the reason is known again. A widget refused before it ever had a folder has no `send_refused_at`, so after a relaunch it says nothing until the next send.
+- **`st.clash` names one file of this project.** "The later save wins" is no longer so. A widget output is sent by the index's key, not its `Widget(...)` id, and each output's key is its own. What can still happen: another top-level file, usually a copy, whose own id is that key. It is sent to the same folder, and the widget's own file goes back at a boundary that finds the folder behind. So "can replace", with no promise of which stands. Changing the id in the widget's own file changes nothing, so the line names the other file as the one to change. [project] came out: another project's file with the id is refused (`sameWidgetLine`), so it can't touch this widget. With two such files, the first by name is named; the next shows once that one is fixed.
+- **`st.fail` gained [path] and the next step.** The error may be in `helper.py`, and the row's own lines above give the message but not the place. The last two forms have nothing for the person to fix, so they say what happened and stop.
+- **Long parts are never cut.** A long name, path, error type or reason wraps, with no line limit, as `st.main` does: the name is what the person has to find. A tap on a [path] that is no longer a file in the project opens [file], with no line.
+
+**2. One at a time.** The row and the card show the first of these that is true, and nothing of the others. Fix it, and the next one shows.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: T-12237: three more widget problems on a project&#x27;s screen: approved, not built…, scrolls sideways" data-n="1" style="--tw:473px" markdown="1">
+
+| Order | Key | Why it comes before the next |
+|---|---|---|
+| 1 | `st.notsent` | The widget is on older files, so whatever is said about those files may be fixed already, and no other fix arrives until this one does. |
+| 2 | `st.clash` | The code in the widget may be the other file's, so its import or its error may be too. |
+| 3 | `st.main` | The error that import raises names nothing useful (project-save.md s1). |
+| 4 | `st.fail` | Last: the files arrived, they are the right ones, and they ran. |
+
+</div>
+
+
+The card's "Failing" tag keeps its own rule and stays while the last run failed, whichever line shows.
+
+**3. When each goes,** at the next reading of the project's screen:
+
+- `st.notsent`: when a send of [file] goes in. A send refused for another reason changes the reason.
+- `st.clash`: when no other top-level file is sent to this widget's key: its id changed, or it was deleted or made another widget's file.
+- `st.fail`: when a refresh works (status.json `ok`). A good send alone doesn't clear it, since the new files haven't run yet.
+
+**4. VoiceOver.** The row's line is one button: "[widget title], [the words]", as `st.main` reads. None of the three has a value, because the file and line are already in the words. No hint. The card's label ends with the same words after a space; when they are `st.fail`'s, the word "Failing" comes out of that label, so the failure isn't said twice. The tag stays drawn. The glyph and the badge stay hidden.
+
+**For Idris, with the code.**
+
+- One value for the row, the card and the badge (which problem, its words, its glyph and colour, its tap), so the two places can't disagree. Read it off the main actor with `readMainImports`; the refusals come from every window's model.
+- The clash check is `WidgetScriptSave.sendKey` over the project's other top-level `.py` files, compared by `WidgetID.key`. `sendKey` records nothing.
+- Identifiers: `project.notsent.<output>`, `project.clash.<output>`, `project.fail.<output>`; `project.main.<output>` stays.
+- The Builder's Setup draws the same Last runs row (`BuilderSetupPanel.swift`, not among this task's Targets). It should say the same line; add that file, or give it a line of its own.
+- One test beyond the board line's: after [other] gets an id of its own, the widget still has its own file's code. An id change can take the old folder with it (`owned`), and our line is what asks for that change.
+- Contrast on `bgSurface`, by script, over the six themes in `ThemeColors.swift`: `statusDanger` 5.56:1 at the lowest, `statusWarning` 11.02:1.
+
 ## Held (not cleared, not breaking)
 
 - `add.home1`, `add.home2`, `add.home3`, `add.lock1`, `add.lock2`, `add.lock3` (Gallery add sheet). Ines ruled on 11-23 (ops/board_notes/T-5708.md) that the six count as the Home Screen setup walkthrough #141 did not approve, so they stay held until the Investors approve them (Commandment 4, creative identity). Request drafted, not yet posted: ops/requests/t5708-add-steps-card.md.

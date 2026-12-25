@@ -64,7 +64,7 @@ On a widget whose own file is `main.py`, case 4 does not apply. On the row `st.m
 </div>
 
 
-A good send and a good run clear all of it. Two parts with one id still show `st.clash`.
+A good send and a good run clear all of it. Another file of the project with the widget's id shows `st.clash` until its id changes. The row shows one line at a time, the first that is true of `st.notsent`, `st.clash`, `st.main`, `st.fail`; the words are in [`pywidget/docs/design/copy-card-pending.md`](copy-card-pending.html), "T-12237" (Maren, 12-25).
 
 What has to exist for this, none of it at HEAD:
 
@@ -161,7 +161,7 @@ Read in the code, promise by promise (Idris). The tests of the rows marked "new,
 | s2 item 7, **placed widgets first** | **missing** (T-12235): they redraw in the order their files were sent | |
 | s3 console lines: refused, refresh failed | `sendProjectParts`, `heardRefresh` | WSST `testARefusedSendIsRetriedAtTheNextBoundary`, `testAFailedRefreshAtABoundaryIsSaidOnceUntilARefreshWorks` |
 | s3 console lines, **Maren's words of 12-22** | **missing** (T-12234): written with their tests in 07cf6ebe65 (<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>, never run), in `PyWidgetApp.swift` | |
-| s3 project row: **`st.notsent`, `st.fail`, `st.clash`** | **missing** (T-12237): spec 11.4 item 7 leaves the words and their order open | |
+| s3 project row: **`st.notsent`, `st.fail`, `st.clash`** | **missing** (T-12237): the words and their order were decided 12-25 (the copy card, "T-12237"); the code comes next | |
 | s3 item 1, a refusal in `status.json` | `WidgetStatus.sendRefusedAt`, `WidgetScriptSave.markRefused` | WSST `testARefusedSendDrawsTheClockUntilASendGoesIn` |
 | s3 item 2, the console hears the run | `ConsoleModel.heardRefresh` | WSST `testAnImportOfMainOutranksTheFailureAndASiblingsBoundaryIsHeard` |
 | s3 item 3, time to finish | `App/Bridge/SaveHold.swift`, `WidgetWriter.saveRun`, `BuilderViewSend.run` (new, 12-23) | `Tests/SaveHoldTests.swift`; `Tests/BuilderWidgetSendTests.swift` `testASendIsHeldWhileItAsksWhatIsPlaced` |

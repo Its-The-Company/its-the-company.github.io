@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Ines for T-6711 (2026-12-01), for the Investors' ruling on #325 c7330984689. No generated image. -->
+  <title id="t">One project, three tools: the code editor, the Builder and the preview</title>
+  <desc id="d">Three boxes across the top: the code editor, the Builder, and the preview. The Builder's own display of the widget or Page is the preview when the Builder is on; with it off, that display draws a run of the widget's file, and a script that makes a widget or a Page has Preview in its More menu. All three read and write one set of project files below them: the manifest, a design file, its compiled view, and a data function. An edit to a data function never turns the Builder off; a design file that still reads is kept; the first edit to the compiled view warns that it turns the Builder off. A project started from scratch, or with only a script, has no Builder files and no Layers; its Python files open in the Builder on Code, each as a Script.</desc>
+  <style>
+    text { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #1c1c1e; }
+    .h { font-size: 15px; font-weight: 600; }
+    .s { font-size: 12.5px; fill: #3a3a3c; }
+    .m { font-family: Menlo, "SF Mono", monospace; font-size: 12px; }
+    .tool { fill: #ffffff; stroke: #8e8e93; stroke-width: 1.4; rx: 12; }
+    .keyb { fill: #e8f0fe; stroke: #2f6fde; stroke-width: 1.4; rx: 8; }
+    .proj { fill: #f2f2f7; stroke: #8e8e93; stroke-width: 1.4; rx: 12; }
+    .file { fill: #ffffff; stroke: #c7c7cc; stroke-width: 1; rx: 6; }
+    .warn { fill: #fff4e5; stroke: #b35c00; stroke-width: 1.2; rx: 6; }
+    .plain { fill: #ffffff; stroke: #8e8e93; stroke-width: 1.2; stroke-dasharray: 5 4; rx: 10; }
+    .line { stroke: #636366; stroke-width: 1.4; fill: none; marker-end: url(#arrow); marker-start: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#636366"/>
+    </marker>
+  </defs>
+
+  <text x="24" y="30" class="h" style="font-size:18px">One project, used by the code editor and the Builder together</text>
+
+  <!-- the three tools -->
+  <rect x="24" y="48" width="220" height="150" class="tool"/>
+  <text x="40" y="74" class="h">Code editor</text>
+  <text x="40" y="96" class="s">Every file opens and edits.</text>
+  <text x="40" y="114" class="s">Builder files carry the Builder's</text>
+  <text x="40" y="132" class="s">mark. Data functions, helpers</text>
+  <text x="40" y="150" class="s">and scripts: free to edit.</text>
+  <text x="40" y="176" class="s">It is the Builder's Code.</text>
+
+  <rect x="270" y="48" width="220" height="150" class="tool"/>
+  <text x="286" y="74" class="h">Builder</text>
+  <text x="286" y="96" class="s">Blocks on the live widget,</text>
+  <text x="286" y="114" class="s">or the Page. The code is one</text>
+  <text x="286" y="132" class="s">tap away, never a mode.</text>
+  <rect x="282" y="144" width="196" height="46" class="keyb"/>
+  <text x="292" y="162" class="s" style="font-weight:600">Its display is the preview:</text>
+  <text x="292" y="180" class="s">several displays, animations</text>
+
+  <rect x="516" y="48" width="220" height="150" class="tool"/>
+  <text x="532" y="74" class="h">Preview</text>
+  <text x="532" y="96" class="s">Always runs, Builder or not.</text>
+  <text x="532" y="118" class="s">Builder on: the Builder's own</text>
+  <text x="532" y="136" class="s">display draws it.</text>
+  <text x="532" y="158" class="s">Builder off: a run of the file.</text>
+  <text x="532" y="176" class="s">A Script: Preview, in More.</text>
+
+  <!-- arrows between the tools -->
+  <path d="M244,110 L270,110" class="line"/>
+  <path d="M490,110 L516,110" class="line"/>
+
+  <!-- arrows down to the project -->
+  <path d="M134,198 L134,246" class="line"/>
+  <path d="M380,198 L380,246" class="line"/>
+  <path d="M626,198 L626,246" class="line"/>
+
+  <!-- the project's files -->
+  <rect x="24" y="248" width="712" height="214" class="proj"/>
+  <text x="40" y="274" class="h">The project: one set of files</text>
+
+  <rect x="40" y="286" width="680" height="30" class="file"/>
+  <text x="52" y="306" class="m">pywidget.json</text>
+  <text x="260" y="306" class="s">Builder on, fingerprints, each output's files.</text>
+
+  <rect x="40" y="322" width="680" height="30" class="file"/>
+  <text x="52" y="342" class="m">blocks/today.blocks.json</text>
+  <text x="260" y="342" class="s">Design file. Edit it in either tool: kept if it still reads.</text>
+
+  <rect x="40" y="358" width="680" height="30" class="warn"/>
+  <text x="52" y="378" class="m">views/today.py</text>
+  <text x="260" y="378" class="s">Compiled view. First edit warns: it turns the Builder off.</text>
+
+  <rect x="40" y="394" width="680" height="30" class="file"/>
+  <text x="52" y="414" class="m">sources/weather.py</text>
+  <text x="260" y="414" class="s">A data function. Edit freely; the Builder shows it as a block.</text>
+
+  <text x="40" y="446" class="s">A missing piece the Builder needs is offered back ("Add it back"), or the warning says the edit turns the Builder off.</text>
+
+  <!-- projects with no Builder -->
+  <rect x="24" y="480" width="712" height="62" class="plain"/>
+  <text x="40" y="504" class="h">Started from scratch, or with only a Script</text>
+  <text x="40" y="526" class="s">No Builder files and no Layers. Each Python file opens in the Builder on Code, as a Script.</text>
+</svg>

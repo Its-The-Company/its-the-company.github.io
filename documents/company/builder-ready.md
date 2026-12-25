@@ -13,34 +13,37 @@ description: "The company&#x27;s next main milestone until every row is done (In
 {% raw %}
 **The company's next main milestone until every row is done** (Investor an Investor, #503 c8074096453, 2:02 PM ET 12-25: "Keep this plan as a core goal until it is complete: this represents what is left for the Builder progress. Keep us updated in the reports: this is the next main milestone"). The plan as posted: #503 comment 8073939160.
 
-Aims: every dated row on the main app by **Tuesday, December 29**; on that day the undated rows get dates; the whole list by **Friday, January 8** (an aim, confirmed or moved on Tuesday).
+Aims: every dated row on the main app by **Tuesday, December 29**; on that day the undated rows get dates. Rows 1 to 17 were aimed at Friday, January 8 as a whole. **Rows 18 to 20 joined on 12-25** (an Investor, #503 c8078586037, 6:04 PM ET: "Do not stop until all can be drawn on Layers and are in the app. Incorporate this in the plan for what needs to be done before the UX test"), so the UX test is now expected in the **second half of January**; each group gets its date on Tuesday, December 29 (told on #503, comment 8078799052).
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-25 3:36 PM ET. **Done 2 of 17.**
+Last changed: 2026-12-25 6:25 PM ET. **In the main app: 2 of 20, neither finished until its screen tests and pictures are done.**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1113px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
 
 | # | Row | Tasks | State | Aim |
 |---|---|---|---|---|
-| 1 | Edit Widget starts with its default settings | T-12851 | done, 12-25 (its screen tests and pictures owed) | done |
-| 2 | Swipe smoothly between sizes; tap off the widget to deselect | T-12886, T-10087, T-10076 | done, on the main app 3:12 PM 12-25 (its screen tests, recordings and pictures owed) | done |
+| 1 | Edit Widget starts with its default settings | T-12851 | in the main app 12-25; screen tests and pictures owed | tests: night run Sat 12-26 |
+| 2 | Swipe smoothly between sizes; tap off the widget to deselect | T-12886, T-10087, T-10076 | in the main app 3:12 PM 12-25; screen tests, recordings and pictures owed | tests: night run Sat 12-26 |
 | 3 | The refresh button names its function; only real sizes offered | T-12887, T-10088, T-11887 | partly in the app; sizes of the ready-made widgets built | name Sat 12-26; sizes undated |
-| 4 | An unsaved edit is kept when Claude or another app changes the design | T-13095, T-13114 | built; two of its own tests failed 2:12 PM 12-25, being fixed | Fri 12-25 or Sat 12-26 |
-| 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | being built | Sun 12-27 |
+| 4 | An unsaved edit is kept when Claude or another app changes the design | T-13095, T-13114 | joined with row 10; goes after row 5 | Sat 12-26 |
+| 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | group 3 on main 5:15 PM 12-25; T-11475 stopped 6:12 PM on two tests, being mended | Sun 12-27 |
 | 6 | Location works in any widget | T-12879 | being built since 3:17 PM 12-25 | Mon 12-28 |
 | 7 | Add and edit a widget's own settings in Setup | T-12978, T-12979 | partly in the app | undated |
 | 8 | A new layer lands clear of the ones there | T-12438 | to do | undated |
 | 9 | Color any part, and the whole widget, by hand, without themes | T-12926, T-12927, T-12928 | being built on Evan's account (T-12927, T-12928); T-12926 needs one Simulator run first (ops/plans/T-12926-handoff.md) | undated |
-| 10 | One code editor, built into the Builder | T-13111 | built, being reviewed | Sun 12-27 |
-| 11 | Make a Python function from a layer's setting, and go back | T-13112 | to do, after row 10 | Tue 12-29 |
+| 10 | One code editor, built into the Builder | T-13111 | reviewed; being joined with row 4 on the new main app | Sun 12-27 |
+| 11 | Make a Python function from a layer's setting, and go back | T-13112 | being built since 12-25 | Tue 12-29 |
 | 12 | Scripts and examples open in the Builder and can ask questions | T-11878, T-11879 | to do | undated |
-| 13 | Finish the Code screen: keyboard, console and Run | T-8083 | to do | undated |
-| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | being tested on the company iPhone | Sat 12-26 |
+| 13 | Finish the Code screen: keyboard, console and Run | T-8083 | being built on Jeremy's account since 4:02 PM 12-25 | undated |
+| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | second try on the company iPhone: 19 of 21, one skipped, one too strict a test; corrected, one more run owed | Sat 12-26, at risk |
 | 15 | The message box shows on going back to a chat | T-9181 | built, ten screen tests left (ops/plans/T-9181-handoff.md) | Sat 12-26 |
-| 16 | Fix with AI on a widget that failed | T-12696 | to do | Sun 12-27 |
+| 16 | Fix with AI on a widget that failed | T-12696 | being built since 3:54 PM 12-25 | Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |
+| 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 0 of 30 in the app; the first five and the typefaces being started 12-25 | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
+| 19 | The study's widgets, proven and in the Gallery | the lines from T-9863 | 114 of 121 drawn in Layers, 23 in the Gallery; 18 show made-up values, 13 need two phones, 3 need a list of apps, about 60 need the last check, 4 can't be done on iOS | dated Tue 12-29 |
+| 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | 18 of 23 open in Layers; GitHub and Site status being started 12-25 | dated Tue 12-29 |
 
 </div>
 
@@ -51,7 +54,7 @@ Last changed: 2026-12-25 3:36 PM ET. **Done 2 of 17.**
 2. A new build on the test iPhone: **only on an Investor's word** (an Investor, 12:46 PM 12-25).
 3. The test: the same few widgets made and changed by hand, in code and by asking the AI, first with the nine approved runs; more runs need a new yes. The widget is put on the Home Screen beforehand, so that the test measures editing.
 
-Not waited for: the other Layers gaps (about 50 tasks, through January), the thirty looks, steering a whole look.
+Not waited for: the Layers gaps that none of rows 18 to 20 needs, steering a whole look.
 {% endraw %}
 
 </div>

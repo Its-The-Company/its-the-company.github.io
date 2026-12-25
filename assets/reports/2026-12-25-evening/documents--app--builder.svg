@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_svg.py (Idris, T-6641, 2026-12-01). No generated image. -->
+<title id="t">The Builder: its parts, and how a block becomes a widget</title>
+<desc id="d">Top row, left to right: 1, the block editor, where the live widget is the canvas and the preview, and pieces snap into rows, columns, layers and corners; 2, the design file, which holds the pieces and their settings and never code; 3, the compiler, the app's own Python on the phone, where a setting can never become code; 4, the widget's Python, readable, opening in the Builder's Code, read-only while the Builder is on. Then down to 5, the run: the preview runs in the app from saved sample data, and the widget runs inside the widget or in the app. 6, the drawing, the view tree drawn by the same renderer in the preview and on the phone, which redraws the canvas and reaches 7, the widget on the Home Screen, with its refresh button in the top-right corner. Below, the parts around it: the catalog, used by the editor and the compiler; the person's component library, used by the editor; their data functions, ordinary Python, used by the editor and the run; and the one-way rule, covering the design file and the widget's Python: the first edit to the widget's Python, or a design file the Builder can't read, turns the Builder off for that project, with Undo; a design file that still reads is kept, in the editor or outside the app, and code is never read back into blocks.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .n { font-size: 12px; font-weight: 700; fill: #ffffff; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .b { font-size: 12.5px; font-weight: 600; fill: #2f6fdf; } .wt { font-size: 12px; fill: #5b616b; } .wb { font-size: 30px; font-weight: 600; }</style>
+<rect width="960" height="660" fill="#ffffff"/>
+<text x="30" y="40" class="big">The Builder: how a block becomes a widget</text>
+<text x="30" y="62" class="e">HOW IT FLOWS, ONE WAY: BLOCKS WRITE THE CODE, AND CODE NEVER GOES BACK INTO BLOCKS</text>
+<rect x="30" y="80" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="52" cy="102" r="11" fill="#2f6fdf"/>
+<text x="52" y="106" class="n" text-anchor="middle">1</text>
+<text x="70" y="107" class="h">Block editor</text>
+<text x="44" y="134" class="s">the live widget is the canvas</text>
+<text x="44" y="152" class="s">and the preview; pieces snap</text>
+<text x="44" y="170" class="s">to rows, columns and layers</text>
+<rect x="260" y="80" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="282" cy="102" r="11" fill="#2f6fdf"/>
+<text x="282" y="106" class="n" text-anchor="middle">2</text>
+<text x="300" y="107" class="h">Design file</text>
+<text x="274" y="134" class="s">blocks/today.blocks.json:</text>
+<text x="274" y="152" class="s">pieces and their settings,</text>
+<text x="274" y="170" class="s">never code</text>
+<rect x="490" y="80" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="512" cy="102" r="11" fill="#2f6fdf"/>
+<text x="512" y="106" class="n" text-anchor="middle">3</text>
+<text x="530" y="107" class="h">Compiler</text>
+<text x="504" y="134" class="s">the app's own Python, on</text>
+<text x="504" y="152" class="s">the phone; a setting can</text>
+<text x="504" y="170" class="s">never become code</text>
+<rect x="720" y="80" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="742" cy="102" r="11" fill="#2f6fdf"/>
+<text x="742" y="106" class="n" text-anchor="middle">4</text>
+<text x="760" y="107" class="h">The widget's Python</text>
+<text x="734" y="134" class="s">widget.py: opens in the</text>
+<text x="734" y="152" class="s">Builder's Code, read-only</text>
+<text x="734" y="170" class="s">while the Builder is on</text>
+<rect x="720" y="290" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="742" cy="312" r="11" fill="#2f6fdf"/>
+<text x="742" y="316" class="n" text-anchor="middle">5</text>
+<text x="760" y="317" class="h">Run</text>
+<text x="734" y="344" class="s">preview: in the app, from</text>
+<text x="734" y="362" class="s">saved sample data; widget:</text>
+<text x="734" y="380" class="s">inside it, or in the app</text>
+<rect x="430" y="290" width="200" height="110" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<circle cx="452" cy="312" r="11" fill="#2f6fdf"/>
+<text x="452" y="316" class="n" text-anchor="middle">6</text>
+<text x="470" y="317" class="h">Drawing</text>
+<text x="444" y="344" class="s">the view tree, drawn by</text>
+<text x="444" y="362" class="s">the same renderer in the</text>
+<text x="444" y="380" class="s">preview and on the phone</text>
+<line x1="232" y1="135" x2="258" y2="135" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="462" y1="135" x2="488" y2="135" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="692" y1="135" x2="718" y2="135" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="820" y1="192" x2="820" y2="288" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="718" y1="345" x2="632" y2="345" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="428" y1="345" x2="342" y2="345" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="500" y1="288" x2="160" y2="194" stroke="#2f6fdf" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#b)"/>
+<text x="40" y="244" class="b">the preview redraws the canvas</text>
+<rect x="30" y="290" width="310" height="140" rx="10" fill="none" stroke="#c9ccd2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<rect x="44" y="304" width="112" height="112" rx="24" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="58" y="334" class="wt">Today</text>
+<text x="58" y="374" class="wb">72°</text>
+<text x="58" y="396" class="wt">Sunny</text>
+<circle cx="132" cy="328" r="12" fill="#f6f7f9"/>
+<path d="M126 328 a6 6 0 1 0 6 -6" fill="none" stroke="#2f6fdf" stroke-width="1.6"/>
+<path d="M132 319 l4 3 l-4 3 z" fill="#2f6fdf"/>
+<circle cx="186" cy="312" r="11" fill="#2f6fdf"/>
+<text x="186" y="316" class="n" text-anchor="middle">7</text>
+<text x="204" y="317" class="h">On the Home</text>
+<text x="204" y="335" class="h">Screen</text>
+<text x="176" y="362" class="s">a normal widget; every</text>
+<text x="176" y="380" class="s">Builder widget starts with</text>
+<text x="176" y="398" class="s">a refresh button, top right</text>
+<text x="30" y="470" class="e">THE PARTS AROUND IT</text>
+<rect x="30" y="484" width="210" height="150" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="511" class="h">Catalog</text>
+<text x="44" y="538" class="s">one table of every block:</text>
+<text x="44" y="556" class="s">its settings, its style rows</text>
+<text x="44" y="574" class="s">and the Python it becomes</text>
+<text x="44" y="600" class="b">used at 1 and 3</text>
+<rect x="260" y="484" width="210" height="150" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="274" y="511" class="h">Your component library</text>
+<text x="274" y="538" class="s">Built in, Mine, and From</text>
+<text x="274" y="556" class="s">my projects; placing one</text>
+<text x="274" y="574" class="s">copies it into the project</text>
+<text x="274" y="600" class="b">used at 1</text>
+<rect x="490" y="484" width="210" height="150" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="504" y="511" class="h">Your data functions</text>
+<text x="504" y="538" class="s">ordinary Python, edited any</text>
+<text x="504" y="556" class="s">time, one block each; Test</text>
+<text x="504" y="574" class="s">saves a sample to draw</text>
+<text x="504" y="600" class="b">used at 1 and 5</text>
+<rect x="720" y="484" width="210" height="150" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="734" y="511" class="h">One way</text>
+<text x="734" y="538" class="s">A first edit to the Python,</text>
+<text x="734" y="556" class="s">or an unreadable design: off,</text>
+<text x="734" y="574" class="s">with Undo. A design that</text>
+<text x="734" y="592" class="s">still reads is kept</text>
+<text x="734" y="618" class="b">covers 2 and 4</text>
+</svg>

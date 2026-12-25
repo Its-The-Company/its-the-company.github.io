@@ -1160,6 +1160,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 12:46 PM ET** ((private)): Build 26 isn't started, and nothing is prepared for it, until an Investor says so; the test places go to app work, the largest unblocking tasks and the requested features first.
 - **2026-12-25 12:47 PM ET** ((private)): Until the account's week resets, a session on Evan's account runs up to 30 helpers at once and one on Jeremy's up to 20; this replaces the pool line of 8 in the session's opening instruction. The rules are at the top of ops/plans/heavy-wave-1224.md.
 - **2026-12-25 2:02 PM ET** ((private)): The Builder plan in ops/plans/builder-ready.md (17 rows) is the next main milestone until every row is done: its tasks go ahead of other new work and first in the merge line, and each report and #503 update says how many rows are done, what is next and which aim moved.
+- **2026-12-25 5:56 PM ET** ((private)): A change of more than 100 files keeps other merges that share a file with it back only once its own tests have passed, until it has landed; while it is being tested the others land as usual (T-12106).
+- **2026-12-25 5:57 PM ET** ((private)): On card #655, option A: the company runs sudo killall fseventsd once now, and later only when the tracker holds more than 4 GB, at most once a day; each restart is reported on #503 with its memory before and after.
+- **2026-12-25 6:04 PM ET** ((private)): Every gap that keeps one of the thirty looks from being made with Layers in the Builder is closed, and each look is built as a ready-made widget as soon as its last gap closes, until all thirty are drawn in Layers and in the app; the Builder's Python layer may be used for a part too complicated for a designer to build by hand. The looks, the study's remaining widgets and the remaining ready-made widgets are top priority and part of the plan before the UX test, each with a line in the #503 updates.
 {% endraw %}
 
 </div>

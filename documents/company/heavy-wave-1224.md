@@ -633,6 +633,11 @@ order of how many of the thirty looks each opens:
 Claim only what `personal_claims.py list` and `dispatch.py main-feature --list` show as free: T-11476 to T-11485 wait for
 part 1's third group. What the study found is in pywidget/docs/design/free-look.md, sections 2 and 3: don't study it again.
 
+**Added 5:20 PM ET, December 25.** Group 3 of part 1 is on main; T-11475 goes next, and T-11476 to T-11485 open when it
+lands. One session takes these together now, in this order: T-12944 (hold a layer to another), T-12947 (guides), T-11482
+(styled runs of text). A second takes T-13198 (the typefaces iOS already has: sixteen looks need one) with T-13199 (more
+points for paths) and T-13201 (growing dots). All thirty mockups are in pywidget/docs/design/look-premades.md once they land.
+
 ## The hand-back
 
 What is on main and what isn't, each task by number; what was tested and what wasn't; what is owed on an iPhone; the

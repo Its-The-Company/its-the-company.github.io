@@ -341,6 +341,90 @@ Output is bytes with sequence numbers; Swift decodes and renders.
 *Settings with no data function (v5.36, T-8549; the widget survey's settings-no-data gap, Investor an Investor's Mac mini session 12-13 7:40 AM; Idris, both halves).* A `.widget` or `.preview` run of a widget with no data function may carry `widget.settings`, the widget's saved settings file (`scripts/<key>/premade.json`) as an object; Swift sends it only when the request has no `data` (a bound widget's settings stay in `data.settings`), from the app's widget runs (`WidgetWriter`), the extension's (`ExtensionLane.savedSettings`), a button's run (`WidgetButtonRun`) and the Builder's canvas (`BuilderRun.draw`); absent when none is saved. Checked before any user code (`widget_tree.parse_request`, `check_action_context`): not an object, beside `data`, or in any run but a widget or preview run is `WidgetRequestError`. The runtime uses it only for the Builder's settings-only view (`bound.settings_only`): a file with a non-empty `SETTINGS`, a `draw` (or `SCREENS`) and no `@widget.render` or timeline provider of its own, which is drawn as a bound run with no bind and no sources, each declared field its saved value of the default's kind, else its default (`settings_values`); with no `widget.settings` every field is its default. Any other file runs as before and the key is ignored. No record or payload change; bootstrap stays `contract: 5`. Tests: `pywidget/tests/builder/test_survey_fixes.py`, Swift `SettingsOnlyRequestTests` and `BridgeTests.testASettingsOnlyWidgetDrawsItsSavedSettings`.
 *Builder run (v5.23, T-6669, step 2 of the Builder T-4477; ADR-008 s6 and s9; Pernille, the Python half and the Swift request).* `RunRequest.builder` goes **instead of** `source`, `project` and `cwd`, in the app lane only; the widget lane refuses it (the extension never compiles, ADR-007). Two modes. **`compile`**, an `app` run with no `widget`: `{"mode": "compile", "widget": {"id", "name"}, "bind"?, and exactly one of "design" or "base"}`, where `design` is a design file's JSON text (read by `pywidget_builder`'s strict reader, ADR-008 s4.1) and `base` is `{"name", "root", "text", "corners": [{"id", "corner"}]}`, the base design a new widget starts as (`pywidget_builder.base`, ids made by Swift). No user code runs; the run emits one `builder` record (new kind, value 11 in `pwbridge.h`) before `finished`, `builder/1`: `{"schema", "mode": "compile", "ok": true, "output", "design" (the canonical text Swift writes unchanged), "view" (the view file's text), "lines" (for each line of the view, the block id it belongs to, or null), "compiler", "runtime"}`, or `{"schema", "mode", "ok": false, "code", "block", "message"}` for a design the reader refuses (its code and block) or a call the compiler refuses (`bad_widget`, `bad_bind`); either way the run ends `ok`. *(v5.24, T-6716)* A refused design that one named piece written with its default would make read and compile (`pywidget_builder.addback`: an absent `version`, `catalog` or `root`, or a corner piece's absent `corner`) also carries `"add_back": {"piece", "design"}`, the piece's name and the canonical text with it added, for the code editor's "Add it back" (ADR-008 s22.2). It writes nothing. *(v5.31, T-7471)* A `compile` may add `"functions": {"<name>": "<module>"}`, the project's own functions a Button may run (the app reads them from the project's files: a top-level `def name(state, args):` in a `.py` directly in the project's folder, the file's stem the module); not an object is a request problem (`internal_error`), and a name not of the catalog's `FUNCTION_NAME` shape or a module not `[a-z_][a-z0-9_]{0,63}` is refused as `bad_functions` (`ok: false`, the run ends `ok`); a module named like the standard library's or PyWidget's is left out. A Button whose `function` the map has compiles to `ui.Button(<name>, ...)` with the action declared once, importing the module at the tap; any other draws its face with no tap. A `preview` never takes it. *(v5.33, T-7926)* A `compile` may add `"families": ["systemSmall", ...]`, the sizes the widget draws at (`ui.Widget(families=...)`; absent, the compiler's default, Small and Medium); not a list of text is a request problem (`internal_error`), and a size the compiler doesn't draw is refused as `bad_widget` (`ok: false`, the run ends `ok`). The app sends every size (`BuilderRunRequest.families`); a `preview` never takes it. *(v5.39, T-9955)* A `compile` may add `"sources": {"<module>": "<the module file's text>"}`, the text of the files of `functions` (the app sends the text of each file that defines one, as it read it: a file of at most 262,144 bytes, `BuilderLayerData.readLimit`, and at most 1,048,576 bytes (1 MiB) in all, `BuilderButtonFunctions.sourcesMost`, a file past either left out; the compiler itself takes a text of at most 1,048,576 characters, `SOURCE_MOST`, and reads a longer one as no text); not an object of text is a request problem (`internal_error`), and a `preview` never takes it. The compiler reads a text with `ast` and never runs it: a function that brings in `pywidget.match` (or uses a function of its file that does) is declared with the 5.0 s action wait (`MATCH_TIMEOUT`, as an online Button), every other with `ACTION_TIMEOUT`; with no text for a module, 1.0 s. Additive; bootstrap `contract: 5`. **`preview`**, a `preview` run with a `widget` (`id` only: no `first_party`, `data` or `action`): `{"mode": "preview", "root", "output", "name"}`, a stranger's blocks-only file drawn before Make It Mine (ADR-008 s9, Q1 A). Before anything compiles, the folder must hold only `pywidget.json`, `blocks/<output>.blocks.json` files, `components/<name>/` with `component.json` and design files, and `assets/` pictures (a `.png` whose first bytes are PNG's signature, a `.jpg`/`.jpeg` JPEG's, each at most 2 MiB); any other file (a `.py` anywhere, a `.pyc`, `.so`, `.pth`, zip or wheel), a link or a hidden name ends the run `error` naming it, `BuilderError`, as does a design that doesn't read or compile. The view is compiled in memory in blocks-only mode (no `bind`; a Value draws its placeholder; the one import, checked on the syntax tree, is `pywidget_ui`) and run as `<builder:<output>>` with `sys.path` holding only entries inside the bundle or the standard library (never the folder, the person's packages folder or `""`) and the bundle's root as the cwd; the reset puts both back. `pywidget_ui` must be the bundle's own module before the run, or it ends `error`. The run's sockets are refused by the data test's audit hook until the run ends. Then, drawn or not, one `builder` record before `finished`: `{"schema", "mode": "preview", "ok" (pywidget_ui was the bundle's after the run too), "output", "lines", "compiler", "runtime", "run": {"path", "cwd", "ui"}}`, what the run had, so a test sees none of it is inside the folder. Swift does not wire the drawing's actions, so its buttons do nothing. *(v5.37, T-8262; ADR-008 26.3 and 26.4)* Two more modes, each an `app` run with no `widget`, as `compile` is (anything else is a request problem, `internal_error`; never in the widget lane). **`rename`**: `{"mode": "rename", "step": "places" | "check" | "apply", "root" (the project's folder, absolute), "name", "file" (the project-relative `.py` path that defines `name` at its top level; no `..`, no empty part), "part"? (an output name), "new" (check and apply), "expected"? (apply only: places' token)}`. No user code runs and nothing is written (`pywidget_builder.rename` reads the project with `ast` and its tokens). One `builder` record before `finished`: `{"schema", "mode": "rename", "step", "ok": true}` with `places` (rename.places: the places in three groups, the button's words, the note, a token), `refusal` (rename.refusal: null or `{"code", "words"}`) or `rename` (rename.apply: every changed file's text before and after, and the outputs whose design changed, to compile again); a `RenameError` (a refused name, a project changed since its token, a function not found, a folder that is gone) is `{"ok": false, "code", "words"}`, and the run ends `ok`. Swift makes the write (`BuilderRename.write`). **`call`**: `{"mode": "call", "root", "file", "function", "text" (the file's text as the editor holds it, at most 1,048,576 characters), "state": {...}, "args": {...}}`, every key required. User code runs, as a Builder Button's tap runs it (`compiler.RUN_ACTION`, ADR-011 s7): `text` is compiled as `<editor:FILE>` and run as a fresh module named by the file's stem with `__file__` the file's path, with the project's folder first on `sys.path` and as the cwd (the reset puts both back); the function gets a deep copy of `state` and of `args` (one parameter: `state` only; none: nothing); None keeps the state as it came in; a Button's function (two parameters) must return a state JSON can carry (`ActionStateError`) within the compiler's `ACTION_TIMEOUT`, 1.0 s, or its state is not kept (`ActionTimeout`). Its prints are the run's `stdout`; an exception ends the run `error` with its frames, the text's as `<editor:FILE>`, and no `builder` record. Otherwise one `builder` record before `finished`: `{"schema", "mode": "call", "ok": true, "function", "button", "state" (the new state), "returned" (repr of what it returned, at most 2,000 characters), "kept", "dropped" (None returned after changing its copy), "seconds", "timeout"}`. Nothing is written or sent. *(v5.43, T-12657)* A `compile` may add `"root": "<the project's folder, absolute>"`, where the files the design's Python blocks name are read, never run, for the compiler's `code` (`pywidget_builder.project_code`: the names chosen in them, and what `pywidget.json` says of the widget a file draws by itself). A design with no Python block reads nothing there; without `root` every Python block draws that its file isn't in the project; anything but a whole path is a request problem (`internal_error`). A `preview`'s `root` is as it was. Bootstrap stays `contract: 5`: additive. Tests: `tests/bridge/test_builder_run.py`, `tests/bridge/test_builder_run_function.py`, `tests/builder/test_project_code.py`, `tests/builder/test_compiler.py`, `tests/builder/test_addback.py`, Swift `BuilderCompileRunTests`, `BuilderDesignEditTests`, `BuilderFunctionScreenTests`.
 
+*Builder run, linked components (v5.47, T-11842; [`linked-components.md`](linked-components.html), section 8, step 4; Pernille, the Python half and these shapes).* Two additions to the Builder run above. In both, Python reads the component files itself, from `root`, and **writes nothing**: Swift writes what comes back. Every `<text>` below is a file's text, UTF-8.
+
+**What is read.** `components/<name>/component.json` for each folder whose name is a part's name (`[a-z][a-z0-9_]{0,31}`). A regular file only, never through a link. A folder with no file in it is a component that is missing, and its name counts as taken. A file that is there and can't be read as a component (a link, not UTF-8, over the 256 KiB a design may have, broken) is damaged: that stops nothing, and only its own copies say so. For one design only the components its tags name are read, and those inside them; for a step on the whole project, all of them. One run reads at most 4 MiB of them (`linked.READ_MAX`).
+
+**1. A `compile` may add `"components": {"open"?: "<a copy's id>"}`**, with `root` (without it, a request problem). Swift sends it only for a design that has a linked copy; `open` is the copy that is open for editing. The copies are marked before the compile. The record is then today's, with `design` the marked text and `view`, `lines` and the rest of that design, plus `"copies": [<copy>, ...]`. **A design with no linked copy is answered exactly as without the key**, reads no component file, and has no `copies`. Past 4 MiB the widget is still made: the design is compiled as it was sent, unmarked, and every copy has `"state": "newer"`, `"why": "too_large"` and the words of the note.
+
+    <copy> = {"id": its top layer's id, "name": the component's folder, "title",
+              "state": "linked" \| "behind" \| "changed" \| "missing" \| "damaged" \| "newer",
+              "why": null \| "layers" \| "values" (of "changed") \| "too_large" (of "newer"),
+              "words": null, or the sentence for "missing", "damaged" and "newer",
+              "own": {a layer's id: ["set.text", "systemMedium.look.padding", ...]}, "own_count": how many rows,
+              "layers": how many layers it has, "inside": how many of them are under its top one,
+              "data": {the component's name for a value: this widget's name for it},
+              "in": null, or the id of the outermost copy it is inside of,
+              "display": the id of its display, or null, "open": true for the open one}
+
+**2. The mode `components`**: an `app` run with no `widget`, no user code: `{"mode": "components", "step", "root", ...}`. Any other key, a missing one or one of the wrong kind is a request problem (`internal_error`). One `builder` record before `finished`, `builder/1`, and the run ends `ok` either way: `{"schema", "mode": "components", "step", "ok": true, ...}` or a refusal, with nothing changed: `{"schema", "mode", "step", "ok": false, "code", "words": whole sentences ready to show, "widget": an output or null, "component": a folder or null, "block": a layer's id or null, "file": a path in the project or null}`.
+
+*States only, nothing to write:*
+
+- `states` with `"design": <text>`, `"open"?`: `{"copies": [<copy>, ...]}`, the design as it is, not marked. For opening a design; `[]` when it has none. Past 4 MiB as in a compile.
+- `states` without `design`: the whole project as it is on disk, for the Add menu: `{"components": [{"name", "title", "state": "linked" (it reads) | "missing" | "damaged" | "newer", "words", "copies": how many the widgets have, one inside another's copy not counted, "behind": how many of those are not up to date (state "behind" only), "data": {a data name it reads: "source.output"}, `{}` when none or when it can't be read, "widgets": [each output that has one], "inside": [each component that has one]}, ...]}`, by title. A design that can't be read counts for nothing here, and a folder with no file that nothing has a copy of (what a delete leaves) is not listed. It needs `pywidget.json` (`manifest`), and past 4 MiB it is refused as a change is.
+
+*On the open canvas.* The request has the canvas's own `"design": <text>`, with its unsaved changes, `"open"?`, and where said `"bind"?` (the widget's, as a compile's; `place` refuses, `no_data`, a component whose data neither it nor `pywidget.json` has). The answer has `"design": <text>`, marked, and `"copies"`; the save that follows compiles it.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 7. Output and records, scrolls sideways" style="--tw:727px" markdown="1">
+
+| `step` | More in the request | More in the answer |
+|---|---|---|
+| `make` | `block`, `title`, `bind`? | `copy` (the block's id), `name` (the folder), `files` (the new component's) |
+| `place` | `name`, `copy` (the new copy's id, made by Swift), `bind`?, and at most one of `after` and `into` (a layer's id; neither: last in the widget) | `copy`, `added` |
+| `put_back` | `copy`, `bind`? | `added` |
+| `unlink` | `copy` (it works past 4 MiB too) | |
+| `connect` | `copy`, `name` (the component's name for a value), `to` (the widget's) | |
+| `give_back` | `copy`, `layer`, `row` ("Use the Component's") | |
+
+</div>
+
+
+`added` is `{"data": {a name: "source.output"}, "settings": [the design's new settings fields, whole]}`. The fields are in `design` already; `data` still has to go into this widget's `bind`.
+
+*On the project as it is on disk.* Swift's own check of the project comes first, then the run, then Swift compares each `before` with the disk and writes (`BuilderLinked.swift`). The request has `name` (the component's folder), and a compile's `widget`, `functions`?, `sources`?, `figures`? and `families`?; the designs, their binds and titles come from the folder.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 7. Output and records, scrolls sideways" style="--tw:724px" markdown="1">
+
+| `step` | More in the request | What it does |
+|---|---|---|
+| `update` | none | Brings every copy that is behind up to date |
+| `update` | `output`, `copy` | Takes that copy's edit into the component first (Done, Update Every Copy) |
+| `update` | `output`, `copy`, `layer`, `row` | Takes that one own row and nothing else (Use in Every Copy) |
+| `again` | `output`, `copy`, `title`? | Make It a Component Again, for one that is missing or damaged; without `title`, the title its copy says |
+| `rename` | `title`; no `widget` or the others of a compile | Changes the title in `component.json`, never the folder; `widgets` and `places` are `[]`, for no copy changes or falls behind |
+| `delete` | none | Takes the tag off every copy; refused for one a newer PyWidget made (`newer`) |
+
+</div>
+
+
+All four answer `{"name", "title", "files", "widgets", "places"}`, everything checked and compiled before anything is answered:
+
+    files    [{"path": "components/<name>/component.json" or "pywidget.json",
+               "before": <text>, or null: no file there, or a damaged one,
+               "after": <text>, or null: the file goes (a delete),
+               "damaged": true: a file that can't be read as a component is there, so it is set aside first}]
+             the component files, inner ones first and a deleted one last, then pywidget.json when a widget's bind changed
+    widgets  [{"output", "before": <the design's text on disk>, "design": <text>, "view": <text>, "lines", "warnings",
+               "compiler", "runtime"}], only the ones whose design changed
+    places   [{"output": the widget, or null for a component that holds copies, "title": its title,
+               "inside": null, or that component's folder,
+               "copies": how many, "updates": true: they change; false: they stay as they are,
+               "why": null, or the state of those that stay, "reason": null \| "layers" \| "values",
+               "outer": null, or the title of the component they are inside of, when that one can't be read ("why" is its state),
+               "edited": the edited copy is one of them,
+               "data": [names the widget gains], "settings": [labels it gains],
+               "lost": {a layer's id: [rows of a copy's own that go with that layer]},
+               "lost_names": {that id: the layer's name in words}}]
+             a line for the copies that change and one for each reason to stay. A component whose inner copies lose rows
+             of their own has a line with "copies": 0, so the copies that change are the sum over "updates": true
+
+With `files` and `widgets` both empty there is nothing to write. Past 4 MiB a step that changes anything is refused: `components_too_large`, "This project's components are too large to read together." A `pywidget.json` that can't be read, or is not format 2, is refused as `manifest`, and a design that can't be read as `unreadable`, with its `widget`; both with `file`. `missing`, `damaged` and `newer` name the component's `file`. The other codes are at the top of `pywidget_builder/linked.py`, or the design reader's own.
+
+Additive: with neither addition sent, every record is as before; bootstrap stays `contract: 5`. Tests: `tests/bridge/test_builder_run.py` ComponentsTests, `tests/builder/test_linked.py`.
+
 *Zone name (v5.22, T-4188, issue #413; Pernille, both halves).* Every request carries `zone`, iOS's zone identifier (`TimeZone.autoupdatingCurrent.identifier`, read when the request is sent). The runtime sets it as the environment variable `PYWIDGET_ZONE` for that run only (the reset puts back only the keys the run added, changed or removed, so the next run without one has none); a value that is not a non-empty string, or holds `=` or a NUL, is dropped. It never sets `TZ`: libc would then read the zone from a file the sandbox may not open and get the offset wrong. Build 10's Test: Permissions on an iPhone showed "no zone name", because Python only had the offset. Additive: no record, payload or `finished` change; a request without `zone` runs as v5.21's; bootstrap stays `contract: 5`. The premades' `_premade.local_zone` reads it before `TZ`; the frozen `premade_v1` does not (a change there is `premade_v2`). Host tests: `tests/bridge/test_runner.py` ZoneTests; Swift: `Tests/RunRequestZoneTests.swift`.
 
 *Swift half (Idris, T-0106 note); the Python check is not a lock, these are:*
@@ -398,7 +482,7 @@ One directory, both halves: `pywidget/tests/bridge/fixtures/`. Each fixture is `
 The `expect.json` shape, as the six v3 widget fixtures use it (the first ones written; the others follow it): `{"fixture", "contract": 3, "cases": [{"name", "request": {"context", "widget"?}, "tree_limit"?, "records": [...]}]}`. Records are normalised: adjacent same-stream output merged into `{"kind": "stdout", "text"}`; `{"kind": "widget_tree", "golden"?}` where `golden` names a file in the folder holding the exact payload bytes; `{"kind": "finished", "outcome": {"status", "exit_code", "tree_seq", "error_type"}}` where `tree_seq` is `"@widget_tree"` (the seq of the case's `widget_tree` record) or `null`. `tree_limit` is a host-only knob that lowers the cap; the XCTest suite skips cases that carry it.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 8: 9. Shared fixtures, scrolls sideways" style="--tw:547px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: 9. Shared fixtures, scrolls sideways" style="--tw:547px" markdown="1">
 
 | Fixture | Settles |
 |---|---|
@@ -452,7 +536,7 @@ Positions fixtures reuse Odalys's emoji lines from `pywidget/tests/tooling/test_
 All six answered by Idris at 8:16 PM (full answers in his review below); where each landed in the body:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 9: 10. Questions from v1, now settled, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 10. Questions from v1, now settled, scrolls sideways" data-n="1" style="--tw:1000px" markdown="1">
 
 | # | Question | My proposal | Settled (v2) |
 |---|---|---|---|
@@ -488,7 +572,7 @@ Idris, 2026-10-25 8:16 PM ET, Swift-half owner. Hand-off with independent review
 ### Answers to section 10
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Answers to section 10, scrolls sideways" data-n="1" style="--tw:360px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: Answers to section 10, scrolls sideways" data-n="1" style="--tw:360px" markdown="1">
 
 | # | Answer |
 |---|---|
@@ -522,7 +606,7 @@ Signed: Idris, 2026-10-25 8:16 PM ET. No open blocker. Accepted with S1-S6, bind
 ADR-007 s8.3 (proposed, 8:12 PM) wrote its bridge names before v1 of this page landed and says "when her page lands its names win and this section is updated to cite it". These are the differences I found, in s8.3 and in the sections that lean on it (7.2, 7.3, 8.1, 8.2). I have not edited ADR-007; Odalys is reviewing it. Each row is Idris's to carry into the ADR or to push back on here.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: 11. ADR-007 s8.3 against this page: rows for Idris, scrolls sideways" data-n="1" style="--tw:1005px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: 11. ADR-007 s8.3 against this page: rows for Idris, scrolls sideways" data-n="1" style="--tw:1005px" markdown="1">
 
 | # | ADR-007 says | This page says | Proposed resolution |
 |---|---|---|---|
@@ -552,7 +636,7 @@ ADR-007 s8.3 (proposed, 8:12 PM) wrote its bridge names before v1 of this page l
 ## 12. Changelog
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 12: 12. Changelog, scrolls sideways" style="--tw:860px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 12. Changelog, scrolls sideways" style="--tw:860px" markdown="1">
 
 | Version | When | What changed | Commit |
 |---|---|---|---|
@@ -612,6 +696,7 @@ ADR-007 s8.3 (proposed, 8:12 PM) wrote its bridge names before v1 of this page l
 | v5.44 | 2026-12-24 | s7 "The `finished` record" (T-12021): `widget_limit` may also be `"count"`: the widget's one `feed.get` request of the run was spent, so another was refused (pywidget sends three). Additive: a Swift half from before reads an unknown word as no limit; `bridge-outcome/1` and bootstrap `contract: 5` stay. Python: `feed._past_the_widgets_count`. Swift: `LaneChoice.Cut.count`, judged `refused_import` | this commit; Idris |
 | v5.45 | 2026-12-24 | s2, s6, s7 "Preview run" and "Page run" (T-10581): Edit with AI's preview sandbox only. Its config carries `memory_files: true`, and each of its requests carries `memory`, `{"root": the folder the copy goes by, "files": [[path in it, base64], ...]}`: that folder is never on disk, and the run's file calls and imports inside it are answered from memory (`_pywidget_runtime/memory_files.py`), dropped when the run returns. A path outside it goes to the real call. `memory` without the config key, or a path that leaves the folder, ends `internal_error` before any user code. The app and the widget extension send neither, and never load the module. s4, s5: in the same process Stop sends no signal but queues a pending call, and `time.sleep` is the bridge's new `sleep`, since an iPhone refuses that process both. Additive; bootstrap `contract: 5`. C: `queue_trip`, `br_sleep`. Swift: `PreviewPython`, `PreviewSandboxRun.request`. Tests: `AIPreviewSandboxTests` (no host test, `documents/app/ai-edit.md`) | this commit; Idris |
 | v5.46 | 2026-12-24 | s7 "Options" (T-12633; v5.45 is T-10581's): `RunRequest.widget.options`, what a placed copy sets for itself in Edit Widget, apart from the settings it is laid in; `premade_v1`'s `Store` reads it over the widget's settings file for the run's own id and never saves it, so a designed widget's tap and a code widget's first drawing in the widget have the copy's own. Additive: no `options`, no change; bootstrap `contract: 5`. Swift: `WidgetRequest.options`, `WidgetSetup.changes` | this commit; Idris |
+| v5.47 | 2026-12-24 | s7 "Builder run, linked components" (T-11842): a `compile` may add `components`, and answers the marked design and its copies' states; a new mode `components` (`states`, `make`, `place`, `put_back`, `unlink`, `connect`, `give_back`, `update`, `again`, `rename`, `delete`), which writes nothing. Python reads at most 4 MiB of component files a run. Additive: a request with neither is answered as before; `builder/1` and bootstrap `contract: 5` stay. The Swift half: T-11842 too | this commit; Pernille |
 
 </div>
 

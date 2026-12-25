@@ -13,7 +13,7 @@ description: "Decided by the Operator, 2026-12-24, over what this note first sai
 {% raw %}
 Idris, 2026-12-22. Design note and test plan for T-8092 and T-7805. Read in the code at f74becd190; nothing built or run.
 
-**Status: reviewed by Pernille, 2026-12-22, by reading only. T-8092's part is written, 2026-12-25, and not yet run in Xcode or seen on a phone;** "What is built" below says what is there, what differs from this note and what is left. The question at the end is answered: yes.
+**Status: reviewed by Pernille, 2026-12-22, by reading only. T-8092's part is on main since 2026-12-25; the app's unit tests passed in Xcode, its screen tests haven't run on it and nobody has seen it on a phone;** "What is built" below says what is there, what differs from this note and what is left. The question at the end is answered: yes.
 
 **Decided by the Operator, 2026-12-24, over what this note first said.** A tap on a widget made in the Builder opens the Builder on **Layers**, with that widget loaded; a tap on a hand-written one opens it on **Code**, at its own file. A choice under When tapped always wins, and a widget got from the Gallery that has a settings Page opens that Page. This agrees with log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md of 11-28 and 12-24. The words below follow it.
 
@@ -30,7 +30,7 @@ an Investor, #325 c7587663220, December 10, 8:31 AM ET:
 
 ## What is built (T-8092, 2026-12-25)
 
-Ways 1 to 12 open as the table's third column says, except way 4 (Activity) and way 7, whose script now opens as a Script. A project of only scripts opens in the Builder too. Read in the code; the tests are written and have not run.
+Ways 1 to 12 open as the table's third column says, except way 4 (Activity) and way 7, whose script now opens as a Script. A project of only scripts opens in the Builder too. The unit tests passed in Xcode before it landed (6,173 run, none failed); the screen tests are still to run.
 
 **Different from this note:**
 

@@ -675,6 +675,86 @@ reuses the console and the editor the app already has (the editor's Run for a sc
 the range when T-8264 is sized.
 
 Idris
+
+## 27. Amendment of 2026-12 (T-11381): a setting follows a value
+
+Source: an Investor, #503 c7918287053 (11:04 AM ET 12-21), and the design [`pywidget/docs/design/atomic-layers.md`](atomic-layers.html), section 3.
+First step: T-11473, 2026-12-24, the file and the Python reader. Pernille.
+
+### 27.1 The record (s4.1)
+
+A block may have `follow`, an object of `set` and `look` (at least one, neither empty), beside its own `set` and `look`.
+Each part is keyed by a row the block takes that the catalog marks `follow`, and each value is a **follow record**, a
+typed value in one of two forms:
+
+- `{"bind": <name>}`: the value as it is.
+- `{"bind": <name>, "from": [a, b], "to": [c, d], "clamp": true}`: a straight line, `a` drawn as `c` and `b` as `d`.
+  `from` and `to` come together, two ends each. A `from` end is a number or `{"bind": <name>}`; a `to` end is always a
+  number, so what the setting takes is checked when the file is read. `clamp` is true when left out.
+
+The fixed setting stays in `set` or `look`, and is what a missing value draws. The marked rows are numbers: in the looks
+`padding` and its four edges, `width`, `height`, `corners`, `opacity`, `x`, `y`, `font_size` and `rotation`; in a Shape
+`line_width`, `corner_radius`, `sides`, `start` and `end`. **No value is code, a formula or an expression**, as s4.1
+says: a record holds names and numbers and no operator. Computed values (plan F9) stay out.
+
+### 27.2 What is refused
+
+Every fault is `bad_setting` on the block, found after its `look` and before its `by_size` and `show_on`:
+
+- a `from` of two numbers whose first is not the smaller. Its words end "Make the first number smaller than the second."
+  With a value for either end it can't be told here, and the helper answers it when the widget is drawn (T-11474);
+- an end that is a bool, not finite, or past `NUMBER_LIMIT` in `from`; a `to` number outside the row's own limits, or a
+  value's name in its place. `to` may fall, and may be a fraction on a whole-number row;
+- a row the block doesn't take, one the catalog doesn't mark, and on the root any row it doesn't have (`PIECE_ONLY`);
+- a row that also has its old `<row>_from` in the same `look` or `set`: two values for one setting;
+- an empty part, an unknown field, and `"auto"` or share ends, ramps, steps and tables, until the steps that add them.
+
+### 27.3 The old rows
+
+`x_from`, `y_from`, `width_from`, `height_from`, `corners_from`, `rotation_from` and the rest (`catalog.FOLLOW_OLD`)
+stay in the format with their own rules and are never rewritten. `design.follows` reads each as the record it says, the
+value as it is. A record of that form on a row that has an old one compiles to the old row's bytes; every design from
+before compiles byte for byte as it did.
+
+### 27.4 At one size (T-9887)
+
+A `by_size` part may have a `follow` of its own, by the same rules; the root's may not, for it holds only its tap. At
+that size (`design.at_size`):
+
+- a follow the part gives takes the place of the block's fixed row, its follow and its old `<row>_from`. A fixed row in
+  the same part is what a missing value draws; with none it is the row's default;
+- a fixed row or an old `<row>_from` the part gives takes the place of the block's follow;
+- a fixed row alone leaves the block's old `<row>_from`, whose fallback it is, as it did before this amendment.
+
+### 27.5 Names (s4.2)
+
+The reference check and a rename read every `bind` in a `follow`, a record's and an end's, at every size.
+`design.data_slots` is the one walk over a block's bound names, and both use it: a new place for a name is added there
+and nowhere else (T-11839's tag on a linked copy is the next). A List's or a Board's cell names are the item's fields
+and are still not walked (T-7931).
+
+### 27.6 An older app
+
+`follow` is catalog minor 48. An older app answers a design that has it with `bad_key` ("has a field the Builder doesn't
+know"), and one that has it only inside a `by_size` part with `bad_setting`, as it did for `by_size` before minor 41: the
+file carries the catalog's major only, so "made in a newer version" can't be said. A test holds both
+(`test_follow.py`, `test_an_older_reader`). A shared design (`community.py`) with a `follow` is refused until a decision
+adds it, as `by_size` is.
+
+### 27.7 What this step leaves
+
+- T-11474 draws the range. Until then a record that is not an old row's form (a range, or a value as it is on a row with
+  no old one, such as `opacity`) stays on the drawn block's `follow` (`compiler.by_size_roots`) and its fixed setting is
+  drawn. No screen offers a follow: the Builder's Follows row is step 4 of the design.
+- A `corners` follow on the widget's own block (the root) is accepted and draws the fixed corners, though `corners` has
+  an old row: the root never took `corners_from`.
+- The caps (16 entries a block, 8 stops, 16 steps) come with T-11476, which adds the lists they hold.
+- `json_depth` stays 32. A follow with a value for an end, inside a `by_size` part, on a block at the twelfth level of a
+  version 2 design nests 33 deep and is `too_deep`. A ramp or a table at that depth would be deeper: T-11476 measures it.
+- The Swift reader takes a `follow` on the block with this step, and a `by_size` with T-10028, its `follow` included. The
+  shared table therefore has no case of the second; `test_follow.py` has.
+- Still to come from the design's list for this section: the Repeat's names and share ends, Components made of layers,
+  and ADR-002's share frame and Text runs.
 {% endraw %}
 
 </div>

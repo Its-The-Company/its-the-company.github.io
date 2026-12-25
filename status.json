@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-25T00:52:57.069567+00:00",
+ "at": "2026-12-25T00:55:46.847220+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -83,7 +83,7 @@
    "task": "[build] T-10080 Setup tab mends",
    "model": "opus",
    "started": "2026-12-24T18:58:13.653Z",
-   "seconds": 21283,
+   "seconds": 21453,
    "finished": null,
    "effort": "high"
   },
@@ -92,7 +92,7 @@
    "task": "[build] T-10581 AI preview on the iPhone",
    "model": "opus",
    "started": "2026-12-24T19:02:09.252Z",
-   "seconds": 21047,
+   "seconds": 21217,
    "finished": null,
    "effort": "high"
   },
@@ -101,7 +101,7 @@
    "task": "[build] T-12692 AI key mends",
    "model": "opus",
    "started": "2026-12-24T19:15:32.862Z",
-   "seconds": 20244,
+   "seconds": 20413,
    "finished": null,
    "effort": "high"
   },
@@ -110,7 +110,7 @@
    "task": "[build] T-12673 Layouts tab test runs",
    "model": "opus",
    "started": "2026-12-24T19:15:45.078Z",
-   "seconds": 20231,
+   "seconds": 20401,
    "finished": null,
    "effort": "high"
   },
@@ -119,7 +119,7 @@
    "task": "[build] T-12399 test run and planted faults",
    "model": "opus",
    "started": "2026-12-24T20:02:22.131Z",
-   "seconds": 17434,
+   "seconds": 17604,
    "finished": null,
    "effort": "high"
   },
@@ -128,7 +128,7 @@
    "task": "[build] T-12633 Edit Widget options reach the tap",
    "model": "opus",
    "started": "2026-12-24T19:59:44.164Z",
-   "seconds": 17592,
+   "seconds": 17762,
    "finished": null,
    "effort": "high"
   },
@@ -137,7 +137,7 @@
    "task": "[build] T-12842 numpy and Pillow built into the app",
    "model": "opus",
    "started": "2026-12-24T21:41:32.167Z",
-   "seconds": 11484,
+   "seconds": 11654,
    "finished": null,
    "effort": "high"
   },
@@ -146,7 +146,7 @@
    "task": "[build] T-12850 draw at once after Edit Widget",
    "model": "opus",
    "started": "2026-12-24T22:25:15.177Z",
-   "seconds": 8861,
+   "seconds": 9031,
    "finished": null,
    "effort": "high"
   },
@@ -155,7 +155,7 @@
    "task": "[build] T-12851 fill in Edit Widget settings",
    "model": "opus",
    "started": "2026-12-24T22:32:25.533Z",
-   "seconds": 8431,
+   "seconds": 8601,
    "finished": null,
    "effort": "high"
   },
@@ -164,7 +164,7 @@
    "task": "[build] T-12340 six Builder features onto main",
    "model": "opus",
    "started": "2026-12-24T23:34:56.195Z",
-   "seconds": 4680,
+   "seconds": 4850,
    "finished": null,
    "effort": "high"
   },
@@ -173,7 +173,7 @@
    "task": "[build] T-12829 animation measurements on iPhone",
    "model": "opus",
    "started": "2026-12-25T00:49:26.447Z",
-   "seconds": 210,
+   "seconds": 380,
    "finished": null,
    "effort": "high"
   },
@@ -182,7 +182,7 @@
    "task": "[build] T-9863 study widgets in the Gallery",
    "model": "opus",
    "started": "2026-12-25T00:50:38.055Z",
-   "seconds": 139,
+   "seconds": 308,
    "finished": null,
    "effort": "high"
   }
@@ -271,7 +271,7 @@
    "of": 3,
    "read_at": "2026-12-24T18:06:44.373466-05:00"
   },
-  "read_at": "2026-12-25T00:53:00+00:00",
+  "read_at": "2026-12-25T00:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -406,14 +406,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-24T19:48:00-05:00",
+   "at": "2026-12-24T19:55:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-24T19:53:00-05:00",
+  "at": "2026-12-24T19:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -722,16 +722,21 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-25T00:52:38Z",
+  "at": "2026-12-25T00:55:12Z",
   "s": {
    "T-12742": [
     "mergeq",
     "1st to merge",
-    1798158158291
+    1798158132124
    ],
    "T-12692": [
     "mergetest",
     "iPhone tests on the MacBook",
+    null
+   ],
+   "T-10581": [
+    "testing",
+    "Mac Mini \u00b7 test",
     null
    ],
    "T-12633": [
@@ -756,6 +761,7 @@
   "nm": {
    "T-12742": "Fix the failed MacBook job for WidgetKitCheckTests",
    "T-12692": "Ask for the AI key only at Send",
+   "T-10581": "Let the AI preview write its project copy on phones",
    "T-12633": "Give a tap the copy's own Setup options",
    "T-12399": "Carry pictures and icons in backups, name what's skipped",
    "T-11969": "Run every unit test on the new widget picker"
@@ -763,6 +769,7 @@
   "wk": {
    "T-12742": "Operator",
    "T-12692": "Idris",
+   "T-10581": "Idris",
    "T-12633": "Idris",
    "T-12399": "Idris",
    "T-11969": "Idris",
@@ -779,7 +786,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-25T00:52:38Z",
+  "at": "2026-12-25T00:55:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -792,12 +799,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 30,
+    "inline": 33,
     "conflicted": null,
     "failed": null,
-    "held": 18892,
+    "held": 18895,
     "retry": null,
-    "parked": 1515
+    "parked": 1517
    },
    "cur": [],
    "ld": [
@@ -807,8 +814,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-25T00:52:17Z",
-    "ld": 5.36,
+    "at": "2026-12-25T00:55:31Z",
+    "ld": 5.32,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -824,17 +831,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-25T00:44:47Z",
-    "ld": 57.15,
+    "at": "2026-12-25T00:54:21Z",
+    "ld": 20.03,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     332.5,
+     333.7,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
+     "itsthecompany-runner",
      "itsthecompany-runner-5"
     ]
    }
@@ -866,15 +872,15 @@
      "open": true
     }
    },
-   "at": "2026-12-25T00:52:57+00:00"
+   "at": "2026-12-25T00:55:46+00:00"
   },
   "bl": {
    "n": 16,
-   "at": "2026-12-25T00:52:38+00:00"
+   "at": "2026-12-25T00:55:46+00:00"
   }
  },
  "fw": {
-  "at": 1798159855,
+  "at": 1798160105,
   "s": [
    [
     "main",
@@ -973,7 +979,15 @@
     "T-9863/Idris",
     "building",
     1798159825,
-    [],
+    [
+     [
+      "T-12759",
+      1,
+      1798159825,
+      1,
+      0
+     ]
+    ],
     0,
     0
    ],
@@ -1173,7 +1187,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "b",
@@ -1271,11 +1285,6 @@
    null
   ],
   "m": [
-   [
-    "T-12395",
-    1798095844,
-    0
-   ],
    [
     "T-12669",
     1798098151,
@@ -1531,7 +1540,7 @@
   "mn": 57
  },
  "ck": {
-  "at": 1798159958,
+  "at": 1798160112,
   "n": 6,
   "j": [
    [
@@ -1539,12 +1548,6 @@
     2,
     4,
     1798157946
-   ],
-   [
-    "T-12836",
-    2,
-    2,
-    1798159195
    ],
    [
     "T-12742",
@@ -1577,7 +1580,7 @@
     1798159619
    ]
   ],
-  "wn": 4
+  "wn": 5
  },
  "operators": [
   {
@@ -1675,10 +1678,10 @@
   "main": 12,
   "lanes": 7,
   "total": 19,
-  "at": "7:53 PM",
+  "at": "7:56 PM",
   "why": "",
-  "at_iso": "2026-12-25T00:53:00+00:00",
+  "at_iso": "2026-12-25T00:56:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>19</b> agents running now</p><p class=\"an-sub\">Main session 12, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 7:53 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>19</b> agents running now</p><p class=\"an-sub\">Main session 12, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 7 sessions \u00b7 as of 7:56 PM ET</p></section>"
  }
 }

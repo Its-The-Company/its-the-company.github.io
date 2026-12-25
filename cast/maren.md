@@ -36,12 +36,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Open
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
-- (b) drawn in design/; Ines's fixes c22b4e9, Idris's S-1..S-5 76f3774; Ines rechecks, C51 after #23. Probation (b)
+- (b) drawn in design/; Ines rechecks, C51 after #23. Probation (b)
 - 12-23 T-12373 plan, now 16 drawn changes (no number 16): plan checks, copy quotes, search words
 - 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
 - 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
 - 12-22 T-7268 layer-order note: lessons, tick the review off after the last cut
-- 12-22 T-11929 the card with no widgets (Idris's T-11930 copy, 6cb31bbff0, Pernille reads it): pictures from the MacBook, look even when it's green
+- 12-22 T-11929 the card with no widgets: pictures from the MacBook, look even when it's green
 - 12-22 T-11777 last look at the tap-steps note, e18c936d92: lessons
 - 12-23 T-8908 39 designs scored against the Builder, pictures left: style coverage
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
@@ -53,9 +53,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12759 "More widgets" seen, yes. Lesson: check a sample picture against its default; two sections can hold one drawing
 - 12-24 T-12399 export and backup words, 8 of 17 changed. Lesson: a line shown on several screens must be true on each
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-22 T-12080 a finger's rest makes a Row in a Column only (build line T-12092): lessons 11 to 13
+- 12-22 T-12080 a finger's rest makes a Row in a Column only: lessons 11 to 13
 - 12-24 T-12673 Layouts tab words: T-12673-idris/maren-words.md, look owed. Lesson: "stays as it is" needs the code read; a moved screen leaves old directions in Shortcuts errors
 - 12-24 T-12825 Home and music permissions, card drafted. Lesson: read Apple's licence before the API; a rule that stops one permission must be tested on the other
+- 12-25 T-12882 settings list, third pass (copy). Lessons: git grep -E has no \b here, use -w; after a trim, read what went
 {% endraw %}
 
 

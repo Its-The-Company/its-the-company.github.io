@@ -1143,6 +1143,10 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-24 5:30 PM ET** ((private)): Choosing a widget in Edit Widget fills in all its settings at once, each row holding one named setting at its value from Setup, instead of empty rows named Setting that appear one by one.
 - **2026-12-24 7:15 PM ET** ((private)): The three Builder requests left (Setup tab, size swipe, refresh name and real sizes) are finished first, and tapping a widget opens the right screen: a Builder widget opens in the Builder on that widget (T-8092, right after T-10080), a Gallery widget with a settings page opens that page, and a choice under When tapped wins
 - **2026-12-24 7:25 PM ET** ((private)): Option A of #646 is approved: the app may hold and run numpy, Pillow, Beautiful Soup, python-dateutil, icalendar, feedparser, Astral and segno with the plain-Python libraries they need, and the eight already included, from their makers' published files pinned to one exact copy, on the Mac mini, the MacBook and the test iPhone and in TestFlight; the company may read these downloaded library files in their own folder and nothing outside it; any other compiled library, and installing by name, is a new question; the App Store version waits for numpy's final release
+- **2026-12-24 10:00 PM ET** ((private)): Location is a capability any widget can use, not its own kind of widget: one widget kind in iOS's list, and the separate Python location widget is removed (T-12879).
+- **2026-12-24 10:14 PM ET** ((private)): The resize lock leaves the Builder's widget; Keep proportions is a switch beside Width and Height in the layer's settings (T-12881).
+- **2026-12-24 10:22 PM ET** ((private)): The design of a widget's settings is settled before anything more ties them to Edit with AI (T-12882).
+- **2026-12-24 10:52 PM ET** ((private)): The last three Builder requests are worked side by side, not one after another; the aim given is all three on main by Friday night, December 25.
 {% endraw %}
 
 </div>

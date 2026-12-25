@@ -2,7 +2,7 @@
 layout: "default"
 title: "Five heavy sessions on Evan&#x27;s account, from December 24"
 section: "documents"
-description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836."
+description: "One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795, part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/heavy-wave-1224.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 64 · Thu Dec 24</span><span><code>ops/plans/heavy-wave-1224.md</code></span></div><h1>Five heavy sessions on Evan's account, from December 24</h1></div>
@@ -19,7 +19,7 @@ new abilities before polish (c8040874830). His account's week resets Saturday 12
 mini, so no step may need a person there.
 
 One session takes one part below, whole: part 1 is T-12796, part 2 is T-12794, part 3 is T-12795,
-part 4 is T-12835, part 5 is T-12836.
+part 4 is T-12835, part 5 is T-12836. Parts 6 to 8, for the evening of December 24: T-12875, T-12876, T-12877.
 
 ## Rules for all of them
 
@@ -148,6 +148,71 @@ pywidget/docs/design/code-layer.md, section 8 above all: it gives each step's fi
 
 Steps 9 to 13 are T-11692's: not here. Parts 1, 2 and 5 share compiler.py, catalog.py and design.py: the one that is
 ready first merges first. Maren is a helper of this session for the words and the pictures, light and dark, on the 17e.
+
+## Parts 6 to 8, added at 9:22 PM ET: work that needs no test place
+
+Asked for by an Investor on #503, 9:05 PM ET (c8052934892): "Evan's account is stalling in usage. USE IT ALL AS FAST AS
+POSSIBLE!" The first five parts were written by about 8 PM and then waited for the MacBook. These three need no Xcode,
+no Simulator and no MacBook run, so none of them can wait for a test place. For these parts only, the helper rule is:
+start all 12 helpers at once, whatever the load average is, because they read, write and draw. Python tests: one small
+batch at a time in each session (12 files at most). When a helper hands back, start the next one straight away. A second,
+separate helper tries or checks everything a first one made. When a part is done and the session has time, take the next
+free part of these three. No app code (nothing under pywidget/ios): the steps that need it go in the plan and, reviewed,
+on the board.
+
+### Part 6. Connect any service, and one place for keys (T-12875)
+
+Takes T-9804 and T-9193 whole; read both lines and their notes first. an Investor asks for as many services as possible,
+set up by people themselves. Leads work at the same time:
+
+1. **The services.** One helper for each group: libraries and reading, music and podcasts, transit and travel, smart home,
+   fitness (numbers a person already owns, no health advice), notes and tasks, calendars and mail, weather and sky, games
+   and hobbies, developer tools, school. For each service: what one person may do with their own key or sign-in, what
+   needs an agreement, what is closed, with the terms' own words and link. Signed out, one page at a time, robots.txt and
+   terms followed, `tools/terms_guard.py` asked first; a site that refuses is written down as refused and left. No
+   account is opened anywhere. Nothing in the Charter's section 7.
+2. **The place for keys.** The plan `ops/plans/secrets.md`: where a key is kept, how Python and a layer ask for it by
+   name, how a sign-in with a token works in a data function, what a shared project shows when a key is missing, what
+   Edit with AI may do and never sees, the privacy words. Someone who wrote none of it then tries to break it on paper: a
+   key in a log, an export, a Gallery copy, a crash report, an AI request.
+3. **The screens**, drawn by code in light and dark, and one mockup that can be tried in a browser: add a key, use it in
+   a layer, use it in Python, remove it, open a shared project that lacks it.
+4. **Ten finished examples**, as design files or Python widgets with made-up answers in place of the service: one for
+   each of the ten services that open the most widgets.
+
+### Part 7. A look with no limits (T-12876)
+
+an Investor, #643, 3:03 PM ET 12-24: "the theme should be completely customizable and steerable into however the User
+wants. There shouldn't be preset options". Read the whole ruling in log/rulings.md, palettes-in-setup.md, and #643's four
+open questions first. an Investor the same day: any layer's colour may be picked by hand; Setup's colours are optional.
+
+1. **One mockup that can be tried in a browser**, iPhone and iPad sizes, light and dark: start from the plain look; change
+   any colour, font, shape, spacing, ground and texture; steer the whole widget with one move and then undo a piece of it;
+   match a picture of one's own Home Screen (made-up ones, drawn by code); keep the result and use it on another widget.
+   Draw each of the four questions' answers as a version that can be switched on, so an Investor can try them instead of
+   reading them. Mark it as a drawing, not the app.
+2. **Thirty very different looks made with it**, from the same three widgets, to find what can't be reached. Every
+   limit found becomes a step in the plan, with what it needs in the design file.
+3. **palettes-in-setup.md checked against the ruling**, line by line: what stays, what changes, what goes. Propose the
+   changed steps in a new file; nothing is built before the answers.
+
+### Part 8. What numpy, Pillow and the other new libraries make possible (T-12877)
+
+an Investor, #503, 4:41 PM ET 12-24: "What will numpy and Pillow unlock for Pages and widgets?" Both, with Beautiful Soup,
+python-dateutil, icalendar, feedparser, Astral and segno, are being built into the app by T-12842 and T-12843 (main's; never
+edit their files). Write **forty widgets and small tools** that need them, as single Python files using pywidget's own
+calls: picture effects and collages from a person's photos, pixel art, generated patterns, sound-free waves and moire,
+maps drawn from numbers, statistics of a person's own list, simulations that run a step at each refresh, calendars and
+feeds read and shown, sun and shadow, codes to scan. Made-up content, original looks.
+
+- Run them with the libraries' exact pinned versions, on the Mac mini, in an own new folder outside the repository, from
+  the makers' published files only (#646's yes covers these libraries and what they need, and no others). Without them
+  yet: write against the published documentation and say "not run".
+- Measure each: time, memory at its highest, the size of what it hands to the widget, against the widget's limits in the
+  documents. Say for each whether it can run inside the widget or must run in the app first.
+- Another helper who wrote none of it reads each one as a person new to Python would, and says where they got stuck.
+- Rank them: the best ten become proposed Gallery widgets (a step each, reviewed before it is on the board); what couldn't
+  be done becomes a list of what the app lacks, each with the smallest change that would allow it.
 
 ## The hand-back
 

@@ -13,42 +13,31 @@ description: "Show the message box when an AI chat resumes (an Investor #503 c77
 {% raw %}
 Show the message box when an AI chat resumes (an Investor #503 c7701575516).
 
-The fix is on main (2ba9643355) and unchanged. It passed 10 of 10 on an iPhone 18 Pro Simulator on the MacBook
-(`J-20261223-1711-land-chk-a5ab71-1-1658b2`) and 9 of 10 on the Mac mini's iPhone 17e Simulator (3:28 to 3:46 AM ET
-12-24, ops/runs/xcodebuild-20261224-032740.log). Pictures from that run are looked at and linked in
-documents/app/edit-with-ai.md: the box is there, whole, on each way in.
+The fix is on main (2ba9643355). No app file and no test file is left to change: T-12692 brought the test's half to main
+(the whole screen in pictures with the iPhone on its side), and its made-up key is in the app's memory only, so nothing
+of `T-9181-nokey.patch` or `T-9181-finish.patch` is needed. That patch passed 10 of 10 on the iPhone 17e Simulator from
+11:25 AM to 11:42 AM ET 12-24, on the code before T-12692. The ten tests as main has them now have not run there.
 
-## The red: the test's fault, cause known
-
-`testOpenSettingsIsInReachAtTheLargestText` needs no key saved and never made sure of it. The run before (stopped at
-3:09 AM) saved the made-up key at 3:08 in its tenth test and was stopped before that test's teardown removes it. The
-Simulator's Keychain kept it. In the red run no test saved a key, all found one, and the red test's own picture shows the
-message box where Open Settings would be. In the stopped run every earlier test had removed its key, so this one passed.
-The app does as it should. "Restarting after unexpected exit" is the test runner ending itself (code 75) after the
-failure; no crash report.
-
-`ops/plans/T-9181-nokey.patch` (test file only, **parsed, never compiled or run**):
-- the test looks in Settings first, and removes a key only if it ends as the made-up ones do; any other key fails the test;
-- pictures with the iPhone on its side take the whole screen (`app.screenshot()` cuts them before Send).
-
-Three runs with it were asked for from 3:51 AM and stopped by me while they waited: the first two to run something better,
-the last at 4:50 AM, too late to finish. None started: the Mac was too busy, or another session's run had the place.
+Asked for twice on 12-24 and never started: 9:02 to 10:02 PM ET (exit 75 after its hour in the queue), and 10:03 AM to
+10:36 PM ET, stopped by me while it stood first, as it could no longer finish in time. Both were held by the Mac mini's
+load (45 to 67; the gate wants it under 40, and the CPU 40% idle). At 10:37 PM ET the load was 84. Ask when the Mac is quieter (check `uptime` first).
+The MacBook runner has no iPhone 17e (T-11916), so a run there does not settle this.
 
 ## Left
 
-1. `git apply ops/plans/T-9181-nokey.patch`, `xcodegen generate` in pywidget/ios, then all ten:
-   `tools/xc_run.sh T-9181 --here --by Idris --out <scratch>/ten.log -- -project PyWidget.xcodeproj -scheme PyWidget
+1. `xcodegen generate` in pywidget/ios, then from the worktree's root all ten:
+   `tools/xc_run.sh T-9181 --here --by Idris --out <scratch>/ten4.log -- -project PyWidget.xcodeproj -scheme PyWidget
    -destination "platform=iOS Simulator,id=FCC3968B-7D31-43EB-9C8B-98696CD4957F"
-   -only-testing:PyWidgetUITests/AIEditResumeUITests -resultBundlePath <scratch>/ten.xcresult test` (about 19 minutes
-   once it starts). **Don't clear the Simulator first:** the left-over key is likely still there, and the log then says
-   "t9181 13. at the start: a made-up key an earlier run left, now removed", which is the proof of the change.
-2. The red test alone, `-test-iterations 3`: with no key left it says "no key saved".
-3. `python3 tools/xcresult_shots.py <bundle> <folder> --match t9181 --max 1300`: look at 10-canvas-on-its-side,
-   11-page-on-its-side, 12-script-on-its-side and the two 13-no-key ones, and link them in edit-with-ai.md, Tests.
-4. That section brought up to date, a review of the test change, then the finishing commit (Plain, Evidence, ws), which
-   removes this note and the patch.
-
-If a run of these tests is stopped by hand, the made-up key stays on that Simulator for the next run.
+   -only-testing:PyWidgetUITests/AIEditResumeUITests -resultBundlePath <scratch>/ten4.xcresult test`
+   (about 19 minutes once it starts, plus the build).
+2. `python3 tools/xcresult_shots.py <bundle> <folder> --match t9181 --max 1300`. Look at 10-canvas-on-its-side,
+   11-page-on-its-side, 12-script-on-its-side and the two 13-no-key ones. A picture on its side carries its turn only as
+   a tag: turn the pixels (`sips -r 270`) and drop the tag (`noexif.py` in the scratch folder). Save the good ones in
+   documents/app/edit-with-ai-seen/.
+3. documents/app/edit-with-ai.md, Tests: add this run, link the pictures, take out what "Still missing" no longer lacks.
+   (The page's wrong words on the no-key patch are already put right.) Then `python3 -I tests/site_documents_test.py`.
+4. The finishing commit (Plain, Evidence, ws), which removes this note and `ops/plans/T-9181-nokey.patch`, then another
+   worker's review.
 
 Seen on the way, not this task's: over a Page or a script, the Builder's title pill shows no name (BuilderPartsTitle in
 BuilderParts.swift). Typing with the iPhone on its side and the four other gaps edit-with-ai.md names are T-12139's.

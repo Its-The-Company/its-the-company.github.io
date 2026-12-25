@@ -117,18 +117,18 @@ Each decision gives what I chose and why. Where the cards left a choice open, th
    Back with no changes leaves at once. With changes it asks **Save your changes?** once, naming the parts and where
    the changes are ("1 on Setup, 1 on Layers"), with **Save**, **Throw Away Changes** in red, and **Keep Editing**.
    *(Open item D.)*
-10. **On Setup the tool row shows only Displays, Theme and Light or Dark. Preview, Undo, Redo and Add are hidden, not
-    dimmed.** This is what Jeremy's mockup keeps. His "hide" is the eye at the row's left, which the app calls **Preview**:
-    the row has no Hide button, and his mockup crosses out the eye with Undo, Redo and Add. Hidden rather than dimmed,
+10. **On Setup the tool row shows only Displays and Light or Dark. Preview, Undo, Redo and Add are hidden, not
+    dimmed.** *(Changed 2026-12-24: Theme stood here too. an Investor's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span> of 12:31 PM and 12:39 PM ET that day end the
+    set themes: a colour is picked by hand, or by a setting the maker adds. So Setup has no Theme button.)* The rest is
+    what Jeremy's mockup keeps. His "hide" is the eye at the row's left, which the app calls **Preview**: the row has no Hide button, and his mockup crosses out the eye with Undo, Redo and Add. Hidden rather than dimmed,
     because these never work on Setup: four dimmed buttons would read as broken, and VoiceOver would read each one out
     as dimmed. The row keeps its
     height on every tab, so the stage and the panel never move when the tab changes. The folded strip on Setup shows no Undo or
     Redo. On Setup the Displays menu only picks which display the stage shows; adding and removing a display change
     the design (`BuilderCanvasModel.change`), so they stay on Layers. *(Open item E.)*
 11. **Undo and Redo stay the canvas's.** A change on Setup is undone by changing it back, where it was made: a switch,
-    a picker, a typed field (which keeps the system's own text undo while typing), or by Throw Away. Theme is the one
-    tool on Setup whose change is in the Layers history. On Setup a theme is changed back by picking the previous one
-    (the Theme popover ticks the current theme), and on Layers by Undo. One history across Setup and Layers would be
+    a picker, a typed field (which keeps the system's own text undo while typing), or by Throw Away. No
+    tool on Setup changes the design, so none of its changes is in the Layers history. One history across Setup and Layers would be
     better, and it is the bigger build. *(Open item E.)*
 12. **Setup holds the part's own options, by kind.** A widget's Setup holds its settings fields, When tapped, Buttons
     and its Last runs. A Page's Setup holds its title, **Open Page** and what opens it. A script's Setup holds what starts it and its file. Each is in "What Setup holds". The
@@ -399,8 +399,8 @@ One question for #503, in five parts. Each has the choice this plan makes, and "
   back from a snapshot taken at open (decision 8). Done saves and returns to where the Builder was opened from (decisions 8 and 9). The other choices: keep Setup
   changes outside the draft, as today, so Throw Away would not undo them; or hold Setup's writes until Done, so the Home
   Screen widget changes only then, which is the larger build.
-- **E. The tool row on Setup.** Preview, Undo, Redo and Add are hidden on Setup, and Displays, Theme and Light or Dark stay,
-  as Jeremy's mockup has it. Undo stays the canvas's (decisions 10 and 11). The other choices are to dim the four
+- **E. The tool row on Setup.** Preview, Undo, Redo and Add are hidden on Setup, and Displays and Light or Dark stay,
+  as Jeremy's mockup has it (his Theme button went on 2026-12-24, decision 10). Undo stays the canvas's (decisions 10 and 11). The other choices are to dim the four
   rather than hide them, or to keep Undo and Redo on Setup with one history across Setup and Layers, which is the larger build.
 
 ## Not covered

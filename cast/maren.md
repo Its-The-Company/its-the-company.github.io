@@ -55,8 +55,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only: lessons 11 to 13
 - 12-24 T-12673 Layouts tab words: T-12673-idris/maren-words.md, look owed. Lesson: "stays as it is" needs the code read; a moved screen leaves old directions in Shortcuts errors
-- 12-24 T-12825 Home and music permissions, card drafted. Lesson: read Apple's licence before the API; a rule that stops one permission must be tested on the other
-- 12-25 T-12882 settings list, third pass (copy). Lessons: git grep -E has no \b here, use -w; after a trim, read what went
+- 12-24 T-12825 Home and music permissions. Lesson: read Apple's licence before the API
+- 12-25 T-12882 settings list (copy). Lesson: after a trim, read what went
+- 12-25 T-12975 test report plan (copy). Lesson: follow a "left out" promise down every other road, the chat too
 {% endraw %}
 
 

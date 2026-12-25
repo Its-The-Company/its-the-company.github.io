@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-25T22:55:22.545504+00:00",
+ "at": "2026-12-25T22:59:18.022732+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -45,7 +45,7 @@
    "task": "[build] T-9863 study widgets in the Gallery",
    "model": "opus",
    "started": "2026-12-25T00:50:38.055Z",
-   "seconds": 79484,
+   "seconds": 79719,
    "finished": null,
    "effort": "high"
   },
@@ -54,7 +54,7 @@
    "task": "[review] T-12938 steer a look, build lines",
    "model": "opus",
    "started": "2026-12-25T11:09:46.479Z",
-   "seconds": 42336,
+   "seconds": 42571,
    "finished": null,
    "effort": "high"
   },
@@ -63,7 +63,7 @@
    "task": "[build] T-13111 one code editor in the Builder",
    "model": "opus",
    "started": "2026-12-25T15:46:39.482Z",
-   "seconds": 25723,
+   "seconds": 25958,
    "finished": null,
    "effort": "high"
   },
@@ -72,7 +72,7 @@
    "task": "[build] T-12984 problem report: compile, test, join main",
    "model": "opus",
    "started": "2026-12-25T16:34:04.775Z",
-   "seconds": 22877,
+   "seconds": 23113,
    "finished": null,
    "effort": "high"
   },
@@ -81,7 +81,7 @@
    "task": "[build] T-12879 location in any widget",
    "model": "opus",
    "started": "2026-12-25T20:11:52.763Z",
-   "seconds": 9809,
+   "seconds": 10045,
    "finished": null,
    "effort": "high"
   },
@@ -90,7 +90,7 @@
    "task": "[build] T-12696 Fix with AI on failures",
    "model": "opus",
    "started": "2026-12-25T21:06:39.475Z",
-   "seconds": 6523,
+   "seconds": 6758,
    "finished": null,
    "effort": "high"
   },
@@ -99,7 +99,7 @@
    "task": "[build] T-12796 group 4: the reader's mend",
    "model": "opus",
    "started": "2026-12-25T22:23:32.516Z",
-   "seconds": 1910,
+   "seconds": 2145,
    "finished": null,
    "effort": "high"
   },
@@ -108,12 +108,30 @@
    "task": "[build] Join row 4 and row 10 onto main",
    "model": "opus",
    "started": "2026-12-25T22:25:07.015Z",
-   "seconds": 1815,
+   "seconds": 2051,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-12994 Dice and Coin, the whole branch",
+   "model": "opus",
+   "started": "2026-12-25T22:58:02.668Z",
+   "seconds": 75,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-11887 Gallery widgets at their own sizes",
+   "model": "opus",
+   "started": "2026-12-25T22:58:10.035Z",
+   "seconds": 67,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x6, Pernille x2",
+ "who": "Idris x7, Pernille x3",
  "recent": [
   {
    "name": "pernille",
@@ -151,16 +169,16 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 637,
+  "runnable_count": 639,
   "blocked_count": 31
  },
  "meter": {
   "weekly": {
    "pct": 97.0,
-   "resets_at": "2026-12-27T07:00:00+00:00",
+   "resets_at": "2026-12-27T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-25T17:49:43.692193-05:00",
-   "source": "usage",
+   "read_at": "2026-12-25T17:59:23.461144-05:00",
+   "source": "live",
    "left": 3.0,
    "left_words": "of your weekly allowance left"
   },
@@ -171,7 +189,7 @@
    "read_at": "2026-12-25T17:49:43.692193-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-25T17:49:43.692193-05:00"
+  "read_at": "2026-12-25T17:59:23.461144-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -197,7 +215,7 @@
    "of": 3,
    "read_at": "2026-12-25T17:09:43.573448-05:00"
   },
-  "read_at": "2026-12-25T22:56:00+00:00",
+  "read_at": "2026-12-25T23:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -218,6 +236,17 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-25T13:07:32-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a3",
+    "task": "T-12796",
+    "k": "build",
+    "t": "Build the chain behind the Follows rule together",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-25T17:57:44-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -342,14 +371,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-25T17:51:00-05:00",
+   "at": "2026-12-25T17:59:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-25T17:56:00-05:00",
+  "at": "2026-12-25T18:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -583,7 +612,7 @@
    }
   ],
   "count": {
-   "next": 637,
+   "next": 639,
    "wait": 1,
    "blocked": 30,
    "you": 23
@@ -657,12 +686,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-25T22:55:22Z",
+  "at": "2026-12-25T22:59:18Z",
   "s": {
    "T-9181": [
     "mergeq",
     "1st to merge",
-    1798234882545
+    1798234878022
    ],
    "T-13057": [
     "mergetest",
@@ -677,12 +706,12 @@
    "T-11441": [
     "testq",
     "1st for a Simulator",
-    1798235062545
+    1798234998022
    ],
    "T-11969": [
     "testq",
     "2nd for a Simulator",
-    1798238662545
+    1798238598022
    ],
    "T-12991": [
     "merged",
@@ -745,7 +774,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-25T22:55:22Z",
+  "at": "2026-12-25T22:59:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -758,12 +787,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 74,
+    "inline": 78,
     "conflicted": null,
     "failed": null,
-    "held": 20215,
+    "held": 20219,
     "retry": null,
-    "parked": 17
+    "parked": 21
    },
    "cur": [],
    "ld": [
@@ -773,16 +802,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-25T22:56:05Z",
-    "ld": 7.46,
+    "at": "2026-12-25T23:01:11Z",
+    "ld": 6.9,
     "c": 8,
     "sb": 0,
     "dk": [
-     31.9,
+     30.9,
      228.3
     ],
     "ss": [
-     101.5,
+     104.3,
      953.7
     ],
     "sn": []
@@ -831,15 +860,15 @@
      "open": true
     }
    },
-   "at": "2026-12-25T22:55:22+00:00"
+   "at": "2026-12-25T22:59:18+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-25T22:55:22+00:00"
+   "at": "2026-12-25T22:59:18+00:00"
   }
  },
  "fw": {
-  "at": 1798239244,
+  "at": 1798239542,
   "s": [
    [
     "main",
@@ -1111,6 +1140,15 @@
    ],
    [
     "a",
+    "T-12796",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-12991",
     "building",
     0,
@@ -1201,11 +1239,6 @@
    null
   ],
   "m": [
-   [
-    "T-12796",
-    1798203593,
-    0
-   ],
    [
     "T-12794",
     1798204660,
@@ -1476,7 +1509,7 @@
   "mn": 103
  },
  "ck": {
-  "at": 1798239322,
+  "at": 1798239558,
   "n": 5,
   "j": [
    [
@@ -1503,6 +1536,15 @@
  "operators": [
   {
    "w": "Operator",
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Inbox \u2013 Evan's 5:57 PM Message on GitHub",
+   "at": "2026-12-25T17:59:09-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Evan's Account",
    "sr": 1,
    "m": "opus",
@@ -1518,6 +1560,15 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-25T13:07:32-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-25T17:57:43-05:00"
   },
   {
    "w": "Operator",
@@ -1554,31 +1605,24 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-25T16:02:27-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-25T17:10:48-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Jeremy's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-25T16:57:01-05:00"
   }
  ],
  "reply": {
-  "sent": "2026-12-25T21:07:52Z",
-  "seconds": 1073.0
+  "sent": "2026-12-25T22:56:16Z",
+  "seconds": 24.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8078459578",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "approve"
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1593,13 +1637,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
-  "lanes": 9,
-  "total": 17,
-  "at": "5:56 PM",
+  "main": 10,
+  "lanes": 10,
+  "total": 20,
+  "at": "6:01 PM",
   "why": "",
-  "at_iso": "2026-12-25T22:56:00+00:00",
+  "at_iso": "2026-12-25T23:01:00+00:00",
   "started": "11:09 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>17</b> agents running now</p><p class=\"an-sub\">Main session 8, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 9 sessions \u00b7 as of 5:56 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>20</b> agents running now</p><p class=\"an-sub\">Main session 10, started 11:09 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 10 sessions \u00b7 as of 6:01 PM ET</p></section>"
  }
 }

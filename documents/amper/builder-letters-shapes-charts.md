@@ -291,7 +291,7 @@ data      [{"day": "Mon", "run": 4, "walk": 2}, {"day": "Tue", "run": 0, "walk":
 series    [{"field": "run", "label": "Running", "paint": "#FF6B35"}, {"field": "walk", "label": "Walking", ...}]
 ```
 
-`series` is a new setting type of up to 8 entries. Empty, the default, means a plain list of numbers, drawn as today.
+`series` is a new setting type of up to 100 entries. Empty, the default, means a plain list of numbers, drawn as today.
 `None` in a field is a gap. Two more settings name fields of each item, both none by default:
 
 - `name_field`, the item's own name: `day` in the example. It names a pie's slices and the words under stacked bars.
@@ -316,17 +316,19 @@ Field names are plain text and **not** type `bind`: `_reads_bind` would count on
 **What a pie draws:**
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: T-12346, T-12347 and T-12348: more charts, scrolls sideways" style="--tw:1215px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: T-12346, T-12347 and T-12348: more charts, scrolls sideways" style="--tw:1213px" markdown="1">
 
 | Its data | Slices | Names | Colours |
 | --- | --- | --- | --- |
 | items, one series | one an item | `name_field`; none, and the key can't be shown | `paint_field`; none, the series' colour in steps of opacity |
-| a single item, two or more series | one a series | the series' `label` | the series' `paint` |
+| one or more items, two or more series | one a series, its total over the items | the series' `label` | the series' `paint` |
 | a plain list of numbers | one a number | none, so no key | the block's colour in steps of opacity |
-| several items, two or more series | refused: "A pie takes one number from each item." | | |
 
 </div>
 
+
+As built, 12-24: several items with two or more series were to be refused. They are added up instead, so a pie of
+several numbers doesn't stop when its data grows past one item.
 
 Rules:
 
@@ -338,7 +340,8 @@ Rules:
   evenly by stacks. Labels at exact marks wait for T-11481.
 - **Shapes:** a point is a zero-length line with a round end, so it stays round in a wide chart. Pie and donut hold an
   aspect ratio of 1.
-- **Limits:** 2,000 values in all, counted across the series. Pie and donut take at most 24 slices.
+- **Limits:** 2,000 values in all, counted across the series. As built, a chart takes at most 100 series or
+  slices (`PARTS_MOST`), not the 24 slices first planned.
 - **VoiceOver:** each series' label with its total; a pie's shares in per cent; for Points, the count and both ranges.
 
 **Code:** the drawing goes in a new file, `pywidget_builder/chart_series.py`, as its own helper text. The older helpers

@@ -1141,6 +1141,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-24 5:15 PM ET** ((private)): A Gallery copy's Setup and Edit Widget list the settings its own design declares, new, changed or removed, instead of the Gallery original's; Edit with AI can check what Setup shows. Built as top priority with the Setup work.
 - **2026-12-24 5:20 PM ET** ((private)): After a change in Edit Widget the widget shows the new picture at once and never an error card for that change; built as top priority with the Edit Widget work.
 - **2026-12-24 5:30 PM ET** ((private)): Choosing a widget in Edit Widget fills in all its settings at once, each row holding one named setting at its value from Setup, instead of empty rows named Setting that appear one by one.
+- **2026-12-24 7:15 PM ET** ((private)): The three Builder requests left (Setup tab, size swipe, refresh name and real sizes) are finished first, and tapping a widget opens the right screen: a Builder widget opens in the Builder on that widget (T-8092, right after T-10080), a Gallery widget with a settings page opens that page, and a choice under When tapped wins
 {% endraw %}
 
 </div>

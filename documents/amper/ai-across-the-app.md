@@ -393,7 +393,7 @@ when this was written; T-12691 to T-12704 came after.
 | 9 | The older form in Settings, which never shows Claude's questions, goes | New |
 | 10 | The branch's strict reader and tools, on main, with no button yet | T-8659 |
 | 11 | A reopened chat always has its message box. On main; one test run is owed | T-9181 |
-| 12 | Files over 32 KB. A first part is written, to merge | T-10072 |
+| 12 | Files over 32 KB, and web search. Built 26 December | T-10072 |
 | 13 | The AI button always shows, whether or not anything is for sale | T-10025 |
 | 14 | Widgets can draw in any theme | T-8713 |
 | 15 | Fix with AI on the page of a widget that failed | New |

@@ -145,8 +145,8 @@ becomes: "Widgets can play a short animation on a tap with WidgetKit's update an
 
 What the three [T-6859] brackets cover. Edit with AI is a chat with Claude over one project, with the person's own
 Anthropic API key; opened from the top bar of the Projects page, the Gallery or Settings, it works over all their
-projects. Settings holds only the page for the key (T-12692). Claude asks the app to list, read and write files, step after step, up to 30 requests after one
-Send. Code: `pywidget/ios/App/AIEdit/`; docs: `documents/app/ai-edit.md`.
+projects. Settings holds only the page for the key (T-12692). Claude asks the app to list, read and write files, step after step, until it is done or
+the person taps Stop. It can also search the web, which Anthropic does on its own servers (T-10072). Code: `pywidget/ios/App/AIEdit/`; docs: `documents/app/ai-edit.md`.
 
 **What it sends**, from the device straight to Anthropic, nothing through the company: the chat so far, the project's
 name and file list, the text of each file Claude reads or writes, the pictures, PDFs and text files the person adds, a

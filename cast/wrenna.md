@@ -60,6 +60,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-26 T-13318 other projects: "can't be read" by whom? Follow the content by its other routes too.
 - 2026-12-26 T-12796 owed pages: search the board before a page says "never"; copy a test's own count.
 - 2026-12-26 T-13313 study widgets read: redo money sums in whole cents; add up the pictures.
+- 2026-12-26 T-13268 Gallery study: new steps change what older steps wait for; mark replaced findings.
+- 2026-12-26 T-12253 weather server: read the service's FAQ too; a trigger must be a number somebody can see.
 {% endraw %}
 
 

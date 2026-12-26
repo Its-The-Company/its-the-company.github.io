@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Maren for T-5942 (2026-11-27). No generated image. -->
+  <title id="t">What happens when a When tapped choice is saved, and the two notices a failed save shows</title>
+  <desc id="d">Left to right, a tap and the three steps of the save that follows it: a choice is tapped in the widget's settings; it is written into the project's pywidget.json; it is written into the placed widget's own file, widgets/water_today/actions.json; the widget is drawn again. If the project file cannot be written, nothing changes and the notice Couldn't do that appears, with Idris's draft words. If the project file took the choice but the widget's own file cannot be written, the widget is not drawn again and the notice Widget not updated appears, with the words: Your choice is saved in the project. The widget couldn't be changed, so a tap may still do what it did before. Choose it again to try once more. Choosing the same row again runs the whole save once more.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b42318"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .t { font-size: 13px; font-weight: 600; }
+    .c { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .step { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .now { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .notice { fill: #ffffff; stroke: #b42318; stroke-width: 2; stroke-dasharray: 5 4; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+    .fail { stroke: #b42318; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+  </style>
+  <rect x="0" y="0" width="760" height="460" fill="#f7f7f8"/>
+  <text class="h" x="380" y="30" text-anchor="middle">One save, from the tap to the Home Screen</text>
+  <text class="s" x="380" y="48" text-anchor="middle">grey: a step; green: done; red, dashed: a step that failed, and the notice it shows</text>
+
+  <!-- the tap and the three steps of the save -->
+  <rect class="step" x="20" y="66" width="160" height="70" rx="10"/>
+  <text class="t" x="100" y="92" text-anchor="middle">1. A choice is tapped</text>
+  <text class="s" x="100" y="112" text-anchor="middle">in the widget&#8217;s settings,</text>
+  <text class="s" x="100" y="127" text-anchor="middle">for example Open PyWidget</text>
+  <path class="line" d="M180,101 H198" marker-end="url(#a)"/>
+
+  <rect class="step" x="200" y="66" width="160" height="70" rx="10"/>
+  <text class="t" x="280" y="92" text-anchor="middle">2. The project</text>
+  <text class="c" x="280" y="112" text-anchor="middle">pywidget.json</text>
+  <text class="s" x="280" y="127" text-anchor="middle">keeps the choice</text>
+  <path class="line" d="M360,101 H378" marker-end="url(#a)"/>
+
+  <rect class="step" x="380" y="66" width="160" height="70" rx="10"/>
+  <text class="t" x="460" y="92" text-anchor="middle">3. The widget&#8217;s file</text>
+  <text class="c" x="460" y="112" text-anchor="middle" style="font-size: 11px">widgets/&#8230;/actions.json</text>
+  <text class="s" x="460" y="127" text-anchor="middle">what a tap on it does</text>
+  <path class="line" d="M540,101 H558" marker-end="url(#a)"/>
+
+  <rect class="now" x="560" y="66" width="180" height="70" rx="10"/>
+  <text class="t" x="650" y="92" text-anchor="middle">4. Drawn again</text>
+  <text class="s" x="650" y="112" text-anchor="middle">the widget does the</text>
+  <text class="s" x="650" y="127" text-anchor="middle">new thing at once; no notice</text>
+
+  <!-- step 2 fails -->
+  <path class="fail" d="M280,136 V196" marker-end="url(#r)"/>
+  <text class="s" x="286" y="170">can&#8217;t be written</text>
+  <rect class="notice" x="190" y="198" width="180" height="128" rx="14"/>
+  <text class="t" x="280" y="222" text-anchor="middle">Couldn't do that</text>
+  <text class="s" x="280" y="244" text-anchor="middle">The widget's setting</text>
+  <text class="s" x="280" y="260" text-anchor="middle">couldn't be saved: its</text>
+  <text class="s" x="280" y="276" text-anchor="middle">project's pywidget.json</text>
+  <text class="s" x="280" y="292" text-anchor="middle">couldn't be written.</text>
+  <text class="s" x="280" y="314" text-anchor="middle">(draft; nothing changed)</text>
+
+  <!-- step 3 fails -->
+  <path class="fail" d="M460,136 V196" marker-end="url(#r)"/>
+  <text class="s" x="466" y="170">can&#8217;t be written or kept</text>
+  <rect class="notice" x="390" y="198" width="350" height="128" rx="14"/>
+  <text class="t" x="565" y="222" text-anchor="middle">Widget not updated</text>
+  <text class="b" x="565" y="246" text-anchor="middle">Your choice is saved in the project. The widget</text>
+  <text class="b" x="565" y="264" text-anchor="middle">couldn&#8217;t be changed, so a tap may still do what</text>
+  <text class="b" x="565" y="282" text-anchor="middle">it did before. Choose it again to try once more.</text>
+  <text class="s" x="565" y="314" text-anchor="middle">step 2 kept the choice; the widget is not drawn again</text>
+
+  <!-- the retry -->
+  <path class="line" d="M565,326 V380 H100 V138" marker-end="url(#a)"/>
+  <text class="b" x="332" y="372" text-anchor="middle">Choose it again: a tap on the same row runs steps 2 to 4 once more</text>
+
+  <text class="b" x="380" y="416" text-anchor="middle">The two notices are alerts with one button, OK. They name what was kept and what was not.</text>
+  <text class="s" x="380" y="438" text-anchor="middle">Step 3 writes a temporary file, flushes it to the disk and renames it; if any of that fails, step 3 has failed.</text>
+</svg>

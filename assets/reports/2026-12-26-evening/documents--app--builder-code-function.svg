@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/builder_code_function_svg.py (Idris, T-13111, 2026-12-25). No generated image. -->
+<title id="t">Running one function in the Builder's Code</title>
+<desc id="d">Left, the Builder with words.py open in Code: the widget's preview, then the file bar with Layer, the file's name and Run, then one line that says Runs next_word with Run with at its right, then the code, then the note that the preview shows this run's state with Show saved state, then the Console with what the function printed and returned. Right, what the line says: Runs next_word in a file with a function Run can call, Runs this file in a helper or a script, Runs the widget in the widget's own code; its menu, with the file's functions, this file, the widget and Rename; and the way back to the layer.</desc>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 13.5px; font-weight: 600; } .s { font-size: 12px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .b { font-size: 13px; font-weight: 600; fill: #2f6fdf; } .m { font-size: 11.5px; font-family: Menlo, monospace; white-space: pre; }</style>
+<rect width="900" height="620" fill="#ffffff"/>
+<text x="30" y="38" class="big">One code editor: a function runs in Code, under the preview</text>
+<text x="30" y="68" class="e">WORDS.PY, OPENED FROM A BUTTON</text>
+<rect x="30" y="76" width="390" height="510" rx="18" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<rect x="155" y="92" width="140" height="92" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="225" y="134" class="big" text-anchor="middle">sonder</text>
+<text x="225" y="156" class="s" text-anchor="middle">2 of 2</text>
+<rect x="40" y="198" width="370" height="40" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="52" y="223" class="b">‹ Layer</text>
+<text x="225" y="223" class="h" text-anchor="middle">words.py</text>
+<text x="398" y="223" class="b" text-anchor="end">▶ Run</text>
+<rect x="40" y="242" width="370" height="40" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="52" y="267" class="h">Runs next_word ⌄</text>
+<text x="398" y="267" class="b" text-anchor="end">Run with ⌄</text>
+<rect x="40" y="286" width="370" height="146" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="52" y="310" class="m" xml:space="preserve">WORDS = ["petrichor", "sonder"]</text>
+<text x="52" y="328" class="m" xml:space="preserve"></text>
+<text x="52" y="346" class="m" xml:space="preserve">def next_word(state, args):</text>
+<text x="52" y="364" class="m" xml:space="preserve">    n = state.get("n", 0) + 1</text>
+<text x="52" y="382" class="m" xml:space="preserve">    state["n"] = n % len(WORDS)</text>
+<text x="52" y="400" class="m" xml:space="preserve">    print("word", state["n"])</text>
+<text x="52" y="418" class="m" xml:space="preserve">    return state</text>
+<rect x="40" y="436" width="370" height="40" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="52" y="461" class="s">The preview shows this run's state.</text>
+<text x="398" y="461" class="b" text-anchor="end">Show saved state</text>
+<rect x="40" y="480" width="370" height="94" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="52" y="502" class="h">Console</text>
+<text x="52" y="524" class="m" xml:space="preserve">word 1</text>
+<text x="52" y="544" class="m" xml:space="preserve">returned {'n': 1}</text>
+<text x="460" y="68" class="e">WHAT THE LINE SAYS</text>
+<rect x="460" y="76" width="410" height="44" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="472" y="95" class="h">Runs next_word ⌄</text>
+<text x="472" y="112" class="s">a file with a function Run can call</text>
+<rect x="460" y="126" width="410" height="44" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="472" y="145" class="h">Runs this file ⌄</text>
+<text x="472" y="162" class="s">a helper, or any file with no such function</text>
+<rect x="460" y="176" width="410" height="44" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="472" y="195" class="h">Runs the widget ⌄</text>
+<text x="472" y="212" class="s">the widget's own code</text>
+<text x="460" y="246" class="s">Every file that has Run has it. A script's has no menu: one choice.</text>
+<text x="460" y="284" class="e">ITS MENU, IN WORDS.PY</text>
+<rect x="460" y="292" width="410" height="138" rx="10" fill="#ffffff" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="494" y="316" class="h">next_word</text>
+<text x="494" y="341" class="h">mark_learned</text>
+<text x="494" y="366" class="h">This file</text>
+<text x="494" y="391" class="h">The widget</text>
+<text x="494" y="416" class="h">Rename next_word…</text>
+<text x="472" y="316" class="b">✓</text>
+<text x="460" y="462" class="e">THE WAY BACK</text>
+<text x="460" y="484" class="s">‹ Layer stands in place of ‹ Files in a file opened from a</text>
+<text x="460" y="502" class="s">layer. It opens that layer again, at the row you tapped.</text>
+<text x="460" y="536" class="e">A RUN</text>
+<text x="460" y="558" class="s">The preview is drawn with the state the function returned until</text>
+<text x="460" y="576" class="s">you show the saved state, edit the design or leave the file.</text>
+</svg>

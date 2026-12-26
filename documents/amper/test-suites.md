@@ -443,7 +443,7 @@ T-13226, T-13313 and T-13328 changed are its output on 12-26.
 | `tools/packing-list` | Packing checklist | study design, in Layers once T-9863 lands | 9: size-large, theme, symbol, progress, list, empty, button-run, set-words, set-list |
 | `tools/bill-split` | Bill split calculator | study design, in Layers once T-9863 lands | 5: size-medium, theme, symbol, button-run, set-words |
 | `tools/mute-reminder` | Meeting mute reminder | study design, in Layers once T-9863 lands | 8: size-small, lock-rectangular, standby, theme, symbol, live-time, set-words, set-list |
-| `tools/standby-nightstand` | Nightstand buttons (StandBy) | study design, in Layers once T-9863 lands | 7: size-small, standby, theme, symbol, tap-shortcut, set-words, set-symbol |
+| `tools/standby-nightstand` | Nightstand button (StandBy) | study design, in Layers once T-9863 lands | 7: size-small, standby, theme, symbol, tap-shortcut, set-words, set-symbol |
 | `tools/control-toggle` | Control toggle | study design, in Layers once T-9863 lands | 4: control, theme, symbol, button-rule |
 | `tools/desk-sign` | Desk sign | study design, in Layers once T-9863 lands | 7: size-small, size-medium, standby, theme, symbol, set-words, set-symbol |
 | `tools/widget-ruler` | Widget ruler | study design, in Layers once T-9863 lands | 4: size-large, size-xl, theme, list |

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by pywidget/ios/scripts/builder_files_svg.py (Idris, T-6694, 2026-12-01). No generated image. -->
+<title id="t">The Builder's files: saved in order, checked by fingerprint, marked with a way back</title>
+<desc id="d">Top, a save from the Builder, in five writes in this order, all inside one coordinated write that first checks no file was changed outside: the project file with the new fingerprints marked pending, the design file, the view compiled from it, the project file with pending moved into files, and the Builder's own copy of the design outside the project. A save cut short after any write is found and finished by the next check. Middle, the check when projects are listed and before a widget is sent compares each Builder file with its fingerprint. Four answers: all match, nothing to do; a save cut short, finished, the Builder stays on; a design changed outside that still reads beside an untouched view, kept as found with its view compiled again and a note with Undo; anything else, a changed view, a design that does not read, or a missing file, turns the Builder off with a banner. Bottom, a Builder file is marked, not locked: it opens in the code editor. The first edit asks before anything changes, with Cancel and Turn off the Builder. The banner stays until closed and its Undo puts the Builder's version back; after it is closed, Back to the Builder does the same, first saying which lines would be lost.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .e { font-size: 11px; font-weight: 600; letter-spacing: .5px; fill: #5b616b; } .big { font-size: 17px; font-weight: 600; } .g { font-size: 12.5px; font-weight: 600; fill: #1e7a3c; }</style>
+<rect width="960" height="720" fill="#ffffff"/>
+<text x="30" y="40" class="big">The Builder's files: saved in order, checked by fingerprint, marked with a way back</text>
+<text x="30" y="72" class="e">A SAVE, INSIDE ONE COORDINATED WRITE THAT CHECKS EVERY FILE FIRST</text>
+<rect x="30" y="86" width="164" height="78" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="42" y="110" class="h">1  pywidget.json</text>
+<text x="42" y="131" class="s">new fingerprints</text>
+<text x="42" y="148" class="s">as pending</text>
+<line x1="195" y1="125" x2="208" y2="125" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="209" y="86" width="164" height="78" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="221" y="110" class="h">2  the design</text>
+<text x="221" y="131" class="s">blocks/&lt;output&gt;</text>
+<text x="221" y="148" class="s">.blocks.json</text>
+<line x1="374" y1="125" x2="387" y2="125" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="388" y="86" width="164" height="78" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="400" y="110" class="h">3  the view</text>
+<text x="400" y="131" class="s">widget.py, compiled</text>
+<text x="400" y="148" class="s">from that design</text>
+<line x1="553" y1="125" x2="566" y2="125" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="567" y="86" width="164" height="78" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="579" y="110" class="h">4  pywidget.json</text>
+<text x="579" y="131" class="s">pending moved</text>
+<text x="579" y="148" class="s">into files</text>
+<line x1="732" y1="125" x2="745" y2="125" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="746" y="86" width="164" height="78" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="758" y="110" class="h">5  the copy</text>
+<text x="758" y="131" class="s">the design, outside</text>
+<text x="758" y="148" class="s">the project</text>
+<text x="30" y="190" class="g">Cut short after any write, the next check finds it as the app's own and finishes it; never a hand edit.</text>
+<text x="30" y="232" class="e">THE CHECK, WHEN PROJECTS ARE LISTED AND BEFORE A WIDGET IS SENT</text>
+<rect x="30" y="246" width="900" height="50" rx="10" fill="#ffffff" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="480" y="268" class="h" text-anchor="middle">Each design file and view, read again, against its fingerprint in pywidget.json</text>
+<text x="480" y="286" class="s" text-anchor="middle">A view is never read back or compiled to compare it: its bytes match, or they don't</text>
+<line x1="135" y1="298" x2="135" y2="326" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="30" y="328" width="210" height="88" rx="10" fill="#f6f7f9" stroke="#1e7a3c" stroke-width="1.2"/>
+<rect x="30" y="328" width="6" height="88" rx="3" fill="#1e7a3c"/>
+<text x="46" y="352" class="h">All match</text>
+<text x="46" y="374" class="s">Nothing to do. A missing</text>
+<text x="46" y="392" class="s">copy is written again</text>
+<text x="46" y="410" class="s">from the design.</text>
+<line x1="365" y1="298" x2="365" y2="326" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="260" y="328" width="210" height="106" rx="10" fill="#f6f7f9" stroke="#1e7a3c" stroke-width="1.2"/>
+<rect x="260" y="328" width="6" height="106" rx="3" fill="#1e7a3c"/>
+<text x="276" y="352" class="h">A save cut short</text>
+<text x="276" y="374" class="s">Every file is the app's</text>
+<text x="276" y="392" class="s">own, by files or pending:</text>
+<text x="276" y="410" class="s">the save is finished.</text>
+<text x="276" y="428" class="s">The Builder stays on.</text>
+<line x1="595" y1="298" x2="595" y2="326" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="490" y="328" width="210" height="106" rx="10" fill="#f6f7f9" stroke="#8a5a00" stroke-width="1.2"/>
+<rect x="490" y="328" width="6" height="106" rx="3" fill="#8a5a00"/>
+<text x="506" y="352" class="h">Design changed, still reads</text>
+<text x="506" y="374" class="s">View untouched: the design</text>
+<text x="506" y="392" class="s">is kept as found, its view</text>
+<text x="506" y="410" class="s">compiled again; a note</text>
+<text x="506" y="428" class="s">with Undo. Builder on.</text>
+<line x1="825" y1="298" x2="825" y2="326" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="720" y="328" width="210" height="106" rx="10" fill="#f6f7f9" stroke="#b3261e" stroke-width="1.2"/>
+<rect x="720" y="328" width="6" height="106" rx="3" fill="#b3261e"/>
+<text x="736" y="352" class="h">Anything else</text>
+<text x="736" y="374" class="s">A changed view, a design</text>
+<text x="736" y="392" class="s">that doesn't read, a file</text>
+<text x="736" y="410" class="s">missing: the Builder turns</text>
+<text x="736" y="428" class="s">off, with the banner.</text>
+<text x="30" y="468" class="s">An open Builder never saves over a change: with no edits it reloads the kept design; with edits it offers</text>
+<text x="30" y="486" class="s">“Use that version” and “Keep yours”. A change that turns the Builder off closes it, with nothing written.</text>
+<text x="30" y="540" class="e">A BUILDER FILE IN THE CODE EDITOR</text>
+<rect x="30" y="554" width="210" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44" y="580" class="h">Marked, not locked</text>
+<text x="44" y="602" class="s">Made by the Builder.</text>
+<text x="44" y="619" class="s">Opens in the code editor</text>
+<text x="44" y="636" class="s">and edits there.</text>
+<line x1="242" y1="600" x2="258" y2="600" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="260" y="554" width="210" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="274" y="580" class="h">The first edit asks</text>
+<text x="274" y="602" class="s">Before anything changes:</text>
+<text x="274" y="619" class="s">Cancel, or Turn off</text>
+<text x="274" y="636" class="s">the Builder.</text>
+<line x1="472" y1="600" x2="488" y2="600" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="490" y="554" width="210" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="504" y="580" class="h">The banner</text>
+<text x="504" y="602" class="s">Stays until closed;</text>
+<text x="504" y="619" class="s">Undo puts the Builder's</text>
+<text x="504" y="636" class="s">version back.</text>
+<line x1="702" y1="600" x2="718" y2="600" stroke="#4a4f57" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="720" y="554" width="210" height="92" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="734" y="580" class="h">Back to the Builder</text>
+<text x="734" y="602" class="s">After the banner closes:</text>
+<text x="734" y="619" class="s">the same as Undo, saying</text>
+<text x="734" y="636" class="s">which lines would go.</text>
+<text x="30" y="680" class="s">Nothing built in blocks is lost either way: the Builder keeps its own copy of each design, and only a design file</text>
+<text x="30" y="698" class="s">is ever read back, never Python.</text>
+</svg>

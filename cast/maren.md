@@ -43,9 +43,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only: lessons 11 to 13
-- 12-24 T-12825 Home and music permissions. Lesson: read Apple's licence before the API
-- 12-25 T-12882 settings list (copy). Lesson: after a trim, read what went
-- 12-25 T-12975 test report plan (copy). Lesson: follow a "left out" promise down every other road, the chat too
 - Round records: story/hiring/2026-10-23-designer/
 - 12-24 T-12795 Pages pictures. Lesson: a question names all that goes (ticks too)
 - 12-22 T-11777 tap-steps note: lessons
@@ -64,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
 - 12-26 words for five finished tasks (company-scratch/maren-words-1226/words.md). Lesson: read a sentence in the case where nothing was made, too
 - 12-26 T-13555 Stage page settled, 3bbb8437f4 (copy). Lesson: a count can't see a sun behind a button; look at every screen after the last edit
+- 12-26 T-13572 front to Stage drawn (copy). Lesson: read each caption against its picture; the check was green while two pictures didn't show their words. A line that changes needs all its forms written down, not one example
 {% endraw %}
 
 

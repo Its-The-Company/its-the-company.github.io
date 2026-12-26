@@ -599,12 +599,12 @@ a phone (section 7, M1).
 One check, built from rules that already exist, so what it says is what the widget does. For one button's function, in
 this order, the first that fails is the answer (its words are DRAFT, Maren's):
 
-1. **This build runs widgets' Python in the widget** (`WidgetLane.extensionFlag`). Else: "This version of pywidget
-   runs every function in the app."
+1. **This build runs widgets' Python in the widget** (`WidgetLane.extensionFlag`). Else: "This version of PyWidget
+   runs every function itself."
 2. **The widget is not set to the app** (its `lane` in pywidget.json) and **was not moved there on this phone**
-   (`.lane-demoted.json`). Else: "Moved to the app after the widget was stopped on this phone."
+   (`.lane-demoted.json`). Else: "Moved to PyWidget", with the reason the widget's own strip gives (`LaneReadout`, T-4281).
 3. **Every file the widget runs passes the lane's scan** (`lane.send_lane` over the view and each data file,
-   `SendLane.runs`): allowed imports only, no app-only device or network call. Else: "Uses urllib, which only the app
+   `SendLane.runs`): allowed imports only, no app-only device or network call. Else: "Uses urllib, which only PyWidget
    has." The scan is per file, not per function, on purpose: the widget runs the whole script (the function, then the
    drawing) in one process, so a function cannot fit when its file does not. A static walk of one function's calls
    would add nothing the file scan misses and would miss computed imports, which the run-time finder catches.
@@ -615,8 +615,8 @@ this order, the first that fails is the answer (its words are DRAFT, Maren's):
 Items 1 to 4 and T are exactly `BuilderPlace` (App/Builder/BuilderPlace.swift, T-6323), which the Builder already
 shows for the whole widget; item 5 is `TreeButtonTap.tap`'s rule. So the check is one small Swift function over those
 two (proposed name `ButtonPlace.check(widget:function:)`), with no new scanner. Where its figures come from is shown,
-as ADR-007 s3 item 8 asks: "measured in the widget on this phone", "estimated in the app" (the Builder's Preview run),
-or "not measured yet". Until a run in the widget has measured T, the renderer keeps the button in its app form
+as ADR-007 s3 item 8 asks: "measured in the widget", "measured in PyWidget" (the Builder's Preview run),
+or "Not measured yet". Until a run in the widget has measured T, the renderer keeps the button in its app form
 (`TreeButtonFiles.laneT`), so the first taps go through the app even when the check passes on an estimate.
 
 **One line:** a button runs in the widget when its widget's files pass the lane's import and call scan, its measured

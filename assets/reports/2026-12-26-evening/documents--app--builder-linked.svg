@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="615" viewBox="0 0 960 615" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/builder_linked_svg.py (Wrenna, T-12796, 2026-12-26). No generated image. -->
+<title id="t">Linked components: one update for every copy, and one Undo</title>
+<desc id="d">Top: the component Stat card is one file, components/stat-card/component.json. Three widgets hold a copy. Today and Week take an update, and Week keeps the color it has of its own. Trip has a layer added in its copy, so its row says Changed here · updates skip it. Middle: the order an update is written in: first the component's file and pywidget.json, then every changed design and its view. Stopped between the two, a copy reads Not up to date and Update finishes it. Bottom: one Undo writes the same change turned round, after checking that nothing has changed since.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b616b"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; } .big { font-size: 17px; font-weight: 600; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; fill: #1d1f23; } .s { font-size: 12.5px; fill: #5b616b; } .m { font: 12px ui-monospace, Menlo, monospace; fill: #5b616b; }</style>
+<rect width="960" height="615" fill="#ffffff"/>
+<text x="30" y="38" class="big">One component, a copy in each widget</text>
+<rect x="30" y="108" width="270" height="96" rx="12" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="48" y="138" class="h">Stat card, the component</text>
+<text x="48" y="160" class="m">components/stat-card/</text>
+<text x="48" y="178" class="m">component.json</text>
+<rect x="420" y="58" width="510" height="58" rx="12" fill="#ffffff" stroke="#c9ccd2"/>
+<text x="438" y="82" class="h">Today</text>
+<text x="438" y="102" class="s">linked</text>
+<text x="660" y="93" class="s">Takes the update.</text>
+<path d="M302 156L416 87" stroke="#5b616b" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="420" y="128" width="510" height="58" rx="12" fill="#ffffff" stroke="#c9ccd2"/>
+<text x="438" y="152" class="h">Week</text>
+<text x="438" y="172" class="s">linked, with a color of its own</text>
+<text x="660" y="163" class="s">Takes the update and keeps its color.</text>
+<path d="M302 156L416 157" stroke="#5b616b" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<rect x="420" y="198" width="510" height="58" rx="12" fill="#f5f6f8" stroke="#c9ccd2"/>
+<text x="438" y="222" class="h">Trip</text>
+<text x="438" y="242" class="s">a layer was added in this copy</text>
+<text x="660" y="233" class="s">Changed here · updates skip it.</text>
+<path d="M302 156L416 227" stroke="#5b616b" stroke-width="1.5" fill="none" marker-end="url(#a)" stroke-dasharray="4 4"/>
+<line x1="30" y1="290" x2="930" y2="290" stroke="#c9ccd2"/>
+<text x="30" y="322" class="big">How an update is written: all of it or none</text>
+<rect x="30" y="342" width="270" height="84" rx="12" fill="#ffffff" stroke="#c9ccd2"/>
+<text x="48" y="368" class="h">Checked first</text>
+<text x="48" y="390" class="s">Every new design compiles, and every</text>
+<text x="48" y="408" class="s">file is still as Python read it.</text>
+<rect x="345" y="342" width="270" height="84" rx="12" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="363" y="368" class="h">1. The component</text>
+<text x="363" y="390" class="s">Its file, and pywidget.json if the</text>
+<text x="363" y="408" class="s">widgets gain data.</text>
+<rect x="660" y="342" width="270" height="84" rx="12" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="678" y="368" class="h">2. The widgets</text>
+<text x="678" y="390" class="s">Every changed design with its view,</text>
+<text x="678" y="408" class="s">in one ordered write.</text>
+<path d="M302 384L341 384" stroke="#5b616b" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<path d="M617 384L656 384" stroke="#5b616b" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+<text x="30" y="452" class="s">A write that fails puts back what was written. If PyWidget is closed between 1 and 2, the copies say “Not up to date”</text>
+<text x="30" y="470" class="s">and Update finishes them.</text>
+<line x1="30" y1="496" x2="930" y2="496" stroke="#c9ccd2"/>
+<text x="30" y="528" class="big">One Undo</text>
+<text x="30" y="554" class="s">The same change turned round, in the same order. It first checks that each file still says what the update wrote. If one has</text>
+<text x="30" y="572" class="s">changed since, nothing is undone and that file or widget is named. In pywidget.json only what the update changed goes back,</text>
+<text x="30" y="590" class="s">so data you connected later stays.</text>
+</svg>

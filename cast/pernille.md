@@ -38,14 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-4203 https hosts through Apple's TLS — built 12-26, aa644fb319, no Swift run; next: the MacBook run, the table, a reader.
 - T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).
+- One branch behind Layouts — T-13461, T-13465, T-12676, T-8777, 12-26, PASS, not recorded; next: Layouts on main, the rebase, the record.
 - T-13484 and T-13485 read — 12-26, PASS, recorded at 4df55036c8; next: the merge (first sure compile of its Swift tests).
 - T-5663 and T-1033 handed back — 12-26, 88ba277fce, no app test run; next: a reader, the merge, then pictures.
-- T-12676/T-8777 Gallery joins — read 12-26 at 3d87c3af6e, CHANGES (one Medium, a UI test); next: Idris's mend, a short read.
 - T-13597 joined with T-13535, T-13536 — built 12-26, never compiled; next: a reader, the merge, the nightstand on an iPhone.
 - T-13479 numbers read whole, T-13655 the Swiss way — first on main 12-26; T-13655 f15840714c, seen on the Mac only; next: a reader, the merge.
 - T-13476 group and T-13408 read — 12-26, both PASS, recorded; next: the merges, UI tests named by hand.
-- T-13461 what a backup leaves out — joined with Layouts, read 12-26 at afe38e464c, PASS, compiled, not recorded; next: Layouts on main, the move, the record.
 - T-13487 plain words, four tasks — recorded 12-26 at 3ad94e2fc8 by reading; next: the merge (first to compile it), phone looks.
 - T-13467 owed screen tests — 12-26, job files on main at a7e331da5d; A green but 4 skipped, B 16 passed and 10 red; next: groups C to F, the owed pictures.
 - T-13516 room in the project file — built 12-26, 7270a33c78; its app test never compiled; next: a reader, the merge.
@@ -69,7 +69,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13198 settled with the Dice — read 12-26, recorded at c876dcc8ea by reading; next: the merge (first to compile it), two Lows.
 - T-7274 a preview starts clean each time — built 12-26, needs a reader and an iPhone SE run; closing an XPC session mid-call is heard late.
 - HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded again at de292da407 after a red merge (an untyped `catch`); step 2 recorded again after its rebase at d57af8b232; next: its merge, the first to compile it.
-- HOME-3 and HOME-4, shared data and the split plan — joint branch at c4a56eb144, 12-26, red test mended, 88 green on the MacBook; next: a record, the merge, the split check on real copies.
+- HOME-3 and HOME-4, shared data and the split — 12-26: split code on main; the check page and an Undo mend on T-13373-check; next: a reader, a record, the merge.
 - T-13226 ten study widgets for the Gallery — joined with T-13313, main merged in 12-26 (9859e2706f, green); next: a re-read, the merge, a phone, the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
 - T-10011 Habits and Shortcuts in Layers — 8bb59cf34f, settled again 12-26 after a red merge, no Swift compiled: a short read, the merge; Habits waits for its save channel.

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/builder_steer_preview_svg.py (Wrenna, T-13058, 2026-12-26). No generated image. -->
+<title id="t">One drag: which steps are drawn, and what the lift saves</title>
+<desc id="d">A line of time. The finger goes down and moves through five steps. Step 1 is drawn. Steps 2, 3 and 4 come meanwhile, and only step 4, the newest, is drawn next. Step 5 waits for it. The finger lifts, and step 5's design is saved once, which is one Undo. Below, what else can happen: called off or back to the middle, the picture from before comes back; a step that can't be drawn, the last picture stays and the drag goes on; the design changed meanwhile, the drag ends and the newer picture stays; the Builder closed, the drag ends and nothing more is shown.</desc>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#5b616b"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; } .big { font-size: 17px; font-weight: 600; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; fill: #1d1f23; } .s { font-size: 12.5px; fill: #5b616b; } .n { font-size: 12.5px; font-weight: 600; fill: #1d1f23; text-anchor: middle; }</style>
+<rect width="960" height="470" fill="#ffffff"/>
+<text x="30" y="38" class="big">One drag, one save</text>
+<text x="30" y="96" class="h">The finger</text>
+<text x="30" y="114" class="s">each step from the start</text>
+<text x="30" y="172" class="h">The widget shown</text>
+<text x="30" y="190" class="s">one step at a time</text>
+<text x="30" y="248" class="h">The design</text>
+<text x="30" y="266" class="s">saved at the lift only</text>
+<path d="M230 100H660" stroke="#1f5fbf" stroke-width="3" stroke-linecap="round"/>
+<circle cx="230" cy="100" r="6" fill="#1f5fbf"/>
+<circle cx="660" cy="100" r="6" fill="#ffffff" stroke="#1f5fbf" stroke-width="2.5"/>
+<text x="230" y="76" class="n">down</text>
+<text x="660" y="76" class="n">lift</text>
+<circle cx="290" cy="100" r="4" fill="#1f5fbf"/>
+<text x="290" y="86" class="n">1</text>
+<rect x="292" y="154" width="146" height="40" rx="8" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="365" y="179" class="n">step 1</text>
+<circle cx="350" cy="100" r="4" fill="#1f5fbf"/>
+<text x="350" y="86" class="n">2</text>
+<circle cx="400" cy="100" r="4" fill="#1f5fbf"/>
+<text x="400" y="86" class="n">3</text>
+<circle cx="430" cy="100" r="4" fill="#1f5fbf"/>
+<text x="430" y="86" class="n">4</text>
+<rect x="442" y="154" width="136" height="40" rx="8" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="510" y="179" class="n">step 4</text>
+<circle cx="550" cy="100" r="4" fill="#1f5fbf"/>
+<text x="550" y="86" class="n">5</text>
+<rect x="582" y="154" width="76" height="40" rx="8" fill="#e6eefb" stroke="#1f5fbf"/>
+<text x="620" y="179" class="n">step 5</text>
+<path d="M660 110V226" stroke="#5b616b" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#a)"/>
+<path d="M230 250H654" stroke="#c9ccd2" stroke-width="3"/>
+<path d="M666 250H930" stroke="#1f5fbf" stroke-width="3"/>
+<circle cx="660" cy="250" r="7" fill="#1f5fbf"/>
+<text x="300" y="240" class="s">as it was when the finger went down</text>
+<text x="680" y="240" class="s">step 5, one save and one Undo</text>
+<rect x="672" y="154" width="180" height="40" rx="8" fill="#ffffff" stroke="#c9ccd2"/>
+<text x="762" y="179" class="n">the saved look, drawn</text>
+<text x="700" y="96" class="s">Steps 2 and 3 are never drawn:</text>
+<text x="700" y="114" class="s">step 4 was newer.</text>
+<line x1="30" y1="292" x2="930" y2="292" stroke="#c9ccd2"/>
+<text x="30" y="324" class="big">What else can happen</text>
+<text x="30" y="356" class="h">Called off, or back to the middle</text>
+<text x="30" y="376" class="s">The picture from before comes back.</text>
+<text x="490" y="356" class="h">A step that can't be drawn</text>
+<text x="490" y="376" class="s">The last picture stays, and the drag goes on.</text>
+<text x="30" y="410" class="h">The design changed meanwhile</text>
+<text x="30" y="430" class="s">The drag ends, and the newer picture stays.</text>
+<text x="490" y="410" class="h">The Builder closed</text>
+<text x="490" y="430" class="s">The drag ends, and nothing more is shown.</text>
+</svg>

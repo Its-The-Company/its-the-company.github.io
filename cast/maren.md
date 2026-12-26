@@ -42,8 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-24 T-12669, T-12703 AI plan, 82431de9cb (copy): plan checks. Lesson: our own ban isn't a user's limit; say what the tool can't do
-- 12-24 T-12264 permission texts, 01cb41ef95 (copy), her record next. Lesson: say when it's read, background too
-- 12-24 T-8716 a, b, chart words: coord/maren-words-1224-b.md. Lesson: a dark well leaves a band; use offer, not nearest
 - 12-24 T-12759 "More widgets" seen, yes. Lesson: check a sample picture against its default; two sections can hold one drawing
 - 12-24 T-12399 export and backup words, 8 of 17 changed. Lesson: a line shown on several screens must be true on each
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part

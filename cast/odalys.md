@@ -47,8 +47,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-12794 review 12-24: give a number reader words that only begin with a number. Swift's own Double(_:format:) takes the front and drops the rest ("18:30" is 18); I missed that in three readings, since I tried only whole numbers and plain words.
 (12-20 T-10968: memory_archive --limit 2 moved 12 lessons to archive.md, T-9503..T-10946; 12-25: T-11922 and one T-12379 too; read there.)
 - T-10509 12-25, after the three runs: a build folder idle for 3 h is swept, so keep a signed runner beside its app. A phone that is "clean" can still be signed in to Game Center: look at every picture before a commit. A tester's reason can be wrong ("centred", letters "lost" in typing): set its words beside the picture, the tap's place and the code before giving a cause.
+- T-12106 merge speed 12-25: a saving must take off what the next run loses (a run cut short costs the short run after it), and be given for the last hours beside the day: second rounds were 944 s over the day and 88 since 5:30 PM. Work in hand: state.md in the T-12106 scratch.
 - T-13111 join 12-25: when two features meet, check each kind of rename by itself: a function's name reached the component files, a Python file's name did not.
 - T-10509 12-25, evening: before writing up one odd picture, look at every step of its kind: the keyboard was missing after all seven typing steps, not one. And count what a limit is made of: 27 of a run's 60 actions were waits.
+- T-13288 review 12-25: when a change says tests no longer judge the Mac's speed, seed a stall with no fault (1.2 s before the first wake) as well as faults. It found the one bound of 1.0 s left behind (test_runner.py:1074), which 17 seeded faults could not show.
 {% endraw %}
 
 

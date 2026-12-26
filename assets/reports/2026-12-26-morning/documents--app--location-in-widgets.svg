@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by documents/app/location_in_widgets_svg.py (Idris, T-12879, 2026-12-25). No generated image. -->
+<title id="t">One widget, with or without your location</title>
+<desc id="d">On the left, the app reads each widget's script when it is saved, without running it, and writes the list of widgets that use the location. In the middle, the one PyWidget widget starts a run and looks in that list. On the right, two ways. A widget in the list: the iPhone is asked for one place, for at most three seconds, the place is kept in memory only and used for at most five minutes, and then the script runs. A widget not in the list: nothing is asked, the script runs at once, and if it asks for the location anyway it is told it is not available here. Below, an App Store build: Python runs in the app, not in the widget, so the app supplies the place. It is a new one when PyWidget runs the script open in front, and otherwise the last one it saved, which can be old.</desc>
+<defs><marker id="a5b616b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b616b"/></marker><marker id="a2f6fdf" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fdf"/></marker><marker id="a1e7a3c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e7a3c"/></marker></defs>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif;fill:#1d1f23}.t{font-size:17px;font-weight:600}.h{font-size:13px;font-weight:600}.s{font-size:12px;fill:#5b616b}.c{font-size:12px;fill:#2f6fdf;font-weight:600}</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="30.0" y="34.0" class="t">One widget, with or without your location (T-12879)</text>
+<text x="30.0" y="54.0" class="s">Which widgets may be given a place is the app's own answer, from reading the script.</text>
+<text x="30.0" y="92.0" class="c">In the app, when you save</text>
+<text x="345.0" y="92.0" class="c">In the widget, when a run is due</text>
+<text x="660.0" y="92.0" class="c">In a test build</text>
+<rect x="30.0" y="106.0" width="260.0" height="70.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="129.0" class="h">PyWidget reads the script</text>
+<text x="44.0" y="149.0" class="s">It reads it and does not run it.</text>
+<text x="44.0" y="167.0" class="s">Does it import the location?</text>
+<rect x="30.0" y="216.0" width="260.0" height="88.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="44.0" y="239.0" class="h">The list of location widgets</text>
+<text x="44.0" y="259.0" class="s">Commute, Sun and moon, ...</text>
+<text x="44.0" y="277.0" class="s">No script can change this file</text>
+<text x="44.0" y="295.0" class="s">by accident.</text>
+<polyline points="160.0,176.0 160.0,216.0" fill="none" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="345.0" y="216.0" width="250.0" height="88.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2"/>
+<text x="359.0" y="239.0" class="h">One PyWidget widget</text>
+<text x="359.0" y="259.0" class="s">Every widget in Projects is in its</text>
+<text x="359.0" y="277.0" class="s">Edit Widget list.</text>
+<text x="359.0" y="295.0" class="s">Is the chosen one in the list?</text>
+<polyline points="290.0,260.0 345.0,260.0" fill="none" stroke="#5b616b" stroke-width="1.6" marker-end="url(#a5b616b)"/>
+<rect x="660.0" y="106.0" width="310.0" height="106.0" rx="10" fill="#eef3fd" stroke="#2f6fdf" stroke-width="1.2"/>
+<text x="674.0" y="129.0" class="h">Yes: one place, then the script</text>
+<text x="674.0" y="149.0" class="s">May this widget use the location? iOS says.</text>
+<text x="674.0" y="167.0" class="s">One place, at most 3 seconds.</text>
+<text x="674.0" y="185.0" class="s">In memory only, used for at most 5 minutes.</text>
+<text x="674.0" y="203.0" class="s">Then the script runs and reads it.</text>
+<rect x="660.0" y="262.0" width="310.0" height="88.0" rx="10" fill="#eef6ee" stroke="#1e7a3c" stroke-width="1.2"/>
+<text x="674.0" y="285.0" class="h">No: the script runs at once</text>
+<text x="674.0" y="305.0" class="s">The iPhone is asked for nothing.</text>
+<text x="674.0" y="323.0" class="s">A script that asks anyway is told the</text>
+<text x="674.0" y="341.0" class="s">location is not available here.</text>
+<polyline points="595.0,245.0 626.0,245.0 626.0,160.0 660.0,160.0" fill="none" stroke="#2f6fdf" stroke-width="1.6" marker-end="url(#a2f6fdf)"/>
+<polyline points="595.0,285.0 626.0,285.0 626.0,306.0 660.0,306.0" fill="none" stroke="#1e7a3c" stroke-width="1.6" marker-end="url(#a1e7a3c)"/>
+<rect x="30.0" y="400.0" width="940.0" height="170.0" rx="10" fill="#f6f7f9" stroke="#c9ccd2" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="46.0" y="426.0" class="h">An App Store build</text>
+<text x="46.0" y="450.0" class="s">Python runs in the app there, not in the widget. The widget draws what the app's last run made and asks iOS for no location.</text>
+<text x="46.0" y="480.0" class="h">PyWidget open in front, running the script</text>
+<text x="370.0" y="480.0" class="s">a new place from the iPhone</text>
+<text x="46.0" y="504.0" class="h">Any other run</text>
+<text x="370.0" y="504.0" class="s">the last place PyWidget saved, with the time it was read. It can be hours or days old.</text>
+<text x="46.0" y="528.0" class="h">Location not allowed</text>
+<text x="370.0" y="528.0" class="s">no place, and the saved one is deleted</text>
+<text x="46.0" y="554.0" class="s">So a widget there can use your location, but it does not follow you.</text>
+</svg>

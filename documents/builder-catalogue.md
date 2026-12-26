@@ -703,7 +703,7 @@ until close to release. Every Builder status below therefore stops at the Simula
   Builder on: its Python is made again and a note says so, with Undo. One left unreadable asks before the save; when
   what is missing is one piece the app can write with its default (the file's version line, its root, the corner
   layer), the editor offers **Add it back** first and the Builder stays on. A design changed outside the app (Files, a
-  Mac) follows the same rule; while the Builder is open it reloads, or asks "Use that version, or keep yours?".
+  Mac) follows the same rule; while the Builder is open it reloads, or offers **Use that version** and **Keep yours**.
 - **Solutions considered:** any outside change turning the Builder off (c7149027427 A); kept when it still reads
   (chosen, Q2 B, #325 c7312924712, and the 12-01 ruling for the editor).
 - **Status:** **works in the Simulator.** BuilderFilesUITests' design-file walk (T-6716), light and dark.

@@ -37,7 +37,7 @@ Ways 1 to 12 open as the table's third column says, except way 4 (Activity) and 
 - **Back** from the Builder goes to the project's page for every way, a tap's and Activity's Open included, not to Projects or Activity. Only the badge's Activity goes back to Projects.
 - **A tap to another project while Claude works or a script runs isn't held up.** It goes on without closing the first Builder, whose changes are on disk already. A tap within the same project waits, as decision 9 says.
 - **The Builder's closing notes aren't shown on a tap** that leaves for another project.
-- **A Function's row** opens Code at the function's file, not the function screen.
+- **A Function's row** opens Code at the function's file, not the function screen (which T-13111 took out: every function opens in Code).
 - **What is up over the app closes** as a tap lands, on every tab (`onWidgetTapLanding`, WidgetTapLanding.swift): the chat, a Gallery widget's page, a sheet, a question that takes words. A name typed there, or a list's row half typed on a widget's settings, is offered again; an unsaved API key is not kept. Some questions and messages without words to lose don't have it yet: Packages, Developer Mode, a widget's Activity and Git history are among them.
 - **A Gallery copy tapped while a Script or a Page shows** moves the Builder to that widget's Setup (`takeCopyLink`).
 - **More is a Script's only,** beside its Run. A widget's Code and a Page have none yet.

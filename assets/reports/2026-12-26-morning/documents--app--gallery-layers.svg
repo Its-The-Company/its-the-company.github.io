@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" width="780" height="400" role="img" aria-labelledby="t d">
+  <title id="t">How GitHub and Site status open in Layers</title>
+  <desc id="d">Get makes a copy with two parts: the layers, which you edit in the Builder, and the premade's Python, which asks GitHub or your sites and keeps the answers. The layers draw what the Python hands them. A test draws the layers and the premade from the same readings and compares the two at every size.</desc>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; font-weight: 600; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .copy { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .layers { fill: #e6eefb; stroke: #2f6fdf; }
+    .python { fill: #e9f6ec; stroke: #2f855a; }
+    .plain { fill: #f6f7f9; stroke: #8a9099; }
+    .line { fill: none; stroke: #4a4f57; stroke-width: 1.5; }
+    .tip { fill: #4a4f57; }
+  </style>
+  <rect x="0" y="0" width="780" height="400" fill="#ffffff"/>
+  <text class="h" x="30" y="34">GitHub and Site status in Layers</text>
+  <text class="s" x="30" y="54">What Get puts in Projects, and how a test holds the layers to the premade.</text>
+
+  <rect class="plain" x="30" y="122" width="130" height="64" rx="6"/>
+  <text class="b" x="46" y="148">Gallery</text>
+  <text class="s" x="46" y="168">you tap Get</text>
+  <path class="line" d="M160 154 H206"/>
+  <path class="tip" d="M214 154 l-9 -5 v10 z"/>
+
+  <rect class="copy" x="216" y="78" width="534" height="152" rx="8"/>
+  <text class="b" x="232" y="100">Your copy, one widget</text>
+  <rect class="python" x="232" y="114" width="216" height="100" rx="6"/>
+  <text class="b" x="246" y="136">The premade's Python</text>
+  <text class="s" x="246" y="156">asks GitHub or your sites,</text>
+  <text class="s" x="246" y="173">as rarely as the premade does,</text>
+  <text class="s" x="246" y="190">and keeps the answers</text>
+  <path class="line" d="M448 164 H510"/>
+  <path class="tip" d="M518 164 l-9 -5 v10 z"/>
+  <text class="s" x="458" y="154">values</text>
+  <rect class="layers" x="520" y="114" width="214" height="100" rx="6"/>
+  <text class="b" x="534" y="136">The layers</text>
+  <text class="s" x="534" y="156">draw those values at each size;</text>
+  <text class="s" x="534" y="173">you edit them in the Builder</text>
+
+  <text class="b" x="30" y="268">The test, for every size and state</text>
+  <rect class="plain" x="30" y="282" width="150" height="84" rx="6"/>
+  <text class="s" x="46" y="320">the same readings</text>
+  <text class="s" x="46" y="337">for both</text>
+  <path class="line" d="M180 324 H200 V303 H222 M200 324 V345 H222"/>
+  <path class="tip" d="M230 303 l-9 -5 v10 z M230 345 l-9 -5 v10 z"/>
+  <rect class="layers" x="232" y="286" width="216" height="34" rx="6"/>
+  <text class="s" x="246" y="307">the layers' drawing</text>
+  <rect class="python" x="232" y="328" width="216" height="34" rx="6"/>
+  <text class="s" x="246" y="349">the premade's own drawing</text>
+  <path class="line" d="M448 303 H484 V345 H448 M484 324 H510"/>
+  <path class="tip" d="M518 324 l-9 -5 v10 z"/>
+  <rect class="plain" x="520" y="282" width="230" height="84" rx="6"/>
+  <text class="b" x="534" y="306">compared piece by piece</text>
+  <text class="s" x="534" y="326">one difference allowed: GitHub's</text>
+  <text class="s" x="534" y="343">star line, 2 points and not 1.5</text>
+</svg>

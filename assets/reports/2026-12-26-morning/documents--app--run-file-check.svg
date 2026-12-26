@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Pernille for T-5914 (2026-11-29). No generated image. -->
+  <title id="t">Which files a run may never change, and why reading a file never runs it</title>
+  <desc id="d">Any run, in the app or in the widget extension, your own code and PyWidget's included, passes the file check before it can change a file. A project's pywidget.json under Documents, and the App Group's widgets/id/project.json, widgets/id/actions.json, lane-scripts/id/pywidget.json and location-widgets.json are refused: write, rename, replace, remove, link, truncate, chmod or utime raises PermissionError naming the file, and reading them is still allowed. Every other file, such as main.py, your data files and files.shared(), stays yours to write. The check guards against accidents and is not a wall: the mark that a project came from someone else is kept by the app, never in its files, so changing pywidget.json cannot make a project yours. Below: an outside project's file is read, never run, by its page, by the editor's completion and error marks, and by the send's lane scan; none of them runs its code.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .m { font-family: "SF Mono", Menlo, monospace; font-size: 12px; }
+    .box { fill: #ffffff; stroke: #8a9099; stroke-width: 1.5; }
+    .check { fill: #fff6e5; stroke: #b7791f; stroke-width: 2; }
+    .mine { fill: #e9f6ec; stroke: #2f855a; stroke-width: 2; }
+    .no { fill: #fdecec; stroke: #c53030; stroke-width: 1.5; }
+    .line { stroke: #4a4f57; stroke-width: 1.5; fill: none; }
+    .dash { stroke: #c53030; stroke-width: 1.5; fill: none; stroke-dasharray: 5 4; }
+    .rule { stroke: #c9ccd1; stroke-width: 1; }
+  </style>
+  <rect x="0" y="0" width="760" height="620" fill="#f7f7f8"/>
+
+  <!-- 1. a run -->
+  <rect class="box" x="20" y="40" width="200" height="96" rx="12"/>
+  <text class="h" x="120" y="68" text-anchor="middle">Any run</text>
+  <text class="b" x="120" y="91" text-anchor="middle">in the app or the widget</text>
+  <text class="b" x="120" y="109" text-anchor="middle">your code and PyWidget's</text>
+  <text class="s" x="120" y="127" text-anchor="middle">tries to change a file</text>
+  <path class="line" d="M220,88 H268" marker-end="url(#a)"/>
+
+  <!-- 2. the check -->
+  <rect class="check" x="270" y="40" width="190" height="96" rx="12"/>
+  <text class="h" x="365" y="68" text-anchor="middle">The file check</text>
+  <text class="b" x="365" y="91" text-anchor="middle">one audit hook, set up</text>
+  <text class="b" x="365" y="109" text-anchor="middle">before any of your code</text>
+  <text class="s" x="365" y="127" text-anchor="middle">a guard, not a wall</text>
+
+  <path class="dash" d="M460,70 H498" marker-end="url(#a)"/>
+  <path class="line" d="M460,108 H480 V217 H498" marker-end="url(#a)"/>
+
+  <!-- 3a. refused -->
+  <rect class="no" x="500" y="16" width="250" height="150" rx="10"/>
+  <text class="h" x="625" y="40" text-anchor="middle">Refused, file named</text>
+  <text class="m" x="514" y="61">Documents/…/pywidget.json</text>
+  <text class="m" x="514" y="78">widgets/&lt;id&gt;/project.json</text>
+  <text class="m" x="514" y="95">widgets/&lt;id&gt;/actions.json</text>
+  <text class="m" x="514" y="112">lane-scripts/&lt;id&gt;/pywidget.json</text>
+  <text class="m" x="514" y="129">location-widgets.json</text>
+  <text class="s" x="625" y="146" text-anchor="middle">write, rename, remove, link,</text>
+  <text class="s" x="625" y="160" text-anchor="middle">truncate, chmod: PermissionError</text>
+
+  <!-- 3b. yours -->
+  <rect class="mine" x="500" y="180" width="250" height="74" rx="10"/>
+  <text class="h" x="625" y="204" text-anchor="middle">Every other file: yours</text>
+  <text class="s" x="625" y="224" text-anchor="middle">main.py, your data, files.shared()</text>
+  <text class="s" x="625" y="242" text-anchor="middle">reading the five above is fine too</text>
+
+  <!-- what doesn't rest on it -->
+  <rect class="box" x="20" y="170" width="440" height="84" rx="10"/>
+  <text class="b" x="240" y="196" text-anchor="middle">What doesn't rest on it: the mark that a project came</text>
+  <text class="b" x="240" y="215" text-anchor="middle">from someone else is kept by the app, never in its files,</text>
+  <text class="b" x="240" y="234" text-anchor="middle">so changing pywidget.json can't make a project yours.</text>
+
+  <line class="rule" x1="20" y1="288" x2="740" y2="288"/>
+
+  <!-- 4. reading is not running -->
+  <text class="h" x="380" y="320" text-anchor="middle">Reading a file never runs it</text>
+  <rect class="box" x="250" y="338" width="260" height="58" rx="22"/>
+  <text class="b" x="380" y="362" text-anchor="middle">A project opened from a file:</text>
+  <text class="s" x="380" y="381" text-anchor="middle">its code would write a marker if run</text>
+
+  <path class="line" d="M300,396 V420 H125 V438" marker-end="url(#a)"/>
+  <path class="line" d="M380,396 V438" marker-end="url(#a)"/>
+  <path class="line" d="M460,396 V420 H635 V438" marker-end="url(#a)"/>
+
+  <rect class="box" x="20" y="440" width="210" height="84" rx="10"/>
+  <text class="h" x="125" y="466" text-anchor="middle">Its page</text>
+  <text class="b" x="125" y="487" text-anchor="middle">shows every file's text</text>
+  <text class="s" x="125" y="507" text-anchor="middle">read-only, never in the editor</text>
+
+  <rect class="box" x="275" y="440" width="210" height="84" rx="10"/>
+  <text class="h" x="380" y="466" text-anchor="middle">The editor's help</text>
+  <text class="b" x="380" y="487" text-anchor="middle">completion, error marks</text>
+  <text class="s" x="380" y="507" text-anchor="middle">jedi and pyflakes read the text</text>
+
+  <rect class="box" x="530" y="440" width="210" height="84" rx="10"/>
+  <text class="h" x="635" y="466" text-anchor="middle">The send's lane scan</text>
+  <text class="b" x="635" y="487" text-anchor="middle">which lane each widget uses</text>
+  <text class="s" x="635" y="507" text-anchor="middle">Python's parser, on the text</text>
+
+  <path class="line" d="M125,524 V550 H635 V524"/>
+  <path class="line" d="M380,524 V562" marker-end="url(#a)"/>
+  <rect class="mine" x="230" y="564" width="300" height="40" rx="20"/>
+  <text class="h" x="380" y="589" text-anchor="middle">No marker: none of its code ran</text>
+</svg>

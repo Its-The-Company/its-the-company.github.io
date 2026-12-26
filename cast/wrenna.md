@@ -48,7 +48,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - 2026-10-25 entries (privacy drafts, names, App Review matrix v1, store page, L15, CORRECTIONS pass 1, #54 docs, OPS-7 audit, T-0075): archive.md. Standing: grep counts before typing; `date` before every time.
 
-## 2026-11-29 T-5526 store-ask dates redone from the 2027-07-12 date of record (state.md line 6; board line said 07-17): SBP approval by ~2027-06-27, nominate by ~2027-06-21, lag 2-7 weeks. Dated line appended in CORRECTIONS T-0337 section + note in ops/board_notes/T-0337.md; no board_tick (T-5848).
+- 2026-11-29 T-5526 store-ask dates, from the 2027-07-12 date of record: SBP approval by ~2027-06-27, nominate by ~2027-06-21; see CORRECTIONS T-0337.
 - 2026-12-22 T-10712 report graphs review: find the report's own clock first; ask what 100% is on each row; dry-run the next report too.
 - 2026-12-22 T-11700 work-ahead review: test a batch plan for circles between batches; file lists come from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work.
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
@@ -61,6 +61,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-24 T-12773 first ten minutes: search rulings per screen before drawing; show the "if it fails" total too.
 - 2026-12-26 T-12875 services and keys: change a row, then search the page for its name; ask the loader what's published.
 - 2026-12-26 T-13318 other projects: "can't be read" by whom? Follow the content by its other routes too.
+- 2026-12-26 T-12796 owed pages: search the board before a page says "never"; copy a test's own count.
+- 2026-12-26 T-13313 study widgets read: redo money sums in whole cents; add up the pictures.
 {% endraw %}
 
 

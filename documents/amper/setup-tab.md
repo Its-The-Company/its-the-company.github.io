@@ -2,7 +2,7 @@
 layout: "default"
 title: "The Builder&#x27;s Setup tab and a project&#x27;s parts list (T-10078)"
 section: "documents"
-description: "The same message asked for things that other lines own, and this plan fits around them without designing them. T-10081 adds a Test button on every Builder screen. T-10082 moves &quot;Turn the Builder off&quot; from Setup into the\u2026"
+description: "Since T-13111 (2026-12-25) there is no function screen: where this page names it, a function opens in the Builder&#x27;s Code (builder-one-code-editor.md)."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/setup-tab.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 60 · Sun Dec 20</span><span><code>pywidget/docs/design/setup-tab.md</code></span></div><h1>The Builder's Setup tab and a project's parts list (T-10078)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
@@ -13,6 +13,9 @@ description: "The same message asked for things that other lines own, and this p
 {% raw %}
 Maren, 2026-12-20, for Idris to build T-10079 (open a project to a list of its parts) and T-10080 (Setup as the
 Builder's third tab). Part of T-4477, the Builder. Nothing here is built.
+
+*Since T-13111 (2026-12-25) there is no function screen: where this page names it, a function opens in the Builder's Code
+([builder-one-code-editor.md](builder-one-code-editor.html)).*
 
 **What this answers.**
 

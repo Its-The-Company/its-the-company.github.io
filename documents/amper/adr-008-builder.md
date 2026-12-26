@@ -610,6 +610,14 @@ rename is one coordinated write: every file changed, the views compiled again fr
 fingerprints, the Builder's own copy; Undo puts every file back. The finding and rewriting live in the app's Python
 (`pywidget_builder`), so the host tests check them. Built by T-8263.
 
+*Changed 2026-12-25 (T-13111), 26.2 to 26.4:* an Investor asked (#503 c8070026330) that "the code editor should be the
+same regardless of whether an editable function is selected", and prefers the one "built directly into the Builder". So
+no file opens full screen any more: a function opens in Code like every other file, at its `def`, under the same
+preview. A line under the file bar says what Run runs and holds "Run with" and Rename; the prints and the result are in
+Code's Console; the preview shows the returned state until the saved one is asked for. What a run passes, where its
+values are kept and what a rename changes stay as written above. The page:
+[`pywidget/docs/design/builder-one-code-editor.md`](builder-one-code-editor.html).
+
 ### 26.5 One Builder per project: the parts picker (answer 5; frames 07, 08 and 21)
 
 The Builder is one screen per project. Its title is a picker of the project's parts (a menu on the iPhone, a popover on

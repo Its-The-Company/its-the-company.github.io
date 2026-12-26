@@ -114,7 +114,7 @@ Decisions 6 to 12.
 ## What a person sees and does
 
 1. Get Checkers and open the Builder: Large, one dot and the plus. VoiceOver: "Size, Large, size 1 of 1".
-2. In Weather, tap the refresh button (T-10074 takes it out of the games). Its row opens: "Edit and run layers()", in weather.py. A tap opens it full screen.
+2. In Weather, tap the refresh button (T-10074 takes it out of the games). Its row opens: "Edit and run layers()", in weather.py. A tap opens it full screen. (Since T-13111, 2026-12-25: a tap opens weather.py in the Builder's Code, at that function, see [builder-one-code-editor.md](builder-one-code-editor.html).)
 3. In Checkers, swipe to the plus page, or tap the size's name and Add a Size…, then tap Small.
 4. If no layer of the display shown draws there: "No layer shows at Small yet.", then **Show Large's Layers** (one Undo step) and **Add a Layer**. With several sizes it names the one shown before the add, else the first with a layer. After the tap VoiceOver says "Large's layers show at Small".
 
@@ -141,6 +141,8 @@ Paths are under `pywidget/`; App, Localization, Tests and UITests under `pywidge
 
 </div>
 
+
+Since T-13111 (2026-12-25), step 3's rows are in `BuilderFunctionOpen.swift`; `BuilderFunctionScreen.swift` is deleted.
 
 In step 2, sizes added to an Edit with AI change go into the text it keeps, or its Undo refuses. Its rules' "Two sizes" (B4) and "then it offers every size" are corrected, with the tests and documents that hold them.
 

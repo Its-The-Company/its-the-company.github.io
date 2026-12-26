@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" role="img" aria-labelledby="t d">
+  <!-- Drawn as code by Pernille for T-12994 (2026-12-25). No generated image. -->
+<title id="t">Dice and coin: where things stand, and what a press of Roll does</title>
+<desc id="d">On the left, the Small widget at 148 points: two six-sided dice side by side showing 5 and 3 in a square block of 84 points, the total 8 to the right of it, and a Roll capsule along the bottom. On the right, a press of Roll in four steps: the button runs the widget's roll action; the new faces go on the hidden side of each die and the count goes up by one; PyWidget keeps both and draws the widget once; iOS turns each die once round while the old faces fade out and the new ones in, then the total changes. Below, the two sides of one die: an even count shows the even side, an odd count the odd side.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/></marker></defs>
+<style>text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; } .h { font-size: 14px; font-weight: 600; } .s { font-size: 12.5px; fill: #5b616b; } .b { font-size: 26px; font-weight: 600; } .big { font-size: 15px; font-weight: 600; } .n { font-size: 60px; }</style>
+<rect width="800" height="456" fill="#ffffff"/>
+<text x="24" y="34" class="big">The Small widget, 148 points high</text>
+<rect x="24" y="48" width="296" height="296" rx="44" fill="#ffffff" stroke="#c9ccd2"/>
+<rect x="56" y="80" width="168" height="168" fill="none" stroke="#c9ccd2" stroke-dasharray="5 5"/>
+<rect x="56" y="124" width="80" height="80" rx="17.6" fill="#2350b0"/>
+<rect x="144" y="124" width="80" height="80" rx="17.6" fill="#2350b0"/>
+<g fill="#ffffff"><circle cx="76" cy="144" r="6"/><circle cx="116" cy="144" r="6"/><circle cx="96" cy="164" r="6"/><circle cx="76" cy="184" r="6"/><circle cx="116" cy="184" r="6"/><circle cx="164" cy="144" r="6"/><circle cx="184" cy="164" r="6"/><circle cx="204" cy="184" r="6"/></g>
+<text x="260" y="186" class="n" text-anchor="middle">8</text>
+<rect x="56" y="256" width="232" height="56" rx="28" fill="#dfe7f8"/>
+<text x="172" y="293" class="b" text-anchor="middle">Roll</text>
+<text x="24" y="368" class="s">The dashed square is the pieces' block, 84 points.</text>
+<text x="24" y="386" class="s">The button covers the pieces, the total and the capsule.</text>
+<text x="360" y="34" class="big">A press of Roll</text>
+<g fill="#f6f7f9" stroke="#c9ccd2"><rect x="360" y="48" width="416" height="52" rx="10"/><rect x="360" y="122" width="416" height="52" rx="10"/><rect x="360" y="196" width="416" height="52" rx="10"/><rect x="360" y="270" width="416" height="52" rx="10"/></g>
+<g stroke="#4a4f57" stroke-width="1.5" fill="none"><path d="M568,100 V120" marker-end="url(#a)"/><path d="M568,174 V194" marker-end="url(#a)"/><path d="M568,248 V268" marker-end="url(#a)"/></g>
+<text x="376" y="70" class="h">1. The button runs the widget's roll action</text>
+<text x="376" y="89" class="s">A tap on a die does the same.</text>
+<text x="376" y="144" class="h">2. New faces go on the hidden side, and the count goes up</text>
+<text x="376" y="163" class="s">The side that shows keeps the faces from before.</text>
+<text x="376" y="218" class="h">3. PyWidget keeps both and draws the widget once</text>
+<text x="376" y="237" class="s">One picture with both sides in it, no frames.</text>
+<text x="376" y="292" class="h">4. iOS turns the dice and swaps the sides</text>
+<text x="376" y="311" class="s">0.6 seconds, then the total changes in 0.2.</text>
+<text x="360" y="356" class="big">The two sides of one die</text>
+<g fill="#2350b0"><rect x="360" y="372" width="60" height="60" rx="13"/><rect x="580" y="372" width="60" height="60" rx="13"/></g>
+<g fill="#ffffff"><circle cx="375" cy="387" r="4.5"/><circle cx="405" cy="387" r="4.5"/><circle cx="390" cy="402" r="4.5"/><circle cx="375" cy="417" r="4.5"/><circle cx="405" cy="417" r="4.5"/><circle cx="595" cy="387" r="4.5"/><circle cx="625" cy="417" r="4.5"/></g>
+<text x="432" y="398" class="h">Count is even</text>
+<text x="432" y="416" class="s">the even side shows</text>
+<text x="652" y="398" class="h">Count is odd</text>
+<text x="652" y="416" class="s">the odd side shows</text>
+</svg>

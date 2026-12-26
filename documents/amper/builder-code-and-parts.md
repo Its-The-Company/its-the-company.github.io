@@ -70,6 +70,9 @@ the only red on the screen, because it is the one action that takes something aw
 tagged, and it is editable, as Evan said). Each row says what the file holds and who uses it, in a line. Tapping a
 locked file opens frame 01; tapping an editable file opens it full screen (frame 05).
 
+*Since T-13111 (2026-12-25): an editable file opens in Code itself, at its top, see
+[builder-one-code-editor.md](builder-one-code-editor.html).*
+
 
 
 **18 iPad, files and widget.py.** Two panels beside the stage: the list and the file. The stage narrows to 380 pt while
@@ -77,6 +80,10 @@ Code is open, so the code keeps about 490 pt. That is a choice I made. The older
 Layers.
 
 ### 3. One function full screen, with Run, its console and the live widget
+
+*Since T-13111 (2026-12-25): this screen is gone. A function opens in the Builder's Code, with the preview above it, and
+Run, Run with and its console are Code's own, see [builder-one-code-editor.md](builder-one-code-editor.html). Frames 05
+and 19 show the screen as it was built by T-8262.*
 
 
 
@@ -94,6 +101,9 @@ inputs; the file bar; the code; the console. The editor is Code's, with only thi
 **19 iPad.** The widget gets a column, and the console gets the whole width under the code.
 
 ### 4. A rename changes the name everywhere, and lists the places first
+
+*Since T-13111 (2026-12-25): the sheet is the same, but opens over Code, from "Rename next_word…" in the menu of the
+line under the file bar, see [builder-one-code-editor.md](builder-one-code-editor.html).*
 
 
 

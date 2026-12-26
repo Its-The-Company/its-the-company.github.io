@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12769, Wrenna for Maren, 24 December 2026. Evan asked (#628) which causes &quot;the most convenience AND functionality&quot;: the widget&#x27;s Builder, or one of a Page&#x27;s own."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/one-or-two.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/pages-any/one-or-two.md</code></span></div><h1>One Builder or two, counted on ten Pages</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/pages-any/one-or-two.md</code></span></div><h1>One Builder or two, counted on ten Pages</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -155,7 +155,7 @@ You are using the Page and see something wrong.
 </div>
 
 
-**Two things exist already, for widgets** (read in the code, not run by me). The Builder has Test and Stop, on a copy of the widget (`BuilderCanvasView.swift`, `BuilderTestCopy.swift`). It also opens one function full screen over itself (`BuilderFunctionScreen`), so the code already knows that pattern.
+**Two things exist already, for widgets** (read in the code, not run by me). The Builder has Test and Stop, on a copy of the widget (`BuilderCanvasView.swift`, `BuilderTestCopy.swift`). It also opens one function full screen over itself (`BuilderFunctionScreen`), so the code already knows that pattern. (T-13111, 2026-12-25, took that screen out: a function opens in the Builder's Code. No step counted here used it.)
 
 **What a second Builder would have repeated.** From 1 to 24 December, `git log` lists **303 changes** to the Builder's folder, under **128 task numbers**. That is an upper bound:
 

@@ -1165,6 +1165,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 6:04 PM ET** ((private)): Every gap that keeps one of the thirty looks from being made with Layers in the Builder is closed, and each look is built as a ready-made widget as soon as its last gap closes, until all thirty are drawn in Layers and in the app; the Builder's Python layer may be used for a part too complicated for a designer to build by hand. The looks, the study's remaining widgets and the remaining ready-made widgets are top priority and part of the plan before the UX test, each with a line in the #503 updates.
 - **2026-12-25 7:10 PM ET** ((private)): Until the company account's week resets (Sunday 12-27, 2:00 AM ET), all remaining work is done on Evan's and Jeremy's personal accounts: the company account starts no new work, and the unfinished tasks it had in hand go on from their saved copies there.
 - **2026-12-25 7:13 PM ET** ((private)): Until Sunday 2026-12-27, 2:00 AM ET, Evan's and Jeremy's accounts take over all of main's unfinished tasks, and each runs up to 30 helpers a session (ops/dispatch.json helpers), as far as the test places allow.
+- **2026-12-25 7:37 PM ET** ((private)): In the thirty stylized looks, a weather widget shows 'Data from MET Norway' on its face only where it suits the style (such as Small print, the research article); the others give the credit the licence asks for on their Gallery page instead.
 {% endraw %}
 
 </div>

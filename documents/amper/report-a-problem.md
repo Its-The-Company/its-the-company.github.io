@@ -23,7 +23,7 @@ an Investor, #503, 12:48 AM ET 12-25 (c8057560210)
 2. **First version: the app makes the files and the person attaches them in Chat.** Two files: a text report and a picture. No sign-in, and nothing to build on our side: Chat takes both kinds, five files of 10 MB (`tools/site/assets/attach.js:13,37`), and Evan attached three pictures that way on 12-24.
 3. **One-tap sending later, if Evan wants it, to a separate private place for reports.** Never with a GitHub token that reaches the company's own repository.
 
-Point 3 changes the first answer he got, which liked connecting GitHub in the app. PyWidget runs other people's Python inside its own process, and `ctypes` there is outside our file check (`documents/app/run-file-check.md:49`). A token that can save files in this repository could also change the app's code, since our free plan has no branch protection. A token for issues alone carries no files and could still write "approve" in his name.
+Point 3 changes the first answer he got, which liked connecting GitHub in the app. The test app runs Python people write, so no token reaching the company's repository belongs in it.
 
   
 

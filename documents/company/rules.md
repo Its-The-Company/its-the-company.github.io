@@ -1166,6 +1166,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 7:10 PM ET** ((private)): Until the company account's week resets (Sunday 12-27, 2:00 AM ET), all remaining work is done on Evan's and Jeremy's personal accounts: the company account starts no new work, and the unfinished tasks it had in hand go on from their saved copies there.
 - **2026-12-25 7:13 PM ET** ((private)): Until Sunday 2026-12-27, 2:00 AM ET, Evan's and Jeremy's accounts take over all of main's unfinished tasks, and each runs up to 30 helpers a session (ops/dispatch.json helpers), as far as the test places allow.
 - **2026-12-25 7:37 PM ET** ((private)): In the thirty stylized looks, a weather widget shows 'Data from MET Norway' on its face only where it suits the style (such as Small print, the research article); the others give the credit the licence asks for on their Gallery page instead.
+- **2026-12-25 8:34 PM ET** ((private)): Jeremy runs the Gallery study himself on his personal account. All work on the Mac mini uses Evan's account (a), with as many agents as help; Jeremy's account (b) starts nothing on the Mac mini (ops/lane_stops.json, r4) until an Investor says otherwise.
+- **2026-12-25 9:07 PM ET** ((private)): Projects is to go from the app: widgets and Pages are each made and kept on their own, with no folder of shared files; a page named Home replaces the Projects page and lists both; a widget, or a button in it, can still open any Page. First comes an explanation of what changes, the end of the Projects builder included, with our questions; nothing is built until an Investor answers it.
 {% endraw %}
 
 </div>

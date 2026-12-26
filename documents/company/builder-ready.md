@@ -17,7 +17,7 @@ Aims: every dated row on the main app by **Tuesday, December 29**; on that day t
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-25 7:55 PM ET. **In the main app: 3 of 20, none finished until its screen tests and pictures are done.**
+Last changed: 2026-12-25 8:42 PM ET. **In the main app: 4 of 20, none finished until its screen tests and pictures are done.** Since 8:34 PM all work on the Mac mini uses Evan's account (an Investor #503 c8081432815).
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -36,9 +36,9 @@ Last changed: 2026-12-25 7:55 PM ET. **In the main app: 3 of 20, none finished u
 | 10 | One code editor, built into the Builder | T-13111 | reviewed; being joined with row 4 on the new main app | Sun 12-27 |
 | 11 | Make a Python function from a layer's setting, and go back | T-13112 | being built since 12-25 | Tue 12-29 |
 | 12 | Scripts and examples open in the Builder and can ask questions | T-11878, T-11879 | to do | undated |
-| 13 | Finish the Code screen: keyboard, console and Run | T-8083 | being built on Jeremy's account since 4:02 PM 12-25 | undated |
-| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | second try on the company iPhone: 19 of 21, one skipped, one too strict a test; corrected, one more run owed | Sat 12-26, at risk |
-| 15 | The message box shows on going back to a chat | T-9181 | all checks passed 12-25; its landing stopped at 7:08 PM on a notes page; the steps to land it are on its board line | Sat 12-26 |
+| 13 | Finish the Code screen: keyboard, console and Run | T-8083 | built on Jeremy's account since 4:02 PM 12-25; goes on on Evan's account when that session ends | undated |
+| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | second try on the company iPhone: 19 of 21, one skipped, one too strict a test; corrected; the last run didn't build at 8:24 PM 12-25, because of an error in a test file (T-13259), whose mend is being proven | Sat 12-26, at risk |
+| 15 | The message box shows on going back to a chat | T-9181 | in the main app; its eleven screen tests in the main app 8:36 PM 12-25, green on an iPhone 18 Pro Simulator; the same run on an iPhone 17e asked for | Sat 12-26 |
 | 16 | Fix with AI on a widget that failed | T-12696 | being built since 3:54 PM 12-25 | Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |
 | 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 0 of 30 in the app; the first five and the typefaces being built since 12-25 | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |

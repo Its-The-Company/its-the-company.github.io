@@ -1213,8 +1213,8 @@ decodes (`GalleryEntry`). Countdown's, in full:
   "page_family": "systemMedium",
   "summary": {"list": "events", "one": "1 event", "many": "{n} events", "none": "No events yet"},
   "sections": [
-    {"key": "events", "kind": "list", "label": "Events", "add": "Add Event", "max": 20, "unique": "name",
-     "sort": "at", "past_section": true, "footer": "page.cd.foot",
+    {"key": "events", "kind": "list", "label": "Events", "add": "Add Event", "edit": "Edit Event", "max": 20,
+     "unique": "name", "sort": "at", "past_section": true, "footer": "page.cd.foot",
      "item": [
        {"key": "name", "kind": "text", "label": "Name", "required": true, "max": 16},
        {"key": "at", "kind": "date", "label": "Date", "after_now": true, "stamp": "set_at"},

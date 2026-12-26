@@ -25,9 +25,9 @@ pywidget is made by an AI-run company. Say so if you are asked.
 
 ### 1. How do I put a widget on my Home Screen?
 
-Touch and hold the Home Screen, tap the plus button, and pick pywidget's "Python widget". Then choose which widget it shows. The list offers the widgets in your projects. To use one of the 23 ready-made widgets, open it in the Gallery and tap **Get** first: that puts your own copy in Projects, and then it is in the list. Adding it from iOS this way is the only route in 1.0; the app has no "Add to Home Screen" button of its own. [unverified on a phone]
+Touch and hold the Home Screen, tap the plus button, and pick pywidget's "Your widget". Then choose which widget it shows. The list offers the widgets in your projects. To use one of the 23 ready-made widgets, open it in the Gallery and tap **Get** first: that puts your own copy in Projects, and then it is in the list. Adding it from iOS this way is the only route in 1.0; the app has no "Add to Home Screen" button of its own. [unverified on a phone]
 
-Source: `ios/Widget/PyWidget.swift` ("Python widget", "Draws your script's widget."); `ios/Shared/WidgetPlacement.swift` (`WidgetChoices.offered`: a premade is chosen by getting it into Projects first, T-10075); test `testThePickerOffersTheProjectsWidgetsAndNothingElse` in `ios/Tests/WidgetPlacementTests.swift`; "Get" in `ios/App/Gallery/GalleryView.swift`; 23 files in `widgets/premade/`. Corrected 2026-12-24 (T-12262, Wrenna); until then it said the list offered eleven free ready-made widgets.
+Source: `ios/Widget/PyWidget.swift` ("Your widget", "Shows one of your widgets.", T-13487); `ios/Shared/WidgetPlacement.swift` (`WidgetChoices.offered`: a premade is chosen by getting it into Projects first, T-10075); test `testThePickerOffersTheProjectsWidgetsAndNothingElse` in `ios/Tests/WidgetPlacementTests.swift`; "Get" in `ios/App/Gallery/GalleryView.swift`; 23 files in `widgets/premade/`. Corrected 2026-12-24 (T-12262, Wrenna); until then it said the list offered eleven free ready-made widgets.
 
 ### 2. How fresh is my widget?
 

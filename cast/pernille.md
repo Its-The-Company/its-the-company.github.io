@@ -38,7 +38,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-13467 owed screen tests — 12-26, job files on main at a7e331da5d; count skips, a passed job can hide them; next: groups C to F.
+- T-13476 group and T-13408 read — 12-26, both PASS, recorded; next: the merges, UI tests named by hand.
+- T-13461 what a backup leaves out — second read 12-26, PASS, recorded; next: the merge, a hand join with Layouts.
+- T-13487 plain words, four tasks — recorded 12-26 at 3ad94e2fc8 by reading; next: the merge (first to compile it), phone looks.
+- T-13467 owed screen tests — 12-26, job files on main at a7e331da5d; A green but 4 skipped, B 16 passed and 10 red; next: groups C to F, the owed pictures.
 - T-13516 room in the project file — built 12-26, 7270a33c78; its app test never compiled; next: a reader, the merge.
 - Small mends of 12-26 — read at 959222bbf591, PASS by reading, recorded; next: the merge (first to compile it).
 - T-12682 Background… in a layout's menu — read 12-26, CHANGES (one High), built twice; next: Idris picks a build.

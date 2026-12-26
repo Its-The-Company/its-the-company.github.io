@@ -651,7 +651,10 @@ maker grants it by sending the item, and the Share sheet says so (frame 01).
   the right to share it, and it breaks no law and no Gallery rule; PyWidget may host, show, copy, check and remove
   it, and keep what the law requires; no one is paid and nothing is sold (#278).
 - **Credit that meets CC BY 4.0 section 3(a):** every Get copy keeps a `from` entry in its `pywidget.json`: item ID,
-  title, maker name, licence and its link. Its project page shows "Based on <title> by <maker>. CC BY 4.0." with
+  title, maker name, licence and its link. (T-13516: `from` is the reserved place for the project a remix was made from,
+  ADR-012 section 8. PyWidget 1.0's readers keep it byte for byte through an import, a save and an export, and never
+  refuse a project for what it says; only sharing reads it strictly, community.py's `bad_credit`. `earlier` lists the
+  makers before that one, oldest first.) Its project page shows "Based on <title> by <maker>. CC BY 4.0." with
   "CC BY 4.0" a link to the licence and "Show in the Gallery" (frame 04), and the item page keeps the licence's
   notice that the work comes with no warranty (section 3(a)(1)). Once the copy is changed, the words become "Changed from <title> by <maker>",
   which marks the change the licence asks for. A copy shared to the Gallery again carries every earlier credit.

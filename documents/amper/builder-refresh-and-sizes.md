@@ -142,7 +142,7 @@ Paths are under `pywidget/`; App, Localization, Tests and UITests under `pywidge
 </div>
 
 
-Since T-13111 (2026-12-25), step 3's rows are in `BuilderFunctionOpen.swift`; `BuilderFunctionScreen.swift` is deleted.
+Since T-13111 (2026-12-25), step 3's rows are in `BuilderFunctionOpen.swift`; `BuilderFunctionScreen.swift` is deleted. T-12887 built step 3: what the closed row and VoiceOver say comes from `BuilderRefreshNames.swift`.
 
 In step 2, sizes added to an Edit with AI change go into the text it keeps, or its Undo refuses. Its rules' "Two sizes" (B4) and "then it offers every size" are corrected, with the tests and documents that hold them.
 

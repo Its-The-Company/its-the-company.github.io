@@ -58,7 +58,7 @@ DEMO
 1. Projects tab > Examples > Tip splitter > Run.
 2. Projects tab > + > Script > Create. Type print("hello") and tap Run.
 3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion when asked.]
-4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Python widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
+4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Your widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
 5. Settings tab > PyWidget Pro: the purchase, and Restore purchase.
 
 

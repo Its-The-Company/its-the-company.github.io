@@ -43,8 +43,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 (Older ones, T-9503 to T-12379: archive.md.)
-- T-13340 light check 12-26: when one side renames what the other uses, the user's own tests are the ones at risk, not the renamed file's; my first cut ran only the latter and my own tests passed it. State: state.md in its scratch.
-- T-13345 12-26: before a switch goes on, ask why each run it should move stayed (6 of 7 used --here), and who else reads it: main's switch reached every copy, my check only new ones. Count: state.md in the T-13345 scratch.
+- T-13340 light check 12-26: when one side renames what the other uses, the user's own tests are the ones at risk, not the renamed file's; my first cut ran only the latter. Again in T-13602: my 12-22 label change left one red.
+- Switches: run the suites with it ON too; who else reads it; never commit on a branch mid-merge
 - T-13340 type-check line 12-26: "this path makes the merge build" is not "the merge compiles this path": check the project's targets too (Core/, UXDriver/, bench/ are in none).
 - T-13324 review 12-26: when a reader starts taking a key it used to refuse, look at every check that compares an old design with a new one: Edit with AI's rule on a person's frames still looks at an animation's own "set" only. And a source that is a link always equals the head: date a green log against the commits, not by comparing files.
 - T-12781 12-26: before blaming the job count for slow checks, split build from tests: at five places the tests went from 6 to 14 min in 2.5 days. Ask when main first held a clash.

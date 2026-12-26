@@ -407,7 +407,8 @@ No line here touches T-8857. Tests are written first and seen red.
    documents/app/icon-sets.md.
 2. Title: Let a project hold an icon set. Owner: Idris with Pernille. Priority: P1. Needs: nothing. Done when: test:
    land:xc (ProjectManifestReaderTests: an `icons` output with a `file` inside the folder ending `.icons.json` reads; a
-   missing, outside, symlinked or wrongly named file, or any other key, is refused as `bad_output`; every older manifest
+   missing, outside, symlinked or wrongly named file, or another kind's key, is refused as `bad_output` (any other key was
+   too, until T-13516: one no kind has is a later version's fact, kept and written back); every older manifest
    reads to the same bytes) and test: pywidget/tests/bridge/test_app_manifest.py (the Python reader in
    app_manifest.py reads and refuses the same cases, from the shared cases table, and the schema and the mutants file
    carry the new kind); the bridge-contract version goes up, because a manifest output gains a key it never had (a Page

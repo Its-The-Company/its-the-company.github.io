@@ -38,10 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).
+- T-13484 and T-13485 read — 12-26, PASS, recorded at 4df55036c8; next: the merge (first sure compile of its Swift tests).
+- T-5663 and T-1033 handed back — 12-26, 88ba277fce, no app test run; next: a reader, the merge, then pictures.
+- T-12676/T-8777 Gallery joins — read 12-26 at 3d87c3af6e, CHANGES (one Medium, a UI test); next: Idris's mend, a short read.
 - T-13597 joined with T-13535, T-13536 — built 12-26, never compiled; next: a reader, the merge, the nightstand on an iPhone.
-- T-13479 numbers read whole, T-13477 a chart's colors — built 12-26, 3b5f0f8bfc, compiled; next: a reader, the merge.
+- T-13479 numbers read whole, T-13655 the Swiss way — first on main 12-26; T-13655 f15840714c, seen on the Mac only; next: a reader, the merge.
 - T-13476 group and T-13408 read — 12-26, both PASS, recorded; next: the merges, UI tests named by hand.
-- T-13461 what a backup leaves out — second read 12-26, PASS, recorded; next: the merge, a hand join with Layouts.
+- T-13461 what a backup leaves out — joined with Layouts, read 12-26 at afe38e464c, PASS, compiled, not recorded; next: Layouts on main, the move, the record.
 - T-13487 plain words, four tasks — recorded 12-26 at 3ad94e2fc8 by reading; next: the merge (first to compile it), phone looks.
 - T-13467 owed screen tests — 12-26, job files on main at a7e331da5d; A green but 4 skipped, B 16 passed and 10 red; next: groups C to F, the owed pictures.
 - T-13516 room in the project file — built 12-26, 7270a33c78; its app test never compiled; next: a reader, the merge.

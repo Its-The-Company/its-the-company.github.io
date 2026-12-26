@@ -116,6 +116,7 @@ January is the simpler choice. The law also lets you file now with a start date 
 - **Who:** Jeremy. **Time:** half an hour. **Cost:** $0. Search at [the US trademark office](https://tmsearch.uspto.gov/). It has a check for automated visitors, so I left it to you.
 - Search IGNIEM, then names that sound or look alike. A confusingly similar mark on related goods can be a problem even when the spelling differs [[33]](https://www.uspto.gov/trademarks/search/federal-trademark-searching).
 - **What an ordinary web search showed me:** no exact "Igniem", and these near names: IGNIZE (reported live, with software among its classes), IGNIFY, IGNITER and IGNIS. I haven't confirmed any of them in the official register. Look at these four first **(lawyer, if any is live for software)**.
+- **Done 2026-12-26:** Jeremy reports both free searches clear for "Igniem" (#503, 3:25 PM ET), and noticed IGNIUM, one letter different. A trademark listing site shows [four IGNIUM filings](https://gleanmark.com/owner/albionplatformholdingsllc): military training (registered), explosives (pending), engineering design for military systems (pending) and firearms simulators (abandoned). None names apps or general software, so I read the risk as low. That is not a lawyer's view and I haven't confirmed it in the official register. Keep arrows out of the logo, since IGNIUM's has one **(lawyer: ask about IGNIUM and IGNIZE)**.
 - State approval of an LLC name isn't trademark clearance. Registering your own trademark is optional, at $350 for each class [[32]](https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule).
 - The app's name, Amper, is separate and isn't affected.
 
@@ -126,7 +127,7 @@ January is the simpler choice. The law also lets you file now with a start date 
 
 ### 2.4 Get the web address
 
-- **Who:** you. **Time:** an hour, plus building the page. **Cost:** price not read. Northwest says its $39 package includes a web address, hosting and email [[36]](https://www.northwestregisteredagent.com/llc/new-york); ask what they cost in the second year.
+- **Who:** you. **Time:** an hour, plus building the page. **Cost:** at Porkbun, $11.81 a year for the .com [[40]](https://porkbun.com/tld/com) and $36 a year for one mailbox [[41]](https://porkbun.com/products/porkbun_email), about $48 together. From comparison sites, not the sellers' own pages: Cloudflare about $11 with forwarding only, Namecheap about $18 to $20, GoDaddy about $23, each a year after the first. **Done:** Jeremy bought igniem.com with one mailbox at Namecheap on December 26, 2026 (#503, 2:30 PM ET), so skip the agent's own web address and email. Northwest says its $39 package includes a web address, hosting and email [[36]](https://www.northwestregisteredagent.com/llc/new-york); ask what they cost in the second year.
 - Apple requires an organization to have a public, working website on its own web address, and a work email at that address. A placeholder or a social media page isn't accepted [[26]](https://developer.apple.com/help/account/membership/program-enrollment/).
 - **Cheapest honest way:** one web address, a simple real page about the LLC and the app, and one mailbox. Buy it only after 2.1 and 2.2 come out clean. **If you're taking the Albany route, don't buy these separately:** see what the package gives you first.
 
@@ -422,8 +423,16 @@ All read December 26, 2026, signed out, unless the line says otherwise. "Vendor"
 37. [Northwest Registered Agent, agent service (vendor)](https://www.northwestregisteredagent.com/registered-agent/new-york), 11:45 AM ET
 38. [LLC Publishers price release, April 3, 2026 (vendor)](https://natlawreview.com/press-releases/new-york-llc-publication-costs-range-395-1795-county-new-industry-data-shows), 11:45 AM ET
 39. [LLC University, publication guide (guide that recommends a vendor)](https://www.llcuniversity.com/new-york-llc/publication-requirements-part-2/), 11:47 AM ET
+40. [Porkbun, .com price (vendor)](https://porkbun.com/tld/com), 1:28 PM ET
+41. [Porkbun, email (vendor)](https://porkbun.com/products/porkbun_email), 1:28 PM ET
 
-**Known only from search results, pages not opened:** Dun & Bradstreet's 30 business days; the status of S6483 and A3546; New York City's $95,000 filing line; the four near trademarks; the forum reports on Apple's conversion time.
+**Added at 1:30 PM ET, for Jeremy's questions of 1:26 PM ET (#503):**
+
+- After the six weeks of notices, a later change to anything in the notice needs "no further or amended publication or republication" [[11]](https://newyork.public.law/laws/n.y._limited_liability_company_law_section_206). A registered agent is optional, so the agent can be dropped with the $30 Certificate of Change.
+- The address for lawsuit papers may be "within or without this state" [[10]](https://newyork.public.law/laws/n.y._limited_liability_company_law_section_203). The county must be in New York.
+- Owners who move don't have to move the LLC. If both leave New York it still needs a New York county for its office, and working from another state can mean registering and paying tax there **(accountant)**.
+
+**Known only from search results, pages not opened:** the prices of Cloudflare, Namecheap and GoDaddy; Dun & Bradstreet's 30 business days; the status of S6483 and A3546; New York City's $95,000 filing line; the four near trademarks; the forum reports on Apple's conversion time.
 {% endraw %}
 
 </div>

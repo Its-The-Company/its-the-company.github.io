@@ -1173,6 +1173,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-25 10:25 PM ET** ((private)): The T-13095 and T-13114 changes of BuilderCanvasModel.swift (branch head 41e1fc65b3) may merge with the code editor, after the usual tests. Any other edit of that file beyond these and the three approved earlier on #653 is asked about first.
 - **2026-12-25 10:31 PM ET** ((private)): Until merges are significantly faster: the coordinator checks each merge at every step, and whatever in the infrastructure slows or breaks merges is found and fixed.
 - **2026-12-25 10:37 PM ET** ((private)): Every study widget, every premade and all thirty looks are to be in the Gallery; the Builder's general functions keep first call on the Builder's files (an Investor, 10:14 PM).
+- **2026-12-25 10:46 PM ET** ((private)): The company may change any file of its own repository without asking for an approve first. Not lifted, since the message speaks of files: charter sections 6, 7 and 11, the bans, and the approve for real money and creative identity. The Mac mini's own permission settings hold until they are changed.
+- **2026-12-26 12:30 AM ET** ((private)): Until the app is live, an app change merges on a short check that catches what would break the whole app; small bugs may reach main meanwhile. The full tests run on main afterwards, and small errors are caught before a TestFlight build. The company changes its merge tools to fit.
 {% endraw %}
 
 </div>

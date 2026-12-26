@@ -65,6 +65,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-25 T-10509 report on three <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> tests. Lesson: count what the tool charges for before blaming the app
 - 12-25 Home drawn (coord/home-drawings), #503. Lesson: when what an item is changes, draw its card again, don't carry over the old one
 - 12-25 T-12237 project row's three problem lines. Lesson: check in the code that what a draft says can still happen
+- 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
 {% endraw %}
 
 

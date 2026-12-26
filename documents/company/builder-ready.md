@@ -5,7 +5,7 @@ section: "documents"
 description: "The company&#x27;s next main milestone until every row is done (Investor an Investor, #503 c8074096453, 2:02 PM ET 12-25: &quot;Keep this plan as a core goal until it is complete: this represents what is left for the Builder\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/builder-ready.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/builder-ready.md</code></span></div><h1>The Builder, ready for the full test of editing a widget</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 66 · Sat Dec 26</span><span><code>ops/plans/builder-ready.md</code></span></div><h1>The Builder, ready for the full test of editing a widget</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -17,7 +17,7 @@ Aims: every dated row on the main app by **Tuesday, December 29**; on that day t
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-25 8:42 PM ET. **In the main app: 4 of 20, none finished until its screen tests and pictures are done.** Since 8:34 PM all work on the Mac mini uses Evan's account (an Investor #503 c8081432815).
+Last changed: 2026-12-26 12:30 AM ET. **In the main app: 5 of 20, none finished until its screen tests and pictures are done.** Since 8:34 PM all work on the Mac mini uses Evan's account (an Investor #503 c8081432815).
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -39,11 +39,11 @@ Last changed: 2026-12-25 8:42 PM ET. **In the main app: 4 of 20, none finished u
 | 13 | Finish the Code screen: keyboard, console and Run | T-8083 | built on Jeremy's account since 4:02 PM 12-25; goes on on Evan's account when that session ends | undated |
 | 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | T-10581 is done: at 9:08 PM 12-25 all 20 tests that can run on a phone passed on the company iPhone. Previews stay switched off until T-7274 proves the rest; it waits for a page two other tasks are changing | Sat 12-26, at risk |
 | 15 | The message box shows on going back to a chat | T-9181 | in the main app; its eleven screen tests in the main app 8:36 PM 12-25, green on an iPhone 18 Pro Simulator; the same run on an iPhone 17e asked for | Sat 12-26 |
-| 16 | Fix with AI on a widget that failed | T-12696 | being built since 3:54 PM 12-25 | Sun 12-27 |
+| 16 | Fix with AI on a widget that failed | T-12696 | in the main app 11:41 PM 12-25; planted-fault run, screen test and pictures owed | tests: Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |
 | 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 0 of 30 in the app; the first five and the typefaces being built since 12-25 | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
 | 19 | The study's widgets, proven and in the Gallery | the lines from T-9863 | 114 of 121 drawn in Layers, 23 in the Gallery; 18 show made-up values, 13 need two phones, 3 need a list of apps, about 60 need the last check, 4 can't be done on iOS | dated Tue 12-29 |
-| 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | 18 of 23 open in Layers; GitHub and Site status being built since 12-25 | dated Tue 12-29 |
+| 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | 18 of 23 open in Layers; the Dice and the Coin are one repeated piece since 12:25 AM 12-26; GitHub and Site status in their merge | dated Tue 12-29 |
 
 </div>
 

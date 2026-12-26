@@ -95,7 +95,7 @@ What can add to it:
 | 4 | Looking for help in PyWidget | Settings has no guide link: its Help group is the tour, and nothing passes the tour in, so the group is hidden | `App/Settings/SettingsView.swift:59, 139-145` | Fact |
 | 5 | Opening an example to learn from | None is a widget, and "save it as a project" names a step I found no control for | `App/Examples.swift:90` | Fact, by search |
 | 6 | Finding PyWidget in iOS's list | The icon is named "&", the steps say "Search for PyWidget", and the extensions are named PyWidget | `ios/project.yml:289, 735, 852` | Fact: the names. What iOS's search finds: not checked |
-| 7 | Two kinds, "Python widget" and "Python location widget" | The wrong one can't show a plain widget | `ios/WidgetLocation/LocationWidget.swift:47, 108-109` | Fact: the lists differ. Judgement: they pick wrong |
+| 7 | Two kinds, "Python widget" and "Python location widget" (one since T-12879, 25 December) | The wrong one can't show a plain widget | `ios/WidgetLocation/LocationWidget.swift:47, 108-109` | Fact: the lists differ. Judgement: they pick wrong |
 | 8 | The placed widget still says "Choose a widget" | Placing is only half; five more touches follow | `state-tokens.json:93-95` | Fact |
 | 9 | "Make my own, no code" | It opens ready-made widgets, although + then Widget opens the Builder | `App/Projects/AppShell.swift:45-56`; `App/Builder/BuilderProducts.swift:161-172` | Fact |
 

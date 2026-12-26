@@ -49,7 +49,7 @@ Typing includes 1 character for iOS's widget search. "About" and "at least" mark
 ## The iOS part, the same for everyone (block H)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The iOS part, the same for everyone (block H), scrolls sideways" data-n="1 3 4" style="--tw:1786px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The iOS part, the same for everyone (block H), scrolls sideways" data-n="1 3 4" style="--tw:1830px" markdown="1">
 
 | No. | What the person does | Taps | iOS touches | Typing | New words | Wait | Choices | Proof |
 |---|---|---|---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Typing includes 1 character for iOS's widget search. "About" and "at least" mark
 | H4 | Taps Add Widget | 0 | 1 | 0 | | | | same test |
 | H5 | Taps search, types the app's name | 0 | 1 | 1 ("&") or 8 ("PyWidget") | "&" | | | same test; `UITests/UITestLaunch.swift:168-186` |
 | H6 | Taps the app's row | 0 | 1 | 0 | | | | same test |
-| H7 | Swipes past "Python location widget" | 0 | 1 | 0 | "Python location widget", "Python widget" | | 2 kinds, each in sizes | `docs/how-it-works/screens.md:132` (iPhone 17e Simulator, 12-03) |
+| H7 | Swipes past "Python location widget" (gone since T-12879, 25 December) | 0 | 1 | 0 | "Python location widget", "Python widget" | | 2 kinds, each in sizes | `docs/how-it-works/screens.md:132` (iPhone 17e Simulator, 12-03) |
 | H8 | Taps Add Widget | 0 | 1 | 0 | | | | `AddWidgetTests.swift` |
 | H9 | Taps Done | 0 | 1 | 0 | "Choose a widget" | The tile says "Choose a widget" | | same; `Shared/WidgetPlacement.swift:696` |
 | H10 | Holds the new widget | 0 | 1 | 0 | | | | `UITests/WidgetKitCheckTests.swift:3826` |
@@ -208,7 +208,7 @@ Projects, unmentioned. Read in the code; no test found.
 "Fact" means the code does this. "Judgement" is my view of what a person would do about it.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Where a person would stop, scrolls sideways" style="--tw:1024px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Where a person would stop, scrolls sideways" style="--tw:1089px" markdown="1">
 
 | Place | Reason | Evidence | Mark |
 |---|---|---|---|
@@ -221,7 +221,7 @@ Projects, unmentioned. Read in the code; no test found.
 | | Someone who chose "ready-made" would think they broke it | | Judgement |
 | Their event doesn't show (A1b) | Any event later than Concert's is hidden on Small | `premade/countdown.py:95-99` | Fact |
 | Finding the app in iOS (H5) | The steps say "Search for PyWidget"; the Home Screen name is "&". In a Simulator run iOS's search matched "&". The phone is unchecked | `GalleryView.swift:92`; `App/Info.plist:11-12`; `documents/app/name.md:85-103` | Fact |
-| The first page in iOS (H7) | "Python location widget" comes first; adding it leads to a list without their widget, or "No location widgets" | `docs/how-it-works/screens.md:132`; `state-tokens.json` | Fact |
+| The first page in iOS (H7), until T-12879 on 25 December | "Python location widget" comes first; adding it leads to a list without their widget, or "No location widgets" | `docs/how-it-works/screens.md:132`; `state-tokens.json` | Fact |
 | Remembering the steps (H1 to H14) | They are three lines of text with no picture, out of sight once the person goes Home | `GalleryAdd.swift:45`; `GalleryView.swift:90-94` | Fact |
 | Opening a shared file cold (C1) | The first-run question covers what they came for | `AppShell.swift:366` | Fact, read only |
 | Make It Mine (C1) | It warns that the code "can use your saved keys, your other projects and the internet" | `ProjectTransfer.swift:448-450` | Fact |

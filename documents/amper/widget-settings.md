@@ -153,6 +153,11 @@ never gets its values (seen in the iPhone 17e Simulator). A row reads only the W
 **Current Location,** a choice inside Place, always follows the phone. A Place offers it with `"current": true`, which also
 declares location.
 
+*Note, 25 December (T-12879, Idris):* "always follows the phone" holds in a test build only. In an App Store build the app
+supplies the place: a new one when PyWidget runs the script open in front, otherwise the last one it saved, which can be old.
+The words a person reads must not say it follows them
+(Location in any widget).
+
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 6: 5. What is a setting, scrolls sideways" style="--tw:554px" markdown="1">
 

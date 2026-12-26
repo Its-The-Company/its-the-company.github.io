@@ -19,6 +19,8 @@ T-1110, Wrenna, 2026-11-02. Reader: the Investors, at submission (Days 47-48). T
 
 **Every row read again on 2026-12-24 (T-12132, Ines), at commit 2c663b8321.** Section 4, "Rows read again", gives each row's answer and the code that decides it at that commit; where its line numbers differ from the tables below, section 4's are the newer. One draft answer changed, by judgement and not by a new fact: row 4, Messaging and Chat, is now **Yes** (section 4). Rows 4 and 13 are asked of the Investors in one question, posted 2026-12-24 with an answer asked by Fri 2027-01-15: (private) (also in section 4).
 
+**One folder fewer since 2026-12-25 (T-12879, Idris).** `WidgetLocation/`, the second widget extension, is gone, so where a row below names it the code is in `Widget/` and `Shared/` now. No answer changes: the location is still the app's own When In Use reading, and in an App Store build the widget extension asks for none.
+
 **Apple's text**, saved signed out under the 2026-10-26 <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span>, no fresh page fetched:
 - Age ratings: https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions, fetched 2026-10-26 1:17 AM ET, `research/inbound/apple/developer.apple.com/help_app-store-connect_reference_app-information_age-ratings-values-and-definitions-e3df83c5.html` (T-0132). Called **AGE** below.
 - Encryption: https://developer.apple.com/documentation/security/complying-with-encryption-export-regulations.md, fetched 2026-10-26 1:17 AM ET, `research/inbound/apple/developer.apple.com/documentation_security_complying-with-encryption-export-regulations.md-d41c9f28.html`. Called **ENC** below.

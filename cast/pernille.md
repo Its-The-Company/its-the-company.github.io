@@ -38,17 +38,20 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13345 picture runs to the MacBook — read 12-26 at b418f73760, CHANGES (prompt words, one Medium), not recorded; next: her mend, a short read.
+- T-13107 Maren's words for changed pieces — 12-26, 37b56a6898 PASS; not recorded by me, three sentences are my own; next: another reader's record, the merge.
+- main-reds read 12-26 (Idris, 74 goldens, a built blank image), 233e79b3ad: PASS, recorded; next: the MacBook run of its two tests, the merge.
 - T-13351 app changes checked in groups — built 12-26, max 3; needs a reader, the merge, a first real group; when 8 pays.
 - T-9429 settle read 12-26 (Idris, GitHub and Site status in Layers), 905973f359: PASS by reading, recorded, never compiled there; next: the merge, a phone. Older: archive.md.
 - T-13140 three tests red on the Mac's 3.15 — 12-26, all the tests' fault; run <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> tests in the widget's start mode; needs a reader and the merge.
-- T-12879 one widget kind, location for any widget — read 12-26, right by itself, NOT recorded: main's new GalleryGetAll.swift calls a name it removes.
+- T-12879 one widget kind, location for any widget — recorded 12-26 at bf9c889035 by reading; next: the merge (first to compile it), an iPhone.
 - T-13198 settled with the Dice — read 12-26, recorded at c876dcc8ea by reading; next: the merge (first to compile it), two Lows.
 - T-7274 a preview starts clean each time — built 12-26, needs a reader and an iPhone SE run; closing an XPC session mid-call is heard late.
-- HOME-1 and HOME-2 read — 12-26, not recorded: two Mediums in step 1, a conflict in step 2.
+- HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded; step 2 PASS, its record waits for step 1's merge and a rebase.
 - HOME-3 and HOME-4, shared data and the split plan — mended 12-26, with the writer and Undo; next: a new reading, the merge.
 - T-13226 ten study widgets for the Gallery — sources mended on study-batch-1; names, tests, copies and <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> go in at the joining, then a phone.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
-- T-10011 Habits and Shortcuts in Layers — b9223732d9 over T-13324 (recorded, merging), no Swift compiled: a reader, the merge; Habits waits for its save channel.
+- T-10011 Habits and Shortcuts in Layers — f01e325123, settled on main 12-26, no Swift compiled: a short read, the merge; Habits waits for its save channel.
 - T-12887 closed row names its function — fifth read 12-25, joined over group 4, 7a417d0c71: PASS by reading, NOT recorded: group 4 on main, a branch of the six, then my record.
 - T-12994 Dice and Coin, iOS's own moves — 0d69d7d9f6 needs a short read, the record, Saturday's merge; lesson: take the test list from the folder; a mend voids older greens.
 - T-12796 settings that follow a value, linked components — group 3 and T-11475 on main 12-25; group 4, rebased on T-13198 at 667ebee15e, waits for a second read, T-13198 on main, a small move.

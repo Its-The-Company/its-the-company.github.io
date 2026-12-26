@@ -156,7 +156,7 @@ Limits of ours that fail the test:
 - **"Every look by hand" isn't true yet.** A Divider has no colour or background. A refresh button has no background or corners.
   A Gauge and a Progress bar have no corners. The last three have no colour without a theme. Task 9 closes these.
 - Animations have no dark colours (not rechecked), and none of these tasks covers it.
-- A location widget has no Setting rows until T-6827.
+- A location widget had no Setting rows until T-6827; since T-12879 it has the same card as every widget.
 
 What the iPhone decides: iOS drops every colour on Tinted and Clear Home Screens (`builder-blocks.md`, T-12560), so all palettes look
 alike there. T-12592 mends solid panels.

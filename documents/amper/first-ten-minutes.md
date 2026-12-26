@@ -79,7 +79,7 @@ What the app does is read in the code (row 6 was seen on a Simulator on 12-03). 
 are my judgement.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Where people would stop, scrolls sideways" data-n="1" style="--tw:664px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Where people would stop, scrolls sideways" data-n="1" style="--tw:680px" markdown="1">
 
 | # | Place | Why |
 |---|---|---|
@@ -88,7 +88,7 @@ are my judgement.
 | 3 | "Write Python" | `print("Hello from main.py")` isn't a widget. Run says "Finished", so it looks done |
 | 4 | Their countdown shows "Concert" | Get brings three made-up events along, and Small shows the soonest |
 | 5 | Finding PyWidget in iOS's list | The steps say "Search for PyWidget". The name under the icon is "&" |
-| 6 | Two kinds of widget in that list | "Python location widget" comes first, and can't show an ordinary widget |
+| 6 | Two kinds of widget in that list (one since T-12879, 25 December) | "Python location widget" came first, and couldn't show an ordinary widget |
 | 7 | Remembering the steps | Three lines of text, gone once they go Home. Our drawings are gone then too |
 | 8 | Opening a shared file for the first time | The first-run question covers the project they came for |
 | 9 | Tapping the finished widget | A ready-made one opens its Python file, not its settings |
@@ -185,7 +185,7 @@ that a widget is placed (02); the button's place in the Builder and the editor, 
 | 6 | A shared project comes before the question, which waits for the next opening | M | `AppShell.swift`, `PyWidgetApp.swift` | | UI test: a cold open with a file |
 | 7 | Get opens the person's copy with Name and Date, or the city, on top; their first event replaces the made-up ones | M | `App/Gallery/GalleryView.swift`, `ProjectsView.swift`, `App/Pages/SettingsPage.swift`, `Core/Sources/PyWidgetCore/PremadeSamples.swift` | question 1 | UI test: an event next month shows on Small |
 | 8 | Place It on My iPhone: the screen with four drawn steps, and the Lock Screen's | M | `App/Gallery/GalleryAdd.swift`, a new view | 2, question 1; share parts with T-12679 | Pictures, light, dark and the largest text size |
-| 9 | A placed widget shows the one last placed from its own screen | M | `WidgetPlacement.swift`, `WidgetLocation/LocationWidget.swift`, `GalleryAdd.swift` | 1, 8, and Maren's word (below) | Placing test: no "Choose a widget", 9 touches; an older empty copy stays as it was |
+| 9 | A placed widget shows the one last placed from its own screen | M | `WidgetPlacement.swift`, `GalleryAdd.swift` | 1, 8, and Maren's word (below) | Placing test: no "Choose a widget", 9 touches; an older empty copy stays as it was |
 | 10 | The same button in the Builder, after Run with the widget's picture, and on a project made yours | M | `App/Builder/`, `PyWidgetApp.swift`, `ProjectsView.swift` | 8, T-11881 | UI test: each of the five ways reaches it |
 | 11 | A tap on a ready-made widget with settings opens them, unless the person chose otherwise | S | `App/WidgetTapRouting.swift` | with T-8092 | Tap tests: no choice made, and "Opens its code" chosen |
 | 12 | "It's on your Home Screen", or "isn't placed yet", when they come back | M | `App/Layouts/PlacedWidgetRead.swift`, `App/Bridge/WidgetWriter.swift`, `ProjectsView.swift` | 8, 11 | Test with a placed widget, a location one, and none |

@@ -181,7 +181,7 @@ This project is made with the Builder, PyWidget's way to make a widget from bloc
 # A design file
 - UTF-8 JSON with no byte order mark: one object with these keys and no others: "schema": "pywidget.blocks", "version": 1, "catalog": 1, "output": the output's name (the file's name before .blocks.json), "theme": the widget's theme, which may be left out (see The theme), "settings": the widget's settings fields, which may be left out (see Settings fields), "control": the widget's Control, which may be left out (see A Control), "sizes": the widget sizes it offers, a list of the widget sizes below, each once, which may be left out (then it offers every size), and "root": the root block.
 - A block is an object with "id" and "block", and no other keys than "title", "set", "look", "show_on", "children" and "corner".
-- If a block already has a "component" key or a "follow" key, leave it exactly as it is, every key in it included, and never write one yourself.
+- If a block already has a "component" key, a "follow" key or a "by_size" key, leave it exactly as it is, every key in it included, and never write one yourself.
 - "id": a lower-case UUID (8-4-4-4-12 hex digits, not all zeros), used once in the file. Keep the ids of the blocks you keep; give each new block a new one.
 - "block": one of the blocks below. The root is a layers block.
 - "title": the person's name for the piece, 1 to 262144 characters.

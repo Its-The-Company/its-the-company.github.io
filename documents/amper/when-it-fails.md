@@ -27,7 +27,8 @@ T-12773, for Wrenna, written 2026-12-24. Everything here is **read in the code**
 | A Gallery preview needs the internet | "You're offline. This shows sample data." | Gallery, a widget's page | No, but the sample still shows | No | `App/Gallery/GalleryView.swift:44` |
 | A Gallery preview failed | "The preview didn't run." with **Try again** | Gallery | Yes | Yes | `App/Gallery/GalleryView.swift:34-35` |
 | Weather has no forecast yet | "Not read yet" / "Open PyWidget to read the forecast." | Home Screen | Yes, but offline it won't help and the card doesn't say so | It opens PyWidget | `premade/weather.py:61, 345-350` |
-| GitHub was never reached | "Not read yet" / "GitHub could not be reached; trying again soon." | Home Screen | It says to wait | Opens the widget's screen | `premade/github.py:285` |
+| GitHub was never reached | "Not read yet" / "GitHub could not be reached; trying again soon." | Home Screen | It says to wait | Opens the widget's screen | `premade/github.py`, `UNREACHED` |
+| GitHub refused before anything was read (since T-9429, 12-25) | "Not read yet" / "GitHub refused for now; trying again later." | Home Screen | It says to wait | Opens the widget's screen | `premade/github.py`, `REFUSED` |
 | The repository can't be read | "Not found" / "{repo} is private or gone." | Home Screen | No | Opens the widget's screen | `premade/github.py:283` |
 | Sites, phone offline | Nothing new: the earlier results stay. With one address, and a phone that doesn't report that it is offline, the site is recorded as down | Home Screen | No | Opens the widget's screen | `premade/sites.py:168-169, 267-275` |
 | City search | Works offline: "Search 7,342 cities stored on this iPhone." | PyWidget | Not a failure | - | `App/Pages/SettingsPage.swift:30` |
@@ -80,7 +81,7 @@ Two limits of these cards:
 | Placed, nobody chose a widget | "Choose a widget" / "Touch and hold this widget, then tap Edit Widget." (small: "Touch and hold, then Edit Widget") | Home Screen | Yes | No: a tap opens PyWidget, and Edit Widget needs a <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> | `states:93-95`; `Widget/PyWidget.swift:300-305` |
 | The same, small round size | "Choose" | Lock Screen | No | No | `states:96` |
 | No project holds a widget, or PyWidget was never opened | "No widgets yet" / "Make one in PyWidget, or get one from its Gallery." | Home Screen | Yes | It opens PyWidget, not the Gallery | `states:98-104`; `Shared/WidgetPlacement.swift:554-563` |
-| The location kind was placed for a plain widget | "No location widgets" / "Make one in PyWidget that uses your location." | Home Screen | It sends them the wrong way | It opens PyWidget | `states:105-111`; `ios/WidgetLocation/LocationWidget.swift:47` |
+| The location kind was placed for a plain widget (can't happen since T-12879, 25 December: one kind) | "No location widgets" / "Make one in PyWidget that uses your location." | Home Screen | It sends them the wrong way | It opens PyWidget | `states:105-111`; `ios/WidgetLocation/LocationWidget.swift:47` |
 | Chosen, but never drawn | "Not drawn yet" / "Open PyWidget to draw it" | Home Screen | Yes | Yes | `states:113-115` |
 | The size has no view, or the saved picture can't be read, or the widget's folder is gone | "No view for this size" | Home Screen | No | Opens the widget's screen, if there is one | `Shared/TreeView.swift:291`; `Shared/WidgetPlacement.swift:824-836` |
 | The script failed and there is no earlier picture | "Script error", "Line N", "Tap to open"; larger sizes add "{Type} in {file}" | Home Screen | Yes | Yes, to the failing line | `states:56-61`; `Shared/StateCardView.swift:53-61` |
@@ -143,7 +144,7 @@ Gap 1's sentence would show for every plain script, so it should appear once, no
 ## Where the code disagrees with something written
 
 - `states` marks several cards as drafts or proposals ("Choose a widget", "Could not run", "Not drawn yet", "Too big to draw"). The Swift code reads this table, so a draft word can be on the screen.
-- The Gallery's steps always say "Python widget" (`App/Gallery/GalleryView.swift:92`). A person's own script that uses location is offered in "Python location widget" too, and no step says so.
+- The Gallery's steps always say "Python widget" (`App/Gallery/GalleryView.swift:92`). A person's own script that uses location is there too since T-12879 (25 December); before that it was in "Python location widget", and no step said so.
 
 ## Follow-ups this file could not settle
 

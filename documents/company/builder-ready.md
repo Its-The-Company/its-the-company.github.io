@@ -37,7 +37,7 @@ Last changed: 2026-12-25 8:42 PM ET. **In the main app: 4 of 20, none finished u
 | 11 | Make a Python function from a layer's setting, and go back | T-13112 | being built since 12-25 | Tue 12-29 |
 | 12 | Scripts and examples open in the Builder and can ask questions | T-11878, T-11879 | to do | undated |
 | 13 | Finish the Code screen: keyboard, console and Run | T-8083 | built on Jeremy's account since 4:02 PM 12-25; goes on on Evan's account when that session ends | undated |
-| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | second try on the company iPhone: 19 of 21, one skipped, one too strict a test; corrected; the last run didn't build at 8:24 PM 12-25, because of an error in a test file (T-13259), whose mend is being proven | Sat 12-26, at risk |
+| 14 | Edit with AI's previews work on the iPhone | T-10581, T-7274 | T-10581 is done: at 9:08 PM 12-25 all 20 tests that can run on a phone passed on the company iPhone. Previews stay switched off until T-7274 proves the rest; it waits for a page two other tasks are changing | Sat 12-26, at risk |
 | 15 | The message box shows on going back to a chat | T-9181 | in the main app; its eleven screen tests in the main app 8:36 PM 12-25, green on an iPhone 18 Pro Simulator; the same run on an iPhone 17e asked for | Sat 12-26 |
 | 16 | Fix with AI on a widget that failed | T-12696 | being built since 3:54 PM 12-25 | Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |

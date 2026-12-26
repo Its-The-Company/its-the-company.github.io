@@ -38,22 +38,25 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-12673 the Layouts group — read 12-26 at 08f099466b, CHANGES (one Medium), not recorded; next: the mend, a short read.
+- T-13319 the app's run records — mend e5ff21954d, 12-26; a refused rename makes shutil.move copy; next: Idris's second read, the merge.
 - T-11783 a land check with no slot — read 12-26, PASS by reading, Lows only; a tools-only change takes no record; next: the merge.
-- T-10072 Edit with AI without its <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> — read 12-26 at a5a1fc6b9f, CHANGES (two Mediums), not recorded; next: his mends, a short read.
+- T-13460 Go Back loses nothing — built 12-26, app never compiled; needs a reader, the merge, Maren's five lines.
+- T-10072 Edit with AI without its <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> — recorded 12-26 at 9f21d61630 by reading, both Mediums closed; next: the merge, the first to compile it.
 - T-13343 runner 70 and launch.py 5 — read 12-26 at fa7e98ad53, CHANGES (one Medium: approve comments wait for a poll's start); next: her mend, a short read.
-- T-13093 older Gallery copies stop asking — built 12-26, known by digest; needs a reader, the merge (first to compile its Swift test), a phone.
+- T-13093 older Gallery copies stop asking — 12-26, 5577caeb23; needs a record of three added digests, the merge (first to compile its Swift test), a phone.
 - T-13340 the light check before a merge — read and mended 12-26 at a46a577fa9; next: Odalys reads my part, the merge.
 - T-13345 picture runs to the MacBook — read 12-26 at b418f73760, CHANGES (prompt words, one Medium), not recorded; next: her mend, a short read.
 - T-13107 Maren's words for changed pieces — 12-26, 37b56a6898 PASS; not recorded by me, three sentences are my own; next: another reader's record, the merge.
-- T-13351 app changes checked in groups — built 12-26, max 3; needs a reader, the merge, a first real group; when 8 pays.
+- T-13351 app changes checked in groups — 12-26: first a mend of main's hole (a commit made during a check), a branch of its own; then groups, off.
 - T-9429 settle read 12-26 (Idris, GitHub and Site status in Layers), 905973f359: PASS by reading, recorded, never compiled there; next: the merge, a phone. Older: archive.md.
 - T-13140 three tests red on the Mac's 3.15 — 12-26, all the tests' fault; run <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> tests in the widget's start mode; needs a reader and the merge.
 - T-12879 one widget kind, location for any widget — recorded 12-26 at bf9c889035 by reading; next: the merge (first to compile it), an iPhone.
 - T-13198 settled with the Dice — read 12-26, recorded at c876dcc8ea by reading; next: the merge (first to compile it), two Lows.
 - T-7274 a preview starts clean each time — built 12-26, needs a reader and an iPhone SE run; closing an XPC session mid-call is heard late.
-- HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded again at de292da407 after a red merge (an untyped `catch`); step 2 PASS, its record waits for step 1's merge and a rebase.
+- HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded again at de292da407 after a red merge (an untyped `catch`); step 2 recorded again after its rebase at d57af8b232; next: its merge, the first to compile it.
 - HOME-3 and HOME-4, shared data and the split plan — mended 12-26, with the writer and Undo; next: a new reading, the merge.
-- T-13226 ten study widgets for the Gallery — sources mended on study-batch-1; names, tests, copies and <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> go in at the joining, then a phone.
+- T-13226 ten study widgets for the Gallery — joined with T-13313, my mends of Wrenna's reading in; next: her read, the merge, a phone, the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
 - T-10011 Habits and Shortcuts in Layers — 8bb59cf34f, settled again 12-26 after a red merge, no Swift compiled: a short read, the merge; Habits waits for its save channel.
 - T-12887 closed row names its function — recorded 12-26 at 269bb8b18f, its five tests green on the MacBook; next: the merge (one doc clash), Maren's look.

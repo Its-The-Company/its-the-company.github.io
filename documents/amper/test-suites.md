@@ -89,7 +89,7 @@ T-9777, T-9863), widget statuses change. The features a suite tests don't change
 | Live data | Storage (Python premade); Steps and floors (Python premade); Next 24 hours (Python premade); Day phases (Python premade) | progress, chart, data-device, data-motion, data-web, timed-screens, set-time |
 | Taps and buttons | Habit tracker (Python premade); Shortcuts launcher (Python premade); Dice and coin (Python premade); Patterns (Python premade (a test build adds its Layers copy too)); Now (Python premade, internal TestFlight builds only) | tap-row, tap-shortcut, press-play, motion-loop, tap-app |
 | Together | Chess (Python premade (a test build adds its Layers copy too)); House jobs (housemates' chore board) (study design, in Layers once T-9863 lands) | board, button-run, board-tap, online-game, shared, shared-type |
-| Builder extras | Control toggle (study design, in Layers once T-9863 lands); Days since (Lock Screen trio) (study design, in Layers once T-9863 lands); Snippets clipboard (study design, in Layers once T-9863 lands); Top story (study design, in Layers once T-9863 lands); To-do note (study design, in Layers once T-9863 lands) | control, button-rule, set-symbol, button-copy, image, tap-web, list, fade, shadow, strikethrough |
+| Builder extras | Control toggle (study design, in Layers once T-9863 lands); Days since (study design, in Layers once T-9863 lands); Snippets clipboard (study design, in Layers once T-9863 lands); Top story (study design, in Layers once T-9863 lands); To-do note (study design, in Layers once T-9863 lands) | control, button-rule, set-symbol, button-copy, image, tap-web, list, fade, shadow, strikethrough |
 
 </div>
 
@@ -172,11 +172,11 @@ Edit, Add Widget, PyWidget, the widget's name.
 1. **Control toggle.** Open Control Center, Edit, Add a Control, PyWidget's Python Switch, and choose Focus lamp. Tap
    it. It turns on and off, and its symbol and words follow.
 2. **Days since, on the Lock Screen** (round, rectangular and the one line) and as a Small widget. Pick its symbol on
-   its Page. Tap Small to mark the thing done: the count goes back to 0 days.
+   its Page. It says "Not yet" until the first tap. Tap Did it today on Small: the count is 0 days.
 3. **Snippets clipboard, Medium.** Tap a row, then paste in Notes. The row's words are pasted.
 4. **Top story, Medium.** The top story's picture is beside its headline. Tap the headline. PyWidget comes forward for
    a moment, then the story opens in the browser.
-5. **To-do note, Small.** The note's paper fades from pale to deeper yellow, and the note sits on a soft shadow. Tap a
+5. **To-do note, Small.** Add up to three lines in Setup first; it starts with none. The note's paper fades from pale to deeper yellow, and the note sits on a soft shadow. Tap a
    line: a tick fills its circle and its words are struck through. Tap it again: the line comes back.
 
 ## Coverage: every feature and the widget that tests it
@@ -229,7 +229,7 @@ Edit, Add Widget, PyWidget, the widget's name.
 | Settings: a list you add to, or pick one from (`set-list`) | Page settings | 24 | Distance to a saved place |
 | Settings: a place (`set-place`) | Page settings | 6 | Sky |
 | Settings: a time, a date or days of the week (`set-time`) | Page settings | 2 | Day phases |
-| Settings: a colour, a symbol or an app (`set-symbol`) | Page settings | 5 | Days since (Lock Screen trio) |
+| Settings: a colour, a symbol or an app (`set-symbol`) | Page settings | 5 | Days since |
 | Your location (`data-location`) | Data from the phone and the web | 2 | Distance to a saved place |
 | Steps from Motion & Fitness (`data-motion`) | Data from the phone and the web | 1 | Steps and floors |
 | The phone's own facts (storage, battery) (`data-device`) | Data from the phone and the web | 2 | Storage |
@@ -267,7 +267,7 @@ It is Sticky note made into a short list:
   struck through (`strikethrough_from` on the item's `done`), and its circle becomes a tick. What is done is kept in
   the widget's state for the day.
 
-Its folder has the design, the data function with stand-in lines, a code-drawn mockup and its verdict, and it is in
+Its folder has the design, the data function (no lines of its own since 12-26, T-13328), a code-drawn mockup and its verdict, and it is in
 the survey's tables (time: 26 widgets, 121 in all). `pywidget/tests/test_feature_coverage.py` compiles it, draws it
 at Small from its `data.py` with one line done, and checks that the tree validates and holds one fade, one shadow and
 the three lines' strikethrough (one on). The survey's own test (`tests/widgets/test_survey_on_main.py`) compiles, draws and validates it with the other 116. It opens in Layers with
@@ -293,7 +293,8 @@ shadow or struck-through words either.
 
 ## Every widget and its features
 
-The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note.
+The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note. The rows of the ten study widgets that
+T-13328 changed are its output on 12-26.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 3: Every widget and its features, scrolls sideways" style="--tw:1185px" markdown="1">
@@ -339,8 +340,8 @@ The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note.
 | `aesthetic/sunflower-spiral` | Sunflower | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, motion-loop |
 | `aesthetic/spirograph-lock` | Spirograph | study design, in Layers once T-9863 lands | 2: lock-circular, motion-loop |
 | `aesthetic/lissajous-clock` | Lissajous clock | study design, in Layers once T-9863 lands | 3: size-medium, theme, motion-loop |
-| `aesthetic/season-tree` | Season tree | study design, in Layers once T-9863 lands | 3: size-medium, theme, motion-loop |
-| `aesthetic/gradient-sky-date` | Sky gradient | study design, in Layers once T-9863 lands | 3: size-small, standby, theme |
+| `aesthetic/season-tree` | Season tree | study design, in Layers once T-9863 lands | 4: size-medium, theme, motion-loop, set-words |
+| `aesthetic/gradient-sky-date` | Sky gradient | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, set-words |
 | `aesthetic/invisible-note` | Invisible note | study design, in Layers once T-9863 lands | 3: size-small, standby, theme |
 | `aesthetic/weather-ridges` | Weather ridges | study design, in Layers once T-9863 lands | 4: size-medium, theme, motion-loop, set-place |
 | `aesthetic/moire-rings` | Moiré | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, motion-loop |
@@ -402,11 +403,11 @@ The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note.
 | `time/word-clock` | Word clock | study design, in Layers once T-9863 lands | 2: size-large, board |
 | `time/world-clock-board` | World clock board | study design, in Layers once T-9863 lands | 4: size-large, symbol, board, zones |
 | `time/two-zones-inline` | Two zones | study design, in Layers once T-9863 lands | 2: lock-inline, symbol |
-| `time/overlap-clocks` | Overlap clocks | study design, in Layers once T-9863 lands | 6: size-medium, theme, chart, list, zones, set-list |
+| `time/overlap-clocks` | Shared hours | study design, in Layers once T-9863 lands | 6: size-medium, theme, chart, list, zones, set-list |
 | `time/countdown-events` | Countdown | study design, in Layers once T-9863 lands | 7: size-small, size-medium, standby, theme, symbol, list, set-list |
-| `time/day-progress` | Day progress | study design, in Layers once T-9863 lands | 3: size-medium, theme, progress |
+| `time/day-progress` | Day, week, month, year | study design, in Layers once T-9863 lands | 4: size-medium, theme, progress, set-words |
 | `time/trip-countdown-circular` | Trip countdown | study design, in Layers once T-9863 lands | 2: lock-circular, chart |
-| `time/month-calendar` | Month | study design, in Layers once T-9863 lands | 3: size-small, standby, board |
+| `time/month-calendar` | Month | study design, in Layers once T-9863 lands | 6: size-small, standby, theme, board, set-words, set-list |
 | `time/week-planner-xl` | Week planner | study design, in Layers once T-9863 lands | 5: size-xl, theme, list, empty, set-list |
 | `time/todo-checklist` | To-do | study design, in Layers once T-9863 lands | 8: size-large, theme, symbol, progress, board, strikethrough, board-tap, set-list |
 | `time/todays-three` | Today's three | study design, in Layers once T-9863 lands | 6: size-small, standby, theme, board, board-tap, set-list |
@@ -421,10 +422,10 @@ The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note.
 | `time/next-event-rect` | Next event | study design, in Layers once T-9863 lands | 2: lock-rectangular, live-time |
 | `time/journal-prompt` | Prompt | study design, in Layers once T-9863 lands | 4: size-small, standby, tap-row, button-run |
 | `time/sticky-note` | Sticky note | study design, in Layers once T-9863 lands | 5: size-small, standby, shadow, set-words, set-symbol |
-| `time/todo-note` | To-do note | study design, in Layers once T-9863 lands | 9: size-small, standby, symbol, list, fade, shadow, strikethrough, button-run, set-list |
+| `time/todo-note` | To-do note | study design, in Layers once T-9863 lands | 10: size-small, standby, theme, symbol, list, fade, shadow, strikethrough, button-run, set-list |
 | `tools/tally-counter` | Tally counter | study design, in Layers once T-9863 lands | 6: size-small, lock-circular, standby, theme, button-rule, set-words |
-| `tools/water-tally` | Water tally (plain count) | study design, in Layers once T-9863 lands | 9: size-small, lock-circular, lock-inline, standby, theme, symbol, gauge, button-run, button-rule |
-| `tools/days-since` | Days since (Lock Screen trio) | study design, in Layers once T-9863 lands | 11: size-small, lock-circular, lock-rectangular, lock-inline, standby, theme, symbol, live-time, button-run, set-words, set-symbol |
+| `tools/water-tally` | Water tally | study design, in Layers once T-9863 lands | 10: size-small, lock-circular, lock-inline, standby, theme, symbol, gauge, list, button-run, set-words |
+| `tools/days-since` | Days since | study design, in Layers once T-9863 lands | 10: size-small, lock-circular, lock-rectangular, lock-inline, standby, theme, symbol, button-run, set-words, set-symbol |
 | `tools/unit-table` | Unit conversion table | study design, in Layers once T-9863 lands | 6: size-medium, size-large, lock-inline, theme, list, set-words |
 | `tools/decision-picker` | Decision picker | study design, in Layers once T-9863 lands | 9: size-small, size-medium, standby, theme, symbol, list, button-run, set-words, set-list |
 | `tools/quote-card` | Quote of the day | study design, in Layers once T-9863 lands | 6: size-medium, size-large, lock-rectangular, theme, symbol, set-words |

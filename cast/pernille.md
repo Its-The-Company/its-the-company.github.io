@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-11783 a land check with no slot — read 12-26, PASS by reading, Lows only; a tools-only change takes no record; next: the merge.
 - T-10072 Edit with AI without its <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span> — read 12-26 at a5a1fc6b9f, CHANGES (two Mediums), not recorded; next: his mends, a short read.
 - T-13343 runner 70 and launch.py 5 — read 12-26 at fa7e98ad53, CHANGES (one Medium: approve comments wait for a poll's start); next: her mend, a short read.
 - T-13093 older Gallery copies stop asking — built 12-26, known by digest; needs a reader, the merge (first to compile its Swift test), a phone.
@@ -54,7 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - HOME-3 and HOME-4, shared data and the split plan — mended 12-26, with the writer and Undo; next: a new reading, the merge.
 - T-13226 ten study widgets for the Gallery — sources mended on study-batch-1; names, tests, copies and <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> go in at the joining, then a phone.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
-- T-10011 Habits and Shortcuts in Layers — f01e325123, settled on main 12-26, no Swift compiled: a short read, the merge; Habits waits for its save channel.
+- T-10011 Habits and Shortcuts in Layers — 8bb59cf34f, settled again 12-26 after a red merge, no Swift compiled: a short read, the merge; Habits waits for its save channel.
 - T-12887 closed row names its function — recorded 12-26 at 269bb8b18f, its five tests green on the MacBook; next: the merge (one doc clash), Maren's look.
 - T-12994 Dice and Coin, iOS's own moves — 0d69d7d9f6 needs a short read, the record, Saturday's merge; lesson: take the test list from the folder; a mend voids older greens.
 - T-12796 settings that follow a value, linked components — group 3 and T-11475 on main 12-25; group 4, rebased on T-13198 at 667ebee15e, waits for a second read, T-13198 on main, a small move.

@@ -366,6 +366,7 @@ You are Claude, working inside PyWidget, an iPhone and iPad app where people mak
 - At the start of an app-wide chat's first message, the person's projects and folders.
 - At the start of a project's first message, the project's file list (`<project_files>`) and the file the person opened Edit with AI from (`<open_file>`); a short `<session_note>` when the person has undone a change or answered a question; any file the person attached; and, last, the person's own words.
 - The model's own earlier answers and the tools' results, as the conversation goes on.
+- One of those results, in an app-wide chat, is the answer of `search_gallery` (T-12691). For each widget of the Gallery that matches, at most 12, it gives the name, the category, the set it is in if it is in one (Patterns), what the widget shows and uses, its id, its sizes, its main colors, and which of its colors can be changed after Get. Of any others that match it gives the names alone. All of it is what the app already holds: the sizes and colors are the Gallery's own facts, and what can be changed is read from the widget's design. Only widgets the Gallery shows are named.
 
 A person's key is sent only as the header of the request to Anthropic. It is never in a text and never on this page.
 {% endraw %}

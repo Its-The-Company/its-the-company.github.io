@@ -113,8 +113,9 @@ Current, the big button of frame 8 is Make Current. The drawings leave out the p
 
 - **Widgets: yes.** The Builder's shapes take curves, and any piece can turn, so a flower can be drawn today. A study of ours did
   it. Nobody has asked Claude for one yet, so how good it looks is a guess.
-- **The Gallery: little.** Searching "floral" finds nothing. Two things come near: Sunflower Spiral, one of eight drawings the
-  AI's search doesn't look at, and Day Rose, a choice inside the widget Patterns.
+- **The Gallery: little.** Searching "floral" or "flower" finds two drawings, Rose and Sunflower, each a widget of its own on
+  the Patterns card (T-12691). Neither is a picture of a flower: one is a curve with petals, the other a sunflower's seeds as
+  dots.
 - **A Gallery widget in floral colors, as in frame 3:** after the layout's theme, steps 14, 29 and 30. Until then it keeps its own.
 - **Icons: not yet.** Nothing in the app draws one. It takes steps 32 to 35.
 

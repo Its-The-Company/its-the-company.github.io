@@ -69,7 +69,7 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 | play/thinking-of-you | `send` | the ready-made Save to shared; done in T-9931 |
 | **A new operation: 3** | | |
 | play/score-table | `reset`: four scores to 0, the round to 1 | Clear of five values, with starts |
-| tools/scoreboard | `new_game`: forgets the scores | Clear of six values |
+| tools/scoreboard | `new_game`: forgets the scores | Clear of one value (six until 26 December; T-13313 saves the scores by name, under one) |
 | tools/<span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span>-note | `parked_now`: saves the time | Set to the time now, shown as "3 hours ago" |
 | **A value for each row: 3** | | |
 | tools/packing-list | `tick`: ticks the tapped row | On and off, this row's; How many; the bar |
@@ -257,7 +257,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 
 | Cap | Today | Now | Why |
 |---|---|---|---|
-| Operations in one tap | 8 | stays | the most a design needs is 6, scoreboard's Clear |
+| Operations in one tap | 8 | stays | the most a design needed is 6, scoreboard's Clear until 26 December (T-13313) |
 | One operation | 1,024 bytes | stays | the tapped item isn't in it. It is in the tap's args, which have 1,024 of their own |
 | A saved value's name | 32 letters | stays | a row's name is in the value, not in the key |
 | A list that Set to writes | 64 pieces | stays | what fits in 1,024 bytes |

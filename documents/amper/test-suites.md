@@ -216,7 +216,7 @@ Edit, Add Widget, PyWidget, the widget's name.
 | A refresh button that runs it again (`refresh`) | Time and live data | 23 | Sky |
 | Sample data or a plain line when it has nothing yet (`empty`) | Time and live data | 24 | Sky |
 | A tap on the widget opens PyWidget at its Page (`tap-page`) | Taps and buttons | 23 | Sky |
-| A tap on one row opens PyWidget at that row (`tap-row`) | Taps and buttons | 2 | Habit tracker |
+| A tap on one row opens PyWidget at that row (`tap-row`) | Taps and buttons | 1 | Habit tracker |
 | A tap opens a web page (`tap-web`) | Taps and buttons | 3 | Top story |
 | A tap opens another app (`tap-app`) | Taps and buttons | 7 | Now |
 | A tap runs a Shortcut (`tap-shortcut`) | Taps and buttons | 4 | Shortcuts launcher |
@@ -293,8 +293,8 @@ shadow or struck-through words either.
 
 ## Every widget and its features
 
-The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note. The rows of the ten study widgets that
-T-13328 changed are its output on 12-26.
+The script's `--widgets` output: 146 candidates, on 12-16 with the To-do note. The rows of the study widgets that
+T-13226, T-13313 and T-13328 changed are its output on 12-26.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 3: Every widget and its features, scrolls sideways" style="--tw:1185px" markdown="1">
@@ -338,7 +338,7 @@ T-13328 changed are its output on 12-26.
 | `aesthetic/truchet-wave` | Truchet wave | study design, in Layers once T-9863 lands | 3: size-medium, theme, motion-loop |
 | `aesthetic/gravel-xl` | Gravel | study design, in Layers once T-9863 lands | 3: size-xl, theme, motion-loop |
 | `aesthetic/sunflower-spiral` | Sunflower | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, motion-loop |
-| `aesthetic/spirograph-lock` | Spirograph | study design, in Layers once T-9863 lands | 2: lock-circular, motion-loop |
+| `aesthetic/spirograph-lock` | Star curve | study design, in Layers once T-9863 lands | 2: lock-circular, motion-loop |
 | `aesthetic/lissajous-clock` | Lissajous clock | study design, in Layers once T-9863 lands | 3: size-medium, theme, motion-loop |
 | `aesthetic/season-tree` | Season tree | study design, in Layers once T-9863 lands | 4: size-medium, theme, motion-loop, set-words |
 | `aesthetic/gradient-sky-date` | Sky gradient | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, set-words |
@@ -398,9 +398,9 @@ T-13328 changed are its output on 12-26.
 | `play/chore-board` | House jobs (housemates' chore board) | study design, in Layers once T-9863 lands | 10: size-large, theme, symbol, chart, list, board, board-tap, set-list, shared, shared-type |
 | `play/signals` | Signals (a shared board of symbols) | study design, in Layers once T-9863 lands | 8: size-medium, theme, symbol, list, live-time, empty, button-run, shared |
 | `play/score-table` | Game night (score keeper) | study design, in Layers once T-9863 lands | 5: size-xl, theme, button-run, button-rule, set-words |
-| `time/analog-clock` | Analog clock | study design, in Layers once T-9863 lands | 4: size-small, standby, list, pointer |
-| `time/flip-clock-standby` | Flip clock | study design, in Layers once T-9863 lands | 2: size-small, standby |
-| `time/word-clock` | Word clock | study design, in Layers once T-9863 lands | 2: size-large, board |
+| `time/analog-clock` | Analog clock | study design, in Layers once T-9863 lands | 5: size-small, standby, theme, list, pointer |
+| `time/flip-clock-standby` | Flip clock | study design, in Layers once T-9863 lands | 3: size-small, standby, theme |
+| `time/word-clock` | Word clock | study design, in Layers once T-9863 lands | 3: size-large, theme, board |
 | `time/world-clock-board` | World clock board | study design, in Layers once T-9863 lands | 4: size-large, symbol, board, zones |
 | `time/two-zones-inline` | Two zones | study design, in Layers once T-9863 lands | 2: lock-inline, symbol |
 | `time/overlap-clocks` | Shared hours | study design, in Layers once T-9863 lands | 6: size-medium, theme, chart, list, zones, set-list |
@@ -417,13 +417,13 @@ T-13328 changed are its output on 12-26.
 | `time/focus-timer` | Focus | study design, in Layers once T-9863 lands | 8: size-medium, lock-rectangular, theme, symbol, progress, chart, live-time, button-run |
 | `time/time-since` | Time since | study design, in Layers once T-9863 lands | 6: size-medium, theme, symbol, board, live-time, board-tap |
 | `time/sky` | Sky | study design, in Layers once T-9863 lands | 7: size-large, theme, symbol, list, fade, live-time, zones |
-| `time/moon-phase` | Moon | study design, in Layers once T-9863 lands | 4: size-small, lock-circular, standby, live-time |
+| `time/moon-phase` | Moon | study design, in Layers once T-9863 lands | 5: size-small, lock-circular, standby, theme, live-time |
 | `time/school-timetable` | Timetable | study design, in Layers once T-9863 lands | 6: size-medium, theme, symbol, list, live-time, timed-screens |
 | `time/next-event-rect` | Next event | study design, in Layers once T-9863 lands | 2: lock-rectangular, live-time |
-| `time/journal-prompt` | Prompt | study design, in Layers once T-9863 lands | 4: size-small, standby, tap-row, button-run |
-| `time/sticky-note` | Sticky note | study design, in Layers once T-9863 lands | 5: size-small, standby, shadow, set-words, set-symbol |
+| `time/journal-prompt` | Prompt | study design, in Layers once T-9863 lands | 4: size-small, standby, theme, button-run |
+| `time/sticky-note` | Sticky note | study design, in Layers once T-9863 lands | 6: size-small, standby, theme, shadow, set-words, set-symbol |
 | `time/todo-note` | To-do note | study design, in Layers once T-9863 lands | 10: size-small, standby, theme, symbol, list, fade, shadow, strikethrough, button-run, set-list |
-| `tools/tally-counter` | Tally counter | study design, in Layers once T-9863 lands | 6: size-small, lock-circular, standby, theme, button-rule, set-words |
+| `tools/tally-counter` | Tally counter | study design, in Layers once T-9863 lands | 7: size-small, lock-circular, standby, theme, symbol, button-rule, set-words |
 | `tools/water-tally` | Water tally | study design, in Layers once T-9863 lands | 10: size-small, lock-circular, lock-inline, standby, theme, symbol, gauge, list, button-run, set-words |
 | `tools/days-since` | Days since | study design, in Layers once T-9863 lands | 10: size-small, lock-circular, lock-rectangular, lock-inline, standby, theme, symbol, button-run, set-words, set-symbol |
 | `tools/unit-table` | Unit conversion table | study design, in Layers once T-9863 lands | 6: size-medium, size-large, lock-inline, theme, list, set-words |
@@ -432,21 +432,21 @@ T-13328 changed are its output on 12-26.
 | `tools/art-frame` | Art frame (code-drawn print) | study design, in Layers once T-9863 lands | 7: size-small, size-large, standby, theme, list, pointer, set-words |
 | `tools/qr-card` | QR code card | study design, in Layers once T-9863 lands | 5: size-small, standby, theme, image, set-words |
 | `tools/wifi-card` | Wi-Fi password card | study design, in Layers once T-9863 lands | 5: size-medium, theme, symbol, image, set-words |
-| `tools/snippets` | Snippets clipboard | study design, in Layers once T-9863 lands | 7: size-medium, size-large, theme, symbol, list, button-copy, set-list |
+| `tools/snippets` | Snippets clipboard | study design, in Layers once T-9863 lands | 8: size-medium, size-large, theme, symbol, list, empty, button-copy, set-list |
 | `tools/parked-note` | Where I <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> | study design, in Layers once T-9863 lands | 7: size-small, lock-rectangular, standby, theme, live-time, button-run, set-words |
 | `tools/shortcut-toggles` | Shortcut toggles | study design, in Layers once T-9863 lands | 5: size-medium, theme, symbol, tap-shortcut, button-rule |
 | `tools/shortcuts-launcher` | Shortcuts launcher | study design, in Layers once T-9863 lands | 10: size-small, size-medium, size-large, lock-circular, standby, theme, symbol, list, tap-shortcut, set-list |
 | `tools/launcher-mosaic` | Mosaic launcher | study design, in Layers once T-9863 lands | 6: size-medium, size-large, theme, symbol, list, tap-app |
 | `tools/launcher-dial` | Dial launcher | study design, in Layers once T-9863 lands | 6: size-large, theme, symbol, list, pointer, tap-app |
 | `tools/launcher-lock` | Lock Screen app launcher | study design, in Layers once T-9863 lands | 7: lock-circular, lock-rectangular, theme, symbol, tap-app, set-words, set-symbol |
-| `tools/scoreboard` | Board game scoreboard | study design, in Layers once T-9863 lands | 8: size-medium, size-large, theme, symbol, button-run, button-rule, set-words, set-list |
-| `tools/packing-list` | Packing checklist | study design, in Layers once T-9863 lands | 8: size-large, theme, symbol, progress, list, button-run, set-words, set-list |
-| `tools/bill-split` | Bill split calculator | study design, in Layers once T-9863 lands | 4: size-medium, theme, button-run, set-words |
+| `tools/scoreboard` | Board game scoreboard | study design, in Layers once T-9863 lands | 8: size-medium, size-large, theme, symbol, list, button-run, set-words, set-list |
+| `tools/packing-list` | Packing checklist | study design, in Layers once T-9863 lands | 9: size-large, theme, symbol, progress, list, empty, button-run, set-words, set-list |
+| `tools/bill-split` | Bill split calculator | study design, in Layers once T-9863 lands | 5: size-medium, theme, symbol, button-run, set-words |
 | `tools/mute-reminder` | Meeting mute reminder | study design, in Layers once T-9863 lands | 8: size-small, lock-rectangular, standby, theme, symbol, live-time, set-words, set-list |
 | `tools/standby-nightstand` | Nightstand buttons (StandBy) | study design, in Layers once T-9863 lands | 7: size-small, standby, theme, symbol, tap-shortcut, set-words, set-symbol |
 | `tools/control-toggle` | Control toggle | study design, in Layers once T-9863 lands | 4: control, theme, symbol, button-rule |
-| `tools/desk-sign` | Desk sign (settings showcase) | study design, in Layers once T-9863 lands | 7: size-small, size-medium, standby, theme, symbol, set-words, set-symbol |
-| `tools/widget-ruler` | Widget ruler | study design, in Layers once T-9863 lands | 5: size-large, size-xl, theme, list, set-words |
+| `tools/desk-sign` | Desk sign | study design, in Layers once T-9863 lands | 7: size-small, size-medium, standby, theme, symbol, set-words, set-symbol |
+| `tools/widget-ruler` | Widget ruler | study design, in Layers once T-9863 lands | 4: size-large, size-xl, theme, list |
 
 </div>
 {% endraw %}

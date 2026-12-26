@@ -33,7 +33,7 @@ an Investor, #503 c7770468508, 7:22 AM ET 12-16, on gap F6:
 ## How it is today
 
 - **The file can say it:** `by_size` holds a layer's rows for one size, over its own (`design.py:860`), and the compiled view draws them (`compiler.py:2101`).
-- **The app can't open it** (`Core/Sources/PyWidgetCore/BuilderDesignReader.swift:659`). Branch T-10028-reader can, and merges but for `builder-blocks.md` (tried).
+- **The app opens it too** since T-13324 (12-26; `Core/Sources/PyWidgetCore/BuilderDesignReader.swift`, `by_size`). It couldn't when this page was written.
 - **The panel** reads with `layer(id)` and writes with `style` and `setSetting`, for every size (`BuilderCanvasModel.swift:1166`, `:1177`, `:1189`).
 - **Faults, each tried:** `{"systemSmall": null}` crashes the compile (`design.py:879`). A layer with its own size gives its Animation a blank frame. A rename misses a Button's row at one size (`rename.py:928`), and any Board. A Shape's 500 points take 43 KB at one size, not 8 (`design.py:1064`).
 

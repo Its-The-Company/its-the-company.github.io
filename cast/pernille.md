@@ -42,7 +42,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13516 room in the project file — built 12-26, 7270a33c78; its app test never compiled; next: a reader, the merge.
 - Small mends of 12-26 — read at 959222bbf591, PASS by reading, recorded; next: the merge (first to compile it).
 - T-12682 Background… in a layout's menu — read 12-26, CHANGES (one High), built twice; next: Idris picks a build.
-- T-12673 the Layouts group — read 12-26 at 08f099466b, CHANGES (one Medium), not recorded; next: the mend, a short read.
+- T-12673 the Layouts group — third read 12-26, c651db0690, PASS by reading, recorded; next: the merge (first to compile it), the joins.
 - T-13319 the app's run records — mend e5ff21954d, 12-26; a refused rename makes shutil.move copy; next: Idris's second read, the merge.
 - T-11783 a land check with no slot — read 12-26, PASS by reading, Lows only; a tools-only change takes no record; next: the merge.
 - T-13460 Go Back loses nothing — mended 12-26, a4bc87de33; type-checked, Builder tests never run; next: a reader's record, the merge, one line for Maren.
@@ -50,7 +50,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13343 runner 70 and launch.py 5 — read 12-26 at fa7e98ad53, CHANGES (one Medium: approve comments wait for a poll's start); next: her mend, a short read.
 - T-13093 older Gallery copies stop asking — 12-26, 5577caeb23; needs a record of three added digests, the merge (first to compile its Swift test), a phone.
 - T-13340 the light check before a merge — read and mended 12-26 at a46a577fa9; next: Odalys reads my part, the merge.
-- T-13462 three widgets true all day — built 12-26, with part of T-12181; needs a reader and the merge (first to compile its Swift pin).
+- T-13462 three widgets true all day — one commit on main 12-26, read by Idris before the join; next: a new record, the merge (first to compile its Swift pin).
 - T-13345 picture runs to the MacBook — read 12-26 at b418f73760, CHANGES (prompt words, one Medium), not recorded; next: her mend, a short read.
 - T-13107 Maren's words for changed pieces — 12-26, 37b56a6898 PASS; not recorded by me, three sentences are my own; next: another reader's record, the merge.
 - T-13351 app changes checked in groups — 12-26: first a mend of main's hole (a commit made during a check), a branch of its own; then groups, off.

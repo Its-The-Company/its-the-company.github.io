@@ -78,6 +78,10 @@ S.stop(clearTimer); out.className = 'cv-state' + (kind ? ' cv-' + kind : ''); ou
 if (ms) clearTimer = later(() => { out.className = 'cv-state'; out.textContent = ''; }, ms);
 };
 send.onclick = (ev) => { if (ev && ev.preventDefault) ev.preventDefault(); o.send(); };
+on(ta, 'keydown', (ev) => {
+if (ev.key !== 'Enter' || !(ev.ctrlKey || ev.metaKey) || ev.isComposing) return;
+ev.preventDefault(); if (!ev.repeat && !send.disabled) o.send();
+});
 return c;
 };
 })();

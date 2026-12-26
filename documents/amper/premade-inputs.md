@@ -1425,6 +1425,29 @@ habit buttons are the only counted instances in any premade.
 
 ### 9.2 Habit tracker: Done today
 
+**What exists (T-10011, Pernille, 2026-12-25).** The Builder design (`habits.blocks.json`) draws the button; the Python
+premade's own views don't. The app carries the file, but Get's copy stays the premade's own Python, for a tap can't save yet. Where it
+differs from the text below:
+- **Built, in `habits.py`:** `stored` in `read()`; `mark_op` (the checks on a tap's args, giving the operation or
+  nothing); `apply_op` (the operation on the file's data; here and not in `_premade.py`, because a Gallery copy carries
+  the frozen `premade_v1`); `check`, the button's function. The shared cases are
+  `pywidget/tests/fixtures/premade_ops.json`.
+- **`check` raises for a mark it can't save.** There is no `ui._premade_op`, slot, `premade_op` in the document or
+  writer in the app, so nothing is written and the button does not turn. `test_premade_design_gate` fails if Habits
+  joins `PremadeDesigns.held` while it raises.
+- **The args come as a List row's do**, `{"index", "item"}`: `habit`, `day` and `done` are in `item`, with the row's
+  words. The function's time limit is the Builder's 1 s, not 0.5.
+- **The channel must take a Gallery copy.** Below it is first-party only (`pywidget.premade.` ids), but the design only
+  ever runs in a copy, `<project id>.habits`, a widget of the person's own project, whose file the app's writer has to
+  find. That is a decision for the build of the channel: it opens the operation to code a person can edit.
+- **The layouts** make room for the refresh button (T-5816, newer than this section). Medium keeps its head; Large has
+  each button beside its habit's name and dots and keeps the best streak; Small's button sits at the foot of the
+  streak. The dots are 8 pt symbols on Medium and Large. By the estimates (none measured), on the smallest phone
+  Small's button is about 10 pt under the refresh button's tap area, not 12. The largest-text steps are not built: a
+  Builder layer can't change with the text size.
+- **VoiceOver's words are fixed**, "Mark done today" and "Undo today": a Button's words can't carry the habit's name.
+  The name is read just before it.
+
 **What it does.** A tap marks today done for that habit; on a habit already done today, a tap takes today's mark off,
 so a slip of the thumb is undone with a second tap. It is a `Button`, not a `Toggle`, because `Toggle` stays inert in
 1.0 (ADR-011 s7 item 5). The background tap is unchanged: the Page, focused on the habit (s2.5, T-4515). The week's
@@ -1663,6 +1686,11 @@ different weeks in the widget and the Page.
 
 
 ### 9.4 Build cost, for Idris (Commandment 13 reviewer)
+
+**Done of this table (T-10011, 2026-12-25):** the `habits.py` row, but for its largest-text layouts, its first-render
+sheets and the render measurements, and `apply_op` with its shared cases from the row under it. Of the test below, a
+mark made after the Page's rename or delete, the operation twice, a habit with no id and a bad day or habit pass in
+Python (`test_premade_builder.Habits`). A rename saved after a mark, the lock and an open sheet need the app's half.
 
 After ADR-011 steps 4, 5, 6a and 6 (the generic path: signing, the Python run, the state commit, drawing). Nothing
 here adds a Swift view; the habit button is an ordinary drawn `Button`.

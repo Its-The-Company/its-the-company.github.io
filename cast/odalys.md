@@ -34,6 +34,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Ines's conditions: by task kind first, each worker sees own numbers first; a quality number beside every cost change; blocker check before cost if blocked hours are large.
 - Site chat plan facts: measured floors behind #24
 - Deep clean 12-23: what the sweeps miss, what may not go
+- Short test runs: check the fakes came along
 - Archive: dated task notes and older lessons (nothing deleted).
 
 ## Open (2026-11-17)

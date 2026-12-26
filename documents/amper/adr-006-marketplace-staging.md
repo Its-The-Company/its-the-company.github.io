@@ -11,7 +11,7 @@ description: "The founder&#x27;s marketplace (2.1) is three things: a place to p
 <div class="doc-body" markdown="1">
 
 {% raw %}
-- Status: **accepted by the CEO as <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, 2026-10-25 7:57 PM ET.** **Online pip re-ruled 2026-12-24 in section 16 (T-12844): built for Debug builds only; in no TestFlight build, and no App Store archive, until the Investors answer a card for each.** **Amended 2026-11-13 in section 14 (T-4272): the rulings kept, the stages re-dated against the new 1.0, the component defined.** **Section 2 re-ruled 2026-10-31 in section 13 (T-0870, the Explore tab): S0, S1, S1b, S3a, S2, S3b; 1.0 scope unchanged.** **Section 10 re-opened 2026-10-26 by its own clause (T-0085 precedent check) and ruled in section 12** (online pip back on the 1.1 plan, gated only on the DPLA 3.3.1(B) read; v1 unchanged). **12.6 (2026-10-26 1:45 AM): the read met (i); online pip is on the 1.1 plan, rated Medium; v1 unchanged.** Two board decisions: "v1 scope from L6 s7" (P0) and "L12 Q1" (P2). Neither changes a founder decision in brief 2.1; section 5 says when one would. **Re-opened 2026-10-25 by its own clause (L6 primary read, df971700) and ruled again: section 10** (online pip leaves 1.1; v1 scope unchanged).
+- Status: **accepted by the CEO as <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>, 2026-10-25 7:57 PM ET.** **Section 4's rule kept 2026-12-26 in section 17 (T-13268), now that the Gallery is planned to carry widgets with Python.** **Online pip re-ruled 2026-12-24 in section 16 (T-12844): built for Debug builds only; in no TestFlight build, and no App Store archive, until the Investors answer a card for each.** **Amended 2026-11-13 in section 14 (T-4272): the rulings kept, the stages re-dated against the new 1.0, the component defined.** **Section 2 re-ruled 2026-10-31 in section 13 (T-0870, the Explore tab): S0, S1, S1b, S3a, S2, S3b; 1.0 scope unchanged.** **Section 10 re-opened 2026-10-26 by its own clause (T-0085 precedent check) and ruled in section 12** (online pip back on the 1.1 plan, gated only on the DPLA 3.3.1(B) read; v1 unchanged). **12.6 (2026-10-26 1:45 AM): the read met (i); online pip is on the 1.1 plan, rated Medium; v1 unchanged.** Two board decisions: "v1 scope from L6 s7" (P0) and "L12 Q1" (P2). Neither changes a founder decision in brief 2.1; section 5 says when one would. **Re-opened 2026-10-25 by its own clause (L6 primary read, df971700) and ruled again: section 10** (online pip leaves 1.1; v1 scope unchanged).
 - Author and chair: Ines (CEO). Inputs, read in full for this ruling: pywidget/docs/research/L6-app-review.md (s3, s4, s6, s7; Wrenna), L12-security.md (s0, s6, s7, s12, s13; Odalys), L13-packages.md (s4, s5; Odalys), ADR-001 (with its 7:36 PM Revised section), PROPOSAL-001 (both files), PROPOSAL-002 s6, ops/plans/pywidget/build-brief.md (s0, 2.1, 2.3, L15), ops/plans/pywidget/plan.md.
 - Dated line, 2026-12-25 (Ines): decided, not built: what a person gets or shares is one widget, one Page or one script, not a Project (an Investor, #503 c8083201232). [`ADR-015-home-items.md`](adr-015-home-items.html) changes the word in section 14's stages; every other ruling here stands.
 - Numbering: ADR-003 is held for the package policy (ADR-001 s4, Day 6) and ADR-005 for the compatibility corpus; this is the next free number. ADR-003 must agree with section 3 below.
@@ -59,6 +59,8 @@ What would make this fail: anything marketplace-shaped in the v1 binary, or a re
 Day 30 effect of section 3: none on revenue; it keeps the first review free of the one v1 feature L6 rated Medium.
 
 ## 4. Ruling 2 (L12 Q1): marketplace Python never runs in the app's own process
+
+*(Note 2026-12-26, section 17: this rule stands. Which separate process we use is being decided again.)*
 
 **Decision.** Option M1 (a restricted in-process interpreter for other people's code) is struck. When the marketplace opens, its items are Builder documents compiled on the device by our fixed block set (M3) first. Other people's Python runs only in a separate process, Pyodide in a WKWebView (M2), and only if Idris's L12 Q3 spike passes on memory, start time, background refresh, CSP `connect-src` and WebRTC removal. No marketplace Python is promised in any text, store page or report until it does.
 
@@ -621,6 +623,16 @@ My view today, to be tested against item 5: **a later update**. The feature is w
 The switch leaks into an archive for TestFlight or the App Store (16.6 item 4 is the guard). A tester installs a library that does harm, because its name looked right (the sheet's name check is a help, not a wall). Too many popular libraries need a compiled part, so most presses end in a refusal; then the card should say so and the answer may be no.
 
 **Records.** Section 3 item 3 and the status line point here. ADR-003 section 0 carries the matching rows. T-12844 builds it after T-12842.
+
+Ines, CEO
+
+## 17. The Gallery and Python (Ines, 2026-12-26, T-13268)
+
+**What the Investors decided on December 26.** A person can install a widget someone else made, its Python included, and make it their own. This is the basis of the Gallery (10:52 AM)). Widgets can use Python, photos, links, 3D models and movement, with guards so that nothing unsafe is in a download (11:16 AM)).
+
+**What stays.** Section 4's rule: Python that other people wrote and the Gallery carries never runs in the app's own process. The widgets we write and ship inside the app run as they do today. A project someone sends as a file follows #368: its code is shown first, and after Make It Mine and its warning it runs as the person's own code. Nothing from the public opens in the Gallery before Apple answers in writing (#274).
+
+**Records.** The S3b rows of 13.1 and 14.2 say "not planned" or "a future build". It is planned now, and still has no date. 13.2's gate stands, except that its technical test is being decided again. How it will be built is a design for code that doesn't exist yet, so it is kept in the company's plans and isn't on the site: `ops/plans/gallery-python/where-it-runs.md`.
 
 Ines, CEO
 {% endraw %}

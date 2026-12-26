@@ -41,7 +41,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-23 T-8908 39 designs scored against the Builder, pictures left: style coverage
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
-- 12-24 T-12669, T-12703 AI plan, 82431de9cb (copy): plan checks. Lesson: our own ban isn't a user's limit; say what the tool can't do
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
 - 12-22 T-12080 a finger's rest makes a Row in a Column only: lessons 11 to 13
 - 12-24 T-12825 Home and music permissions. Lesson: read Apple's licence before the API
@@ -64,6 +63,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13107 words, partial 838f797e22 (copy). Lesson: say what was compared, never "isn't there"; run the case that'd make it false, for the whole set at once
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
 - 12-26 words for five finished tasks (company-scratch/maren-words-1226/words.md). Lesson: read a sentence in the case where nothing was made, too
+- 12-26 T-13555 Stage page settled, 3bbb8437f4 (copy). Lesson: a count can't see a sun behind a button; look at every screen after the last edit
 {% endraw %}
 
 

@@ -338,8 +338,9 @@ several numbers doesn't stop when its data grows past one item.
 
 Rules:
 
-- **Without colour:** slices and stacked parts have a gap between them, and each series steps down in opacity, so they
-  still read apart in the tinted and Lock Screen looks. The key shows the same opacity.
+- **Without colour:** slices and stacked parts have a gap between them, so they still read apart in the tinted and Lock
+  Screen looks. Each series also steps down in opacity, and the key shows the same opacity. Seen in Tinted (T-13477): over
+  light glass the first two of four slices are the same white, and only the third and the fourth differ from them.
 - **Negative numbers:** a pie or a stack refuses them, in words that name the field: "A pie needs numbers of 0 or more;
   'run' has -3."
 - **Axis words:** Python doesn't know the chart's size in points. So the labels are lowest, middle and highest, spread

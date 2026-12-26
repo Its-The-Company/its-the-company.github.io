@@ -1182,6 +1182,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-26 12:56 AM ET** ((private)): The Sloppy approach: until the app is live, as many tasks as can safely run are started at once, app changes merge on quick checks and are tested together in the largest groups that are safe, and the full tests run for bugs before each TestFlight build. The company changes its infrastructure to fit. Once it has had a real try, a report says how well it works.
 - **2026-12-26 1:35 AM ET** ((private)): More work is always taken on whenever the Mac mini has room for it, and the accounts' usage is used as quickly and effectively as possible to finish as much work as possible.
 - **2026-12-26 6:28 AM ET** ((private)): iOS's widget list shows the widget as "Your widget" with "Shows one of your widgets.", and the six add-widget steps of #462 are approved with that name in them.
+- **2026-12-26 8:17 AM ET** ((private)): Home's drawings on #657 are approved as drawn: cards two across, one across at the largest text sizes (A), and the switch that shows scripts behind an Advanced row in Settings (C).
+- **2026-12-26 8:18 AM ET** ((private)): The T-11849 change of BuilderCanvasModel.swift (which old Animation pictures the Builder may delete), as #653 describes it at 8:09 AM ET 12-26, may merge after another read and the usual tests. Any other edit of that file is still asked about on #653 first.
+- **2026-12-26 8:23 AM ET** ((private)): Any running session may take over a task that already has work done on another account, finish it and put it first in the merge line; parked and reviewed work never waits for its first account to come back. A session still working on a task keeps it.
 {% endraw %}
 
 </div>

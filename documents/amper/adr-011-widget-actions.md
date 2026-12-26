@@ -307,7 +307,7 @@ When an action cannot be carried out, the widget's default action (section 2) ru
 
 | Case | Found | Notice (DRAFT copy, not approved, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span>) |
 |---|---|---|
-| N1 the Page is gone (output removed, premade not in this build) | at the tap | "The Page this widget opens was removed, so pywidget opened its usual screen instead. Choose what it opens in the widget's settings." (wording: Maren's review M3) |
+| N1 the Page is gone (output removed, premade not in this build) | at the tap | "The Page this widget opens was removed, so pywidget opened its usual screen instead. Choose what it opens in the widget's settings." (wording: Maren's review M3; since HOME-1, 2026-12-26: "PyWidget can’t find the Page this widget opens, so it opened the widget’s usual screen instead. Choose another in the widget’s settings.", and the button says **Choose Another Page**) |
 | N2 the function is gone (not in the widget's last `actions`) | at render: the button is drawn as the signed link, and at the tap | "Nothing ran: “add_glass” isn't in this widget's script any more. Choose another in the widget's settings." (M3) |
 | N3 the stored link fails section 5 (an edited or imported manifest) | at render and at the tap | "pywidget can't open the link saved for this widget. Set a new one in the widget's settings." The link is not shown. (M3) |
 | N4 the action changed since the widget was drawn (`v` differs) | at the tap | "Nothing ran: this widget changed since it was last drawn. It's up to date now, so tap it again." The widget is reloaded. (M3) |

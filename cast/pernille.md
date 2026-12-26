@@ -44,7 +44,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13340 the light check before a merge — read and mended 12-26 at a46a577fa9; next: Odalys reads my part, the merge.
 - T-13345 picture runs to the MacBook — read 12-26 at b418f73760, CHANGES (prompt words, one Medium), not recorded; next: her mend, a short read.
 - T-13107 Maren's words for changed pieces — 12-26, 37b56a6898 PASS; not recorded by me, three sentences are my own; next: another reader's record, the merge.
-- main-reds read 12-26 (Idris; goldens count, blank image, by_size component, sorted keys), c09182842a: PASS by reading, recorded (9765b97b7f in its copy); next: the merge, the MacBook run of its tests.
 - T-13351 app changes checked in groups — built 12-26, max 3; needs a reader, the merge, a first real group; when 8 pays.
 - T-9429 settle read 12-26 (Idris, GitHub and Site status in Layers), 905973f359: PASS by reading, recorded, never compiled there; next: the merge, a phone. Older: archive.md.
 - T-13140 three tests red on the Mac's 3.15 — 12-26, all the tests' fault; run <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> tests in the widget's start mode; needs a reader and the merge.
@@ -56,7 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13226 ten study widgets for the Gallery — sources mended on study-batch-1; names, tests, copies and <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> go in at the joining, then a phone.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
 - T-10011 Habits and Shortcuts in Layers — f01e325123, settled on main 12-26, no Swift compiled: a short read, the merge; Habits waits for its save channel.
-- T-12887 closed row names its function — fifth read 12-25, joined over group 4, 7a417d0c71: PASS by reading, NOT recorded: group 4 on main, a branch of the six, then my record.
+- T-12887 closed row names its function — recorded 12-26 at 269bb8b18f, its five tests green on the MacBook; next: the merge (one doc clash), Maren's look.
 - T-12994 Dice and Coin, iOS's own moves — 0d69d7d9f6 needs a short read, the record, Saturday's merge; lesson: take the test list from the folder; a mend voids older greens.
 - T-12796 settings that follow a value, linked components — group 3 and T-11475 on main 12-25; group 4, rebased on T-13198 at 667ebee15e, waits for a second read, T-13198 on main, a small move.
 - T-13111 read 12-25 (Idris, one code editor in the Builder), second read, rebased on T-12886, 5cf8e6cccb: PASS by reading, only Lows, recorded (67a6d91bf8 in its copy); nothing had compiled. Next: the first type check, the runs, the merge. Lows and lessons: threads-c.

@@ -42,9 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 (Older ones, T-9503 to T-12379: archive.md.)
-- 2 AM run 12-26: before a promise rests on a scheduled run, read its switch (I had put xc_daily off). Before a close, look for the ID's unlanded commits: it took 2 of 11 off. (T-10509's evening line: archive.)
-- T-13288 review 12-25: when a change says tests no longer judge the Mac's speed, seed a stall with no fault (1.2 s before the first wake) as well as faults. It found a bound of 1.0 s that 17 seeded faults could not show.
-- T-5964 12-26: when a tool says a thing isn't there, read its stderr and the no-answer note first: "no copy" of 13 copies was one slow disk read, believed for 10 minutes. The hourly copies sweep has been off since 11-11 (ops/scratch_sweep_off); its rule doesn't look at main-in-hand, so don't switch it on before it does.
 - T-13340 light check 12-26: when one side renames what the other uses, the user's own tests are the ones at risk, not the renamed file's; my first cut ran only the latter and my own tests passed it. State: state.md in its scratch.
 - T-13345 12-26: before a switch goes on, ask why each run it should move stayed (6 of 7 used --here), and who else reads it: main's switch reached every copy, my check only new ones. Count: state.md in the T-13345 scratch.
 - T-13340 type-check line 12-26: "this path makes the merge build" is not "the merge compiles this path": check the project's targets too (Core/, UXDriver/, bench/ are in none).

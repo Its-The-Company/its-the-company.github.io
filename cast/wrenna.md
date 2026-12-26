@@ -48,9 +48,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - 2026-10-25 entries (privacy drafts, names, App Review matrix v1, store page, L15, CORRECTIONS pass 1, #54 docs, OPS-7 audit, T-0075): archive.md. Standing: grep counts before typing; `date` before every time.
 
-- 2026-11-29 T-5526 store-ask dates, from the 2027-07-12 date of record: SBP approval by ~2027-06-27, nominate by ~2027-06-21; see CORRECTIONS T-0337.
-- 2026-12-22 T-10712 report graphs review: find the report's own clock first; ask what 100% is on each row; dry-run the next report too.
-- 2026-12-22 T-11700 work-ahead review: test a batch plan for circles between batches; file lists come from <span title="An idea that reaches B or better but is held below B by a measured cap. No graders until a permitted reading lifts the cap.">parked</span> work.
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.

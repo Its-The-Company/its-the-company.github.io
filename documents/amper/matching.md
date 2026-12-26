@@ -27,12 +27,12 @@ Someone makes a title red in Layers, then edits the script. The app has to find 
 | **quiet** | Its own calls and the values they name read as before (see below), its own calls lead to it and have no undrawn twin (see "Which call is its own"), nothing else in the widget draws the same, and either the whole widget draws as before, or this text or symbol does and its row is unchanged | Nothing |
 | **check** | Found, but not as surely as that | The change is back on, and listed to be checked |
 | **ask** | Not sure | Up to four likely pieces, the likeliest first |
-| **gone** | The new drawing has nothing it could be | "The code no longer draws a piece like it." |
+| **gone** | No piece was found that it could be, and no call of its own. It can still be drawn: a piece made by `map` has no place, and a loop's place may belong to its other pieces | "PyWidget can't find this piece", and why that may be |
 
 </div>
 
 
-Each answer has a short reason (`WHY`). Those sentences are proposals; Maren owns the words.
+Each answer has a short reason (`WHY`). The words are Maren's, in [settings.md](settings.html) with when each one shows.
 
 ## The rules, in order
 
@@ -79,7 +79,7 @@ Each line on the right stays quiet today when the piece draws the same, nothing 
 
 **The rest only take back what was found, and ask instead:**
 
-3. It shows in other widget sizes than before.
+3. It doesn't show in the same widget sizes as before.
 4. Two old pieces ended on one new piece.
 5. It draws none of its old words, and is made from something else, or another piece draws those words now.
 6. It draws what *another* piece drew before (two names that changed places).
@@ -164,11 +164,11 @@ Maren's five sentences are in screens/README.md.
 | The matching's reasons | Her sentence |
 |---|---|
 | `by_calls`, `by_drawing`, `widget_same` | "Put back. Is it the right piece?" |
-| `rival` | "Two pieces look alike. Which one is this for?" |
-| `hidden`, `not_now` | "Its piece isn't drawn right now, so you can't see this change." |
+| `rival` | "More than one piece could be the right one. Which one is this for?" |
+| `hidden`, `not_now` | "PyWidget can't find its piece in what's drawn right now, so it does nothing." |
 | `call_lost`, `sizes`, `shared`, `words`, `swapped`, `value`, `same_code`, `helper`, `emptied`, `moved`, `taken`, `another`, `row` | "PyWidget can't tell which piece this is for, so it does nothing." |
-| `gone` | "habits.py has no piece like it any more, so it does nothing." |
-| `not_drawn` | **None fits:** the piece was found in the code and isn't drawn now. It is "to check", but there is nothing to look at |
+| `gone` | "PyWidget can't find its piece in habits.py now, so it does nothing." |
+| `not_drawn` | **None fits:** the piece was matched by its code, and no drawn piece has its place. It is "to check", but there is nothing to look at. Its own reason says so by itself: "PyWidget matched this piece by its code, but can't find it in what's drawn right now. Check it when it shows." |
 | `widget_same`, `piece_same`, when quiet | None needed |
 
 </div>

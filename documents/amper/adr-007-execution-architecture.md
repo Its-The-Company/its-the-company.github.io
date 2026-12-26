@@ -380,12 +380,13 @@ The bridge's `status` maps to the widget's outcome (contract s11 A4): `ok` with 
      marker already counted from being counted again.
   2. The count is a score for drawings and one for taps. A lost run adds 2 to its own kind's, a run of that kind that
      came back takes 1 off, never below 0, and 4 moves the widget. So two lost with none of their kind back between them
-     move it, and lost, good, lost, good, lost moves it at the third; one with two good ones after it, each time, never does. Two lost in a
-     row, one a tap and one a drawing, move it too (`last` in the file).
+     move it, and lost, good, lost, good, lost moves it at the third; one with two good ones of its kind after it, each
+     time, never does. Two lost in a row, one a tap and one a drawing, move it too (`last` in the file).
   3. The kinds are apart because each hides the other: a function that ends the process at every tap is drawn again, and
      well, after each one, and a drawing that ends it can have good taps between.
   4. "Came back" is a run that started and was not stuck, whatever its result; for a tap, one whose function ran. A run
-     that could not start changes neither score.
+     that could not start changes neither score. When the lower count can't be written, the count is removed: the old
+     one would still say the newest run was lost, and the next lost run would move the widget.
   5. New text ends the count, as T-6054's rule forgets the marker; so do a move and a lift. A count of another text or of
      another app build is started again: a build changes the Python under the script, and a premade's generation does not
      change with it. A `lane-lost` that can't be read is no count and is removed: any made-up count would let one lost run
@@ -398,10 +399,10 @@ The bridge's `status` maps to the widget's outcome (contract s11 A4): `ok` with 
   8. The cost: a script that really ends the widget's process ends it two or three times before it moves. Left as it is:
      when iOS has two processes of the extension at once, one can find the other's marker while that run is still going.
      It counts it, and after one real lost run it moves the widget; before this line it always moved it. The other way, a
-     good run's 1 off can be written over the other process's new loss, which errs to staying. Owed: a tap that finds a
-     count or a list it can't write (a full disk) says "This widget runs in PyWidget now" though it was not moved; the
-     list's half is older than this line. Not taken: asking iOS for time (`performExpiringActivity`) to
-     tell a suspended run from a crash. It is a change of its own.
+     good run's 1 off can be written over the other process's new loss, which errs to staying. A tap that finds a
+     count or a list it can't write (a full disk, the list's lock held) runs nothing and moves nothing: its row is
+     `deferred`, `lane_outcome` `marker`, `reason` `unsettled`, and Activity says the tap could not be saved. Not taken:
+     asking iOS for time (`performExpiringActivity`) to tell a suspended run from a crash. It is a change of its own.
 - **`entitlement_lost`.** The app rewrites `entitlement.json` and reloads each Pro kind at once. It no longer stops a premade's timeline: a Pro-tagged premade keeps running and drawing (dated line 2026-12-01 in 7.1), and what Pro opens (a premade's code and its Builder blocks, Python a widget button runs without opening the app) is gated where it is used (the editor, the Builder, the button's run), never by a card over a placed widget. Before that line it stopped Pro widgets' timelines, written at most 24 h ahead to bound the refund lag (r1 s7.2, A2).
 
 ### 7.3 Timeline and the stale entry

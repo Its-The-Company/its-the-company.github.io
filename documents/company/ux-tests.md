@@ -81,16 +81,19 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
   driver only to land a tap and to log which control it hit, never shown to the tester (it would read labels a person
   never sees). A separate VoiceOver-style run, later, gives it the tree on purpose.
 - **A fresh phone each run.** The driver deletes the app and installs the build under test, so the first-launch screens
-  show, and clears the Home Screen widgets the last run added.
+  show; the last run's widgets go with the app. **Not fresh yet (12-25):** our two test runners' icons stay on the Home
+  Screen, the phone is signed in to Game Center (its banner covered part of the app in all three runs), and run 2 began on
+  a Home Screen still in its editing mode from run 1.
 - **A goal, not instructions.** Goals are written as a person's outcome in everyday words. A check refuses a goal that
   names a screen, a button or a feature in the app's own words (it compares the goal against the app's string catalog),
   so no goal can teach the UI.
 - **Personas.** Each goal runs under a few short personas: never written code; knows Python; in a hurry on the bus;
   careful and slow; uses large text. The persona changes what it tries and how long it persists, not what it knows.
-- **A tester's notes.** After each action it writes one `note`: what it did, what the screen then showed, which words or
-  buttons were unclear, what it expected instead. We don't ask for its thinking (#651). It may give up, as a person
+- **A tester's notes.** After each action it is asked for one `note` (on 12-25 it wrote 15 to 20 a run, some for several
+  actions): what it did, what the screen then showed, which words or buttons were unclear, what it expected instead. We don't ask for its thinking (#651). It may give up, as a person
   would, after a time limit or when it says it is stuck.
-- **Limits.** At most 60 actions or 20 minutes a run; the run ends with the tester's verdict (done, gave up, unsure) and
+- **Limits.** At most 60 actions or 20 minutes a run. A `wait` counts as an action: 27, 9 and 18 of the 60, 37 and 58
+  used on 12-25. No run took over 6 minutes. The run ends with the tester's verdict (done, gave up, unsure) and
   a short "what would have helped".
 
 ## 4. The driver and the run
@@ -103,7 +106,8 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
   tools served to it, and records everything.
 - **Recorded per run** (ops/evidence/ux/<date>/<run>/): every screenshot with its action, the tester's notes, the
   verdict, and the device's own numbers: time to finish, actions, back-steps, dead ends (a screen left with no change),
-  error messages shown, and every wait over 1 s between a tap and the screen's change. Screenshots are the app's own
+  error messages shown (not read yet), and every wait over 1 s between a tap and the screen's change (counted from the
+  end of the tap, so two taps that themselves took over a minute on 12-25 were not called slow). Screenshots are the app's own
   screens: no generated images anywhere. The folder is in .gitignore, so no sweep commits a run before anyone has
   looked at it: whoever has looked at a file adds it by its name and commits it at once (`git add -f <file>`, one file
   each, never a folder; the day's report.md too).
@@ -117,7 +121,8 @@ The coordinator reviews the table weekly and on any Investor word; a move up or 
 - **After a fix lands:** the goals its line names, at once, before and after compared (section 6).
 - **Budget:** at most 12 runs a day, on an account with room, never on a spent account or while the company is
   paused; a build's full set can span two days. The tester uses Sonnet (cheaper, and a reasonable stand-in for an
-  ordinary user); the analyst uses Opus. The budget is checked after the pilot's real costs are known.
+  ordinary user); the analyst uses Opus. The budget is checked after the pilot's real costs are known. run.json holds
+  no usage yet, so the three runs of 12-25 have none on record.
 
 ## 6. Feedback and self-improvement
 
@@ -219,16 +224,16 @@ own sessions, not investors/billing.json).
     for the whole key. **They can still be in a screenshot**, which is committed with the evidence, and the texts miss them
     when the tester writes them another way, with spaces between them for instance. They also go to Anthropic in the
     tester's session, as every screenshot does. **Evan is told this before the first AI goal runs.**
-  - *Not proven yet.* **None of this has run on a phone**, and a Simulator run of it has not been tried either. It
+  - *Not proven yet.* **No key has been handed over on a phone**, and a Simulator run of it has not been tried either. It
     compiles for the Simulator (12-24, 9:43 AM ET, and with the review's fixes 10:35 AM; exit 0). The first build's log shows Xcode signing the runner app itself, not
     only the test bundle, with this target's entitlements file, and it filled in our team's prefix. But a Simulator build
     gets the group in a separate list and its signature holds none, so `codesign -d --entitlements` reads back empty.
-    **Open:** read it back from UXDriver-Runner.app in the first signed build for a phone. Without the group the runner
-    answers "unreachable", and no tester starts.
-  - *The first build for the phone* must show that the Keychain group needs no new entry in the Investors' Apple developer
-    account. It is under our own team's prefix, so none is expected, but nobody has checked. #631's approve covers another
-    test program and the App Group only. If the build asks for a sign-in, a new entry or a price, the work stops there and
-    goes to the Investors. So that build must not pass `-allowProvisioningUpdates`, which lets Xcode change the account;
+    **Settled 12-25:** the runner signed for the phone holds the app's group (`codesign -d --entitlements` on
+    UXDriver-Runner.app). Without the group the runner answers "unreachable", and no tester starts.
+  - *The build for the phone* needed no new entry in the Investors' Apple developer account (12-25: built without
+    `-allowProvisioningUpdates`, exit 0, this Mac's list of profiles unchanged). #631's approve covers another
+    test program and the App Group only. If a later build asks for a sign-in, a new entry or a price, the work stops there
+    and goes to the Investors. So no build of it passes `-allowProvisioningUpdates`, which lets Xcode change the account;
     `tools/xc_run.sh --device` passes it today, so it can't be used for this as it is.
 - **No key in any picture or record.** The key field is masked; the run script takes no screenshot of the key step,
   and before a run's evidence is kept it scans every note and the app's log for the key (and for "sk-ant-") and drops
@@ -241,37 +246,53 @@ own sessions, not investors/billing.json).
   judges feel, delight and real confusion poorly, and it already knows iPhone conventions. It adds to the Investors'
   TestFlight sessions; it never replaces them.
 - The app was built by Claude workers and the tester is Claude; the clean room cuts most shared context, not all of it.
-- No outreach, no real customers, no personal data: the phone has no Apple account (#562).
+- No outreach, no real customers. The phone has no Apple account (#562), but it is signed in to Game Center, and iOS's
+  widget list shows the local weather: such pictures are never committed (section 4).
 
 ## 9. Steps
 
 1. **T-10496 lands** (device runs, the device lock).
 2. **The driver and the clean-room tester** (T-10508): the phone runner, tools/ux_run.py, the goal check against the
    string catalog, the evidence folder. Done when its own test drives a fixture app through a scripted goal.
-   **Built 12-22; nothing has run on a phone yet.** The phone runner is the company's own (pywidget/ios/UXDriver, not
-   WebDriverAgent). It has been compiled for the Simulator only (12-22, 12:27 PM ET, `tools/xc_run.sh T-10508 --
-   -scheme UXDriver build-for-testing`, exit 0): no signed build for a phone has been made, and it has
-   never been started on a real iPhone. It has no target app, so starting it leaves the build under test in place, and it
-   answers only commands that carry the run's one-time word. A run's record names the build it tested (version, build
-   number, commit), and a run where the phone, the phone tools or the tester failed is kept apart, with no verdict (the
-   tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives
-   a made-up phone on the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses
-   every run but that made-up phone's until ops/ux_runs.json says "on": true and names the Investors' go: an entry in
-   log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests (T-10509, T-12022, or words such as "blind iPhone tests"). It checks which entry is named, not what it
-   says, so whoever switches it on reads the go first.
-   **To confirm on the first run on the phone (T-10509): how the real claude ends its phone tools.** That isn't known
-   here; only the stand-in has been tried. The phone tools leave a mark when they are asked to end (the end of their
-   input, an INT or a TERM), and a run without the mark is a harness fault with no verdict, because they may have been
-   killed under the tester. If the real claude ends them another way, every run says "the phone tools were killed, or
-   left no word that they were asked to end": then the mark is what to change, and no verdict is read from those runs.
+   **Built 12-22; first runs on the company iPhone 12-25** (step 3). The phone runner is the company's own
+   (pywidget/ios/UXDriver, not WebDriverAgent). It has no target app, so starting it leaves the build under test in place,
+   and it answers only commands that carry the run's one-time word. A run's record names the build it tested (version,
+   build number, commit), and a run where the phone, the phone tools or the tester failed is kept apart, with no verdict
+   (the tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives a made-up phone on
+   the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses every run
+   but that made-up phone's unless ops/ux_runs.json says "on": true, names the Investors' go and has runs left for that
+   build number. The go is an entry in log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests
+   (T-10509, T-12022, or words such as "blind iPhone tests"), with no later entry naming them too. It checks which entry is
+   named, not what it says, so whoever switches it on reads the go first.
+   **Confirmed on the phone, 12-25:** the build installs, the runner answers over the cable, and taps, typing, swipes and
+   Home work in the app and on the Home Screen. In all three runs the tester's count of its calls matched the record (77, 59
+   and 79) and run.json names no fault. **How the real claude ends its phone tools:** each run found the mark that they were
+   asked to end, so the mark stays as it is.
+   **Not confirmed:** which way they were asked (the end of their input, an INT or a TERM; the mark doesn't say, and the
+   tool itself sends a TERM once claude has ended), a run that ends at its 20 minutes, and a real AI goal. A run without the
+   mark is still a harness fault with no verdict: it says "the phone tools were killed, or left no word that they were asked
+   to end".
+   **Faults of the tool seen in these runs** (none mended on 12-25): the picture after typing had no keyboard in
+   all seven typing steps, and in six of them the next picture has it; after the seventh, another screen opened (T-13244).
+   A run starts on whatever the last one left (T-13242). Two steps took 64 s each, cause not known, and are not called
+   slow, and waits use up the 60 actions (T-13243).
    AI goals (`--ai`)
    check the key first and again after the tester, hand it to the app through the runner, stop when Anthropic refuses it
    and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone
    (tests/ux_key_test.py); none can run yet, because reading the key waits on the guard's exception
    (ops/requests/T-10508-ux-key-guard-card.md), which T-11993 finishes with.
-3. **The pilot** (T-10509): 3 goals x 3 personas on the Builder and the Gallery-to-Home-Screen flow, on the current
-   internal build; the analyst's report; a comparison with the Investors' TestFlight findings; posted on #503 with a
-   recommendation to keep, change or stop. Evan decides.
+3. **The pilot** (T-10509). Evan approved twelve runs on 12-25 (#648, option A): three on Build 25, then nine (3 goals x 3
+   personas) on Build 26.
+   - **Done 12-25, 12:37 PM to 1:01 PM ET: the three on Build 25**, one persona each: a ready-made countdown (careful, gave up
+     at its 60 actions), two lines of Python (python, done), a widget made with blocks (new, gave up at 58). An
+     earlier try, at 4:35 AM, was refused by the tester's own safeguards before its first action; Evan approved new
+     instructions, and that run isn't counted (#651). Evidence: ops/evidence/ux/2026-12-25/.
+   - **Waiting: the nine on Build 26.** Build 26 is not started, and nothing is prepared for it, until an Investor says so
+     (an Investor, #503 c8072637920, 12-25). It comes after the rows of ops/plans/builder-ready.md. The widget is
+     put on the Home Screen beforehand, so that the test measures editing ("After the rows" there); the tool can't do that
+     yet, as each run starts by deleting the app, and its widgets with it. How to run them: ops/plans/T-10509-handoff.md.
+   - **Then:** the analyst's report (ops/evidence/ux/pilot/report.md) and a comparison with the Investors' TestFlight
+     findings, posted on #503 with a recommendation to keep, change or stop. Evan decides.
 4. **If kept:** the goal library for every Full feature, the cadence jobs (build, nightly, after-fix), ux.jsonl and the
    Home trend, Light runs, and the AI goals with Evan's key (section 7).
 

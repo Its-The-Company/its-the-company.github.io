@@ -26,9 +26,9 @@ Last changed: 2026-12-25 6:25 PM ET. **In the main app: 2 of 20, neither finishe
 |---|---|---|---|---|
 | 1 | Edit Widget starts with its default settings | T-12851 | in the main app 12-25; screen tests and pictures owed | tests: night run Sat 12-26 |
 | 2 | Swipe smoothly between sizes; tap off the widget to deselect | T-12886, T-10087, T-10076 | in the main app 3:12 PM 12-25; screen tests, recordings and pictures owed | tests: night run Sat 12-26 |
-| 3 | The refresh button names its function; only real sizes offered | T-12887, T-10088, T-11887 | partly in the app; sizes of the ready-made widgets built | name Sat 12-26; sizes undated |
+| 3 | The refresh button names its function; only real sizes offered | T-12887, T-10088, T-11887 | partly in the app; sizes of the ready-made widgets built; the closed row being built since 6:47 PM 12-25 | name Sat 12-26; sizes undated |
 | 4 | An unsaved edit is kept when Claude or another app changes the design | T-13095, T-13114 | joined with row 10; goes after row 5 | Sat 12-26 |
-| 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | group 3 on main 5:15 PM 12-25; T-11475 stopped 6:12 PM on two tests, being mended | Sun 12-27 |
+| 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | group 3 on main 5:15 PM 12-25; T-11475 stopped 6:12 PM on two tests, both mended, being read | Sun 12-27 |
 | 6 | Location works in any widget | T-12879 | being built since 3:17 PM 12-25 | Mon 12-28 |
 | 7 | Add and edit a widget's own settings in Setup | T-12978, T-12979 | partly in the app | undated |
 | 8 | A new layer lands clear of the ones there | T-12438 | to do | undated |
@@ -41,9 +41,9 @@ Last changed: 2026-12-25 6:25 PM ET. **In the main app: 2 of 20, neither finishe
 | 15 | The message box shows on going back to a chat | T-9181 | built, ten screen tests left (ops/plans/T-9181-handoff.md) | Sat 12-26 |
 | 16 | Fix with AI on a widget that failed | T-12696 | being built since 3:54 PM 12-25 | Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |
-| 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 0 of 30 in the app; the first five and the typefaces being started 12-25 | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
+| 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 0 of 30 in the app; the first five and the typefaces being built since 12-25 | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
 | 19 | The study's widgets, proven and in the Gallery | the lines from T-9863 | 114 of 121 drawn in Layers, 23 in the Gallery; 18 show made-up values, 13 need two phones, 3 need a list of apps, about 60 need the last check, 4 can't be done on iOS | dated Tue 12-29 |
-| 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | 18 of 23 open in Layers; GitHub and Site status being started 12-25 | dated Tue 12-29 |
+| 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | 18 of 23 open in Layers; GitHub and Site status being built since 12-25 | dated Tue 12-29 |
 
 </div>
 

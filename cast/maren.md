@@ -42,10 +42,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-22 T-12080 a finger's rest makes a Row in a Column only: lessons 11 to 13
 - Round records: story/hiring/2026-10-23-designer/
 - 12-24 T-12795 Pages pictures. Lesson: a question names all that goes (ticks too)
-- 12-22 T-11777 tap-steps note: lessons
 - T-12692 AI key words, pictures owed
 - 12-25 T-12988 many-looks.md, lines added. Lesson: compile layers before counting
 - 12-25 T-12876 free look, thirty looks: 28 yes, 2 nearly (14, 17). Lesson: measure contrast after the last colour change, as the eye sees it
@@ -62,6 +60,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 words for five finished tasks (company-scratch/maren-words-1226/words.md). Lesson: read a sentence in the case where nothing was made, too
 - 12-26 T-13555 Stage page settled, 3bbb8437f4 (copy). Lesson: a count can't see a sun behind a button; look at every screen after the last edit
 - 12-26 T-13572 front to Stage drawn (copy). Lesson: read each caption against its picture; the check was green while two pictures didn't show their words. A line that changes needs all its forms written down, not one example
+- 12-26 T-13573 how a maker publishes, on the Stage page (copy). Lesson: hold a Send screen against the study's agreed words and decisions.md, not only the task
+- 12-26 T-13698: read the neighbour's plan before the last render
 {% endraw %}
 
 

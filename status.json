@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-26T22:52:02.608954+00:00",
+ "at": "2026-12-26T22:59:57.147134+00:00",
  "session": {
   "active": true,
   "kind": "evening",
@@ -20,6 +20,15 @@
      {
       "s": "testq",
       "at": 1798301275
+     }
+    ]
+   },
+   {
+    "t": "T-13119",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1798268287
      }
     ]
    }
@@ -51,7 +60,7 @@
    "pct": 99.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-26T17:21:53.029392-05:00",
+   "read_at": "2026-12-26T17:54:19.336871-05:00",
    "source": "usage",
    "left": 1.0,
    "left_words": "of your weekly allowance left"
@@ -60,10 +69,10 @@
    "pct": 0.0,
    "resets_at": "2026-12-27T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-26T17:21:53.029392-05:00",
+   "read_at": "2026-12-26T17:54:19.336871-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-26T17:21:53.029392-05:00"
+  "read_at": "2026-12-26T17:54:19.336871-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -89,7 +98,7 @@
    "of": 3,
    "read_at": "2026-12-26T17:15:56.043935-05:00"
   },
-  "read_at": "2026-12-26T22:52:00+00:00",
+  "read_at": "2026-12-26T23:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -194,7 +203,7 @@
   }
  ],
  "disk": {
-  "free_gb": 21,
+  "free_gb": 20,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -203,14 +212,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-26T17:46:00-05:00",
+   "at": "2026-12-26T17:54:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-26T17:52:00-05:00",
+  "at": "2026-12-26T18:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -425,16 +434,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-26T22:51:45Z",
+  "at": "2026-12-26T22:59:57Z",
   "s": {
-   "T-13588": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-4433": [
     "testing",
     "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-12673": [
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-13548": [
@@ -445,13 +454,13 @@
    ]
   },
   "nm": {
-   "T-13588": "Run Edit Widget's four tests on the MacBook",
    "T-4433": "Let the Lock Screen refresh button take a tap",
+   "T-12673": "Give Home Screen layouts their own tab",
    "T-13548": "Build the new Gallery as one owned piece"
   },
   "wk": {
-   "T-13588": "Idris",
    "T-4433": "Idris",
+   "T-12673": "Idris",
    "T-13548": "Idris",
    "T-4281": "Idris",
    "T-13313": "Idris",
@@ -461,7 +470,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-26T22:51:45Z",
+  "at": "2026-12-26T22:59:57Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -477,9 +486,9 @@
     "inline": null,
     "conflicted": null,
     "failed": null,
-    "held": 21651,
+    "held": 21659,
     "retry": null,
-    "parked": 1192
+    "parked": 1200
    },
    "cur": [],
    "ld": [
@@ -489,12 +498,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-26T22:51:19Z",
-    "ld": 4.98,
+    "at": "2026-12-26T22:59:58Z",
+    "ld": 3.72,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.7,
+     20.1,
      228.3
     ],
     "ss": [
@@ -506,18 +515,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-26T22:49:03Z",
-    "ld": 29.45,
+    "at": "2026-12-26T22:59:45Z",
+    "ld": 34.01,
     "c": 12,
     "sb": 3,
     "dk": [
-     327.7,
+     328.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -548,15 +557,15 @@
      "open": true
     }
    },
-   "at": "2026-12-26T22:52:02+00:00"
+   "at": "2026-12-26T22:59:57+00:00"
   },
   "bl": {
    "n": 30,
-   "at": "2026-12-26T22:51:45+00:00"
+   "at": "2026-12-26T22:59:57+00:00"
   }
  },
  "fw": {
-  "at": 1798325427,
+  "at": 1798325997,
   "s": [
    [
     "main",
@@ -716,11 +725,26 @@
    [
     "main",
     "T-13588/Idris",
-    "review",
-    1798323126,
-    [],
-    5,
-    1
+    "held",
+    1798325590,
+    [
+     [
+      "T-9950",
+      1,
+      1798325590,
+      1,
+      0
+     ],
+     [
+      "T-13655",
+      1,
+      1798325590,
+      1,
+      0
+     ]
+    ],
+    3,
+    0
    ],
    [
     "main",
@@ -946,15 +970,6 @@
    ],
    [
     "main",
-    "T-13060/Idris",
-    "building",
-    1798320989,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-13655/Idris",
     "review",
     1798324854,
@@ -1096,7 +1111,7 @@
     1798322976,
     [],
     0,
-    1
+    2
    ],
    [
     "a",
@@ -1163,7 +1178,7 @@
   ],
   "mh": [
    1,
-   1798325324,
+   1798325647,
    0
   ],
   "pr": 1,
@@ -1184,15 +1199,9 @@
   "mn": 77
  },
  "ck": {
-  "at": 1798325505,
+  "at": 1798325997,
   "n": 5,
   "j": [
-   [
-    "T-13588",
-    2,
-    4,
-    1798323876
-   ],
    [
     "T-12942",
     2,
@@ -1210,9 +1219,15 @@
     2,
     1,
     1798325279
+   ],
+   [
+    "T-12942",
+    0,
+    null,
+    1798325546
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1296,10 +1311,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "5:52 PM",
+  "at": "6:02 PM",
   "why": "",
-  "at_iso": "2026-12-26T22:52:00+00:00",
+  "at_iso": "2026-12-26T23:02:00+00:00",
   "started": "",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:52 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0 \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:02 PM ET</p></section>"
  }
 }

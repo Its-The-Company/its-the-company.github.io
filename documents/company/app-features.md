@@ -678,13 +678,9 @@ changes today.
 - T-0044: a trial for after 1.0 (marketplace Python in a web view), held.
 - T-0101: a design note for version 1.1 (online packages), held.
 - T-0902: a precedent check for after 1.0, held.
-- T-2377: the version 1.1 plan, held.
-- T-2378: the plan for 1.2 and later, held.
 
 Added 12:5x AM ET 11-14 (T-4413), from the lines the audit judged keep after the list was written:
 
-- T-4092: the queue audit's umbrella line, mine: a process line, not app building. The inventory files it under the app by its words.
-- T-4221: a tool fix (tools/task_names_store.py), not app work; the inventory files it under the app by its kind tag.
 - T-4304: a Handbook note on which changes get a review line: a process note, not app building. The inventory files it under the app by its words (TestFlight, App Store).
 - T-4286: waits on the Restructuring's new feature list: a one-day phone probe for the Builder (does an imported font draw in a widget), and the Builder is none of the 14 features. Not placed and not decided here.
 - T-4301: waits on Restructuring decision 9 (are any premades Pro). As written it follows T-3899, a step of T-4180, in WidgetWriter.swift; if every premade is free, what is left of it is background refresh's, T-4181. Not placed until 9 is answered. *11-17 (T-4669):* 9 is answered: all 12 premades free and unmarked, background refresh free (#278, 9:43 PM ET 11-16); premades that use a Pro feature carry a Pro tag (#41, 12:27 AM ET 11-17), so its gate read is T-4692's to judge.

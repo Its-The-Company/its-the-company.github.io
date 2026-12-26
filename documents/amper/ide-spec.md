@@ -406,7 +406,6 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `e.edit.on` | Edit | the same button with Pro (T-5654) | DRAFT |
    | `e.tag` | Pro | the Gallery tile and the page of a Pro-tagged premade; never on the placed widget (Apple 4.4) | DRAFT |
    | `about.pro` | Uses buttons that run Python. You can set its inputs; editing its design and code needs Pro. | a Pro-tagged premade's page, under "Uses", once its buttons are in the build | DRAFT |
-   | `e.add` | Add widget | a premade's page: opens tour page 4's three steps, for everyone | DRAFT |
    | `e.caption` | Live preview on your data. | premade tile and detail sheet caption; the old 'Source opens with Pro' contradicted T-0901 (opening a copy is free) | DRAFT |
    | `e.settings` | PyWidget Pro | Settings row title | DRAFT |
    | `e.settings.off` | Not purchased | Settings row detail | DRAFT |
@@ -439,7 +438,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | Flag file says | Gallery shows |
    |---|---|
    | `premades.on`, not entitled (today) | Two sections, Free then Pro. Free tiles: `chip.free`, `cap.free`, `src`. Pro tiles: lock chip, `pro:e.caption`, no source path. Pro header carries `pro:e.unlock`, the screen's one primary action (s5.7 entry 3). |
-   | `premades.on`, entitled | Same two sections; the header button goes; Pro chip without the lock; every tile gets `src` and the detail sheet's `pro:e.add`. |
+   | `premades.on`, entitled | Same two sections; the header button goes; Pro chip without the lock; every widget's Preview gets Get (T-12993). |
    | `premades.on` false (all free) | One section, `sec.all`, no chips. |
    | `premades` map empty (widgets cut, C1/C2/C3) | No Gallery tab or sidebar row. Tour pages 3 and 4 are off too (their owner's call, not this item). |
    | Closed state (file broken; the build check stops this shipping) | One section `sec.all`, every tile preview-only, no chips, no buttons, `st.closed` under the title. Never a buy path that cannot complete (contract s4 rule 4). |
@@ -480,15 +479,15 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    **9.4 hook (T-1103, Pernille; for T-0191 and T-0901).** The gallery asks one pure function per tile and draws its answer; it decides no state itself: `GalleryTileRule.tile(locked: gates.isPremadeLocked(id), run:, grant:)` in `pywidget/ios/App/GalleryTileRule.swift` (in Core, `swift test`). `run` is `.notRun`, `.inFlight(milliseconds:)` (from when the tile asked, queue wait included), `.failed`, `.offline`, `.empty` or `.good`; `grant` is `.notNeeded`, `.notAsked`, `.granted` or `.declined`. It returns `state` (the seven rows above, numbered), `showsSpinner` and `actions` (`mayPreview`, `mayAdd`, `mayOpenSource`; the last two follow the lock alone, so a locked tile previews and has no add or `src`). Two things the caller owes: hold the run of a premade whose grant is not asked or is declined (pass `.notRun`), or its failure would hide the Allow or Settings button behind row 2; and pass a result kept from earlier in the session as `.good`, so `.offline` means none. With nothing matched (no run, or 300 ms or less in flight) the answer is Loading with `showsSpinner` false: the outline only. The file's header lists the six decisions.
 
-   **9.5 Detail sheet** (frames 6-7; iPad: centred 540 form sheet, sheet frame 2). Phone: sheet, large detent. Header: name (title 3), tier chip, Done. Well 358 × 390 on phone, 508 × 390 on iPad: every claimed family at 100%. Family chips under it (wrap; selected = `text.primary` fill). "What it shows" and "Uses" (one line each, `about.*`), then the caption. Foot, pinned: free or entitled: `pro:e.add` (primary) and `src` (secondary); locked: `pro:e.unlock` with the lock glyph, which lands on the Pro screen as s5.7.2 entry 1 draws it (T-0333; not redrawn here). The state of 9.4 carries into the sheet unchanged.
+   **9.5 Detail sheet** (frames 6-7; iPad: centred 540 form sheet, sheet frame 2). Phone: sheet, large detent. Header: name (title 3), tier chip, Done. Well 358 × 390 on phone, 508 × 390 on iPad: every claimed family at 100%. Family chips under it (wrap; selected = `text.primary` fill). "What it shows" and "Uses" (one line each, `about.*`), then the caption. Foot, pinned (T-12993, [`../many-looks.md`](many-looks.html) section 3): free or entitled: Get alone, and once the widget is in Projects its place says Added to your project {name}, with Open, Put It on the Home Screen and Get another copy; locked: `pro:e.unlock` with the lock glyph, which lands on the Pro screen as s5.7.2 entry 1 draws it (T-0333; not redrawn here). The state of 9.4 carries into the sheet unchanged.
 
-   **9.6 Add-to-home hand-off** (frame 8). `pro:e.add` opens a medium-detent sheet over the detail sheet: `add.t` and three steps that name the premade, Home Screen or Lock Screen set by the selected family, and `add.foot`. iOS gives an app no way to place a widget; step 3 is T-0051's configuration (the widget's entity query lists the premade). This sheet takes the place of "tour page 4" in s5.7.2 entry 1's after-purchase cell: tour page 4's steps stop at "Search for pywidget" and never name the premade. The six step strings (`add.home1` to `add.lock3`) are no longer [recall]: Maren checked them against iOS's own add flow on the iPhone 17e Simulator on 2026-12-03 (T-5708) and corrected `add.home1`, `add.home2` and `add.lock2` inside the voice; the shots are in `ops/evidence/T-5708/`. They stay held for the Investors' approve (the request is drafted, not posted: `ops/requests/t5708-add-steps-card.md`), and `GalleryFaceTests` pins all six against the catalog values. The layout is unchanged.
+   **9.6 Add-to-home hand-off** (frame 8). Put It on the Home Screen (T-12993; `pro:e.add`, "Add widget", before it) opens a medium-detent sheet over the detail sheet: `add.t` and three steps that name the premade, Home Screen or Lock Screen set by the selected family, and `add.foot`. iOS gives an app no way to place a widget; step 3 is T-0051's configuration (the widget's entity query lists the premade). This sheet takes the place of "tour page 4" in s5.7.2 entry 1's after-purchase cell: tour page 4's steps stop at "Search for pywidget" and never name the premade. The six step strings (`add.home1` to `add.lock3`) are no longer [recall]: Maren checked them against iOS's own add flow on the iPhone 17e Simulator on 2026-12-03 (T-5708) and corrected `add.home1`, `add.home2` and `add.lock2` inside the voice; the shots are in `ops/evidence/T-5708/`. They stay held for the Investors' approve (the request is drafted, not posted: `ops/requests/t5708-add-steps-card.md`), and `GalleryFaceTests` pins all six against the catalog values. The layout is unchanged.
 
    **9.7 VoiceOver.** Order: title (header); mode switch (one segmented control, value = mode); per section: the header (trait header), then `pro:e.unlock` if shown, then the tiles in grid order (iPad: row by row, left to right). Each tile is **one element**:
    - label: free "{name}, {family} widget, Free. Live preview." Pro: "{name}, {family} widget, Pro. Live preview. Source opens with Pro." (state-spec s6). In states 3, 5, 6 "Live preview." becomes "Sample data."; in 1 "Running preview."; in 2 "Preview didn’t run."; in 4 the state line.
    - value: the premade's own VoiceOver string from the tree (premade.py `a11y`, e.g. "Lisbon trip, 53 days, Friday December 18"), so the preview is read, not skipped.
    - trait `.adjustable`: swipe up or down pages the family (the dots are hidden).
-   - custom actions: `src` (free or entitled), `pro:e.add`, `pro:e.unlock` (locked), `st.retry`, `st.allow.*` or `st.settings` when the state has them. Double-tap opens the detail sheet.
+   - custom actions: `src` (free or entitled), `pro:e.unlock` (locked), `st.retry`, `st.allow.*` or `st.settings` when the state has them. Double-tap opens the detail sheet.
    - Detail sheet: name + chip (one element, header), Done, the well (one element, same label and value, adjustable for family), the family chips (one segmented control), What it shows, Uses, the caption, the buttons.
 
    **9.8 Dynamic Type** (frame 9, AX3). Widgets in the wells do not scale with the app's text size (the system sizes widgets; the well draws the family at its point size). Everything around them scales. At AX1 and up: name and chip stack (`.hz` rule, s2), the family line becomes a menu button `fam.menu`, the mode switch becomes a menu button `mode.menu`, the section header's `pro:e.unlock` wraps under the header, and the detail sheet's body scrolls with the buttons pinned. The well keeps 194 pt.
@@ -537,7 +536,8 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `d.done` | Done | detail sheet close | DRAFT |
    | `d.what` | What it shows | detail sheet label | DRAFT |
    | `d.uses` | Uses | detail sheet label | DRAFT |
-   | `add.t` | Add {name} | add sheet title | DRAFT |
+   | `home` | Put It on the Home Screen | the Preview's button, once the widget is in Projects; opens the add sheet (T-12993) | DRAFT |
+   | `add.t` | Put {name} on the Home Screen | add sheet title (T-12993) | DRAFT |
    | `add.home1` | Touch and hold the Home Screen, tap Edit at the top left, then Add Widget. | add sheet step 1, Home Screen families [checked on the Simulator, T-5708] | DRAFT |
    | `add.home2` | Search for PyWidget, swipe to Python widget, then tap Add Widget. | add sheet step 2 | DRAFT |
    | `add.home3` | Touch and hold it, tap Edit Widget, then choose {name}. | add sheet step 3 (T-0051 entity query) | DRAFT |
@@ -546,7 +546,6 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `add.lock3` | Tap the widget, then choose {name}. | add sheet step 3, Lock Screen | DRAFT |
    | `add.foot` | iOS adds widgets from the Home Screen and Lock Screen; PyWidget can’t place one. | add sheet footer | DRAFT |
    | `pro:e.unlock` | Unlock with Pro | owned by s5.7 (T-0333); used here | DRAFT |
-   | `pro:e.add` | Add widget | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.caption` | Live preview on your data. | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.live` | Live with Pro | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.live.on` | Live | owned by s5.7 (T-0333); used here | DRAFT |

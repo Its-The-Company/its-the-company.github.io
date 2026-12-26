@@ -1180,6 +1180,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-26 12:37 AM ET** ((private)): The plan of 12:34 AM (c8085655473) goes ahead. Tests and merge checks run on the MacBook whenever it can take them, so the Mac mini is kept for building; Mac mini processes nobody needs that slow the work are stopped.
 - **2026-12-26 12:45 AM ET** ((private)): App tests run once over several app changes together, not once for each change, wherever that works: waiting app changes are checked and merged in groups, and the full tests run on main over everything merged since the last full run. As many tasks as can run side by side are written at once.
 - **2026-12-26 12:56 AM ET** ((private)): The Sloppy approach: until the app is live, as many tasks as can safely run are started at once, app changes merge on quick checks and are tested together in the largest groups that are safe, and the full tests run for bugs before each TestFlight build. The company changes its infrastructure to fit. Once it has had a real try, a report says how well it works.
+- **2026-12-26 1:35 AM ET** ((private)): More work is always taken on whenever the Mac mini has room for it, and the accounts' usage is used as quickly and effectively as possible to finish as much work as possible.
 {% endraw %}
 
 </div>

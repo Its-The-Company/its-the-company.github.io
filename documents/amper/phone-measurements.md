@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12774, part c. Pernille, 12-24-2026. To run after Build 25 is sent, on the company&#x27;s iPhone SE at its cable. Nobody has to touch the phone: it is the same way of working as T-12610&#x27;s five phone runs of last night."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/phone-measurements.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -261,6 +261,59 @@ The plan of 12-24. Only the first row was done, in four runs; the others aren't 
 
 (Worked out from last night's times, without the build and without waiting for the phone.) The first run matters most: if only one can be done, do that one.
 
+## Patterns' frame rates
+
+T-13007, Pernille, 12-25. **Still open: the iPhone weight of a moving pattern was never measured, at any rate.** The rates the fifteen pattern widgets
+start with are a choice, made from what is counted and from readings of other pictures. None of them is a measured limit.
+
+*What is counted.* A loop may hold 30,000 path pieces in all its pictures together (`PATTERN_DRAWN_MOST`). At their usual numbers all fifteen stay under it, and would at 30 a
+second too. So this limit decides nothing here; the iPhone's memory does.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Patterns&#x27; frame rates, scrolls sideways" data-n="2" style="--tw:701px" markdown="1">
+
+| Pattern | Starts at, a second | Pictures in the loop | Pieces in the loop | Pieces at 30 a second |
+|---|---:|---:|---:|---:|
+| Ridges | 10 | 20 in 2 s | 1,560 | 4,680 |
+| Rose | 8 | 16 in 2 s | 1,552 | 5,820 |
+| Solid | 15 | 30 in 2 s | 1,800 | 3,600 |
+| Snowflake | 8 | 40 in 5 s | 1,960 | 7,350 |
+| Harmonograph | 8 | 16 in 2 s | 1,456 | 5,460 |
+| Tiles | 8 | 16 in 2 s | 1,600 | 6,000 |
+| Gravel | 8 | 16 in 2 s | 2,000 | 7,500 |
+| Lissajous | 15 | 30 in 2 s | 2,910 | 5,820 |
+| Loops | 15 | 30 in 2 s | 3,180 | 6,360 |
+| Tree | 15 | 30 in 2 s | 3,780 | 7,560 |
+| Sunflower | 8 | 16 in 2 s | 7,200 | 27,000 |
+| Moiré | 8 | 40 in 5 s | 4,800 | 18,000 |
+| Hypercube | 15 | 30 in 2 s | 1,920 | 3,840 |
+| Orbits | 8 | 40 in 5 s | 2,200 | 8,250 |
+| 3D Model, the cube | 8 | 40 in 5 s | 960 | 3,600 |
+
+</div>
+
+
+*What was read, of other pictures* ([`where-the-memory-goes.md`](where-the-memory-goes.html)). Without Python in the process, 30 steps of Dice with 108 parts read 22.9 MiB, and Test: Animation's Large, 356 simple steps,
+was stored at 29.7 and 29.8 and was also ended by iOS. After a tap's Python the still picture alone read 24.2 and 24.3, and 8 steps of Dice 28.8 and 29.8. **Nobody has read a loop in a process that
+had just run Python**, and that is what a pattern's own run is followed by.
+
+*What was chosen.*
+
+- **The first seven stay as Patterns has them.** Harmonograph, Tiles and Gravel at 15 would hold 30 pictures in place of 16, and no reading says that fits after Python.
+- **Lissajous, Loops, Tree and Hypercube start at 15**, with 30 pictures, the number Solid already has. Whether that fits is as unread for them as it is for Solid.
+- **Sunflower starts at 8:** it is the heaviest by count, 7,200 pieces, and at 15 it would hold 13,500.
+- **Moiré, Orbits and 3D Model start at 8**, with 40 pictures in 5 seconds, as Snowflake has. At 15 they would hold 75.
+- **None starts at 30.** That needs 60 pictures in 2 seconds.
+
+*What the iPhone still owes*, each three times, in a process without Python and in one that has just run it, with the line at 28.0:
+
+1. Measurement 5, the loops of 12 to 300 steps.
+2. Each of the fifteen, moving, at the rate above, in Large.
+3. Ridges and Rose with a day of skies: such a run holds several loops, one for each sky, and it isn't known whether iOS holds them all at once.
+4. Those that read well under the line: at 15 where they start at 8 or 10, then at 30. The highest that stays at or under 28.0 every time becomes the starting rate.
+
+Until then T-13007 isn't done.
+
 ## Results
 
 **Run 1**, 12-25, 12:40 AM ET, commit f266c04a54: nothing measured. The iPhone refused to open the test: "the Developer App Certificate is not trusted".
@@ -281,7 +334,7 @@ by another process, which read 11.5 to 15.4 MiB. The mend: the test's widget pro
 *Measurement 1.* Photos about 50 thousandths of a second apart. "On the way" is how many photos in a row differ from each other, from the start and from the end.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Results, scrolls sideways" data-n="2" style="--tw:672px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: Results, scrolls sideways" data-n="2" style="--tw:672px" markdown="1">
 
 | Try | Tries | On the way | What the film shows |
 |---|---|---|---|
@@ -332,7 +385,7 @@ What this leaves: none of measurement 0's rows is met, so "do the steps cost mem
 *Measurement 1.* The test now also prints how often the tap was counted.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: Results, scrolls sideways" data-n="2" style="--tw:793px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: Results, scrolls sideways" data-n="2" style="--tw:793px" markdown="1">
 
 | Try | Tries | On the way | What the film shows |
 |---|---|---|---|

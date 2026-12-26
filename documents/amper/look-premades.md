@@ -5,7 +5,7 @@ section: "documents"
 description: "These are drawings made in a browser. The app hasn&#x27;t made any of them yet. The verdicts below come from the study (free-look.md) and from the Builder&#x27;s own list of settings on main, not from an iPhone."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/look-premades.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/design/look-premades.md</code></span></div><h1>The thirty looks as Weather and Time widgets (T-13135)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/look-premades.md</code></span></div><h1>The thirty looks as Weather and Time widgets (T-13135)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -24,7 +24,7 @@ The first ten on their own: first-ten.jpg. Look 14 is faint on purpose: its wish
 ## The short answer
 
 - **Can Layers make them all?** Not yet. Five can be built today in the same style: 08, 09, 11, 27 and 30. Twenty-three more can be built once the gaps named here are closed; for 19 and 28 that rests on a trial on an iPhone (T-12937). Two can be built only in part: 14 and 16.
-- **What is missing most?** The iPhone's own typefaces, such as Chalkduster, Didot and Marker Felt. Sixteen looks can't live without one, and for seven it is the only thing missing. The Builder offers four system styles and no others. T-8763 brings in the two typefaces approved on #523, not the ones every iPhone already has. That part has no task; one is proposed below.
+- **What is missing most?** The iPhone's own typefaces, such as Chalkduster, Didot and Marker Felt. Sixteen looks can't live without one, and for seven it is the only thing missing. The Builder offers four system styles and no others. T-8763 brings in the two typefaces approved on #523, not the ones every iPhone already has. Those are T-13198.
 - **Weather or Time?** Each look became the widget that suits it: a full-size number suits the time, a comic's "RAIN FROM 9 PM!" suits the weather. It came out at fifteen of each.
 
 ## What is drawn
@@ -100,7 +100,7 @@ The day drawn is April 15 in New York at 2:02 PM. Each look was also drawn with 
 
 | Gap | Task | Opens | Looks | Nicer for (the main ones) |
 |---|---|---|---|---|
-| **Typefaces the iPhone already has.** Proposal: let a Text or a Value use a typeface that iOS brings with it, so nothing is bundled. We haven't tried it in a widget on an iPhone yet | **No task yet** (T-8763 is the two bundled ones) | 16 | 01, 03, 04, 07, 10, 12, 15, 19, 20, 21, 22, 23, 24, 25, 26, 29 | 02, 05, 09, 11, 13, 16, 17, 27 |
+| **Typefaces the iPhone already has.** Proposal: let a Text or a Value use a typeface that iOS brings with it, so nothing is bundled. We haven't tried it in a widget on an iPhone yet | T-13198: 22 of them, the `typeface` style in `documents/app/builder-blocks.md` (T-8763 is the two bundled ones) | 16 | 01, 03, 04, 07, 10, 12, 15, 19, 20, 21, 22, 23, 24, 25, 26, 29 | 02, 05, 09, 11, 13, 16, 17, 27 |
 | Shadows in any color and size, stretching, and the light or dark choice in the list | T-12931, which needs T-12930 first | 8 | 02 (or by T-12941), 10, 14, 15, 18, 19, 21, 23 | 13, 22, 25, 26, 28, 29 |
 | Fades with stops, an angle, a chosen point, or round a circle, and fades that go clear | One step in two halves: T-11480 saves them, T-12929 is the sheet where a person sets them | 7 | 05, 06, 13, 14, 18, 19, 22 | 04, 23, 26, 28 |
 | A picture or pattern as a paint | T-12936, which needs T-12929 and T-12354 first | 4 | 01, 17, 18, 21 | 03, 07, 09, 20, 22, 23, 24, 26 |

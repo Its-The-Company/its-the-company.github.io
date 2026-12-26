@@ -210,8 +210,10 @@ checks of 3.3, and its module docstring is the full contract. Tests: `pywidget/t
     are refused until a recorded decision adds them; no action opens an item's own Page yet. A refresh Button's
     leftover settings and a Board's tap function are dropped from the copy, and the maker is told.
   - Your saved apps is refused: it exists only in the launcher build. Last updated and Dice are allowed.
-  - A project holding components is refused, since their makers' credit (section 9) can't be checked yet. A project
-    with a Page, or a widget written in Python, is refused; its scripts are simply not sent.
+  - Linked copies go as plain layers, with no tag and no component file. A project with a component this PyWidget
+    can't read as its own is refused, by the component's name, since a maker may be owed credit for it (section 9;
+    T-7110 brings those credits). A project with a Page, or a widget written in Python, is refused; its scripts are
+    simply not sent.
   - The community symbol list is the bundled picker list less any name of an Apple product or service. Apple's SF
     Symbols terms were not read (section 16), and today the filter removes no bundled symbol.
   - Every block, setting, style row and ready-made row the catalog has, and the design's other keys, theme values,

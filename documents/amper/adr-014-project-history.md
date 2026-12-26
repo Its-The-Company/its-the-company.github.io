@@ -14,6 +14,7 @@ description: "pywidget/ios/Tests/ProjectHistoryTests.swift: save, join, list wit
 - Status: **proposed**, 2026-12-06, Idris (T-7545). For review with the build (Commandment 13).
 - Asked by: an Investor, #325 c7461953169 (12:50 PM ET 12-06): "a basic form of Version Control, so edits to a project
   can be reversed, and earlier versions can be viewed".
+- Dated line, 2026-12-25 (Ines): decided, not built: History belongs to one item, and Go Back never brings back a widget or Page that is now another item (an Investor, #503 c8083201232). [`ADR-015-home-items.md`](adr-015-home-items.html) section 6 changes item 5.
 - The page for people: `documents/app/project-history.md`, with its code-drawn diagram.
 - Sits on: ADR-012 (one folder, one manifest, one ID; s5, s7), ADR-008 s6 and s9 (the Builder's ordered write and its
   fingerprint check), T-7446 (the Builder's Edit draft and Undo), T-5830 (Animation take folders), T-7452 (Edit with

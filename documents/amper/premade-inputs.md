@@ -868,7 +868,9 @@ so the strip moves on with no run (an hour with no check is drawn as no reading)
 **Where it asks, and how often.** In PyWidget's run, never in the widget: the script uses `pywidget.http`, so the lane
 scan places it in the app lane (`urllib.parse` is its first hit). Each due address gets one GET per run with the
 User-Agent `PyWidget-iOS/1.0 (Site status) its-the-company.github.io`, `Range: bytes=0-0` (a server that honours it
-sends one byte; one that does not sends the page, up to `pywidget.http`'s 10 MiB cap) and `Cache-Control: no-cache`.
+sends one byte; one that does not sends the page, up to `pywidget.http`'s 10 MiB cap) and `Cache-Control: no-cache`,
+which stays behind when a redirect leads to another site (`http://` to `https://`, or `example.com` to
+`www.example.com`), as only a short list of headers goes along there; the other two are on it (T-12883).
 An address asked in the last 5 minutes is not asked again, so opening PyWidget twice in a minute asks each server
 once. The requests go out together, one thread each: a widget run has 5 seconds in all
 (`BridgeLimits.stopDeadlineSeconds`), and one server that never answers must not use up the others' time.

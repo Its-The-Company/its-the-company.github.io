@@ -72,7 +72,7 @@ Under More, for all: **Speed** (one loop in 2, 5 or 10 seconds, the three length
 | 6 | Tiles | Tiles Across, 2 to 10 | Another One | 5 |
 | 7 | Gravel | Squares Across, 2 to 10 | Disorder; Another One | 5 |
 | 8 | Lissajous | Across, 1 to 12 | Down, Offset | 3 and 2 |
-| 9 | Spirograph | Ring, 2 to 12 | Wheel, Pen | 7 and 3 |
+| 9 | Loops | Ring, 2 to 12 | Wheel, Pen | 7 and 3 |
 | 10 | Tree | <span title="How much room the idea has to grow. It moves the grade up or down a step or two.">Depth</span>, 1 to 9 | Spread, Shrink | 6 |
 | 11 | Sunflower | Dots, 10 to 300 | Dot Size, Twist | 90 |
 | 12 | Moiré | Rings, 4 to 40 | Apart | 12 |
@@ -85,6 +85,9 @@ Under More, for all: **Speed** (one loop in 2, 5 or 10 seconds, the three length
 
 The first seven are in Patterns today. The other eight can be drawn today, but only in the Builder. The words are the ones the
 Builder already uses, so Setup and Layers say the same thing.
+
+*Renamed, T-13119:* this plan first called number 9 Spirograph, and its pictures still do. That is a toy's brand name as far as we
+know (not looked up), so the widget and the Builder's word for it are Loops.
 
 **Two rows that Setup can't hold yet:** 3D Model's **Model** and the button **Another One**, which draws a new version from
 chance. Setup has no field that holds a model, and none that is a button (read: `SETTING_KINDS` in `catalog.py`). So version one
@@ -119,7 +122,7 @@ second, in loops of 2, 5 and 10 seconds:
 | Solid, Hypercube, Orbits | 150, 60, 30 | The same |
 | Lissajous, Rose | 150, 60, 30 | At 12, usual detail: the same |
 | Tiles, Moiré | 125 or more, 50, 25 | 37, 15, 7 |
-| Harmonograph, Spirograph | 99 or more, 39, 19 | At the usual detail: the same |
+| Harmonograph, Loops | 99 or more, 39, 19 | At the usual detail: the same |
 | Gravel, Ridges | 120 or more, 48, 24 | Gravel 30, 12, 6. Ridges, at the usual detail: 36, 14, 7 |
 | Tree | 119, 47, 23 | 14, 6, 3 |
 | Snowflake | 150, 60, 30 | 19, 8, 4 |

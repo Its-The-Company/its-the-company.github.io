@@ -51,6 +51,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13111 join 12-25: when two features meet, check each kind of rename by itself: a function's name reached the component files, a Python file's name did not.
 - T-10509 12-25, evening: before writing up one odd picture, look at every step of its kind: the keyboard was missing after all seven typing steps, not one. And count what a limit is made of: 27 of a run's 60 actions were waits.
 - T-13288 review 12-25: when a change says tests no longer judge the Mac's speed, seed a stall with no fault (1.2 s before the first wake) as well as faults. It found the one bound of 1.0 s left behind (test_runner.py:1074), which 17 seeded faults could not show.
+- T-5964 12-26: when a tool says a thing isn't there, read its stderr and the no-answer note first: "no copy" of 13 copies was one slow disk read, believed for 10 minutes. The hourly copies sweep has been off since 11-11 (ops/scratch_sweep_off); its rule doesn't look at main-in-hand, so don't switch it on before it does.
+- T-13345 12-26: before turning a switch on, ask of each run it should move why that run stayed: 6 of the 7 Mac mini runs of 12-25 were asked for with --here, which the switch doesn't touch. Day-after count: count.py and state.md in the T-13345 scratch.
+- T-13340 type-check line 12-26: "this path makes the merge build" is not "the merge compiles this path": check the project's targets too (Core/, UXDriver/, bench/ are in none).
+- T-13324 review 12-26: when a reader starts taking a key it used to refuse, look at every check that compares an old design with a new one: Edit with AI's rule on a person's frames still looks at an animation's own "set" only. And a source that is a link always equals the head: date a green log against the commits, not by comparing files.
 {% endraw %}
 
 

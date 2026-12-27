@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13283 and T-13185 read — 12-27 at 246895fb99, CHANGES (one High: memory per Text), no record; next: Idris's mend, a phone reading.
 - T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
 - T-12937 memory of glows and effects — read 12-26, the conclusion holds, 0.2 MiB at most; many layers not read.
 - T-4203 https hosts through Apple's TLS — built 12-26, aa644fb319, no Swift run; next: the MacBook run, the table, a reader.
@@ -105,7 +106,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-12346..48 (Idris, new charts) 12-24: charts PASS, recorded again at 4cec9aed0b (b237d915ce in wt3) after the merge was red; the MacBook screen run and pictures are owed. The words' branch, 4244a217cd: PASS, new record once the charts land. Lesson: a record made on a stacked branch dies when the lower one lands. More: reviews-2026-12-24-b.
 - T-12399 sixth read 12-24 (Idris, pictures in exports and backups), cc048d7ca4: PASS by reading, recorded (8c0db3ece1 in its copy). Next: the merge, the first to compile it; its notices on a phone. Lesson: name the whole class of a hole, not one example. More: threads-2026-12-25.
 - T-12692 fourth read 12-24 (Idris, the key asked for at Send), 495d6a381f, tests and a page only: PASS by reading, recorded (64fb2ab7cd in its copy). Next: its MacBook run (testSendWithNoKey, testPicturesLight), pictures, the merge. Lesson: a Keychain read that turns every failure into nil says "none saved" of a locked phone. More: reviews-2026-12-24-b.
-- T-10080 last read 12-24 (Idris, the Setup tab; a mend of one test), 1e282a70b9: PASS; on main. Open Low, no board line: a layer held while the tab changes may land on Setup. Lessons: after each join, list the identifiers the branch removed and search the joined tests for them; a list makes no row below its edge, so a test scrolls first. More: reviews-2026-12-24-b.
 - T-12759 last read 12-24 (Idris, the Gallery's "More widgets" section), 1b4f0370c9: PASS, recorded. Next: the merge. Open ends: threads-b. Lessons: with the keyboard up a search shows rows, so a UI test of the tiles must submit the search; main can move while you read, so do the join again last.
 - T-12610 last look 12-24 (Idris, Dice's tap within 30 MB), 9b312e556f: PASS, recorded. Next: the merge. Open ends: threads-b. Lesson: compare each process's start and rise, not only its high, before a page credits a mend. Older: reviews-2026-12-24.
 - T-8713 reads 12-24 (Idris, any theme file), join 55ddee4ded: PASS, recorded 6:54 AM ET (3009dc2544). Next: the merge; a look at the corner marks in a theme. T-12340's replay must pass the theme in TreeLetters.swift. Lessons: reviews-2026-12-24.

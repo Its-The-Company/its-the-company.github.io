@@ -290,6 +290,444 @@ slice reports the exact lines it needs there and edits none of them.
   documents/app/builder-ready-made-data-seen/, then the page, then the finishing commit (this note removed).
 - A change to app code needs a new review record. None was made on December 25: only the test file changed.
 - T-13101 is the raw field names in the menus (`thismonth`), read in the code and not seen.
+
+## State at 2:25 PM ET, December 25 (Idris; the tests walked by reading while the four jobs wait)
+
+- **The four jobs still wait:** J-20261225-1311-xc-test, -2, -3 and -4, at 011d1460. They don't have the test mends below, so a
+  red one may be a fault already mended here. No other run was asked for.
+- **Every step of both classes was read against the app on this branch.** Mended, in the test files only (4c9b736e13; type-checked clean at 302bbc3f21, 2:51 PM), never run:
+  - `says` (BuilderListWhichSeenUITests) passed "3 of 6" as "2 of 6", because the time, 2:05 PM, has a 2. It reads "2 of 6" now.
+    A green of the queued jobs doesn't prove the On now count, so read it in the picture `which-on-now-open`.
+  - Both `reach` helpers start a drag up above the home indicator (`listFloor`).
+  - `reach` in BuilderValueNoDataSeenUITests drags the scroll view that holds builder.layers, not the first on the screen.
+  - The four rows' drags start under the Add panel's tabs, not at 0.8 of the screen, which can be beside the popover.
+- **All 15 seeds compile** on the Mac's Python, read out of BuilderListWhichSeed.swift, and each ready-made one reads only names
+  its row gives (/Volumes/SANDISK SSD/company-scratch/T-12794-idris/seeds.py). That is the compiler, not the app.
+- **No row these tests need is in the files T-12929 and T-12930 are changing** (BuilderStylePanel, BuilderShapeSection,
+  BuilderThemePanel), as they stood at 2 PM. The List's rows and Written are in the layer's own settings. BuilderLayerRow changes
+  too (T-12930's color rows, read at 2:24 PM, not committed yet): they add rows under Color and Corners, and move none of these.
+- The page lists the 90 pictures by name, each with what it is meant to show, and claims none of them seen.
+
+## Faults seen in the first job's pictures, 3:36 PM ET, December 25 (Maren)
+
+J-20261225-1311-xc-test at 011d1460: 6 tests of 6 passed, 34 pictures (17 screens, light and dark), iPhone 18 Pro Simulator on
+iOS 27.2. All 34 opened. **8 good** (`3-choose-data`, `5-connect-now`, `5-connect-days`, `ready-sun-widget`), in
+documents/app/builder-ready-made-data-seen/ at 600 wide. **26 not put forward.** Every fault is in both light and dark, unless its line says so. No app
+code was changed by this look; "Which faults are mended", under the list, has what came after. Names are without `t12794-` and `-light`/`-dark`. Worst first.
+
+In the app:
+
+1. **The refresh button hides the widget's own content.** `ready-now-widget`: the time reads "2:0", a disc, "M".
+   `ready-week-widget`: Thursday's low and high are hidden. `ready-weather-widget`: "New York" is hidden in the middle.
+   `ready-days-widget`: the 6th is gone. Every widget the Builder makes starts with this button, top right
+   (BuilderCanvasLayout.swift); the layers under it are the test's (BuilderListWhichSeed.swift), so a person meets this with
+   any layer that reaches that corner.
+2. **The wrong day is marked as today.** `ready-days-widget` marks the 25th. The sample marks the 24th (`_sample_days`,
+   ready_time.py) and the test holds the clock on the 24th. The run was on the 25th. Cause not found: either the Builder
+   used the phone's real day here, or the mark is one cell late. Find out which first; the second would be wrong for everyone.
+3. **A new layer lands on top of the first text.** `1-value-no-data`, `4-value-now` and all four `6-added-*`: the new Value
+   and the starter text (the project's name) are drawn over each other in the middle, and neither can be read.
+4. **Samples look real.** `6-added-sun_moon` says "Sunset 4:33 PM" and `6-added-weather_numbers` says "6°, partly cloudy"
+   with "Data from MET Norway", though no place is set and nothing was asked of MET Norway. `4-value-now` and `6-added-now` say 2:05 PM
+   when the phone's clock says 2:52 to 2:58. Nothing in sight says "sample" or asks for a place.
+5. **Raw data names** (T-13101, now seen, and in more places than its menus). At the top of the settings: "From days_range"
+   (`6-added-days`), "From sun_words" (`6-added-sun_moon`), "From forecast_summary" (`6-added-weather_numbers`). In the list of
+   layers: those, "From forecast_place" (`ready-weather-widget`) and "From lowtext" (`ready-week-widget`). "From now" and "From
+   day" are the same fault, and "From now" reads as "starting now".
+6. **Choose data is far down.** `1-value-no-data` says "No data yet" and offers no way to get any on that screen;
+   `2-value-settings` has scrolled past all the text styling and still hasn't reached the button.
+7. **An uneven row of hours.** `ready-weather-widget`: the 3 PM temperature sits higher than the other five, likely because
+   the cloud symbol over it is shorter than the rain and sun ones.
+8. **Faint by eye, not measured:** Unit's grey example text (`1-value-no-data`, worse in dark), and the disc behind today
+   in dark (`ready-days-widget`).
+
+In the tests and their layouts:
+
+9. `5-connect-sun_moon`: Sun and moon isn't in sight; the list ends at Calendar. The test likely took its row as
+   reachable when only its edge showed.
+10. `5-connect-weather_numbers`: Weather's description is cut in half at the panel's bottom edge.
+11. `2-value-settings`: stops with "No data yet" cut in half and Choose data below the screen.
+12. `ready-now-widget`: four rings with no names under them, so a person can't tell day from week. `ready-sun-widget`
+    (kept as good): a thin crescent stands beside "Waning gibbous 99%". Both are the test's layout, not the app's.
+
+### Which faults are mended, 4:05 PM ET, December 25 (Idris)
+
+On personal/a5, in code only. The changed Swift files parse; none was type-checked, built or run when this was written, and no
+new picture has been taken. The 34 pictures above are from before all of this.
+
+- **2, the wrong day: mended, e4985630c1.** The Builder used the phone's real day; the mark is not a cell late. A design with a
+  Board calls its data functions live, and they read the phone's clock (the 25th) while the test held the Builder's clock on
+  the 24th. The number and the disc are in one cell: `test_a_months_board_marks_the_day_of_the_run_in_that_days_own_cell`
+  (test_ready_time.py, passes) draws the sample with the 24th marked and a run on the 25th with the 25th marked. So it was
+  right for every person and wrong only in the pictures. A held clock now draws the sample. The Swift test of that
+  (BuilderBoardBlockTests) calls a new function, so it was never seen red.
+- **3, a new layer on the starter text: mended, 55124b767d**, for a Text, a Value and the other small layers: it lands in the
+  nearest free place, and one Undo takes it away. Rows, columns, shapes, pictures, Lists, charts and components keep today's
+  place, and so does everything when there is no room. The design notes settle only the order in the list
+  (builder-layout-2.md), which is kept. The credit "Data from MET Norway" isn't a layer, so a new one can still come near it.
+- **4, samples look real: half mended, 43ae34611f.** "Saved sample", the Preview page's own words, stands beside the size's
+  name while a layer shows a sample's value. The credit is kept. **The other half: built, 3b11b49302** (Maren's part 4,
+  below): a layer that shows the sun or the weather says "No place yet." and leads to Setup.
+- **9, 10, 11 and 12: mended, a11c4813c6.** The tests scroll until the whole row is in sight, the rings have their names under
+  them, and the moon is a waning gibbous.
+- **6, Choose data far down: built, 542df869d6.** It is the first thing under a Value's name.
+- **7, the uneven row of hours: built, ad3a7ab0a5**, in the test's two layouts, "Hours" and "Days".
+- **8, the faint grays: built, 73ccfcff9b.** Unit's words are drawn in `text.secondary`, and today's disc has a ring.
+- 1 is T-12526's and T-12283's, and 5 is T-13101's.
+
+6, 7, 8 and the other half of 4 (4:40 PM ET) only parse too: no type check, build, run or picture yet. What was found in
+building them is at the end of this file.
+
+**When job 2, 3 or 4 comes:** read it as under "State at 10:20 AM" (Next), look at each picture, put the good ones in the folder at
+600 wide, and add its group to "Seen so far" on the page.
+
+## Settled by Maren, 4:30 PM ET, December 25
+
+Faults 6, 7, 8 and the open half of 4. All four are decided; nothing here is built. I read the code and the 34 pictures and
+measured the grays with a script. Every place on a screen below is worked out from the code and those pictures, not seen, so each
+one needs a new picture. Swift files are in `pywidget/ios/App/Builder/` unless a path is given.
+
+### 6. A Value with no data: Choose data moves to the top of its settings
+
+**Decision.** Move what is there. For a **Value with no data only**, the button "Choose data" is the first thing under the
+layer's name, above Text style and Unit. A Value with data, and every other layer, keeps today's order (own options, then data:
+an Investor, #503 c7792628734). This is the one exception, because a Value with nothing to show has nothing to style yet. Only
+the Value has the gap: a List, Chart, Gauge, Board, Shape and Pattern say theirs beside their own data picker.
+
+- **Change** `BuilderLayerRow.swift`, `BuilderRowSettings.body`: before `if !own.isEmpty`, draw
+  `BuilderValueConnect(model: model, id: id)` when the layer is unfed (`BuilderValueStart.unfed`, the test `valueSection` uses).
+- **Change** `BuilderPalette.swift`, `valueSection`: take out `if unfed { BuilderValueConnect(...) }`. The "Shows" picker and
+  "Connect another data file…" stay where they are.
+- **Words:** none new. Button "Choose data" with its plus. The sentence `No data yet, so it shows “--”.` is already in the
+  layer's name row just above, so `BuilderValueConnect` (`BuilderAddConnect.swift`) draws its own copy only when
+  `typeSize.isAccessibilitySize`, where the name row cuts it to one line.
+- **VoiceOver:** the name row, with that sentence, then "Choose data, button. Offers ready-made data, or your own." Unchanged.
+  After a pick the button goes and today's "connected" announcement stays.
+- **Largest text:** sentence, then button, each wrapping, no line limit.
+- **iPhone SE:** by the picture's measures the button would end near 535 pt of the SE's 667, so in sight without scrolling.
+- **Test:** `UITests/BuilderValueNoDataSeenUITests.swift`, lines 103 to 112, looks for `builder.value.connect.none` whole. At the
+  ordinary size look for the sentence in the name row instead, and check that the button is in sight **without** `reach`.
+
+### 4. Sun and weather with no place: say so, and lead to the place
+
+**Decision.** The control exists: the row **"Choose a Place"** on the **Setup** tab (`App/Pages/SettingsPage.swift`). But a
+Builder widget has that row only after someone adds a Place setting, so the button adds it. It stands in the same first slot
+as 6 (never both: this layer has data).
+
+- **Words:** `No place yet. Your widget needs one to show this.` (footnote, `text.secondary`). Button: `Add a place`, the words
+  the widget itself draws. Both go in `Localizable.xcstrings`.
+- **Not "to see yours".** The Layers stage draws the sample even after a place is set, so that would be untrue there.
+  "Saved sample" stays too, for the same reason. The person's own values show in the picture on Setup.
+- **Who gets it:** a layer that itself reads one of these (`BuilderLayerData.binds` and `sources`, `BuilderLayerDataFiles.swift`):
+  - `sun_moon`: `sun_words`, `sunrise`, `sunset`, `first_light`, `last_light`, `sun_highest`, `day_length`, `day_hours`,
+    `sun_part`, `sun_up`, `sun_zone`. **Not** the moon's five (`moon_name`, `moon_part`, `moon_lit`, `next_full`, `next_new`):
+    they need no place.
+  - `weather_numbers` and `weather_colours`: every value but `forecast_credit`.
+- **When it goes:** the widget has a setting with the key `place` and `model.savedSettings()["place"]` holds a `lat` and a `lon`.
+  It comes back if the place or the setting is removed.
+- **What the button does:** no setting with the key `place`: add one, then open Setup. One is there, `model.settingsFull` is
+  true, or a data value is already called `place`: only open Setup.
+- **The trap: set the key by hand.** The Python reads only the key `place`, but `BuilderSettingsFields.newKey` makes a key from
+  the label: a setting named "Home" becomes `home`, one added again after removal can become `place_2`, and both feed nothing.
+  So: `var f = BuilderSettingsFields.newField(.place, taken: [])`, then `f.key = "place"`, then
+  `await model.setSettingsFields(model.settingsFields + [f])`, which is one Undo.
+- **Files:** a small view, `BuilderPlaceAsk`, beside `BuilderValueConnect` in `BuilderAddConnect.swift` and drawn like it; drawn
+  from `BuilderRowSettings.body`. To reach Setup, add an environment value beside `builderOpenInEditor`
+  (`BuilderLayerDataFiles.swift`), set in `BuilderScreen.swift` in both places that one is set, calling
+  `chooseKeepingTyping(.setup)`. Where it is nil (a test's bare canvas), draw the sentence without the button.
+- **VoiceOver:** the sentence, then "Add a place, button. Opens Setup, where you choose it." (the hint is new, same file).
+- **Largest text and iPhone SE:** as in 6: both wrap. The sentence adds about 20 pt, so the button would end near 560 of 667.
+- **Test:** a Value on `sun_moon.sunset` shows it; on `moon_name` it doesn't; after the button there is one setting with the key
+  `place`; with a saved place it is gone; one Undo takes the setting away.
+
+### 7. The 3 PM temperature: the layout's fault, not the renderer's
+
+**Decision.** The renderer is right: each column starts at the top, and the symbol in it is as tall as its own drawing. A cloud
+is shorter than a cloud with rain, so the number under it rises. The layout must give the symbols one size. `width` and `height`
+on a Symbol are a frame round it (`TreeView.swift`, "frame"): it stays centred and isn't stretched.
+
+- **Change** `BuilderListWhichSeed.swift`, `ready_weather`, List "Hours", the symbol's look:
+  `"look":{"font":"caption","width":20,"height":16}`.
+- **Change** `ready_week`, List "Days", the same line: `"look":{"font":"caption","width":20}`. Its picture has the same fault
+  sideways: "Partly cloudy" starts about 2 pt right of "Light rain".
+- These are the test's layouts. The app ships none with these Lists, so nothing in the app or the renderer changes. Anyone who
+  builds one sets the same two numbers under the Symbol's size.
+- **Largest text:** the frame doesn't grow, and the symbol isn't cut but can come nearer its neighbours. Look at that picture.
+- **VoiceOver:** no change. **iPhone SE:** no change to the Builder's screen.
+
+### 8. The two faint grays, measured
+
+Measured from the pictures by `/Volumes/SANDISK SSD/company-scratch/T-12794-maren/contrast.py`. Text needs 4.5, a shape that
+carries meaning needs 3.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: 8. The two faint grays, measured, scrolls sideways" data-n="4" style="--tw:677px" markdown="1">
+
+| What | Light | Dark | Passes |
+|---|---|---|---|
+| Unit's example text | 1.72 (#C5C5C7 on #FFFFFF) | 2.23 (#464649 on #000000) | no |
+| The label "Unit", beside it | 7.00 | 8.02 | yes |
+| Today's disc on the card | 1.20 (#E4EBF8 on #FFFFFF) | 1.22 (#2A2A2A on #191919) | no |
+| Today's number on the disc | 14.37 | 12.60 | yes |
+
+</div>
+
+
+**Unit's example text changes**, though the gray is iOS's own: "Up to 8 letters, after the value" is the only place the limit
+is said, so it is a rule and not an example.
+
+- **Change** `BuilderLayerRow.swift`, `BuilderUnitField.field`: `TextField(BuilderRowWords.unit, text: $text,
+  prompt: Text(BuilderRowWords.unitHint).foregroundStyle(theme.color(.textSecondary)))`. Token `text.secondary`: 7.00 light,
+  9.57 dark on the field. The words stay.
+- Other fields whose gray text is only an example keep iOS's own. I didn't go through all of them.
+- **VoiceOver:** still "Unit, text field"; listen that the limit is still read. **Largest text and iPhone SE:** a one-line field
+  can cut the end of the words, as today; the colour changes nothing there.
+
+**Today's disc gets a ring.** Filling it with `accent` would leave the number at 2.3 to 2.4, so keep the fill and add a line.
+
+- **Change** `BuilderListWhichSeed.swift`, `ready_days`, the circle's set:
+  `{"kind":"circle","fill":{"role":"accent.soft"},"stroke":{"role":"accent"},"line_width":1.5}`.
+- Token `accent`: 7.38 light and 6.40 dark on the card, worked out from the theme's colours. A thin line draws a little fainter,
+  so run the script on the new picture. The number's contrast doesn't change.
+- **VoiceOver:** no change; the ring is only for the eye. **Largest text and iPhone SE:** the ring keeps the disc's size.
+
+**Still owed:** a picture, light and dark, of 6, 4, "Hours", "Days", the Unit field and today's disc, with 6 and 4 also at the
+largest text and on an iPhone SE.
+
+### Built, 4:40 PM ET, December 25 (Idris): where the code differs from the notes above
+
+6 is 542df869d6, 7 is ad3a7ab0a5, 8 is 73ccfcff9b and 4 is 3b11b49302. 7 and 8 are as written. In 6 and 4:
+
+- **4, who gets the button.** `BuilderLayerData.binds` also counts the layers inside a layer, so every Row or Column round a
+  sunset, and the whole widget, would have asked. The code asks `BuilderBlock.dataNames`, which reads the layer alone. It also
+  finds a layer that is only shown while a value says so ("shown while the sun is up"), which `binds` leaves out. The rule is
+  `BuilderPlaceNeed` in BuilderAddConnect.swift.
+- **4, if the setting can't be added** (the design takes no change just then), the button stays on Layers, where the reason is
+  shown, and doesn't open Setup. VoiceOver says "Place added to Setup" when it is added.
+- **4, a corner left as written.** A Text setting the person named "Place" also has the key `place`. The button then only opens
+  Setup, where there is no place to choose. Maren's words for it are in `ops/plans/part15-words.md`, section 12.
+- **6, at the larger ordinary text sizes** (below the accessibility ones) the name row can also cut "No data yet, so it shows
+  “--”.", by my count of its letters on an iPhone SE. Look at one picture there before changing the rule.
+- **Tests:** `BuilderValueStartTests` has four new ones for the rule, the key, the saved place, one Undo and a full widget.
+  `BuilderValueNoDataSeenUITests` checks Choose data and Add a place in sight with nothing scrolled, taps Add a place, and keeps
+  the new pictures `7-place-sun_moon` and `7-place-weather_numbers`. None has run, so none was seen red.
+
+## Faults seen in jobs 2 and 4, 4:22 PM ET, December 25 (Maren, the picture reader)
+
+J-20261225-1311-xc-test-2 (4 tests of 4 passed, 18 pictures) and -4 (3 of 3, 12 pictures), both at 011d1460, before every mend
+above. Originals: `/Volumes/SANDISK SSD/company-scratch/T-12794-pictures/out2` and `out4`. File names below leave out `t12794-`.
+Job 3 (-3), with its 4 tests and 26 pictures, has a section of its own at the end.
+
+**Good, 9 of 30.** Job 2, 8 of 18: `which-no-list-settings`, `written-settings`, `written-menu` and `written-weekday`, light and
+dark. Job 4, 1 of 12: `written-menu-largest`. The four light ones and the last are on the page. They still show 5 ("From day")
+and 8 (Unit's hint).
+
+**Fault 1 again, 10 pictures:** the refresh button covers the top of 2:20 PM (`which-one-test-widget`, `-closed`, `-open`, `-with`)
+and of "Dec 24" (`written-nine-forms`). Nothing else in them is wrong but 5, 19 and 20. Every count and date in the 30 is right.
+
+**New faults.** Swift files are in `pywidget/ios/App/Builder/`. The causes named are read from the code, not tried.
+
+At the largest text size:
+
+13. **Written says the wrong thing.** `written-settings-largest`: the button says only "December" while Automatic is picked, so it
+    reads as the choice Month. It should say all of "Automatic: December 24, 2026". The menu picker is in
+    `BuilderWrittenPicker.swift`, lines 33 to 35. The worst of these, because it is untrue.
+14. **The top bar is cut** (every `-largest`): the widget's name is "wi…", the size is "S…", and the sparkles stick out of their
+    circle, under the lock.
+15. **Words cut in the settings:** "The d…order" for "The data's own order" (`which-three-tests-4-largest`), "3 inside · Only…"
+    (`which-three-tests-layers-largest`) and "3 inside ·…" (`which-three-tests-1-largest` to `-4-largest`).
+16. **Little room for the settings:** the top bar, the folded drawing and the layer's name stay fixed and take about half the
+    screen (`which-three-tests-1-largest` to `-4-largest`).
+17. **The widget breaks words in the middle:** "Bos-ton" (all five `which-three-tests-…-largest`) and "Decem-ber 24, 2026"
+    (`written-settings-largest`). With 8: Unit's hint also stays small at this size (both `written-` pictures).
+
+Right to left:
+
+18. **Arrows and a corner that don't turn round.** The back arrows, in the top bar and by the layer's name, and the arrows at the
+    ends of rows point as in English (all five `-rtl`). `chevron.left` (`BuilderTopLine.swift` 108, `BuilderLayerRow.swift` 77)
+    and `chevron.right` (`BuilderLayerRow.swift` 281 and 604) never mirror; `chevron.backward` and `chevron.forward` do. The
+    refresh button's row says "Top right corner" while it is drawn at the top left (`which-three-tests-widget-rtl`): the words
+    are fixed for `.topTrailing` in `BuilderMoves.swift` 333.
+
+Everywhere, small:
+
+19. **Menus out of line:** "Is after" starts further in than Field and With (`which-one-test-open`), and "Off" further in than its
+    neighbours (`which-three-tests-3-rtl`, `-4-rtl`, `-4-largest`).
+20. **"Remove This Test"** has capitals and "Add a test", beside it, doesn't (`which-one-test-open`).
+
+Fault 5 again: "From to", "From leaves", and "trains" in Repeats under a heading that says "Trains".
+
+In the test: `which-three-tests-2-rtl` shows the same screen as `-1-rtl`, without the third test, and `-4-rtl` the same as `-3-rtl`.
+It looks like 9's cause, so a11c4813c6 may have mended it; a new picture must show that.
+
+## Faults seen in job 3, 4:52 PM ET, December 25 (Maren)
+
+J-20261225-1311-xc-test-3 (4 tests of 4 passed, 26 pictures), at 011d1460, before every mend above. Originals:
+`/Volumes/SANDISK SSD/company-scratch/T-12794-pictures/out3`. That is all 90 pictures seen: 31 good, 18 of them on the page.
+
+**Good, 14 of 26**, each in light and dark: `which-three-tests-widget`, `-1`, `-3` and `-4`, `which-on-now-widget`,
+`which-daily-widget`, `which-shuffled-widget`. On the page, light: the first, `-1`, `-3`, on-now and shuffled. Every count, order
+and time in the 26 agrees with the sample trains.
+
+**Seen again, not new:** 1, the refresh button over the top of 12:30 PM (`which-order-widget`, `which-order-settings`, 4 pictures);
+5, 19 and 20.
+
+New (numbers follow on from 20):
+
+21. **At the ordinary text size, the open layer's second line is cut:** "3 inside · A new one each d…" (`which-daily-settings`,
+    `which-shuffled-settings`, 4 pictures). Cause: `BuilderLayerRow.swift` 341, `detail ? 1 : 2` lines. Today's mend frees only the
+    largest sizes. Mend: 2 lines in the settings' head too.
+22. **The total reads as part of the third rule** (`which-three-tests-3`, `-4`; small). "1 of 6 rows pass every test" stands right
+    under "5 of 6 rows pass", in the same gray and size. Cause: `BuilderListWhich.swift` 1069, the same `count` as each rule's own at
+    1067. Mend: `ThemeSpacing.step8` above the total.
+23. **"Remove This Test" is pale in light:** 3.57 on white, under 4.5; 5.12 in dark (`which-on-now-open`; measured from the
+    pictures). Cause: `BuilderListWhich.swift` 1143, `role: .destructive` takes iOS's own red. That is Apple's convention, so it
+    may stay as it is; if it is mended, mend every destructive button the same way, not this one alone.
+
+In the test (`BuilderListWhichSeenUITests.swift`), 4 pictures miss their mark:
+
+- `which-three-tests-2` is the same screen as `-1`, without the third rule: 9's cause again, so a11c4813c6 may have mended it.
+- `which-on-now-open` has the Field row cut in half under the layer's name: it scrolls a little too far.
+- `which-three-tests-4` can't differ from `-3` while the daily row is already in sight at `-3` (lines 139 to 141). One of the two
+  can go.
+
+## State at 7:20 PM ET, December 25 (Idris; read this first)
+
+The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, and the picture tests with them, up to
+913376a407. **No unit test and no screen test has run on any of it, and no new picture exists.**
+
+- **Type check:** no errors at 913376a407 in the app's module, the bodies of the app files this branch changes, its changed unit
+  tests and all 168 screen test files (ended 7:24 PM). The commits after it change no Swift.
+- **Unit classes, 60 of them:** asked for on the MacBook from about 5:50 PM, four times, each wait ending in exit 75. That is a wait,
+  not a red. To ask again and keep the place, within an hour of the last ask, run the same command from
+  `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/try` (its `tools/xc_run.sh`, `--local`, the filters in
+  `../s10-classes.txt`). If app files have changed since 913376a407, move `try` to the new head first.
+- **Pictures:** four small MacBook jobs, "the ready-made data pictures after the mends, 1 of 4" to "4 of 4", are made on main when this
+  branch lands. Read their results in `ops/jobs` and `ops/runs` first, and queue no second run while they wait. They come from an
+  iPhone 18 Pro. The iPhone 17e run is still owed: the Mac mini never came near the idle share its Simulator needs.
+- **Look at first in the pictures:** `which-three-tests-1` to `-3` and `which-on-now-open` (does the open test fit from Field to its
+  count?), `7-place-*` (new), the Unit field, `which-three-tests-*-rtl`, and the largest text.
+
+**Added at 8:45 PM ET; this comes first where it differs from the lines above.**
+
+- **On today's main:** the branch was replayed on f7575b58fd at 8:16 PM. `BuilderCanvasModel.draw` met main's Try (T-11475) in two
+  commits; both sides are kept: during Try nothing is called live, and "Saved sample" is off (b3281e73c0), or the size's name would
+  stand under "Back to 80".
+- **Read, not run:** Pernille read the whole app change at 29230801ec, the replayed one at 32eeeaac75 and the last mend at
+  b3281e73c0. Nothing must be mended; the record is 71ae7b20c7. Findings:
+  `/Volumes/SANDISK SSD/company-scratch/T-12794-pernille/findings-final.md`.
+- **Open and low:** Add a place follows only a data value named `place`, not `place_2` (`BuilderAddConnect.swift`, about line 374). A
+  name inside a List or Board that matches a data name can bring up the place or the sample words. Three more from Pernille's
+  reading on December 26 (`/Volumes/SANDISK SSD/company-scratch/T-12794-pernille/findings.md`): a component added with Add can land
+  on other layers (`placeComponent` doesn't ask `offOthers`); the free place doesn't read a width, height, font size or turn set for
+  one size only (`by_size`); and "Saved sample" can be said on a size whose own `by_size` name replaces the sample's (not a small
+  mend: the names would have to be worked out for each size). Closed: "Saved sample" coming back at once when Try ends. Two more
+  from her reading of the change on today's main (`findings-review-1226b.md`, same folder): Web data with a credit line is added as
+  a column, so it gets no free place and can cover layers already there, as on main; and Web data can name a value `place`, and then
+  Add a place opens Setup with nothing to choose (`BuilderAddConnect.swift`, line 391).
+- **Python tests:** each group passed on 3.13 this evening. The Builder's and the app source groups passed again on the MacBook on
+  the replayed branch; the runtime groups (widgets, bridge) were cut there by the clock, and this branch doesn't touch them.
+- **Still owed by T-12794:** see START HERE below.
+- **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
+  test files, all 171 screen test files and the changed app files.
+- **START HERE (December 27, 2:30 AM ET). The branch is on main 5562527f12 and waits only to land.** No app file changed since the
+  11:40 PM lines below, which still hold but for the main they name. The replay had no conflict, and the app patch is line for line
+  the one Pernille read, so her record still counts.
+  - **Unit classes, green on main d66f6f195a (f431d56c32):** job J-20261227-0159-land-chk-a5ab71-6-02059e on the MacBook, 73 classes
+    (the listed ones, the wheel's four, and `BuilderSessionTests`, `BuilderHeldFolderTests`, `BuilderKeepTests` for main's T-13075,
+    which changed how a save waits): 1,332 tests, 0 failures, the same 3 skipped.
+  - **After that run** main renamed the app in every text (T-10504: PyWidget is now Amper) and mended the closing of a row (T-13739).
+    No line this branch adds has the old name. On 5562527f12 only `a11y/test_name_case_in_copy.py` (19) and
+    `builder/test_ready_time.py` (29) ran, both green; no Swift was compiled or run there.
+  - **The landing check never ended green.** The first (main 2055d4f71b): the MacBook's 21 Python suites passed (4,147 tests), then the
+    Mac mini's part ran out of its 15 minutes with widgets and bridge cut off. The second got no test slot in an hour and ran nothing.
+    So bridge, installer, relay, runner, stdlib and widgets have no result on this join; the branch changes no Python code in them,
+    and landing runs them.
+  - **Owed after landing:** as in the 11:40 PM lines. The pictures taken before the rename may show the old name.
+- **As it was on December 26, 11:40 PM ET. The change was joined with main c859f6a97d, its unit classes are green there, and its review
+  record is made.** The last app commit is dcf2f2e292.
+  - **Settled in this join.** Main's T-13058 (the theme wheel) had moved the drawing out of `BuilderCanvasModel.draw` into
+    `picture(of:)`. That one gives the names of the saved samples it drew from now, and `draw` sets `sampleNames` from them.
+    Nothing else was changed, and no mend was needed.
+  - **Unit classes, green:** job J-20261226-2309-land-chk-a5ab71-2-563cbc on the MacBook at 364590c179, the 65 classes that
+    `tools/lane_landcheck.py --classes` lists and the wheel's four (`BuilderSteerStoreTests`, `BuilderSteerPreviewTests`, `SteerTests`,
+    `LayoutBackgroundTests`): 1,273 tests, 0 failures, 3 skipped (two in `BridgeTests`, and
+    `BuilderTestRunTests/testTheKeyboardStaysAwayOnceATestRuns`). Log: `ops/runs/macbook-jobs/` in the main checkout, by that name.
+  - **Ran at 9d15b170e1:** Type check: 0 errors in the app's module, the changed app and unit test files and all 177 screen test files. Python 3.13: the
+    Builder's suite (2,122) and app_sources, privacy, dsl and the root tests (1,221), all green.
+  - **Read:** Pernille read this join too and ran nothing; nothing must be mended before landing. Her notes:
+    `/Volumes/SANDISK SSD/company-scratch/T-12794-pernille/findings-join-1226b.md`.
+  - **The review record:** `ops/reviews/459cf405340b1ee8514ec6a387fdb9262fcfda2a7180ef308e2e451baeab98a6.md`, commit 364590c179. Any
+    further change to the app, or a join that changes this patch, needs a new one.
+  - **Owed:** the landing, the four MacBook picture jobs it makes (read their results first, and queue no second run while they
+    wait), Maren's look at the pictures, and the two iPhone 17e tests named below.
+  - **The join before this one, on main 320d7fc577 (b01336e0fe there, dcf2f2e292 here).** A new layer is placed by the sizes the
+    widget had before it: an old widget of Large alone no longer counts Small and the Lock Screen. Two new tests in
+    `BuilderCanvasPlaceTests`; `testAWidgetWithNoListOfSizesPlacesANewLayerInItsOwn` was not seen red without the mend. Its 63
+    unit classes were green (1,107 tests, 0 failures, 3 skipped, job J-20261226-2000-land-chk-a5ab71-3-43ffcc).
+  - **On the iPhone 17e (Mac mini, at b01336e0fe, before this join):** four screen tests passed, `testReadyMadeRowsLight` and `Dark` (`BuilderListWhichSeenUITests`)
+    and `testAValueWithNoDataLight` and `Dark` (`BuilderValueNoDataSeenUITests`). I stopped the run at 9:45 PM for the time, so
+    `testTheFourRowsDark` was cut off without a result and `testTheFourRowsLight` did not start: both owed. They need about 10
+    minutes each on a busy Mac mini. No other screen test has run on the mends, and none at all on this join.
+    Pictures: `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/seen17e-full/`, 1170 by 2532, light and dark. What they show:
+    the five ready-made widgets at Medium with their rows, a new Value that says "No data yet, so it shows “--”." in two lines,
+    the Choose data sheet, and the Value once it has the time. The rows' words fit and Days marks the 24th, the sample's day.
+    **Not mended: fault 1.** The refresh button still covers a widget's own content: the time in Now, the 6th in Days, "New York"
+    in Weather, Thursday's temperatures in Week. Sun and Moon is clear of it.
+  - **Low, new in her two readings, all open:**
+    1. A layer added from a size that shows nothing yet can cover a List, a Python layer or pieces in a row that show only at
+       another size (`BuilderLayerStyle.box`). Nothing is lost; the layer can be dragged.
+    2. `BuilderCanvasModel.showRun` clears the "Saved sample" names even when a Button function's run from Code draws saved
+       samples, so the words stay away until the next drawing.
+    3. After a live run, the wheel's drag steps drawn from samples lack those words (`BuilderCanvasSteer.swift` 61). Nobody can
+       reach it today: nothing in the app starts a drag of the wheel yet.
+    4. Main's own: the arrow in `BuilderFollowRow.swift` 324 doesn't turn round from right to left.
+- **As it was at 5:15 PM ET, on be49d6a4ca.** The 63 unit classes were green there (1,084 tests, 0 failures, 3 skipped, job
+  J-20261226-1624-land-chk-a5ab71-3-00ef02 at e4d8e286fe).
+  - **Settled in that join, and it holds.** T-12887 had rebuilt the row's head (`BuilderRowHead`). Its closed row stays as it is. The open layer's pinned head
+    now shows two lines of facts at the usual text sizes (fault 21, seen in Maren's pictures), and one at the accessibility
+    sizes, as main has it. We had shown the whole of it there (fault 15). But the pinned head never scrolls away, and a refresh's long
+    function would take most of what little room the settings have (fault 16), while the closed row, one tap back, now says it whole.
+    Main's test of that keeps its line and gains two for the usual size. In `BuilderTopLine.swift` both sides' notes are kept, and
+    the line under the checkmark (T-13491) and our stop on the circles' growth are both there.
+  - Its review record (`ops/reviews/29d74569…`) fits that patch only, not this one.
+- **Open and low, from Pernille's reading of the join before this one, all still open** (`/Volumes/SANDISK SSD/company-scratch/T-12794-pernille/findings-join-1226.md`;
+  none is mended but the comment in the first):
+  1. **For Maren: part of fault 15 is back.** At the accessibility text sizes the open layer's second line is cut again ("3 inside ·
+     Only…"), and so is "No data yet, so it shows “--”." over Choose data. VoiceOver says all of it and the closed row shows it whole.
+     A mend for the second: draw those words over Choose data at those sizes.
+  2. While a component is edited, Done's word is smaller than Cancel's from the second accessibility size: `BuilderTopLine.swift`, line
+     75, stops the whole `trailing` slot, and `BuilderLinkedPanel.swift`, line 1087, puts a word there. Mend: put the stop on the
+     sparkles and on `BuilderDoneButton`.
+  3. **Look here first if "in sight before a scroll" fails in the picture jobs:** the line under the checkmark (T-13491) takes about 22 points
+     from the settings from the first change on. `BuilderValueNoDataSeenUITests.swift`, lines 88 and 150, want Choose data and Add a
+     place whole before any scroll, and were written before that line.
+  4. Main's own: arrows that don't turn round from right to left, `BuilderWebDataForm.swift` 277, `BuilderLinkedPanel.swift` 1275,
+     `BuilderStylePanel.swift` 1410, `BuilderThemePanel.swift` 402 and 553.
+- **As it was at 1:32 PM ET, before the join. The unit classes were green:** job J-20261226-1200-land-chk-a5ab71-4-314909 at
+  f4329bcce7, iPhone 18 Pro, all 63 classes of `tools/lane_landcheck.py --classes`: 1,077 tests, 0 failures, 3 skipped (two in `BridgeTests`, and
+  `BuilderTestRunTests/testTheKeyboardStaysAwayOnceATestRuns`). Both tests that were red pass, and so does `BuilderWebDataFormTests`,
+  which takes the one place joined by hand (`BuilderCanvasModel.insert`). The last commit that touches the app is 00e459b387; Pernille
+  read it and nothing must be mended. Log: `ops/runs/macbook-jobs/J-20261226-1200-land-chk-a5ab71-4-314909/` in the main checkout.
+  **Owed:** the review record on 00e459b387, the landing, the four MacBook picture jobs it makes, then the iPhone 17e pictures, light
+  and dark. No screen test has run on the mends and no picture of them exists. The iPhone 17e was asked for once, at 1:33 PM: the Mac
+  mini was 0% idle and its Simulator needs 40%, so nothing ran; the request was stopped before it became a MacBook job.
+- **How the two red tests were mended.** Cause 1 was the app: in a widget with
+  its own padding, the only layer reports the whole widget as its frame, so `BuilderLayout.box` took its words to be higher up than
+  they draw, and a new layer landed on them. Cause 2 was the test: its helper asked `BuilderMoves.add` for a Value, which that
+  refuses on purpose; it now adds one with its data name, as the app does. Mended with them: Add a place is left out while a
+  component is edited, and a layer that fills the widget (a Python layer, a list) no longer hides the ones on it from the search.
+  What follows is the red run of December 25 as it was:
+- **The unit classes on December 25, red:** job J-20261225-2054-land-chk-a5ab71-2-288eb6 at b3281e73, iPhone 18 Pro,
+  ended about 9:19 PM: 966 passed, 3 skipped, 2 failed. Its two failures:
+  1. `BuilderCanvasPlaceTests/testLayersAddedOnLargeStayInsideAPaddedSmall`, lines 157 and 158: three Texts were placed at 4, -23 and
+     27; the test wants two placed and the third in the middle (0). All three are inside the padded Small. The first stands 4 off the
+     middle, not about 23, as if the starter words were seen higher up.
+  2. `BuilderLayerStyleTests/testANewLayerIsPlacedOffTheLayersAlreadyThere`, line 213: `BuilderMoves.add` gave nil in the test's own
+     `add` helper. The line doesn't say which of its calls.
+  `BuilderPythonCodeTests/testAChangeThatDrawsTheSameIsReadAgain` (line 287) also failed once in that run and isn't among the two
+  failing at its end. Log: `ops/runs/macbook-jobs/J-20261225-2054-land-chk-a5ab71-2-288eb6/` in the main checkout.
+  A mend changes the app change, so it needs a new review record.
 {% endraw %}
 
 </div>

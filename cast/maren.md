@@ -48,8 +48,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-25 T-12988 many-looks.md, lines added. Lesson: compile layers before counting
 - 12-25 T-12876 free look, thirty looks: 28 yes, 2 nearly (14, 17). Lesson: measure contrast after the last colour change, as the eye sees it
 - 12-25 T-12938 steer a look, 87f58d684b (copy). Lesson: count hard-to-read words in the states that aren't showing too
-- 12-25 T-10080 Setup tab look: nearly, 7 must mends (coord/T-10080-maren-look.md). Lesson: look for the button that is in the code but not in the picture
-- 12-25 T-12830 where a move is set, draft in coord/T-12830-maren (no copy). Lesson: ask what the number means at the next count
+- 12-25 T-10080 Setup tab look: nearly, 7 must mends. Lesson: look for the button that is in the code but not in the picture
+- 12-25 T-12830 where a move is set. Lesson: ask what the number means at the next count
 - 12-25 T-13111 one code editor, answers in coord/T-13111-maren.md. Lesson: count the taps on the way back; a line only some files have moves the code
 - 12-25 T-13135 thirty looks as Weather and Time, 965298a01a (copy). Lesson: check a drawn chart against its numbers; before "no task", read the task's board notes too
 - 12-25 T-10509 report on three <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> tests. Lesson: count what the tool charges for before blaming the app
@@ -57,11 +57,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-25 T-12237 project row's three problem lines. Lesson: check in the code that what a draft says can still happen
 - 12-26 T-13107 words, partial 838f797e22 (copy). Lesson: say what was compared, never "isn't there"; run the case that'd make it false, for the whole set at once
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
-- 12-26 words for five finished tasks (company-scratch/maren-words-1226/words.md). Lesson: read a sentence in the case where nothing was made, too
+- 12-26 words for five finished tasks. Lesson: read a sentence in the case where nothing was made, too
 - 12-26 T-13555 Stage page settled, 3bbb8437f4 (copy). Lesson: a count can't see a sun behind a button; look at every screen after the last edit
-- 12-26 T-13572 front to Stage drawn (copy). Lesson: read each caption against its picture; the check was green while two pictures didn't show their words. A line that changes needs all its forms written down, not one example
-- 12-26 T-13573 how a maker publishes, on the Stage page (copy). Lesson: hold a Send screen against the study's agreed words and decisions.md, not only the task
+- 12-26 T-13572 front to Stage drawn (copy). Lesson: read each caption against its picture; write down every form of a line that changes
+- 12-26 T-13573 how a maker publishes (copy). Lesson: hold a Send screen against the study's agreed words and decisions.md, not only the task
 - 12-26 T-13698: read the neighbour's plan before the last render
+- 12-26 T-13556 stage rules (copy). Lesson: a number only in the code isn't in the spec
+- 12-26 T-13709: work a claim out before drawing it
+- 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 {% endraw %}
 
 

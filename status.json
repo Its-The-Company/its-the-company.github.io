@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T10:43:14.539987+00:00",
+ "at": "2026-12-27T10:46:16.597786+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -51,10 +51,10 @@
  "meter": {
   "weekly": {
    "pct": 1.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-27T05:39:30.885122-05:00",
-   "source": "usage",
+   "read_at": "2026-12-27T05:45:04.422083-05:00",
+   "source": "live",
    "left": 99.0,
    "left_words": "of your weekly allowance left"
   },
@@ -65,7 +65,7 @@
    "read_at": "2026-12-27T05:39:30.885122-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-27T05:39:30.885122-05:00"
+  "read_at": "2026-12-27T05:45:04.422083-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -91,7 +91,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:14:37.748670-05:00"
   },
-  "read_at": "2026-12-27T10:43:00+00:00",
+  "read_at": "2026-12-27T10:46:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -128,30 +128,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a4",
-    "task": "T-11993",
-    "w": "Odalys",
-    "k": "tools",
-    "t": "Give the UX tests the key for AI goals",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T05:01:48-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-4433",
-    "w": "Idris",
-    "k": "build",
-    "t": "Let the Lock Screen refresh button take a tap",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T05:18:49-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b2",
     "task": "T-13548",
     "w": "Idris",
@@ -183,7 +159,7 @@
   }
  ],
  "disk": {
-  "free_gb": 13,
+  "free_gb": 12,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -191,15 +167,15 @@
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
-   "ok": true,
-   "at": "2026-12-27T05:36:00-05:00",
+   "ok": false,
+   "at": "2026-12-27T05:45:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T05:43:00-05:00",
+  "at": "2026-12-27T05:46:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -398,16 +374,11 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T10:42:50Z",
+  "at": "2026-12-27T10:46:06Z",
   "s": {
    "T-12926": [
     "mergetest",
     "iPhone tests on the MacBook",
-    null
-   ],
-   "T-4433": [
-    "testing",
-    "Mac Mini \u00b7 test",
     null
    ],
    "T-13894": [
@@ -419,17 +390,15 @@
   },
   "nm": {
    "T-12926": "Draw the widget's fading background",
-   "T-4433": "Let the Lock Screen refresh button take a tap",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
    "T-12926": "Pernille",
-   "T-4433": "Idris",
    "T-13894": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-27T10:42:50Z",
+  "at": "2026-12-27T10:46:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -447,7 +416,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1480
+    "parked": 1483
    },
    "cur": [],
    "ld": [
@@ -457,12 +426,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T10:42:19Z",
-    "ld": 4.66,
+    "at": "2026-12-27T10:46:07Z",
+    "ld": 2.58,
     "c": 8,
     "sb": 1,
     "dk": [
-     12.6,
+     12.3,
      228.3
     ],
     "ss": [
@@ -474,17 +443,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T10:40:14Z",
-    "ld": 18.47,
+    "at": "2026-12-27T10:43:45Z",
+    "ld": 15.23,
     "c": 12,
     "sb": 2,
     "dk": [
-     309.6,
+     309.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -515,15 +484,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T10:43:14+00:00"
+   "at": "2026-12-27T10:46:16+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T10:43:14+00:00"
+   "at": "2026-12-27T10:46:16+00:00"
   }
  },
  "fw": {
-  "at": 1798368132,
+  "at": 1798368260,
   "s": [
    [
     "main",
@@ -710,24 +679,7 @@
     1798362475,
     [],
     0,
-    0
-   ],
-   [
-    "a",
-    "T-11993/Odalys",
-    "building",
-    1798365708,
-    [
-     [
-      "T-13844",
-      1,
-      1798365708,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
+    1
    ],
    [
     "a",
@@ -927,7 +879,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798368170,
+  "at": 1798368366,
   "n": 5,
   "j": [
    [
@@ -935,6 +887,18 @@
     2,
     1,
     1798367583
+   ],
+   [
+    "T-12698",
+    2,
+    0,
+    1798368194
+   ],
+   [
+    "T-12106",
+    2,
+    2,
+    1798368225
    ]
   ],
   "wn": 0
@@ -978,24 +942,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-27T05:01:48-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-27T05:18:48-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1021,12 +967,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "5:43 AM",
+  "lanes": 4,
+  "total": 4,
+  "at": "5:46 AM",
   "why": "",
-  "at_iso": "2026-12-27T10:43:00+00:00",
+  "at_iso": "2026-12-27T10:46:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:46 AM ET</p></section>"
  }
 }

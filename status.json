@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-27T11:03:13.623215+00:00",
+ "at": "2026-12-27T11:10:49.905133+00:00",
  "session": {
   "active": true,
-  "kind": "morning",
-  "started": "2026-12-27T05:48:13-05:00",
+  "kind": "coord",
+  "started": "2026-12-27T05:40:00-05:00",
   "coord": {
    "active": true,
    "started": 1798265302,
@@ -41,16 +41,7 @@
  },
  "workers": [],
  "who": "",
- "recent": [
-  {
-   "name": "idris",
-   "task": "[report] morning",
-   "model": "opus",
-   "started": "2026-12-27T10:48:33.532Z",
-   "seconds": null,
-   "finished": "2026-12-27T10:53:04.701000+00:00"
-  }
- ],
+ "recent": [],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -100,30 +91,8 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T11:03:00+00:00",
+  "read_at": "2026-12-27T11:10:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T02:13:39-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-12698",
-    "k": "build",
-    "t": "Open an AI chat on a Home Screen layout",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T04:07:55-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "b2",
     "task": "T-13548",
@@ -156,7 +125,7 @@
   }
  ],
  "disk": {
-  "free_gb": 11,
+  "free_gb": 12,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -175,7 +144,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T06:03:00-05:00",
+  "at": "2026-12-27T06:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -185,7 +154,11 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-27T05:39:31.257391-05:00"
+ },
  "lanes": [
   {
    "name": "Odalys",
@@ -375,32 +348,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T11:03:03Z",
+  "at": "2026-12-27T11:10:42Z",
   "s": {
-   "T-12106": [
+   "T-13562": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-13894": [
-    "merged",
-    "on main 1:53 AM ET",
-    1798354408000,
-    ""
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-13562": "Build the Stage page on four samples"
   },
   "wk": {
-   "T-12106": "Odalys",
-   "T-13894": "Idris",
+   "T-13562": "Maren",
    "T-13805": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-27T11:03:03Z",
+  "at": "2026-12-27T11:10:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -409,7 +374,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 20
+    "parked": 23
    },
    "m": {
     "checking": null,
@@ -418,7 +383,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1500
+    "parked": 1378
    },
    "cur": [],
    "ld": [
@@ -428,12 +393,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T11:03:04Z",
-    "ld": 0.73,
+    "at": "2026-12-27T11:09:53Z",
+    "ld": 0.62,
     "c": 8,
     "sb": 1,
     "dk": [
-     12.2,
+     12.3,
      228.3
     ],
     "ss": [
@@ -445,16 +410,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T11:02:38Z",
-    "ld": 10.24,
+    "at": "2026-12-27T11:04:12Z",
+    "ld": 10.22,
     "c": 12,
     "sb": 1,
     "dk": [
-     309.4,
+     309.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -485,15 +450,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T11:03:13+00:00"
+   "at": "2026-12-27T11:10:49+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T11:03:13+00:00"
+   "at": "2026-12-27T11:10:49+00:00"
   }
  },
  "fw": {
-  "at": 1798369371,
+  "at": 1798369747,
   "s": [
    [
     "main",
@@ -651,24 +616,6 @@
     "T-8655/Idris",
     "building",
     1798366573,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13894",
-    "building",
-    1798355619,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-12698",
-    "building",
-    1798362475,
     [],
     0,
     0
@@ -867,17 +814,23 @@
   "x": null
  },
  "ck": {
-  "at": 1798369383,
+  "at": 1798369842,
   "n": 5,
   "j": [
    [
     "T-13562",
+    2,
     0,
-    null,
-    1798369324
+    1798369358
+   ],
+   [
+    "T-13567",
+    2,
+    2,
+    1798369452
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -886,26 +839,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Morning report",
-   "at": "2026-12-27T05:48:13-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-27T02:13:39-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-27T04:07:54-05:00"
+   "t": "Work session",
+   "at": "2026-12-27T05:40:00-05:00"
   },
   {
    "w": "Operator",
@@ -935,12 +870,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 3,
-  "total": 3,
-  "at": "6:03 AM",
+  "lanes": 1,
+  "total": 1,
+  "at": "6:10 AM",
   "why": "",
-  "at_iso": "2026-12-27T11:03:00+00:00",
-  "started": "5:48 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:48 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 6:03 AM ET</p></section>"
+  "at_iso": "2026-12-27T11:10:00+00:00",
+  "started": "5:40 AM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:10 AM ET</p></section>"
  }
 }

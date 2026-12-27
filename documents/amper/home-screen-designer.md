@@ -5,7 +5,7 @@ section: "documents"
 description: "The design as it stands, redrawn on 12-13 from Evan&#x27;s notes. The top row is the designer in three steps: Add asks Widget or App, and Widget opens the Gallery as a picker (frames 01 and 03); a widget is selected the\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/home-screen-designer.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -411,8 +411,8 @@ iOS gives no API for it, so the record is ours, in three parts:
    setting of `ChooseWidgetIntent`) and its size family. When it draws a tiled ground, the renderer (in the widget
    extension, in Swift) finds the entries for its own project, output and size:
    - **exactly one**: that is its place, and it draws that cut;
-   - **two or more** (the same widget placed twice at one size) or **none**: it uses its **Place** setting, a new
-     parameter in Edit Widget beside Widget and Parameter, whose choices are the set's places in words ("Page 1,
+   - **two or more** (the same widget placed twice at one size) or **none**: it uses its **Background piece** setting
+     (Place in this plan's drawings), a new parameter in Edit Widget beside Widget and Parameter, whose choices are the set's places in words ("Page 1,
      row 3, left"), plus **On its own**;
    - **On its own**, or no record at all: it draws the whole picture fitted to itself, so a widget that has lost its
      place still looks finished, never broken.
@@ -427,9 +427,9 @@ longer meet. We can't see it: WidgetKit answers with kinds and sizes, never plac
 each is short:
 
 1. **Put it back.** Steps and the guide pictures still show where the designer put it.
-2. **Tell the designer.** Move the cell in the designer to where the widget really is; the record follows, and every
-   widget redraws.
-3. **Tell the widget.** In Edit Widget, choose its **Place**, or **On its own**.
+2. **Tell the designer.** Move the cell in the designer to where the widget really is; the record follows, and the
+   widgets redraw. One with a **Background piece** chosen in Edit Widget needs its new one chosen there too.
+3. **Tell the widget.** In Edit Widget, choose its **Background piece**, or **On its own**.
 
 The designer's **Check the join** step shows how the join should look and asks; it never claims to know. Nothing in
 the app or the store text says the widgets "find" their place.
@@ -816,8 +816,8 @@ than its author (Commandment 13). Steps that read T-8096's work say "after integ
    on the Simulator (first frames only); the film goes on the Investors' iPhone list (#422), which holds
    nothing up.
    Targets: pywidget/ios/UITests/TiledLoopUITests.swift (new), pywidget/docs/research/tiled-loop-sync.md (new).
-5. **Place in Edit Widget, and Check the join.** Idris. A Place parameter on `ChooseWidgetIntent` whose choices come
-   from `tiles.json`, plus On its own; the two new steps in Steps. Targets: pywidget/ios/Shared/WidgetPlacement.swift,
+5. **Place in Edit Widget, and Check the join.** Idris. A Place parameter on `ChooseWidgetIntent` (its row
+   reads Background piece) whose choices come from `tiles.json`, plus On its own; the two new steps in Steps. Targets: pywidget/ios/Shared/WidgetPlacement.swift,
    pywidget/ios/App/Layouts/LayoutSteps.swift, pywidget/ios/App/Layouts/LayoutStepsView.swift.
 6. **Measure the Home Screen grid on every iPhone size.** Idris with Wrenna. One `HomeScreenGridUITests` run per
    size on iOS 27, the table filled. 402 x 874 is measured already (T-7748, iPhone 18 Pro Simulator, iOS 27.2) and

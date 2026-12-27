@@ -38,10 +38,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-13901 taps after swiping sizes — read 12-27 at 8578c31024, FIT, not signed; next: the new head's difference, the record.
+- T-8655 a widget's place in Edit Widget — read 12-27 at e80ab051e9, NOT FIT, one Medium; next: Idris's mend, a short read, the record.
+- T-13901 taps after swiping sizes — read 12-27 at bc5d560aa2, FIT, recorded; next: run 4's green (first to compile the join), the merge.
 - T-12942 an animation's dark colors — read 12-27, PASS, recorded at d76e09edab; next: the merge, before the next build.
-- T-13646 a project renamed in Files — read 12-27 at 090305af19, FIT, not signed (main moved); next: the join, a short read, the record.
-- T-13112 New Python Function read — mended, PASS by reading, recorded 12-27 at 55a1c8b431; next: the merge (first to compile it), an iPhone 17e look.
+- T-13646 a project renamed in Files — second read 12-27 at 93f1fdf8ab, FIT, recorded; next: the merge (first run of a mended test).
+- T-13112 New Python Function read — read again 12-27 at 0b39ac83b3, NOT FIT, one red test; next: its mend, a short read, the record.
 - T-13876 asyncio named in a preview's refusal — 12-27, 4254fe71a2, no Swift run on iOS; next: Idris's read, the iOS run, the merge.
 - T-13283 and T-13185 read — T-13185's test mend 0bf86d7c0b read 12-27, PASS, recorded; next: the merge, a WidgetKit look above Large.
 - T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
@@ -88,19 +89,19 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13128 one unfinished run — on main 12-25; next: its red test's mend 6054f0d70f read and merged, a phone.
 - T-12836 own Python as a layer, with T-13095/T-13114 — 28fc03b719 (two red tests mended, never run) waits for a reader and the merge; three MacBook runs owed; lessons on reloads, saves and drawings that hold their own second.
 - T-10080-lows with T-12389 read 12-25 (Idris, Maren's small points on Setup; "Shared with people" on an iPhone), 5351e35915: CHANGES, one Medium, test only; no record. Next: his mend, a short read, my record; it clashes with T-12978. Lesson: read the old tests of every view a branch changes, not only the ones in its difference. More: threads-c.
-- T-9863 sizes read 12-25 (Idris, each study design names its own sizes), rebased with one more commit, b34c04368a: PASS by reading, only Lows, recorded (0f578b8249 in its copy); no Swift test had run. His test mend, d3b8ccd84f (branch T-9863-sizes-order): PASS, 50 of 50 tests green, recorded (512069865d in its copy). Next: the merge, the walks. Lessons: threads-c.
+- T-9863 sizes read 12-25, b34c04368a and its test mend d3b8ccd84f: PASS, both recorded; next: the merge, the walks. threads-c.
 - T-12984/T-12985 test report — PASS by reading 12-25, recorded; next: the merge (promised for 12-27). Count "N tests passed" in the run's log.
-- T-9863 fog read 12-25 (Idris, Fog Field's fog in `line.strong`, the margin test lists every failure), c795da342b: PASS, recorded (4518da1c7d in its copy); next: the merge. Open ends and lesson: threads-c.
+- T-9863 fog read 12-25, c795da342b: PASS, recorded; next: the merge. threads-c.
 - T-12978 settings on Setup — fourth read 12-25, PASS by reading, recorded; next: the merge, first to run it; one open Low.
-- T-13056 read 12-25 (Idris, the engine that steers a whole look), second read, 122d52389c: NOT PASSED: two tests in SteerTests start from a design the reader refuses. No record. Next: his two one-line mends, a short read, my record. Lessons: lessons-2026-12-25.
-- T-12851 (Idris, Edit Widget's twelve rows): my first pass by reading hung every list on a real card (that record is void); the rework, 62f05b64e3: PASS by reading, NOT recorded. Next: with T-12978 on main, one commit, a short read, my record; probe 3. Lessons: lessons-2026-12-25.
-- T-12830 build 12-25 (`.move`: iOS turns, slides, grows or fades a view on a tap), first half, mended after Idris's second read and rebased, 3d66fe127c in its copy; no Swift test had run on iOS. Next: his read of that last commit, the merge, an iPhone; then Dice (T-12994). The Builder's half: its plan is in state.md in its scratch; it waits for T-12741 and a word from Maren. Lessons: lessons-2026-12-25.
+- T-13056 (steering a whole look), 122d52389c: NOT PASSED, two SteerTests start from a refused design; next: his mends, a short read, the record.
+- T-12851 (Edit Widget's twelve rows), rework 62f05b64e3: PASS by reading, not recorded; next: T-12978 on main, a short read, the record. Detail: threads-b.
+- T-12830 (`.move`), first half, 3d66fe127c, no Swift run on iOS; next: Idris's read, the merge, an iPhone. The Builder's half (plan in its state.md) waits for T-12741 and Maren. Lessons.
 - T-10080 second part (Idris, Maren's look), its test mend b5c31e4347: PASS by reading, recorded, never run. Next: the merge, Maren's second look. Lessons: make the record command stop unless HEAD is the commit I read; more in lessons-2026-12-25.
 - T-12870 build 12-25 (tests that go red for no fault of a change), 631360d053, `T-12870-tests`: parsed, never compiled by me. Next: Odalys's reading, the merge. Lesson: never put a path in a variable and then `cd` to it. More: threads-c.
 - T-12850, on main 12-25: seen on the iPhone SE (red once on the app's state, then passed): the new look in about 1 s, no error card, but a blank in that second. The phone tests and their mend are on T-8092-phone-tests, waiting for a reader and the merge. Lessons: t-12850.
 
 - Full detail of T-12835, T-8092, T-12692, T-12887, T-12851, T-13056, T-12842 and T-10080's second part: threads-2026-12-25-b.
-- T-8092 (a widget's tap opens the right screen): on main 12-25; four taps passed on the iPhone SE. T-8092-phone-tests, 0d5ddd22cf: parsed, never compiled. Next: Odalys's read of the last difference and her record, the merge; the MacBook screen run (never started; on a fresh copy of main). Lessons: t-8092.
+- T-8092 (a tap opens the right screen): on main 12-25. T-8092-phone-tests, 0d5ddd22cf, never compiled; next: Odalys's read, the merge, the MacBook screen run. Detail.
 - T-9863 read 12-25 (Idris, the study widgets as Layers, 23 on the Gallery's shelf), last at 48a291c228 (rebased on T-12340): PASS by reading and Python tests, recorded (d0aa05a40d in its copy); my Mediums and five Lows are closed. Next: the merge; the seen check of the 15. Lessons: lessons-2026-12-25.
 - T-12886 (Idris, a swipe between sizes in the Builder), with T-12881's Lows, last read 12-25, b79ae48c1e: PASS by reading; read again after the rebase onto 1248e1c8ce, d646c35617: PASS, recorded again; I compiled nothing. Next: the type check, the unit and screen runs, the merge, an iPhone and an iPad recording. Lesson: when a gesture's rule changes, list every older test that drags there, with its press time and what is ringed. Lessons: lessons-2026-12-25.
 - T-12842/T-12843 numpy 2.6.0rc1, nine libraries — b6172ce936; next: Idris's read, the merge; Pillow waits for Ines. A refusal ends the item at every address.

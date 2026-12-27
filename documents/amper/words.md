@@ -343,7 +343,7 @@ With changes, the count over the card's title reads `1 change`, or `Change 1 of 
 **After Share, when there is something to say first.** An alert with `Share` and `Cancel`, one paragraph for each project:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 4. Sharing a layout, and opening one (T-12677), scrolls sideways" style="--tw:804px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 4. Sharing a layout, and opening one (T-12677), scrolls sideways" style="--tw:860px" markdown="1">
 
 | When | Title | Words |
 |---|---|---|
@@ -351,6 +351,7 @@ With changes, the count over the card's title reads `1 change`, or `Change 1 of 
 | A whole project can't go | `Share Without These?` | `“Tide” can’t be sent, because of these:` and the same lines |
 | A project with every Python file in a folder | `Share Without These?` | `“Tide” can’t be sent, because all its Python files are in folders. It needs one outside them.` |
 | Only changes that aren't saved | `Share What Is Saved?` | as a project's Share says it |
+| A line that looks like a key or a password (T-13521), alone or with any of the above, which then stand under it | `Share What Looks Like a Key?` | as a project's Share says it, each line with its project: `“Tide/main.py”, line 12`. One list for all the projects, five lines at most and `and 2 more`. The button is `Share Anyway`, not `Share`. **For Maren to look at** |
 
 </div>
 

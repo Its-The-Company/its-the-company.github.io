@@ -38,6 +38,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13208 four looks as widgets — built 12-27, not seen on a phone; next: T-14042 on main, the pictures for dark, a reader, the merge.
+- T-8083 a traceback row's tap hung the app — read 12-27 at 8a62532ab1, FIT, recorded; next: the merge, then a test of Find in a Script's Code.
 - T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge; a thin grey line in half the photos is open.
 - T-8655 a widget's place in Edit Widget — read 12-27 at e80ab051e9, NOT FIT, one Medium; next: Idris's mend, a short read, the record.
 - T-13901 taps after swiping sizes — fourth read 12-27 at 645c6f281e, FIT, recorded; next: run 5's green, the merge.
@@ -80,7 +82,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7274 a preview starts clean each time — built 12-26, needs a reader and an iPhone SE run; closing an XPC session mid-call is heard late.
 - HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded again at de292da407 after a red merge (an untyped `catch`); step 2 recorded again after its rebase at d57af8b232; next: its merge, the first to compile it.
 - HOME-3 and HOME-4, shared data and the split — 12-26: split code on main; the check page and an Undo mend on T-13373-check; next: a reader, a record, the merge.
-- T-13226 ten study widgets for the Gallery — joined with T-13313, main merged in 12-26 (9859e2706f, green); next: a re-read, the merge, a phone, the shelf.
+- T-13226 ten study widgets for the Gallery — the shelf's ten, 56090f63a1, green and seen 12-27; next: Idris's signature, the merge, an iPhone 17e.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
 - T-10011 Habits and Shortcuts in Layers — 8bb59cf34f, settled again 12-26 after a red merge, no Swift compiled: a short read, the merge; Habits waits for its save channel.
 - T-12887 closed row names its function — recorded 12-26 at 269bb8b18f, its five tests green on the MacBook; next: the merge (one doc clash), Maren's look.

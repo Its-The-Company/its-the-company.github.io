@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12774, part c. Pernille, 12-24-2026. To run after Build 25 is sent, on the company&#x27;s iPhone SE at its cable. Nobody has to touch the phone: it is the same way of working as T-12610&#x27;s five phone runs of last night."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/phone-measurements.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -263,56 +263,66 @@ The plan of 12-24. Only the first row was done, in four runs; the others aren't 
 
 ## Patterns' frame rates
 
-T-13007, Pernille, 12-25. **Still open: the iPhone weight of a moving pattern was never measured, at any rate.** The rates the fifteen pattern widgets
-start with are a choice, made from what is counted and from readings of other pictures. None of them is a measured limit.
+T-13007, Pernille, 12-27. **All fifteen pattern widgets start at 30 pictures a second.** The rule: the highest of 8, 15 and 30 that stays inside the drawing limit and under 28.0 MiB in
+every Home Screen size. The drawing limit is 30,000 path pieces in all of a loop's pictures together (`PATTERN_DRAWN_MOST`). All fifteen stay inside it at 30, so the iPhone's memory decides.
 
-*What is counted.* A loop may hold 30,000 path pieces in all its pictures together (`PATTERN_DRAWN_MOST`). At their usual numbers all fifteen stay under it, and would at 30 a
-second too. So this limit decides nothing here; the iPhone's memory does.
+The highest the widget's process held while iOS stored the moving pattern, right after Python ran in it, in MiB, each number one reading:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Patterns&#x27; frame rates, scrolls sideways" data-n="2" style="--tw:701px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 10: Patterns&#x27; frame rates, scrolls sideways" data-n="2 5 7 8" style="--tw:773px" markdown="1">
 
-| Pattern | Starts at, a second | Pictures in the loop | Pieces in the loop | Pieces at 30 a second |
-|---|---:|---:|---:|---:|
-| Ridges | 10 | 20 in 2 s | 1,560 | 4,680 |
-| Rose | 8 | 16 in 2 s | 1,552 | 5,820 |
-| Solid | 15 | 30 in 2 s | 1,800 | 3,600 |
-| Snowflake | 8 | 40 in 5 s | 1,960 | 7,350 |
-| Harmonograph | 8 | 16 in 2 s | 1,456 | 5,460 |
-| Tiles | 8 | 16 in 2 s | 1,600 | 6,000 |
-| Gravel | 8 | 16 in 2 s | 2,000 | 7,500 |
-| Lissajous | 15 | 30 in 2 s | 2,910 | 5,820 |
-| Loops | 15 | 30 in 2 s | 3,180 | 6,360 |
-| Tree | 15 | 30 in 2 s | 3,780 | 7,560 |
-| Sunflower | 8 | 16 in 2 s | 7,200 | 27,000 |
-| Moiré | 8 | 40 in 5 s | 4,800 | 18,000 |
-| Hypercube | 15 | 30 in 2 s | 1,920 | 3,840 |
-| Orbits | 8 | 40 in 5 s | 2,200 | 8,250 |
-| 3D Model, the cube | 8 | 40 in 5 s | 960 | 3,600 |
+| Pattern | Before, a second | Pictures at 30 | Pieces at 30 | Large at 15 | Large at 30 | Medium at 30 | Small at 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ridges | 10 | 60 in 2 s | 4,680 | 19.3 | 22.4, 22.2, 22.3 | 22.5 | 22.4 |
+| Rose | 8 | 60 in 2 s | 5,820 | 19.5 | 22.9, 22.8, 22.5 | 22.7 | 22.7 |
+| Solid | 15 | 60 in 2 s | 3,600 | 19.0 | 21.5, 21.8 | 21.6 | 21.7 |
+| Snowflake | 8 | 150 in 5 s | 7,350 | 22.8 | 27.5, 27.4, 27.5 | 27.4 | 27.4 |
+| Harmonograph | 8 | 60 in 2 s | 5,460 | 19.4 | 22.7, 22.7 | 22.7 | 22.6 |
+| Tiles | 8 | 60 in 2 s | 6,000 | 19.4 | 23.0, 22.8 | 22.9 | 23.0 |
+| Gravel | 8 | 60 in 2 s | 7,500 | 19.2 | 22.7, 22.7, 22.7 | 22.5 | 22.6 |
+| Lissajous | 15 | 60 in 2 s | 5,820 | 19.5 | 23.0, 22.7 | 22.9 | 22.6 |
+| Loops | 15 | 60 in 2 s | 6,360 | 19.5 | 22.7, 22.7, 22.6 | 22.5 | 22.5 |
+| Tree | 15 | 60 in 2 s | 7,560 | 19.3 | 22.6, 22.7, 22.6 | 22.4 | 22.7 |
+| Sunflower | 8 | 60 in 2 s | 27,000 | 19.0 | 21.5, 21.7, 21.6 | 21.8 | 21.8 |
+| Moiré | 8 | 150 in 5 s | 18,000 | 22.6 | 26.8, 27.0, 26.6 | 26.7 | 26.7 |
+| Hypercube | 15 | 60 in 2 s | 3,840 | 18.9 | 21.8, 21.8 | 21.8 | 21.8 |
+| Orbits | 8 | 150 in 5 s | 8,250 | 22.1 | 25.9, 26.1, 26.2 | 26.3 | 26.0 |
+| 3D Model, the cube | 8 | 150 in 5 s | 3,600 | 22.3 | 26.8, 26.8, 26.4 | 27.1 | 26.9 |
 
 </div>
 
 
-*What was read, of other pictures* ([`where-the-memory-goes.md`](where-the-memory-goes.html)). Without Python in the process, 30 steps of Dice with 108 parts read 22.9 MiB, and Test: Animation's Large, 356 simple steps,
-was stored at 29.7 and 29.8 and was also ended by iOS. After a tap's Python the still picture alone read 24.2 and 24.3, and 8 steps of Dice 28.8 and 29.8. **Nobody has read a loop in a process that
-had just run Python**, and that is what a pattern's own run is followed by.
+Three tries were planned in Large; for the five with two, the time ran out. No reading was left out, and none came out over the line.
 
-*What was chosen.*
+*How it was read.* 12-27, from 11:22 AM to 12:55 PM ET, the company iPhone SE, a Release build of main at ea1eb41fc1 with the probe added (scratch, never merged). Each reading: a new process of the widget, under 6 MiB before
+anything of ours; the Dice's Python runs in it; then it hands iOS the pattern's own whole timeline, moving, as the pattern's run makes it (two entries, seven for Ridges and Rose, each with its loop). Then the same process is
+asked twice for the highest it ever held, the last time 9 seconds or more after the picture. The controls, two known pictures of 12-26 (12.7 and 14.5), read 12.5 to 12.8 and 14.3 to 14.4 before the patterns, and 12.5 and 14.3 before the Medium's.
 
-- **The first seven stay as Patterns has them.** Harmonograph, Tiles and Gravel at 15 would hold 30 pictures in place of 16, and no reading says that fits after Python.
-- **Lissajous, Loops, Tree and Hypercube start at 15**, with 30 pictures, the number Solid already has. Whether that fits is as unread for them as it is for Solid.
-- **Sunflower starts at 8:** it is the heaviest by count, 7,200 pieces, and at 15 it would hold 13,500.
-- **Moiré, Orbits and 3D Model start at 8**, with 40 pictures in 5 seconds, as Snowflake has. At 15 they would hold 75.
-- **None starts at 30.** That needs 60 pictures in 2 seconds.
+*What the readings say.*
 
-*What the iPhone still owes*, each three times, in a process without Python and in one that has just run it, with the line at 28.0:
+- **Twice the pictures costs little.** From 15 to 30 a second the first Large readings rose by 2.5 to 3.6 MiB for a loop of 2 seconds (30 pictures more) and by 3.8 to 4.7 for one of 5 seconds (75 more).
+- **The number of pieces hardly shows.** With the same 60 pictures, Sunflower's 27,000 pieces read 21.5 to 21.7 and Solid's 3,600 read 21.5 to 21.8. The number of pictures does: the four with 150 are the four highest.
+- **A day of skies costs nothing that shows.** Ridges and Rose store seven loops, one for each sky, and read as the patterns with two.
+- **Snowflake has the least room:** its highest is 27.5, and iOS ends a widget at 30.
 
-1. Measurement 5, the loops of 12 to 300 steps.
-2. Each of the fifteen, moving, at the rate above, in Large.
-3. Ridges and Rose with a day of skies: such a run holds several loops, one for each sky, and it isn't known whether iOS holds them all at once.
-4. Those that read well under the line: at 15 where they start at 8 or 10, then at 30. The highest that stays at or under 28.0 every time becomes the starting rate.
+*A fault the photos show, not mended here.* About half of this run's photos of a moving pattern have a thin grey upright line at the left edge of the pattern's area, about 18 pt in: 16 of 30 in Large, 6 of 15 in Medium, 7 of 15 in Small
+(counted by a script on the photos' pixels; seven photos looked at). It comes and goes for one and the same pattern: in Large, Orbits has it at 15 a second and not at 30. The morning's earlier run shows it at 8 a second too, so the
+higher rate didn't bring it. No design draws such a line. The photos are of the test build, which changes some of the drawing code; whether the app people get draws it too wasn't checked. Where it comes from isn't known; the loop's
+own mask (`TimerMaskView.swift`), whose edge lies there, is the first place to look.
 
-Until then T-13007 isn't done.
+*What these readings do not say.*
+
+- The Python that ran first was the Dice's, not the pattern's. It left the process at 13.9 to 14.3 MiB. A pattern's own run was not weighed.
+- How smooth 30 a second looks on this iPhone, and what it takes from the battery. The film is T-7015's.
+- A pattern a person changes in Layers (more detail, a 3D model of their own, 10 seconds) is another picture, with another weight. These hold for the numbers the fifteen start with.
+- The still picture's run, with a day of turns, was not part of this.
+- Patterns, the older widget with seven in one, keeps its own rates: nobody weighed it.
+- Measurement 5, the loops of 12 to 300 steps, was not reached. A loop of 300 pictures (30 a second for 10 seconds) is still unread.
+
+An earlier run the same morning (10:02 AM to 11:19 AM) gave no weights. Its test took a process that wrote no last line for one that iOS had ended; the process was still there half a minute later. The test now asks the process
+itself, and a missing answer would be written down as not known.
+
+The table's numbers are `WEIGHTS` in `pywidget/tests/widgets/premade_designs/figures.py`, and `test_premade_patterns.py` holds each starting rate to them and to the drawing limit.
 
 ## Results
 

@@ -29,11 +29,8 @@ Size of an addition: **S** a day or less, **M** some days, **L** a week or more 
 
 1. **The drawing side is ahead of the Builder.** The renderer already draws angled and round fades, colored shadows, mixing, mirror and
    stretch. The Builder has no setting for them. A Python widget has.
-2. **A widget's own fading background is drawn flat (a fault, found by reading, not run).** `P:351-366` draws one color or the tiles as
-   the widget's own background; anything else, a fade included, becomes the plain surface color. The Builder offers the fade
-   (`C:562-564`, `W:515-544`), `documents/app/builder-blocks.md:1688` says it works, and the tests look only at the file, not at a
-   picture (`tests/builder/test_look_rows.py:188`). It hits a widget with a theme, or one whose background color comes from data as a
-   fade. The way round: a Shape or Layers with the fade behind everything, with Edge to edge on. I found no board task for it.
+2. **A widget's own fading background was drawn flat (mended, T-12926, 27 December).** The Builder saved a fade behind the whole widget
+   and the app drew the plain surface color. `TreeBackground` (TreePaint.swift) draws the three fades there now, with a theme file too.
 3. **A picture gets through almost anywhere.** Whatever can't be set can be drawn into a picture. The cost: 512 KiB for a widget's
    whole drawing (`ios/App/Runtime/_pywidget_runtime/limits.py:29`), 64 KB for a picture held inside the drawing (`U:86`), 1 MiB and
    1.5 million pixels for a picture file, and memory on the iPhone (T-12355, not measured). Words in a picture are not words any more:
@@ -60,7 +57,7 @@ Size of an addition: **S** a day or less, **M** some days, **L** a week or more 
 | Fade round a point (conic) | no | yes, U:738 | yes, N:61 | the same paint value | S, T-11480 on a Shape |
 | Fade in letters | no; down and across written, waits | yes, U:891 | yes, N:54-62 | the same paint value | S, T-12341 |
 | Fade in a Shape's fill or line | no, D:399-410 | yes | yes | the same paint value | S, T-11480 |
-| Fade on the widget itself | offered, drawn flat, P:351-366 | the same | **no** | draw the fade in TreeBackground | S, none found |
+| Fade on the widget itself | yes, down, across, out | also round, at any angle | yes, since T-12926 | none | done |
 | Pattern as a paint | no; a Pattern layer behind (14 figures, B/pattern.py:36) | shapes by hand, or a picture | no | a paint `{texture}` drawn as one tile, repeated | M, none found |
 | Picture as a paint | no; an Image layer behind, B/image.py:173 | the same | no | a paint `{picture}`: fill, fit, tile | M, none found; T-12343 cuts a picture to a shape |
 | Several paints in one place | no; layers over one another | several `background` calls, V:879 | one at a time | a list of paints | S after the ones above |

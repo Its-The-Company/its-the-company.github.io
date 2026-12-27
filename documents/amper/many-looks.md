@@ -257,7 +257,8 @@ refused the test app, because its certificate isn't trusted there. Someone has t
 - **Not** a widget that never reloads. iOS decides when, and gives a widget people look at often about 40 to 70 reloads a day.
 - **Not** 30 a second everywhere. The drawing limit already rules it out for the busiest patterns (section 1). And a loop holds
   all its pictures at once: 30 for 2 seconds is 60 pictures, 30 for 10 seconds is 300, the most a loop may hold. We aim for 15
-  as the usual rate and 30 where it fits our line of 28 MB. Both are aims until measured.
+  as the usual rate and 30 where it fits our line of 28 MB. Both are aims until measured. (Measured 12-27, T-13007: at the
+  numbers and loop lengths they start with, all fifteen fit at 30: [`lighter-animations/phone-measurements.md`](phone-measurements.html).)
 - With Reduce Motion or on the Always On screen, a pattern is still. That is right, and stays.
 
 ## 5. Dice

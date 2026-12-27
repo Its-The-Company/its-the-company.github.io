@@ -1218,6 +1218,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-27 12:07 PM ET** ((private)): The 25 remaining looks of the thirty are all built now; a new Layers feature only where something plainly belongs in Layers and is missing.
 - **2026-12-27 12:10 PM ET** ((private)): A look's static background may be one picture (code-drawn, light and dark); its changing parts stay live, as Layers or code drawn (his next comment, 8125870563).
 - **2026-12-27 12:27 PM ET** ((private)): The new Gallery no longer waits for an Investor's yes to be switched on: it goes on, and into the next TestFlight build, once the new front is in and our own widgets open on the new page; pictures of each visible part go on #503 as it lands; the Investors' comments come after.
+- **2026-12-27 1:36 PM ET** ((private)): The app is the product, not the individual widgets: each look builder writes down what the Builder couldn't do or made awkward, and the lessons become improvements to the app, ahead of new looks.
 {% endraw %}
 
 </div>

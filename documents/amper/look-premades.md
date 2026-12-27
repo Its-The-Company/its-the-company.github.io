@@ -5,7 +5,7 @@ section: "documents"
 description: "These are drawings made in a browser. The app hasn&#x27;t made any of them yet. The verdicts below come from the study (free-look.md) and from the Builder&#x27;s own list of settings on main, not from an iPhone."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/look-premades.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/look-premades.md</code></span></div><h1>The thirty looks as Weather and Time widgets (T-13135)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/look-premades.md</code></span></div><h1>The thirty looks as Weather and Time widgets (T-13135)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -46,7 +46,7 @@ The day drawn is April 15 in New York at 2:02 PM. Each look was also drawn with 
 
 **Who checked them.** Someone other than its maker judged each finished drawing on two questions: is it the look, and is it a good widget? Every look passed the first. On the second, 25 were a yes and 5 a "nearly": 14, faint because its wish asks for it; 30, half empty because its wish asks for that; and 11, 20 and 29, each with one fault that had to be mended. Those three faults are mended and Maren has looked at the new pictures; the judges haven't seen them again. All of this was judged from pictures, not on an iPhone.
 
-**A widget's own fading background** is still drawn flat, as the study found (`TreeBackground.known` in `pywidget/ios/Shared/TreePaint.swift`, T-12926). Until that lands, a Shape from edge to edge does the same job.
+**A widget's own fading background** was drawn flat when the study was made. It is drawn as a fade since T-12926 (December 27, `TreeBackground` in `pywidget/ios/Shared/TreePaint.swift`), so a look no longer needs a Shape from edge to edge for that.
 
 ## The thirty looks
 

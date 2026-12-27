@@ -71,7 +71,7 @@ Tapping "Edit and run" on a Button turns the panel to Code; the preview, its siz
 
 **What it is.** A data function. `BuilderPythonChoices.newFunction` finds the free name; `BuilderConnectData` writes, connects and takes back.
 
-**File and name.** `sources/<setting>.py`, or `<setting>_2` when that is taken. The function is `read()`, and its one value has the file's name.
+**File and name.** `sources/<setting>.py`, or `<setting>_2` when that is taken, also by the key of one of the widget's own settings (its value would win, and the setting would do nothing). The function is `read()`, and its one value has the file's name.
 
 **Its starting text returns what the setting has now**, so connecting it changes nothing on screen:
 
@@ -84,23 +84,24 @@ def read():
 Any other setting's comment is "<Setting> follows this value. Change it, then tap Run."
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: T-13112: a function made from a layer&#x27;s setting, scrolls sideways" style="--tw:407px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: T-13112: a function made from a layer&#x27;s setting, scrolls sideways" style="--tw:640px" markdown="1">
 
 | Kind | Example of the returned value |
 |---|---|
 | number | `0.8` (a percent setting as it is stored) |
 | words | `"Hello"` |
-| color | `"#3A7D44"` (a theme color as its present light color, said in the comment) |
+| color | `"#3A7D44"`; with another for Dark Mode, as a theme color has, `{"color": "#3A7D44", "dark": "#6FBF7B"}` (the comment names the theme color) |
 | choice | `"circle"` |
 | list | `["Milk", "Bread"]`, the list's items now, at most 8 |
 | yes or no | `True` |
+| nothing of its own (a width that follows what is inside) | `None`, which leaves it as it is, said in the comment |
 
 </div>
 
 
 **Connecting.** The value is followed as it is (T-11475's pass-through form), with no range. The fixed setting stays under it for when the function fails.
 
-**Its Run draws the preview** with the value it returned: "The preview shows this run's value." with **Show saved value**.
+**Its Run draws the preview** with the value it returned: "The preview shows this run's value." with **Show saved value**. For now a good Run doesn't also save its value as the sample, so Layers draws the saved one.
 
 **One Undo.** File, manifest and design change in one step, and Undo takes all three back. The file goes only while it still holds the starting text; else Undo disconnects it, the file stays, and the note says so. An Undo that takes the open file away goes back to the layer with its row in view, never to an empty editor or another file. Throw Away Changes follows the same rule.
 

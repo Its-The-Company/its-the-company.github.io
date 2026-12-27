@@ -2,7 +2,7 @@
 layout: "default"
 title: "Every field in the app, and whether what is typed stays above the keyboard"
 section: "documents"
-description: "T-8083, Idris, 2026-12-25. Read at 4749287f67, iPhone 17e. The question for each field: with the keyboard up, is the field (for one that takes several lines, the line with the caret) in sight, between what is fixed at\u2026"
+description: "T-8083, Idris, 2026-12-25, measured again 2026-12-27. Read at 4749287f67. The question for each field: with the keyboard up, is the field (for one that takes several lines, the line with the caret) in sight, between\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/t8083-fields.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Review</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/reviews/t8083-fields.md</code></span></div><h1>Every field in the app, and whether what is typed stays above the keyboard</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,19 +11,19 @@ description: "T-8083, Idris, 2026-12-25. Read at 4749287f67, iPhone 17e. The que
 <div class="doc-body" markdown="1">
 
 {% raw %}
-T-8083, Idris, 2026-12-25. Read at 4749287f67, iPhone 17e. The question for each field: with the keyboard up, is the field
+T-8083, Idris, 2026-12-25, measured again 2026-12-27. Read at 4749287f67. The question for each field: with the keyboard up, is the field
 (for one that takes several lines, the line with the caret) in sight, between what is fixed at the top of the page and the
 keys?
 
 **Run**: `FieldsOverKeyboardUITests` tapped into it, typed, and measured it. **Read**: only its code was read; nothing was
 measured. A field read is not a field tested.
 
-**Nine fields measured in sight** on the 17e-size Simulator (402 x 874), 12-26, job
-J-20261226-0550-land-chk-a5ab71-5-19ad39; the table gives each one's top and bottom, and the open room, in points. One was hidden
-in the same run: a Text's words with the preview kept open by hand (570 to 656, with the room ending at 546). The Operator ruled
-that the preview gives way there too; that mend is written and no test has run on it. Two were not measured: the New file alert
-(the test looked for a name an alert doesn't show; mended, not run) and the Gallery's search, after it in the same test. Nothing
-is measured on the iPhone SE yet. Where the table says "mended", the code is changed and that field has not been seen.
+**All twelve measured fields are in sight** on the MacBook runner's iPhone 18 Pro Simulator (402 x 874), 12-27, at e0a4d86e02,
+job J-20261227-1054-land-chk-a5ab71-2-211f6c; the tables give each one's top and bottom, and the open room, in points. The run
+of 12-26 (J-20261226-0550-land-chk-a5ab71-5-19ad39), which this page had called a 17e, was on an 18 Pro too: nine were in sight,
+and a Text's words with the preview kept open by hand were hidden (570 to 656, with the room ending at 546). The preview now
+gives way there as well, and the words are seen. Nothing is measured on the iPhone 17e or the iPhone SE yet. Where the table
+says "mended", the code is changed and that field has not been seen.
 
 ## The fields at risk: under the Builder's fixed preview
 
@@ -38,13 +38,13 @@ standing.
 | Field | Where | Said so before | How it was checked |
 |---|---|---|---|
 | Image: address | BuilderImageSection 385 | no | In sight, 330 to 364 of 223 to 573 |
-| Image: description | BuilderImageSection 411 | no | In sight, 312 to 346 of 223 to 546 |
-| Button: label | BuilderPalette 275 | no | In sight, 323 to 357 of 239 to 546 |
+| Image: description | BuilderImageSection 411 | no | In sight, 316 to 350 of 222 to 546 |
+| Button: label | BuilderPalette 275 | no | In sight, 319 to 353 of 237 to 546 |
 | Shape: label | BuilderShapeSection 331 | no | In sight, 442 to 476 of 222 to 546 |
 | Chart: label | BuilderChartSection 133 | no | In sight, 319 to 353 of 223 to 546 |
-| A place's name on Setup | SettingsPage 1038 | no | In sight, 332 to 354 of 178 to 546 |
+| A place's name on Setup | SettingsPage 1038 | no | In sight, 285 to 307 of 178 to 546 |
 | Text: its words, several lines | BuilderLayerRow 819 | yes | In sight, 270 to 357 of 239 to 546 |
-| Text: the same, preview kept by hand | BuilderLayerRow 819 | kept on purpose | **Hidden**, 570 to 656 with the room ending at 546; mended since, not run |
+| Text: the same, preview kept by hand | BuilderLayerRow 819 | kept on purpose | In sight, 285 to 371 of 246 to 546 (hidden on 12-26, mended since) |
 | Button: key, limit and value of a rule's action | BuilderRulesActions 147, 166, 183 | no | Read; mended with the others |
 | Button: words to copy, shortcut, address, a state's words | BuilderStateLooks 52, 132, 141, 304 | no | Read; mended with the others |
 | Button: a function's names and values | BuilderButtonArgsSection 52, 59 | no | Read; mended with the others |
@@ -91,7 +91,7 @@ A Form, a List and a ScrollView bring the field with the keyboard into the room 
 above the keys. A search field is at the top of its page, or on the keys.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Fields on pages the system moves, scrolls sideways" style="--tw:860px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Fields on pages the system moves, scrolls sideways" style="--tw:802px" markdown="1">
 
 | Kind | Fields | How it was checked |
 |---|---|---|
@@ -100,9 +100,9 @@ above the keys. A search field is at the top of its page, or on the keys.
 | Form, in a half-height sheet | Connect's data file name (BuilderConnectData 654) | In sight, 442 to 464 of 132 to 546 |
 | Form | Connect's values (BuilderConnectData 930), a theme's name (ThemeMaker 57), a launcher's name, link and shortcut (LauncherEditor 519, 655, 668), a layout's usage (LayoutUsageView 390, 481, 492), a place in a layout (LayoutAddSheet 458), a shared type (SharedTypeSheet 49), Ask on the device (PromptDesk 1364, 1366, 1374), a widget setting's fields (BuilderSettingPage 524, 630, 748, 861), an item's fields (SettingsPage 1273) | Read |
 | ScrollView, in a sheet | A shared box's name and fields (BuilderSharedViews 28, 97) | Read |
-| Alert | New file in Code (BuilderProjectFiles 560) | Not measured: the test's own fault, mended, not run |
+| Alert | New file in Code (BuilderProjectFiles 560) | In sight, 297 to 332 of 0 to 546 |
 | Alert | ProjectsView 170, 1009, 1014; ProjectBrowser 455; LayoutsTab 382; EditorThemePicker 90; ProjectIconSets 198; BuilderParts 933 | Read |
-| Search | Gallery (GalleryView 433) | Test written, not run |
+| Search | Gallery (GalleryView 433) | In sight, 62 to 106 of 0 to 546 |
 | Search | LauncherEditor 875; LayoutAppSearchList 85; ProjectBrowser 1130; PromptDesk 1188; LayoutsTab 413; PlacePicker 135; BuilderLayerRow 996; BuilderLayerDataFiles 728 | Read |
 
 </div>

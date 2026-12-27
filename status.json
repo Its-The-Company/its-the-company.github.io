@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T21:50:37.020547+00:00",
+ "at": "2026-12-27T21:53:19.525047+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 15913,
+   "seconds": 16076,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 6158,
+   "seconds": 6321,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 5457,
+   "seconds": 5619,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 4286,
+   "seconds": 4448,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[review] T-14054, the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:28:30.920Z",
-   "seconds": 1326,
+   "seconds": 1488,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14109, a widget's own clock (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:30.214Z",
-   "seconds": 786,
+   "seconds": 949,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] T-0543, delete a script's kept secrets (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:38.783Z",
-   "seconds": 778,
+   "seconds": 940,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[test] T-4203, the last live web check (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:43.699Z",
-   "seconds": 773,
+   "seconds": 935,
    "finished": null,
    "effort": "high"
   },
@@ -94,13 +94,21 @@
    "task": "[build] T-8083 Find on today's main, then T-14108 (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:44:40.692Z",
-   "seconds": 356,
+   "seconds": 518,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Idris x4, Wrenna, Pernille x4",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-8083, Find's last comment and record (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T21:51:12.456Z",
+   "seconds": null,
+   "finished": "2026-12-27T21:52:38.138000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14042, renew the record after one line (opus, high)",
@@ -124,14 +132,6 @@
    "started": "2026-12-27T18:56:16.795Z",
    "seconds": null,
    "finished": "2026-12-27T21:33:35.002000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14042, sign the rebased head (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T20:55:46.124Z",
-   "seconds": null,
-   "finished": "2026-12-27T21:26:33.777000+00:00"
   }
  ],
  "queue": {
@@ -178,12 +178,12 @@
   "usage_pct": 95.4,
   "work_pct": 100.0,
   "all": {
-   "pct": 26.3,
+   "pct": 27.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-27T14:36:57.663216-05:00"
+   "read_at": "2026-12-27T16:47:14.101065-05:00"
   },
-  "read_at": "2026-12-27T21:51:00+00:00",
+  "read_at": "2026-12-27T21:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -230,6 +230,18 @@
     "at": "2026-12-27T10:28:34-05:00",
     "n": "Evan",
     "src": "plan-a"
+   },
+   {
+    "lane": "b2",
+    "task": "T-13548",
+    "w": "Idris",
+    "k": "build",
+    "t": "Build the new Gallery as one owned piece",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T16:54:32-05:00",
+    "n": "Jeremy",
+    "src": "plan-b"
    }
   ]
  },
@@ -270,7 +282,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T16:51:00-05:00",
+  "at": "2026-12-27T16:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -281,7 +293,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 11.4 a core is over 10)",
   "n": 8,
   "at": "2026-12-27T05:39:31.257391-05:00"
  },
@@ -578,7 +590,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T21:50:37Z",
+  "at": "2026-12-27T21:53:19Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -629,7 +641,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T21:50:37Z",
+  "at": "2026-12-27T21:53:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -647,7 +659,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2018
+    "parked": 2021
    },
    "cur": [],
    "ld": [
@@ -657,12 +669,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T21:51:05Z",
-    "ld": 11.81,
+    "at": "2026-12-27T21:52:55Z",
+    "ld": 9.44,
     "c": 8,
     "sb": 1,
     "dk": [
-     11.6,
+     11.5,
      228.3
     ],
     "ss": [
@@ -674,18 +686,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T21:44:45Z",
-    "ld": 48.5,
+    "at": "2026-12-27T21:52:34Z",
+    "ld": 32.67,
     "c": 12,
     "sb": 3,
     "dk": [
-     299.9,
+     301.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -698,7 +710,7 @@
    "parked": 11,
    "open": true,
    "mq": false,
-   "counted": "2026-12-27T21:40:01+00:00",
+   "counted": "2026-12-27T21:50:37+00:00",
    "by": {
     "app": {
      "n": 10,
@@ -716,15 +728,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T21:50:37+00:00"
+   "at": "2026-12-27T21:53:19+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T21:50:37+00:00"
+   "at": "2026-12-27T21:53:19+00:00"
   }
  },
  "fw": {
-  "at": 1798408057,
+  "at": 1798408284,
   "s": [
    [
     "main",
@@ -885,7 +897,7 @@
     1798401983,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -903,7 +915,7 @@
     1798407214,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -943,15 +955,6 @@
    ],
    [
     "a",
-    "T-12698",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
     "T-13900/Operator",
     "building",
     0,
@@ -962,15 +965,6 @@
    [
     "a",
     "T-14007/Idris",
-    "building",
-    0,
-    [],
-    0,
-    1
-   ],
-   [
-    "b",
-    "T-13548/Idris",
     "building",
     0,
     [],
@@ -1287,7 +1281,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798408237,
+  "at": 1798408399,
   "n": 5,
   "j": [
    [
@@ -1298,12 +1292,18 @@
    ],
    [
     "T-4203",
-    0,
-    null,
-    1798408159
+    2,
+    2,
+    1798408263
+   ],
+   [
+    "T-14042",
+    2,
+    1,
+    1798408425
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1372,12 +1372,12 @@
  ],
  "agents_now": {
   "main": 9,
-  "lanes": 4,
-  "total": 13,
-  "at": "4:51 PM",
+  "lanes": 5,
+  "total": 14,
+  "at": "4:54 PM",
   "why": "",
-  "at_iso": "2026-12-27T21:51:00+00:00",
+  "at_iso": "2026-12-27T21:54:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:54 PM ET</p></section>"
  }
 }

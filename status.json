@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T14:26:32.687517+00:00",
+ "at": "2026-12-27T14:29:43.078396+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -18,20 +18,11 @@
  },
  "workers": [
   {
-   "name": "maren",
-   "task": "[review] T-8083, last reading before its merge",
-   "model": "opus",
-   "started": "2026-12-27T14:17:49.473Z",
-   "seconds": 523,
-   "finished": null,
-   "effort": "high"
-  },
-  {
    "name": "idris",
    "task": "[build] T-13901 with T-13889, joined, mended and run",
    "model": "opus",
    "started": "2026-12-27T14:17:56.090Z",
-   "seconds": 516,
+   "seconds": 706,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +31,7 @@
    "task": "[build] T-13226, ten study widgets joined and seen",
    "model": "opus",
    "started": "2026-12-27T14:18:03.413Z",
-   "seconds": 509,
+   "seconds": 699,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +40,7 @@
    "task": "[build] T-12942, an animation's dark fill, finished",
    "model": "opus",
    "started": "2026-12-27T14:18:08.109Z",
-   "seconds": 504,
+   "seconds": 694,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +49,7 @@
    "task": "[build] T-13646 and T-12834, two Edit with AI faults",
    "model": "opus",
    "started": "2026-12-27T14:18:13.992Z",
-   "seconds": 498,
+   "seconds": 689,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-8655, a widget's place in Edit Widget",
    "model": "opus",
    "started": "2026-12-27T14:18:20.309Z",
-   "seconds": 492,
+   "seconds": 682,
    "finished": null,
    "effort": "high"
   },
@@ -76,22 +67,29 @@
    "task": "[build] T-13007, smoother patterns",
    "model": "opus",
    "started": "2026-12-27T14:18:26.756Z",
-   "seconds": 485,
+   "seconds": 676,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x4, Pernille x2",
+ "recent": [
   {
    "name": "maren",
    "task": "[review] T-13467, four screen tests mended",
    "model": "opus",
    "started": "2026-12-27T14:23:55.784Z",
-   "seconds": 156,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Maren x2, Idris x4, Pernille x2",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-27T14:29:28.750000+00:00"
+  },
+  {
+   "name": "maren",
+   "task": "[review] T-8083, last reading before its merge",
+   "model": "opus",
+   "started": "2026-12-27T14:17:49.473Z",
+   "seconds": null,
+   "finished": "2026-12-27T14:27:18.666000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-8083, joined with main and mended",
@@ -107,22 +105,6 @@
    "started": "2026-12-27T13:56:23.203Z",
    "seconds": null,
    "finished": "2026-12-27T14:01:30.613000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13112, Undo and names mended",
-   "model": "opus",
-   "started": "2026-12-27T13:45:57.426Z",
-   "seconds": null,
-   "finished": "2026-12-27T13:56:12.918000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] Read T-8083, console Python side",
-   "model": "opus",
-   "started": "2026-12-27T13:39:47.794Z",
-   "seconds": null,
-   "finished": "2026-12-27T13:52:06.612000+00:00"
   }
  ],
  "queue": {
@@ -174,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-27T09:02:45.228093-05:00"
   },
-  "read_at": "2026-12-27T14:26:00+00:00",
+  "read_at": "2026-12-27T14:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -239,7 +221,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T09:26:00-05:00",
+  "at": "2026-12-27T09:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -255,15 +237,6 @@
   "at": "2026-12-27T05:39:31.257391-05:00"
  },
  "lanes": [
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[review] T-8083, last reading before its merge",
-   "model": "opus",
-   "since": "2026-12-27T14:17:49.473Z",
-   "next": [],
-   "effort": "high"
-  },
   {
    "name": "Idris",
    "state": "running",
@@ -305,20 +278,18 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Maren",
-    "k": "review",
-    "t": "Finish the Code view: keyboard, console and Run button",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T14:17:49.473Z",
-    "o": "c",
-    "task": "T-8083"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -378,16 +349,6 @@
     "at": "2026-12-27T14:18:26.756Z",
     "o": "i",
     "task": "T-13007"
-   },
-   {
-    "w": "Maren",
-    "k": "review",
-    "t": "Run the screen tests and pictures owed by finished tasks",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T14:23:55.784Z",
-    "o": "c",
-    "task": "T-13467"
    }
   ],
   "src": "plan",
@@ -527,12 +488,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T14:26:32Z",
+  "at": "2026-12-27T14:29:26Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370552687
+    1798370546410
    ],
    "T-13112": [
     "testing",
@@ -551,7 +512,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T14:26:32Z",
+  "at": "2026-12-27T14:29:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -564,12 +525,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 184,
+    "inline": 187,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1574
+    "parked": 1577
    },
    "cur": [],
    "ld": [
@@ -579,8 +540,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T14:26:33Z",
-    "ld": 1.28,
+    "at": "2026-12-27T14:29:27Z",
+    "ld": 1.55,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -636,15 +597,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T14:26:32+00:00"
+   "at": "2026-12-27T14:29:43+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T14:26:32+00:00"
+   "at": "2026-12-27T14:29:36+00:00"
   }
  },
  "fw": {
-  "at": 1798381497,
+  "at": 1798381744,
   "s": [
    [
     "main",
@@ -772,8 +733,8 @@
    [
     "main",
     "T-8083/Idris",
-    "review",
-    1798379626,
+    "merging",
+    1798381650,
     [],
     0,
     0
@@ -844,7 +805,7 @@
   ],
   "mh": [
    1,
-   1798381282,
+   1798381650,
    0
   ],
   "pr": 1,
@@ -1031,19 +992,13 @@
   "x": null
  },
  "ck": {
-  "at": 1798381592,
+  "at": 1798381766,
   "n": 5,
   "j": [
    [
     "T-13567",
     2,
     3,
-    1798381115
-   ],
-   [
-    "T-13112",
-    2,
-    2,
     1798381115
    ],
    [
@@ -1102,13 +1057,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 6,
   "lanes": 2,
-  "total": 10,
-  "at": "9:26 AM",
+  "total": 8,
+  "at": "9:29 AM",
   "why": "",
-  "at_iso": "2026-12-27T14:26:00+00:00",
+  "at_iso": "2026-12-27T14:29:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:26 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:29 AM ET</p></section>"
  }
 }

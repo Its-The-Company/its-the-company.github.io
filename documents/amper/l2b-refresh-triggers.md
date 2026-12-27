@@ -1530,7 +1530,8 @@ The waits left, and the line or card that owns each:
    log/rulings.md records no answer, and its default (work from the Simulator) took effect 12-17, so B's first condition
    has no export to meet it yet. No new card was opened.
 3. **Taps that change nothing** (2 of 20 above) and **a tap on an extension iOS has ended** in the TestFlight
-   configuration (not measured): **T-10514**.
+   configuration: **T-10514**; read and measured in "After (T-9119)" below. Of these 2, one is a reload iOS never asked for and one is
+   not settled; a third, on 12-26, was a Roll that repeated its faces. Open: the Roll that stopped halfway on the iPhone SE on 12-24.
 4. **The reload asked before the run row is written** (Pernille's Low, `WidgetButtonRun.swift`): **T-9065**.
 5. The warm App Store Dice tap's 0.9 s on the Mac mini, against about 0.25 s in the MacBook's After row: **measured
    (12-19, below); not one stretch, and most of it iOS's.** It stays with T-8943.
@@ -1900,7 +1901,7 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 (`routes-<id>.jsonl`, T-8204 and T-8212). One export taken right after a Roll tap names the path and the stretch.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 33: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1210px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 33: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" style="--tw:1352px" markdown="1">
 
 | After (T-9119) | Dice and coin, Roll | Dot | Tic-tac-toe | Counter | Toggle |
 |---|---|---|---|---|---|
@@ -1909,6 +1910,9 @@ the `rule` that decided and its figures, and the arrival, run and timeline times
 | Before: touch to first change, cold | 950 ms | 805 ms | 784 ms | 391 ms | 374 ms |
 | **After, cold** (2 taps each, the app stopped first) | **883 ms** (962, 804) | **753 ms** (761, 746) | **972 ms** (1,172, 772) | **505 ms** (628, 382) | **373 ms** (374, 373) |
 | After, touch to `perform()` (all taps) | 268 to 326 | 267 to 282 | 282 to 355 | 95 to 160 | 102 to 112 |
+| **After, ended extension, cold** (T-10514, 12-20: the extension killed right before each tap, the app stopped; 6 taps, 6 changed the picture) | **3,124 ms** (4,808, 3,131, 3,499, 3,081, 3,118, 3,069) | not measured | not measured | not measured | not measured |
+| The same, 12-26, the Dice of T-12994 (4 taps, 4 changed the picture) | **3,138 ms** (3,033, 3,156, 3,137, 3,139) | not measured | not measured | not measured | not measured |
+| **After, ended extension, warm** (T-10626, 12-26, the Dice of T-12994: the extension killed right before each tap, the app in the background; 5 taps, 5 changed the picture) | **2,877 ms** (2,969, 3,107, 2,817, 2,862, 2,877) | not measured | not measured | not measured | not measured |
 
 </div>
 
@@ -1926,7 +1930,7 @@ test was split in two jobs so each stays under the runner's 1,800 s limit (the e
   ops/evidence/T-9119/gate-after-a-it2-taps.jsonl). The failed first run had already tapped Dice five times, and they are a second sample, not folded into
   the medians: cold 963 ms (one tap); warm 956 and 970 ms; **two of the five taps changed nothing in 46 screenshots (7 s)**: in one the extension ran the
   Python (`perform()` returned 492 ms after the call) and **iOS never asked it for a new timeline at all**, in the other the timeline was asked, answered and
-  drawn and the picture did not differ in the tapped part. Why is not known; both are in `gate-after-a-it1-taps.jsonl` and `gate-after-a-it1-ages.txt`. A picture
+  drawn and the picture did not differ in the tapped part. Why: "The two unchanged pictures" below; both are in `gate-after-a-it1-taps.jsonl` and `gate-after-a-it1-ages.txt`. A picture
   that does not change after a tap would read as a long wait to a person, so these two are not set aside; they are two of the 20 Python taps made of Dice, Dot and
   Tic-tac-toe (10 in the table, 5 more Dice taps in the failed first run, 5 of Tic-tac-toe), one cold, one warm.
 * **J-20261219-1732-land-chk-a5ab71-2-32b046** (5:33 PM to 5:51 PM ET, 1,071 s, exit 0, one run, 648 s; Tic-tac-toe, Counter, Toggle).
@@ -1955,8 +1959,113 @@ resolution, so these figures can neither show it nor rule it out; the unit test 
 
 **Where a multi-second wait remains (found, not fixed here).** (1) A tap whose function does not fit, or the App Store build (no lane): the app wakes, 1.2 s
 warm and about 5.2 to 5.5 s cold on this Simulator, as measured in "After (T-7406)" above and unchanged by this task. (2) A tap on an extension iOS has ended (a phone
-does this between taps): not measured here either; the likeliest remaining multi-second path in the TestFlight build. (3) The two unchanged pictures (board T-10514, which also holds the ended-extension tap) in the
-failed first iteration above: unexplained, to be put on the board. The phone's Export measurements still say which path a tap took.
+does this between taps): not in these two jobs; measured since (T-10514; Simulator, Debug with the gate condition), about 3.1 s with the app stopped and 2.9 s with it in the background. (3) The two unchanged pictures in the
+failed first iteration above: read below (T-10514). The phone's Export measurements still say which path a tap took.
+
+**The two unchanged pictures (T-10514, 12-20 and 12-26, Idris).** Read from the stage lines with `ops/evidence/T-10514/tap_causes.py` over
+`ops/evidence/T-9119/gate-after-a-it1-taps.jsonl` (all five taps in one extension, pid 65712, 200 to 256 s old). Tap 1 and tap 2 are the file's `n`, which counts from 0. They are two different things, and only the first is settled:
+
+* **Tap 1 (cold): a reload that never came.** The extension ran the Roll (`perform()` 408 to 492 ms after the `tap()` call), wrote the
+  new tree (486 ms) and returned; then no `ext: timeline begins` line came in the 12 s the test reads. Our code had nothing left to
+  do: the one redraw after a tap in the widget is iOS's own reload after a Button's App Intent returns (T-9119 took ours out, and the
+  extension's `sink: reload asked` line asks for none). **iOS's budget does not fit:** Apple's page says a widget's App Intent does
+  not count against it (section 1, "What does not count") and that a tap on a button "always" gives a reload (K1), and iOS asked as usual
+  at the three taps that followed (648, 685 and 679 ms after the call). So it is one lost reload, on iOS's side; why it was lost,
+  nothing written inside the extension can tell.
+* **Tap 2 (warm): asked, answered, and the picture stayed.** iOS asked at 648 ms and had its answer at 662; the 40 shots whose figures are
+  kept then differ from the rest picture by exactly 0, and all 46 by less than the 0.02 line. The answer reads tree.json, which the tap had
+  written 156 ms before. That run did not keep the dice before and after, so two readings stay open: **the Roll landed on the faces already
+  shown** (1 in 36 for two dice), or iOS did not put its answer on the screen. **Not settled.** A tap with the same marks was caught on
+  12-26 with its dice kept, and it was a repeat (next paragraph), so a repeat can look like this; that does not show this tap was one.
+  The tumble the Dice of 12-19 drew at every Roll does not decide it either: the 12-19 recording on the Mac mini's Simulator has no
+  tumble frames, only a jump to the landed faces ("A first change is a jump", above), so a repeat could have passed there without a trace.
+* **How often, in `TapStagesTests`' gate runs on the Simulator.** 2 of those 5 taps, and none in the others kept up to 12-20: 0 of 25 Before
+  (J-20261214-0654), 0 of 10 and 0 of 15 in the After jobs' passing runs, 0 of 20 plain taps in the 12-20 run below. On 12-26, 1 of 12 plain taps, its cause known.
+* **A third kind, on the iPhone SE, not explained.** At 2:33:03 PM ET on 12-24, 1 of the 24 Rolls that run made inside the widget was handed to
+  Python and never answered: nothing saved, nothing drawn, and the next marks come from new processes ("The two taps whose dice really stayed the
+  same", in the iPhone SE's part). It is the only recorded one whose Python run did not finish. None of the 47 Simulator Rolls of 12-20 and 12-26
+  below did this; a phone record of the cause, or 100 Rolls in the widget without it, is still owed (T-10514).
+
+**One unchanged picture with its cause on record: the same faces again (T-10514, 12-26, Idris).** J-20261226-2149-land-chk-a5ab71-2-191184,
+the run described below, whose taps are counted from 1 here and in the pictures' names (tap 3 is `n` 2 in the file). Tap 3, a warm Roll in the widget, went from 1 and 3 to **1 and 3** (`rolls` 2 to 3). Everything ran as at the other
+taps: `perform()` returned 435 ms after the call, iOS asked at 588 and had its answer at 621. The 37 shots of the next 10 s, and the whole widget
+at the end, differ from the picture before by exactly 0; the pictures are `ops/evidence/T-10514/gate-1226-tap3-before.jpg` and `-after.jpg`.
+So it is neither a lost reload nor iOS's budget: the new picture was the old one.
+
+* **What a person sees.** The Dice turns once at every Roll, a repeat too (`documents/app/premade-dice.md`), so where the turn plays, a repeat
+  still shows. With Reduce Motion on, or in Always On, nothing moves by design, and a repeat then changes nothing at all. For fair dice
+  and coins that is 1 Roll in 36 with two six-sided dice, 1 in 6 with one, and **1 Flip in 2 with one coin** (worked out, not measured).
+* **No turn was seen in this run.** At all 20 taps that changed, the first changed shot differs from the rest picture by the same figure as the
+  settled one; in the 9 whose pictures were kept (tap 13 to tap 21) the two are the same byte for byte. Yet the turn is written as 0.6 s, the total changes only after it, and a shot takes about 0.16 s. Why the Simulator plays none is not
+  known, and whether today's Dice turns on an iPhone at a repeat has not been filmed (T-12731 has the Dice's motion).
+* **Ours, not mended here:** a Roll that repeats should leave some mark when nothing may move. What that mark is changes the widget's look, so it
+  is Maren's choice.
+
+**A tap on an extension iOS has ended (T-10514), J-20261220-0524-land-chk-a5ab71-3-425bb6** (MacBook runner, iPhone 17e Simulator, iOS 27.2, Debug
+with the gate condition by step 2's recipe, `parallel: 4`, 6:10 to 6:29 AM ET 12-20; the Dice of before T-12994; 2 cold, 8 warm and 3
+ended-cold taps in each of two iterations; exit 65, both iterations stopped at the first ended-warm tap, "the dice widget left the Home
+Screen" after the test had opened the app). Evidence: `ops/evidence/T-10514/` (`gate-ended-taps.jsonl`, `gate-ended-xcodebuild.log.gz`, `gate-ended-result.json`).
+
+* **Plain taps:** 20 of 20 changed the picture, each with one timeline ask and `rolls` one higher. Touch to first change, warm: **767 ms** median of 16
+  (754 to 793); cold: 977, 765, 962 and 765 ms.
+* **Ended extension, the app stopped:** 6 of 6 changed the picture, **3,124 ms** median (3,069 to 4,808; the 4,808 is the first one of the job), about 2.3 s
+  more than on a running extension. No extension line came between the kill and the touch. (The first iteration's touches were read
+  on 12-26: `touch_times.py` had skipped a "Start Test" line that says `t = 0.01s`.)
+* **Where it goes** (the second iteration, ms after the call): the new extension is 1.8 s old at `perform()`, so iOS started it about
+  0.4 s after the call; its first line of ours (`ext: bundle init`) comes at 2,128 to 2,189, **about 1.7 s after the process began**, before any
+  code of ours; `perform()` follows 73 to 134 ms later, Python is ready 115 to 129 ms after that, `perform()` returns at 2,481 to 2,541; iOS asks
+  for the timeline 156 to 176 ms later and the picture changes 536 to 581 ms after the ask. Ours is about 0.4 s of the 3.1 s.
+
+**The same on today's Dice, and with the app in the background (T-10514 and T-10626, 12-26), J-20261226-2149-land-chk-a5ab71-2-191184** (MacBook
+runner, iPhone 17e Simulator, iOS 27.2, 9:49 to 10:01 PM ET, `parallel: 2`, exit 0, one run, 487 s). **The configuration is Debug with
+`PYWIDGET_LANE_GATE` on the five Debug lines of `project.yml`** (step 2's recipe: a hand edit in the work copy for this one job, put back after it and never
+committed). That is the condition under which TestFlight's builds run a widget's Python inside the widget; this was a Debug build on a Simulator, not the TestFlight archive. 15 compiler lines carry the
+condition, 3 of them for `PyWidgetExtension`; all 21 taps wrote `widget/widget_action/ok`. The dice are found in the shot at 1 pixel a point (`scale` 1), and
+the kept pictures show them. Evidence: `ops/evidence/T-10514/gate-1226-*`.
+
+* **Plain taps:** 2 cold (911, 886 ms) and 10 warm, of which 9 changed the picture, **750 ms** median (744 to 991), and one repeated its faces (above).
+  All 12 ran in one extension, 169 to 284 s old, with one timeline ask each.
+* **Ended extension:** 9 of 9 changed the picture, **3,138 ms** with the app stopped and **2,877 ms** with it in the background. Each time the extension
+  was gone at the touch and a new process ran the Roll (`ended_held`). The two medians are 0.26 s apart, so an app in the background helps little; most of the wait is the extension's own start.
+* **Where it goes** (all 9, ms after the call): the new process starts at about 0.4 s, `ext: bundle init` comes at 1,967 to 2,418 with 810 images loaded, **1.6 to 2.0 s
+  after the process began**; `perform()` 68 to 101 ms later, Python ready 119 to 152 ms after that; iOS asks for the timeline 224 to 334 ms after
+  `perform()` returns, and the picture changes 294 to 496 ms after the ask.
+
+**What loads in the ended extension's 1.7 s (T-10626, 12-20, Idris): StoreKit, linked by our own code.** The extension
+links `StoreKit` directly: `Shared/ProEntitlement.swift` and `Shared/TesterPro.swift` import it in every target built without
+`PYWIDGET_DEFERRED_STORE`, and only the app is built with it (T-7877 put the app's StoreKit behind DeferredKit; still so on main
+12-26). Method as on 12-08 (the app's probe): one-file binaries linked with a framework set (`swiftc`, no app code) and the
+installed extension itself, each started with `simctl spawn` and `DYLD_PRINT_LIBRARIES=1` on this Mac's iPhone 17e Simulator,
+**iOS 27.0** (the runner's 27.2 was not installed here), 3 rounds in turn, load about 37. Evidence:
+`ops/evidence/T-10626/dyld-probe/` (`run1.txt`, `extension-images.txt`, the scripts).
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 34: Step 4. Touch to first visible change, in the TestFlight configuration, scrolls sideways" data-n="4" style="--tw:996px" markdown="1">
+
+| Linked with | Process age at `main`, ms (3 runs) | Images loaded, then moved to "delayed" | Images left |
+|---|---|---|---|
+| The extension's own set (WidgetKit, SwiftUI, AppIntents, CloudKit, CoreMotion, EventKit, StoreKit, ...; the exact list given to this probe was not kept, `extension-images.txt` lists 17 of Apple's that the extension links) | 2,091, 2,038, 2,093 | 1,224, 415 | 809 |
+| The same set without StoreKit | 382, 380, 386 | 604, 9 | 595 |
+| WidgetKit, SwiftUI, Foundation, AppIntents | 458, 318, 318 | 566, 22 | 544 |
+| Those four and StoreKit | 3,315, 2,036, 2,092 | 1,224, 415 | 809 |
+| The set without EventKit / without CloudKit | 2,043 to 2,064 / 2,001 to 2,039 | 1,224, 415 | 809 |
+| The set without StoreKit, EventKit and CloudKit | 340, 329, 333 | 567, 22 | 545 |
+| **The installed PyWidgetExtension** (Debug, 12-19) | (not timed: it stops outside an extension host) | **1,226, 415** | **811** |
+
+</div>
+
+
+**Reading.** StoreKit alone is the loader's 1.7 s: with it `main` comes at 2,040 to 2,090 ms, without it at 380 to 386, as a bare
+WidgetKit binary does. EventKit, CloudKit and the rest cost nothing that shows. The runner's `ext: bundle init` reads **810** images on iOS 27.2
+in every ended tap, so it is the same load. That corrects "What a cold dice tap's 5.2 s is made of now" above ("the other 800 are SwiftUI's
+and WidgetKit's and the system's"): about 215 of the 810 are StoreKit's, and they are what costs the time. Limits: a Simulator on iOS
+27.0; the iOS 26.0 Simulator paid 0.3 s for the same link on 12-08, and a phone loads system images from its shared cache, so a
+phone's share is not known.
+
+**Not cut here: T-10520 has it** (cut what the app and its widgets load at start). The cut is ours: build the extension with
+`PYWIDGET_DEFERRED_STORE` and DeferredKit (`project.yml`, `Shared/ProEntitlement.swift`), as T-7877 did for the app. Loading it late alone would
+only move the 1.7 s to the first `ProEntitlement.gates()` of a premade's timeline, and the Dice is one: the Pro read has to be
+skipped or answered from a saved value there too (nothing is Pro since T-10026).
 
 **The earlier attempts at this row (12-14), and `gate-after-b2.log`.** That log is the LaneRerunRule change's own try, not a partial After: J-20261214-0755-land-chk-a5ab71-4-012b43
 (stopped by the runner at its 1,801 s limit) and J-20261214-0826-land-chk-a5ab71-4-110d8f (exit 75, still running when the wait ended); it holds no

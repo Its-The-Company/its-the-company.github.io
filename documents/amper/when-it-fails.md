@@ -47,11 +47,13 @@ I found no `requests`, `httpx` or `urllib3` in the Python that PyWidget carries,
 PyWidget's `Info.plist` has reasons for calendars, location, motion and adding pictures to Photos. I found none for the camera, reading photos, the microphone or Local Network, so those four are not asked for in the first hour. What a script that reaches a device on the home network meets was not checked.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Permission refused, or never asked, scrolls sideways" style="--tw:1741px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Permission refused, or never asked, scrolls sideways" style="--tw:1792px" markdown="1">
 
 | What happened | Exact words | Where | Next step? | Tap goes there? | Proof |
 |---|---|---|---|---|---|
 | Steps, before being asked | "Steps needs Motion & Fitness to show yours." with **Allow Motion & Fitness** | Gallery | Yes | Yes | `App/Gallery/GalleryView.swift:37-40` |
+| Steps, on a device that can't count steps | "This device can’t count steps, so this shows sample data." with no button (T-11824) | Gallery | Yes | There is nothing to turn on | `App/Gallery/GalleryView.swift`, `st.nosteps` |
+| Steps, asked for, and iOS ended the ask with an error and no answer | "iOS didn’t ask about Motion & Fitness, so this shows sample data." with **Try again** (T-11824) | Gallery | Yes | Yes, it asks iOS again; not seen on a device | `App/Gallery/GalleryView.swift`, `st.noask` |
 | Distance or Altitude, before being asked | "{name} needs your location to show yours." with **Allow Location** | Gallery | Yes | Yes | same |
 | Refused earlier | "Location is off for PyWidget." or "Motion & Fitness is off for PyWidget." with **Open Settings** | Gallery | Yes | Yes | `App/Gallery/GalleryView.swift:41-43` |
 | Steps, refused, on the Home Screen | "Motion is off" / "Turn on Motion & Fitness for PyWidget in Settings." | Home Screen | Yes | No, it opens PyWidget, not Settings | `premade/steps.py:119` |

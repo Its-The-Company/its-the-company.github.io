@@ -945,15 +945,16 @@ stand in the same alert.
 | When | Words |
 |---|---|
 | Backed up, layouts and no project | `1 Home Screen layout is in the backup.` · `3 Home Screen layouts are in the backup.` as drafted |
-| Projects from someone else, or restored and not made yours | `“maps” isn't in the backup: you haven't made it yours.` · `“maps” and “trip” aren't in the backup: you haven't made them yours.` Over five: five names `and 2 more`, as drafted |
-| Nothing at all to back up | `There's nothing to back up yet.` Then the lines on what was left out, as now |
+| Projects from someone else, or restored and not made yours | `“trip” wasn't backed up: it isn't marked as yours. If it's yours, open the project and tap Make It Mine, then back up again.` · `“maps” and “trip” weren't backed up: they aren't marked as yours. For each one that's yours, open the project and tap Make It Mine, then back up again.` Every one is named, however many (T-13461) |
+| Nothing at all to back up | `There's nothing to back up yet.` |
+| Nothing can go in, and something was left out | `There's nothing PyWidget can back up yet.` Then the lines on what was left out, a blank line between two (T-13461) |
 | Restored, layouts and no project: they came back | `1 Home Screen layout was restored.` · `3 Home Screen layouts were restored.` as drafted |
 | They were here already | `The Home Screen layout in the backup is already here.` · `Every Home Screen layout in the backup is already here.` as drafted |
 | None could be restored | `No Home Screen layout was restored.` as drafted. The reason stands below, under Layouts not restored |
 | A restored layout has widgets that aren't here | `1 of its widgets isn't in Projects. Its place is kept: replace it on the layout.` · `2 of its widgets aren't in Projects. Their places are kept: replace them on the layout.` |
 | More layouts than a backup holds | `1 Home Screen layout isn't in the backup: it holds up to 200.` · `3 Home Screen layouts aren't in the backup: it holds up to 200.` |
-| A layout can't be read | `A Home Screen layout isn't in the backup: PyWidget can't read it.` |
-| One an earlier Get replaced, and no layout to stand beside | `An earlier Home Screen layout isn't in the backup yet. It comes back to Layouts when you make a new one.` |
+| A layout can't be read | `A Home Screen layout wasn't backed up: PyWidget can't read it.` |
+| One an earlier Get replaced, and no layout to stand beside | `An earlier Home Screen layout wasn't backed up. It comes back to Layouts when you make a new one.` |
 | A restored layout took the place of one with its name | the one that was here is `Autumn before` |
 
 </div>

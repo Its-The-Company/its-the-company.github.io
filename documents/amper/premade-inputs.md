@@ -377,7 +377,8 @@ match on the folded name, largest population first, at most 20, each labelled "n
 permission.
 
 The bundled city list was built from Natural Earth 5.1.2 and **tzdata 2026f** (line 1 of `cities.tsv`; rebuilt on
-2026f by T-5262 on 2026-11-22, the zone table unchanged from 2026b). The host tests hold line 1 to this name, not to
+2026f by T-5262 on 2026-11-22, the zone table unchanged from 2026b; T-12396 on 2026-12-26 gave 400 of its 429 cities
+without a zone one, and mended 45, from `pywidget/tools/city_zones.tsv`). The host tests hold line 1 to this name, not to
 the build machine's current tzdata, so a macOS time zone update does not turn main red; rebuild with
 `pywidget/tools/city_list.py` and change this name together.
 
@@ -388,7 +389,7 @@ Where the premade allows it, a **current location** is offered:
   the row reads `page.loc.off` with an Open Settings link and does nothing else.
 - Clocks: none (a clock needs a zone, and the phone already shows its own).
 
-Clocks needs a zone: a hit with no zone in `cities.tsv` (for example Lisburn, United Kingdom) is dimmed with
+Clocks needs a zone: a hit with no zone in `cities.tsv` (for example Fort Severn, Canada) is dimmed with
 `page.place.nozone` and cannot be chosen. Sky (`zone_known: true`) writes the zone when the hit has one and never
 dims a hit without one (s3.2).
 
@@ -556,7 +557,7 @@ below and nothing else (no network, L16 "Go, local"):
   "Sunrise at 7:31 AM local time, in 2 hours 10 minutes, at Lisbon"; in the phone's own zone the words stay as
   they are now.
   **How the code does it (T-5939):** the Page's place (`zone_known: true`) writes `zone` when its `cities.tsv`
-  hit has one, and a hit with no zone is still chosen as before (429 of the 7,342 have none, Lisburn among them;
+  hit has one, and a hit with no zone is still chosen as before (29 of the 7,342 have none, Fort Severn among them;
   Clocks dims those, Sky does not). `read` takes the saved place's zone (`ZoneInfo`) as `tz` when it has one, else
   the phone's (also for a zone this build does not know), and keeps the phone's as `here`. Every
   `ui.Text(at, style="time")` passes `time_zone=` the place's zone name when it is not the phone's (the renderer

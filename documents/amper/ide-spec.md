@@ -458,7 +458,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    **9.4 Tile states** (frame 5, "Tile states"; one at a time, first match wins):
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 5. Screen notes, scrolls sideways" data-n="1" style="--tw:1143px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 14: 5. Screen notes, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
 
    | # | State | When | Well | Line / button |
    |---|---|---|---|---|
@@ -469,6 +469,8 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | 5 | Offline | a network premade (github) with no network and no result this session | bundled preview tree + `st.sample` | `st.offline` |
    | 6 | No data yet | the run returns the premade's empty case (no habits, no events, no shortcuts chosen, no repository) | bundled preview tree + `st.sample` | `st.empty` |
    | 7 | Live | a good run | the run's tree | `cap.free` or `pro:e.caption` |
+   | 8 | Can't count steps (T-11824; matched with rows 3 and 4, before the run is looked at) | steps, on a device where iOS says step counting isn't available, or whose pedometer answers the ask that way | bundled preview tree + `st.sample` | `st.nosteps`, no button |
+   | 9 | iOS didn't ask (T-11824; matched with rows 3 and 4) | steps, after a tap on Allow that ended in an error which is neither "no step counter" nor "not authorized" (that one is row 4), with no answer recorded | bundled preview tree + `st.sample` | `st.noask`, button `st.retry`, which asks iOS again. Never row 4's words: nobody refused. |
 
 </div>
 
@@ -532,6 +534,8 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `st.settings` | Open Settings | tile button, declined | DRAFT |
    | `st.offline` | You’re offline. This shows sample data. | tile line, network premade with no network | DRAFT |
    | `st.empty` | No data yet, so this shows sample data. | tile line, nothing to show yet | DRAFT |
+   | `st.nosteps` | This device can’t count steps, so this shows sample data. | tile line, no step counter on this device | DRAFT |
+   | `st.noask` | iOS didn’t ask about Motion & Fitness, so this shows sample data. | tile line, the ask ended in an error with no answer | DRAFT |
    | `st.closed` | Premades can’t be added right now. | header line, closed state (contract s4) | DRAFT |
    | `d.done` | Done | detail sheet close | DRAFT |
    | `d.what` | What it shows | detail sheet label | DRAFT |

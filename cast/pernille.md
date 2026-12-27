@@ -43,6 +43,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-4203 https hosts through Apple's TLS — built 12-26, aa644fb319, no Swift run; next: the MacBook run, the table, a reader.
 - T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).
 - One branch behind Layouts — T-13461, T-13465, T-12676, T-8777, 12-26, PASS, not recorded; next: Layouts on main, the rebase, the record.
+- T-13461 a backup names what it leaves out — mend 9f0624e4ed read 12-26, sound by reading, no record; next: the settle on main, a read of the join, the record.
 - T-13484 and T-13485 read — 12-26, PASS, recorded at 4df55036c8; next: the merge (first sure compile of its Swift tests).
 - T-5663 and T-1033 handed back — 12-26, 88ba277fce, no app test run; next: a reader, the merge, then pictures.
 - T-13597 joined with T-13535, T-13536 — built 12-26, never compiled; next: a reader, the merge, the nightstand on an iPhone.

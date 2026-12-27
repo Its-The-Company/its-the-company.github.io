@@ -66,10 +66,11 @@ File: `pywidget/widgets/premade/catalog.json` (`caption`, `uses`, `empty_line`);
 
 ## 2. Gallery, rest of s9.11: approved 2026-11-16, except six add steps
 
-File: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s9.11, `python3 pywidget/docs/design/ide/draw_gallery.py --strings` (58 ids today; 56 when this card was written). Screen: Gallery tiles, add sheet, detail sheet.
+File: [`pywidget/docs/design/ide/spec.md`](ide-spec.html) s9.11, `python3 pywidget/docs/design/ide/draw_gallery.py --strings` (60 ids today; 56 when this card was written). Screen: Gallery tiles, add sheet, detail sheet.
 
 - **Approved 2026-11-16 (47 ids, the 12 `about.*` rows of section 1 among them):** labels `title`, `mode.*`, `sec.*`, `chip.*`, `src`, `st.retry`, `st.sample`, `st.allow.*`, `st.settings`, `fam.*`, `d.done`, `d.what`, `d.uses`, `add.t`; sentences `cap.free` "Live preview on your data."; `st.loading` "Running preview…"; `st.failed` "The preview didn't run."; `st.perm.motion`, `st.perm.loc`; `st.off.loc`, `st.off.motion` (read "PyWidget", T-1147); `st.offline` "You're offline. This shows sample data."; `st.empty`; `st.closed` "Premades can't be added right now."; `add.foot` "iOS adds widgets from the Home Screen and Lock Screen; PyWidget can't place one."
 - Class W, not this card's: `pro:e.*` (5 ids), approved with the Pro screen (approved.md item 4).
+- Added since (T-11824), words settled by Maren 2026-12-26, both in the shape of `st.empty`: `st.nosteps` "This device can't count steps, so this shows sample data.", Steps' line on a device that can't count steps; `st.noask` "iOS didn't ask about Motion & Fitness, so this shows sample data.", Steps' line when iOS ended the ask with an error and no answer, beside `st.retry`.
 - Not cleared: `add.home1..3`, `add.lock1..3`. All six are held until the Investors approve them; see the end.
 
 ## 3. Activity, s5.12: approved 2026-11-16 (sample 2)

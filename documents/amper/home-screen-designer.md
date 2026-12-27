@@ -5,7 +5,7 @@ section: "documents"
 description: "The design as it stands, redrawn on 12-13 from Evan&#x27;s notes. The top row is the designer in three steps: Add asks Widget or App, and Widget opens the Gallery as a picker (frames 01 and 03); a widget is selected the\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/home-screen-designer.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 63 · Wed Dec 23</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 66 · Sat Dec 26</span><span><code>pywidget/docs/design/home-screen-designer.md</code></span></div><h1>The Home Screen Designer: picking widgets and apps, tiled backgrounds, and AI (T-8635)</h1><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -662,8 +662,10 @@ never given a tool to pick, fetch or make a picture.
 - **2.5.1 (public APIs).** The timer-mask method uses public APIs only, in a way Apple doesn't describe; the repo
   rates it Medium and names it in the review notes (`widget-animations.md` s2.6). The waves loop adds no new method.
 - **5.2 (intellectual property).** No other app's icon, logo or name as artwork; app tiles are symbols.
-- **Privacy.** The layout and the App Group record stay on the phone; neither is sent anywhere. The Place setting
-  is iOS's own widget settings. When the person uses the AI, the layout (cells, sizes, typed app names, the tile
+- **Privacy.** The layout and the App Group record stay on the phone; the app sends neither anywhere by itself. A layout
+  leaves only when the person sends it: a shared layout (T-12677, [`home-layouts-final.md`](home-layouts-final.html) s4), a backup file, a guide
+  picture, or the iPhone's own backup.
+  The Place setting is iOS's own widget settings. When the person uses the AI, the layout (cells, sizes, typed app names, the tile
   set) goes to Anthropic with their own key, on Send, as project files do today: the privacy policy draft's Edit with
   AI row and the App Privacy answers gain that line (step 12). No Photos access is added by any of this; a person's
   own photo as a tile set, later, would add a read of the one photo they pick, through the system picker.

@@ -128,8 +128,10 @@ chat reads the same picture is ai-across-the-app.md's to test.
 
 
 
-- The drawn example has 7 steps: a new empty page, three widgets, page 1's apps with the dock, page 2's apps, and hiding
-  the old pages. Counted today's way it would have 16.
+- The drawn example has 6 steps: three widgets, page 1's apps with the dock, page 2's apps, and hiding the old pages. With
+  a step for each app it would have 16. The drawing still counts 7: it has a step for a new, empty page. There is none in
+  the app, because we expect iOS to drop an empty page once its icons stop wiggling (not tried on a phone). The first thing
+  put on a page makes it, and that thing's card says how (T-12679).
 - PyWidget can see *that* a widget of a kind and size is on one of your screens, never *where*. It can't tell the Home
   Screen from StandBy (code). The card and the help say so. When iOS doesn't answer, the person taps I Placed It.
 - Apps are always ticked by the person. PyWidget can't see them.
@@ -152,7 +154,7 @@ says how ([its own page](ai-across-the-app.html)). The AI needs the person's own
 
 
 **Blank.** + on the Layouts tab opens the blank page at once: no name to type, no style to choose. The name starts as
-"Layout" and changes under More. A layout left empty is not kept. + on Projects doesn't change.
+"Home Layout" and changes under More. A layout left empty is not kept. + on Projects doesn't change.
 
 
 
@@ -213,7 +215,7 @@ review, and people can already send each other a project this way. **The Gallery
 | | |
 |---|---|
 | **Always goes** | The pages, places and sizes; the theme and background; the layout's name; which Gallery premades it uses (the other person gets their own copy) |
-| **Only when you switch it on,** each off at first | **App names,** and the names of Shortcut tiles: your list of apps is personal. Off, every one goes as an empty Any App box. **Each project of yours** on it, by name: it goes with its code and what you typed into it, as Export Project sends it. Off, its place is left empty |
+| **Only when you switch it on,** each off at first | **App names,** and the names of Shortcut tiles: your list of apps is personal. Off, every one goes as an empty Any App box. **Each project of yours** on it, by name: it goes with its code, its pictures and what you typed into it, as Export Project sends it. Off, its place is left empty |
 | **Never goes** | Your ticks, your counts of opens, any old Daily, Sometimes or Rarely answers, saved keys, the project IDs of this phone, and that the layout is Current or pinned |
 
 </div>
@@ -311,7 +313,7 @@ also changes its page, `documents/app/home-screen-layouts.md`.
 | 10 | Layouts in the backup, joined again on restore | `App/Backup/ProjectBackup.swift`, `App/Layouts/LayoutRejoin.swift` (new) | Test: back up, restore on a clean app, every widget still found, the same one Current | After 1 |
 | 11 | Share a layout as a file, and open one | `App/Layouts/LayoutShare.swift` (new), `LayoutShareSheet.swift` (new), `LayoutRejoin.swift`, `LayoutsTab.swift`, `project.yml` | Test: with every switch off the file holds no app name, no project, no tick, answer, count or local ID; opened, it is a new layout and nothing is replaced | After 5 and 10 |
 | 2 | One page: no parts control, one + and one More, the line and button under the page. Suggest a layout goes. Until steps 3 and 4 the placing button opens today's step list, and More opens today's Usage | `App/Layouts/LayoutEditorView.swift`, `LayoutEditorModel.swift`, `LayoutsTab.swift` (its Make Current moves into the page's one button) | Seen on iPhone SE and 17e, the name clear of the clock when scrolled; every move still has a button and a VoiceOver action; the check that the tab bar is gone is seen to fail once (T-12207) | After 5, T-8777 and T-9422 |
-| 3 | Place It on My iPhone: numbers and ticks on the page, one card, apps by page | `App/Layouts/LayoutStepsView.swift`, `LayoutSteps.swift`, `LayoutStepWords.swift`, `HomeScreenGuideView.swift` | Tests: the drawn example gives 7 steps, and one changed widget gives one step. Seen on SE | After 2 |
+| 3 | Place It on My iPhone: numbers and ticks on the page, one card, apps by page | `App/Layouts/LayoutStepsView.swift`, `LayoutSteps.swift`, `LayoutStepWords.swift`, `HomeScreenGuideView.swift` | Tests: the drawn example gives 6 steps, and one changed widget gives one step. Seen on SE | After 2 |
 | 4 | Usage goes. Most Opened in the list of apps; counting for any app; App Opens in Settings | `App/Layouts/LayoutUsageView.swift`, `LayoutEditorModel.swift`, `LayoutEditorView.swift`, `AppOpenCounts.swift`, `LayoutAddSheet.swift`, `App/Intents/AppOpenCountIntent.swift`, `App/Settings/SettingsView.swift`; `pywidget/docs/release/` texts | Tests: no count, no sort; a count outlives its layout; an old file with answers still opens; the Gallery's five layouts come out as before. The privacy and review drafts match | After 2 and T-11548 |
 | 7 | Deleted, renamed and resized widgets | `App/Layouts/LayoutWidgetLibrary.swift`, `HomeScreenLayout.swift`, `HomeScreenLayoutReader.swift`, `App/Projects/ProjectStore.swift` | A test for each row of section 5's table but the last; a look at a placed widget after its project is deleted | After 2 and T-8653 |
 | 9 | The Background… screen, frames 11 and 12 of [`home-screen-designer.md`](home-screen-designer.html) | `App/Layouts/LayoutBackgroundSheet.swift` (new) | Seen: a background chosen and cut on the page | After T-8653 and 2 |

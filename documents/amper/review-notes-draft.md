@@ -27,23 +27,23 @@ Wrenna, 2026-10-25, started 7:57 PM ET; revised 8:01 PM ET for ADR-006 (<span ti
 [App Name] is a Python IDE for iPhone and iPad. Users write and run their own Python; a script can draw a home screen or Lock Screen widget.
 
 HOW CODE RUNS
-Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) the example scripts and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Users' scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
+Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) examples and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
 
 RUNTIME
-CPython [3.15.1] and its standard library are bundled. Bundled packages: [requests, jedi, pyflakes]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
-[T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. The ctypes module and the Objective-C runtime bridge are removed from the build, so scripts cannot call native APIs directly.]
+Bundled: CPython [3.15.1], its standard library and packages [requests, jedi, pyflakes]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
+[T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. ctypes and the Objective-C runtime bridge are removed, so scripts can't call native APIs directly.]
 
 DEVICE FEATURES
-Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked when a script first needs them; the app stays usable if any is refused. Photos access is add only. No HealthKit or contacts.
+Scripts can use: clipboard, files, local notifications, location (When In Use only), motion history (steps, floors, distance), calendar (read only), Game Center, and the Keychain for secrets. Location, motion, calendar and notifications are asked at first need; the app works if any is refused. Photos access is add only. No HealthKit or contacts.
 
 WIDGETS
 Python runs in the main app (open, background refresh, actions, buttons and controls) and saves the result; [<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">LANE</span>-OFF: the widget extension draws it and runs no Python.] Background refresh only updates the user's widgets. Controls: Run Python, Open and Run Python, Python Switch. Premade widgets ship[T-2372: , all free]. Some call GitHub, MET Norway or addresses the user can set; five games can use Game Center. [T-5829: Animated widgets show frames in turn, each masked by a SwiftUI timer or date Text in a bundled font drawing digits as boxes. Public API only, no reloads.]
 
-[T-8662: HOME SCREEN DESIGNER
-Projects > Home Screen: the user draws a plan of their Home Screen. The app can't change the real one and sees only which of its own widgets are on it; the user moves icons by hand, from steps and guide pictures it draws. Its App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open.]
+[T-8662: LAYOUTS TAB
+The user draws layouts of their Home Screen and moves icons by hand from steps and guide pictures. The app can't change the real one, only see which of our widgets it has. Widgets on a page can share one drawn background.[T-12677: A layout can be shared as a file; its projects are others' project files, as above.] App Intents: Get Next Home Screen Guide, Start Home Screen Guides Over, Count App Open (Settings > App Opens).]
 
 ICLOUD SHARING
-A user can share a widget's data with people they invite, by Apple's sharing screen. It is kept in the owner's iCloud (CloudKit) and copied to each device. Scripts and projects are not synced.
+Users can share a widget's data with people they invite, by Apple's sharing screen. It is kept in the owner's iCloud (CloudKit), copied to each device. Scripts and projects are not synced.
 
 SHORTCUTS
 App Intents: Run Script, Run Script with Input and Refresh Widgets run the user's own scripts; input is data, not code. Open Page opens a user's page.
@@ -56,10 +56,10 @@ No account, sign-in or server of ours, analytics or tracking. Scripts, widgets a
 
 DEMO
 1. Projects tab > Examples > Tip splitter > Run.
-2. Projects tab > + > Script > Create. Type print("hello") and tap Run.
-3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion when asked.]
+2. Projects tab > + > Script > Create. Type print("hello"), tap Run.
+3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion.]
 4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Your widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
-5. Settings tab > PyWidget Pro: the purchase, and Restore purchase.
+5. Settings tab > PyWidget Pro: buy, or Restore purchase.
 
 
 ## Gates the bracketed text depends on
@@ -86,7 +86,8 @@ DEMO
 | Controls (WIDGETS) | G4, passed: `RunPythonControl`, `OpenAndRunPythonControl` and `PythonSwitchControl` are in the widget extension (`pywidget/ios/Widget/PyWidget.swift:329-331`, read at 62aedef2f1). Fails, if one is taken out: its name comes out |
 | Demo step 3 wording | G9 purpose strings final |
 | T-6859 brackets (source (3) and the Edit with AI sentence in HOW CODE RUNS; the PRIVACY exception) | Edit with AI is in the submitted build and the published privacy policy has its "Edit with AI" section (privacy-policy-draft.md). Fails: all three brackets go whole. On main today the app asks for the purchase before it sends anything, and shows no Edit with AI at all when nothing is for sale (`pywidget/ios/App/AIEdit/AIEditAccess.swift:17-20`); T-10025 takes that out. A build with nothing for sale and without T-10025 has no Edit with AI, and all three go |
-| T-8662 bracket (the Home Screen designer) | The plan, its steps, the guide pictures and the three actions are in the submitted build (all on main at HEAD 15d7870dcb; section "Home Screen Designer" below). Fails: what is missing comes out by name, or the sentence goes whole. If Claude's part (T-8659, T-8660), a widget's Place setting (T-8655) or tiled backgrounds for a person's own plan (T-8653) ship, the sentence names them first (2.3.1 (a)) |
+| T-8662 bracket (the Home Screen designer) | The plan, its steps, the guide pictures and the three actions are in the submitted build (all on main at HEAD 15d7870dcb; section "Home Screen Designer" below). Fails: what is missing comes out by name, or the sentence goes whole. If Claude's part (T-8659, T-8660) or a widget's Place setting (T-8655) ships, the sentence names it first (2.3.1 (a)). "Widgets on a page can share one drawn background." needs the Background screen of a layout's page (T-8653, T-12682; on branch personal/a2) in the submitted build. Fails: that sentence goes |
+| T-12677 bracket (sharing a layout as a file; inside the T-8662 bracket) | Share… on a layout (T-12677) is in the submitted build, and a layout file opens in it. Fails: the bracket goes whole. "As above" is HOW CODE RUNS: "Others' project files are shown, not run, until the user accepts a warning"; if that sentence changes, read this one again |
 | T-5829 bracket (animated widgets) | The Animation component (T-5829) is in the build that is submitted, seen on an iPhone, with its frame <span title="A measured fact that holds a grade below a letter, however good the rest is.">cap</span> set from a measured iPhone limit (T-5640). Fails: the sentence goes, and section "Animation" below says what replaces it. Never sent with a frame rate in it |
 
 </div>
@@ -209,14 +210,22 @@ Open, not decided here:
 ## Home Screen Designer (T-8662, folded into T-11356; Ines, 2026-12-22, at HEAD 15d7870dcb; draft)
 
 What the [T-8662] bracket covers, so a reviewer who reads it finds the build doing exactly that. "Designer" is the
-company's word: in the app the row says Home Screen, and the screen it opens is titled "Home Screen layout". Docs:
+company's word: in the app the tab says Layouts. Docs:
 `documents/app/home-screen-layouts.md`; design: [`pywidget/docs/design/home-screen-designer.md`](home-screen-designer.html), section 4.
 
-**Where a reviewer finds it.** Projects tab > Home Screen, the first row (`pywidget/ios/App/Projects/ProjectBrowser.swift:500`).
-It has three parts. In Layout the user draws pages of widgets and app tiles. In Usage they say how often they use each
-app and can ask for a suggested layout, worked out on the device. Steps lists the moves, which the user makes one at a
-time. Guide pictures are saved to Photos (add only) or handed to a shortcut. Shortcuts has the three actions the
-bracket names (`pywidget/ios/App/Intents/HomeScreenGuideIntents.swift:95`, `:112`; `AppOpenCountIntent.swift:68`).
+**Where a reviewer finds it.** The Layouts tab (`pywidget/ios/App/Layouts/LayoutsTab.swift`). A layout is one page to
+edit: the user draws pages of widgets and app tiles. The steps list the moves, which the user makes one at a time. Guide
+pictures are saved to Photos (add only) or handed to a shortcut. Shortcuts has the three actions the bracket names
+(`pywidget/ios/App/Intents/HomeScreenGuideIntents.swift`, `AppOpenCountIntent.swift`). (T-12680: the Usage part, which
+asked how often each app is used, is gone; read this paragraph again once T-12678 and T-12679 are merged.)
+
+**What Count App Open keeps (T-12680).** The user makes an automation in Shortcuts that runs when an app is opened, and
+chooses the app in our action: any app on a layout, or in the app's own list of names. Each run adds one to that app's
+number for the day. PyWidget keeps the app's name and one number a day, never the time, on the device only, out of its
+backups and ours. Only the last 28 days are counted; an older day is never shown, and leaves the file the next time the user
+opens the app or an app is counted. The counts put the most opened apps first in Add Apps, which says "Opened N times in 28 days", and do nothing else. Settings > App Opens lists them, says how counting works
+and that PyWidget can't see which apps a person has or opens, and has Forget Counts, which deletes them all. Deleting a
+layout does not.
 
 **What it doesn't do.** It doesn't move an icon, change the wallpaper or see where anything is. Steps says: "Only you can
 move icons on your Home Screen. PyWidget shows each move, and ticks the widgets it can see." iOS tells the app which of
@@ -227,13 +236,13 @@ its own widgets are placed, never where (`LayoutStepsSource.swift:4-7`). Claude 
 
 | Guideline | Apple's words | For us |
 |---|---|---|
-| 2.3.1 (a) | "All new features, functionality, and product changes must be described with specificity in the Notes for Review section of App Store Connect (generic descriptions will be rejected) and accessible for review." | The bracket names the screen, its limits and its three actions. What isn't built is not named: a tile set of the user's own (T-8653), a widget's Place setting (T-8655), Claude's part (T-8659, T-8660) |
+| 2.3.1 (a) | "All new features, functionality, and product changes must be described with specificity in the Notes for Review section of App Store Connect (generic descriptions will be rejected) and accessible for review." | The bracket names the screen, its limits and its three actions. The [T-12677] bracket names sharing a layout as a file, and what a project in it is. A page's own background (T-8653, T-12682) has its own sentence. What isn't built is not named: a widget's Place setting (T-8655), Claude's part (T-8659, T-8660) |
 | 2.3.3 | "Screenshots should show the app in use, and not merely the title art, login page, or splash screen." | The layout screen is the app in use. A store picture of widgets whose backgrounds join is a real capture from an iPhone where a person placed those widgets by hand, never a composite |
 | 2.3.4 | "previews may only use video screen captures of the app itself" | No Home Screen animated in an editor. The Simulator never redraws a timer text, so a moving capture comes from an iPhone. Whether a recording of the Home Screen counts as "the app itself" is not settled by the page; a person decides before a preview is made |
 | 2.5.1 | "Apps may only use public APIs"; "Apps should use APIs and frameworks for their intended purposes and indicate that integration in their app description." | WidgetKit's list of the app's own placed widgets, Photos add only, App Intents. Moving backgrounds use the timer mask that the [T-5829] sentence names (Medium, section "Animation"); the designer adds no new method |
 | 2.5.8 | "Apps that create alternate desktop/home screen environments will be rejected." | It is a plan, not a second Home Screen: nothing is launched from it (Try it runs one shortcut, by the name the user typed, to check that name), and the real one is never replaced |
-| 2.5.14 | "Apps must request explicit user consent and provide a clear visual and/or audible indication when recording, logging, or otherwise making a record of user activity." | **Open.** Count App Open keeps how often the user's own automation ran, a number per app per day for 28 days, on the device only. Making the automation is the consent, but a count itself shows and says nothing. T-7494 read 2.5.1, 2.5.4, 5.1.1 and 5.1.2 for this and not 2.5.14. A person reads it before submission |
-| 5.2.1 | "Don't use protected third-party material such as trademarks, copyrighted works, or patented ideas in your app without permission" | An app tile is a system symbol, a colour and the name the user types. No other app's icon, logo or name ships with the designer, and our own pictures of it use plain names (Chat, Camera, Maps) |
+| 2.5.14 | "Apps must request explicit user consent and provide a clear visual and/or audible indication when recording, logging, or otherwise making a record of user activity." | **Open.** Count App Open keeps how often the user's own automation ran, a number per app per day for 28 days, on the device only. Making the automation is the consent, and Settings > App Opens shows every count and deletes them (T-12680), but a count itself shows and says nothing as it is made. T-7494 read 2.5.1, 2.5.4, 5.1.1 and 5.1.2 for this and not 2.5.14. A person reads it before submission |
+| 5.2.1 | "Don't use protected third-party material such as trademarks, copyrighted works, or patented ideas in your app without permission" | An app tile is a system symbol, a colour and a name the user types or picks. No other app's icon, logo or brand colour ships with the designer. **Names do (T-11548):** the list for adding apps finds other makers' apps by name, as plain words, once the user types the start of one, and since T-12680 Count App Open's list of apps in Shortcuts shows those names without typing. A person reads this before submission. Our own pictures of it use plain names (Chat, Camera, Maps) |
 
 </div>
 
@@ -247,8 +256,28 @@ widgets and apps, then follow the steps and guide pictures to set them up yourse
 layout: "Plan it here. Place it yourself." The store text never says PyWidget arranges, moves, reads or detects anything on
 the Home Screen (2.3.1, 2.5.8), and names no other app.
 
-**Privacy.** The plan, the placement record and the counts stay on the device; the policy draft's two layout bullets say
-so. The label gains nothing from them: none of it is sent off the device.
+**Privacy.** The app sends the layouts, the placement record and the counts to nobody by itself; the policy draft's layout
+bullets say so. Apart from guide pictures and the user's own device backups, a layout leaves the device only in a file the
+user makes and sends from the share sheet: a backup file, or, in a build with T-12677, a layout they share. App names and the
+user's own projects are in a shared layout only when switched on; the counts are in neither file, and neither is the note
+PyWidget keeps of a deleted project that a layout still has (T-12681). The label gains nothing
+from this: nothing reaches us.
+
+**Sharing a layout is in the notes text (T-12677; Wrenna, 2026-12-25).** 2.3.1 (a) above wants new features described, so the
+[T-8662] paragraph has a [T-12677] bracket. "As above" is HOW CODE RUNS: "Others' project files are shown, not run, until the
+user accepts a warning." In the code a shared layout's projects come in by the same import (`LayoutShare.swift`, `bringIn`).
+To make room, these were shortened with the same meaning: the paragraph's title (LAYOUTS TAB, the app's own word) and its
+first sentences ("layouts", no longer "plans"), when the four permissions are asked, the ICLOUD SHARING sentences, and demo
+steps 2, 3 and 5. Recount, tools/store_copy_check.py --notes, every bracket in: 3999 characters, 3999 bytes, of 4,000 (3995
+before). One character of headroom.
+
+**A page's own background is in the notes text (T-8653, T-12682; Wrenna, 2026-12-25, after Pernille's second read).** The
+new sentence is "Widgets on a page can share one drawn background." The screen is `LayoutBackgroundSheet.swift`. "Which of
+its widgets it has" is now "which of our widgets it has", as the two "its" could be misread. To make room, four sentences
+were shortened with the same meaning: source (2) and "Scripts can use the network." in HOW CODE RUNS, what is bundled in
+RUNTIME, and the ctypes sentence. Recount, tools/store_copy_check.py --notes, every bracket in: 3992 characters, 3992
+bytes, of 4,000. Eight characters of headroom. If the background isn't in the submitted build, its sentence goes; the
+cuts can stay.
 
 ## HEAD check (T-0812, 2026-10-30, read by Wrenna; no build run)
 

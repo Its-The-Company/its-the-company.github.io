@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T15:53:35.613424+00:00",
+ "at": "2026-12-27T15:56:47.862106+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13226, ten study widgets joined and seen",
    "model": "opus",
    "started": "2026-12-27T14:18:03.413Z",
-   "seconds": 5732,
+   "seconds": 5924,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-8655, a widget's place in Edit Widget",
    "model": "opus",
    "started": "2026-12-27T14:18:20.309Z",
-   "seconds": 5715,
+   "seconds": 5907,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-13007, smoother patterns",
    "model": "opus",
    "started": "2026-12-27T14:18:26.756Z",
-   "seconds": 5708,
+   "seconds": 5901,
    "finished": null,
    "effort": "high"
   },
@@ -49,16 +49,7 @@
    "task": "[build] T-13112, thirteen red unit tests mended",
    "model": "opus",
    "started": "2026-12-27T14:30:11.158Z",
-   "seconds": 5004,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13185, one compile error mended and its tests run",
-   "model": "opus",
-   "started": "2026-12-27T14:38:42.407Z",
-   "seconds": 4493,
+   "seconds": 5196,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-8083, the Code view's last Lows and its look",
    "model": "opus",
    "started": "2026-12-27T14:46:12.778Z",
-   "seconds": 4042,
+   "seconds": 4235,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +67,7 @@
    "task": "[build] T-13646, T-12834 and T-14009, joined with main and run",
    "model": "opus",
    "started": "2026-12-27T14:53:51.234Z",
-   "seconds": 3584,
+   "seconds": 3776,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +76,7 @@
    "task": "[build] T-12060 and T-12819, the written rules fitted to main",
    "model": "opus",
    "started": "2026-12-27T15:12:07.037Z",
-   "seconds": 2488,
+   "seconds": 2680,
    "finished": null,
    "effort": "high"
   },
@@ -94,13 +85,30 @@
    "task": "[build] T-13901 with T-13889, joined, mended and run",
    "model": "opus",
    "started": "2026-12-27T14:17:56.090Z",
-   "seconds": 5739,
+   "seconds": 5931,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-13185, whole words at large sizes, last reading",
+   "model": "opus",
+   "started": "2026-12-27T15:56:29.969Z",
+   "seconds": 17,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x2, Idris x7",
+ "who": "Pernille x3, Idris x6",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-13185, one compile error mended and its tests run",
+   "model": "opus",
+   "started": "2026-12-27T14:38:42.407Z",
+   "seconds": null,
+   "finished": "2026-12-27T15:56:17.689000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-13901 with T-13889, the swiped sizes, second reading",
@@ -124,14 +132,6 @@
    "started": "2026-12-27T14:18:08.109Z",
    "seconds": null,
    "finished": "2026-12-27T15:36:01.270000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[test] T-13467, the last owed pictures looked at",
-   "model": "opus",
-   "started": "2026-12-27T14:55:58.175Z",
-   "seconds": null,
-   "finished": "2026-12-27T15:08:58.187000+00:00"
   }
  ],
  "queue": {
@@ -183,7 +183,7 @@
    "of": 3,
    "read_at": "2026-12-27T10:16:40.781044-05:00"
   },
-  "read_at": "2026-12-27T15:53:00+00:00",
+  "read_at": "2026-12-27T15:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -293,7 +293,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T10:53:00-05:00",
+  "at": "2026-12-27T10:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -415,16 +415,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Keep a widget from breaking a word at large text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T14:38:42.407Z",
-    "o": "c",
-    "task": "T-13185"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Finish the Code view: keyboard, console and Run button",
     "m": "opus",
     "e": "high",
@@ -441,6 +431,16 @@
     "at": "2026-12-27T14:53:51.234Z",
     "o": "c",
     "task": "T-13646"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Save a button's list of steps in the design file",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T15:12:07.037Z",
+    "o": "c",
+    "task": "T-12060"
    }
   ],
   "src": "plan",
@@ -510,6 +510,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "An animation drawn in code can have a second set of colors for dark mode, and a widget now shows...",
+    "at": "2026-12-27T10:53:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "The automated phone tests can now fetch Evan's test key when a test needs Edit with AI; it was...",
     "at": "2026-12-27T10:29:00-05:00"
@@ -518,11 +523,6 @@
     "w": "Operator",
     "t": "The blind phone tests can again ask a tester to find something ready-made for the lock screen,...",
     "at": "2026-12-27T10:29:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Main's own tests pass again (34582a4db).",
-    "at": "2026-12-27T10:22:00-05:00"
    }
   ],
   "count": {
@@ -532,8 +532,12 @@
    "you": 23
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-12942",
+     "Give an animation's fills a..."
+    ],
     [
      "T-11993",
      "Give the UX tests the key..."
@@ -592,16 +596,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T15:53:35Z",
+  "at": "2026-12-27T15:56:47Z",
   "s": {
+   "T-8083": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-13007": [
     "testing",
     "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-12942": [
-    "testing",
-    "MacBook \u00b7 test",
     null
    ],
    "T-12060": [
@@ -609,12 +613,6 @@
     "on main 10:10 AM ET",
     1798384239000,
     ""
-   ],
-   "T-8083": [
-    "merged",
-    "on main 9:44 AM ET",
-    1798382681000,
-    "Idris"
    ],
    "T-12794": [
     "merged",
@@ -630,20 +628,19 @@
    ]
   },
   "nm": {
-   "T-13007": "Raise the frame rate of the patterns",
-   "T-12942": "Give an animation's fills a dark color",
-   "T-12060": "Save a button's list of steps in the design file",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
+   "T-13007": "Raise the frame rate of the patterns",
+   "T-12060": "Save a button's list of steps in the design file",
    "T-12794": "Build new ready-made data and richer Lists",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-13007": "Pernille",
-   "T-12942": "Idris",
-   "T-12060": "Pernille",
    "T-8083": "Idris",
+   "T-13007": "Pernille",
+   "T-12060": "Pernille",
    "T-12794": "Idris",
    "T-13894": "Idris",
+   "T-12942": "Idris",
    "T-11993": "Odalys",
    "T-13844": "Pernille",
    "T-13409": "Idris",
@@ -651,7 +648,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T15:53:35Z",
+  "at": "2026-12-27T15:56:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -669,7 +666,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1661
+    "parked": 1665
    },
    "cur": [],
    "ld": [
@@ -679,8 +676,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T15:53:09Z",
-    "ld": 1.57,
+    "at": "2026-12-27T15:56:50Z",
+    "ld": 1.92,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -694,12 +691,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-27T15:43:16Z",
-    "ld": 5.62,
+    "at": "2026-12-27T15:55:52Z",
+    "ld": 15.36,
     "c": 12,
     "sb": 0,
     "dk": [
-     309.0,
+     308.8,
      926.4
     ],
     "sn": []
@@ -714,7 +711,7 @@
    "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-12-27T15:45:50+00:00",
+   "counted": "2026-12-27T15:56:03+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -732,15 +729,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T15:53:35+00:00"
+   "at": "2026-12-27T15:56:47+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T15:53:35+00:00"
+   "at": "2026-12-27T15:56:47+00:00"
   }
  },
  "fw": {
-  "at": 1798386795,
+  "at": 1798386927,
   "s": [
    [
     "main",
@@ -794,7 +791,7 @@
     1798381198,
     [],
     0,
-    1
+    2
    ],
    [
     "main",
@@ -803,7 +800,7 @@
     1798382343,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -846,16 +843,7 @@
     1798381795,
     [],
     0,
-    1
-   ],
-   [
-    "main",
-    "T-12942/Idris",
-    "merging",
-    1798386128,
-    [],
-    0,
-    1
+    0
    ],
    [
     "main",
@@ -930,7 +918,7 @@
     1798382745,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -1030,7 +1018,7 @@
   ],
   "mh": [
    1,
-   1798386307,
+   1798386877,
    0
   ],
   "pr": 1,
@@ -1237,15 +1225,33 @@
     "T-11993",
     1798385346,
     0
+   ],
+   [
+    "T-12942",
+    1798386825,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798386815,
+  "at": 1798387007,
   "n": 5,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-13226",
+    0,
+    null,
+    1798386832
+   ],
+   [
+    "T-8083",
+    0,
+    null,
+    1798386861
+   ]
+  ],
+  "wn": 2
  },
  "operators": [
   {
@@ -1333,10 +1339,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "10:53 AM",
+  "at": "10:56 AM",
   "why": "",
-  "at_iso": "2026-12-27T15:53:00+00:00",
+  "at_iso": "2026-12-27T15:56:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:53 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:56 AM ET</p></section>"
  }
 }

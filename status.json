@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T13:40:53.000086+00:00",
+ "at": "2026-12-27T13:43:56.185701+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,25 +22,7 @@
    "task": "[review] Read T-13112, functions from settings",
    "model": "opus",
    "started": "2026-12-27T13:34:03.733Z",
-   "seconds": 409,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] Read T-13185, words kept whole",
-   "model": "opus",
-   "started": "2026-12-27T13:34:10.103Z",
-   "seconds": 402,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] Read T-13226, ten study widgets",
-   "model": "opus",
-   "started": "2026-12-27T13:34:16.848Z",
-   "seconds": 396,
+   "seconds": 592,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +31,7 @@
    "task": "[review] Read T-13901 and T-13889, taps",
    "model": "opus",
    "started": "2026-12-27T13:37:34.864Z",
-   "seconds": 198,
+   "seconds": 381,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +40,7 @@
    "task": "[review] Read T-8083, screens and keyboard",
    "model": "opus",
    "started": "2026-12-27T13:39:40.420Z",
-   "seconds": 72,
+   "seconds": 255,
    "finished": null,
    "effort": "high"
   },
@@ -67,13 +49,39 @@
    "task": "[review] Read T-8083, console Python side",
    "model": "opus",
    "started": "2026-12-27T13:39:47.794Z",
-   "seconds": 65,
+   "seconds": 248,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-13185, keep \"72\" whole too",
+   "model": "opus",
+   "started": "2026-12-27T13:43:11.905Z",
+   "seconds": 44,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x4, Idris, Maren",
- "recent": [],
+ "who": "Pernille x3, Maren, Idris",
+ "recent": [
+  {
+   "name": "idris",
+   "task": "[review] Read T-13226, ten study widgets",
+   "model": "opus",
+   "started": "2026-12-27T13:34:16.848Z",
+   "seconds": null,
+   "finished": "2026-12-27T13:43:53.344000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] Read T-13185, words kept whole",
+   "model": "opus",
+   "started": "2026-12-27T13:34:10.103Z",
+   "seconds": null,
+   "finished": "2026-12-27T13:42:07.542000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -123,7 +131,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T13:40:00+00:00",
+  "read_at": "2026-12-27T13:43:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -166,7 +174,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": false,
-   "at": "2026-12-27T08:34:00-05:00",
+   "at": "2026-12-27T08:41:00-05:00",
    "recovery": {
     "what": "locked",
     "at": "2026-12-27T06:57:00-05:00"
@@ -176,7 +184,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T08:40:00-05:00",
+  "at": "2026-12-27T08:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -202,20 +210,20 @@
    "effort": "high"
   },
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[review] Read T-13226, ten study widgets",
-   "model": "opus",
-   "since": "2026-12-27T13:34:16.848Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[review] Read T-8083, screens and keyboard",
    "model": "opus",
    "since": "2026-12-27T13:39:40.420Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Idris",
+   "state": "running",
+   "task": "[build] T-13185, keep \"72\" whole too",
+   "model": "opus",
+   "since": "2026-12-27T13:43:11.905Z",
    "next": [],
    "effort": "high"
   },
@@ -259,26 +267,6 @@
    {
     "w": "Pernille",
     "k": "review",
-    "t": "Keep a widget from breaking a word at large text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T13:34:10.103Z",
-    "o": "c",
-    "task": "T-13185"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Prove the study's one-phone widgets for the Gallery",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T13:34:16.848Z",
-    "o": "c",
-    "task": "T-13226"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
     "t": "Make layers answer a tap when sizes were swiped",
     "m": "opus",
     "e": "high",
@@ -305,6 +293,16 @@
     "at": "2026-12-27T13:39:47.794Z",
     "o": "c",
     "task": "T-8083"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Keep a widget from breaking a word at large text",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T13:43:11.905Z",
+    "o": "c",
+    "task": "T-13185"
    }
   ],
   "src": "plan",
@@ -444,31 +442,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T13:40:53Z",
+  "at": "2026-12-27T13:43:56Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370573000
-   ],
-   "T-13973": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1798370576185
    ]
   },
   "nm": {
-   "T-11993": "Give the UX tests the key for AI goals",
-   "T-13973": "Correct four app tests left behind by changes"
+   "T-11993": "Give the UX tests the key for AI goals"
   },
   "wk": {
    "T-11993": "Odalys",
-   "T-13973": "Idris",
    "T-13805": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-27T13:40:53Z",
+  "at": "2026-12-27T13:43:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -481,12 +472,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 138,
+    "inline": 141,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1529
+    "parked": 1532
    },
    "cur": [],
    "ld": [
@@ -496,12 +487,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T13:40:24Z",
-    "ld": 1.2,
+    "at": "2026-12-27T13:43:39Z",
+    "ld": 1.06,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.7,
+     17.6,
      228.3
     ],
     "ss": "na",
@@ -510,8 +501,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T13:39:15Z",
-    "ld": 0.27,
+    "at": "2026-12-27T13:43:07Z",
+    "ld": 2.5,
     "c": 12,
     "sb": 0,
     "dk": [
@@ -548,15 +539,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T13:40:53+00:00"
+   "at": "2026-12-27T13:43:56+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T13:40:53+00:00"
+   "at": "2026-12-27T13:43:50+00:00"
   }
  },
  "fw": {
-  "at": 1798378774,
+  "at": 1798379018,
   "s": [
    [
     "main",
@@ -730,7 +721,7 @@
   ],
   "mh": [
    1,
-   1798378655,
+   1798378952,
    0
   ],
   "pr": 1,
@@ -912,17 +903,17 @@
   "x": null
  },
  "ck": {
-  "at": 1798378853,
+  "at": 1798379036,
   "n": 5,
   "j": [
    [
     "T-13973",
-    2,
     0,
-    1798378758
+    null,
+    1798379033
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -961,13 +952,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 1,
-  "total": 7,
-  "at": "8:40 AM",
+  "total": 6,
+  "at": "8:43 AM",
   "why": "",
-  "at_iso": "2026-12-27T13:40:00+00:00",
+  "at_iso": "2026-12-27T13:43:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:43 AM ET</p></section>"
  }
 }

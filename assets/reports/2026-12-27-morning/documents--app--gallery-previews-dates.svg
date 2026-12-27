@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-13239 (2026-12-26). No generated image. -->
+  <title id="t">A sample made on October 31, opened on December 25: before and after its dates are moved</title>
+  <desc id="d">Two time lines from October 31 to February 16. Before: the Countdown sample, made October 31, says 53 days beside December 23; opened on December 25, that day is two days past and the count is wrong. After: every date moves by the 55 days between October 31 and December 25, so the sample says 53 days beside February 16, which is 53 days ahead. Below: which samples are moved, and which are left exactly as made.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .box { fill: #ffffff; stroke: #9aa0a8; stroke-width: 1.2; }
+    .ln { stroke: #4a4f57; stroke-width: 1.4; fill: none; }
+    .bad { fill: #f6dcd8; stroke: #b3402f; stroke-width: 1.2; }
+    .ok { fill: #d9efdd; stroke: #2f7a3d; stroke-width: 1.2; }
+  </style>
+  <rect x="0" y="0" width="800" height="330" fill="#f7f5f0"/>
+
+  <!-- 108 days, October 31 to February 16, over x 60 to 708: 6 px a day. Dec 23 = day 53 (378), Dec 25 = day 55 (390) -->
+  <text class="h" x="30" y="34">Before: opened on December 25, the sample still counts from October 31</text>
+  <path class="ln" d="M60,76 L708,76"/>
+  <circle cx="60" cy="76" r="5" fill="#4a4f57"/>
+  <text class="s" x="60" y="98" text-anchor="middle">Oct 31, made</text>
+  <circle cx="378" cy="76" r="5" fill="#b3402f"/>
+  <text class="s" x="366" y="98" text-anchor="end">Dec 23, the trip: “53 days”</text>
+  <path d="M390,58 L390,94" stroke="#2f7a3d" stroke-width="2"/>
+  <text class="s" x="398" y="66">Dec 25, today: the trip was two days ago</text>
+
+  <text class="h" x="30" y="140">After: every date moves by the 55 days between the two</text>
+  <path class="ln" d="M60,182 L708,182"/>
+  <path d="M390,164 L390,200" stroke="#2f7a3d" stroke-width="2"/>
+  <text class="s" x="398" y="168">Dec 25, today</text>
+  <circle cx="708" cy="182" r="5" fill="#2f7a3d"/>
+  <text class="s" x="708" y="168" text-anchor="middle">Feb 16, the trip</text>
+  <path class="ln" d="M396,192 L700,192" stroke-dasharray="4 3" marker-end="url(#a)"/>
+  <text class="s" x="540" y="210" text-anchor="middle">“53 days”, and it is</text>
+
+  <rect class="ok" x="30" y="232" width="360" height="76" rx="10"/>
+  <text class="b" x="46" y="256">Moved: a sample that counts to or from a time,</text>
+  <text class="b" x="46" y="274">or names a day to come with its weekday.</text>
+  <text class="s" x="46" y="294">On the shelf: Countdown, GitHub, Progress and Sun</text>
+  <rect class="box" x="410" y="232" width="360" height="76" rx="10"/>
+  <text class="b" x="426" y="256">Left exactly as made: every other sample, so its</text>
+  <text class="b" x="426" y="274">stored picture is not drawn again each day.</text>
+  <text class="s" x="426" y="294">The hour on the clock stays, today’s or tomorrow’s.</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-labelledby="t d">
+  <!-- Drawn by hand, as code, by Idris for T-7904 (2026-12-26). No generated image. -->
+  <title id="t">Why the Distance and Progress checks failed their first try, and what changed</title>
+  <desc id="d">Two rows of three steps. Before: one test ends and takes away the app's device function; the next test's Gallery preview, Distance or Progress, asks the phone for something and is told Unsupported, so the first try fails; the second try passes, because the failed try had put a function back. Since T-12870: a test ends with the app's own function in place, and the next preview draws at the first try.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4f57"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; fill: #1d1f23; }
+    .h { font-size: 15px; font-weight: 600; }
+    .b { font-size: 13px; }
+    .s { font-size: 12px; fill: #4a4f57; }
+    .box { fill: #ffffff; stroke: #9aa0a8; stroke-width: 1.2; }
+    .ln { stroke: #4a4f57; stroke-width: 1.4; fill: none; }
+    .bad { fill: #f6dcd8; stroke: #b3402f; stroke-width: 1.2; }
+    .ok { fill: #d9efdd; stroke: #2f7a3d; stroke-width: 1.2; }
+  </style>
+  <rect x="0" y="0" width="800" height="300" fill="#f7f5f0"/>
+
+  <text class="h" x="30" y="34">Before: the order of the tests decided it</text>
+  <rect class="box" x="30" y="50" width="220" height="70" rx="10"/>
+  <text class="b" x="140" y="74" text-anchor="middle">A widget’s test ends and</text>
+  <text class="b" x="140" y="91" text-anchor="middle">takes away the function that</text>
+  <text class="b" x="140" y="108" text-anchor="middle">answers for the phone</text>
+  <path class="ln" d="M250,85 L286,85" marker-end="url(#a)"/>
+  <rect class="bad" x="290" y="50" width="220" height="70" rx="10"/>
+  <text class="b" x="400" y="74" text-anchor="middle">Distance or Progress, first try:</text>
+  <text class="b" x="400" y="91" text-anchor="middle">its preview asks the phone,</text>
+  <text class="b" x="400" y="108" text-anchor="middle">is told “Unsupported”</text>
+  <path class="ln" d="M510,85 L546,85" marker-end="url(#a)"/>
+  <rect class="ok" x="550" y="50" width="220" height="70" rx="10"/>
+  <text class="b" x="660" y="74" text-anchor="middle">Second try: passes, as the</text>
+  <text class="b" x="660" y="91" text-anchor="middle">failed try had put a</text>
+  <text class="b" x="660" y="108" text-anchor="middle">function back</text>
+
+  <text class="h" x="30" y="164">Since T-12870: every test leaves the app’s own function in place</text>
+  <rect class="box" x="30" y="180" width="220" height="70" rx="10"/>
+  <text class="b" x="140" y="211" text-anchor="middle">A widget’s test ends and puts</text>
+  <text class="b" x="140" y="228" text-anchor="middle">the app’s function back</text>
+  <path class="ln" d="M250,215 L286,215" marker-end="url(#a)"/>
+  <rect class="ok" x="290" y="180" width="480" height="70" rx="10"/>
+  <text class="b" x="530" y="211" text-anchor="middle">Distance and Progress draw at the first try</text>
+  <text class="b" x="530" y="228" text-anchor="middle">in four whole runs, December 25 and 26</text>
+
+  <text class="s" x="30" y="280">Only tests ever took the function away. The app sets it once, before its first screen.</text>
+</svg>

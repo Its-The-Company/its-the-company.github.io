@@ -54,7 +54,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-11783 12-26: before saying "already on main", hold the live process against the line: a check that had given up its place (3 of 136) went on with a copy and queued again; every test of mine was green.
 - T-13351 review 12-26: when a wait is moved in front of the line that reads the checked head, ask whether "the copy moved" is still looked at after it. Then ask it of every `rev-parse HEAD`: is it the head checked, or the head now? The second read found three more, one in how a green is kept. A seeded case that passes proves nothing until its log shows the path was taken.
 - T-12447 12-26: MacBook host timings: result.json for app-host, whole log on joblogs/<job>, load only in the history of runner/checkin.json. A split suite's line prints its parts added up; take first-run "again" lines. A count quoted from an earlier read can be short (19/5 killed, really 21/7): recount.
-- T-13787: my new import broke a suite that copies tools by a list; no check picks it: grep tests/ for the tool's name.
+- T-13787: my new import broke a suite that copies tools by a list; no check picks it: grep tests/ for the tool's name. T-13805: my 12-22 rule and name changes left two more red for 5 days: grep the function and the old words too.
 - T-12784 12-26: a shell fault from Linux may not show on the Mac: bash 3.2 lets an unset `${X%/}` through under `set -u`; /bin/dash shows it. A guard change goes as a card in ops/requests/, never ops/proposals/.
 {% endraw %}
 

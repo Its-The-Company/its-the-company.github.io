@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T14:02:05.958485+00:00",
+ "at": "2026-12-27T14:05:08.978122+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-8083, joined with main and mended",
    "model": "opus",
    "started": "2026-12-27T13:53:59.777Z",
-   "seconds": 486,
+   "seconds": 669,
    "finished": null,
    "effort": "high"
   }
@@ -65,8 +65,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 643,
-  "blocked_count": 32
+  "runnable_count": 644,
+  "blocked_count": 31
  },
  "meter": {
   "weekly": {
@@ -106,13 +106,25 @@
   "usage_pct": 95.4,
   "work_pct": 100.0,
   "all": {
-   "pct": 18.3,
+   "pct": 18.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-27T05:37:32.413550-05:00"
+   "read_at": "2026-12-27T08:46:30.081855-05:00"
   },
-  "read_at": "2026-12-27T14:02:00+00:00",
+  "read_at": "2026-12-27T14:05:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-11765",
+    "w": "Odalys",
+    "k": "tools",
+    "t": "Bring the Mac mini load back down",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T09:05:07-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "b2",
     "task": "T-13548",
@@ -154,7 +166,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": false,
-   "at": "2026-12-27T08:56:00-05:00",
+   "at": "2026-12-27T09:03:00-05:00",
    "recovery": {
     "what": "locked",
     "at": "2026-12-27T06:57:00-05:00"
@@ -164,7 +176,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T09:02:00-05:00",
+  "at": "2026-12-27T09:05:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -214,17 +226,17 @@
    "next": []
   },
   {
-   "name": "Maren",
+   "name": "Ines",
    "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
+   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
    "model": null,
    "since": null,
    "next": []
   },
   {
-   "name": "Ines",
+   "name": "Maren",
    "state": "next",
-   "task": "Ines, P2, from T-12253 (Operator, 2026-12-26): the...",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -326,9 +338,9 @@
    }
   ],
   "count": {
-   "next": 643,
+   "next": 644,
    "wait": 0,
-   "blocked": 32,
+   "blocked": 31,
    "you": 23
   },
   "fin": {
@@ -380,12 +392,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T14:01:55Z",
+  "at": "2026-12-27T14:05:02Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370575720
+    1798370582273
    ]
   },
   "nm": {
@@ -397,7 +409,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T14:01:55Z",
+  "at": "2026-12-27T14:05:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -410,12 +422,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 159,
+    "inline": 162,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1550
+    "parked": 1553
    },
    "cur": [],
    "ld": [
@@ -425,8 +437,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T14:01:56Z",
-    "ld": 0.85,
+    "at": "2026-12-27T14:04:37Z",
+    "ld": 0.82,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -451,39 +463,39 @@
  },
  "hc": {
   "wait": {
-   "n": null,
+   "n": 21,
    "limit": 20,
-   "in_line": null,
-   "parked": null,
+   "in_line": 1,
+   "parked": 20,
    "open": true,
    "mq": false,
-   "counted": null,
+   "counted": "2026-12-27T14:02:51+00:00",
    "by": {
     "app": {
-     "n": null,
+     "n": 19,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": null,
+     "n": 5,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": null,
+     "n": 0,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-27T14:02:05+00:00"
+   "at": "2026-12-27T14:05:08+00:00"
   },
   "bl": {
-   "n": 32,
-   "at": "2026-12-27T14:02:05+00:00"
+   "n": 31,
+   "at": "2026-12-27T14:05:08+00:00"
   }
  },
  "fw": {
-  "at": 1798380120,
+  "at": 1798380253,
   "s": [
    [
     "main",
@@ -706,14 +718,14 @@
     [
      "T-12333",
      "T-0556",
+     "T-1216",
      "T-12188",
      "T-12189",
      "T-12190",
      "T-12438",
-     "T-12313",
-     "T-13317"
+     "T-12313"
     ],
-    0,
+    1,
     ""
    ],
    [
@@ -839,7 +851,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798380115,
+  "at": 1798380302,
   "n": 5,
   "j": [],
   "wn": 0
@@ -852,7 +864,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-27T08:28:47-05:00"
+   "at": "2026-12-27T09:03:52-05:00"
   },
   {
    "w": "Operator",
@@ -865,8 +877,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-27T13:26:02Z",
-  "seconds": 163.0
+  "sent": "2026-12-27T14:02:16Z",
+  "seconds": 94.0
  },
  "inbox": [],
  "trimmed": [
@@ -883,12 +895,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 1,
-  "total": 2,
-  "at": "9:02 AM",
+  "lanes": 2,
+  "total": 3,
+  "at": "9:05 AM",
   "why": "",
-  "at_iso": "2026-12-27T14:02:00+00:00",
+  "at_iso": "2026-12-27T14:05:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:05 AM ET</p></section>"
  }
 }

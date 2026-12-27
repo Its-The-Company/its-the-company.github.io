@@ -42,8 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-25 T-12988 many-looks.md, lines added. Lesson: compile layers before counting
-- 12-25 T-12876 free look, thirty looks: 28 yes, 2 nearly (14, 17). Lesson: measure contrast after the last colour change, as the eye sees it
 - 12-25 T-12938 steer a look, 87f58d684b (copy). Lesson: count hard-to-read words in the states that aren't showing too
 - 12-25 T-10080 Setup tab look: nearly, 7 must mends. Lesson: look for the button that is in the code but not in the picture
 - 12-25 T-12830 where a move is set. Lesson: ask what the number means at the next count
@@ -63,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13709: work a claim out before drawing it
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 - 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
+- 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure by how much it misses; take sizes from the picture, not a table
 {% endraw %}
 
 

@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13876 asyncio named in a preview's refusal — 12-27, 4254fe71a2, no Swift run on iOS; next: Idris's read, the iOS run, the merge.
 - T-13283 and T-13185 read — 12-27 at 246895fb99, CHANGES (one High: memory per Text), no record; next: Idris's mend, a phone reading.
 - T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
 - T-12937 memory of glows and effects — read 12-26, the conclusion holds, 0.2 MiB at most; many layers not read.

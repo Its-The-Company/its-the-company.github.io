@@ -61,7 +61,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13709: work a claim out before drawing it
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 - 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
-- 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure by how much it misses; take sizes from the picture, not a table
+- 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
+- 12-27 T-8083 reread. Lesson: before asking to silence a sign, list who else speaks by it
 {% endraw %}
 
 

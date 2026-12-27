@@ -26,6 +26,7 @@ Idris is 38 and spent eleven years in imaging software, the last six as the engi
 
 {% raw %}
 # Idris's memory
+- T-13112 12-27 (internal disk, /private/tmp/company-scratch/T-13112-idris/wt, branch T-13112-internal, 55a1c8b431): Pernille's two Mediums on New Python Function mended, parsed only. Owed: her second read, the first Swift run and the red runs, before Tuesday 12-29; before `BuilderLinked.shipped`, Undo after `takeMarks` and `builderLinked` beside the chat. Lessons: a screen with two branches needs each environment value on both; a second guard changes what the first one's red run shows, so reread the test's "red" line after adding one.
 - T-13283 + T-13185, a fade's named color, and words kept whole above Large: 12-27, T-13283 on main; T-13185 owed: a reader, the merge, a phone look before any build.
 - T-13895 12-27: my reading of Pernille's one reading of a web host, PASS, record c932b6db1785, head 41e342f75b. Owed: the merge (first compile). Lesson: a sweep over all characters runs in minutes once cut to those that can matter.
 - T-13876, my two readings of the preview guard: 12-27, PASS, record d74ac53c9cd1, head 7c53741a53; owed: the merge, the board line's words.

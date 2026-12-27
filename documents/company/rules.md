@@ -1207,6 +1207,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-26 6:16 PM ET** ((private)): The Gallery page moves through a widget's options by itself, with a small button that turns it off; remixes gliding slowly is an idea to draw first. The Good to know section is drawn again another way. Replies, reports and mockups call the app Amper from now on, and the app's own rename (T-10504) starts.
 - **2026-12-26 6:20 PM ET** ((private)): Drawn as sketches, not built: a badge for a verified company and one for sponsored beside the title or maker, and a clear sign when the code isn't public or remixes are off. Company verification and blocking edits are likely paid features; Jeremy designs that system later.
 - **2026-12-26 7:21 PM ET** ((private)): The Igniem round 2 mockups go on the public site at /igniem-mockups/, every file unchanged and post.md left out. For this the company may add files under investors/site/files/igniem-mockups/.
+- **2026-12-27 8:22 AM ET** ((private)): The app's public name is Amper, approved in writing on its own card (#90), as already chosen on #564. The card closes.
+- **2026-12-27 8:23 AM ET** ((private)): Yes to the ask on #666: the Gallery session on Jeremy's account repairs the four failing app tests (T-13973), and tries once to open the Company SSD with the password Jeremy gave there; if macOS refuses, it stops. For this one repair only, that account works outside the Gallery.
 {% endraw %}
 
 </div>

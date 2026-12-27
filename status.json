@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T22:04:04.446120+00:00",
+ "at": "2026-12-27T22:07:39.807082+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 16721,
+   "seconds": 16936,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 6965,
+   "seconds": 7181,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 6264,
+   "seconds": 6479,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 5093,
+   "seconds": 5309,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[review] T-14054, the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:28:30.920Z",
-   "seconds": 2133,
+   "seconds": 2348,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14109, a widget's own clock (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:30.214Z",
-   "seconds": 1594,
+   "seconds": 1809,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] T-0543, delete a script's kept secrets (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:38.783Z",
-   "seconds": 1585,
+   "seconds": 1801,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[test] T-4203, the last live web check (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:43.699Z",
-   "seconds": 1580,
+   "seconds": 1796,
    "finished": null,
    "effort": "high"
   }
@@ -134,10 +134,10 @@
  "meter": {
   "weekly": {
    "pct": 15.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-27T16:47:14.101065-05:00",
-   "source": "usage",
+   "read_at": "2026-12-27T17:06:30.930879-05:00",
+   "source": "live",
    "left": 85.0,
    "left_words": "of your weekly allowance left"
   },
@@ -148,7 +148,7 @@
    "read_at": "2026-12-27T16:47:14.101065-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-27T16:47:14.101065-05:00"
+  "read_at": "2026-12-27T17:06:30.930879-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -172,9 +172,9 @@
    "pct": 27.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-27T16:47:14.101065-05:00"
+   "read_at": "2026-12-27T16:52:54.405759-05:00"
   },
-  "read_at": "2026-12-27T22:04:00+00:00",
+  "read_at": "2026-12-27T22:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,16 +254,16 @@
   }
  ],
  "disk": {
-  "free_gb": 11,
-  "gate": "open",
+  "free_gb": 12,
+  "gate": "closed",
   "ssd": {
    "mounted": true,
    "free_gb": 42
   },
-  "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
+  "words": "free on the Mac mini. New Xcode runs and personal sessions wait until 20 GB is free.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-27T16:56:00-05:00",
+   "at": "2026-12-27T17:06:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -273,7 +273,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T17:04:00-05:00",
+  "at": "2026-12-27T17:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -581,12 +581,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T22:04:04Z",
+  "at": "2026-12-27T22:07:19Z",
   "s": {
    "T-12794": [
     "mergeq",
     "1st to merge",
-    1798408684446
+    1798408699209
    ],
    "T-12386": [
     "mergetest",
@@ -601,7 +601,7 @@
    "T-14042": [
     "testq",
     "1st for a Simulator",
-    1798409044446
+    1798409059209
    ],
    "T-4203": [
     "merged",
@@ -638,7 +638,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T22:04:04Z",
+  "at": "2026-12-27T22:07:19Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -651,12 +651,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 6,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2032
+    "parked": 2035
    },
    "cur": [],
    "ld": [
@@ -666,12 +666,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T22:04:23Z",
-    "ld": 6.21,
+    "at": "2026-12-27T22:06:50Z",
+    "ld": 6.47,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.7,
+     13.2,
      228.3
     ],
     "ss": [
@@ -726,15 +726,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T22:04:04+00:00"
+   "at": "2026-12-27T22:07:39+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T22:04:04+00:00"
+   "at": "2026-12-27T22:07:19+00:00"
   }
  },
  "fw": {
-  "at": 1798408938,
+  "at": 1798409079,
   "s": [
    [
     "main",
@@ -1279,7 +1279,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798409044,
+  "at": 1798409239,
   "n": 5,
   "j": [
    [
@@ -1293,12 +1293,6 @@
     2,
     2,
     1798408263
-   ],
-   [
-    "T-14042",
-    2,
-    1,
-    1798408425
    ],
    [
     "T-8083",
@@ -1399,10 +1393,10 @@
   "main": 8,
   "lanes": 5,
   "total": 13,
-  "at": "5:04 PM",
+  "at": "5:07 PM",
   "why": "",
-  "at_iso": "2026-12-27T22:04:00+00:00",
+  "at_iso": "2026-12-27T22:07:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:07 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T11:38:20.342069+00:00",
+ "at": "2026-12-27T11:41:16.045933+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -91,7 +91,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T11:38:00+00:00",
+  "read_at": "2026-12-27T11:41:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -134,7 +134,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": false,
-   "at": "2026-12-27T06:33:00-05:00",
+   "at": "2026-12-27T06:40:00-05:00",
    "recovery": {
     "what": "locked",
     "at": "2026-12-27T06:22:00-05:00"
@@ -144,7 +144,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T06:38:00-05:00",
+  "at": "2026-12-27T06:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -348,24 +348,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T11:38:06Z",
+  "at": "2026-12-27T11:41:16Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370586032
+    1798370596045
+   ],
+   "T-12106": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ]
   },
   "nm": {
-   "T-11993": "Give the UX tests the key for AI goals"
+   "T-11993": "Give the UX tests the key for AI goals",
+   "T-12106": "Merge app changes after a quick check"
   },
   "wk": {
    "T-11993": "Odalys",
+   "T-12106": "Odalys",
    "T-13805": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-27T11:38:06Z",
+  "at": "2026-12-27T11:41:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -378,12 +385,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1406
+    "parked": 1409
    },
    "cur": [],
    "ld": [
@@ -393,12 +400,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T11:37:39Z",
-    "ld": 0.78,
+    "at": "2026-12-27T11:41:16Z",
+    "ld": 0.87,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.2,
+     14.4,
      228.3
     ],
     "ss": "na",
@@ -407,15 +414,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T11:36:21Z",
-    "ld": 14.55,
+    "at": "2026-12-27T11:40:01Z",
+    "ld": 9.48,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     308.4,
+     308.1,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -445,15 +454,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T11:38:20+00:00"
+   "at": "2026-12-27T11:41:16+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T11:38:06+00:00"
+   "at": "2026-12-27T11:41:16+00:00"
   }
  },
  "fw": {
-  "at": 1798371468,
+  "at": 1798371592,
   "s": [
    [
     "main",
@@ -809,17 +818,23 @@
   "x": null
  },
  "ck": {
-  "at": 1798371486,
+  "at": 1798371676,
   "n": 5,
   "j": [
    [
     "T-12106",
+    2,
     0,
-    null,
-    1798371407
+    1798371510
+   ],
+   [
+    "T-13567",
+    2,
+    1,
+    1798371601
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -861,10 +876,10 @@
   "main": 0,
   "lanes": 1,
   "total": 1,
-  "at": "6:38 AM",
+  "at": "6:41 AM",
   "why": "",
-  "at_iso": "2026-12-27T11:38:00+00:00",
+  "at_iso": "2026-12-27T11:41:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:41 AM ET</p></section>"
  }
 }

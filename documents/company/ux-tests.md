@@ -5,7 +5,7 @@ section: "documents"
 description: "Operator, Sat 12-19, 5:4x PM ET. Asked by Evan in the Mac mini session (ruling of 12-19 5:45 PM in log/rulings.md): &quot;It is important to introduce automated testing and self-improvement as a part of this design process\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/ux-tests.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 67 · Sun Dec 27</span><span><code>ops/plans/ux-tests.md</code></span></div><h1>Automated UX tests on the company iPhone (plan)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -166,26 +166,20 @@ own sessions, not investors/billing.json).
   through the applier (Investor-owned: rules/) the narrowest exception: tools/ux_run.py alone may read this one item,
   only to hand it to the driver, never printing it. Evan approved exactly that in advance ("approve", Mac mini
   session 5:47 PM 12-19, log/rulings.md); a wider change needs its own approve. No tool reads the item any other way,
-  and the AI goals wait until the exception is applied. The proposal, #613, asked for a second part too: asking Anthropic
+  and the AI goals waited until the exception was applied. The proposal, #613, asked for a second part too: asking Anthropic
   about the key from the Mac, one request for one token, before and after each AI goal. **Evan approved both parts on #613
   (12-22 1:55 PM ET, log/rulings.md).** The change was applied at 2:33 PM that day and taken back by the applier at
-  11:29 PM, because its tests did not finish. It was sent again as #636, which Evan approved on 12-24 at 9:41 AM; its
-  named tests passed at 11:08 AM, and it goes in when main's work session closes. Nothing reads the key before it is on
-  main.
-- **What is left of T-11993: the read itself.** Start only when `git log main --grep="proposal #636"` shows it applied and
-  nothing after it takes it back; #636 being closed on GitHub doesn't say so. In this order:
-  1. In tools/ux_run.py, read_key() runs the one command the guard names (UX_KEY_READ in
-     ops/requests/T-10508-ux-key-guard-card.md), copied exactly, on one line, once, through subprocess.run with its output
-     captured, no input and a 30-second limit. It answers what came back when the exit is 0, else None. OSError, ValueError
-     and subprocess.SubprocessError answer None too, and nothing of the output or the error is ever printed or passed on.
-  2. The words that say it can't be read yet: read_key()'s docstring, the --ai part of the file's docstring, and the
-     message for exit 6 in run(), which then says the key "could not be read from this Mac's login Keychain".
-  3. The tests: `git apply ops/plans/T-11993-read-key-tests.patch`, then delete that file. They take read_key() out of the
-     file and give it a stand-in for the command, so none can reach the real key. Tried on 12-24 in a copy with a command
-     that doesn't exist: only the three rows that ask for the approved command were red.
-  4. **Commit before running anything.** The guard refuses to run a tools/ux_run.py that holds the read until it is
-     committed. Then tests/ux_key_test.py, ux_run_test.py and terms_guard_test.py, a few deliberate breaks, and a read by
-     someone who didn't write it. Never the real command, and no AI goal: the Investors' hold stands.
+  11:29 PM, because its tests did not finish. Sent again as #636, it has been on main since 12-25, 7:24 PM ET (5d7193ce50).
+- **The read itself** (T-11993, written 12-27). read_key() in tools/ux_run.py runs the one command the guard names
+  (UX_KEY_READ in rules/hooks/security-guard.py), once, with its output captured, no input and a 30-second limit. When it
+  gives no key, for whatever reason, the AI goal ends with exit 6, "could not be read from this Mac's login Keychain", and
+  nothing that came back is printed: it may hold the key. goal_key() asks for it only after the Investors' hold and the
+  count of runs. Three things for whoever changes it:
+  - The guard refuses to run a tools/ux_run.py that holds the read until it is committed, and at all when the command is
+    spelled another way or is there twice.
+  - tests/ux_key_test.py takes the function out of the file and gives it a stand-in for the command. No test calls it.
+  - **The real command has never been run**, so nothing has shown yet that it finds the item, or that macOS answers a session
+    without a question on the screen. One left unanswered for 30 seconds is exit 6 too. The first AI goal shows it.
 - **The two checks** (T-11993). Before: refused means the goal is not run. After: refused means the run has no verdict and
   is kept as a fault of ours, because credit that ran out on the way looks like a broken app; the AI goals stop as above.
   No answer after the run is only recorded. Both go through tools/terms_guard.py, as every request of ours to an outside
@@ -215,7 +209,7 @@ own sessions, not investors/billing.json).
     start is tried again at the end too. A hand-over that fails keeps no evidence, unless our key may still be on the
     phone, or an earlier run's was there at the start: then run.json is kept, as a fault of ours.
   - *The tests' fake phone never gets it.* The fake phone skips the Investors' hold, so tools/ux_run.py settles that before
-    it asks for the key, and gives it a made-up one (goal_key). No test calls the function that will read the real key, and
+    it asks for the key, and gives it a made-up one (goal_key). No test calls the function that reads the real key, and
     tests/ux_key_test.py checks both.
   - *Where it can go.* Only to this Mac's own loopback addresses or an address of the phone's cable tunnel (IPv6, fd00::/8),
     each written as a plain number and a port. Any other form is refused before anything is sent.
@@ -279,8 +273,11 @@ own sessions, not investors/billing.json).
    AI goals (`--ai`)
    check the key first and again after the tester, hand it to the app through the runner, stop when Anthropic refuses it
    and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone
-   (tests/ux_key_test.py); none can run yet, because reading the key waits on the guard's exception
-   (ops/requests/T-10508-ux-key-guard-card.md), which T-11993 finishes with.
+   (tests/ux_key_test.py). Since 12-27 the tool can read the real key too (T-11993). No AI goal has run yet: each needs an
+   Investor's go, and the first one is also the first try of that read (section 7).
+   **The tool doesn't check that go for an AI goal by itself** (Pernille, 12-27): ops/ux_runs.json counts runs for each build
+   and doesn't tell an AI goal from another, so while a build has runs left, `--ai` starts on it. Until T-13962 is done, whoever
+   starts one reads the ruling first.
 3. **The pilot** (T-10509). Evan approved twelve runs on 12-25 (#648, option A): three on Build 25, then nine (3 goals x 3
    personas) on Build 26.
    - **Done 12-25, 12:37 PM to 1:01 PM ET: the three on Build 25**, one persona each: a ready-made countdown (careful, gave up

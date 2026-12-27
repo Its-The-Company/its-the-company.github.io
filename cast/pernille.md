@@ -38,10 +38,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13901 taps after swiping sizes — read 12-27 at 8578c31024, FIT, not signed; next: the new head's difference, the record.
+- T-12942 an animation's dark colors — read 12-27, PASS, recorded at d76e09edab; next: the merge, before the next build.
 - T-13646 a project renamed in Files — read 12-27 at 090305af19, FIT, not signed (main moved); next: the join, a short read, the record.
 - T-13112 New Python Function read — mended, PASS by reading, recorded 12-27 at 55a1c8b431; next: the merge (first to compile it), an iPhone 17e look.
 - T-13876 asyncio named in a preview's refusal — 12-27, 4254fe71a2, no Swift run on iOS; next: Idris's read, the iOS run, the merge.
-- T-13283 and T-13185 read — T-13185 mended, PASS by reading, recorded 12-27 at 9385de5ff0; next: the merge, a WidgetKit look on an iPhone.
+- T-13283 and T-13185 read — T-13185's test mend 0bf86d7c0b read 12-27, PASS, recorded; next: the merge, a WidgetKit look above Large.
 - T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
 - T-12937 memory of glows and effects — read 12-26, the conclusion holds, 0.2 MiB at most; many layers not read.
 - T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).

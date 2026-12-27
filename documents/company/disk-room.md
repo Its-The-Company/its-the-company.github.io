@@ -163,6 +163,8 @@ week with no cause that this page names.
    pack.windowMemory=256m repack -d` at low priority, under one machine-wide lock, with no merge running, and never a
    prune. Tonight's by hand took 27 minutes on a busy machine, so it cannot be a step of the keeper, whose whole check
    has 28 minutes and holds the lock that test runs wait for. The Operator's decision.
+   **Built and turned on 12-27 (T-11765, the Operator's decision, lane a):** `tools/git_pack.py`, one short run an hour under one lock instead of one long
+   weekly one; `git_pack` "off": true in ops/jobs_config.json stops it. Numbers: ops/plans/mini-load.md.
 3. **Simulators: 30.3 GB in nine devices** (`simctl list`, 12-22). Nothing here was touched.
    - The iPhone 17e holds 11.1 GB, the other eight 0.7 to 3.4. Most of it is what the system makes again: on 11-06 the
      lock-screen poster store was 5.9 of its 10.5 GB and language files 1.9 (tools/xc_sim.py). Getting it back means

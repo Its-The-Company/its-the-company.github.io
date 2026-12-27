@@ -5,7 +5,7 @@ section: "documents"
 description: "Odalys, 11-17 ET. Investor an Investor #41 c6967047801 (9:20 PM: &quot;whenever the merge queue gets big or another bottleneck prevents productivity, a task should be automatically created that seeks for a &quot;big picture&quot;\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/bottleneck-watch.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 41 · Tue Dec 1</span><span><code>ops/plans/bottleneck-watch.md</code></span></div><h1>Bottleneck watch (T-4817)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 67 · Sun Dec 27</span><span><code>ops/plans/bottleneck-watch.md</code></span></div><h1>Bottleneck watch (T-4817)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/odalys.svg' | relative_url }}" alt="Odalys" title="Odalys"><span>By <a href="{{ '/cast/odalys.html' | relative_url }}">Odalys</a>, Process and operations engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -26,6 +26,7 @@ Records: `ops/metrics/bottleneck.jsonl` (one row of every signal's value, limit 
 - **p_chart**: a share of trials per day: p̄ + 3√(p̄(1−p̄)/n) with n today's trials; no reading under `min_n` (5).
 - **fixed**: a theory line; used once, for utilisation (Kingman: waits grow as u/(1−u), so past 0.85 they explode).
 - Baseline: the 14 days or 168 hours before the current run. Run: day signals 1 bucket (a rolling 24 h), hour signals 2 (load and queues) or 3 (runner busy), so one noisy hour is never a task.
+- While a line is open, the limit it opened with is the one shown and judged by, and the hours or days a line was open stay out of the next baseline (T-11765, 12-27). A p_chart's limit still moves with each day's trials.
 
 ## Signals
 

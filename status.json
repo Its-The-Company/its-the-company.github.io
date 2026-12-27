@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T21:30:53.705759+00:00",
+ "at": "2026-12-27T21:34:09.762627+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -19,18 +19,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-8083, does Find hang too (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T18:56:16.795Z",
-   "seconds": 9276,
-   "finished": null
-  },
-  {
-   "name": "idris",
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 14730,
+   "seconds": 14926,
    "finished": null,
    "effort": "high"
   },
@@ -39,7 +31,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 4975,
+   "seconds": 5171,
    "finished": null,
    "effort": "high"
   },
@@ -48,7 +40,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 4273,
+   "seconds": 4469,
    "finished": null,
    "effort": "high"
   },
@@ -57,7 +49,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 3103,
+   "seconds": 3299,
    "finished": null,
    "effort": "high"
   },
@@ -66,13 +58,30 @@
    "task": "[review] T-14054, the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:28:30.920Z",
-   "seconds": 142,
+   "seconds": 338,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-8083 Find, the freeze's mend (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T21:34:02.376Z",
+   "seconds": 7,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Wrenna, Pernille x2",
+ "who": "Idris x2, Wrenna, Pernille x3",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-8083, does Find hang too (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T18:56:16.795Z",
+   "seconds": null,
+   "finished": "2026-12-27T21:33:35.002000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14042, sign the rebased head (opus, high)",
@@ -96,20 +105,12 @@
    "started": "2026-12-27T17:25:11.147Z",
    "seconds": null,
    "finished": "2026-12-27T20:54:15.136000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13207, looks 03 04 07 12 25 26 29",
-   "model": "opus",
-   "started": "2026-12-27T17:24:51.189Z",
-   "seconds": null,
-   "finished": "2026-12-27T20:38:46.724000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 654,
+  "runnable_count": 655,
   "blocked_count": 31
  },
  "meter": {
@@ -155,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-27T14:36:57.663216-05:00"
   },
-  "read_at": "2026-12-27T21:31:00+00:00",
+  "read_at": "2026-12-27T21:34:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -265,7 +266,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T16:31:00-05:00",
+  "at": "2026-12-27T16:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -346,15 +347,6 @@
     "task": "T-14042"
    },
    {
-    "w": "Idris",
-    "k": "build",
-    "t": "Finish the Code view: keyboard, console and Run button",
-    "m": "opus",
-    "at": "2026-12-27T18:56:16.795Z",
-    "o": "c",
-    "task": "T-8083"
-   },
-   {
     "w": "Wrenna",
     "k": "test",
     "t": "Try 40 fresh scripts as Layers",
@@ -393,6 +385,16 @@
     "at": "2026-12-27T21:28:30.920Z",
     "o": "c",
     "task": "T-14054"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Finish the Code view: keyboard, console and Run button",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T21:34:02.376Z",
+    "o": "c",
+    "task": "T-8083"
    }
   ],
   "src": "plan",
@@ -478,7 +480,7 @@
    }
   ],
   "count": {
-   "next": 654,
+   "next": 655,
    "wait": 0,
    "blocked": 31,
    "you": 23
@@ -552,9 +554,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T21:30:53Z",
+  "at": "2026-12-27T21:33:59Z",
   "s": {
-   "T-8083": [
+   "T-13562": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -567,16 +569,16 @@
    "T-12698": [
     "testq",
     "1st for a Simulator",
-    1798406993705
+    1798406999928
    ]
   },
   "nm": {
-   "T-8083": "Finish the Code view: keyboard, console and Run button",
+   "T-13562": "Build the Stage page on four samples",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-12698": "Open an AI chat on a Home Screen layout"
   },
   "wk": {
-   "T-8083": "Idris",
+   "T-13562": "Maren",
    "T-14054": "Idris",
    "T-12698": "Idris",
    "T-14091": "Maren",
@@ -594,7 +596,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T21:30:53Z",
+  "at": "2026-12-27T21:33:59Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -612,7 +614,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1999
+    "parked": 2002
    },
    "cur": [],
    "ld": [
@@ -622,8 +624,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T21:30:22Z",
-    "ld": 2.5,
+    "at": "2026-12-27T21:33:23Z",
+    "ld": 2.22,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -631,7 +633,7 @@
      228.3
     ],
     "ss": [
-     42.2,
+     42.0,
      953.7
     ],
     "sn": [
@@ -639,17 +641,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T21:28:45Z",
-    "ld": 26.16,
+    "at": "2026-12-27T21:31:55Z",
+    "ld": 23.99,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     300.2,
+     300.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
      "itsthecompany-runner-3"
     ]
    }
@@ -681,15 +682,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T21:30:53+00:00"
+   "at": "2026-12-27T21:34:09+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T21:30:53+00:00"
+   "at": "2026-12-27T21:33:59+00:00"
   }
  },
  "fw": {
-  "at": 1798406951,
+  "at": 1798407220,
   "s": [
    [
     "main",
@@ -734,7 +735,7 @@
     1798398561,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -853,6 +854,24 @@
     0
    ],
    [
+    "main",
+    "T-0543/Idris",
+    "building",
+    1798407195,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-4203/Pernille",
+    "building",
+    1798407214,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-13894",
     "building",
@@ -895,7 +914,7 @@
     0,
     [],
     0,
-    0
+    1
    ],
    [
     "b",
@@ -909,7 +928,7 @@
   ],
   "mh": [
    1,
-   1798406798,
+   1798407214,
    0
   ],
   "pr": 1,
@@ -1216,15 +1235,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798407053,
+  "at": 1798407239,
   "n": 5,
   "j": [
-   [
-    "T-8083",
-    2,
-    1,
-    1798406099
-   ],
    [
     "T-13562",
     2,
@@ -1239,9 +1252,15 @@
    ],
    [
     "T-14042",
+    2,
+    1,
+    1798407115
+   ],
+   [
+    "T-14007",
     0,
     null,
-    1798406898
+    1798407125
    ]
   ],
   "wn": 1
@@ -1333,10 +1352,10 @@
   "main": 6,
   "lanes": 6,
   "total": 12,
-  "at": "4:31 PM",
+  "at": "4:34 PM",
   "why": "",
-  "at_iso": "2026-12-27T21:31:00+00:00",
+  "at_iso": "2026-12-27T21:34:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:31 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:34 PM ET</p></section>"
  }
 }

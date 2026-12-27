@@ -390,7 +390,9 @@ With changes, the count over the card's title reads `1 change`, or `Change 1 of 
 | A Gallery widget nobody can get now | `“Moon phase” can’t be added from the Gallery now, so its place is empty.` · `“Moon phase” and “Tides” can’t be added from the Gallery now, so their places are empty.` | |
 | It is bigger than your Home Screen | the first that is true: `This layout has 6 columns and your Home Screen has 4, so not all of it fits.` · `This layout has 7 rows and your Home Screen has 6, so not all of it fits.` · `This layout has 6 apps in the dock and yours holds 4, so not all of them fit.` | |
 | Button | `Add Layout` | |
+| Under the button while it adds, only when a Gallery widget made of layers has its design made. `Cancel` is dimmed then | `This can take a few minutes.` | announced at the tap |
 | After Add | the layout's page with section 7's note: `New layout` · `Tide came with it. Undo leaves it.` | |
+| After Add, when a Gallery widget was tried and failed | the same note, with `“Countdown” couldn’t be added, so its place is empty.` after it · `“Countdown” and “Tides” couldn’t be added, so their places are empty.` | |
 | After Add, when files of a project stayed out | an alert, `Added Without Some Files`, with the lines an import has, one paragraph for each project | |
 
 </div>
@@ -426,6 +428,12 @@ With changes, the count over the card's title reads `1 change`, or `Change 1 of 
 - The drawing has no line about never sending ticks, counts and keys. It gets one, because the person can't check it.
 - All or nothing: if one project in the file can't be added, the layout isn't either. A Gallery widget that is missing only empties its place.
 - A layout added this way isn't Current, unless it is the only one.
+- A Gallery widget made only of layers, such as a pattern, goes by its Gallery name as every Gallery widget does, with no switch and no words of
+  its own. `They get their own from the Gallery, without your changes.` already says that a changed one goes as the original: no second line.
+- A widget nobody can get now and one that just failed get a sentence each. "Can't … now" would be wrong of the second: the empty place's
+  own Add may work the next minute. It doesn't say to open the file again, because that adds a second layout.
+- The wait is said only while it happens, and only when a design has to be made: the button shows a spinner and Cancel is off, so without a
+  word it looks stuck. No number of minutes, because it depends on how many there are.
 
 **Longest:** `From someone else. They go into Projects, and their code doesn’t run until you make them yours.` · `They get their own from the
 Gallery, without your changes.` beside no switch · `11 apps: Browser, Calendar, Chat and 8 more`.
@@ -527,6 +535,7 @@ three lines, so the name may drop to one. VoiceOver keeps both.
 | Count, only while searching or filtering | `18 widgets`, `1 widget` | announced when it changes |
 | Under a widget that fits | `Small, Medium` (the sizes that fit here, and no others) | `Tide, Small and Medium fit here` |
 | Under one that doesn't, with Fits Here off | `Large, on page 2` · `Too large for this layout` | `Trip, Large fits on page 2` · `Trip, too large for this layout` |
+| Under a Gallery widget made only of layers, for the seconds its design takes | `Adding…` in place of the sizes | `Adding Countdown`, announced as it starts |
 | You have no widgets | `You have no widgets yet. Make one in Projects.` as now | |
 | Nothing found | `Nothing matches “tide”.` as now; with Fits Here on also the button `Show All Sizes` | |
 | Nothing fits | `No widget fits here.` · `Show All Sizes` | |
@@ -549,7 +558,7 @@ three lines, so the name may drop to one. VoiceOver keeps both.
 | Line | `Page 1, row 2, place 3. Room for Small or Medium.` |
 | A size that doesn't fit | its reason as now: `Too tall here: the page ends at row 6.` and `Place on page 2` when there is room there |
 | A Gallery widget you don't have | `It goes into Projects too.` in place of "It goes into Projects once, as Get does." |
-| Button | `Place Small` |
+| Button | `Place Small`; while a design is made `Adding…`, and VoiceOver announces `Adding Countdown` |
 
 </div>
 
@@ -567,10 +576,15 @@ three lines, so the name may drop to one. VoiceOver keeps both.
 | A Gallery widget you had, but yours is no longer that widget or not in this size | `Added a new Countdown, and put it in Projects. The Countdown you had is different, and stays as it is.` | `Undo` |
 | Undo, the project came with it and is as it came | `Took Countdown off the layout and out of Projects.` | |
 | Undo, the project was changed since | `Took Countdown off the layout. You changed its project, so it stays in Projects.` | |
+| Undo, its project got something else in it, or it couldn't go out | `Took Countdown off the layout. It stays in Projects.` | |
 | Undo, it was in Projects before | `Took Countdown off the layout.` | |
 | Undo of any of these, when you have a different Countdown too | `the new Countdown` in place of `Countdown`: `Took the new Countdown off the layout and out of Projects.` | |
 | Undo of a Replace that got a widget | the same, then what is back: `Took Countdown off the layout and out of Projects. Tide is back on the layout.` Not said when nothing tells what the widget was called | |
-| It couldn't be placed | `Countdown couldn’t be added, so nothing changed. Try again.` | |
+| It couldn't be placed, or its design failed or took too long | `Countdown couldn’t be added, so nothing changed. Try again.` | |
+| Cancel while its design is made, and the copy was changed meanwhile or can't go out of Projects | `Countdown stays in Projects.` | |
+| It was refused after its copy was made, and the copy can't go out of Projects | why it was refused, then `Countdown stays in Projects.` | |
+| The copy has no ID a layout can name, and it can't go out of Projects | `Countdown couldn’t be added to the layout. Countdown stays in Projects.` | |
+| The copy you had has no such ID | `Open your copy of “Countdown” once, then try again.` as in section 7 | |
 | The Gallery is still making the copy | `Countdown is still being added to Projects. Try again in a moment.` | |
 | Its project went while the picker was open | `PyWidget can’t find Countdown any more, so nothing changed.` | |
 | It lost that size meanwhile | `Countdown no longer comes in Medium, so nothing changed.` | |
@@ -584,7 +598,8 @@ three lines, so the name may drop to one. VoiceOver keeps both.
 **The card with Undo**, under the note: `Countdown, from the Gallery` and `Undo`. Its head, `Added to Projects`, is there only when a copy
 was made. For one you had there is no head, because Projects got nothing new, and the note over the card says where it was. VoiceOver: `Undo, Countdown`.
 
-In the Gallery, Get when a layout's Get made the same copy a moment before: `“Countdown” was just added to Projects, so no second copy was made.`
+In the Gallery, `Get another copy` when a layout's Get made a copy a moment before: `A copy of “Countdown” was added a moment before, so this
+one wasn’t made. If you want one more, try again.` It stands after the Gallery's `Couldn’t add it to Projects.`, so it doesn't say Projects again.
 
 VoiceOver announces the note, and the first time adds the place: `Added Countdown, and put it in Projects. Page 1, row 2, place 3.`
 
@@ -598,6 +613,11 @@ VoiceOver announces the note, and the first time adds the place: `Added Countdow
 - Example data isn't mentioned here. The Gallery's page and the widget itself say it.
 - The Gallery tile's two VoiceOver actions, Get and Add widget (`gallery-search.md` section 8), are dropped. A tile has one action in each place:
   in the Gallery it opens, in the picker it adds.
+- A design that couldn't be made says what any failed add says. "PyWidget couldn't make Countdown" named a step the person never asked for,
+  and "nothing was added" didn't say that after Replace… the old widget is still there.
+- "Its project has no ID to name it by" goes: nobody can act on it. A copy that went out of Projects again is any failed add.
+- After Cancel the note says only that Countdown stays: the person knows they cancelled. It gives no reason, because there are two.
+- After Undo, "You changed its project" is said only when the person did. When another widget of the set came in, it just stays.
 - When the first page is full, + says so (section 1), so the picker opens on a full page only from a place that holds something (Replace…).
 
 **Longest:** `Took Countdown off the layout. You changed its project, so it stays in Projects.` · `Page 1, row 2, place 3. Room for Small or
@@ -647,7 +667,7 @@ Medium.` · `Too large for this layout` under a Small tile, two to a row: at the
 |---|---|---|---|
 | Widgets were added to Projects | `New layout` | `3 widgets came with it. Undo leaves them.` · `1 widget came with it. Undo leaves it.` | `Undo` |
 | You had them all | `New layout` | `You had its widgets already.` | `Undo` |
-| A shared layout whose project came along (section 4) | `New layout` | `Tide came with it. Undo leaves it.` · `Tide and Trip came with it. Undo leaves them.` Three or more: `3 projects came with it. Undo leaves them.` A Gallery widget that went into Projects with it counts as one, by its Gallery name | `Undo` |
+| A shared layout whose project came along (section 4) | `New layout` | `Tide came with it. Undo leaves it.` · `Tide and Trip came with it. Undo leaves them.` Three or more are counted: `3 projects came with it. Undo leaves them.` · `3 widgets came with it. Undo leaves them.` · `1 project and 2 widgets came with it. Undo leaves them.` A Gallery widget is named, and counted, as a widget: several can be in one project | `Undo` |
 | A shared layout where nothing came along | `New layout` | (none) | `Undo` |
 
 </div>
@@ -667,7 +687,7 @@ The button at the foot is section 1's: `Autumn is Current.` · `Make Current`; f
 |---|---|
 | Where you land | the Layouts tab |
 | Widgets came with it | `Took Few pages away. Its 3 widgets are in Projects.` · `Took Few pages away. Its widget is in Projects.` |
-| A shared one with projects | `Took Autumn away. Tide is in Projects.` · `Took Autumn away. Its 2 projects are in Projects.` |
+| A shared one with projects | `Took Autumn away. Tide is in Projects.` · `Took Autumn away. Its 2 projects are in Projects.` · with Gallery widgets: `Took Autumn away. Its 1 project and 2 widgets are in Projects.` |
 | Nothing came with it | `Took Few pages away.` |
 
 </div>

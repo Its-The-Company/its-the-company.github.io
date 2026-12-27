@@ -2,7 +2,7 @@
 layout: "default"
 title: "T-8777: the lines other files need"
 section: "documents"
-description: "(diff A, B, D, E, F or G.) The app is written to compile without any of them."
+description: "12-26: all seven parts are in (branch gallery-joins-1226), so there is nothing here to apply; the code is the truth now."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/t-8777-join.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/design/home-layouts-final/T-8777-join.md</code></span></div><h1>T-8777: the lines other files need</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -11,7 +11,9 @@ description: "(diff A, B, D, E, F or G.) The app is written to compile without a
 <div class="doc-body" markdown="1">
 
 {% raw %}
-After Pernille's first reading (2026-12-25). Seven parts, each against the file as it is on this branch; nothing here has
+**12-26: all seven parts are in** (branch gallery-joins-1226), so there is nothing here to apply; the code is the truth now.
+
+After Pernille's first reading (2026-12-25). Seven parts, each against the file as it was on that branch; nothing here had
 been compiled or run. Apply one with:
 
 ```

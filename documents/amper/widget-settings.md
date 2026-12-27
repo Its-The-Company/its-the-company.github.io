@@ -131,7 +131,8 @@ never gets its values (seen in the iPhone 17e Simulator). A row reads only the W
 - An untouched row follows the app, also after Setup changes: "Place: Paris (app)".
 - A pick is that copy's own, **also when it equals the app's value today**. It starts that copy's own game or count, unless
   only colours hang on it. "As in PyWidget" brings the first back.
-- "As in PyWidget" comes first, with "Paris now" under it.
+- "Place: as in PyWidget" comes first, with "Paris now" under it. Every line of the list names its setting, since iOS writes
+  the picked line's words in the row (T-13588).
 - Another widget keeps a pick only for the same key and kind.
 
 ## 5. What is a setting

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T11:19:57.197151+00:00",
+ "at": "2026-12-27T11:23:05.915746+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -91,7 +91,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T11:20:00+00:00",
+  "read_at": "2026-12-27T11:23:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -136,15 +136,15 @@
    "ok": false,
    "at": "2026-12-27T06:12:00-05:00",
    "recovery": {
-    "what": "failed",
-    "at": "2026-12-27T05:49:00-05:00"
+    "what": "locked",
+    "at": "2026-12-27T06:22:00-05:00"
    }
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T06:20:00-05:00",
+  "at": "2026-12-27T06:23:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -348,28 +348,35 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T11:19:57Z",
+  "at": "2026-12-27T11:22:45Z",
   "s": {
-   "T-12106": [
+   "T-11993": [
+    "mergeq",
+    "1st to merge",
+    1798370565152
+   ],
+   "T-13562": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ]
   },
   "nm": {
-   "T-12106": "Merge app changes after a quick check"
+   "T-11993": "Give the UX tests the key for AI goals",
+   "T-13562": "Build the Stage page on four samples"
   },
   "wk": {
-   "T-12106": "Odalys",
+   "T-11993": "Odalys",
+   "T-13562": "Maren",
    "T-13805": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-27T11:19:57Z",
+  "at": "2026-12-27T11:22:45Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -378,12 +385,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1388
+    "parked": 1391
    },
    "cur": [],
    "ld": [
@@ -393,33 +400,30 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T11:19:57Z",
-    "ld": 0.55,
+    "at": "2026-12-27T11:22:45Z",
+    "ld": 0.56,
     "c": 8,
     "sb": 1,
     "dk": [
      14.3,
      228.3
     ],
-    "ss": [
-     47.1,
-     953.7
-    ],
+    "ss": "na",
     "sn": [
      "pywidget-wk-check"
     ]
    },
    "macbook": {
-    "at": "2026-12-27T11:17:53Z",
-    "ld": 17.86,
+    "at": "2026-12-27T11:20:26Z",
+    "ld": 14.6,
     "c": 12,
     "sb": 1,
     "dk": [
-     308.7,
+     308.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -450,15 +454,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T11:19:57+00:00"
+   "at": "2026-12-27T11:23:05+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T11:19:51+00:00"
+   "at": "2026-12-27T11:23:05+00:00"
   }
  },
  "fw": {
-  "at": 1798370357,
+  "at": 1798370480,
   "s": [
    [
     "main",
@@ -814,7 +818,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798370397,
+  "at": 1798370565,
   "n": 5,
   "j": [
    [
@@ -825,12 +829,18 @@
    ],
    [
     "T-12106",
-    0,
-    null,
-    1798370393
+    2,
+    1,
+    1798370426
+   ],
+   [
+    "T-12106",
+    2,
+    2,
+    1798370426
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -872,10 +882,10 @@
   "main": 0,
   "lanes": 1,
   "total": 1,
-  "at": "6:20 AM",
+  "at": "6:23 AM",
   "why": "",
-  "at_iso": "2026-12-27T11:20:00+00:00",
+  "at_iso": "2026-12-27T11:23:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:20 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 6:23 AM ET</p></section>"
  }
 }

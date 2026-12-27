@@ -114,7 +114,7 @@ This is the one new thing that keeps more of a person's life on the phone. It st
 
 ## 4. Weather, sun and moon (tasks 9 and 14)
 
-**Weather.** The ready-made weather widget already reads and keeps the hours (read, `weather.py:94`, `:553`). Weather colours, the data row, asks MET Norway by its terms and keeps the first hour's word only (read, `ready.py`). The new work is a data row with the numbers: now (temperature, sky word, symbol, wind, direction, rain), 24 hours, and 7 days (low, high, sky).
+**Weather.** The ready-made weather widget already reads and keeps the hours (read, `weather.py:94`, `:553`). Weather colours, the data row, asks MET Norway by its terms and kept the first hour's word only when this was written (read, `ready.py`); since T-12126 it keeps each hour's. The new work is a data row with the numbers: now (temperature, sky word, symbol, wind, direction, rain), 24 hours, and 7 days (low, high, sky).
 
 - **It is a new row beside Weather colours, not a change to it.** Shared projects hold the old one, and must open as they do now.
 - No new service, key or cost. The credit line stays on the widget. "Umbrella today" becomes a test on rain.

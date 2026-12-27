@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T13:59:03.736321+00:00",
+ "at": "2026-12-27T14:02:05.958485+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,22 +22,21 @@
    "task": "[build] T-8083, joined with main and mended",
    "model": "opus",
    "started": "2026-12-27T13:53:59.777Z",
-   "seconds": 303,
+   "seconds": 486,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-13112's mends, then sign it",
    "model": "opus",
    "started": "2026-12-27T13:56:23.203Z",
-   "seconds": 160,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris, Pernille",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-27T14:01:30.613000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-13112, Undo and names mended",
@@ -61,14 +60,6 @@
    "started": "2026-12-27T13:49:03.232Z",
    "seconds": null,
    "finished": "2026-12-27T13:51:14.089000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13185, keep \"72\" whole too",
-   "model": "opus",
-   "started": "2026-12-27T13:43:11.905Z",
-   "seconds": null,
-   "finished": "2026-12-27T13:48:31.247000+00:00"
   }
  ],
  "queue": {
@@ -120,7 +111,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T13:59:00+00:00",
+  "read_at": "2026-12-27T14:02:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -173,7 +164,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T08:59:00-05:00",
+  "at": "2026-12-27T09:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -199,18 +190,17 @@
    "effort": "high"
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[review] T-13112's mends, then sign it",
-   "model": "opus",
-   "since": "2026-12-27T13:56:23.203Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
    "model": null,
    "since": null,
    "next": []
@@ -251,16 +241,6 @@
     "at": "2026-12-27T13:53:59.777Z",
     "o": "c",
     "task": "T-8083"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Make a Python function from a layer's setting",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T13:56:23.203Z",
-    "o": "c",
-    "task": "T-13112"
    }
   ],
   "src": "plan",
@@ -400,12 +380,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T13:59:03Z",
+  "at": "2026-12-27T14:01:55Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370583736
+    1798370575720
    ]
   },
   "nm": {
@@ -417,7 +397,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T13:59:03Z",
+  "at": "2026-12-27T14:01:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -430,12 +410,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 156,
+    "inline": 159,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1547
+    "parked": 1550
    },
    "cur": [],
    "ld": [
@@ -445,8 +425,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T13:58:36Z",
-    "ld": 1.09,
+    "at": "2026-12-27T14:01:56Z",
+    "ld": 0.85,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -495,15 +475,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T13:59:03+00:00"
+   "at": "2026-12-27T14:02:05+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T13:59:03+00:00"
+   "at": "2026-12-27T14:02:05+00:00"
   }
  },
  "fw": {
-  "at": 1798379873,
+  "at": 1798380120,
   "s": [
    [
     "main",
@@ -859,7 +839,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798379943,
+  "at": 1798380115,
   "n": 5,
   "j": [],
   "wn": 0
@@ -902,13 +882,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 1,
-  "total": 3,
-  "at": "8:59 AM",
+  "total": 2,
+  "at": "9:02 AM",
   "why": "",
-  "at_iso": "2026-12-27T13:59:00+00:00",
+  "at_iso": "2026-12-27T14:02:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 9:02 AM ET</p></section>"
  }
 }

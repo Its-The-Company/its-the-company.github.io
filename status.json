@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T15:34:51.089027+00:00",
+ "at": "2026-12-27T15:37:55.799719+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13901 with T-13889, joined, mended and run",
    "model": "opus",
    "started": "2026-12-27T14:17:56.090Z",
-   "seconds": 4614,
+   "seconds": 4799,
    "finished": null,
    "effort": "high"
   },
@@ -31,16 +31,7 @@
    "task": "[build] T-13226, ten study widgets joined and seen",
    "model": "opus",
    "started": "2026-12-27T14:18:03.413Z",
-   "seconds": 4607,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-12942, an animation's dark fill, finished",
-   "model": "opus",
-   "started": "2026-12-27T14:18:08.109Z",
-   "seconds": 4602,
+   "seconds": 4792,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +40,7 @@
    "task": "[build] T-8655, a widget's place in Edit Widget",
    "model": "opus",
    "started": "2026-12-27T14:18:20.309Z",
-   "seconds": 4590,
+   "seconds": 4775,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +49,7 @@
    "task": "[build] T-13007, smoother patterns",
    "model": "opus",
    "started": "2026-12-27T14:18:26.756Z",
-   "seconds": 4584,
+   "seconds": 4769,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-13112, thirteen red unit tests mended",
    "model": "opus",
    "started": "2026-12-27T14:30:11.158Z",
-   "seconds": 3879,
+   "seconds": 4064,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +67,7 @@
    "task": "[build] T-13185, one compile error mended and its tests run",
    "model": "opus",
    "started": "2026-12-27T14:38:42.407Z",
-   "seconds": 3368,
+   "seconds": 3553,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +76,7 @@
    "task": "[build] T-8083, the Code view's last Lows and its look",
    "model": "opus",
    "started": "2026-12-27T14:46:12.778Z",
-   "seconds": 2918,
+   "seconds": 3103,
    "finished": null,
    "effort": "high"
   },
@@ -94,7 +85,7 @@
    "task": "[build] T-13646, T-12834 and T-14009, joined with main and run",
    "model": "opus",
    "started": "2026-12-27T14:53:51.234Z",
-   "seconds": 2459,
+   "seconds": 2644,
    "finished": null,
    "effort": "high"
   },
@@ -103,13 +94,21 @@
    "task": "[build] T-12060 and T-12819, the written rules fitted to main",
    "model": "opus",
    "started": "2026-12-27T15:12:07.037Z",
-   "seconds": 1364,
+   "seconds": 1548,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x8, Pernille x2",
+ "who": "Idris x7, Pernille x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[build] T-12942, an animation's dark fill, finished",
+   "model": "opus",
+   "started": "2026-12-27T14:18:08.109Z",
+   "seconds": null,
+   "finished": "2026-12-27T15:36:01.270000+00:00"
+  },
   {
    "name": "maren",
    "task": "[test] T-13467, the last owed pictures looked at",
@@ -133,14 +132,6 @@
    "started": "2026-12-27T14:18:13.992Z",
    "seconds": null,
    "finished": "2026-12-27T14:47:40.394000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[review] T-13467, four screen tests mended",
-   "model": "opus",
-   "started": "2026-12-27T14:23:55.784Z",
-   "seconds": null,
-   "finished": "2026-12-27T14:29:28.750000+00:00"
   }
  ],
  "queue": {
@@ -192,7 +183,7 @@
    "of": 3,
    "read_at": "2026-12-27T10:16:40.781044-05:00"
   },
-  "read_at": "2026-12-27T15:34:00+00:00",
+  "read_at": "2026-12-27T15:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -224,6 +215,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-27T10:28:38-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-13821",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T10:37:09-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -290,7 +293,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T10:34:00-05:00",
+  "at": "2026-12-27T10:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -382,16 +385,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Give an animation's fills a dark color",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T14:18:08.109Z",
-    "o": "i",
-    "task": "T-12942"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Choose a widget's place in Edit Widget",
     "m": "opus",
     "e": "high",
@@ -438,6 +431,16 @@
     "at": "2026-12-27T14:46:12.778Z",
     "o": "c",
     "task": "T-8083"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Stop Claude's work when its project was renamed in Files",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:53:51.234Z",
+    "o": "c",
+    "task": "T-13646"
    }
   ],
   "src": "plan",
@@ -589,9 +592,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T15:34:26Z",
+  "at": "2026-12-27T15:37:55Z",
   "s": {
-   "T-12942": [
+   "T-13901": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -604,7 +607,7 @@
    "T-12794": [
     "testq",
     "1st for a Simulator",
-    1798385666756
+    1798385695799
    ],
    "T-12060": [
     "merged",
@@ -626,7 +629,7 @@
    ]
   },
   "nm": {
-   "T-12942": "Give an animation's fills a dark color",
+   "T-13901": "Make layers answer a tap when sizes were swiped",
    "T-13007": "Raise the frame rate of the patterns",
    "T-12794": "Build new ready-made data and richer Lists",
    "T-12060": "Save a button's list of steps in the design file",
@@ -634,7 +637,7 @@
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-12942": "Idris",
+   "T-13901": "Idris",
    "T-13007": "Pernille",
    "T-12794": "Idris",
    "T-12060": "Pernille",
@@ -647,7 +650,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T15:34:26Z",
+  "at": "2026-12-27T15:37:55Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -665,7 +668,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1642
+    "parked": 1646
    },
    "cur": [],
    "ld": [
@@ -675,8 +678,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T15:34:29Z",
-    "ld": 2.05,
+    "at": "2026-12-27T15:37:33Z",
+    "ld": 2.09,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -690,30 +693,29 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-27T15:31:53Z",
-    "ld": 10.46,
+    "at": "2026-12-27T15:34:24Z",
+    "ld": 12.03,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     308.4,
+     308.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-2"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 17,
+   "n": 16,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 0,
    "parked": 16,
    "open": true,
    "mq": false,
-   "counted": "2026-12-27T15:25:29+00:00",
+   "counted": "2026-12-27T15:35:43+00:00",
    "by": {
     "app": {
      "n": 15,
@@ -721,7 +723,7 @@
      "open": true
     },
     "other": {
-     "n": 5,
+     "n": 4,
      "limit": 20,
      "open": true
     },
@@ -731,15 +733,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T15:34:51+00:00"
+   "at": "2026-12-27T15:37:55+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T15:34:51+00:00"
+   "at": "2026-12-27T15:37:55+00:00"
   }
  },
  "fw": {
-  "at": 1798385649,
+  "at": 1798385770,
   "s": [
    [
     "main",
@@ -1232,7 +1234,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798385666,
+  "at": 1798385875,
   "n": 5,
   "j": [
    [
@@ -1257,8 +1259,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 10:29 AM Message on GitHub",
-   "at": "2026-12-27T10:30:04-05:00"
+   "t": "Work session",
+   "at": "2026-12-27T10:37:57-05:00"
   },
   {
    "w": "Operator",
@@ -1294,6 +1296,15 @@
    "m": "opus",
    "e": "high",
    "t": "Work session \u2013 1 task",
+   "at": "2026-12-27T10:37:09-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
    "at": "2026-12-27T10:28:34-05:00"
   },
   {
@@ -1307,28 +1318,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-27T15:05:55Z",
-  "seconds": 22.0
+  "sent": "2026-12-27T15:29:44Z",
+  "seconds": 491.0
  },
- "inbox": [
-  {
-   "id": "c8123837383",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "How many half-started tasks have yet..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1336,13 +1335,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 10,
-  "lanes": 5,
+  "main": 9,
+  "lanes": 6,
   "total": 15,
-  "at": "10:34 AM",
+  "at": "10:38 AM",
   "why": "",
-  "at_iso": "2026-12-27T15:34:00+00:00",
+  "at_iso": "2026-12-27T15:38:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:38 AM ET</p></section>"
  }
 }

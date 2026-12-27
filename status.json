@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T13:34:40.830862+00:00",
+ "at": "2026-12-27T13:37:43.423226+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -45,7 +45,7 @@
    "task": "[review] Read T-13112, functions from settings",
    "model": "opus",
    "started": "2026-12-27T13:34:03.733Z",
-   "seconds": 37,
+   "seconds": 219,
    "finished": null,
    "effort": "high"
   },
@@ -54,7 +54,7 @@
    "task": "[review] Read T-13185, words kept whole",
    "model": "opus",
    "started": "2026-12-27T13:34:10.103Z",
-   "seconds": 30,
+   "seconds": 213,
    "finished": null,
    "effort": "high"
   },
@@ -63,12 +63,21 @@
    "task": "[review] Read T-13226, ten study widgets",
    "model": "opus",
    "started": "2026-12-27T13:34:16.848Z",
-   "seconds": 23,
+   "seconds": 206,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] Read T-13901 and T-13889, taps",
+   "model": "opus",
+   "started": "2026-12-27T13:37:34.864Z",
+   "seconds": 8,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x2, Idris",
+ "who": "Pernille x3, Idris",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -119,7 +128,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T13:34:00+00:00",
+  "read_at": "2026-12-27T13:37:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -172,7 +181,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T08:34:00-05:00",
+  "at": "2026-12-27T08:37:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -270,6 +279,16 @@
     "at": "2026-12-27T13:34:16.848Z",
     "o": "c",
     "task": "T-13226"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Make layers answer a tap when sizes were swiped",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T13:37:34.864Z",
+    "o": "c",
+    "task": "T-13901"
    }
   ],
   "src": "plan",
@@ -409,12 +428,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T13:34:40Z",
+  "at": "2026-12-27T13:37:43Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370560830
+    1798370563423
    ]
   },
   "nm": {
@@ -426,7 +445,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T13:34:40Z",
+  "at": "2026-12-27T13:37:43Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -439,12 +458,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 132,
+    "inline": 135,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1522
+    "parked": 1526
    },
    "cur": [],
    "ld": [
@@ -454,8 +473,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T13:33:52Z",
-    "ld": 0.47,
+    "at": "2026-12-27T13:37:41Z",
+    "ld": 0.91,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -506,15 +525,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T13:34:40+00:00"
+   "at": "2026-12-27T13:37:43+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T13:34:40+00:00"
+   "at": "2026-12-27T13:37:35+00:00"
   }
  },
  "fw": {
-  "at": 1798378408,
+  "at": 1798378650,
   "s": [
    [
     "main",
@@ -870,10 +889,17 @@
   "x": null
  },
  "ck": {
-  "at": 1798378480,
+  "at": 1798378663,
   "n": 5,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-13973",
+    0,
+    null,
+    1798378647
+   ]
+  ],
+  "wn": 1
  },
  "operators": [
   {
@@ -912,13 +938,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 1,
-  "total": 4,
-  "at": "8:34 AM",
+  "total": 5,
+  "at": "8:37 AM",
   "why": "",
-  "at_iso": "2026-12-27T13:34:00+00:00",
+  "at_iso": "2026-12-27T13:37:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:34 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:37 AM ET</p></section>"
  }
 }

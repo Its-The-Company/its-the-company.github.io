@@ -1220,6 +1220,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-27 12:27 PM ET** ((private)): The new Gallery no longer waits for an Investor's yes to be switched on: it goes on, and into the next TestFlight build, once the new front is in and our own widgets open on the new page; pictures of each visible part go on #503 as it lands; the Investors' comments come after.
 - **2026-12-27 1:36 PM ET** ((private)): The app is the product, not the individual widgets: each look builder writes down what the Builder couldn't do or made awkward, and the lessons become improvements to the app, ahead of new looks.
 - **2026-12-27 4:44 PM ET** ((private)): Yes to the QR code, the letters of a word and the wrapping row as drawn; build them. The picture from data (#2) was asked about, answered 4:45 PM, and waits for a yes.
+- **2026-12-27 5:41 PM ET** ((private)): Yes to a picture that comes with the data in an Image's From, as drawn; all four parts of the third set are now approved. It is built after the QR code (T-14114), which changes the same card.
+- **2026-12-27 6:02 PM ET** ((private)): Yes to all three as drawn: a map with countries filled, a piece that travels when it is tapped, a tap that opens the widget's Setup. The note on the map's outlines and disputed borders goes to the Investors before the outlines go in.
+- **2026-12-27 6:06 PM ET** ((private)): No more effort on changing single pieces of a script from the Builder: after the iPhone check that is running, T-14123, T-14124 and T-12828 are held. The Python layer is how any Python widget shows in the Builder. The company measures whether Claude uses more, or makes worse widgets, in Layers than in plain Python (T-14148), and posts it on #639.
 {% endraw %}
 
 </div>

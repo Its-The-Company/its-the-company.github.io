@@ -38,6 +38,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14109 a drawing gets the phone's time — built 12-27, Python tests only; next: a reader, the merge, a zone change on a phone.
+- T-0543 a project's Delete takes its keys — read 12-27 at d8e985b5c5, FIT, recorded; next: the merge; keys under an unlisted widget name stay.
 - T-4203 https hosts through Apple's TLS — a MacBook run naming a 17e ran on an 18 Pro; read the model in the log; the 17e run is owed.
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
 - T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.

@@ -42,8 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-25 T-12938 steer a look, 87f58d684b (copy). Lesson: count hard-to-read words in the states that aren't showing too
-- 12-25 T-10080 Setup tab look: nearly, 7 must mends. Lesson: look for the button that is in the code but not in the picture
 - 12-25 T-12830 where a move is set. Lesson: ask what the number means at the next count
 - 12-25 T-13111 one code editor. Lesson: count the taps on the way back
 - 12-25 T-13135 thirty looks. Lesson: check a drawn chart against its numbers; before "no task", read the task's board notes too
@@ -56,9 +54,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13555 Stage page settled. Lesson: look at every screen after the last edit
 - 12-26 T-13572 front to Stage. Lesson: read each caption against its picture; write down every form of a line that changes
 - 12-26 T-13573 how a maker publishes (copy). Lesson: hold a Send screen against the study's agreed words and decisions.md, not only the task
-- 12-26 T-13698: read the neighbour's plan before the last render
-- 12-26 T-13556 stage rules (copy). Lesson: a number only in the code isn't in the spec
-- 12-26 T-13709: work a claim out before drawing it
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
 - 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
@@ -66,6 +61,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-8083 last reading, signed. Lesson: bare `tools/merge.sh` rebases and tries the merge; its usage is `--help`
 - 12-27 T-8083 pictures, may merge. Lesson: check whether a mend's picture was taken before or after the tap it mends
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
+- 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
+- 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
 {% endraw %}
 
 

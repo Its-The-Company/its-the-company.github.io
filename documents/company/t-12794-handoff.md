@@ -630,7 +630,59 @@ The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, 
 - **Still owed by T-12794:** see START HERE below.
 - **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
   test files, all 171 screen test files and the changed app files.
-- **START HERE (December 27, 2:30 AM ET). The branch is on main 5562527f12 and waits only to land.** No app file changed since the
+- **START HERE (December 27, 3:50 PM ET). The change is on main (2243c24295, 2:37 AM). Maren looked at its pictures and one fault had
+  to be mended; the mend is in 2e78058f8d and 18c28ad670, both on `personal/a2`.**
+  - **The fault (Maren's verdicts "(a)").** Weather just added to a new Small widget was drawn over the first text and over its own
+    credit, "Data from MET Norway", which CC BY 4.0 asks for.
+  - **The mend.** A new Value whose data is words is placed by the size its sample draws, not by a short number's. It may go to a side
+    when the middle column has no room. Any layer the app places ends above the credit, with half a line to spare. A Value that stood
+    there before Choose data is placed again in the same step (one Undo) when its new words would lie on a layer or on the credit; one
+    that a person moved to a side stays where it is. It is measured in its own width and height when it has them; with no better spot it
+    keeps its place; the shape or picture it stood in doesn't count as in its way, but words always do, touched before or not.
+  - **No room at all, decided on purpose:** on a widget with a credit the layer goes where it covers the least of the other layers,
+    not the credit (at the largest accessibility text sizes Small can't hold both, and it may touch it). Without a credit it goes to
+    the middle, as before.
+  - **Not covered:** a layer that already stood low before the weather was added isn't moved; components; the round Lock Screen size,
+    whose circle cuts the credit wherever a layer is; a Value whose data is switched in its "Shows" menu; a layer a person drags.
+  - **In the same commit:** N1, 12 points over the first thing in an open layer's settings (`BuilderLayerRow.swift`), and N3,
+    which-three-tests-3 no longer repeats -2 (`BuilderListWhichSeenUITests`).
+  - **Seen red without the mend:** MacBook job J-20261227-1202-land-chk-a5ab71-4-465fb8, the canvas tests on 6961422d0e's app: four weather tests of
+    `BuilderCanvasPlaceTests` failed at the fault (a new Weather Value 134 points down in Small where the credit starts at 110, and on
+    the first text; a Value fed later; no room; a Text added after the weather). The class's other 18 tests passed.
+  - **Green with it, on the app code of 18c28ad670:** job J-20261227-1344-land-chk-a5ab71-2-59a11c (236a456ab3), 16 classes: 318 tests, 1 skipped
+    (`BuilderTestRunTests/testTheKeyboardStaysAwayOnceATestRuns`), 2 failed. Both were faults of the tests: one compared the saved file
+    by the order of its keys, one measured the widget before the weather had drawn. Corrected (4f5086659c, `T-12794-green`), and the
+    whole class `BuilderCanvasPlaceTests` ran again: job J-20261227-1509-land-chk-a5ab71-3-041994, 27 tests, 0 failures. The no-room
+    rule has its green test now. Python 3.13: `test_ready_forecast` (41 tests), `test_ready`, `test_ready_time` and `test_ready_sun` green.
+  - **Which of the second mend's tests were seen red:** M3's and M4's, as they are in this branch, on the app before them (4b3b71be62; the
+    copy that ran is fd8e23bdc3, branch `T-12794-red`), job J-20261227-1526-land-chk-a5ab71-4-03d516.
+    `testAValueTouchingTheWordsGivenTheWeatherIsOffThem`: Weather lay on the words in Small, Medium and Large.
+    `testAValueAloneGivenTheWeatherIsOffTheRefreshButton`: it lay on the refresh button in Small. **Not seen red:** the three tests of M1 and M2 (`testAValueWithItsOwnWidthGivenTheWeatherIsOffTheWords`,
+    `testAValueGivenDataWithNoRoomStaysWhereItWas`, `testAValueInACircleStaysInItWhenItIsGivenData`). They want 2e78058f8d's
+    app: commit d3b0c37185, branch `T-12794-red12`, has it with today's tests. It waited 20 minutes for the MacBook, got no turn by
+    3:48 PM and never ran. All three are green on the mend.
+  - **On the iPhone 17e:** none of the ten owed tests has run. Every ask on December 27 waited for the Mac mini's processor (0% idle at 2:50
+    PM) and its one Xcode lock, and was stopped or turned away. Still owed, in this order:
+    `BuilderValueNoDataSeenUITests/testTheFourRowsLight` and `testTheFourRowsDark`, then `BuilderListWhichSeenUITests`'
+    `testNoListAndOneTestLight`, `...Dark`, `testDatesLight`, `...Dark`, `testThreeTestsAndOnNowLight`, `...Dark`,
+    `testOrderAndDailyLight` and `...Dark`. They are also the first run of N1's space and N3's picture: check there that Choose data and
+    Add a place are still in sight before a scroll. Run `xcodegen generate` in `pywidget/ios` first (a new file).
+  - **The MacBook's four picture jobs on 2243c24295, iPhone 18 Pro, all passed:** J-20261227-0237-xc-test (6 tests), -2 (4), -3 (4) and
+    -4 (3). They show the app before this mend.
+  - **Clocks, for the finishing commit:** on d64fa7ce6f, Python 3.13, 10:32 AM ET December 27, `test_list_which`, `test_ready_time`,
+    `test_ready_forecast`, `test_ready_sun` and `test_value_written`: 150 tests, all green. Midnight and both clock changes are held
+    with a fixed clock for Now, Days, Weather, Sun and Moon, and each test a List can make on the time or the day. No gap found.
+  - **Read:** Pernille read the mend three times on December 27. She found four Mediums, all mended here: a Value with a width of its own
+    (M1), one in a circle (M2), one that already touched the words (M3), and one alone under the refresh button (M4). Her third reading:
+    nothing must be mended before it lands. Her findings: `/Volumes/SANDISK SSD/company-scratch/T-12794-pernille/findings-credit-1227.md`.
+  - **Low, open, none mended, each on the board:** L3 (finding a spot is slow in a crowded Large or extra large) on T-12438; L4 (the
+    credit can arrive under a layer already there) on T-14046; L6 to L9 on T-14094. L6: a Value with a symbol or words beside it can jump when it is given a number, for one with no
+    measured size is taken as 96 points wide (`fedOffOthers` in `BuilderCanvasModel.swift`; with no measured size, move it only for the
+    credit). L7: a badge 14 points high or less doesn't hold a Value. L8, for Maren's eye: Weather in a 70-point circle in Small goes 22
+    points left, to miss the refresh button. L9: a comment 147 characters long at `BuilderLayerStyle.swift` 397.
+  - **The review record is made:** e640d1d451, a pass, for 18c28ad670. Any further change under `pywidget/` on this branch needs a new one.
+  - **Owed:** the ten iPhone 17e tests named above, new pictures of Weather just added for Maren's page, then the finishing commit.
+- **As it was on December 27, 2:30 AM ET. The branch was on main 5562527f12 and waited only to land.** No app file changed since the
   11:40 PM lines below, which still hold but for the main they name. The replay had no conflict, and the app patch is line for line
   the one Pernille read, so her record still counts.
   - **Unit classes, green on main d66f6f195a (f431d56c32):** job J-20261227-0159-land-chk-a5ab71-6-02059e on the MacBook, 73 classes

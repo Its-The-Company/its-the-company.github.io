@@ -80,7 +80,7 @@ Not on main: a block document, a catalog, a compiler, the canvas view, the code 
 
 ## 3. Decision
 
-1. **A design file per Builder output**, `blocks/<output>.blocks.json`: JSON holding block names from one catalog and typed settings, never code or expressions (section 4). The project's `pywidget.json` names it and keeps the Builder's fingerprints under the `builder` key ADR-012 reserved (section 4.3).
+1. **A design file per Builder output**, `blocks/<output>.blocks.json`: JSON holding block names from one catalog and typed settings, never code or expressions (section 4; since T-9946 one list of formulas, section 28). The project's `pywidget.json` names it and keeps the Builder's fingerprints under the `builder` key ADR-012 reserved (section 4.3).
 2. **One catalog** in Python, `pywidget_builder.catalog`: one row per block, read by the palette, the settings form, the style panel, the compiler and the tests (section 5).
 3. **The compiler is Python and runs in the app's own interpreter** on the device, on the app's one run queue (ADR-007 s4.2). It builds the output's view file from `ast` nodes, never by pasting text, so no setting can become code (ADR-006 s4). The same document, compiler and runtime always give the same bytes (section 6).
 4. **What runs is the compiled file**, the same file in the preview and on the Home Screen: the preview runs it in the app; the widget runs it in the widget or the app by ADR-007's rule. The keys that tie a drawn piece to its block are written into that file, not added on preview runs (section 6). A Builder widget is a normal widget with a normal view tree (ADR-002); there is no Builder-only format or renderer.
@@ -115,7 +115,7 @@ Shown in reading order; the file itself is written with sorted keys (below).
 ```
 
 - **Blocks**: `id` (a lower-case UUID the app writes once, unique within the document; the compiler writes it as the node's ADR-002 `k`, section 6, and it is BuilderComponent's id today), `block` (a catalog name), `title` (optional: the person's own name for the piece, text of at most 80 scalars, shown in the Layers list and in the block's comment in the compiled file; absent, the catalog's label is used), `set` (its settings), `look` (style rows, section 14), `show_on` (the widget sizes it draws at; absent means all), `children` (container blocks only), `corner` (pieces in the root layer's corner slot only; `BuilderCorner`'s four raw values). Every block that enters a document as a copy (a component or a Gallery View part inserted, a block duplicated, a paste) gets fresh ids for itself and every block inside it, so the same component inserted twice gives two sets of ids, and each `k` in the compiled tree names one block (tap-select and the line map rely on it).
-- **Values are typed by the catalog row**, never free: text (at most 500 scalars, no control characters, no lone surrogates), integer and number (finite, within the row's range; `true` and `false` are neither), bool, one of a closed list, a theme role or a colour (`#rrggbb` with an optional dark variant; since T-13057, minor 50, it may keep the theme role it was, as `{"role", "color", "dark"}`: the colour is drawn, and the role gives only its strength in Tinted and Clear), an SF Symbol name from the bundled list, a date, a `bind` name (one of the output's `bind` names in `pywidget.json`, ADR-012 s4), an action (ADR-011's value, read by its reader), an asset path inside the project's `assets/`. **No value is code, a formula or an expression** (ADR-006 13.3 item 2). A value that changes at run time comes only from a `bind` name, so every dynamic value is bound to a named output of a data function (#325 c6982170889).
+- **Values are typed by the catalog row**, never free: text (at most 500 scalars, no control characters, no lone surrogates), integer and number (finite, within the row's range; `true` and `false` are neither), bool, one of a closed list, a theme role or a colour (`#rrggbb` with an optional dark variant; since T-13057, minor 50, it may keep the theme role it was, as `{"role", "color", "dark"}`: the colour is drawn, and the role gives only its strength in Tinted and Clear), an SF Symbol name from the bundled list, a date, a `bind` name (one of the output's `bind` names in `pywidget.json`, ADR-012 s4), an action (ADR-011's value, read by its reader), an asset path inside the project's `assets/`. **No value is code, a formula or an expression** (ADR-006 13.3 item 2); since T-9946 one list beside the blocks, `formulas`, holds formulas (section 28). A value that changes at run time comes only from a `bind` name, so every dynamic value is bound to a named output of a data function (#325 c6982170889).
 - **Read strictly.** The bytes are UTF-8 and nothing else: a file that doesn't decode as UTF-8, or that starts with a byte order mark (`EF BB BF`), is unreadable. Both readers decode first and parse the text after (Python's `json.loads` and Swift's `JSONSerialization` would otherwise take UTF-16 or UTF-32 bytes, and Python's would take a BOM), so a file in another encoding never reaches the JSON parser. Unknown keys, a key repeated in one object, an unknown block, a block `id` used twice, a wrong type (a bool where an integer or number belongs, a string holding a lone surrogate, written as a `\ud800`-style escape) or a value out of range make the file unreadable, with one plain message naming the block ("The block “Weather icon” has a size the Builder can't use.", DRAFT). These rules are also what a design file changed outside the app must pass to be kept (section 9, Q2 B). A `catalog` or `version` newer than the app's is refused with ADR-012's `newer_format` words for the part (`formats.blocks`). Additive within a catalog major: a new block or setting raises the catalog's minor and an older app refuses only documents that use it.
 - **Older versions.** The app keeps a reader for every `version` and `catalog` it ever wrote (1.0 has one of each). An older document is read by its own reader and shown as it is; it is rewritten in the current version only when the person next changes it in the Builder, in the same save that compiles its view again, so opening or listing a project never rewrites it. A change that the newer reader can't read forward is a new major, and the step that makes it writes its migration with a golden test per old fixture.
 - **Canonical bytes, one writer.** Python makes the bytes: `pywidget_builder` serializes the document with sorted keys, two-space indent (T-4477 round 3: a Shape's own `points` on one line, about 14 bytes a point where the indent cost up to 120), UTF-8 (not ASCII escapes) and a final newline, so its bytes change only when its content does. Swift holds the document while the person edits and sends it as JSON to each compile run; it never serializes the file itself. `ProjectStore` writes the bytes the run returns, unchanged, in one atomic replace (section 6, "When it runs"). Swift's reader only reads, by the same strict rules, and step 1's shared fixture table keeps the two readers agreeing. The fingerprint (4.3) relies on this. The one file the app fingerprints without having written it is a design file kept from outside the app (section 9, case 2), whose bytes stay as its owner left them until the next Builder edit.
@@ -704,7 +704,8 @@ typed value in one of two forms:
 The fixed setting stays in `set` or `look`, and is what a missing value draws. The marked rows are numbers: in the looks
 `padding` and its four edges, `width`, `height`, `corners`, `opacity`, `x`, `y`, `font_size` and `rotation`; in a Shape
 `line_width`, `corner_radius`, `sides`, `start` and `end`. **No value is code, a formula or an expression**, as s4.1
-says: a record holds names and numbers and no operator. Computed values (plan F9) stay out.
+says: a record holds names and numbers and no operator. Computed values (plan F9) are the design's `formulas`, section 28;
+a record may name one.
 
 ### 27.2 What is refused
 
@@ -773,6 +774,27 @@ adds it, as `by_size` is.
   shared table therefore has no case of the second; `test_follow.py` has.
 - Still to come from the design's list for this section: the Repeat's names and share ends, Components made of layers,
   and ADR-002's share frame and Text runs.
+
+## 28. Amendment of 2026-12 (T-9946): small formulas
+
+Source: what the Investors asked (an Investor, #503 c7770468508 and c7755192748; an Investor, #547 c7937778690) and the design
+[`pywidget/docs/design/builder-formulas.md`](builder-formulas.html) (T-11774), whose "Settled" part holds every rule. Pernille; written 2026-12-25, joined 2026-12-26.
+
+**A setting is never code or a formula. One list, `formulas`, holds formulas in the closed language of builder-formulas.md, read
+only by our own reader.** That amends s4.1 and leaves the rest of it as it was: a block still names a value, and the name may be
+a formula's.
+
+- **The file.** `"formulas": [{"name", "title", "formula"}]`, optional, at the top, since the catalog minor `FORMULAS_SINCE` in catalog.py. A wrong
+  shape, a name given twice, a circle or a formula that can't be read is `bad_formulas`. Swift reads the shape alone; Python reads
+  the formula at each compile. An older app answers `bad_key` and leaves the file as it is.
+- **The view.** The compiler writes each formula as calls of `pywidget_ui._formula`: no `eval`, no attribute read, no name from
+  the formula but as a quoted word. A run works them out after the data function and the saved settings, and puts each answer
+  beside the data under its name, so everything that reads a name reads a formula. A formula wins over data of its name.
+- **What says no.** The Gallery refuses a shared design with formulas (`community.REFUSED_TOP_KEYS`; ADR-006 stands). Edit with AI
+  keeps the list as it is and writes none. A preview that runs no code of a project draws none of the answers.
+- **A tap.** A Button that changes a saved value a formula reads has `"draws": true` in the document's `actions`: the rule saves,
+  and the answer needs a run. The app reads the mark with T-11891; until then such a widget shows the new answer at its next run.
+- **What this step leaves.** No screen writes a formula yet: that is step 4 of the design (its section 7).
 {% endraw %}
 
 </div>

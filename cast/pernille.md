@@ -42,7 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13283 and T-13185 read — 12-27 at 246895fb99, CHANGES (one High: memory per Text), no record; next: Idris's mend, a phone reading.
 - T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
 - T-12937 memory of glows and effects — read 12-26, the conclusion holds, 0.2 MiB at most; many layers not read.
-- T-4203 https hosts through Apple's TLS — built 12-26, aa644fb319, no Swift run; next: the MacBook run, the table, a reader.
 - T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).
 - One branch behind Layouts — T-13461, T-13465, T-12676, T-8777, 12-26, PASS, not recorded; next: Layouts on main, the rebase, the record.
 - T-13461 a backup names what it leaves out — mend 9f0624e4ed read 12-26, sound by reading, no record; next: the settle on main, a read of the join, the record.

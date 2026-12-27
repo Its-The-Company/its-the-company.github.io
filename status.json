@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T14:17:19.136768+00:00",
+ "at": "2026-12-27T14:20:22.299128+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,72 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "maren",
+   "task": "[review] T-8083, last reading before its merge",
+   "model": "opus",
+   "started": "2026-12-27T14:17:49.473Z",
+   "seconds": 152,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-13901 with T-13889, joined, mended and run",
+   "model": "opus",
+   "started": "2026-12-27T14:17:56.090Z",
+   "seconds": 146,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-13226, ten study widgets joined and seen",
+   "model": "opus",
+   "started": "2026-12-27T14:18:03.413Z",
+   "seconds": 138,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-12942, an animation's dark fill, finished",
+   "model": "opus",
+   "started": "2026-12-27T14:18:08.109Z",
+   "seconds": 134,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-13646 and T-12834, two Edit with AI faults",
+   "model": "opus",
+   "started": "2026-12-27T14:18:13.992Z",
+   "seconds": 128,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-8655, a widget's place in Edit Widget",
+   "model": "opus",
+   "started": "2026-12-27T14:18:20.309Z",
+   "seconds": 121,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-13007, smoother patterns",
+   "model": "opus",
+   "started": "2026-12-27T14:18:26.756Z",
+   "seconds": 115,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Maren, Idris x4, Pernille x2",
  "recent": [
   {
    "name": "idris",
@@ -101,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-27T09:02:45.228093-05:00"
   },
-  "read_at": "2026-12-27T14:17:00+00:00",
+  "read_at": "2026-12-27T14:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -147,7 +211,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -156,7 +220,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-27T09:10:00-05:00",
+   "at": "2026-12-27T09:17:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -166,7 +230,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T09:17:00-05:00",
+  "at": "2026-12-27T09:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -183,25 +247,36 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Maren",
+   "state": "running",
+   "task": "[review] T-8083, last reading before its merge",
+   "model": "opus",
+   "since": "2026-12-27T14:17:49.473Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-13901 with T-13889, joined, mended and run",
+   "model": "opus",
+   "since": "2026-12-27T14:17:56.090Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-13226, ten study widgets joined and seen",
+   "model": "opus",
+   "since": "2026-12-27T14:18:03.413Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
    "model": null,
    "since": null,
    "next": []
@@ -221,18 +296,81 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Maren",
+    "k": "review",
+    "t": "Finish the Code view: keyboard, console and Run button",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:17:49.473Z",
+    "o": "c",
+    "task": "T-8083"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Make layers answer a tap when sizes were swiped",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:17:56.090Z",
+    "o": "c",
+    "task": "T-13901"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Prove the study's one-phone widgets for the Gallery",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:18:03.413Z",
+    "o": "c",
+    "task": "T-13226"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Give an animation's fills a dark color",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:18:08.109Z",
+    "o": "i",
+    "task": "T-12942"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Stop Claude's work when its project was renamed in Files",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:18:13.992Z",
+    "o": "c",
+    "task": "T-13646"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Choose a widget's place in Edit Widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:18:20.309Z",
+    "o": "i",
+    "task": "T-8655"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Raise the frame rate of the patterns",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T14:18:26.756Z",
+    "o": "i",
+    "task": "T-13007"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -370,24 +508,31 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T14:17:03Z",
+  "at": "2026-12-27T14:19:54Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370583402
+    1798370574769
+   ],
+   "T-13112": [
+    "testing",
+    "MacBook \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-11993": "Give the UX tests the key for AI goals"
+   "T-11993": "Give the UX tests the key for AI goals",
+   "T-13112": "Make a Python function from a layer's setting"
   },
   "wk": {
    "T-11993": "Odalys",
+   "T-13112": "Idris",
    "T-13805": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-27T14:17:03Z",
+  "at": "2026-12-27T14:19:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -400,12 +545,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 174,
+    "inline": 177,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1565
+    "parked": 1568
    },
    "cur": [],
    "ld": [
@@ -415,8 +560,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T14:17:04Z",
-    "ld": 0.79,
+    "at": "2026-12-27T14:19:35Z",
+    "ld": 1.17,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -430,15 +575,18 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-27T14:14:24Z",
-    "ld": 2.21,
+    "at": "2026-12-27T14:19:19Z",
+    "ld": 4.74,
     "c": 12,
-    "sb": 0,
+    "sb": 2,
     "dk": [
-     313.1,
+     312.9,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
+    ]
    }
   }
  },
@@ -468,15 +616,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T14:17:19+00:00"
+   "at": "2026-12-27T14:20:22+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T14:17:13+00:00"
+   "at": "2026-12-27T14:20:22+00:00"
   }
  },
  "fw": {
-  "at": 1798381006,
+  "at": 1798381127,
   "s": [
    [
     "main",
@@ -544,8 +692,8 @@
    [
     "main",
     "T-13185/Idris",
-    "review",
-    1798364302,
+    "merging",
+    1798381112,
     [],
     0,
     0
@@ -587,11 +735,11 @@
    [
     "main",
     "T-13112/Idris",
-    "review",
-    1798364662,
+    "merging",
+    1798381108,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -651,7 +799,7 @@
     "a",
     "T-11765/Odalys",
     "building",
-    1798380307,
+    0,
     [],
     0,
     0
@@ -660,7 +808,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    1798355898,
+    0,
     [],
     0,
     0
@@ -668,7 +816,7 @@
   ],
   "mh": [
    1,
-   1798380708,
+   1798381112,
    0
   ],
   "pr": 1,
@@ -855,10 +1003,35 @@
   "x": null
  },
  "ck": {
-  "at": 1798381023,
+  "at": 1798381194,
   "n": 5,
-  "j": [],
-  "wn": 0
+  "j": [
+   [
+    "T-13567",
+    2,
+    3,
+    1798381115
+   ],
+   [
+    "T-13112",
+    2,
+    2,
+    1798381115
+   ],
+   [
+    "T-12106",
+    0,
+    null,
+    1798381121
+   ],
+   [
+    "T-13185",
+    0,
+    null,
+    1798381139
+   ]
+  ],
+  "wn": 2
  },
  "operators": [
   {
@@ -907,13 +1080,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 7,
   "lanes": 2,
-  "total": 2,
-  "at": "9:17 AM",
+  "total": 9,
+  "at": "9:20 AM",
   "why": "",
-  "at_iso": "2026-12-27T14:17:00+00:00",
+  "at_iso": "2026-12-27T14:20:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:17 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 2 sessions \u00b7 as of 9:20 AM ET</p></section>"
  }
 }

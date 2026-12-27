@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T20:38:51.853119+00:00",
+ "at": "2026-12-27T20:42:23.799614+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13214, looks 14 16 19 20 24 28",
    "model": "opus",
    "started": "2026-12-27T17:25:11.147Z",
-   "seconds": 11620,
+   "seconds": 11832,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-8083, does Find hang too (opus, high)",
    "model": "opus",
    "started": "2026-12-27T18:56:16.795Z",
-   "seconds": 6155,
+   "seconds": 6367,
    "finished": null
   },
   {
@@ -39,7 +39,7 @@
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 11608,
+   "seconds": 11820,
    "finished": null,
    "effort": "high"
   },
@@ -48,7 +48,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 1853,
+   "seconds": 2065,
    "finished": null,
    "effort": "high"
   },
@@ -57,7 +57,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 1151,
+   "seconds": 1363,
    "finished": null,
    "effort": "high"
   },
@@ -66,12 +66,21 @@
    "task": "[design] T-14091, keep a Text's words in sight (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:25:49.312Z",
-   "seconds": 782,
+   "seconds": 994,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-13208, join the finished looks (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T20:39:10.685Z",
+   "seconds": 193,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Wrenna, Maren",
+ "who": "Idris x4, Wrenna, Maren, Pernille",
  "recent": [
   {
    "name": "pernille",
@@ -155,7 +164,7 @@
    "of": 3,
    "read_at": "2026-12-27T14:36:57.663216-05:00"
   },
-  "read_at": "2026-12-27T20:39:00+00:00",
+  "read_at": "2026-12-27T20:42:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -265,7 +274,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T15:39:00-05:00",
+  "at": "2026-12-27T15:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -309,17 +318,18 @@
    "effort": "high"
   },
   {
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-13208, join the finished looks (opus, high)",
+   "model": "opus",
+   "since": "2026-12-27T20:39:10.685Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
    "model": null,
    "since": null,
    "next": []
@@ -393,6 +403,16 @@
     "at": "2026-12-27T20:25:49.312Z",
     "o": "c",
     "task": "T-14091"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Build the glass, engine, photo and gold looks",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T20:39:10.685Z",
+    "o": "c",
+    "task": "T-13208"
    }
   ],
   "src": "plan",
@@ -462,19 +482,19 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "A component that holds an Animation can now be placed many times while its pictures are saved...",
+    "at": "2026-12-27T15:39:00-05:00"
+   },
+   {
+    "w": "Idris",
+    "t": "When Edit with AI changes a file while you have an edit that isn't saved, the Builder no longer...",
+    "at": "2026-12-27T15:39:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "When a widget's background fades from one color to another, the new Gallery's first screen...",
     "at": "2026-12-27T15:29:00-05:00"
-   },
-   {
-    "w": "Pernille+idris",
-    "t": "a widget can keep a person's own changes to the pieces their Python script draws, and finds them...",
-    "at": "2026-12-27T15:20:00-05:00"
-   },
-   {
-    "w": "Maren+pernille",
-    "t": "when a change to a piece of a script isn't drawn, the app says why in words anyone understands,...",
-    "at": "2026-12-27T15:20:00-05:00"
    }
   ],
   "count": {
@@ -484,8 +504,16 @@
    "you": 23
   },
   "fin": {
-   "n": 17,
+   "n": 19,
    "rows": [
+    [
+     "T-11849",
+     "Let a component hold an..."
+    ],
+    [
+     "T-13515",
+     "Keep the pictures an unsaved..."
+    ],
     [
      "T-13567",
      "Build the front with a cover"
@@ -501,14 +529,6 @@
     [
      "T-12833",
      "The AI finds every widget..."
-    ],
-    [
-     "T-13889",
-     "Forget a taken-back pick-up..."
-    ],
-    [
-     "T-13901",
-     "Make layers answer a tap..."
     ]
    ]
   }
@@ -552,7 +572,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T20:38:51Z",
+  "at": "2026-12-27T20:42:23Z",
   "s": {
    "T-8655": [
     "mergetest",
@@ -580,6 +600,8 @@
    "T-8655": "Idris",
    "T-14054": "Idris",
    "T-8083": "Idris",
+   "T-11849": "Pernille",
+   "T-13515": "Idris",
    "T-13567": "Maren",
    "T-12826": "Pernille",
    "T-13107": "Maren",
@@ -589,13 +611,11 @@
    "T-12926": "Pernille",
    "T-13007": "Pernille",
    "T-13869": "Operator",
-   "T-12834": "Idris",
-   "T-13646": "Idris",
-   "T-14009": "Idris"
+   "T-12834": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-27T20:38:51Z",
+  "at": "2026-12-27T20:42:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -604,7 +624,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 19
+    "parked": 17
    },
    "m": {
     "checking": null,
@@ -613,7 +633,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1947
+    "parked": 1950
    },
    "cur": [],
    "ld": [
@@ -623,7 +643,7 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T20:39:20Z",
+    "at": "2026-12-27T20:41:58Z",
     "ld": 3.9,
     "c": 8,
     "sb": 1,
@@ -681,15 +701,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T20:38:51+00:00"
+   "at": "2026-12-27T20:42:23+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T20:38:51+00:00"
+   "at": "2026-12-27T20:42:23+00:00"
   }
  },
  "fw": {
-  "at": 1798403921,
+  "at": 1798404082,
   "s": [
    [
     "main",
@@ -734,7 +754,7 @@
     1798401757,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -748,8 +768,8 @@
    [
     "main",
     "T-13207/Pernille",
-    "building",
-    1798391021,
+    "held",
+    1798403961,
     [],
     0,
     0
@@ -757,8 +777,8 @@
    [
     "main",
     "T-13208/Pernille",
-    "held",
-    1798399086,
+    "building",
+    1798403926,
     [],
     0,
     0
@@ -815,15 +835,6 @@
     [],
     0,
     1
-   ],
-   [
-    "main",
-    "T-11849/Wrenna",
-    "merging",
-    1798400050,
-    [],
-    0,
-    0
    ],
    [
     "main",
@@ -900,7 +911,7 @@
   ],
   "mh": [
    1,
-   1798403717,
+   1798403979,
    0
   ],
   "pr": 1,
@@ -970,7 +981,10 @@
    "",
    0,
    [],
-   null
+   [
+    "T-8655",
+    1798404091
+   ]
   ],
   "m": [
    [
@@ -1192,15 +1206,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798403931,
+  "at": 1798404143,
   "n": 5,
   "j": [
-   [
-    "T-8655",
-    2,
-    4,
-    1798403371
-   ],
    [
     "T-12386",
     2,
@@ -1212,9 +1220,15 @@
     2,
     0,
     1798403855
+   ],
+   [
+    "T-13569",
+    0,
+    null,
+    1798404025
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1300,13 +1314,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 6,
-  "total": 12,
-  "at": "3:39 PM",
+  "total": 13,
+  "at": "3:42 PM",
   "why": "",
-  "at_iso": "2026-12-27T20:39:00+00:00",
+  "at_iso": "2026-12-27T20:42:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:39 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:42 PM ET</p></section>"
  }
 }

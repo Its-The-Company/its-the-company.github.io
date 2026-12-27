@@ -59,9 +59,9 @@ Also here:
 
 ## What a later task has to do
 
-- **T-12826, the design file (task 4):** keep the changes and the fingerprints; close points 10 and 11 in matching.md first; decide where the secret behind the fingerprints is kept, and that no export carries it; add the calls listed under "What a later task adds" in recording.md and "The lines a later task adds" in settings.md; give the reason `not_drawn` a sentence, since none of Maren's five fits.
+- **T-12826, the design file (task 4):** keep the changes and the fingerprints; close points 10 and 11 in matching.md first; decide where the secret behind the fingerprints is kept, and that no export carries it; add the calls listed in recording.md and "The lines a later task adds" in settings.md; give the reason `not_drawn` a sentence, since none of Maren's five fits. **Written on 25 December:** the design file ([design-file.md](design-file.html)), the changes on the running widget, the preview's places on the Python side, and a draft of the sentence for Maren (screens). Owed: the Swift half of the preview's places, and a look on an iPhone.
 - **`_pwbridge.calls()` in C and its Swift half.** Without them the preview of Edit with AI has no places.
-- **A lock on starting a recording**, if two threads can ever start one at once.
+- ~~A lock on starting a recording~~: done on 25 December. When two threads begin at once, one goes on and the other is refused ([recording.md](recording.html)).
 
 ## What was not checked
 
@@ -69,7 +69,7 @@ Also here:
 - **Edit with AI itself.** Our own AI helpers wrote the scripts and the edits.
 - **A second reader of the matches.** One person judged each blind run.
 - **The app's own Python, 3.15.1.** The 104 tests of the three parts pass on 3.13. On the Mac's 3.15.0 all passed too: matching's 53 on the last code, the other 51 on code that hasn't changed since. On 3.9 they ran in part. The blind test and the other numbers here are from 3.13.
-- **The full set of host tests** on this branch. It never got its turn on the Mac today; it runs when the branch lands.
+- **The full set of host tests** on this branch, in one run. On 25 December the bridge suite passed whole (885 tests, on 3.13 and on 3.9); everything runs together when the branch lands.
 - **Rewrites** with the mended code, in a blind test. In the first run's scripts almost nothing is carried over after a rewrite, and the person is asked.
 {% endraw %}
 

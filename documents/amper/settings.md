@@ -2,7 +2,7 @@
 layout: "default"
 title: "A person&#x27;s changes on a finished drawing"
 section: "documents"
-description: "T-12795, Pernille, 24 December 2026. Task 2 of any-python-to-layers.md, by section 3 of its rules. The code is pywidget_ui/_restyle.py; its test is tests/dsl/test_restyle.py. No app or widget uses it yet."
+description: "T-12795, Pernille, 24 December 2026. Task 2 of any-python-to-layers.md, by section 3 of its rules. The code is pywidget_ui/_restyle.py; its test is tests/dsl/test_restyle.py. Since T-12826 the running widget draws with\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/settings.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/python-pieces/settings.md</code></span></div><h1>A person's changes on a finished drawing</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
@@ -11,7 +11,7 @@ description: "T-12795, Pernille, 24 December 2026. Task 2 of any-python-to-layer
 <div class="doc-body" markdown="1">
 
 {% raw %}
-T-12795, Pernille, 24 December 2026. Task 2 of [any-python-to-layers.md](any-python-to-layers.html), by section 3 of its [rules](rules.html). The code is `pywidget_ui/_restyle.py`; its test is `tests/dsl/test_restyle.py`. No app or widget uses it yet.
+T-12795, Pernille, 24 December 2026. Task 2 of [any-python-to-layers.md](any-python-to-layers.html), by section 3 of its [rules](rules.html). The code is `pywidget_ui/_restyle.py`; its test is `tests/dsl/test_restyle.py`. Since T-12826 the running widget draws with it ([design-file.md](design-file.html)); no screen offers it yet.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:599px" markdown="1">
@@ -61,6 +61,8 @@ By reading `TreeView.swift`, and in the test's own account of what reaches a pie
 9. **A loop's texts all get the same words.** In 120 of 424 text places the code changes the words, and the panel must say so first.
 
 ## The lines a later task adds
+
+T-12826 has added them since, in another form. What the code does now is in [design-file.md](design-file.html).
 
 I ran these in a copy of the package. A design with two changes on its Python layer drew them, and left out a wrong third and logged it, with and without the runtime's own `Recording` on. All of `test_python_layer.py` passes there (95 tests, 1 skipped). Only one `Recording` can be on, and a design's Python can hold another design's: without the `if` in line 1, 5 of the 95 failed.
 
@@ -196,12 +198,12 @@ A sentence claims what the matching compared and no more. The last column says w
 </div>
 
 
-### The log's lines (`_layer.py`): go in when T-12826 is on main
+### The log's lines (`_layer.py`)
 
-These lines aren't on main yet, so no code here has the new ones. A line in the log has no full stop at its end unless a sentence from the tables above follows it. "habits.py", "draw()" and "a text" stand for the real file, layer and piece.
+In the code since 27 December (T-12826): `_layer.py` writes them, and `_restyle.left_out` has the settings and the kinds in words. A line in the log has no full stop at its end unless a sentence from the tables above follows it. "habits.py", "draw()" and "a text" stand for the real file, layer and piece.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 5: The log&#x27;s lines (_layer.py): go in when T-12826 is on main, scrolls sideways" style="--tw:960px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: The log&#x27;s lines (_layer.py), scrolls sideways" style="--tw:960px" markdown="1">
 
 | Old | New | When it shows |
 |---|---|---|
@@ -221,12 +223,12 @@ These lines aren't on main yet, so no code here has the new ones. A line in the 
 </div>
 
 
-The refusal "With this change added, a widget can't show this drawing." covers a drawing that is too large as well there. If the code can tell that case apart, it says "With this change added, the drawing is too large for a widget."
+A drawing that gets too large says "With this change added, the drawing is too large for a widget." instead of "With this change added, a widget can't show this drawing."
 
-**The kinds, in words.** Today the log prints the code's own name, such as "a VStack" or "a Image".
+**The kinds, in words.** The log printed the code's own name before, such as "a VStack" or "a Image".
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The log&#x27;s lines (_layer.py): go in when T-12826 is on main, scrolls sideways" style="--tw:526px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: The log&#x27;s lines (_layer.py), scrolls sideways" style="--tw:526px" markdown="1">
 
 | In the code | In the log |
 |---|---|
@@ -246,7 +248,7 @@ The refusal "With this change added, a widget can't show this drawing." covers a
 
 ### A script whose pieces can't be told apart
 
-This is the last row of the log's table. No piece has a place in the preview of Edit with AI until `_pwbridge.calls()` exists, on Python before 3.11, in one chain of hundreds of calls, and in code run from a text. The line belongs in `_Layer.changed`, before the changes are put on: the layer has changes, and `place_of` gives nothing for every piece. Nothing on main can reach that yet.
+This is the last row of the log's table. No piece has a place in the preview of Edit with AI until `_pwbridge.calls()` exists, on Python before 3.11, in one chain of hundreds of calls, and in code run from a text. `_PythonFile.changed` writes the line before the changes are put on, when the layer has changes and `place_of` gives nothing for every piece.
 
 The screens to come need two more, for the same trouble:
 
@@ -257,7 +259,6 @@ The screens to come need two more, for the same trouble:
 
 - The pictures of 20 changed scripts on the Simulator, before and after. Not run. First: a weight over a `bold()`, a one-colour symbol, a round gauge with a new size, a gradient behind a coloured text.
 - A second reader for the code. (Maren has read the refusals and notes: see [her words](#marens-words).)
-- The [log's sentences](#the-logs-lines-_layerpy-go-in-when-t-12826-is-on-main) above, once T-12826 is on main.
 - The limits on a drawing's size and buttons come after this step. A change that passes one stops the whole layer, and isn't left out by itself.
 {% endraw %}
 

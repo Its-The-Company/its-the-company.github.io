@@ -24,7 +24,7 @@ Someone makes a title red in Layers, then edits the script. The app has to find 
 
 | Answer | When | What the person sees |
 |---|---|---|
-| **quiet** | Its own calls and the values they name read as before (see below), its own calls lead to it and have no undrawn twin (see "Which call is its own"), nothing else in the widget draws the same, and either the whole widget draws as before, or this text or symbol does and its row is unchanged | Nothing |
+| **quiet** | Its own calls, the values they name and what stands around them read as before (see below), its own calls lead to it and have no undrawn twin (see "Which call is its own"), nothing else in the widget draws the same, and either the whole widget draws as before, or this text or symbol does and its row is unchanged | Nothing |
 | **check** | Found, but not as surely as that | The change is back on, and listed to be checked |
 | **ask** | Not sure | Up to four likely pieces, the likeliest first |
 | **gone** | No piece was found that it could be, and no call of its own. It can still be drawn: a piece made by `map` has no place, and a loop's place may belong to its other pieces | "PyWidget can't find this piece", and why that may be |
@@ -53,29 +53,37 @@ So a second goal that says "Done", added under the first, now puts the first one
 
 **What a call is made from** (`made_from.py`) is read too: the names in it, followed to where they get their value. New numbers in the same list are the same piece, told. Another variable, or two values that changed places, may be another piece, asked. By fingerprints alone this can't be read.
 
-**What stands around a call is not read.** So quiet promises that the change is on the same call, which draws the same now. It doesn't promise that the piece is still about the same thing.
+**What stands around a call is read too, for a quiet answer only** (`around.py`; T-12826, Idris, 2026-12-25). If any of it reads otherwise than before, the answer is "to check". It never finds a piece, and it never changes which piece was found. Before this, each line marked "new" stayed quiet when the piece drew the same; each has a test (`test_what_stands_around_a_call` and the four after it), seen red without the reading.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: The rules, in order, scrolls sideways" style="--tw:640px" markdown="1">
 
 | Read | Not read |
 |---|---|
-| The words of the call, of all that is said on it, and of each call on the way down to it | The condition a call stands under: `if COLD:` that became `if WET:` |
-| The values of the names in them, through plain assignments and the arguments a helper is called with | A loop whose variable the call doesn't use: `for _ in ONE` that became `for _ in TWO` |
-| The list a loop runs over, when the call uses the loop's variable | The order of a function's parameters, and their default values |
-| The `if` around an assignment to one of those names | What an `import` line brings in under a name (`from sky import later as word`), and the names a `match` gives |
-| | The object a method belongs to: `row = Row(HOME)` that became `Row(AWAY)`, with `row.view()` left as it was |
-| | Which of two values of the same name counts, when a local one hides the module's own |
-| | What `functools.partial` was given: `partial(line, LOW)` that became `partial(line, WIND)` |
-| | A `global` that a function sets |
-| | The `if` of a comprehension: `for n, a, b in ROWS if a` that became `if b` |
-| | What `setattr` puts on an object |
-| | A dictionary that a helper fills |
+| The words of the call, of all that is said on it, and of each call on the way down to it | The words of the pieces beside it. "Done" under the title "Water" stays quiet when the title says "Books" now and nothing else about the line changed |
+| The values of the names in them, through plain assignments and the arguments a helper is called with | A typed look on the stack around it: another spacing or `opacity(1.0)`. The piece must draw the same all the same |
+| The list a loop runs over, when the call uses the loop's variable | A library's function that changes what it is given **and** whose answer is kept: `x = heappushpop(ROWS, LOW)`. When its answer isn't kept, it is read |
+| The `if` around an assignment to one of those names | What isn't in the project's Python: a file, the web, the clock, a library's inside |
+| **New:** the condition a call stands under (`if`, `elif`, `else`, `while`, `and`, a one-line `if`), and a `return`, `break` or `raise` above it | |
+| **New:** a loop whose variable the call doesn't use | |
+| **New:** the order of a function's parameters, their default values, the words above a `def` and the `if` around it | |
+| **New:** what an `import` line brings in under a name, in the other file too; a `match`'s names, cases and subject | |
+| **New:** the object a method belongs to | |
+| **New:** which of two values of one name counts: a local one over the module's own, and one given before or after the call | |
+| **New:** what `functools.partial` was given | |
+| **New:** a `global` or `nonlocal` that a function sets, and in which order such functions are called | |
+| **New:** the `if` of a comprehension | |
+| **New:** what `setattr` puts on an object, and what a helper or another name puts in a list or a dictionary | |
+| **New:** what a view is put in: `top = ui.Text("Done")`, then `if COLD: rows.append(top)`, a list something is taken out of, a helper that decides (`when(COLD, view)`) | |
 
 </div>
 
 
-Each line on the right stays quiet today when the piece draws the same, nothing else does, and its call has no undrawn twin. The change stays on its call. If something else draws the same, the answer is "to check": that came with Idris's [second reading](review.html). The last five lines are Odalys's, from the reading for the landing; I ran one case of each, and all five are quiet.
+A line that nobody can read, such as `exec`, `globals()`, `sys.modules` or `from x import *`, counts for every call of the project: a change to it makes every answer "to check". An `if` for another widget size than the call's own is left out, so exchanged branches for two sizes stay quiet.
+
+It takes in too much before too little. A condition written another way that means the same (`small` for `ctx.family == "systemSmall"`) is "to check".
+
+I also tried 49 more ways to change what a line is about behind its back. Three stay quiet; they are the first three lines on the right. This list was mine, so it is no proof for a script nobody has seen.
 
 **The rest only take back what was found, and ask instead:**
 
@@ -98,16 +106,18 @@ Rules 9, 12 and 13, and "made from" in 5, 7 and 8, are new since the blind test.
 Measured on a Mac with Python 3.13. "Right" means as read by Idris, Odalys and me, who all worked on this.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The numbers, scrolls sideways" data-n="2 3 4 5 6" style="--tw:812px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: The numbers, scrolls sideways" data-n="2 3 4 5 6" style="--tw:826px" markdown="1">
 
 | With both drawings | Places | Quiet | To check | Asked | Gone | Wrong |
 |---|---|---|---|---|---|---|
 | The 76 edits, before | 739 | 242 | 281 | 185 | 31 | 0 |
 | Before the second reading's mend | 739 | 81 | 416 | 212 | 30 | 0 |
 | Before the landing's mend | 739 | 78 | 419 | 212 | 30 | 0 |
-| **now** | 739 | 72 | 425 | 212 | 30 | 0 |
+| Before what stands around a call was read | 739 | 72 | 425 | 212 | 30 | 0 |
+| **now** | 739 | 64 | 433 | 212 | 30 | 0 |
 | The 26 edits written to fool it, before | 190 | 41 | 60 | 83 | 6 | 0, and 1 in doubt (to check) |
-| **now** | 190 | 15 | 85 | 86 | 4 | 0, and 1 in doubt (to check) |
+| Before what stands around a call was read | 190 | 15 | 85 | 86 | 4 | 0, and 1 in doubt (to check) |
+| **now** | 190 | 10 | 90 | 86 | 4 | 0, and 1 in doubt (to check) |
 
 </div>
 
@@ -130,13 +140,13 @@ Six matches of the aimed edits are new. I read them alone, and counted them righ
 </div>
 
 
-- **The price: far fewer quiet answers, 72 where there were 242.** Most went to "to check". Fewer pieces are found in the 76 edits, 497 and not 523 (the plan had 528), and in middling edits.
+- **The price: far fewer quiet answers, 64 where there were 242.** Most went to "to check". Fewer pieces are found in the 76 edits, 497 and not 523 (the plan had 528), and in middling edits.
 - **The machine's edits**, eight kinds over 126 scripts: 6,863 right, 214 asked, 161 rightly gone, 0 wrong (before: 6,843, 234, 161, 0). The everyday test does one script in three; `--table` does all.
-- The time for one edit was 4 to 6 ms at the median before these rules, 20 ms at most. I haven't timed the new ones. With 120 renamed functions an answer comes in under 3 seconds of processor time; past 30 by 30 they are asked about and not compared.
+- The time for one edit was 4 to 6 ms at the median before these rules, 20 ms at most. Now it is about 8 ms, 42 ms at most, for the 102 edits with both texts read each time. With 120 renamed functions an answer comes in under 3 seconds of processor time; past 30 by 30 they are asked about and not compared.
 
 **These sets are known, and the rules were changed after seeing them. They show that nothing got worse, no more.** The [second blind test](blind-results.html), on new edits, is the proof there is: 0 of 73 quiet and 0 of 390 told answers wrong, 304 of 326 places found after a small edit.
 
-**That test ran on the code before the last two mends** (a6cb286023). Both only add conditions to "quiet" and touch nothing else, so they can only turn a quiet answer into "to check". `fresh-2/` has been read by now and is no longer fresh.
+**That test ran on the code before the last three mends** (a6cb286023). All three only add conditions to "quiet" and touch nothing else, so they can only turn a quiet answer into "to check". `fresh-2/` has been read by now and is no longer fresh.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 5: The numbers, scrolls sideways" data-n="3 4 5 6" style="--tw:633px" markdown="1">
@@ -148,9 +158,13 @@ Six matches of the aimed edits are new. I read them alone, and counted them righ
 | The blind run, the other scenes | 1,250 | 293 | 777 | 166 | 14 |
 | Counted again after the second reading's mend, by the builder | 1,250 | 278 | 792 | 166 | 14 |
 | And after the landing's, by the builder | 1,250 | 276 | 794 | 166 | 14 |
+| The first scenes, once what stands around a call is read (Idris) | 523 | 61 | 402 | 55 | 5 |
+| The other scenes, the same | 1,250 | 205 | 865 | 166 | 14 |
 
 </div>
 
+
+That last reading turned 83 of the 1,773 answers from quiet into "to check" and changed nothing else.
 
 In all 1,773 answers, the first mend changed 15 and the second 2, each from quiet to "to check": 14 spacers and 3 rows, in later scenes. Every piece was found in the same place as before.
 
@@ -207,12 +221,28 @@ The fingerprints are a little larger than the code itself: 1.8 KB at the median,
 **For T-12826, before the app calls this** (from the [second reading](review.html)):
 
 9. **Closed by the landing's mend:** a quiet change that went to another call. It was wider than this page said. Not only two exchanged `if`s with both goals changed did it, but one goal changed, or two branches of an `if` and `elif` exchanged with no number changed, or one function put for another in a list. All are "to check" now, each with a test. I also made random edits of scripts whose lines all say "Done". In 1,500 of them 67 quiet answers were on another goal's line without the mend, and none with it. **In 5,000 others, with the mend, one was:** Books' line was deleted and a line for Pages with the very same words was added, in one edit. To the matching that is one call whose `if` changed, which is point 10. (The one script in seven that also has a title under each goal wasn't judged.)
-10. **Still open: the change stays on its call, quietly, and the call is about another thing now.** `unchanged` should also read what the table above lists as not read, by scope. For example, "Done" under Water's `if` and "Finished" under Books': exchange the two conditions and change a goal, and "Done" is Books' now. A line deleted and another put in with the same words, under another `if`, is the same case: there the change is on what a person would call another line.
-11. Seven faults, planted on purpose, that no test caught:
+10. **Closed, as far as the table above says "Read"** (T-12826, Idris): the change stayed on its call, quietly, and the call was about another thing. "Done" under Water's `if` and "Finished" under Books', with the two conditions exchanged, and a line deleted while one with the same words came under another `if`, are "to check" now, each with a test. In 1,500 random edits of scripts whose lines all say "Done", made anew, 9 quiet answers were on another goal's line without the reading and none with it. **What stays open** is the table's right column.
+11. **Closed** (T-12826, Idris): seven faults, planted on purpose, that no test caught. Each has a test now that goes red with its fault in:
     - `places.py`: the RecursionError catch in `follow` taken out; `if not lone:` always true.
-    - `made_from.py`: the tests of an `if` not read; attributes not followed; another file's names not followed; "renamed" never said.
-    - `_places.py`: the `except` of `__enter__` taken out. Harmless, as the next recording takes over.
-12. **It got slower.** With 902 places from 300 lines in one function, an answer takes 730 to 1,120 ms. Before the landing's mend (2949a6cd52) it took 390 to 610. Odalys measured both on the Mac; nobody has on an iPhone.
+    - `made_from.py`: the tests of an `if` not read; attributes not followed; another file's names not followed; "renamed" never said. These four tests ask `made_from.py` directly. I didn't look for an edit whose answer changes with the fault in, so they show that the reading is right, not that an answer needs it.
+    - `_places.py`: the `except` as a recording begins, taken out. This page called it harmless, as the next recording takes over. That isn't so where frames are refused (Edit with AI's preview): nothing says there that the first one ended, so it would stay on until the app calls `off`.
+12. **Closed on the Mac** (T-12826, Idris): it got slower, and is quicker now. With 902 places from 300 lines in one function an answer took 730 to 1,120 ms (Odalys), against 390 to 610 before the landing's mend (2949a6cd52). What it did for every pair of pieces, or for each twin of a line, is worked out once now. One run each on the Mac, Python 3.13, `follow` alone, the texts read already:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: What is owed, scrolls sideways" style="--tw:520px" markdown="1">
+
+    | | Before | Now |
+    |---|---|---|
+    | 902 places, every text has other words | 1,014 ms | 226 ms |
+    | 902 places, the title edited | 1,327 ms | 256 ms |
+    | 902 places, all the same words | 1,098 ms | 244 ms |
+    | 902 places, the first line deleted | 1,277 ms | 396 ms |
+    | 362 places through helpers, two edits | 177 and 165 ms | 91 and 94 ms |
+
+</div>
+
+
+    **The answers are the same**, compared whole for these six and for the 102 edits both ways, with the old drawing and by fingerprints. So are all the counts above, the machine's edits and the second test's 1,773 too. **Nobody has timed it on an iPhone** (point 7).
 {% endraw %}
 
 </div>

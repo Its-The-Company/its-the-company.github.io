@@ -38,10 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
+- T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.
+- T-14042 a look's own pictures — read 12-27 at 72afc86ffd, FIT, recorded by reading; next: three Swift tests' first green, the merge.
 - T-13208 four looks as widgets — built 12-27, not seen on a phone; next: T-14042 on main, the pictures for dark, a reader, the merge.
 - T-8083 a traceback row's tap hung the app — read 12-27 at 8a62532ab1, FIT, recorded; next: the merge, then a test of Find in a Script's Code.
 - T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge; a thin grey line in half the photos is open.
-- T-8655 a widget's place in Edit Widget — read 12-27 at e80ab051e9, NOT FIT, one Medium; next: Idris's mend, a short read, the record.
+- T-13210 looks 02, 10, 15, 23 — built 12-27, not on an iPhone; count a run's hours in every case; next: a reader, the join.
+- T-8655 a widget's place in Edit Widget — second read 12-27 at ea9961b204, FIT, recorded; next: the merge, an iPhone SE look.
 - T-13901 taps after swiping sizes — fourth read 12-27 at 645c6f281e, FIT, recorded; next: run 5's green, the merge.
 - T-12942 an animation's dark colors — read 12-27, PASS, recorded at d76e09edab; next: the merge, before the next build.
 - T-13646 a project renamed in Files — third read 12-27 at b9107f3981, FIT, recorded; next: the merge (first run of a mended test).
@@ -73,7 +77,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13340 the light check before a merge — read and mended 12-26 at a46a577fa9; next: Odalys reads my part, the merge.
 - T-13462 three widgets true all day — one commit on main 12-26, read by Idris before the join; next: a new record, the merge (first to compile its Swift pin).
 - T-13345 picture runs to the MacBook — read 12-26 at b418f73760, CHANGES (prompt words, one Medium), not recorded; next: her mend, a short read.
-- T-13107 Maren's words for changed pieces — 12-26, branch at 54ffc710ea, log lines a patch for T-12826; next: a reader, the merge.
 - T-13351 app changes checked in groups — 12-26: first a mend of main's hole (a commit made during a check), a branch of its own; then groups, off.
 - T-9429 settle read 12-26 (Idris, GitHub and Site status in Layers), 905973f359: PASS by reading, recorded, never compiled there; next: the merge, a phone. Older: archive.md.
 - T-13140 three tests red on the Mac's 3.15 — 12-26, all the tests' fault; run <span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> tests in the widget's start mode; needs a reader and the merge.
@@ -106,26 +109,26 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - Full detail of T-12835, T-8092, T-12692, T-12887, T-12851, T-13056, T-12842 and T-10080's second part: threads-2026-12-25-b.
 - T-8092 (a tap opens the right screen): on main 12-25. T-8092-phone-tests, 0d5ddd22cf, never compiled; next: Odalys's read, the merge, the MacBook screen run. Detail.
 - T-9863 read 12-25 (Idris, the study widgets as Layers, 23 on the Gallery's shelf), last at 48a291c228 (rebased on T-12340): PASS by reading and Python tests, recorded (d0aa05a40d in its copy); my Mediums and five Lows are closed. Next: the merge; the seen check of the 15. Lessons: lessons-2026-12-25.
-- T-12886 (Idris, a swipe between sizes in the Builder), with T-12881's Lows, last read 12-25, b79ae48c1e: PASS by reading; read again after the rebase onto 1248e1c8ce, d646c35617: PASS, recorded again; I compiled nothing. Next: the type check, the unit and screen runs, the merge, an iPhone and an iPad recording. Lesson: when a gesture's rule changes, list every older test that drags there, with its press time and what is ringed. Lessons: lessons-2026-12-25.
+- T-12886 a swipe between sizes — d646c35617, PASS by reading, recorded; next: the type check, the runs, the merge.
 - T-12842/T-12843 numpy 2.6.0rc1, nine libraries — b6172ce936; next: Idris's read, the merge; Pillow waits for Ines. A refusal ends the item at every address.
-- T-12849 with T-12800 (Idris, a Gallery copy's own settings): last read 12-25, the mend of the one test that went red in the merge, 311d7cf096: PASS by reading, recorded (0a271a7c92). Next: the merge, the MacBook runs, a look on the iPhone 17e. Detail: threads, lessons.
-- T-12673 (Idris, the Layouts tab): on main (5b3c33c90b); its pictures on the iPhone 17e and SE are owed. Its owed mends, fourth read 12-25 at 44ef88f113: PASS by reading and a small Catalyst app, recorded (b1a05d33f9 in its copy); SettingsPageTests had not run on iOS. Next: the merge. If red, look first at `pickLisbonAndPop`'s check that the row came back in the same turn. Open Low and lessons: lessons, reviews-2026-12-24-b.
-- T-6827 fourth read 12-24 (Idris, When tapped in Edit Widget), f59e3263e3, after the merge was red on a list of files in PreviewQueueTests: PASS by reading, recorded (29a837cfec in its copy). Next: the merge; the iPhone 17e run of both cards, if still owed (an empty list is a must-mend). Lesson: code moved into Shared joins every "only these files" list. More: threads-2026-12-25.
-- T-12346..48 (Idris, new charts) 12-24: charts PASS, recorded again at 4cec9aed0b (b237d915ce in wt3) after the merge was red; the MacBook screen run and pictures are owed. The words' branch, 4244a217cd: PASS, new record once the charts land. Lesson: a record made on a stacked branch dies when the lower one lands. More: reviews-2026-12-24-b.
+- T-12849 with T-12800, a copy's own settings — 311d7cf096, PASS, recorded; next: the merge, the MacBook runs, an iPhone 17e.
+- T-12673 the Layouts tab's owed mends — 44ef88f113, PASS, recorded; next: the merge; if red, `pickLisbonAndPop` first.
+- T-6827 When tapped in Edit Widget — f59e3263e3, PASS, recorded; next: the merge, the iPhone 17e run of both cards.
+- T-12346..48 new charts — 4cec9aed0b, PASS, recorded; pictures owed; a record on a stacked branch dies when the lower one lands.
 - T-12399 sixth read 12-24 (Idris, pictures in exports and backups), cc048d7ca4: PASS by reading, recorded (8c0db3ece1 in its copy). Next: the merge, the first to compile it; its notices on a phone. Lesson: name the whole class of a hole, not one example. More: threads-2026-12-25.
-- T-12692 fourth read 12-24 (Idris, the key asked for at Send), 495d6a381f, tests and a page only: PASS by reading, recorded (64fb2ab7cd in its copy). Next: its MacBook run (testSendWithNoKey, testPicturesLight), pictures, the merge. Lesson: a Keychain read that turns every failure into nil says "none saved" of a locked phone. More: reviews-2026-12-24-b.
+- T-12692 the key asked for at Send — 495d6a381f, PASS, recorded; next: its MacBook run, pictures, the merge.
 - T-12759 last read 12-24 (Idris, the Gallery's "More widgets" section), 1b4f0370c9: PASS, recorded. Next: the merge. Open ends: threads-b. Lessons: with the keyboard up a search shows rows, so a UI test of the tiles must submit the search; main can move while you read, so do the join again last.
 - T-12610 last look 12-24 (Idris, Dice's tap within 30 MB), 9b312e556f: PASS, recorded. Next: the merge. Open ends: threads-b. Lesson: compare each process's start and rise, not only its high, before a page credits a mend. Older: reviews-2026-12-24.
 - T-8713 reads 12-24 (Idris, any theme file), join 55ddee4ded: PASS, recorded 6:54 AM ET (3009dc2544). Next: the merge; a look at the corner marks in a theme. T-12340's replay must pass the theme in TreeLetters.swift. Lessons: reviews-2026-12-24.
-- T-12340 fourth read 12-25 (Idris, six looks and the charts' words, rebased on T-12794), 744fda16b1: one Medium (outlined letters of a date written as a weekday drew the whole date); its mend, 96d2bf4ec1: PASS by reading, recorded (17d9e5abdb in its copy), never compiled by me. Joined with T-12887 on T-12340-with-12887: PASS, 6a18f2cd90 (record 65d2e4236346). Next: the merge, pictures on the iPhone 17e. Lessons: lessons-2026-12-25. Older: reviews-2026-12-24.
-- Python layer (code-layer.md), 12-24: T-12506 (steps 2, 3) and T-12604 (4, 5) are on main; T-12657 (6, 7) is on main since 9:08 AM (c458815cac), its look on the iPhone 17e seen. For step 8: a layer's row says only "Python", not its file; the project page says "not imported yet" of a file a layer draws. Before step 8: a design that could not follow a renamed file must be said (Idris's condition), `ground`'s tap links and long lists, and what Edit with AI may do to such a layer. Lessons: builds-2026-12-23.
+- T-12340 six looks and the charts' words — joined with T-12887, 6a18f2cd90, PASS, recorded; next: the merge, iPhone 17e pictures.
+- Python layer, code-layer.md — steps 2 to 7 on main since 12-24; what step 8 must settle first is listed there.
 - T-12133 second read 12-23 (Wrenna, rejection replies), fba2aa9625: PASS; no record, for merge.sh takes none for a change with no app code. Next: the merge; Ines rules on 2.5.19-2, -5 and -6. Detail and lessons: reviews-2026-12-23.
 - Threads of 11-15 to 11-17 and 12-04/05 are in archive.md. Still open: my T-4612 view on the 26.0 handoff awaits Ines.
-- 12-16 threads (T-4184, T-9811, T-8301/T-10010, T-9955/T-9959, T-9990, T-9887, T-9863, T-10009, T-9958/T-10012) are in archive.md. Lessons kept: trace what a premade's path really keeps before building a hook; grep every caller before widening a shared list; run the whole PyWidgetTests target; `git merge-tree --write-tree` before trusting "settled"; xc_run by absolute path; draw data bars with a Chart.
+- 12-16 threads are in archive.md, their ids and lessons in threads-12-27: grep every caller before widening a shared list; `git merge-tree --write-tree` before trusting "settled".
 - T-10079, T-11638, T-11699, T-10084..86, T-8209, T-11691, T-10081, T-11959, T-11937, T-10029, T-12039 (12-21 to 12-23), with their open ends: threads-2026-12-22-c. Never run a slice of a suite unread or from inside a copy: `cd ""` stays put, and 18 older suites delete the folder they started in.
-- T-11985 (made-up trains to CloudKit): the first two rounds, 12-24, saved none (NOT_FOUND, THROTTLED). ed2294fdde sends one record alone after a failed round and logs CloudKit's words. Next: a second reader, the merge, a few rounds; if the lone record gets NOT_FOUND, an Investor adds the type (the design's section 8, step 6). Lesson: log a server's own reason from the first request on. Older: threads-2026-12-22.
+- T-11985 made-up trains to CloudKit — ed2294fdde logs CloudKit's own words; next: a second reader, the merge, a few rounds.
 - T-11356, T-7718, T-11775, T-11777, T-11408 (12-22 reviews, some with open ends): threads-2026-12-22-b.
-- T-12019 build 12-22 (a Builder clock says its own city's time), P0: moved to main of 12-24, 6de656db9f; next Idris's reading, then the merge (no app test has run there). `tests_typecheck_quick.sh` skips the app's function bodies: compile a changed one by itself (`app_bodies.sh` in the line's scratch). A change to how the renderer draws raises `TreePictures.drawing`; test the picture, not the format. More: threads-2026-12-22.
+- T-12019 a Builder clock says its city's time — P0, 6de656db9f; next: Idris's reading, the merge. The quick type check skips function bodies.
 {% endraw %}
 
 

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T20:28:16.016739+00:00",
+ "at": "2026-12-27T20:32:20.998936+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13207, looks 03 04 07 12 25 26 29",
    "model": "opus",
    "started": "2026-12-27T17:24:51.189Z",
-   "seconds": 11004,
+   "seconds": 11249,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13210, looks 02 10 15 23",
    "model": "opus",
    "started": "2026-12-27T17:24:59.718Z",
-   "seconds": 10996,
+   "seconds": 11241,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-13214, looks 14 16 19 20 24 28",
    "model": "opus",
    "started": "2026-12-27T17:25:11.147Z",
-   "seconds": 10984,
+   "seconds": 11229,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-8083, does Find hang too (opus, high)",
    "model": "opus",
    "started": "2026-12-27T18:56:16.795Z",
-   "seconds": 5519,
+   "seconds": 5764,
    "finished": null
   },
   {
@@ -57,7 +57,7 @@
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 10972,
+   "seconds": 11217,
    "finished": null,
    "effort": "high"
   },
@@ -66,7 +66,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 1217,
+   "seconds": 1462,
    "finished": null,
    "effort": "high"
   },
@@ -75,7 +75,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 516,
+   "seconds": 761,
    "finished": null,
    "effort": "high"
   },
@@ -84,7 +84,7 @@
    "task": "[design] T-14091, keep a Text's words in sight (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:25:49.312Z",
-   "seconds": 146,
+   "seconds": 391,
    "finished": null,
    "effort": "high"
   }
@@ -127,7 +127,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 659,
+  "runnable_count": 658,
   "blocked_count": 31
  },
  "meter": {
@@ -173,7 +173,7 @@
    "of": 3,
    "read_at": "2026-12-27T14:36:57.663216-05:00"
   },
-  "read_at": "2026-12-27T20:29:00+00:00",
+  "read_at": "2026-12-27T20:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -283,7 +283,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T15:29:00-05:00",
+  "at": "2026-12-27T15:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -501,6 +501,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "When a widget's background fades from one color to another, the new Gallery's first screen...",
+    "at": "2026-12-27T15:29:00-05:00"
+   },
+   {
     "w": "Pernille+idris",
     "t": "a widget can keep a person's own changes to the pieces their Python script draws, and finds them...",
     "at": "2026-12-27T15:20:00-05:00"
@@ -509,22 +514,21 @@
     "w": "Maren+pernille",
     "t": "when a change to a piece of a script isn't drawn, the app says why in words anyone understands,...",
     "at": "2026-12-27T15:20:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "When you undo a widget the AI added from the Gallery and it has to stay, the message now says...",
-    "at": "2026-12-27T15:12:00-05:00"
    }
   ],
   "count": {
-   "next": 659,
+   "next": 658,
    "wait": 0,
    "blocked": 31,
    "you": 23
   },
   "fin": {
-   "n": 16,
+   "n": 17,
    "rows": [
+    [
+     "T-13567",
+     "Build the front with a cover"
+    ],
     [
      "T-12826",
      "Change the pieces a Python..."
@@ -544,10 +548,6 @@
     [
      "T-13901",
      "Make layers answer a tap..."
-    ],
-    [
-     "T-12926",
-     "Draw the widget's fading..."
     ]
    ]
   }
@@ -591,178 +591,35 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T20:28:16Z",
+  "at": "2026-12-27T20:32:20Z",
   "s": {
-   "T-8083": [
+   "T-11849": [
     "mergetest",
-    "",
+    "iPhone tests on the MacBook",
     null
    ],
    "T-14054": [
     "testing",
-    "",
+    "Mac Mini \u00b7 test",
     null
    ],
-   "T-0304": [
-    "testq",
-    "",
-    1793064856016
-   ],
-   "T-1201": [
-    "testq",
-    "",
-    1793754916016
-   ],
-   "T-1927": [
-    "testq",
-    "",
-    1793778076016
-   ],
-   "T-1851": [
-    "testq",
-    "",
-    1793780536016
-   ],
-   "T-2020": [
-    "testq",
-    "",
-    1793781736016
-   ],
-   "T-2039": [
-    "testq",
-    "",
-    1793790436016
-   ],
-   "T-2176": [
-    "testq",
-    "",
-    1793818936016
-   ],
-   "T-2221": [
-    "testq",
-    "",
-    1793831536016
-   ],
-   "T-2211": [
-    "testq",
-    "",
-    1793832016016
-   ],
-   "T-2228": [
-    "testq",
-    "",
-    1793834596016
-   ],
-   "T-2417": [
-    "testq",
-    "",
-    1793853676016
-   ],
-   "T-2266": [
-    "testq",
-    "",
-    1793861536016
-   ],
-   "T-2585": [
-    "testq",
-    "",
-    1793874616016
-   ],
-   "T-2041": [
-    "testq",
-    "",
-    1793874856016
-   ],
-   "T-2605": [
-    "testq",
-    "",
-    1793883796016
-   ],
-   "T-2603": [
-    "testq",
-    "",
-    1793885416016
-   ],
-   "T-2625": [
-    "testq",
-    "",
-    1793887336016
-   ],
-   "T-2626": [
-    "testq",
-    "",
-    1793893876016
-   ],
-   "T-2028": [
-    "testq",
-    "",
-    1793893996016
-   ],
-   "T-2456": [
-    "testq",
-    "",
-    1793903716016
-   ],
-   "T-1440": [
-    "testq",
-    "",
-    1793904496016
-   ],
-   "T-2661": [
-    "testq",
-    "",
-    1793904556016
+   "T-8083": [
+    "merged",
+    "on main 2:08 PM ET",
+    1798398493000,
+    "Idris"
    ]
   },
   "nm": {
-   "T-8083": "Finish the Code view:...",
-   "T-14054": "Remove a thin line beside...",
-   "T-0304": "Odalys + Pernille, P0,...",
-   "T-1201": "The Investors' MacBook ran...",
-   "T-1927": "The app's notification test...",
-   "T-1851": "When several Python widgets...",
-   "T-2020": "Two app checks that had gone...",
-   "T-2039": "The stop test that failed...",
-   "T-2176": "Run the extension tests...",
-   "T-2221": "The MacBook test runner now...",
-   "T-2211": "Run the extension tests...",
-   "T-2228": "Stop a stuck widget run...",
-   "T-2417": "The two tests that blocked...",
-   "T-2266": "Run the stuck-signal tests...",
-   "T-2585": "Check the prompt alert fix...",
-   "T-2041": "Fix a test that passes when...",
-   "T-2605": "Finish the prompt alert test...",
-   "T-2603": "A withdrawn prompt alert...",
-   "T-2625": "A widget safety test still...",
-   "T-2626": "The premade check fails on...",
-   "T-2028": "A device-module test now...",
-   "T-2456": "Last checks before the first...",
-   "T-1440": "Add a refresh control and...",
-   "T-2661": "Keep the memory verdict on a..."
+   "T-11849": "Let a component hold an Animation's pictures",
+   "T-14054": "Remove a thin line beside moving patterns",
+   "T-8083": "Finish the Code view: keyboard, console and Run button"
   },
   "wk": {
-   "T-8083": "Idris",
+   "T-11849": "Pernille",
    "T-14054": "Idris",
-   "T-0304": "Odalys",
-   "T-1201": "Odalys",
-   "T-1927": "Idris",
-   "T-1851": "Idris",
-   "T-2176": "Idris",
-   "T-2221": "Odalys",
-   "T-2211": "Idris",
-   "T-2228": "Idris",
-   "T-2417": "Idris",
-   "T-2266": "Idris",
-   "T-2585": "Pernille",
-   "T-2041": "Idris",
-   "T-2605": "Pernille",
-   "T-2603": "Idris",
-   "T-2625": "Idris",
-   "T-2626": "Idris",
-   "T-2028": "Idris",
-   "T-2456": "Idris",
-   "T-1440": "Idris",
-   "T-2661": "Idris",
+   "T-8083": "Idris",
+   "T-13567": "Maren",
    "T-12826": "Pernille",
    "T-13107": "Maren",
    "T-12833": "Idris",
@@ -773,12 +630,11 @@
    "T-13869": "Operator",
    "T-12834": "Idris",
    "T-13646": "Idris",
-   "T-14009": "Idris",
-   "T-12942": "Idris"
+   "T-14009": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-27T20:28:16Z",
+  "at": "2026-12-27T20:32:20Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -796,7 +652,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1936
+    "parked": 1940
    },
    "cur": [],
    "ld": [
@@ -806,8 +662,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T20:28:41Z",
-    "ld": 3.67,
+    "at": "2026-12-27T20:32:28Z",
+    "ld": 4.0,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -823,12 +679,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T20:26:38Z",
-    "ld": 39.61,
+    "at": "2026-12-27T20:29:31Z",
+    "ld": 30.84,
     "c": 12,
     "sb": 2,
     "dk": [
-     301.6,
+     301.9,
      926.4
     ],
     "sn": [
@@ -864,15 +720,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T20:28:16+00:00"
+   "at": "2026-12-27T20:32:20+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T20:28:16+00:00"
+   "at": "2026-12-27T20:32:20+00:00"
   }
  },
  "fw": {
-  "at": 1798403226,
+  "at": 1798403518,
   "s": [
    [
     "main",
@@ -917,7 +773,7 @@
     1798401757,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -926,7 +782,7 @@
     1798398561,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1182,10 +1038,7 @@
    "",
    0,
    [],
-   [
-    "T-8655",
-    1798403176
-   ]
+   null
   ],
   "m": [
    [
@@ -1392,12 +1245,17 @@
     "T-12833",
     1798402358,
     0
+   ],
+   [
+    "T-13567",
+    1798403301,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798403296,
+  "at": 1798403540,
   "n": 5,
   "j": [
    [
@@ -1408,18 +1266,24 @@
    ],
    [
     "T-12794",
-    0,
-    null,
-    1798403163
+    2,
+    2,
+    1798403335
    ],
    [
     "T-8655",
+    2,
+    4,
+    1798403371
+   ],
+   [
+    "T-12386",
     0,
     null,
-    1798403324
+    1798403366
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1508,10 +1372,10 @@
   "main": 8,
   "lanes": 6,
   "total": 14,
-  "at": "3:29 PM",
+  "at": "3:32 PM",
   "why": "",
-  "at_iso": "2026-12-27T20:29:00+00:00",
+  "at_iso": "2026-12-27T20:32:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:32 PM ET</p></section>"
  }
 }

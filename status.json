@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T13:31:38.721103+00:00",
+ "at": "2026-12-27T13:34:40.830862+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -39,8 +39,36 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[review] Read T-13112, functions from settings",
+   "model": "opus",
+   "started": "2026-12-27T13:34:03.733Z",
+   "seconds": 37,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] Read T-13185, words kept whole",
+   "model": "opus",
+   "started": "2026-12-27T13:34:10.103Z",
+   "seconds": 30,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] Read T-13226, ten study widgets",
+   "model": "opus",
+   "started": "2026-12-27T13:34:16.848Z",
+   "seconds": 23,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Pernille x2, Idris",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -53,7 +81,7 @@
    "pct": 1.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-27T07:58:48.681772-05:00",
+   "read_at": "2026-12-27T08:34:27.570670-05:00",
    "source": "usage",
    "left": 99.0,
    "left_words": "of your weekly allowance left"
@@ -62,10 +90,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-27T07:58:48.681772-05:00",
+   "read_at": "2026-12-27T08:34:27.570670-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-27T07:58:48.681772-05:00"
+  "read_at": "2026-12-27T08:34:27.570670-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -91,7 +119,7 @@
    "of": 3,
    "read_at": "2026-12-27T05:37:32.413550-05:00"
   },
-  "read_at": "2026-12-27T13:31:00+00:00",
+  "read_at": "2026-12-27T13:34:00+00:00",
   "running": [
    {
     "lane": "b2",
@@ -125,7 +153,7 @@
   }
  ],
  "disk": {
-  "free_gb": 19,
+  "free_gb": 21,
   "gate": "open",
   "ssd": {
    "mounted": false,
@@ -134,7 +162,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": false,
-   "at": "2026-12-27T08:27:00-05:00",
+   "at": "2026-12-27T08:34:00-05:00",
    "recovery": {
     "what": "locked",
     "at": "2026-12-27T06:57:00-05:00"
@@ -144,7 +172,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T08:31:00-05:00",
+  "at": "2026-12-27T08:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -161,25 +189,27 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Pernille",
+   "state": "running",
+   "task": "[review] Read T-13112, functions from settings",
+   "model": "opus",
+   "since": "2026-12-27T13:34:03.733Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] Read T-13226, ten study widgets",
+   "model": "opus",
+   "since": "2026-12-27T13:34:16.848Z",
+   "next": [],
+   "effort": "high"
   },
   {
-   "name": "Pernille",
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
    "model": null,
    "since": null,
    "next": []
@@ -210,7 +240,38 @@
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Make a Python function from a layer's setting",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T13:34:03.733Z",
+    "o": "c",
+    "task": "T-13112"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Keep a widget from breaking a word at large text",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T13:34:10.103Z",
+    "o": "c",
+    "task": "T-13185"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Prove the study's one-phone widgets for the Gallery",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T13:34:16.848Z",
+    "o": "c",
+    "task": "T-13226"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -348,12 +409,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T13:31:15Z",
+  "at": "2026-12-27T13:34:40Z",
   "s": {
    "T-11993": [
     "mergeq",
     "1st to merge",
-    1798370595064
+    1798370560830
    ]
   },
   "nm": {
@@ -365,7 +426,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-27T13:31:15Z",
+  "at": "2026-12-27T13:34:40Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -378,12 +439,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 128,
+    "inline": 132,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 1519
+    "parked": 1522
    },
    "cur": [],
    "ld": [
@@ -393,12 +454,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T13:31:15Z",
-    "ld": 0.36,
+    "at": "2026-12-27T13:33:52Z",
+    "ld": 0.47,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.8,
+     20.7,
      228.3
     ],
     "ss": "na",
@@ -445,15 +506,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T13:31:38+00:00"
+   "at": "2026-12-27T13:34:40+00:00"
   },
   "bl": {
    "n": 32,
-   "at": "2026-12-27T13:31:38+00:00"
+   "at": "2026-12-27T13:34:40+00:00"
   }
  },
  "fw": {
-  "at": 1798378281,
+  "at": 1798378408,
   "s": [
    [
     "main",
@@ -627,7 +688,7 @@
   ],
   "mh": [
    1,
-   1798366903,
+   1798378384,
    0
   ],
   "pr": 1,
@@ -809,7 +870,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798378275,
+  "at": 1798378480,
   "n": 5,
   "j": [],
   "wn": 0
@@ -851,13 +912,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 3,
   "lanes": 1,
-  "total": 1,
-  "at": "8:31 AM",
+  "total": 4,
+  "at": "8:34 AM",
   "why": "",
-  "at_iso": "2026-12-27T13:31:00+00:00",
+  "at_iso": "2026-12-27T13:34:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>1</b> agent running now</p><p class=\"an-sub\">Main session 0, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 8:34 AM ET</p></section>"
  }
 }

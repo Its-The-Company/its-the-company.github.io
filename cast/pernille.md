@@ -38,12 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-4203 https hosts through Apple's TLS — a MacBook run naming a 17e ran on an 18 Pro; read the model in the log; the 17e run is owed.
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
 - T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.
-- T-14042 a look's own pictures — read 12-27 at 72afc86ffd, FIT, recorded by reading; next: three Swift tests' first green, the merge.
+- T-14042 a look's own pictures — read again 12-27 at 589076b72d, FIT, recorded; next: the merge; my linked.py mend before T-9995.
 - T-13208 four looks as widgets — built 12-27, not seen on a phone; next: T-14042 on main, the pictures for dark, a reader, the merge.
-- T-8083 a traceback row's tap hung the app — read 12-27 at 8a62532ab1, FIT, recorded; next: the merge, then a test of Find in a Script's Code.
-- T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge; a thin grey line in half the photos is open.
+- T-8083 a row's tap, then Find, hung the app — Find's mend, rebased, FIT, recorded 12-27 at 1ef3f8288f; next: the merge, a phone look.
+- T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge.
+- T-14054 the thin line beside patterns — read 12-27 at e62000b20f, FIT, recorded; next: the merge, the iPhone SE look, Snowflake's memory.
 - T-13210 looks 02, 10, 15, 23 — built 12-27, not on an iPhone; count a run's hours in every case; next: a reader, the join.
 - T-8655 a widget's place in Edit Widget — second read 12-27 at ea9961b204, FIT, recorded; next: the merge, an iPhone SE look.
 - T-13901 taps after swiping sizes — fourth read 12-27 at 645c6f281e, FIT, recorded; next: run 5's green, the merge.

@@ -119,6 +119,8 @@ Dated line (Odalys), 2026-12-03, T-7026, under Ruling 6 (a format change inside 
 
 Dated line (Idris), 2026-12-24, T-12340, T-12342, T-12343, T-12344, under Ruling 6 (additive, major 1): **four optional keys.** `width` on a font (narrow and wide letters); `letters` in a Text's `p` (`outline`, `curve`, `after`); `path` on `clipShape`, 0 to 1 across and down the view, drawn in place of `shape`; `tones` (`dark`, `light`) in an Image's `p`. A renderer that doesn't know them draws standard letters, ordinary words, the whole layer and the picture's own colours. Each has its description in `viewtree.schema.json`.
 
+Dated line (Idris), 2026-12-27, T-14042, under Ruling 6 (additive, major 1): **one optional key.** `fileDark` beside `file` in a bitmap's `source`: the picture drawn in Dark Mode, named as `file` is, so a Gallery look's still background can be drawn for light and for dark (the Investor's ruling, 2026-12-27, #503). A dark picture that is missing or can't be drawn, and a renderer that doesn't know the key, draw `file`. A tree without one is written as before. Described in `viewtree.schema.json`.
+
 What would make this fail: Page parts that cannot be expressed as additive nodes inside major 1 (a Page that needs live state the tree cannot carry). Then the Pages design comes back here before any code, and a major 2 is a chair decision with its migration written first.
 
 Ines, CEO

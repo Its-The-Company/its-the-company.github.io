@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-27T22:17:12.227180+00:00",
+ "at": "2026-12-27T22:18:44.648735+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14042, pictures in Gallery widgets",
    "model": "opus",
    "started": "2026-12-27T17:25:23.176Z",
-   "seconds": 17509,
+   "seconds": 17601,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 7753,
+   "seconds": 7846,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 7052,
+   "seconds": 7144,
    "finished": null,
    "effort": "high"
   },
@@ -49,16 +49,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 5881,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14054, the stray line's mend (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T21:28:30.920Z",
-   "seconds": 2921,
+   "seconds": 5973,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-14109, a widget's own clock (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:30.214Z",
-   "seconds": 2382,
+   "seconds": 2474,
    "finished": null,
    "effort": "high"
   },
@@ -76,13 +67,21 @@
    "task": "[build] T-0543, delete a script's kept secrets (opus, high)",
    "model": "opus",
    "started": "2026-12-27T21:37:38.783Z",
-   "seconds": 2373,
+   "seconds": 2465,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Wrenna, Pernille x3",
+ "who": "Idris x3, Wrenna, Pernille x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-14054, the stray line's mend (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T21:28:30.920Z",
+   "seconds": null,
+   "finished": "2026-12-27T22:18:32.919000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[test] T-4203, the last live web check (opus, high)",
@@ -106,20 +105,12 @@
    "started": "2026-12-27T21:51:12.456Z",
    "seconds": null,
    "finished": "2026-12-27T21:52:38.138000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14042, renew the record after one line (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T21:44:33.308Z",
-   "seconds": null,
-   "finished": "2026-12-27T21:47:44.534000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 660,
+  "runnable_count": 659,
   "blocked_count": 31
  },
  "meter": {
@@ -165,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-27T16:52:54.405759-05:00"
   },
-  "read_at": "2026-12-27T22:17:00+00:00",
+  "read_at": "2026-12-27T22:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -264,7 +255,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T17:17:00-05:00",
+  "at": "2026-12-27T17:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -376,16 +367,6 @@
    },
    {
     "w": "Pernille",
-    "k": "review",
-    "t": "Remove a thin line beside moving patterns",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T21:28:30.920Z",
-    "o": "c",
-    "task": "T-14054"
-   },
-   {
-    "w": "Pernille",
     "k": "build",
     "t": "Give a widget's drawing the phone's own time",
     "m": "opus",
@@ -472,6 +453,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "Every web address our ready-made widgets and examples call was tried from Swift and from Python,...",
+    "at": "2026-12-27T17:18:00-05:00"
+   },
+   {
     "w": "Idris+pernille",
     "t": "Four of the app's own tests check today's app again, so the next test build isn't held up by them.",
     "at": "2026-12-27T17:02:00-05:00"
@@ -480,22 +466,21 @@
     "w": "Idris",
     "t": "Nothing changed in the app. Nobody can reach the Edit button this check was for, by reading the...",
     "at": "2026-12-27T16:56:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since...",
-    "at": "2026-12-27T16:49:00-05:00"
    }
   ],
   "count": {
-   "next": 660,
+   "next": 659,
    "wait": 0,
    "blocked": 31,
    "you": 23
   },
   "fin": {
-   "n": 22,
+   "n": 23,
    "rows": [
+    [
+     "T-4203",
+     "Test every https host the..."
+    ],
     [
      "T-13973",
      "Correct four app tests left..."
@@ -515,10 +500,6 @@
     [
      "T-13515",
      "Keep the pictures an unsaved..."
-    ],
-    [
-     "T-13567",
-     "Build the front with a cover"
     ]
    ]
   }
@@ -562,14 +543,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-27T22:16:43Z",
+  "at": "2026-12-27T22:18:44Z",
   "s": {
    "T-12794": [
     "mergeq",
     "1st to merge",
-    1798408663471
+    1798408664648
    ],
-   "T-8083": [
+   "T-13562": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -582,20 +563,21 @@
    "T-14042": [
     "testq",
     "1st for a Simulator",
-    1798409023471
+    1798409084648
    ]
   },
   "nm": {
    "T-12794": "Build new ready-made data and richer Lists",
-   "T-8083": "Finish the Code view: keyboard, console and Run button",
+   "T-13562": "Build the Stage page on four samples",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-14042": "Let a Gallery widget bring its own pictures"
   },
   "wk": {
    "T-12794": "Idris",
-   "T-8083": "Idris",
+   "T-13562": "Maren",
    "T-14054": "Idris",
    "T-14042": "Idris",
+   "T-4203": "Pernille",
    "T-13973": "Idris",
    "T-14091": "Maren",
    "T-13564": "Maren",
@@ -606,12 +588,11 @@
    "T-13107": "Maren",
    "T-12833": "Idris",
    "T-13889": "Idris",
-   "T-13901": "Idris",
-   "T-12926": "Pernille"
+   "T-13901": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-27T22:16:43Z",
+  "at": "2026-12-27T22:18:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -624,12 +605,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 19,
+    "inline": 21,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2045
+    "parked": 2047
    },
    "cur": [],
    "ld": [
@@ -639,8 +620,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-27T22:16:51Z",
-    "ld": 4.05,
+    "at": "2026-12-27T22:18:06Z",
+    "ld": 3.98,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -648,7 +629,7 @@
      228.3
     ],
     "ss": [
-     41.3,
+     41.6,
      953.7
     ],
     "sn": [
@@ -656,18 +637,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-27T22:16:04Z",
-    "ld": 41.69,
+    "at": "2026-12-27T22:17:08Z",
+    "ld": 43.01,
     "c": 12,
     "sb": 3,
     "dk": [
-     299.9,
+     300.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-4",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -698,15 +679,15 @@
      "open": true
     }
    },
-   "at": "2026-12-27T22:17:12+00:00"
+   "at": "2026-12-27T22:18:44+00:00"
   },
   "bl": {
    "n": 31,
-   "at": "2026-12-27T22:16:43+00:00"
+   "at": "2026-12-27T22:18:44+00:00"
   }
  },
  "fw": {
-  "at": 1798409766,
+  "at": 1798409900,
   "s": [
    [
     "main",
@@ -751,7 +732,7 @@
     1798398561,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -937,7 +918,7 @@
   ],
   "mh": [
    1,
-   1798409626,
+   1798409861,
    0
   ],
   "pr": 1,
@@ -1254,7 +1235,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798409803,
+  "at": 1798409924,
   "n": 5,
   "j": [
    [
@@ -1365,13 +1346,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 5,
-  "total": 12,
-  "at": "5:17 PM",
+  "total": 11,
+  "at": "5:19 PM",
   "why": "",
-  "at_iso": "2026-12-27T22:17:00+00:00",
+  "at_iso": "2026-12-27T22:19:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:17 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:19 PM ET</p></section>"
  }
 }

@@ -87,6 +87,8 @@ If the record has no answer, the tap does what it does with nothing chosen, and 
 
 **When it runs.** Only with the app open in front and the phone unlocked, before the first screen lists anything, and after a run under way has ended. iOS also starts the app in the background, for a refresh or a button; such a start never splits anything, and must find every widget working even when a split was stopped half way.
 
+**A widget that has no key yet** (chair, 2026-12-26). A widget gets its key when the app first sends it, so one added in Files a moment ago has none. The split then writes nothing and leaves the project whole for now, because Undo finds each widget by its key. It never makes a key itself. The app's next listing sends the widget and so gives it one, and the split is tried again at every start in front until it is done. If it is still refused after a listing, the project's cards say why and what to do. The person is not asked whether to split.
+
 **What the original keeps.** Its folder, folder name, ID, saved keys, all its files, its History and its chat, and one of its things. A widget that is placed on a Home Screen comes first, then any widget, then a Page, then an icon set.
 
 **What each other widget or Page gets.** A new folder and a new ID, with a full copy of the project's files, components included, and of its saved keys. Its History starts with one version that names the project it came from.
@@ -115,7 +117,7 @@ If the record has no answer, the tap does what it does with nothing chosen, and 
 
 A run that began before the split must still find its keys and files at the end of it. ADR-012's move handled that by keeping the old ones for a time; here it has to be shown again by its own test.
 
-**A project from someone else** is split the same way, and every item made from it is still from someone else: it does not run until the person makes that item theirs.
+**A project from someone else that is already on the phone stays whole until the person makes it theirs** (chair, 2026-12-26; before, it was to be split like the others). Home shows a card for each thing in it, and nothing in it runs. Make It Mine is asked once, on the page that lists all its code, and the next start splits it. The rule goes by the project's mark, not by a missing key: one found in Files has keys already. It is asked wherever the app starts a split, at a start or from a project's menu, not in the plan, because the same plan opens a shared file or a backup that holds several things. There, each item is still from someone else and does not run until the person makes it theirs.
 
 **The split is run on copies of real folders long before it is switched on.** It is one piece of code that takes folders in and gives a plan out, so the same code opens old backups and shared files that hold several things.
 
@@ -123,16 +125,17 @@ A run that began before the split must still find its keys and files at the end 
 
 - **Undo** puts the project back as it was: the folder, its file, the index and which item each placed widget belongs to. The folders the split made are set aside, not deleted. Placed widgets keep their keys, so they keep running.
 - If nobody has edited any of the items, Undo asks nothing. After an edit, it names what was edited and asks first; the edited copies are kept.
-- After Undo the app does not split that project again by itself. Home shows its things as section 2 item 6 says, and its menu can split it.
+- After Undo the app does not split that project again by itself. Home shows its things as section 2 item 6 says, and its menu can split it. "Undone" and "refused" are kept apart: only a refused split is tried again by itself.
 - The copy made before the split stays until the person deletes it in Settings, where its size is shown.
 - **Go Back** to a version from before the split restores that item's own files. It never brings back a widget or Page that is now another item (this changes ADR-014, item 5).
 - **Deleting a Page** first names the widgets that open it. A later tap on one of them says the Page was deleted and offers Choose Another Page.
+- **While a project is whole,** Delete, Rename, Share or Go Back on one of its cards names the other things it reaches and asks, before it does anything (chair, 2026-12-26).
 
 ## 7. When it is safe
 
 One switch covers everything a person must not get in parts: new things made as items, the split, Home, the one-item Builder and the new words. All of it goes into the main app **switched off**. The switch goes on once, for all of it, by a change of its own (step 10 of the plan), only when all of these are done. So a merge alone can never split anyone's projects. For the check in item 3 it is on in a test copy of the app only.
 
-1. **On the Mac:** made-up projects of every kind, stopped at every step and run twice (the second run changes nothing), and copies of the test app's real folders.
+1. **On the Mac:** made-up projects of every kind, stopped at every step and run twice (the second run changes nothing), and copies of the test app's real folders, where projects with two widgets were really split and put back, not only refused.
 2. **Each tap, link, layout, Shortcut, backup and shared file made before the split** opens the right item after it.
 3. **On the company iPhone:** the app as it is now, with a widget from a project of several, a ready-made widget, a Shortcut, a saved key and a layout already set up. The new app is installed over it, never fresh. The widgets are photographed before, straight after and after a restart, and each keeps drawing and updating. Then Undo, and the same again.
 4. **A button that opens a Page on Small and on the Lock Screen** is tried on that iPhone. Our sources disagree on whether one button can open its own Page on those sizes, so it isn't known until it is tried. (A tap on the whole widget opens a Page on every size today.) If it can't, the app says so where the button is made. Step 1 of the plan has no switch, so a build can have it before this is known only if the button's row says it may not work there.

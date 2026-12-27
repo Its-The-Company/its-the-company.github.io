@@ -14,12 +14,14 @@ description: "ops/plans/home.md, step 4, asks for this before the split may touc
 [`ops/plans/home.md`](home.html), step 4, asks for this before the split may touch a real project. The page has no names and no
 contents of any project.
 
-**In short.** On these copies the split lost no file and no edit. But only 2 of the 54 projects that hold several things
-were split. The other 52 hold a widget the app had never sent, so it has no key yet, and the split leaves such a project
-whole. So this is a first result, not the full proof. One fault was found, in Undo, and mended.
+**In short.** All 54 projects that hold several things were split on these copies, and Undo put all 54 back. No file, no
+edit and no made-up saved key was lost. To get there, the test first gave each widget with no key its key, by the app's own rule;
+it was not a real send. The 54 are less varied than the number sounds: without their IDs they have 21 different contents.
+In the first run, earlier the same day, one fault was found, in Undo. It is mended, and the mend is on main.
 
-**2 of 54 is no measure of people's projects** (added the same evening). The 54 were left by our own screen tests, each
-in a test folder of its own. In those folders the app doesn't send new widgets unless a test asks for it
+**The first run split only 2 of the 54.** The other 52 hold a widget the app had never sent, so it had no key yet, and
+the split leaves such a project whole. That is no measure of people's projects. The 54 were left by our own screen tests,
+each in a test folder of its own, where the app doesn't send new widgets unless a test asks for it
 (`WidgetScriptSave.sendsUnsent`, read, not seen running). Everywhere else it sends a widget, and so gives it its key, when
 it is made or when Projects is next shown. How the other 2 got their keys is not known.
 
@@ -30,49 +32,56 @@ it is made or when Projects is next shown. How the other 2 got their keys is not
   from the company iPhone, for which no saved copy was found.
 - **The amount:** 187 projects and 5 MB. 131 hold one thing or only scripts, and 54 hold several. The last 2 have
   nothing listed and sit beside some of the 54; they were there to be left alone.
-- **The code** is the split of `c4a56eb144`, run without and then with the mend below. It ran as a Mac program, not
-  inside the app. Saved keys were a stand-in in memory, and the test gave the answers the app will give about what is
-  placed, what is connected and how much room there is. The copies were in new places, so the app's note of where
-  each folder is was made again.
-- **Twice each:** the 54 were tried as found, and again with made-up saved keys, kept data and Builder copies, because the
-  folders had none.
+- **The code** is main's of `1e5ff2611b`, with the mend below. It ran as a Mac program, not inside the app, on
+  December 26 from about 8:20 to 8:35 PM ET. Saved keys were a stand-in in memory, and the test gave the answers the app
+  will give about what is placed, what is connected and how much room there is. The copies were in new places, so the
+  app's note of where each folder is was made again.
+- **The keys:** 98 widgets had none. In each fresh copy they got one from the app's own `sendTarget`:
+  `<id>.<output name>`, checked against every key in the index. None was refused, and none needed a number after it.
+- **Twice each:** the 54 were tried as found, with the new keys in the index only. Then they were tried with the keys in
+  the project's `pywidget.json` too, as a real send leaves them, and with made-up saved keys, kept data and Builder
+  copies, because the folders had none.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: What was tried, scrolls sideways" data-n="2" style="--tw:625px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: What was tried, scrolls sideways" data-n="2" style="--tw:740px" markdown="1">
 
-| Projects | Number | Result |
-|---|---|---|
-| One thing, or only scripts | 131 | Nothing to split, nothing written |
-| Two widgets, never sent | 37 | Not split, nothing written |
-| Two widgets and a script, never sent | 9 | Not split, nothing written |
-| A widget never sent, a Page and a script | 6 | Not split, nothing written |
-| A widget with a key, a Page and a script | 2 | Split |
+| Projects | Number | First run, no keys given | Second run, keys given |
+|---|---|---|---|
+| One thing, or only scripts | 131 | Nothing to split, nothing written | The same |
+| Two widgets | 37 | Not split, nothing written | All split, all came back |
+| Two widgets and a script | 9 | Not split, nothing written | All split, all came back |
+| A widget, a Page and a script | 8 | 2 split, 6 not split | All split, all came back |
 
 </div>
 
 
-Why the 52 weren't split is read from the code and from the copies' index, where none of their widgets has a key. The
-test itself shows only that the split refused them and wrote nothing.
+The 37 have only 4 different contents: 19, 10, 6 and 2 are alike. The 9 all differ from each other, and so do the 8.
 
-## What passed, on the 2 that were split
+## What passed, in the second run
 
-Each was split as found and with the additions, so 4 splits of 34 to 42 changes each.
+Each of the 54 was split twice from a fresh copy, so 108 splits of 27 to 42 changes each.
 
-- Each widget and Page is one item, once. Every copied file is the same byte for byte. IDs, folders, connections and
-  the widget's own file are right, and the other projects are untouched.
+- Each widget and Page is one item, once: 216 items from 108 splits. Every copied file is the same byte for byte. IDs,
+  folders, the 90 connections and the 102 sent widgets' own files are right, and the other projects are untouched.
 - A second run changes nothing.
-- Stopped before each change and started again: 152 stops of the split and 40 of Undo. All ended the same as a run that
-  wasn't stopped.
-- With too little room, nothing is written.
-- Undo without an edit puts the project back. A second Undo says there is nothing to undo.
-- Undo after an edit in the project and in a new item asks first and writes nothing. After a yes, both edits are kept.
+- **Stopped before each change and started again**, on 8 of the 54, chosen so that every kind that was split is there: 557
+  stops of the split and 166 of Undo. All ended the same as a run that wasn't stopped.
+- With too little room, nothing is written (all 54).
+- **Undo without an edit** puts the index, the project's files and the saved keys back as they were (all 54). A second
+  Undo says there is nothing to undo.
+- **Undo after an edit** in the project and in a new item asks first and writes nothing. After a yes, both edits are kept
+  (all 54).
 
-The originals were only read. Afterwards all 815 files had the same contents and times as before. (Another job had
-reinstalled the test app in between, which gave one folder a new name.)
+**What stays after Undo.** The new folders are put aside, not deleted. The new items' copies of the saved keys, kept data
+and Builder copies stay on the device too. A widget's own file goes on naming the items it was in (`earlier`).
 
-One check of mine still shows red, for these 2 only: it asked that a new item keep the Builder's notes on every design.
-The split leaves out the notes on the widget that isn't in that item. That is meant (`ProjectManifestReader.leaving`
-says why, and has a test), so the check is too strict and the split is right.
+The folders copied at 3:41 PM were only read: all 871 files of that copy had the same contents after the second run
+(815 of the test app's, and a note of the test's own in each of its 56 folders). After the first run the 815 files in the
+test app's own folders were the same too.
+
+In the first run one check of mine was too strict: it asked that a new item keep the Builder's notes on every design. The
+split leaves out the notes on a widget that isn't in that item, and that is meant (`ProjectManifestReader.leaving` says
+why). The check now asks for just the notes that belong there, and is green on all 68 items that have any.
 
 ## The fault, and its mend
 
@@ -82,27 +91,27 @@ then leave the project's `pywidget.json` as it was. All 4 undone splits showed i
 The failing case: split a project, undo it, and ask the record whether the project was split. It said yes.
 `ProjectSplitWriterTests` now asks this after its Undo tests (`isBack`).
 
-With the mend, Undo takes those lines out, and none is left in the 4. The split's own tests are green with it on the
-Mac (21 and 56). `ItemOriginsTests` needs the app and has not been compiled or run whole; its new test of the record,
-`testAnUndoneSplitIsNoLongerInTheRecord`, was run by itself on the Mac and is green. **The mend changes app code, so it
-needs a new reading and a new record before it is merged.**
+With the mend, Undo takes those lines out. In the second run none was left after any of the 108. `ItemOriginsTests` (12)
+and `ProjectSplitWriterTests` (56) were green in the app when the mend went into main, on December 26 at 7:41 PM ET.
 
 ## Not shown yet
 
-- A real split of a project with two widgets, an icon set or a Shortcut. Only the made-up projects of
-  `ProjectSplitWriterTests` have that.
+- A real project with an icon set or a Shortcut. None of the 54 has one. For this check an icon set and a Shortcut entry
+  were added to copies of 2 of the 54: both split and came back whole, with 221 stops of the split and 45 of Undo. In the
+  app's own tests only the plan of a split (`ProjectSplitTests`) has an icon set, not the part that writes it to disk
+  (`ProjectSplitWriterTests`).
 - Real saved keys, real kept data and real Builder copies.
-- A project from someone else, on a real folder.
-- Projects made the ordinary way, with sending on. The 54 were not.
-- The split inside the iOS app, on the MacBook's Simulators or on an iPhone.
+- A project from someone else, on a real folder. The check that leaves such a project whole isn't written yet; step 7
+  (T-13376) brings it.
+- Projects made the ordinary way, with sending on and keys from a real send. The 54 were not.
+- The split of a real folder inside the iOS app, on the MacBook's Simulators or on an iPhone. In the app only the tests'
+  made-up projects have been split.
 
-## To decide before the split is switched on
+## Decided
 
-A project with a widget that has no key yet stays one project. That is what the split does by design. Home will show a
-card for each thing in a project that isn't split (T-13377), so nothing would be hidden. A person's own widget gets its
-key when the app lists the projects, so few should lack one, but nobody has counted. Someone else's project is never
-sent, so its widgets have none until the person makes it theirs. What the app does with both is for Ines and Idris to
-decide.
+A person's own project of several is always split. One with a widget that has no key yet waits until the app has listed
+it, and is split at the next start. Someone else's project stays whole until the person makes it theirs (ADR-015 section
+5, December 26). Which step builds what is in [`ops/plans/home.md`](home.html).
 
 ## The marks of T-13517 and T-13518: a later test
 

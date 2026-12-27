@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13561 the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>'s drawings as files — built 12-26, Python only; a page must hold the clock and the zone itself; next: a reader, the merge.
 - T-12937 memory of glows and effects — read 12-26, the conclusion holds, 0.2 MiB at most; many layers not read.
 - T-4203 https hosts through Apple's TLS — built 12-26, aa644fb319, no Swift run; next: the MacBook run, the table, a reader.
 - T-4281 the run strip read — 12-26, PASS by reading, recorded; next: the merge (first to compile it whole).
@@ -71,7 +72,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-7274 a preview starts clean each time — built 12-26, needs a reader and an iPhone SE run; closing an XPC session mid-call is heard late.
 - HOME-1 and HOME-2 read — 12-26: step 1 PASS, recorded again at de292da407 after a red merge (an untyped `catch`); step 2 recorded again after its rebase at d57af8b232; next: its merge, the first to compile it.
 - HOME-3 and HOME-4, shared data and the split — 12-26: split code on main; the check page and an Undo mend on T-13373-check; next: a reader, a record, the merge.
-- T-13226 ten study widgets for the Gallery — joined with T-13313, main merged in 12-26 (9859e2706f, green); next: a re-read, the merge, a phone, the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span>.
+- T-13226 ten study widgets for the Gallery — joined with T-13313, main merged in 12-26 (9859e2706f, green); next: a re-read, the merge, a phone, the shelf.
 - T-13206 the first five looks — first merge red; mends 99b6c32673 never compiled: three checks (state.md), a reader, T-13324, the merge.
 - T-10011 Habits and Shortcuts in Layers — 8bb59cf34f, settled again 12-26 after a red merge, no Swift compiled: a short read, the merge; Habits waits for its save channel.
 - T-12887 closed row names its function — recorded 12-26 at 269bb8b18f, its five tests green on the MacBook; next: the merge (one doc clash), Maren's look.

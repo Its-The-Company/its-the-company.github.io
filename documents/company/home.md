@@ -63,6 +63,9 @@ Found on December 26 by reading the newer tasks against the record. Each is part
 - **Step 7, a backup still fits.** Each new item has a copy of its old project's files, so a backup grows. The iPhone check makes one after the split and restores it.
 - **Step 7, Claude is not interrupted.** A split asked for by hand is refused while Claude works in that project's chat, by the check a rename uses (T-13465).
 - **One at a time in the same files.** T-13461, T-13517, T-13518, T-13519 and T-13521 change the import, share and backup code that step 6 changes. They go in before it.
+- **Step 6, a file with several widgets needs their keys first.** An import is recorded with no keys, and the split's plan refuses a widget without one. So the step that opens such a file as several items gives each widget its key in the index as it arrives, as the listing does for a folder it finds, makes the key in its `pywidget.json` match (the plan refuses two that differ), and sends nothing.
+- **Step 7, a refused split is tried again.** A project with a widget that has no key yet stays whole until the app has listed it, and is split at the next start in front. One the person put back with Undo is not tried again. Someone else's project is left whole, by its mark, until Make It Mine. A test for each.
+- **Step 8, Home sends new widgets as Projects does.** Today only the Projects list does it (`sendUnsent` in `ProjectsView.swift`). A test for it. A project still whole after a listing says why on its cards, and Delete, Rename, Share and Go Back on one card name the other things they reach first.
 
 ## Tasks that end
 
@@ -129,7 +132,7 @@ Whoever takes one reads "project" as "item" and checks its text against the reco
 |---|---|
 | T-13394, the Patterns screen test | It is mended for the app as it is, with the switch off. Its line "They go into one project, Patterns" is the opposite of Home, so step 6 writes what it expects with the switch on |
 | T-13395, a component follows a renamed Python file | The work is the same. It works inside one item only, as the other Linked components tasks do |
-| T-13517, say what someone else's project can do | Its lasting record that a project came from someone else follows every item through the split, Undo, a backup and an import. The page before Make It Mine lists the code of one item, and says what the item's Page brings when it came with one |
+| T-13517, say what someone else's project can do | Its lasting record that a project came from someone else follows every item through the split, Undo, a backup and an import. The page before Make It Mine lists the code of one item, and says what the item's Page brings when it came with one. For a project that is still whole, it lists all the project's code |
 | T-13518, ask before a received project reaches others | What the person allowed, and the record of which project a placed widget belongs to, follow the split. Files that a widget and a Page share by step 3's setting are not another project's files. It goes on now and does not wait with the saved keys tasks, because it protects people from code they were sent |
 | T-13519, keep a project's settings through import and restore | One project in a file or a backup can become several items. They come in together or not at all: when the settings can't be read by this version, none is added, and Restore names that project once and leaves it in the backup to try again |
 | T-13520, ask before AI adds code to received projects | It asks for each item. Every item split from a received project still asks, and so does one that Claude makes from it. It reads T-13517's record |

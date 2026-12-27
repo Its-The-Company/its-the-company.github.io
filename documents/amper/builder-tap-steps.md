@@ -2,7 +2,7 @@
 layout: "default"
 title: "Several steps in one tap, with an &quot;if&quot;"
 section: "documents"
-description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Nothing is built. &quot;Tried&quot;: in a rough copy. Lines are main&#x27;s at 5c7d28f414. P is pywidget/python/, I pywidget/ios/, T pywidget/tests/, SV the saved-value note."
+description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Built so far (2026-12-27): the rules of section 7&#x27;s steps 1 and 2, in Python (pywidget_ui/_tap_steps.py) and Swift (WidgetTapSteps.swift), joined to nothing\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/builder-tap-steps.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/builder-tap-steps.md</code></span></div><h1>Several steps in one tap, with an "if"</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,7 +11,7 @@ description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. 
 <div class="doc-body" markdown="1">
 
 {% raw %}
-For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Nothing is built.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
+For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Built so far (2026-12-27): the rules of section 7's steps 1 and 2, in Python (`pywidget_ui/_tap_steps.py`) and Swift (`WidgetTapSteps.swift`), joined to nothing: no widget and no screen uses them yet.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
 
 ## 1. What the Investor asked
 
@@ -28,12 +28,12 @@ For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-
 
 ## 3. Where a list runs
 
-A tap is one Button, which opens nothing, or one Link, which opens PyWidget, fixed when drawn. So what a list holds, skipped or not, decides where it runs:
+A tap is one Button, which opens nothing, or one Link, which opens Amper, fixed when drawn. So what a list holds, skipped or not, decides where it runs:
 
 - **Saved values and Ifs:** in the widget.
-- **Also a function, shared box or game:** in PyWidget, which opens before iOS 27 (internal TestFlight: in the widget if it fits 2 seconds). That run reads the data again and saves only if everything works (I`Shared/WidgetButtonRun.swift:158`), so **beside one, Refresh is dimmed** wherever an action is picked: "This tap already refreshes the widget." Refresh may replace the only one: nothing else then refreshes.
-- **Refresh, last:** the values are saved, then PyWidget draws in the background.
-- **Something that opens, last:** PyWidget opens, does the steps, then opens it. Its link brings no tapped row or data.
+- **Also a function, shared box or game:** in Amper, which opens before iOS 27 (internal TestFlight: in the widget if it fits 2 seconds). That run reads the data again and saves only if everything works (I`Shared/WidgetButtonRun.swift:158`), so **beside one, Refresh is dimmed** wherever an action is picked: "This tap already refreshes the widget." Refresh may replace the only one: nothing else then refreshes.
+- **Refresh, last:** the values are saved, then Amper draws in the background. Until step 6, Refresh after other steps gives no tap.
+- **Something that opens, last:** Amper opens, does the steps, then opens it. Its link brings no tapped row or data, so a function in such a list gets no item, and Copy of words from data can't be last, even alone. `open_app` with no address, after other steps, gives no tap until the app has an address for Projects.
 
 A last step comes once, outside every If: the Link is drawn before checks are read.
 
@@ -43,12 +43,19 @@ A last step comes once, outside every If: the Link is drawn before checks are re
 2. **An If holds its steps,** any number of "Otherwise, if", and one "Otherwise"; the first that fits is done. *Turned down:* Ifs in a row: off, on, auto all fire; an If inside an If: a second one serves.
 3. **A check is three menus:** a saved value or data; is, is at least, is on, is empty, or their opposites; something typed, a saved value or data. All must hold, or any. A saved value may be this row's own, or how many it holds if the design adds to it (ticks would count rows since removed).
 4. **It reads values as the steps above left them:** add 1, at 10 back to 0, gives 8, 9, 0.
-5. **Data is what the widget shows** and comes with the tap; past 1,024 bytes the tap is refused, never "Otherwise". No formulas or dates ("Starts again each day" serves).
-6. **All or none:** one save. If a step before it fails, nothing is saved or opened (today's address too); PyWidget, if open, says why, and Activity "Step 2c failed". A last step's failure undoes nothing. What a function returns replaces every saved value.
+5. **Data is what the widget shows** and comes with the tap; past 1,024 bytes the tap is refused, never "Otherwise", and no step is named. A check that reads data the tap didn't bring fails its step, even if another check settled it. A field the data doesn't have comes as null, which reads as nothing. No formulas or dates ("Starts again each day" serves).
+6. **All or none:** one save. If a step before it fails, nothing is saved or opened (today's address too); Amper, if open, says why, and Activity "Step 2c failed". A last step's failure undoes nothing. What a function or a shared save already did outside the saved values stays done when a later step fails; the help must say so. What a function returns replaces every saved value, as JSON carries it (a tuple as a list); what JSON can't carry, a key that isn't text, an exception or `sys.exit()` fails that step by name.
 7. **Each change is one Undo,** also a new function, shared box or game taking Refresh out; the list's line and VoiceOver then say the widget is refreshed.
-8. **<span title="A measured fact that holds a grade below a letter, however good the rest is.">Caps</span>:** however many steps, 8,192 bytes a list, as today's 8 operations; 1,024 a step, an If without its steps; time limits added along the longest way, then cut at 5 seconds; JSON 40 deep.
+8. **<span title="A measured fact that holds a grade below a letter, however good the rest is.">Caps</span>:** however many steps, 8,192 bytes a list, as today's 8 operations; 1,024 a step, an If without its steps (the list's bytes count them); compact JSON, a whole number as written whole, 5.0 as 5; time limits added along the longest way, then cut at 5 seconds; JSON 40 deep. A join puts at most 200 letters between two pieces and makes at most 32 KiB (SV, section 7): past that its step fails, and it is counted before anything is put together.
 9. **S2 allows the If** (Ines, 2026-12-22): `if` joins, with checks and lists of other operations. Checks, `set`, `add` and `append` may read another saved value, or the tap's data. Still no loops, nesting or formulas.
 10. **SV owns each action.** Here: the list, If, functions, `from`. **Checks and `from` read typed pieces as one word:** C, A, T, Enter is "CAT". A check compares like Show when (nothing saved, no start: `is` only the check's own 0 or off), but here and in Add, words that are a number (`-?([0-9]+\.?[0-9]*|\.[0-9]+)`, to 15 digits) count as one; in `is`, not those starting `-?0[0-9]` ("007"). Fractional sums keep 15 digits (tried). Add to the end takes a number's words.
+    - Clear, as a step, clears one value.
+    - Up to, with an amount from data, is the most when the amount adds and the least when it takes away, decided at the tap. An amount of 0 has no limit.
+    - A `from` that can't be used changes nothing and the tap goes on. Empty text from data can be used by Set to, not by Add or Add to the end.
+    - A check reads any finite number; Add, Add to the end and Set to from data stop at 2^53 - 1. Two whole numbers are the same only when every digit is (in Swift up to 39 digits: past that iOS's own JSON reader rounds them, so two may read the same there); "is at least" compares them as floating-point numbers, and counts nothing, or no number, on its right as 0.
+    - Typed "true" and "false" are also on and off; those words from data or a saved value are words.
+    - A number's words never have an exponent: 0.00001.
+    - Two values change places through a third only when both are saved or have a start; with one missing, both end the same.
 11. **Edit with AI** writes lists as settings, never code. **The Gallery** refuses a Button's list and drops a Board's.
 
 ## 5. What a person sees and does
@@ -69,7 +76,9 @@ VoiceOver reads number and sentence; moves are actions. Largest text: a menu tak
        "else":[{"action":"function","function":"cheer"}]}]}
 
 - Steps use the Button's setting names. The last may be `refresh`, `open_app`, `copy`, `shared_type`, or `open` with `then_open` or `shortcut`; both readers refuse one against section 3 (`bad_setting`).
-- `a`, `b` and `from` have one shape: typed, `{"bind":…}`, or `{"key":…}` with `"each":true` (this row's own) or `"count":true` (how many). `how` is `is`, `least` or `empty`; `"not":true` reverses it; `"any":true`: one is enough.
+- `a`, `b` and `from` have one shape: typed, `{"bind":…}`, or `{"key":…}` with `"each":true` (this row's own) or `"count":true` (how many). `how` is `is`, `least` or `empty`; `"not":true` reverses it; `"any":true`: one is enough. `any` and `not` are written only when on; Edit with AI is told never to write them false.
+- A step holds only the settings its action uses; the panel drops the others when the action, To or How changes (a check's `b` when How becomes "is empty"). One exception, read and ignored: `to` or `to_words` beside another `to_kind`.
+- Half-written steps are read and kept, and the tap waits until they are finished: `open` with neither `then_open` nor `shortcut`, or with a Shortcut's name that is empty, over 40 characters or holds a hidden one; `then_open` with an address that gets no tap (`pywidget://set?…`, a copy link already signed); `"from":{"key":""}`; a check with a side left out. Refused: `then_open` and `shortcut` together, `{"key":""}` as a check's side, `{"bind":""}`, `{"key":"","each":true}`.
 
 In the tree, saved values and Ifs stay operations; any other list gets a handler:
 
@@ -77,7 +86,8 @@ In the tree, saved values and Ifs stay operations; any other list gets a handler
              "steps":[{"op":"append","key":"words","from":{"key":"word","join":""}}]}],"else":[…]}]}
     {"handler":…,"timeout":…,"steps":[…,{"op":"call","function":"cheer"}]}
 
-- Data comes in `args`. The compiler writes SV's `"each":"item"`, and `join` for a value the design adds to; without `join`, `set` copies the value whole.
+- Data comes in `args`. The compiler writes SV's `"each":"item"`, and `join` for a value the design adds to; without `join`, `set` copies the value whole. Up to beside an amount from data is `up_to`, on `add` only.
+- The tree refuses an empty part, check list, step list or Otherwise.
 - An older app refuses a list (`bad_setting`) and leaves the file alone.
 
 ## 7. Steps to build
@@ -101,7 +111,7 @@ land:host:
 - Rows both languages read: C, A, T, Enter is "CAT", and is added to a list; 1, 2, Enter is 12; ".5", "05", "5." and "007" in Add, at least and is; 0.1 and 0.2 make 0.3; an emptied word; a row's own, how many; off, on, auto; no part fits; yesterday's value; a start, read but not saved; nothing saved, against a check's 0 and data's; data that didn't come; 8,193 bytes; a step moved out of its If changes the link's `v`.
 - A function that returns some values or none, raises, or is slow; in a row, a tick beside a function. One action, an unused address too: the same bytes.
 
-land:xc: that design through Swift's readers, "Always run in PyWidget" too; those rows; two taps at once; a failed save opens nothing and says why; Refresh offline keeps the change; build the list, move a step into the If, undo; a new function takes Refresh out, dims its row and says so, the line changes, Undo brings both back; the only function becomes Refresh; largest text, `next_word()` unbroken; VoiceOver; Test leaves the project alone.
+land:xc: that design through Swift's readers, "Always run in Amper" too; those rows; two taps at once; a failed save opens nothing and says why; Refresh offline keeps the change; build the list, move a step into the If, undo; a new function takes Refresh out, dims its row and says so, the line changes, Undo brings both back; the only function becomes Refresh; largest text, `next_word()` unbroken; VoiceOver; Test leaves the project alone.
 
 iPhone: a list with a function.
 

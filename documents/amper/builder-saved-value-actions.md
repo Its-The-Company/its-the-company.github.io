@@ -11,7 +11,7 @@ description: "In short: a tap in a Builder widget can do more to a saved value w
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Idris, 2026-12-22. The design T-9934 is built from. Asked by an Investor (#503, c7753066470) and an Investor (#503, c7754001792: a keyboard made of buttons must work; and c7755192748). No app code is written yet.
+Idris, 2026-12-22. The design T-9934 is built from. Asked by an Investor (#503, c7753066470) and an Investor (#503, c7754001792: a keyboard made of buttons must work; and c7755192748). **Built so far (2026-12-27): the rules of sections 3 to 7, in Python (`pywidget_ui/_saved_values.py`) and Swift (`WidgetSavedValues.swift`), joined to nothing: no widget and no screen uses them yet.**
 
 **Status: reviewed, ready to build** (Pernille, section 16), in the order of section 11. "Tried" means run on the Mac with rough copies of these rules, kept outside the repo: the designs in Python, the example rows in Python and in Swift. Nothing here was run in the app, on a Simulator or on a phone.
 
@@ -151,7 +151,7 @@ The words are drafts for Maren. The rows show on a Button and, new, on a Board.
 - **Its args.** `arg` and `each` name one of the tap's args, by the same rule as a saved value's name. When that arg is missing, empty or not words, the operation changes nothing. `set_arg` also takes true, false and a number within 2^53 − 1; a whole number is written whole (2.0 as 2).
 - **One row's value** (`each`). `toggle` keeps a list of ticks. Words count as one tick, anything else that isn't a list starts a new one, and unticking takes out every entry of that name. `add`, `cycle`, `set` and `set_now` keep an object by row, and anything else starts a new one. A row with no entry counts from the start when that is a number, else from 0. `clear` takes the row's entry out and may leave `[]` or `{}`.
 - **Entries that aren't words** in a list a function wrote are kept, and are never a row's name.
-- **The same words** means the same code points. Swift compares the UTF-8 bytes, never with `==`, which calls the two ways of writing "é" equal. One gap, by design: a Swift dictionary holds both ways as one key, so two rows that differ only in that share a number or a time.
+- **The same words** means the same code points. Swift compares the UTF-8 bytes, never with `==`, which calls the two ways of writing "é" equal. One gap, by design: a Swift dictionary holds both ways as one key, so two rows that differ only in that share a number or a time. When a function has saved both, the next tap on any row of that value, another row's too, keeps one of the two numbers or times and loses the other, and which one is chance.
 - **The time** is when the tap arrived (`performInWidget(_:arrived:)`), the same for the whole tap and for each time it tries again. Swift writes it with `RunLogExport.iso` and the day with `RunLogExport.day`: an offset with a colon, and the Gregorian calendar whatever the phone's is.
 
 `pywidget_ui` refuses to draw a Button or Board whose action needs an arg it doesn't hold, so no such tap is ever drawn.
@@ -236,7 +236,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 |---|---|
 | `item`: a row's name | ticks or words: true when they hold the name, else missing. An object: that row's entry. A row with no entry, or any other value: the start when that is a number, else missing |
 | `count`: true, or a list of names | a list: its entries. Words: 1. An object: its entries that are true, words, or a number but 0. With names, only those. Anything else, empty words too: 0 |
-| `join`: words to put between | a list's words put together ("CAT"), its other entries left out. Anything else as it is |
+| `join`: words to put between | a list's words put together ("CAT"), its other entries left out. Missing when that is more than 32 KiB (section 7). Anything else as it is |
 
 </div>
 
@@ -253,7 +253,7 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 ## 7. The <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 7. The caps, scrolls sideways" style="--tw:784px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 7: 7. The caps, scrolls sideways" style="--tw:847px" markdown="1">
 
 | Cap | Today | Now | Why |
 |---|---|---|---|
@@ -261,17 +261,20 @@ One function on each side, `reading` (new), turns a saved value into one plain v
 | One operation | 1,024 bytes | stays | the tapped item isn't in it. It is in the tap's args, which have 1,024 of their own |
 | A saved value's name | 32 letters | stays | a row's name is in the value, not in the key |
 | A list that Set to writes | 64 pieces | stays | what fits in 1,024 bytes |
-| A widget's saved values | 64 KiB | stays | the last word: past it nothing is saved, the widget stays as it was and Activity gets a line. No red mark (state-spec s11); T-12056 makes the next tap open PyWidget and say why |
+| A widget's saved values | 64 KiB | stays | the last word: past it nothing is saved, the widget stays as it was and Activity gets a line. No red mark (state-spec s11); T-12056 makes the next tap open Amper and say why |
 | Buttons of one name | 2,048 | stays | rows past it draw with no tap, as a function's do |
 | A list in one saved value | none | **32 KiB** | half of the 64, so one full list leaves room for the widget's other values (section 4) |
 | A row's name | none | **60 letters** | the tree holds it several times for each row, and a tree has 512 KiB |
 | Words in Set to and Add to the end | none | **200 letters** | at 4 bytes each, inside an operation's 1,024 |
 | Rows How many counts | none | **500** | their names go in the tree once for each size: 500 of 60 letters, 3 bytes each, in four sizes take 366 KB of its 512 KiB. A design that names no sizes is drawn for eight, which needs T-10029 first |
+| Words `join` puts between two pieces | none | **200 letters** | as Set to types |
+| The words a join makes | none | **32 KiB** in UTF-8 | what one list may hold, so a list a tap filled fits with up to 3 bytes between its pieces. 8,000 letters with 200 between would be 1.6 MB, and a widget has about 30 MB. It is counted before it is put together. Past it a Text shows its fallback, and a tap with steps fails that step and saves nothing |
+| Values a tree says something of (`saved`) | none | **256** | each has 256 bytes of the 64 KiB then. No widget on the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> saves more than 10 under names of their own (2026-12-27). Past it the checks refuse the tree, and one nobody checked declares none |
 
 </div>
 
 
-Letters are code points, as in every text setting (`design.is_text`). The four new caps each get a line in `catalog.LIMITS` and in `pywidget/docs/guide/builder-limits.md`, which `test_limits.py` checks (T-8137: no cap without a technical reason).
+Letters are code points, as in every text setting (`design.is_text`). The seven new caps each get a line in `catalog.LIMITS` and in `pywidget/docs/guide/builder-limits.md`, which `test_limits.py` checks (T-8137: no cap without a technical reason).
 
 ## 8. Where this ends
 

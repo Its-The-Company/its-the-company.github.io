@@ -231,7 +231,7 @@ Sheets: `A-` and `B-` `complete-phone.png`, `lint-phone.png`, `lint-ipad.png`; Q
 | waiting | keyboard | accent | Waiting for input | input() on line N |
 | finished | check circle | status.success | Finished | duration · run N |
 | failed | x circle | status.danger | Failed | ExceptionType · line N (tap: traceback) |
-| stopped | square | text.secondary | Stopped | duration · KeyboardInterrupt, line N |
+| stopped | square | text.secondary | Stopped | duration · line N |
 
 </div>
 

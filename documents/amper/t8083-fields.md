@@ -1,0 +1,115 @@
+---
+layout: "default"
+title: "Every field in the app, and whether what is typed stays above the keyboard"
+section: "documents"
+description: "T-8083, Idris, 2026-12-25. Read at 4749287f67, iPhone 17e. The question for each field: with the keyboard up, is the field (for one that takes several lines, the line with the caret) in sight, between what is fixed at\u2026"
+---
+<div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/t8083-fields.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Review</span><span>Day 65 · Fri Dec 25</span><span><code>pywidget/docs/reviews/t8083-fields.md</code></span></div><h1>Every field in the app, and whether what is typed stays above the keyboard</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+
+<style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
+<div class="doc-body" markdown="1">
+
+{% raw %}
+T-8083, Idris, 2026-12-25. Read at 4749287f67, iPhone 17e. The question for each field: with the keyboard up, is the field
+(for one that takes several lines, the line with the caret) in sight, between what is fixed at the top of the page and the
+keys?
+
+**Run**: `FieldsOverKeyboardUITests` tapped into it, typed, and measured it. **Read**: only its code was read; nothing was
+measured. A field read is not a field tested.
+
+**Nine fields measured in sight** on the 17e-size Simulator (402 x 874), 12-26, job
+J-20261226-0550-land-chk-a5ab71-5-19ad39; the table gives each one's top and bottom, and the open room, in points. One was hidden
+in the same run: a Text's words with the preview kept open by hand (570 to 656, with the room ending at 546). The Operator ruled
+that the preview gives way there too; that mend is written and no test has run on it. Two were not measured: the New file alert
+(the test looked for a name an alert doesn't show; mended, not run) and the Gallery's search, after it in the same test. Nothing
+is measured on the iPhone SE yet. Where the table says "mended", the code is changed and that field has not been seen.
+
+## The fields at risk: under the Builder's fixed preview
+
+The widget's preview, its tools and its handle stay put over the list of settings. A field in that list is moved above the
+keys by the system, but only into the room the preview leaves. So the preview folds to one line while a field of the list
+has the keyboard. It learns that from the field itself (`BuilderFieldTyping`), and a field that doesn't say so leaves it
+standing.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The fields at risk: under the Builder&#x27;s fixed preview, scrolls sideways" style="--tw:1038px" markdown="1">
+
+| Field | Where | Said so before | How it was checked |
+|---|---|---|---|
+| Image: address | BuilderImageSection 385 | no | In sight, 330 to 364 of 223 to 573 |
+| Image: description | BuilderImageSection 411 | no | In sight, 312 to 346 of 223 to 546 |
+| Button: label | BuilderPalette 275 | no | In sight, 323 to 357 of 239 to 546 |
+| Shape: label | BuilderShapeSection 331 | no | In sight, 442 to 476 of 222 to 546 |
+| Chart: label | BuilderChartSection 133 | no | In sight, 319 to 353 of 223 to 546 |
+| A place's name on Setup | SettingsPage 1038 | no | In sight, 332 to 354 of 178 to 546 |
+| Text: its words, several lines | BuilderLayerRow 819 | yes | In sight, 270 to 357 of 239 to 546 |
+| Text: the same, preview kept by hand | BuilderLayerRow 819 | kept on purpose | **Hidden**, 570 to 656 with the room ending at 546; mended since, not run |
+| Button: key, limit and value of a rule's action | BuilderRulesActions 147, 166, 183 | no | Read; mended with the others |
+| Button: words to copy, shortcut, address, a state's words | BuilderStateLooks 52, 132, 141, 304 | no | Read; mended with the others |
+| Button: a function's names and values | BuilderButtonArgsSection 52, 59 | no | Read; mended with the others |
+| Button: score's board and key | BuilderPostScore 118, 135 | no | Read; mended with the others |
+| Button: match's game | BuilderMatchActions 124 | no | Read; mended with the others |
+| Button: value saved to a shared box | BuilderSharedViews 190 | no | Read; mended with the others |
+| Pattern: label | BuilderPatternSection 430 | no | Read; mended with the others |
+| Chart: goal, a number, a form's settings | BuilderChartSection 74, 180, 330 | no | Read; mended with the others |
+| Chart: a series' field and name | BuilderChartSeriesSection 502, 535 | no | Read; mended with the others |
+| Gauge: its numbers | BuilderGaugeSection 229 | no | Read; mended with the others |
+| Board: its cells | BuilderBoard 519 | no | Read; mended with the others |
+| List: words when empty, a typed field | BuilderListBlock 317, 452 | no | Read; mended with the others |
+| Shown only when: the words | BuilderBindings 257 | no | Read; mended with the others |
+| A layer's name, suffix, unit | BuilderLayerRow 757, 1168, 1240 | yes | Read |
+| A style's number, a layer's link | BuilderStylePanel 315, 1160 | yes | Read |
+| Which rows a list shows | BuilderListWhich 1435 | yes | Read |
+| A control's fields | BuilderControl 303 | yes | Read |
+| A setting's words on Setup | SettingsPage 964 | yes | Read |
+| A page part's title on Setup | BuilderPartSetup 158 | yes | Read |
+
+</div>
+
+
+## Fields on a page of fixed parts
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Fields on a page of fixed parts, scrolls sideways" style="--tw:1220px" markdown="1">
+
+| Field | Where | What keeps it in sight | How it was checked |
+|---|---|---|---|
+| Edit with AI: the message, 1 to 6 lines | AIEditChatView 377 | At the foot of a column the system shortens for the keys; Done beside it hides them | Read; the button and its place are there. `AIEditResumeUITests` covers it; not run here |
+| Rename a function | BuilderRenameSheet 229 | At the top of a full-height sheet, over a scrolling list; Rename is pinned below | Read |
+| A function's inputs, 1 to 4 lines | BuilderFunctionScreen 684 | Another worker's file in this step | Read, not judged |
+| The console's typed line | ReplBar 27 | Another worker's file in this step | Read, not judged |
+| The code editor and its key row | ConsoleEditor 18, RunestoneEngine 363 | A text view that insets itself; the key row is part of the keyboard | Read; `ConsoleEditorUITests` covers it; not run here |
+| A widget's code after Edit Code | BuilderDesignEdit 244, 304 | A text view at the end of a column the system shortens | Read |
+
+</div>
+
+
+## Fields on pages the system moves
+
+A Form, a List and a ScrollView bring the field with the keyboard into the room that is left, in a sheet too. An alert stands
+above the keys. A search field is at the top of its page, or on the keys.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Fields on pages the system moves, scrolls sideways" style="--tw:860px" markdown="1">
+
+| Kind | Fields | How it was checked |
+|---|---|---|
+| List | New project's name (NewProjectSheet 85) | In sight, 182 to 204 of 132 to 546 |
+| List | The search among a layout's widgets (LayoutAddSheet 219), an action's setting (WidgetActionSetting 943), a point of a shape (BuilderShapePointsSheet 508), Claude's key (AIEditView 314) | Read |
+| Form, in a half-height sheet | Connect's data file name (BuilderConnectData 654) | In sight, 442 to 464 of 132 to 546 |
+| Form | Connect's values (BuilderConnectData 930), a theme's name (ThemeMaker 57), a launcher's name, link and shortcut (LauncherEditor 519, 655, 668), a layout's usage (LayoutUsageView 390, 481, 492), a place in a layout (LayoutAddSheet 458), a shared type (SharedTypeSheet 49), Ask on the device (PromptDesk 1364, 1366, 1374), a widget setting's fields (BuilderSettingPage 524, 630, 748, 861), an item's fields (SettingsPage 1273) | Read |
+| ScrollView, in a sheet | A shared box's name and fields (BuilderSharedViews 28, 97) | Read |
+| Alert | New file in Code (BuilderProjectFiles 560) | Not measured: the test's own fault, mended, not run |
+| Alert | ProjectsView 170, 1009, 1014; ProjectBrowser 455; LayoutsTab 382; EditorThemePicker 90; ProjectIconSets 198; BuilderParts 933 | Read |
+| Search | Gallery (GalleryView 433) | Test written, not run |
+| Search | LauncherEditor 875; LayoutAppSearchList 85; ProjectBrowser 1130; PromptDesk 1188; LayoutsTab 413; PlacePicker 135; BuilderLayerRow 996; BuilderLayerDataFiles 728 | Read |
+
+</div>
+
+
+Text views that take no typing, so no keyboard: ConsoleTextView 15, ProjectsView 1495, AIEditChatView 759, BuilderLockedFile
+149, BuilderLayerDataFiles 346.
+{% endraw %}
+
+</div>

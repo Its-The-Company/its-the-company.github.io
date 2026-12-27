@@ -2,15 +2,17 @@
 layout: "default"
 title: "Tap steps"
 section: "documents"
-description: "Largest text (10): icons go, words start under number, Pro and right end."
+description: "The final words are in words.md; where the two differ, that page wins."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/builder-tap-steps-readme.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/builder-tap-steps/README.md</code></span></div><h1>Tap steps</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/builder-tap-steps/README.md</code></span></div><h1>Tap steps</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
+The final words are in [words.md](words.html); where the two differ, that page wins.
+
 "=": as written.
 
 
@@ -25,10 +27,8 @@ description: "Largest text (10): icons go, words start under number, Pro and rig
 |Its …, or long press|Move Up, Move Down, Duplicate, Delete (Otherwise: Delete)|as actions|
 |After a move||Moved. Step 1 of 3. Into the If. Step 2b, 2 of 2. Out of the If. Step 3 of 4.|
 |03|"Add a Check"|"What to check, count" "How, is at least" "Compare with, 10" "Add Otherwise, if" "Add Otherwise"|
-|Compare with|Type a number or words|=|
 |12|"All of these"; Any of these|"Remove the check on sound"|
-|11|"Only as the last step" "This tap already refreshes the widget."|=, "Dimmed."|
-|Refresh out||Refresh removed. This tap already refreshes the widget.|
+|13|"Only as the last step" "This tap already refreshes the widget."|=, "Dimmed."|
 |Inside an If, dimmed|If…: Not inside another If. Use Otherwise, if. Group's line: It can't go inside an If.|=|
 |02|"Runs in the widget at once. If a step fails, every saved value stays as it was."|=|
 |05|"Runs in PyWidget, then refreshes the widget."|"Step 2b, 1 of 1 in Otherwise, if."|

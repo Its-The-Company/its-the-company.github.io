@@ -59,7 +59,7 @@ DEMO
 2. Projects tab > + > Script > Create. Type print("hello"), tap Run.
 3. [G9: In the editor type: from pywidget.device import pedometer; print(pedometer.today()). Tap Run. Allow Motion.]
 4. Gallery tab > Sky > Get. Long-press the home screen > + > [App Name] > Your widget, then Edit Widget > Sky.[T-0191: Open its source in the app.]
-5. Settings tab > PyWidget Pro: buy, or Restore purchase.
+5. Settings tab > Amper Pro: buy, or Restore purchase.
 
 
 ## Gates the bracketed text depends on
@@ -192,7 +192,7 @@ Open, not decided here:
   says as facts that Anthropic charges the person's own account and that the AI answers only while it has credit; it
   gives no price, no step for adding credit and nothing to buy. The card for a billing problem has no link to Anthropic,
   only Change Key and, once some of the work is done, Send Again. If App Review asks: "Edit with AI sends requests to the
-  user's own Anthropic account, using a key the user makes there. PyWidget sells no Anthropic credit and receives no money
+  user's own Anthropic account, using a key the user makes there. Amper sells no Anthropic credit and receives no money
   from Anthropic. The website button opens Anthropic's API keys page; the words about charges and credit only say who
   bills and why a request can fail." Open, not settled:
   - What a person with a new account sees at that page. Only an Investor can sign in and look, before submission.
@@ -221,14 +221,14 @@ asked how often each app is used, is gone; read this paragraph again once T-1267
 
 **What Count App Open keeps (T-12680).** The user makes an automation in Shortcuts that runs when an app is opened, and
 chooses the app in our action: any app on a layout, or in the app's own list of names. Each run adds one to that app's
-number for the day. PyWidget keeps the app's name and one number a day, never the time, on the device only, out of its
+number for the day. Amper keeps the app's name and one number a day, never the time, on the device only, out of its
 backups and ours. Only the last 28 days are counted; an older day is never shown, and leaves the file the next time the user
 opens the app or an app is counted. The counts put the most opened apps first in Add Apps, which says "Opened N times in 28 days", and do nothing else. Settings > App Opens lists them, says how counting works
-and that PyWidget can't see which apps a person has or opens, and has Forget Counts, which deletes them all. Deleting a
+and that Amper can't see which apps a person has or opens, and has Forget Counts, which deletes them all. Deleting a
 layout does not.
 
 **What it doesn't do.** It doesn't move an icon, change the wallpaper or see where anything is. Steps says: "Only you can
-move icons on your Home Screen. PyWidget shows each move, and ticks the widgets it can see." iOS tells the app which of
+move icons on your Home Screen. Amper shows each move, and ticks the widgets it can see." iOS tells the app which of
 its own widgets are placed, never where (`LayoutStepsSource.swift:4-7`). Claude can't read or change the layout.
 
 
@@ -253,14 +253,14 @@ provisional until a person reads the page (matrix section 0).
 
 **Words for the store page (proposed; nothing is in store-page-draft.md yet).** "Plan your Home Screen: draw pages of your
 widgets and apps, then follow the steps and guide pictures to set them up yourself." A caption for a screenshot of the
-layout: "Plan it here. Place it yourself." The store text never says PyWidget arranges, moves, reads or detects anything on
+layout: "Plan it here. Place it yourself." The store text never says Amper arranges, moves, reads or detects anything on
 the Home Screen (2.3.1, 2.5.8), and names no other app.
 
 **Privacy.** The app sends the layouts, the placement record and the counts to nobody by itself; the policy draft's layout
 bullets say so. Apart from guide pictures and the user's own device backups, a layout leaves the device only in a file the
 user makes and sends from the share sheet: a backup file, or, in a build with T-12677, a layout they share. App names and the
 user's own projects are in a shared layout only when switched on; the counts are in neither file, and neither is the note
-PyWidget keeps of a deleted project that a layout still has (T-12681). The label gains nothing
+Amper keeps of a deleted project that a layout still has (T-12681). The label gains nothing
 from this: nothing reaches us.
 
 **Sharing a layout is in the notes text (T-12677; Wrenna, 2026-12-25).** 2.3.1 (a) above wants new features described, so the

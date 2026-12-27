@@ -42,9 +42,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- Round records: story/hiring/2026-10-23-designer/
-- 12-24 T-12795 Pages pictures. Lesson: a question names all that goes (ticks too)
-- T-12692 AI key words, pictures owed
 - 12-25 T-12988 many-looks.md, lines added. Lesson: compile layers before counting
 - 12-25 T-12876 free look, thirty looks: 28 yes, 2 nearly (14, 17). Lesson: measure contrast after the last colour change, as the eye sees it
 - 12-25 T-12938 steer a look, 87f58d684b (copy). Lesson: count hard-to-read words in the states that aren't showing too
@@ -65,6 +62,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-26 T-13556 stage rules (copy). Lesson: a number only in the code isn't in the spec
 - 12-26 T-13709: work a claim out before drawing it
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
+- 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
 {% endraw %}
 
 

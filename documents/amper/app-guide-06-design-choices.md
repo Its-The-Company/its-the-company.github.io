@@ -46,7 +46,7 @@ Every look-and-feel decision made for the app, with the pictures that exist for 
 
 **6.7 The App Store screenshots (issue #92, open, same card).** Two layouts are proposed, "Open" (recommended) and "Framed". Gap: no contact sheet for either layout is in the repository at HEAD, so there is no picture here. The real screenshots are taken from the running app after the feature freeze (Day 21, 2026-11-11), not on the Day 13 of the earlier plan; the date the Investors review them is not set in the current plan.
 
-**6.8 The app's public name (issue #90, open, answer wanted by 2026-11-02).** Three coined names are on the card (Coilwork is recommended). Gap: there is no picture of the three names. The only picture that exists is of how the placeholder name "pywidget" or "PyWidget" would be written under the icon and in copy (option E on the card).
+**6.8 The app's public name (issue #90, open, answer wanted by 2026-11-02).** Three coined names are on the card (Coilwork is recommended). Gap: there is no picture of the three names. The only picture that exists is of how the placeholder name "pywidget" or "Amper" would be written under the icon and in copy (option E on the card).
 
 <p class="guide-shots"><img src="app-guide-shots/design-ide-name-options.png" alt="How the placeholder name could be written" loading="lazy"></p>
 

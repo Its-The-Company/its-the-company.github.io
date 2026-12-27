@@ -349,7 +349,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
 
    | ID | String | Where | C51 |
    |---|---|---|---|
-   | `eyebrow` | PyWidget Pro | Pro screen, above the headline | DRAFT |
+   | `eyebrow` | Amper Pro | Pro screen, above the headline | DRAFT |
    | `h.make` | Make widgets like these your own. | Pro screen headline, every build (s7; the old four headline variants went with #87) | DRAFT |
    | `sub` | One purchase, no subscription. | under the headline, while the product is the one non-consumable (pay model waits on the Investors, #278) | DRAFT |
    | `row.add.t` | Add the Pro premades | row title when `entitlements.premades.on` while a Pro-tagged premade is still locked without Pro (ProGates.isPremadeLocked: no Add, no settings page, no Shortcut run; this build). Gives way to row.edit once T-5654 makes the lock edit-only; chips as row.edit | DRAFT |
@@ -358,12 +358,12 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `row.edit.l` | Change their layout and design, or open their code and make your own version. | row line, same condition | DRAFT |
    | `row.buttons.t` | Buttons in your widgets | NOT DRAWN by this build: no flag row until widget buttons are built (ADR-011, T-4556); row title then | DRAFT |
    | `row.buttons.l` | Add buttons that run your Python from the Home Screen. iPhone asks you to unlock first. | NOT DRAWN by this build (as row.buttons.t); row line | DRAFT |
-   | `row.inwidget.t` | Python inside the widget | NOT DRAWN by this build: a button's run without opening PyWidget (ADR-011 s4, #324 A) is not built; row title then | DRAFT |
-   | `row.inwidget.l` | Short functions run without opening PyWidget. Longer ones open PyWidget and run there. | NOT DRAWN by this build (as row.inwidget.t); row line | DRAFT |
+   | `row.inwidget.t` | Python inside the widget | NOT DRAWN by this build: a button's run without opening Amper (ADR-011 s4, #324 A) is not built; row title then | DRAFT |
+   | `row.inwidget.l` | Short functions run without opening Amper. Longer ones open Amper and run there. | NOT DRAWN by this build (as row.inwidget.t); row line | DRAFT |
    | `row.themes.t` | More themes | row title when `entitlements.themes.on` with items (off in the shipping file for 1.0: #410 C made every theme the app has today free, so there is no Pro theme to list) | DRAFT |
    | `row.themes.l` | [names], each designed for light and dark. | row line; [names] = the flag file's theme items, only names the Investors approved | DRAFT |
    | `row.packages.t` | [names] | row title when `entitlements.packages.on` with items: the packages that pass ADR-003's gate (off while widgets ship) | DRAFT |
-   | `row.packages.l` | Bundled in PyWidget, so import works offline with nothing to install. | row line, same condition | DRAFT |
+   | `row.packages.l` | Bundled in Amper, so import works offline with nothing to install. | row line, same condition | DRAFT |
    | `row.aiedit.t` | Edit with AI | row title, last in the list, wherever Settings offers Edit with AI with the Pro tag (AIEditAccess: Pro is for sale); no flag row, no chips. The Investors' words (#443 A, an Investor 2026-12-03 4:44 PM ET: "Edit with AI, using your own Anthropic key"), split into title and line; T-7068 | DRAFT |
    | `row.aiedit.l` | Using your own Anthropic key | row line, same condition (#443 A) | DRAFT |
    | `free.eye` | Always free | box title | DRAFT |
@@ -407,7 +407,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `e.tag` | Pro | the Gallery tile and the page of a Pro-tagged premade; never on the placed widget (Apple 4.4) | DRAFT |
    | `about.pro` | Uses buttons that run Python. You can set its inputs; editing its design and code needs Pro. | a Pro-tagged premade's page, under "Uses", once its buttons are in the build | DRAFT |
    | `e.caption` | Live preview on your data. | premade tile and detail sheet caption; the old 'Source opens with Pro' contradicted T-0901 (opening a copy is free) | DRAFT |
-   | `e.settings` | PyWidget Pro | Settings row title | DRAFT |
+   | `e.settings` | Amper Pro | Settings row title | DRAFT |
    | `e.settings.off` | Not purchased | Settings row detail | DRAFT |
    | `e.settings.on` | Active | Settings row detail once purchased | DRAFT |
    | `e.theme` | Editor theme | Settings row and the picker's title, for every user (#410 C) | DRAFT |
@@ -529,8 +529,8 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `st.perm.loc` | {name} needs your location to show yours. | tile line, permission not asked yet | DRAFT |
    | `st.allow.motion` | Allow Motion & Fitness | tile button; the tap raises the system prompt | DRAFT |
    | `st.allow.loc` | Allow Location | tile button; the tap raises the system prompt | DRAFT |
-   | `st.off.loc` | Location is off for PyWidget. | tile line, permission declined (T-0063) | DRAFT |
-   | `st.off.motion` | Motion & Fitness is off for PyWidget. | tile line, permission declined | DRAFT |
+   | `st.off.loc` | Location is off for Amper. | tile line, permission declined (T-0063) | DRAFT |
+   | `st.off.motion` | Motion & Fitness is off for Amper. | tile line, permission declined | DRAFT |
    | `st.settings` | Open Settings | tile button, declined | DRAFT |
    | `st.offline` | You’re offline. This shows sample data. | tile line, network premade with no network | DRAFT |
    | `st.empty` | No data yet, so this shows sample data. | tile line, nothing to show yet | DRAFT |
@@ -543,12 +543,12 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `home` | Put It on the Home Screen | the Preview's button, once the widget is in Projects; opens the add sheet (T-12993) | DRAFT |
    | `add.t` | Put {name} on the Home Screen | add sheet title (T-12993) | DRAFT |
    | `add.home1` | Touch and hold the Home Screen, tap Edit at the top left, then Add Widget. | add sheet step 1, Home Screen families [checked on the Simulator, T-5708] | DRAFT |
-   | `add.home2` | Search for PyWidget, swipe to Python widget, then tap Add Widget. | add sheet step 2 | DRAFT |
+   | `add.home2` | Search for Amper, swipe to Python widget, then tap Add Widget. | add sheet step 2 | DRAFT |
    | `add.home3` | Touch and hold it, tap Edit Widget, then choose {name}. | add sheet step 3 (T-0051 entity query) | DRAFT |
    | `add.lock1` | Touch and hold the Lock Screen, then tap Customize. | add sheet step 1, Lock Screen families [checked on the Simulator, T-5708] | DRAFT |
-   | `add.lock2` | Tap Add Widgets, choose PyWidget, swipe to Python widget, then tap a size. | add sheet step 2, Lock Screen [checked on the Simulator, T-5708] | DRAFT |
+   | `add.lock2` | Tap Add Widgets, choose Amper, swipe to Python widget, then tap a size. | add sheet step 2, Lock Screen [checked on the Simulator, T-5708] | DRAFT |
    | `add.lock3` | Tap the widget, then choose {name}. | add sheet step 3, Lock Screen | DRAFT |
-   | `add.foot` | iOS adds widgets from the Home Screen and Lock Screen; PyWidget can’t place one. | add sheet footer | DRAFT |
+   | `add.foot` | iOS adds widgets from the Home Screen and Lock Screen; Amper can’t place one. | add sheet footer | DRAFT |
    | `pro:e.unlock` | Unlock with Pro | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.caption` | Live preview on your data. | owned by s5.7 (T-0333); used here | DRAFT |
    | `pro:e.live` | Live with Pro | owned by s5.7 (T-0333); used here | DRAFT |
@@ -556,13 +556,13 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `about.countdown` | Days to a date you choose. / The clock and the dates you save. | detail sheet, What it shows / Uses | DRAFT |
    | `about.sun` | Sunrise and sunset for a place you save. / A saved place, or your location if you turn that on; worked out on this iPhone. | detail sheet, What it shows / Uses | DRAFT |
    | `about.steps` | Today’s steps and floors. / Your steps, floors and distance from Motion & Fitness, asked once. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.distance` | How far you are from a saved place. / Your location while PyWidget is open, asked once, and the places you save. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.altitude` | Your altitude, with its accuracy. / Your location while PyWidget is open, asked once. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.habits` | A week of the habits you log. / What you log in PyWidget. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.distance` | How far you are from a saved place. / Your location while Amper is open, asked once, and the places you save. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.altitude` | Your altitude, with its accuracy. / Your location while Amper is open, asked once. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.habits` | A week of the habits you log. / What you log in Amper. | detail sheet, What it shows / Uses | DRAFT |
    | `about.shortcuts` | Your shortcuts, one tap away. / The shortcut names you pick. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.storage` | Free space on this iPhone. / The storage figure iOS gives PyWidget. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.storage` | Free space on this iPhone. / The storage figure iOS gives Amper. | detail sheet, What it shows / Uses | DRAFT |
    | `about.progress` | How much of the day has gone. / The clock. | detail sheet, What it shows / Uses | DRAFT |
-   | `about.quote` | A public-domain quote each day. / A list inside PyWidget. | detail sheet, What it shows / Uses | DRAFT |
+   | `about.quote` | A public-domain quote each day. / A list inside Amper. | detail sheet, What it shows / Uses | DRAFT |
    | `about.clocks` | The time in the places you pick. / The clock and time zones. | detail sheet, What it shows / Uses | DRAFT |
    | `about.github` | Stars, issues and checks for a repository. / The repository you name, asked of GitHub, with your token if you add one. Until you name one, python/cpython. | detail sheet, What it shows / Uses | DRAFT |
 
@@ -655,7 +655,7 @@ Runs log (⋯ → Runs): one row per run with the same icon and word, run number
    | `set.support` | Support | Help row: opens [support URL] | DRAFT |
    | `grp.about` | About | group header | DRAFT |
    | `set.ack` | Acknowledgements | About row; Acknowledgements screen title | DRAFT |
-   | `set.ack.intro` | PyWidget is built on open-source software. Thank you to the people who wrote it. | Acknowledgements, above the list | DRAFT |
+   | `set.ack.intro` | Amper is built on open-source software. Thank you to the people who wrote it. | Acknowledgements, above the list | DRAFT |
    | `set.appear` | Light and dark follow your {device}’s setting in Display & Brightness. | page footer; {device} = UIDevice model name | DRAFT |
    | `set.version` | Version {version} ({build}) | page footer; CFBundleShortVersionString and CFBundleVersion | DRAFT |
    | `set.hint.web` | Opens a web page. | VoiceOver hint on Support, Privacy Policy, Terms of Use | DRAFT |

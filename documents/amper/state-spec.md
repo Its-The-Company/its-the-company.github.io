@@ -63,13 +63,13 @@ A failed run also means old data, so the badge outranks the stale mark. Never a 
 
 | Family | Error card | Update card |
 |---|---|---|
-| systemSmall | glyph + widget name, "Script error", "Line 12", "Tap to open" at the bottom | glyph + name, "Update", "Needs a newer PyWidget", "Tap to open" |
+| systemSmall | glyph + widget name, "Script error", "Line 12", "Tap to open" at the bottom | glyph + name, "Update", "Needs a newer Amper", "Tap to open" |
 | systemMedium | small composition left; right: exception type (mono, one line, tail truncation), "in trip.py", "Failing since 8:48" | right: "View tree v2", "This app reads v1", "Update in the App Store" |
 | systemLarge | medium composition, then "Recent runs": 4 rows of time, glyph, "Failed", duration | medium composition, then "What to do": 3 numbered steps |
 | systemExtraLarge | medium composition and the run list side by side, centred vertically | same with the steps |
 | accessoryCircular | glyph, "Line 12" | glyph, "Update" |
-| accessoryRectangular | glyph + "Script error"; "Line 12"; "Tap to open" | glyph + "Update needed"; "Needs a newer PyWidget"; "Tap to open" |
-| accessoryInline | glyph + "Error, line 12" (14 chars) | glyph + "Update PyWidget" (15 chars) |
+| accessoryRectangular | glyph + "Script error"; "Line 12"; "Tap to open" | glyph + "Update needed"; "Needs a newer Amper"; "Tap to open" |
+| accessoryInline | glyph + "Error, line 12" (14 chars) | glyph + "Update Amper" (12 chars) |
 
 </div>
 
@@ -92,7 +92,7 @@ ADR-007 7.1 row 3 and 7.2: the extension's render rule (ADR-007 s6) refused the 
 |---|---|
 | systemSmall | glyph + name, "Too big to draw", "Script ran fine", "Tap to open" |
 | systemMedium | small composition left; right: "Its view is more than a widget can hold in memory.", "Details in Activity" |
-| systemLarge | medium composition, then "What to do": 1 "Open it in PyWidget", 2 "Show fewer rows or images", 3 "Run it to draw again" |
+| systemLarge | medium composition, then "What to do": 1 "Open it in Amper", 2 "Show fewer rows or images", 3 "Run it to draw again" |
 | systemExtraLarge | medium composition and the steps side by side |
 | accessoryCircular | glyph, "Too big" |
 | accessoryRectangular | glyph + "Too big to draw"; "Script ran fine"; "Tap to open" |
@@ -115,7 +115,7 @@ Chair ruling 2026-10-25 8:08 PM item 3, ADR-007 7.1 row 2. A placed Pro premade 
 - **Never the last good render** (it would keep Pro content running unpaid), never blank, never a price, a currency, "Buy", "Unlock", "trial" or "subscribe" (App Review Guideline 4.4, pp. 35-36 of the #59 PDF: extensions "may not include marketing, advertising, or in-app purchases"; the widget extension is one, app-review-matrix.md rows 22 and 40; ruling item 3). No corner slot on a Pro card.
 - **Glyph:** `lock.fill`. Full colour `text.secondary` (quiet, not an alarm: 3:1 checked in A and B, light and dark); accented: the glyph alone is accentable; vibrant: white 1.0.
 - **Tap:** the premade's detail sheet (ruling item 3), which carries the offer in the app, not on the Home Screen. Small: `widgetURL`; medium and larger: the whole card is the target.
-- **VoiceOver:** "{name}. Needs Pro. Double-tap to open in PyWidget." Same string on the Lock Screen. Aligned 2026-10-25 from the 8:08 PM ruling's "Tap to open in pywidget": the ruling decides placement and the card's visible words; its item 4 quotes the VoiceOver string as the delta to draw, and nothing in its reasoning is about the verb. VoiceOver activates with a double tap, and the other four card strings already say "Double-tap", so a bare "Tap" would teach the wrong gesture on one card. The visible word stays "Tap to open", as on every card, so no sheet changes. `check_states.py` now fails on any VoiceOver string that says "Tap" without "Double-". Ines can reverse it in one line of `state-tokens.json`.
+- **VoiceOver:** "{name}. Needs Pro. Double-tap to open in Amper." Same string on the Lock Screen. Aligned 2026-10-25 from the 8:08 PM ruling's "Tap to open in pywidget": the ruling decides placement and the card's visible words; its item 4 quotes the VoiceOver string as the delta to draw, and nothing in its reasoning is about the verb. VoiceOver activates with a double tap, and the other four card strings already say "Double-tap", so a bare "Tap" would teach the wrong gesture on one card. The visible word stays "Tap to open", as on every card, so no sheet changes. `check_states.py` now fails on any VoiceOver string that says "Tap" without "Double-". Ines can reverse it in one line of `state-tokens.json`.
 - `check_states.py` fails if `pro_card` is not between `update` and `error_card` in `priority`, if any Pro card string (or its VoiceOver) carries a price or sales word, or if the Lock Screen string is more than the title. `draw_states.py` QA fails on any drawn word outside {name, "Needs Pro", "Tap to open"} (Lock Screen: "Needs Pro"), any price, any slot on a Pro card, and any text outside the accessoryCircular circle.
 - **Note, 2026-10-26 12:16 AM ET (Maren, T-0062).** Citation: the bar above was "2.5.16" until now (CORRECTIONS P5). 2.5.16 says only that widgets "should be related to the content and functionality of your app" (p. 20); 4.4 is the rule that bars a purchase inside an extension. Design unchanged. The 8:08 PM ruling's own 2.5.16 bullet is Ines's text and is not edited here. Checked against the 12:05 AM ruling (5 free, 7 Pro, no Pro premade needs a permission): s3.2 holds. No Pro premade asks for a grant, so a Pro card never stands in for a "Location is off" state, and its tap opens the detail sheet with no prompt. Checked against Storage (premade 8, Pro; families small, medium, circular, rectangular; stale after 6 h; LOW SPACE under 10%): an unentitled Storage shows the Pro card, never its last render, LOW SPACE or the stale mark (`pro_card` outranks `stale` in `priority`); "STORAGE" (7 characters) fits the small name line; circular and rectangular follow the Lock Screen bullet. One mismatch, not redrawn: `states-pro-card.png` names its samples MOON (small), HOURLY WEATHER (medium), HABITS (large) and TODAY BOARD (extra large) (`NAMES` in `draw_states.py`). Only HABITS is in the 7 Pro. They are placeholders for name length, and the card's words do not depend on them. On the next re-render, take the names from the Pro set: STORAGE (small), WORLD CLOCKS (medium), HABITS (large), DAY PROGRESS (extra large). Re-rendered 2026-10-26 1:19 AM ET (T-0104): `NAMES` now STORAGE, WORLD CLOCKS, HABITS, DAY PROGRESS; `states-pro-card.png` 180,835 B, QA 0 faults.
 
@@ -256,7 +256,7 @@ Idris, 2026-10-28 (the four picker strings, in `pywidget/ios/Shared/WidgetPlacem
 | `picker.param.widget` | Widget | 6 | 57.3 pt | 1 line in 150 pt | `@Parameter(title: "Widget")`, the row label in Edit Widget | same |
 | `picker.entity.type` | Widget | 6 | 57.3 pt | 1 line in 150 pt | `WidgetChoiceEntity.typeDisplayRepresentation` (Shortcuts, Siri) | same |
 | `refresh.title` | Refresh Widgets | 15 | 138.6 pt | 1 line in 335 pt | `Shared/RefreshWidgetsIntent.swift` `title` | same |
-| `refresh.description` | Runs your widgets again and asks iOS to redraw them. iOS limits how often widgets refresh, so the update can be delayed. | 120 | 864.5 pt (15 pt) | 3 lines in 335 pt; fits in 3 | `RefreshWidgetsIntent.description` | "Asks iOS to redraw your PyWidget widgets. ..." |
+| `refresh.description` | Runs your widgets again and asks iOS to redraw them. iOS limits how often widgets refresh, so the update can be delayed. | 120 | 864.5 pt (15 pt) | 3 lines in 335 pt; fits in 3 | `RefreshWidgetsIntent.description` | "Asks iOS to redraw your Amper widgets. ..." |
 | `run.title` | Run Script | 10 | 87.3 pt | 1 line in 335 pt | `App/Intents/RunScriptIntents.swift` `RunScriptIntent.title` | same |
 | `run.description` | Runs one of your scripts and returns what it prints. | 52 | 358.0 pt (15 pt) | 2 lines in 335 pt; fits in 2 | `RunScriptIntent.description` | "Runs a PyWidget script and returns what it prints." |
 | `runinput.title` | Run Script with Input | 21 | 175.7 pt | 1 line in 335 pt | `RunScriptWithInputIntent.title` | same |
@@ -286,13 +286,13 @@ Parameter labels and the entity type stay as they are and are listed so a grep f
 
 The second phrases are new so each shortcut has the two ways a person says it that Run Script already has; no new capability.
 
-**Reasons, once each.** *Choose a widget* gains its "a": the Choose a widget card says it (ruling 2026-10-31 12:25 PM), and the card's headline follows this string, so the two must be one. *Your widget* takes the place of *Python widget* (T-13487, approved in #462, option A): the person may never write Python, and the words say whose widget it is. The kind in code stays `PyTreeWidget`, so a placed widget keeps its place. *Gallery description* no longer says "script's": a person who places a premade has no script. *Premade* stays the word (the store page draft uses it). *"your widgets"* in the Refresh text is honest: T-0512 runs every placed widget's script before the reload. *"PyWidget"* leaves the two descriptions: see The name.
+**Reasons, once each.** *Choose a widget* gains its "a": the Choose a widget card says it (ruling 2026-10-31 12:25 PM), and the card's headline follows this string, so the two must be one. *Your widget* takes the place of *Python widget* (T-13487, approved in #462, option A): the person may never write Python, and the words say whose widget it is. The kind in code stays `PyTreeWidget`, so a placed widget keeps its place. *Gallery description* no longer says "script's": a person who places a premade has no script. *Premade* stays the word (the store page draft uses it). *"your widgets"* in the Refresh text is honest: T-0512 runs every placed widget's script before the reload. *"Amper"* leaves the two descriptions: see The name.
 
 **The two descriptions, settled (Maren, T-11929, 2026-12-22).** Both stay as T-10075 wrote them. `kind.description` is the line that matters: Evan's own recording of build 10 (`pywidget/docs/research/build10-412-0184-picker-shows-keys.png`) shows Edit Widget's sheet headed "Python widget" with a line that begins "Show" above the Widget row. Build 10's `kind.description` began "Shows"; its `picker.intent.description` began "Pick". So "Shows a widget from your projects." stands over the list when it is empty too, and it says where the choices come from. `picker.intent.description` has been seen nowhere; it is true, so it stays. The mock's Edit sheet still draws that one, and is not redrawn. **Since 12-26 (T-13487)** `kind.description` is "Shows one of your widgets.", with the name *Your widget* above it; the mock was drawn again with both.
 
 **Open (Idris, Simulator, under the build line).** Whether `picker.intent.title` shows anywhere in the Edit Widget sheet [recall: uncertain]. Whether the Lock Screen picker shows the gallery's description. The tile's real width.
 
-**Proposed build line (for Ines to place; queued on the board as T-1442):** swap the strings in the table in `Widget/PyWidget.swift`, `Shared/WidgetPlacement.swift`, `Shared/RefreshWidgetsIntent.swift`, `App/Intents/RunScriptIntents.swift`; add the two phrases; no other change. Test: a unit test reads `COPY` from `system-strings-qa.json` or the table and fails if a Swift string differs, or if any of the four files holds "PyWidget" in a user-facing literal. WidgetKit Simulator shots of the Add Widget sheet, Edit Widget sheet and Shortcuts tiles beside the mock.
+**Proposed build line (for Ines to place; queued on the board as T-1442):** swap the strings in the table in `Widget/PyWidget.swift`, `Shared/WidgetPlacement.swift`, `Shared/RefreshWidgetsIntent.swift`, `App/Intents/RunScriptIntents.swift`; add the two phrases; no other change. Test: a unit test reads `COPY` from `system-strings-qa.json` or the table and fails if a Swift string differs, or if any of the four files holds "Amper" in a user-facing literal. WidgetKit Simulator shots of the Add Widget sheet, Edit Widget sheet and Shortcuts tiles beside the mock.
 
 ## 10. Refresh and age (T-1434, DRAFT C51, NOT APPROVED)
 
@@ -581,8 +581,8 @@ Ines, CEO
 | `unset.circular` | accessoryCircular | glyph above "Choose" |
 | `unset.rect` | accessoryRectangular | glyph + "Choose a widget", one line at the top |
 | `unset.inline` | accessoryInline | glyph + "Choose a widget" (15 chars) |
-| `unset.voiceover` | Home Screen families (`system*`) | "PyWidget. Not set to a widget yet. Touch and hold, then choose Edit Widget. Double-tap to open PyWidget." |
-| `unset.voiceover.lock` (token `voiceover.unset_lock`; T-0891, DRAFT C51, 2026-11-03) | Lock Screen families (`accessory*`) | "PyWidget. Not set to a widget yet. Double-tap to open PyWidget." |
+| `unset.voiceover` | Home Screen families (`system*`) | "Amper. Not set to a widget yet. Touch and hold, then choose Edit Widget. Double-tap to open Amper." |
+| `unset.voiceover.lock` (token `voiceover.unset_lock`; T-0891, DRAFT C51, 2026-11-03) | Lock Screen families (`accessory*`) | "Amper. Not set to a widget yet. Double-tap to open Amper." |
 
 </div>
 
@@ -606,23 +606,23 @@ Edit Widget lists only the widgets in a person's projects (T-10075), so with no 
 
 | ID (`unset.none.*`) | Family | Copy (inside the approved voice, `creative/approved.md` item 8) |
 |---|---|---|
-| `small` | systemSmall | glyph, "No widgets yet", "Make or get one in PyWidget" |
-| `medium` | systemMedium, systemLarge, both extra large | glyph, "No widgets yet", "Make one in PyWidget, or get one from its Gallery." |
+| `small` | systemSmall | glyph, "No widgets yet", "Make or get one in Amper" |
+| `medium` | systemMedium, systemLarge, both extra large | glyph, "No widgets yet", "Make one in Amper, or get one from its Gallery." |
 | `circular` | accessoryCircular | glyph above "No widgets yet" |
-| `rect` | accessoryRectangular | glyph + "No widgets yet", then "Make or get one in PyWidget" |
+| `rect` | accessoryRectangular | glyph + "No widgets yet", then "Make or get one in Amper" |
 | `inline` | accessoryInline | glyph + "No widgets yet" (14 chars) |
-| `voiceover.unset_none` | every family | "PyWidget. No widgets yet. Double-tap to open PyWidget, then make or get one." |
+| `voiceover.unset_none` | every family | "Amper. No widgets yet. Double-tap to open Amper, then make or get one." |
 
 </div>
 
 
 - **One step, not two.** It never mentions Edit Widget: the card turns to "Choose a widget" by itself once there is one to choose, and that is when the second step is said. "Its Gallery", because iOS has a widget gallery too.
 - **The Lock Screen does get a line here.** The reason it has none above is that a Lock Screen widget is not edited by touch and hold. Making a widget is the same from anywhere.
-- **What it reads.** The 2026-10-31 ruling's "never reads a file" now holds for whether the card is drawn, not for its words: those come from the list Edit Widget itself uses (`WidgetChoiceQuery.offersNone`). No list written yet does not count as none: then the widgets PyWidget has sent count, as they do in Edit Widget.
-- **When it changes.** The card's timeline still asks for nothing. PyWidget reloads the widgets when its projects get their first widget and when they lose their last (`ProjectStore.publishWidgets`).
+- **What it reads.** The 2026-10-31 ruling's "never reads a file" now holds for whether the card is drawn, not for its words: those come from the list Edit Widget itself uses (`WidgetChoiceQuery.offersNone`). No list written yet does not count as none: then the widgets Amper has sent count, as they do in Edit Widget.
+- **When it changes.** The card's timeline still asks for nothing. Amper reloads the widgets when its projects get their first widget and when they lose their last (`ProjectStore.publishWidgets`).
 - **The largest text.** The system symbol gives way before the words do (`ViewThatFits`), in both sets of words: at the largest text a widget sees, a small one has no room for both.
 - **The round one's words stay inside the circle.** Two lines at most, 5 pt in from each side, in both sets of words. Without that, "No widgets" at the largest text was as wide as the circle and touched its edge (seen in the pictures of J-20261222-1850-land-chk-a5ab71-3-28d691). `ChooseCardPicturesTests` measures it: nothing lit within 2 pt of the edge.
-- **Not covered by this ruling.** "Python location widget" lists only the widgets that ask for location. With projects but none of those, its list is empty and its card still said "Choose a widget". Built since (Idris, T-12128, 2026-12-23): it goes by its own list (`LocationWidgets.offered`) and has a third set of words, Maren's, `unset.location.*` and `voiceover.unset_location`, since "No widgets yet" is wrong for a person who has other widgets. `title`, `circular` and `inline`: "No location widgets" (19 chars). `small` and `rect`: "Make one in PyWidget". `medium` and up: "Make one in PyWidget that uses your location." VoiceOver, every family: "PyWidget. No location widgets. Double-tap to open PyWidget, then make one." Not seen drawn yet; `ChooseCardPicturesTests` draws it at every size. **Gone since (Idris, T-12879, 2026-12-25):** there is one kind of widget now, its list holds every widget, and location is something any of them can use. So the third set of words left with the location kind: `unset.location.*` and `voiceover.unset_location` are no longer in `state-tokens.json`.
+- **Not covered by this ruling.** "Python location widget" lists only the widgets that ask for location. With projects but none of those, its list is empty and its card still said "Choose a widget". Built since (Idris, T-12128, 2026-12-23): it goes by its own list (`LocationWidgets.offered`) and has a third set of words, Maren's, `unset.location.*` and `voiceover.unset_location`, since "No widgets yet" is wrong for a person who has other widgets. `title`, `circular` and `inline`: "No location widgets" (19 chars). `small` and `rect`: "Make one in Amper". `medium` and up: "Make one in Amper that uses your location." VoiceOver, every family: "Amper. No location widgets. Double-tap to open Amper, then make one." Not seen drawn yet; `ChooseCardPicturesTests` draws it at every size. **Gone since (Idris, T-12879, 2026-12-25):** there is one kind of widget now, its list holds every widget, and location is something any of them can use. So the third set of words left with the location kind: `unset.location.*` and `voiceover.unset_location` are no longer in `state-tokens.json`.
 
 **View on New Project (not part of this ruling, no change now).** It should stop writing `print("Hello from main.py")` and write a short widget template that declares `Widget()` with the project's own id, so the first save, place and choose shows something on the Home Screen. `templates/new_widget.py` is the likely source, with its refused `new_widget` id replaced; it stays unbundled for now. The script content is Pernille's API and the copy is for the Investors (C51), so this needs its own line. Until then the Hello line stays. I did not read the template file for this ruling.
 
@@ -646,7 +646,7 @@ Read at 5dfcf280b7: `widgets/premade/_premade.py` `kept_reading` and `notice`, `
 This replaces part (a) of the 2026-11-12 ruling, for Distance only. Part (b), no badge, still stands. Distance keeps no fix (T-4628). Instead, the last good tree stays.
 - **Inside the 30-minute rule** (across midnight too): the last good tree stays as drawn, "as of 8:02 AM". At 30 minutes it gets the clock and "Last read 8:02 AM". No new words, no badge. The run writes nothing. It keeps only a tree drawn from a fix less than 30 minutes old, never a notice, so T-3561 F2 stays green. The file holds the fix's time, never a place.
 - **Past it:** "No recent location" / "Could not get new data." No distance. VoiceOver reads "Distance, no recent location".
-- **No reading ever:** the nofix card, "No location yet" / "Open PyWidget once to take a fix."
+- **No reading ever:** the nofix card, "No location yet" / "Open Amper once to take a fix."
 
 The words follow the approved voice (#141), so no C51 card is needed. Build: Pernille, an outcome that keeps the last tree with no badge; Idris, the sink; tests in test_premade_sensor_timeout.py. If the keep would break T-3561 F2, every timeout draws "past it", and this section will say so. Note for T-4834: tree.json's distance and bearing, read with the saved place, locate the person to about 0.1 km.
 

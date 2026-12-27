@@ -1206,6 +1206,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-26 5:34 PM ET** ((private)): The characters stay on the company's public site: their pages, portraits and names are not removed (T-13714 is called off; this takes back the second answer of c8104895147). The site only stops announcing that AI workers run the company, a small change of a few lines (T-13713, narrowing c8104818994), shown on #661 for approve first. One short line that the workers are AI characters stays, since their pages do.
 - **2026-12-26 6:16 PM ET** ((private)): The Gallery page moves through a widget's options by itself, with a small button that turns it off; remixes gliding slowly is an idea to draw first. The Good to know section is drawn again another way. Replies, reports and mockups call the app Amper from now on, and the app's own rename (T-10504) starts.
 - **2026-12-26 6:20 PM ET** ((private)): Drawn as sketches, not built: a badge for a verified company and one for sponsored beside the title or maker, and a clear sign when the code isn't public or remixes are off. Company verification and blocking edits are likely paid features; Jeremy designs that system later.
+- **2026-12-26 7:21 PM ET** ((private)): The Igniem round 2 mockups go on the public site at /igniem-mockups/, every file unchanged and post.md left out. For this the company may add files under investors/site/files/igniem-mockups/.
 {% endraw %}
 
 </div>

@@ -113,12 +113,13 @@ Elsewhere:
 
 | Section 7's row | Where | Words |
 |---|---|---|
-| A whole widget in a List row | the list, until step 17 opens it: not shown | A whole widget can't repeat. Choose a function that draws one row. |
+| A whole widget in a List row | the list leaves it out; under the row and in the layer's place when it was moved there (built) | A whole widget can't repeat. Choose a function that draws one row. |
 | The same, in a Board cell | as above | A whole widget can't repeat. Choose a function that draws one cell. |
 | The same, in an Animation's frame | as above | A whole widget can't repeat. Choose a function that draws one frame. |
-| A drawing with a button, in a Button's face | in the layer's place, from step 17 | A button can't hold another button |
-| Any Python layer in a List, a Board, a Button or an Animation, until step 17 | the Builder's refusal (built) | The block “Days” can't hold a Python layer. Move it out, or draw the whole list in your Python. |
-| Python added with a layer in one of these chosen | the stage's problem line (built) | Python can't go in this List. Choose a layer outside it, then add it again. (The outermost of them is named.) |
+| A drawing with a button, in a Button's face | in the layer's place (built) | A button can't hold another button |
+| Anything else a holder can't hold (step 17, drafts for Maren) | in the layer's place (built) | A button can't hold a board. A board's cell can't hold another board. An animation's frame can't hold a move. (The thing found is named.) |
+| An Animation whose frames' pictures are too much together (draft for Maren) | in the animation's place (built) | An animation's pictures are too large. Use fewer or smaller ones. |
+| A layer added where its holder can't take it, such as a Board in a Button | the stage's problem line (built) | Board can't go in this Button. Choose a layer outside it, then add it again. (The outermost of them is named.) |
 | Code that waits for an answer | in the layer's place (built) | the error's own words, as for any error |
 | On the community canvas | the share's refusal (built, one word changed) | “Clock” draws your own Python. A shared design can't hold it. You can share the project as a file instead. |
 | Video, sound, scrolling, typing | nowhere | none |

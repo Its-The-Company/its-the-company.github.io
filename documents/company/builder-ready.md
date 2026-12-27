@@ -17,7 +17,7 @@ Aims: every dated row on the main app by **Tuesday, December 29**; on that day t
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-26 12:30 AM ET. **In the main app: 5 of 20, none finished until its screen tests and pictures are done.** Since 8:34 PM all work on the Mac mini uses Evan's account (an Investor #503 c8081432815).
+Last changed: 2026-12-26 7:30 PM ET. **In the main app: 9 of 20, 6 of them finished; a row is finished once its screen tests and pictures are done.** Since 8:34 PM all work on the Mac mini uses Evan's account (an Investor #503 c8081432815).
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -26,7 +26,7 @@ Last changed: 2026-12-26 12:30 AM ET. **In the main app: 5 of 20, none finished 
 |---|---|---|---|---|
 | 1 | Edit Widget starts with its default settings | T-12851 | in the main app 12-25; screen tests and pictures owed | tests: night run Sat 12-26 |
 | 2 | Swipe smoothly between sizes; tap off the widget to deselect | T-12886, T-10087, T-10076 | in the main app 3:12 PM 12-25; screen tests, recordings and pictures owed | tests: night run Sat 12-26 |
-| 3 | The refresh button names its function; only real sizes offered | T-12887, T-10088, T-11887 | partly in the app; the sizes of the ready-made widgets in the main app 7:52 PM 12-25; the closed row being built since 6:47 PM 12-25 | name Sat 12-26; sizes undated |
+| 3 | The refresh button names its function; only real sizes offered | T-12887, T-10088, T-11887 | in the main app 7:19 PM 12-26 (the function's name on the row, and only real sizes) | done; pictures on an iPhone owed |
 | 4 | An unsaved edit is kept when Claude or another app changes the design | T-13095, T-13114 | joined with row 10, being read; goes after the linked components' last group (T-12796) | Sat 12-26, at risk |
 | 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | in the main app 7:46 PM 12-25; screen tests and pictures owed | Sun 12-27 |
 | 6 | Location works in any widget | T-12879 | being built since 3:17 PM 12-25 | Mon 12-28 |

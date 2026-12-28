@@ -1223,6 +1223,7 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-27 5:41 PM ET** ((private)): Yes to a picture that comes with the data in an Image's From, as drawn; all four parts of the third set are now approved. It is built after the QR code (T-14114), which changes the same card.
 - **2026-12-27 6:02 PM ET** ((private)): Yes to all three as drawn: a map with countries filled, a piece that travels when it is tapped, a tap that opens the widget's Setup. The note on the map's outlines and disputed borders goes to the Investors before the outlines go in.
 - **2026-12-27 6:06 PM ET** ((private)): No more effort on changing single pieces of a script from the Builder: after the iPhone check that is running, T-14123, T-14124 and T-12828 are held. The Python layer is how any Python widget shows in the Builder. The company measures whether Claude uses more, or makes worse widgets, in Layers than in plain Python (T-14148), and posts it on #639.
+- **2026-12-27 7:31 PM ET** ((private)): Card #676 answered A: disputed places are separate pieces listed unticked under every country that claims them, Taiwan, Kosovo and the Falklands stand under their own names, land that isn't ticked has no border lines, and the map isn't offered in India, mainland China, Russia and Pakistan until somebody qualified has checked.
 {% endraw %}
 
 </div>

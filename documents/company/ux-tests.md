@@ -173,13 +173,21 @@ own sessions, not investors/billing.json).
 - **The read itself** (T-11993, written 12-27). read_key() in tools/ux_run.py runs the one command the guard names
   (UX_KEY_READ in rules/hooks/security-guard.py), once, with its output captured, no input and a 30-second limit. When it
   gives no key, for whatever reason, the AI goal ends with exit 6, "could not be read from this Mac's login Keychain", and
-  nothing that came back is printed: it may hold the key. goal_key() asks for it only after the Investors' hold and the
-  count of runs. Three things for whoever changes it:
+  nothing that came back is printed: it may hold the key. goal_key() asks for it only after the Investors' hold and the AI
+  goals' own count (next point). Three things for whoever changes it:
   - The guard refuses to run a tools/ux_run.py that holds the read until it is committed, and at all when the command is
     spelled another way or is there twice.
   - tests/ux_key_test.py takes the function out of the file and gives it a stand-in for the command. No test calls it.
   - **The real command has never been run**, so nothing has shown yet that it finds the item, or that macOS answers a session
     without a question on the screen. One left unanswered for 30 seconds is exit 6 too. The first AI goal shows it.
+- **A go of its own** (T-13962, 12-27). An AI goal starts only when "ai_goals" in ops/ux_runs.json has runs left for that
+  build number and names the ruling that gives them: an entry in log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span>, with T-12697 or "AI
+  goals" in its Affects line and no later entry about the AI goals or their key. Otherwise it is held (exit 5) before the
+  key is asked for, however many ordinary runs the build has left; the hold on all runs applies as well. Each kind uses up
+  its own count alone. Now: ten on Build 25, from Evan's answer on #633 (12-24, 8:47 AM ET), and none on Build 26. His
+  answer names no build; Build 25 is the company's choice, as these ten come before the next build.
+  **What the tool can't see:** what a ruling says, how many requests a run sends, and what they cost. Evan approved ten
+  requests and about $10, so whoever runs T-12697 counts the requests and stops at the first of the two.
 - **The two checks** (T-11993). Before: refused means the goal is not run. After: refused means the run has no verdict and
   is kept as a fault of ours, because credit that ran out on the way looks like a broken app; the AI goals stop as above.
   No answer after the run is only recorded. Both go through tools/terms_guard.py, as every request of ours to an outside
@@ -255,7 +263,7 @@ own sessions, not investors/billing.json).
    (the tester's own count of its calls must match the phone tools' record). tests/ux_run_test.py drives a made-up phone on
    the Mac with a stand-in tester. The Investors' hold (#503 c7898957533) is in the code: tools/ux_run.py refuses every run
    but that made-up phone's unless ops/ux_runs.json says "on": true, names the Investors' go and has runs left for that
-   build number. The go is an entry in log/rulings.md later than the <span title="What keeps an idea below the top: the cap that applies to it now.">hold</span> whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests
+   build number. The go is an entry in log/rulings.md later than the hold whose Affects line names the <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> phone tests
    (T-10509, T-12022, or words such as "blind iPhone tests"), with no later entry naming them too. It checks which entry is
    named, not what it says, so whoever switches it on reads the go first.
    **Confirmed on the phone, 12-25:** the build installs, the runner answers over the cable, and taps, typing, swipes and
@@ -275,9 +283,8 @@ own sessions, not investors/billing.json).
    and prepare one request for a new one (section 7), all of it tested against a made-up Anthropic and a made-up phone
    (tests/ux_key_test.py). Since 12-27 the tool can read the real key too (T-11993). No AI goal has run yet: each needs an
    Investor's go, and the first one is also the first try of that read (section 7).
-   **The tool doesn't check that go for an AI goal by itself** (Pernille, 12-27): ops/ux_runs.json counts runs for each build
-   and doesn't tell an AI goal from another, so while a build has runs left, `--ai` starts on it. Until T-13962 is done, whoever
-   starts one reads the ruling first.
+   **The tool holds an AI goal by itself** (T-13962, 12-27) until ops/ux_runs.json gives AI goals a count of their own on that
+   build, with the ruling behind it; ordinary runs left on the build don't start one (section 7).
 3. **The pilot** (T-10509). Evan approved twelve runs on 12-25 (#648, option A): three on Build 25, then nine (3 goals x 3
    personas) on Build 26.
    - **Done 12-25, 12:37 PM to 1:01 PM ET: the three on Build 25**, one persona each: a ready-made countdown (careful, gave up

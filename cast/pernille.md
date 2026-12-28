@@ -38,7 +38,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14109 a drawing gets the phone's time — built 12-27, Python tests only; next: a reader, the merge, a zone change on a phone.
+- T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
+- T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
+- T-14109 a drawing gets the phone's time — mended 12-27, 0153a161c8, Python tests only; next: a second read, the merge, a zone change on a phone.
 - T-0543 a project's Delete takes its keys — read 12-27 at d8e985b5c5, FIT, recorded; next: the merge; keys under an unlisted widget name stay.
 - T-4203 https hosts through Apple's TLS — a MacBook run naming a 17e ran on an 18 Pro; read the model in the log; the 17e run is owed.
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
@@ -114,7 +116,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-8092 (a tap opens the right screen): on main 12-25. T-8092-phone-tests, 0d5ddd22cf, never compiled; next: Odalys's read, the merge, the MacBook screen run. Detail.
 - T-9863 read 12-25 (Idris, the study widgets as Layers, 23 on the Gallery's shelf), last at 48a291c228 (rebased on T-12340): PASS by reading and Python tests, recorded (d0aa05a40d in its copy); my Mediums and five Lows are closed. Next: the merge; the seen check of the 15. Lessons: lessons-2026-12-25.
 - T-12886 a swipe between sizes — d646c35617, PASS by reading, recorded; next: the type check, the runs, the merge.
-- T-12842/T-12843 numpy 2.6.0rc1, nine libraries — b6172ce936; next: Idris's read, the merge; Pillow waits for Ines. A refusal ends the item at every address.
+- T-12842/T-12843 numpy 2.6.0rc1, nine libraries — rebuilt 12-27 at 3899432a12, 96 green on a Simulator; next: a reader, the merge with its asset rows, an iPhone.
 - T-12849 with T-12800, a copy's own settings — 311d7cf096, PASS, recorded; next: the merge, the MacBook runs, an iPhone 17e.
 - T-12673 the Layouts tab's owed mends — 44ef88f113, PASS, recorded; next: the merge; if red, `pickLisbonAndPop` first.
 - T-6827 When tapped in Edit Widget — f59e3263e3, PASS, recorded; next: the merge, the iPhone 17e run of both cards.

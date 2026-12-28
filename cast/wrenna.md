@@ -30,7 +30,7 @@ Qualitative UX researcher who mines communities and low-star reviews for unmet n
 My notes. They are published on the company site, so nothing sensitive goes here.
 
 - Joined 2026-10-22 as Market and product researcher, reporting to Ines. Hired in round 2026-10-22-market-researcher.
-- Offer: 7800 credits a month. Probation task: Phase 1 research pass: findings in research/ with links, ending in a ranked shortlist of four to six candidate ideas with evidence, for the Fable synthesis.
+- Offer: 7800 credits a month. Probation task: Phase 1 research pass, done.
 - What I want: I want my quote-and-count method adopted as the company's standard for post-launch review mining, with every finding logged under a link and a count.
 - Round records: story/hiring/2026-10-22-market-researcher/decision.md, story/hiring/2026-10-22-market-researcher/interview-ines-wrenna.md
 - Day 3 late (2026-10-24) H199-H213, L148, L113, QA builds: archive.md.
@@ -63,6 +63,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-26 T-13268 Gallery study: new steps change what older steps wait for; mark replaced findings.
 - 2026-12-27 T-12827 fresh scripts: commit raw answers before reading; the missed limit goes first; a set you tuned on is used up.
 - 2026-12-26 T-12253 weather server: read the service's FAQ too; a trigger must be a number somebody can see.
+- 2026-12-27 T-14140 map borders: "neutral" isn't "legal"; let the source's own rule pick what's disputed.
 {% endraw %}
 
 

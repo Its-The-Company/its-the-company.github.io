@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T08:02:46.792590+00:00",
+ "at": "2026-12-28T08:05:44.856041+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 15644,
+   "seconds": 15822,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14114, keep the QR code clear of Refresh (opus, high)",
    "model": "opus",
    "started": "2026-12-28T06:43:58.328Z",
-   "seconds": 4728,
+   "seconds": 4906,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14225, delete every trace of a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:08:19.017Z",
-   "seconds": 3267,
+   "seconds": 3445,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14204, mend what a function card may claim (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:10:42.533Z",
-   "seconds": 3124,
+   "seconds": 3302,
    "finished": null,
    "effort": "high"
   },
@@ -58,22 +58,21 @@
    "task": "[build] T-12928, the last mends before the merge (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:19:39.893Z",
-   "seconds": 2586,
+   "seconds": 2764,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2, Pernille x3",
+ "recent": [
   {
    "name": "ines",
    "task": "[review] T-11476 and T-11892, renew the review records (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:00:43.234Z",
-   "seconds": 123,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2, Pernille x3, Ines",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T08:03:43.988000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14196, read no refresh button nothing needs (opus, high)",
@@ -97,21 +96,13 @@
    "started": "2026-12-28T07:33:38.754Z",
    "seconds": null,
    "finished": "2026-12-28T07:35:52.638000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-13208, closing read of the thirty looks (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T07:17:22.182Z",
-   "seconds": null,
-   "finished": "2026-12-28T07:30:47.023000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 666,
-  "blocked_count": 35
+  "runnable_count": 665,
+  "blocked_count": 36
  },
  "meter": {
   "weekly": {
@@ -156,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-28T02:44:19.815528-05:00"
   },
-  "read_at": "2026-12-28T08:02:00+00:00",
+  "read_at": "2026-12-28T08:06:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -232,7 +223,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T03:02:00-05:00",
+  "at": "2026-12-28T03:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -267,15 +258,6 @@
    "effort": "high"
   },
   {
-   "name": "Ines",
-   "state": "running",
-   "task": "[review] T-11476 and T-11892, renew the review records...",
-   "model": "opus",
-   "since": "2026-12-28T08:00:43.234Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -287,6 +269,14 @@
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
    "model": null,
    "since": null,
    "next": []
@@ -351,16 +341,6 @@
     "at": "2026-12-28T07:19:39.893Z",
     "o": "c",
     "task": "T-12928"
-   },
-   {
-    "w": "Ines",
-    "k": "review",
-    "t": "Let choices, switches and colours follow a value",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T08:00:43.234Z",
-    "o": "c",
-    "task": "T-11476"
    }
   ],
   "src": "plan",
@@ -446,10 +426,10 @@
    }
   ],
   "count": {
-   "next": 666,
+   "next": 665,
    "wait": 0,
-   "blocked": 35,
-   "you": 27
+   "blocked": 36,
+   "you": 28
   },
   "fin": {
    "n": 47,
@@ -520,7 +500,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T08:02:30Z",
+  "at": "2026-12-28T08:05:44Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -571,7 +551,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T08:02:30Z",
+  "at": "2026-12-28T08:05:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -589,7 +569,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2630
+    "parked": 2634
    },
    "cur": [],
    "ld": [
@@ -599,12 +579,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T08:01:57Z",
-    "ld": 8.8,
+    "at": "2026-12-28T08:05:03Z",
+    "ld": 5.55,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.0,
+     21.0,
      228.3
     ],
     "ss": [
@@ -658,15 +638,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T08:02:46+00:00"
+   "at": "2026-12-28T08:05:44+00:00"
   },
   "bl": {
-   "n": 35,
-   "at": "2026-12-28T08:02:30+00:00"
+   "n": 36,
+   "at": "2026-12-28T08:05:44+00:00"
   }
  },
  "fw": {
-  "at": 1798444929,
+  "at": 1798445055,
   "s": [
    [
     "main",
@@ -853,7 +833,7 @@
     "a",
     "T-12698",
     "building",
-    0,
+    1798420983,
     [],
     0,
     0
@@ -862,7 +842,7 @@
     "a",
     "T-14070/Operator",
     "building",
-    0,
+    1798443481,
     [],
     0,
     0
@@ -871,7 +851,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    0,
+    1798432671,
     [],
     0,
     0
@@ -1016,7 +996,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798444950,
+  "at": 1798445144,
   "n": 5,
   "j": [
    [
@@ -1030,9 +1010,21 @@
     2,
     1,
     1798444529
+   ],
+   [
+    "T-11476",
+    0,
+    null,
+    1798445139
+   ],
+   [
+    "T-11892",
+    0,
+    null,
+    1798445146
    ]
   ],
-  "wn": 0
+  "wn": 2
  },
  "operators": [
   {
@@ -1091,13 +1083,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 3,
-  "total": 9,
-  "at": "3:02 AM",
+  "total": 8,
+  "at": "3:06 AM",
   "why": "",
-  "at_iso": "2026-12-28T08:02:00+00:00",
+  "at_iso": "2026-12-28T08:06:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:02 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 3:06 AM ET</p></section>"
  }
 }

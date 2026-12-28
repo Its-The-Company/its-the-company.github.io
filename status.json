@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T00:06:11.830213+00:00",
+ "at": "2026-12-28T00:09:56.974346+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 14293,
+   "seconds": 14518,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 13591,
+   "seconds": 13817,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 12421,
+   "seconds": 12646,
    "finished": null,
    "effort": "high"
   },
@@ -49,25 +49,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 6377,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] The 25 looks joined, code reading (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T22:32:29.932Z",
-   "seconds": 5621,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14109, a widget's own clock (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T23:36:30.308Z",
-   "seconds": 1781,
+   "seconds": 6602,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +58,7 @@
    "task": "[research] T-14148, Layers and Python compared (opus, high)",
    "model": "opus",
    "started": "2026-12-27T23:49:54.830Z",
-   "seconds": 977,
+   "seconds": 1202,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +67,7 @@
    "task": "[review] T-13008, fewer empty layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T23:54:19.197Z",
-   "seconds": 712,
+   "seconds": 937,
    "finished": null,
    "effort": "high"
   },
@@ -94,13 +76,47 @@
    "task": "[review] T-12843, numpy and the Python libraries (opus, high)",
    "model": "opus",
    "started": "2026-12-27T23:54:27.090Z",
-   "seconds": 704,
+   "seconds": 929,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-14149, no dark box (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T00:06:38.504Z",
+   "seconds": 198,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14109, one text to mend (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T00:06:56.253Z",
+   "seconds": 180,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Wrenna x2, Idris x4, Pernille x2, Odalys",
+ "who": "Wrenna x2, Idris x3, Pernille x4",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[review] The 25 looks joined, code reading (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T22:32:29.932Z",
+   "seconds": null,
+   "finished": "2026-12-28T00:09:31.702000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14109, a widget's own clock (opus, high)",
+   "model": "opus",
+   "started": "2026-12-27T23:36:30.308Z",
+   "seconds": null,
+   "finished": "2026-12-28T00:06:48.440000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-13827, the strings check's last piece (opus, high)",
@@ -116,22 +132,6 @@
    "started": "2026-12-27T22:46:13.915Z",
    "seconds": null,
    "finished": "2026-12-27T23:53:06.895000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13008, fewer empty layers (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T22:49:20.639Z",
-   "seconds": null,
-   "finished": "2026-12-27T23:52:04.956000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[research] T-14140, the map's outlines and borders (opus, high)",
-   "model": "opus",
-   "started": "2026-12-27T23:16:39.855Z",
-   "seconds": null,
-   "finished": "2026-12-27T23:51:23.969000+00:00"
   }
  ],
  "queue": {
@@ -183,7 +183,7 @@
    "of": 3,
    "read_at": "2026-12-27T18:29:39.330300-05:00"
   },
-  "read_at": "2026-12-28T00:07:00+00:00",
+  "read_at": "2026-12-28T00:11:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -294,7 +294,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T19:07:00-05:00",
+  "at": "2026-12-27T19:11:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -339,12 +339,11 @@
   },
   {
    "name": "Odalys",
-   "state": "running",
-   "task": "[review] The 25 looks joined, code reading (opus, high)",
-   "model": "opus",
-   "since": "2026-12-27T22:32:29.932Z",
-   "next": [],
-   "effort": "high"
+   "state": "next",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Ines",
@@ -406,25 +405,6 @@
     "task": "T-14114"
    },
    {
-    "w": "Odalys",
-    "k": "review",
-    "t": "The 25 looks joined, code reading",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T22:32:29.932Z",
-    "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Give a widget's drawing the phone's own time",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-27T23:36:30.308Z",
-    "o": "c",
-    "task": "T-14109"
-   },
-   {
     "w": "Wrenna",
     "k": "research",
     "t": "Compare widgets made in Layers and Python",
@@ -443,6 +423,26 @@
     "at": "2026-12-27T23:54:19.197Z",
     "o": "c",
     "task": "T-13008"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Add Beautiful Soup and python-dateutil",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-27T23:54:27.090Z",
+    "o": "c",
+    "task": "T-12843"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Remove the dark box around moving patterns",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T00:06:38.504Z",
+    "o": "c",
+    "task": "T-14149"
    }
   ],
   "src": "plan",
@@ -602,12 +602,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T00:06:11Z",
+  "at": "2026-12-28T00:09:56Z",
   "s": {
    "T-14007": [
     "mergeq",
     "1st to merge",
-    1798414211830
+    1798414256974
    ],
    "T-8083": [
     "mergetest",
@@ -645,7 +645,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T00:06:11Z",
+  "at": "2026-12-28T00:09:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -658,12 +658,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 36,
+    "inline": 39,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2025
+    "parked": 2029
    },
    "cur": [],
    "ld": [
@@ -673,16 +673,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T00:05:51Z",
-    "ld": 6.73,
+    "at": "2026-12-28T00:10:42Z",
+    "ld": 6.28,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.9,
+     24.6,
      228.3
     ],
     "ss": [
-     41.6,
+     41.5,
      953.7
     ],
     "sn": [
@@ -690,17 +690,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T00:04:01Z",
-    "ld": 41.73,
+    "at": "2026-12-28T00:06:34Z",
+    "ld": 45.83,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     298.1,
+     297.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -732,15 +733,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T00:06:11+00:00"
+   "at": "2026-12-28T00:09:56+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T00:06:11+00:00"
+   "at": "2026-12-28T00:09:56+00:00"
   }
  },
  "fw": {
-  "at": 1798416323,
+  "at": 1798416487,
   "s": [
    [
     "main",
@@ -949,6 +950,15 @@
     0
    ],
    [
+    "main",
+    "T-14149/Idris",
+    "review",
+    1798416404,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-13776/Operator",
     "building",
@@ -1005,7 +1015,7 @@
   ],
   "mh": [
    1,
-   1798416323,
+   1798416404,
    0
   ],
   "pr": 1,
@@ -1336,7 +1346,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798416371,
+  "at": 1798416596,
   "n": 5,
   "j": [
    [
@@ -1365,12 +1375,12 @@
    ],
    [
     "T-13566",
-    0,
-    null,
-    1798416254
+    2,
+    2,
+    1798416394
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1459,10 +1469,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "7:07 PM",
+  "at": "7:11 PM",
   "why": "",
-  "at_iso": "2026-12-28T00:07:00+00:00",
+  "at_iso": "2026-12-28T00:11:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:11 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T23:00:43.337830+00:00",
+ "at": "2026-12-28T23:04:02.426859+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -54,7 +54,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 2447,
+   "seconds": 2646,
    "finished": null,
    "effort": "high"
   },
@@ -63,7 +63,7 @@
    "task": "[build] T-14395 first launcher widget",
    "model": "opus",
    "started": "2026-12-28T22:20:03.366Z",
-   "seconds": 2439,
+   "seconds": 2639,
    "finished": null,
    "effort": "high"
   },
@@ -72,7 +72,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 2432,
+   "seconds": 2631,
    "finished": null,
    "effort": "high"
   },
@@ -81,7 +81,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 2424,
+   "seconds": 2624,
    "finished": null,
    "effort": "high"
   },
@@ -90,7 +90,7 @@
    "task": "[build] T-14135 pictures from live data",
    "model": "opus",
    "started": "2026-12-28T22:20:27.254Z",
-   "seconds": 2416,
+   "seconds": 2615,
    "finished": null,
    "effort": "high"
   },
@@ -99,7 +99,7 @@
    "task": "[research] T-14438 restyle icons in code",
    "model": "opus",
    "started": "2026-12-28T22:33:43.242Z",
-   "seconds": 1620,
+   "seconds": 1819,
    "finished": null,
    "effort": "high"
   },
@@ -108,7 +108,7 @@
    "task": "[research] T-14423 icon permission messages batch two",
    "model": "opus",
    "started": "2026-12-28T22:38:31.350Z",
-   "seconds": 1331,
+   "seconds": 1531,
    "finished": null,
    "effort": "high"
   },
@@ -117,7 +117,7 @@
    "task": "[build] T-14206 functions as cards in Data",
    "model": "opus",
    "started": "2026-12-28T22:40:47.312Z",
-   "seconds": 1196,
+   "seconds": 1395,
    "finished": null,
    "effort": "high"
   }
@@ -190,19 +190,8 @@
    "of": 3,
    "read_at": "2026-12-28T17:42:20.614019-05:00"
   },
-  "read_at": "2026-12-28T23:01:00+00:00",
+  "read_at": "2026-12-28T23:04:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T14:15:40-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-12948",
@@ -309,7 +298,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T18:01:00-05:00",
+  "at": "2026-12-28T18:04:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -610,9 +599,14 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T23:00:43Z",
+  "at": "2026-12-28T23:03:23Z",
   "s": {
-   "T-12948": [
+   "T-13894": [
+    "mergeq",
+    "1st to merge",
+    1798499003208
+   ],
+   "T-8763": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -625,12 +619,12 @@
    "T-13563": [
     "testq",
     "1st for a Simulator",
-    1798498003337
+    1798498043208
    ],
    "T-12794": [
     "testq",
     "2nd for a Simulator",
-    1798497823337
+    1798497803208
    ],
    "T-14423": [
     "merged",
@@ -652,7 +646,8 @@
    ]
   },
   "nm": {
-   "T-12948": "Put your colors on several of your widgets",
+   "T-13894": "Make every widget possible in the Builder",
+   "T-8763": "Bundle the approved custom fonts with their credits",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13563": "Change size and moment with one tap",
    "T-12794": "Build new ready-made data and richer Lists",
@@ -661,7 +656,8 @@
    "T-8083": "Finish the Code view: keyboard, console and Run button"
   },
   "wk": {
-   "T-12948": "Idris",
+   "T-13894": "Idris",
+   "T-8763": "Idris",
    "T-9960": "Idris",
    "T-13563": "Idris",
    "T-12794": "Idris",
@@ -675,25 +671,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T23:00:43Z",
+  "at": "2026-12-28T23:03:23Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 7
+    "parked": 6
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4091
+    "parked": 4203
    },
    "cur": [],
    "ld": [
@@ -703,8 +699,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T23:00:50Z",
-    "ld": 3.48,
+    "at": "2026-12-28T23:03:26Z",
+    "ld": 3.47,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -720,17 +716,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T22:53:04Z",
-    "ld": 26.0,
+    "at": "2026-12-28T23:02:45Z",
+    "ld": 28.85,
     "c": 12,
     "sb": 3,
     "dk": [
-     268.9,
+     268.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -744,7 +740,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T22:50:07+00:00",
+   "counted": "2026-12-28T23:00:28+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -762,15 +758,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T23:00:43+00:00"
+   "at": "2026-12-28T23:04:02+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T23:00:43+00:00"
+   "at": "2026-12-28T23:03:23+00:00"
   }
  },
  "fw": {
-  "at": 1798498758,
+  "at": 1798498886,
   "s": [
    [
     "main",
@@ -893,7 +889,7 @@
     "a",
     "T-13894",
     "building",
-    0,
+    1798485340,
     [],
     0,
     0
@@ -902,7 +898,7 @@
     "a",
     "T-12948",
     "building",
-    0,
+    1798484136,
     [],
     0,
     1
@@ -911,7 +907,7 @@
     "a",
     "T-12969/Idris",
     "building",
-    0,
+    1798484136,
     [],
     0,
     0
@@ -920,7 +916,7 @@
     "a",
     "T-14312/Operator",
     "building",
-    0,
+    1798498043,
     [],
     0,
     0
@@ -929,12 +925,12 @@
     "a",
     "T-0556/Idris",
     "building",
-    0,
+    1798492941,
     [
      [
       "T-0894",
       1,
-      0,
+      1798492941,
       1,
       0
      ]
@@ -946,7 +942,7 @@
     "a",
     "T-8083",
     "building",
-    0,
+    1798485682,
     [],
     0,
     0
@@ -955,7 +951,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    0,
+    1798477147,
     [],
     0,
     0
@@ -1345,15 +1341,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798498843,
+  "at": 1798499003,
   "n": 5,
   "j": [
-   [
-    "T-12948",
-    2,
-    0,
-    1798497214
-   ],
    [
     "T-8763",
     2,
@@ -1368,9 +1358,15 @@
    ],
    [
     "T-13225",
+    2,
+    0,
+    1798498965
+   ],
+   [
+    "T-14395",
     0,
     null,
-    1798498386
+    1798498983
    ]
   ],
   "wn": 1
@@ -1384,15 +1380,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-28T17:13:30-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-28T17:12:17-05:00"
   },
   {
    "w": "Operator",
@@ -1458,12 +1445,12 @@
  ],
  "agents_now": {
   "main": 8,
-  "lanes": 6,
-  "total": 14,
-  "at": "6:01 PM",
+  "lanes": 5,
+  "total": 13,
+  "at": "6:04 PM",
   "why": "",
-  "at_iso": "2026-12-28T23:01:00+00:00",
+  "at_iso": "2026-12-28T23:04:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:01 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:04 PM ET</p></section>"
  }
 }

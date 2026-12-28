@@ -12,40 +12,40 @@ description: "Go on from /Volumes/SANDISK SSD/company-scratch/builder-owner/stat
 
 {% raw %}
 Go on from `/Volumes/SANDISK SSD/company-scratch/builder-owner/state.md`; the rules are in `/Volumes/SANDISK SSD/company-scratch/builder-owner/session-prompt.md` (`<LINE>` there is T-13894).
-Posting on #503: yes ("Builder update"; the last one was at 2:52 AM ET, December 28). Taking the steps in `order.md` beyond this one line: yes.
+Posting on #503: yes ("Builder update"; the last one was at 6:01 PM ET, December 28). Taking the steps in `order.md` beyond this one line: yes.
 
-Written at 2:52 AM ET, December 28, at the end of the third session. Nothing is claimed and nothing runs.
+Written at 6:01 PM ET, December 28, at the end of the seventh session (<span title="One numbered piece of research into one area of ideas. Each lane has its own file.">lane</span> a). Its claims are released; claim T-14261, T-8763, T-9934 and T-11805 again. The count is 188 of 416 kinds of widget, on paper.
 
 **On main**
-- T-12926, the widget's own fading background (1:58 PM ET, December 27).
-- T-11849 with T-13515, and T-11846 in part: every copy of a component shares one set of Animation pictures (3:37 PM ET). Linked components stay switched off until T-9995.
-- T-12386, an open Text shows its own options first, then its Words, and the list follows the words as they are typed (6:51 PM ET). Owed: pictures on an iPhone 17e, the keyboard in dark mode, VoiceOver by ear, and the Data button's word at the largest text.
-- T-14007, a List that repeats for each day (another session's work, 7:20 PM ET).
+- T-12926, the widget's own fading background; T-11849 with T-13515 and part of T-11846, one set of Animation pictures for every copy of a component (linked components stay switched off until T-9995); T-14007, a List that repeats for each day (all December 27).
+- T-12386, an open Text shows its own options first, then its Words (December 27). Owed: pictures on an iPhone 17e, the keyboard in dark mode, VoiceOver by ear, and the Data button's word at the largest text.
+- T-11476, settings that follow a value, in the design file with no screen, and T-11892 part 1, the New Formula sheet that nothing opens yet (December 28).
+- T-9934's first part, the richer taps' rules used by the app (454ed336e9), and its step 3, four new tap actions in the design file (4e76c02716), both with no screen. What the screens owe: `builder-owner/steps/T-9934-file.md`.
+- T-9996's first part, several steps in one tap with an If, with no screen (582d3ccfd1).
+- T-14263, bend a short word without cutting it (45c21bfc9e). Owed: pictures of the Curve sheet, after T-14261.
 
-**In hand**
-- T-11476, Follow without its screen, as catalog minor 57: `/Volumes/SANDISK SSD/company-scratch/T-11476-pernille/wt`. Ready to merge at d08ff5aa46: its MacBook run passed (86 of 86) and Ines's record is on it.
-- T-11805, Follow's panel for colors and choices: `/Volumes/SANDISK SSD/company-scratch/T-11805-idris/wt` at d4ca34a9f3, main plus T-11476's commit. Built, never run in the app. It merges after T-11476 and the Text's options, and only once an Investor has said yes to picture 3 of the fifth set of drawings.
-- The Text's options in three rows ([`pywidget/docs/design/builder-page/text-options-row.md`](../amper/text-options-row.html), from T-14091): `/Volumes/SANDISK SSD/company-scratch/T-12386-idris/wt` at 33f227f22d. Run 8 failed three tests (2:22 AM ET); they're mended. Maren looked at its pictures beside the drawing: right as built, but for a long typeface name that took two lines at the largest ordinary text size, mended too. Neither mend has run in the app. Owed: run 9 (`run9_when_free.sh` beside the copy), Maren's look at its three pictures of long names and notes, Wrenna's record.
-- The richer taps' rules used by the app (T-9934, the first part of joining it), both halves in one copy: `/Volumes/SANDISK SSD/company-scratch/T-9934-idris-join/wt` at c18c44fa73, with Odalys's record on it: nothing must be mended. Its second MacBook run passed 245 of 246 tests; the one red was a mistake in the test, now mended. Run 3 of that test's class and BuilderTestRunTests, at c18c44fa73, passed: 71 tests, 1 skipped, none red (2:50 AM ET). Ready to merge as a partial, after T-11476.
-- T-11892, the New Formula sheet (number 18 on the one-page drawings): `/Volumes/SANDISK SSD/company-scratch/T-11892-idris/wt` at 4242149841, part 1, ready to merge as a partial: Wrenna's record is on it. Its first MacBook run passed 40 of 42 tests; the two others were mistakes in the tests, mended since and not run again yet. Part 2, the row that opens it, comes after T-11805.
-- T-9996, several steps in one tap, used by the app (first part): `/Volumes/SANDISK SSD/company-scratch/T-9934-pernille-join/wt`, at 5e6bff6665: both halves built, never run in the app. Odalys read all of it: nothing must be mended (`builder-owner/steps/T-9996-swift-reading.md`). Owed: a MacBook run (`run_when_free.sh` beside the copy), then the record. It never merges before T-9934's first part.
-- The fifth set of drawings, "What opens inside", in `builder-owner/drawings-5/`: ready to post as one card on Monday morning, December 28.
-- Before any MacBook run, a copy passes `builder-owner/sil_check.sh COPY LOG [app|widget|unit|ui]`: it goes one step further than the type check and shows the errors a real build shows.
-- Briefs written ahead, in `builder-owner/briefs/`: `build-T-9934-file.md`, `read-common.md` (for readers).
+- T-11805's Edit with AI half: Edit with AI can write a setting that follows a value (4644e723ba, 4:26 PM, December 28). The part is finished only with its screen, below.
+
+**In hand** (copies under `/Volumes/SANDISK SSD/company-scratch/`; none is ready to merge). Maps (catalog 60) came to main at 5:19 PM, so three of these need a fit onto main.
+- T-14261, a Text's options in three rows: `T-12386-idris/wt` at a9cde0b6a7, joins main with no clash. Its reading passed (Wrenna). Owed: run 14 in the app, Maren on its pictures, one page put right, the record.
+- T-8763, the two approved typefaces: `T-14263-idris-own/wt` at cca0ed1688, catalog number 62. Its reading passed (Odalys). Its app run is job J-20261228-1733-land-chk-a5ab71-1-2034f2, not finished when this was written. Owed: that result, Maren on 16 pictures, a fit onto main (it clashes in the license lists), the record.
+- T-9934's step 5, a value for each row, and a saved time's Format: `T-9934-idris/wt` at f3625c6290, catalog number 63. The fifth reading found one fault, long Lists of symbol Buttons refused; it is mended and checked. Owed: a fit onto main that also counts a map's size, a short reading, its app run, the record.
+- T-9934's first screen, Set to…: `T-9934-pernille-join/wt` at 1625289a43, on step 5's earlier head. Owed: put on step 5's new head, a comparison, one more app run, the record. Maren has said yes to its pictures.
+- T-11805's screen, the lines for a setting that follows a value: `T-11805-idris/wt` at faefd34917. Its second app run had 4 red of 353, all four the tests' own faults and mended. Owed: a fit onto main (it clashes in three app files), a third run, a comparison, Maren on the pictures, an iPhone SE and a 17e, the record.
+- Before any MacBook run, a copy passes `builder-owner/sil_check.sh COPY LOG [app|widget|unit|ui]`. One run of ours at a time.
 
 **Next**
-- First the two MacBook runs that are owed, one at a time: T-9996's, then the Text's options' run 9.
-- The richer taps in the design file, once T-11476 and the rules above are on main. Then their rows in When Tapped (T-9934), then several things in one tap with an "if" (T-9996, T-12060): the coordinator's 9:08 PM answer on #503 puts these and T-11476 forward for the full test.
+- T-9934's second screen, in a List a tap ticks its own row (`builder-owner/briefs/build-T-9934-own-row.md`), once step 5 is recorded. Then the rest of #679 in Evan's order, each with its Edit with AI half: Edit Formula (T-11892 part 2, after T-14261 and T-11805 are on main), when steps go wrong, a List that remembers (T-9934), an If. The drawings and what each must hold: `builder-owner/drawings-5/`. Then T-14264, T-14262.
 
 **Decided by the Investors**
-- #673, December 27: yes to all three parts of the fourth and last set: a map (T-14140), a piece that slides (T-14141), a tap that opens Setup (T-14142).
-- #672: yes to all four parts of the third set: a QR code (T-14114), a Row that goes on to the next line (T-14115), the letters of a word (T-14116), a picture from the data (T-14135). Say in `state.md` before taking one.
 - #664: "A: one row", the first set of drawings as drawn. #670: "Yes to both", days first (T-14007, done), then people (T-14008).
-
+- #672: yes to all four parts of the third set. #673: yes to all three parts of the fourth.
 - #678, December 27: 1A, 2A, 3C, 4B, Python hidden behind a switch in the Builder. Another session builds it (T-14204 to T-14208); its Data list takes the Code screen's place, so read it before building a screen that shows Python.
+- #643, December 28, 8:15 AM ET: all four as recommended. A new widget keeps Paper's colors and uses the iPhone's normal typeface; a person chooses what matches, on their own copy, and can undo it.
+- #679, December 28, 9:21 AM ET: "A for all five"; and at 8:50 AM ET, "These should also all be editable with AI", so none counts as finished until Edit with AI can write it.
 
 **Waiting for the Investors**
-- #643's four questions; T-12928.
+- T-12928's leftover edit.
 {% endraw %}
 
 </div>

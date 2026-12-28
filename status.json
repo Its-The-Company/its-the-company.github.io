@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T01:00:21.677865+00:00",
+ "at": "2026-12-28T01:03:17.505257+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,7 +11,19 @@
    "restarts": 0,
    "last_handoff": null
   },
-  "flow": [],
+  "flow": [
+   {
+    "t": "T-13800",
+    "name": "Fix a MacBook test job that failed",
+    "w": "Odalys",
+    "steps": [
+     {
+      "s": "testq",
+      "at": 1798419787
+     }
+    ]
+   }
+  ],
   "done": [],
   "landed": 0,
   "failed": 0
@@ -22,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 17543,
+   "seconds": 17719,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +43,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 16841,
+   "seconds": 17017,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +52,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 15670,
+   "seconds": 15846,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +61,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 9626,
+   "seconds": 9802,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +70,7 @@
    "task": "[research] T-14148, Layers and Python compared (opus, high)",
    "model": "opus",
    "started": "2026-12-27T23:49:54.830Z",
-   "seconds": 4226,
+   "seconds": 4402,
    "finished": null,
    "effort": "high"
   },
@@ -67,12 +79,30 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 2304,
+   "seconds": 2480,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14174, NumPy ready for the store build (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T01:02:02.740Z",
+   "seconds": 74,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14140, the map, from its draft (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T01:02:23.075Z",
+   "seconds": 54,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Wrenna x2, Idris x2, Pernille x2",
+ "who": "Wrenna x2, Idris x2, Pernille x4",
  "recent": [
   {
    "name": "pernille",
@@ -151,12 +181,12 @@
   "usage_pct": 95.0,
   "work_pct": 100.0,
   "all": {
-   "pct": 29.3,
+   "pct": 29.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-27T19:15:30.408801-05:00"
+   "read_at": "2026-12-27T19:53:42.173665-05:00"
   },
-  "read_at": "2026-12-28T01:00:00+00:00",
+  "read_at": "2026-12-28T01:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -262,7 +292,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T20:00:00-05:00",
+  "at": "2026-12-27T20:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -391,6 +421,26 @@
     "at": "2026-12-28T00:21:57.282Z",
     "o": "c",
     "task": "T-12928"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Make NumPy ready for the store build",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T01:02:02.740Z",
+    "o": "c",
+    "task": "T-14174"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Make a map with countries filled in",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T01:02:23.075Z",
+    "o": "c",
+    "task": "T-14140"
    }
   ],
   "src": "plan",
@@ -550,13 +600,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T01:00:21Z",
+  "at": "2026-12-28T01:03:17Z",
   "s": {
-   "T-13800": [
-    "mergeq",
-    "1st to merge",
-    1798418961677
-   ],
    "T-14149": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -570,7 +615,13 @@
    "T-12827": [
     "testq",
     "1st for a Simulator",
-    1798418541677
+    1798418537505
+   ],
+   "T-14140": [
+    "merged",
+    "on main 7:03 PM ET",
+    1798416212000,
+    "Wrenna"
    ],
    "T-14054": [
     "merged",
@@ -592,19 +643,19 @@
    ]
   },
   "nm": {
-   "T-13800": "Fix a MacBook test job that failed",
    "T-14149": "Remove the dark box around moving patterns",
    "T-12698": "Open an AI chat on a Home Screen layout",
    "T-12827": "Try 40 fresh scripts as Layers",
+   "T-14140": "Make a map with countries filled in",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-13894": "Make every widget possible in the Builder",
    "T-8083": "Finish the Code view: keyboard, console and Run button"
   },
   "wk": {
-   "T-13800": "Operator",
    "T-14149": "Idris",
    "T-12698": "Idris",
    "T-12827": "Pernille",
+   "T-14140": "Pernille",
    "T-14054": "Idris",
    "T-13894": "Idris",
    "T-8083": "Idris",
@@ -623,11 +674,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T01:00:21Z",
+  "at": "2026-12-28T01:03:17Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -636,12 +687,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 11,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2079
+    "parked": 2082
    },
    "cur": [],
    "ld": [
@@ -651,8 +702,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T01:00:21Z",
-    "ld": 4.09,
+    "at": "2026-12-28T01:02:54Z",
+    "ld": 4.29,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -686,21 +737,21 @@
  },
  "hc": {
   "wait": {
-   "n": 12,
+   "n": 11,
    "limit": 20,
    "in_line": 1,
-   "parked": 11,
+   "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T00:49:42+00:00",
+   "counted": "2026-12-28T01:00:08+00:00",
    "by": {
     "app": {
-     "n": 10,
+     "n": 9,
      "limit": 20,
      "open": true
     },
     "other": {
-     "n": 4,
+     "n": 3,
      "limit": 20,
      "open": true
     },
@@ -710,622 +761,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T01:00:21+00:00"
+   "at": "2026-12-28T01:03:17+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T01:00:21+00:00"
+   "at": "2026-12-28T01:03:17+00:00"
   }
  },
- "fw": {
-  "at": 1798419613,
-  "s": [
-   [
-    "main",
-    "T-12115",
-    "building",
-    1797989783,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-10616",
-    "held",
-    1798055779,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12789/Idris",
-    "building",
-    1798131948,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13060/Idris",
-    "held",
-    1798362740,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13207/Pernille",
-    "held",
-    1798403961,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13208/Pernille",
-    "building",
-    1798403926,
-    [
-     [
-      "T-13211",
-      1,
-      1798403926,
-      1,
-      0
-     ],
-     [
-      "T-13210",
-      1,
-      1798403926,
-      1,
-      0
-     ],
-     [
-      "T-13207",
-      1,
-      1798403926,
-      1,
-      0
-     ],
-     [
-      "T-13214",
-      1,
-      1798403926,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13210/Pernille",
-    "held",
-    1798403717,
-    [
-     [
-      "T-14042",
-      1,
-      1798403717,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13211/Idris",
-    "held",
-    1798401671,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13214/Idris",
-    "held",
-    1798404884,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14054/Idris",
-    "held",
-    1798416860,
-    [
-     [
-      "T-14149",
-      1,
-      1798416860,
-      1,
-      1
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12827/Pernille",
-    "building",
-    1798401983,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14109/Pernille",
-    "merging",
-    1798418839,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-14114/Pernille",
-    "building",
-    1798409624,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13008/Pernille",
-    "merging",
-    1798418892,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-14148/Wrenna",
-    "building",
-    1798415345,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14149/Idris",
-    "merging",
-    1798418075,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-12928/Idris",
-    "building",
-    1798417291,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14140/Pernille",
-    "building",
-    1798418224,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14174/Pernille",
-    "building",
-    1798419363,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13776",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-8083",
-    "building",
-    0,
-    [],
-    0,
-    1
-   ],
-   [
-    "a",
-    "T-12698",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13894",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-4433/Idris",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-13548/Idris",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ]
-  ],
-  "mh": [
-   1,
-   1798419363,
-   0
-  ],
-  "pr": 1,
-  "co": [
-   1,
-   1,
-   1798378686
-  ],
-  "q": [],
-  "t": [
-   "",
-   0,
-   [],
-   null
-  ],
-  "m": [
-   [
-    "T-12396",
-    1798348061,
-    0
-   ],
-   [
-    "T-12126",
-    1798348425,
-    0
-   ],
-   [
-    "T-13559",
-    1798350638,
-    0
-   ],
-   [
-    "T-13739",
-    1798353301,
-    0
-   ],
-   [
-    "T-12770",
-    1798353659,
-    0
-   ],
-   [
-    "T-10504",
-    1798354365,
-    0
-   ],
-   [
-    "T-12794",
-    1798357053,
-    0
-   ],
-   [
-    "T-13787",
-    1798357077,
-    0
-   ],
-   [
-    "T-13557",
-    1798357879,
-    0
-   ],
-   [
-    "T-13147",
-    1798358343,
-    0
-   ],
-   [
-    "T-13876",
-    1798361462,
-    0
-   ],
-   [
-    "T-13283",
-    1798362112,
-    0
-   ],
-   [
-    "T-13060",
-    1798362526,
-    0
-   ],
-   [
-    "T-13915",
-    1798363184,
-    0
-   ],
-   [
-    "T-8777",
-    1798364548,
-    0
-   ],
-   [
-    "T-11382",
-    1798366292,
-    0
-   ],
-   [
-    "T-4203",
-    1798366328,
-    0
-   ],
-   [
-    "T-9946",
-    1798366714,
-    0
-   ],
-   [
-    "T-13895",
-    1798367505,
-    0
-   ],
-   [
-    "T-13805",
-    1798369252,
-    0
-   ],
-   [
-    "T-13973",
-    1798380902,
-    0
-   ],
-   [
-    "T-8083",
-    1798382699,
-    0
-   ],
-   [
-    "T-13467",
-    1798383227,
-    0
-   ],
-   [
-    "T-9934",
-    1798384249,
-    0
-   ],
-   [
-    "T-11765",
-    1798385106,
-    0
-   ],
-   [
-    "T-11993",
-    1798385346,
-    0
-   ],
-   [
-    "T-12942",
-    1798386825,
-    0
-   ],
-   [
-    "T-12060",
-    1798388796,
-    0
-   ],
-   [
-    "T-13821",
-    1798392748,
-    0
-   ],
-   [
-    "T-13185",
-    1798393272,
-    0
-   ],
-   [
-    "T-13646",
-    1798393916,
-    0
-   ],
-   [
-    "T-13112",
-    1798396453,
-    0
-   ],
-   [
-    "T-13869",
-    1798396513,
-    0
-   ],
-   [
-    "T-12926",
-    1798397931,
-    0
-   ],
-   [
-    "T-13007",
-    1798397957,
-    0
-   ],
-   [
-    "T-8083",
-    1798398504,
-    0
-   ],
-   [
-    "T-13226",
-    1798399460,
-    0
-   ],
-   [
-    "T-12826",
-    1798400895,
-    0
-   ],
-   [
-    "T-13901",
-    1798402073,
-    0
-   ],
-   [
-    "T-12833",
-    1798402358,
-    0
-   ],
-   [
-    "T-13567",
-    1798403301,
-    0
-   ],
-   [
-    "T-11849",
-    1798403935,
-    0
-   ],
-   [
-    "T-8655",
-    1798404858,
-    0
-   ],
-   [
-    "T-13564",
-    1798406087,
-    0
-   ],
-   [
-    "T-14091",
-    1798406143,
-    0
-   ],
-   [
-    "T-14042",
-    1798409391,
-    0
-   ],
-   [
-    "T-4203",
-    1798409771,
-    0
-   ],
-   [
-    "T-8083",
-    1798410160,
-    0
-   ],
-   [
-    "T-13562",
-    1798410414,
-    0
-   ],
-   [
-    "T-12794",
-    1798411076,
-    0
-   ],
-   [
-    "T-13570",
-    1798411572,
-    0
-   ],
-   [
-    "T-0543",
-    1798413122,
-    0
-   ],
-   [
-    "T-13894",
-    1798413657,
-    0
-   ],
-   [
-    "T-14054",
-    1798413752,
-    0
-   ],
-   [
-    "T-13900",
-    1798414777,
-    0
-   ],
-   [
-    "T-12386",
-    1798415501,
-    0
-   ],
-   [
-    "T-14140",
-    1798416234,
-    0
-   ],
-   [
-    "T-14007",
-    1798417254,
-    0
-   ],
-   [
-    "T-13962",
-    1798417302,
-    0
-   ],
-   [
-    "T-13827",
-    1798417357,
-    0
-   ],
-   [
-    "T-13569",
-    1798417957,
-    0
-   ],
-   [
-    "T-12843",
-    1798419216,
-    0
-   ]
-  ],
-  "x": null,
-  "mn": 63
- },
  "ck": {
-  "at": 1798419621,
+  "at": 1798419797,
   "n": 5,
   "j": [
    [
@@ -1451,13 +895,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 8,
   "lanes": 6,
-  "total": 12,
-  "at": "8:00 PM",
+  "total": 14,
+  "at": "8:03 PM",
   "why": "",
-  "at_iso": "2026-12-28T01:00:00+00:00",
+  "at_iso": "2026-12-28T01:03:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:00 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:03 PM ET</p></section>"
  }
 }

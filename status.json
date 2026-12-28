@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T02:11:10.709951+00:00",
+ "at": "2026-12-28T02:15:08.551368+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 21792,
+   "seconds": 22030,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 21090,
+   "seconds": 21328,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 19920,
+   "seconds": 20157,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 13875,
+   "seconds": 14113,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 6553,
+   "seconds": 6791,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14174, NumPy ready for the store build (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:02.740Z",
-   "seconds": 4147,
+   "seconds": 4385,
    "finished": null,
    "effort": "high"
   },
@@ -88,12 +88,21 @@
    "task": "[build] T-14140, the map, from its draft (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 4127,
+   "seconds": 4365,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[review] T-13008, read the test split (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T02:15:09.330Z",
+   "seconds": 0,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Wrenna, Idris x2, Pernille x4",
+ "who": "Wrenna, Idris x2, Pernille x4, Odalys",
  "recent": [
   {
    "name": "odalys",
@@ -177,7 +186,7 @@
    "of": 3,
    "read_at": "2026-12-27T20:20:10.529253-05:00"
   },
-  "read_at": "2026-12-28T02:12:00+00:00",
+  "read_at": "2026-12-28T02:15:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -289,7 +298,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-27T21:01:00-05:00",
+   "at": "2026-12-27T21:12:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -299,7 +308,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T21:12:00-05:00",
+  "at": "2026-12-27T21:15:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -344,11 +353,12 @@
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-13008, read the test split (opus, high)",
+   "model": "opus",
+   "since": "2026-12-28T02:15:09.330Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Ines",
@@ -438,6 +448,16 @@
     "at": "2026-12-28T01:02:23.075Z",
     "o": "c",
     "task": "T-14140"
+   },
+   {
+    "w": "Odalys",
+    "k": "review",
+    "t": "Remove empty layers from four of our widgets",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T02:15:09.330Z",
+    "o": "c",
+    "task": "T-13008"
    }
   ],
   "src": "plan",
@@ -507,6 +527,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Guard refusals per day stayed within its limit of 16.92 refusals for a full day, so the...",
+    "at": "2026-12-27T21:11:00-05:00"
+   },
+   {
     "w": "Wrenna+odalys",
     "t": "we compared ten widgets that Claude made in Layers and as Python views, and the Edit with AI...",
     "at": "2026-12-27T21:09:00-05:00"
@@ -515,11 +540,6 @@
     "w": "Pernille+idris",
     "t": "a widget's drawing now gets the time in the phone's own time zone, so a counter keeps its count...",
     "at": "2026-12-27T21:09:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since (J-20261227-2003-host-suite), so...",
-    "at": "2026-12-27T20:46:00-05:00"
    }
   ],
   "count": {
@@ -597,7 +617,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T02:11:10Z",
+  "at": "2026-12-28T02:14:47Z",
   "s": {
    "T-13571": [
     "mergetest",
@@ -612,7 +632,7 @@
    "T-12698": [
     "testq",
     "1st for a Simulator",
-    1798423750709
+    1798423787809
    ],
    "T-14140": [
     "merged",
@@ -663,7 +683,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T02:11:10Z",
+  "at": "2026-12-28T02:14:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -681,7 +701,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2150
+    "parked": 2154
    },
    "cur": [],
    "ld": [
@@ -691,12 +711,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T02:11:38Z",
-    "ld": 3.98,
+    "at": "2026-12-28T02:14:27Z",
+    "ld": 3.39,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.6,
+     23.6,
      228.3
     ],
     "ss": [
@@ -749,15 +769,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T02:11:10+00:00"
+   "at": "2026-12-28T02:15:08+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T02:11:10+00:00"
+   "at": "2026-12-28T02:14:47+00:00"
   }
  },
  "fw": {
-  "at": 1798423863,
+  "at": 1798423994,
   "s": [
    [
     "main",
@@ -941,6 +961,15 @@
     0
    ],
    [
+    "main",
+    "T-10021/Pernille",
+    "building",
+    1798423930,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-8083",
     "building",
@@ -1006,7 +1035,7 @@
   ],
   "mh": [
    1,
-   1798423762,
+   1798423930,
    0
   ],
   "pr": 1,
@@ -1023,16 +1052,6 @@
    null
   ],
   "m": [
-   [
-    "T-13075",
-    1798347959,
-    0
-   ],
-   [
-    "T-12396",
-    1798348061,
-    0
-   ],
    [
     "T-12126",
     1798348425,
@@ -1359,10 +1378,11 @@
     0
    ]
   ],
-  "x": null
+  "x": null,
+  "mn": 67
  },
  "ck": {
-  "at": 1798423870,
+  "at": 1798424087,
   "n": 5,
   "j": [
    [
@@ -1394,7 +1414,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-27T21:10:36-05:00"
+   "at": "2026-12-27T21:12:53-05:00"
   },
   {
    "w": "Operator",
@@ -1452,28 +1472,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T02:09:08Z",
-  "seconds": 85.0
+  "sent": "2026-12-28T02:10:39Z",
+  "seconds": 133.0
  },
- "inbox": [
-  {
-   "id": "c8136379328",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Make a plan for the previous request..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1482,13 +1490,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "9:12 PM",
+  "total": 14,
+  "at": "9:15 PM",
   "why": "",
-  "at_iso": "2026-12-28T02:12:00+00:00",
+  "at_iso": "2026-12-28T02:15:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:12 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:15 PM ET</p></section>"
  }
 }

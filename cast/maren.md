@@ -61,7 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
-- 12-28 T-14140 map's blue and words (copy). Lesson: measure a default color in every theme; a list's order can take a side
+- 12-28 T-14140 map read twice (copy). Lesson: measure a default color in every theme; draw the better version before asking for it
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
 - 12-28 T-12928 whole widget's rows read, one must. Lesson: for a way-back button, check in the code where it goes back to before naming it
 - 12-28 T-14114 QR card's two lines kept, name behind the code a follow-up. Lesson: before rewording for sameness, count it against the test's limit

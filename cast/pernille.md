@@ -52,7 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
 - T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.
 - T-14042 a look's own pictures — read again 12-27 at 589076b72d, FIT, recorded; next: the merge; my linked.py mend before T-9995.
-- T-13208 all thirty looks joined — looks-join, all findings mended 12-27; next: a short read of 3f210a4a75, the merge, an iPhone.
+- T-13208 all thirty looks joined — looks-join, tiles' wrong times mended 12-28, 308752f77e; next: a short read, the merge, an iPhone.
 - T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge.
 - T-14054 the thin line beside patterns — read 12-27 at e62000b20f, FIT, recorded; next: the merge, the iPhone SE look, Snowflake's memory.
 - T-13210 looks 02, 10, 15, 23 — built 12-27, not on an iPhone; count a run's hours in every case; next: a reader, the join.

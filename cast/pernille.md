@@ -38,10 +38,12 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14204 what a function does, in words — built 12-27, no app run; next: a reader, the runs, Maren's words, four owed.
+- T-14195 the AI's Layers rules in parts — read 12-28 at ee1b8fd173, FIT, recorded; next: MacBook tests, the merge, three remakes.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — built 12-27, minor 58; next: a reader, the merge, a scan off a real iPhone.
 - T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.
-- T-14140 the map a Shape can be — built 12-27, branch T-14140-pernille; next: catalog minor 59 after T-14114, a reader, the merge, a 17e look.
+- T-14140 the map a Shape can be — built 12-27, blank map mended 12-28, not redrawn by the app; next: one MacBook run, minor 59, a reader, the merge.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
 - T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
 - T-14109 a drawing gets the phone's time — mended 12-27, 0153a161c8, Python tests only; next: a second read, the merge, a zone change on a phone.

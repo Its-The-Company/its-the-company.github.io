@@ -5,7 +5,7 @@ section: "documents"
 description: "T-14148, Wrenna, for Evan&#x27;s question on #639: does Claude use considerably more when it builds a widget out of the app&#x27;s Layers than when it writes plain Python, and are those widgets worse?"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/research/' | relative_url }}">← Research</a><a href="{{ '/documents/amper/layers-or-python.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/research/layers-or-python.md</code></span></div><h1>Layers or plain Python: what each costs Claude, and which looks better</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 68 · Mon Dec 28</span><span><code>pywidget/docs/research/layers-or-python.md</code></span></div><h1>Layers or plain Python: what each costs Claude, and which looks better</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -266,6 +266,84 @@ Prices are modelled (see "What is counted"), for a new widget at Claude Sonnet's
 
 **What this still doesn't settle** is listed under "What ten ideas can't settle". Most of all: no phone and no real key were used,
 and changes to a widget that is already there were not measured.
+
+## Afterwards: the instructions, shorter (T-14195)
+
+Idris, on 2026-12-27, for proposals 2, 4 and 5. Everything above is about the app at 35749c62da; the scripts in `layers-or-python/` now follow
+the app as it is since this change. **No widget has been made with the new texts**, so nothing here says how well Claude works with them.
+
+- The rules for a design say what a date's value must be, and the general instructions say that the function under
+  `@widget.timeline_provider` is given the date and the state. Both were checked against the runtime's code. This made Python's
+  instructions 332 characters longer.
+- A style row that many blocks take is described once, in a named group, instead of at nearly every block.
+- Eight parts of the rules (charts, boards, patterns, letters as shapes, moves on a tap, settings, Control, Python layers) go only when
+  a request needs them. How the app knows, and what happens when it guesses wrong, is in `documents/app/ai-edit.md`, "The parts, when they
+  are needed". No rule was dropped.
+
+### Characters given, and what they do to the price
+
+By `count.py`, unchanged, as in the table above: "given" is the instructions, the tools and the request. The price is the same modelled one, for the
+same twenty makers' work from their own logs, with only the length of the instructions and tools changed. So it is what that work would
+have cost with the new texts, not what new work costs.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Characters given, and what they do to the price, scrolls sideways" data-n="6 10" style="--tw:1165px" markdown="1">
+
+| Idea | Parts sent with the request | Layers, given: before | after | Price: before | after | Python, given: before | after | Price: before | after |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 Date | settings | 91,408 | 70,910 | 11.4 cents | 9.2 | 25,224 | 25,638 | 4.2 cents | 4.2 |
+| 2 Lisbon | settings | 91,393 | 70,895 | 12.3 | 10.5 | 25,209 | 25,623 | 6.4 | 6.4 |
+| 3 Flowers | settings | 91,410 | 70,912 | 26.2 | 24.4 | 25,226 | 25,640 | 4.8 | 4.8 |
+| 4 Sailboat | settings | 91,357 | 70,859 | 9.0 | 7.4 | 25,173 | 25,587 | 4.0 | 4.0 |
+| 5 Water | settings | 91,421 | 70,923 | 10.6 | 8.8 | 25,237 | 25,651 | 4.4 | 4.4 |
+| 6 Weather | settings | 91,827 | 71,329 | 14.6 | 12.4 | 25,643 | 26,057 | 4.1 | 4.2 |
+| 7 Trains | settings | 91,932 | 71,434 | 14.1 | 11.8 | 25,748 | 26,162 | 5.1 | 5.1 |
+| 8 Calendar | board, settings | 91,390 | 73,511 | 14.9 | 13.0 | 25,206 | 25,620 | 4.6 | 4.6 |
+| 9 Habits | settings | 91,433 | 70,935 | 14.9 | 12.9 | 25,249 | 25,663 | 5.8 | 5.8 |
+| 10 Cities | settings | 91,431 | 70,933 | 11.0 | 9.0 | 25,247 | 25,661 | 4.6 | 4.7 |
+| **The middle** | | 91,416 | 70,928 | 13.2 | 11.2 | 25,232 | 25,646 | 4.6 | 4.7 |
+
+</div>
+
+
+- **Layers is given about 22% less** (20% for the calendar, whose words also bring the board). Of that, the app's own text went from 88,442 to 67,862
+  characters. The study's own tool list grew by 82, for the new tool `builder_part`.
+- **Layers to Python, pair by pair:** 2.8 times the characters instead of 3.6, and 2.2 times the price (1.6 to 5.1) instead of 2.7. It is still
+  higher in 10 of 10, so the bar for "considerably more" is still passed. The gap by the middle of ten is 6.5 cents instead of 8.6.
+- **Nine of the ten designs use only parts that would have gone with the request.** Idea 9 is the other: its design uses a board and nothing in its
+  words says so. Claude would have asked for that part, or been given it with the answer to its design: about 2,750 characters and 0.2 cents
+  more, which aren't in the table.
+- The words that call for a part were chosen with these ten requests known, so this says little about other people's requests.
+
+### Three of the ideas again: ready, not run
+
+This needs model runs, so it waits for the Operator. Six new makers, both ways of:
+
+- **Idea 1, the date.** In Layers it showed the bare "2026-12-29", and it is what the sentence on a date's value is for.
+- **Idea 8, the calendar.** Its words bring the board part.
+- **Idea 9, the habits.** It needs the board part and its words don't bring it.
+
+In Python all three failed their first check on the function under `@widget.timeline_provider`, which is what the other sentence is for.
+
+What would count, fixed before the start:
+
+- The date in Layers shows the weekday and the month in words (`look.py`'s facts).
+- No Python maker's first check fails because of what that function is given.
+- In idea 9, if the design uses a board, `calls.jsonl` shows how the part came: asked for, or with the answer. Either is right. A design that ends
+  wrong in something that part says means the part goes back to what everyone gets.
+- All six draw and pass the facts they passed before. One that doesn't is read by hand first: three ideas can't tell the texts from a maker's luck.
+- The prices stand beside the table above and settle nothing by themselves.
+
+The steps, from the repository's main folder, with a new empty folder outside it for `<parent>`:
+
+1. `python3 pywidget/docs/research/layers-or-python/briefs.py <parent> 1 8 9` makes the six folders, draws by lot which maker makes what, and writes
+   `<parent>/briefs/m01.txt` to `m06.txt`.
+2. Give each brief, word for word and alone, to a new Claude Code agent on the `sonnet` choice at medium effort, the two of a pair at the same time. The brief says
+   to use no other agent and no adviser.
+3. `python3 pywidget/docs/research/layers-or-python/count.py <parent> <parent>/count.json` gives the counts and prices.
+4. `python3 pywidget/docs/research/layers-or-python/look.py facts <parent> <parent>/facts.json` gives the facts.
+5. `python3 pywidget/docs/research/layers-or-python/look.py draw <parent> <pictures' folder> <key file outside it> 1 8 9` draws the three pairs as A and B. Maren
+   judges them as before. A folder name that doesn't say what is compared mends what made the first judging only partly blind.
 {% endraw %}
 
 </div>

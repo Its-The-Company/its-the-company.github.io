@@ -50,8 +50,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-25 T-12237 project row's three problem lines. Lesson: check in the code that what a draft says can still happen
 - 12-26 T-13107 words, partial 838f797e22 (copy). Lesson: say what was compared, never "isn't there"; run the case that'd make it false, for the whole set at once
 - 12-26 HOME-1, HOME-2 words read, five small changes. Lesson: when a thing can be gone, read the default row too, not only the chosen one
-- 12-26 words for five finished tasks. Lesson: read a sentence in the case where nothing was made, too
-- 12-26 T-13555 Stage page settled. Lesson: look at every screen after the last edit
 - 12-26 T-13572 front to Stage. Lesson: read each caption against its picture; write down every form of a line that changes
 - 12-26 T-13573 how a maker publishes (copy). Lesson: hold a Send screen against the study's agreed words and decisions.md, not only the task
 - 12-26 T-13574 pages with code, links. Lesson: read foot and sheet together; "sends nothing" was wrong beside a link
@@ -63,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
+- 12-28 T-14140 map's blue and words (copy). Lesson: measure a default color in every theme; a list's order can take a side
 {% endraw %}
 
 

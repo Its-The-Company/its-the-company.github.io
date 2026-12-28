@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T20:26:18.444200+00:00",
+ "at": "2026-12-28T20:29:32.132547+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,16 +43,7 @@
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 7804,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14135 picture from data",
-   "model": "opus",
-   "started": "2026-12-28T18:16:21.097Z",
-   "seconds": 7797,
+   "seconds": 7997,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[test] T-9960 launcher test on iPhone",
    "model": "opus",
    "started": "2026-12-28T19:04:03.891Z",
-   "seconds": 4934,
+   "seconds": 5128,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[build] T-13225 real data, batch 2",
    "model": "opus",
    "started": "2026-12-28T19:19:40.367Z",
-   "seconds": 3998,
+   "seconds": 4191,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +70,7 @@
    "task": "[build] T-14036 settings steps after adding",
    "model": "opus",
    "started": "2026-12-28T19:29:29.532Z",
-   "seconds": 3408,
+   "seconds": 3602,
    "finished": null,
    "effort": "high"
   },
@@ -88,22 +79,47 @@
    "task": "[build] T-14395 launcher step 1 (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:03:59.459Z",
-   "seconds": 1338,
+   "seconds": 1532,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "idris",
-   "task": "[review] T-14140 short read after rebase (opus, high)",
+   "task": "[review] T-14135 code read (opus, high)",
    "model": "opus",
-   "started": "2026-12-28T20:25:08.475Z",
-   "seconds": 69,
+   "started": "2026-12-28T20:26:47.604Z",
+   "seconds": 164,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[review] T-14135 words and looks (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T20:26:53.554Z",
+   "seconds": 158,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x2",
+ "who": "Idris x5, Pernille, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14140 short read after rebase (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T20:25:08.475Z",
+   "seconds": null,
+   "finished": "2026-12-28T20:27:36.791000+00:00"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14135 picture from data",
+   "model": "opus",
+   "started": "2026-12-28T18:16:21.097Z",
+   "seconds": null,
+   "finished": "2026-12-28T20:26:28.410000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[research] T-12845 matplotlib short try (opus, high)",
@@ -119,22 +135,6 @@
    "started": "2026-12-28T20:10:41.611Z",
    "seconds": null,
    "finished": "2026-12-28T20:23:44.360000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14140 maps settle on main",
-   "model": "opus",
-   "started": "2026-12-28T19:11:57.548Z",
-   "seconds": null,
-   "finished": "2026-12-28T20:10:12.226000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14394 launcher design second read",
-   "model": "opus",
-   "started": "2026-12-28T19:49:14.486Z",
-   "seconds": null,
-   "finished": "2026-12-28T20:01:07.005000+00:00"
   }
  ],
  "queue": {
@@ -186,7 +186,7 @@
    "of": 3,
    "read_at": "2026-12-28T14:19:22.641226-05:00"
   },
-  "read_at": "2026-12-28T20:26:00+00:00",
+  "read_at": "2026-12-28T20:29:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -288,7 +288,7 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 19,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -297,14 +297,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T15:21:00-05:00",
+   "at": "2026-12-28T15:29:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T15:26:00-05:00",
+  "at": "2026-12-28T15:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -332,9 +332,18 @@
   {
    "name": "Pernille",
    "state": "running",
-   "task": "[build] T-14135 picture from data",
+   "task": "[build] T-13225 real data, batch 2",
    "model": "opus",
-   "since": "2026-12-28T18:16:21.097Z",
+   "since": "2026-12-28T19:19:40.367Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[review] T-14135 words and looks (opus, high)",
+   "model": "opus",
+   "since": "2026-12-28T20:26:53.554Z",
    "next": [],
    "effort": "high"
   },
@@ -361,14 +370,6 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
@@ -382,16 +383,6 @@
     "at": "2026-12-28T18:16:14.156Z",
     "o": "c",
     "task": "T-13222"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Take an Image's picture from the data",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:16:21.097Z",
-    "o": "c",
-    "task": "T-14135"
    },
    {
     "w": "Idris",
@@ -436,12 +427,22 @@
    {
     "w": "Idris",
     "k": "review",
-    "t": "Make a map with countries filled in",
+    "t": "Take an Image's picture from the data",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-28T20:25:08.475Z",
+    "at": "2026-12-28T20:26:47.604Z",
     "o": "c",
-    "task": "T-14140"
+    "task": "T-14135"
+   },
+   {
+    "w": "Maren",
+    "k": "review",
+    "t": "Take an Image's picture from the data",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T20:26:53.554Z",
+    "o": "c",
+    "task": "T-14135"
    }
   ],
   "src": "plan",
@@ -601,7 +602,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T20:26:18Z",
+  "at": "2026-12-28T20:29:32Z",
   "s": {
    "T-13222": [
     "mergetest",
@@ -616,12 +617,12 @@
    "T-12794": [
     "testq",
     "1st for a Simulator",
-    1798489218444
+    1798489292132
    ],
    "T-9960": [
     "testq",
     "2nd for a Simulator",
-    1798489458444
+    1798489472132
    ],
    "T-13225": [
     "merged",
@@ -663,7 +664,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T20:26:18Z",
+  "at": "2026-12-28T20:29:32Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -681,7 +682,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4046
+    "parked": 4049
    },
    "cur": [],
    "ld": [
@@ -691,8 +692,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T20:26:20Z",
-    "ld": 5.8,
+    "at": "2026-12-28T20:28:55Z",
+    "ld": 5.51,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -748,15 +749,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T20:26:18+00:00"
+   "at": "2026-12-28T20:29:32+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T20:26:18+00:00"
+   "at": "2026-12-28T20:29:32+00:00"
   }
  },
  "fw": {
-  "at": 1798489454,
+  "at": 1798489762,
   "s": [
    [
     "main",
@@ -810,16 +811,16 @@
     1798474562,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
     "T-14135/Pernille",
-    "building",
-    1798480583,
+    "review",
+    1798489614,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -846,7 +847,7 @@
     1798485735,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -860,8 +861,8 @@
    [
     "main",
     "T-12845/Pernille",
-    "building",
-    1798488562,
+    "merging",
+    1798489573,
     [],
     0,
     0
@@ -882,7 +883,7 @@
     0,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -940,7 +941,7 @@
   ],
   "mh": [
    1,
-   1798489437,
+   1798489614,
    0
   ],
   "pr": 1,
@@ -1277,20 +1278,19 @@
     "T-14394",
     1798489192,
     0
+   ],
+   [
+    "T-12845",
+    1798489783,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798489578,
+  "at": 1798489772,
   "n": 5,
   "j": [
-   [
-    "T-13222",
-    2,
-    0,
-    1798488259
-   ],
    [
     "T-14036",
     2,
@@ -1302,6 +1302,12 @@
     2,
     2,
     1798489511
+   ],
+   [
+    "T-11805",
+    2,
+    0,
+    1798489664
    ]
   ],
   "wn": 0
@@ -1314,7 +1320,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-28T15:18:42-05:00"
+   "at": "2026-12-28T15:29:27-05:00"
   },
   {
    "w": "Operator",
@@ -1372,8 +1378,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T20:17:44Z",
-  "seconds": 55.0
+  "sent": "2026-12-28T20:27:08Z",
+  "seconds": 135.0
  },
  "inbox": [],
  "trimmed": [
@@ -1393,10 +1399,10 @@
   "main": 7,
   "lanes": 6,
   "total": 13,
-  "at": "3:26 PM",
+  "at": "3:29 PM",
   "why": "",
-  "at_iso": "2026-12-28T20:26:00+00:00",
+  "at_iso": "2026-12-28T20:29:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:26 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:29 PM ET</p></section>"
  }
 }

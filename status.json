@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T23:39:30.360802+00:00",
+ "at": "2026-12-28T23:43:00.178020+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -32,16 +32,6 @@
       "at": 1798419787
      }
     ]
-   },
-   {
-    "t": "T-13900",
-    "w": "Odalys",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1798414771
-     }
-    ]
    }
   ],
   "done": [],
@@ -54,7 +44,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 4774,
+   "seconds": 4984,
    "finished": null,
    "effort": "high"
   },
@@ -63,7 +53,7 @@
    "task": "[build] T-14395 first launcher widget",
    "model": "opus",
    "started": "2026-12-28T22:20:03.366Z",
-   "seconds": 4766,
+   "seconds": 4976,
    "finished": null,
    "effort": "high"
   },
@@ -72,7 +62,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 4759,
+   "seconds": 4969,
    "finished": null,
    "effort": "high"
   },
@@ -81,7 +71,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 4751,
+   "seconds": 4961,
    "finished": null,
    "effort": "high"
   },
@@ -90,7 +80,7 @@
    "task": "[build] T-14135 pictures from live data",
    "model": "opus",
    "started": "2026-12-28T22:20:27.254Z",
-   "seconds": 4743,
+   "seconds": 4952,
    "finished": null,
    "effort": "high"
   },
@@ -99,7 +89,7 @@
    "task": "[research] T-14438 restyle icons in code",
    "model": "opus",
    "started": "2026-12-28T22:33:43.242Z",
-   "seconds": 3947,
+   "seconds": 4156,
    "finished": null,
    "effort": "high"
   },
@@ -108,7 +98,7 @@
    "task": "[build] T-14206 functions as cards in Data",
    "model": "opus",
    "started": "2026-12-28T22:40:47.312Z",
-   "seconds": 3523,
+   "seconds": 3732,
    "finished": null,
    "effort": "high"
   },
@@ -117,7 +107,7 @@
    "task": "[review] T-14408 chess test's own store",
    "model": "opus",
    "started": "2026-12-28T23:31:48.340Z",
-   "seconds": 462,
+   "seconds": 671,
    "finished": null,
    "effort": "high"
   }
@@ -206,7 +196,7 @@
    "of": 3,
    "read_at": "2026-12-28T18:05:40.442103-05:00"
   },
-  "read_at": "2026-12-28T23:40:00+00:00",
+  "read_at": "2026-12-28T23:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -267,17 +257,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a5",
-    "task": "T-8083",
-    "k": "fix",
-    "t": "Finish the Code view: keyboard, console and Run button",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T14:21:22-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b2",
     "task": "T-13548",
     "w": "Idris",
@@ -325,7 +304,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T18:40:00-05:00",
+  "at": "2026-12-28T18:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -629,57 +608,34 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T23:39:30Z",
+  "at": "2026-12-28T23:43:00Z",
   "s": {
-   "T-13565": [
+   "T-8083": [
+    "mergeq",
+    "1st to merge",
+    1798501320178
+   ],
+   "T-13225": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-9960": [
-    "testing",
-    "Mac Mini \u00b7 test",
-    null
-   ],
-   "T-14036": [
-    "testq",
-    "1st for a Simulator",
-    1798499910360
    ],
    "T-12794": [
     "merged",
     "on main 5:41 PM ET",
     1798497671000,
     "Idris"
-   ],
-   "T-13225": [
-    "merged",
-    "on main 11:26 AM ET",
-    1798475190000,
-    "Pernille"
-   ],
-   "T-8083": [
-    "merged",
-    "on main 9:01 AM ET",
-    1798466503000,
-    "Idris"
    ]
   },
   "nm": {
-   "T-13565": "Make the page work by ear",
-   "T-9960": "Run the launcher phone test on the test iPhone",
-   "T-14036": "Say how to change settings after adding a widget",
-   "T-12794": "Build new ready-made data and richer Lists",
+   "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-13225": "Give the study's information widgets real data",
-   "T-8083": "Finish the Code view: keyboard, console and Run button"
+   "T-12794": "Build new ready-made data and richer Lists"
   },
   "wk": {
-   "T-13565": "Maren",
-   "T-9960": "Idris",
-   "T-14036": "Idris",
-   "T-12794": "Idris",
-   "T-13225": "Pernille",
    "T-8083": "Idris",
+   "T-13225": "Pernille",
+   "T-12794": "Idris",
    "T-14441": "Ines",
    "T-14433": "Maren",
    "T-14380": "Maren",
@@ -688,25 +644,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T23:39:30Z",
+  "at": "2026-12-28T23:43:00Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 7
+    "parked": 6
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4129
+    "parked": 4243
    },
    "cur": [],
    "ld": [
@@ -716,12 +672,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T23:38:55Z",
-    "ld": 4.1,
+    "at": "2026-12-28T23:42:13Z",
+    "ld": 4.14,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.6,
+     16.3,
      228.3
     ],
     "ss": [
@@ -733,17 +689,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T23:35:07Z",
-    "ld": 31.32,
+    "at": "2026-12-28T23:41:01Z",
+    "ld": 16.4,
     "c": 12,
     "sb": 2,
     "dk": [
-     268.9,
+     268.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -774,15 +730,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T23:39:30+00:00"
+   "at": "2026-12-28T23:43:00+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T23:39:30+00:00"
+   "at": "2026-12-28T23:43:00+00:00"
   }
  },
  "fw": {
-  "at": 1798501162,
+  "at": 1798501308,
   "s": [
    [
     "main",
@@ -902,6 +858,15 @@
     0
    ],
    [
+    "main",
+    "T-12045/Pernille",
+    "building",
+    1798501260,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-12794",
     "building",
@@ -963,15 +928,6 @@
     0
    ],
    [
-    "a",
-    "T-8083",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
     "b",
     "T-13548/Idris",
     "building",
@@ -983,7 +939,7 @@
   ],
   "mh": [
    1,
-   1798500923,
+   1798501260,
    0
   ],
   "pr": 1,
@@ -1380,7 +1336,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798501170,
+  "at": 1798501380,
   "n": 5,
   "j": [
    [
@@ -1391,18 +1347,18 @@
    ],
    [
     "T-14206",
-    0,
-    null,
-    1798501053
+    2,
+    2,
+    1798501224
    ],
    [
     "T-13519",
-    0,
-    null,
-    1798501148
+    2,
+    1,
+    1798501261
    ]
   ],
-  "wn": 2
+  "wn": 0
  },
  "operators": [
   {
@@ -1452,15 +1408,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-28T14:21:21-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1487,12 +1434,12 @@
  ],
  "agents_now": {
   "main": 8,
-  "lanes": 6,
-  "total": 14,
-  "at": "6:40 PM",
+  "lanes": 5,
+  "total": 13,
+  "at": "6:43 PM",
   "why": "",
-  "at_iso": "2026-12-28T23:40:00+00:00",
+  "at_iso": "2026-12-28T23:43:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 6:40 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 6:43 PM ET</p></section>"
  }
 }

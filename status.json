@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T07:56:25.118445+00:00",
+ "at": "2026-12-28T07:59:41.197697+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 15262,
+   "seconds": 15458,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14114, keep the QR code clear of Refresh (opus, high)",
    "model": "opus",
    "started": "2026-12-28T06:43:58.328Z",
-   "seconds": 4346,
+   "seconds": 4542,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14225, delete every trace of a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:08:19.017Z",
-   "seconds": 2886,
+   "seconds": 3082,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14204, mend what a function card may claim (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:10:42.533Z",
-   "seconds": 2742,
+   "seconds": 2938,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-12928, the last mends before the merge (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:19:39.893Z",
-   "seconds": 2205,
+   "seconds": 2401,
    "finished": null,
    "effort": "high"
   }
@@ -145,9 +145,9 @@
    "pct": 37.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-28T02:37:11.283396-05:00"
+   "read_at": "2026-12-28T02:44:19.815528-05:00"
   },
-  "read_at": "2026-12-28T07:56:00+00:00",
+  "read_at": "2026-12-28T07:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T02:56:00-05:00",
+  "at": "2026-12-28T02:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -245,7 +245,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 11.7 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-27T05:39:31.257391-05:00"
  },
@@ -511,13 +511,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T07:56:01Z",
+  "at": "2026-12-28T07:59:21Z",
   "s": {
-   "T-13894": [
-    "mergeq",
-    "1st to merge",
-    1798444561503
-   ],
    "T-12106": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -548,7 +543,6 @@
    ]
   },
   "nm": {
-   "T-13894": "Make every widget possible in the Builder",
    "T-12106": "Merge app changes after a quick check",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-12928": "Set the whole widget's look without a theme",
@@ -556,7 +550,6 @@
    "T-14149": "Remove the dark box around moving patterns"
   },
   "wk": {
-   "T-13894": "Idris",
    "T-12106": "Odalys",
    "T-14054": "Idris",
    "T-12928": "Idris",
@@ -577,25 +570,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T07:56:01Z",
+  "at": "2026-12-28T07:59:21Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 12
+    "parked": 13
    },
    "m": {
     "checking": null,
-    "inline": 0,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2753
+    "parked": 2627
    },
    "cur": [],
    "ld": [
@@ -605,8 +598,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T07:56:08Z",
-    "ld": 10.3,
+    "at": "2026-12-28T07:59:28Z",
+    "ld": 7.71,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -622,16 +615,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T07:55:29Z",
-    "ld": 28.1,
+    "at": "2026-12-28T07:57:30Z",
+    "ld": 30.91,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     286.7,
+     286.5,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
@@ -642,11 +636,11 @@
   "wait": {
    "n": 7,
    "limit": 20,
-   "in_line": 0,
-   "parked": 7,
+   "in_line": 1,
+   "parked": 6,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T07:47:50+00:00",
+   "counted": "2026-12-28T07:58:21+00:00",
    "by": {
     "app": {
      "n": 6,
@@ -664,15 +658,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T07:56:25+00:00"
+   "at": "2026-12-28T07:59:41+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T07:56:25+00:00"
+   "at": "2026-12-28T07:59:41+00:00"
   }
  },
  "fw": {
-  "at": 1798444540,
+  "at": 1798444666,
   "s": [
    [
     "main",
@@ -1029,15 +1023,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798444561,
+  "at": 1798444761,
   "n": 5,
   "j": [
-   [
-    "T-14196",
-    2,
-    4,
-    1798444153
-   ],
    [
     "T-12928",
     2,
@@ -1046,12 +1034,12 @@
    ],
    [
     "T-13568",
-    0,
-    null,
-    1798444507
+    2,
+    1,
+    1798444529
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1122,10 +1110,10 @@
   "main": 5,
   "lanes": 4,
   "total": 9,
-  "at": "2:56 AM",
+  "at": "2:59 AM",
   "why": "",
-  "at_iso": "2026-12-28T07:56:00+00:00",
+  "at_iso": "2026-12-28T07:59:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 2:56 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 2:59 AM ET</p></section>"
  }
 }

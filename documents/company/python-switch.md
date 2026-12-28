@@ -65,7 +65,7 @@ We can lower the risk. We can't promise a pass.
 
 | # | Task | What | Waits for |
 |---|---|---|---|
-| 1 | T-14203 | Mockups of the options, tried on the same tasks, then Evan's pick | nothing |
+| 1 | T-14203 | **Drawn 12-27** ([`pywidget/docs/design/python-switch.md`](../amper/python-switch.html)); four questions on #678. Steps 3 to 5 wait for the pick | nothing |
 | 2 | T-14204 | Descriptions, and the facts read from the code | nothing |
 | 3 | T-14205 | The one switch in Settings, kept off until its screens are ready | nothing |
 | 4 | T-14206 | The cards and the Data list | Evan's pick, 2 and 3 |

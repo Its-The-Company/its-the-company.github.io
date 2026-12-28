@@ -47,7 +47,7 @@ Last changed: 2026-12-27 9:22 PM ET. **In the main app: 10 of the 23 rows that h
 | 21 | One tap does several things, with an "if" | T-9996, T-12060 | the rules are on main and tested, not connected to the Builder; suggested to Evan 12-27 | dated Tue 12-29 |
 | 22 | Richer actions on saved values | T-9934 | the rules are on main and tested, not connected to the Builder; suggested to Evan 12-27 | dated Tue 12-29 |
 | 23 | Choices, switches and colors in a widget's settings can change any layer | T-11476 | being built on Evan's account; suggested to Evan 12-27 | dated Tue 12-29 |
-| 24 | Python can be hidden: function cards, changes by AI, one switch | T-14203 to T-14208 ([`python-switch.md`](python-switch.html)) | to do; mockups first, then Evan picks (an Investor, #503 c8136542604) | undated until he picks |
+| 24 | Python can be hidden: function cards, changes by AI, one switch | T-14203 to T-14208 ([`python-switch.md`](python-switch.html)) | drawn 12-27 (T-14203); four questions with pictures on #678; plain descriptions of every function being built (T-14204); the rest waits for the pick (an Investor, #503 c8136542604) | undated until the pick |
 
 </div>
 

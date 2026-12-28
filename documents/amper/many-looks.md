@@ -385,9 +385,9 @@ in, on a screen about 390 wide.
 | Widget | Layers | Levels deep | Below level 5 | Only sometimes | On one spot | Twice or more |
 |---|---:|---:|---:|---:|---:|---:|
 | dice | 242 | 11 | 184 | 131 | 14 | 74 |
-| storage | 144 | 7 | 25 | 21 | 7 | 84 |
-| distance | 133 | 7 | 35 | 30 | 10 | 49 |
-| steps | 114 | 7 | 14 | 23 | 10 | 24 |
+| storage | 138 | 6 | 5 | 21 | 7 | 84 |
+| distance | 124 | 6 | 7 | 21 | 10 | 49 |
+| steps | 105 | 6 | 5 | 15 | 10 | 24 |
 | sun | 175 | 6 | 13 | 38 | 7 | 45 |
 | tictactoe | 99 | 6 | 6 | 59 | 2 | 30 |
 | checkers | 60 | 6 | 6 | 32 | 1 | 6 |
@@ -412,6 +412,11 @@ in, on a screen about 390 wide.
 "Only sometimes": the layer has a condition, or only some sizes. "On one spot": the most such layers in one group. "Twice or more":
 layers inside a part that the same design holds again, word for word.
 
+T-13008 took out 24 columns that each held one layer and only said at which sizes it shows; the layer says that itself now. Before it,
+Storage had 144 layers with 25 below level 5, Distance 133 with 35, and Steps 114 with 14. Three stacks with one layer stay: Storage's
+left column at Extra Large, which sets a width of 240, and Distance's two on the Lock Screen, which show their list only with a place
+to show.
+
 The deep ones share three causes, and three cures:
 
 
@@ -421,7 +426,7 @@ The deep ones share three causes, and three cures:
 |---|---|
 | Each size is a whole branch, with the same parts written again | One linked component for each part (T-11840), used by every size |
 | Inside each size, one group for each state: working, no place, no data | A display for each state, once their editor exists (T-6732) |
-| Columns and stacks that hold one layer and do nothing | Remove them. This can start now |
+| Columns and stacks that hold one layer and do nothing | Remove them. Done in Storage, Distance and Steps (T-13008) |
 
 </div>
 
@@ -437,7 +442,8 @@ No picture on a Home Screen changes in T-13008 to T-13012: the same widget, with
 |---|---|---|---|
 | patterns | Yes | Becomes fifteen widgets in one project; the old one is hidden in the Gallery | T-12995, T-12996, T-13001 to T-13003 |
 | dice | Yes | One repeated piece, dice or coins | T-12994, T-12731, T-13004 |
-| storage, distance, steps, sun | Yes | Empty wrappers out, one component per part | T-13008, T-13009 |
+| storage, distance, steps | Yes | Empty wrappers out (T-13008): 7 levels deep before, 6 now. Next, one component per part | T-13008, T-13009 |
+| sun | Yes | It had no empty wrapper: 6 levels deep, as before. Next, one component per part | T-13009 |
 | weather, countdown, progress | Yes | One component per part; states become displays | T-13010, T-13011 |
 | clocks, day_phases | Yes | States or sizes become displays; one level less | T-13010, T-13011 |
 | tictactoe, checkers, chess, wordduel, claims | Yes | One square, repeated; one board for every size | T-13012 |

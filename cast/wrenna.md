@@ -47,9 +47,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
 - 2026-12-23 T-12204 Edit with AI and the label: retention is in the Privacy Center, not the terms.
 - 2026-12-24 T-12264 permission texts: "never to us" holds, "never sent anywhere" doesn't; sweep for the meaning.
-- 2026-12-23 T-12385 Pages plan: finished; count sets of pieces, and get sizes checked in code before recommending.
+- 2026-12-23 T-12385 Pages plan: get sizes checked in code before recommending.
 - 2026-12-24 T-12766 letter card: read the newest rulings before writing a request; one had answered part of it.
-- 2026-12-24 T-12877 widgets mended: narrow the claim, not only the code; check the test runner against the app.
+- 2026-12-24 T-12877 widgets mended: narrow the claim, not only the code.
 - 2026-12-24 T-12773 first ten minutes: search rulings per screen before drawing; show the "if it fails" total too.
 - 2026-12-26 T-12875 services and keys: change a row, then search the page for its name; ask the loader what's published.
 - 2026-12-26 T-13318 other projects: "can't be read" by whom? Follow the content by its other routes too.
@@ -61,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-27 T-14140 map borders: "neutral" isn't "legal"; let the source's own rule pick what's disputed.
 - 2026-12-28 T-14341 libraries next: two figures add up only from the same start; ask which build a claim is true in.
 - 2026-12-28 T-14366 Bluetooth: read the SDK headers first; ask when the app learns what a rule needs.
+- 2026-12-28 T-14423 icon permission: read Apple's page early.
 {% endraw %}
 
 

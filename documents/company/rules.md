@@ -1252,6 +1252,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 2:37 PM ET** ((private)): Yes to the added files of T-13519 and T-14328 (#503 c8161955546). Keys are always each person's own and are never shared with a widget; a downloaded widget that needs a key asks the person to add one.
 - **2026-12-28 3:38 PM ET** ((private)): The company draws a few built-in Icon Packs of its own for the most common apps, new symbols and no logos, shown to the Investors before any ships. Real app icons are not the default, since iOS gives none and none may ship without the owner's permission (section 6, ADR-013); a person may put their own picture on a button.
 - **2026-12-28 3:39 PM ET** ((private)): Yes to the 3:38 PM question (#503 c8163589156): T-14328 may also change ProjectDescriptions.swift, so the notes Amper writes about a project take turns with the file check.
+- **2026-12-28 3:50 PM ET** ((private)): Icon Packs are for specific apps by name (Instagram, Spotify and so on), not only general ones, and stay within the App Store's rules: our own drawing for each app, never its logo or a redrawn one.
+- **2026-12-28 4:10 PM ET** ((private)): The company drafts a message to each of the most popular apps (hundreds) and to Apple asking permission to use its icon, with one report linking every message and the address it goes to. The Investors send them; Claude Duet on their own account is suggested for that.
+- **2026-12-28 4:27 PM ET** ((private)): The company researches in depth every way a person could bring all their real app icons into Amper in one step, inside the app or outside it, and reports one recommendation. Screenshots taken one page at a time aren't good enough.
 {% endraw %}
 
 </div>

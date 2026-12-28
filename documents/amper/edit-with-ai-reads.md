@@ -25,7 +25,7 @@ When a person uses Edit with AI, Amper sends a request from their iPhone straigh
 | 1. The app's own instructions | In every request of an Edit with AI session opened inside a project, as the first part of the system text. Every person gets the same words. |
 | 2. The guide to the widget library | In the same system text, right after text 1, with a whole example widget the host tests run. |
 | 3. The coding rules | In the same system text, last, after one connecting paragraph. They are copied from the coder's guide, `pywidget/docs/guide/widgets.md`, by a script, and the rules win wherever anything above differs. |
-| 4. The Builder's rules | Once per session, in the person's first message once the project's Builder is on with at least one widget made in it. What only some widgets need (charts, boards, patterns, outlined and curved letters, moves, settings, controls, Python layers) is left out until a request, a design or the model itself needs it. The project's own Builder file names come last. None of it is in the system text. |
+| 4. The Builder's rules | Once per session, in the person's first message once the project's Builder is on with at least one widget made in it. What only some widgets need (charts, boards, patterns, outlined and curved letters, moves, settings, controls, Python layers, settings that follow a value) is left out until a request, a design or the model itself needs it. The project's own Builder file names come last. None of it is in the system text. |
 | 5. The app-wide chat's instructions | In every request of an Edit with AI chat opened from Projects, Gallery or Settings, not from inside a project. It is that chat's whole system text; texts 1 to 3 are not sent there. |
 | 6. A layout's chat's instructions | In every request of the chat a Home Screen layout has of its own, opened from the layout. It is that chat's whole system text; texts 1 to 3 are not sent there. |
 
@@ -203,8 +203,8 @@ This project is made with the Builder, Amper's way to make a widget from blocks,
 # A design file
 - UTF-8 JSON with no byte order mark: one object with these keys and no others: "schema": "pywidget.blocks", "version": 1, "catalog": 1, "output": the output's name (the file's name before .blocks.json), "theme": the widget's theme, which may be left out (see The theme), "settings": the widget's settings fields, which may be left out (see the part settings), "formulas": values the widget works out from its others, which may be left out (see below), "control": the widget's Control, which may be left out (see the part control), "sizes": the widget sizes it offers, a list of the widget sizes below, each once, which may be left out (then the widget keeps the sizes it has), and "root": the root block.
 - "formulas" is a list of {"name", "title", "formula"}. A block may name a formula's name wherever it names a bind name, and draws its answer. If the design already has "formulas", leave the list exactly as it is, and never write one yourself: the app puts the design's own list back when your text changes it or leaves it out. Keep the names of the values its formulas read.
-- A block is an object with "id" and "block", and no other keys than "title", "set", "look", "show_on", "children" and "corner".
-- If a block already has a "component" key, a "follow" key or a "by_size" key, leave it exactly as it is, every key in it included, and never write one yourself.
+- A block is an object with "id" and "block", and no other keys than "title", "set", "look", "show_on", "children", "corner" and "follow" (see the part follow).
+- If a block already has a "component" key or a "by_size" key, leave it exactly as it is, every key in it included, and never write one yourself.
 - "id": a lower-case UUID (8-4-4-4-12 hex digits, not all zeros), used once in the file. Keep the ids of the blocks you keep; give each new block a new one.
 - "block": one of the blocks below. The root is a layers block.
 - "title": the person's name for the piece, 1 to 262144 characters.
@@ -339,6 +339,7 @@ These parts are left out until they are needed. One you have been given stands i
 - settings: the fields a person sets in the widget's Setup, and how data functions and blocks read them.
 - control: the iOS control made from the widget, for Control Center, the Lock Screen and the Action button. Only make one when the person asks for a control; keep the one the design has.
 - python: a python block, a layer that draws the person's own Python, and what to do when they ask for one. You may not add one, remove one, change its "set", or change the widget sizes it shows at; the app refuses a design that does.
+- follow: a setting that changes with a value of the widget's: a color, a symbol, a size, a choice. Use it for these, not a data function that works one out.
 
 <the parts this request needs, each as it stands below>
 This project's Builder files:
@@ -446,6 +447,27 @@ The parts of the rules, each sent once a session at most by the app itself, in t
 - A function drawn as a layer returns one view. It may take any of ctx, data, state, family and date, by those names; any other argument needs a default.
 - The file may import the libraries Amper holds; Amper then draws the widget (rule 11). Split off only what takes longer than rule 11 allows or needs the person's own key: make the picture in a script the person taps Run on, which has no time limit, or from a button on the project's Page, which has up to 30 seconds, and save it in the project beside the Python file. The layer only draws the saved file, with ui.Image.bitmap(file="art.png"), the name being its path from the project's folder. Have it draw something plain while there is no picture yet, and tell the person how to make the first one.
 - Such a picture must be a PNG of at most 1 MiB and at most 1,500,000 pixels (1200 by 1200 fits); a larger one is not drawn.
+</builder_part>
+
+````
+
+### The part follow
+
+````
+<builder_part name="follow">
+# Settings that follow a value
+This takes the place of any earlier word to leave a block's "follow" alone or never to write one. A "by_size" still stays exactly as it is.
+- A block's "follow" makes its settings change with the widget's values, worked out as the widget draws: {"set": {setting: rule}, "look": {row: rule}}, either left out when it would be empty. Use it for a color, a symbol, a size or a choice that changes with the data. Don't write a data function to work one out.
+- What may follow, where the block takes it. In "set": layers: align; row: align; column: align; symbol: name; gauge: style, value_symbol; button: symbol; shape: kind, fill, stroke, line_width, cap, corner_radius, sides, start, end, line, dash; chart: mark, dash, goal_under, soft_paint, edge, grouping, axes, key; board: ground, light, dark, picked, marked, ring; pattern: stroke, fill; image: fit, tint_dark, tint_light. In "look": padding, width, height, background, foreground, font, font_design, bold, italic, text_align, corners, opacity, x, y, font_size, weight, digits, truncation, outline, rotation, padding_top, padding_leading, padding_bottom, padding_trailing, gradient, gradient_via, gradient_to, shadow, strikethrough, fill_width, accentable, letter_outline, letter_outline_fill, curve_face, font_width, foreground_gradient, foreground_via, foreground_to, move_seconds, move_delay.
+- Every rule has "bind", a bind name (in a list's row, a field of each item). {"bind": name} alone takes the value as it is; a true-or-false setting is then on while the value holds. The rule may say more, by the setting's kind:
+  integer, number: "from": [a, b] and "to": [c, d] draw c at a, d at b, and a straight line between. a and b are each a number or {"bind": name}, a the smaller; c and d are numbers the setting takes, in either order. "clamp": false goes on past c and d, else it stops there.
+  paint: "from": [a, b] and "ramp": [{"at": 0, "paint": paint}, ..., {"at": 1, "paint": paint}], two or more, "at" rising from 0 (at a) to 1 (at b), each paint a "color" (with "dark" or not), never a role alone. The colors blend; "blend": false draws the last one reached.
+  choice, symbol: either "steps": [{"below": number, "use": value}, ...], the numbers rising, with "else": value for the rest, always given; or "table": [{"is": words, "use": value}, ...], each words once, with "else" or without.
+  true or false: "is": words, on while the value is those words.
+- Give the setting its plain value in "set" or "look" too: that is drawn when there is no value or one that doesn't fit.
+- A setting follows one value: it can't have a rule here beside its older row (the row named after it with _from, a symbol's bind). Keep an older row a design has, unless the request changes that setting: then take it out and write a rule.
+- Keep every rule a block has as it is, unless the request changes that setting. Taking a rule out leaves the plain value.
+- An example: {"id": "3f0c7a52-6b1d-4e89-9a24-5d7e8c1f2b36", "block": "symbol", "set": {"name": "cloud"}, "look": {"font_size": 28, "foreground": {"color": "#8e8e93"}}, "follow": {"set": {"name": {"bind": "sky", "table": [{"is": "Rain", "use": "cloud.rain"}, {"is": "Clear", "use": "sun.max"}]}}, "look": {"font_size": {"bind": "temp", "from": [0, 40], "to": [20, 44]}, "foreground": {"bind": "temp", "from": [0, 40], "ramp": [{"at": 0, "paint": {"color": "#0a84ff"}}, {"at": 1, "paint": {"color": "#ff3b30"}}]}}}}
 </builder_part>
 
 ````

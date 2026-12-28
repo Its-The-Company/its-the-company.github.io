@@ -41,7 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
-- T-14204 what a function does, in words — read NOT FIT, mended 12-28; next: a new reader, the app runs, the merge, three owed.
+- T-14204 what a function does, in words — read twice NOT FIT, mended 12-28, 7718034875; next: a third read, a MacBook run, the rebase, the merge.
 - T-14195 the AI's Layers rules in parts — read again 12-28 with T-14196 at 857a789e19, FIT, recorded; next: the merge.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.
@@ -55,7 +55,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
 - T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.
 - T-14042 a look's own pictures — read again 12-27 at 589076b72d, FIT, recorded; next: the merge; my linked.py mend before T-9995.
-- T-13208 all thirty looks joined — looks-join, tiles' wrong times mended 12-28, 308752f77e; next: a short read, the merge, an iPhone.
+- T-13208 all thirty looks joined — looks-join, its slow tests split 12-28, 2f36ca6351; next: the merge, an iPhone.
 - T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge.
 - T-14054 the thin line beside patterns — read 12-27 at e62000b20f, FIT, recorded; next: the merge, the iPhone SE look, Snowflake's memory.
 - T-13210 looks 02, 10, 15, 23 — built 12-27, not on an iPhone; count a run's hours in every case; next: a reader, the join.

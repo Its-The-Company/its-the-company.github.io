@@ -30,7 +30,7 @@ thousands of widgets and Pages, from PyWidget and, later in 1.0, from the people
 
 - **The front** (frame 01): the search field, the large title, a row of chips (Filters, then the categories; Premades
   only joins them once community items exist), and the tiles, two to a row on iPhone. **Premades come first and carry a
-  Premade badge.** A widget that also has a **Page** carries a Page badge. Each tile shows a stored picture of the
+  Premade badge.** (First in a search only while the new Gallery's switch is off; see Order in section 1.) A widget that also has a **Page** carries a Page badge. Each tile shows a stored picture of the
   widget; the live preview runs only for the item you open.
 - **Typing** (frame 02): results update with each letter. Each result says why it matched ("matches “time zones”"),
   and a category whose name matches is offered first.
@@ -132,7 +132,9 @@ Investors read.)
   (`ProjectListFilter.fold`), and a word matches the start of a word ("tim" finds "time zones").
 - **Why it matched**, under each result: "matches “time zones”", or "matches the name" (the matched letters
   underlined, as on Projects). A person can see why something odd turned up.
-- **Order:** premades always before community items (Evan's answer). Within each: a match in the name, then a keyword
+- **Order:** premades always before community items (Evan's answer), while the new Gallery's switch is off. With the
+  switch on, the best match comes first, whoever made it, and ours come first only when two match equally well (T-13570;
+  gallery.md has both orders). With it off, within each: a match in the name, then a keyword
   holding the typed word as a whole word ("time" in "time left"), then a keyword with a word that starts with it ("time"
   in "train times"), then the category's name, then the caption; ties keep the catalog's order for premades (the
   bundled list's order, which the tool sets from `order`) and go by name for community items. Never by popularity:
@@ -177,7 +179,8 @@ says so under its title.
 ## 3. Badges (frames 01, 05, 06)
 
 - **Premade**: the accent seal with the word "Premade", on every premade's tile, row and detail. The detail adds "By
-  PyWidget". Premades come first in every list.
+  PyWidget". Premades come first in every list; with the new Gallery's switch on, a search puts the best match
+  first instead.
 - **Page**: a page mark with the word "Page", on a widget that also has a Page (a `page` output). Its detail says
   "Has a Page: Yes". The picker shows the badge but never filters by it (Evan's answer).
 - **Pro**: today's filled Pro tag stays on a Pro premade (Habit tracker), beside Premade.

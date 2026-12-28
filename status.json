@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T22:16:41.718183+00:00",
+ "at": "2026-12-28T22:19:54.180681+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 682,
+  "runnable_count": 681,
   "blocked_count": 20
  },
  "meter": {
@@ -89,7 +89,7 @@
    "of": 3,
    "read_at": "2026-12-28T16:18:46.335106-05:00"
   },
-  "read_at": "2026-12-28T22:16:00+00:00",
+  "read_at": "2026-12-28T22:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -191,23 +191,23 @@
   }
  ],
  "disk": {
-  "free_gb": 18,
+  "free_gb": 17,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 29
+   "free_gb": 49
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T17:06:00-05:00",
+   "at": "2026-12-28T17:18:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T17:16:00-05:00",
+  "at": "2026-12-28T17:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -218,7 +218,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 10.6 a core is over 10)",
   "n": 8,
   "at": "2026-12-28T17:13:10.559251-05:00"
  },
@@ -341,6 +341,11 @@
   ],
   "done": [
    {
+    "w": "Idris",
+    "t": "Edit Widget now names each row for what it does, shows a text row only on widgets that use one,...",
+    "at": "2026-12-28T17:18:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "Three styles of app icons, all our own drawings, are ready for Evan and Jeremy to choose from,...",
     "at": "2026-12-28T17:12:00-05:00"
@@ -349,22 +354,22 @@
     "w": "Idris",
     "t": "Before you make someone's project yours, the app lists all of its code and tells you honestly...",
     "at": "2026-12-28T16:45:00-05:00"
-   },
-   {
-    "w": "Wrenna",
-    "t": "The study found no permitted one-tap way to bring in real app icons, and one promising way with...",
-    "at": "2026-12-28T16:38:00-05:00"
    }
   ],
   "count": {
-   "next": 682,
+   "next": 681,
    "wait": 0,
    "blocked": 20,
    "you": 12
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-13222",
+     "Name the rows in Edit Widget..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -406,7 +411,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T22:16:03Z",
+  "at": "2026-12-28T22:19:36Z",
   "s": {
    "T-14140": [
     "mergetest",
@@ -433,11 +438,12 @@
   "wk": {
    "T-14140": "Pernille",
    "T-12794": "Idris",
-   "T-8083": "Idris"
+   "T-8083": "Idris",
+   "T-13222": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-28T22:16:03Z",
+  "at": "2026-12-28T22:19:36Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -455,7 +461,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4046
+    "parked": 4050
    },
    "cur": [],
    "ld": [
@@ -465,12 +471,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T22:16:15Z",
-    "ld": 8.52,
+    "at": "2026-12-28T22:18:45Z",
+    "ld": 10.64,
     "c": 8,
     "sb": 2,
     "dk": [
-     17.6,
+     17.3,
      228.3
     ],
     "ss": [
@@ -526,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T22:16:41+00:00"
+   "at": "2026-12-28T22:19:54+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T22:16:41+00:00"
+   "at": "2026-12-28T22:19:36+00:00"
   }
  },
  "fw": {
-  "at": 1798496022,
+  "at": 1798496313,
   "s": [
    [
     "main",
@@ -588,7 +594,7 @@
     1798494653,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -640,42 +646,6 @@
     "T-12845/Pernille",
     "held",
     1798489851,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14140/Wrenna",
-    "merging",
-    1798493625,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-13225/Idris",
-    "review",
-    1798489868,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-14417/Maren",
-    "building",
-    1798490625,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-11805/Idris",
-    "merging",
-    1798492092,
     [],
     0,
     0
@@ -763,7 +733,7 @@
   ],
   "mh": [
    1,
-   1798494653,
+   1798496244,
    0
   ],
   "pr": 1,
@@ -820,6 +790,12 @@
      "T-12313"
     ],
     1,
+    ""
+   ],
+   [
+    "T-4478",
+    [],
+    0,
     ""
    ]
   ],
@@ -1114,12 +1090,17 @@
     "T-14417",
     1798495926,
     0
+   ],
+   [
+    "T-13222",
+    1798496277,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798496163,
+  "at": 1798496376,
   "n": 5,
   "j": [
    [
@@ -1133,18 +1114,6 @@
     2,
     1,
     1798495733
-   ],
-   [
-    "T-14140",
-    2,
-    0,
-    1798495316
-   ],
-   [
-    "T-13222",
-    2,
-    2,
-    1798495316
    ],
    [
     "T-0556",
@@ -1229,6 +1198,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1239,10 +1209,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "5:16 PM",
+  "at": "5:19 PM",
   "why": "",
-  "at_iso": "2026-12-28T22:16:00+00:00",
+  "at_iso": "2026-12-28T22:19:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:16 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:19 PM ET</p></section>"
  }
 }

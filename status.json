@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T20:29:32.132547+00:00",
+ "at": "2026-12-28T20:33:03.152926+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 7997,
+   "seconds": 8208,
    "finished": null,
    "effort": "high"
   },
@@ -52,16 +52,7 @@
    "task": "[test] T-9960 launcher test on iPhone",
    "model": "opus",
    "started": "2026-12-28T19:04:03.891Z",
-   "seconds": 5128,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13225 real data, batch 2",
-   "model": "opus",
-   "started": "2026-12-28T19:19:40.367Z",
-   "seconds": 4191,
+   "seconds": 5339,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[build] T-14036 settings steps after adding",
    "model": "opus",
    "started": "2026-12-28T19:29:29.532Z",
-   "seconds": 3602,
+   "seconds": 3813,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +70,7 @@
    "task": "[build] T-14395 launcher step 1 (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:03:59.459Z",
-   "seconds": 1532,
+   "seconds": 1743,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +79,7 @@
    "task": "[review] T-14135 code read (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:26:47.604Z",
-   "seconds": 164,
+   "seconds": 375,
    "finished": null,
    "effort": "high"
   },
@@ -97,13 +88,30 @@
    "task": "[review] T-14135 words and looks (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:26:53.554Z",
-   "seconds": 158,
+   "seconds": 369,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-13225 batch 2 read (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T20:30:40.418Z",
+   "seconds": 142,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille, Maren",
+ "who": "Idris x6, Maren",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-13225 real data, batch 2",
+   "model": "opus",
+   "started": "2026-12-28T19:19:40.367Z",
+   "seconds": null,
+   "finished": "2026-12-28T20:30:07.142000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14140 short read after rebase (opus, high)",
@@ -127,14 +135,6 @@
    "started": "2026-12-28T20:10:07.725Z",
    "seconds": null,
    "finished": "2026-12-28T20:26:02.850000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14140 maps final read (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T20:10:41.611Z",
-   "seconds": null,
-   "finished": "2026-12-28T20:23:44.360000+00:00"
   }
  ],
  "queue": {
@@ -186,7 +186,7 @@
    "of": 3,
    "read_at": "2026-12-28T14:19:22.641226-05:00"
   },
-  "read_at": "2026-12-28T20:29:00+00:00",
+  "read_at": "2026-12-28T20:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -304,7 +304,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T15:29:00-05:00",
+  "at": "2026-12-28T15:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -330,15 +330,6 @@
    "effort": "high"
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-13225 real data, batch 2",
-   "model": "opus",
-   "since": "2026-12-28T19:19:40.367Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[review] T-14135 words and looks (opus, high)",
@@ -351,6 +342,14 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Pernille",
+   "state": "next",
+   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
    "model": null,
    "since": null,
    "next": []
@@ -395,16 +394,6 @@
     "task": "T-9960"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Give the study's information widgets real data",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T19:19:40.367Z",
-    "o": "i",
-    "task": "T-13225"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Say how to change settings after adding a widget",
@@ -443,6 +432,16 @@
     "at": "2026-12-28T20:26:53.554Z",
     "o": "c",
     "task": "T-14135"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Give the study's information widgets real data",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T20:30:40.418Z",
+    "o": "c",
+    "task": "T-13225"
    }
   ],
   "src": "plan",
@@ -602,9 +601,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T20:29:32Z",
+  "at": "2026-12-28T20:32:47Z",
   "s": {
-   "T-13222": [
+   "T-14036": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -617,12 +616,12 @@
    "T-12794": [
     "testq",
     "1st for a Simulator",
-    1798489292132
+    1798489247333
    ],
    "T-9960": [
     "testq",
     "2nd for a Simulator",
-    1798489472132
+    1798489427333
    ],
    "T-13225": [
     "merged",
@@ -638,7 +637,7 @@
    ]
   },
   "nm": {
-   "T-13222": "Name the rows in Edit Widget for people",
+   "T-14036": "Say how to change settings after adding a widget",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-12794": "Build new ready-made data and richer Lists",
    "T-9960": "Run the launcher phone test on the test iPhone",
@@ -646,7 +645,7 @@
    "T-14135": "Take an Image's picture from the data"
   },
   "wk": {
-   "T-13222": "Idris",
+   "T-14036": "Idris",
    "T-8083": "Idris",
    "T-12794": "Idris",
    "T-9960": "Idris",
@@ -664,7 +663,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T20:29:32Z",
+  "at": "2026-12-28T20:32:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -682,7 +681,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4049
+    "parked": 4053
    },
    "cur": [],
    "ld": [
@@ -692,8 +691,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T20:28:55Z",
-    "ld": 5.51,
+    "at": "2026-12-28T20:32:38Z",
+    "ld": 5.64,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -709,16 +708,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T20:25:11Z",
-    "ld": 23.22,
+    "at": "2026-12-28T20:30:34Z",
+    "ld": 25.21,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     273.4,
+     273.6,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -731,7 +732,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T20:18:35+00:00",
+   "counted": "2026-12-28T20:28:50+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -749,15 +750,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T20:29:32+00:00"
+   "at": "2026-12-28T20:33:03+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T20:29:32+00:00"
+   "at": "2026-12-28T20:32:47+00:00"
   }
  },
  "fw": {
-  "at": 1798489762,
+  "at": 1798489913,
   "s": [
    [
     "main",
@@ -802,7 +803,7 @@
     1798489437,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -861,8 +862,26 @@
    [
     "main",
     "T-12845/Pernille",
+    "held",
+    1798489851,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-14140/Wrenna",
     "merging",
-    1798489573,
+    1798489817,
+    [],
+    0,
+    1
+   ],
+   [
+    "main",
+    "T-13225/Idris",
+    "review",
+    1798489868,
     [],
     0,
     0
@@ -941,7 +960,7 @@
   ],
   "mh": [
    1,
-   1798489614,
+   1798489868,
    0
   ],
   "pr": 1,
@@ -1288,7 +1307,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798489772,
+  "at": 1798489967,
   "n": 5,
   "j": [
    [
@@ -1308,9 +1327,15 @@
     2,
     0,
     1798489664
+   ],
+   [
+    "T-14140",
+    0,
+    null,
+    1798489816
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1399,10 +1424,10 @@
   "main": 7,
   "lanes": 6,
   "total": 13,
-  "at": "3:29 PM",
+  "at": "3:33 PM",
   "why": "",
-  "at_iso": "2026-12-28T20:29:00+00:00",
+  "at_iso": "2026-12-28T20:33:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:33 PM ET</p></section>"
  }
 }

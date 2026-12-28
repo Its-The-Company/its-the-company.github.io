@@ -135,7 +135,7 @@ Decisions 4, 5, 6, 8, 9, 10 and 15 to 28 were still open when this was written (
 | iMessage | After a Messages extension is measured on a phone; not before 1.2 | answered: #273 B |
 | Paid items, paying creators | Not planned | pending decision 9 (#278) |
 | The web IDE and sync, the compatibility layer for the old app's scripts, Shortcut Lab, and the 11-04 plan's AI key, Control Center button and Share extension | "Maybe later", each with its reason (`plan.md`, chair note 2026-11-15) | answered: #279 A |
-| Advanced libraries (numpy, Pillow, matplotlib) | After 1.0 (plan 11-04, the 1.2 row) | dated when 1.0's date is firm (*11-15 10:00 PM, T-4543: interactive widget buttons left this row for 3.1, #41 c6905386313*) |
+| Advanced libraries (numpy, Pillow, matplotlib) | After 1.0 (plan 11-04, the 1.2 row); *numpy is in 1.0 (#646 A, T-12843; ADR-003); Pillow and matplotlib are not* | dated when 1.0's date is firm (*11-15 10:00 PM, T-4543: interactive widget buttons left this row for 3.1, #41 c6905386313*) |
 | Debugger, formatter and r1's other 3.2 rows | After 1.0, as r1 3.2 placed them | unchanged |
 
 </div>

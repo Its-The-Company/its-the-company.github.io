@@ -34,7 +34,7 @@ Size of an addition: **S** a day or less, **M** some days, **L** a week or more 
 3. **A picture gets through almost anywhere.** Whatever can't be set can be drawn into a picture. The cost: 512 KiB for a widget's
    whole drawing (`ios/App/Runtime/_pywidget_runtime/limits.py:29`), 64 KB for a picture held inside the drawing (`U:86`), 1 MiB and
    1.5 million pixels for a picture file, and memory on the iPhone (T-12355, not measured). Words in a picture are not words any more:
-   VoiceOver needs a label, and a live time can't be one. Pillow and numpy are not in the app yet (T-12842, T-12843).
+   VoiceOver needs a label, and a live time can't be one. numpy is in the app (T-12843); Pillow is not.
 4. **iOS decides three things:** the widget's outer corners, no colors on Tinted and Clear Home Screens
    (`docs/research/phone-look-tinted-pictures.md`, `P:113-120`), and the sizes themselves.
 5. **A live time takes less than a Text.** Any setting that works by drawing the letters ourselves (outline, curve, pattern in the

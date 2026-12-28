@@ -32,7 +32,7 @@ Idris, 2026-12-24. A plan only. Nothing here is built or was tried on an iPhone.
 |---|---|---|---|---|---|---|
 | **A. Python sends shapes** | Charts, boards, slow games, drawing, simulations | 500 shapes at 60 a second, 2,000 at 30, 10,000 only after an event | Only the newest picture | Like any Page: the person's own script (2.5.2) | M + M for the route | Python is late, and the picture stands still |
 | **B. PyWidget moves it** | Bat and ball; things that fall, fly or follow | The screen's own rate | Small | As A | L | The list of movements grows into a game engine |
-| **C. Python fills pixels** | Pixel art, small cell worlds | 64 x 64 yes, 128 x 128 perhaps, a full screen no | 128 x 128: 64 KB | As A | S, on A | Looks possible, is slow; numpy isn't in 1.0 |
+| **C. Python fills pixels** | Pixel art, small cell worlds | 64 x 64 yes, 128 x 128 perhaps, a full screen no | 128 x 128: 64 KB | As A | S, on A | Looks possible, is slow; numpy, in 1.0 since T-12843, may help and is not measured |
 | **D. Web area** | Fast games, 3D, anything that exists as a web page | The screen's rate; it runs beside Python | Empty: 14.5 MiB in its own process (measured, Simulator, T-0044) | 2.5.6: Apple's web view only. 4.7 names HTML5 and JavaScript; 4.7.2 forbids giving such software the phone's abilities without permission | L | Two languages; its web requests go round our checks |
 | **E. Apple's parts** | Handwriting, a map, the camera | Apple's | Apple's | 2.5.14: camera needs consent and a visible mark | M each | Each does one thing, in Apple's look |
 

@@ -216,7 +216,7 @@ A and C are written the same way. So if the test in section 4 goes badly, we can
 - **Turns.** A pass of widget refreshes stands aside for the editor's Run (`appRunPending`) but not for a Page (`WidgetWriter.refresh`), so a tap can wait behind a widget's run. An open Page's events should go first, as the editor's Run does. A widget run queued behind a Page's long one uses up its own time waiting and ends `busy`; the app's own passes should hold back and run afterwards.
 - **Widgets that run in the widget** are in another process and are not affected by any of the three ways.
 - **Why not a second interpreter.** Python 3.15 can make them, but compiled packages must each support it, only the main one can be stopped by our Stop, and each has its own memory. No phone figure exists for that.
-- **numpy** and the other compiled packages aren't in 1.0 (`documents/app/import-errors.md`), so no example here leans on them. When they come, C matters more: nobody wants them set up at every tap.
+- **numpy** came into 1.0 after this was written (T-12843, 2026-12-26), so no example here leans on it; the other compiled packages aren't in 1.0 (`documents/app/import-errors.md`). It makes C matter more: nobody wants numpy set up at every tap. Its import time on an iPhone isn't measured yet (T-13390).
 
 </details>
 

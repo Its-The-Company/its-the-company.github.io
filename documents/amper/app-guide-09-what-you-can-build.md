@@ -48,7 +48,9 @@ A background run gets seconds, not minutes: about 30 seconds [unverified]. Plan 
 | Files from the Files app or iCloud Drive | Import a copy: works in v1 [unverified on a device]. Link a live folder: planned 1.1. |
 | Location, steps, notifications, clipboard | Works in v1 with the person's permission, in the app and never in the widget (section 3.3). Real sensors [unverified] until a device run. |
 | Shortcuts in and out | Works in v1 for running a script from Shortcuts (section 3.3). Passing input and returning a result back is in the code; three recipes use it (section 9.5); [unverified] until the end-to-end run. |
-| numpy, Pillow, matplotlib | Not in 1.0. Planned for 1.1. |
+| numpy | Built into 1.0, for scripts and for widgets that run in the app (T-12843). [unverified] until the first run on an iPhone. |
+| Web pages, news feeds, calendar files, sunrise, QR codes | Built into 1.0 with Beautiful Soup, feedparser, icalendar, Astral and Segno (T-12843). [unverified] until the first run on an iPhone. |
+| Pillow, matplotlib, pandas and other compiled packages | Not in 1.0, and they can't be added. |
 | Calendar, Reminders, Health, contacts, photos | Read by Amper itself: later, each with its own permission and review. Calendar and Reminders through a Shortcut, with no Amper permission: section 9.5. |
 | Other apps' private data, constant background tracking, live streams, code downloaded and run unseen | Out of reach. iOS refuses it, or App Review does (Guideline 2.5.2). |
 

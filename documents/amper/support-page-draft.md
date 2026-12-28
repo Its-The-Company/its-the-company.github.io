@@ -59,11 +59,11 @@ Pro is one purchase, not a subscription. Of the 23 ready-made widgets, only Habi
 
 Source: `runtime/pro-flags.json` (`themes.on` false; `packages.on` false); `TIER` in each of the 23 files in `widgets/premade/` (22 "free", `habits.py` "pro"); `runtime/pro_flags.py`; `ios/Shared/ProFlags.swift`. Counted again 2026-12-24 (T-12262, Wrenna); until then it said eleven free. This answer and question 5 go or change with T-10025, which makes every feature free (an Investor #503); until it lands, the build also asks for Pro for Edit with AI and the Animation part.
 
-### 7. Which Python packages come with pywidget 1.0, and which wait for 1.1?
+### 7. Which Python packages come with Amper 1.0?
 
-pywidget 1.0 includes these pure-Python packages: requests, urllib3, idna, certifi, charset-normalizer, jedi, parso and pyflakes. NumPy, Pillow and matplotlib are not in 1.0; they come in 1.1. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
+Amper 1.0 includes NumPy; Beautiful Soup, python-dateutil, icalendar, feedparser, Astral and Segno; requests; and what these need. It also has jedi, parso and pyflakes, which the editor uses. Settings > Packages lists them all with their versions. They work in scripts and in widgets that run in the app; a widget that runs on its own on the Home Screen can't use them. Pillow, matplotlib, pandas and other compiled packages are not in 1.0. python-dateutil comes without the tzdata package: `dateutil.tz.gettz` uses the time zones already on your device, but its two old calls, `dateutil.zoneinfo.gettz()` and `dateutil.zoneinfo.get_zonefile_instance()`, stop with a message that tzdata is required. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
 
-Source: `ios/Tests/AppPackagesLayoutTests.swift` (`pureSet`); `packages/manifest.toml` (native tier entries are not staged); ADR-003 S1 trigger of 2026-10-29 ("numpy, Pillow and matplotlib ... are 1.1") and its table row on install in v1.0; ADR-006 s3. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>'s dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether `numpy` and the others fail cleanly on a phone is [unverified].
+Source: `packages/manifest.toml` (every pin without `waits` or `hold` is in the app); `ios/Tests/AppPackagesLayoutTests.swift`; ADR-003, last section (T-12842, T-12843) and its table row on install in v1.0; ADR-006 s3. That these packages work on a phone is [unverified] until `ios/Tests/IncludedPackagesTests.swift` (class `PackageSmokeTests`) has run on one. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>'s dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether a compiled package that is not in the app (`pandas`) fails cleanly on a phone is [unverified].
 
 ### 8. Which version of Python is it?
 
@@ -115,7 +115,7 @@ A small clock means the picture is older than your script allowed (`stale_after`
 ## Claim-check table (commit 1cde09ab)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Claim-check table (commit 1cde09ab), scrolls sideways" data-n="1" style="--tw:961px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Claim-check table (commit 1cde09ab), scrolls sideways" data-n="1" style="--tw:968px" markdown="1">
 
 | Answer | Claim | Evidence | Status |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ A small clock means the picture is older than your script allowed (`stale_after`
 | 4 | No `stale_after` means never stale | `TreeTimelineTests.swift` | test |
 | 5 | Restore calls `AppStore.sync()` then re-reads | `ProStore.swift` | code and tests |
 | 6 | 22 free premades and 1 Pro (Habit tracker); themes and packages off (2026-12-24) | `TIER` in `widgets/premade/*.py`, `runtime/pro-flags.json` | file |
-| 7 | Eight pure packages; three native are 1.1 | `AppPackagesLayoutTests.swift`, ADR-003 S1 trigger | code and ADR |
+| 7 | Eighteen packages: numpy and seventeen in plain Python (2026-12-26, T-12843; the row said eight and none compiled) | `packages/manifest.toml`; `IncludedPackagesTests.swift`, `AppPackagesLayoutTests.swift` | code and tests; phone [unverified] |
 | 8 | 3.15.1, iOS 18.0 | `manifest.toml`, `project.yml` | file |
 | 9 | Three Shortcuts actions | `RunScriptIntents.swift`, `AppIntentsTests.swift` | code and test |
 | 10 | No tracking; nothing goes to us, and five data types are declared for what the weather and Edit with AI send to others | `PrivacyInfo.xcprivacy`, privacy policy draft v3 | file |

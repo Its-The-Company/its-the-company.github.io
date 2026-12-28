@@ -60,6 +60,10 @@ This is the table `tools/pkg_stage.py` enforces (`FAMILIES`). An id maps to a fa
 | Qhull | Qhull | linked C library, attribution | S4; s3.5 |
 | Bitstream-Vera, OFL-1.1 | font | unmodified fonts inside matplotlib's `mpl-data`, for the user's own plots; never our UI, icon, screenshots or site; a log/assets.md row each | S4 |
 | MPL-2.0 | MPL-2.0 | **certifi only**, unmodified, as source, under S3's four conditions | S3 |
+| 0BSD | 0BSD | any package, file or linked library | Chair line 2026-12-24, ruling 3 |
+| CC0-1.0 | CC0-1.0 | code only, never art, fonts or sound; nothing relied on about patents | The same |
+| Unicode-3.0 | Unicode | **icalendar's `icalendar/timezone/windows_to_olson.py` only**, whole notice printed from CLDR's own `LICENSE`; Unicode's name never used to promote the app | Chair line 2026-12-24 6:09 PM ET (T-12843), ruling 1 |
+| SunPro (the id is from memory, not yet checked against the SPDX list) | SunPro | **numpy's npymath code only**; the whole notice printed | Ines, 2026-12-25 2:25 AM ET (T-12842), answer 2; her dated chair line is to come |
 | BaKoMa (Computer Modern) | none | **not allowed**: the stage step drops `mpl-data/fonts/*/cm{b,ex,mi,r,ss,sy,tt}10.{ttf,afm,pfb}` and `LICENSE_BAKOMA*`; `check` fails if one is in the app | S4 |
 
 </div>
@@ -108,7 +112,7 @@ Sizes are in bytes. "Shipped" counts every file the wheel installs, bytecode exc
 </div>
 
 
-Where the bytes go: jedi and parso are 74% of the shipped bytes and 83% of the on-disk bytes. Two folders in jedi account for most of that. `jedi/third_party/typeshed` is 1,312 files, 2,919,393 B, 6,561,792 B on disk. `jedi/third_party/django-stubs` is 478 files, 583,233 B, 1,933,312 B on disk. Disk use is nearly twice the byte count because 2,056 small files each round up to a 4 KiB block. I am **not** proposing to strip django-stubs. A Django wheel is pure Python and Install from file accepts it, so the stubs have a use. Changing jedi's tree would also be a local patch in a pure package, which the pipeline would have to carry on every bump.
+Where the bytes go: jedi and parso are 74% of the shipped bytes and 83% of the on-disk bytes. Two folders in jedi account for most of that. `jedi/third_party/typeshed` is 1,312 files, 2,919,393 B, 6,561,792 B on disk. `jedi/third_party/django-stubs` is 478 files, 583,233 B, 1,933,312 B on disk. Disk use is nearly twice the byte count because 2,056 small files each round up to a 4 KiB block. I am **not** proposing to strip django-stubs. A Django wheel is pure Python and Install from file accepts it, so the stubs have a use. Changing jedi's tree would also be a local patch in a pure package, which the pipeline would have to carry on every bump. (**Overruled 2026-12-24:** chair line 2026-12-24, T-12843, ruling 3, last section. The stubs' `.pyi` files are left out.)
 
 **Recommendation:** these eight, at these pins, plus the vendored installer under ADR-006 s11's condition. Every one is a requirement already ruled (ADR-001 3.1 C1 and C5) or a hard dependency of one.
 
@@ -117,11 +121,11 @@ Where the bytes go: jedi and parso are 74% of the shipped bytes and 83% of the o
 A name bundled in v1 is also a name the user cannot replace. The installer refuses a picked distribution that is bundled (`_pywidget_install/resolver.py` line 5, `store.py` `installed_bundled`), so every name added here takes away an upgrade the user could otherwise make through Install from file. That is the second reason, after size, to keep this list short.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2.2 Every other L13 s3 name, in or out, scrolls sideways" style="--tw:935px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2.2 Every other L13 s3 name, in or out, scrolls sideways" style="--tw:776px" markdown="1">
 
 | L13 name | Verdict | One reason |
 | --- | --- | --- |
-| python-dateutil (and six, its dependency) | With matplotlib only | Required by matplotlib; nothing else in v1 imports it. Leaves if matplotlib fails s1 |
+| python-dateutil | With matplotlib only; since 2026-12-24 also asked for by itself (#503, T-12843; #646 answered A) | Required by matplotlib. The pinned 4.0.0 lists tzdata, which we leave out (T-12843, ruling 3), and no longer needs six |
 | packaging | With matplotlib only | Required by matplotlib. Our installer does not need it (its own `canonical`, vendored installer 0.7.0 has no dependencies) |
 | pyparsing | With matplotlib only | matplotlib dependency (mathtext) |
 | cycler | With matplotlib only | matplotlib dependency |
@@ -419,7 +423,7 @@ This matters only under A1. Under A2 there is no Pillow or matplotlib in 1.0, an
 ### S2 and s4.2 Q3. The size budget, in one measure
 
 - **One measure for every row, from today:** bytes of `zip -9` of the device `.app`, built with signing off, with the part minus without it. MB means 10^6 B. Each result goes into `sizes.tsv` with the measure's name. The App Thinning report replaces it once an archive can be exported (after the membership). "Compressed" in s1 item 4 means this measure.
-- **Pure set: 16 MiB on disk (unchanged); 3.0 MB in the new measure, alarm at 2.7 MB.** The 2.5 MB figure was raw deflate per file. It left out about 535 KB of zip entries [Odalys's estimate], which the set always carried. Restated in the new measure, the review puts the set at about 2.34 MB, 94% of 2.5, before the signing hashes in `CodeResources`, which are unmeasured. A ceiling at 94% before its last unmeasured part is not a ceiling. It fails on the first stage build for a reason that has nothing to do with what ships. I am setting 3.0 MB on the honest measure and writing down that I raised it. I did not accept 2.5 and then move it: s4.2 Q3 was still open. If the measured number goes over 2.7, the first lever is jedi's `third_party` stubs (1,790 files, never imported, s2.3), not dropping a package. Option (c) (build-time `.pyc`, about +2.5 MB) needs its own size ruling before it is used.
+- **Pure set: 16 MiB on disk (unchanged); 3.0 MB in the new measure, alarm at 2.7 MB.** The 2.5 MB figure was raw deflate per file. It left out about 535 KB of zip entries [Odalys's estimate], which the set always carried. Restated in the new measure, the review puts the set at about 2.34 MB, 94% of 2.5, before the signing hashes in `CodeResources`, which are unmeasured. A ceiling at 94% before its last unmeasured part is not a ceiling. It fails on the first stage build for a reason that has nothing to do with what ships. I am setting 3.0 MB on the honest measure and writing down that I raised it. I did not accept 2.5 and then move it: s4.2 Q3 was still open. If the measured number goes over 2.7, the first lever is jedi's `third_party` stubs (1,790 files, never imported, s2.3), not dropping a package. (Used in part on 2026-12-24: chair line 2026-12-24, T-12843, ruling 3, last section. Never imported is right, but jedi does read most of them as text.) Option (c) (build-time `.pyc`, about +2.5 MB) needs its own size ruling before it is used.
 - **Native set:** the chair's 25 MB (s1 item 4) is the gate, in the new measure. Pernille's 20 MB and her per-package alarm lines (7 / 3 / 10) are stop-and-explain lines, not gates. They have no slack, and matplotlib's line includes fonttools, which is unmeasured.
 - **Whole app: 60 MB accepted as a bound.** It becomes a number before Day 10. T-0286 takes one device-build measurement of the whole `.app` with signing off. Today's known parts are 44.8 MiB on disk before any package.
 
@@ -572,6 +576,63 @@ What would make this fail: a wheel replaced by a later one without a new read (t
 **Ruling 5, added 5:02 PM ET (T-12843: Beautiful Soup, python-dateutil, icalendar, feedparser, Astral, segno, and what each needs): in the app, not without an Investor's answer.** #77 and #79 allow these one test, the sandbox's import test, once each is a pinned pure wheel. They don't allow the app: it is not the "fresh temp directory outside the repo", and #79 calls running package code "any other way" a reason to take its rules back. Passing the import test first would not change that. That test can't start today: `rules/pkg_sandbox.py` is not executable, and only an Investor may change it; nobody starts it another way.
 The same words don't cover the eight we ship either. We told the Investors on #79 (11-03) that "the pure set already imports in the app", and they did not object; that is not a yes. So #646 asks about both: the eight, and these six with their needs (corrected 5:10 PM ET; I had written a separate card). The repair of `rules/pkg_sandbox.py` isn't on it. With a yes, the app's own tests import the six, so the separate import test isn't needed; only answer C needs the repair, on its own card. I don't stop the eight meanwhile, and the card says so.
 Until the answer the six may be pinned, read, licensed and sized, and nothing that holds them is started, merged or sent to TestFlight.
+
+Ines, CEO
+
+## Chair line (Ines), 2026-12-24 6:09 PM ET (T-12843, the pure-Python libraries: icalendar's table, tzdata, the size)
+
+Three questions from Pernille, ruled on the pinned wheels read as data. Nothing in them was imported or run. #646 has no answer yet, and ruling 5 above stands: nothing here lets anyone start, merge or send to TestFlight an app that holds the new libraries.
+
+**Ruling 1, icalendar's table of Windows time zone names: allowed, under Unicode-3.0, for that one file.** `icalendar/timezone/windows_to_olson.py` (7,490 bytes) says it is made from the Unicode Consortium's CLDR data, commit `c33a1f0a23e3b676b406345fe0b42c130defc51d`, dated 2025-04-10. icalendar's own BSD-2-Clause text doesn't mention Unicode. The Unicode License V3 that we carry for CPython lets anyone use, copy, change, distribute and sell the data. It asks that its notice go with the copies or their documentation, and that the holder's name stay out of advertising. Conditions:
+1. The notice comes from CLDR's own `LICENSE` at that commit, fetched with `tools/licence_fetch.py`. CPython's copy doesn't stand in for it. If that file isn't the Unicode License V3, it comes back to me.
+2. A `file` row in `recipes/icalendar/LICENSES.tsv`, an entry of its own in `components.json` with the whole notice on the Acknowledgements screen, and a `log/assets.md` row.
+3. Unicode-3.0 gets a row in section 0.1 and in `FAMILIES`, for this file in icalendar only. `pkg_stage.py` checks the package's name, as it does for certifi, and the file's path. Any other file or package with Unicode data is a new question.
+4. We never use Unicode's name to promote the app.
+
+When all four are done, icalendar's `hold` goes. Its `waits` on #646 stays.
+
+**Ruling 2, tzdata's licence: Apache-2.0 and a note are enough.** The package says Apache-2.0 and carries that text. Its text tables (`tzdata.zi`, `zone.tab`, `zone1970.tab`, `iso3166.tab`, `leapseconds`) each say that they are in the public domain, and the time zone project says the same of its data (quoted from its `LICENSE` in `docs/research/T-1032-city-list.md`, source 3). The note quotes those lines. No new licence family is added for packages. Ruling 3 leaves tzdata out, so no row is written now; this holds if it comes back.
+
+**Ruling 3, the size: the ceiling stays at 3.0 MB with the alarm at 2.7. tzdata stays out because we don't need it, and jedi loses the stubs we don't use.**
+
+*tzdata, on need alone.* It is a fallback for systems without time zone files, and the iPhone has them.
+- **iPhone 15, iOS 27.2.1, build 10** (`pywidget/docs/research/build10-steps-0620-test-libraries.jpg`): all 51 extension modules pass in the app. The `_zoneinfo` row opened `Europe/Oslo` by name and checked its summer offset. That build had no tzdata, and nothing in the app changes where Python looks (`/usr/share/zoneinfo` first).
+- **The company iPhone SE, iOS 27.3** (`ops/evidence/T-11349/phone-trees.txt`) agrees: midnights move by an hour across the November clock change.
+- **By their code, the libraries manage without it.** icalendar uses only Python's `zoneinfo`. python-dateutil looks in the system folder first and treats a missing tzdata as "zone not found"; only its old `dateutil.zoneinfo` module needs the package. Astral asks for it on Windows only.
+- **Not shown yet:** that the phone lets Python *list* its zone folder, which icalendar does (`available_timezones()`) to see whether it knows a zone. If it can't, icalendar can still open a zone by name, and it uses the calendar file's own zone rules for one it doesn't know. The widget process is also unproven (T-10613), but packages don't run there.
+
+Conditions:
+1. tzdata's pin leaves `manifest.toml`, and so does its name in the `requires` lists of python-dateutil and icalendar, because `pkg_verify.py` refuses a required name that isn't pinned. Both entries say it is left out and why. The new row for python-dateutil in section 2.2 says "lists tzdata, which we leave out (T-12843, ruling 3)", not "needs tzdata". Install from file isn't affected: it checks only what the picked files ask for, and someone whose own library wants tzdata can pick that file too.
+2. After a yes on #646, and before TestFlight, a test in the app on the iPhone shows four things: `available_timezones()` isn't empty; `dateutil.tz.gettz("Europe/Oslo")` gives a zone with the right summer and winter offsets; an `.ics` event with `TZID=Europe/Oslo` gets the right time; and so does one with `W. Europe Standard Time`.
+3. If any of the four fails for want of zone data, tzdata comes back to me together with the ceiling. With it, and the jedi cut below, the set is about 3.14 MB, over 3.0.
+
+*jedi earns its place, not all its bytes.* It is the editor's completion (ADR-001 3.1 C5). S2 named its stubs as the first thing to cut, so I use that before touching the ceiling. Two parts go, as `[[package.drop]]` entries. The sizes are my own, by `zip -9`, on the pinned wheel:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: Chair line (Ines), 2026-12-24 18:09 ET (T-12843, the pure-Python libraries…, scrolls sideways" data-n="2" style="--tw:786px" markdown="1">
+
+| Left out | Files | Saves | What is lost |
+| --- | --- | --- | --- |
+| `^jedi/third_party/typeshed/(stdlib\|third_party)/2/` (in the manifest, a plain bar) | 267 | 206,847 B | Nothing. They describe Python 2, and jedi's own code never looks in them on Python 3 |
+| `^jedi/third_party/django-stubs/.*\.pyi$` | 477 | 356,319 B | Someone who adds Django through Install from file gets plainer completions, read from Django's own code. jedi opens these files only when Django is there, and carries on when one is missing |
+
+</div>
+
+
+Both together save 563,166 B. The rest of typeshed stays, because completion reads it. `django-stubs/LICENSE.txt` stays in too, so the stage tool's rule against leaving out a licence needs no exception, and the notice, its row and the Acknowledgements test stay as they are.
+
+This overrules section 2.1, where Pernille kept the Django stubs. Her reason was fair: they have a use, and a changed tree is a patch to carry. But a drop edits no file, the tool refuses a pattern that matches nothing, and I won't raise a ceiling for a library we don't ship.
+
+*The sum, computed and not staged:* 3,700,242 less tzdata's 419,533 less jedi's 563,166 is **2,717,543 bytes**. That is under 3.0 and about 18 KB over the alarm. The sum already leaves out icalendar's own tests. Conditions:
+1. Pernille stages the set and writes the measured figure in `sizes.tsv`. That figure decides, not mine.
+2. Over 2.7 and under 3.0, this section is the explanation the alarm asks for. The next library added must say what it costs. Over 3.0 it comes back to me, and nobody edits `CEILINGS`.
+3. The editor's completion tests pass with the two parts gone, along with a new one: with Django's stubs left out, completing on a package named `django` gives an answer and no error.
+
+jedi is already in the app, and ruling 5 doesn't stop the eight while #646 is open. This cut only takes files out, so it may merge before the answer, on three terms: it goes with the `[[package.drop]]` support it needs, which is only in Pernille's copy today; none of the new libraries goes with it; and the completion tests in condition 3 have passed.
+
+**Against card #646:** it asks about the six named libraries "with the small plain-Python libraries they need". Those are now soupsieve, typing-extensions and feedparser-sgmllib, with python-dateutil already one of the six. Leaving tzdata out makes the set smaller than the card allows for, so there is nothing new to ask the Investors.
+
+What would make this fail: reading two phones as every phone, which is why the test comes before TestFlight; or a new jedi version that moves these folders, which the stage tool catches because a pattern that matches nothing stops the build.
 
 Ines, CEO
 {% endraw %}

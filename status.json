@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T08:40:28.438065+00:00",
+ "at": "2026-12-28T08:43:35.921091+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 17906,
+   "seconds": 18093,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14114, keep the QR code clear of Refresh (opus, high)",
    "model": "opus",
    "started": "2026-12-28T06:43:58.328Z",
-   "seconds": 6990,
+   "seconds": 7177,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14225, delete every trace of a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:08:19.017Z",
-   "seconds": 5529,
+   "seconds": 5716,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14204, mend what a function card may claim (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:10:42.533Z",
-   "seconds": 5385,
+   "seconds": 5573,
    "finished": null,
    "effort": "high"
   },
@@ -58,12 +58,21 @@
    "task": "[build] T-12928, the last mends before the merge (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:19:39.893Z",
-   "seconds": 4848,
+   "seconds": 5036,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T08:43:28.794Z",
+   "seconds": 7,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Pernille x3",
+ "who": "Idris x3, Pernille x3",
  "recent": [
   {
    "name": "ines",
@@ -101,7 +110,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 666,
+  "runnable_count": 665,
   "blocked_count": 36
  },
  "meter": {
@@ -147,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-28T03:07:00.623784-05:00"
   },
-  "read_at": "2026-12-28T08:40:00+00:00",
+  "read_at": "2026-12-28T08:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +243,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T03:40:00-05:00",
+  "at": "2026-12-28T03:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -352,6 +361,16 @@
     "at": "2026-12-28T07:19:39.893Z",
     "o": "c",
     "task": "T-12928"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Name the rows in Edit Widget for people",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T08:43:28.794Z",
+    "o": "c",
+    "task": "T-13222"
    }
   ],
   "src": "plan",
@@ -421,6 +440,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "A test of the new Gallery's Get button works again with today's widgets. Nothing changes in the app.",
+    "at": "2026-12-28T03:41:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "In the Builder's own files, a layer's colors, choices, symbols and switches can now change with...",
     "at": "2026-12-28T03:23:00-05:00"
@@ -429,22 +453,21 @@
     "w": "Idris",
     "t": "Claude no longer gets two opposite instructions about a refresh button you added yourself to a...",
     "at": "2026-12-28T03:00:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "We made three of the ten test ideas again, both ways, with Claude's shorter instructions: the...",
-    "at": "2026-12-28T03:00:00-05:00"
    }
   ],
   "count": {
-   "next": 666,
+   "next": 665,
    "wait": 0,
    "blocked": 36,
    "you": 28
   },
   "fin": {
-   "n": 48,
+   "n": 49,
    "rows": [
+    [
+     "T-13568",
+     "Let the study shelf open the..."
+    ],
     [
      "T-11476",
      "Let choices, switches and..."
@@ -464,10 +487,6 @@
     [
      "T-4433",
      "Let the Lock Screen refresh..."
-    ],
-    [
-     "T-14205",
-     "Add a switch that shows..."
     ]
    ]
   }
@@ -511,16 +530,16 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T08:40:28Z",
+  "at": "2026-12-28T08:43:35Z",
   "s": {
-   "T-13568": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-14054": [
     "testing",
     "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-12106": [
+    "testing",
+    "MacBook \u00b7 test",
     null
    ],
    "T-12928": [
@@ -543,18 +562,19 @@
    ]
   },
   "nm": {
-   "T-13568": "Let the study shelf open the new page",
    "T-14054": "Remove a thin line beside moving patterns",
+   "T-12106": "Merge app changes after a quick check",
    "T-12928": "Set the whole widget's look without a theme",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-14149": "Remove the dark box around moving patterns"
   },
   "wk": {
-   "T-13568": "Idris",
    "T-14054": "Idris",
+   "T-12106": "Odalys",
    "T-12928": "Idris",
    "T-8083": "Idris",
    "T-14149": "Idris",
+   "T-13568": "Idris",
    "T-11476": "Pernille",
    "T-14196": "Idris",
    "T-14195": "Idris",
@@ -565,12 +585,11 @@
    "T-13700": "Wrenna",
    "T-13571": "Idris",
    "T-11216": "Odalys",
-   "T-12827": "Pernille",
-   "T-13563": "Idris"
+   "T-12827": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-28T08:40:28Z",
+  "at": "2026-12-28T08:43:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -588,7 +607,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2668
+    "parked": 2671
    },
    "cur": [],
    "ld": [
@@ -598,12 +617,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T08:39:46Z",
-    "ld": 3.13,
+    "at": "2026-12-28T08:43:07Z",
+    "ld": 2.31,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.6,
+     19.7,
      228.3
     ],
     "ss": [
@@ -615,17 +634,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T08:38:53Z",
-    "ld": 38.66,
+    "at": "2026-12-28T08:41:02Z",
+    "ld": 29.14,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     288.4,
+     288.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -638,7 +656,7 @@
    "parked": 6,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T08:31:03+00:00",
+   "counted": "2026-12-28T08:41:11+00:00",
    "by": {
     "app": {
      "n": 5,
@@ -656,15 +674,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T08:40:28+00:00"
+   "at": "2026-12-28T08:43:35+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T08:40:28+00:00"
+   "at": "2026-12-28T08:43:27+00:00"
   }
  },
  "fw": {
-  "at": 1798447125,
+  "at": 1798447372,
   "s": [
    [
     "main",
@@ -836,7 +854,7 @@
     1798441363,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -848,13 +866,22 @@
     1
    ],
    [
+    "main",
+    "T-13222/Idris",
+    "building",
+    1798447300,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-8083",
     "building",
     0,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
@@ -886,7 +913,7 @@
   ],
   "mh": [
    1,
-   1798446916,
+   1798447300,
    0
   ],
   "pr": 1,
@@ -1028,20 +1055,19 @@
     "T-11892",
     1798446903,
     0
+   ],
+   [
+    "T-13568",
+    1798447274,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798447228,
+  "at": 1798447415,
   "n": 5,
   "j": [
-   [
-    "T-13568",
-    2,
-    4,
-    1798446005
-   ],
    [
     "T-14196",
     0,
@@ -1050,18 +1076,18 @@
    ],
    [
     "T-9934",
-    0,
-    null,
-    1798446332
+    2,
+    4,
+    1798447262
    ],
    [
     "T-8083",
-    0,
-    null,
-    1798447141
+    2,
+    2,
+    1798447252
    ]
   ],
-  "wn": 3
+  "wn": 1
  },
  "operators": [
   {
@@ -1129,13 +1155,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 4,
-  "total": 9,
-  "at": "3:40 AM",
+  "total": 10,
+  "at": "3:43 AM",
   "why": "",
-  "at_iso": "2026-12-28T08:40:00+00:00",
+  "at_iso": "2026-12-28T08:43:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:43 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T18:28:33.875209+00:00",
+ "at": "2026-12-28T18:32:06.116409+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -40,19 +40,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[review] T-14204 settle reading",
-   "model": "opus",
-   "started": "2026-12-28T18:15:48.922Z",
-   "seconds": 764,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-14360 planted red for freeze mend",
    "model": "opus",
    "started": "2026-12-28T18:16:08.129Z",
-   "seconds": 745,
+   "seconds": 957,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 739,
+   "seconds": 951,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[build] T-14135 picture from data",
    "model": "opus",
    "started": "2026-12-28T18:16:21.097Z",
-   "seconds": 732,
+   "seconds": 945,
    "finished": null,
    "effort": "high"
   },
@@ -79,16 +70,7 @@
    "task": "[build] T-14335 ruling into ADR-003",
    "model": "opus",
    "started": "2026-12-28T18:22:21.113Z",
-   "seconds": 372,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "wrenna",
-   "task": "[build] T-14387 age rating sheet decided",
-   "model": "opus",
-   "started": "2026-12-28T18:22:28.509Z",
-   "seconds": 365,
+   "seconds": 585,
    "finished": null,
    "effort": "high"
   },
@@ -97,13 +79,29 @@
    "task": "[review] T-14353 last commit and record",
    "model": "opus",
    "started": "2026-12-28T18:26:00.076Z",
-   "seconds": 153,
+   "seconds": 366,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Pernille x3, Wrenna",
+ "who": "Idris x2, Pernille x3",
  "recent": [
+  {
+   "name": "wrenna",
+   "task": "[build] T-14387 age rating sheet decided",
+   "model": "opus",
+   "started": "2026-12-28T18:22:28.509Z",
+   "seconds": null,
+   "finished": "2026-12-28T18:30:50.516000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14204 settle reading",
+   "model": "opus",
+   "started": "2026-12-28T18:15:48.922Z",
+   "seconds": null,
+   "finished": "2026-12-28T18:28:42.219000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-14353 prove Settings tests",
@@ -119,14 +117,6 @@
    "started": "2026-12-28T18:15:55.660Z",
    "seconds": null,
    "finished": "2026-12-28T18:19:06.636000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14346 shorter AI instructions",
-   "model": "opus",
-   "started": "2026-12-28T18:16:28.691Z",
-   "seconds": null,
-   "finished": "2026-12-28T18:16:41.523000+00:00"
   }
  ],
  "queue": {
@@ -178,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-28T12:39:06.750033-05:00"
   },
-  "read_at": "2026-12-28T18:29:00+00:00",
+  "read_at": "2026-12-28T18:32:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -188,18 +178,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-28T11:01:19-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-14309",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T12:45:04-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -294,7 +272,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T13:29:00-05:00",
+  "at": "2026-12-28T13:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -313,9 +291,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[review] T-14204 settle reading",
+   "task": "[build] T-14360 planted red for freeze mend",
    "model": "opus",
-   "since": "2026-12-28T18:15:48.922Z",
+   "since": "2026-12-28T18:16:08.129Z",
    "next": [],
    "effort": "high"
   },
@@ -329,18 +307,17 @@
    "effort": "high"
   },
   {
-   "name": "Wrenna",
-   "state": "running",
-   "task": "[build] T-14387 age rating sheet decided",
-   "model": "opus",
-   "since": "2026-12-28T18:22:28.509Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Wrenna",
+   "state": "next",
+   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -364,16 +341,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Describe every function in plain words",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:15:48.922Z",
-    "o": "c",
-    "task": "T-14204"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -413,16 +380,6 @@
     "at": "2026-12-28T18:22:21.113Z",
     "o": "c",
     "task": "T-14335"
-   },
-   {
-    "w": "Wrenna",
-    "k": "build",
-    "t": "Mark the two age rating answers as decided",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:22:28.509Z",
-    "o": "c",
-    "task": "T-14387"
    },
    {
     "w": "Pernille",
@@ -572,7 +529,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T18:28:33Z",
+  "at": "2026-12-28T18:32:06Z",
   "s": {
    "T-11805": [
     "mergetest",
@@ -621,7 +578,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T18:28:33Z",
+  "at": "2026-12-28T18:32:06Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -639,7 +596,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3818
+    "parked": 3822
    },
    "cur": [],
    "ld": [
@@ -649,12 +606,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T18:28:05Z",
-    "ld": 6.23,
+    "at": "2026-12-28T18:31:29Z",
+    "ld": 6.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.5,
+     20.3,
      228.3
     ],
     "ss": [
@@ -666,15 +623,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T18:17:29Z",
-    "ld": 3.45,
+    "at": "2026-12-28T18:28:23Z",
+    "ld": 7.49,
     "c": 12,
-    "sb": 0,
+    "sb": 1,
     "dk": [
-     277.3,
+     276.3,
      926.4
     ],
-    "sn": []
+    "sn": [
+     "itsthecompany-runner"
+    ]
    }
   }
  },
@@ -704,15 +663,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T18:28:33+00:00"
+   "at": "2026-12-28T18:32:06+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T18:28:33+00:00"
+   "at": "2026-12-28T18:32:06+00:00"
   }
  },
  "fw": {
-  "at": 1798482502,
+  "at": 1798482645,
   "s": [
    [
     "main",
@@ -766,13 +725,13 @@
     1798474562,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
     "T-14204/Pernille",
-    "review",
-    1798480561,
+    "merging",
+    1798482550,
     [],
     0,
     0
@@ -802,7 +761,7 @@
     1798482336,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -962,7 +921,7 @@
   ],
   "mh": [
    1,
-   1798482336,
+   1798482550,
    0
   ],
   "pr": 1,
@@ -1259,7 +1218,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798482513,
+  "at": 1798482726,
   "n": 5,
   "j": [
    [
@@ -1276,12 +1235,12 @@
    ],
    [
     "T-13222",
-    0,
-    null,
-    1798482526
+    2,
+    2,
+    1798482684
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1301,15 +1260,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-28T13:02:18-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-28T13:04:40-05:00"
   },
   {
    "w": "Operator",
@@ -1356,6 +1306,7 @@
  "trimmed": [
   "lane_next",
   "queue_text",
+  "recent",
   "task_done",
   "fin_short",
   "task_title",
@@ -1365,13 +1316,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
-  "lanes": 6,
-  "total": 13,
-  "at": "1:29 PM",
+  "main": 5,
+  "lanes": 5,
+  "total": 10,
+  "at": "1:32 PM",
   "why": "",
-  "at_iso": "2026-12-28T18:29:00+00:00",
+  "at_iso": "2026-12-28T18:32:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:29 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:32 PM ET</p></section>"
  }
 }

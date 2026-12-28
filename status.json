@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T12:30:45.636983+00:00",
+ "at": "2026-12-28T12:33:56.656319+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 13636,
+   "seconds": 13827,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13208, looks tests under their time limit (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:05:11.670Z",
-   "seconds": 8733,
+   "seconds": 8924,
    "finished": null,
    "effort": "high"
   },
@@ -40,16 +40,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 7503,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14140, finish colored maps by place (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T10:41:23.450Z",
-   "seconds": 6562,
+   "seconds": 7694,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +49,7 @@
    "task": "[build] T-12741, Dice moves in the Builder too (opus, high)",
    "model": "opus",
    "started": "2026-12-28T11:51:12.118Z",
-   "seconds": 2373,
+   "seconds": 2564,
    "finished": null,
    "effort": "high"
   },
@@ -67,13 +58,21 @@
    "task": "[build] T-14204, three gaps the third reading found (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:22:50.422Z",
-   "seconds": 475,
+   "seconds": 666,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Pernille x4",
+ "who": "Idris x2, Pernille x3",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-14140, finish colored maps by place (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T10:41:23.450Z",
+   "seconds": null,
+   "finished": "2026-12-28T12:32:45.425000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14204, third read of the descriptions (opus, high)",
@@ -97,14 +96,6 @@
    "started": "2026-12-28T11:32:18.226Z",
    "seconds": null,
    "finished": "2026-12-28T11:42:57.771000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14225, pictures fetched for a place (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T09:18:05.434Z",
-   "seconds": null,
-   "finished": "2026-12-28T11:31:50.804000+00:00"
   }
  ],
  "queue": {
@@ -156,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-28T07:03:43.594746-05:00"
   },
-  "read_at": "2026-12-28T12:31:00+00:00",
+  "read_at": "2026-12-28T12:34:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -220,7 +211,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T07:22:00-05:00",
+   "at": "2026-12-28T07:32:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -230,7 +221,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T07:31:00-05:00",
+  "at": "2026-12-28T07:34:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -328,16 +319,6 @@
     "at": "2026-12-28T10:25:42.055Z",
     "o": "c",
     "task": "T-14186"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Make a map with countries filled in",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T10:41:23.450Z",
-    "o": "c",
-    "task": "T-14140"
    },
    {
     "w": "Idris",
@@ -517,17 +498,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T12:30:45Z",
+  "at": "2026-12-28T12:33:56Z",
   "s": {
-   "T-8083": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-14186": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-8083": [
+    "testq",
+    "1st for a Simulator",
+    1798460876656
    ],
    "T-13894": [
     "merged",
@@ -537,13 +518,13 @@
    ]
   },
   "nm": {
-   "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-14186": "Check the widget's own clock on an iPhone",
+   "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-8083": "Idris",
    "T-14186": "Pernille",
+   "T-8083": "Idris",
    "T-13894": "Idris",
    "T-14225": "Pernille",
    "T-14066": "Idris",
@@ -560,7 +541,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T12:30:45Z",
+  "at": "2026-12-28T12:33:56Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -569,7 +550,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 9
    },
    "m": {
     "checking": null,
@@ -578,7 +559,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3363
+    "parked": 3269
    },
    "cur": [],
    "ld": [
@@ -588,12 +569,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T12:30:15Z",
-    "ld": 4.33,
+    "at": "2026-12-28T12:34:16Z",
+    "ld": 3.37,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.8,
+     15.7,
      228.3
     ],
     "ss": [
@@ -605,19 +586,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T12:23:04Z",
-    "ld": 42.7,
+    "at": "2026-12-28T12:30:43Z",
+    "ld": 14.59,
     "c": 12,
-    "sb": 3,
+    "sb": 0,
     "dk": [
-     283.7,
+     284.8,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -647,15 +624,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T12:30:45+00:00"
+   "at": "2026-12-28T12:33:56+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T12:30:45+00:00"
+   "at": "2026-12-28T12:33:56+00:00"
   }
  },
  "fw": {
-  "at": 1798460938,
+  "at": 1798461198,
   "s": [
    [
     "main",
@@ -827,22 +804,22 @@
     1798460055,
     [],
     0,
-    0
+    1
    ],
    [
     "a",
     "T-8083",
     "building",
-    0,
+    1798452067,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
     "T-13894",
     "building",
-    0,
+    1798448629,
     [],
     0,
     0
@@ -851,19 +828,10 @@
     "a",
     "T-13225",
     "building",
-    0,
+    1798453655,
     [],
     0,
-    0
-   ],
-   [
-    "b",
-    "T-13548/Idris",
-    "building",
-    0,
-    [],
-    0,
-    0
+    1
    ]
   ],
   "mh": [
@@ -1080,7 +1048,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798461045,
+  "at": 1798461236,
   "n": 5,
   "j": [
    [
@@ -1158,13 +1126,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 3,
-  "total": 9,
-  "at": "7:31 AM",
+  "total": 8,
+  "at": "7:34 AM",
   "why": "",
-  "at_iso": "2026-12-28T12:31:00+00:00",
+  "at_iso": "2026-12-28T12:34:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:31 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 7:34 AM ET</p></section>"
  }
 }

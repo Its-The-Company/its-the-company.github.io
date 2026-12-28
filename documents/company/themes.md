@@ -5,7 +5,7 @@ section: "documents"
 description: "The board holds 442 open app lines and 161 of them are P0, so neither the list nor the priority says what the company is building or what comes next. Group every line into a few themes, rank the themes, let that order\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/themes.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 60 · Sun Dec 20</span><span><code>ops/plans/themes.md</code></span></div><h1>The work in themes (Jeremy's plan, 12-19)</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 67 · Sun Dec 27</span><span><code>ops/plans/themes.md</code></span></div><h1>The work in themes (Jeremy's plan, 12-19)</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -183,7 +183,34 @@ Main's own sessions are paused until the weekly reset (Sun 12-20 2:00 AM ET); th
    (Premades) is the top theme. The 10 Community sharing lines wait on it.
 4. **T-10455 Check after a week whether themes helped** ([measure], Odalys, P2, a week after T-10451 lands). Compare the week before and after
    step 1: lines in hand per theme, features finished, app merges a day, partial copies on the SSD. Report on #503 with
-   a keep, change or switch-off recommendation.
+   a keep, change or switch-off recommendation. **Done 12-27 (T-11216, #503 c8139424862): keep.** Result below.
+
+### Step 4's result, read 11:35 PM ET 12-27
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Step 4&#x27;s result, read 11:35 PM ET 12-27, scrolls sideways" style="--tw:960px" markdown="1">
+
+| | Week before, to 4:23 PM ET 12-19 | Theme week, to 4:23 PM ET 12-26 |
+| --- | --- | --- |
+| App changes merged | 101 (14.4 a day) | 240 (34.3 a day) |
+| Of those, Builder abilities | 20 | 89 |
+| Features finished with an app change merged in the week | 14 (26 with cleanups) | 20 (73 with cleanups) |
+| Lines in hand | 48, 7 in Builder abilities (2:10 PM ET 12-19) | 26, 15 in Builder abilities (11:34 PM ET 12-27) |
+| Live copies on the SSD | 23.97 GB (2:13 PM ET 12-19) | 22.8 GB (5:05 PM ET 12-26) |
+
+</div>
+
+
+- Work is more focused. The extra merges can't be credited to the themes: no account worked for 42 hours of the week
+  before, merging got faster, and Evan made the Builder the main milestone on 12-25.
+- Merges are placed by the theme map as it stood on 12-27. No reading of lines in hand was taken at the week's end, and
+  the 12-19 count was narrower than the tool's.
+- 207 of 650 open app lines had no theme on 12-27; they rank right after the top theme, so the order misses them.
+
+The same post's usage figures: 97 app changes on 12-22 to 12-24 for 290 to 338 points (3.0 to 3.5 each; the good week's
+was 1.37), with usage counting half since 12-21, 2 PM ET. **For the next reading:** a free reset does not move the week's
+reset time, so counting only a week's new highs (T-11216's first command) gave 151 points. Count every rise instead.
+Jeremy's meter also fell twice with no recorded reason (52% to 23% on 12-23, 57% to 21% on 12-24); hence the range.
 
 ## Step 2 done
 

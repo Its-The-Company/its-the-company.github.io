@@ -59,7 +59,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
 - 12-27 T-8083 reread. Lesson: before asking to silence a sign, list who else speaks by it
 - 12-27 T-8083 last reading, signed. Lesson: bare `tools/merge.sh` rebases and tries the merge; its usage is `--help`
-- 12-27 T-8083 pictures, may merge. Lesson: check whether a mend's picture was taken before or after the tap it mends
+- 12-27 T-8083 pictures pass, the Chart's keyboard too. Lesson: check a picture shows what it's named for
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it

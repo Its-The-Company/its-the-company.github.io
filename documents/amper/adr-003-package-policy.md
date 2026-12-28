@@ -635,6 +635,24 @@ jedi is already in the app, and ruling 5 doesn't stop the eight while #646 is op
 What would make this fail: reading two phones as every phone, which is why the test comes before TestFlight; or a new jedi version that moves these folders, which the stage tool catches because a pattern that matches nothing stops the build.
 
 Ines, CEO
+
+## DRAFT for Ines to confirm, 2026-12-27 8:26 PM ET (Pernille, T-14174): numpy's SunPro notice
+
+Not a ruling until Ines confirms it. It is the dated line that section 0.1's SunPro row says is to come; I have not changed that row.
+
+**What the licence is.** Some of numpy's maths functions (npymath, compiled into `numpy/_core/_multiarray_umath`) come from code Sun Microsystems published in 1993. The whole notice, from `numpy/_core/src/npymath/npy_math_internal.h.src` lines 48-53 in the pinned `numpy-2.6.0rc1.tar.gz`, kept in `pywidget/licenses/notices/numpy-sunpro-2.6.0rc1.LICENSE`:
+
+> Copyright (C) 1993 by Sun Microsystems, Inc. All rights reserved.
+>
+> Developed at SunPro, a Sun Microsystems, Inc. business. Permission to use, copy, modify, and distribute this software is freely granted, provided that this notice is preserved.
+
+**What it asks.** One thing: the notice is kept. It has no fee, no source-code duty and no limit on selling the app.
+
+**How we meet it.** The notice ships in the app word for word, in `Acknowledgements.json` (id `numpy-sunpro`) and in `Acknowledgements.txt` ("Python packages: Sun Microsystems math code (in NumPy)"), so it is on the Acknowledgements screen. `tools/pkg_stage.py` takes this licence for npymath in numpy and for nothing else.
+
+**The id.** `SunPro` is an id on the SPDX licence list, not deprecated: read 2026-12-27 in the copy of that list that pip carries (`pip/_vendor/packaging/licenses/_spdx.py`), not on spdx.org. If Ines confirms, "from memory, not yet checked" can go from the row in section 0.1 and from `packages/recipes/numpy/LICENSES.tsv`.
+
+**When to read it again.** With numpy 2.6.0's finished source, before any App Store archive: the line numbers and the notice are read there again.
 {% endraw %}
 
 </div>

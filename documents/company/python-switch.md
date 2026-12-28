@@ -13,6 +13,17 @@ description: "Goal. A person who doesn&#x27;t write code never has to meet Pytho
 {% raw %}
 **Goal.** A person who doesn't write code never has to meet Python in Amper, and can still change what a widget's Python does. A person who does write code gets to all of it in one tap. Evan asked for it on 2026-12-27 (an Investor, #503 c8136347425 and c8136379328).
 
+## Decided on the drawings: 1A, 2A, 3C, 4B
+
+Evan, #678 c8138798244, 11:13 PM ET 12-27. Where the rest of this page says otherwise, this wins.
+
+- **1A.** Show Python opens that piece of code at once, ready to change. The first time, a small note offers the switch.
+- **2A.** The cards are in a list called Data, and open from any layer that shows one of their values.
+- **The list's rows** (Evan, #678 c8138980070, 11:22 PM ET 12-27). A source that gives more than one value says how many on its row, like "4 values", and shows a value there only when it's the only one. Its card lists them all by name. We add: tapping a value on the card offers to put it on the widget as a new layer.
+- **3C.** AI's change counts at once, with Keep or Undo. A new site, permission or saved key, or one Amper can't tell, is asked about before the new code runs. We count first how often Amper can't tell; if it's most of the real widgets, it goes back to the Investors.
+- **4B.** Two switches: Scripts on Home, as approved on #657 ([`home.md`](home.html), step 8), and one for Python in the Builder. So step 3 builds only the Builder's, and its rule for turning on by itself looks at a person's own Python, not at scripts.
+- **Still open:** whether the full test may start before step 5 is done. We suggested yes. Until Evan says so, all of it comes first.
+
 ## What Evan's answers decided
 
 His answers (#503 c8136542604, 9:18 PM ET 12-27) all picked our first options, with this note: "Don't take all of the answers I provided here as law! Build mockups first, and test a few different options." So these are where the mockups start, not <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>. No screen is built before he has picked from the mockups.
@@ -61,15 +72,15 @@ We can lower the risk. We can't promise a pass.
 ## Steps
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Steps, scrolls sideways" data-n="1" style="--tw:608px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Steps, scrolls sideways" data-n="1" style="--tw:531px" markdown="1">
 
 | # | Task | What | Waits for |
 |---|---|---|---|
-| 1 | T-14203 | **Drawn 12-27** ([`pywidget/docs/design/python-switch.md`](../amper/python-switch.html)); four questions on #678. Steps 3 to 5 wait for the pick | nothing |
+| 1 | T-14203 | **Drawn 12-27** ([`pywidget/docs/design/python-switch.md`](../amper/python-switch.html)); four questions on #678. picked 11:13 PM 12-27 | nothing |
 | 2 | T-14204 | Descriptions, and the facts read from the code | nothing |
-| 3 | T-14205 | The one switch in Settings, kept off until its screens are ready | nothing |
-| 4 | T-14206 | The cards and the Data list | Evan's pick, 2 and 3 |
-| 5 | T-14207 | Changing a function with AI, with before and after | Evan's pick and 4 |
+| 3 | T-14205 | The Builder's own switch in Settings, kept off until its screens are ready | nothing |
+| 4 | T-14206 | The cards and the Data list | 2 and 3 |
+| 5 | T-14207 | Changing a function with AI, with before and after | 4 |
 | 6 | T-14208 | Plain words everywhere, help, and the notes to App Review | 4 and 5 |
 
 </div>

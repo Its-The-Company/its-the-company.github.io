@@ -61,7 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-26 T-12796 owed pages: search the board before a page says "never"; copy a test's own count.
 - 2026-12-26 T-13313 study widgets read: redo money sums in whole cents; add up the pictures.
 - 2026-12-26 T-13268 Gallery study: new steps change what older steps wait for; mark replaced findings.
-- 2026-12-27 T-12827 fresh scripts: commit raw answers before reading; the missed limit goes first; a set you tuned on is used up.
+- 2026-12-27 T-12827 fresh scripts: commit raw answers before reading; check the test reads what the limit is about.
 - 2026-12-26 T-12253 weather server: read the service's FAQ too; a trigger must be a number somebody can see.
 - 2026-12-27 T-14140 map borders: "neutral" isn't "legal"; let the source's own rule pick what's disputed.
 {% endraw %}

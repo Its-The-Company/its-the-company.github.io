@@ -161,6 +161,103 @@ out, not measured.
 - A Script's own view.
 - Fields in dark, in large text, or on an SE; number fields; block names.
 - Motion, Reduce Motion, VoiceOver, and the drag.
+
+## The pictures with the keyboard up, 27 December, 7:25 PM ET
+
+Read: 52 pictures, each opened (`T-8083-idris/p18-1227-shots/`, 44, and `p18-1227-shots-ai/`, 8), from the **iPhone 18 Pro
+Simulator** on the MacBook, 402 x 874 pt, job J-20261227-1820-land-chk-a5ab71-3-1400f2. None is from a real phone, an iPhone 17e or
+an iPhone SE. Sizes are read off the pictures (1.6 px = 1 pt), to a point or two. I ran nothing; "from the code" was read, not
+tried. My first reading of 27 December (46 pictures of an earlier run) is in short form in the task's note on the board.
+
+**Verdict: the two pictures I held the line for both pass. One thing must be mended before the line closes: a picture of a
+Chart's label with the keys up.** The counts on the 17e and the SE are owed by the line itself, not by this reading.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The pictures with the keyboard up, 27 December, 7:25 PM ET, scrolls sideways" style="--tw:640px" markdown="1">
+
+| Question | Ruling |
+|---|---|
+| Hide keyboard in Code | Passes, light and dark |
+| Edit with AI with the keys up, and its Done | Passes; the icon later (T-14165) |
+| A Shape's label at the keys | Acceptable to a person; its test stays red until the cause is mended |
+| A Chart's label | **Must be mended before this line closes**: its picture has no keyboard |
+| The other ten fields | Pass |
+| Code's lines, 17 and 10 | Pass on this phone |
+| Console, sheet, prompt, More, Runs Log, traceback | Pass; what is left is T-13285 and T-14129 |
+
+</div>
+
+
+**Hide keyboard in Code** (`hide-keyboard-1-in-code`, `-2-hidden`). The key row stands whole over the keys, and Hide keyboard is at
+its right end, always in sight while the other keys scroll. After the tap the keys and the row are gone, the preview and the
+Console button are back, and the code has its height.
+
+**Edit with AI** (`t9181-keys-up-the-first-opening`, and the same over the canvas). The message, Send, the model and Done all
+stand above the keys. **Done meets the Investor's ask**, "allows the keyboard to be hidden via button": it is a button, it is in
+sight whenever the keys are up, and the test over a script taps it and finds the keys gone (`t9181-9-script-after-Done`). It isn't
+Code's button, though, which is what the board's words say. From a project's page the chat's sheet has a Done of its own at the
+top right that closes the chat (`t9181-3-from-the-list`), and, from the code, VoiceOver calls the Builder's checkmark Done too. One
+word for two actions on one screen is worth mending, so T-14165 gives Edit with AI Code's icon and its name. It needn't hold
+this line.
+
+**A Shape's label** (`field-Shape-label`). A person sees the heading "Read aloud", the whole word "Moon" and the field's box, with its
+lower edge on the keys. Nothing they read or type is hidden, so I accept the look. It is tight: 8 pt or more between them is
+right. I don't ask for the test to be loosened.
+
+**A Chart's label** (`field-Chart-label`). The picture shows no keyboard, and the large preview is open again. The field is at 737 to
+771 pt, where the keys would cover it, and the test passed it because without keys the whole screen counts as room. So this
+picture proves nothing. The first try read 319 to 353 with the room ending at 546, but I have no picture of that try. **Asked**:
+the test fails a field that has no keys under it; a picture of this one with the keys up; and why the keys went, if the app
+put them away. Until then the pages should say ten of twelve were seen above the keys, not eleven.
+
+**The other ten fields**: Button label, Image address and description, a Text's words (twice, also with the preview kept by hand,
+which was hidden on 26 December), data file name, New File, new project name, place name on Setup, and the Gallery's search.
+Each is whole and above the keys. Make Data File is under them, which is T-14131.
+
+**Code's lines** (`lines-1-at-rest`, `lines-2-with-the-keyboard`). I count the same: 17 whole lines at rest and 10 with the keyboard and
+the key row. At rest the Console button stands over the right-hand end of the last three.
+
+**The console.** Of 26 December's findings, these are mended in the pictures: the `>>>` bar is about 48 pt (H1), no mark shows
+before a run (M1), the Image's description has a heading (M3), the naming rule is over the keys (M4), the card's words line up with
+the header's (L5), and a run with no file is "Untitled" in both places (L6). Still there, and on the board: the white strip under
+the light sheet, the printed error tight under the card (in light its first line, "Traceback:", is out of sight), "innermost first", and
+the Runs Log's rows in light (all T-14129); the largest text (T-14130); and "in the app" on New Project (a note on T-12609).
+
+**No picture shows these, so I don't pass them:**
+
+- A real phone, an iPhone 17e, an iPhone SE, an iPad, or an iPhone on its side.
+- Edit with AI with the keys up in dark, at the largest text, in the sheet from a project's page, or over a conversation. In every
+  picture with keys the chat is still empty; in every picture with an answer the keys are down.
+- The moment before Done is tapped over a script; the test alone says the keys were up.
+- Hide keyboard or its key row at the largest text.
+- Any field in dark or in large text.
+- Stop and Stopped (M2, L1), an Image's address error (M3), the mark for new output, `input()` waiting, and a traceback at large or
+  with several rows.
+- Motion, Reduce Motion and VoiceOver.
+
+## A Chart's label with the keys up, 27 December, 10 PM ET
+
+Read: two pictures (`T-8083-idris/job2102-shots/`), the earlier Shape picture beside them, and the run's field lines. All are from
+the **iPhone 18 Pro Simulator** on the MacBook, in light at the usual text size, job J-20261227-2102-land-chk-a5ab71-6-50e61e.
+I ran nothing.
+
+**Verdict: both pass. The picture I held the line for is here, and I ask for nothing more before it closes.** The 17e and SE counts
+are still owed by the line itself.
+
+- **A Chart's label**: the keyboard is up. The heading, the whole word "Steps", the caret and all of the field's box are in sight,
+  with about 180 pt between the box and the keys. The preview is folded to its small row.
+- **A Shape's label**: the box now ends about 49 pt above the keys, where it touched them at 7:08 PM. "Moon", the caret and the
+  heading are in sight. That is more than the 8 pt I asked for. It is also more than the 12 pt the list gained, so the pictures don't
+  show that the 12 pt alone moved it.
+- **Why the keys had gone**: Idris's account is that the Simulator's keyboard lost its connection and iOS took the focus, and that the
+  app didn't put the keys away. That answers my question. It is his finding; I haven't seen the recording of it, and these
+  pictures can't show it. The test now fails a field with no keys under it, as I asked. It may tap once more first, and it
+  prints a line when it does; this run's log has no such line, so the Chart's picture is from the first try.
+
+**Later, not for this line**: the same kind of field is headed "VoiceOver" on a Chart and "Read aloud" on a Shape. One name is
+enough; it belongs with the names on T-12609.
+
+What no picture showed at 7:25 PM is still unseen, a real phone first.
 {% endraw %}
 
 </div>

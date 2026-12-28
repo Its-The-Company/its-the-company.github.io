@@ -18,8 +18,21 @@ keys?
 **Run**: `FieldsOverKeyboardUITests` tapped into it, typed, and measured it. **Read**: only its code was read; nothing was
 measured. A field read is not a field tested.
 
-**All twelve measured fields are in sight** on the MacBook runner's iPhone 18 Pro Simulator (402 x 874), 12-27, at e0a4d86e02,
-job J-20261227-1054-land-chk-a5ab71-2-211f6c; the tables give each one's top and bottom, and the open room, in points. The run
+**Newest run, 12-27, 9:02 PM ET**, the MacBook runner's iPhone 18 Pro Simulator (402 x 874), job
+J-20261227-2102-land-chk-a5ab71-6-50e61e: **all twelve measured fields are in sight, with the keyboard up**, each at the first try. The tables
+give each one's top and bottom, and the open room, in points. A Note's words were measured too, at the usual and the largest text.
+
+Two of the twelve were not shown in the run of 6:23 PM (J-20261227-1820-land-chk-a5ab71-3-1400f2), and why is found:
+
+- **A Shape's label** touched the keys with its lower edge (512 to 546, the room ending at 546). The row "Kind from", which had not been there that
+  morning, pushed it one row down, and iOS brings a field only as far as the edge of the keys. While a field of the list is typed in,
+  the list now ends 12 points higher (`BuilderTryFoot`). With that room there all the time instead, a run (J-20261227-1953-land-chk-a5ab71-1-4718a0)
+  had one test hang twice on a new widget. With the room there only while typing, the same test passed in the newest run; what hung was not traced.
+- **A Chart's label** was read with no keyboard up. The app didn't put the keys away: in a run that recorded each change of
+  focus, the Simulator's keyboard lost its connection and iOS took the focus from the field. The test calls a field with no keyboard
+  not seen. If the keys go, it says so, taps the field once more and measures again; the newest run didn't need it.
+
+An earlier run that day had all twelve in sight too (e0a4d86e02, job J-20261227-1054-land-chk-a5ab71-2-211f6c). The run
 of 12-26 (J-20261226-0550-land-chk-a5ab71-5-19ad39), which this page had called a 17e, was on an 18 Pro too: nine were in sight,
 and a Text's words with the preview kept open by hand were hidden (570 to 656, with the room ending at 546). The preview now
 gives way there as well, and the words are seen. Nothing is measured on the iPhone 17e or the iPhone SE yet. Where the table
@@ -37,14 +50,15 @@ standing.
 
 | Field | Where | Said so before | How it was checked |
 |---|---|---|---|
-| Image: address | BuilderImageSection 385 | no | In sight, 330 to 364 of 223 to 573 |
-| Image: description | BuilderImageSection 411 | no | In sight, 316 to 350 of 222 to 546 |
-| Button: label | BuilderPalette 275 | no | In sight, 319 to 353 of 237 to 546 |
-| Shape: label | BuilderShapeSection 331 | no | In sight, 442 to 476 of 222 to 546 |
-| Chart: label | BuilderChartSection 133 | no | In sight, 319 to 353 of 223 to 546 |
-| A place's name on Setup | SettingsPage 1038 | no | In sight, 285 to 307 of 178 to 546 |
-| Text: its words, several lines | BuilderLayerRow 819 | yes | In sight, 270 to 357 of 239 to 546 |
-| Text: the same, preview kept by hand | BuilderLayerRow 819 | kept on purpose | In sight, 285 to 371 of 246 to 546 (hidden on 12-26, mended since) |
+| Image: address | BuilderImageSection 385 | no | In sight, 342 to 376 of 223 to 573 |
+| Image: description | BuilderImageSection 411 | no | In sight, 329 to 363 of 223 to 546 |
+| Button: label | BuilderPalette 275 | no | In sight, 331 to 365 of 237 to 546 |
+| Shape: label | BuilderShapeSection 331 | no | In sight, 463 to 497 of 223 to 546 |
+| Chart: label | BuilderChartSection 133 | no | In sight, 331 to 365 of 223 to 546 |
+| A place's name on Setup | SettingsPage 1038 | no | In sight, 286 to 308 of 178 to 546 |
+| Text: its words, several lines | BuilderLayerRow 819 | yes | In sight, 436 to 522 of 223 to 546 |
+| Text: the same, preview kept by hand | BuilderLayerRow 819 | kept on purpose | In sight, 305 to 391 of 237 to 546 (hidden on 12-26, mended since) |
+| Note: its words, with a value | BuilderLayerRow | yes | In sight, 436 to 522 of 233 to 546; at the largest text the caret's line is, 522 its foot |
 | Button: key, limit and value of a rule's action | BuilderRulesActions 147, 166, 183 | no | Read; mended with the others |
 | Button: words to copy, shortcut, address, a state's words | BuilderStateLooks 52, 132, 141, 304 | no | Read; mended with the others |
 | Button: a function's names and values | BuilderButtonArgsSection 52, 59 | no | Read; mended with the others |
@@ -75,7 +89,7 @@ standing.
 
 | Field | Where | What keeps it in sight | How it was checked |
 |---|---|---|---|
-| Edit with AI: the message, 1 to 6 lines | AIEditChatView 377 | At the foot of a column the system shortens for the keys; Done beside it hides them | Read; the button and its place are there. `AIEditResumeUITests` covers it; not run here |
+| Edit with AI: the message, 1 to 6 lines | AIEditChatView 377 | At the foot of a column the system shortens for the keys; Done beside it hides them | In sight with Done, over Code and over a script, iPhone 18 Pro, 12-27 (two tests of `AIEditResumeUITests`); Done put the keys away over a script |
 | Rename a function | BuilderRenameSheet 229 | At the top of a full-height sheet, over a scrolling list; Rename is pinned below | Read |
 | A function's inputs, 1 to 4 lines | BuilderFunctionScreen 684 | Another worker's file in this step | Read, not judged |
 | The console's typed line | ReplBar 27 | Another worker's file in this step | Read, not judged |

@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12774, part c. Pernille, 12-24-2026. To run after Build 25 is sent, on the company&#x27;s iPhone SE at its cable. Nobody has to touch the phone: it is the same way of working as T-12610&#x27;s five phone runs of last night."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/phone-measurements.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 68 · Mon Dec 28</span><span><code>pywidget/docs/design/lighter-animations/phone-measurements.md</code></span></div><h1>The measurements for the company's iPhone</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/pernille.svg' | relative_url }}" alt="Pernille" title="Pernille"><span>By <a href="{{ '/cast/pernille.html' | relative_url }}">Pernille</a>, Python runtime engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -303,12 +303,35 @@ asked twice for the highest it ever held, the last time 9 seconds or more after 
 - **Twice the pictures costs little.** From 15 to 30 a second the first Large readings rose by 2.5 to 3.6 MiB for a loop of 2 seconds (30 pictures more) and by 3.8 to 4.7 for one of 5 seconds (75 more).
 - **The number of pieces hardly shows.** With the same 60 pictures, Sunflower's 27,000 pieces read 21.5 to 21.7 and Solid's 3,600 read 21.5 to 21.8. The number of pictures does: the four with 150 are the four highest.
 - **A day of skies costs nothing that shows.** Ridges and Rose store seven loops, one for each sky, and read as the patterns with two.
-- **Snowflake has the least room:** its highest is 27.5, and iOS ends a widget at 30.
+- **Snowflake has the least room:** its highest is 27.5 here and 27.8 in the later reading below, and iOS ends a widget at 30.
 
-*A fault the photos show, not mended here.* About half of this run's photos of a moving pattern have a thin grey upright line at the left edge of the pattern's area, about 18 pt in: 16 of 30 in Large, 6 of 15 in Medium, 7 of 15 in Small
+*Weighed again with two mends, 12-28 (T-14054 and T-14149, Idris).* The mends: the loop's mask is 1 pt larger on every side, and the widget's own color is drawn once more under a pattern inside the margins. Large, 30 a
+second, read the same way on the same iPhone, 4:53 to 5:20 AM ET, a Release build of 5931fbff56 (the mends as they are on main) with the probe added:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 11: Patterns&#x27; frame rates, scrolls sideways" style="--tw:394px" markdown="1">
+
+| Pattern | Before, 12-27 | With the mends, 12-28 |
+|---|---:|---:|
+| Snowflake | 27.5, 27.4, 27.5 | 27.4, 27.4, 27.8 |
+| Moiré | 26.8, 27.0, 26.6 | 26.9, 27.5, 27.1 |
+| Sunflower | 21.5, 21.7, 21.6 | 22.2, 21.9, 22.0 |
+
+</div>
+
+
+In Large all nine are under 28.0, and the three keep 30 a second. Snowflake's highest is 0.2 under that line. On average Snowflake read 0.1 higher than before, Moiré and Sunflower 0.4. The two builds differ in other changes too, so the
+mends may not be all of that. The controls, known as 12.7 and 14.5, read 12.6 and 12.5, and 14.3, 14.7 and 14.3; one more was not counted, because its process was not a new one. Small, Medium and the other twelve patterns
+were not weighed again: for those the rule rests on the table above, from before the mends. The highest of those are Snowflake in Small and Medium, 27.4, and 3D Model in Medium, 27.1.
+
+*A fault the photos showed, mended since* (T-14054, 8df7d96c85, 12-27). About half of this run's photos of a moving pattern have a thin grey upright line at the left edge of the pattern's area, about 18 pt in: 16 of 30 in Large, 6 of 15 in Medium, 7 of 15 in Small
 (counted by a script on the photos' pixels; seven photos looked at). It comes and goes for one and the same pattern: in Large, Orbits has it at 15 a second and not at 30. The morning's earlier run shows it at 8 a second too, so the
 higher rate didn't bring it. No design draws such a line. The photos are of the test build, which changes some of the drawing code; whether the app people get draws it too wasn't checked. Where it comes from isn't known; the loop's
 own mask (`TimerMaskView.swift`), whose edge lies there, is the first place to look.
+
+*After the mends, 12-27 and 12-28.* The mask was made larger, and the line is gone. Sunflower, Moiré, Snowflake, Solid and Tree, moving at 30 a second in Small, Medium and Large, in light and in dark, 60 photos each on the
+same iPhone: no gray line at the left edge and no lighter band round the pattern in any of the 1,800 (counted by a script on the photos' pixels; one whole photo of each pattern, size and look seen by eye). Gravel, which has
+no margins, looks as before in Medium. The build is the test build again, not the one people get.
 
 *What these readings do not say.*
 
@@ -344,7 +367,7 @@ by another process, which read 11.5 to 15.4 MiB. The mend: the test's widget pro
 *Measurement 1.* Photos about 50 thousandths of a second apart. "On the way" is how many photos in a row differ from each other, from the start and from the end.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 11: Results, scrolls sideways" data-n="2" style="--tw:672px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 12: Results, scrolls sideways" data-n="2" style="--tw:672px" markdown="1">
 
 | Try | Tries | On the way | What the film shows |
 |---|---|---|---|
@@ -395,7 +418,7 @@ What this leaves: none of measurement 0's rows is met, so "do the steps cost mem
 *Measurement 1.* The test now also prints how often the tap was counted.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 12: Results, scrolls sideways" data-n="2" style="--tw:793px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 13: Results, scrolls sideways" data-n="2" style="--tw:793px" markdown="1">
 
 | Try | Tries | On the way | What the film shows |
 |---|---|---|---|

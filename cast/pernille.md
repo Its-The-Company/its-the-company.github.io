@@ -38,7 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14225 Location off leaves nothing — mended 12-28, 84090a796b (fetched pictures go too); next: a short second read, the merge, an iPhone.
+- T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
 - T-14204 what a function does, in words — read NOT FIT, mended 12-28; next: a new reader, the app runs, the merge, three owed.
@@ -46,7 +46,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.
 - T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.
-- T-14140 the map a Shape can be — built 12-27, blank map mended 12-28, not redrawn by the app; next: one MacBook run, minor 59, a reader, the merge.
+- T-14140 the map a Shape can be — finished 12-28 on main's T-14114, minor 59, drawn on a Simulator; next: Idris's read, the merge, a real iPhone.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
 - T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
 - T-14109 a drawing gets the phone's time — mended 12-27, 0153a161c8, Python tests only; next: a second read, the merge, a zone change on a phone.

@@ -17,7 +17,7 @@ Aims: every dated row on the main app by **Tuesday, December 29**; on that day t
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-28 2:01 AM ET. **In the main app: 11 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 18, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, row 20 landed 12-28). Several finished rows still owe a look on a real iPhone.
+Last changed: 2026-12-28 5:56 AM ET. **In the main app: 11 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 18, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, row 20 landed 12-28). Several finished rows still owe a look on a real iPhone.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -31,8 +31,8 @@ Last changed: 2026-12-28 2:01 AM ET. **In the main app: 11 of the 23 rows that h
 | 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | in the main app 7:46 PM 12-25; screen tests and pictures owed | Sun 12-27 |
 | 6 | Location works in any widget | T-12879 | in the main app 12-26 | done |
 | 7 | Add and edit a widget's own settings in Setup | T-12978, T-12979 | partly in the app: adding and editing settings is in (T-12978); Current Location inside a Place setting (T-12979) waits for files the QR code uses (T-14114) | undated |
-| 8 | A new layer lands clear of the ones there | T-12438 | to do; waits for a file that row 9's T-12928 is changing | undated |
-| 9 | Color any part, and the whole widget, by hand, without themes | T-12926, T-12927, T-12928 | partly in the app: the fading background (T-12926, 12-27); T-12928 being built since 7:21 PM 12-27; T-12927 after it | undated |
+| 8 | A new layer lands clear of the ones there | T-12438 | to do; waits for a file that another Builder step holds (T-11892) | undated |
+| 9 | Color any part, and the whole widget, by hand, without themes | T-12926, T-12927, T-12928 | partly in the app: the fading background (T-12926, 12-27); the whole widget at once from its own row in Layers (T-12928, 12-28); each part by hand (T-12927) is left | undated |
 | 10 | One code editor, built into the Builder | T-13111 | in the main app 12-26 | done |
 | 11 | Make a Python function from a layer's setting, and go back | T-13112 | in the main app 12-27; a look on an iPhone 17e and the words are owed | pictures owed |
 | 12 | Scripts and examples open in the Builder and can ask questions | T-11878, T-11879 | partly in the app: a script's question can be answered (T-8092); T-11879 on Evan's account since 8:23 PM 12-27; T-11878's rest after it | undated |

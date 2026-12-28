@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T17:53:35.440987+00:00",
+ "at": "2026-12-28T17:56:39.550923+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -8,8 +8,8 @@
   "coord": {
    "active": true,
    "started": 1798378686,
-   "restarts": 1,
-   "last_handoff": 1798476200
+   "restarts": 2,
+   "last_handoff": 1798480591
   },
   "flow": [
    {
@@ -37,37 +37,33 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "idris",
    "task": "[build] T-14353 mend red Settings tests",
    "model": "opus",
    "started": "2026-12-28T17:07:21.909Z",
-   "seconds": 2773,
-   "finished": null,
-   "effort": "high"
+   "seconds": null,
+   "finished": "2026-12-28T17:56:32.918000+00:00"
   },
   {
    "name": "idris",
    "task": "[build] T-14360 test the freeze mend",
    "model": "opus",
    "started": "2026-12-28T17:07:46.862Z",
-   "seconds": 2748,
-   "finished": null,
-   "effort": "high"
+   "seconds": null,
+   "finished": "2026-12-28T17:56:32.898000+00:00"
   },
   {
    "name": "idris",
    "task": "[build] T-13222 named text settings, compile",
    "model": "opus",
    "started": "2026-12-28T17:07:53.798Z",
-   "seconds": 2741,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T17:54:58.950000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14204 settle on main",
@@ -75,30 +71,6 @@
    "started": "2026-12-28T17:07:10.168Z",
    "seconds": null,
    "finished": "2026-12-28T17:52:15.891000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14335 Pillow last edits before merge",
-   "model": "opus",
-   "started": "2026-12-28T17:31:07.412Z",
-   "seconds": null,
-   "finished": "2026-12-28T17:42:28.783000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-14366 Bluetooth mockups",
-   "model": "opus",
-   "started": "2026-12-28T17:08:01.372Z",
-   "seconds": null,
-   "finished": "2026-12-28T17:33:07.123000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14335 Pillow code reading",
-   "model": "opus",
-   "started": "2026-12-28T17:07:41.169Z",
-   "seconds": null,
-   "finished": "2026-12-28T17:32:35.845000+00:00"
   }
  ],
  "queue": {
@@ -150,7 +122,7 @@
    "of": 3,
    "read_at": "2026-12-28T12:33:28.151370-05:00"
   },
-  "read_at": "2026-12-28T17:53:00+00:00",
+  "read_at": "2026-12-28T17:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -270,7 +242,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T12:53:00-05:00",
+  "at": "2026-12-28T12:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -287,18 +259,17 @@
  },
  "lanes": [
   {
-   "name": "Idris",
-   "state": "running",
-   "task": "[build] T-14353 mend red Settings tests",
-   "model": "opus",
-   "since": "2026-12-28T17:07:21.909Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Idris",
+   "state": "next",
+   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
    "model": null,
    "since": null,
    "next": []
@@ -337,38 +308,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Move Edit with AI to the 5.6 models",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T17:07:21.909Z",
-    "o": "c",
-    "task": "T-14353"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Refresh widgets after the project lock is let go",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T17:07:46.862Z",
-    "o": "c",
-    "task": "T-14360"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
-    "t": "Name the rows in Edit Widget for people",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T17:07:53.798Z",
-    "o": "c",
-    "task": "T-13222"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -510,9 +450,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T17:53:21Z",
+  "at": "2026-12-28T17:56:17Z",
   "s": {
-   "T-9934": [
+   "T-14353": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -531,12 +471,12 @@
    ]
   },
   "nm": {
-   "T-9934": "Give Builder saved values richer actions",
+   "T-14353": "Move Edit with AI to the 5.6 models",
    "T-13214": "Build the crayon, cut-out, sweets and silver looks",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-9934": "Idris",
+   "T-14353": "Idris",
    "T-13214": "Pernille",
    "T-13894": "Idris",
    "T-14287": "Pernille",
@@ -544,7 +484,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T17:53:21Z",
+  "at": "2026-12-28T17:56:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,7 +502,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3589
+    "parked": 3591
    },
    "cur": [],
    "ld": [
@@ -572,8 +512,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T17:52:53Z",
-    "ld": 5.55,
+    "at": "2026-12-28T17:55:47Z",
+    "ld": 5.36,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -589,16 +529,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T17:51:56Z",
-    "ld": 38.91,
+    "at": "2026-12-28T17:53:58Z",
+    "ld": 33.0,
     "c": 12,
     "sb": 2,
     "dk": [
-     276.7,
+     277.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
+     "itsthecompany-runner",
      "itsthecompany-runner-5"
     ]
    }
@@ -630,15 +570,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T17:53:35+00:00"
+   "at": "2026-12-28T17:56:39+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T17:53:35+00:00"
+   "at": "2026-12-28T17:56:31+00:00"
   }
  },
  "fw": {
-  "at": 1798480341,
+  "at": 1798480593,
   "s": [
    [
     "main",
@@ -697,8 +637,8 @@
    [
     "main",
     "T-14204/Pernille",
-    "building",
-    1798477495,
+    "review",
+    1798480561,
     [],
     0,
     0
@@ -714,18 +654,9 @@
    ],
    [
     "main",
-    "T-14287/Pernille",
-    "merging",
-    1798478851,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14135/Pernille",
-    "held",
-    1798477614,
+    "building",
+    1798480583,
     [],
     0,
     0
@@ -746,7 +677,7 @@
     1798472849,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -806,7 +737,7 @@
     "a",
     "T-14300/Pernille",
     "building",
-    0,
+    1798480063,
     [],
     0,
     0
@@ -823,7 +754,7 @@
   ],
   "mh": [
    1,
-   1798479790,
+   1798480583,
    0
   ],
   "pr": 1,
@@ -893,10 +824,7 @@
    "",
    0,
    [],
-   [
-    "T-14287",
-    1798480348
-   ]
+   null
   ],
   "m": [
    [
@@ -1108,20 +1036,19 @@
     "T-14186",
     1798479352,
     0
+   ],
+   [
+    "T-14287",
+    1798480375,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798480401,
+  "at": 1798480577,
   "n": 5,
   "j": [
-   [
-    "T-9934",
-    2,
-    2,
-    1798478716
-   ],
    [
     "T-14353",
     2,
@@ -1133,6 +1060,12 @@
     2,
     0,
     1798480316
+   ],
+   [
+    "T-14360",
+    2,
+    1,
+    1798480438
    ]
   ],
   "wn": 0
@@ -1220,13 +1153,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 0,
   "lanes": 6,
-  "total": 9,
-  "at": "12:53 PM",
+  "total": 6,
+  "at": "12:56 PM",
   "why": "",
-  "at_iso": "2026-12-28T17:53:00+00:00",
+  "at_iso": "2026-12-28T17:56:00+00:00",
   "started": "12:01 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 12:01 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:53 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:01 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:56 PM ET</p></section>"
  }
 }

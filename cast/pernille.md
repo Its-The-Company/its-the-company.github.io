@@ -38,12 +38,14 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14135 an Image's picture from the data — built 12-28, no app test run; next: ai-words item 1, the app run, a reader, the merge.
+- T-14353 the AI on the 5.6 models — read 12-28 at 163895fc48, FIT, recorded; next: the merge, three Settings tests' waits, real requests.
 - T-14314 the Builder still after Create — read 12-28 at 25c0438717, FIT, recorded; next: the merge, the cause proved on a phone.
 - T-13222 Edit Widget's rows — read 12-28 at 09f484b662, FIT; next: #681's answer, the merge, a kept pick seen.
 - T-14347 a Gallery widget by a wish — read 12-28 at 277cd42a2d, FIT, recorded; next: the merge; the app-wide chat's own line, a real try.
-- T-14287 Edit with AI knows the libraries — built 12-28, T-14287-pernille; next: Idris's read, the merge.
+- T-14287 Edit with AI knows the libraries — mended 12-28, 23a8296a6c; next: Idris's short read, the merge.
 - T-12741 the Builder's Test plays its own tap — read 12-28 at 4adda6a347, FIT, recorded; next: the merge, a Flip in Test seen.
-- T-14335 Pillow in the app — built 12-28, b45c7d3fc8, green on the Simulator; next: Ines on three notices, Idris's reading, the runner commit first, the merge.
+- T-14335 Pillow in the app — built 12-28, 0c5461a811, green on the Simulator; next: Ines on three notices, Idris's reading, the runner commit first, the merge.
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
@@ -55,7 +57,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14140 the map a Shape can be — fourth mend 12-28, b1655e3d66; next: a short read, T-9934 on main, the rebase as minor 60, the merge, an iPhone.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
 - T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
-- T-14109 a drawing gets the phone's time — mended 12-27, 0153a161c8, Python tests only; next: a second read, the merge, a zone change on a phone.
+- T-14186 the clock when the zone changes — seen on the iPhone SE 12-28, 4ce621e640; next: a reader, the merge; no redraw at the change.
+- T-14109 a drawing gets the phone's time — on main as ab40352e05; its zone change on a phone is T-14186.
 - T-0543 a project's Delete takes its keys — read 12-27 at d8e985b5c5, FIT, recorded; next: the merge; keys under an unlisted widget name stay.
 - T-4203 https hosts through Apple's TLS — a MacBook run naming a 17e ran on an 18 Pro; read the model in the log; the 17e run is owed.
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
@@ -118,7 +121,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-9863 sizes and fog — d3b8ccd84f, c795da342b, PASS, recorded; next: the merges, the walks.
 - T-12984/T-12985 test report — PASS by reading 12-25, recorded; next: the merge (promised for 12-27). Count "N tests passed" in the run's log.
 - T-12978 settings on Setup — fourth read 12-25, PASS by reading, recorded; next: the merge, first to run it; one open Low.
-- T-13056 (steering a whole look), 122d52389c: NOT PASSED, two SteerTests start from a refused design; next: his mends, a short read, the record.
 - T-12851 Edit Widget's twelve rows — 62f05b64e3, PASS, not recorded; next: T-12978 on main, a short read.
 - T-12830 `.move`, first half — 3d66fe127c; next: Idris's read; the Builder's half waits for T-12741.
 - T-10080 second part — b5c31e4347, PASS, recorded; next: the merge. Record only if HEAD is the commit I read.

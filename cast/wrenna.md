@@ -60,6 +60,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-26 T-12253 weather server: read the service's FAQ too; a trigger must be a number somebody can see.
 - 2026-12-27 T-14140 map borders: "neutral" isn't "legal"; let the source's own rule pick what's disputed.
 - 2026-12-28 T-14341 libraries next: two figures add up only from the same start; ask which build a claim is true in.
+- 2026-12-28 T-14366 Bluetooth: read the SDK headers first; ask when the app learns what a rule needs.
 {% endraw %}
 
 

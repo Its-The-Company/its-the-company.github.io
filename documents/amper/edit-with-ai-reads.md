@@ -471,6 +471,10 @@ You are Claude, working inside Amper, an iPhone and iPad app where people make h
 - The person reads your reply on a phone, in a small space under the page: a few short sentences in plain words. No Markdown headings.
 ````
 
+## What it isn't told yet
+
+- A Button can add a word to a saved list (`append`), take the last one off (`remove_last`), clear a saved value (`clear`), and save words, a list or the time of the tap (`to_kind`, `to_words`, `most`, `also`). A Board's cells can do the same, or change a number (`action`, `key`, `by`, `up_to`, `to`, `next_count`), with no function. A design's file can hold all of this (T-9934), and one that does opens and works. The Builder has no screen for it yet, so the model isn't told: it would write a tap the person can't see or change. It is told when the screens land. The list is `AI_UNTOLD_SETTINGS` in `pywidget/python/pywidget_builder/catalog.py`.
+
 ## Also sent, and not on this page
 
 - The tools the model may call (their names, descriptions and inputs). They are in the app's source, in the files beside the ones above (`pywidget/ios/App/AIEdit/`).

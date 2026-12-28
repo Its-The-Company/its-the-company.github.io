@@ -34,10 +34,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Open
 - Older entries (Day 2-6: hunt grades, site v2, <span title="A memo that proposes one idea to the Investors as the product. Only a B or better becomes one.">pitch</span> QA, H-codes, probation (a), packet 3) and their kept lessons: archive.md.
 - (b) drawn in design/; Ines rechecks, <span title="Commandment 51: the Investors approve every visual before it ships.">C51</span> after #23. Probation (b)
-- 12-22 T-11773 card words and row names, builder-next-and-again.md s6, s8: lessons, every button must help
-- 12-22 T-7718 look, name in the bar and dock under the tabs: lessons, ask what covers the foot first
-- 12-22 T-7268 layer-order note: lessons, tick the review off after the last cut
-- 12-22 T-11929 the card with no widgets: pictures from the MacBook, look even when it's green
 - 12-23 T-8908 39 designs scored against the Builder, pictures left: style coverage
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
@@ -65,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
 - 12-28 T-12928 whole widget's rows read, one must. Lesson: for a way-back button, check in the code where it goes back to before naming it
 - 12-28 T-14114 QR card's two lines kept, name behind the code a follow-up. Lesson: before rewording for sameness, count it against the test's limit
+- 12-28 T-14353 three lines, 163895fc48 (copy). Lesson: say it with the word on the button (New chat), not the code's (session)
 {% endraw %}
 
 

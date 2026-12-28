@@ -43,10 +43,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 (Older ones, T-9503 to T-12379: archive.md.)
-- T-13340 light check 12-26: when one side renames what the other uses, the user's own tests are the ones at risk, not the renamed file's; my first cut ran only the latter. Again in T-13602: my 12-22 label change left one red.
 - Switches: run the suites with it ON too; who else reads it; never commit on a branch mid-merge
-- T-13340 type-check line 12-26: "this path makes the merge build" is not "the merge compiles this path": check the project's targets too (Core/, UXDriver/, bench/ are in none).
-- T-13324 review 12-26: when a reader starts taking a key it used to refuse, look at every check that compares an old design with a new one: Edit with AI's rule on a person's frames still looks at an animation's own "set" only. And a source that is a link always equals the head: date a green log against the commits, not by comparing files.
 - T-13060 review 12-27: my own chance test was green with the old fault planted too: plant it before counting a 0. And write "the old code fails" only of the runs I made on it.
 - T-13344 12-26: run a new check over the real night's saved comments: a stub misses the stamps and updates real replies carry.
 - T-10011 review 12-26: before naming a stand-in ("a premade with no design: github"), look at main too, not only the branch: T-9429 gave GitHub its design there 18 s after the mend I had asked for. Read a mend against the merge, not the head alone.

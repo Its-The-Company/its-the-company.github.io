@@ -1246,6 +1246,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 12:20 PM ET** ((private)): T-13518 may edit the files listed in the Gallery session's 12:10 PM question, and a project that was on the phone before Amper kept a record of where each came from is not asked about. Sending a widget offers two choices: a template with the person's chosen settings left blank for the receiver to fill in (the default), or an exact copy with the chosen settings. Saved keys never go in either.
 - **2026-12-28 12:58 PM ET** ((private)): The company deep-cleans the Mac mini's internal disk by hand now: everything nothing running uses goes; work that isn't on main, and the Simulators, are kept. The Builder session on Evan's account does it.
 - **2026-12-28 1:06 PM ET** ((private)): Apple's age rating questions: contests is answered Infrequent, and messaging and chat is answered Yes. The rating stays 4+, and Brazil shows A12. These two answers are decided, no longer drafts.
+- **2026-12-28 1:52 PM ET** ((private)): Every study widget that shows information reads real data, with Python where needed, and functions others could use become the Builder's ready-made functions. The app launcher widgets are built now, with iOS's own app picker in Edit Widget, and tested on the company's test iPhone.
+- **2026-12-28 1:59 PM ET** ((private)): Option A: Choose a Device opens the list on the layer, and Setup shows the same choice, unless further study shows a better way, which goes to the Investors first. A small test app and six iPhone checks come before any build; game controllers are built after version 1.0.
+- **2026-12-28 2:00 PM ET** ((private)): Launcher buttons offer the squircle, square and circle shapes, a picture the person adds, an icon from an Icon Pack, or any drawing made in the Builder or Python. iOS gives no app's real icon, and no other company's icon ships in Amper (ADR-013).
 {% endraw %}
 
 </div>

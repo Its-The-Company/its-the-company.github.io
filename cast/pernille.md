@@ -38,14 +38,15 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14360 iOS asked after the lock — read 12-28 at 2a5afd305b, FIT, recorded; next: the merge (first to compile the join), an iPhone.
 - T-14135 an Image's picture from the data — built 12-28, no app test run; next: ai-words item 1, the app run, a reader, the merge.
-- T-14353 the AI on the 5.6 models — read 12-28 at 163895fc48, FIT, recorded; next: the merge, three Settings tests' waits, real requests.
+- T-14353 the AI on the 5.6 models — read again 12-28 at 083f1dbf78, FIT, recorded; next: the merge (first to compile the join), real requests.
 - T-14314 the Builder still after Create — read 12-28 at 25c0438717, FIT, recorded; next: the merge, the cause proved on a phone.
 - T-13222 Edit Widget's rows — read 12-28 at 09f484b662, FIT; next: #681's answer, the merge, a kept pick seen.
 - T-14347 a Gallery widget by a wish — read 12-28 at 277cd42a2d, FIT, recorded; next: the merge; the app-wide chat's own line, a real try.
 - T-14287 Edit with AI knows the libraries — mended 12-28, 23a8296a6c; next: Idris's short read, the merge.
 - T-12741 the Builder's Test plays its own tap — read 12-28 at 4adda6a347, FIT, recorded; next: the merge, a Flip in Test seen.
-- T-14335 Pillow in the app — d3819fb629, 12-28, Ines's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> in ADR-003; next: her word on ht_dec.c, Idris's short read, the merge.
+- T-14335 Pillow in the app — 8e2fd874c4, 12-28, Ines's four pieces in ADR-003; next: Idris's short read, the record, the merge.
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.

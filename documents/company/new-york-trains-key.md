@@ -5,7 +5,7 @@ section: "documents"
 description: "May the Mac mini have a key of its own for PyWidget&#x27;s public CloudKit database?"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/new-york-trains-key.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 62 · Tue Dec 22</span><span><code>ops/plans/new-york-trains-key.md</code></span></div><h1>Proposal: a key so the Mac mini can send New York train times to CloudKit</h1></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 68 · Mon Dec 28</span><span><code>ops/plans/new-york-trains-key.md</code></span></div><h1>Proposal: a key so the Mac mini can send New York train times to CloudKit</h1></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -95,7 +95,7 @@ takes no deletion. So:
   page. Apple then refuses whatever is signed with it, and the file has nothing left to do. This alone is enough.
 - **Stop the sending (us):** we switch the job off, and a round under way ends within a minute.
 - **Remove the file (you, 1 minute):** open it on GitHub and delete it.
-- **Remove the made-up records (you, 2 minutes):** CloudKit Database > Development > Schema > Record Types > `PWTrains` >
+- **Remove the made-up records (you, 2 minutes):** CloudKit Database > Development > Schema > Record Types > `AmperTrains` >
   Delete. Its records go with it.
 
 ## 4. The default
@@ -123,8 +123,8 @@ The design is [`pywidget/docs/design/transit-through-cloudkit.md`](../amper/tran
   sent, and we come back here with the reason the file gave.
 - **Not known about Apple's page:** what the button for this kind of key is called today (its page from 2016 says
   "Server-to-Server Keys", then "+"), whether it wants the BEGIN and END lines, whether it takes the same lines a second
-  time, and whether the key reaches the live side too. Nor whether the first round makes the `PWTrains` record type by
-  itself, as an app's first save does. If it doesn't, we ask you for one more click: Record Types > "+", `PWTrains`, with
+  time, and whether the key reaches the live side too. Nor whether the first round makes the `AmperTrains` record type by
+  itself, as an app's first save does. If it doesn't, we ask you for one more click: Record Types > "+", `AmperTrains`, with
   one field, `value`, a String.
 
 ## 7. How to answer

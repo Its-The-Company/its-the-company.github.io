@@ -45,11 +45,11 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14347 a Gallery widget by a wish — read 12-28 at 277cd42a2d, FIT, recorded; next: the merge; the app-wide chat's own line, a real try.
 - T-14287 Edit with AI knows the libraries — mended 12-28, 23a8296a6c; next: Idris's short read, the merge.
 - T-12741 the Builder's Test plays its own tap — read 12-28 at 4adda6a347, FIT, recorded; next: the merge, a Flip in Test seen.
-- T-14335 Pillow in the app — built 12-28, 0c5461a811, green on the Simulator; next: Ines on three notices, Idris's reading, the runner commit first, the merge.
+- T-14335 Pillow in the app — d3819fb629, 12-28, Ines's <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">ruling</span> in ADR-003; next: her word on ht_dec.c, Idris's short read, the merge.
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
-- T-14204 what a function does, in words — read three times NOT FIT, mended 12-28, f061fae16a; next: a fourth read, its MacBook run, the rebase, the merge.
+- T-14204 what a function does, in words — settled on main 12-28, 10ea19e6a0; next: Idris's short read, a new record, the merge.
 - T-14195 the AI's Layers rules in parts — read again 12-28 with T-14196 at 857a789e19, FIT, recorded; next: the merge.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.

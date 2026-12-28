@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T06:43:09.158323+00:00",
+ "at": "2026-12-28T06:46:51.463984+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 22871,
+   "seconds": 23094,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 10866,
+   "seconds": 11089,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-13208, right time on the looks' Gallery tiles (opus, high)",
    "model": "opus",
    "started": "2026-12-28T04:15:38.346Z",
-   "seconds": 8850,
+   "seconds": 9073,
    "finished": null
   },
   {
@@ -48,7 +48,7 @@
    "task": "[build] T-14205, the switch for Python in the Builder (opus, high)",
    "model": "opus",
    "started": "2026-12-28T05:48:56.866Z",
-   "seconds": 3252,
+   "seconds": 3474,
    "finished": null,
    "effort": "high"
   },
@@ -57,7 +57,7 @@
    "task": "[design] T-14204, the words of every function's description (opus, high)",
    "model": "opus",
    "started": "2026-12-28T05:51:35.640Z",
-   "seconds": 3093,
+   "seconds": 3315,
    "finished": null,
    "effort": "high"
   },
@@ -66,22 +66,30 @@
    "task": "[build] T-14196, no refresh button nothing needs; T-14195's page (opus, high)",
    "model": "opus",
    "started": "2026-12-28T05:55:43.618Z",
-   "seconds": 2845,
+   "seconds": 3067,
    "finished": null,
    "effort": "high"
   },
+  {
+   "name": "pernille",
+   "task": "[build] T-14114, keep the QR code clear of Refresh (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T06:43:58.328Z",
+   "seconds": 173,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris x4, Pernille x2, Maren",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-14114, read the QR code change (opus, high)",
    "model": "opus",
    "started": "2026-12-28T06:20:41.980Z",
-   "seconds": 1347,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x5, Pernille, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T06:43:39.438000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
@@ -105,14 +113,6 @@
    "started": "2026-12-28T05:51:28.166Z",
    "seconds": null,
    "finished": "2026-12-28T05:53:06.645000+00:00"
-  },
-  {
-   "name": "general-purpose",
-   "task": "[test] Remake m05, the habits (sonnet, medium)",
-   "model": "sonnet",
-   "started": "2026-12-28T05:51:23.467Z",
-   "seconds": null,
-   "finished": "2026-12-28T05:52:22.510000+00:00"
   }
  ],
  "queue": {
@@ -164,7 +164,7 @@
    "of": 3,
    "read_at": "2026-12-28T01:11:43.455310-05:00"
   },
-  "read_at": "2026-12-28T06:43:00+00:00",
+  "read_at": "2026-12-28T06:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -262,7 +262,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T01:43:00-05:00",
+  "at": "2026-12-28T01:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -391,12 +391,12 @@
     "task": "T-14196"
    },
    {
-    "w": "Idris",
-    "k": "review",
+    "w": "Pernille",
+    "k": "build",
     "t": "Make a QR code from a link",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-28T06:20:41.980Z",
+    "at": "2026-12-28T06:43:58.328Z",
     "o": "c",
     "task": "T-14114"
    }
@@ -558,22 +558,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T06:43:09Z",
+  "at": "2026-12-28T06:46:23Z",
   "s": {
+   "T-13568": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-14054": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-5262": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-12698": [
     "testq",
     "1st for a Simulator",
-    1798438989158
+    1798439003215
    ],
    "T-8083": [
     "merged",
@@ -595,16 +595,16 @@
    ]
   },
   "nm": {
+   "T-13568": "Let the study shelf open the new page",
    "T-14054": "Remove a thin line beside moving patterns",
-   "T-5262": "Trim step 9, merge checks agree on every run",
    "T-12698": "Open an AI chat on a Home Screen layout",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-14149": "Remove the dark box around moving patterns",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
+   "T-13568": "Idris",
    "T-14054": "Idris",
-   "T-5262": "Odalys",
    "T-12698": "Idris",
    "T-8083": "Idris",
    "T-14149": "Idris",
@@ -624,7 +624,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T06:43:09Z",
+  "at": "2026-12-28T06:46:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -642,7 +642,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2551
+    "parked": 2554
    },
    "cur": [],
    "ld": [
@@ -652,8 +652,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T06:43:20Z",
-    "ld": 3.42,
+    "at": "2026-12-28T06:46:08Z",
+    "ld": 4.09,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -669,16 +669,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T06:41:38Z",
-    "ld": 11.51,
+    "at": "2026-12-28T06:44:54Z",
+    "ld": 12.87,
     "c": 12,
-    "sb": 1,
+    "sb": 3,
     "dk": [
-     292.7,
+     293.1,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -709,15 +711,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T06:43:09+00:00"
+   "at": "2026-12-28T06:46:51+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T06:43:09+00:00"
+   "at": "2026-12-28T06:46:51+00:00"
   }
  },
  "fw": {
-  "at": 1798440075,
+  "at": 1798440348,
   "s": [
    [
     "main",
@@ -800,7 +802,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -840,8 +842,8 @@
    [
     "main",
     "T-14114/Pernille",
-    "review",
-    1798438549,
+    "building",
+    1798440256,
     [],
     0,
     0
@@ -871,7 +873,7 @@
     1798438078,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -898,7 +900,7 @@
     1798436886,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -965,7 +967,7 @@
   ],
   "mh": [
    1,
-   1798439640,
+   1798440256,
    0
   ],
   "pr": 1,
@@ -1062,12 +1064,17 @@
     "T-13800",
     1798439101,
     0
+   ],
+   [
+    "T-13700",
+    1798440138,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798440189,
+  "at": 1798440383,
   "n": 5,
   "j": [
    [
@@ -1084,9 +1091,15 @@
    ],
    [
     "T-14205",
+    2,
+    2,
+    1798440242
+   ],
+   [
+    "T-10021",
     0,
     null,
-    1798440102
+    1798440273
    ]
   ],
   "wn": 1
@@ -1169,10 +1182,10 @@
   "main": 7,
   "lanes": 5,
   "total": 12,
-  "at": "1:43 AM",
+  "at": "1:47 AM",
   "why": "",
-  "at_iso": "2026-12-28T06:43:00+00:00",
+  "at_iso": "2026-12-28T06:47:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:47 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T13:48:16.509009+00:00",
+ "at": "2026-12-28T13:51:39.907865+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 18287,
+   "seconds": 18491,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 12154,
+   "seconds": 12357,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-12741, Dice moves in the Builder too (opus, high)",
    "model": "opus",
    "started": "2026-12-28T11:51:12.118Z",
-   "seconds": 7024,
+   "seconds": 7227,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14140, five mends from two readings (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:47:50.081Z",
-   "seconds": 3626,
+   "seconds": 3829,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14314, a new widget's Builder that freezes (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:11:51.384Z",
-   "seconds": 2185,
+   "seconds": 2388,
    "finished": null,
    "effort": "high"
   },
@@ -67,12 +67,21 @@
    "task": "[build] T-14204, onto the thirty looks (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:34:09.244Z",
-   "seconds": 847,
+   "seconds": 1050,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14335, put Pillow into the app (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T13:50:13.069Z",
+   "seconds": 86,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Pernille x3",
+ "who": "Idris x3, Pernille x4",
  "recent": [
   {
    "name": "idris",
@@ -110,7 +119,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 674,
+  "runnable_count": 676,
   "blocked_count": 21
  },
  "meter": {
@@ -156,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-28T08:32:16.198655-05:00"
   },
-  "read_at": "2026-12-28T13:48:00+00:00",
+  "read_at": "2026-12-28T13:51:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -231,7 +240,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T08:48:00-05:00",
+  "at": "2026-12-28T08:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -359,6 +368,16 @@
     "at": "2026-12-28T13:34:09.244Z",
     "o": "c",
     "task": "T-14204"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Put Pillow into the app",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T13:50:13.069Z",
+    "o": "c",
+    "task": "T-14335"
    }
   ],
   "src": "plan",
@@ -444,7 +463,7 @@
    }
   ],
   "count": {
-   "next": 674,
+   "next": 676,
    "wait": 0,
    "blocked": 21,
    "you": 13
@@ -518,12 +537,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T13:48:16Z",
+  "at": "2026-12-28T13:51:17Z",
   "s": {
    "T-8083": [
     "mergeq",
     "1st to merge",
-    1798465396509
+    1798465397697
    ],
    "T-12741": [
     "mergetest",
@@ -538,7 +557,7 @@
    "T-14186": [
     "testq",
     "1st for a Simulator",
-    1798464976509
+    1798464977697
    ],
    "T-14314": [
     "merged",
@@ -582,7 +601,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T13:48:16Z",
+  "at": "2026-12-28T13:51:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -595,12 +614,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 5,
+    "inline": 8,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3538
+    "parked": 3541
    },
    "cur": [],
    "ld": [
@@ -610,12 +629,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T13:47:58Z",
-    "ld": 4.28,
+    "at": "2026-12-28T13:50:45Z",
+    "ld": 5.22,
     "c": 8,
     "sb": 0,
     "dk": [
-     15.9,
+     15.2,
      228.3
     ],
     "ss": [
@@ -667,15 +686,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T13:48:16+00:00"
+   "at": "2026-12-28T13:51:39+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-28T13:48:16+00:00"
+   "at": "2026-12-28T13:51:17+00:00"
   }
  },
  "fw": {
-  "at": 1798465690,
+  "at": 1798465824,
   "s": [
    [
     "main",
@@ -1033,7 +1052,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798465696,
+  "at": 1798465877,
   "n": 5,
   "j": [
    [
@@ -1070,8 +1089,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 8:46 AM Message on GitHub",
-   "at": "2026-12-28T08:48:28-05:00"
+   "t": "Inbox \u2013 Jeremy's 8:49 AM Message on GitHub",
+   "at": "2026-12-28T08:50:33-05:00"
   },
   {
    "w": "Operator",
@@ -1102,19 +1121,29 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T13:37:34Z",
-  "seconds": 5.0
+  "sent": "2026-12-28T13:46:07Z",
+  "seconds": 194.0
  },
  "inbox": [
   {
-   "id": "c8152289511",
+   "id": "c8152387267",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "Do we have current plans to note..."
+   "title": "Company, 8:44 AM ET Gallery update,..."
+  },
+  {
+   "id": "c8152396115",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "What are the pros and cons of adding..."
   }
  ],
  "trimmed": [
@@ -1132,13 +1161,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 3,
-  "total": 9,
-  "at": "8:48 AM",
+  "total": 10,
+  "at": "8:51 AM",
   "why": "",
-  "at_iso": "2026-12-28T13:48:00+00:00",
+  "at_iso": "2026-12-28T13:51:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:48 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:51 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T05:49:11.947669+00:00",
+ "at": "2026-12-28T05:52:21.077947+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -11,19 +11,7 @@
    "restarts": 0,
    "last_handoff": null
   },
-  "flow": [
-   {
-    "t": "T-13800",
-    "name": "Fix a MacBook test job that failed",
-    "w": "Odalys",
-    "steps": [
-     {
-      "s": "testq",
-      "at": 1798419787
-     }
-    ]
-   }
-  ],
+  "flow": [],
   "done": [],
   "landed": 0,
   "failed": 0
@@ -34,7 +22,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 26957,
+   "seconds": 27146,
    "finished": null,
    "effort": "high"
   },
@@ -43,16 +31,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 19634,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14204, describe every function in plain words (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T02:29:19.224Z",
-   "seconds": 11992,
+   "seconds": 19823,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +40,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 7629,
+   "seconds": 7818,
    "finished": null,
    "effort": "high"
   },
@@ -70,94 +49,76 @@
    "task": "[build] T-13208, right time on the looks' Gallery tiles (opus, high)",
    "model": "opus",
    "started": "2026-12-28T04:15:38.346Z",
-   "seconds": 5613,
+   "seconds": 5802,
    "finished": null
-  },
-  {
-   "name": "general-purpose",
-   "task": "[test] Remake m01, the date (sonnet, medium)",
-   "model": "sonnet",
-   "started": "2026-12-28T05:48:25.613Z",
-   "seconds": 46,
-   "finished": null,
-   "effort": "medium"
-  },
-  {
-   "name": "general-purpose",
-   "task": "[test] Remake m02, the date (sonnet, medium)",
-   "model": "sonnet",
-   "started": "2026-12-28T05:48:29.695Z",
-   "seconds": 42,
-   "finished": null,
-   "effort": "medium"
-  },
-  {
-   "name": "general-purpose",
-   "task": "[test] Remake m03, the calendar (sonnet, medium)",
-   "model": "sonnet",
-   "started": "2026-12-28T05:48:33.616Z",
-   "seconds": 38,
-   "finished": null,
-   "effort": "medium"
-  },
-  {
-   "name": "general-purpose",
-   "task": "[test] Remake m04, the calendar (sonnet, medium)",
-   "model": "sonnet",
-   "started": "2026-12-28T05:48:37.581Z",
-   "seconds": 34,
-   "finished": null,
-   "effort": "medium"
   },
   {
    "name": "idris",
    "task": "[build] T-14205, the switch for Python in the Builder (opus, high)",
    "model": "opus",
    "started": "2026-12-28T05:48:56.866Z",
-   "seconds": 15,
+   "seconds": 204,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "general-purpose",
+   "task": "[test] Remake m06, the habits (sonnet, medium)",
+   "model": "sonnet",
+   "started": "2026-12-28T05:51:28.166Z",
+   "seconds": 52,
+   "finished": null,
+   "effort": "medium"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14204, the words of every function's description (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T05:51:35.640Z",
+   "seconds": 45,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Idris x3, General-purpose x4",
+ "who": "Pernille x2, Idris x3, General-purpose, Maren",
  "recent": [
   {
-   "name": "maren",
-   "task": "[design] T-14140, the map's looks and words (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T05:21:22.749Z",
+   "name": "general-purpose",
+   "task": "[test] Remake m05, the habits (sonnet, medium)",
+   "model": "sonnet",
+   "started": "2026-12-28T05:51:23.467Z",
    "seconds": null,
-   "finished": "2026-12-28T05:44:10.929000+00:00"
+   "finished": "2026-12-28T05:52:22.510000+00:00"
   },
   {
    "name": "pernille",
-   "task": "[build] T-14140, the map, from its draft (opus, high)",
+   "task": "[build] T-14204, describe every function in plain words (opus, high)",
    "model": "opus",
-   "started": "2026-12-28T01:02:23.075Z",
+   "started": "2026-12-28T02:29:19.224Z",
    "seconds": null,
-   "finished": "2026-12-28T05:18:22.526000+00:00"
+   "finished": "2026-12-28T05:50:19.455000+00:00"
   },
   {
-   "name": "odalys",
-   "task": "[site] T-13700, Igniem and Amper design reports on the public site (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T04:24:08.674Z",
+   "name": "general-purpose",
+   "task": "[test] Remake m03, the calendar (sonnet, medium)",
+   "model": "sonnet",
+   "started": "2026-12-28T05:48:33.616Z",
    "seconds": null,
-   "finished": "2026-12-28T05:17:35.427000+00:00"
+   "finished": "2026-12-28T05:49:29.296000+00:00"
   },
   {
-   "name": "pernille",
-   "task": "[review] T-14195, second read of the shorter Layers rules (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T04:52:29.692Z",
+   "name": "general-purpose",
+   "task": "[test] Remake m04, the calendar (sonnet, medium)",
+   "model": "sonnet",
+   "started": "2026-12-28T05:48:37.581Z",
    "seconds": null,
-   "finished": "2026-12-28T05:02:03.160000+00:00"
+   "finished": "2026-12-28T05:49:22.945000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 670,
+  "runnable_count": 668,
   "blocked_count": 35
  },
  "meter": {
@@ -203,16 +164,12 @@
    "of": 3,
    "read_at": "2026-12-28T00:25:04.585719-05:00"
   },
-  "read_at": "2026-12-28T05:49:00+00:00",
+  "read_at": "2026-12-28T05:52:00+00:00",
   "running": [
    {
     "lane": "a",
     "task": "T-13800",
-    "w": "Operator",
-    "k": "fix",
     "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
     "at": "2026-12-28T00:02:29-05:00",
     "n": "Evan",
     "d": 1,
@@ -303,7 +260,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T00:49:00-05:00",
+  "at": "2026-12-28T00:52:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -340,11 +297,20 @@
   {
    "name": "General-purpose",
    "state": "running",
-   "task": "[test] Remake m01, the date (sonnet, medium)",
+   "task": "[test] Remake m06, the habits (sonnet, medium)",
    "model": "sonnet",
-   "since": "2026-12-28T05:48:25.613Z",
+   "since": "2026-12-28T05:51:28.166Z",
    "next": [],
    "effort": "medium"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14204, the words of every function's...",
+   "model": "opus",
+   "since": "2026-12-28T05:51:35.640Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Odalys",
@@ -366,14 +332,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -402,16 +360,6 @@
     "task": "T-12928"
    },
    {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Describe every function in plain words",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T02:29:19.224Z",
-    "o": "c",
-    "task": "T-14204"
-   },
-   {
     "w": "Idris",
     "k": "test",
     "t": "Remove the dark box around moving patterns",
@@ -431,31 +379,33 @@
     "task": "T-13208"
    },
    {
-    "w": "General-purpose",
-    "k": "test",
-    "t": "Remake m01, the date",
-    "m": "sonnet",
-    "e": "medium",
-    "at": "2026-12-28T05:48:25.613Z",
-    "o": "c"
+    "w": "Idris",
+    "k": "build",
+    "t": "Add a switch that shows Python in the Builder",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T05:48:56.866Z",
+    "o": "i",
+    "task": "T-14205"
    },
    {
     "w": "General-purpose",
     "k": "test",
-    "t": "Remake m02, the date",
+    "t": "Remake m06, the habits",
     "m": "sonnet",
     "e": "medium",
-    "at": "2026-12-28T05:48:29.695Z",
+    "at": "2026-12-28T05:51:28.166Z",
     "o": "c"
    },
    {
-    "w": "General-purpose",
-    "k": "test",
-    "t": "Remake m03, the calendar",
-    "m": "sonnet",
-    "e": "medium",
-    "at": "2026-12-28T05:48:33.616Z",
-    "o": "c"
+    "w": "Maren",
+    "k": "design",
+    "t": "Describe every function in plain words",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T05:51:35.640Z",
+    "o": "i",
+    "task": "T-14204"
    }
   ],
   "src": "plan",
@@ -525,23 +475,23 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-28T00:49:00-05:00"
+   },
+   {
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-28T00:49:00-05:00"
+   },
+   {
     "w": "Odalys",
     "t": "The design reports for the Igniem website and the Amper icon can be read on our public site,...",
     "at": "2026-12-28T00:35:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The new Gallery has a sentence at the foot of its front, \"Show me anything, any size.\", that...",
-    "at": "2026-12-28T00:12:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The Investors have the three measures they asked for: app changes a day are back to the good...",
-    "at": "2026-12-27T23:53:00-05:00"
    }
   ],
   "count": {
-   "next": 670,
+   "next": 668,
    "wait": 0,
    "blocked": 35,
    "you": 27
@@ -615,9 +565,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T05:48:40Z",
+  "at": "2026-12-28T05:52:21Z",
   "s": {
-   "T-12928": [
+   "T-10021": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -630,7 +580,7 @@
    "T-14054": [
     "testq",
     "1st for a Simulator",
-    1798436620260
+    1798436661077
    ],
    "T-14149": [
     "merged",
@@ -652,7 +602,7 @@
    ]
   },
   "nm": {
-   "T-12928": "Set the whole widget's look without a theme",
+   "T-10021": "Keep Altitude's heights and delete them with Location",
    "T-4433": "Let the Lock Screen refresh button take a tap",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-14149": "Remove the dark box around moving patterns",
@@ -660,7 +610,7 @@
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-12928": "Idris",
+   "T-10021": "Pernille",
    "T-4433": "Idris",
    "T-14054": "Idris",
    "T-14149": "Idris",
@@ -681,7 +631,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T05:48:40Z",
+  "at": "2026-12-28T05:52:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -699,7 +649,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2496
+    "parked": 2500
    },
    "cur": [],
    "ld": [
@@ -709,8 +659,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T05:48:48Z",
-    "ld": 4.49,
+    "at": "2026-12-28T05:51:47Z",
+    "ld": 4.07,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -726,17 +676,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T05:47:42Z",
-    "ld": 23.43,
+    "at": "2026-12-28T05:50:22Z",
+    "ld": 24.49,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     292.1,
+     292.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -768,15 +717,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T05:49:11+00:00"
+   "at": "2026-12-28T05:52:21+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T05:48:40+00:00"
+   "at": "2026-12-28T05:52:21+00:00"
   }
  },
  "fw": {
-  "at": 1798436884,
+  "at": 1798437135,
   "s": [
    [
     "main",
@@ -903,7 +852,7 @@
     1798409624,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -912,7 +861,7 @@
     1798417291,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -944,15 +893,24 @@
    [
     "main",
     "T-14204/Pernille",
+    "review",
+    1798437099,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-14205/Idris",
     "building",
-    1798424866,
+    1798436886,
     [],
     0,
     0
    ],
    [
     "a",
-    "T-13800/Operator",
+    "T-13800",
     "building",
     0,
     [],
@@ -998,7 +956,7 @@
   ],
   "mh": [
    1,
-   1798436769,
+   1798437099,
    0
   ],
   "pr": 1,
@@ -1085,12 +1043,17 @@
     "T-14195",
     1798436728,
     0
+   ],
+   [
+    "T-13700",
+    1798436936,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798436920,
+  "at": 1798437141,
   "n": 5,
   "j": [
    [
@@ -1100,16 +1063,16 @@
     1798435986
    ],
    [
-    "T-12928",
-    2,
-    1,
-    1798435986
-   ],
-   [
     "T-13208",
     2,
     0,
     1798436827
+   ],
+   [
+    "T-14114",
+    2,
+    1,
+    1798437022
    ]
   ],
   "wn": 0
@@ -1189,13 +1152,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 10,
+  "main": 7,
   "lanes": 5,
-  "total": 15,
-  "at": "12:49 AM",
+  "total": 12,
+  "at": "12:52 AM",
   "why": "",
-  "at_iso": "2026-12-28T05:49:00+00:00",
+  "at_iso": "2026-12-28T05:52:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:49 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:52 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T03:22:29.309764+00:00",
+ "at": "2026-12-28T03:25:33.972597+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 26070,
+   "seconds": 26255,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 24198,
+   "seconds": 24383,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 18154,
+   "seconds": 18339,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 10832,
+   "seconds": 11016,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14140, the map, from its draft (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 8406,
+   "seconds": 8590,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-10021, Altitude in Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:17:37.103Z",
-   "seconds": 3892,
+   "seconds": 4076,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[build] T-14204, describe every function in plain words (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:29:19.224Z",
-   "seconds": 3190,
+   "seconds": 3374,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +97,7 @@
    "task": "[review] T-14174, NumPy ready for the store build (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:32:37.764Z",
-   "seconds": 2991,
+   "seconds": 3176,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +106,7 @@
    "task": "[build] T-14195, shorten what Claude is told about Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:35:46.509Z",
-   "seconds": 2802,
+   "seconds": 2987,
    "finished": null,
    "effort": "high"
   },
@@ -115,7 +115,7 @@
    "task": "[review] T-13208, looks: read the mend since the full review (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:39:22.527Z",
-   "seconds": 2586,
+   "seconds": 2771,
    "finished": null,
    "effort": "high"
   }
@@ -158,8 +158,8 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 675,
-  "blocked_count": 35
+  "runnable_count": 671,
+  "blocked_count": 38
  },
  "meter": {
   "weekly": {
@@ -204,7 +204,7 @@
    "of": 3,
    "read_at": "2026-12-27T20:20:10.529253-05:00"
   },
-  "read_at": "2026-12-28T03:22:00+00:00",
+  "read_at": "2026-12-28T03:26:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -326,7 +326,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T22:22:00-05:00",
+  "at": "2026-12-27T22:26:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -545,6 +545,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The drawings and the four questions for Evan now say which reasons are real, show what a person...",
+    "at": "2026-12-27T22:24:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-27T22:12:00-05:00"
@@ -553,22 +558,21 @@
     "w": "Pernille",
     "t": "Storage, Distance and Steps are easier to change in Layers: each opens with one level less to go...",
     "at": "2026-12-27T21:47:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since...",
-    "at": "2026-12-27T21:37:00-05:00"
    }
   ],
   "count": {
-   "next": 675,
+   "next": 671,
    "wait": 0,
-   "blocked": 35,
-   "you": 27
+   "blocked": 38,
+   "you": 30
   },
   "fin": {
-   "n": 33,
+   "n": 34,
    "rows": [
+    [
+     "T-14203",
+     "Draw the Builder with Python..."
+    ],
     [
      "T-13008",
      "Remove empty layers from..."
@@ -588,10 +592,6 @@
     [
      "T-13827",
      "Add three missing texts to..."
-    ],
-    [
-     "T-13962",
-     "Hold AI goals until an..."
     ]
    ]
   }
@@ -635,7 +635,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T03:22:00Z",
+  "at": "2026-12-28T03:25:33Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -650,7 +650,7 @@
    "T-4433": [
     "testq",
     "1st for a Simulator",
-    1798427100063
+    1798427073972
    ],
    "T-14140": [
     "merged",
@@ -686,6 +686,7 @@
    "T-14140": "Pernille",
    "T-13894": "Idris",
    "T-8083": "Idris",
+   "T-14203": "Maren",
    "T-13008": "Pernille",
    "T-14148": "Wrenna",
    "T-14109": "Pernille",
@@ -696,12 +697,11 @@
    "T-13900": "Operator",
    "T-0543": "Idris",
    "T-13562": "Maren",
-   "T-4203": "Pernille",
-   "T-13973": "Idris"
+   "T-4203": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-28T03:22:00Z",
+  "at": "2026-12-28T03:25:33Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -719,7 +719,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2221
+    "parked": 2225
    },
    "cur": [],
    "ld": [
@@ -729,12 +729,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T03:21:44Z",
-    "ld": 4.9,
+    "at": "2026-12-28T03:25:55Z",
+    "ld": 4.71,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.2,
+     22.1,
      228.3
     ],
     "ss": [
@@ -788,15 +788,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T03:22:29+00:00"
+   "at": "2026-12-28T03:25:33+00:00"
   },
   "bl": {
-   "n": 35,
-   "at": "2026-12-28T03:22:29+00:00"
+   "n": 38,
+   "at": "2026-12-28T03:25:33+00:00"
   }
  },
  "fw": {
-  "at": 1798428069,
+  "at": 1798428326,
   "s": [
    [
     "main",
@@ -981,15 +981,6 @@
    ],
    [
     "main",
-    "T-14203/Maren",
-    "merging",
-    1798427444,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
     "T-14149/Idris",
     "held",
     1798424545,
@@ -1081,7 +1072,7 @@
   ],
   "mh": [
    1,
-   1798427444,
+   1798428301,
    0
   ],
   "pr": 1,
@@ -1098,6 +1089,11 @@
    null
   ],
   "m": [
+   [
+    "T-13787",
+    1798357077,
+    0
+   ],
    [
     "T-13557",
     1798357879,
@@ -1392,13 +1388,18 @@
     "T-13008",
     1798426003,
     0
+   ],
+   [
+    "T-14203",
+    1798428256,
+    0
    ]
   ],
   "x": null,
-  "mn": 68
+  "mn": 69
  },
  "ck": {
-  "at": 1798428120,
+  "at": 1798428333,
   "n": 5,
   "j": [
    [
@@ -1412,12 +1413,6 @@
     2,
     1,
     1798427289
-   ],
-   [
-    "T-14203",
-    2,
-    4,
-    1798427606
    ],
    [
     "T-13208",
@@ -1515,10 +1510,10 @@
   "main": 10,
   "lanes": 6,
   "total": 16,
-  "at": "10:22 PM",
+  "at": "10:26 PM",
   "why": "",
-  "at_iso": "2026-12-28T03:22:00+00:00",
+  "at_iso": "2026-12-28T03:26:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:26 PM ET</p></section>"
  }
 }

@@ -39,6 +39,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 
 - T-14114 a QR code from a link — built 12-27, minor 58; next: a reader, the merge, a scan off a real iPhone.
+- T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.
 - T-14140 the map a Shape can be — drafted 12-27 outside the repo; next: a copy (refused, T-7948), then five commits.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
 - T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
@@ -48,7 +49,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-13207 seven looks — built 12-27, never on a phone; next: a reader, T-14042's dark pictures, an Arabic reader for 07, the merge.
 - T-12833 the AI adds a Gallery widget — read 12-27 at dae70a6ea0, FIT, recorded; next: its first test run at that head, the merge.
 - T-14042 a look's own pictures — read again 12-27 at 589076b72d, FIT, recorded; next: the merge; my linked.py mend before T-9995.
-- T-13208 all thirty looks joined — looks-join, Odalys's findings mended 12-27; next: her second read, the merge, an iPhone.
+- T-13208 all thirty looks joined — looks-join, all findings mended 12-27; next: a short read of 3f210a4a75, the merge, an iPhone.
 - T-8083 a row's tap, then Find, hung the app — Find's mend, rebased, FIT, recorded 12-27 at 1ef3f8288f; next: the merge, a phone look.
 - T-13007 patterns at 30 a second — built and weighed on the phone 12-27; next: a reader, the merge.
 - T-14054 the thin line beside patterns — read 12-27 at e62000b20f, FIT, recorded; next: the merge, the iPhone SE look, Snowflake's memory.

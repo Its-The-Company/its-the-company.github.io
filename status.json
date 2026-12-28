@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T02:36:20.058083+00:00",
+ "at": "2026-12-28T02:38:58.497149+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 23301,
+   "seconds": 23460,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 21429,
+   "seconds": 21587,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 15385,
+   "seconds": 15543,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 8062,
+   "seconds": 8221,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14140, the map, from its draft (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 5636,
+   "seconds": 5795,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-10021, Altitude in Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:17:37.103Z",
-   "seconds": 1122,
+   "seconds": 1281,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[design] T-14203, draw the Builder with Python hidden (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:22:47.383Z",
-   "seconds": 812,
+   "seconds": 971,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +97,7 @@
    "task": "[build] T-14204, describe every function in plain words (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:29:19.224Z",
-   "seconds": 420,
+   "seconds": 579,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +106,7 @@
    "task": "[review] T-14174, NumPy ready for the store build (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:32:37.764Z",
-   "seconds": 222,
+   "seconds": 380,
    "finished": null,
    "effort": "high"
   },
@@ -115,7 +115,7 @@
    "task": "[build] T-14195, shorten what Claude is told about Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:35:46.509Z",
-   "seconds": 33,
+   "seconds": 191,
    "finished": null,
    "effort": "high"
   }
@@ -158,7 +158,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 676,
+  "runnable_count": 675,
   "blocked_count": 35
  },
  "meter": {
@@ -204,7 +204,7 @@
    "of": 3,
    "read_at": "2026-12-27T20:20:10.529253-05:00"
   },
-  "read_at": "2026-12-28T02:36:00+00:00",
+  "read_at": "2026-12-28T02:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -326,7 +326,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T21:36:00-05:00",
+  "at": "2026-12-27T21:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -547,6 +547,11 @@
   "done": [
    {
     "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-27T21:37:00-05:00"
+   },
+   {
+    "w": "Operator",
     "t": "Guard refusals per day stayed within its limit of 16.92 refusals for a full day, so the...",
     "at": "2026-12-27T21:11:00-05:00"
    },
@@ -554,15 +559,10 @@
     "w": "Wrenna+odalys",
     "t": "we compared ten widgets that Claude made in Layers and as Python views, and the Edit with AI...",
     "at": "2026-12-27T21:09:00-05:00"
-   },
-   {
-    "w": "Pernille+idris",
-    "t": "a widget's drawing now gets the time in the phone's own time zone, so a counter keeps its count...",
-    "at": "2026-12-27T21:09:00-05:00"
    }
   ],
   "count": {
-   "next": 676,
+   "next": 675,
    "wait": 0,
    "blocked": 35,
    "you": 27
@@ -636,7 +636,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T02:36:20Z",
+  "at": "2026-12-28T02:38:02Z",
   "s": {
    "T-13008": [
     "mergetest",
@@ -651,12 +651,12 @@
    "T-12827": [
     "testq",
     "1st for a Simulator",
-    1798424360058
+    1798424282157
    ],
    "T-13569": [
     "testq",
     "2nd for a Simulator",
-    1798425140058
+    1798425122157
    ],
    "T-14140": [
     "merged",
@@ -709,7 +709,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T02:36:20Z",
+  "at": "2026-12-28T02:38:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -727,7 +727,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2175
+    "parked": 2177
    },
    "cur": [],
    "ld": [
@@ -737,12 +737,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T02:35:50Z",
-    "ld": 2.25,
+    "at": "2026-12-28T02:38:36Z",
+    "ld": 3.34,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.3,
+     23.2,
      228.3
     ],
     "ss": [
@@ -774,7 +774,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T02:27:14+00:00",
+   "counted": "2026-12-28T02:37:27+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -792,15 +792,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T02:36:20+00:00"
+   "at": "2026-12-28T02:38:58+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T02:36:20+00:00"
+   "at": "2026-12-28T02:38:02+00:00"
   }
  },
  "fw": {
-  "at": 1798425305,
+  "at": 1798425473,
   "s": [
    [
     "main",
@@ -1396,7 +1396,7 @@
   "mn": 67
  },
  "ck": {
-  "at": 1798425380,
+  "at": 1798425482,
   "n": 5,
   "j": [
    [
@@ -1513,10 +1513,10 @@
   "main": 10,
   "lanes": 6,
   "total": 16,
-  "at": "9:36 PM",
+  "at": "9:39 PM",
   "why": "",
-  "at_iso": "2026-12-28T02:36:00+00:00",
+  "at_iso": "2026-12-28T02:39:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>16</b> agents running now</p><p class=\"an-sub\">Main session 10, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:39 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T18:51:17.136903+00:00",
+ "at": "2026-12-28T18:54:21.491327+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 2102,
+   "seconds": 2287,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14135 picture from data",
    "model": "opus",
    "started": "2026-12-28T18:16:21.097Z",
-   "seconds": 2096,
+   "seconds": 2280,
    "finished": null,
    "effort": "high"
   },
@@ -61,22 +61,30 @@
    "task": "[design] T-14367 last ten Pages plan",
    "model": "opus",
    "started": "2026-12-28T18:40:26.991Z",
-   "seconds": 650,
+   "seconds": 834,
    "finished": null,
    "effort": "high"
   },
   {
    "name": "pernille",
-   "task": "[review] T-14360 freeze mend reading",
+   "task": "[build] T-14335 Pillow joined with main",
    "model": "opus",
-   "started": "2026-12-28T18:48:46.440Z",
-   "seconds": 150,
+   "started": "2026-12-28T18:53:00.062Z",
+   "seconds": 81,
    "finished": null,
    "effort": "high"
   }
  ],
  "who": "Idris, Pernille x2, Maren",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-14360 freeze mend reading",
+   "model": "opus",
+   "started": "2026-12-28T18:48:46.440Z",
+   "seconds": null,
+   "finished": "2026-12-28T18:51:48.112000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14335 last text and record",
@@ -100,14 +108,6 @@
    "started": "2026-12-28T18:22:21.113Z",
    "seconds": null,
    "finished": "2026-12-28T18:36:44.641000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14204 record after merge rebase",
-   "model": "opus",
-   "started": "2026-12-28T18:34:33.664Z",
-   "seconds": null,
-   "finished": "2026-12-28T18:36:32.909000+00:00"
   }
  ],
  "queue": {
@@ -159,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-28T13:37:03.114978-05:00"
   },
-  "read_at": "2026-12-28T18:51:00+00:00",
+  "read_at": "2026-12-28T18:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -263,7 +263,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T13:51:00-05:00",
+  "at": "2026-12-28T13:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -365,13 +365,13 @@
    },
    {
     "w": "Pernille",
-    "k": "review",
-    "t": "Refresh widgets after the project lock is let go",
+    "k": "build",
+    "t": "Put Pillow into the app",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-28T18:48:46.440Z",
+    "at": "2026-12-28T18:53:00.062Z",
     "o": "c",
-    "task": "T-14360"
+    "task": "T-14335"
    }
   ],
   "src": "plan",
@@ -515,17 +515,23 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T18:51:17Z",
+  "at": "2026-12-28T18:53:53Z",
   "s": {
    "T-14309": [
     "mergeq",
     "1st to merge",
-    1798482977136
+    1798482953484
    ],
    "T-11805": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-14335": [
+    "merged",
+    "on main 12:57 PM ET",
+    1798480629000,
+    "Pernille"
    ],
    "T-13214": [
     "merged",
@@ -549,6 +555,7 @@
   "nm": {
    "T-14309": "Fix a MacBook test job that failed",
    "T-11805": "Show Follows lines for colours, choices and switches",
+   "T-14335": "Put Pillow into the app",
    "T-13214": "Build the crayon, cut-out, sweets and silver looks",
    "T-14135": "Take an Image's picture from the data",
    "T-13894": "Make every widget possible in the Builder"
@@ -556,6 +563,7 @@
   "wk": {
    "T-14309": "Operator",
    "T-11805": "Idris",
+   "T-14335": "Pernille",
    "T-13214": "Pernille",
    "T-14135": "Pernille",
    "T-13894": "Idris",
@@ -564,7 +572,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T18:51:17Z",
+  "at": "2026-12-28T18:53:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -577,12 +585,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3841
+    "parked": 3844
    },
    "cur": [],
    "ld": [
@@ -592,12 +600,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T18:50:51Z",
-    "ld": 7.39,
+    "at": "2026-12-28T18:53:57Z",
+    "ld": 6.59,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.9,
+     20.3,
      228.3
     ],
     "ss": [
@@ -650,15 +658,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T18:51:17+00:00"
+   "at": "2026-12-28T18:54:21+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T18:51:17+00:00"
+   "at": "2026-12-28T18:53:53+00:00"
   }
  },
  "fw": {
-  "at": 1798483801,
+  "at": 1798483925,
   "s": [
    [
     "main",
@@ -862,33 +870,33 @@
     "a",
     "T-14300/Pernille",
     "building",
-    0,
+    1798480063,
     [
      [
       "T-7548",
       1,
-      0,
+      1798480063,
       1,
       0
      ],
      [
       "T-14380",
       1,
-      0,
+      1798480063,
       1,
       0
      ],
      [
       "T-14335",
       1,
-      0,
+      1798480063,
       1,
       0
      ],
      [
       "T-14186",
       1,
-      0,
+      1798480063,
       1,
       0
      ]
@@ -1210,7 +1218,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798483877,
+  "at": 1798484033,
   "n": 5,
   "j": [
    [
@@ -1236,9 +1244,15 @@
     0,
     null,
     1798483623
+   ],
+   [
+    "T-14360",
+    0,
+    null,
+    1798484014
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1248,7 +1262,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-28T13:24:55-05:00"
+   "at": "2026-12-28T13:54:21-05:00"
   },
   {
    "w": "Operator",
@@ -1297,8 +1311,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T18:22:55Z",
-  "seconds": 117.0
+  "sent": "2026-12-28T18:52:00Z",
+  "seconds": 139.0
  },
  "inbox": [],
  "trimmed": [
@@ -1317,10 +1331,10 @@
   "main": 4,
   "lanes": 5,
   "total": 9,
-  "at": "1:51 PM",
+  "at": "1:54 PM",
   "why": "",
-  "at_iso": "2026-12-28T18:51:00+00:00",
+  "at_iso": "2026-12-28T18:54:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:51 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:54 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T13:26:13.434869+00:00",
+ "at": "2026-12-28T13:29:37.793921+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 16964,
+   "seconds": 17168,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 10831,
+   "seconds": 11035,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-12741, Dice moves in the Builder too (opus, high)",
    "model": "opus",
    "started": "2026-12-28T11:51:12.118Z",
-   "seconds": 5701,
+   "seconds": 5905,
    "finished": null,
    "effort": "high"
   },
@@ -49,16 +49,7 @@
    "task": "[build] T-14140, five mends from two readings (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:47:50.081Z",
-   "seconds": 2303,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14204, fourth reading of the mend (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T13:03:14.272Z",
-   "seconds": 1379,
+   "seconds": 2507,
    "finished": null,
    "effort": "high"
   },
@@ -67,13 +58,21 @@
    "task": "[build] T-14314, a new widget's Builder that freezes (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:11:51.384Z",
-   "seconds": 862,
+   "seconds": 1066,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille x2",
+ "who": "Idris x3, Pernille x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14204, fourth reading of the mend (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T13:03:14.272Z",
+   "seconds": null,
+   "finished": "2026-12-28T13:29:36.183000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14204, three gaps the third reading found (opus, high)",
@@ -97,14 +96,6 @@
    "started": "2026-12-28T12:35:30.043Z",
    "seconds": null,
    "finished": "2026-12-28T12:46:28.187000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13208, looks tests under their time limit (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T10:05:11.670Z",
-   "seconds": null,
-   "finished": "2026-12-28T12:45:34.997000+00:00"
   }
  ],
  "queue": {
@@ -116,10 +107,10 @@
  "meter": {
   "weekly": {
    "pct": 33.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-28T08:00:02.317663-05:00",
-   "source": "usage",
+   "read_at": "2026-12-28T08:27:40.760907-05:00",
+   "source": "live",
    "left": 67.0,
    "left_words": "of your weekly allowance left"
   },
@@ -130,7 +121,7 @@
    "read_at": "2026-12-28T08:00:02.317663-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-28T08:00:02.317663-05:00"
+  "read_at": "2026-12-28T08:27:40.760907-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -156,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-28T07:52:30.706941-05:00"
   },
-  "read_at": "2026-12-28T13:26:00+00:00",
+  "read_at": "2026-12-28T13:29:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -242,7 +233,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T08:26:00-05:00",
+  "at": "2026-12-28T08:29:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -350,16 +341,6 @@
     "at": "2026-12-28T12:47:50.081Z",
     "o": "c",
     "task": "T-14140"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Describe every function in plain words",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T13:03:14.272Z",
-    "o": "c",
-    "task": "T-14204"
    },
    {
     "w": "Idris",
@@ -529,7 +510,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T13:26:13Z",
+  "at": "2026-12-28T13:29:09Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -544,7 +525,7 @@
    "T-14186": [
     "testq",
     "1st for a Simulator",
-    1798463173434
+    1798463169166
    ],
    "T-14314": [
     "merged",
@@ -594,7 +575,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T13:26:13Z",
+  "at": "2026-12-28T13:29:09Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -612,7 +593,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3418
+    "parked": 3421
    },
    "cur": [],
    "ld": [
@@ -622,8 +603,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T13:25:56Z",
-    "ld": 3.55,
+    "at": "2026-12-28T13:28:36Z",
+    "ld": 3.08,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -637,16 +618,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-28T13:21:35Z",
-    "ld": 11.32,
+    "at": "2026-12-28T13:27:47Z",
+    "ld": 6.07,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
      281.4,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-3"
     ]
    }
@@ -678,15 +658,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T13:26:13+00:00"
+   "at": "2026-12-28T13:29:37+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-28T13:26:13+00:00"
+   "at": "2026-12-28T13:29:09+00:00"
   }
  },
  "fw": {
-  "at": 1798464295,
+  "at": 1798464487,
   "s": [
    [
     "main",
@@ -822,7 +802,7 @@
     1798462994,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1121,29 +1101,29 @@
   "x": null
  },
  "ck": {
-  "at": 1798464373,
+  "at": 1798464549,
   "n": 5,
   "j": [
    [
-    "T-12386",
-    2,
-    2,
-    1798461444
-   ],
-   [
-    "T-14204",
+    "T-13222",
     2,
     0,
-    1798463924
+    1798464468
    ],
    [
-    "T-13222",
+    "T-13565",
     0,
     null,
-    1798463948
+    1798464490
+   ],
+   [
+    "T-12741",
+    0,
+    null,
+    1798464536
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1153,7 +1133,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-28T08:20:03-05:00"
+   "at": "2026-12-28T08:27:42-05:00"
   },
   {
    "w": "Operator",
@@ -1193,28 +1173,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T13:18:45Z",
-  "seconds": 76.0
+  "sent": "2026-12-28T13:23:01Z",
+  "seconds": 279.0
  },
- "inbox": [
-  {
-   "id": "c8151683071",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Brotli has a 1.2.1 version that\u2019s a..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1223,13 +1191,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 4,
-  "total": 10,
-  "at": "8:26 AM",
+  "total": 9,
+  "at": "8:29 AM",
   "why": "",
-  "at_iso": "2026-12-28T13:26:00+00:00",
+  "at_iso": "2026-12-28T13:29:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:26 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:29 AM ET</p></section>"
  }
 }

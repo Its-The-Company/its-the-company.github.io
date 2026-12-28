@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T18:48:08.238493+00:00",
+ "at": "2026-12-28T18:51:17.136903+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -40,19 +40,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[build] T-14360 planted red for freeze mend",
-   "model": "opus",
-   "started": "2026-12-28T18:16:08.129Z",
-   "seconds": 1920,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 1914,
+   "seconds": 2102,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +52,7 @@
    "task": "[build] T-14135 picture from data",
    "model": "opus",
    "started": "2026-12-28T18:16:21.097Z",
-   "seconds": 1907,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14335 last text and record",
-   "model": "opus",
-   "started": "2026-12-28T18:37:28.836Z",
-   "seconds": 639,
+   "seconds": 2096,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +61,38 @@
    "task": "[design] T-14367 last ten Pages plan",
    "model": "opus",
    "started": "2026-12-28T18:40:26.991Z",
-   "seconds": 461,
+   "seconds": 650,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-14360 freeze mend reading",
+   "model": "opus",
+   "started": "2026-12-28T18:48:46.440Z",
+   "seconds": 150,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Pernille, Maren",
+ "who": "Idris, Pernille x2, Maren",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14335 last text and record",
+   "model": "opus",
+   "started": "2026-12-28T18:37:28.836Z",
+   "seconds": null,
+   "finished": "2026-12-28T18:50:29.320000+00:00"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-14360 planted red for freeze mend",
+   "model": "opus",
+   "started": "2026-12-28T18:16:08.129Z",
+   "seconds": null,
+   "finished": "2026-12-28T18:48:22.982000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14335 ruling into ADR-003",
@@ -101,22 +108,6 @@
    "started": "2026-12-28T18:34:33.664Z",
    "seconds": null,
    "finished": "2026-12-28T18:36:32.909000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14353 last commit and record",
-   "model": "opus",
-   "started": "2026-12-28T18:26:00.076Z",
-   "seconds": null,
-   "finished": "2026-12-28T18:35:21.500000+00:00"
-  },
-  {
-   "name": "wrenna",
-   "task": "[build] T-14387 age rating sheet decided",
-   "model": "opus",
-   "started": "2026-12-28T18:22:28.509Z",
-   "seconds": null,
-   "finished": "2026-12-28T18:30:50.516000+00:00"
   }
  ],
  "queue": {
@@ -168,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-28T13:37:03.114978-05:00"
   },
-  "read_at": "2026-12-28T18:48:00+00:00",
+  "read_at": "2026-12-28T18:51:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -272,7 +263,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T13:48:00-05:00",
+  "at": "2026-12-28T13:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -291,9 +282,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[build] T-14360 planted red for freeze mend",
+   "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
-   "since": "2026-12-28T18:16:08.129Z",
+   "since": "2026-12-28T18:16:14.156Z",
    "next": [],
    "effort": "high"
   },
@@ -345,16 +336,6 @@
    {
     "w": "Idris",
     "k": "build",
-    "t": "Refresh widgets after the project lock is let go",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:16:08.129Z",
-    "o": "c",
-    "task": "T-14360"
-   },
-   {
-    "w": "Idris",
-    "k": "build",
     "t": "Name the rows in Edit Widget for people",
     "m": "opus",
     "e": "high",
@@ -373,16 +354,6 @@
     "task": "T-14135"
    },
    {
-    "w": "Idris",
-    "k": "review",
-    "t": "Put Pillow into the app",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:37:28.836Z",
-    "o": "c",
-    "task": "T-14335"
-   },
-   {
     "w": "Maren",
     "k": "design",
     "t": "Plan the Pages parts nothing covers yet",
@@ -391,6 +362,16 @@
     "at": "2026-12-28T18:40:26.991Z",
     "o": "c",
     "task": "T-14367"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Refresh widgets after the project lock is let go",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T18:48:46.440Z",
+    "o": "c",
+    "task": "T-14360"
    }
   ],
   "src": "plan",
@@ -534,23 +515,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T18:48:08Z",
+  "at": "2026-12-28T18:51:17Z",
   "s": {
    "T-14309": [
     "mergeq",
     "1st to merge",
-    1798482968238
+    1798482977136
    ],
    "T-11805": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
-   ],
-   "T-14335": [
-    "merged",
-    "on main 12:57 PM ET",
-    1798480629000,
-    "Pernille"
    ],
    "T-13214": [
     "merged",
@@ -574,7 +549,6 @@
   "nm": {
    "T-14309": "Fix a MacBook test job that failed",
    "T-11805": "Show Follows lines for colours, choices and switches",
-   "T-14335": "Put Pillow into the app",
    "T-13214": "Build the crayon, cut-out, sweets and silver looks",
    "T-14135": "Take an Image's picture from the data",
    "T-13894": "Make every widget possible in the Builder"
@@ -582,7 +556,6 @@
   "wk": {
    "T-14309": "Operator",
    "T-11805": "Idris",
-   "T-14335": "Pernille",
    "T-13214": "Pernille",
    "T-14135": "Pernille",
    "T-13894": "Idris",
@@ -591,7 +564,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T18:48:08Z",
+  "at": "2026-12-28T18:51:17Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -604,12 +577,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 15,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3838
+    "parked": 3841
    },
    "cur": [],
    "ld": [
@@ -619,8 +592,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T18:48:11Z",
-    "ld": 7.19,
+    "at": "2026-12-28T18:50:51Z",
+    "ld": 7.39,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -677,15 +650,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T18:48:08+00:00"
+   "at": "2026-12-28T18:51:17+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T18:48:08+00:00"
+   "at": "2026-12-28T18:51:17+00:00"
   }
  },
  "fw": {
-  "at": 1798483670,
+  "at": 1798483801,
   "s": [
    [
     "main",
@@ -794,6 +767,15 @@
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-14360/Pernille",
+    "review",
+    1798483713,
+    [],
+    0,
+    1
    ],
    [
     "a",
@@ -926,7 +908,7 @@
   ],
   "mh": [
    1,
-   1798483148,
+   1798483713,
    0
   ],
   "pr": 1,
@@ -1228,7 +1210,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798483688,
+  "at": 1798483877,
   "n": 5,
   "j": [
    [
@@ -1332,13 +1314,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 5,
-  "total": 10,
-  "at": "1:48 PM",
+  "total": 9,
+  "at": "1:51 PM",
   "why": "",
-  "at_iso": "2026-12-28T18:48:00+00:00",
+  "at_iso": "2026-12-28T18:51:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:51 PM ET</p></section>"
  }
 }

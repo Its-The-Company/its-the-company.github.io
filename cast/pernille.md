@@ -38,15 +38,17 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-13225 real data in the study's widgets — batch 2 built 12-28, bf6d7213bf, 19 of 25 read something real; next: a reader, the merge, a look.
+- T-12845 matplotlib for iPhone, the try — 12-28, no build, 17 to 33 hours (estimate); next: the Investors' answer.
 - T-14360 iOS asked after the lock — read 12-28 at 2a5afd305b, FIT, recorded; next: the merge (first to compile the join), an iPhone.
-- T-14135 an Image's picture from the data — built 12-28, no app test run; next: ai-words item 1, the app run, a reader, the merge.
+- T-14135 an Image's picture from the data — built 12-28, 6a7a8f23fa, MacBook green, seen; next: a reader, the merge (digest file clashes), an iPhone.
 - T-14353 the AI on the 5.6 models — read again 12-28 at 083f1dbf78, FIT, recorded; next: the merge (first to compile the join), real requests.
 - T-14314 the Builder still after Create — read 12-28 at 25c0438717, FIT, recorded; next: the merge, the cause proved on a phone.
 - T-13222 Edit Widget's rows — read 12-28 at 09f484b662, FIT; next: #681's answer, the merge, a kept pick seen.
 - T-14347 a Gallery widget by a wish — read 12-28 at 277cd42a2d, FIT, recorded; next: the merge; the app-wide chat's own line, a real try.
 - T-14287 Edit with AI knows the libraries — mended 12-28, 23a8296a6c; next: Idris's short read, the merge.
 - T-12741 the Builder's Test plays its own tap — read 12-28 at 4adda6a347, FIT, recorded; next: the merge, a Flip in Test seen.
-- T-14335 Pillow in the app — 8e2fd874c4, 12-28, Ines's four pieces in ADR-003; next: Idris's short read, the record, the merge.
+- T-14335 Pillow in the app — 10c92153d3, 12-28, joined with main, its `ai` line in; next: Idris's short read, the record, the merge.
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
@@ -55,7 +57,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.
 - T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.
-- T-14140 the map a Shape can be — fourth mend 12-28, b1655e3d66; next: a short read, T-9934 on main, the rebase as minor 60, the merge, an iPhone.
+- T-14140 the map a Shape can be — settled on main 12-28 as minor 60, e9a0006d0d; next: a reader (not Maren), the record, the merge, an iPhone.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.
 - T-13008 one-layer columns out — built 12-27, trees equal, no pictures taken; next: a reader, the merge, a phone look.
 - T-14186 the clock when the zone changes — seen on the iPhone SE 12-28, 4ce621e640; next: a reader, the merge; no redraw at the change.

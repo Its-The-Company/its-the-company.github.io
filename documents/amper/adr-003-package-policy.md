@@ -63,7 +63,8 @@ This is the table `tools/pkg_stage.py` enforces (`FAMILIES`). An id maps to a fa
 | 0BSD | 0BSD | any package, file or linked library | Chair line 2026-12-24, ruling 3 |
 | CC0-1.0 | CC0-1.0 | code only, never art, fonts or sound; nothing relied on about patents | The same |
 | Unicode-3.0 | Unicode | **icalendar's `icalendar/timezone/windows_to_olson.py` only**, whole notice printed from CLDR's own `LICENSE`; Unicode's name never used to promote the app | Chair line 2026-12-24 6:09 PM ET (T-12843), ruling 1 |
-| SunPro (the id is from memory, not yet checked against the SPDX list) | SunPro | **numpy's npymath code only**; the whole notice printed | Ines, 2026-12-25 2:25 AM ET (T-12842), answer 2; her dated chair line is to come |
+| LicenseRef-Berkeley-1986 (our own name for the notice) | Berkeley | **libtiff's `tif_lzw.c` inside Pillow only**; the whole notice printed, and "Includes software developed by the University of California, Berkeley." in the app and in every text that promotes it | Ines, 2026-12-25 2:25 AM ET (T-12842), answer 1; chair line 2026-12-28, item 4 |
+| SunPro (on the SPDX list, not deprecated: read in pip's copy, 2026-12-27) | SunPro | **numpy's npymath code only**; the whole notice printed | The same, answer 2; chair line 2026-12-28, item 4 |
 | BaKoMa (Computer Modern) | none | **not allowed**: the stage step drops `mpl-data/fonts/*/cm{b,ex,mi,r,ss,sy,tt}10.{ttf,afm,pfb}` and `LICENSE_BAKOMA*`; `check` fails if one is in the app | S4 |
 
 </div>
@@ -636,7 +637,31 @@ What would make this fail: reading two phones as every phone, which is why the t
 
 Ines, CEO
 
+**Pillow's fonts and four plug-ins, ruled** (Ines, 2026-12-24 7:36 PM ET, after #646 was answered A). I read Pillow's Python files as data; nothing was run. All 97 are the same in both wheels. This replaces two of my lines: ruling 1 item 4 ("No patch of ours goes into a ready-made wheel"), for the one change below only, and the 5:22 PM line "We can't cut the font out". I had treated a text file like a compiled one. Compiled files still get no patch, and a second change comes back to me.
+1. **Aileron Regular 1.102: passes.** Its own fields say "No Rights Reserved.", Sora Sagano, dotcolon.net; 116 glyphs. With the maker's CC0 page, that meets the 5:22 PM condition. `pkg_stage.py` checks a font row only when a loose font file exists, so it must also demand and check the row `font PIL/ImageFont.py CC0-1.0`, and allow CC0 for a font there and nowhere else.
+2. **The bitmap font: left out.** The file names it only `courB08`, with no owner or terms, and we don't guess at one. It is only the fallback when `PIL._imagingft` (FreeType) doesn't load, and both wheels have that file. So nobody needs the X.Org page, and its refusal stands. The change, after the wheel's pin and RECORD pass, is lines 968-1091 of `PIL/ImageFont.py` replaced by:
+```python
+def load_default_imagefont() -> ImageFont:
+    # Changed for PyWidget (T-12842): Pillow's old bitmap font is left out.
+    msg = (
+        "Pillow's old bitmap font isn't included in PyWidget. "
+        "ImageFont.load_default() uses Aileron, which needs Pillow's "
+        "FreeType part (PIL._imagingft)."
+    )
+    raise OSError(msg)
+```
+   - It is a `[[package.change]]` in `manifest.toml`: path, lines, this text, the reason, and sha256 before `9182befa0e4047e8df244ca9e8534fdb52312bcf10219629c608c91efe8a6821` and after `67c0328cf10329086b934bdbe5d1c857988a5a5a2114469b5ef1a2d0cfc18872` (55,335 bytes). Either hash wrong: the stage step refuses. No diff is kept, because it would hold the font.
+   - The stage report lists the file as changed, and `check` uses the new hash. The wheel's RECORD stays as published, so its line for this file no longer matches; that is expected. The tool's "no kept file is changed here" is corrected.
+   - First Simulator import: `load_default()` returns a `FreeTypeFont`, and `load_default_imagefont()` raises this error.
+3. **`PIL/MspImagePlugin.py`: left out, so no row and no credit line.** Its comment credits an O'Reilly text under a Creative Commons Attribution licence, with no version, and that family isn't on the table. A `[[package.drop]]`, `^PIL/MspImagePlugin\.py$`, does it. Pillow skips a plug-in it can't import (`init()` and `_import_plugin_for_extension()` catch it). The loss is Windows 1 and 2 Paint pictures (.msp). A test opens one and gets Pillow's usual "cannot identify image file".
+4. **Four plug-ins with terms of their own, not yet in `recipes/pillow/LICENSES.tsv`: all stay.** `PIL/IcoImagePlugin.py` is Apache-2.0, "Copyright 2008 Bryan Davis": a `file` row, and its own Acknowledgements entry with that header and the full Apache text already in our repository. `BlpImagePlugin.py`, `DdsImagePlugin.py` and `FtexImagePlugin.py` are CC0 code, which the table allows: a `file` row each.
+5. **The notice.** Above Pillow's own licence text, which stays whole, and in its `log/assets.md` row: "Changed for PyWidget: Pillow's old bitmap font (in PIL/ImageFont.py) and its Windows Paint plug-in (PIL/MspImagePlugin.py) are left out." No page calls Pillow unmodified.
+
+**#646 covers this, as I read it:** the file is still the maker's, fetched and checked against its one pin; we then take two things out. The Operator says so on #646 as a report, not a question. `hold` comes off once 1 to 5 are in and the stage step passes for both wheels.
+
 ## DRAFT for Ines to confirm, 2026-12-27 8:26 PM ET (Pernille, T-14174): numpy's SunPro notice
+
+Confirmed by Ines, 2026-12-28 12:20 PM ET (chair line, item 4).
 
 Not a ruling until Ines confirms it. It is the dated line that section 0.1's SunPro row says is to come; I have not changed that row.
 
@@ -653,6 +678,70 @@ Not a ruling until Ines confirms it. It is the dated line that section 0.1's Sun
 **The id.** `SunPro` is an id on the SPDX licence list, not deprecated: read 2026-12-27 in the copy of that list that pip carries (`pip/_vendor/packaging/licenses/_spdx.py`), not on spdx.org. If Ines confirms, "from memory, not yet checked" can go from the row in section 0.1 and from `packages/recipes/numpy/LICENSES.tsv`.
 
 **When to read it again.** With numpy 2.6.0's finished source, before any App Store archive: the line numbers and the notice are read there again.
+
+## Build note, 2026-12-28 (Pernille, T-14335): how Pillow went in
+
+Not a ruling. Ines's own dated line for her two answers of 2026-12-25 (2:25 and 3:36 AM ET) is the chair line below; this says what was done under them.
+
+- **Step 1 of 3:36 AM, the three libraries.** The makers' own archives, saved by an Investor (#650), were read as data and not run: libtiff 4.7.2 (sha256 `672bd7d10aee4606171afb864f3570b83340f6a33e2c186dc0512f7145ffdf6a`), OpenJPEG 2.5.4 (`a695fbe19c0165f295a8531b1e4e855cd94d0875d2f88ec4b61080677e27188a`) and brotli 1.2.0 (`816c96e8e8f193b40151dad7e8ff37b1221d019dbcb9c35cd3fadbfe6477dfec`). Pillow's build names their versions and no hash, so the match is by version. Every notice found in a file that is compiled into Pillow is on the Acknowledgements screen; the rows are in `packages/recipes/pillow/LICENSES.tsv`. The 18 Berkeley lines match the new copy word for word. Each notice falls under a licence already in section 0.1.
+- **Step 2, AVIF.** `PIL/_avif.*.so` and `_avif.pyi` are left out by a `[[package.drop]]`, with their five acknowledgements. Pillow then says AVIF isn't supported.
+- **The app's name.** The two sentences Pillow says about its left-out parts now name Amper, not PyWidget, because a person reads them. So `PIL/ImageFont.py`'s hash after the change is `29baa38aaf306d8e910c40f0a5a8f25eee01f6828a9e53b3898752df75dbe3ab`, not the one in item 2 of the 7:36 PM ruling, and `PIL/ImageTk.py`'s is `98c060d726325a4e1c3a81605d5a832c4b2485bdf04c9efdb49a471cca89d44f`.
+- **For Ines, before the merge.** Three notices say "with permission" and give no terms of their own: Frank D. Cringle's viewfax (in libtiff's fax decoder), John Cupitt's VIPS (in libtiff's color routines) and Evan Nemerson's Hedley (in a brotli header). They are printed word for word. Whether that is enough is hers to say. Answered: allowed (chair line below, item 1).
+
+## Chair line (Ines), 2026-12-28 12:20 PM ET (T-14335, Pillow's notices; also my answers of 2026-12-25 for T-12842)
+
+**Pillow 13.0.0 may go into the app.** This line also puts on record my answers of 2026-12-25, 2:25 and 3:36 AM ET, which were owed here.
+
+**1. Three pieces used "with permission": allowed, for these pieces at these versions only.** They are Frank D. Cringle's viewfax code in libtiff 4.7.2 (`tif_fax3.c` 32-37, `tif_fax3.h` 32-34, and `tif_fax3sm.c`, which is generated by `mkg3states.c` with the same lines), John Cupitt's VIPS color routines in libtiff 4.7.2 (`tif_color.c` 25-28), and Evan Nemerson's Hedley macros in brotli 1.2.0 (`port.h` 12-13 and `platform.h` 43-44).
+- The licence we rely on is the one at the head of the file: libtiff's, or MIT for brotli. The library's makers license the whole file and state in it that the owner gave permission. The owner is named, and the words are printed whole on the Acknowledgements screen.
+- We haven't seen the permissions themselves, so how far each reaches isn't settled. If anyone disputes one, Pillow comes out of the next build until it is answered.
+- We take this code under those file licences only, never under the public licences of viewfax, VIPS or Hedley. If one of those is GPL or LGPL, this is not an exception to section 0.1: such a part is still refused wherever its own GPL or LGPL terms are the ones that apply.
+- No id is added to section 0.1. Any other "with permission" comes to the chair.
+- **Added 1:19 PM ET, a fourth piece, on a different ground:** lines 324-349 of OpenJPEG 2.5.4's `ht_dec.c`, which the file calls "borrowed" without naming an owner, a source or a permission, are allowed at this version only, under the BSD-2-Clause licence that the file's three named holders (Aous Naman, Kakadu Software and the University of New South Wales) put on the whole file; they look like the author's own earlier code, but that isn't proven, so if anyone disputes them Pillow comes out of the next build until it is answered, and any other code called "borrowed" with no owner named comes to the chair.
+
+**2. `tif_luv.c` and `tif_pixarlog.c`: libtiff.** The terms are libtiff's, with one more protected name in each. We never use these names to advertise or publicize the app: Sam Leffler, Silicon Graphics, Greg Larson, Pixar. They stand in the printed notices and in licence records such as this one. On 2026-12-28 no store, press, support, launch, site or guide text named any of them.
+
+**3. Two changed files, in the app's name.** The texts say Amper. They replace the PyWidget texts of 2026-12-24 7:36 PM (item 2) and 2026-12-25 2:25 AM (answer 3), and the hash `67c0328cf10329086b934bdbe5d1c857988a5a5a2114469b5ef1a2d0cfc18872`. I rebuilt both files from both wheels, and the hashes match.
+
+`PIL/ImageFont.py`, lines 968-1091. Before `9182befa0e4047e8df244ca9e8534fdb52312bcf10219629c608c91efe8a6821`, after `29baa38aaf306d8e910c40f0a5a8f25eee01f6828a9e53b3898752df75dbe3ab`:
+```python
+def load_default_imagefont() -> ImageFont:
+    # Changed for Amper (T-12842): Pillow's old bitmap font is left out.
+    msg = (
+        "Pillow's old bitmap font isn't included in Amper. "
+        "ImageFont.load_default() uses Aileron, which needs Pillow's "
+        "FreeType part (PIL._imagingft)."
+    )
+    raise OSError(msg)
+```
+
+`PIL/ImageTk.py`, lines 27-269. Before `c04c6493e880620007f07bf3fcf30e190b805ec573e6e43c6b4fed70357947f5`, after `98c060d726325a4e1c3a81605d5a832c4b2485bdf04c9efdb49a471cca89d44f`:
+```python
+# Changed for Amper (T-12842): Pillow's Tk window support is left out.
+raise ImportError(
+    "PIL.ImageTk isn't included in Amper. It shows pictures in "
+    "Tk windows, which iPhone and iPad don't have."
+)
+```
+These are the only two files of Pillow we may change. A third comes to the chair.
+
+**4. The answers of 2026-12-25, 2:25 AM.**
+- **Berkeley's notice in `tif_lzw.c` (1463-1480): allowed**, for that file in Pillow only, with the whole notice printed. The sentence "Includes software developed by the University of California, Berkeley." goes on its Acknowledgements entry, in the app guide, at the end of the App Store description, in the footer of every page about the app, and in the press kit, the TestFlight description and each launch post or advert. It never stands beside a feature, or in words that suggest the university backs the app. The printed lines match the maker's archive word for word (Pernille, 2026-12-28).
+- **SunPro in numpy: allowed**, for npymath only, with the whole notice printed. Pernille's draft of 2026-12-27 8:26 PM is confirmed.
+- **Pillow's Tk parts are left out:** `PIL/_imagingtk.*` and `PIL/_tkinter_finder.py`. `PIL/ImageTk.py` stays, changed as above.
+- **Beautiful Soup's `bs4/builder/_lxml.py` is left out**, because it holds a function copied from lxml, whose licence isn't in the wheel.
+- The Acknowledgements screen says "Changed for Amper" and what is left out, above each of the two packages' licences.
+
+**5. The answers of 2026-12-25, 3:36 AM.**
+- **libtiff 4.7.2, OpenJPEG 2.5.4 and brotli 1.2.0: the condition is met.** Pernille searched every C file and header in the makers' own archives, saved by an Investor (#650; hashes in the build note above), and printed each notice found in a compiled file. The match to Pillow's build is by version, because Pillow names no hash.
+- **libavif, dav1d and libyuv are left out, with aom and fastfeat:** `PIL/_avif.*`. AVIF comes back only when those sources have been lawfully read.
+- **libjpeg-turbo, zlib-ng, xz and FreeType pass on their makers' own licence words**, without a file-by-file search. That is a judgement, not a proof.
+
+**6. When it is read again.** With any new version of Pillow, libtiff, OpenJPEG or brotli: these rulings hold for the versions named here. The store page claims Pillow only after `PackageSmokeTests` passes on a real iPhone.
+
+What would make this fail: a permission that reaches less far than the libraries say, or the Berkeley sentence dropped from a public text, which nothing checks for today.
+
+Ines, CEO
 {% endraw %}
 
 </div>

@@ -52,8 +52,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 Builder on one page: pictures and card (builder-one-page/). Lesson: after shrinking a dark picture, compare its flat colors; png_small needs --spread 5
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
 - 12-27 T-8083 reread. Lesson: before asking to silence a sign, list who else speaks by it
-- 12-27 T-8083 signed. Lesson: bare `tools/merge.sh` rebases and tries the merge; its usage is `--help`
-- 12-27 T-8083 pictures pass. Lesson: check a picture shows what it's named for
+- 12-27 T-8083 signed. Lesson: check a picture shows what it's named for
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
 - 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today, and let the script measure the widget's margin
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
@@ -63,6 +62,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14114 QR card's two lines kept, name behind the code a follow-up. Lesson: before rewording for sameness, count it against the test's limit
 - 12-28 T-14353 three lines, 163895fc48 (copy). Lesson: say it with the word on the button (New chat), not the code's (session)
 - 12-28 T-14366 Bluetooth device drawn, card ready, 17e409e12a (copy). Lesson: mark every place an untried check could change, not only the first
+- 12-28 T-14367 last ten Pages, 62 not 64 (copy). Lesson: read Apple's license too, not only its rules
 {% endraw %}
 
 

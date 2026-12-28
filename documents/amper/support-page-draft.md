@@ -61,9 +61,9 @@ Source: `runtime/pro-flags.json` (`themes.on` false; `packages.on` false); `TIER
 
 ### 7. Which Python packages come with Amper 1.0?
 
-Amper 1.0 includes NumPy; Beautiful Soup, python-dateutil, icalendar, feedparser, Astral and Segno; requests; and what these need. It also has jedi, parso and pyflakes, which the editor uses. Settings > Packages lists them all with their versions. They work in scripts and in widgets that run in the app; a widget that runs on its own on the Home Screen can't use them. Pillow, matplotlib, pandas and other compiled packages are not in 1.0. python-dateutil comes without the tzdata package: `dateutil.tz.gettz` uses the time zones already on your device, but its two old calls, `dateutil.zoneinfo.gettz()` and `dateutil.zoneinfo.get_zonefile_instance()`, stop with a message that tzdata is required. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
+Amper 1.0 includes NumPy and Pillow; Beautiful Soup, python-dateutil, icalendar, feedparser, Astral and Segno; requests; and what these need. It also has jedi, parso and pyflakes, which the editor uses. Settings > Packages lists them all with their versions. They work in scripts and in widgets that run in the app; a widget that runs on its own on the Home Screen can't use them. Pillow opens and saves PNG, JPEG, GIF, TIFF, WebP and JPEG 2000 pictures; it can't open HEIC, the iPhone camera's usual format, or AVIF. matplotlib, pandas and other compiled packages are not in 1.0. python-dateutil comes without the tzdata package: `dateutil.tz.gettz` uses the time zones already on your device, but its two old calls, `dateutil.zoneinfo.gettz()` and `dateutil.zoneinfo.get_zonefile_instance()`, stop with a message that tzdata is required. 1.0 has no online package install: you cannot download a package inside the app. You can add your own from Files: in Settings > Packages, Add a package from Files takes a pure-Python wheel (.whl) or a zip of Python source, and scripts you run in the app can import it. Nothing is downloaded, and a compiled package is refused with a plain message.
 
-Source: `packages/manifest.toml` (every pin without `waits` or `hold` is in the app); `ios/Tests/AppPackagesLayoutTests.swift`; ADR-003, last section (T-12842, T-12843) and its table row on install in v1.0; ADR-006 s3. That these packages work on a phone is [unverified] until `ios/Tests/IncludedPackagesTests.swift` (class `PackageSmokeTests`) has run on one. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span>'s dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether a compiled package that is not in the app (`pandas`) fails cleanly on a phone is [unverified].
+Source: `packages/manifest.toml` (every pin without `waits` or `hold` is in the app); `ios/Tests/AppPackagesLayoutTests.swift`; ADR-003, <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> lines of 2026-12-24 4:57 PM ET (T-12842, numpy and Pillow) and 6:09 PM ET (T-12843, the pure-Python packages), and its table row on install in v1.0; ADR-006 s3. That these packages work on a phone is [unverified] until `ios/Tests/IncludedPackagesTests.swift` (class `PackageSmokeTests`) has run on one. Install from a file: `ops/v1_scope.json` "install-from-file" (in 1.0, shipped by T-4192; the chair's dated line of 2026-12-10, T-6422); Release build seen on the iPhone 17e Simulator, `pywidget/docs/reviews/t6393-evidence/README.md`. Whether a compiled package that is not in the app (`pandas`) fails cleanly on a phone is [unverified].
 
 ### 8. Which version of Python is it?
 
@@ -112,6 +112,12 @@ A small clock means the picture is older than your script allowed (`stale_after`
 
 ---
 
+Page footer, the last line, on its own and beside no feature (ADR-003; the page may not go out for a build that holds Pillow without it):
+
+Includes software developed by the University of California, Berkeley.
+
+---
+
 ## Claim-check table (commit 1cde09ab)
 
 
@@ -127,7 +133,7 @@ A small clock means the picture is older than your script allowed (`stale_after`
 | 4 | No `stale_after` means never stale | `TreeTimelineTests.swift` | test |
 | 5 | Restore calls `AppStore.sync()` then re-reads | `ProStore.swift` | code and tests |
 | 6 | 22 free premades and 1 Pro (Habit tracker); themes and packages off (2026-12-24) | `TIER` in `widgets/premade/*.py`, `runtime/pro-flags.json` | file |
-| 7 | Eighteen packages: numpy and seventeen in plain Python (2026-12-26, T-12843; the row said eight and none compiled) | `packages/manifest.toml`; `IncludedPackagesTests.swift`, `AppPackagesLayoutTests.swift` | code and tests; phone [unverified] |
+| 7 | Nineteen packages: numpy, Pillow and seventeen in plain Python (2026-12-28, T-14335; the row said eighteen, without Pillow) | `packages/manifest.toml`; `IncludedPackagesTests.swift`, `AppPackagesLayoutTests.swift` | code and tests; phone [unverified] |
 | 8 | 3.15.1, iOS 18.0 | `manifest.toml`, `project.yml` | file |
 | 9 | Three Shortcuts actions | `RunScriptIntents.swift`, `AppIntentsTests.swift` | code and test |
 | 10 | No tracking; nothing goes to us, and five data types are declared for what the weather and Edit with AI send to others | `PrivacyInfo.xcprivacy`, privacy policy draft v3 | file |

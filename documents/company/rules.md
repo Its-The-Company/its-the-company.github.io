@@ -1249,6 +1249,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 1:52 PM ET** ((private)): Every study widget that shows information reads real data, with Python where needed, and functions others could use become the Builder's ready-made functions. The app launcher widgets are built now, with iOS's own app picker in Edit Widget, and tested on the company's test iPhone.
 - **2026-12-28 1:59 PM ET** ((private)): Option A: Choose a Device opens the list on the layer, and Setup shows the same choice, unless further study shows a better way, which goes to the Investors first. A small test app and six iPhone checks come before any build; game controllers are built after version 1.0.
 - **2026-12-28 2:00 PM ET** ((private)): Launcher buttons offer the squircle, square and circle shapes, a picture the person adds, an icon from an Icon Pack, or any drawing made in the Builder or Python. iOS gives no app's real icon, and no other company's icon ships in Amper (ADR-013).
+- **2026-12-28 2:37 PM ET** ((private)): Yes to the added files of T-13519 and T-14328 (#503 c8161955546). Keys are always each person's own and are never shared with a widget; a downloaded widget that needs a key asks the person to add one.
+- **2026-12-28 3:38 PM ET** ((private)): The company draws a few built-in Icon Packs of its own for the most common apps, new symbols and no logos, shown to the Investors before any ships. Real app icons are not the default, since iOS gives none and none may ship without the owner's permission (section 6, ADR-013); a person may put their own picture on a button.
+- **2026-12-28 3:39 PM ET** ((private)): Yes to the 3:38 PM question (#503 c8163589156): T-14328 may also change ProjectDescriptions.swift, so the notes Amper writes about a project take turns with the file check.
 {% endraw %}
 
 </div>

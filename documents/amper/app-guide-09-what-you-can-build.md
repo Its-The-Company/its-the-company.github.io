@@ -48,9 +48,9 @@ A background run gets seconds, not minutes: about 30 seconds [unverified]. Plan 
 | Files from the Files app or iCloud Drive | Import a copy: works in v1 [unverified on a device]. Link a live folder: planned 1.1. |
 | Location, steps, notifications, clipboard | Works in v1 with the person's permission, in the app and never in the widget (section 3.3). Real sensors [unverified] until a device run. |
 | Shortcuts in and out | Works in v1 for running a script from Shortcuts (section 3.3). Passing input and returning a result back is in the code; three recipes use it (section 9.5); [unverified] until the end-to-end run. |
-| numpy | Built into 1.0, for scripts and for widgets that run in the app (T-12843). [unverified] until the first run on an iPhone. |
+| numpy and Pillow | Built into 1.0, for scripts and for widgets that run in the app (T-12843, T-14335). [unverified] until the first run on an iPhone. |
 | Web pages, news feeds, calendar files, sunrise, QR codes | Built into 1.0 with Beautiful Soup, feedparser, icalendar, Astral and Segno (T-12843). [unverified] until the first run on an iPhone. |
-| Pillow, matplotlib, pandas and other compiled packages | Not in 1.0, and they can't be added. |
+| matplotlib, pandas and other compiled packages | Not in 1.0, and they can't be added. |
 | Calendar, Reminders, Health, contacts, photos | Read by Amper itself: later, each with its own permission and review. Calendar and Reminders through a Shortcut, with no Amper permission: section 9.5. |
 | Other apps' private data, constant background tracking, live streams, code downloaded and run unseen | Out of reach. iOS refuses it, or App Review does (Guideline 2.5.2). |
 
@@ -173,6 +173,8 @@ A reminder whose title has a line break in it shows as two rows and counts twice
 An empty share is refused and the old pin stays. The pin keeps up to 1,000 characters. A link is shown, never opened or fetched, and drawn without anything after a ? or #, or a name and password before the site, since those can carry a sign-in token and a widget can be read on a locked screen.
 
 **Limits.** A run from Shortcuts has 20 seconds (bridge contract). If Amper is busy with another script, the Shortcut stops with "A script is already running. Try again when it finishes." Since T-7708 every line Siri and Shortcuts say from these actions is the approved wording in the copy card ([`docs/design/copy-card-pending.md`](copy-card-pending.html), rows 26 to 39), and a script is named the way a person says it: a widget by the name Edit Widget gives it, a project's main.py by the project's name ("Tips"), and its other files by the project's name and the file's ("Tips helper"), with the path under it in the list. A shortcut made before keeps working: what it stores did not change. When the iPhone has not been unlocked since it started, the script cannot open its folder and the Shortcut reports that. iOS decides when a widget redraws, so Refresh Widgets can take a moment.
+
+Includes software developed by the University of California, Berkeley.
 {% endraw %}
 
 </div>

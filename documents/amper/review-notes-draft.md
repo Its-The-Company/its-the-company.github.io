@@ -30,7 +30,7 @@ HOW CODE RUNS
 Code comes from: (1) Python the user types or pastes[T-0355: , or opens from their own files], or packages picked in Files; (2) examples and premade widgets compiled into this build[T-6859: ; (3) Python that Edit with AI writes into the user's project]. The app downloads no code from us. No store, feed or import-from-URL of others' code. Others' project files are shown, not run, until the user accepts a warning. [T-0191: The only in-app gallery shows our own premade widgets. ]Examples open in the editor first.[T-0901: Premades open as editable copies.] Scripts can use the network. [T-6859: Edit with AI sends the request, project files, added pictures and files, and widgets' run records to Anthropic with the user's own key, not via us; its edits apply at once, each a diff with Undo.]
 
 RUNTIME
-Bundled: CPython [3.15.1], its standard library and packages [requests, numpy, jedi and others]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks in the bundle.
+Bundled: CPython [3.15.1], its standard library and packages [requests, numpy, Pillow, jedi and others]. Users add pure-Python packages from Files; none downloaded; compiled ones refused. Native modules are signed frameworks.
 [T-0043 Simulator run + G8: Python reaches iOS features only through a fixed set of Swift functions we wrote on public APIs. ctypes and the Objective-C runtime bridge are removed, so scripts can't call native APIs directly.]
 
 DEVICE FEATURES
@@ -447,6 +447,11 @@ headroom. numpy is in 1.0, so RUNTIME's list is "[requests, numpy, jedi and othe
 "Compiled ones refused" still holds: it is about packages a user adds. Paste the list only for a build that has been seen to
 import numpy on an iPhone.
 
+Recount 2026-12-28 (T-14335, Pernille), same check: 3990 characters, 3990 bytes, of 4,000 (3996 before). Ten characters of
+headroom. Pillow is in 1.0 too, so RUNTIME's list is "[requests, numpy, Pillow, jedi and others]", and "Native modules are
+signed frameworks in the bundle" lost "in the bundle" to make room. Paste the list only for a build that has been seen to
+import numpy and Pillow on an iPhone.
+
 ## Scope map (T-1762, Wrenna, 2026-11-04 10:10 PM ET): each claim and demo step against ops/v1_scope.json
 
 **This table is history: the scope and code of 2026-11-04, not today's build** (T-12166, 2026-12-23, at 62aedef2f1). The row "Moved out of 1.0" says "not in the build" of the Builder, own AI keys (Edit with AI), widget buttons and Control Center: all four are in it. The row "NO HIDDEN FEATURES" and the 2026-11-05 note under the table give the fallback "Nothing is switched on at runtime or from a server.", which is false (the gate table above). iCloud sharing, Game Center and the Home Screen designer came later and have no row.
@@ -460,7 +465,7 @@ Form as store-page-draft.md section 10. Scope is the B-staged re-plan (#142; ops
 |---|---|---|---|---|---|
 | Intro and RUNTIME: write and run Python; CPython and stdlib bundled | runtime | done | as row | done: ops/site-checks/alpha-rehearsal-2026-10-29/423fbf49/INDEX.md row A1 | no |
 | Bundled packages: requests, jedi and others | pure-packages | done for the first eight; the nine more came with T-12843 | as row | first eight done: same INDEX.md row A9; the nine: `PackageSmokeTests` (`IncludedPackagesTests.swift`) on an iPhone | no |
-| Bundled packages: numpy (T-12842) | native-packages | in the app since T-12843; no iPhone has run it | none yet | `PackageSmokeTests` (`IncludedPackagesTests.swift`) on an iPhone | no |
+| Bundled packages: numpy, Pillow (T-12842, T-14335) | native-packages | in the app, numpy since T-12843 and Pillow since T-14335; no iPhone has run them | none yet | `PackageSmokeTests` (`IncludedPackagesTests.swift`) on an iPhone | no |
 | The old sentence "Compiled packages such as numpy are not in this version, and there is no package installer" (untrue of numpy since T-12843, the row above; no longer in the notes) | native-packages, install-from-file | cut to 1.2 (B-staged); cut to 1.1 (install-from-file is now in 1.0, 2026-12-10, T-8098: the sentence says users add pure-Python packages from Files) | none staged | done: compiled packages are stated as refused and pure-Python files as user-added (2026-12-10, T-8098: the old cell read "stated as absent, which is true"; install from file is shipped, T-4192, T-6422); no date for 1.2 goes in the notes | no |
 | T-0043 Simulator run + G8: ctypes and the ObjC bridge removed; Swift-only reach | bundle-strip | in progress | denylist is a build rule; no Release archive checked (ruling R2) | T-0043 (strip, Simulator escape run), G8, and T-2320 (b) puts the sentence behind that bracket | **yes**: out of the notes until T-0043 and G8 pass |
 | HOW CODE RUNS: types or pastes; examples open in the editor | editor, examples | done; done | as rows | done: App/PyWidgetApp.swift:584, :632 | no |

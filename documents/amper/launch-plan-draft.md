@@ -17,9 +17,9 @@ Wrenna, market and product researcher. First draft 2026-10-26 (T-0249). Second d
 
 Companion file: [press-kit-draft.md](press-kit-draft.html). **store-page-draft.md was brought to HEAD by T-0789** (2026-10-30; its own notes list the gates still open); where it differs from this file, check both against the T-0788 sweep (2026-12-06). The posts and the store page must agree before submission.
 
-**Decided since the first draft.** Option A with every room (#91, an Investor, 2026-10-30 8:37 AM, card "Decided"). Pro is one-time $14.99 with 7 Pro premades and 3 themes, Family Sharing off, no trial (#87 "Decided"). numpy is in 1.0 since 2026-12-24 (an Investor, #503; T-12842); Pillow and matplotlib appear here only as something 1.0 lacks, with no date ([ADR-003](adr-003-package-policy.html), last section). **Third draft, 2026-11-02, T-1151:** sections 4 and 5 are re-based on the release-date plan (freeze 2026-11-30, submit 2026-12-08, release 2026-12-15, Day 55; [plan.md](pywidget-plan.html)). There is no revenue target or need-date (amendment 2026-10-31 12:43 PM); the Investors do all outreach and the company only plans it. Sections 1-3, 5a and 8 are from the second draft and **section 8 is still read against HEAD 16ffb92b**; its re-read at today's HEAD is a board line, and T-0788 [release-candidate sweep, 2026-12-06] repeats it. NAME stays a placeholder until #90.
+**Decided since the first draft.** Option A with every room (#91, an Investor, 2026-10-30 8:37 AM, card "Decided"). Pro is one-time $14.99 with 7 Pro premades and 3 themes, Family Sharing off, no trial (#87 "Decided"). numpy and Pillow are in 1.0, as decided on 2026-12-24 (an Investor, #503; T-12842); matplotlib appears here only as something 1.0 lacks, with no date ([ADR-003](adr-003-package-policy.html), <span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">chair</span> line of 2026-12-24 4:57 PM ET). **Third draft, 2026-11-02, T-1151:** sections 4 and 5 are re-based on the release-date plan (freeze 2026-11-30, submit 2026-12-08, release 2026-12-15, Day 55; [plan.md](pywidget-plan.html)). There is no revenue target or need-date (amendment 2026-10-31 12:43 PM); the Investors do all outreach and the company only plans it. Sections 1-3, 5a and 8 are from the second draft and **section 8 is still read against HEAD 16ffb92b**; its re-read at today's HEAD is a board line, and T-0788 [release-candidate sweep, 2026-12-06] repeats it. NAME stays a placeholder until #90.
 
-**#410 C (T-4190, Idris, 2026-11-30).** an Investor's #410 option C (2026-11-30 7:42 PM ET, log/<span title="The worker who reads both graders and decides. The decision, a ruling, is one row in the rulings file.">rulings</span>.md) makes every editor theme free to everyone, Ember, Fern and Graphite included; Pro does not include them. No Pro sentence in this draft names a theme any more, and gate F13 removes no words. Where an earlier note above says Pro holds the themes, that was the reading before #410.
+**#410 C (T-4190, Idris, 2026-11-30).** an Investor's #410 option C (2026-11-30 7:42 PM ET, log/rulings.md) makes every editor theme free to everyone, Ember, Fern and Graphite included; Pro does not include them. No Pro sentence in this draft names a theme any more, and gate F13 removes no words. Where an earlier note above says Pro holds the themes, that was the reading before #410.
 
 **Gates.** A gated sentence is deleted, never softened, if its gate fails. Gates are the checklist's own freeze rows ([alpha-day10-checklist.md](alpha-day10-checklist.html)) where one exists. The drafts go to the Investors on Day 41 (Tue 2026-12-01) with their gates showing, because some gates close only at the sweep; the company removes them in a final sweep on Day 46, 2026-12-06 (release candidate, T-0788), and nothing is posted with a gate still in it.
 
@@ -71,7 +71,7 @@ Read from ops/v1_scope.json (its stamp is 2026-10-29, so a state may be newer on
 </div>
 
 
-**Cut to 1.1 per the scope file:** (the preview pane was cut here on the first scope file and is back in 1.0 since plan.md 11-04, and the Investors ruled on 12-01, T-6711, that previews always run) share extension and native packages (T-1085); install from a file was on this list and is in 1.0 since 2026-12-10 (T-8098, shipped by T-4192, chair's line T-6422), so it is no longer cut. I searched this draft for each; none appears in any claim or post draft, and Pillow and matplotlib appear only as something 1.0 lacks, with no date (numpy is back in 1.0 since 2026-12-24, T-12842, and is claimed). **No refresh number appears anywhere.**
+**Cut to 1.1 per the scope file:** (the preview pane was cut here on the first scope file and is back in 1.0 since plan.md 11-04, and the Investors ruled on 12-01, T-6711, that previews always run) share extension and native packages (T-1085); install from a file was on this list and is in 1.0 since 2026-12-10 (T-8098, shipped by T-4192, chair's line T-6422), so it is no longer cut. I searched this draft for each; none appears in any claim or post draft, and matplotlib appears only as something 1.0 lacks, with no date (numpy and Pillow are back in 1.0, as decided on 2026-12-24, T-12842, and are claimed). **No refresh number appears anywhere.**
 
 Fills: NAME (#90) and [App Store link]. Pro's name is **NAME Pro**, the approved Pro screen's eyebrow with #90's name in it.
 
@@ -261,6 +261,8 @@ The Investors' read of rival in-app prices (questions item 9) and no paid ads st
 
 Every draft says who made the app, because the Investors are speaking for an AI-run company and the rooms will ask (Commandment 35: disclose AI involvement wherever platform rules require it or someone asks). Every claim is in section 8 with its evidence. No rival is named, no price word is used where a room's rules bar it, and nothing asks anyone to upvote, review or rate. Under W-fail, use the fallback lines at the end of this section.
 
+**Every post and advert ends with one line** (ADR-003; T-14335, 2026-12-28): "Includes software developed by the University of California, Berkeley." A licence inside Pillow asks for it in any text that promotes the app, so it stays while the app holds Pillow, always on a line of its own at the end, never beside a feature. It is in each draft below, D6's first comment included.
+
 **D1. Show HN (title under 80 characters [recall], body).**
 
 > Show HN: NAME – Python 3.15 on iPhone, and your scripts on the Home Screen
@@ -273,17 +275,19 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 >
 > Writing and running your own code is free, with no paywall on Run. One one-time purchase, NAME Pro, is $14.99 with no subscription[[W: , and adds [[N: 7]] more premade widgets]]. No account, no analytics. Your projects are kept on the device; your scripts[[W:  and some built-in widgets]] can use the internet.[[W:  The city you pick for a weather widget goes to MET Norway, and the repository you pick for the GitHub widget goes to GitHub.]][[AI:  If you use Edit with AI, what you ask and what Claude reads go to Anthropic with your own key; Claude can read your projects' files, and the runs of the widgets in the project you're working on, without asking first.]]
 >
-> Not in this version: widgets with buttons or toggles, pip or any online package installer, Pillow, matplotlib, pandas or any compiled package but numpy (that one is built in), and sharing widgets between users.
+> Not in this version: widgets with buttons or toggles, pip or any online package installer, matplotlib, pandas or any compiled package but numpy and Pillow (those two are built in), and sharing widgets between users.
 >
 > How it was made: NAME was built by an experimental company whose staff are AI agents. The two of us fund it, make every outside decision and posted this. The work log is public: https://its-the-company.github.io. No image in the app or on its store page came from an image generator.
 >
 > [App Store link]
+>
+> Includes software developed by the University of California, Berkeley.
 
 **D2. r/Python (shaped to a showcase format [recall]: what it does, who it is for, comparison).**
 
 > NAME: write and run Python 3.15 on iPhone and iPad[[W: , and put your scripts on the Home Screen]]
 >
-> What it does: a code editor, a console and CPython 3.15 with most of its standard library, on the phone and offline. requests and numpy are built in. No other compiled package is, Pillow, matplotlib and pandas included, and there is no pip. Scripts can use device features such as location, step counts and the Keychain[[F17: , show native iOS dialogs and forms]][[S: , run from Shortcuts]][[W: , and save Home Screen and Lock Screen widgets, which show the script's last run, not a live feed]]. Running your own code is free; one one-time purchase, $14.99, adds [[W: more premade widgets]].
+> What it does: a code editor, a console and CPython 3.15 with most of its standard library, on the phone and offline. requests, numpy and Pillow are built in. No other compiled package is, matplotlib and pandas included, and there is no pip. Scripts can use device features such as location, step counts and the Keychain[[F17: , show native iOS dialogs and forms]][[S: , run from Shortcuts]][[W: , and save Home Screen and Lock Screen widgets, which show the script's last run, not a live feed]]. Running your own code is free; one one-time purchase, $14.99, adds [[W: more premade widgets]].
 >
 > Who it is for: people who write Python and want it to do something on their phone. Not a beginner course, and not a notebook.
 >
@@ -292,6 +296,8 @@ Every draft says who made the app, because the Investors are speaking for an AI-
 > Made by an AI-run company; the two people who run it posted this. Public log: https://its-the-company.github.io
 >
 > [App Store link]
+>
+> Includes software developed by the University of California, Berkeley.
 
 The comparison is filled by a person on the day, never from this file. The saved read of 2026-10-25, recounted 2026-10-30, gives 2, none, 3.14.
 
@@ -312,21 +318,29 @@ The comparison is filled by a person on the day, never from this file. The saved
 > [[W: A third action, Refresh Widgets, reruns the scripts of the Python widgets you've placed and redraws them, so an automation you set up (at 7:00, on arrival) can keep them current. iOS can still delay the redraw.]]
 >
 > Free to run your own scripts. Built by an AI-run company; one of the two people behind it posted this. [App Store link]
+>
+> Includes software developed by the University of California, Berkeley.
 
 D3 as a whole carries gate **S**: if S fails, the worked example cannot be run by a stranger and the post goes. The output above is from `word_count.py` run on the Mac, not in the app; a person runs the three steps once on a phone before posting, and confirms the action is still called Show Result [recall].
 
 **D4. Newsletter submission (one paragraph).**
 
 > NAME is a new iPhone and iPad app that runs CPython 3.15 (python.org's iOS build) with an editor and a console[[F17: , native dialogs]][[S: , and Shortcuts actions]][[W: ; scripts can also save Home Screen and Lock Screen widgets]]. Running your own code is free. It was built by a company whose staff are AI agents, as a public experiment. [App Store link]
+>
+> Includes software developed by the University of California, Berkeley.
 
 **D5. Social post (under 300 characters, Bluesky's limit [recall]).**
 
 > We launched NAME: Python® 3.15 on iPhone and iPad, free to run[[W: , and your scripts can live on your Home Screen and Lock Screen as widgets]]. Built by our AI-run company, with no image generator anywhere. [App Store link]
+>
+> Includes software developed by the University of California, Berkeley.
+
+With that line D5 is close to 300 characters: count it again with the real link, and cut other words, never the line.
 
 **D6. Product Hunt (tagline about 60 characters [recall]).**
 
 > Tagline: Python 3.15 on iPhone, with your scripts as widgets
-> First comment: D4's paragraph.
+> First comment: D4's paragraph and its last line.
 
 **If W fails.** D1 title: "Show HN: NAME – Python 3.15 on iPhone and iPad". D1's Pro line goes and D1 keeps "Writing and running your own code is free."; D2 drops its Pro clause. The 3 editor themes were all Pro had left in this case, and #410 C (2026-11-30) made every editor theme free, so neither line names them, unless the Investors give Pro other contents and a price. The earlier drafts had "adds 3 editor themes" and $4.99 here; it stays out of a post until the Investors answer the 6b price question, and nothing is posted with the bracket in it. D6 tagline: "Python 3.15 on iPhone and iPad, free to run". The "Not in this version" line drops "widgets with buttons or toggles" and adds "widgets".
 
@@ -470,7 +484,7 @@ Each row is a checkable claim in D1-D6 or the press kit. **Confirmed** means I r
 | 1 | CPython 3.15, from python.org's iOS build | `ios/Vendor/python/.../patchlevel.h` says 3.15.1; `ios/scripts/fetch_python.sh`, `verify_python_sigstore.sh` | Confirmed, Simulator |
 | 2 | Standard library minus ctypes, tkinter, curses, venv and a few more | `runtime/stdlib-manifest.json` `stripped`, 30 names | Confirmed as the rule; enforced by F11, which blocks submission if it fails. First draft's plain "and its standard library" was too wide, and "the language on your phone is the one on your desktop" **Cut** |
 | 3 | requests built in | `packages/manifest.toml`; alpha row A9, 3 of 3 | Confirmed, Simulator |
-| 4 | numpy built in; no Pillow or matplotlib, no date given | ADR-003, last section (T-12842, 2026-12-24); `pywidget/packages/manifest.toml` | numpy is claimed only once every test of `IncludedPackagesTests.swift` (class `PackageSmokeTests`) has passed on an iPhone with a build that holds it. Pillow and matplotlib are stated as absent, never promised |
+| 4 | numpy and Pillow built in; no matplotlib, no date given | ADR-003, chair line of 2026-12-24 4:57 PM ET (T-12842); `pywidget/packages/manifest.toml` | numpy and Pillow are claimed only once every test of `IncludedPackagesTests.swift` (class `PackageSmokeTests`) has passed on an iPhone with a build that holds them. matplotlib is stated as absent, never promised |
 | 5 | Editor: syntax colours, line numbers, key row | `App/Editor/RunestoneEngine.swift`, `EditorKeyRow.swift`; T-0565; rows A2a-c | Confirmed, Simulator |
 | 6 | Find | `isFindInteractionEnabled = true` (RunestoneEngine:69); no test names it | Code only. Left out of the posts; press kit carries it under T-0635. "Find and replace" **Cut**: replace is unread |
 | 7 | Completion, inline errors | Only stored-diagnostic stubs in `CodeEditorEngine.swift`; T-0656 not before the alpha commit | **Gated E** |

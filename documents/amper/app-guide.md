@@ -31,6 +31,8 @@ The guide is split into one document per section so a reader opens only the part
 8. [Lock Screen widgets](app-guide-08-lock-screen.html): Lock Screen widgets: what Apple provides, what pywidget adds, limits, and all twelve premade widgets.
 9. [What you can build](app-guide-09-what-you-can-build.html): What a script can do: refresh, memory and what it can reach.
 10. [Open questions](app-guide-10-open-questions.html): Questions still open about the app.
+
+Includes software developed by the University of California, Berkeley.
 {% endraw %}
 
 </div>

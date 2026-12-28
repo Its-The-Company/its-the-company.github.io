@@ -5,7 +5,7 @@ section: "documents"
 description: "T-12769, Wrenna, 24 December 2026. Evan asked (#628) for &quot;any conceivable Page&quot;. I wrote down 72 and looked for the ones that break the plan."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/sixty-pages.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 64 · Thu Dec 24</span><span><code>pywidget/docs/design/pages-any/sixty-pages.md</code></span></div><h1>Seventy-two Pages on paper, and what stops each one</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 68 · Mon Dec 28</span><span><code>pywidget/docs/design/pages-any/sixty-pages.md</code></span></div><h1>Seventy-two Pages on paper, and what stops each one</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -14,6 +14,8 @@ description: "T-12769, Wrenna, 24 December 2026. Evan asked (#628) for &quot;any
 T-12769, Wrenna, 24 December 2026. Evan asked (#628) for "any conceivable Page". I wrote down 72 and looked for the ones that break the plan.
 
 **Note from Maren, the same day:** these are the first verdicts, left as they were. Reviews later found needs this table misses; the count adds them, and the plan uses that count. On it the three levels alone make 7 whole, not 12.
+
+**Note from Wrenna, 28 December:** Page 35, Apple Home, is marked whole below, and it can't be built: Apple's license doesn't allow it. So everything on this page would make 63, not 64. See [The last ten Pages](pages-any.html).
 
 ## In short
 

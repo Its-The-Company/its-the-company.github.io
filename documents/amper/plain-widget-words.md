@@ -108,7 +108,7 @@ I read the two pages from top to bottom in the testers' pictures. These lines st
 - **"Follows Data"**, the heading. It belongs with "Follow…" and "Follows" on a layer's settings. Changing one would split the set.
 - **"Widgets", "Sample data", "Small, Medium and 6 more", "Last runs", "Finished", "When tapped", "Show on Small"** and the line under Events. They are plain and true.
 - **"Data function"** in other Builder sentences, such as "This widget has no data functions." They are deeper in the Builder, and a person meets them after connecting data. They would be a task of their own.
-- **Edit Widget's "Widget" and "Parameter" rows.** They are T-13222.
+- **Edit Widget's "Widget" and "Parameter" rows.** They are T-13222, 28 December: "Parameter" goes, a script that reads it has a "Text" setting, and a copy that holds old text keeps the row as "Text for script".
 
 ## Before anyone builds it
 

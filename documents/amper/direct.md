@@ -301,15 +301,15 @@ What it is told:
 ## 7. Shared and exact copies
 
 **The picks never leave the phone.** iOS keeps them with the placed widget. They aren't in the project, so they are in no
-shared copy, exact or not. The apps saved for iPhones before iOS 27 stay behind too. A friend gets the design, sees 1, 2,
-3, and picks their own.
+shared copy, exact or not. The apps saved for iPhones before iOS 27 stay behind too. The other person gets the design,
+sees 1, 2, 3, and picks their own.
 
 **A picture the person added stays on their phone unless they say otherwise.** It may be another company's icon, and Amper
-can't tell. Sending it to a friend would be handing on somebody else's artwork.
+can't tell. Sending it to someone would be handing on somebody else's artwork.
 
 - When a launcher with such pictures is sent as a file, the sheet says "2 button pictures stay on this phone" with a
   switch, **Include My Pictures**, that starts off. Under it: "Include only pictures you made or may share."
-- The friend sees the letter in the same shape, so nothing looks broken.
+- The other person sees the letter in the same shape, so nothing looks broken.
 - A launcher put in the Gallery never includes them, and has no switch.
 - The person's own backup keeps everything.
 

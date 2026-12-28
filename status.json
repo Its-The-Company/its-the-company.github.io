@@ -1,10 +1,10 @@
 {
  "schema": 1,
- "at": "2026-12-28T22:38:55.759769+00:00",
+ "at": "2026-12-28T22:39:38.741867+00:00",
  "session": {
   "active": true,
-  "kind": "evening",
-  "started": "2026-12-28T17:33:03-05:00",
+  "kind": "coord",
+  "started": "2026-12-28T17:13:30-05:00",
   "coord": {
    "active": true,
    "started": 1798378686,
@@ -39,17 +39,88 @@
  },
  "workers": [
   {
-   "name": "odalys",
-   "task": "[report] evening",
+   "name": "idris",
+   "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
-   "started": "2026-12-28T22:33:59.693Z",
-   "seconds": 296,
+   "started": "2026-12-28T22:19:55.553Z",
+   "seconds": 1183,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-14395 first launcher widget",
+   "model": "opus",
+   "started": "2026-12-28T22:20:03.366Z",
+   "seconds": 1175,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-13225 study widgets batch two",
+   "model": "opus",
+   "started": "2026-12-28T22:20:10.942Z",
+   "seconds": 1167,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-14036 settings after adding widget",
+   "model": "opus",
+   "started": "2026-12-28T22:20:18.389Z",
+   "seconds": 1160,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14135 pictures from live data",
+   "model": "opus",
+   "started": "2026-12-28T22:20:27.254Z",
+   "seconds": 1151,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[research] T-14438 restyle icons in code",
+   "model": "opus",
+   "started": "2026-12-28T22:33:43.242Z",
+   "seconds": 355,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "wrenna",
+   "task": "[research] T-14423 icon permission messages batch two",
+   "model": "opus",
+   "started": "2026-12-28T22:38:31.350Z",
+   "seconds": 67,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Odalys",
- "recent": [],
+ "who": "Idris x3, Pernille x2, Maren, Wrenna",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-14346 shorter Edit with AI instructions",
+   "model": "opus",
+   "started": "2026-12-28T22:38:29.373Z",
+   "seconds": null,
+   "finished": "2026-12-28T22:39:01.480000+00:00"
+  },
+  {
+   "name": "maren",
+   "task": "[research] T-14433 sharing icon packs safely",
+   "model": "opus",
+   "started": "2026-12-28T22:20:38.621Z",
+   "seconds": null,
+   "finished": "2026-12-28T22:33:38.113000+00:00"
+  }
+ ],
  "queue": {
   "runnable": [],
   "blocked": [],
@@ -99,7 +170,7 @@
    "of": 3,
    "read_at": "2026-12-28T16:18:46.335106-05:00"
   },
-  "read_at": "2026-12-28T22:38:00+00:00",
+  "read_at": "2026-12-28T22:40:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -132,17 +203,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-28T13:55:36-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a3",
-    "task": "T-12794",
-    "k": "build",
-    "t": "Build new ready-made data and richer Lists",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T14:17:00-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -217,7 +277,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T17:38:00-05:00",
+  "at": "2026-12-28T17:40:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -227,37 +287,52 @@
  },
  "next_tick_why": "session",
  "idle": null,
- "pool": null,
+ "pool": {
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
+  "n": 8,
+  "at": "2026-12-28T17:13:10.559251-05:00"
+ },
  "lanes": [
   {
-   "name": "Odalys",
+   "name": "Idris",
    "state": "running",
-   "task": "[report] evening",
+   "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
-   "since": "2026-12-28T22:33:59.693Z",
+   "since": "2026-12-28T22:19:55.553Z",
    "next": [],
    "effort": "high"
   },
   {
-   "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-13225 study widgets batch two",
+   "model": "opus",
+   "since": "2026-12-28T22:20:10.942Z",
+   "next": [],
+   "effort": "high"
   },
   {
-   "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Maren",
+   "state": "running",
+   "task": "[research] T-14438 restyle icons in code",
+   "model": "opus",
+   "since": "2026-12-28T22:33:43.242Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
+   "state": "running",
+   "task": "[research] T-14423 icon permission messages batch two",
+   "model": "opus",
+   "since": "2026-12-28T22:38:31.350Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
    "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
    "model": null,
    "since": null,
    "next": []
@@ -269,28 +344,82 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
   "run": [
    {
-    "w": "Odalys",
-    "k": "report",
-    "t": "Evening",
+    "w": "Idris",
+    "k": "test",
+    "t": "Run the launcher phone test on the test iPhone",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-28T22:33:59.693Z",
-    "o": "c"
+    "at": "2026-12-28T22:19:55.553Z",
+    "o": "i",
+    "task": "T-9960"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Open apps straight from a widget's buttons",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:20:03.366Z",
+    "o": "i",
+    "task": "T-14395"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Give the study's information widgets real data",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:20:10.942Z",
+    "o": "i",
+    "task": "T-13225"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Say how to change settings after adding a widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:20:18.389Z",
+    "o": "i",
+    "task": "T-14036"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Take an Image's picture from the data",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:20:27.254Z",
+    "o": "i",
+    "task": "T-14135"
+   },
+   {
+    "w": "Maren",
+    "k": "research",
+    "t": "Learn if code alone can restyle icons",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:33:43.242Z",
+    "o": "c",
+    "task": "T-14438"
+   },
+   {
+    "w": "Wrenna",
+    "k": "research",
+    "t": "Draft requests to use real app icons",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:38:31.350Z",
+    "o": "c",
+    "task": "T-14423"
    }
   ],
+  "src": "plan",
   "open": [
    {
     "k": "build",
@@ -379,11 +508,23 @@
    "you": 12
   },
   "fin": {
-   "n": 1,
+   "n": 4,
    "rows": [
     [
      "T-14433",
      "Work out how icon packs can..."
+    ],
+    [
+     "T-14380",
+     "Draw sending a widget as a..."
+    ],
+    [
+     "T-14140",
+     "Make a map with countries..."
+    ],
+    [
+     "T-13222",
+     "Name the rows in Edit Widget..."
     ]
    ]
   }
@@ -427,7 +568,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T22:38:36Z",
+  "at": "2026-12-28T22:39:13Z",
   "s": {
    "T-14395": [
     "mergetest",
@@ -471,11 +612,14 @@
    "T-14423": "Wrenna",
    "T-13225": "Pernille",
    "T-8083": "Idris",
-   "T-14433": "Maren"
+   "T-14433": "Maren",
+   "T-14380": "Maren",
+   "T-14140": "Pernille",
+   "T-13222": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-28T22:38:36Z",
+  "at": "2026-12-28T22:39:13Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -560,11 +704,11 @@
      "open": true
     }
    },
-   "at": "2026-12-28T22:38:55+00:00"
+   "at": "2026-12-28T22:39:38+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T22:38:36+00:00"
+   "at": "2026-12-28T22:39:38+00:00"
   }
  },
  "fw": {
@@ -1120,15 +1264,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798497516,
+  "at": 1798497553,
   "n": 5,
   "j": [
-   [
-    "T-14395",
-    2,
-    2,
-    1798497119
-   ],
    [
     "T-12948",
     2,
@@ -1147,9 +1285,12 @@
  "operators": [
   {
    "w": "Operator",
-   "a": "Main",
-   "t": "Evening report",
-   "at": "2026-12-28T17:33:03-05:00"
+   "a": "Main plan",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session",
+   "at": "2026-12-28T17:13:30-05:00"
   },
   {
    "w": "Operator",
@@ -1168,15 +1309,6 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-28T13:55:35-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-28T14:17:00-05:00"
   },
   {
    "w": "Operator",
@@ -1223,13 +1355,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "5:38 PM",
+  "main": 7,
+  "lanes": 5,
+  "total": 12,
+  "at": "5:40 PM",
   "why": "",
-  "at_iso": "2026-12-28T22:38:00+00:00",
-  "started": "5:33 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:33 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:38 PM ET</p></section>"
+  "at_iso": "2026-12-28T22:40:00+00:00",
+  "started": "5:13 PM",
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 5:40 PM ET</p></section>"
  }
 }

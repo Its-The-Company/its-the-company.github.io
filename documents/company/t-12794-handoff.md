@@ -630,7 +630,46 @@ The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, 
 - **Still owed by T-12794:** see START HERE below.
 - **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
   test files, all 171 screen test files and the changed app files.
-- **START HERE (December 27, 3:50 PM ET). The change is on main (2243c24295, 2:37 AM). Maren looked at its pictures and one fault had
+- **START HERE (December 28, 5:38 PM ET). The change and the Weather mend are both on main. The build for the iPhone 17e is whole. Of
+  its ten tests two have passed; eight have not run. The pictures don't show Weather clear of the first text: see below.**
+  - **Why so late:** the Mac mini's one Xcode lock. `tools/xc_run.sh T-12794 -- -scheme PyWidget build-for-testing` was asked for on d1cd905784 at
+    2:19, 2:49 and 3:20 PM. The first two waited their whole 30 minutes behind another copy's build (from 2:27 to about 3:34 PM) and
+    ended with exit 75. The third got the lock at about 3:34 PM and compiled for 36 minutes at a load of 40 to 100, with no error so far;
+    I stopped it at 4:11 PM, before it was done, for the 4:20 PM reply. It was still in the app's own target, with the test targets to
+    come. The other copy's whole build took about 67 minutes.
+  - **THE BUILD IS WHOLE since 5:12 PM** (asked at 4:12, exit 75 after 30 minutes behind another copy; asked again at 4:42, lock at 4:44,
+    28 minutes, no error), of 1b895a08b9, whose `pywidget/` is d1cd905784's. Its products are in
+    `~/Library/Developer/Xcode/CompanyDerivedData/ios-257d283b/Build/Products` with `PyWidget_iphonesimulator27.1-arm64.xctestrun`. From
+    this copy, `tools/xc_run.sh T-12794 -- -scheme PyWidget ... test-without-building` finds them by itself. They are of that code only:
+    if this branch takes in a newer main, the pictures are of the older app, or build again.
+  - **The first run on them, ended 5:37 PM, 2 tests, 0 failures:** `testTheFourRowsDark` passed (483 seconds) and
+    `testTheFourRowsLight` passed (718 seconds). Bundle: `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/rows-1228.xcresult`.
+  - **Its twenty pictures, 1170 by 2532, for Maren's page:** `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/17e-1228/`
+    (`5-connect-*`, `6-added-*` and `7-place-*`, light and dark). I looked at each one:
+    - **Weather just added (`6-added-weather_numbers`, and `7-place-weather_numbers` after it), light and dark: still over the first
+      text.** "6°, partly cloudy" takes two lines at the top left, and "cloudy" is drawn over "Data", the first of the three lines of the
+      test widget's name, "Data weather_num-bers". It is clear of the refresh button, and "Data from MET Norway" is whole and readable.
+      This is the "no room at all" case decided on December 27, and `testWeatherWithNoRoomKeepsOffItsCredit` holds it with this
+      same name. The screen tests don't check for it. So no picture yet shows the mend with a short first text; only the unit test
+      `testNewWeatherIsOffTheWordsAndItsCredit` (name "Rain") does. For such a picture the screen test needs a widget with a short
+      name: a change of test code, a new build and a reader. The queued MacBook job uses the same long name, so expect the same there.
+    - Now, Days, and Sun and Moon just added: under the name, clear of it and of the refresh button.
+    - Add a place is in sight without a scroll for Sun and Moon and for Weather. N1's space over the first setting is there.
+    - The Connect tab: the row in question is whole in every picture, Weather's two-line description too.
+    - Not shown by these two tests: Choose data on a Value with no data yet, and which-three-tests-2 and -3.
+  - **A MacBook job is queued, not made yet:** `ops/lane-outbox/a3-1798492355949005000-65381.json`, `testTheFourRowsLight` and
+    `testTheFourRowsDark` with their result bundle. It is made on main when this branch lands. It gives pictures of the mended Weather
+    from an iPhone 18 Pro. They don't stand for the iPhone 17e, which the task asks for.
+  - **Ran, green, on d1cd905784, Python 3.13, 2:20 PM ET December 28:** `test_list_which` (41), `test_ready_time` (29),
+    `test_ready_forecast` (41), `test_ready_sun` (21) and `test_value_written` (19): 151 tests, 0 failures.
+  - **Read, not run:** since 18c28ad670 the two screen test files, `BuilderAddConnect.swift` and `BuilderListWhich.swift` have not
+    changed. `BuilderCanvasModel.swift`, `BuilderLayerRow.swift` and `UITestLaunch.swift` have; I found no name in the first that the
+    tests look for.
+  - **Owed, in this order:** the eight tests of `BuilderListWhichSeenUITests` named below, in small groups with `test-without-building` and a
+    `-resultBundlePath` in the scratch; the pictures out of each bundle with `tools/xcresult_shots.py`; a look at each, light and dark
+    (N1's space; which-three-tests-3 not repeating -2); a decision on the Weather picture (keep it and say on the page what it shows,
+    or give the test a short name); Maren's page; then the finishing commit. No app or test code changed on December 28.
+- **As it was on December 27, 3:50 PM ET. The change is on main (2243c24295, 2:37 AM). Maren looked at its pictures and one fault had
   to be mended; the mend is in 2e78058f8d and 18c28ad670, both on `personal/a2`.**
   - **The fault (Maren's verdicts "(a)").** Weather just added to a new Small widget was drawn over the first text and over its own
     credit, "Data from MET Norway", which CC BY 4.0 asks for.

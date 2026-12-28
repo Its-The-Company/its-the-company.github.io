@@ -38,8 +38,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-24 T-12793 any look by hand, #643: names and <span title="A measured fact that holds a grade below a letter, however good the rest is.">caps</span>, no cap without the iPhone's reason
 - 12-24 T-12395 Evan's answers in the layouts plan, ba24e97679 (copy), 11 lines to add: checks for lines
 - 12-23 T-12387 Projects and Gallery tidy, partial 74b486a958 (copy), runs wait: who placed it, before moving a part
-- 12-25 T-12830 where a move is set. Lesson: ask what the number means at the next count
-- 12-25 T-13111 one code editor. Lesson: count the taps on the way back
 - 12-25 T-13135 thirty looks. Lesson: check a drawn chart against its numbers; before "no task", read the task's board notes too
 - 12-25 T-10509 report on three <span title="A second worker who grades the idea without seeing the first worker&#x27;s grades, and records them first.">blind</span> tests. Lesson: count what the tool charges for before blaming the app
 - 12-26 Home drawn, card ready (coord/home-drawings). Lesson: look at a sheet at the width it's shown; six phones across can't be read in an issue
@@ -63,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14353 three lines, 163895fc48 (copy). Lesson: say it with the word on the button (New chat), not the code's (session)
 - 12-28 T-14366 Bluetooth device drawn, card ready, 17e409e12a (copy). Lesson: mark every place an untried check could change, not only the first
 - 12-28 T-14367 last ten Pages, 62 not 64 (copy). Lesson: read Apple's license too, not only its rules
+- 12-28 T-14433 icon pack sharing drawn. Lesson: before naming who catches a miss, check that they exist in 1.0
 {% endraw %}
 
 

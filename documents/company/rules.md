@@ -1255,6 +1255,10 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 3:50 PM ET** ((private)): Icon Packs are for specific apps by name (Instagram, Spotify and so on), not only general ones, and stay within the App Store's rules: our own drawing for each app, never its logo or a redrawn one.
 - **2026-12-28 4:10 PM ET** ((private)): The company drafts a message to each of the most popular apps (hundreds) and to Apple asking permission to use its icon, with one report linking every message and the address it goes to. The Investors send them; Claude Duet on their own account is suggested for that.
 - **2026-12-28 4:27 PM ET** ((private)): The company researches in depth every way a person could bring all their real app icons into Amper in one step, inside the app or outside it, and reports one recommendation. Screenshots taken one page at a time aren't good enough.
+- **2026-12-28 4:45 PM ET** ((private)): The company tests bringing in every app icon with one pass of screen sharing or one recording, with a view to building it in. Whether adapted icons may be shared was a question, answered the same day.
+- **2026-12-28 5:01 PM ET** ((private)): The company investigates how to keep icons adapted from real app icons out of shared packs (his simple form: such a pack can't be shared) and whether there is a better way. Sharing a style is not decided.
+- **2026-12-28 5:23 PM ET** ((private)): For now only themes and icon packs that carry no adapted logos can be shared; each person applies the look to their own app icons themselves. Sharing the recipe for each icon (way A) and saving a pack with logos to post yourself (way B) are set aside.
+- **2026-12-28 5:29 PM ET** ((private)): Restyling an icon in code, without AI, is its own option beside Edit with AI; both are features.
 {% endraw %}
 
 </div>

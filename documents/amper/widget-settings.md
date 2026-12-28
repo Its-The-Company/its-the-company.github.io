@@ -83,8 +83,8 @@ working." For a List: "Show picks from this list, so it goes too."
 
 ## 3. The Edit Widget card
 
-Order: Widget, the settings, When tapped, Parameter. Lists, dates, check-ins and saved apps stay in Setup. Every other setting
-gets a row, up to a widget's 12.
+Order: Widget, the settings, When tapped, and "Text for script" on a copy that holds text from the old Parameter row
+(T-13222). Lists, dates, check-ins and saved apps stay in Setup. Every other setting gets a row, up to a widget's 12.
 
 **Every row up to the last with a value shows.** Today a row after an empty one hides, yet its pick is drawn
 (`WidgetPlacement.swift:624`). An empty row between lists nothing

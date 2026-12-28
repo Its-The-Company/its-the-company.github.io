@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T17:06:56.160215+00:00",
+ "at": "2026-12-28T17:09:35.102108+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -47,8 +47,90 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "pernille",
+   "task": "[build] T-14204 settle on main",
+   "model": "opus",
+   "started": "2026-12-28T17:07:10.168Z",
+   "seconds": 144,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14287 short last reading",
+   "model": "opus",
+   "started": "2026-12-28T17:07:15.630Z",
+   "seconds": 139,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-14353 mend red Settings tests",
+   "model": "opus",
+   "started": "2026-12-28T17:07:21.909Z",
+   "seconds": 133,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14186 widget clock second reading",
+   "model": "opus",
+   "started": "2026-12-28T17:07:26.966Z",
+   "seconds": 128,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "ines",
+   "task": "[plan] T-14335 rule on Pillow's notices",
+   "model": "opus",
+   "started": "2026-12-28T17:07:33.521Z",
+   "seconds": 121,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-14335 Pillow code reading",
+   "model": "opus",
+   "started": "2026-12-28T17:07:41.169Z",
+   "seconds": 113,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-14360 test the freeze mend",
+   "model": "opus",
+   "started": "2026-12-28T17:07:46.862Z",
+   "seconds": 108,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[build] T-13222 named text settings, compile",
+   "model": "opus",
+   "started": "2026-12-28T17:07:53.798Z",
+   "seconds": 101,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14366 Bluetooth mockups",
+   "model": "opus",
+   "started": "2026-12-28T17:08:01.372Z",
+   "seconds": 93,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Pernille, Idris x6, Ines, Maren",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -99,7 +181,7 @@
    "of": 3,
    "read_at": "2026-12-28T11:57:27.239914-05:00"
   },
-  "read_at": "2026-12-28T17:06:00+00:00",
+  "read_at": "2026-12-28T17:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -129,6 +211,18 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-28T11:11:20-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a4",
+    "task": "T-0556",
+    "w": "Idris",
+    "k": "test",
+    "t": "Take the last missing app pictures",
+    "m": "sonnet",
+    "e": "medium",
+    "at": "2026-12-28T12:07:51-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -173,14 +267,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T12:05:00-05:00",
+   "at": "2026-12-28T12:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T12:06:00-05:00",
+  "at": "2026-12-28T12:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -197,25 +291,45 @@
  },
  "lanes": [
   {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "name": "Pernille",
+   "state": "running",
+   "task": "[build] T-14204 settle on main",
+   "model": "opus",
+   "since": "2026-12-28T17:07:10.168Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-14287 short last reading",
+   "model": "opus",
+   "since": "2026-12-28T17:07:15.630Z",
+   "next": [],
+   "effort": "high"
   },
   {
-   "name": "Pernille",
+   "name": "Ines",
+   "state": "running",
+   "task": "[plan] T-14335 rule on Pillow's notices",
+   "model": "opus",
+   "since": "2026-12-28T17:07:33.521Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14366 Bluetooth mockups",
+   "model": "opus",
+   "since": "2026-12-28T17:08:01.372Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
    "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
    "model": null,
    "since": null,
    "next": []
@@ -227,26 +341,91 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Ines",
-   "state": "next",
-   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Describe every function in plain words",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:10.168Z",
+    "o": "c",
+    "task": "T-14204"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Teach Edit with AI the included Python libraries",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:15.630Z",
+    "o": "c",
+    "task": "T-14287"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Move Edit with AI to the 5.6 models",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:21.909Z",
+    "o": "c",
+    "task": "T-14353"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Check the widget's own clock on an iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:26.966Z",
+    "o": "c",
+    "task": "T-14186"
+   },
+   {
+    "w": "Ines",
+    "k": "plan",
+    "t": "Put Pillow into the app",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:33.521Z",
+    "o": "i",
+    "task": "T-14335"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Put Pillow into the app",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:41.169Z",
+    "o": "i",
+    "task": "T-14335"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Refresh widgets after the project lock is let go",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:46.862Z",
+    "o": "c",
+    "task": "T-14360"
+   },
+   {
+    "w": "Idris",
+    "k": "build",
+    "t": "Name the rows in Edit Widget for people",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T17:07:53.798Z",
+    "o": "c",
+    "task": "T-13222"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -379,7 +558,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T17:06:36Z",
+  "at": "2026-12-28T17:09:35Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -403,7 +582,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T17:06:36Z",
+  "at": "2026-12-28T17:09:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -421,7 +600,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3542
+    "parked": 3545
    },
    "cur": [],
    "ld": [
@@ -431,8 +610,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T17:06:14Z",
-    "ld": 5.8,
+    "at": "2026-12-28T17:09:14Z",
+    "ld": 5.36,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -488,15 +667,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T17:06:56+00:00"
+   "at": "2026-12-28T17:09:35+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T17:06:36+00:00"
+   "at": "2026-12-28T17:09:35+00:00"
   }
  },
  "fw": {
-  "at": 1798477497,
+  "at": 1798477765,
   "s": [
    [
     "main",
@@ -591,8 +770,8 @@
    [
     "main",
     "T-14135/Pernille",
-    "building",
-    1798469082,
+    "held",
+    1798477614,
     [],
     0,
     0
@@ -628,7 +807,7 @@
     "a",
     "T-13894",
     "building",
-    1798473679,
+    0,
     [],
     0,
     0
@@ -637,7 +816,7 @@
     "a",
     "T-14350",
     "building",
-    1798473678,
+    0,
     [],
     0,
     0
@@ -646,7 +825,16 @@
     "a",
     "T-14308/Operator",
     "building",
-    1798474280,
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-0556/Idris",
+    "building",
+    0,
     [],
     0,
     0
@@ -655,7 +843,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    1798477147,
+    0,
     [],
     0,
     0
@@ -663,7 +851,7 @@
   ],
   "mh": [
    1,
-   1798477496,
+   1798477718,
    0
   ],
   "pr": 1,
@@ -696,15 +884,15 @@
     "T-4192",
     [
      "T-12846",
-     "T-12845",
      "T-12912",
      "T-12913",
      "T-12914",
      "T-12915",
      "T-12916",
-     "T-12917"
+     "T-12917",
+     "T-12918"
     ],
-    18,
+    19,
     ""
    ],
    [
@@ -940,7 +1128,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798477596,
+  "at": 1798477775,
   "n": 5,
   "j": [
    [
@@ -948,12 +1136,6 @@
     2,
     0,
     1798477225
-   ],
-   [
-    "T-13517",
-    2,
-    1,
-    1798477286
    ]
   ],
   "wn": 0
@@ -965,8 +1147,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-28T12:06:05-05:00"
+   "t": "Inbox \u2013 Jeremy's 12:08 PM Message on GitHub",
+   "at": "2026-12-28T12:09:59-05:00"
   },
   {
    "w": "Operator",
@@ -997,6 +1179,15 @@
   },
   {
    "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-28T12:07:50-05:00"
+  },
+  {
+   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1009,11 +1200,23 @@
   "sent": "2026-12-28T17:00:38Z",
   "seconds": 13.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8157999597",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "I don\u2019t see the ability to actually..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "task_done",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1021,13 +1224,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
-  "lanes": 4,
-  "total": 4,
-  "at": "12:06 PM",
+  "main": 9,
+  "lanes": 5,
+  "total": 14,
+  "at": "12:10 PM",
   "why": "",
-  "at_iso": "2026-12-28T17:06:00+00:00",
+  "at_iso": "2026-12-28T17:10:00+00:00",
   "started": "12:01 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 0, started 12:01 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 12:06 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 12:01 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:10 PM ET</p></section>"
  }
 }

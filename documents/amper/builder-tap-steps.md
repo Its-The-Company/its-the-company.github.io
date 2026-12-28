@@ -2,7 +2,7 @@
 layout: "default"
 title: "Several steps in one tap, with an &quot;if&quot;"
 section: "documents"
-description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Built so far (2026-12-27), joined to nothing: no widget and no screen uses them yet. The rules of section 7&#x27;s steps 1 and 2, in Python\u2026"
+description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Built so far (2026-12-27): section 7&#x27;s steps 1 and 2, but for the limits&#x27; page. A widget&#x27;s Python may give a tap several steps, an If and functions\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/builder-tap-steps.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/builder-tap-steps.md</code></span></div><h1>Several steps in one tap, with an "if"</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,7 +11,7 @@ description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. 
 <div class="doc-body" markdown="1">
 
 {% raw %}
-For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Built so far (2026-12-27), joined to nothing: no widget and no screen uses them yet. The rules of section 7's steps 1 and 2, in Python (`pywidget_ui/_tap_steps.py`) and Swift (`WidgetTapSteps.swift`); of steps 3 and 4, only the two new files, which read a list in the design file: `pywidget_builder/tap_steps.py`, which also writes it for the tree, and `BuilderTapSteps.swift`.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
+For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Built so far (2026-12-27): section 7's steps 1 and 2, but for the limits' page. A widget's Python may give a tap several steps, an If and functions (`widget.state_action`, `ui.Op`), and a tap that runs in Python does them (`pywidget_ui/_tap_steps.py`). A list of saved values and Ifs runs in the widget itself (`WidgetTapSteps.swift`); one with a function runs in Python. Of steps 3 and 4, only the two new files, which read a list in the design file: `pywidget_builder/tap_steps.py`, which also writes it for the tree, and `BuilderTapSteps.swift`. No design and no screen uses them yet.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
 
 ## 1. What the Investor asked
 
@@ -55,6 +55,9 @@ A last step comes once, outside every If: the Link is drawn before checks are re
     - A check reads any finite number; Add, Add to the end and Set to from data stop at 2^53 - 1. Two whole numbers are the same only when every digit is (in Swift up to 39 digits: past that iOS's own JSON reader rounds them, so two may read the same there); "is at least" compares them as floating-point numbers, and counts nothing, or no number, on its right as 0.
     - Typed "true" and "false" are also on and off; those words from data or a saved value are words.
     - A number's words never have an exponent: 0.00001.
+    - 15 digits hold for each sum as it is saved: 1/3 added three times is 0.999999999999999, so "is at least" 1 says no. Only odd amounts meet it.
+    - A row with no entry yet starts from the value's start only when that is a number (SV): a start of "12" in words is 0 there.
+    - A set link runs no function yet, so until Amper does such a list behind a link (section 3) `ui` refuses one to a list with a function in it, in an If too. `ui.Op.check` refuses two typed sides, whose answer never changes; a list that holds such a check still reads.
     - Two values change places through a third only when both are saved or have a start; with one missing, both end the same.
 11. **Edit with AI** writes lists as settings, never code. **The Gallery** refuses a Button's list and drops a Board's.
 

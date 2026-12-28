@@ -41,7 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14225 Location off leaves nothing — mended 12-28, def1529bf8 (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
-- T-14204 what a function does, in words — read twice NOT FIT, mended 12-28, 7718034875; next: a third read, a MacBook run, the rebase, the merge.
+- T-14204 what a function does, in words — read three times NOT FIT, mended 12-28, f061fae16a; next: a fourth read, its MacBook run, the rebase, the merge.
 - T-14195 the AI's Layers rules in parts — read again 12-28 with T-14196 at 857a789e19, FIT, recorded; next: the merge.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.

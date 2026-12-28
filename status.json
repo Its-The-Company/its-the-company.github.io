@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T10:37:36.118142+00:00",
+ "at": "2026-12-28T10:41:23.816347+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 6847,
+   "seconds": 7075,
    "finished": null,
    "effort": "high"
   },
@@ -31,16 +31,7 @@
    "task": "[build] T-14225, pictures fetched for a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T09:18:05.434Z",
-   "seconds": 4770,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14204, read the last mends (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T10:00:20.436Z",
-   "seconds": 2235,
+   "seconds": 4998,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +40,7 @@
    "task": "[build] T-13208, looks tests under their time limit (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:05:11.670Z",
-   "seconds": 1944,
+   "seconds": 2172,
    "finished": null,
    "effort": "high"
   },
@@ -58,13 +49,39 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 714,
+   "seconds": 941,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14204, cards that can't be sure say so (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T10:38:59.194Z",
+   "seconds": 144,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14140, finish colored maps by place (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T10:41:23.450Z",
+   "seconds": 0,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Pernille x3",
+ "who": "Idris, Pernille x5",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14204, read the last mends (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T10:00:20.436Z",
+   "seconds": null,
+   "finished": "2026-12-28T10:38:08.862000+00:00"
+  },
   {
    "name": "idris",
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
@@ -88,14 +105,6 @@
    "started": "2026-12-28T07:10:42.533Z",
    "seconds": null,
    "finished": "2026-12-28T09:49:17.350000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-12928, second reading at the last head (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T09:35:32.246Z",
-   "seconds": null,
-   "finished": "2026-12-28T09:44:22.106000+00:00"
   }
  ],
  "queue": {
@@ -147,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-28T05:05:37.452882-05:00"
   },
-  "read_at": "2026-12-28T10:38:00+00:00",
+  "read_at": "2026-12-28T10:42:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -233,7 +242,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T05:38:00-05:00",
+  "at": "2026-12-28T05:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -323,16 +332,6 @@
     "task": "T-14225"
    },
    {
-    "w": "Idris",
-    "k": "review",
-    "t": "Describe every function in plain words",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T10:00:20.436Z",
-    "o": "c",
-    "task": "T-14204"
-   },
-   {
     "w": "Pernille",
     "k": "build",
     "t": "Build the glass, engine, photo and gold looks",
@@ -351,6 +350,26 @@
     "at": "2026-12-28T10:25:42.055Z",
     "o": "c",
     "task": "T-14186"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Describe every function in plain words",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T10:38:59.194Z",
+    "o": "c",
+    "task": "T-14204"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Make a map with countries filled in",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T10:41:23.450Z",
+    "o": "c",
+    "task": "T-14140"
    }
   ],
   "src": "plan",
@@ -510,7 +529,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T10:37:36Z",
+  "at": "2026-12-28T10:41:23Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -527,17 +546,25 @@
     "on main 2:57 AM ET",
     1798444634000,
     ""
+   ],
+   "T-14140": [
+    "merged",
+    "on main 7:03 PM ET",
+    1798416212000,
+    "Wrenna"
    ]
   },
   "nm": {
    "T-12386": "Open a layer on its options, extras in groups",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-13894": "Make every widget possible in the Builder",
+   "T-14140": "Make a map with countries filled in"
   },
   "wk": {
    "T-12386": "Idris",
    "T-8083": "Idris",
    "T-13894": "Idris",
+   "T-14140": "Pernille",
    "T-14054": "Idris",
    "T-14149": "Idris",
    "T-12928": "Idris",
@@ -553,7 +580,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T10:37:36Z",
+  "at": "2026-12-28T10:41:23Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -571,7 +598,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2969
+    "parked": 2973
    },
    "cur": [],
    "ld": [
@@ -581,12 +608,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T10:38:06Z",
-    "ld": 3.51,
+    "at": "2026-12-28T10:40:54Z",
+    "ld": 3.83,
     "c": 8,
     "sb": 1,
     "dk": [
-     18.9,
+     18.7,
      228.3
     ],
     "ss": [
@@ -598,19 +625,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T10:28:25Z",
-    "ld": 55.96,
+    "at": "2026-12-28T10:40:03Z",
+    "ld": 33.26,
     "c": 12,
-    "sb": 4,
+    "sb": 2,
     "dk": [
-     283.1,
+     283.2,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-5"
     ]
    }
   }
@@ -623,7 +648,7 @@
    "parked": 5,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T10:29:23+00:00",
+   "counted": "2026-12-28T10:39:36+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -641,15 +666,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T10:37:36+00:00"
+   "at": "2026-12-28T10:41:23+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T10:37:36+00:00"
+   "at": "2026-12-28T10:41:23+00:00"
   }
  },
  "fw": {
-  "at": 1798454181,
+  "at": 1798454475,
   "s": [
    [
     "main",
@@ -772,8 +797,8 @@
    [
     "main",
     "T-14114/Pernille",
-    "merging",
-    1798452424,
+    "building",
+    1798454320,
     [],
     0,
     0
@@ -789,21 +814,12 @@
    ],
    [
     "main",
-    "T-14149/Idris",
-    "building",
-    1798429725,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14204/Pernille",
     "building",
     1798441824,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -812,7 +828,7 @@
     1798449561,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -821,7 +837,7 @@
     1798447300,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -836,7 +852,7 @@
     "a",
     "T-8083",
     "building",
-    0,
+    1798452067,
     [],
     0,
     0
@@ -845,7 +861,7 @@
     "a",
     "T-13894",
     "building",
-    0,
+    1798448629,
     [],
     0,
     0
@@ -854,7 +870,7 @@
     "a",
     "T-13225",
     "building",
-    0,
+    1798453655,
     [],
     0,
     0
@@ -863,7 +879,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    0,
+    1798432671,
     [],
     0,
     0
@@ -871,7 +887,7 @@
   ],
   "mh": [
    1,
-   1798454050,
+   1798454320,
    0
   ],
   "pr": 1,
@@ -1063,7 +1079,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798454256,
+  "at": 1798454483,
   "n": 5,
   "j": [
    [
@@ -1073,19 +1089,19 @@
     1798450714
    ],
    [
-    "T-13222",
+    "T-14066",
     2,
     2,
-    1798453272
+    1798454496
    ],
    [
-    "T-14204",
-    2,
-    4,
-    1798453705
+    "T-14225",
+    0,
+    null,
+    1798454471
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1144,13 +1160,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 6,
   "lanes": 4,
-  "total": 9,
-  "at": "5:38 AM",
+  "total": 10,
+  "at": "5:42 AM",
   "why": "",
-  "at_iso": "2026-12-28T10:38:00+00:00",
+  "at_iso": "2026-12-28T10:42:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 5:42 AM ET</p></section>"
  }
 }

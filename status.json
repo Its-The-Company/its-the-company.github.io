@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T18:32:06.116409+00:00",
+ "at": "2026-12-28T18:35:36.884911+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[build] T-14360 planted red for freeze mend",
    "model": "opus",
    "started": "2026-12-28T18:16:08.129Z",
-   "seconds": 957,
+   "seconds": 1168,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13222 Edit Widget first build",
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
-   "seconds": 951,
+   "seconds": 1162,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-14135 picture from data",
    "model": "opus",
    "started": "2026-12-28T18:16:21.097Z",
-   "seconds": 945,
+   "seconds": 1155,
    "finished": null,
    "effort": "high"
   },
@@ -70,22 +70,30 @@
    "task": "[build] T-14335 ruling into ADR-003",
    "model": "opus",
    "started": "2026-12-28T18:22:21.113Z",
-   "seconds": 585,
+   "seconds": 795,
    "finished": null,
    "effort": "high"
   },
+  {
+   "name": "idris",
+   "task": "[review] T-14204 record after merge rebase",
+   "model": "opus",
+   "started": "2026-12-28T18:34:33.664Z",
+   "seconds": 63,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris x3, Pernille x2",
+ "recent": [
   {
    "name": "pernille",
    "task": "[review] T-14353 last commit and record",
    "model": "opus",
    "started": "2026-12-28T18:26:00.076Z",
-   "seconds": 366,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2, Pernille x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T18:35:21.500000+00:00"
+  },
   {
    "name": "wrenna",
    "task": "[build] T-14387 age rating sheet decided",
@@ -109,20 +117,12 @@
    "started": "2026-12-28T18:16:01.952Z",
    "seconds": null,
    "finished": "2026-12-28T18:25:02.287000+00:00"
-  },
-  {
-   "name": "ines",
-   "task": "[plan] T-14335 OpenJPEG borrowed lines ruling",
-   "model": "opus",
-   "started": "2026-12-28T18:15:55.660Z",
-   "seconds": null,
-   "finished": "2026-12-28T18:19:06.636000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 682,
+  "runnable_count": 681,
   "blocked_count": 20
  },
  "meter": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-28T12:39:06.750033-05:00"
   },
-  "read_at": "2026-12-28T18:32:00+00:00",
+  "read_at": "2026-12-28T18:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -272,7 +272,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T13:32:00-05:00",
+  "at": "2026-12-28T13:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -382,14 +382,14 @@
     "task": "T-14335"
    },
    {
-    "w": "Pernille",
+    "w": "Idris",
     "k": "review",
-    "t": "Move Edit with AI to the 5.6 models",
+    "t": "Describe every function in plain words",
     "m": "opus",
     "e": "high",
-    "at": "2026-12-28T18:26:00.076Z",
+    "at": "2026-12-28T18:34:33.664Z",
     "o": "c",
-    "task": "T-14353"
+    "task": "T-14204"
    }
   ],
   "src": "plan",
@@ -459,6 +459,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-28T13:33:00-05:00"
+   },
+   {
     "w": "Wrenna+maren",
     "t": "We know which Bluetooth devices a widget could show: game controllers yes, AirPods no. Drawings...",
     "at": "2026-12-28T13:27:00-05:00"
@@ -467,15 +472,10 @@
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-28T13:13:00-05:00"
-   },
-   {
-    "w": "Pernille",
-    "t": "Edit with AI no longer writes widgets whose picture shows in the Builder and stays missing on...",
-    "at": "2026-12-28T12:53:00-05:00"
    }
   ],
   "count": {
-   "next": 682,
+   "next": 681,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -529,8 +529,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T18:32:06Z",
+  "at": "2026-12-28T18:35:36Z",
   "s": {
+   "T-14309": [
+    "mergeq",
+    "1st to merge",
+    1798482816884
+   ],
    "T-11805": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -562,6 +567,7 @@
    ]
   },
   "nm": {
+   "T-14309": "Fix a MacBook test job that failed",
    "T-11805": "Show Follows lines for colours, choices and switches",
    "T-14335": "Put Pillow into the app",
    "T-13214": "Build the crayon, cut-out, sweets and silver looks",
@@ -569,6 +575,7 @@
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
+   "T-14309": "Operator",
    "T-11805": "Idris",
    "T-14335": "Pernille",
    "T-13214": "Pernille",
@@ -578,11 +585,11 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T18:32:06Z",
+  "at": "2026-12-28T18:35:36Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -591,12 +598,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 2,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3822
+    "parked": 3826
    },
    "cur": [],
    "ld": [
@@ -606,12 +613,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T18:31:29Z",
-    "ld": 6.56,
+    "at": "2026-12-28T18:35:38Z",
+    "ld": 5.85,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.3,
+     20.4,
      228.3
     ],
     "ss": [
@@ -623,29 +630,30 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T18:28:23Z",
-    "ld": 7.49,
+    "at": "2026-12-28T18:34:06Z",
+    "ld": 7.72,
     "c": 12,
-    "sb": 1,
+    "sb": 2,
     "dk": [
-     276.3,
+     275.9,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner",
+     "itsthecompany-runner-3"
     ]
    }
   }
  },
  "hc": {
   "wait": {
-   "n": 2,
+   "n": 3,
    "limit": 20,
-   "in_line": 0,
+   "in_line": 1,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T18:23:04+00:00",
+   "counted": "2026-12-28T18:33:19+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -653,7 +661,7 @@
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -663,15 +671,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T18:32:06+00:00"
+   "at": "2026-12-28T18:35:36+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T18:32:06+00:00"
+   "at": "2026-12-28T18:35:36+00:00"
   }
  },
  "fw": {
-  "at": 1798482645,
+  "at": 1798482903,
   "s": [
    [
     "main",
@@ -770,13 +778,13 @@
     1798472849,
     [],
     0,
-    1
+    2
    ],
    [
     "main",
     "T-14387/Wrenna",
-    "building",
-    1798482022,
+    "merging",
+    1798482673,
     [],
     0,
     0
@@ -784,15 +792,6 @@
    [
     "a",
     "T-13894",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-14309/Operator",
     "building",
     0,
     [],
@@ -831,7 +830,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -921,7 +920,7 @@
   ],
   "mh": [
    1,
-   1798482550,
+   1798482673,
    0
   ],
   "pr": 1,
@@ -1218,7 +1217,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798482726,
+  "at": 1798482936,
   "n": 5,
   "j": [
    [
@@ -1228,19 +1227,19 @@
     1798481852
    ],
    [
-    "T-0556",
-    2,
-    1,
-    1798482503
-   ],
-   [
     "T-13222",
     2,
     2,
     1798482684
+   ],
+   [
+    "T-14360",
+    0,
+    null,
+    1798482849
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1319,10 +1318,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "1:32 PM",
+  "at": "1:35 PM",
   "why": "",
-  "at_iso": "2026-12-28T18:32:00+00:00",
+  "at_iso": "2026-12-28T18:35:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:32 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:35 PM ET</p></section>"
  }
 }

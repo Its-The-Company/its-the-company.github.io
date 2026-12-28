@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T13:57:42.512560+00:00",
+ "at": "2026-12-28T14:01:16.633213+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 18853,
+   "seconds": 19067,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 12720,
+   "seconds": 12934,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14140, five mends from two readings (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:47:50.081Z",
-   "seconds": 4192,
+   "seconds": 4406,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14314, a new widget's Builder that freezes (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:11:51.384Z",
-   "seconds": 2751,
+   "seconds": 2965,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14204, onto the thirty looks (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:34:09.244Z",
-   "seconds": 1413,
+   "seconds": 1627,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-14335, put Pillow into the app (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:50:13.069Z",
-   "seconds": 449,
+   "seconds": 663,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[research] T-14336, ideas and prompts for library widgets (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:57:05.433Z",
-   "seconds": 37,
+   "seconds": 251,
    "finished": null,
    "effort": "high"
   },
@@ -85,7 +85,7 @@
    "task": "[review] T-12741, Dice moves in the Builder (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:57:12.166Z",
-   "seconds": 30,
+   "seconds": 244,
    "finished": null,
    "effort": "high"
   }
@@ -128,7 +128,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 676,
+  "runnable_count": 677,
   "blocked_count": 21
  },
  "meter": {
@@ -174,7 +174,7 @@
    "of": 3,
    "read_at": "2026-12-28T08:32:16.198655-05:00"
   },
-  "read_at": "2026-12-28T13:58:00+00:00",
+  "read_at": "2026-12-28T14:01:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -249,7 +249,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T08:58:00-05:00",
+  "at": "2026-12-28T09:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -404,6 +404,12 @@
   "open": [
    {
     "k": "build",
+    "t": "Teach Edit with AI the included Python libraries",
+    "s": "next",
+    "o": "i"
+   },
+   {
+    "k": "build",
     "t": "Let a Gallery widget bring its own pictures",
     "s": "next",
     "o": "i"
@@ -457,12 +463,6 @@
     "t": "Open any Page from a layer and Edit Widget",
     "s": "next",
     "o": "i"
-   },
-   {
-    "k": "build",
-    "t": "Make every new thing its own item",
-    "s": "next",
-    "o": "i"
    }
   ],
   "done": [
@@ -483,7 +483,7 @@
    }
   ],
   "count": {
-   "next": 676,
+   "next": 677,
    "wait": 0,
    "blocked": 21,
    "you": 13
@@ -557,22 +557,28 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T13:57:42Z",
+  "at": "2026-12-28T14:01:16Z",
   "s": {
    "T-8083": [
     "mergeq",
     "1st to merge",
-    1798465362512
-   ],
-   "T-14314": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+    1798465396633
    ],
    "T-13570": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-14186": [
+    "testq",
+    "1st for a Simulator",
+    1798466356633
+   ],
+   "T-14314": [
+    "merged",
+    "on main 7:15 AM ET",
+    1798460128000,
+    "Operator"
    ],
    "T-13894": [
     "merged",
@@ -583,14 +589,16 @@
   },
   "nm": {
    "T-8083": "Finish the Code view: keyboard, console and Run button",
-   "T-14314": "Find why a new widget's Builder can freeze",
    "T-13570": "Put the best match first in search",
+   "T-14186": "Check the widget's own clock on an iPhone",
+   "T-14314": "Find why a new widget's Builder can freeze",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
    "T-8083": "Idris",
-   "T-14314": "Idris",
    "T-13570": "Idris",
+   "T-14186": "Pernille",
+   "T-14314": "Idris",
    "T-13894": "Idris",
    "T-13208": "Pernille",
    "T-13569": "Idris",
@@ -606,7 +614,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T13:57:42Z",
+  "at": "2026-12-28T14:01:16Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -619,12 +627,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3548
+    "parked": 3551
    },
    "cur": [],
    "ld": [
@@ -634,8 +642,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T13:57:16Z",
-    "ld": 3.77,
+    "at": "2026-12-28T14:01:25Z",
+    "ld": 4.05,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -649,16 +657,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-28T13:55:06Z",
-    "ld": 26.8,
+    "at": "2026-12-28T13:58:10Z",
+    "ld": 31.15,
     "c": 12,
     "sb": 3,
     "dk": [
-     281.1,
+     281.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
+     "itsthecompany-runner",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
@@ -673,7 +681,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T13:44:42+00:00",
+   "counted": "2026-12-28T13:56:18+00:00",
    "by": {
     "app": {
      "n": 4,
@@ -691,15 +699,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T13:57:42+00:00"
+   "at": "2026-12-28T14:01:16+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-28T13:57:42+00:00"
+   "at": "2026-12-28T14:01:16+00:00"
   }
  },
  "fw": {
-  "at": 1798466213,
+  "at": 1798466350,
   "s": [
    [
     "main",
@@ -767,8 +775,8 @@
    [
     "main",
     "T-12741/Idris",
-    "building",
-    1798458546,
+    "review",
+    1798466265,
     [],
     0,
     0
@@ -780,7 +788,7 @@
     1798463223,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -839,7 +847,7 @@
   ],
   "mh": [
    1,
-   1798465828,
+   1798466265,
    0
   ],
   "pr": 1,
@@ -1066,15 +1074,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798466262,
+  "at": 1798466476,
   "n": 5,
   "j": [
-   [
-    "T-8083",
-    2,
-    3,
-    1798465565
-   ],
    [
     "T-14140",
     2,
@@ -1089,12 +1091,12 @@
    ],
    [
     "T-13565",
-    0,
-    null,
-    1798466268
+    2,
+    1,
+    1798466290
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1103,8 +1105,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 8:56 AM Message on GitHub",
-   "at": "2026-12-28T08:57:51-05:00"
+   "t": "Work session",
+   "at": "2026-12-28T08:58:34-05:00"
   },
   {
    "w": "Operator",
@@ -1135,28 +1137,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T13:50:02Z",
-  "seconds": 355.0
+  "sent": "2026-12-28T13:56:47Z",
+  "seconds": 105.0
  },
- "inbox": [
-  {
-   "id": "c8152600927",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Company, 8:49 AM ET Does Edit with..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1168,10 +1158,10 @@
   "main": 8,
   "lanes": 3,
   "total": 11,
-  "at": "8:58 AM",
+  "at": "9:01 AM",
   "why": "",
-  "at_iso": "2026-12-28T13:58:00+00:00",
+  "at_iso": "2026-12-28T14:01:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 8:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 9:01 AM ET</p></section>"
  }
 }

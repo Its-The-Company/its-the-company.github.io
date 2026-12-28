@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T02:30:23.016696+00:00",
+ "at": "2026-12-28T02:33:27.421129+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 22944,
+   "seconds": 23128,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 21072,
+   "seconds": 21256,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 15028,
+   "seconds": 15212,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +61,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 7705,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14174, NumPy ready for the store build (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T01:02:02.740Z",
-   "seconds": 5300,
+   "seconds": 7890,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +70,7 @@
    "task": "[build] T-14140, the map, from its draft (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 5279,
+   "seconds": 5464,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +79,7 @@
    "task": "[build] T-10021, Altitude in Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:17:37.103Z",
-   "seconds": 765,
+   "seconds": 950,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +88,7 @@
    "task": "[design] T-14203, draw the Builder with Python hidden (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:22:47.383Z",
-   "seconds": 455,
+   "seconds": 640,
    "finished": null,
    "effort": "high"
   },
@@ -106,13 +97,30 @@
    "task": "[build] T-14204, describe every function in plain words (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:29:19.224Z",
-   "seconds": 63,
+   "seconds": 248,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[review] T-14174, NumPy ready for the store build (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T02:32:37.764Z",
+   "seconds": 49,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Wrenna, Pernille x6, Idris, Maren",
+ "who": "Wrenna, Pernille x5, Idris, Maren, Odalys",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-14174, NumPy ready for the store build (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T01:02:02.740Z",
+   "seconds": null,
+   "finished": "2026-12-28T02:30:56.731000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[review] T-13008, read the test split (opus, high)",
@@ -136,14 +144,6 @@
    "started": "2026-12-28T01:38:15.830Z",
    "seconds": null,
    "finished": "2026-12-28T01:56:36.793000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[review] T-14148, judge ten pairs blind (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T01:30:17.690Z",
-   "seconds": null,
-   "finished": "2026-12-28T01:35:22.817000+00:00"
   }
  ],
  "queue": {
@@ -195,7 +195,7 @@
    "of": 3,
    "read_at": "2026-12-27T20:20:10.529253-05:00"
   },
-  "read_at": "2026-12-28T02:30:00+00:00",
+  "read_at": "2026-12-28T02:33:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -317,7 +317,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T21:30:00-05:00",
+  "at": "2026-12-27T21:33:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -371,11 +371,12 @@
   },
   {
    "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-14174, NumPy ready for the store build (opus,...",
+   "model": "opus",
+   "since": "2026-12-28T02:32:37.764Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Ines",
@@ -431,16 +432,6 @@
    {
     "w": "Pernille",
     "k": "build",
-    "t": "Make NumPy ready for the store build",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T01:02:02.740Z",
-    "o": "c",
-    "task": "T-14174"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
     "t": "Make a map with countries filled in",
     "m": "opus",
     "e": "high",
@@ -467,6 +458,16 @@
     "at": "2026-12-28T02:22:47.383Z",
     "o": "c",
     "task": "T-14203"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Describe every function in plain words",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T02:29:19.224Z",
+    "o": "c",
+    "task": "T-14204"
    }
   ],
   "src": "plan",
@@ -626,7 +627,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T02:30:11Z",
+  "at": "2026-12-28T02:33:11Z",
   "s": {
    "T-13571": [
     "mergetest",
@@ -641,7 +642,12 @@
    "T-12827": [
     "testq",
     "1st for a Simulator",
-    1798424351686
+    1798424351562
+   ],
+   "T-13569": [
+    "testq",
+    "2nd for a Simulator",
+    1798425131562
    ],
    "T-14140": [
     "merged",
@@ -666,6 +672,7 @@
    "T-13571": "Build the sentence that searches",
    "T-12698": "Open an AI chat on a Home Screen layout",
    "T-12827": "Try 40 fresh scripts as Layers",
+   "T-13569": "Let the switch choose the front",
    "T-14140": "Make a map with countries filled in",
    "T-13894": "Make every widget possible in the Builder",
    "T-8083": "Finish the Code view: keyboard, console and Run button"
@@ -674,6 +681,7 @@
    "T-13571": "Idris",
    "T-12698": "Idris",
    "T-12827": "Pernille",
+   "T-13569": "Idris",
    "T-14140": "Pernille",
    "T-13894": "Idris",
    "T-8083": "Idris",
@@ -692,7 +700,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T02:30:11Z",
+  "at": "2026-12-28T02:33:11Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -710,7 +718,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2169
+    "parked": 2172
    },
    "cur": [],
    "ld": [
@@ -720,8 +728,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T02:29:37Z",
-    "ld": 3.24,
+    "at": "2026-12-28T02:32:39Z",
+    "ld": 2.73,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -778,15 +786,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T02:30:23+00:00"
+   "at": "2026-12-28T02:33:27+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T02:30:23+00:00"
+   "at": "2026-12-28T02:33:11+00:00"
   }
  },
  "fw": {
-  "at": 1798424925,
+  "at": 1798425175,
   "s": [
    [
     "main",
@@ -963,8 +971,8 @@
    [
     "main",
     "T-14174/Pernille",
-    "building",
-    1798419363,
+    "review",
+    1798425158,
     [],
     0,
     0
@@ -992,15 +1000,6 @@
     "T-14149/Idris",
     "held",
     1798424545,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14195/Pernille",
-    "building",
-    1798424848,
     [],
     0,
     0
@@ -1089,7 +1088,7 @@
   ],
   "mh": [
    1,
-   1798424906,
+   1798425158,
    0
   ],
   "pr": 1,
@@ -1106,6 +1105,16 @@
    null
   ],
   "m": [
+   [
+    "T-13876",
+    1798361462,
+    0
+   ],
+   [
+    "T-13283",
+    1798362112,
+    0
+   ],
    [
     "T-13060",
     1798362526,
@@ -1381,15 +1390,9 @@
   "mn": 67
  },
  "ck": {
-  "at": 1798425011,
+  "at": 1798425191,
   "n": 5,
   "j": [
-   [
-    "T-8083",
-    2,
-    1,
-    1798423395
-   ],
    [
     "T-13566",
     0,
@@ -1401,6 +1404,12 @@
     0,
     null,
     1798424855
+   ],
+   [
+    "T-12698",
+    1,
+    null,
+    1798423793
    ]
   ],
   "wn": 2
@@ -1492,10 +1501,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "9:30 PM",
+  "at": "9:33 PM",
   "why": "",
-  "at_iso": "2026-12-28T02:30:00+00:00",
+  "at_iso": "2026-12-28T02:33:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:30 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:33 PM ET</p></section>"
  }
 }

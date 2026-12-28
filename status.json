@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T05:17:17.447067+00:00",
+ "at": "2026-12-28T05:20:45.254046+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 25042,
+   "seconds": 25250,
    "finished": null,
    "effort": "high"
   },
@@ -43,16 +43,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 17720,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14140, the map, from its draft (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 15294,
+   "seconds": 17927,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[build] T-14204, describe every function in plain words (opus, high)",
    "model": "opus",
    "started": "2026-12-28T02:29:19.224Z",
-   "seconds": 10078,
+   "seconds": 10286,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 5715,
+   "seconds": 5922,
    "finished": null,
    "effort": "high"
   },
@@ -79,20 +70,28 @@
    "task": "[build] T-13208, right time on the looks' Gallery tiles (opus, high)",
    "model": "opus",
    "started": "2026-12-28T04:15:38.346Z",
-   "seconds": 3699,
+   "seconds": 3906,
    "finished": null
+  }
+ ],
+ "who": "Pernille x3, Idris x2",
+ "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-14140, the map, from its draft (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T01:02:23.075Z",
+   "seconds": null,
+   "finished": "2026-12-28T05:18:22.526000+00:00"
   },
   {
    "name": "odalys",
    "task": "[site] T-13700, Igniem and Amper design reports on the public site (opus, high)",
    "model": "opus",
    "started": "2026-12-28T04:24:08.674Z",
-   "seconds": 3188,
-   "finished": null
-  }
- ],
- "who": "Pernille x4, Idris x2, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T05:17:35.427000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14195, second read of the shorter Layers rules (opus, high)",
@@ -108,22 +107,6 @@
    "started": "2026-12-28T02:35:46.509Z",
    "seconds": null,
    "finished": "2026-12-28T04:50:03.581000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-12827, short read of four mends (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T04:09:06.420Z",
-   "seconds": null,
-   "finished": "2026-12-28T04:19:27.164000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[review] T-13208, thirty looks: independent read and record (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T03:36:34.895Z",
-   "seconds": null,
-   "finished": "2026-12-28T04:14:59.190000+00:00"
   }
  ],
  "queue": {
@@ -175,7 +158,7 @@
    "of": 3,
    "read_at": "2026-12-27T23:36:22.704684-05:00"
   },
-  "read_at": "2026-12-28T05:17:00+00:00",
+  "read_at": "2026-12-28T05:20:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -274,7 +257,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T00:17:00-05:00",
+  "at": "2026-12-28T00:20:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -310,10 +293,10 @@
   },
   {
    "name": "Odalys",
-   "state": "running",
-   "task": "[site] T-13700, Igniem and Amper design reports on the...",
-   "model": "opus",
-   "since": "2026-12-28T04:24:08.674Z",
+   "state": "next",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
    "next": []
   },
   {
@@ -366,16 +349,6 @@
    {
     "w": "Pernille",
     "k": "build",
-    "t": "Make a map with countries filled in",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T01:02:23.075Z",
-    "o": "c",
-    "task": "T-14140"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
     "t": "Describe every function in plain words",
     "m": "opus",
     "e": "high",
@@ -401,15 +374,6 @@
     "at": "2026-12-28T04:15:38.346Z",
     "o": "c",
     "task": "T-13208"
-   },
-   {
-    "w": "Odalys",
-    "k": "site",
-    "t": "Publish the Igniem directions report on our site",
-    "m": "opus",
-    "at": "2026-12-28T04:24:08.674Z",
-    "o": "i",
-    "task": "T-13700"
    }
   ],
   "src": "plan",
@@ -569,7 +533,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T05:17:17Z",
+  "at": "2026-12-28T05:20:26Z",
   "s": {
    "T-13571": [
     "mergetest",
@@ -584,7 +548,7 @@
    "T-12698": [
     "testq",
     "1st for a Simulator",
-    1798434797447
+    1798434746388
    ],
    "T-14149": [
     "merged",
@@ -597,12 +561,6 @@
     "on main 8:02 PM ET",
     1798419767000,
     "Odalys"
-   ],
-   "T-14140": [
-    "merged",
-    "on main 7:03 PM ET",
-    1798416212000,
-    "Wrenna"
    ],
    "T-13894": [
     "merged",
@@ -617,7 +575,6 @@
    "T-12698": "Open an AI chat on a Home Screen layout",
    "T-14149": "Remove the dark box around moving patterns",
    "T-13800": "Fix a MacBook test job that failed",
-   "T-14140": "Make a map with countries filled in",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
@@ -626,7 +583,6 @@
    "T-12698": "Idris",
    "T-14149": "Idris",
    "T-13800": "Operator",
-   "T-14140": "Pernille",
    "T-13894": "Idris",
    "T-11216": "Odalys",
    "T-12827": "Pernille",
@@ -642,7 +598,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T05:17:17Z",
+  "at": "2026-12-28T05:20:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -651,7 +607,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 14
+    "parked": 13
    },
    "m": {
     "checking": null,
@@ -660,7 +616,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2465
+    "parked": 2468
    },
    "cur": [],
    "ld": [
@@ -670,12 +626,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T05:17:15Z",
-    "ld": 4.71,
+    "at": "2026-12-28T05:20:32Z",
+    "ld": 4.83,
     "c": 8,
     "sb": 2,
     "dk": [
-     21.3,
+     21.2,
      228.3
     ],
     "ss": [
@@ -729,15 +685,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T05:17:17+00:00"
+   "at": "2026-12-28T05:20:45+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T05:17:17+00:00"
+   "at": "2026-12-28T05:20:26+00:00"
   }
  },
  "fw": {
-  "at": 1798435031,
+  "at": 1798435158,
   "s": [
    [
     "main",
@@ -923,8 +879,8 @@
    [
     "main",
     "T-13700/Odalys",
-    "building",
-    1798431682,
+    "merging",
+    1798435066,
     [],
     0,
     0
@@ -986,7 +942,7 @@
   ],
   "mh": [
    1,
-   1798434141,
+   1798435066,
    0
   ],
   "pr": 1,
@@ -1068,7 +1024,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798435037,
+  "at": 1798435226,
   "n": 5,
   "j": [
    [
@@ -1173,13 +1129,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 5,
   "lanes": 5,
-  "total": 12,
-  "at": "12:17 AM",
+  "total": 10,
+  "at": "12:20 AM",
   "why": "",
-  "at_iso": "2026-12-28T05:17:00+00:00",
+  "at_iso": "2026-12-28T05:20:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:17 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:20 AM ET</p></section>"
  }
 }

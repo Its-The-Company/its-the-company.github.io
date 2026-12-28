@@ -82,7 +82,7 @@ Source: `ios/App/Intents/RunScriptIntents.swift` (`RunScriptIntent`, `RunScriptW
 Nothing of yours goes to us. There is no account or sign-in of ours, no server of ours, no analytics, no ads and no tracking. Your scripts, your widgets and each widget's recent runs are kept on your device. The main things that can leave it:
 
 - **Your scripts.** A script you write or paste can use the internet and send data wherever that script says; that is the script's doing, and it is your call to run it.
-- **The weather.** The weather widgets (Next 24 hours, Big and plain, Not by color, Off the grid) and Weather colours send the city you pick to MET Norway, the Norwegian weather service, to get its forecast.
+- **The weather.** The weather widgets (Next 24 hours, Big and plain, Not by color, Off the grid, Music page, Engine room, Letters only, Ugly on purpose, Small print, Crayon, Fogged window, Hill map, Cut-out letters, Loud comic, Book spines, Messy notebook) and Weather colours send the city you pick to MET Norway, the Norwegian weather service, to get its forecast.
 - **Other built-in widgets that connect.** GitHub repository asks GitHub about the repositories you name. Site status and Day phases ask the addresses you type. Some games can be played through Apple's Game Center. The privacy policy names each one.
 - **Widgets you share.** A shared widget's data is kept in your iCloud account, and the people you invite can see it.
 - **Files you share.** A project, a backup or a Home Screen layout goes where you send it, and anyone who gets the file can read it.

@@ -35,8 +35,33 @@ Two of the twelve were not shown in the run of 6:23 PM (J-20261227-1820-land-chk
 An earlier run that day had all twelve in sight too (e0a4d86e02, job J-20261227-1054-land-chk-a5ab71-2-211f6c). The run
 of 12-26 (J-20261226-0550-land-chk-a5ab71-5-19ad39), which this page had called a 17e, was on an 18 Pro too: nine were in sight,
 and a Text's words with the preview kept open by hand were hidden (570 to 656, with the room ending at 546). The preview now
-gives way there as well, and the words are seen. Nothing is measured on the iPhone 17e or the iPhone SE yet. Where the table
-says "mended", the code is changed and that field has not been seen.
+gives way there as well, and the words are seen. Where the table says "mended", the code is changed and that field has not been seen.
+
+**On the iPhone 17e, 12-28**, the Mac mini's Simulator (390 x 844), log `ops/runs/xcodebuild-20261228-053501.log`, in the app as main had it at
+ce1f5c1811: **eight of the twelve were measured, and all eight are in sight**. A Note's words are too, at the usual and the largest text.
+The other four were not reached. The Mac was slow, and two tests were cut off at their limit of 10 minutes while still typing.
+They may take 20 now. With that, both passed on the MacBook runner's iPhone 18 Pro Simulator the same morning, all their fields in sight
+(job J-20261228-0654-land-chk-a5ab71-3-242282); there they took five minutes and three.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" style="--tw:578px" markdown="1">
+
+| Field, iPhone 17e | Field, top to bottom | Open room |
+|---|---|---|
+| Image: address | 303 to 337 | 228 to 543 |
+| Image: description | 303 to 337 | 228 to 516 |
+| A place's name on Setup | 236 to 258 | 163 to 516 |
+| Text: its words, several lines | 406 to 492 | 208 to 516 |
+| New project's name | 168 to 190 | 117 to 516 |
+| Connect's data file name | 427 to 449 | 117 to 516 |
+| New file in Code | 275 to 310 | 0 to 516 |
+| Gallery's search | 47 to 91 | 0 to 516 |
+| Button, Shape and Chart: label; Text with the preview kept by hand | *to be measured* | |
+
+</div>
+
+
+Nothing is measured on the iPhone SE.
 
 ## The fields at risk: under the Builder's fixed preview
 
@@ -46,7 +71,7 @@ has the keyboard. It learns that from the field itself (`BuilderFieldTyping`), a
 standing.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: The fields at risk: under the Builder&#x27;s fixed preview, scrolls sideways" style="--tw:1038px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 2: The fields at risk: under the Builder&#x27;s fixed preview, scrolls sideways" style="--tw:1038px" markdown="1">
 
 | Field | Where | Said so before | How it was checked |
 |---|---|---|---|
@@ -85,14 +110,14 @@ standing.
 ## Fields on a page of fixed parts
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 2: Fields on a page of fixed parts, scrolls sideways" style="--tw:1220px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Fields on a page of fixed parts, scrolls sideways" style="--tw:1220px" markdown="1">
 
 | Field | Where | What keeps it in sight | How it was checked |
 |---|---|---|---|
 | Edit with AI: the message, 1 to 6 lines | AIEditChatView 377 | At the foot of a column the system shortens for the keys; Done beside it hides them | In sight with Done, over Code and over a script, iPhone 18 Pro, 12-27 (two tests of `AIEditResumeUITests`); Done put the keys away over a script |
 | Rename a function | BuilderRenameSheet 229 | At the top of a full-height sheet, over a scrolling list; Rename is pinned below | Read |
 | A function's inputs, 1 to 4 lines | BuilderFunctionScreen 684 | Another worker's file in this step | Read, not judged |
-| The console's typed line | ReplBar 27 | Another worker's file in this step | Read, not judged |
+| The console's typed line (`>>>`) | ReplBar 27 | At the foot of the console's sheet, over the keys | It could be tapped with the keyboard up, iPhone 18 Pro, 12-27 (`testT8083TheConsoleIsASheetOverTheCode`, job J-20261227-1820-land-chk-a5ab71-3-1400f2) |
 | The code editor and its key row | ConsoleEditor 18, RunestoneEngine 363 | A text view that insets itself; the key row is part of the keyboard | Read; `ConsoleEditorUITests` covers it; not run here |
 | A widget's code after Edit Code | BuilderDesignEdit 244, 304 | A text view at the end of a column the system shortens | Read |
 
@@ -105,7 +130,7 @@ A Form, a List and a ScrollView bring the field with the keyboard into the room 
 above the keys. A search field is at the top of its page, or on the keys.
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 3: Fields on pages the system moves, scrolls sideways" style="--tw:802px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: Fields on pages the system moves, scrolls sideways" style="--tw:802px" markdown="1">
 
 | Kind | Fields | How it was checked |
 |---|---|---|
@@ -118,6 +143,32 @@ above the keys. A search field is at the top of its page, or on the keys.
 | Alert | ProjectsView 170, 1009, 1014; ProjectBrowser 455; LayoutsTab 382; EditorThemePicker 90; ProjectIconSets 198; BuilderParts 933 | Read |
 | Search | Gallery (GalleryView 433) | In sight, 62 to 106 of 0 to 546 |
 | Search | LauncherEditor 875; LayoutAppSearchList 85; ProjectBrowser 1130; PromptDesk 1188; LayoutsTab 413; PlacePicker 135; BuilderLayerRow 996; BuilderLayerDataFiles 728 | Read |
+
+</div>
+
+
+## Fields that came to the app after this list was read
+
+The lists above were read on 25 December (4749287f67). On 28 December the app's code (dff164d72b) was compared with that. These
+fields are new. **None was measured in this task's runs**; each was only read. Two pages of fields in the lists above are gone since:
+BuilderFunctionScreen and LayoutUsageView.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Fields that came to the app after this list was read, scrolls sideways" style="--tw:923px" markdown="1">
+
+| Field | Where | What keeps it in sight |
+|---|---|---|
+| A function's values, over its code | BuilderCodeFunctionBar 239 | A scrolling list; the field says it is being typed in |
+| Follow: a range's numbers | BuilderFollowPanel 558 | The same |
+| Follow, in a layer's row: its numbers | BuilderFollowRow 389 | The Builder's list, whose preview folds: the field says it is being typed in |
+| New Formula: its name and its line | BuilderFormulaSheet 136, 211 | A scrolling sheet. `BuilderFormulaUITests` checks that the answer stays above the keys; not run here |
+| Widget from a web address: address, titles, name, credit | BuilderWebDataForm 122, 383, 418, 432 | A scrolling sheet |
+| A linked layer's name | BuilderLinkedPanel 947, 989 | An alert |
+| A layout's name | LayoutPageActions 157 | An alert |
+| A widget's page: a new page's name, and the search | PageChoice 227, 219 | An alert; the search is at the top of its page |
+| A replaced widget: its name and shortcut | LayoutReplaceSheet 79, 88 | A Form |
+| Report a problem: what happened | TestReportSheet 296 | A List |
+| Gallery's sentence: the word typed (test builds only) | ShowcaseSentence 494 | At the foot of a column the system shortens for the keys |
 
 </div>
 

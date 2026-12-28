@@ -17,7 +17,7 @@ Aims: every dated row on the main app by **Tuesday, December 29**; on that day t
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-28 5:56 AM ET. **In the main app: 11 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 18, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, row 20 landed 12-28). Several finished rows still owe a look on a real iPhone.
+Last changed: 2026-12-28 8:32 AM ET. **In the main app: 12 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, rows 20 and 18 landed 12-28). Several finished rows still owe a look on a real iPhone.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -41,7 +41,7 @@ Last changed: 2026-12-28 5:56 AM ET. **In the main app: 11 of the 23 rows that h
 | 15 | The message box shows on going back to a chat | T-9181 | in the main app; its eleven screen tests in the main app 8:36 PM 12-25, green on an iPhone 18 Pro Simulator; the same run on an iPhone 17e asked for | Sat 12-26 |
 | 16 | Fix with AI on a widget that failed | T-12696 | in the main app 11:41 PM 12-25; planted-fault run, screen test and pictures owed | tests: Sun 12-27 |
 | 17 | The AI knows the finished Setup settings | T-12980 | to do, after row 7 | undated |
-| 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | 5 of 30 in the app; the other 25 built, joined and being checked by a second worker | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
+| 18 | The thirty looks as ready-made Weather and Time widgets, all in Layers (the Python layer only where a designer couldn't build it by hand) | T-13206, T-13207, T-13208, T-13210, T-13211, T-13214; gaps T-13198, T-12930, T-12931, T-12926, T-11480, T-12929, T-12354, T-12936, T-12937, T-11482, T-13199, T-13200, T-7909 | **In the app since 8:30 AM 12-28: all 30.** Owed: a look at each on an iPhone 17e Simulator and a real iPhone | first five Mon 12-28; next seven Fri 1-8; the rest dated Tue 12-29 |
 | 19 | Doesn't hold the test (Evan, 12-27): the study's widgets, proven and in the Gallery | the lines from T-9863 | 25 of the study's 121 in the Gallery, eight more there as Patterns; 117 of the 121 can be built with Layers and Python, 114 are made that way in the code | after the test |
 | 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | in the main app 1:59 AM 12-28: all 23 open in Layers | done |
 | 21 | One tap does several things, with an "if" | T-9996, T-12060 | the rules are on main and tested, not connected to the Builder; suggested to Evan 12-27 | dated Tue 12-29 |

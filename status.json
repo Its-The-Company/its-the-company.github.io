@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T01:54:26.816486+00:00",
+ "at": "2026-12-28T01:57:52.354301+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 20788,
+   "seconds": 20993,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 20086,
+   "seconds": 20292,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 18916,
+   "seconds": 19121,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 12872,
+   "seconds": 13077,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 5549,
+   "seconds": 5755,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14174, NumPy ready for the store build (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:02.740Z",
-   "seconds": 3144,
+   "seconds": 3349,
    "finished": null,
    "effort": "high"
   },
@@ -88,22 +88,21 @@
    "task": "[build] T-14140, the map, from its draft (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:02:23.075Z",
-   "seconds": 3123,
+   "seconds": 3329,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Wrenna, Idris x2, Pernille x4",
+ "recent": [
   {
    "name": "odalys",
    "task": "[review] T-14148, read the comparison's findings (opus, high)",
    "model": "opus",
    "started": "2026-12-28T01:38:15.830Z",
-   "seconds": 970,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Wrenna, Idris x2, Pernille x4, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T01:56:36.793000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-14148, judge ten pairs blind (opus, high)",
@@ -127,14 +126,6 @@
    "started": "2026-12-27T23:49:54.830Z",
    "seconds": null,
    "finished": "2026-12-28T01:30:07.521000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14140, a map with countries filled (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T00:37:27.156Z",
-   "seconds": null,
-   "finished": "2026-12-28T00:59:02.610000+00:00"
   }
  ],
  "queue": {
@@ -186,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-27T20:20:10.529253-05:00"
   },
-  "read_at": "2026-12-28T01:55:00+00:00",
+  "read_at": "2026-12-28T01:58:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -308,7 +299,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T20:55:00-05:00",
+  "at": "2026-12-27T20:58:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -353,12 +344,11 @@
   },
   {
    "name": "Odalys",
-   "state": "running",
-   "task": "[review] T-14148, read the comparison's findings (opus,...",
-   "model": "opus",
-   "since": "2026-12-28T01:38:15.830Z",
-   "next": [],
-   "effort": "high"
+   "state": "next",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Ines",
@@ -448,16 +438,6 @@
     "at": "2026-12-28T01:02:23.075Z",
     "o": "c",
     "task": "T-14140"
-   },
-   {
-    "w": "Odalys",
-    "k": "review",
-    "t": "Compare widgets made in Layers and Python",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T01:38:15.830Z",
-    "o": "c",
-    "task": "T-14148"
    }
   ],
   "src": "plan",
@@ -617,9 +597,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T01:54:26Z",
+  "at": "2026-12-28T01:57:52Z",
   "s": {
-   "T-14114": [
+   "T-13563": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -628,6 +608,16 @@
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-11879": [
+    "testq",
+    "1st for a Simulator",
+    1798423012354
+   ],
+   "T-13395": [
+    "testq",
+    "1st for a Simulator",
+    1798423012354
    ],
    "T-14140": [
     "merged",
@@ -649,15 +639,19 @@
    ]
   },
   "nm": {
-   "T-14114": "Make a QR code from a link",
+   "T-13563": "Change size and moment with one tap",
    "T-14054": "Remove a thin line beside moving patterns",
+   "T-11879": "Open tapped scripts and examples in the Builder",
+   "T-13395": "Follow a renamed Python file inside components too",
    "T-14140": "Make a map with countries filled in",
    "T-13894": "Make every widget possible in the Builder",
    "T-8083": "Finish the Code view: keyboard, console and Run button"
   },
   "wk": {
-   "T-14114": "Pernille",
+   "T-13563": "Idris",
    "T-14054": "Idris",
+   "T-11879": "Idris",
+   "T-13395": "Pernille",
    "T-14140": "Pernille",
    "T-13894": "Idris",
    "T-8083": "Idris",
@@ -676,7 +670,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T01:54:26Z",
+  "at": "2026-12-28T01:57:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -694,7 +688,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2134
+    "parked": 2137
    },
    "cur": [],
    "ld": [
@@ -704,8 +698,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T01:54:11Z",
-    "ld": 4.08,
+    "at": "2026-12-28T01:58:13Z",
+    "ld": 3.95,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -721,17 +715,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T01:53:45Z",
-    "ld": 21.22,
+    "at": "2026-12-28T01:57:50Z",
+    "ld": 24.63,
     "c": 12,
     "sb": 2,
     "dk": [
-     297.1,
+     295.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2"
+     "itsthecompany-runner-2",
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -744,7 +738,7 @@
    "parked": 10,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T01:46:11+00:00",
+   "counted": "2026-12-28T01:56:34+00:00",
    "by": {
     "app": {
      "n": 9,
@@ -762,15 +756,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T01:54:26+00:00"
+   "at": "2026-12-28T01:57:52+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T01:54:26+00:00"
+   "at": "2026-12-28T01:57:52+00:00"
   }
  },
  "fw": {
-  "at": 1798422739,
+  "at": 1798423030,
   "s": [
    [
     "main",
@@ -853,7 +847,7 @@
      ]
     ],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -942,7 +936,7 @@
     1798417291,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1028,7 +1022,7 @@
   ],
   "mh": [
    1,
-   1798422050,
+   1798422842,
    0
   ],
   "pr": 1,
@@ -1375,15 +1369,9 @@
   "mn": 66
  },
  "ck": {
-  "at": 1798422866,
+  "at": 1798423072,
   "n": 5,
   "j": [
-   [
-    "T-14114",
-    2,
-    0,
-    1798421820
-   ],
    [
     "T-13563",
     2,
@@ -1395,9 +1383,15 @@
     2,
     2,
     1798422825
+   ],
+   [
+    "T-13571",
+    0,
+    null,
+    1798423059
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1406,8 +1400,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Jeremy's 8:54 PM Message on GitHub",
-   "at": "2026-12-27T20:54:48-05:00"
+   "t": "Inbox \u2013 Jeremy's 8:55 PM Message on GitHub",
+   "at": "2026-12-27T20:56:33-05:00"
   },
   {
    "w": "Operator",
@@ -1465,16 +1459,28 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T01:24:06Z",
-  "seconds": 280.0
+  "sent": "2026-12-28T01:54:40Z",
+  "seconds": 71.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8136070121",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Give summary on what changes were..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1483,13 +1489,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 8,
+  "main": 7,
   "lanes": 6,
-  "total": 14,
-  "at": "8:55 PM",
+  "total": 13,
+  "at": "8:58 PM",
   "why": "",
-  "at_iso": "2026-12-28T01:55:00+00:00",
+  "at_iso": "2026-12-28T01:58:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:55 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:58 PM ET</p></section>"
  }
 }

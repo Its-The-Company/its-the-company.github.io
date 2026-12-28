@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T00:50:31.909395+00:00",
+ "at": "2026-12-28T00:53:47.427250+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-12827, 40 fresh scripts as Layers (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:07:58.485Z",
-   "seconds": 16953,
+   "seconds": 17148,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14054, finish the stray line's mend (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:19:39.879Z",
-   "seconds": 16252,
+   "seconds": 16447,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-13208, join the finished looks (opus, high)",
    "model": "opus",
    "started": "2026-12-27T20:39:10.685Z",
-   "seconds": 15081,
+   "seconds": 15276,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14114, make a QR code from a link (opus, high)",
    "model": "opus",
    "started": "2026-12-27T22:19:54.803Z",
-   "seconds": 9037,
+   "seconds": 9232,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[research] T-14148, Layers and Python compared (opus, high)",
    "model": "opus",
    "started": "2026-12-27T23:49:54.830Z",
-   "seconds": 3637,
+   "seconds": 3832,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-12928, whole widget's look, no theme (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:21:57.282Z",
-   "seconds": 1714,
+   "seconds": 1910,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +76,7 @@
    "task": "[build] T-14140, a map with countries filled (opus, high)",
    "model": "opus",
    "started": "2026-12-28T00:37:27.156Z",
-   "seconds": 784,
+   "seconds": 980,
    "finished": null,
    "effort": "high"
   }
@@ -119,7 +119,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 667,
+  "runnable_count": 666,
   "blocked_count": 35
  },
  "meter": {
@@ -165,7 +165,7 @@
    "of": 3,
    "read_at": "2026-12-27T19:15:30.408801-05:00"
   },
-  "read_at": "2026-12-28T00:50:00+00:00",
+  "read_at": "2026-12-28T00:54:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -259,7 +259,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-27T19:50:00-05:00",
+  "at": "2026-12-27T19:54:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -467,6 +467,11 @@
   ],
   "done": [
    {
+    "w": "Pernille",
+    "t": "Widgets can now use NumPy and nine other Python libraries for web pages, dates, calendars, news...",
+    "at": "2026-12-27T19:53:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-27T19:41:00-05:00"
@@ -475,22 +480,21 @@
     "w": "Idris+pernille",
     "t": "Every sentence the app says is in the one list its texts come from, and a setting's name counts...",
     "at": "2026-12-27T19:25:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "The automated phone tests can no longer spend Evan's AI credit on a build until we record how...",
-    "at": "2026-12-27T19:21:00-05:00"
    }
   ],
   "count": {
-   "next": 667,
+   "next": 666,
    "wait": 0,
    "blocked": 35,
    "you": 27
   },
   "fin": {
-   "n": 29,
+   "n": 30,
    "rows": [
+    [
+     "T-12843",
+     "Add Beautiful Soup and..."
+    ],
     [
      "T-13827",
      "Add three missing texts to..."
@@ -510,10 +514,6 @@
     [
      "T-0543",
      "Delete a removed widget's..."
-    ],
-    [
-     "T-13562",
-     "Build the Stage page on four..."
     ]
    ]
   }
@@ -557,27 +557,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T00:50:31Z",
+  "at": "2026-12-28T00:53:47Z",
   "s": {
    "T-13800": [
     "mergeq",
     "1st to merge",
-    1798418911909
+    1798418927427
+   ],
+   "T-13563": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-12698": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-12843": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-12827": [
     "testq",
     "1st for a Simulator",
-    1798418491909
+    1798418567427
    ],
    "T-14140": [
     "merged",
@@ -606,8 +606,8 @@
   },
   "nm": {
    "T-13800": "Fix a MacBook test job that failed",
+   "T-13563": "Change size and moment with one tap",
    "T-12698": "Open an AI chat on a Home Screen layout",
-   "T-12843": "Add Beautiful Soup and python-dateutil",
    "T-12827": "Try 40 fresh scripts as Layers",
    "T-14140": "Make a map with countries filled in",
    "T-14054": "Remove a thin line beside moving patterns",
@@ -616,13 +616,14 @@
   },
   "wk": {
    "T-13800": "Operator",
+   "T-13563": "Idris",
    "T-12698": "Idris",
-   "T-12843": "Pernille",
    "T-12827": "Pernille",
    "T-14140": "Pernille",
    "T-14054": "Idris",
    "T-13894": "Idris",
    "T-8083": "Idris",
+   "T-12843": "Pernille",
    "T-13827": "Pernille",
    "T-13962": "Odalys",
    "T-14007": "Idris",
@@ -633,12 +634,11 @@
    "T-13973": "Idris",
    "T-14091": "Maren",
    "T-13564": "Maren",
-   "T-11849": "Pernille",
-   "T-13515": "Idris"
+   "T-11849": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-28T00:50:31Z",
+  "at": "2026-12-28T00:53:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -651,12 +651,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 2,
+    "inline": 5,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2198
+    "parked": 2202
    },
    "cur": [],
    "ld": [
@@ -666,8 +666,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T00:50:43Z",
-    "ld": 4.51,
+    "at": "2026-12-28T00:53:26Z",
+    "ld": 4.59,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -683,16 +683,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T00:46:14Z",
-    "ld": 51.11,
+    "at": "2026-12-28T00:52:51Z",
+    "ld": 29.0,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     297.0,
+     297.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
@@ -725,15 +724,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T00:50:31+00:00"
+   "at": "2026-12-28T00:53:47+00:00"
   },
   "bl": {
    "n": 35,
-   "at": "2026-12-28T00:50:31+00:00"
+   "at": "2026-12-28T00:53:47+00:00"
   }
  },
  "fw": {
-  "at": 1798418968,
+  "at": 1798419220,
   "s": [
    [
     "main",
@@ -904,7 +903,7 @@
     1798417428,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1008,17 +1007,7 @@
    1,
    1798378686
   ],
-  "q": [
-   [
-    "T-4186",
-    [
-     "T-7274",
-     "T-12790"
-    ],
-    0,
-    ""
-   ]
-  ],
+  "q": [],
   "t": [
    "",
    0,
@@ -1335,26 +1324,19 @@
     "T-13569",
     1798417957,
     0
+   ],
+   [
+    "T-12843",
+    1798419216,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798419031,
+  "at": 1798419227,
   "n": 5,
   "j": [
-   [
-    "T-13563",
-    2,
-    4,
-    1798418081
-   ],
-   [
-    "T-12843",
-    2,
-    1,
-    1798418065
-   ],
    [
     "T-13208",
     2,
@@ -1363,9 +1345,9 @@
    ],
    [
     "T-14149",
-    0,
-    null,
-    1798418240
+    2,
+    2,
+    1798419171
    ],
    [
     "T-13566",
@@ -1378,9 +1360,21 @@
     0,
     null,
     1798418900
+   ],
+   [
+    "T-8083",
+    0,
+    null,
+    1798419227
+   ],
+   [
+    "T-13008",
+    0,
+    null,
+    1798419241
    ]
   ],
-  "wn": 3
+  "wn": 4
  },
  "operators": [
   {
@@ -1460,10 +1454,10 @@
   "main": 7,
   "lanes": 5,
   "total": 12,
-  "at": "7:50 PM",
+  "at": "7:54 PM",
   "why": "",
-  "at_iso": "2026-12-28T00:50:00+00:00",
+  "at_iso": "2026-12-28T00:54:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:50 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:54 PM ET</p></section>"
  }
 }

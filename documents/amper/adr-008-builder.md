@@ -694,14 +694,14 @@ First step: T-11473, 2026-12-24, the file and the Python reader. Pernille.
 
 A block may have `follow`, an object of `set` and `look` (at least one, neither empty), beside its own `set` and `look`.
 Each part is keyed by a row the block takes that the catalog marks `follow`, and each value is a **follow record**, a
-typed value in one of two forms:
+typed value in one of two forms (a number's; the other types' are 27.8):
 
 - `{"bind": <name>}`: the value as it is.
 - `{"bind": <name>, "from": [a, b], "to": [c, d], "clamp": true}`: a straight line, `a` drawn as `c` and `b` as `d`.
   `from` and `to` come together, two ends each. A `from` end is a number or `{"bind": <name>}`; a `to` end is always a
   number, so what the setting takes is checked when the file is read. `clamp` is true when left out.
 
-The fixed setting stays in `set` or `look`, and is what a missing value draws. The marked rows are numbers: in the looks
+The fixed setting stays in `set` or `look`, and is what a missing value draws. The marked number rows are: in the looks
 `padding` and its four edges, `width`, `height`, `corners`, `opacity`, `x`, `y`, `font_size` and `rotation`; in a Shape
 `line_width`, `corner_radius`, `sides`, `start` and `end`. **No value is code, a formula or an expression**, as s4.1
 says: a record holds names and numbers and no operator. Computed values (plan F9) are the design's `formulas`, section 28;
@@ -717,7 +717,8 @@ Every fault is `bad_setting` on the block, found after its `look` and before its
   value's name in its place. `to` may fall, and may be a fraction on a whole-number row;
 - a row the block doesn't take, one the catalog doesn't mark, and on the root any row it doesn't have (`PIECE_ONLY`);
 - a row that also has its old `<row>_from` in the same `look` or `set`: two values for one setting;
-- an empty part, an unknown field, and `"auto"` or share ends, ramps, steps and tables, until the steps that add them.
+- an empty part, an unknown field, a form that is another type's (27.8), and `"auto"` or share ends, until the step that
+  adds them.
 
 ### 27.3 The old rows
 
@@ -767,13 +768,75 @@ adds it, as `by_size` is.
   such a record goes with it. A record of any other row (`opacity`, `padding`) has no menu until T-11475.
 - A `corners` follow on the widget's own block (the root) is drawn like any other, through `bound_map`. The root never
   took the old row `corners_from`, and still refuses it.
-- The caps (16 entries a block, 8 stops, 16 steps) come with T-11476, which adds the lists they hold.
+- The design's caps (16 entries a block, 8 stops, 16 steps) are not kept: 27.8.
 - `json_depth` stays 32. A follow with a value for an end, inside a `by_size` part, on a block at the twelfth level of a
-  version 2 design nests 33 deep and is `too_deep`. A ramp or a table at that depth would be deeper: T-11476 measures it.
+  version 2 design nests 33 deep and is `too_deep`. So do steps and a table there, and a ramp, which nests one deeper
+  (T-11476 measured it; `test_follow.py`, `test_how_deep_a_follow_may_stand`). On the block itself all of them read at the
+  twelfth level, and in a `by_size` part up to the eleventh.
 - The Swift reader takes a `follow` on the block with this step, and a `by_size` with T-10028, its `follow` included. The
   shared table therefore has no case of the second; `test_follow.py` has.
 - Still to come from the design's list for this section: the Repeat's names and share ends, Components made of layers,
   and ADR-002's share frame and Text runs.
+
+### 27.8 Colours, choices, symbols and switches (T-11476)
+
+Written 2026-12-25, joined 2026-12-27, catalog minor 57. Pernille. A row's type says which forms its record has
+(`catalog.FOLLOW_FORMS`, in the export as `follow.forms`), and a row takes no other type's. Every marked row still takes `{"bind": <name>}`.
+
+- A **paint**: `{"bind", "from": [a, b], "ramp": [{"at", "paint"}, ...], "blend"}`. The value's share of the way from `a`
+  to `b`, held to 0 to 1, picks a colour: blended between the two stops it is between, or with `"blend": false` the last
+  stop's at or below it. `from` is a number's (27.1). Two stops or more, the first at 0, the last at 1, each past the one
+  before. A stop is a colour and its dark twin, **never a theme's role alone**: iOS works a role out as it draws, so the
+  widget's Python has no colour to blend. T-12802 is the way for a theme's own colours.
+  A stop may be a colour that kept the role it was (T-13057, s4.1), `{"role", "color", "dark"}`: a colour picked in a steered
+  widget is one, and it has a colour to blend. The file holds the stop as it was picked, its role too, and a save keeps it.
+  What is drawn is the colour alone, as for any colour from data (`bound_ink`), so in Tinted and Clear a ramp is at full
+  strength whatever its stops' roles say: two stops may have two roles, and which strength a blend of them has is not
+  decided. A role the catalog doesn't have, or one with `dark` and no `color`, is no paint and is refused as such.
+- A **choice** or a **symbol**: `{"bind", "steps": [{"below", "use"}, ...], "else"}`, the first step a number is below, each
+  past the one before, else `else`; or `{"bind", "table": [{"is", "use"}, ...], "else"}`, the first row whose words the
+  value is, else `else`, and with no `else` the fixed setting. Each `use` is a value the row itself takes.
+- A **switch**: `{"bind"}`, on while the value holds (`show_when`'s rule), or `{"bind", "is": <words>}`, on while it is those
+  words (`show_is`'s rule).
+
+For a paint, a choice or a symbol, a value that is missing, of the wrong kind, not finite or too large draws the fixed
+setting, as in 27.1. A switch is off with a missing value, whatever its fixed setting; only in a List, an item without the
+field keeps the fixed one. Nothing is ever an error. A Button's or a Gauge's symbol that has no fixed one draws no symbol
+then.
+
+**A background that follows** (12-25, from Odalys's review). A layer whose only background is a ramp has its theme's
+corners, as one with a fixed background has, and none while the value gives no colour. The value as it is has none, as the
+old `background_from` it is written as. The **widget's own** background is painted in one of two places. In a widget with a
+theme, or one whose background a Python layer gives, every form fills the whole widget, edge to edge. In any other, the value as it is
+fills the whole widget (the old `background_from`), and a ramp, like a fixed colour, is behind the content, inside the
+widget's margins: so going from "as it is" to a ramp moves the colour inward. A fade one of whose parts follows draws, on a
+layer that has an old `background_from` or `foreground_from` too, what the same fade fixed draws there: none under a
+background from data, and under a foreground from data the fade while the data gives no colour. A Text whose **text style**
+follows has its theme's typeface while the style drawn is a display one (Title 3 and up), as the same style fixed has.
+
+**Which rows.** Every paint, choice, symbol and switch row whose answer can be worked out as the widget is drawn is marked;
+the comment over `catalog.FOLLOW_KEY` names each row that isn't, and `test_follow.py` holds the list. The reasons are: the
+root alone takes it, for the whole widget (`edge_to_edge`, `invisible`); it decides which code or pictures are written as
+the design compiles (every Animation row, a Chart's and a Pattern's `kind`, a Button's `action`, a Value's `format`, a
+layer's `motion`); it is held to the rest of the design as that compiles (`cut`, `curve`, a Chart's `own_voice`); it says
+how the data is shaped, and the wrong answer is an error in the widget's place (a Chart's `paints`) or another number of
+rows than the design was held to (a List's `days_show` and `week_starts`, T-14007); or it is itself the
+rule by which a layer shows (`show_from`, `show_in`, `show_top`). A picture's file and a link are of other types: which
+file follows by a table, in the design's section 2, is not built, and a link keeps its `link_from`.
+
+**Old rows.** `background_from`, `foreground_from`, `text_align_from`, `strikethrough_from`, `kind_from`, `mark_from` and a
+Symbol's own `bind`, which names it, read as the value as it is, and a record of that form compiles to their bytes (27.3).
+
+**No caps.** The design asked for 16 entries a block, 8 stops and 16 steps. Maren's note of 24 December drops a cap that no
+iPhone needs, and none does: a list here becomes one constant in the widget's Python and one answer in its tree, so the
+file's 256 KiB is the bound.
+
+**What is refused** is refused as in 27.2, `bad_setting` on the block. Three faults have words of their own (Maren's,
+T-11805), said in this order and before a `from` that doesn't rise and two values for one setting: a stop that is a role
+alone, stops out of order, steps out of order.
+
+**An older app** (minor 48 to 56) knows `follow` and not these forms: it answers with `bad_setting`. An app from before 48
+answers as in 27.6.
 
 ## 28. Amendment of 2026-12 (T-9946): small formulas
 

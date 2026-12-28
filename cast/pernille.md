@@ -38,6 +38,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14225 Location off leaves nothing — built 12-28, 79dbd963a7; next: a reader, the merge (first iOS run of a mended test), an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
 - T-12928 a look for the whole widget — read 12-28 at a1158730ca, FIT, recorded; next: the merge, three Lows.
 - T-14204 what a function does, in words — built 12-27, no app run; next: a reader, the runs, Maren's words, four owed.

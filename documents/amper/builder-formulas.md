@@ -258,7 +258,7 @@ The answer is `None`; the sheet asks `explain`, which gives the first reason: in
 |---|---|
 | `missing` | %s has no value yet. |
 | `not_number` | %s isn't a number. |
-| `is_list` | %s is a list. Use first, count or sum. |
+| `is_list` | %s is a list, not one value. |
 | `is_item` | %s is a whole item. Pick one of its fields, as in scores.points. |
 | `zero` | %s is 0, and nothing can be divided by 0. |
 | `too_big` | This number has more than 15 digits. |
@@ -278,10 +278,10 @@ The answer is `None`; the sheet asks `explain`, which gives the first reason: in
 
 In `pywidget_builder/formula.py`:
 
-- `read(text)`: one formula, or `FormulaError`. It has `names` and `saved` (sets of what it reads) and `clock`: `"hour"`, `"day"` or `None`.
-- `check(formulas, names=None, saved=None)`: the design's list, `[{"name", "title", "formula"}]`; returns the names in the order to work out, or raises. With `names` (data and settings) and `saved`, an unknown one is refused.
+- `read(text, titles=None)`: one formula, or `FormulaError`. It has `names` and `saved` (sets of what it reads) and `clock`: `"hour"`, `"day"` or `None`.
+- `check(formulas, names=None, saved=None, titles=None)`: the design's list, `[{"name", "title", "formula"}]`; returns the names in the order to work out, or raises. With `names` (data and settings) and `saved`, an unknown one is refused. With `titles`, as in `explain`, the error's words say those; the compiler gives none, so its words have the names in the file.
 - `source(formulas)`: the view's text, `def formulas(f):` with one `f.put(name, …)` for each formula, in order.
-- `explain(formulas, moment)`: `{name: (answer, words or None)}`, with no source run.
+- `explain(formulas, moment, titles=None)`: `{name: (answer, words or None)}`, with no source run. `titles`, `{name: what the person calls it}`, is how the words name a setting or another formula.
 - `reads(formulas)`: `{name: (data names, saved values, clock)}`, through the formulas each one names.
 - `loads(formulas, starts=None)`: the view's lines that hand its formulas to the widget; empty for a design with none.
 - `renamed(text, old, new, saved=False)`: the formula with one name written anew, and nothing else changed.

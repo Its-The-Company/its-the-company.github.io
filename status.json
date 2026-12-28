@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T09:40:44.071126+00:00",
+ "at": "2026-12-28T09:43:41.094963+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 21521,
+   "seconds": 21698,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14204, mend what a function card may claim (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:10:42.533Z",
-   "seconds": 9001,
+   "seconds": 9178,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-12928, the last mends before the merge (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:19:39.893Z",
-   "seconds": 8464,
+   "seconds": 8641,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 3435,
+   "seconds": 3612,
    "finished": null,
    "effort": "high"
   },
@@ -58,16 +58,7 @@
    "task": "[build] T-14225, pictures fetched for a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T09:18:05.434Z",
-   "seconds": 1358,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14114, second reading of the QR code (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T09:28:33.086Z",
-   "seconds": 730,
+   "seconds": 1535,
    "finished": null,
    "effort": "high"
   },
@@ -76,13 +67,21 @@
    "task": "[review] T-12928, second reading at the last head (opus, high)",
    "model": "opus",
    "started": "2026-12-28T09:35:32.246Z",
-   "seconds": 311,
+   "seconds": 488,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille x3",
+ "who": "Idris x3, Pernille x3",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[review] T-14114, second reading of the QR code (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T09:28:33.086Z",
+   "seconds": null,
+   "finished": "2026-12-28T09:41:28.212000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-14114, the QR code's last words (opus, high)",
@@ -106,14 +105,6 @@
    "started": "2026-12-28T09:04:51.665Z",
    "seconds": null,
    "finished": "2026-12-28T09:17:48.075000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-14225, delete every trace of a place (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T07:08:19.017Z",
-   "seconds": null,
-   "finished": "2026-12-28T08:55:20.040000+00:00"
   }
  ],
  "queue": {
@@ -165,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-28T04:19:59.996794-05:00"
   },
-  "read_at": "2026-12-28T09:41:00+00:00",
+  "read_at": "2026-12-28T09:44:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -252,7 +243,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T04:41:00-05:00",
+  "at": "2026-12-28T04:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -370,16 +361,6 @@
     "at": "2026-12-28T09:18:05.434Z",
     "o": "c",
     "task": "T-14225"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Make a QR code from a link",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T09:28:33.086Z",
-    "o": "c",
-    "task": "T-14114"
    },
    {
     "w": "Pernille",
@@ -549,12 +530,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T09:40:44Z",
+  "at": "2026-12-28T09:43:41Z",
   "s": {
    "T-12698": [
     "mergeq",
     "1st to merge",
-    1798449344071
+    1798449341094
    ],
    "T-14066": [
     "mergetest",
@@ -623,7 +604,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T09:40:44Z",
+  "at": "2026-12-28T09:43:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -636,12 +617,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 25,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2912
+    "parked": 2915
    },
    "cur": [],
    "ld": [
@@ -651,12 +632,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T09:41:02Z",
-    "ld": 5.19,
+    "at": "2026-12-28T09:44:11Z",
+    "ld": 5.35,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.0,
+     20.1,
      228.3
     ],
     "ss": [
@@ -710,15 +691,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T09:40:44+00:00"
+   "at": "2026-12-28T09:43:41+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T09:40:44+00:00"
+   "at": "2026-12-28T09:43:41+00:00"
   }
  },
  "fw": {
-  "at": 1798450801,
+  "at": 1798450935,
   "s": [
    [
     "main",
@@ -1102,21 +1083,9 @@
   "x": null
  },
  "ck": {
-  "at": 1798450844,
+  "at": 1798451021,
   "n": 5,
   "j": [
-   [
-    "T-14066",
-    2,
-    4,
-    1798448628
-   ],
-   [
-    "T-12698",
-    2,
-    2,
-    1798450064
-   ],
    [
     "T-13222",
     2,
@@ -1198,13 +1167,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 4,
-  "total": 11,
-  "at": "4:41 AM",
+  "total": 10,
+  "at": "4:44 AM",
   "why": "",
-  "at_iso": "2026-12-28T09:41:00+00:00",
+  "at_iso": "2026-12-28T09:44:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:41 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 4:44 AM ET</p></section>"
  }
 }

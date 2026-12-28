@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T20:57:35.077717+00:00",
+ "at": "2026-12-28T21:00:42.932898+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -43,7 +43,7 @@
    "task": "[test] T-9960 launcher test on iPhone",
    "model": "opus",
    "started": "2026-12-28T19:04:03.891Z",
-   "seconds": 6811,
+   "seconds": 6999,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings steps after adding",
    "model": "opus",
    "started": "2026-12-28T19:29:29.532Z",
-   "seconds": 5285,
+   "seconds": 5473,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-14395 launcher step 1 (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:03:59.459Z",
-   "seconds": 3215,
+   "seconds": 3403,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14135 mends, then join maps (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:35:17.996Z",
-   "seconds": 1337,
+   "seconds": 1524,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-13225 batch 2 mends (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:40:57.137Z",
-   "seconds": 997,
+   "seconds": 1185,
    "finished": null,
    "effort": "high"
   },
@@ -88,12 +88,20 @@
    "task": "[design] T-14417 built-in Icon Packs (opus, high)",
    "model": "opus",
    "started": "2026-12-28T20:43:59.813Z",
-   "seconds": 815,
+   "seconds": 1003,
    "finished": null,
    "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-13222 planted red run, finish (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T21:00:36.047Z",
+   "seconds": 6,
+   "finished": null
   }
  ],
- "who": "Idris x3, Pernille x2, Maren",
+ "who": "Idris x4, Pernille x2, Maren",
  "recent": [
   {
    "name": "idris",
@@ -101,7 +109,7 @@
    "model": "opus",
    "started": "2026-12-28T18:16:14.156Z",
    "seconds": null,
-   "finished": "2026-12-28T20:41:28.450000+00:00"
+   "finished": "2026-12-28T20:59:51.075000+00:00"
   },
   {
    "name": "idris",
@@ -177,7 +185,7 @@
    "of": 3,
    "read_at": "2026-12-28T14:19:22.641226-05:00"
   },
-  "read_at": "2026-12-28T20:57:00+00:00",
+  "read_at": "2026-12-28T21:00:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -295,7 +303,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T15:57:00-05:00",
+  "at": "2026-12-28T16:00:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -424,6 +432,15 @@
     "at": "2026-12-28T20:43:59.813Z",
     "o": "c",
     "task": "T-14417"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Name the rows in Edit Widget for people",
+    "m": "opus",
+    "at": "2026-12-28T21:00:36.047Z",
+    "o": "c",
+    "task": "T-13222"
    }
   ],
   "src": "plan",
@@ -583,27 +600,27 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T20:57:35Z",
+  "at": "2026-12-28T21:00:25Z",
   "s": {
+   "T-13518": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-12794": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-14140": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-13563": [
     "testq",
     "1st for a Simulator",
-    1798490375077
+    1798490305099
    ],
    "T-9960": [
     "testq",
     "2nd for a Simulator",
-    1798491275077
+    1798491265099
    ],
    "T-13225": [
     "merged",
@@ -625,8 +642,8 @@
    ]
   },
   "nm": {
+   "T-13518": "Ask before a received project reaches others",
    "T-12794": "Build new ready-made data and richer Lists",
-   "T-14140": "Make a map with countries filled in",
    "T-13563": "Change size and moment with one tap",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13225": "Give the study's information widgets real data",
@@ -634,8 +651,8 @@
    "T-14135": "Take an Image's picture from the data"
   },
   "wk": {
+   "T-13518": "Pernille",
    "T-12794": "Idris",
-   "T-14140": "Pernille",
    "T-13563": "Idris",
    "T-9960": "Idris",
    "T-13225": "Pernille",
@@ -653,7 +670,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T20:57:35Z",
+  "at": "2026-12-28T21:00:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -671,7 +688,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4077
+    "parked": 4080
    },
    "cur": [],
    "ld": [
@@ -681,12 +698,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T20:57:12Z",
-    "ld": 9.7,
+    "at": "2026-12-28T21:00:28Z",
+    "ld": 11.31,
     "c": 8,
     "sb": 1,
     "dk": [
-     16.9,
+     15.2,
      228.3
     ],
     "ss": [
@@ -698,18 +715,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-28T20:50:00Z",
-    "ld": 36.1,
+    "at": "2026-12-28T20:59:03Z",
+    "ld": 23.9,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     273.5,
+     272.9,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -740,15 +756,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T20:57:35+00:00"
+   "at": "2026-12-28T21:00:42+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T20:57:26+00:00"
+   "at": "2026-12-28T21:00:25+00:00"
   }
  },
  "fw": {
-  "at": 1798491397,
+  "at": 1798491537,
   "s": [
    [
     "main",
@@ -802,7 +818,7 @@
     1798474562,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1306,26 +1322,20 @@
   "x": null
  },
  "ck": {
-  "at": 1798491455,
+  "at": 1798491625,
   "n": 5,
   "j": [
-   [
-    "T-13222",
-    2,
-    2,
-    1798490556
-   ],
-   [
-    "T-13518",
-    2,
-    1,
-    1798491000
-   ],
    [
     "T-8083",
     2,
     0,
     1798491418
+   ],
+   [
+    "T-11805",
+    2,
+    2,
+    1798491543
    ]
   ],
   "wn": 0
@@ -1414,13 +1424,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 6,
-  "total": 12,
-  "at": "3:57 PM",
+  "total": 13,
+  "at": "4:00 PM",
   "why": "",
-  "at_iso": "2026-12-28T20:57:00+00:00",
+  "at_iso": "2026-12-28T21:00:00+00:00",
   "started": "1:06 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:57 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 1:06 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:00 PM ET</p></section>"
  }
 }

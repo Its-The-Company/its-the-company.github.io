@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T13:29:37.793921+00:00",
+ "at": "2026-12-28T13:32:35.630084+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 17168,
+   "seconds": 17346,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 11035,
+   "seconds": 11213,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-12741, Dice moves in the Builder too (opus, high)",
    "model": "opus",
    "started": "2026-12-28T11:51:12.118Z",
-   "seconds": 5905,
+   "seconds": 6083,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14140, five mends from two readings (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:47:50.081Z",
-   "seconds": 2507,
+   "seconds": 2685,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14314, a new widget's Builder that freezes (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:11:51.384Z",
-   "seconds": 1066,
+   "seconds": 1244,
    "finished": null,
    "effort": "high"
   }
@@ -101,16 +101,16 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 674,
+  "runnable_count": 673,
   "blocked_count": 21
  },
  "meter": {
   "weekly": {
    "pct": 33.0,
-   "resets_at": "2027-01-03T02:00:00-05:00",
+   "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-28T08:27:40.760907-05:00",
-   "source": "live",
+   "read_at": "2026-12-28T08:32:16.198655-05:00",
+   "source": "usage",
    "left": 67.0,
    "left_words": "of your weekly allowance left"
   },
@@ -118,10 +118,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-28T08:00:02.317663-05:00",
+   "read_at": "2026-12-28T08:32:16.198655-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-28T08:27:40.760907-05:00"
+  "read_at": "2026-12-28T08:32:16.198655-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -147,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-28T07:52:30.706941-05:00"
   },
-  "read_at": "2026-12-28T13:29:00+00:00",
+  "read_at": "2026-12-28T13:32:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -223,7 +223,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T08:23:00-05:00",
+   "at": "2026-12-28T08:32:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -233,7 +233,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T08:29:00-05:00",
+  "at": "2026-12-28T08:32:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -420,9 +420,9 @@
   ],
   "done": [
    {
-    "w": "Ines",
-    "t": "Closed without being built. Jeremy ruled out ready-made themes on and approved the new plan on...",
-    "at": "2026-12-28T08:21:00-05:00"
+    "w": "Pernille",
+    "t": "Three clock looks no longer show a wrong time when iOS is slow to refresh the widget.",
+    "at": "2026-12-28T08:31:00-05:00"
    },
    {
     "w": "Ines",
@@ -436,14 +436,18 @@
    }
   ],
   "count": {
-   "next": 674,
+   "next": 673,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 63,
+   "n": 64,
    "rows": [
+    [
+     "T-13208",
+     "Build the glass, engine,..."
+    ],
     [
      "T-13569",
      "Let the switch choose the front"
@@ -463,10 +467,6 @@
     [
      "T-14273",
      "Check a widget before it is..."
-    ],
-    [
-     "T-14114",
-     "Make a QR code from a link"
     ]
    ]
   }
@@ -510,9 +510,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T13:29:09Z",
+  "at": "2026-12-28T13:32:18Z",
   "s": {
-   "T-12386": [
+   "T-13222": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -525,7 +525,12 @@
    "T-14186": [
     "testq",
     "1st for a Simulator",
-    1798463169166
+    1798463118477
+   ],
+   "T-14140": [
+    "testq",
+    "2nd for a Simulator",
+    1798464678477
    ],
    "T-14314": [
     "merged",
@@ -547,20 +552,23 @@
    ]
   },
   "nm": {
-   "T-12386": "Open a layer on its options, extras in groups",
+   "T-13222": "Name the rows in Edit Widget for people",
    "T-13570": "Put the best match first in search",
    "T-14186": "Check the widget's own clock on an iPhone",
+   "T-14140": "Make a map with countries filled in",
    "T-14314": "Find why a new widget's Builder can freeze",
    "T-13894": "Make every widget possible in the Builder",
    "T-8083": "Finish the Code view: keyboard, console and Run button"
   },
   "wk": {
-   "T-12386": "Idris",
+   "T-13222": "Idris",
    "T-13570": "Idris",
    "T-14186": "Pernille",
+   "T-14140": "Pernille",
    "T-14314": "Idris",
    "T-13894": "Idris",
    "T-8083": "Idris",
+   "T-13208": "Pernille",
    "T-13569": "Idris",
    "T-14225": "Pernille",
    "T-14066": "Idris",
@@ -570,12 +578,11 @@
    "T-14149": "Idris",
    "T-12928": "Idris",
    "T-14288": "Wrenna",
-   "T-14190": "Operator",
-   "T-14166": "Operator"
+   "T-14190": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-28T13:29:09Z",
+  "at": "2026-12-28T13:32:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -593,7 +600,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3421
+    "parked": 3424
    },
    "cur": [],
    "ld": [
@@ -603,8 +610,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T13:28:36Z",
-    "ld": 3.08,
+    "at": "2026-12-28T13:32:23Z",
+    "ld": 2.83,
     "c": 8,
     "sb": 0,
     "dk": [
@@ -618,16 +625,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-28T13:27:47Z",
-    "ld": 6.07,
+    "at": "2026-12-28T13:31:17Z",
+    "ld": 6.02,
     "c": 12,
     "sb": 1,
     "dk": [
-     281.4,
+     282.0,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -658,15 +665,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T13:29:37+00:00"
+   "at": "2026-12-28T13:32:35+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-28T13:29:09+00:00"
+   "at": "2026-12-28T13:32:35+00:00"
   }
  },
  "fw": {
-  "at": 1798464487,
+  "at": 1798464748,
   "s": [
    [
     "main",
@@ -706,88 +713,6 @@
    ],
    [
     "main",
-    "T-13207/Pernille",
-    "held",
-    1798403961,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13208/Pernille",
-    "merging",
-    1798462475,
-    [
-     [
-      "T-13211",
-      4,
-      1798462475,
-      1,
-      0
-     ],
-     [
-      "T-13210",
-      4,
-      1798462475,
-      1,
-      0
-     ],
-     [
-      "T-13207",
-      4,
-      1798462475,
-      1,
-      0
-     ],
-     [
-      "T-13214",
-      4,
-      1798462475,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13210/Pernille",
-    "held",
-    1798403717,
-    [
-     [
-      "T-14042",
-      1,
-      1798403717,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13211/Idris",
-    "held",
-    1798401671,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13214/Idris",
-    "held",
-    1798404884,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14140/Pernille",
     "building",
     1798462103,
@@ -798,8 +723,8 @@
    [
     "main",
     "T-14204/Pernille",
-    "review",
-    1798462994,
+    "held",
+    1798464619,
     [],
     0,
     0
@@ -829,7 +754,7 @@
     1798458546,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -879,7 +804,7 @@
   ],
   "mh": [
    1,
-   1798464113,
+   1798464735,
    0
   ],
   "pr": 1,
@@ -1096,12 +1021,22 @@
     "T-14263",
     1798463243,
     0
+   ],
+   [
+    "T-13208",
+    1798464683,
+    0
    ]
   ],
-  "x": null
+  "x": [
+   "held",
+   "T-14204/Pernille",
+   2,
+   1
+  ]
  },
  "ck": {
-  "at": 1798464549,
+  "at": 1798464738,
   "n": 5,
   "j": [
    [
@@ -1112,9 +1047,9 @@
    ],
    [
     "T-13565",
-    0,
-    null,
-    1798464490
+    2,
+    1,
+    1798464677
    ],
    [
     "T-12741",
@@ -1123,7 +1058,7 @@
     1798464536
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1133,7 +1068,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-28T08:27:42-05:00"
+   "at": "2026-12-28T08:31:58-05:00"
   },
   {
    "w": "Operator",
@@ -1173,16 +1108,28 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T13:23:01Z",
-  "seconds": 279.0
+  "sent": "2026-12-28T13:31:05Z",
+  "seconds": 52.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8151911980",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Haven\u2019t received a response yet on..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1194,10 +1141,10 @@
   "main": 5,
   "lanes": 4,
   "total": 9,
-  "at": "8:29 AM",
+  "at": "8:32 AM",
   "why": "",
-  "at_iso": "2026-12-28T13:29:00+00:00",
+  "at_iso": "2026-12-28T13:32:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:29 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 8:32 AM ET</p></section>"
  }
 }

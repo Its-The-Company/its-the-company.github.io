@@ -259,7 +259,8 @@ Prices are modelled (see "What is counted"), for a new widget at Claude Sonnet's
    maker took 1.8 minutes in Layers and 1.55 in Python, which doesn't settle that question.
 3. Mend the refresh button: no button on a widget with nothing to fetch, and layers that keep clear of it (T-12526). A widget made from the chat
    starts with the button (`documents/app/ai-edit.md`, "Adding a part to any project"), and nothing tells Claude when to take it
-   away. It did so in five of the ten, and left it in three that fetch nothing (5, 8, 9).
+   away. It did so in five of the ten, and left it in three that fetch nothing (5, 8, 9). (T-14196 did the first half on 28 December: no such
+   button to begin with, and Claude is told when to add one.)
 4. Say what a date's value must be (a moment with its time and zone, or Unix seconds), so that a date never shows raw.
 5. Say in the general instructions what the function under `@widget.timeline_provider` is given: the date and the state.
 6. Draw a view given to `container_background`, or say no to it.
@@ -270,7 +271,8 @@ and changes to a widget that is already there were not measured.
 ## Afterwards: the instructions, shorter (T-14195)
 
 Idris, on 2026-12-27, for proposals 2, 4 and 5. Everything above is about the app at 35749c62da; the scripts in `layers-or-python/` now follow
-the app as it is since this change. **No widget has been made with the new texts**, so nothing here says how well Claude works with them.
+the app as it is since this change. Three of the ten ideas were made again with the new texts on 28 December: what came of it is at the end
+("Three of the ideas again").
 
 - The rules for a design say what a date's value must be, and the general instructions say that the function under
   `@widget.timeline_provider` is given the date and the state. Both were checked against the runtime's code. This made Python's
@@ -315,9 +317,9 @@ have cost with the new texts, not what new work costs.
   more, which aren't in the table.
 - The words that call for a part were chosen with these ten requests known, so this says little about other people's requests.
 
-### Three of the ideas again: ready, not run
+### Three of the ideas again
 
-This needs model runs, so it waits for the Operator. Six new makers, both ways of:
+Six new makers on 28 December, both ways of:
 
 - **Idea 1, the date.** In Layers it showed the bare "2026-12-29", and it is what the sentence on a date's value is for.
 - **Idea 8, the calendar.** Its words bring the board part.
@@ -325,7 +327,7 @@ This needs model runs, so it waits for the Operator. Six new makers, both ways o
 
 In Python all three failed their first check on the function under `@widget.timeline_provider`, which is what the other sentence is for.
 
-What would count, fixed before the start:
+What would count, written down before the start and left as it was:
 
 - The date in Layers shows the weekday and the month in words (`look.py`'s facts).
 - No Python maker's first check fails because of what that function is given.
@@ -334,7 +336,78 @@ What would count, fixed before the start:
 - All six draw and pass the facts they passed before. One that doesn't is read by hand first: three ideas can't tell the texts from a maker's luck.
 - The prices stand beside the table above and settle nothing by themselves.
 
-The steps, from the repository's main folder, with a new empty folder outside it for `<parent>`:
+**What came of it.** All six ran, drew and passed every fact, and neither of the mistakes that the new sentences are for came back. Layers
+still cost more: 2.95 times Python by the middle of three. And Maren, blind again, preferred the Python one in all three.
+
+Against what was fixed:
+
+- **The date shows words.** The Layers widget says the weekday and the month: "Tuesday", "29", "December" on the pictures, which are drawn for
+  Tuesday 29 December, and "Monday", "28", "December" in its maker's own check, which ran at Monday 28 December. The first time it showed
+  "2026-12-29" three times.
+- **No Python maker failed a first check.** All three wrote the function under `@widget.timeline_provider`, and all three gave it the date and
+  the state. The first time all three had written it with one argument.
+- **In idea 9 Claude asked for the board part itself**, before it wrote its design. The finished widget passes every fact, the taps too.
+- **All six draw and pass their facts.** The first time the date in Layers missed two of its three.
+
+One thing went wrong on the way: in idea 9 in Layers, the app refused to connect the data, because "habits.py never names day1, so read() can't
+return it". The check that followed ran, but showed "--" in place of every value. The maker rewrote its file and the second check showed them. The count
+calls that no first try and no failed check. This maker's forerunner had one refusal too.
+
+The old numbers are the first study's, for the same three ideas; the new ones are counted by the same `count.py`:
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: Three of the ideas again, scrolls sideways" data-n="6 7 8 9 11" style="--tw:1014px" markdown="1">
+
+| Idea, way | Given: before | after | Written: before | after | Requests: before | after | Ran at the first check, with nothing refused before it: before | after | Price: before | after |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 Date, Layers | 91,408 | 70,895 | 2,372 | 1,920 | 14 | 10 | yes | yes | 11.4 cents | 8.0 |
+| 1 Date, Python | 25,224 | 25,643 | 2,511 | 1,791 | 13 | 6 | no | yes | 4.2 | 3.0 |
+| 8 Calendar, Layers | 91,390 | 73,496 | 6,268 | 9,008 | 15 | 9 | yes | yes | 14.9 | 10.4 |
+| 8 Calendar, Python | 25,206 | 25,625 | 3,919 | 3,966 | 11 | 4 | no | yes | 4.6 | 3.5 |
+| 9 Habits, Layers | 91,433 | 70,920 | 15,678 | 26,874 | 10 | 15 | no | no | 14.9 | 18.7 |
+| 9 Habits, Python | 25,249 | 25,668 | 6,345 | 5,307 | 14 | 6 | no | yes | 5.8 | 4.2 |
+
+</div>
+
+
+- **Five of the six cost less than before, and the gap between the ways did not close.** Layers to Python is 2.7 times for the date (2.7 before),
+  2.95 for the calendar (3.25 before) and 4.45 for the habits (2.6 before). The middle of these three went from 2.7 to 2.95. Python got cheaper
+  too: with no failed check to mend, its makers took 4 to 6 requests instead of 11 to 14.
+- **The habits in Layers cost more than before, although Claude was given less:** 18.7 cents. The table above reckoned 12.9 for the old work with the new texts.
+  This maker wrote 1.7 times as much as the first one and took 15 requests instead of 10. That is more than the shorter texts saved.
+
+Maren's words, whole, are in `result/again-judgement.md`; the counts, the facts and the key are beside them (`again-*.json`). The pictures
+are `pairs/again-*.png`.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: Three of the ideas again, scrolls sideways" style="--tw:582px" markdown="1">
+
+| Pair | Better | How sure | Why |
+|---|---|---|---|
+| 1 Date | Python | slight | its accent color stays in dark; the Layers one's goes gray |
+| 8 Calendar | Python | clear | in Layers a refresh button nobody asked for touches the Sunday "S", and today is only a gray disc in dark |
+| 9 Habits | Python | clear | in Layers the refresh button covers the end of "Tap a day to tick it"; Python has a color for each habit |
+
+</div>
+
+
+For pairs 8 and 9 the one change she would make to the Layers widget is to take the refresh button away. These six were made just before T-14196,
+which does that: a widget made from a chat now starts without the button. None has been made since.
+
+**What three ideas can show.** That Claude can use the new sentences: no maker that could have made either mistake made it. For the
+function that is more than luck would easily give: eight of the ten first Python makers had failed on it, and none of these three did. And that
+Claude can find a part it wasn't sent, once.
+
+**What they can't show:**
+
+- How often. One maker each, and the texts were written with these faults known, on ideas picked because they had failed. Other requests may fail
+  in other ways.
+- That Layers got cheaper or dearer to use beside Python. The price of one idea moves by several cents with the maker, as the habits show.
+- That Python looks better. It is one judge and three pairs. Layers was A in all three, by the lot, so a liking for the second picture can't be told
+  apart. The refresh button was in two of the three, so it is mixed up with the way itself, and it hints at which one is Layers.
+- That a phone or a real key does the same. None was used. No picture shows a ticked day.
+
+The steps, for the next time, from the repository's main folder, with a new empty folder outside it for `<parent>`:
 
 1. `python3 pywidget/docs/research/layers-or-python/briefs.py <parent> 1 8 9` makes the six folders, draws by lot which maker makes what, and writes
    `<parent>/briefs/m01.txt` to `m06.txt`.

@@ -38,8 +38,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
+- T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
+- T-12928 a look for the whole widget — read 12-28 at a1158730ca, FIT, recorded; next: the merge, three Lows.
 - T-14204 what a function does, in words — built 12-27, no app run; next: a reader, the runs, Maren's words, four owed.
-- T-14195 the AI's Layers rules in parts — read 12-28 at ee1b8fd173, FIT, recorded; next: MacBook tests, the merge, three remakes.
+- T-14195 the AI's Layers rules in parts — read again 12-28 with T-14196 at 857a789e19, FIT, recorded; next: the merge.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
 - T-14114 a QR code from a link — built 12-27, minor 58; next: a reader, the merge, a scan off a real iPhone.
 - T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.

@@ -63,6 +63,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13208 thirty looks beside designs, none to mend. Lesson: before calling a cut letter a fault, ask if the drawing tool cut it
 - 12-28 T-14140 map's blue and words (copy). Lesson: measure a default color in every theme; a list's order can take a side
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
+- 12-28 T-12928 whole widget's rows read, one must. Lesson: for a way-back button, check in the code where it goes back to before naming it
 {% endraw %}
 
 

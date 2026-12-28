@@ -368,7 +368,8 @@ There are two things today, and they look the same:
    it once" ([`states/state-spec.md`](state-spec.html), section 10). The reason is good, and the corner button still serves it.
 3. It reads better. The Die's button is labelled "Roll" in our own file and draws an arrow. "Roll" is what a tap does.
 
-**What stays.** Lock Screen sizes take no tap yet, so nothing changes there. VoiceOver reads the words, or "Refresh" when
+**What stays.** On the Lock Screen the button keeps its arrow, whatever words it is given. (When this was written it took
+no tap there; since T-4433, 12-27, a tap on it runs the widget in Circular and Rectangular.) VoiceOver reads the words, or "Refresh" when
 there are none. A tap does exactly what it did. The design file does not change. In the compiled tree a refresh button is
 already a Button with one child, the arrow; now the child may be something else, and the renderer draws the disc and arrow
 only when the child is the arrow. An older PyWidget ignores the child and draws the arrow. The builder checks the tree's

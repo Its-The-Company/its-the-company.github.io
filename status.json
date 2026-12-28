@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T12:39:50.831243+00:00",
+ "at": "2026-12-28T12:43:28.517394+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
    "model": "opus",
    "started": "2026-12-28T08:43:28.794Z",
-   "seconds": 14182,
+   "seconds": 14399,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-13208, looks tests under their time limit (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:05:11.670Z",
-   "seconds": 9279,
+   "seconds": 9496,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 8048,
+   "seconds": 8266,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-12741, Dice moves in the Builder too (opus, high)",
    "model": "opus",
    "started": "2026-12-28T11:51:12.118Z",
-   "seconds": 2918,
+   "seconds": 3136,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-14204, three gaps the third reading found (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:22:50.422Z",
-   "seconds": 1020,
+   "seconds": 1238,
    "finished": null,
    "effort": "high"
   },
@@ -67,22 +67,21 @@
    "task": "[review] T-14140, read the colored maps (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:35:30.043Z",
-   "seconds": 260,
+   "seconds": 478,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x3, Pernille x3",
+ "recent": [
   {
    "name": "maren",
    "task": "[design] T-14140, look at the map's card (opus, high)",
    "model": "opus",
    "started": "2026-12-28T12:35:35.128Z",
-   "seconds": 255,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x3, Pernille x3, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-28T12:41:04.525000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14140, finish colored maps by place (opus, high)",
@@ -106,14 +105,6 @@
    "started": "2026-12-28T10:38:59.194Z",
    "seconds": null,
    "finished": "2026-12-28T11:57:55.691000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-14225, second short read (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T11:32:18.226Z",
-   "seconds": null,
-   "finished": "2026-12-28T11:42:57.771000+00:00"
   }
  ],
  "queue": {
@@ -165,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-28T07:03:43.594746-05:00"
   },
-  "read_at": "2026-12-28T12:40:00+00:00",
+  "read_at": "2026-12-28T12:44:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -232,7 +223,7 @@
   }
  ],
  "disk": {
-  "free_gb": 16,
+  "free_gb": 15,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -241,7 +232,7 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T07:32:00-05:00",
+   "at": "2026-12-28T07:41:00-05:00",
    "recovery": {
     "what": "answers again",
     "at": "2026-12-27T09:12:00-05:00"
@@ -251,7 +242,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T07:40:00-05:00",
+  "at": "2026-12-28T07:44:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -286,15 +277,6 @@
    "effort": "high"
   },
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-14140, look at the map's card (opus, high)",
-   "model": "opus",
-   "since": "2026-12-28T12:35:35.128Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -314,6 +296,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -378,16 +368,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-28T12:35:30.043Z",
-    "o": "c",
-    "task": "T-14140"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Make a map with countries filled in",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T12:35:35.128Z",
     "o": "c",
     "task": "T-14140"
    }
@@ -549,7 +529,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T12:39:50Z",
+  "at": "2026-12-28T12:43:28Z",
   "s": {
    "T-9996": [
     "mergetest",
@@ -564,7 +544,7 @@
    "T-8083": [
     "testq",
     "1st for a Simulator",
-    1798460870831
+    1798460848517
    ],
    "T-13894": [
     "merged",
@@ -599,7 +579,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T12:39:50Z",
+  "at": "2026-12-28T12:43:28Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -617,7 +597,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3275
+    "parked": 3279
    },
    "cur": [],
    "ld": [
@@ -627,12 +607,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T12:40:19Z",
-    "ld": 3.3,
+    "at": "2026-12-28T12:43:51Z",
+    "ld": 3.79,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.6,
+     15.7,
      228.3
     ],
     "ss": [
@@ -664,7 +644,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T12:30:03+00:00",
+   "counted": "2026-12-28T12:40:23+00:00",
    "by": {
     "app": {
      "n": 3,
@@ -682,15 +662,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T12:39:50+00:00"
+   "at": "2026-12-28T12:43:28+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T12:39:50+00:00"
+   "at": "2026-12-28T12:43:28+00:00"
   }
  },
  "fw": {
-  "at": 1798461583,
+  "at": 1798461727,
   "s": [
    [
     "main",
@@ -903,7 +883,7 @@
   ],
   "mh": [
    1,
-   1798461338,
+   1798461619,
    0
   ],
   "pr": 1,
@@ -1115,7 +1095,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798461590,
+  "at": 1798461808,
   "n": 5,
   "j": [
    [
@@ -1141,9 +1121,15 @@
     2,
     0,
     1798461444
+   ],
+   [
+    "T-14263",
+    0,
+    null,
+    1798461826
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1202,13 +1188,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 4,
-  "total": 11,
-  "at": "7:40 AM",
+  "total": 10,
+  "at": "7:44 AM",
   "why": "",
-  "at_iso": "2026-12-28T12:40:00+00:00",
+  "at_iso": "2026-12-28T12:44:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:40 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 7:44 AM ET</p></section>"
  }
 }

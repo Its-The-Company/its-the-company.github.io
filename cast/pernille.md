@@ -38,13 +38,13 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14225 Location off leaves nothing — built 12-28, 79dbd963a7; next: a reader, the merge (first iOS run of a mended test), an iPhone.
+- T-14225 Location off leaves nothing — mended 12-28, 84090a796b (fetched pictures go too); next: a short second read, the merge, an iPhone.
 - T-14205 the switch for Python — read 12-28 at 347580677d, FIT, recorded; next: the merge; a second restore, before T-14208.
-- T-12928 a look for the whole widget — read 12-28 at a1158730ca, FIT, recorded; next: the merge, three Lows.
-- T-14204 what a function does, in words — built 12-27, no app run; next: a reader, the runs, Maren's words, four owed.
+- T-12928 a look for the whole widget — read again 12-28 at b4aba07ffc, FIT, recorded; next: its largest-text run green, the merge, Lows.
+- T-14204 what a function does, in words — read NOT FIT, mended 12-28; next: a new reader, the app runs, the merge, three owed.
 - T-14195 the AI's Layers rules in parts — read again 12-28 with T-14196 at 857a789e19, FIT, recorded; next: the merge.
 - T-10021 Altitude as Layers, its heights go — built 12-27, f2003f678f; next: MacBook runs, a reader, the merge.
-- T-14114 a QR code from a link — built 12-27, minor 58; next: a reader, the merge, a scan off a real iPhone.
+- T-14114 a QR code from a link — mended 12-28, 5d954c8c68, minor 58; next: a second read, the merge, a scan off a real iPhone.
 - T-14174 what an archive refuses about NumPy — built 12-27, host tests only; next: a reader, the merge, one real signed archive.
 - T-14140 the map a Shape can be — built 12-27, blank map mended 12-28, not redrawn by the app; next: one MacBook run, minor 59, a reader, the merge.
 - T-14149 the dark box round moving patterns — read 12-27 at 5931fbff56, FIT; next: the merge, dark photos, Snowflake's weight.

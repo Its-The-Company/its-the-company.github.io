@@ -156,6 +156,14 @@ other run records of that project's widgets, Button taps included. Claude can re
 chat, with no question first; its steps can't open another project's. The chat over all projects reads none. The bracket's
 "widgets' run records" stands for the last two. The policy's "Edit with AI" section has the whole list, and the two must say the same.
 
+A Home Screen layout has a chat of its own, which only reads (T-12698). It sends what the person types and what Claude
+answers, the pictures, PDFs and text files the person adds, and the names of all their layouts; for each layout Claude reads,
+its pages and dock, with the places and sizes of its widgets and the names and places of the apps and shortcuts on it, as the
+person typed or chose them; the names and sizes of their widgets, the names of their projects, folders and files, and any file
+Claude reads in any project. The app doesn't ask before Claude reads any of these. Shared backgrounds, the steps done, the
+counts of opens and run records are not sent. The chat over all projects can start an empty layout and opens its chat with
+the person's words in the message box, not sent.
+
 **What it changes.** A change is written as Claude makes it, and its card shows the line diff with Undo (T-7444,
 an Investor #325 c7450315202, item 1). There is no Keep any more. Until T-11356 the bracket still said "kept only on
 Keep", which had been untrue since T-7444 landed.
@@ -229,14 +237,15 @@ layout does not.
 
 **What it doesn't do.** It doesn't move an icon, change the wallpaper or see where anything is. Steps says: "Only you can
 move icons on your Home Screen. Amper shows each move, and ticks the widgets it can see." iOS tells the app which of
-its own widgets are placed, never where (`LayoutStepsSource.swift:4-7`). Claude can't read or change the layout.
+its own widgets are placed, never where (`LayoutStepsSource.swift:4-7`). Claude can read
+a layout, in that layout's own chat and only when the person asks there (T-12698), and can't change one.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 2: Home Screen Designer (T-8662, folded into T-11356; Ines, 2026-12-22, at HEAD…, scrolls sideways" style="--tw:727px" markdown="1">
 
 | Guideline | Apple's words | For us |
 |---|---|---|
-| 2.3.1 (a) | "All new features, functionality, and product changes must be described with specificity in the Notes for Review section of App Store Connect (generic descriptions will be rejected) and accessible for review." | The bracket names the screen, its limits and its three actions. The [T-12677] bracket names sharing a layout as a file, and what a project in it is. A page's own background (T-8653, T-12682) has its own sentence. What isn't built is not named: a widget's Place setting (T-8655), Claude's part (T-8659, T-8660) |
+| 2.3.1 (a) | "All new features, functionality, and product changes must be described with specificity in the Notes for Review section of App Store Connect (generic descriptions will be rejected) and accessible for review." | The bracket names the screen, its limits and its three actions. The [T-12677] bracket names sharing a layout as a file, and what a project in it is. A page's own background (T-8653, T-12682) has its own sentence. What isn't built is not named: a widget's Place setting (T-8655), Claude changing a layout (T-8660). A layout's own chat, which only reads, is built (T-12698), so the bracket has to name it before a submission; it doesn't yet |
 | 2.3.3 | "Screenshots should show the app in use, and not merely the title art, login page, or splash screen." | The layout screen is the app in use. A store picture of widgets whose backgrounds join is a real capture from an iPhone where a person placed those widgets by hand, never a composite |
 | 2.3.4 | "previews may only use video screen captures of the app itself" | No Home Screen animated in an editor. The Simulator never redraws a timer text, so a moving capture comes from an iPhone. Whether a recording of the Home Screen counts as "the app itself" is not settled by the page; a person decides before a preview is made |
 | 2.5.1 | "Apps may only use public APIs"; "Apps should use APIs and frameworks for their intended purposes and indicate that integration in their app description." | WidgetKit's list of the app's own placed widgets, Photos add only, App Intents. Moving backgrounds use the timer mask that the [T-5829] sentence names (Medium, section "Animation"); the designer adds no new method |

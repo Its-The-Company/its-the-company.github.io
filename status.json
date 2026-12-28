@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T08:24:42.295723+00:00",
+ "at": "2026-12-28T08:27:45.185150+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14149 and T-14054, look on the iPhone SE (opus, high)",
    "model": "opus",
    "started": "2026-12-28T03:42:02.369Z",
-   "seconds": 16959,
+   "seconds": 17142,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14114, keep the QR code clear of Refresh (opus, high)",
    "model": "opus",
    "started": "2026-12-28T06:43:58.328Z",
-   "seconds": 6043,
+   "seconds": 6226,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14225, delete every trace of a place (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:08:19.017Z",
-   "seconds": 4583,
+   "seconds": 4766,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14204, mend what a function card may claim (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:10:42.533Z",
-   "seconds": 4439,
+   "seconds": 4622,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[build] T-12928, the last mends before the merge (opus, high)",
    "model": "opus",
    "started": "2026-12-28T07:19:39.893Z",
-   "seconds": 3902,
+   "seconds": 4085,
    "finished": null,
    "effort": "high"
   }
@@ -101,7 +101,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 664,
+  "runnable_count": 665,
   "blocked_count": 36
  },
  "meter": {
@@ -147,7 +147,7 @@
    "of": 3,
    "read_at": "2026-12-28T02:44:19.815528-05:00"
   },
-  "read_at": "2026-12-28T08:24:00+00:00",
+  "read_at": "2026-12-28T08:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -234,7 +234,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T03:24:00-05:00",
+  "at": "2026-12-28T03:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -437,7 +437,7 @@
    }
   ],
   "count": {
-   "next": 664,
+   "next": 665,
    "wait": 0,
    "blocked": 36,
    "you": 28
@@ -511,17 +511,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T08:24:42Z",
+  "at": "2026-12-28T08:27:45Z",
   "s": {
-   "T-11892": [
+   "T-13568": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-14054": [
+   "T-12698": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-14054": [
+    "testq",
+    "1st for a Simulator",
+    1798446465185
    ],
    "T-12928": [
     "merged",
@@ -543,14 +548,16 @@
    ]
   },
   "nm": {
-   "T-11892": "Add the New formula sheet to the Builder",
+   "T-13568": "Let the study shelf open the new page",
+   "T-12698": "Open an AI chat on a Home Screen layout",
    "T-14054": "Remove a thin line beside moving patterns",
    "T-12928": "Set the whole widget's look without a theme",
    "T-8083": "Finish the Code view: keyboard, console and Run button",
    "T-14149": "Remove the dark box around moving patterns"
   },
   "wk": {
-   "T-11892": "Idris",
+   "T-13568": "Idris",
+   "T-12698": "Idris",
    "T-14054": "Idris",
    "T-12928": "Idris",
    "T-8083": "Idris",
@@ -570,7 +577,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T08:24:42Z",
+  "at": "2026-12-28T08:27:45Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -588,7 +595,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 2652
+    "parked": 2656
    },
    "cur": [],
    "ld": [
@@ -598,12 +605,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T08:24:15Z",
-    "ld": 1.93,
+    "at": "2026-12-28T08:27:11Z",
+    "ld": 7.33,
     "c": 8,
     "sb": 1,
     "dk": [
-     20.1,
+     20.2,
      228.3
     ],
     "ss": [
@@ -611,19 +618,20 @@
      953.7
     ],
     "sn": [
-     "iPhone SE (3rd generation)"
+     "iPhone 17e"
     ]
    },
    "macbook": {
-    "at": "2026-12-28T08:23:13Z",
-    "ld": 37.9,
+    "at": "2026-12-28T08:24:45Z",
+    "ld": 42.28,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
      288.7,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-5"
     ]
@@ -656,15 +664,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T08:24:42+00:00"
+   "at": "2026-12-28T08:27:45+00:00"
   },
   "bl": {
    "n": 36,
-   "at": "2026-12-28T08:24:33+00:00"
+   "at": "2026-12-28T08:27:45+00:00"
   }
  },
  "fw": {
-  "at": 1798446235,
+  "at": 1798446356,
   "s": [
    [
     "main",
@@ -840,21 +848,21 @@
    ],
    [
     "main",
-    "T-11476/Pernille",
-    "merging",
-    1798444734,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-11892/Idris",
     "merging",
     1798445101,
     [],
     0,
     0
+   ],
+   [
+    "main",
+    "T-9934/Idris",
+    "merging",
+    1798446318,
+    [],
+    0,
+    1
    ],
    [
     "a",
@@ -895,7 +903,7 @@
   ],
   "mh": [
    1,
-   1798445101,
+   1798446318,
    0
   ],
   "pr": 1,
@@ -1037,7 +1045,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798446282,
+  "at": 1798446465,
   "n": 5,
   "j": [
    [
@@ -1063,9 +1071,15 @@
     0,
     null,
     1798446007
+   ],
+   [
+    "T-9934",
+    0,
+    null,
+    1798446332
    ]
   ],
-  "wn": 1
+  "wn": 2
  },
  "operators": [
   {
@@ -1136,10 +1150,10 @@
   "main": 5,
   "lanes": 4,
   "total": 9,
-  "at": "3:24 AM",
+  "at": "3:28 AM",
   "why": "",
-  "at_iso": "2026-12-28T08:24:00+00:00",
+  "at_iso": "2026-12-28T08:28:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 3:28 AM ET</p></section>"
  }
 }

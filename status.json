@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-28T15:14:55.960739+00:00",
+ "at": "2026-12-28T15:18:39.154119+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14186, the widget's clock on the iPhone (opus, high)",
    "model": "opus",
    "started": "2026-12-28T10:25:42.055Z",
-   "seconds": 17353,
+   "seconds": 17577,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14314, a new widget's Builder that freezes (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:11:51.384Z",
-   "seconds": 7384,
+   "seconds": 7607,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14335, put Pillow into the app (opus, high)",
    "model": "opus",
    "started": "2026-12-28T13:50:13.069Z",
-   "seconds": 5082,
+   "seconds": 5306,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14287, teach Edit with AI the libraries (opus, high)",
    "model": "opus",
    "started": "2026-12-28T14:22:31.410Z",
-   "seconds": 3144,
+   "seconds": 3367,
    "finished": null
   },
   {
@@ -57,7 +57,7 @@
    "task": "[build] T-14135, an Image's picture from data (opus, high)",
    "model": "opus",
    "started": "2026-12-28T14:53:57.247Z",
-   "seconds": 1258,
+   "seconds": 1481,
    "finished": null
   },
   {
@@ -65,7 +65,7 @@
    "task": "[build] T-14353, Edit with AI on the 5.6 models (opus, high)",
    "model": "opus",
    "started": "2026-12-28T14:57:12.074Z",
-   "seconds": 1063,
+   "seconds": 1287,
    "finished": null
   },
   {
@@ -73,15 +73,7 @@
    "task": "[build] T-9934, rename Crayon's marked layers (opus, high)",
    "model": "opus",
    "started": "2026-12-28T15:04:25.668Z",
-   "seconds": 630,
-   "finished": null
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-13222, Edit Widget's rows, second reading (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T15:05:11.165Z",
-   "seconds": 584,
+   "seconds": 853,
    "finished": null
   },
   {
@@ -89,12 +81,20 @@
    "task": "[review] T-14140, the maps' mend, third reading (opus, high)",
    "model": "opus",
    "started": "2026-12-28T15:05:25.697Z",
-   "seconds": 570,
+   "seconds": 793,
    "finished": null
   }
  ],
- "who": "Pernille x5, Idris x4",
+ "who": "Pernille x4, Idris x4",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-13222, Edit Widget's rows, second reading (opus, high)",
+   "model": "opus",
+   "started": "2026-12-28T15:05:11.165Z",
+   "seconds": null,
+   "finished": "2026-12-28T15:16:45.807000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14347, find a widget by a wish, second reading (opus, high)",
@@ -118,14 +118,6 @@
    "started": "2026-12-28T14:39:46.352Z",
    "seconds": null,
    "finished": "2026-12-28T15:05:06.901000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-13222, name Edit Widget's rows (opus, high)",
-   "model": "opus",
-   "started": "2026-12-28T08:43:28.794Z",
-   "seconds": null,
-   "finished": "2026-12-28T15:03:49.938000+00:00"
   }
  ],
  "queue": {
@@ -177,7 +169,7 @@
    "of": 3,
    "read_at": "2026-12-28T09:36:34.837989-05:00"
   },
-  "read_at": "2026-12-28T15:16:00+00:00",
+  "read_at": "2026-12-28T15:19:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -261,7 +253,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T10:16:00-05:00",
+  "at": "2026-12-28T10:19:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -397,13 +389,13 @@
     "task": "T-9934"
    },
    {
-    "w": "Pernille",
+    "w": "Idris",
     "k": "review",
-    "t": "Name the rows in Edit Widget for people",
+    "t": "Make a map with countries filled in",
     "m": "opus",
-    "at": "2026-12-28T15:05:11.165Z",
+    "at": "2026-12-28T15:05:25.697Z",
     "o": "c",
-    "task": "T-13222"
+    "task": "T-14140"
    }
   ],
   "src": "plan",
@@ -563,28 +555,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-28T15:14:55Z",
+  "at": "2026-12-28T15:18:39Z",
   "s": {
+   "T-14314": [
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
+   ],
    "T-13570": [
     "testing",
     "Mac Mini \u00b7 test",
     null
    ],
-   "T-14204": [
-    "testing",
-    "MacBook \u00b7 test",
-    null
-   ],
    "T-14186": [
     "testq",
     "1st for a Simulator",
-    1798469575960
-   ],
-   "T-14314": [
-    "merged",
-    "on main 7:15 AM ET",
-    1798460128000,
-    "Operator"
+    1798469559154
    ],
    "T-14135": [
     "merged",
@@ -597,23 +583,29 @@
     "on main 4:22 AM ET",
     1798449765000,
     "Idris"
+   ],
+   "T-13894": [
+    "merged",
+    "on main 2:57 AM ET",
+    1798444634000,
+    ""
    ]
   },
   "nm": {
-   "T-13570": "Put the best match first in search",
-   "T-14204": "Describe every function in plain words",
-   "T-14186": "Check the widget's own clock on an iPhone",
    "T-14314": "Find why a new widget's Builder can freeze",
+   "T-13570": "Put the best match first in search",
+   "T-14186": "Check the widget's own clock on an iPhone",
    "T-14135": "Take an Image's picture from the data",
-   "T-9934": "Give Builder saved values richer actions"
+   "T-9934": "Give Builder saved values richer actions",
+   "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-13570": "Idris",
-   "T-14204": "Pernille",
-   "T-14186": "Pernille",
    "T-14314": "Idris",
+   "T-13570": "Idris",
+   "T-14186": "Pernille",
    "T-14135": "Pernille",
    "T-9934": "Idris",
+   "T-13894": "Idris",
    "T-14341": "Wrenna",
    "T-14338": "Ines",
    "T-12741": "Idris",
@@ -628,7 +620,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-28T15:14:55Z",
+  "at": "2026-12-28T15:18:39Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -646,7 +638,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 3527
+    "parked": 3531
    },
    "cur": [],
    "ld": [
@@ -656,12 +648,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-28T15:15:08Z",
-    "ld": 6.13,
+    "at": "2026-12-28T15:19:23Z",
+    "ld": 5.99,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.5,
+     16.4,
      228.3
     ],
     "ss": [
@@ -671,18 +663,19 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-28T15:14:35Z",
-    "ld": 23.56,
+    "at": "2026-12-28T15:18:51Z",
+    "ld": 33.8,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     278.9,
+     280.7,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner-3",
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -695,7 +688,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-28T15:05:02+00:00",
+   "counted": "2026-12-28T15:15:35+00:00",
    "by": {
     "app": {
      "n": 3,
@@ -713,15 +706,15 @@
      "open": true
     }
    },
-   "at": "2026-12-28T15:14:55+00:00"
+   "at": "2026-12-28T15:18:39+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-28T15:14:55+00:00"
+   "at": "2026-12-28T15:18:39+00:00"
   }
  },
  "fw": {
-  "at": 1798470836,
+  "at": 1798471110,
   "s": [
    [
     "main",
@@ -861,6 +854,15 @@
    [
     "a",
     "T-14228/Operator",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
+    "T-13894",
     "building",
     0,
     [],
@@ -1140,7 +1142,7 @@
   "x": null
  },
  "ck": {
-  "at": 1798470895,
+  "at": 1798471119,
   "n": 5,
   "j": [
    [
@@ -1178,7 +1180,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-28T10:00:07-05:00"
+   "at": "2026-12-28T10:18:50-05:00"
   },
   {
    "w": "Operator",
@@ -1218,8 +1220,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-28T14:56:50Z",
-  "seconds": 195.0
+  "sent": "2026-12-28T15:15:26Z",
+  "seconds": 201.0
  },
  "inbox": [],
  "trimmed": [
@@ -1236,13 +1238,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 9,
+  "main": 8,
   "lanes": 4,
-  "total": 13,
-  "at": "10:16 AM",
+  "total": 12,
+  "at": "10:19 AM",
   "why": "",
-  "at_iso": "2026-12-28T15:16:00+00:00",
+  "at_iso": "2026-12-28T15:19:00+00:00",
   "started": "5:40 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:16 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:40 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:19 AM ET</p></section>"
  }
 }

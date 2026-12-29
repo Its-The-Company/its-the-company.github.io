@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T06:23:57.449904+00:00",
+ "at": "2026-12-29T06:27:35.751234+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 29041,
+   "seconds": 29260,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 16221,
+   "seconds": 16439,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[ops] T-14541 make the slow command check fast",
    "model": "opus",
    "started": "2026-12-29T06:01:15.634Z",
-   "seconds": 1361,
+   "seconds": 1580,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[ops] T-14542 why each change needs more runs",
    "model": "opus",
    "started": "2026-12-29T06:01:31.524Z",
-   "seconds": 1345,
+   "seconds": 1564,
    "finished": null,
    "effort": "high"
   },
@@ -70,22 +70,21 @@
    "task": "[research] T-14545 kit and tries, layers against Python",
    "model": "opus",
    "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 622,
+   "seconds": 841,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2, Odalys, Pernille x2",
+ "recent": [
   {
    "name": "maren",
    "task": "[design] T-14545 requests in new visual styles",
    "model": "opus",
    "started": "2026-12-29T06:13:40.245Z",
-   "seconds": 617,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2, Odalys, Pernille x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T06:27:28.985000+00:00"
+  },
   {
    "name": "maren",
    "task": "[site] T-14499 tables and pictures in Chat",
@@ -109,20 +108,12 @@
    "started": "2026-12-29T04:10:24.290Z",
    "seconds": null,
    "finished": "2026-12-29T05:23:04.433000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-13225 short reading of last mends",
-   "model": "opus",
-   "started": "2026-12-29T04:51:47.287Z",
-   "seconds": null,
-   "finished": "2026-12-29T05:01:21.840000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 705,
+  "runnable_count": 706,
   "blocked_count": 20
  },
  "meter": {
@@ -168,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-29T00:43:32.904733-05:00"
   },
-  "read_at": "2026-12-29T06:24:00+00:00",
+  "read_at": "2026-12-29T06:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -276,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T01:24:00-05:00",
+  "at": "2026-12-29T01:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -320,15 +311,6 @@
    "effort": "high"
   },
   {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-14545 requests in new visual styles",
-   "model": "opus",
-   "since": "2026-12-29T06:13:40.245Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
@@ -340,6 +322,14 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -394,16 +384,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-29T06:13:34.737Z",
-    "o": "c",
-    "task": "T-14545"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Test layers against Python, second round",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T06:13:40.245Z",
     "o": "c",
     "task": "T-14545"
    }
@@ -491,7 +471,7 @@
    }
   ],
   "count": {
-   "next": 705,
+   "next": 706,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -565,7 +545,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T06:23:57Z",
+  "at": "2026-12-29T06:27:35Z",
   "s": {
    "T-14484": [
     "mergetest",
@@ -608,7 +588,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T06:23:57Z",
+  "at": "2026-12-29T06:27:35Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -626,7 +606,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4534
+    "parked": 4537
    },
    "cur": [],
    "ld": [
@@ -636,8 +616,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T06:24:16Z",
-    "ld": 6.76,
+    "at": "2026-12-29T06:27:07Z",
+    "ld": 6.26,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -696,15 +676,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T06:23:57+00:00"
+   "at": "2026-12-29T06:27:35+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T06:23:57+00:00"
+   "at": "2026-12-29T06:27:35+00:00"
   }
  },
  "fw": {
-  "at": 1798525380,
+  "at": 1798525535,
   "s": [
    [
     "main",
@@ -1018,12 +998,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   169,
+   172,
    1
   ]
  },
  "ck": {
-  "at": 1798525437,
+  "at": 1798525655,
   "n": 5,
   "j": [
    [
@@ -1054,8 +1034,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 1:20 AM Message on GitHub",
-   "at": "2026-12-29T01:20:32-05:00"
+   "t": "Work session",
+   "at": "2026-12-29T01:26:37-05:00"
   },
   {
    "w": "Operator",
@@ -1113,28 +1093,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T06:13:34Z",
-  "seconds": 155.0
+  "sent": "2026-12-29T06:20:08Z",
+  "seconds": 385.0
  },
- "inbox": [
-  {
-   "id": "c8176563418",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Look into all of the tasks labeled..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1143,13 +1111,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 6,
-  "total": 12,
-  "at": "1:24 AM",
+  "total": 11,
+  "at": "1:28 AM",
   "why": "",
-  "at_iso": "2026-12-29T06:24:00+00:00",
+  "at_iso": "2026-12-29T06:28:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:24 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:28 AM ET</p></section>"
  }
 }

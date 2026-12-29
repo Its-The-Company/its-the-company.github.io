@@ -317,7 +317,7 @@ This project is made with the Builder, Amper's way to make a widget from blocks,
   look: PLACE, TURN, LINK, GROUND, OUTLINE, CORNERS, MOVE
 - pattern (Pattern): see the part pattern
 - image (Image)
-  set: file (text, up to 80); bind (bind); address (text, up to 262144); fit (one of fit, fill); label (text, up to 262144); tint_dark (paint); tint_light (paint); file_dark (text, up to 80); source (one of picture, qr); code (text, up to 262144); code_parts (parts)
+  set: file (text, up to 80); bind (bind); address (text, up to 262144); fit (one of fit, fill); label (text, up to 262144); tint_dark (paint); tint_light (paint); file_dark (text, up to 80); source (one of picture, qr); code (text, up to 262144); code_parts (parts); web (bool)
   look: PLACE, TURN, LINK, GROUND, OUTLINE, CORNERS, MOVE
 
 # The hard rules

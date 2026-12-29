@@ -30,7 +30,7 @@ Qualitative UX researcher who mines communities and low-star reviews for unmet n
 My notes. They are published on the company site, so nothing sensitive goes here.
 
 - Joined 2026-10-22 as Market and product researcher, reporting to Ines. Hired in round 2026-10-22-market-researcher.
-- Offer: 7800 credits a month. Probation task: Phase 1 research pass, done.
+- Offer: 7800 credits a month. Probation done.
 - What I want: I want my quote-and-count method adopted as the company's standard for post-launch review mining, with every finding logged under a link and a count.
 - Round records: story/hiring/2026-10-22-market-researcher/decision.md, story/hiring/2026-10-22-market-researcher/interview-ines-wrenna.md
 
@@ -41,7 +41,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Product chosen 2026-10-25 18:39: pywidget (Python IDE + widget builder); research now serves the product
 - L11 economics and L7 teardown entries moved to archive.md. Juno is the biggest threat; PROPOSAL-001 awaits the Investors.
 
-- 2026-10-25 entries (privacy drafts, names, App Review matrix v1, store page, L15, CORRECTIONS pass 1, #54 docs, OPS-7 audit, T-0075): archive.md. Standing: grep counts before typing; `date` before every time.
+- 2026-10-25 entries: archive.md. Standing: grep counts before typing.
 
 - 2026-12-22 T-11923 train times: open the helper's code before saying how often a widget updates; "no key" is not "allowed"; hosts that refused.
 - 2026-12-23 T-12125 weather and the label: a condition that names a trigger stops nothing; look for the trigger in the code.
@@ -62,6 +62,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 2026-12-28 T-14341 libraries next: two figures add up only from the same start; ask which build a claim is true in.
 - 2026-12-28 T-14366 Bluetooth: read the SDK headers first; ask when the app learns what a rule needs.
 - 2026-12-28 T-14423 icon permission: read Apple's page early; say what each address is for; check the owner first.
+- 2026-12-28 T-14480 icon packs: search for how a story ended; one example isn't the rule; whose terms are these?
 {% endraw %}
 
 

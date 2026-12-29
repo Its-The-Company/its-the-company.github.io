@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T04:05:00.462148+00:00",
+ "at": "2026-12-29T04:08:03.819599+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 20704,
+   "seconds": 20888,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 9710,
+   "seconds": 9893,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 7884,
+   "seconds": 8067,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 4740,
+   "seconds": 4923,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14492 mend Open Page after its reading",
    "model": "opus",
    "started": "2026-12-29T03:39:13.601Z",
-   "seconds": 1546,
+   "seconds": 1730,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[design] T-14036 T-13225 T-14206 read the words",
    "model": "opus",
    "started": "2026-12-29T03:59:20.204Z",
-   "seconds": 340,
+   "seconds": 523,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[review] T-13225 read study widgets batch two",
    "model": "opus",
    "started": "2026-12-29T04:01:47.835Z",
-   "seconds": 192,
+   "seconds": 375,
    "finished": null,
    "effort": "high"
   }
@@ -131,7 +131,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 700,
+  "runnable_count": 699,
   "blocked_count": 20
  },
  "meter": {
@@ -177,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-28T22:36:07.631611-05:00"
   },
-  "read_at": "2026-12-29T04:05:00+00:00",
+  "read_at": "2026-12-29T04:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -295,7 +295,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T23:05:00-05:00",
+  "at": "2026-12-28T23:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -502,6 +502,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The six icon looks were tried on 39 real app icons, with sliders, themes, a color randomizer and...",
+    "at": "2026-12-28T23:07:00-05:00"
+   },
+   {
     "w": "Operator+idris",
     "t": "The saved Chess board test that failed on the MacBook was already fixed on main, just after that...",
     "at": "2026-12-28T22:29:00-05:00"
@@ -510,22 +515,21 @@
     "w": "Pernille+maren",
     "t": "We made 13 widgets with built-in layers and with a Python layer, compared them side by side, and...",
     "at": "2026-12-28T22:26:00-05:00"
-   },
-   {
-    "w": "Idris+odalys",
-    "t": "The Builder can now use two more typefaces, Patrick Hand and Oswald; both come with the app,...",
-    "at": "2026-12-28T22:17:00-05:00"
    }
   ],
   "count": {
-   "next": 700,
+   "next": 699,
    "wait": 0,
    "blocked": 20,
    "you": 12
   },
   "fin": {
-   "n": 15,
+   "n": 16,
    "rows": [
+    [
+     "T-14474",
+     "Try the icon looks on real..."
+    ],
     [
      "T-14473",
      "Fix a MacBook test job that..."
@@ -545,10 +549,6 @@
     [
      "T-12948",
      "Put your colors on several..."
-    ],
-    [
-     "T-14480",
-     "Learn how other icon apps..."
     ]
    ]
   }
@@ -592,7 +592,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T04:05:00Z",
+  "at": "2026-12-29T04:07:41Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -607,7 +607,13 @@
    "T-13563": [
     "testq",
     "1st for a Simulator",
-    1798516080462
+    1798516061238
+   ],
+   "T-14474": [
+    "merged",
+    "on main 11:06 PM ET",
+    1798517195000,
+    "Maren"
    ],
    "T-13894": [
     "merged",
@@ -626,6 +632,7 @@
    "T-12386": "Open a layer on its options, extras in groups",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13563": "Change size and moment with one tap",
+   "T-14474": "Try the icon looks on real app icons",
    "T-13894": "Make every widget possible in the Builder",
    "T-13225": "Give the study's information widgets real data"
   },
@@ -633,6 +640,7 @@
    "T-12386": "Idris",
    "T-9960": "Idris",
    "T-13563": "Idris",
+   "T-14474": "Maren",
    "T-13894": "Idris",
    "T-13225": "Pernille",
    "T-14473": "Operator",
@@ -645,12 +653,11 @@
    "T-14135": "Pernille",
    "T-13341": "Maren",
    "T-14438": "Maren",
-   "T-14441": "Ines",
-   "T-14433": "Maren"
+   "T-14441": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-29T04:05:00Z",
+  "at": "2026-12-29T04:07:41Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -668,7 +675,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4395
+    "parked": 4398
    },
    "cur": [],
    "ld": [
@@ -678,12 +685,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T04:05:02Z",
-    "ld": 4.74,
+    "at": "2026-12-29T04:07:45Z",
+    "ld": 4.77,
     "c": 8,
     "sb": 2,
     "dk": [
-     14.6,
+     14.5,
      228.3
     ],
     "ss": [
@@ -737,15 +744,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T04:05:00+00:00"
+   "at": "2026-12-29T04:08:03+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T04:05:00+00:00"
+   "at": "2026-12-29T04:07:54+00:00"
   }
  },
  "fw": {
-  "at": 1798517013,
+  "at": 1798517255,
   "s": [
    [
     "main",
@@ -795,8 +802,8 @@
    [
     "main",
     "T-14036/Idris",
-    "review",
-    1798516734,
+    "held",
+    1798517138,
     [],
     0,
     0
@@ -824,15 +831,6 @@
     "T-12045/Pernille",
     "held",
     1798515214,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14474/Maren",
-    "building",
-    1798507290,
     [],
     0,
     0
@@ -957,7 +955,7 @@
   ],
   "mh": [
    1,
-   1798516913,
+   1798517242,
    0
   ],
   "pr": 1,
@@ -974,6 +972,16 @@
    null
   ],
   "m": [
+   [
+    "T-14195",
+    1798436728,
+    0
+   ],
+   [
+    "T-13700",
+    1798436936,
+    0
+   ],
    [
     "T-13800",
     1798439101,
@@ -1338,13 +1346,13 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   29,
+   34,
    1
   ],
   "mn": 76
  },
  "ck": {
-  "at": 1798517100,
+  "at": 1798517261,
   "n": 5,
   "j": [
    [
@@ -1455,10 +1463,10 @@
   "main": 7,
   "lanes": 6,
   "total": 13,
-  "at": "11:05 PM",
+  "at": "11:08 PM",
   "why": "",
-  "at_iso": "2026-12-29T04:05:00+00:00",
+  "at_iso": "2026-12-29T04:08:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:08 PM ET</p></section>"
  }
 }

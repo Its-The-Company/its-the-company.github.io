@@ -630,8 +630,39 @@ The faults above that Maren wanted mended are mended in code, up to fe2cac60a4, 
 - **Still owed by T-12794:** see START HERE below.
 - **Compiles on today's main:** the type check of b3281e73c0 ended about 9 PM with 0 errors in the app's module, the 8 changed unit
   test files, all 171 screen test files and the changed app files.
-- **START HERE (December 28, 5:38 PM ET). The change and the Weather mend are both on main. The build for the iPhone 17e is whole. Of
-  its ten tests two have passed; eight have not run. The pictures don't show Weather clear of the first text: see below.**
+- **START HERE (December 28, 8:55 PM ET). The Weather screen test now has a widget with a short name, and a fault in the screen tests'
+  own scroll loops is mended (63f927b27d). None of the ten tests has passed on this code yet. A new build comes first; none exists.**
+  - **The test change, d35474f419, test code only:** `testTheFourRowsLight` and `testTheFourRowsDark` add Weather to a widget called
+    "Rain", the usual case, and check that Weather is clear of the name and of the refresh button. The other three rows keep their long
+    names. The check can miss an overlap of a few points (a small layer's element is grown to 44 points); it doesn't read the credit,
+    which has no element, so look at that in the picture. `BuilderCanvasPlaceTests` holds both exactly. Pernille read it: cc73c31553.
+  - **The first run, 7:56 to 8:23 PM, on a build of d35474f419 (6:55 PM), no result to keep.** Of four List tests, `testDatesDark` ran past
+    its 15 minutes and failed on that; I stopped the run in `testDatesLight`, and the two NoListAndOneTest never started. The bundle
+    `list-g1-1228.xcresult` can't be read, so there are no pictures. The Mac mini's load was 40 to 167. The run had waited an hour.
+  - **The cause, a fault in the test code:** `for _ in 0..<30 where !inSight()` skips turns, it doesn't end the loop, so with the row in
+    sight it still looked at the screen 30 times, several seconds each at that load. 63f927b27d leaves the loops with `break`, in the
+    List tests and in `testTheFourRows...`. No app code changed. Pernille read it, nothing to mend: 2b9c4793c9. The Operator puts the
+    same form in the other screen tests on the board; they aren't touched here.
+  - **Measured or inferred:** measured in the run's log (`ops/runs/xcodebuild-20261228-195605.log`, in copy a): `testDatesDark` looked
+    31 times at the Value's row from second 350 to 676, then 18 times at Written from second 706 to 987, with no drag in either and
+    the same steps in every look. So about 600 of its seconds went to these two loops. Inferred, from the code: that both rows were
+    in sight from the first look (one that wasn't would log more steps), and that the test fits in its 15 minutes without the
+    repeats. No run has shown that yet. The high load made each look slow, so it had a part in it too.
+  - **The build, the first step:** asked for at 8:24 PM, it waited its 30 minutes for the Xcode lock behind T-9960's run on the company
+    phone and ended at 8:54 PM with exit 75; nothing was built. Ask again: `tools/xc_run.sh T-12794 -- -scheme PyWidget
+    -destination 'platform=iOS Simulator,name=iPhone 17e' build-for-testing`. In copy a
+    `~/Library/Developer/Xcode/CompanyDerivedData/ios-4b24763e/Build/Products` holds the build of d35474f419, whose tests are the slow ones:
+    don't run on it. The first build there took 15 minutes once it had the lock.
+  - **Then the tests, one light and dark pair to a run,** so a finished pair keeps its bundle if the next one is stopped.
+  - **Owed, in this order:** the eight tests of `BuilderListWhichSeenUITests` (NoListAndOneTest, Dates, ThreeTestsAndOnNow and
+    OrderAndDaily, each Light and Dark), then the two `BuilderValueNoDataSeenUITests/testTheFourRows...` for Weather's pictures; the
+    pictures out of each bundle with `tools/xcresult_shots.py` into `/Volumes/SANDISK SSD/company-scratch/T-12794-idris/17e-1228b/`; a
+    look at each, light and dark; Maren's page; then the finishing commit. The page also says plainly that under a name of three lines
+    Weather still lies on the first text in Small (pictures in `17e-1228/`).
+  - **The parked commits (`parked/a5/20261226-184245-67269`)** hold nothing main lacks: what differs is the older form of code that
+    the Weather mend rewrote, and one test step replaced since.
+- **As it was on December 28, 5:38 PM ET. The change and the Weather mend were both on main. The build for the iPhone 17e was whole in
+  copy a3. Of its ten tests two had passed; eight had not run. The pictures don't show Weather clear of the first text: see below.**
   - **Why so late:** the Mac mini's one Xcode lock. `tools/xc_run.sh T-12794 -- -scheme PyWidget build-for-testing` was asked for on d1cd905784 at
     2:19, 2:49 and 3:20 PM. The first two waited their whole 30 minutes behind another copy's build (from 2:27 to about 3:34 PM) and
     ended with exit 75. The third got the lock at about 3:34 PM and compiled for 36 minutes at a load of 40 to 100, with no error so far;

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T03:26:38.028903+00:00",
+ "at": "2026-12-29T03:28:24.432265+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 18402,
+   "seconds": 18508,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 18387,
+   "seconds": 18493,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 18379,
+   "seconds": 18486,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 7408,
+   "seconds": 7514,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 5582,
+   "seconds": 5688,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14492 Open Page works in every build",
    "model": "opus",
    "started": "2026-12-29T02:22:31.190Z",
-   "seconds": 3846,
+   "seconds": 3953,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 2438,
+   "seconds": 2544,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +97,7 @@
    "task": "[ops] T-14498 every picture in reports",
    "model": "opus",
    "started": "2026-12-29T02:46:03.810Z",
-   "seconds": 2434,
+   "seconds": 2540,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +106,7 @@
    "task": "[review] T-12045 second read of rename mend",
    "model": "opus",
    "started": "2026-12-29T03:18:17.029Z",
-   "seconds": 500,
+   "seconds": 607,
    "finished": null,
    "effort": "high"
   }
@@ -195,7 +195,7 @@
    "of": 3,
    "read_at": "2026-12-28T22:10:07.898891-05:00"
   },
-  "read_at": "2026-12-29T03:27:00+00:00",
+  "read_at": "2026-12-29T03:28:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -297,23 +297,23 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 46
+   "free_gb": 45
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-28T22:19:00-05:00",
+   "at": "2026-12-28T22:28:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T22:27:00-05:00",
+  "at": "2026-12-28T22:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -532,6 +532,11 @@
   ],
   "done": [
    {
+    "w": "Pernille+maren",
+    "t": "We made 13 widgets with built-in layers and with a Python layer, compared them side by side, and...",
+    "at": "2026-12-28T22:26:00-05:00"
+   },
+   {
     "w": "Idris+odalys",
     "t": "The Builder can now use two more typefaces, Patrick Hand and Oswald; both come with the app,...",
     "at": "2026-12-28T22:17:00-05:00"
@@ -540,11 +545,6 @@
     "w": "Idris",
     "t": "Moving or restoring your projects keeps their settings, a project from a newer Amper asks you to...",
     "at": "2026-12-28T22:04:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "From Projects you can now pick your own colors, choose several of your Builder widgets, see each...",
-    "at": "2026-12-28T21:13:00-05:00"
    }
   ],
   "count": {
@@ -554,8 +554,12 @@
    "you": 12
   },
   "fin": {
-   "n": 13,
+   "n": 14,
    "rows": [
+    [
+     "T-14465",
+     "Compare built-in layers with..."
+    ],
     [
      "T-8763",
      "Bundle the approved custom..."
@@ -575,10 +579,6 @@
     [
      "T-14466",
      "Fix a MacBook test job that..."
-    ],
-    [
-     "T-14135",
-     "Take an Image's picture from..."
     ]
    ]
   }
@@ -622,7 +622,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T03:26:38Z",
+  "at": "2026-12-29T03:28:24Z",
   "s": {
    "T-13225": [
     "mergetest",
@@ -637,7 +637,7 @@
    "T-13563": [
     "testq",
     "1st for a Simulator",
-    1798514798028
+    1798514844432
    ],
    "T-13894": [
     "merged",
@@ -657,6 +657,7 @@
    "T-9960": "Idris",
    "T-13563": "Idris",
    "T-13894": "Idris",
+   "T-14465": "Pernille",
    "T-8763": "Idris",
    "T-13519": "Idris",
    "T-12948": "Idris",
@@ -667,12 +668,11 @@
    "T-14438": "Maren",
    "T-14441": "Ines",
    "T-14433": "Maren",
-   "T-14380": "Maren",
-   "T-14140": "Pernille"
+   "T-14380": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-29T03:26:38Z",
+  "at": "2026-12-29T03:28:24Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -690,7 +690,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4357
+    "parked": 4358
    },
    "cur": [],
    "ld": [
@@ -700,8 +700,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T03:26:43Z",
-    "ld": 5.25,
+    "at": "2026-12-29T03:27:56Z",
+    "ld": 5.18,
     "c": 8,
     "sb": 2,
     "dk": [
@@ -741,7 +741,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T03:15:30+00:00",
+   "counted": "2026-12-29T03:26:11+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -759,15 +759,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T03:26:38+00:00"
+   "at": "2026-12-29T03:28:24+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T03:26:38+00:00"
+   "at": "2026-12-29T03:28:24+00:00"
   }
  },
  "fw": {
-  "at": 1798514687,
+  "at": 1798514821,
   "s": [
    [
     "main",
@@ -821,7 +821,7 @@
     1798485735,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1360,7 +1360,7 @@
   "mn": 76
  },
  "ck": {
-  "at": 1798514798,
+  "at": 1798514904,
   "n": 5,
   "j": [
    [
@@ -1471,10 +1471,10 @@
   "main": 9,
   "lanes": 6,
   "total": 15,
-  "at": "10:27 PM",
+  "at": "10:28 PM",
   "why": "",
-  "at_iso": "2026-12-29T03:27:00+00:00",
+  "at_iso": "2026-12-29T03:28:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:28 PM ET</p></section>"
  }
 }

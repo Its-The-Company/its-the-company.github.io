@@ -169,7 +169,7 @@ This leaves keywords in the same grey as operators (and, in IC, as comments too)
 
 ## 4. Type
 
-All three sets use the system fonts through Apple's font API, so no font file ships with the app. Every size is tied to a Dynamic Type text style, so text grows and shrinks with the person's setting. Sizes and leading are given at the default setting (Large), in points.
+All three sets use the system fonts through Apple's font API, so no font file ships with the app. (Since T-8763, 28 December 2026, two do: Oswald and Patrick Hand, approved on #523. They are for the letters of a person's own widgets; the three sets still use the system fonts alone.) Every size is tied to a Dynamic Type text style, so text grows and shrinks with the person's setting. Sizes and leading are given at the default setting (Large), in points.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 4: 4. Type, scrolls sideways" style="--tw:1405px" markdown="1">

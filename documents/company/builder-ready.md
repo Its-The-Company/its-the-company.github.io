@@ -19,7 +19,7 @@ Aims: the date is for the rows, not for the test itself; the rehearsal, the new 
 
 How it is kept: the coordinator changes a row here in the same turn as its work lands or its aim moves, and says so in the next half-hour update on #503. Each report draws the counts and names what landed, what is next and which aim moved and why. States: done, built (not on main), being built, partly in the app, to do.
 
-Last changed: 2026-12-28 8:50 PM ET. **In the main app: 12 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, rows 20 and 18 landed 12-28). Several finished rows still owe a look on an iPhone 17e Simulator or a real iPhone; that is work too, and is listed under the table.
+Last changed: 2026-12-28 10:16 PM ET. **In the main app: 12 of the 23 rows that hold the test** (row 19 no longer does); open are rows 7, 8, 9, 12, 13, 14, 17, 21, 22, 23 and 24 (first told to Evan on #503, comment 8136329236; row 24 joined at 9:22 PM 12-27, rows 20 and 18 landed 12-28). Several finished rows still owe a look on an iPhone 17e Simulator or a real iPhone; that is work too, and is listed under the table.
 
 
 <div class="tbl" role="region" tabindex="0" aria-label="Table 1, scrolls sideways" data-n="1" style="--tw:1320px" markdown="1">
@@ -32,7 +32,7 @@ Last changed: 2026-12-28 8:50 PM ET. **In the main app: 12 of the 23 rows that h
 | 4 | An unsaved edit is kept when Claude or another app changes the design | T-13095, T-13114 | in the main app 12-25 | done |
 | 5 | Any layer's setting can follow a value | T-12796 (group 3), T-11475 | in the main app 7:46 PM 12-25; pictures owed. T-12796 stays open for its other groups, which don't hold this row | looks by Fri 1-15 |
 | 6 | Location works in any widget | T-12879 | in the main app 12-26 | done |
-| 7 | Add and edit a widget's own settings in Setup | T-12978, T-12979 | partly in the app: adding and editing settings is in (T-12978). Left: Current Location inside a Place setting (T-12979), not started, nobody has it. The QR code it waited for landed 6:13 AM 12-28 (T-14114); now it waits for the design files that T-14135, T-8763 and T-9934's next step hold | **Sat 1-2**: one step, after those three land |
+| 7 | Add and edit a widget's own settings in Setup | T-12978, T-12979 | partly in the app: adding and editing settings is in (T-12978). Left: Current Location inside a Place setting (T-12979), not started, nobody has it. The QR code it waited for landed 6:13 AM 12-28 (T-14114); T-14135 is in too; T-8763 too (10:07 PM 12-28); now it waits for the design files that T-9934's next step holds | **Sat 1-2**: one step, after that one lands |
 | 8 | A new layer lands clear of the ones there | T-12438 | partly in the app: a new layer already finds a free place (T-12794). Left: a value added from Connect, what happens when there is no room, the speed of the search, tests and a look. Not started; T-14135, which held the canvas file, is in the main app since 8:42 PM 12-28, so it can start | **Fri 1-1**: one step, free to start |
 | 9 | Color any part, and the whole widget, by hand, without themes | T-12926, T-12927, T-12928 | partly in the app: the fading background (T-12926, 12-27); the whole widget at once from its own row in Layers (T-12928, 12-28). Left: each part by hand (T-12927), a draft only, nobody has it; waits for T-9934's next step, and shares files with row 7 | **Tue 1-5**: one step, after row 7 |
 | 10 | One code editor, built into the Builder | T-13111 | in the main app 12-26 | done |
@@ -47,9 +47,9 @@ Last changed: 2026-12-28 8:50 PM ET. **In the main app: 12 of the 23 rows that h
 | 19 | Doesn't hold the test (Evan, 12-27): the study's widgets, proven and in the Gallery | the lines from T-9863 | 25 of the study's 121 in the Gallery, eight more there as Patterns; 117 of the 121 can be built with Layers and Python, 114 are made that way in the code | after the test |
 | 20 | Every ready-made widget opens in Layers | T-9429 (GitHub, Site status), T-10011 (Habits, Shortcuts), T-10021 (Altitude), T-11887, T-12994 | in the main app 1:59 AM 12-28: all 23 open in Layers | done |
 | 21 | One tap does several things, with an "if" | T-9996, T-12045, T-12060, T-12061, T-12062, T-11891 | partly in the app: a widget's tap can do its list of steps, with an "if", in one save (T-9996, 7:56 AM 12-28). Nobody can make such a list in the Builder yet. Left, one after the other on Evan's account, each also written by Edit with AI: the list in the design file (T-12060, after T-12045 and T-10028; T-10028's readers look to be in the app already, so check that line first), the panel that adds steps and the "if" (T-12061), ending in Refresh and testing each step, with what shows when a step goes wrong (T-12062, after T-11891). None is started in the app, and nobody is on it right now | **Thu 1-14**: three steps in a row, after row 22 |
-| 22 | Richer actions on saved values | T-9934 | partly in the app: the design file holds ticking one row, starting again each day, adding to and clearing a list, and saving words (last landing 11:42 AM 12-28). Left, one after the other on Evan's account: a value for each row (written, needs fitting to main), Set to… in When Tapped (written), a tap that ticks its own row, a List that remembers; each also by Edit with AI. Evan's session closed about 6 PM 12-28, so nobody is on it right now | **Fri 1-8**: four steps on the same files, two of them written, with Edit Formula between the last two |
+| 22 | Richer actions on saved values | T-9934 | partly in the app: the design file holds ticking one row, starting again each day, adding to and clearing a list, and saving words (last landing 11:42 AM 12-28). Left, one after the other on Evan's account: a value for each row (written, needs fitting to main), Set to… in When Tapped (written), a tap that ticks its own row, a List that remembers; each also by Edit with AI. Evan's session is on it since 6:52 PM 12-28 | **Fri 1-8**: four steps on the same files, two of them written, with Edit Formula between the last two |
 | 23 | Choices, switches and colors in a widget's settings can change any layer | T-11476, T-11805 | partly in the app: the design file and both readers (T-11476, 3:23 AM 12-28), and Edit with AI can write them (T-11805, 4:26 PM 12-28). Left: the lines on the screen (T-11805), written; 4 of 353 tests red, judged the tests' own faults; needs fitting to main, a new run, a reading and a look. Evan's account; nobody is on it right now | **Wed 12-30**: written; one more run |
-| 24 | Python can be hidden: function cards, changes by AI, its own switch | T-14203 to T-14208 ([`python-switch.md`](python-switch.html)); T-13680 | partly in the app: the drawings (T-14203), a plain description of every function (T-14204, 2:01 PM 12-28), the switch behind a gate, so nobody sees it yet (T-14205). Cards in a Data list (T-14206) being built by Idris since 5:43 PM 12-28; then changes by AI (T-14207); then the last words, about 220 texts, and showing the switch (T-14208). **Holds the test, with a new Python layer made by AI (T-13680)** (an Investor, #697 c8170491950, 8:29 PM 12-28: "The ability to create Python layers is crucial"); T-13680 is not started and waits for the AI's design file, held by T-8763 and T-14135 | **Wed 1-6**: three steps in a row, T-13680 beside them without a date yet; the 220 texts are the unsure part |
+| 24 | Python can be hidden: function cards, changes by AI, its own switch | T-14203 to T-14208 ([`python-switch.md`](python-switch.html)); T-13680 | partly in the app: the drawings (T-14203), a plain description of every function (T-14204, 2:01 PM 12-28), the switch behind a gate, so nobody sees it yet (T-14205). Cards in a Data list (T-14206) being built by Idris since 5:43 PM 12-28; then changes by AI (T-14207); then the last words, about 220 texts, and showing the switch (T-14208). **Holds the test, with a new Python layer made by AI (T-13680)** (an Investor, #697 c8170491950, 8:29 PM 12-28: "The ability to create Python layers is crucial"); T-13680 is not started: T-14135 and T-8763 are in the main app, so it waits only for AIEditBuilder.swift, which Evan's session holds; it should start by Mon 1-4 | **Wed 1-6**: three steps in a row, T-13680 beside them without a date yet; the 220 texts are the unsure part |
 
 </div>
 
@@ -59,7 +59,15 @@ Last changed: 2026-12-28 8:50 PM ET. **In the main app: 12 of the 23 rows that h
 - **Measured:** 127 Builder tasks finished in the last ten days took a middle time of 24 hours from first commit to done; a quarter took over 71. The closest ones ran longer: T-9934 has had about one landing a day since 12-25, and T-11805's screen is still out after three days. The merge itself is small: a middle time of 34 minutes.
 - **Counted:** the steps left in each row, one after the other where they share files. Each date is the careful one, which held in four of five counts. Edit Formula is counted in the line of rows 22 and 21. The middle case is January 11 with the last looks, and January 8 held in about three of ten.
 - **Not measured:** rows 13 and 14, the 220 texts in row 24, and the looks. The day of looks at the end is a guess. The Edit with AI half of each step in rows 21 and 22 is not counted as a step of its own, though T-11805's landed apart from its screen; that could make them later.
-- **At once:** rows 7, 9, 17, 21 and 22 share the design files (`catalog.py`, `design.py`), so more people don't make them faster. T-14135, T-8763 and T-9934's next step go first, in that order. Rows 8, 12, 13, 14, 23 and 24 can run beside them.
+- **At once:** rows 7, 9, 17, 21 and 22 share the design files (`catalog.py`, `design.py`), so more people don't make them faster. T-14135 and T-8763 are in (12-28); T-9934's next step goes next. Rows 8, 12, 13, 14, 23 and 24 can run beside them.
+
+## Who does what once the Gallery is in
+
+Told to Evan on 12-28 (#688, 9:25 PM), as the lesson of the Gallery's one-session trial:
+
+1. All steps that share the design files (rows 7, 9, 17, 21 and 22) go to the one Builder session on Evan's account, one after the other.
+2. That session's test runs and merges go first in line, before every other line's.
+3. Other sessions take only steps that can run beside it: row 8 (placing new layers), row 12 (scripts in the Builder), row 13 (the Code screen) and row 14 (the AI's previews).
 
 ## Looks still owed on finished rows
 
@@ -72,7 +80,7 @@ They run as places come free, and end with the last row. Only the Mac mini has t
 
 ## What would bring it closer
 
-1. T-14135, T-8763 and T-9934's next step on main on Tuesday, December 29. They hold the files that rows 7, 8, 9, 17, 21 and 22 wait for.
+1. T-9934's next step on main by Wednesday, December 30 (T-14135 landed 8:42 PM and T-8763 10:07 PM, 12-28). It holds the files that rows 7, 9, 17, 21 and 22 wait for.
 2. T-11892's second part after the rows, not before a List that remembers: about two days. It opens both New Formula and Edit Formula. Checked in the code on 12-28: nothing opens the formula sheet yet, so until this part lands nobody can make a formula by hand in the Builder.
 3. Row 21 done without T-12062: about two days. With both, the date is about January 11.
 
@@ -83,7 +91,7 @@ What the date already counts on, so it slips without them: T-12045 and T-11891 s
 ## Only an Investor can decide
 
 1. A new build on the test iPhone. Answered: go, as soon as the Gallery's last changes are in (an Investor, #688 c8170844230, 8:46 PM 12-28).
-1b. Whether the test also waits for a Python layer's own settings, changed by hand (T-14484, drawn first). The Operator told Evan it would add a first version (#688, 8:47 PM 12-28); the question goes out with the drawings and a date.
+1b. Whether the test also waits for a Python layer's own settings, changed by hand (T-14484, drawn first). The Operator told Evan it would add a first version (#688, 8:47 PM 12-28); the question goes out with the drawings and a date. The drawings are done (`python-layer-settings.md`): the settings are expected January 8 to 12, and we can say on January 8 whether they make the test on the 15th.
 2. Whether the full test may start before changes by AI in row 24 (T-14207) are done. Answered: no, it waits for them, and for T-13680 too (an Investor, #697 c8170491950, 8:29 PM 12-28).
 3. More runs of the test than the nine approved.
 

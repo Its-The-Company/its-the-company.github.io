@@ -49,8 +49,10 @@ Both are free. Neither declares a Reserved Font Name. Nothing is bought.
 
 Every figure is from the file itself, read through GitHub's official API from `google/fonts` at commit
 `97b86ff6f36d` (2026-12-11), with folder listings from `gh api repos/google/fonts/contents/<licence>/<family>`. The
-four files I measured were downloaded only into my scratch folder for T-8748, and their sha256 hashes were noted
-there. None of them is in the repository.
+four files I measured were downloaded only into my scratch folder for T-8748. (This note said their sha256 hashes were
+noted there; that folder was not found on 2026-12-25, so section 9 has hashes taken from the files fetched that day.) None of them is in the repository.
+(True when this was written, 2026-12-13. T-8763 has since added two of them, Oswald and Patrick Hand, in
+`pywidget/ios/Fonts/`, after the approve on #523: section 9.)
 
 "Once" is the cost when one copy serves both the app and the widget. "Twice" is the cost when a copy goes into each
 bundle (section 4). "gzip -9" is my estimate of the download cost: the file compressed with `gzip -9`. It is not
@@ -194,6 +196,52 @@ The build line on the board waits on both. It covers:
 - Not checked: the App Store's own download and install figures, which come only from an uploaded build. Trimmed sizes.
   Any foundry website. Permanent Marker's upstream NOTICE. Whether Route 2 holds on a phone (plan.md item 17).
 - No web page outside the GitHub API was fetched for this note.
+
+## 9. What was built, and its size, 2026-12-26 (Idris, T-8763)
+
+**Two copies, 773,720 bytes.** The app and its one widget extension each hold both files, 214,772 + 172,088 bytes. That is
+the higher of the two figures the Investors were shown on #523 (386,860 or 773,720). For part of 2026-12-25 it would have
+been three copies, 1,160,580 bytes, because a second widget extension drew the projects that use location. T-12879 folded
+that extension into the first one the same day.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: 9. What was built, and its size, 2026-12-26 (Idris, T-8763), scrolls sideways" style="--tw:426px" markdown="1">
+
+| | Bytes | Against #523 |
+|---|---:|---|
+| One shared copy (Route 2) | 386,860 | as told |
+| Two copies (what is built now) | 773,720 | as told |
+
+</div>
+
+
+**Measured in the built app** (Debug build for the Simulator, 2026-12-26 11:46 AM ET, every file in `PyWidget.app` except the
+test bundle): **223,874,026 bytes before, 224,675,830 after, 801,804 more**. The four font files are 773,720 of that. The two
+licences on the Acknowledgements screen are the other 28,084: its JSON file, and its text file, which the app and the
+preview extension each hold. "Before" is the same build with those bytes taken away, not a second build. The App Store's
+own download size comes only from an uploaded build.
+
+The phone check of one shared copy, which #523 says decides the route, is still open. It would save 386,860 bytes.
+
+The files, fetched on 2026-12-25 from `google/fonts` at commit `97b86ff6f36d`. Their sizes are the ones in section 3. The git
+blob hash of each is the one GitHub's API lists for that path at that commit.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 9. What was built, and its size, 2026-12-26 (Idris, T-8763), scrolls sideways" style="--tw:944px" markdown="1">
+
+| File here (`pywidget/ios/Fonts/`) | sha256 | git blob |
+|---|---|---|
+| PatrickHand-Regular.ttf, 1.003 | 0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc | fb45ccdbd344ab7f9f4ae98792521405e48cda3e |
+| PatrickHand-OFL.txt | 377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1 | 4d5f9447f48357b6a4ac294604954b274059d119 |
+| Oswald-Variable.ttf, 4.103 (upstream `Oswald[wght].ttf`, renamed on disk) | 5b38c246e255a12f5712d640d56bcced0472466fc68983d2d0410ec0457c2817 | d1a3b9cb1325bf20b3a06ef9849d21c411212a3b |
+| Oswald-OFL.txt | 0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652 | 4d4e319b6114be0174e6de5d8090408f78dc65b8 |
+
+</div>
+
+
+**One difference inside Patrick Hand.** The font's own name table says "Copyright (c) 2012 Patrick Wagesreiter
+((email withheld))"; its OFL.txt says 2010-2012, same holder and address. The credit uses OFL.txt's line.
+`pywidget/ios/scripts/check_bundled_fonts.py` allows exactly that pair of lines and no other. Oswald's two lines are the same.
 {% endraw %}
 
 </div>

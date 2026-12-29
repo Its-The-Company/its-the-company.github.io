@@ -40,7 +40,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
 - T-14206 functions as cards in a Data list — read 12-28 at 113d3e7b7f, not fit yet; next: Idris's mend, a short second read, the record.
-- T-12045 one-size settings renamed and shared — built 12-28, ecac283de5; next: a reader, T-13225 on main, one old test out, the merge.
+- T-12045 one-size settings renamed and shared — mended 12-28, 09d1a07283; next: a short second read, T-13225 on main, one old test out, the merge.
 - T-13225 real data in the study's widgets — batch 2 mended and seen 12-28, c73599a493, 19 of 25 read something real; next: a short second read, the merge.
 - T-12845 matplotlib for iPhone, the try — 12-28, no build, 17 to 33 hours (estimate); next: the Investors' answer.
 - T-14360 iOS asked after the lock — read 12-28 at 2a5afd305b, FIT, recorded; next: the merge (first to compile the join), an iPhone.

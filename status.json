@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T21:33:23.437139+00:00",
+ "at": "2026-12-29T21:36:31.455764+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14570 Build 26 last walks",
    "model": "opus",
    "started": "2026-12-29T21:06:23.809Z",
-   "seconds": 1619,
+   "seconds": 1807,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 1617,
+   "seconds": 1805,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[design] T-14642 own card drawings",
    "model": "opus",
    "started": "2026-12-29T21:06:29.980Z",
-   "seconds": 1613,
+   "seconds": 1801,
    "finished": null,
    "effort": "high"
   },
@@ -49,22 +49,21 @@
    "task": "[ops] deep clean goes on",
    "model": "opus",
    "started": "2026-12-29T21:06:31.273Z",
-   "seconds": 1612,
+   "seconds": 1800,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2, Maren, Odalys",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-14609 read the join",
    "model": "opus",
    "started": "2026-12-29T21:29:09.413Z",
-   "seconds": 254,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x3, Maren, Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T21:33:55.529000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14609 join main",
@@ -131,7 +130,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T21:33:00+00:00",
+  "read_at": "2026-12-29T21:36:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -200,23 +199,23 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 115
+   "free_gb": 129
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T16:28:00-05:00",
+   "at": "2026-12-29T16:36:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T16:33:00-05:00",
+  "at": "2026-12-29T16:36:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -324,16 +323,6 @@
     "e": "high",
     "at": "2026-12-29T21:06:31.273Z",
     "o": "c"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Run a function once before refusing it",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T21:29:09.413Z",
-    "o": "c",
-    "task": "T-14609"
    }
   ],
   "src": "plan",
@@ -467,7 +456,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T21:33:23Z",
+  "at": "2026-12-29T21:36:31Z",
   "s": {
    "T-14638": [
     "mergetest",
@@ -490,7 +479,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T21:33:23Z",
+  "at": "2026-12-29T21:36:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -499,7 +488,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 11
    },
    "m": {
     "checking": null,
@@ -508,7 +497,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5346
+    "parked": 307
    },
    "cur": [],
    "ld": [
@@ -518,16 +507,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T21:32:50Z",
-    "ld": 3.81,
+    "at": "2026-12-29T21:36:11Z",
+    "ld": 3.53,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.4,
+     25.3,
      228.3
     ],
     "ss": [
-     124.3,
+     128.6,
      953.7
     ],
     "sn": [
@@ -576,15 +565,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T21:33:23+00:00"
+   "at": "2026-12-29T21:36:31+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T21:33:23+00:00"
+   "at": "2026-12-29T21:36:31+00:00"
   }
  },
  "fw": {
-  "at": 1798579939,
+  "at": 1798580067,
   "s": [
    [
     "main",
@@ -766,8 +755,8 @@
    [
     "main",
     "T-14609",
-    "review",
-    1798579741,
+    "merging",
+    1798580044,
     [],
     0,
     0
@@ -818,77 +807,18 @@
     "a",
     "T-14318/Pernille",
     "building",
-    0,
+    1798567788,
     [
      [
       "T-14709",
       1,
-      0,
+      1798567788,
       1,
       0
      ]
     ],
     0,
     1
-   ],
-   [
-    "a",
-    "T-13708/Idris",
-    "building",
-    1798569431,
-    [
-     [
-      "T-14695",
-      1,
-      1798569431,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-14020/Idris",
-    "building",
-    0,
-    [
-     [
-      "T-14695",
-      1,
-      0,
-      1,
-      0
-     ],
-     [
-      "T-13708",
-      1,
-      0,
-      1,
-      0
-     ]
-    ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-12969/Idris",
-    "building",
-    1798573843,
-    [],
-    0,
-    1
-   ],
-   [
-    "a",
-    "T-12096/Idris",
-    "building",
-    0,
-    [],
-    0,
-    0
    ],
    [
     "b",
@@ -902,7 +832,7 @@
   ],
   "mh": [
    1,
-   1798579741,
+   1798580044,
    0
   ],
   "pr": 1,
@@ -1176,12 +1106,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1078,
+   1080,
    1
   ]
  },
  "ck": {
-  "at": 1798580003,
+  "at": 1798580191,
   "n": 5,
   "j": [
    [
@@ -1265,13 +1195,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
+  "main": 4,
   "lanes": 3,
-  "total": 8,
-  "at": "4:33 PM",
+  "total": 7,
+  "at": "4:36 PM",
   "why": "",
-  "at_iso": "2026-12-29T21:33:00+00:00",
+  "at_iso": "2026-12-29T21:36:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 5, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:33 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:36 PM ET</p></section>"
  }
 }

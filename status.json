@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T03:58:50.056710+00:00",
+ "at": "2026-12-29T04:01:56.165793+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,16 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 20334,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13225 study widgets batch two",
-   "model": "opus",
-   "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 20319,
+   "seconds": 20520,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 9340,
+   "seconds": 9526,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 7514,
+   "seconds": 7700,
    "finished": null,
    "effort": "high"
   },
@@ -70,16 +61,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 4370,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-14498 every picture in reports",
-   "model": "opus",
-   "started": "2026-12-29T02:46:03.810Z",
-   "seconds": 4366,
+   "seconds": 4556,
    "finished": null,
    "effort": "high"
   },
@@ -88,13 +70,56 @@
    "task": "[build] T-14492 mend Open Page after its reading",
    "model": "opus",
    "started": "2026-12-29T03:39:13.601Z",
-   "seconds": 1176,
+   "seconds": 1362,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14036 T-13225 T-14206 read the words",
+   "model": "opus",
+   "started": "2026-12-29T03:59:20.204Z",
+   "seconds": 155,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[review] T-14036 read the Add widget steps",
+   "model": "opus",
+   "started": "2026-12-29T03:59:28.122Z",
+   "seconds": 148,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[review] T-13225 read study widgets batch two",
+   "model": "opus",
+   "started": "2026-12-29T04:01:47.835Z",
+   "seconds": 8,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x3, Pernille, Maren x2, Odalys",
+ "who": "Idris x4, Maren x3, Pernille",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[build] T-13225 study widgets batch two",
+   "model": "opus",
+   "started": "2026-12-28T22:20:10.942Z",
+   "seconds": null,
+   "finished": "2026-12-29T04:01:35.582000+00:00"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] T-14498 every picture in reports",
+   "model": "opus",
+   "started": "2026-12-29T02:46:03.810Z",
+   "seconds": null,
+   "finished": "2026-12-29T04:01:02.191000+00:00"
+  },
   {
    "name": "idris",
    "task": "[build] T-14036 settings after adding widget",
@@ -110,22 +135,6 @@
    "started": "2026-12-29T03:31:22.469Z",
    "seconds": null,
    "finished": "2026-12-29T03:38:27.316000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[review] T-12045 second read of rename mend",
-   "model": "opus",
-   "started": "2026-12-29T03:18:17.029Z",
-   "seconds": null,
-   "finished": "2026-12-29T03:31:46.677000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[build] T-14492 Open Page works in every build",
-   "model": "opus",
-   "started": "2026-12-29T02:22:31.190Z",
-   "seconds": null,
-   "finished": "2026-12-29T03:30:30.079000+00:00"
   }
  ],
  "queue": {
@@ -177,7 +186,7 @@
    "of": 3,
    "read_at": "2026-12-28T22:28:27.170168-05:00"
   },
-  "read_at": "2026-12-29T03:59:00+00:00",
+  "read_at": "2026-12-29T04:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -295,7 +304,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T22:59:00-05:00",
+  "at": "2026-12-28T23:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -321,15 +330,6 @@
    "effort": "high"
   },
   {
-   "name": "Pernille",
-   "state": "running",
-   "task": "[build] T-13225 study widgets batch two",
-   "model": "opus",
-   "since": "2026-12-28T22:20:10.942Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
    "name": "Maren",
    "state": "running",
    "task": "[design] T-14474 icon looks on real icons",
@@ -339,13 +339,21 @@
    "effort": "high"
   },
   {
-   "name": "Odalys",
+   "name": "Pernille",
    "state": "running",
-   "task": "[ops] T-14498 every picture in reports",
+   "task": "[review] T-14036 read the Add widget steps",
    "model": "opus",
-   "since": "2026-12-29T02:46:03.810Z",
+   "since": "2026-12-29T03:59:28.122Z",
    "next": [],
    "effort": "high"
+  },
+  {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
+   "model": null,
+   "since": null,
+   "next": []
   },
   {
    "name": "Wrenna",
@@ -375,16 +383,6 @@
     "at": "2026-12-28T22:19:55.553Z",
     "o": "i",
     "task": "T-9960"
-   },
-   {
-    "w": "Pernille",
-    "k": "build",
-    "t": "Give the study's information widgets real data",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T22:20:10.942Z",
-    "o": "i",
-    "task": "T-13225"
    },
    {
     "w": "Maren",
@@ -417,16 +415,6 @@
     "task": "T-14499"
    },
    {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Show every new picture and graph in reports",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T02:46:03.810Z",
-    "o": "c",
-    "task": "T-14498"
-   },
-   {
     "w": "Idris",
     "k": "build",
     "t": "Make Open Page and controls open Amper's screens",
@@ -435,6 +423,36 @@
     "at": "2026-12-29T03:39:13.601Z",
     "o": "c",
     "task": "T-14492"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Say how to change settings after adding a widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T03:59:20.204Z",
+    "o": "c",
+    "task": "T-14036"
+   },
+   {
+    "w": "Pernille",
+    "k": "review",
+    "t": "Say how to change settings after adding a widget",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T03:59:28.122Z",
+    "o": "c",
+    "task": "T-14036"
+   },
+   {
+    "w": "Idris",
+    "k": "review",
+    "t": "Give the study's information widgets real data",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T04:01:47.835Z",
+    "o": "c",
+    "task": "T-13225"
    }
   ],
   "src": "plan",
@@ -594,7 +612,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T03:58:50Z",
+  "at": "2026-12-29T04:01:38Z",
   "s": {
    "T-12386": [
     "mergetest",
@@ -609,34 +627,26 @@
    "T-13563": [
     "testq",
     "1st for a Simulator",
-    1798516130056
+    1798516058789
    ],
    "T-13894": [
     "merged",
     "on main 6:03 PM ET",
     1798499004000,
     ""
-   ],
-   "T-13225": [
-    "merged",
-    "on main 11:26 AM ET",
-    1798475190000,
-    "Pernille"
    ]
   },
   "nm": {
    "T-12386": "Open a layer on its options, extras in groups",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13563": "Change size and moment with one tap",
-   "T-13894": "Make every widget possible in the Builder",
-   "T-13225": "Give the study's information widgets real data"
+   "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
    "T-12386": "Idris",
    "T-9960": "Idris",
    "T-13563": "Idris",
    "T-13894": "Idris",
-   "T-13225": "Pernille",
    "T-14473": "Operator",
    "T-14465": "Pernille",
    "T-8763": "Idris",
@@ -652,7 +662,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T03:58:50Z",
+  "at": "2026-12-29T04:01:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -670,7 +680,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4389
+    "parked": 4392
    },
    "cur": [],
    "ld": [
@@ -680,16 +690,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T03:58:08Z",
-    "ld": 6.14,
+    "at": "2026-12-29T04:01:40Z",
+    "ld": 4.69,
     "c": 8,
     "sb": 2,
     "dk": [
-     14.7,
+     14.6,
      228.3
     ],
     "ss": [
-     45.4,
+     44.7,
      953.7
     ],
     "sn": [
@@ -698,12 +708,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T03:49:49Z",
-    "ld": 19.3,
+    "at": "2026-12-29T04:00:31Z",
+    "ld": 12.16,
     "c": 12,
     "sb": 2,
     "dk": [
-     269.9,
+     269.0,
      926.4
     ],
     "sn": [
@@ -739,15 +749,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T03:58:50+00:00"
+   "at": "2026-12-29T04:01:56+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T03:58:50+00:00"
+   "at": "2026-12-29T04:01:38+00:00"
   }
  },
  "fw": {
-  "at": 1798516636,
+  "at": 1798516885,
   "s": [
    [
     "main",
@@ -792,13 +802,13 @@
     1798485574,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
     "T-14036/Idris",
-    "building",
-    1798485735,
+    "review",
+    1798516734,
     [],
     0,
     0
@@ -959,7 +969,7 @@
   ],
   "mh": [
    1,
-   1798515656,
+   1798516734,
    0
   ],
   "pr": 1,
@@ -1340,13 +1350,13 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   23,
+   27,
    1
   ],
   "mn": 76
  },
  "ck": {
-  "at": 1798516730,
+  "at": 1798516898,
   "n": 5,
   "j": [
    [
@@ -1362,10 +1372,10 @@
     1798515854
    ],
    [
-    "T-13225",
+    "T-14328",
     2,
     1,
-    1798516189
+    1798516831
    ]
   ],
   "wn": 0
@@ -1454,13 +1464,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "10:59 PM",
+  "total": 14,
+  "at": "11:02 PM",
   "why": "",
-  "at_iso": "2026-12-29T03:59:00+00:00",
+  "at_iso": "2026-12-29T04:02:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:59 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 11:02 PM ET</p></section>"
  }
 }

@@ -1285,6 +1285,9 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-29 10:22 AM ET** ((private)): No more premades' cards are drawn by hand for now. First comes the way for people to make their own card, by hand or with AI, neither required; Evan sees its drawings before it is built.
 - **2026-12-29 10:25 AM ET** ((private)): Everywhere the app uses AI, the AI session opens from one consistent place and uses the one built-in interface of Edit with AI. No feature gets an AI screen or chat of its own.
 - **2026-12-29 3:24 PM ET** ((private)): Build 26 goes out without the large-text check, and accessibility settings (large text, VoiceOver and the like) are neither built for nor checked until closer to launch; text fitting at normal sizes stays ordinary work (2026-12-10 7:27 PM)
+- **2026-12-29 4:06 PM ET** ((private)): Current Location is built into a widget's Place setting as drawn on #715 (option A), with the row in Setup that changes the city that waits. 'For now': an Investor may still change it.
+- **2026-12-29 4:54 PM ET** ((private)): The Builder supports simple data settings; complicated logic (steps, Ifs in a tap and the like) is written in Python or by Edit with AI, not built up in the Builder. 'Several steps in one tap' stops: no further part is built. Agrees with an Investor, #688 c8201010026.
+- **2026-12-29 4:55 PM ET** ((private)): Build 26 goes out without the iPad walk; it is done for a later build on the Investors' own iPad, once that is with the Mac mini.
 {% endraw %}
 
 </div>

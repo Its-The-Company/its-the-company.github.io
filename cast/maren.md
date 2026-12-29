@@ -46,9 +46,9 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-27 T-13185 whole words look, change first. Lesson: when both choices look broken, measure the miss; sizes from the picture
 - 12-27 T-8083 signed. Lesson: before silencing a sign, list who else speaks by it; check a picture shows its name
 - 12-27 T-13467 owed runs. Lesson: a dropped MacBook job can still have its result on origin/macbook-results
-- 12-27 T-13894 nine mends, fourth set. Lesson: draw a "Now" row from the app's code of today
+- 12-27 T-13894 nine mends. Lesson: draw a "Now" row from the app's code
 - 12-27 T-13208 thirty looks. Lesson: a cut letter may be the drawing tool's
-- 12-28 T-14140 map read twice (copy). Lesson: measure a default color in every theme; draw the better version before asking for it
+- 12-28 T-14140 map (copy). Lesson: measure a default color in every theme
 - 12-28 T-14204 cards in plain words (copy). Lesson: try a rule on the old texts, not the new
 - 12-28 T-12928 whole widget's rows. Lesson: check in the code where a way-back button goes before naming it
 - 12-28 T-14114 QR card's lines kept. Lesson: before rewording for sameness, count it against the test's limit
@@ -64,9 +64,10 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14036, T-13225, T-14206 words read. Lesson: try a failure's sentence on every error sent to it
 - 12-29 T-9960 launcher test page, cb9d71fea2 (copy). Lesson: check that a try I ask of a person can be done as written
 - 12-29 T-13713 site wording ask, follow-up T-14587. Lesson: read the live page; lines nobody asked about can be out of date too
-- 12-29 T-13214 looks (copy). Lesson: count a run's pictures against the cap of 120 before asking for it
+- 12-29 T-13214 looks (copy). Lesson: count a run's pictures against the cap of 120 first
 - 12-29 T-14545. Lesson: after a memory cut, copy noted scores by program
 - 12-29 T-14639 92 cards. Lesson: check a layout takes drawings before naming it
+- 12-29 T-14642 own cards (copy). Lesson: a check can write files; read git status after
 {% endraw %}
 
 

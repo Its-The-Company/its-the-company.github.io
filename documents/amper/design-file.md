@@ -117,7 +117,7 @@ The readers don't check that a setting fits the kind of piece: which kinds have 
 
 A call never stands in itself or in a later one, so nothing that walks outwards can go round for ever.
 
-**Limits.** 1000 points is `SIZE_LIMIT`. Nothing else has a number of its own: the design file's 256 KiB bounds how many changes there are and how long the words can be. At the deepest layer a design can have (12 levels, version 2) the value ends at JSON depth 32, which is the most a file may have. **So nothing in it may ever be nested one level more.**
+**Limits.** 1000 points is `SIZE_LIMIT`. Nothing else has a number of its own: the design file's 256 KiB bounds how many changes there are and how long the words can be. At the deepest layer a design can have (12 levels, version 2) the value ends at JSON depth 32. That was the most a file may have; since T-12060 it is 40 (`json_depth`), so there are 8 levels to spare.
 
 ## When it is refused
 

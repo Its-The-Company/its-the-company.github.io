@@ -2,7 +2,7 @@
 layout: "default"
 title: "Several steps in one tap, with an &quot;if&quot;"
 section: "documents"
-description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Built so far (2026-12-27): section 7&#x27;s steps 1 and 2, but for the limits&#x27; page. A widget&#x27;s Python may give a tap several steps, an If and functions\u2026"
+description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. Built so far (2026-12-29): section 7&#x27;s steps 1 and 2. A widget&#x27;s Python may give a tap several steps, an If and functions (widget.state_action, ui.Op), and a\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/builder-tap-steps.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 62 · Tue Dec 22</span><span><code>pywidget/docs/design/builder-tap-steps.md</code></span></div><h1>Several steps in one tap, with an "if"</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
@@ -11,7 +11,7 @@ description: "For T-9996 (T-11777, Idris, 2026-12-22), with Maren&#x27;s panel. 
 <div class="doc-body" markdown="1">
 
 {% raw %}
-For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Built so far (2026-12-27): section 7's steps 1 and 2, but for the limits' page. A widget's Python may give a tap several steps, an If and functions (`widget.state_action`, `ui.Op`), and a tap that runs in Python does them (`pywidget_ui/_tap_steps.py`). A list of saved values and Ifs runs in the widget itself (`WidgetTapSteps.swift`); one with a function runs in Python. Of steps 3 and 4, only the two new files, which read a list in the design file: `pywidget_builder/tap_steps.py`, which also writes it for the tree, and `BuilderTapSteps.swift`. No design and no screen uses them yet.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
+For T-9996 (T-11777, Idris, 2026-12-22), with Maren's [panel](builder-tap-steps-readme.html). **Built so far (2026-12-29): section 7's steps 1 and 2. A widget's Python may give a tap several steps, an If and functions (`widget.state_action`, `ui.Op`), and a tap that runs in Python does them (`pywidget_ui/_tap_steps.py`). A list of saved values and Ifs runs in the widget itself (`WidgetTapSteps.swift`); one with a function runs in Python. Of steps 3 and 4, the design file (T-12060, catalog minor 64): a Button's or a Board's `steps` is read and refused by both readers, by `pywidget_builder/tap_steps.py` and `BuilderTapSteps.swift`. Its block draws with no tap and a warning, Share refuses it, and no screen writes one yet.** "Tried": in a rough copy. Lines are main's at 5c7d28f414. P is `pywidget/python/`, I `pywidget/ios/`, T `pywidget/tests/`, SV the [saved-value note](builder-saved-value-actions.html).
 
 ## 1. What the Investor asked
 

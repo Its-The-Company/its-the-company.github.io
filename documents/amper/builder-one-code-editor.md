@@ -67,7 +67,7 @@ Tapping "Edit and run" on a Button turns the panel to Code; the preview, its siz
 
 ## T-13112: a function made from a layer's setting
 
-**Where.** A setting's data list reads: Search, Nothing, **New Python function** (with a plus), the values by file, Connect more data… last. The row stays when a search finds nothing. It belongs in every list where a layer picks data: the Follow lists first, `BuilderDataPicker` in the same task if it fits, else right after. A setting that follows a function's value has the row **Edit Python function** in the setting itself; a value from elsewhere (Battery, Calendar) doesn't.
+**Where.** A setting's data list reads: Search, Nothing, the values by file, the widget's formulas, then a last card with Connect More Data…, New Formula… and **Write It in Python…** (T-11892). The Python row stays when a search finds nothing. It belongs in every list where a layer picks data: the Follow lists first, `BuilderDataPicker` in the same task if it fits, else right after. A setting that follows a function's value has the row **Edit Python function** in the setting itself; a value from elsewhere (Battery, Calendar) doesn't.
 
 **What it is.** A data function. `BuilderPythonChoices.newFunction` finds the free name; `BuilderConnectData` writes, connects and takes back.
 

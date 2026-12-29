@@ -772,7 +772,8 @@ adds it, as `by_size` is.
 - `json_depth` stays 32. A follow with a value for an end, inside a `by_size` part, on a block at the twelfth level of a
   version 2 design nests 33 deep and is `too_deep`. So do steps and a table there, and a ramp, which nests one deeper
   (T-11476 measured it; `test_follow.py`, `test_how_deep_a_follow_may_stand`). On the block itself all of them read at the
-  twelfth level, and in a `by_size` part up to the eleventh.
+  twelfth level, and in a `by_size` part up to the eleventh. **Since T-12060** `json_depth` is 40, for a tap's list of
+  steps, and all of these read at the twelfth level in a `by_size` part too.
 - The Swift reader takes a `follow` on the block with this step, and a `by_size` with T-10028, its `follow` included. The
   shared table therefore has no case of the second; `test_follow.py` has.
 - Still to come from the design's list for this section: the Repeat's names and share ends, Components made of layers,

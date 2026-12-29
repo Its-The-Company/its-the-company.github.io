@@ -57,7 +57,7 @@ A word before "(" is a function, any other a name; only `saved` is reserved. Lef
 Draft words, for Maren.
 
 1. Every data or Follows menu gets **New formula…**.
-2. The empty sheet offers **Days until a day** (with a date picker), **Part of a total**, **This or that**, **How many**; each writes a formula.
+2. The empty sheet offers **Days until a day** (with a date picker), **Part of a total**, **This or that**, **How many**, **Days in a row** (over a list of days); each writes a formula.
 3. Type, or tap keys: values with samples, × and ÷, functions.
 4. Below: "Now: 4"; "Now: --" and why ("goal is 0"); or what to fix: "Something is missing at the end." A broken one isn't saved.
 5. **Done** puts it on the layer and in every data menu, to edit or delete.

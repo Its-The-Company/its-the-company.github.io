@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T23:39:26.854402+00:00",
+ "at": "2026-12-29T23:42:35.356281+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 4714,
+   "seconds": 4902,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14206 Data view join and run",
    "model": "opus",
    "started": "2026-12-29T22:54:25.792Z",
-   "seconds": 2701,
+   "seconds": 2889,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14744 fit the cut-off widgets",
    "model": "opus",
    "started": "2026-12-29T23:30:06.565Z",
-   "seconds": 560,
+   "seconds": 748,
    "finished": null,
    "effort": "high"
   },
@@ -49,7 +49,7 @@
    "task": "[build] T-14727 three small Gallery faults",
    "model": "opus",
    "started": "2026-12-29T23:30:29.240Z",
-   "seconds": 537,
+   "seconds": 726,
    "finished": null,
    "effort": "high"
   },
@@ -58,7 +58,7 @@
    "task": "[test] T-14492 runs for Open Page",
    "model": "opus",
    "started": "2026-12-29T23:30:37.826Z",
-   "seconds": 529,
+   "seconds": 717,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +67,7 @@
    "task": "[build] T-13207 the looks' mends to the picture run",
    "model": "opus",
    "started": "2026-12-29T23:30:46.295Z",
-   "seconds": 520,
+   "seconds": 709,
    "finished": null,
    "effort": "high"
   }
@@ -110,16 +110,16 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 736,
+  "runnable_count": 735,
   "blocked_count": 39
  },
  "meter": {
   "weekly": {
    "pct": 64.0,
-   "resets_at": "2027-01-03T07:00:00+00:00",
+   "resets_at": "2027-01-03T02:00:00-05:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-29T18:11:25.542097-05:00",
-   "source": "usage",
+   "read_at": "2026-12-29T18:40:11.480684-05:00",
+   "source": "live",
    "left": 36.0,
    "left_words": "of your weekly allowance left"
   },
@@ -130,7 +130,7 @@
    "read_at": "2026-12-29T18:11:25.542097-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-29T18:11:25.542097-05:00"
+  "read_at": "2026-12-29T18:40:11.480684-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -156,7 +156,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T23:39:00+00:00",
+  "read_at": "2026-12-29T23:42:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -181,19 +181,19 @@
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 491
+   "free_gb": 529
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T18:32:00-05:00",
+   "at": "2026-12-29T18:40:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T18:39:00-05:00",
+  "at": "2026-12-29T18:42:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -389,6 +389,11 @@
   ],
   "done": [
    {
+    "w": "Idris+pernille",
+    "t": "Build 26, the first with the new Gallery, went to Apple for our own TestFlight at 5:36 PM on...",
+    "at": "2026-12-29T18:41:00-05:00"
+   },
+   {
     "w": "Maren",
     "t": "The pages now say that on iPhone the work above the chat folds small while you type; one sheet...",
     "at": "2026-12-29T17:30:00-05:00"
@@ -397,22 +402,21 @@
     "w": "Maren",
     "t": "The Builder's Add list and a button's choices are drawn with the everyday ones first and the...",
     "at": "2026-12-29T17:30:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The plan for drawing your own Gallery card now says that the first version shows the card in the...",
-    "at": "2026-12-29T17:01:00-05:00"
    }
   ],
   "count": {
-   "next": 736,
+   "next": 735,
    "wait": 0,
    "blocked": 39,
    "you": 31
   },
   "fin": {
-   "n": 4,
+   "n": 5,
    "rows": [
+    [
+     "T-14570",
+     "Send Build 26 to internal..."
+    ],
     [
      "T-14664",
      "Give the AI one place across..."
@@ -471,9 +475,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T23:39:11Z",
+  "at": "2026-12-29T23:42:21Z",
   "s": {
-   "T-14206": [
+   "T-14492": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -485,12 +489,13 @@
    ]
   },
   "nm": {
-   "T-14206": "Show functions as cards in a Data list",
+   "T-14492": "Make Open Page and controls open Amper's screens",
    "T-14728": "Give every AI chat one shared frame"
   },
   "wk": {
-   "T-14206": "Idris",
+   "T-14492": "Idris",
    "T-14728": "Idris",
+   "T-14570": "Idris",
    "T-14664": "Maren",
    "T-14718": "Maren",
    "T-14642": "Maren",
@@ -498,7 +503,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T23:39:11Z",
+  "at": "2026-12-29T23:42:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -516,7 +521,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 430
+    "parked": 433
    },
    "cur": [],
    "ld": [
@@ -526,16 +531,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T23:38:43Z",
-    "ld": 2.37,
+    "at": "2026-12-29T23:42:17Z",
+    "ld": 2.07,
     "c": 8,
     "sb": 1,
     "dk": [
-     22.9,
+     22.1,
      228.3
     ],
     "ss": [
-     491.0,
+     529.0,
      953.7
     ],
     "sn": [
@@ -543,16 +548,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T23:36:04Z",
-    "ld": 7.47,
+    "at": "2026-12-29T23:39:37Z",
+    "ld": 6.3,
     "c": 12,
     "sb": 1,
     "dk": [
-     263.6,
+     263.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner"
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -583,15 +588,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T23:39:26+00:00"
+   "at": "2026-12-29T23:42:35+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T23:39:26+00:00"
+   "at": "2026-12-29T23:42:35+00:00"
   }
  },
  "fw": {
-  "at": 1798587545,
+  "at": 1798587671,
   "s": [
    [
     "main",
@@ -684,15 +689,6 @@
    ],
    [
     "main",
-    "T-14570/Idris",
-    "merging",
-    1798582458,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-12839/Idris",
     "held",
     1798578414,
@@ -730,15 +726,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14570",
-    "building",
-    1798578330,
-    [],
     0,
     0
    ],
@@ -798,7 +785,7 @@
   ],
   "mh": [
    1,
-   1798587521,
+   1798587664,
    0
   ],
   "pr": 1,
@@ -1117,12 +1104,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1205,
-   1
+   1207,
+   4
   ]
  },
  "ck": {
-  "at": 1798587551,
+  "at": 1798587741,
   "n": 5,
   "j": [
    [
@@ -1139,12 +1126,12 @@
    ],
    [
     "T-14726",
-    0,
-    null,
-    1798587544
+    2,
+    3,
+    1798587577
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1178,10 +1165,10 @@
   "main": 6,
   "lanes": 0,
   "total": 6,
-  "at": "6:39 PM",
+  "at": "6:42 PM",
   "why": "",
-  "at_iso": "2026-12-29T23:39:00+00:00",
+  "at_iso": "2026-12-29T23:42:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:39 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:42 PM ET</p></section>"
  }
 }

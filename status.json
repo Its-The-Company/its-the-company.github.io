@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T14:59:56.106352+00:00",
+ "at": "2026-12-29T15:02:56.947454+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 23102,
+   "seconds": 23283,
    "finished": null,
    "effort": "high"
   }
@@ -77,7 +77,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 726,
+  "runnable_count": 728,
   "blocked_count": 21
  },
  "meter": {
@@ -118,12 +118,12 @@
   "usage_pct": 53.2,
   "work_pct": 100.0,
   "all": {
-   "pct": 59.3,
+   "pct": 59.7,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-29T08:31:12.950827-05:00"
+   "read_at": "2026-12-29T09:25:18.908992-05:00"
   },
-  "read_at": "2026-12-29T14:59:00+00:00",
+  "read_at": "2026-12-29T15:03:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -146,18 +146,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-29T07:53:33-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-8655",
-    "w": "Idris",
-    "k": "build",
-    "t": "Choose a widget's place in Edit Widget",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T08:16:30-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -236,14 +224,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T09:55:00-05:00",
+   "at": "2026-12-29T10:02:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T09:59:00-05:00",
+  "at": "2026-12-29T10:03:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -388,6 +376,11 @@
   ],
   "done": [
    {
+    "w": "Maren",
+    "t": "The sheet of all 92 Gallery cards is ready, with two cards drawn by hand and a list of the next...",
+    "at": "2026-12-29T10:01:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-29T08:06:00-05:00"
@@ -396,22 +389,21 @@
     "w": "Pernille+odalys+idris",
     "t": "Changes to design documents alone no longer ask for a full test of the app, one of the causes...",
     "at": "2026-12-29T07:29:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Main's full test run has a result again (bf71a8685: red).",
-    "at": "2026-12-29T07:04:00-05:00"
    }
   ],
   "count": {
-   "next": 726,
+   "next": 728,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 38,
+   "n": 39,
    "rows": [
+    [
+     "T-14639",
+     "Draw every premade's Gallery..."
+    ],
     [
      "T-14542",
      "Find why each change needs..."
@@ -431,10 +423,6 @@
     [
      "T-14042",
      "Let a Gallery widget bring..."
-    ],
-    [
-     "T-13210",
-     "Build the big number, day,..."
     ]
    ]
   }
@@ -478,8 +466,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T14:59:38Z",
+  "at": "2026-12-29T15:02:27Z",
   "s": {
+   "T-8655": [
+    "mergeq",
+    "1st to merge",
+    1798556547950
+   ],
    "T-9934": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -488,17 +481,12 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798554818153
+    1798554807950
    ],
    "T-10582": [
     "testing",
     "Mac Mini \u00b7 test",
     null
-   ],
-   "T-8655": [
-    "testq",
-    "1st for a Simulator",
-    1798556378153
    ],
    "T-12839": [
     "merged",
@@ -520,22 +508,23 @@
    ]
   },
   "nm": {
+   "T-8655": "Choose a widget's place in Edit Widget",
    "T-9934": "Give Builder saved values richer actions",
    "T-14499": "Show tables and pictures in Chat",
    "T-10582": "Make the unit suite read true on a phone",
-   "T-8655": "Choose a widget's place in Edit Widget",
    "T-12839": "Phone check looks at its own widget only",
    "T-13638": "Switch on testing waiting app changes in groups",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
+   "T-8655": "Idris",
    "T-9934": "Idris",
    "T-14499": "Odalys",
    "T-10582": "Idris",
-   "T-8655": "Idris",
    "T-12839": "Idris",
    "T-13638": "Pernille",
    "T-13894": "Idris",
+   "T-14639": "Maren",
    "T-14542": "Pernille",
    "T-14545": "Pernille",
    "T-13715": "Odalys",
@@ -546,16 +535,15 @@
    "T-14327": "Pernille",
    "T-12115": "Odalys",
    "T-9960": "Idris",
-   "T-14019": "Pernille",
-   "T-9996": "Idris"
+   "T-14019": "Pernille"
   }
  },
  "ln": {
-  "at": "2026-12-29T14:59:38Z",
+  "at": "2026-12-29T15:02:27Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -564,12 +552,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5050
+    "parked": 5052
    },
    "cur": [],
    "ld": [
@@ -579,12 +567,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T14:58:51Z",
-    "ld": 1.34,
+    "at": "2026-12-29T15:02:01Z",
+    "ld": 1.24,
     "c": 8,
     "sb": 0,
     "dk": [
-     11.6,
+     11.7,
      228.3
     ],
     "ss": [
@@ -636,15 +624,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T14:59:56+00:00"
+   "at": "2026-12-29T15:02:56+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T14:59:56+00:00"
+   "at": "2026-12-29T15:02:56+00:00"
   }
  },
  "fw": {
-  "at": 1798556281,
+  "at": 1798556542,
   "s": [
    [
     "main",
@@ -878,29 +866,12 @@
    ],
    [
     "main",
-    "T-14639/Maren",
+    "T-9934/Odalys",
     "merging",
-    1798556185,
+    1798556453,
     [],
     0,
-    0
-   ],
-   [
-    "main",
-    "T-14261/Wrenna",
-    "merging",
-    1798554358,
-    [
-     [
-      "T-12386",
-      4,
-      1798554358,
-      1,
-      0
-     ]
-    ],
-    0,
-    1
+    2
    ],
    [
     "a",
@@ -925,15 +896,6 @@
       0
      ]
     ],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-8655/Idris",
-    "building",
-    1798550190,
-    [],
     0,
     0
    ],
@@ -976,7 +938,7 @@
   ],
   "mh": [
    1,
-   1798556185,
+   1798556523,
    0
   ],
   "pr": 1,
@@ -1150,17 +1112,27 @@
     "T-14570",
     1798547372,
     0
+   ],
+   [
+    "T-14261",
+    1798556429,
+    0
+   ],
+   [
+    "T-14639",
+    1798556503,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   684,
+   688,
    1
   ]
  },
  "ck": {
-  "at": 1798556378,
+  "at": 1798556547,
   "n": 5,
   "j": [
    [
@@ -1170,19 +1142,19 @@
     1798555029
    ],
    [
-    "T-14261",
-    2,
-    3,
-    1798555549
-   ],
-   [
     "T-14477",
     2,
     0,
     1798555957
+   ],
+   [
+    "T-9934",
+    0,
+    null,
+    1798556491
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1202,15 +1174,6 @@
    "e": "high",
    "t": "Work session \u2013 1 task",
    "at": "2026-12-29T09:58:17-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-29T08:16:30-05:00"
   },
   {
    "w": "Operator",
@@ -1269,12 +1232,12 @@
  ],
  "agents_now": {
   "main": 1,
-  "lanes": 6,
-  "total": 7,
-  "at": "9:59 AM",
+  "lanes": 5,
+  "total": 6,
+  "at": "10:03 AM",
   "why": "",
-  "at_iso": "2026-12-29T14:59:00+00:00",
+  "at_iso": "2026-12-29T15:03:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:59 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:03 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:47:28.718993+00:00",
+ "at": "2026-12-29T07:50:33.981286+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 21232,
+   "seconds": 21418,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 2375,
+   "seconds": 2560,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 1683,
+   "seconds": 1869,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 875,
+   "seconds": 1060,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 531,
+   "seconds": 717,
    "finished": null,
    "effort": "high"
   }
@@ -113,7 +113,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 707,
+  "runnable_count": 705,
   "blocked_count": 20
  },
  "meter": {
@@ -159,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:47:00+00:00",
+  "read_at": "2026-12-29T07:50:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -239,7 +239,7 @@
   }
  ],
  "disk": {
-  "free_gb": 15,
+  "free_gb": 14,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -248,14 +248,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T02:40:00-05:00",
+   "at": "2026-12-29T02:49:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:47:00-05:00",
+  "at": "2026-12-29T02:50:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -443,30 +443,38 @@
   ],
   "done": [
    {
+    "w": "Idris+maren",
+    "t": "On our iPhone a tap on a widget button opens the app picked for it at once, and a page shows the...",
+    "at": "2026-12-29T02:50:00-05:00"
+   },
+   {
+    "w": "Pernille",
+    "t": "iOS now places the Roll and Flip buttons of the Dice widget where people see them, and not as a...",
+    "at": "2026-12-29T02:50:00-05:00"
+   },
+   {
     "w": "Pernille+idris",
     "t": "One tap on a widget can now do a short list of things in order, with an If that checks a saved...",
     "at": "2026-12-29T02:30:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "The free reset asks went out for the main account and Evan's account; Jeremy's had already been...",
-    "at": "2026-12-29T02:20:00-05:00"
-   },
-   {
-    "w": "Idris",
-    "t": "The task view says Part merged only on tasks that have some of their code in the app, no longer...",
-    "at": "2026-12-29T02:14:00-05:00"
    }
   ],
   "count": {
-   "next": 707,
+   "next": 705,
    "wait": 0,
    "blocked": 20,
    "you": 12
   },
   "fin": {
-   "n": 27,
+   "n": 29,
    "rows": [
+    [
+     "T-9960",
+     "Run the launcher phone test..."
+    ],
+    [
+     "T-14019",
+     "Put Dice's Roll button where..."
+    ],
     [
      "T-9996",
      "Run several steps in one tap..."
@@ -482,14 +490,6 @@
     [
      "T-13344",
      "Raise an alert when an..."
-    ],
-    [
-     "T-13672",
-     "Close or split the old..."
-    ],
-    [
-     "T-14484",
-     "Draw a Python layer's own..."
     ]
    ]
   }
@@ -533,22 +533,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:45:54Z",
+  "at": "2026-12-29T07:50:33Z",
   "s": {
    "T-12115": [
     "mergeq",
     "1st to merge",
-    1798530234178
+    1798530213981
    ],
    "T-14019": [
-    "mergeq",
-    "2nd to merge",
-    1798529394178
-   ],
-   "T-9960": [
-    "merging",
-    "Mac tests at the main gate",
-    1798529934178
+    "mergetest",
+    "iPhone tests on the MacBook",
+    null
    ],
    "T-13563": [
     "testing",
@@ -571,7 +566,6 @@
   "nm": {
    "T-12115": "Free a task's files once it is reviewed",
    "T-14019": "Put Dice's Roll button where it is drawn",
-   "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13563": "Change size and moment with one tap",
    "T-13894": "Make every widget possible in the Builder",
    "T-14542": "Find why each change needs more test runs"
@@ -579,10 +573,10 @@
   "wk": {
    "T-12115": "Odalys",
    "T-14019": "Pernille",
-   "T-9960": "Idris",
    "T-13563": "Idris",
    "T-13894": "Idris",
    "T-14542": "Pernille",
+   "T-9960": "Idris",
    "T-9996": "Idris",
    "T-14553": "Operator",
    "T-5708": "Maren",
@@ -592,17 +586,15 @@
    "T-14036": "Idris",
    "T-14460": "Idris",
    "T-13396": "Pernille",
-   "T-14472": "Operator",
-   "T-14498": "Odalys",
-   "T-14474": "Maren"
+   "T-14472": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-29T07:45:54Z",
+  "at": "2026-12-29T07:50:33Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -611,12 +603,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 9,
+    "inline": 7,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4616
+    "parked": 4620
    },
    "cur": [],
    "ld": [
@@ -626,12 +618,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:46:20Z",
-    "ld": 4.53,
+    "at": "2026-12-29T07:50:10Z",
+    "ld": 4.7,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.9,
+     14.3,
      228.3
     ],
     "ss": [
@@ -643,15 +635,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T07:40:24Z",
-    "ld": 28.73,
+    "at": "2026-12-29T07:48:34Z",
+    "ld": 57.94,
     "c": 12,
-    "sb": 3,
+    "sb": 4,
     "dk": [
-     261.9,
+     259.1,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner-2",
      "itsthecompany-runner-3",
      "itsthecompany-runner-4",
      "itsthecompany-runner-5"
@@ -685,15 +678,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:47:28+00:00"
+   "at": "2026-12-29T07:50:33+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:47:28+00:00"
+   "at": "2026-12-29T07:50:33+00:00"
   }
  },
  "fw": {
-  "at": 1798530344,
+  "at": 1798530617,
   "s": [
    [
     "main",
@@ -997,7 +990,10 @@
    "",
    0,
    [],
-   null
+   [
+    "T-14019",
+    1798530604
+   ]
   ],
   "m": [
    [
@@ -1044,20 +1040,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   252,
+   256,
    1
   ]
  },
  "ck": {
-  "at": 1798530354,
+  "at": 1798530633,
   "n": 5,
   "j": [
-   [
-    "T-14019",
-    2,
-    4,
-    1798529564
-   ],
    [
     "T-11805",
     2,
@@ -1145,10 +1135,10 @@
   "main": 5,
   "lanes": 5,
   "total": 10,
-  "at": "2:47 AM",
+  "at": "2:50 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:47:00+00:00",
+  "at_iso": "2026-12-29T07:50:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:47 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:50 AM ET</p></section>"
  }
 }

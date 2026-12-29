@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T08:34:34.937195+00:00",
+ "at": "2026-12-29T08:38:04.822887+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 24058,
+   "seconds": 24268,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 4510,
+   "seconds": 4719,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 3701,
+   "seconds": 3911,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 3358,
+   "seconds": 3568,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[review] T-14570 Build 26 number and notes",
    "model": "sonnet",
    "started": "2026-12-29T08:30:20.667Z",
-   "seconds": 254,
+   "seconds": 464,
    "finished": null,
    "effort": "high"
   },
@@ -79,12 +79,21 @@
    "task": "[tools] T-14542 mend two gaps in the documents rule",
    "model": "opus",
    "started": "2026-12-29T08:34:19.032Z",
-   "seconds": 15,
+   "seconds": 225,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[release] T-12839 phone check, first Release build",
+   "model": "opus",
+   "started": "2026-12-29T08:34:53.306Z",
+   "seconds": 191,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Odalys, Maren, Pernille x3",
+ "who": "Idris x2, Odalys, Maren, Pernille x3",
  "recent": [
   {
    "name": "odalys",
@@ -122,7 +131,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 705,
+  "runnable_count": 703,
   "blocked_count": 20
  },
  "meter": {
@@ -168,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:51:10.002207-05:00"
   },
-  "read_at": "2026-12-29T08:35:00+00:00",
+  "read_at": "2026-12-29T08:38:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -271,7 +280,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T03:35:00-05:00",
+  "at": "2026-12-29T03:38:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -401,6 +410,16 @@
     "at": "2026-12-29T08:34:19.032Z",
     "o": "c",
     "task": "T-14542"
+   },
+   {
+    "w": "Idris",
+    "k": "release",
+    "t": "Phone check looks at its own widget only",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T08:34:53.306Z",
+    "o": "c",
+    "task": "T-12839"
    }
   ],
   "src": "plan",
@@ -469,23 +488,23 @@
   ],
   "done": [
    {
-    "w": "Odalys",
-    "t": "Once a task done on the Mac mini has passed its review, the next one there may start on the same...",
-    "at": "2026-12-29T02:52:00-05:00"
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since...",
+    "at": "2026-12-29T03:37:00-05:00"
    },
    {
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
-    "at": "2026-12-29T02:51:00-05:00"
+    "at": "2026-12-29T03:37:00-05:00"
    },
    {
-    "w": "Idris+maren",
-    "t": "On our iPhone a tap on a widget button opens the app picked for it at once, and a page shows the...",
-    "at": "2026-12-29T02:50:00-05:00"
+    "w": "Odalys",
+    "t": "Once a task done on the Mac mini has passed its review, the next one there may start on the same...",
+    "at": "2026-12-29T02:52:00-05:00"
    }
   ],
   "count": {
-   "next": 705,
+   "next": 703,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -559,7 +578,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T08:34:34Z",
+  "at": "2026-12-29T08:38:04Z",
   "s": {
    "T-9934": [
     "mergetest",
@@ -569,12 +588,17 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798532074937
+    1798532044822
    ],
    "T-12731": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-14570": [
+    "testq",
+    "1st for a Simulator",
+    1798533484822
    ],
    "T-13894": [
     "merged",
@@ -593,6 +617,7 @@
    "T-9934": "Give Builder saved values richer actions",
    "T-14499": "Show tables and pictures in Chat",
    "T-12731": "Make Dice really tumble on the Home Screen",
+   "T-14570": "Send Build 26 to internal TestFlight",
    "T-13894": "Make every widget possible in the Builder",
    "T-14542": "Find why each change needs more test runs"
   },
@@ -600,6 +625,7 @@
    "T-9934": "Idris",
    "T-14499": "Odalys",
    "T-12731": "Idris",
+   "T-14570": "Idris",
    "T-13894": "Idris",
    "T-14542": "Pernille",
    "T-12115": "Odalys",
@@ -617,7 +643,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T08:34:34Z",
+  "at": "2026-12-29T08:38:04Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -635,7 +661,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4664
+    "parked": 4668
    },
    "cur": [],
    "ld": [
@@ -645,12 +671,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T08:34:55Z",
-    "ld": 5.4,
+    "at": "2026-12-29T08:38:18Z",
+    "ld": 5.67,
     "c": 8,
     "sb": 1,
     "dk": [
-     13.7,
+     13.6,
      228.3
     ],
     "ss": [
@@ -685,7 +711,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T08:27:17+00:00",
+   "counted": "2026-12-29T08:37:24+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -703,15 +729,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T08:34:34+00:00"
+   "at": "2026-12-29T08:38:04+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T08:34:34+00:00"
+   "at": "2026-12-29T08:38:04+00:00"
   }
  },
  "fw": {
-  "at": 1798533265,
+  "at": 1798533411,
   "s": [
    [
     "main",
@@ -1090,12 +1116,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   300,
+   303,
    1
   ]
  },
  "ck": {
-  "at": 1798533274,
+  "at": 1798533484,
   "n": 5,
   "j": [
    [
@@ -1203,13 +1229,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 6,
-  "total": 12,
-  "at": "3:35 AM",
+  "total": 13,
+  "at": "3:38 AM",
   "why": "",
-  "at_iso": "2026-12-29T08:35:00+00:00",
+  "at_iso": "2026-12-29T08:38:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:35 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:38 AM ET</p></section>"
  }
 }

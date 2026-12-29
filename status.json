@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T17:03:40.404686+00:00",
+ "at": "2026-12-29T17:06:31.900825+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -38,8 +38,27 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "odalys",
+   "task": "[ops] Deep clean of three drives",
+   "model": "opus",
+   "started": "2026-12-29T17:04:11.325Z",
+   "seconds": 140,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[review] T-14638 accounts plan",
+   "model": "opus",
+   "started": "2026-12-29T17:05:03.014Z",
+   "seconds": 88,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Odalys, Maren",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -90,7 +109,7 @@
    "of": 3,
    "read_at": "2026-12-29T11:29:44.203105-05:00"
   },
-  "read_at": "2026-12-29T17:03:00+00:00",
+  "read_at": "2026-12-29T17:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -198,7 +217,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T12:03:00-05:00",
+  "at": "2026-12-29T12:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -214,6 +233,24 @@
   "at": "2026-12-29T11:53:49.681477-05:00"
  },
  "lanes": [
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] Deep clean of three drives",
+   "model": "opus",
+   "since": "2026-12-29T17:04:11.325Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[review] T-14638 accounts plan",
+   "model": "opus",
+   "since": "2026-12-29T17:05:03.014Z",
+   "next": [],
+   "effort": "high"
+  },
   {
    "name": "Idris",
    "state": "next",
@@ -245,26 +282,30 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Deep clean of three drives",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T17:04:11.325Z",
+    "o": "i"
+   },
+   {
+    "w": "Maren",
+    "k": "review",
+    "t": "Plan user accounts and the Investors' admin role",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T17:05:03.014Z",
+    "o": "c",
+    "task": "T-14638"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -396,12 +437,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T17:03:40Z",
+  "at": "2026-12-29T17:06:31Z",
   "s": {
    "T-14561": [
     "mergeq",
     "1st to merge",
-    1798562920404
+    1798562911900
    ],
    "T-11892": [
     "mergetest",
@@ -411,7 +452,12 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798563460404
+    1798563451900
+   ],
+   "T-14570": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-13894": [
     "merged",
@@ -424,17 +470,19 @@
    "T-14561": "Fix a MacBook test job that failed",
    "T-11892": "Add the New formula sheet to the Builder",
    "T-14499": "Show tables and pictures in Chat",
+   "T-14570": "Send Build 26 to internal TestFlight",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
    "T-14561": "Operator",
    "T-11892": "Idris",
    "T-14499": "Odalys",
+   "T-14570": "Idris",
    "T-13894": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T17:03:40Z",
+  "at": "2026-12-29T17:06:31Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -447,12 +495,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 15,
+    "inline": 18,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5076
+    "parked": 5079
    },
    "cur": [],
    "ld": [
@@ -462,12 +510,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T17:03:14Z",
-    "ld": 2.18,
+    "at": "2026-12-29T17:06:04Z",
+    "ld": 3.37,
     "c": 8,
     "sb": 0,
     "dk": [
-     19.2,
+     20.8,
      228.3
     ],
     "ss": [
@@ -519,15 +567,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T17:03:40+00:00"
+   "at": "2026-12-29T17:06:31+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T17:03:40+00:00"
+   "at": "2026-12-29T17:06:31+00:00"
   }
  },
  "fw": {
-  "at": 1798563755,
+  "at": 1798563889,
   "s": [
    [
     "main",
@@ -825,7 +873,7 @@
   ],
   "mh": [
    1,
-   1798563335,
+   1798563882,
    0
   ],
   "pr": 1,
@@ -1034,12 +1082,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   809,
+   811,
    1
   ]
  },
  "ck": {
-  "at": 1798563820,
+  "at": 1798563991,
   "n": 5,
   "j": [
    [
@@ -1141,13 +1189,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 2,
   "lanes": 5,
-  "total": 5,
-  "at": "12:03 PM",
+  "total": 7,
+  "at": "12:06 PM",
   "why": "",
-  "at_iso": "2026-12-29T17:03:00+00:00",
+  "at_iso": "2026-12-29T17:06:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:03 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 12:06 PM ET</p></section>"
  }
 }

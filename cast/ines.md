@@ -61,6 +61,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-12669 (12-24): AI plan reviewed (ai-across-the-app.md). When a plan maps steps to lines, check no line waits for itself; compute file clashes by script, never by hand; walk each drawn frame to a build step.
 - T-12877 (12-24): ten library widgets proposed for the Gallery. Before handing over board lines, run board_links/board_card/title_check add_problems on them read-only: an ID in the text with no link, or a not-yet-made path without (new), is refused.
 - Pillow's licences T-14335 — "with permission" code, protected names, the Berkeley sentence
+- Accounts plan T-14638 — accounts in 1.0 are the Investors' ruling; every promised deletion needs a step
 - T-12844 (12-24): install by name = Debug builds only, no TestFlight until a card's yes (ADR-006 s16); read a posted card's own words before ruling round it. A feature "absent" from the store build must keep its words out of the string catalogue and messages.py too. #77/#79 let sessions run only pinned packages.
 {% endraw %}
 

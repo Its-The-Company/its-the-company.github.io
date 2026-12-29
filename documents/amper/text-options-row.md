@@ -2,24 +2,41 @@
 layout: "default"
 title: "A Text&#x27;s options in three rows, so its Words stay in sight"
 section: "documents"
-description: "Maren, 27 December 2026, T-14091. A design, not built. It changes how an open Text&#x27;s options are arranged in the Builder. No option is taken away."
+description: "Maren, 27 December 2026, T-14091. It changes how an open Text&#x27;s options are arranged in the Builder. No option is taken away."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/design/' | relative_url }}">← Design &amp; Specs</a><a href="{{ '/documents/amper/text-options-row.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 67 · Sun Dec 27</span><span><code>pywidget/docs/design/builder-page/text-options-row.md</code></span></div><h1>A Text's options in three rows, so its Words stay in sight</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
+<div class="page-head"><div class="kicker"><span class="kind grey">Design</span><span>Day 69 · Tue Dec 29</span><span><code>pywidget/docs/design/builder-page/text-options-row.md</code></span></div><h1>A Text's options in three rows, so its Words stay in sight</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/maren.svg' | relative_url }}" alt="Maren" title="Maren"><span>By <a href="{{ '/cast/maren.html' | relative_url }}">Maren</a>, Product and visual designer</span></div><p class="meta">Mockup screens are drawn; they go public after creative approval.</p></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
 
 {% raw %}
-Maren, 27 December 2026, T-14091. A design, not built. It changes how an open Text's options are arranged in the Builder.
-No option is taken away.
+Maren, 27 December 2026, T-14091. It changes how an open Text's options are arranged in the Builder. No option is taken
+away.
+
+**Where it stands, 29 December (Idris, T-14261).** Built. Seen in the Simulator on an iPhone 18 Pro at the usual text size,
+at xxxLarge, and at the smallest and the largest accessibility size. The iPhone SE below is by sums, not yet on an iPhone SE. At the accessibility sizes the pictures showed
+three faults, since mended and seen mended: the … was wider than its tile, the Color menu cut "From the theme", and Data broke inside its word. The mend: tiles as wide as their sign with 8
+between them, the alignment on a line of its own, a second line in the Color menu, and Data under the Words. A picture at
+the usual text size showed one more: the "!" on the Color menu lay over that menu's arrow. The mark is now above the arrow
+there, and past the menu's end at the accessibility sizes; on the typeface menu it is beside the arrow. Five screen tests
+measure that the arrows are whole. All five have passed, the one at the largest accessibility size on 29 December.
+
+At the smallest accessibility size a picture showed a fourth fault: "Chalkduster" broke over two lines and ended 2 points
+above Bold, and its "!" lay on the Unit field's border. Mended, and seen mended at the smallest and the largest
+accessibility size: the typeface's name keeps one line, 8 points or more are clear above Bold, and the "!" is clear of what
+is above it and of the card's border, by 12.6 points at the largest size. Three of the five tests measure that, one of them
+on a Text, where the card's top border is above it. The one at the largest size once measured the "!" to the settings' own
+edge, 12 points inside the card, and called it too close; it measures to the border now, and has passed so.
 
 **On an iPhone SE, the smallest iPhone Amper supports, Words shows without a scroll.** The whole Words box and its Data
-button are on the screen when a Text opens. Where that stops being true is under "Where it doesn't hold".
+button are on the screen when a Text opens: at the usual text size, and up to xxxLarge when the Text has no position line
+("24 points down") under its name. That is by sums, not yet on an iPhone SE. Where it stops being true is under "Where it
+doesn't hold".
 
-**"Today" on this page, and "Now" in the pictures, mean the Builder as T-12386 builds it.** Its new order isn't on main yet. On
-main a Text still opens with Words first and its options after. T-12386 puts the options first, as Jeremy ruled, and
-that is what pushes Words off the screen.
+**"Today" on this page, and "Now" in the pictures, mean the Builder as T-12386 built it,** on main since
+27 December. Before it, a Text opened with Words first and its options after. T-12386 puts the options first, as Jeremy ruled, and that is what pushed
+Words off the screen.
 
 
 
@@ -98,8 +115,9 @@ Why the others lost:
 
 How sure this is: the rows are drawn by draw.py from the app's own sizes. Its drawing of today's
 screen matches T-12386's picture of the iPhone 18 Pro within 1.5 points. The numbers are in
-measures.json, and `python3 -B draw.py --check` measures them again. **Nothing has been
-looked at on an iPhone or in the Simulator.** With 8 points spare on the SE, the engineer's test decides.
+measures.json, and `python3 -B draw.py --check` measures them again. On the iPhone 18 Pro
+in the Simulator, from the list's top to the end of Words and Data is 301.7 points of the 308 an SE would have, so 6 to
+spare by that sum, not 8. No iPhone SE has been looked at.
 
 ## The two menus
 
@@ -157,8 +175,9 @@ New words only. Everything inside a sheet, and every note, keeps the words it ha
 | Button after Strikethrough, drawn | … |
 | The same button, spoken | More letter options |
 | Its spoken value | "Outlined", "Bent", "Around a circle", "Outlined, bent", "Outlined, around a circle"; none when nothing is on |
-| Added to that value when the letters can't be drawn that way | has a note under Words |
-| Added to the typeface menu's value when the typeface is missing | has a note under Words |
+| Added to that value when the letters can't be drawn that way | has a note under Words; for a Value, which has no Words, has a note below |
+| Added to the Color menu's value when a fade can't show | the same two |
+| The typeface menu's value when the typeface is missing, alone, as its label names the typeface | Has a note under Words; for a Value, Has a note below |
 | Its menu | Outline the letters… / Curve / Straight / Around a circle… / Bent… |
 | The Color menu, drawn | From the theme / Its own / Fades down / Fades across; an eye and "Hard to read" in their place while the colors are |
 | The Color menu, spoken | "Color", then one of the first four; then "Hard to read" while the colors are |
@@ -188,10 +207,10 @@ mark:
 
 | Note | Mark |
 |---|---|
-| The typeface is missing | "!" at the corner of the typeface menu (not in the pictures) |
+| The typeface is missing | "!" at the corner of the typeface menu, beside its arrow (not in the pictures) |
 | The letters stay ordinary | "!" at the corner of the … button |
 | The colors are hard to read | an eye and "Hard to read" in the Color menu |
-| A live time or value can't be outlined, curved or faded | "!" on the … button if an outline or curve is set; the reason is also in the menu |
+| A live time or value can't be outlined, curved or faded | "!" on the … button if an outline or curve is set, and at the corner of the Color menu, above its arrow, if a fade is set (not in the pictures); the reason is also in the menu |
 
 </div>
 
@@ -201,8 +220,8 @@ buttons ("Use a Clearer Shade", "Keep Mine") is a short scroll below Words. T-12
 "warnings and errors always stay in view". I read it as "never folded away behind the ?", and no note here is folded.
 If it means the whole sentence with no scroll, the SE can't hold both that and Words.
 
-For a live time, the menu items that can't be used are gray and the menu says why: "A live time can't be outlined or
-curved." or "A live time can't fade. iOS would stop it."
+For a live time, the menu items that can't be used are gray and the menu says why: "A live time can’t be outlined or
+curved." or "A live time can’t fade. iOS would stop it."
 
 
 
@@ -233,15 +252,23 @@ Dark: 5-long-words-and-keyboard-dark.png.
 </div>
 
 
-At the accessibility sizes the rows stack, the sheets open at full height, and Words needs a scroll.
+These are the drawing's. Built, xxxLarge took all 308 of the SE's points on an iPhone 18 Pro in the Simulator, so by that
+sum nothing is spare.
+
+These are for a Text with no position line under its name. A long name stays on one line and ends in "…", so it changes
+nothing here.
+
+At the accessibility sizes the rows stack, the sheets open at full height, and Words needs a scroll. The typeface and the
+size share a line only where the typeface's whole name fits beside the size. Otherwise each has a line of its own, and a name
+too long even for that ends in "…".
 
 
 
 Dark: 6-larger-text-dark.png.
 
 **Light and dark.** The lowest contrast of anything new is 4.92 to 1 in light and 4.66 in dark, against the 4.5 we ask for.
-One thing already in the app is below it: the words on the Data button, at 4.15 in light and 4.19 in dark. That button's
-colors aren't part of this change. It needs a task of its own.
+The words on the Data button were below it, at 4.15 in light and 4.19 in dark. Data and "Use ordinary letters" now have the
+accent on the theme's soft accent, 4.92 at the lowest by the palette's values.
 
 **Tap sizes.** Every control is at least 44 points high and 44 wide.
 
@@ -280,7 +307,7 @@ Every option's name is found within one tap, and its settings are in its sheet. 
 
 
 A sheet also takes one tap, or a swipe down, to close. In return, on the SE nothing here needs a scroll first; today, Color
-and the fade do. And changing the words, which people do most in a Text, needs no scroll.
+and the fade do. And changing the words, which people do most in a Text, needs no scroll, but for the cases below.
 
 ## Where it doesn't hold
 
@@ -290,6 +317,8 @@ size. Words still needs a scroll:
 - when the Builder shows the Large widget size on an iPhone SE, as the preview alone is 354 points tall;
 - with Display Zoom set to Larger Text on an iPhone SE, which leaves 320 by 568 points;
 - at the accessibility text sizes;
+- from xLarge up on an iPhone SE, when the Text has a position line under its name, as a Text just added has ("24 points
+  down"): by the sums Data then ends 2 points past the screen at xLarge and 15 at xxxLarge (Idris, 27 December: it stays so);
 - when the Text is in a component linked to its original, as that section comes first.
 
 ## For the engineer
@@ -320,11 +349,12 @@ built.
   Keep the order fixed, so the menu reads the same when it opens upward.
 - The sheets are at medium height with the widget behind them still lit and usable, and at full height at the
   accessibility sizes.
-- Keep every identifier that exists (`builder.letters.…`, `builder.style.letterFade…`, `builder.contrast…`). New ones:
+- Keep the controls' identifiers (`builder.letters.…`, `builder.contrast…`). As built, four are gone with the rows they named:
+  `builder.letters`, `builder.letters.curve`, `builder.style.letterFade` and `builder.letterFade`. New ones:
   `builder.letters.more`, `builder.style.colorMenu`, `builder.sheet.outline`, `builder.sheet.curve`, `builder.sheet.fade`.
 - A Value uses the same sections, so it gets the same rows.
 
-**The test that is red today**, on T-12386's code (not on main, where Words is still first). In
+**The test that is red today**, on T-12386's code (on main since 27 December). In
 `BuilderRowSettingsUITests`, on an iPhone SE with a Small widget: add a Text and open it. First check that the
 screen is at rest: no keyboard is up, and `builder.style.typeface` starts within 60 points under the Text's name, so the
 list hasn't scrolled by itself. Then, with no swipe, `builder.text.content` and `builder.text.addData` must both end at or
@@ -333,7 +363,7 @@ above the end of the list that can be seen. By the measures above, both are off 
 Four more:
 
 1. The same, with an outline and a bend on.
-2. The same, at xxxLarge. It has 2 points spare here, so it may be the first to fail.
+2. The same, at xxxLarge. Built, it has nothing spare, so it is the first to fail.
 3. From the two menus, every control that T-12386's Text has can be reached, by its identifier.
 4. `testANewTextOpensOnItsOptionsThenItsWordsWithItsGroupsClosed` still passes, and `BuilderContrastUITests` finds its note
    under Words.

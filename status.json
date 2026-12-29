@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:02:54.934127+00:00",
+ "at": "2026-12-29T07:06:10.731431+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -31,19 +31,10 @@
  "workers": [
   {
    "name": "idris",
-   "task": "[test] T-9960 launcher taps on iPhone",
-   "model": "opus",
-   "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 31379,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 18558,
+   "seconds": 18754,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +43,7 @@
    "task": "[ops] T-14541 make the slow command check fast",
    "model": "opus",
    "started": "2026-12-29T06:01:15.634Z",
-   "seconds": 3699,
+   "seconds": 3895,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +52,7 @@
    "task": "[ops] T-14542 why each change needs more runs",
    "model": "opus",
    "started": "2026-12-29T06:01:31.524Z",
-   "seconds": 3683,
+   "seconds": 3879,
    "finished": null,
    "effort": "high"
   },
@@ -70,13 +61,21 @@
    "task": "[research] T-14545 kit and tries, layers against Python",
    "model": "opus",
    "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 2960,
+   "seconds": 3155,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Odalys, Pernille x2",
+ "who": "Idris, Odalys, Pernille x2",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[test] T-9960 launcher taps on iPhone",
+   "model": "opus",
+   "started": "2026-12-28T22:19:55.553Z",
+   "seconds": null,
+   "finished": "2026-12-29T07:05:33.616000+00:00"
+  },
   {
    "name": "ines",
    "task": "[plan] Sort the 83 part-merged tasks",
@@ -100,14 +99,6 @@
    "started": "2026-12-29T02:45:59.922Z",
    "seconds": null,
    "finished": "2026-12-29T06:00:10.808000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14036 short second reading",
-   "model": "opus",
-   "started": "2026-12-29T05:23:24.373Z",
-   "seconds": null,
-   "finished": "2026-12-29T05:26:06.992000+00:00"
   }
  ],
  "queue": {
@@ -154,12 +145,12 @@
   "usage_pct": 53.3,
   "work_pct": 100.0,
   "all": {
-   "pct": 53.7,
+   "pct": 54.0,
    "read": 3,
    "of": 3,
-   "read_at": "2026-12-29T00:43:32.904733-05:00"
+   "read_at": "2026-12-29T01:23:06.470510-05:00"
   },
-  "read_at": "2026-12-29T07:03:00+00:00",
+  "read_at": "2026-12-29T07:06:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -205,17 +196,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-29T00:54:36-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-13894",
-    "k": "build",
-    "t": "Make every widget possible in the Builder",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T18:51:48-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -267,7 +247,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:03:00-05:00",
+  "at": "2026-12-29T02:06:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -286,9 +266,9 @@
   {
    "name": "Idris",
    "state": "running",
-   "task": "[test] T-9960 launcher taps on iPhone",
+   "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
-   "since": "2026-12-28T22:19:55.553Z",
+   "since": "2026-12-29T01:53:35.951Z",
    "next": [],
    "effort": "high"
   },
@@ -337,16 +317,6 @@
  ],
  "tasks": {
   "run": [
-   {
-    "w": "Idris",
-    "k": "test",
-    "t": "Run the launcher phone test on the test iPhone",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T22:19:55.553Z",
-    "o": "i",
-    "task": "T-9960"
-   },
    {
     "w": "Idris",
     "k": "build",
@@ -545,12 +515,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:02:24Z",
+  "at": "2026-12-29T07:05:44Z",
   "s": {
+   "T-13894": [
+    "mergeq",
+    "1st to merge",
+    1798527944155
+   ],
    "T-14553": [
     "merging",
     "Mac tests at the main gate",
-    1798526664562
+    1798526684155
    ],
    "T-14328": [
     "testing",
@@ -562,25 +537,19 @@
     "on main 1:27 AM ET",
     1798525673000,
     "Pernille"
-   ],
-   "T-13894": [
-    "merged",
-    "on main 6:03 PM ET",
-    1798499004000,
-    ""
    ]
   },
   "nm": {
+   "T-13894": "Make every widget possible in the Builder",
    "T-14553": "Mark only tasks with app code as part merged",
    "T-14328": "Run the file check on the phone, out and in",
-   "T-14542": "Find why each change needs more test runs",
-   "T-13894": "Make every widget possible in the Builder"
+   "T-14542": "Find why each change needs more test runs"
   },
   "wk": {
+   "T-13894": "Idris",
    "T-14553": "Operator",
    "T-14328": "Idris",
    "T-14542": "Pernille",
-   "T-13894": "Idris",
    "T-5708": "Maren",
    "T-13344": "Odalys",
    "T-13672": "Ines",
@@ -596,25 +565,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T07:02:24Z",
+  "at": "2026-12-29T07:05:44Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 7
+    "parked": 6
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 0,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4572
+    "parked": 4686
    },
    "cur": [],
    "ld": [
@@ -624,8 +593,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:02:34Z",
-    "ld": 3.37,
+    "at": "2026-12-29T07:05:17Z",
+    "ld": 3.1,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -682,15 +651,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:02:54+00:00"
+   "at": "2026-12-29T07:06:10+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:02:54+00:00"
+   "at": "2026-12-29T07:06:10+00:00"
   }
  },
  "fw": {
-  "at": 1798527651,
+  "at": 1798527908,
   "s": [
    [
     "main",
@@ -858,7 +827,7 @@
     "a",
     "T-14019/Pernille",
     "building",
-    0,
+    1798515623,
     [],
     0,
     1
@@ -867,7 +836,7 @@
     "a",
     "T-14533/Operator",
     "building",
-    0,
+    1798523678,
     [],
     0,
     0
@@ -876,12 +845,12 @@
     "a",
     "T-13638",
     "building",
-    0,
+    1798520732,
     [
      [
       "T-14556",
       1,
-      0,
+      1798520732,
       1,
       0
      ]
@@ -893,16 +862,7 @@
     "a",
     "T-12115/Odalys",
     "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13894",
-    "building",
-    0,
+    1798523676,
     [],
     0,
     0
@@ -911,7 +871,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    0,
+    1798505341,
     [],
     0,
     0
@@ -1017,12 +977,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   207,
+   211,
    1
   ]
  },
  "ck": {
-  "at": 1798527744,
+  "at": 1798527944,
   "n": 5,
   "j": [
    [
@@ -1100,15 +1060,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 1 task",
-   "at": "2026-12-28T18:51:48-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1136,13 +1087,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
-  "lanes": 6,
-  "total": 11,
-  "at": "2:03 AM",
+  "main": 4,
+  "lanes": 5,
+  "total": 9,
+  "at": "2:06 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:03:00+00:00",
+  "at_iso": "2026-12-29T07:06:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:03 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:06 AM ET</p></section>"
  }
 }

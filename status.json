@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T22:22:38.516393+00:00",
+ "at": "2026-12-29T22:25:42.767109+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,16 +22,7 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 4573,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-14718 short Add list, simpler buttons",
-   "model": "opus",
-   "started": "2026-12-29T22:10:48.639Z",
-   "seconds": 709,
+   "seconds": 4757,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +31,7 @@
    "task": "[build] T-14726 Doubles fits every iPhone",
    "model": "opus",
    "started": "2026-12-29T22:16:59.300Z",
-   "seconds": 339,
+   "seconds": 523,
    "finished": null,
    "effort": "high"
   },
@@ -49,13 +40,21 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 105,
+   "seconds": 289,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Maren, Pernille",
+ "who": "Idris x2, Pernille",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-14718 short Add list, simpler buttons",
+   "model": "opus",
+   "started": "2026-12-29T22:10:48.639Z",
+   "seconds": null,
+   "finished": "2026-12-29T22:22:41.313000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-14664 one place for the AI",
@@ -79,14 +78,6 @@
    "started": "2026-12-29T21:06:31.273Z",
    "seconds": null,
    "finished": "2026-12-29T22:14:31.168000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-14570 Build 26 last walks",
-   "model": "opus",
-   "started": "2026-12-29T21:06:23.809Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:14:02.986000+00:00"
   }
  ],
  "queue": {
@@ -138,7 +129,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T22:22:00+00:00",
+  "read_at": "2026-12-29T22:25:00+00:00",
   "running": [
    {
     "lane": "b",
@@ -188,7 +179,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T17:22:00-05:00",
+  "at": "2026-12-29T17:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -210,15 +201,6 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "since": "2026-12-29T21:06:25.495Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-14718 short Add list, simpler buttons",
-   "model": "opus",
-   "since": "2026-12-29T22:10:48.639Z",
    "next": [],
    "effort": "high"
   },
@@ -254,6 +236,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -267,16 +257,6 @@
     "at": "2026-12-29T21:06:25.495Z",
     "o": "c",
     "task": "T-13112"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Draw a short Add list and simpler button choices",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T22:10:48.639Z",
-    "o": "c",
-    "task": "T-14718"
    },
    {
     "w": "Pernille",
@@ -439,7 +419,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T22:22:31Z",
+  "at": "2026-12-29T22:25:12Z",
   "s": {
    "T-13112": [
     "mergetest",
@@ -464,7 +444,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T22:22:31Z",
+  "at": "2026-12-29T22:25:12Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -473,7 +453,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 15
+    "parked": 13
    },
    "m": {
     "checking": null,
@@ -482,7 +462,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 353
+    "parked": 356
    },
    "cur": [],
    "ld": [
@@ -492,12 +472,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T22:22:06Z",
-    "ld": 1.14,
+    "at": "2026-12-29T22:25:14Z",
+    "ld": 0.99,
     "c": 8,
     "sb": 1,
     "dk": [
-     24.9,
+     24.4,
      228.3
     ],
     "ss": [
@@ -552,15 +532,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T22:22:38+00:00"
+   "at": "2026-12-29T22:25:42+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T22:22:31+00:00"
+   "at": "2026-12-29T22:25:42+00:00"
   }
  },
  "fw": {
-  "at": 1798582953,
+  "at": 1798583077,
   "s": [
    [
     "main",
@@ -1058,12 +1038,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1128,
+   1131,
    1
   ]
  },
  "ck": {
-  "at": 1798582951,
+  "at": 1798583112,
   "n": 5,
   "j": [
    [
@@ -1131,13 +1111,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 1,
-  "total": 5,
-  "at": "5:22 PM",
+  "total": 4,
+  "at": "5:25 PM",
   "why": "",
-  "at_iso": "2026-12-29T22:22:00+00:00",
+  "at_iso": "2026-12-29T22:25:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 4, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>4</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 1 session \u00b7 as of 5:25 PM ET</p></section>"
  }
 }

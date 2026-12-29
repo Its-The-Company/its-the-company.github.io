@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T10:37:07.417860+00:00",
+ "at": "2026-12-29T10:39:52.954988+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 10710,
+   "seconds": 10876,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 7334,
+   "seconds": 7499,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14206 last small round",
    "model": "opus",
    "started": "2026-12-29T10:15:41.468Z",
-   "seconds": 1285,
+   "seconds": 1451,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-13112 the way back to Opacity",
    "model": "opus",
    "started": "2026-12-29T10:15:49.673Z",
-   "seconds": 1277,
+   "seconds": 1443,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] The style looks' mends",
    "model": "opus",
    "started": "2026-12-29T10:15:51.086Z",
-   "seconds": 1276,
+   "seconds": 1441,
    "finished": null,
    "effort": "high"
   },
@@ -79,12 +79,21 @@
    "task": "[review] T-13518's mend for the preview sandbox",
    "model": "opus",
    "started": "2026-12-29T10:34:51.624Z",
-   "seconds": 135,
+   "seconds": 301,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14545 Maren scores the blind pictures",
+   "model": "opus",
+   "started": "2026-12-29T10:39:08.191Z",
+   "seconds": 44,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Pernille x3, Idris x3",
+ "who": "Pernille x3, Idris x3, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -168,7 +177,7 @@
    "of": 3,
    "read_at": "2026-12-29T04:55:21.042481-05:00"
   },
-  "read_at": "2026-12-29T10:38:00+00:00",
+  "read_at": "2026-12-29T10:41:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -276,7 +285,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T05:38:00-05:00",
+  "at": "2026-12-29T05:41:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -311,6 +320,15 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14545 Maren scores the blind pictures",
+   "model": "opus",
+   "since": "2026-12-29T10:39:08.191Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
@@ -330,14 +348,6 @@
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -403,6 +413,16 @@
     "at": "2026-12-29T10:34:51.624Z",
     "o": "c",
     "task": "T-13518"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Test layers against Python, second round",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T10:39:08.191Z",
+    "o": "c",
+    "task": "T-14545"
    }
   ],
   "src": "plan",
@@ -561,12 +581,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T10:37:07Z",
+  "at": "2026-12-29T10:39:52Z",
   "s": {
    "T-13587": [
     "mergeq",
     "1st to merge",
-    1798537807417
+    1798537792954
    ],
    "T-11892": [
     "mergetest",
@@ -576,7 +596,7 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798537627417
+    1798537672954
    ],
    "T-14570": [
     "testing",
@@ -586,7 +606,7 @@
    "T-12731": [
     "testq",
     "1st for a Simulator",
-    1798539187417
+    1798539232954
    ],
    "T-13518": [
     "merged",
@@ -633,7 +653,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T10:37:07Z",
+  "at": "2026-12-29T10:39:52Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -646,12 +666,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 47,
+    "inline": 50,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4787
+    "parked": 4790
    },
    "cur": [],
    "ld": [
@@ -661,12 +681,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T10:37:39Z",
-    "ld": 4.72,
+    "at": "2026-12-29T10:40:25Z",
+    "ld": 5.1,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.3,
+     15.2,
      228.3
     ],
     "ss": [
@@ -695,13 +715,13 @@
  },
  "hc": {
   "wait": {
-   "n": 4,
+   "n": 3,
    "limit": 20,
-   "in_line": 2,
+   "in_line": 1,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T10:23:26+00:00",
+   "counted": "2026-12-29T10:37:27+00:00",
    "by": {
     "app": {
      "n": 1,
@@ -709,7 +729,7 @@
      "open": true
     },
     "other": {
-     "n": 3,
+     "n": 2,
      "limit": 20,
      "open": true
     },
@@ -719,15 +739,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T10:37:07+00:00"
+   "at": "2026-12-29T10:39:52+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T10:37:07+00:00"
+   "at": "2026-12-29T10:39:52+00:00"
   }
  },
  "fw": {
-  "at": 1798540577,
+  "at": 1798540746,
   "s": [
    [
     "main",
@@ -1155,12 +1175,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   422,
+   425,
    1
   ]
  },
  "ck": {
-  "at": 1798540627,
+  "at": 1798540792,
   "n": 5,
   "j": [
    [
@@ -1253,13 +1273,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 7,
   "lanes": 6,
-  "total": 12,
-  "at": "5:38 AM",
+  "total": 13,
+  "at": "5:41 AM",
   "why": "",
-  "at_iso": "2026-12-29T10:38:00+00:00",
+  "at_iso": "2026-12-29T10:41:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:38 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 5:41 AM ET</p></section>"
  }
 }

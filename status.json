@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T03:20:25.285915+00:00",
+ "at": "2026-12-29T03:23:42.252528+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 18029,
+   "seconds": 18226,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 18014,
+   "seconds": 18211,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 18006,
+   "seconds": 18203,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 7035,
+   "seconds": 7232,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 5209,
+   "seconds": 5406,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14492 Open Page works in every build",
    "model": "opus",
    "started": "2026-12-29T02:22:31.190Z",
-   "seconds": 3474,
+   "seconds": 3671,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 2065,
+   "seconds": 2262,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +97,7 @@
    "task": "[ops] T-14498 every picture in reports",
    "model": "opus",
    "started": "2026-12-29T02:46:03.810Z",
-   "seconds": 2061,
+   "seconds": 2258,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +106,7 @@
    "task": "[review] T-12045 second read of rename mend",
    "model": "opus",
    "started": "2026-12-29T03:18:17.029Z",
-   "seconds": 128,
+   "seconds": 325,
    "finished": null,
    "effort": "high"
   }
@@ -195,8 +195,20 @@
    "of": 3,
    "read_at": "2026-12-28T22:10:07.898891-05:00"
   },
-  "read_at": "2026-12-29T03:20:00+00:00",
+  "read_at": "2026-12-29T03:24:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-14473",
+    "w": "Operator",
+    "k": "fix",
+    "t": "Fix a MacBook test job that failed",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-28T22:23:16-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-14042",
@@ -301,7 +313,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T22:20:00-05:00",
+  "at": "2026-12-28T22:24:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -610,7 +622,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T03:20:25Z",
+  "at": "2026-12-29T03:23:42Z",
   "s": {
    "T-14036": [
     "mergetest",
@@ -620,7 +632,7 @@
    "T-14484": [
     "merging",
     "Mac tests at the main gate",
-    1798512445285
+    1798512462252
    ],
    "T-9960": [
     "testing",
@@ -668,7 +680,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T03:20:25Z",
+  "at": "2026-12-29T03:23:42Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -677,7 +689,7 @@
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 7
    },
    "m": {
     "checking": null,
@@ -686,7 +698,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4253
+    "parked": 4354
    },
    "cur": [],
    "ld": [
@@ -696,8 +708,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T03:20:35Z",
-    "ld": 6.19,
+    "at": "2026-12-29T03:23:04Z",
+    "ld": 5.56,
     "c": 8,
     "sb": 2,
     "dk": [
@@ -705,7 +717,7 @@
      228.3
     ],
     "ss": [
-     46.2,
+     45.4,
      953.7
     ],
     "sn": [
@@ -714,16 +726,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T03:15:54Z",
-    "ld": 41.15,
+    "at": "2026-12-29T03:21:47Z",
+    "ld": 23.56,
     "c": 12,
     "sb": 2,
     "dk": [
-     271.9,
+     270.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -755,15 +767,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T03:20:25+00:00"
+   "at": "2026-12-29T03:23:42+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T03:20:25+00:00"
+   "at": "2026-12-29T03:23:42+00:00"
   }
  },
  "fw": {
-  "at": 1798514419,
+  "at": 1798514558,
   "s": [
    [
     "main",
@@ -835,7 +847,7 @@
     1798497633,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -869,15 +881,6 @@
     "T-14206/Pernille",
     "review",
     1798508501,
-    [],
-    0,
-    1
-   ],
-   [
-    "main",
-    "T-8763/Idris",
-    "merging",
-    1798508722,
     [],
     0,
     0
@@ -1001,6 +1004,16 @@
    null
   ],
   "m": [
+   [
+    "T-13800",
+    1798439101,
+    0
+   ],
+   [
+    "T-13700",
+    1798440138,
+    0
+   ],
    [
     "T-10021",
     1798441167,
@@ -1356,7 +1369,7 @@
   "mn": 76
  },
  "ck": {
-  "at": 1798514425,
+  "at": 1798514622,
   "n": 5,
   "j": [
    [
@@ -1366,19 +1379,19 @@
     1798513334
    ],
    [
-    "T-14206",
+    "T-13225",
     2,
-    0,
-    1798513857
+    1,
+    1798514446
    ],
    [
-    "T-13225",
+    "T-14328",
+    2,
     0,
-    null,
-    1798514160
+    1798514507
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1389,6 +1402,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-28T21:34:08-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-28T22:23:16-05:00"
   },
   {
    "w": "Operator",
@@ -1456,12 +1478,12 @@
  ],
  "agents_now": {
   "main": 9,
-  "lanes": 5,
-  "total": 14,
-  "at": "10:20 PM",
+  "lanes": 6,
+  "total": 15,
+  "at": "10:24 PM",
   "why": "",
-  "at_iso": "2026-12-29T03:20:00+00:00",
+  "at_iso": "2026-12-29T03:24:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 10:20 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>15</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 10:24 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T23:27:09.582210+00:00",
+ "at": "2026-12-29T23:30:10.132641+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 3976,
+   "seconds": 4157,
    "finished": null,
    "effort": "high"
   },
@@ -31,12 +31,21 @@
    "task": "[build] T-14206 Data view join and run",
    "model": "opus",
    "started": "2026-12-29T22:54:25.792Z",
-   "seconds": 1963,
+   "seconds": 2144,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14744 fit the cut-off widgets",
+   "model": "opus",
+   "started": "2026-12-29T23:30:06.565Z",
+   "seconds": 3,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2",
+ "who": "Idris x2, Pernille",
  "recent": [
   {
    "name": "idris",
@@ -74,7 +83,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 734,
+  "runnable_count": 735,
   "blocked_count": 39
  },
  "meter": {
@@ -120,7 +129,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T23:27:00+00:00",
+  "read_at": "2026-12-29T23:30:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -157,7 +166,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T18:27:00-05:00",
+  "at": "2026-12-29T18:30:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -184,11 +193,12 @@
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-14744 fit the cut-off widgets",
+   "model": "opus",
+   "since": "2026-12-29T23:30:06.565Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
@@ -244,6 +254,16 @@
     "at": "2026-12-29T22:54:25.792Z",
     "o": "c",
     "task": "T-14206"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Fit the other ready-made widgets on every iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T23:30:06.565Z",
+    "o": "c",
+    "task": "T-14744"
    }
   ],
   "src": "plan",
@@ -328,7 +348,7 @@
    }
   ],
   "count": {
-   "next": 734,
+   "next": 735,
    "wait": 0,
    "blocked": 39,
    "you": 31
@@ -394,9 +414,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T23:26:54Z",
+  "at": "2026-12-29T23:30:10Z",
   "s": {
-   "T-14643": [
+   "T-14206": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -408,11 +428,11 @@
    ]
   },
   "nm": {
-   "T-14643": "Show hand-made cards for our premades",
+   "T-14206": "Show functions as cards in a Data list",
    "T-14726": "Fit the Doubles game on smaller iPhones"
   },
   "wk": {
-   "T-14643": "Idris",
+   "T-14206": "Idris",
    "T-14726": "Pernille",
    "T-14664": "Maren",
    "T-14718": "Maren",
@@ -421,7 +441,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T23:26:54Z",
+  "at": "2026-12-29T23:30:10Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -439,7 +459,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 418
+    "parked": 421
    },
    "cur": [],
    "ld": [
@@ -449,16 +469,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T23:26:07Z",
-    "ld": 2.76,
+    "at": "2026-12-29T23:29:24Z",
+    "ld": 1.81,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.6,
+     23.5,
      228.3
     ],
     "ss": [
-     483.5,
+     488.1,
      953.7
     ],
     "sn": [
@@ -466,17 +486,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T23:20:41Z",
-    "ld": 30.34,
+    "at": "2026-12-29T23:26:20Z",
+    "ld": 23.08,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     264.1,
+     263.8,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-2",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-4"
     ]
    }
@@ -508,15 +527,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T23:27:09+00:00"
+   "at": "2026-12-29T23:30:10+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T23:26:54+00:00"
+   "at": "2026-12-29T23:30:01+00:00"
   }
  },
  "fw": {
-  "at": 1798586795,
+  "at": 1798586920,
   "s": [
    [
     "main",
@@ -1034,28 +1053,22 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1193,
+   1195,
    1
   ]
  },
  "ck": {
-  "at": 1798586814,
+  "at": 1798587010,
   "n": 5,
   "j": [
    [
     "T-14206",
     2,
-    3,
-    1798586046
-   ],
-   [
-    "T-14206",
     0,
-    null,
-    1798586767
+    1798586780
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1086,13 +1099,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 3,
   "lanes": 0,
-  "total": 2,
-  "at": "6:27 PM",
+  "total": 3,
+  "at": "6:30 PM",
   "why": "",
-  "at_iso": "2026-12-29T23:27:00+00:00",
+  "at_iso": "2026-12-29T23:30:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:27 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:30 PM ET</p></section>"
  }
 }

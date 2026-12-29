@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T14:27:25.541713+00:00",
+ "at": "2026-12-29T14:34:50.668470+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 21152,
+   "seconds": 21597,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[design] T-14639 sheet of all 92 premade cards",
    "model": "opus",
    "started": "2026-12-29T14:07:10.028Z",
-   "seconds": 1215,
+   "seconds": 1660,
    "finished": null,
    "effort": "high"
   },
@@ -52,12 +52,21 @@
    "task": "[plan] T-14638 accounts and admin role",
    "model": "opus",
    "started": "2026-12-29T14:07:13.073Z",
-   "seconds": 1212,
+   "seconds": 1657,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "wrenna",
+   "task": "[review] Renew T-14261's review record",
+   "model": "sonnet",
+   "started": "2026-12-29T14:33:17.698Z",
+   "seconds": 92,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Maren, Ines",
+ "who": "Idris, Maren, Ines, Wrenna",
  "recent": [
   {
    "name": "idris",
@@ -95,16 +104,16 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 717,
+  "runnable_count": 721,
   "blocked_count": 21
  },
  "meter": {
   "weekly": {
    "pct": 60.0,
-   "resets_at": "2027-01-03T02:00:00-05:00",
+   "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of your weekly allowance used",
-   "read_at": "2026-12-29T09:25:03.195014-05:00",
-   "source": "live",
+   "read_at": "2026-12-29T09:32:22.396328-05:00",
+   "source": "usage",
    "left": 40.0,
    "left_words": "of your weekly allowance left"
   },
@@ -112,10 +121,10 @@
    "pct": 0.0,
    "resets_at": "2027-01-03T07:00:00+00:00",
    "used_words": "of the Fable weekly allowance used",
-   "read_at": "2026-12-29T09:00:54.541016-05:00",
+   "read_at": "2026-12-29T09:32:22.396328-05:00",
    "source": "usage"
   },
-  "read_at": "2026-12-29T09:25:03.195014-05:00"
+  "read_at": "2026-12-29T09:32:22.396328-05:00"
  },
  "ui": {
   "week_pct": 0.0,
@@ -141,7 +150,7 @@
    "of": 3,
    "read_at": "2026-12-29T08:31:12.950827-05:00"
   },
-  "read_at": "2026-12-29T14:27:00+00:00",
+  "read_at": "2026-12-29T14:35:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -254,14 +263,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T09:24:00-05:00",
+   "at": "2026-12-29T09:32:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T09:27:00-05:00",
+  "at": "2026-12-29T09:35:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -305,17 +314,18 @@
    "effort": "high"
   },
   {
+   "name": "Wrenna",
+   "state": "running",
+   "task": "[review] Renew T-14261's review record",
+   "model": "sonnet",
+   "since": "2026-12-29T14:33:17.698Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Pernille",
    "state": "next",
    "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
    "model": null,
    "since": null,
    "next": []
@@ -360,6 +370,16 @@
     "at": "2026-12-29T14:07:13.073Z",
     "o": "c",
     "task": "T-14638"
+   },
+   {
+    "w": "Wrenna",
+    "k": "review",
+    "t": "Show a Text's words as soon as it opens",
+    "m": "sonnet",
+    "e": "high",
+    "at": "2026-12-29T14:33:17.698Z",
+    "o": "c",
+    "task": "T-14261"
    }
   ],
   "src": "plan",
@@ -444,7 +464,7 @@
    }
   ],
   "count": {
-   "next": 717,
+   "next": 721,
    "wait": 0,
    "blocked": 21,
    "you": 13
@@ -518,7 +538,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T14:27:16Z",
+  "at": "2026-12-29T14:34:50Z",
   "s": {
    "T-11892": [
     "mergetest",
@@ -528,7 +548,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547536716
+    1798554770668
    ],
    "T-14570": [
     "testing",
@@ -584,7 +604,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T14:27:16Z",
+  "at": "2026-12-29T14:34:50Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -602,7 +622,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5017
+    "parked": 5025
    },
    "cur": [],
    "ld": [
@@ -612,12 +632,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T14:27:14Z",
-    "ld": 1.46,
+    "at": "2026-12-29T14:34:57Z",
+    "ld": 1.42,
     "c": 8,
     "sb": 0,
     "dk": [
-     12.9,
+     12.6,
      228.3
     ],
     "ss": [
@@ -627,12 +647,12 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T14:25:55Z",
-    "ld": 7.91,
+    "at": "2026-12-29T14:31:02Z",
+    "ld": 4.3,
     "c": 12,
     "sb": 2,
     "dk": [
-     279.1,
+     278.8,
      926.4
     ],
     "sn": [
@@ -650,7 +670,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T14:24:00+00:00",
+   "counted": "2026-12-29T14:34:08+00:00",
    "by": {
     "app": {
      "n": 0,
@@ -668,15 +688,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T14:27:25+00:00"
+   "at": "2026-12-29T14:34:50+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T14:27:16+00:00"
+   "at": "2026-12-29T14:34:50+00:00"
   }
  },
  "fw": {
-  "at": 1798554372,
+  "at": 1798554863,
   "s": [
    [
     "main",
@@ -1195,12 +1215,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   652,
+   660,
    1
   ]
  },
  "ck": {
-  "at": 1798554436,
+  "at": 1798554890,
   "n": 5,
   "j": [
    [
@@ -1216,10 +1236,10 @@
     1798553872
    ],
    [
-    "T-14329",
+    "T-14477",
     2,
     2,
-    1798554355
+    1798554662
    ]
   ],
   "wn": 0
@@ -1232,7 +1252,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-29T09:25:26-05:00"
+   "at": "2026-12-29T09:31:39-05:00"
   },
   {
    "w": "Operator",
@@ -1290,31 +1310,10 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T14:24:54Z",
-  "seconds": 30.0
+  "sent": "2026-12-29T14:28:21Z",
+  "seconds": 197.0
  },
- "inbox": [
-  {
-   "id": "c8188674123",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "approve"
-  },
-  {
-   "id": "c8188686891",
-   "state": "received",
-   "position": 2,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "approve"
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
@@ -1329,13 +1328,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 4,
   "lanes": 6,
-  "total": 9,
-  "at": "9:27 AM",
+  "total": 10,
+  "at": "9:35 AM",
   "why": "",
-  "at_iso": "2026-12-29T14:27:00+00:00",
+  "at_iso": "2026-12-29T14:35:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:27 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 4, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:35 AM ET</p></section>"
  }
 }

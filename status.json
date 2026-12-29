@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T12:08:28.321856+00:00",
+ "at": "2026-12-29T12:12:18.445856+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 12815,
+   "seconds": 13045,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14609 run a function before refusing it",
    "model": "opus",
    "started": "2026-12-29T11:38:14.415Z",
-   "seconds": 1813,
+   "seconds": 2044,
    "finished": null
   },
   {
@@ -51,7 +51,7 @@
    "task": "[review] T-14346 second reading, mends only",
    "model": "opus",
    "started": "2026-12-29T11:58:08.888Z",
-   "seconds": 619,
+   "seconds": 849,
    "finished": null,
    "effort": "high"
   }
@@ -140,8 +140,31 @@
    "of": 3,
    "read_at": "2026-12-29T06:43:28.678727-05:00"
   },
-  "read_at": "2026-12-29T12:09:00+00:00",
+  "read_at": "2026-12-29T12:13:00+00:00",
   "running": [
+   {
+    "lane": "a",
+    "task": "T-12949",
+    "k": "build",
+    "t": "Take colors from your own picture",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T07:12:38-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
+   {
+    "lane": "a",
+    "task": "T-12722",
+    "w": "Idris",
+    "k": "build",
+    "t": "Every layer of an animation can be picked",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T07:12:38-05:00",
+    "n": "Evan",
+    "src": "plan-a"
+   },
    {
     "lane": "a2",
     "task": "T-14561",
@@ -236,7 +259,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T07:09:00-05:00",
+  "at": "2026-12-29T07:13:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -490,7 +513,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T12:08:28Z",
+  "at": "2026-12-29T12:12:18Z",
   "s": {
    "T-14570": [
     "mergetest",
@@ -500,12 +523,12 @@
    "T-14542": [
     "merging",
     "Mac tests at the main gate",
-    1798543048321
+    1798543038445
    ],
    "T-13101": [
     "testq",
     "1st for a Simulator",
-    1798545268321
+    1798545258445
    ],
    "T-12839": [
     "merged",
@@ -556,7 +579,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T12:08:28Z",
+  "at": "2026-12-29T12:12:18Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -574,7 +597,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4878
+    "parked": 4882
    },
    "cur": [],
    "ld": [
@@ -584,12 +607,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T12:08:37Z",
-    "ld": 4.07,
+    "at": "2026-12-29T12:12:40Z",
+    "ld": 4.56,
     "c": 8,
     "sb": 1,
     "dk": [
-     19.9,
+     17.8,
      228.3
     ],
     "ss": [
@@ -601,12 +624,12 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T12:03:37Z",
-    "ld": 11.79,
+    "at": "2026-12-29T12:10:24Z",
+    "ld": 4.12,
     "c": 12,
     "sb": 2,
     "dk": [
-     279.8,
+     279.6,
      926.4
     ],
     "sn": [
@@ -624,7 +647,7 @@
    "parked": 1,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T11:59:50+00:00",
+   "counted": "2026-12-29T12:10:13+00:00",
    "by": {
     "app": {
      "n": 0,
@@ -642,15 +665,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T12:08:28+00:00"
+   "at": "2026-12-29T12:12:18+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T12:08:28+00:00"
+   "at": "2026-12-29T12:12:18+00:00"
   }
  },
  "fw": {
-  "at": 1798546009,
+  "at": 1798546277,
   "s": [
    [
     "main",
@@ -1104,12 +1127,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   513,
+   517,
    1
   ]
  },
  "ck": {
-  "at": 1798546108,
+  "at": 1798546338,
   "n": 5,
   "j": [
    [
@@ -1126,9 +1149,9 @@
    ],
    [
     "T-14570",
-    1,
-    null,
-    1798543539
+    2,
+    2,
+    1798546224
    ]
   ],
   "wn": 0
@@ -1200,12 +1223,12 @@
  ],
  "agents_now": {
   "main": 3,
-  "lanes": 5,
-  "total": 8,
-  "at": "7:09 AM",
+  "lanes": 6,
+  "total": 9,
+  "at": "7:13 AM",
   "why": "",
-  "at_iso": "2026-12-29T12:09:00+00:00",
+  "at_iso": "2026-12-29T12:13:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 7:09 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:13 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T21:05:22.341637+00:00",
+ "at": "2026-12-29T21:07:51.071108+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -16,8 +16,63 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [],
- "who": "",
+ "workers": [
+  {
+   "name": "idris",
+   "task": "[test] T-14570 Build 26 last walks",
+   "model": "opus",
+   "started": "2026-12-29T21:06:23.809Z",
+   "seconds": 87,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "idris",
+   "task": "[test] T-13112 way back run",
+   "model": "opus",
+   "started": "2026-12-29T21:06:25.495Z",
+   "seconds": 85,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[build] T-14609 join main",
+   "model": "opus",
+   "started": "2026-12-29T21:06:27.159Z",
+   "seconds": 83,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "wrenna",
+   "task": "[review] T-14638 accounts plan",
+   "model": "opus",
+   "started": "2026-12-29T21:06:28.348Z",
+   "seconds": 82,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14642 own card drawings",
+   "model": "opus",
+   "started": "2026-12-29T21:06:29.980Z",
+   "seconds": 81,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "odalys",
+   "task": "[ops] deep clean goes on",
+   "model": "opus",
+   "started": "2026-12-29T21:06:31.273Z",
+   "seconds": 79,
+   "finished": null,
+   "effort": "high"
+  }
+ ],
+ "who": "Idris x2, Pernille, Wrenna, Maren, Odalys",
  "recent": [],
  "queue": {
   "runnable": [],
@@ -68,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T21:05:00+00:00",
+  "read_at": "2026-12-29T21:08:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -212,7 +267,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T16:05:00-05:00",
+  "at": "2026-12-29T16:08:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -230,27 +285,48 @@
  "lanes": [
   {
    "name": "Idris",
-   "state": "next",
-   "task": "Idris, P1, from T-7406 (fix 4 of the \"Fixes, ranked\"...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[test] T-14570 Build 26 last walks",
+   "model": "opus",
+   "since": "2026-12-29T21:06:23.809Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Pernille",
-   "state": "next",
-   "task": "Pernille, P0, from T-8908 (the Builder stress test,...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[build] T-14609 join main",
+   "model": "opus",
+   "since": "2026-12-29T21:06:27.159Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Wrenna",
-   "state": "next",
-   "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
-   "model": null,
-   "since": null,
-   "next": []
+   "state": "running",
+   "task": "[review] T-14638 accounts plan",
+   "model": "opus",
+   "since": "2026-12-29T21:06:28.348Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14642 own card drawings",
+   "model": "opus",
+   "since": "2026-12-29T21:06:29.980Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
+   "name": "Odalys",
+   "state": "running",
+   "task": "[ops] deep clean goes on",
+   "model": "opus",
+   "since": "2026-12-29T21:06:31.273Z",
+   "next": [],
+   "effort": "high"
   },
   {
    "name": "Ines",
@@ -259,26 +335,70 @@
    "model": null,
    "since": null,
    "next": []
-  },
-  {
-   "name": "Odalys",
-   "state": "next",
-   "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
-   "model": null,
-   "since": null,
-   "next": []
   }
  ],
  "tasks": {
-  "run": [],
+  "run": [
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Send Build 26 to internal TestFlight",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:23.809Z",
+    "o": "c",
+    "task": "T-14570"
+   },
+   {
+    "w": "Idris",
+    "k": "test",
+    "t": "Make a Python function from a layer's setting",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:25.495Z",
+    "o": "c",
+    "task": "T-13112"
+   },
+   {
+    "w": "Pernille",
+    "k": "build",
+    "t": "Run a function once before refusing it",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:27.159Z",
+    "o": "c",
+    "task": "T-14609"
+   },
+   {
+    "w": "Wrenna",
+    "k": "review",
+    "t": "Plan user accounts and the Investors' admin role",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:28.348Z",
+    "o": "c",
+    "task": "T-14638"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Draw how people design their own card",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:29.980Z",
+    "o": "c",
+    "task": "T-14642"
+   },
+   {
+    "w": "Odalys",
+    "k": "ops",
+    "t": "Deep clean goes on",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T21:06:31.273Z",
+    "o": "c"
+   }
+  ],
   "src": "plan",
   "open": [
    {
@@ -410,23 +530,24 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T21:05:08Z",
+  "at": "2026-12-29T21:07:51Z",
   "s": {
-   "T-14649": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
+   "T-14570": [
+    "merged",
+    "on main 11:08 AM ET",
+    1798560481000,
+    ""
    ]
   },
   "nm": {
-   "T-14649": "Keep a Python layer's settings on the layer"
+   "T-14570": "Send Build 26 to internal TestFlight"
   },
   "wk": {
-   "T-14649": "Idris"
+   "T-14570": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T21:05:08Z",
+  "at": "2026-12-29T21:07:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -444,7 +565,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5415
+    "parked": 5418
    },
    "cur": [],
    "ld": [
@@ -454,8 +575,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T21:04:19Z",
-    "ld": 2.48,
+    "at": "2026-12-29T21:07:15Z",
+    "ld": 2.33,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -471,17 +592,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T21:02:10Z",
-    "ld": 24.29,
+    "at": "2026-12-29T21:05:44Z",
+    "ld": 21.4,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     266.4,
+     266.3,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner"
     ]
    }
   }
@@ -494,7 +614,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T20:56:44+00:00",
+   "counted": "2026-12-29T21:07:02+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -512,15 +632,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T21:05:22+00:00"
+   "at": "2026-12-29T21:07:51+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T21:05:08+00:00"
+   "at": "2026-12-29T21:07:51+00:00"
   }
  },
  "fw": {
-  "at": 1798578211,
+  "at": 1798578339,
   "s": [
    [
     "main",
@@ -682,6 +802,15 @@
     0
    ],
    [
+    "main",
+    "T-14570",
+    "building",
+    1798578330,
+    [],
+    0,
+    0
+   ],
+   [
     "a",
     "T-13747/Odalys",
     "building",
@@ -811,7 +940,7 @@
   ],
   "mh": [
    1,
-   1798578044,
+   1798578330,
    0
   ],
   "pr": 1,
@@ -1080,20 +1209,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1049,
+   1052,
    1
   ]
  },
  "ck": {
-  "at": 1798578308,
+  "at": 1798578471,
   "n": 5,
   "j": [
-   [
-    "T-14649",
-    2,
-    2,
-    1798577619
-   ],
    [
     "T-13708",
     2,
@@ -1102,18 +1225,24 @@
    ],
    [
     "T-12969",
-    0,
-    null,
-    1798577931
+    2,
+    3,
+    1798578344
+   ],
+   [
+    "T-14329",
+    2,
+    2,
+    1798578341
    ],
    [
     "T-14329",
     0,
     null,
-    1798578110
+    1798578346
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1123,7 +1252,7 @@
    "m": "opus",
    "e": "high",
    "t": "Work session",
-   "at": "2026-12-29T15:59:11-05:00"
+   "at": "2026-12-29T16:07:32-05:00"
   },
   {
    "w": "Operator",
@@ -1181,8 +1310,8 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T20:50:41Z",
-  "seconds": 49.0
+  "sent": "2026-12-29T21:06:11Z",
+  "seconds": 79.0
  },
  "inbox": [],
  "trimmed": [
@@ -1196,13 +1325,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 0,
+  "main": 6,
   "lanes": 6,
-  "total": 6,
-  "at": "4:05 PM",
+  "total": 12,
+  "at": "4:08 PM",
   "why": "",
-  "at_iso": "2026-12-29T21:05:00+00:00",
+  "at_iso": "2026-12-29T21:08:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:05 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 4:08 PM ET</p></section>"
  }
 }

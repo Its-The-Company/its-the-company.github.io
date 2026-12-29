@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T21:39:36.525391+00:00",
+ "at": "2026-12-29T21:42:58.889925+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[test] T-14570 Build 26 last walks",
    "model": "opus",
    "started": "2026-12-29T21:06:23.809Z",
-   "seconds": 1992,
+   "seconds": 2195,
    "finished": null,
    "effort": "high"
   },
@@ -31,16 +31,7 @@
    "task": "[test] T-13112 way back run",
    "model": "opus",
    "started": "2026-12-29T21:06:25.495Z",
-   "seconds": 1991,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-14642 own card drawings",
-   "model": "opus",
-   "started": "2026-12-29T21:06:29.980Z",
-   "seconds": 1986,
+   "seconds": 2193,
    "finished": null,
    "effort": "high"
   },
@@ -49,13 +40,21 @@
    "task": "[ops] deep clean goes on",
    "model": "opus",
    "started": "2026-12-29T21:06:31.273Z",
-   "seconds": 1985,
+   "seconds": 2187,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Maren, Odalys",
+ "who": "Idris x2, Odalys",
  "recent": [
+  {
+   "name": "maren",
+   "task": "[design] T-14642 own card drawings",
+   "model": "opus",
+   "started": "2026-12-29T21:06:29.980Z",
+   "seconds": null,
+   "finished": "2026-12-29T21:42:27.587000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14609 read the join",
@@ -84,7 +83,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 735,
+  "runnable_count": 734,
   "blocked_count": 21
  },
  "meter": {
@@ -130,7 +129,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T21:39:00+00:00",
+  "read_at": "2026-12-29T21:43:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -215,7 +214,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T16:39:00-05:00",
+  "at": "2026-12-29T16:43:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -237,15 +236,6 @@
    "task": "[test] T-14570 Build 26 last walks",
    "model": "opus",
    "since": "2026-12-29T21:06:23.809Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[design] T-14642 own card drawings",
-   "model": "opus",
-   "since": "2026-12-29T21:06:29.980Z",
    "next": [],
    "effort": "high"
   },
@@ -281,6 +271,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -304,16 +302,6 @@
     "at": "2026-12-29T21:06:25.495Z",
     "o": "c",
     "task": "T-13112"
-   },
-   {
-    "w": "Maren",
-    "k": "design",
-    "t": "Draw how people design their own card",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T21:06:29.980Z",
-    "o": "c",
-    "task": "T-14642"
    },
    {
     "w": "Odalys",
@@ -391,6 +379,11 @@
   ],
   "done": [
    {
+    "w": "Ines",
+    "t": "The accounts plan now says exactly which parts of the new screens are big enough to tap, after I...",
+    "at": "2026-12-29T16:41:00-05:00"
+   },
+   {
     "w": "Idris",
     "t": "In a layout with two or more pages, the small dots that show the page no longer cover the names...",
     "at": "2026-12-29T15:49:00-05:00"
@@ -399,22 +392,22 @@
     "w": "Maren",
     "t": "A reply in Chat now shows a table as a table and a picture as a picture you can tap to see...",
     "at": "2026-12-29T15:46:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since (J-20261229-1412-host-m3-210aa0),...",
-    "at": "2026-12-29T15:07:00-05:00"
    }
   ],
   "count": {
-   "next": 735,
+   "next": 734,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 0,
-   "rows": []
+   "n": 1,
+   "rows": [
+    [
+     "T-14638",
+     "Plan user accounts and the..."
+    ]
+   ]
   }
  },
  "qr": [
@@ -456,9 +449,9 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T21:39:36Z",
+  "at": "2026-12-29T21:42:43Z",
   "s": {
-   "T-14638": [
+   "T-14264": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
@@ -470,16 +463,17 @@
    ]
   },
   "nm": {
-   "T-14638": "Plan user accounts and the Investors' admin role",
+   "T-14264": "Mend four small points in a Text's look",
    "T-14570": "Send Build 26 to internal TestFlight"
   },
   "wk": {
-   "T-14638": "Ines",
-   "T-14570": "Idris"
+   "T-14264": "Idris",
+   "T-14570": "Idris",
+   "T-14638": "Ines"
   }
  },
  "ln": {
-  "at": "2026-12-29T21:39:36Z",
+  "at": "2026-12-29T21:42:43Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -497,7 +491,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 310
+    "parked": 313
    },
    "cur": [],
    "ld": [
@@ -507,8 +501,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T21:39:43Z",
-    "ld": 3.76,
+    "at": "2026-12-29T21:42:18Z",
+    "ld": 3.67,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -516,7 +510,7 @@
      228.3
     ],
     "ss": [
-     133.4,
+     140.2,
      953.7
     ],
     "sn": [
@@ -524,17 +518,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T21:38:12Z",
-    "ld": 29.87,
+    "at": "2026-12-29T21:41:44Z",
+    "ld": 24.07,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     267.5,
+     267.4,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
-     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -566,15 +559,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T21:39:36+00:00"
+   "at": "2026-12-29T21:42:58+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T21:39:36+00:00"
+   "at": "2026-12-29T21:42:43+00:00"
   }
  },
  "fw": {
-  "at": 1798580339,
+  "at": 1798580482,
   "s": [
    [
     "main",
@@ -733,7 +726,7 @@
     1798579155,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1102,17 +1095,22 @@
     "T-14329",
     1798579159,
     0
+   ],
+   [
+    "T-14638",
+    1798580491,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   1085,
+   1087,
    1
   ]
  },
  "ck": {
-  "at": 1798580376,
+  "at": 1798580563,
   "n": 5,
   "j": [
    [
@@ -1195,6 +1193,7 @@
   "lane_next",
   "queue_text",
   "task_done",
+  "fin_short",
   "task_title",
   "done_text",
   "task_open",
@@ -1202,13 +1201,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 4,
+  "main": 3,
   "lanes": 3,
-  "total": 7,
-  "at": "4:39 PM",
+  "total": 6,
+  "at": "4:43 PM",
   "why": "",
-  "at_iso": "2026-12-29T21:39:00+00:00",
+  "at_iso": "2026-12-29T21:43:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 4, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:39 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 3 sessions \u00b7 as of 4:43 PM ET</p></section>"
  }
 }

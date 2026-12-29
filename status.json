@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T12:58:40.480210+00:00",
+ "at": "2026-12-29T13:01:53.177946+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 15827,
+   "seconds": 16019,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14609 run a function before refusing it",
    "model": "opus",
    "started": "2026-12-29T11:38:14.415Z",
-   "seconds": 4826,
+   "seconds": 5018,
    "finished": null
   }
  ],
@@ -131,7 +131,7 @@
    "of": 3,
    "read_at": "2026-12-29T07:47:58.095356-05:00"
   },
-  "read_at": "2026-12-29T12:58:00+00:00",
+  "read_at": "2026-12-29T13:02:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -154,18 +154,6 @@
     "m": "opus",
     "e": "high",
     "at": "2026-12-29T07:53:33-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a2",
-    "task": "T-14561",
-    "w": "Operator",
-    "k": "fix",
-    "t": "Fix a MacBook test job that failed",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T04:38:03-05:00",
     "n": "Evan",
     "src": "plan-a"
    },
@@ -251,7 +239,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T07:58:00-05:00",
+  "at": "2026-12-29T08:02:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -262,7 +250,7 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 10.9 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-28T17:13:10.559251-05:00"
  },
@@ -495,17 +483,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T12:58:22Z",
+  "at": "2026-12-29T13:01:53Z",
   "s": {
-   "T-14570": [
-    "mergetest",
-    "iPhone tests on the MacBook",
-    null
-   ],
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547482399
+    1798547513177
+   ],
+   "T-14570": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-12839": [
     "merged",
@@ -527,15 +515,15 @@
    ]
   },
   "nm": {
-   "T-14570": "Send Build 26 to internal TestFlight",
    "T-14499": "Show tables and pictures in Chat",
+   "T-14570": "Send Build 26 to internal TestFlight",
    "T-12839": "Phone check looks at its own widget only",
    "T-13638": "Switch on testing waiting app changes in groups",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-14570": "Idris",
    "T-14499": "Odalys",
+   "T-14570": "Idris",
    "T-12839": "Idris",
    "T-13638": "Pernille",
    "T-13894": "Idris",
@@ -554,7 +542,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T12:58:22Z",
+  "at": "2026-12-29T13:01:53Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -572,7 +560,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4831
+    "parked": 4834
    },
    "cur": [],
    "ld": [
@@ -582,12 +570,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T12:57:50Z",
-    "ld": 7.32,
+    "at": "2026-12-29T13:02:03Z",
+    "ld": 5.55,
     "c": 8,
     "sb": 0,
     "dk": [
-     17.0,
+     17.3,
      228.3
     ],
     "ss": [
@@ -597,18 +585,15 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T12:47:10Z",
-    "ld": 5.89,
+    "at": "2026-12-29T13:01:23Z",
+    "ld": 0.66,
     "c": 12,
-    "sb": 2,
+    "sb": 0,
     "dk": [
-     284.2,
+     285.3,
      926.4
     ],
-    "sn": [
-     "itsthecompany-runner",
-     "itsthecompany-runner-3"
-    ]
+    "sn": []
    }
   }
  },
@@ -638,15 +623,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T12:58:40+00:00"
+   "at": "2026-12-29T13:01:53+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T12:58:40+00:00"
+   "at": "2026-12-29T13:01:53+00:00"
   }
  },
  "fw": {
-  "at": 1798549065,
+  "at": 1798549204,
   "s": [
    [
     "main",
@@ -1122,20 +1107,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   564,
+   566,
    1
   ]
  },
  "ck": {
-  "at": 1798549102,
+  "at": 1798549313,
   "n": 5,
   "j": [
-   [
-    "T-14570",
-    2,
-    2,
-    1798546224
-   ],
    [
     "T-14329",
     0,
@@ -1147,15 +1126,9 @@
     0,
     null,
     1798548575
-   ],
-   [
-    "T-12106",
-    0,
-    null,
-    1798548820
    ]
   ],
-  "wn": 3
+  "wn": 2
  },
  "operators": [
   {
@@ -1166,15 +1139,6 @@
    "e": "high",
    "t": "Work session \u2013 2 tasks",
    "at": "2026-12-29T07:53:32-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-29T04:38:03-05:00"
   },
   {
    "w": "Operator",
@@ -1233,12 +1197,12 @@
  ],
  "agents_now": {
   "main": 2,
-  "lanes": 6,
-  "total": 8,
-  "at": "7:58 AM",
+  "lanes": 5,
+  "total": 7,
+  "at": "8:02 AM",
   "why": "",
-  "at_iso": "2026-12-29T12:58:00+00:00",
+  "at_iso": "2026-12-29T13:02:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 7:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 8:02 AM ET</p></section>"
  }
 }

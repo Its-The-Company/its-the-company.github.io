@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:44:03.534668+00:00",
+ "at": "2026-12-29T07:47:28.718993+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 21027,
+   "seconds": 21232,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 2170,
+   "seconds": 2375,
    "finished": null,
    "effort": "high"
   },
@@ -52,16 +52,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 1478,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-14541 mend the proposal after its reading",
-   "model": "opus",
-   "started": "2026-12-29T07:24:43.789Z",
-   "seconds": 1159,
+   "seconds": 1683,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +61,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 670,
+   "seconds": 875,
    "finished": null,
    "effort": "high"
   },
@@ -79,13 +70,21 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 326,
+   "seconds": 531,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Odalys x3, Maren, Pernille",
+ "who": "Idris, Odalys x2, Maren, Pernille",
  "recent": [
+  {
+   "name": "odalys",
+   "task": "[ops] T-14541 mend the proposal after its reading",
+   "model": "opus",
+   "started": "2026-12-29T07:24:43.789Z",
+   "seconds": null,
+   "finished": "2026-12-29T07:44:28.829000+00:00"
+  },
   {
    "name": "maren",
    "task": "[design] T-9960 page of what a launcher button does",
@@ -109,20 +108,12 @@
    "started": "2026-12-29T07:19:30.799Z",
    "seconds": null,
    "finished": "2026-12-29T07:22:51.003000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-14541 make the slow command check fast",
-   "model": "opus",
-   "started": "2026-12-29T06:01:15.634Z",
-   "seconds": null,
-   "finished": "2026-12-29T07:17:38.575000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 706,
+  "runnable_count": 707,
   "blocked_count": 20
  },
  "meter": {
@@ -168,7 +159,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:44:00+00:00",
+  "read_at": "2026-12-29T07:47:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -264,7 +255,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:44:00-05:00",
+  "at": "2026-12-29T02:47:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -364,16 +355,6 @@
     "at": "2026-12-29T07:19:24.838Z",
     "o": "c",
     "task": "T-11916"
-   },
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Make the slow command check fast",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T07:24:43.789Z",
-    "o": "c",
-    "task": "T-14541"
    },
    {
     "w": "Maren",
@@ -478,7 +459,7 @@
    }
   ],
   "count": {
-   "next": 706,
+   "next": 707,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -552,22 +533,22 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:44:03Z",
+  "at": "2026-12-29T07:45:54Z",
   "s": {
    "T-12115": [
     "mergeq",
     "1st to merge",
-    1798530243534
+    1798530234178
    ],
    "T-14019": [
     "mergeq",
     "2nd to merge",
-    1798529403534
+    1798529394178
    ],
    "T-9960": [
     "merging",
     "Mac tests at the main gate",
-    1798529943534
+    1798529934178
    ],
    "T-13563": [
     "testing",
@@ -617,7 +598,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T07:44:03Z",
+  "at": "2026-12-29T07:45:54Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -630,12 +611,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 7,
+    "inline": 9,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4614
+    "parked": 4616
    },
    "cur": [],
    "ld": [
@@ -645,16 +626,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:43:23Z",
-    "ld": 4.25,
+    "at": "2026-12-29T07:46:20Z",
+    "ld": 4.53,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.0,
+     14.9,
      228.3
     ],
     "ss": [
-     40.0,
+     39.8,
      953.7
     ],
     "sn": [
@@ -680,13 +661,13 @@
  },
  "hc": {
   "wait": {
-   "n": 3,
+   "n": 4,
    "limit": 20,
-   "in_line": 1,
+   "in_line": 2,
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T07:33:24+00:00",
+   "counted": "2026-12-29T07:43:44+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -694,25 +675,25 @@
      "open": true
     },
     "other": {
-     "n": 1,
+     "n": 2,
      "limit": 20,
      "open": true
     },
     "hub": {
-     "n": 0,
+     "n": 1,
      "limit": 5,
      "open": true
     }
    },
-   "at": "2026-12-29T07:44:03+00:00"
+   "at": "2026-12-29T07:47:28+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:44:03+00:00"
+   "at": "2026-12-29T07:47:28+00:00"
   }
  },
  "fw": {
-  "at": 1798530215,
+  "at": 1798530344,
   "s": [
    [
     "main",
@@ -834,8 +815,8 @@
    [
     "main",
     "T-14541/Odalys",
-    "building",
-    1798523745,
+    "held",
+    1798530323,
     [],
     0,
     0
@@ -896,6 +877,15 @@
    ],
    [
     "a",
+    "T-13587/Odalys",
+    "building",
+    0,
+    [],
+    0,
+    0
+   ],
+   [
+    "a",
     "T-14533/Operator",
     "building",
     0,
@@ -941,7 +931,7 @@
   ],
   "mh": [
    1,
-   1798529908,
+   1798530323,
    0
   ],
   "pr": 1,
@@ -1054,12 +1044,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   250,
+   252,
    1
   ]
  },
  "ck": {
-  "at": 1798530243,
+  "at": 1798530354,
   "n": 5,
   "j": [
    [
@@ -1086,6 +1076,15 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-29T01:26:37-05:00"
+  },
+  {
+   "w": "Operator",
+   "a": "Evan's Account",
+   "sr": 1,
+   "m": "opus",
+   "e": "high",
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-29T02:44:20-05:00"
   },
   {
    "w": "Operator",
@@ -1143,13 +1142,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 6,
+  "main": 5,
   "lanes": 5,
-  "total": 11,
-  "at": "2:44 AM",
+  "total": 10,
+  "at": "2:47 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:44:00+00:00",
+  "at_iso": "2026-12-29T07:47:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:44 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>10</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:47 AM ET</p></section>"
  }
 }

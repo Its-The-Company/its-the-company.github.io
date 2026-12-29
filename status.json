@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T17:58:21.866619+00:00",
+ "at": "2026-12-29T18:01:21.802022+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -38,19 +38,17 @@
   "landed": 0,
   "failed": 0
  },
- "workers": [
+ "workers": [],
+ "who": "",
+ "recent": [
   {
    "name": "odalys",
    "task": "[ops] Deep clean of three drives",
    "model": "opus",
    "started": "2026-12-29T17:04:11.325Z",
-   "seconds": 3250,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Odalys",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T17:59:36.929000+00:00"
+  },
   {
    "name": "ines",
    "task": "[plan] Mend the accounts plan T-14638",
@@ -117,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T12:15:21.711363-05:00"
   },
-  "read_at": "2026-12-29T17:58:00+00:00",
+  "read_at": "2026-12-29T18:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,7 +247,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T12:58:00-05:00",
+  "at": "2026-12-29T13:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -260,20 +258,11 @@
  "next_tick_why": "session",
  "idle": null,
  "pool": {
-  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (at its floor: load 13.0 a core is over 10)",
+  "why": "Full speed, the standing pace: the whole pool until the weekly limit; the machine allows 8 (held: too few lands in 3 hours to judge a raise)",
   "n": 8,
   "at": "2026-12-29T11:53:49.681477-05:00"
  },
  "lanes": [
-  {
-   "name": "Odalys",
-   "state": "running",
-   "task": "[ops] Deep clean of three drives",
-   "model": "opus",
-   "since": "2026-12-29T17:04:11.325Z",
-   "next": [],
-   "effort": "high"
-  },
   {
    "name": "Idris",
    "state": "next",
@@ -307,6 +296,14 @@
    "next": []
   },
   {
+   "name": "Odalys",
+   "state": "next",
+   "task": "Odalys, P1, from T-11922: tools/heavy_slot.py gives the...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
@@ -316,17 +313,7 @@
   }
  ],
  "tasks": {
-  "run": [
-   {
-    "w": "Odalys",
-    "k": "ops",
-    "t": "Deep clean of three drives",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T17:04:11.325Z",
-    "o": "i"
-   }
-  ],
+  "run": [],
   "src": "plan",
   "open": [
    {
@@ -463,7 +450,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T17:57:49Z",
+  "at": "2026-12-29T18:01:21Z",
   "s": {
    "T-14477": [
     "mergetest",
@@ -473,7 +460,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798563409918
+    1798563441802
    ],
    "T-13894": [
     "merged",
@@ -495,7 +482,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T17:57:49Z",
+  "at": "2026-12-29T18:01:21Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -513,7 +500,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5033
+    "parked": 5037
    },
    "cur": [],
    "ld": [
@@ -523,21 +510,19 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T17:58:00Z",
-    "ld": 8.66,
+    "at": "2026-12-29T18:00:53Z",
+    "ld": 6.39,
     "c": 8,
-    "sb": 1,
+    "sb": 0,
     "dk": [
-     27.0,
+     26.8,
      228.3
     ],
     "ss": [
      93.3,
      953.7
     ],
-    "sn": [
-     "iPhone 17e"
-    ]
+    "sn": []
    },
    "macbook": {
     "at": "2026-12-29T17:54:51Z",
@@ -563,7 +548,7 @@
    "parked": 3,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T17:50:12+00:00",
+   "counted": "2026-12-29T18:00:28+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -581,15 +566,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T17:58:21+00:00"
+   "at": "2026-12-29T18:01:21+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T17:57:49+00:00"
+   "at": "2026-12-29T18:01:21+00:00"
   }
  },
  "fw": {
-  "at": 1798567040,
+  "at": 1798567164,
   "s": [
    [
     "main",
@@ -794,6 +779,15 @@
     [],
     0,
     1
+   ],
+   [
+    "a",
+    "T-13894",
+    "building",
+    1798567064,
+    [],
+    0,
+    0
    ],
    [
     "a",
@@ -1049,12 +1043,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   863,
+   865,
    1
   ]
  },
  "ck": {
-  "at": 1798567069,
+  "at": 1798567281,
   "n": 5,
   "j": [
    [
@@ -1062,12 +1056,6 @@
     2,
     1,
     1798566523
-   ],
-   [
-    "T-14329",
-    2,
-    0,
-    1798566529
    ],
    [
     "T-12969",
@@ -1160,13 +1148,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 1,
+  "main": 0,
   "lanes": 6,
-  "total": 7,
-  "at": "12:58 PM",
+  "total": 6,
+  "at": "1:01 PM",
   "why": "",
-  "at_iso": "2026-12-29T17:58:00+00:00",
+  "at_iso": "2026-12-29T18:01:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:58 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:01 PM ET</p></section>"
  }
 }

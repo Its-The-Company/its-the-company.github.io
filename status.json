@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T20:07:49.019772+00:00",
+ "at": "2026-12-29T20:10:55.773737+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -115,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:42:09.245916-05:00"
   },
-  "read_at": "2026-12-29T20:07:00+00:00",
+  "read_at": "2026-12-29T20:10:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -243,7 +243,7 @@
   }
  ],
  "disk": {
-  "free_gb": 24,
+  "free_gb": 23,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -252,14 +252,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T15:00:00-05:00",
+   "at": "2026-12-29T15:08:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T15:07:00-05:00",
+  "at": "2026-12-29T15:10:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -392,6 +392,11 @@
   ],
   "done": [
    {
+    "w": "Operator",
+    "t": "Every test file that was red or not run in it has passed since (J-20261229-1412-host-m3-210aa0),...",
+    "at": "2026-12-29T15:07:00-05:00"
+   },
+   {
     "w": "Pernille",
     "t": "A drawing function whose own settings can't be given by name keeps drawing with them, instead of...",
     "at": "2026-12-29T15:04:00-05:00"
@@ -400,11 +405,6 @@
     "w": "Idris",
     "t": "If a project you add or restore has a linked component that doesn't say where its data comes...",
     "at": "2026-12-29T13:41:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Four checks failed on the MacBook; one cause is proven and three are likely, and the tests now...",
-    "at": "2026-12-29T13:06:00-05:00"
    }
   ],
   "count": {
@@ -474,12 +474,12 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T20:07:49Z",
+  "at": "2026-12-29T20:10:44Z",
   "s": {
    "T-13590": [
     "mergeq",
     "1st to merge",
-    1798574089019
+    1798574084728
    ],
    "T-12969": [
     "mergetest",
@@ -501,7 +501,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T20:07:49Z",
+  "at": "2026-12-29T20:10:44Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -514,12 +514,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 13,
+    "inline": 16,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5260
+    "parked": 5263
    },
    "cur": [],
    "ld": [
@@ -529,12 +529,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T20:07:21Z",
-    "ld": 2.09,
+    "at": "2026-12-29T20:10:14Z",
+    "ld": 2.75,
     "c": 8,
     "sb": 1,
     "dk": [
-     23.5,
+     23.0,
      228.3
     ],
     "ss": [
@@ -546,8 +546,8 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T20:04:22Z",
-    "ld": 6.02,
+    "at": "2026-12-29T20:08:27Z",
+    "ld": 2.89,
     "c": 12,
     "sb": 1,
     "dk": [
@@ -586,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T20:07:49+00:00"
+   "at": "2026-12-29T20:10:55+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T20:07:49+00:00"
+   "at": "2026-12-29T20:10:55+00:00"
   }
  },
  "fw": {
-  "at": 1798574792,
+  "at": 1798575050,
   "s": [
    [
     "main",
@@ -1121,12 +1121,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   992,
+   997,
    1
   ]
  },
  "ck": {
-  "at": 1798574869,
+  "at": 1798575044,
   "n": 5,
   "j": [
    [
@@ -1152,9 +1152,15 @@
     0,
     null,
     1798574628
+   ],
+   [
+    "T-9934",
+    0,
+    null,
+    1798574886
    ]
   ],
-  "wn": 3
+  "wn": 4
  },
  "operators": [
   {
@@ -1241,10 +1247,10 @@
   "main": 0,
   "lanes": 6,
   "total": 6,
-  "at": "3:07 PM",
+  "at": "3:10 PM",
   "why": "",
-  "at_iso": "2026-12-29T20:07:00+00:00",
+  "at_iso": "2026-12-29T20:10:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:07 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:10 PM ET</p></section>"
  }
 }

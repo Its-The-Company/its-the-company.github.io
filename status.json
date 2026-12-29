@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:25:34.685444+00:00",
+ "at": "2026-12-29T07:28:38.831567+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 19918,
+   "seconds": 20102,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[research] T-14545 kit and tries, layers against Python",
    "model": "opus",
    "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 4319,
+   "seconds": 4504,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 1061,
+   "seconds": 1245,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 369,
+   "seconds": 553,
    "finished": null,
    "effort": "high"
   },
@@ -70,12 +70,21 @@
    "task": "[ops] T-14541 mend the proposal after its reading",
    "model": "opus",
    "started": "2026-12-29T07:24:43.789Z",
-   "seconds": 50,
+   "seconds": 235,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-9960 page of what a launcher button does",
+   "model": "opus",
+   "started": "2026-12-29T07:26:08.170Z",
+   "seconds": 150,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris, Pernille, Odalys x3",
+ "who": "Idris, Pernille, Odalys x3, Maren",
  "recent": [
   {
    "name": "pernille",
@@ -113,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 705,
+  "runnable_count": 706,
   "blocked_count": 20
  },
  "meter": {
@@ -159,20 +168,8 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:25:00+00:00",
+  "read_at": "2026-12-29T07:28:00+00:00",
   "running": [
-   {
-    "lane": "a",
-    "task": "T-14019",
-    "w": "Pernille",
-    "k": "fix",
-    "t": "Put Dice's Roll button where it is drawn",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-28T22:40:23-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
    {
     "lane": "a2",
     "task": "T-14533",
@@ -267,7 +264,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:25:00-05:00",
+  "at": "2026-12-29T02:28:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -311,6 +308,15 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-9960 page of what a launcher button does",
+   "model": "opus",
+   "since": "2026-12-29T07:26:08.170Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Wrenna",
    "state": "next",
    "task": "Wrenna, P1, Investor an Investor c7685006084 (8:54 PM ET...",
@@ -322,14 +328,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
    "model": null,
    "since": null,
    "next": []
@@ -386,6 +384,16 @@
     "at": "2026-12-29T07:24:43.789Z",
     "o": "c",
     "task": "T-14541"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Run the launcher phone test on the test iPhone",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T07:26:08.170Z",
+    "o": "c",
+    "task": "T-9960"
    }
   ],
   "src": "plan",
@@ -470,7 +478,7 @@
    }
   ],
   "count": {
-   "next": 705,
+   "next": 706,
    "wait": 0,
    "blocked": 20,
    "you": 12
@@ -544,7 +552,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:25:34Z",
+  "at": "2026-12-29T07:28:38Z",
   "s": {
    "T-14264": [
     "mergetest",
@@ -595,7 +603,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T07:25:34Z",
+  "at": "2026-12-29T07:28:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -613,7 +621,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4595
+    "parked": 4599
    },
    "cur": [],
    "ld": [
@@ -623,12 +631,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:25:06Z",
-    "ld": 3.19,
+    "at": "2026-12-29T07:28:42Z",
+    "ld": 3.5,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.6,
+     15.3,
      228.3
     ],
     "ss": [
@@ -640,16 +648,15 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T07:23:05Z",
-    "ld": 22.37,
+    "at": "2026-12-29T07:26:20Z",
+    "ld": 20.26,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     264.1,
+     264.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
@@ -682,15 +689,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:25:34+00:00"
+   "at": "2026-12-29T07:28:38+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:25:26+00:00"
+   "at": "2026-12-29T07:28:38+00:00"
   }
  },
  "fw": {
-  "at": 1798529029,
+  "at": 1798529276,
   "s": [
    [
     "main",
@@ -744,7 +751,7 @@
     1798497633,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -762,7 +769,7 @@
     1798508501,
     [],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -867,7 +874,7 @@
     "a",
     "T-14019/Pernille",
     "building",
-    1798515623,
+    0,
     [],
     0,
     1
@@ -876,7 +883,7 @@
     "a",
     "T-14533/Operator",
     "building",
-    1798523678,
+    0,
     [],
     0,
     0
@@ -885,12 +892,12 @@
     "a",
     "T-13638",
     "building",
-    1798520732,
+    0,
     [
      [
       "T-14556",
       1,
-      1798520732,
+      0,
       1,
       0
      ]
@@ -902,7 +909,7 @@
     "a",
     "T-12115/Odalys",
     "building",
-    1798523676,
+    0,
     [],
     0,
     0
@@ -911,7 +918,7 @@
     "a",
     "T-13894",
     "building",
-    1798528609,
+    0,
     [],
     0,
     0
@@ -920,7 +927,7 @@
     "b",
     "T-13548/Idris",
     "building",
-    1798505341,
+    0,
     [],
     0,
     0
@@ -928,7 +935,7 @@
   ],
   "mh": [
    1,
-   1798528883,
+   1798529178,
    0
   ],
   "pr": 1,
@@ -1036,12 +1043,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   230,
+   234,
    1
   ]
  },
  "ck": {
-  "at": 1798529134,
+  "at": 1798529318,
   "n": 5,
   "j": [
    [
@@ -1049,12 +1056,6 @@
     2,
     3,
     1798527504
-   ],
-   [
-    "T-14206",
-    2,
-    0,
-    1798527572
    ],
    [
     "T-13518",
@@ -1066,7 +1067,7 @@
     "T-12106",
     0,
     null,
-    1798528888
+    1798529191
    ]
   ],
   "wn": 1
@@ -1080,15 +1081,6 @@
    "e": "high",
    "t": "Work session",
    "at": "2026-12-29T01:26:37-05:00"
-  },
-  {
-   "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session",
-   "at": "2026-12-28T22:40:23-05:00"
   },
   {
    "w": "Operator",
@@ -1155,13 +1147,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 5,
-  "lanes": 6,
+  "main": 6,
+  "lanes": 5,
   "total": 11,
-  "at": "2:25 AM",
+  "at": "2:28 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:25:00+00:00",
+  "at_iso": "2026-12-29T07:28:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 5, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:25 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:28 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T08:41:19.403313+00:00",
+ "at": "2026-12-29T08:44:26.806926+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 24463,
+   "seconds": 24650,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 4914,
+   "seconds": 5101,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 4106,
+   "seconds": 4293,
    "finished": null,
    "effort": "high"
   },
@@ -61,16 +61,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 3762,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "pernille",
-   "task": "[review] T-14570 Build 26 number and notes",
-   "model": "sonnet",
-   "started": "2026-12-29T08:30:20.667Z",
-   "seconds": 658,
+   "seconds": 3950,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +70,7 @@
    "task": "[tools] T-14542 mend two gaps in the documents rule",
    "model": "opus",
    "started": "2026-12-29T08:34:19.032Z",
-   "seconds": 420,
+   "seconds": 607,
    "finished": null,
    "effort": "high"
   },
@@ -88,13 +79,21 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 386,
+   "seconds": 573,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x2, Odalys, Maren, Pernille x3",
+ "who": "Idris x2, Odalys, Maren, Pernille x2",
  "recent": [
+  {
+   "name": "pernille",
+   "task": "[review] T-14570 Build 26 number and notes",
+   "model": "sonnet",
+   "started": "2026-12-29T08:30:20.667Z",
+   "seconds": null,
+   "finished": "2026-12-29T08:43:08.055000+00:00"
+  },
   {
    "name": "odalys",
    "task": "[review] T-14542 second read of the documents rule",
@@ -118,14 +117,6 @@
    "started": "2026-12-29T08:22:46.856Z",
    "seconds": null,
    "finished": "2026-12-29T08:23:52.326000+00:00"
-  },
-  {
-   "name": "odalys",
-   "task": "[ops] T-14541 mend the proposal after its reading",
-   "model": "opus",
-   "started": "2026-12-29T07:24:43.789Z",
-   "seconds": null,
-   "finished": "2026-12-29T07:44:28.829000+00:00"
   }
  ],
  "queue": {
@@ -177,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:51:10.002207-05:00"
   },
-  "read_at": "2026-12-29T08:42:00+00:00",
+  "read_at": "2026-12-29T08:45:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -280,7 +271,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T03:42:00-05:00",
+  "at": "2026-12-29T03:45:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -390,16 +381,6 @@
     "at": "2026-12-29T07:38:36.782Z",
     "o": "c",
     "task": "T-14545"
-   },
-   {
-    "w": "Pernille",
-    "k": "review",
-    "t": "Send Build 26 to internal TestFlight",
-    "m": "sonnet",
-    "e": "high",
-    "at": "2026-12-29T08:30:20.667Z",
-    "o": "c",
-    "task": "T-14570"
    },
    {
     "w": "Pernille",
@@ -578,7 +559,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T08:41:19Z",
+  "at": "2026-12-29T08:44:26Z",
   "s": {
    "T-9934": [
     "mergetest",
@@ -588,7 +569,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798532059403
+    1798532066806
    ],
    "T-12731": [
     "testing",
@@ -598,7 +579,7 @@
    "T-14570": [
     "testq",
     "1st for a Simulator",
-    1798533499403
+    1798533446806
    ],
    "T-13894": [
     "merged",
@@ -643,7 +624,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T08:41:19Z",
+  "at": "2026-12-29T08:44:26Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -661,7 +642,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4671
+    "parked": 4674
    },
    "cur": [],
    "ld": [
@@ -671,12 +652,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T08:41:01Z",
-    "ld": 6.04,
+    "at": "2026-12-29T08:44:50Z",
+    "ld": 6.13,
     "c": 8,
     "sb": 1,
     "dk": [
-     13.6,
+     13.3,
      228.3
     ],
     "ss": [
@@ -688,17 +669,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T08:34:22Z",
-    "ld": 16.68,
+    "at": "2026-12-29T08:40:47Z",
+    "ld": 12.52,
     "c": 12,
-    "sb": 2,
+    "sb": 1,
     "dk": [
-     261.1,
+     260.5,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-4"
+     "itsthecompany-runner-3"
     ]
    }
   }
@@ -729,15 +709,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T08:41:19+00:00"
+   "at": "2026-12-29T08:44:26+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T08:41:19+00:00"
+   "at": "2026-12-29T08:44:26+00:00"
   }
  },
  "fw": {
-  "at": 1798533670,
+  "at": 1798533797,
   "s": [
    [
     "main",
@@ -1108,12 +1088,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   307,
+   309,
    1
   ]
  },
  "ck": {
-  "at": 1798533679,
+  "at": 1798533866,
   "n": 5,
   "j": [
    [
@@ -1124,15 +1104,21 @@
    ],
    [
     "T-13214",
-    0,
-    null,
-    1798533268
+    2,
+    1,
+    1798533647
    ],
    [
     "T-14206",
     0,
     null,
     1798533675
+   ],
+   [
+    "T-14570",
+    0,
+    null,
+    1798533879
    ]
   ],
   "wn": 2
@@ -1221,13 +1207,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 6,
   "lanes": 6,
-  "total": 13,
-  "at": "3:42 AM",
+  "total": 12,
+  "at": "3:45 AM",
   "why": "",
-  "at_iso": "2026-12-29T08:42:00+00:00",
+  "at_iso": "2026-12-29T08:45:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:42 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>12</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 3:45 AM ET</p></section>"
  }
 }

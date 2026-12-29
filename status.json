@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T13:50:29.785281+00:00",
+ "at": "2026-12-29T13:53:34.660871+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 18936,
+   "seconds": 19121,
    "finished": null,
    "effort": "high"
   }
@@ -123,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-29T08:28:07.307803-05:00"
   },
-  "read_at": "2026-12-29T13:50:00+00:00",
+  "read_at": "2026-12-29T13:53:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -227,7 +227,7 @@
   }
  ],
  "disk": {
-  "free_gb": 17,
+  "free_gb": 16,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -236,14 +236,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T08:45:00-05:00",
+   "at": "2026-12-29T08:53:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T08:50:00-05:00",
+  "at": "2026-12-29T08:53:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -478,7 +478,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T13:50:07Z",
+  "at": "2026-12-29T13:53:34Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -488,12 +488,17 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547527737
+    1798547494660
    ],
    "T-10582": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-8655": [
+    "testq",
+    "1st for a Simulator",
+    1798552294660
    ],
    "T-12839": [
     "merged",
@@ -518,6 +523,7 @@
    "T-12106": "Merge app changes after a quick check",
    "T-14499": "Show tables and pictures in Chat",
    "T-10582": "Make the unit suite read true on a phone",
+   "T-8655": "Choose a widget's place in Edit Widget",
    "T-12839": "Phone check looks at its own widget only",
    "T-13638": "Switch on testing waiting app changes in groups",
    "T-13894": "Make every widget possible in the Builder"
@@ -526,6 +532,7 @@
    "T-12106": "Odalys",
    "T-14499": "Odalys",
    "T-10582": "Idris",
+   "T-8655": "Idris",
    "T-12839": "Idris",
    "T-13638": "Pernille",
    "T-13894": "Idris",
@@ -544,7 +551,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T13:50:07Z",
+  "at": "2026-12-29T13:53:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,7 +569,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4785
+    "parked": 4789
    },
    "cur": [],
    "ld": [
@@ -572,12 +579,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T13:49:34Z",
-    "ld": 2.88,
+    "at": "2026-12-29T13:53:38Z",
+    "ld": 2.41,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.7,
+     16.3,
      228.3
     ],
     "ss": [
@@ -628,15 +635,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T13:50:29+00:00"
+   "at": "2026-12-29T13:53:34+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T13:50:20+00:00"
+   "at": "2026-12-29T13:53:34+00:00"
   }
  },
  "fw": {
-  "at": 1798552215,
+  "at": 1798552337,
   "s": [
    [
     "main",
@@ -857,7 +864,7 @@
      ]
     ],
     0,
-    1
+    0
    ],
    [
     "main",
@@ -1112,12 +1119,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   616,
+   618,
    1
   ]
  },
  "ck": {
-  "at": 1798552207,
+  "at": 1798552414,
   "n": 5,
   "j": [
    [
@@ -1216,10 +1223,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "8:50 AM",
+  "at": "8:53 AM",
   "why": "",
-  "at_iso": "2026-12-29T13:50:00+00:00",
+  "at_iso": "2026-12-29T13:53:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:50 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:53 AM ET</p></section>"
  }
 }

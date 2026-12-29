@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T07:28:38.831567+00:00",
+ "at": "2026-12-29T07:31:45.731338+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 20102,
+   "seconds": 20289,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[research] T-14545 kit and tries, layers against Python",
    "model": "opus",
    "started": "2026-12-29T06:13:34.737Z",
-   "seconds": 4504,
+   "seconds": 4690,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[review] T-14542 second read of the documents rule",
    "model": "opus",
    "started": "2026-12-29T07:07:53.052Z",
-   "seconds": 1245,
+   "seconds": 1432,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[tools] T-11916 MacBook takes 17e and iPad runs",
    "model": "opus",
    "started": "2026-12-29T07:19:24.838Z",
-   "seconds": 553,
+   "seconds": 740,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[ops] T-14541 mend the proposal after its reading",
    "model": "opus",
    "started": "2026-12-29T07:24:43.789Z",
-   "seconds": 235,
+   "seconds": 421,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[design] T-9960 page of what a launcher button does",
    "model": "opus",
    "started": "2026-12-29T07:26:08.170Z",
-   "seconds": 150,
+   "seconds": 337,
    "finished": null,
    "effort": "high"
   }
@@ -122,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 706,
+  "runnable_count": 705,
   "blocked_count": 20
  },
  "meter": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-29T02:12:27.266542-05:00"
   },
-  "read_at": "2026-12-29T07:28:00+00:00",
+  "read_at": "2026-12-29T07:31:00+00:00",
   "running": [
    {
     "lane": "a2",
@@ -264,7 +264,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T02:28:00-05:00",
+  "at": "2026-12-29T02:31:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -462,6 +462,11 @@
   ],
   "done": [
    {
+    "w": "Pernille+idris",
+    "t": "One tap on a widget can now do a short list of things in order, with an If that checks a saved...",
+    "at": "2026-12-29T02:30:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "The free reset asks went out for the main account and Evan's account; Jeremy's had already been...",
     "at": "2026-12-29T02:20:00-05:00"
@@ -470,22 +475,21 @@
     "w": "Idris",
     "t": "The task view says Part merged only on tasks that have some of their code in the app, no longer...",
     "at": "2026-12-29T02:14:00-05:00"
-   },
-   {
-    "w": "Maren",
-    "t": "The steps for adding a widget to the Home Screen and Lock Screen match what iOS shows, and the...",
-    "at": "2026-12-29T01:55:00-05:00"
    }
   ],
   "count": {
-   "next": 706,
+   "next": 705,
    "wait": 0,
    "blocked": 20,
    "you": 12
   },
   "fin": {
-   "n": 26,
+   "n": 27,
    "rows": [
+    [
+     "T-9996",
+     "Run several steps in one tap..."
+    ],
     [
      "T-14553",
      "Mark only tasks with app..."
@@ -505,10 +509,6 @@
     [
      "T-14484",
      "Draw a Python layer's own..."
-    ],
-    [
-     "T-14036",
-     "Say how to change settings..."
     ]
    ]
   }
@@ -552,8 +552,13 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T07:28:38Z",
+  "at": "2026-12-29T07:31:18Z",
   "s": {
+   "T-14019": [
+    "mergeq",
+    "1st to merge",
+    1798529418946
+   ],
    "T-14264": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -578,16 +583,19 @@
    ]
   },
   "nm": {
+   "T-14019": "Put Dice's Roll button where it is drawn",
    "T-14264": "Mend four small points in a Text's look",
    "T-13563": "Change size and moment with one tap",
    "T-13894": "Make every widget possible in the Builder",
    "T-14542": "Find why each change needs more test runs"
   },
   "wk": {
+   "T-14019": "Pernille",
    "T-14264": "Idris",
    "T-13563": "Idris",
    "T-13894": "Idris",
    "T-14542": "Pernille",
+   "T-9996": "Idris",
    "T-14553": "Operator",
    "T-5708": "Maren",
    "T-13344": "Odalys",
@@ -598,16 +606,15 @@
    "T-13396": "Pernille",
    "T-14472": "Operator",
    "T-14498": "Odalys",
-   "T-14474": "Maren",
-   "T-14473": "Operator"
+   "T-14474": "Maren"
   }
  },
  "ln": {
-  "at": "2026-12-29T07:28:38Z",
+  "at": "2026-12-29T07:31:18Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 0,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -616,12 +623,12 @@
    },
    "m": {
     "checking": null,
-    "inline": null,
+    "inline": 1,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4599
+    "parked": 4601
    },
    "cur": [],
    "ld": [
@@ -631,12 +638,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T07:28:42Z",
-    "ld": 3.5,
+    "at": "2026-12-29T07:30:51Z",
+    "ld": 3.35,
     "c": 8,
     "sb": 1,
     "dk": [
-     15.3,
+     16.0,
      228.3
     ],
     "ss": [
@@ -689,15 +696,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T07:28:38+00:00"
+   "at": "2026-12-29T07:31:45+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T07:28:38+00:00"
+   "at": "2026-12-29T07:31:45+00:00"
   }
  },
  "fw": {
-  "at": 1798529276,
+  "at": 1798529399,
   "s": [
    [
     "main",
@@ -871,13 +878,13 @@
     0
    ],
    [
-    "a",
-    "T-14019/Pernille",
+    "main",
+    "T-13214/Maren",
     "building",
-    0,
+    1798529301,
     [],
     0,
-    1
+    0
    ],
    [
     "a",
@@ -935,7 +942,7 @@
   ],
   "mh": [
    1,
-   1798529178,
+   1798529301,
    0
   ],
   "pr": 1,
@@ -1043,12 +1050,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   234,
+   236,
    1
   ]
  },
  "ck": {
-  "at": 1798529318,
+  "at": 1798529478,
   "n": 5,
   "j": [
    [
@@ -1150,10 +1157,10 @@
   "main": 6,
   "lanes": 5,
   "total": 11,
-  "at": "2:28 AM",
+  "at": "2:31 AM",
   "why": "",
-  "at_iso": "2026-12-29T07:28:00+00:00",
+  "at_iso": "2026-12-29T07:31:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:28 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:31 AM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T19:36:18.367791+00:00",
+ "at": "2026-12-29T19:39:25.412606+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -115,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T13:51:55.754453-05:00"
   },
-  "read_at": "2026-12-29T19:36:00+00:00",
+  "read_at": "2026-12-29T19:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -199,30 +199,6 @@
     "src": "plan-a"
    },
    {
-    "lane": "a5",
-    "task": "T-12969",
-    "w": "Idris",
-    "k": "build",
-    "t": "Name an event's calendar and see past two weeks",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T13:58:31-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
-    "lane": "a5",
-    "task": "T-12304",
-    "w": "Idris",
-    "k": "fix",
-    "t": "Keep the number inside a point's circle at large text",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T13:58:31-05:00",
-    "n": "Evan",
-    "src": "plan-a"
-   },
-   {
     "lane": "b",
     "task": "T-13548",
     "w": "Idris",
@@ -254,7 +230,7 @@
   }
  ],
  "disk": {
-  "free_gb": 25,
+  "free_gb": 26,
   "gate": "open",
   "ssd": {
    "mounted": true,
@@ -263,14 +239,14 @@
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T14:30:00-05:00",
+   "at": "2026-12-29T14:37:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T14:36:00-05:00",
+  "at": "2026-12-29T14:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -481,26 +457,40 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T19:36:00Z",
+  "at": "2026-12-29T19:39:25Z",
   "s": {
    "T-12969": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-13708": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
+   ],
+   "T-14020": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-12969": "Name an event's calendar and see past two weeks"
+   "T-12969": "Name an event's calendar and see past two weeks",
+   "T-13708": "Tell the two ways to run a function apart",
+   "T-14020": "Fit the title of the Home Screen steps"
   },
   "wk": {
    "T-12969": "Idris",
+   "T-13708": "Idris",
+   "T-14020": "Idris",
    "T-13360": "Idris",
    "T-14312": "Operator",
    "T-14561": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-29T19:36:00Z",
+  "at": "2026-12-29T19:39:25Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -518,7 +508,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5326
+    "parked": 5329
    },
    "cur": [],
    "ld": [
@@ -528,10 +518,10 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T19:35:33Z",
-    "ld": 2.27,
+    "at": "2026-12-29T19:39:40Z",
+    "ld": 9.16,
     "c": 8,
-    "sb": 0,
+    "sb": 1,
     "dk": [
      25.7,
      228.3
@@ -540,19 +530,22 @@
      93.3,
      953.7
     ],
-    "sn": []
+    "sn": [
+     "iPhone 17e"
+    ]
    },
    "macbook": {
-    "at": "2026-12-29T19:33:58Z",
-    "ld": 22.12,
+    "at": "2026-12-29T19:38:10Z",
+    "ld": 30.32,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     266.1,
+     264.8,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
+     "itsthecompany-runner-3",
      "itsthecompany-runner-5"
     ]
    }
@@ -584,15 +577,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T19:36:18+00:00"
+   "at": "2026-12-29T19:39:25+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T19:36:18+00:00"
+   "at": "2026-12-29T19:39:25+00:00"
   }
  },
  "fw": {
-  "at": 1798572876,
+  "at": 1798572998,
   "s": [
    [
     "main",
@@ -1126,12 +1119,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   961,
+   963,
    1
   ]
  },
  "ck": {
-  "at": 1798572960,
+  "at": 1798573165,
   "n": 5,
   "j": [
    [
@@ -1221,15 +1214,6 @@
   },
   {
    "w": "Operator",
-   "a": "Evan's Account",
-   "sr": 1,
-   "m": "opus",
-   "e": "high",
-   "t": "Work session \u2013 2 tasks",
-   "at": "2026-12-29T13:58:31-05:00"
-  },
-  {
-   "w": "Operator",
    "a": "Jeremy's Account",
    "sr": 1,
    "m": "opus",
@@ -1256,12 +1240,12 @@
  ],
  "agents_now": {
   "main": 0,
-  "lanes": 6,
-  "total": 6,
-  "at": "2:36 PM",
+  "lanes": 5,
+  "total": 5,
+  "at": "2:39 PM",
   "why": "",
-  "at_iso": "2026-12-29T19:36:00+00:00",
+  "at_iso": "2026-12-29T19:39:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>6</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 2:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 2:39 PM ET</p></section>"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T13:53:34.660871+00:00",
+ "at": "2026-12-29T13:56:39.953909+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 19121,
+   "seconds": 19306,
    "finished": null,
    "effort": "high"
   }
@@ -123,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-29T08:28:07.307803-05:00"
   },
-  "read_at": "2026-12-29T13:53:00+00:00",
+  "read_at": "2026-12-29T13:56:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -243,7 +243,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T08:53:00-05:00",
+  "at": "2026-12-29T08:56:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -478,7 +478,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T13:53:34Z",
+  "at": "2026-12-29T13:56:39Z",
   "s": {
    "T-12106": [
     "mergetest",
@@ -488,7 +488,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798547494660
+    1798547499953
    ],
    "T-10582": [
     "testing",
@@ -498,7 +498,7 @@
    "T-8655": [
     "testq",
     "1st for a Simulator",
-    1798552294660
+    1798552299953
    ],
    "T-12839": [
     "merged",
@@ -551,7 +551,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T13:53:34Z",
+  "at": "2026-12-29T13:56:39Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -569,7 +569,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4789
+    "parked": 4792
    },
    "cur": [],
    "ld": [
@@ -579,12 +579,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T13:53:38Z",
-    "ld": 2.41,
+    "at": "2026-12-29T13:56:41Z",
+    "ld": 2.11,
     "c": 8,
     "sb": 0,
     "dk": [
-     16.3,
+     15.4,
      228.3
     ],
     "ss": [
@@ -594,15 +594,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T13:44:45Z",
-    "ld": 18.12,
+    "at": "2026-12-29T13:55:26Z",
+    "ld": 5.2,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     276.3,
+     275.4,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
@@ -617,7 +618,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T13:42:41+00:00",
+   "counted": "2026-12-29T13:52:55+00:00",
    "by": {
     "app": {
      "n": 0,
@@ -635,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T13:53:34+00:00"
+   "at": "2026-12-29T13:56:39+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T13:53:34+00:00"
+   "at": "2026-12-29T13:56:39+00:00"
   }
  },
  "fw": {
-  "at": 1798552337,
+  "at": 1798552586,
   "s": [
    [
     "main",
@@ -1119,12 +1120,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   618,
+   622,
    1
   ]
  },
  "ck": {
-  "at": 1798552414,
+  "at": 1798552599,
   "n": 5,
   "j": [
    [
@@ -1143,8 +1144,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session",
-   "at": "2026-12-29T08:29:06-05:00"
+   "t": "Inbox \u2013 Evan's 8:56 AM Message on GitHub",
+   "at": "2026-12-29T08:56:38-05:00"
   },
   {
    "w": "Operator",
@@ -1170,7 +1171,7 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Work session \u2013 1 task",
+   "t": "Work session",
    "at": "2026-12-29T08:33:02-05:00"
   },
   {
@@ -1205,13 +1206,25 @@
   "sent": "2026-12-29T13:26:35Z",
   "seconds": 149.0
  },
- "inbox": [],
+ "inbox": [
+  {
+   "id": "c8187843254",
+   "state": "received",
+   "position": 1,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "Company, 8:29 AM ET Answering Evan's..."
+  }
+ ],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
+  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1223,10 +1236,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "8:53 AM",
+  "at": "8:56 AM",
   "why": "",
-  "at_iso": "2026-12-29T13:53:00+00:00",
+  "at_iso": "2026-12-29T13:56:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:53 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:56 AM ET</p></section>"
  }
 }

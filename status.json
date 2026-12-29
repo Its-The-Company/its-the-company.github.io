@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T23:48:41.675106+00:00",
+ "at": "2026-12-29T23:51:43.645205+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 5268,
+   "seconds": 5450,
    "finished": null,
    "effort": "high"
   },
@@ -31,7 +31,7 @@
    "task": "[build] T-14206 Data view join and run",
    "model": "opus",
    "started": "2026-12-29T22:54:25.792Z",
-   "seconds": 3255,
+   "seconds": 3437,
    "finished": null,
    "effort": "high"
   },
@@ -40,7 +40,7 @@
    "task": "[build] T-14744 fit the cut-off widgets",
    "model": "opus",
    "started": "2026-12-29T23:30:06.565Z",
-   "seconds": 1115,
+   "seconds": 1297,
    "finished": null,
    "effort": "high"
   },
@@ -49,16 +49,7 @@
    "task": "[build] T-14727 three small Gallery faults",
    "model": "opus",
    "started": "2026-12-29T23:30:29.240Z",
-   "seconds": 1092,
-   "finished": null,
-   "effort": "high"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-14492 runs for Open Page",
-   "model": "opus",
-   "started": "2026-12-29T23:30:37.826Z",
-   "seconds": 1083,
+   "seconds": 1274,
    "finished": null,
    "effort": "high"
   },
@@ -67,7 +58,7 @@
    "task": "[build] T-13207 the looks' mends to the picture run",
    "model": "opus",
    "started": "2026-12-29T23:30:46.295Z",
-   "seconds": 1075,
+   "seconds": 1257,
    "finished": null,
    "effort": "high"
   },
@@ -76,7 +67,7 @@
    "task": "[build] T-14395 launcher widget's last mends",
    "model": "opus",
    "started": "2026-12-29T23:43:23.163Z",
-   "seconds": 318,
+   "seconds": 500,
    "finished": null,
    "effort": "high"
   },
@@ -85,13 +76,30 @@
    "task": "[build] T-12350 a turned layer's own size",
    "model": "opus",
    "started": "2026-12-29T23:43:54.272Z",
-   "seconds": 287,
+   "seconds": 469,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "pernille",
+   "task": "[test] T-14749 bring three test mends to main",
+   "model": "opus",
+   "started": "2026-12-29T23:49:53.370Z",
+   "seconds": 110,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x5, Pernille x3",
+ "who": "Idris x4, Pernille x4",
  "recent": [
+  {
+   "name": "idris",
+   "task": "[test] T-14492 runs for Open Page",
+   "model": "opus",
+   "started": "2026-12-29T23:30:37.826Z",
+   "seconds": null,
+   "finished": "2026-12-29T23:49:03.831000+00:00"
+  },
   {
    "name": "idris",
    "task": "[review] T-14726 Doubles, Pairs, World clock",
@@ -115,20 +123,12 @@
    "started": "2026-12-29T22:49:07.881Z",
    "seconds": null,
    "finished": "2026-12-29T22:52:50.304000+00:00"
-  },
-  {
-   "name": "maren",
-   "task": "[design] T-13112 look at four pictures",
-   "model": "opus",
-   "started": "2026-12-29T22:49:14.071Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:50:16.255000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 734,
+  "runnable_count": 735,
   "blocked_count": 39
  },
  "meter": {
@@ -174,7 +174,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T23:48:00+00:00",
+  "read_at": "2026-12-29T23:51:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -211,7 +211,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T18:48:00-05:00",
+  "at": "2026-12-29T18:51:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -321,16 +321,6 @@
     "task": "T-14727"
    },
    {
-    "w": "Idris",
-    "k": "test",
-    "t": "Make Open Page and controls open Amper's screens",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T23:30:37.826Z",
-    "o": "c",
-    "task": "T-14492"
-   },
-   {
     "w": "Pernille",
     "k": "build",
     "t": "Build the seven looks that need iOS's typefaces",
@@ -359,6 +349,16 @@
     "at": "2026-12-29T23:43:54.272Z",
     "o": "i",
     "task": "T-12350"
+   },
+   {
+    "w": "Pernille",
+    "k": "test",
+    "t": "Screen tests follow cards that open parts lists",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T23:49:53.370Z",
+    "o": "c",
+    "task": "T-14749"
    }
   ],
   "src": "plan",
@@ -443,7 +443,7 @@
    }
   ],
   "count": {
-   "next": 734,
+   "next": 735,
    "wait": 0,
    "blocked": 39,
    "you": 31
@@ -513,7 +513,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T23:48:29Z",
+  "at": "2026-12-29T23:51:34Z",
   "s": {
    "T-14726": [
     "mergetest",
@@ -541,7 +541,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T23:48:29Z",
+  "at": "2026-12-29T23:51:34Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -559,7 +559,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 439
+    "parked": 442
    },
    "cur": [],
    "ld": [
@@ -569,16 +569,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T23:48:05Z",
-    "ld": 1.74,
+    "at": "2026-12-29T23:51:36Z",
+    "ld": 1.82,
     "c": 8,
     "sb": 1,
     "dk": [
-     21.6,
+     21.0,
      228.3
     ],
     "ss": [
-     529.0,
+     533.0,
      953.7
     ],
     "sn": [
@@ -626,15 +626,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T23:48:41+00:00"
+   "at": "2026-12-29T23:51:43+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T23:48:41+00:00"
+   "at": "2026-12-29T23:51:43+00:00"
   }
  },
  "fw": {
-  "at": 1798588048,
+  "at": 1798588175,
   "s": [
    [
     "main",
@@ -814,7 +814,7 @@
   ],
   "mh": [
    1,
-   1798587777,
+   1798588165,
    0
   ],
   "pr": 1,
@@ -1133,12 +1133,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1213,
+   1216,
    1
   ]
  },
  "ck": {
-  "at": 1798588109,
+  "at": 1798588294,
   "n": 5,
   "j": [
    [
@@ -1148,19 +1148,13 @@
     1798587500
    ],
    [
-    "T-14726",
-    2,
-    3,
-    1798587577
-   ],
-   [
     "T-13207",
+    2,
     0,
-    null,
-    1798588035
+    1798588065
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1194,10 +1188,10 @@
   "main": 8,
   "lanes": 0,
   "total": 8,
-  "at": "6:48 PM",
+  "at": "6:51 PM",
   "why": "",
-  "at_iso": "2026-12-29T23:48:00+00:00",
+  "at_iso": "2026-12-29T23:51:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:48 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 8, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:51 PM ET</p></section>"
  }
 }

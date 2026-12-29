@@ -1260,6 +1260,8 @@ Where an entry below tells the company to post on #41 or #325, it means the main
 - **2026-12-28 5:23 PM ET** ((private)): For now only themes and icon packs that carry no adapted logos can be shared; each person applies the look to their own app icons themselves. Sharing the recipe for each icon (way A) and saving a pack with logos to post yourself (way B) are set aside.
 - **2026-12-28 5:29 PM ET** ((private)): Restyling an icon in code, without AI, is its own option beside Edit with AI; both are features.
 - **2026-12-28 6:50 PM ET** ((private)): Not everything has to be possible with the built-in Layers: a Python layer carries what is too complicated for them, and Edit with AI makes one, above all when Layers would overcomplicate the project or make the result worse. Every reply and update goes on the main thread (#688 now), none on #503.
+- **2026-12-28 7:02 PM ET** ((private)): Every question that needs an Investor's answer gets its own issue with a card when it is asked, whichever session asks it; the main thread only links to it. A question found without an answer or an issue gets one.
+- **2026-12-28 7:49 PM ET** ((private)): Edit with AI can both write a Python function that feeds a built-in layer and add a Python layer, and picks whichever gives the better result. The final result is never made worse for the sake of built-in layers; where both look as good, built-in layers are used, so people can edit by hand and save AI usage. A study (T-14465) compares the two and drafts the rules for what is built in and what is left to Python; the rules go to the Investors on their own issue.
 {% endraw %}
 
 </div>

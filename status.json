@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T01:21:58.076233+00:00",
+ "at": "2026-12-29T01:25:19.615280+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 10922,
+   "seconds": 11124,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-14395 first launcher widget",
    "model": "opus",
    "started": "2026-12-28T22:20:03.366Z",
-   "seconds": 10914,
+   "seconds": 11116,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 10907,
+   "seconds": 11108,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 10899,
+   "seconds": 11101,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14206 functions as cards in Data",
    "model": "opus",
    "started": "2026-12-28T22:40:47.312Z",
-   "seconds": 9670,
+   "seconds": 9872,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[research] T-14465 built-in layers or Python layers",
    "model": "opus",
    "started": "2026-12-29T00:52:36.522Z",
-   "seconds": 1761,
+   "seconds": 1963,
    "finished": null,
    "effort": "high"
   },
@@ -88,12 +88,21 @@
    "task": "[build] T-12045 rename keeps functions in app",
    "model": "opus",
    "started": "2026-12-29T01:15:14.229Z",
-   "seconds": 403,
+   "seconds": 605,
+   "finished": null,
+   "effort": "high"
+  },
+  {
+   "name": "maren",
+   "task": "[design] T-14474 icon looks on real icons",
+   "model": "opus",
+   "started": "2026-12-29T01:23:10.015Z",
+   "seconds": 129,
    "finished": null,
    "effort": "high"
   }
  ],
- "who": "Idris x4, Pernille x3",
+ "who": "Idris x4, Pernille x3, Maren",
  "recent": [
   {
    "name": "idris",
@@ -177,7 +186,7 @@
    "of": 3,
    "read_at": "2026-12-28T19:47:25.380835-05:00"
   },
-  "read_at": "2026-12-29T01:22:00+00:00",
+  "read_at": "2026-12-29T01:25:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -295,7 +304,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T20:22:00-05:00",
+  "at": "2026-12-28T20:25:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -330,6 +339,15 @@
    "effort": "high"
   },
   {
+   "name": "Maren",
+   "state": "running",
+   "task": "[design] T-14474 icon looks on real icons",
+   "model": "opus",
+   "since": "2026-12-29T01:23:10.015Z",
+   "next": [],
+   "effort": "high"
+  },
+  {
    "name": "Odalys",
    "state": "next",
    "task": "Odalys, P0, Investor ask (an Investor c7935533140, 10:19...",
@@ -349,14 +367,6 @@
    "name": "Ines",
    "state": "next",
    "task": "Ines, P2, from T-0457 (old questions item 14): one...",
-   "model": null,
-   "since": null,
-   "next": []
-  },
-  {
-   "name": "Maren",
-   "state": "next",
-   "task": "Maren, P1, from T-2296 review M2...",
    "model": null,
    "since": null,
    "next": []
@@ -433,6 +443,16 @@
     "at": "2026-12-29T01:15:14.229Z",
     "o": "c",
     "task": "T-12045"
+   },
+   {
+    "w": "Maren",
+    "k": "design",
+    "t": "Try the icon looks on real app icons",
+    "m": "opus",
+    "e": "high",
+    "at": "2026-12-29T01:23:10.015Z",
+    "o": "c",
+    "task": "T-14474"
    }
   ],
   "src": "plan",
@@ -592,22 +612,17 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T01:21:58Z",
+  "at": "2026-12-29T01:25:10Z",
   "s": {
-   "T-0556": [
-    "mergeq",
-    "1st to merge",
-    1798505578076
-   ],
    "T-14135": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
    "T-9960": [
-    "testq",
-    "1st for a Simulator",
-    1798506538076
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ],
    "T-13894": [
     "merged",
@@ -629,7 +644,6 @@
    ]
   },
   "nm": {
-   "T-0556": "Take the last missing app pictures",
    "T-14135": "Take an Image's picture from the data",
    "T-9960": "Run the launcher phone test on the test iPhone",
    "T-13894": "Make every widget possible in the Builder",
@@ -637,7 +651,6 @@
    "T-13225": "Give the study's information widgets real data"
   },
   "wk": {
-   "T-0556": "Idris",
    "T-14135": "Pernille",
    "T-9960": "Idris",
    "T-13894": "Idris",
@@ -653,25 +666,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T01:21:58Z",
+  "at": "2026-12-29T01:25:10Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 7
    },
    "m": {
     "checking": null,
-    "inline": 29,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4134
+    "parked": 4235
    },
    "cur": [],
    "ld": [
@@ -681,12 +694,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T01:22:02Z",
-    "ld": 7.44,
+    "at": "2026-12-29T01:24:43Z",
+    "ld": 6.43,
     "c": 8,
     "sb": 2,
     "dk": [
-     12.3,
+     12.4,
      228.3
     ],
     "ss": [
@@ -742,15 +755,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T01:21:58+00:00"
+   "at": "2026-12-29T01:25:19+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T01:21:58+00:00"
+   "at": "2026-12-29T01:25:10+00:00"
   }
  },
  "fw": {
-  "at": 1798507257,
+  "at": 1798507389,
   "s": [
    [
     "main",
@@ -822,7 +835,7 @@
     1798485735,
     [],
     0,
-    0
+    1
    ],
    [
     "main",
@@ -849,7 +862,7 @@
     1798497633,
     [],
     0,
-    2
+    1
    ],
    [
     "main",
@@ -865,6 +878,15 @@
     "T-14465/Pernille",
     "building",
     1798505530,
+    [],
+    0,
+    0
+   ],
+   [
+    "main",
+    "T-14474/Maren",
+    "building",
+    1798507290,
     [],
     0,
     0
@@ -943,7 +965,7 @@
   ],
   "mh": [
    1,
-   1798506910,
+   1798507290,
    0
   ],
   "pr": 1,
@@ -992,10 +1014,7 @@
    "",
    0,
    [],
-   [
-    "T-0556",
-    1798507209
-   ]
+   null
   ],
   "m": [
    [
@@ -1337,12 +1356,17 @@
     "T-13341",
     1798505841,
     0
+   ],
+   [
+    "T-0556",
+    1798507356,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798507318,
+  "at": 1798507510,
   "n": 5,
   "j": [
    [
@@ -1362,9 +1386,15 @@
     2,
     0,
     1798506568
+   ],
+   [
+    "T-14036",
+    0,
+    null,
+    1798507355
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1373,8 +1403,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 8:21 PM Message on GitHub",
-   "at": "2026-12-28T20:21:38-05:00"
+   "t": "Inbox \u2013 Jeremy's 8:22 PM Message on GitHub",
+   "at": "2026-12-28T20:25:16-05:00"
   },
   {
    "w": "Operator",
@@ -1432,19 +1462,29 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T01:18:23Z",
-  "seconds": 68.0
+  "sent": "2026-12-29T01:21:15Z",
+  "seconds": 77.0
  },
  "inbox": [
   {
-   "id": "c8170312504",
+   "id": "c8170348332",
    "state": "received",
    "position": 1,
    "tasks": {
     "open": 0,
     "done": 0
    },
-   "title": "How do other apps handle this? We..."
+   "title": "Company, 8:18 PM ET Answering..."
+  },
+  {
+   "id": "c8170353059",
+   "state": "received",
+   "position": 2,
+   "tasks": {
+    "open": 0,
+    "done": 0
+   },
+   "title": "A"
   }
  ],
  "trimmed": [
@@ -1462,13 +1502,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 7,
+  "main": 8,
   "lanes": 6,
-  "total": 13,
-  "at": "8:22 PM",
+  "total": 14,
+  "at": "8:25 PM",
   "why": "",
-  "at_iso": "2026-12-29T01:22:00+00:00",
+  "at_iso": "2026-12-29T01:25:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 7, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:22 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>14</b> agents running now</p><p class=\"an-sub\">Main session 8, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 8:25 PM ET</p></section>"
  }
 }

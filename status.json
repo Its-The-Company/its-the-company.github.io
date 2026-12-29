@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T23:17:59.347783+00:00",
+ "at": "2026-12-29T23:21:02.563893+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -22,7 +22,7 @@
    "task": "[build] T-14728 one frame for AI chats",
    "model": "opus",
    "started": "2026-12-29T22:20:52.799Z",
-   "seconds": 3426,
+   "seconds": 3609,
    "finished": null,
    "effort": "high"
   },
@@ -31,22 +31,21 @@
    "task": "[build] T-14206 Data view join and run",
    "model": "opus",
    "started": "2026-12-29T22:54:25.792Z",
-   "seconds": 1413,
+   "seconds": 1596,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
   {
    "name": "idris",
    "task": "[review] T-14726 Doubles, Pairs, World clock",
    "model": "opus",
    "started": "2026-12-29T23:09:50.116Z",
-   "seconds": 489,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x3",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T23:18:46.856000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[build] T-14726 Doubles fits every iPhone",
@@ -70,14 +69,6 @@
    "started": "2026-12-29T22:49:14.071Z",
    "seconds": null,
    "finished": "2026-12-29T22:50:16.255000+00:00"
-  },
-  {
-   "name": "idris",
-   "task": "[test] T-13112 way back run",
-   "model": "opus",
-   "started": "2026-12-29T21:06:25.495Z",
-   "seconds": null,
-   "finished": "2026-12-29T22:48:41.882000+00:00"
   }
  ],
  "queue": {
@@ -129,7 +120,7 @@
    "of": 3,
    "read_at": "2026-12-29T14:57:34.115528-05:00"
   },
-  "read_at": "2026-12-29T23:18:00+00:00",
+  "read_at": "2026-12-29T23:21:00+00:00",
   "running": []
  },
  "api_credits": [
@@ -150,23 +141,23 @@
   }
  ],
  "disk": {
-  "free_gb": 26,
+  "free_gb": 25,
   "gate": "open",
   "ssd": {
    "mounted": true,
-   "free_gb": 448
+   "free_gb": 471
   },
   "words": "free on the Mac mini. New Xcode runs and personal sessions stop under 10 GB.",
   "ssd_check": {
    "ok": true,
-   "at": "2026-12-29T18:11:00-05:00",
+   "at": "2026-12-29T18:18:00-05:00",
    "recovery": null
   }
  },
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T18:18:00-05:00",
+  "at": "2026-12-29T18:21:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -253,16 +244,6 @@
     "at": "2026-12-29T22:54:25.792Z",
     "o": "c",
     "task": "T-14206"
-   },
-   {
-    "w": "Idris",
-    "k": "review",
-    "t": "Fit the Doubles game on smaller iPhones",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T23:09:50.116Z",
-    "o": "c",
-    "task": "T-14726"
    }
   ],
   "src": "plan",
@@ -413,19 +394,26 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T23:17:42Z",
+  "at": "2026-12-29T23:21:02Z",
   "s": {
    "T-14643": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
+   ],
+   "T-14726": [
+    "testing",
+    "Mac Mini \u00b7 test",
+    null
    ]
   },
   "nm": {
-   "T-14643": "Show hand-made cards for our premades"
+   "T-14643": "Show hand-made cards for our premades",
+   "T-14726": "Fit the Doubles game on smaller iPhones"
   },
   "wk": {
    "T-14643": "Idris",
+   "T-14726": "Pernille",
    "T-14664": "Maren",
    "T-14718": "Maren",
    "T-14642": "Maren",
@@ -433,7 +421,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T23:17:42Z",
+  "at": "2026-12-29T23:21:02Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -451,7 +439,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 256
+    "parked": 260
    },
    "cur": [],
    "ld": [
@@ -461,16 +449,16 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T23:17:44Z",
-    "ld": 9.0,
+    "at": "2026-12-29T23:20:35Z",
+    "ld": 6.14,
     "c": 8,
     "sb": 1,
     "dk": [
-     25.5,
+     25.0,
      228.3
     ],
     "ss": [
-     470.6,
+     471.8,
      953.7
     ],
     "sn": [
@@ -520,15 +508,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T23:17:59+00:00"
+   "at": "2026-12-29T23:21:02+00:00"
   },
   "bl": {
    "n": 39,
-   "at": "2026-12-29T23:17:42+00:00"
+   "at": "2026-12-29T23:21:02+00:00"
   }
  },
  "fw": {
-  "at": 1798586182,
+  "at": 1798586429,
   "s": [
    [
     "main",
@@ -702,15 +690,6 @@
     "T-14728/Idris",
     "building",
     1798582741,
-    [],
-    0,
-    0
-   ],
-   [
-    "b",
-    "T-13548/Idris",
-    "building",
-    1798561868,
     [],
     0,
     0
@@ -1032,12 +1011,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   1182,
+   1186,
    1
   ]
  },
  "ck": {
-  "at": 1798586262,
+  "at": 1798586462,
   "n": 5,
   "j": [
    [
@@ -1090,13 +1069,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 0,
-  "total": 3,
-  "at": "6:18 PM",
+  "total": 2,
+  "at": "6:21 PM",
   "why": "",
-  "at_iso": "2026-12-29T23:18:00+00:00",
+  "at_iso": "2026-12-29T23:21:00+00:00",
   "started": "3:59 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>3</b> agents running now</p><p class=\"an-sub\">Main session 3, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:18 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>2</b> agents running now</p><p class=\"an-sub\">Main session 2, started 3:59 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 0 sessions \u00b7 as of 6:21 PM ET</p></section>"
  }
 }

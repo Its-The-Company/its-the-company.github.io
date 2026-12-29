@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T05:57:55.150692+00:00",
+ "at": "2026-12-29T06:01:11.949932+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 27479,
+   "seconds": 27676,
    "finished": null,
    "effort": "high"
   },
@@ -43,22 +43,21 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 14659,
+   "seconds": 14855,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Idris x2",
+ "recent": [
   {
    "name": "maren",
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 11515,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Idris x2, Maren",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T06:00:10.808000+00:00"
+  },
   {
    "name": "pernille",
    "task": "[review] T-14036 short second reading",
@@ -82,20 +81,12 @@
    "started": "2026-12-29T04:51:47.287Z",
    "seconds": null,
    "finished": "2026-12-29T05:01:21.840000+00:00"
-  },
-  {
-   "name": "pernille",
-   "task": "[build] T-13225 last mends of study widgets",
-   "model": "opus",
-   "started": "2026-12-29T04:15:15.870Z",
-   "seconds": null,
-   "finished": "2026-12-29T04:51:36.656000+00:00"
   }
  ],
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 704,
+  "runnable_count": 703,
   "blocked_count": 20
  },
  "meter": {
@@ -141,7 +132,7 @@
    "of": 3,
    "read_at": "2026-12-29T00:36:19.391139-05:00"
   },
-  "read_at": "2026-12-29T05:58:00+00:00",
+  "read_at": "2026-12-29T06:01:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -249,7 +240,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T00:58:00-05:00",
+  "at": "2026-12-29T01:01:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -271,15 +262,6 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "since": "2026-12-28T22:19:55.553Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Maren",
-   "state": "running",
-   "task": "[site] T-14499 tables and pictures in Chat",
-   "model": "opus",
-   "since": "2026-12-29T02:45:59.922Z",
    "next": [],
    "effort": "high"
   },
@@ -314,6 +296,14 @@
    "model": null,
    "since": null,
    "next": []
+  },
+  {
+   "name": "Maren",
+   "state": "next",
+   "task": "Maren, P1, from T-2296 review M2...",
+   "model": null,
+   "since": null,
+   "next": []
   }
  ],
  "tasks": {
@@ -337,16 +327,6 @@
     "at": "2026-12-29T01:53:35.951Z",
     "o": "c",
     "task": "T-14206"
-   },
-   {
-    "w": "Maren",
-    "k": "site",
-    "t": "Show tables and pictures in Chat",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T02:45:59.922Z",
-    "o": "c",
-    "task": "T-14499"
    }
   ],
   "src": "plan",
@@ -417,6 +397,11 @@
   "done": [
    {
     "w": "Operator",
+    "t": "When you import a widget that someone else made, a tap on it can't open a web page or another...",
+    "at": "2026-12-29T00:59:00-05:00"
+   },
+   {
+    "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-29T00:20:00-05:00"
    },
@@ -424,22 +409,21 @@
     "w": "Pernille",
     "t": "The Shared hours widget now hands the app a fifth of the data when four cities are set, and...",
     "at": "2026-12-29T00:12:00-05:00"
-   },
-   {
-    "w": "Odalys",
-    "t": "Twelve groups of page checks no longer fail on the MacBook for lack of a test browser; those...",
-    "at": "2026-12-29T00:11:00-05:00"
    }
   ],
   "count": {
-   "next": 704,
+   "next": 703,
    "wait": 0,
    "blocked": 20,
    "you": 12
   },
   "fin": {
-   "n": 19,
+   "n": 20,
    "rows": [
+    [
+     "T-14460",
+     "Keep an import's taps to the..."
+    ],
     [
      "T-13396",
      "Keep Shared hours' answer..."
@@ -459,10 +443,6 @@
     [
      "T-14473",
      "Fix a MacBook test job that..."
-    ],
-    [
-     "T-14465",
-     "Compare built-in layers with..."
     ]
    ]
   }
@@ -506,7 +486,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T05:57:55Z",
+  "at": "2026-12-29T06:00:51Z",
   "s": {
    "T-14484": [
     "mergetest",
@@ -527,6 +507,7 @@
   "wk": {
    "T-14484": "Maren",
    "T-13894": "Idris",
+   "T-14460": "Idris",
    "T-13396": "Pernille",
    "T-14472": "Operator",
    "T-14498": "Odalys",
@@ -537,12 +518,11 @@
    "T-13519": "Idris",
    "T-12948": "Idris",
    "T-14480": "Wrenna",
-   "T-14466": "Operator",
-   "T-14135": "Pernille"
+   "T-14466": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-29T05:57:55Z",
+  "at": "2026-12-29T06:00:51Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -560,7 +540,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4313
+    "parked": 4316
    },
    "cur": [],
    "ld": [
@@ -570,12 +550,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T05:58:00Z",
-    "ld": 4.24,
+    "at": "2026-12-29T06:00:53Z",
+    "ld": 3.39,
     "c": 8,
     "sb": 1,
     "dk": [
-     14.9,
+     16.1,
      228.3
     ],
     "ss": [
@@ -587,18 +567,18 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T05:57:01Z",
-    "ld": 40.38,
+    "at": "2026-12-29T06:00:36Z",
+    "ld": 45.56,
     "c": 12,
     "sb": 4,
     "dk": [
-     264.0,
+     264.3,
      926.4
     ],
     "sn": [
      "itsthecompany-runner",
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
+     "itsthecompany-runner-4",
      "itsthecompany-runner-5"
     ]
    }
@@ -630,15 +610,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T05:57:55+00:00"
+   "at": "2026-12-29T06:01:11+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T05:57:55+00:00"
+   "at": "2026-12-29T06:01:11+00:00"
   }
  },
  "fw": {
-  "at": 1798523858,
+  "at": 1798523985,
   "s": [
    [
     "main",
@@ -868,7 +848,7 @@
   ],
   "mh": [
    1,
-   1798523786,
+   1798523932,
    0
   ],
   "pr": 1,
@@ -956,20 +936,14 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   144,
+   146,
    1
   ]
  },
  "ck": {
-  "at": 1798523875,
+  "at": 1798524051,
   "n": 5,
   "j": [
-   [
-    "T-12386",
-    2,
-    2,
-    1798522298
-   ],
    [
     "T-14036",
     2,
@@ -987,9 +961,15 @@
     2,
     3,
     1798523821
+   ],
+   [
+    "T-14328",
+    0,
+    null,
+    1798524016
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1075,13 +1055,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 3,
+  "main": 2,
   "lanes": 6,
-  "total": 9,
-  "at": "12:58 AM",
+  "total": 8,
+  "at": "1:01 AM",
   "why": "",
-  "at_iso": "2026-12-29T05:58:00+00:00",
+  "at_iso": "2026-12-29T06:01:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>9</b> agents running now</p><p class=\"an-sub\">Main session 3, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:58 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 1:01 AM ET</p></section>"
  }
 }

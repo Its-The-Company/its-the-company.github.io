@@ -91,7 +91,7 @@ What the date already counts on, so it slips without them: T-12045 and T-11891 s
 ## Only an Investor can decide
 
 1. A new build on the test iPhone. Answered: go, as soon as the Gallery's last changes are in (an Investor, #688 c8170844230, 8:46 PM 12-28).
-1b. Whether the test also waits for a Python layer's own settings, changed by hand (T-14484, drawn first). The Operator told Evan it would add a first version (#688, 8:47 PM 12-28); the question goes out with the drawings and a date. The drawings are done (`python-layer-settings.md`): the settings are expected January 8 to 12, and we can say on January 8 whether they make the test on the 15th.
+1b. Whether the test also waits for a Python layer's own settings, changed by hand (T-14484, drawn first). The Operator told Evan it would add a first version (#688, 8:47 PM 12-28); the question goes out with the drawings and a date. The drawings are done ([`python-layer-settings.md`](python-layer-settings.html)): the settings are expected January 8 to 12, and we can say on January 8 whether they make the test on the 15th.
 2. Whether the full test may start before changes by AI in row 24 (T-14207) are done. Answered: no, it waits for them, and for T-13680 too (an Investor, #697 c8170491950, 8:29 PM 12-28).
 3. More runs of the test than the nine approved.
 

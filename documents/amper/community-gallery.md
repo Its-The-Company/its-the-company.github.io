@@ -277,9 +277,8 @@ tests are `pywidget/tests/builder/test_wordcheck.py`.
   its notice is kept in the file. A fuller look-alike table can come
   from Unicode's `confusables.txt` (UTS #39, Unicode License v3). Fuller name lists can come from the U.S. Social
   Security Administration's baby names and the Census Bureau's surnames, which are U.S. government works.
-- **In the app.** `pywidget/ios/project.yml`'s "Install pywidget_builder" step copies `*.py`, `goldens.json` and
-  `themes.json` only. Step D adds `gallery_words.json` to that copy; until then the check raises `WordListError` in
-  the app.
+- **In the app.** `pywidget/ios/project.yml`'s "Install pywidget_builder" step copies `*.py`, `goldens.json`,
+  `themes.json` and `gallery_words.json` (T-14328), so the check reads the same lists in the app.
 
 ## 4. Checks before an item shows
 

@@ -5,7 +5,7 @@ section: "documents"
 description: "Idris, 12-19 evening. The board line (an Investor #561 c7875661940) asks for both suites to run once each on the phone with tools/xc_run.sh --device (T-10496), with every failure sorted into either a real bug (a new\u2026"
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/operations/' | relative_url }}">← Operations</a><a href="{{ '/documents/company/t-6663-device-survey.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
-<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 65 · Fri Dec 25</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
+<div class="page-head"><div class="kicker"><span class="kind blue">Plan</span><span>Day 69 · Tue Dec 29</span><span><code>ops/plans/T-6663-device-survey.md</code></span></div><h1>T-6663 device survey: both suites on the company iPhone SE (T-10497)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/idris.svg' | relative_url }}" alt="Idris" title="Idris"><span>By <a href="{{ '/cast/idris.html' | relative_url }}">Idris</a>, Senior iOS engineer</span></div></div>
 
 <style>.doc-body{overflow-wrap:break-word}.doc-src{overflow-wrap:anywhere}.tbl[data-n~="1"] tr>:nth-child(1),.tbl[data-n~="2"] tr>:nth-child(2),.tbl[data-n~="3"] tr>:nth-child(3),.tbl[data-n~="4"] tr>:nth-child(4),.tbl[data-n~="5"] tr>:nth-child(5),.tbl[data-n~="6"] tr>:nth-child(6),.tbl[data-n~="7"] tr>:nth-child(7),.tbl[data-n~="8"] tr>:nth-child(8),.tbl[data-n~="9"] tr>:nth-child(9),.tbl[data-n~="10"] tr>:nth-child(10),.tbl[data-n~="11"] tr>:nth-child(11),.tbl[data-n~="12"] tr>:nth-child(12){min-width:0;overflow-wrap:normal}.tbl[data-o="1"] tr>:nth-child(1),.tbl[data-o="2"] tr>:nth-child(2),.tbl[data-o="3"] tr>:nth-child(3),.tbl[data-o="4"] tr>:nth-child(4),.tbl[data-o="5"] tr>:nth-child(5),.tbl[data-o="6"] tr>:nth-child(6),.tbl[data-o="7"] tr>:nth-child(7),.tbl[data-o="8"] tr>:nth-child(8),.tbl[data-o="9"] tr>:nth-child(9),.tbl[data-o="10"] tr>:nth-child(10),.tbl[data-o="11"] tr>:nth-child(11),.tbl[data-o="12"] tr>:nth-child(12){position:sticky;right:0;overflow-wrap:normal;background:var(--page);box-shadow:-1px 0 var(--line),-9px 0 8px -8px var(--sh)}</style>
 <div class="doc-body" markdown="1">
@@ -26,7 +26,8 @@ Status, 12-23 evening: **the survey is closed, but the UI suite has not wholly r
 
 - **Run once, whole: the unit suite, PyWidgetTests**, on 12-19, 12-21 and 12-22. The last time, 5,564 run, 5,498 passed, 10
   failed, 55 skipped and 1 expected failure: 8 are T-10581's, and the other two tests were changed and have passed on the
-  phone since (sections 3c and 3d).
+  phone since (sections 3c and 3d). 12-29: 593 of its 609 classes in two runs of one build, 8,933 of 9,057 tests
+  passed. Every failure has a board line or a changed test that has yet to run (section 2b).
 - **Run in part: the UI suite, PyWidgetUITests.** 102 of its 116 classes have started on the phone, one of them
   (SizeLadderDeviceUITests) under T-10616 and not here. Some only skip there, since the test runner can't read the App Group.
 - **Never run on the phone: 14 UI classes, 73 tests.** ProPaywallUITests, the nine of group 9, and four that came later.
@@ -65,6 +66,7 @@ skipped, and a skip is not a pass.
 | 12-22 run 3a (group 3): the new chart test, AppPictures, BuilderAddConnect, AddOneSeen, AnimationPro, Appearance, Bindings | 20 | 15 | 3 | 2 | 9:36 AM to 10:03 AM ET; section 3c |
 | 12-22 run 3b (group 3): BuilderButtonFunction, Canvas, CodeDisplay, CodeView, Columns, CompiledFiles | 18 | 14 | 3 | 1 | 10:10 AM to 10:36 AM ET; section 3c |
 | 12-22 run 3c: AIEditRegisterTests, RunLogRecorderTests, five fixed UI tests, and the rest of group 3 | 94 | 83 | 10 | 1 | 11:06 AM to 11:43 AM ET; section 3c |
+| 12-29 PyWidgetTests (unit), 593 of 609 classes, two runs of one build | 9,057 | 8,933 | 51 | 66 | 9:38 AM to 11:00 AM and 11:09 AM to 11:25 AM ET, both stopped; 7 more without a result, in 5 the app ended; section 2b |
 | 12-23 run 1: RunLogRecorderTests (unit), the six UI classes fixed on 12-22, and group 8 without ProPaywallUITests | 127 | 103 | 7 | 17 | 1:25 PM to 2:19 PM ET; section 3d |
 | PyWidgetUITests (UI), group 9 (9 classes), ProPaywallUITests, and 4 classes new since the groups were made | 0 | 0 | 0 | 0 | not run; section 3e |
 
@@ -243,7 +245,67 @@ The same tests failed as in the whole run, so they are not left over from its 91
   OutsideProjectRunPathsTests, RunFileCheckTests, StateLooksTests and WidgetActionRequestTests 1 each, WidgetIDTests 2.
   T-10582 reads these with the 13.
 
-### 2b. Unit suite, second run (T-10582, Idris, 12-21)
+### 2b. Unit suite, second run (T-10582, Idris, 12-21; brought up to date 12-29)
+
+**12-29, most of the suite at ddf0f33090.** PyWidgetTests on the company iPhone SE, built from branch personal/a5. This
+result comes from **two runs of the same build**, and together they are still not the whole suite. The first, 9:38 AM to 11:00 AM
+ET, was ended by this Mac, which stops a background command after 90 minutes, the wait for the phone among them. The second,
+11:09 AM to 11:25 AM, took the classes left, and was stopped because its time was up.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2b. Unit suite, second run (T-10582, Idris, 12-21; brought up to date 12-29), scrolls sideways" data-n="5 6" style="--tw:920px" markdown="1">
+
+| Run | Classes reached | Tests | Passed | Skipped | Failed on both tries | No result |
+| --- | --- | --- | --- | --- | --- | --- |
+| first | 510 | 7,861 | 7,800 | 46 | 9 | 6: the app ended in 5, 1 cut off by the stop |
+| second | 86 | 1,199 | 1,134 | 20 | 42 | 3: the app ended in 2, 1 cut off by the stop |
+| both, each test once | 593 of 609 | 9,057 | 8,933 | 66 | 51 | 7: the app ended in 5, 2 cut off |
+
+</div>
+
+
+**Not run on the phone on 12-29:** 16 classes (WidgetSetupTests, the four WidgetState... classes, WidgetStatusTests,
+WidgetStepTimeoutTests, the four WidgetTap... classes, WidgetTilePlaceTests, WidgetWholeTapTests, WidgetWriterPassTests,
+WrittenDateTests, ZoneProbeTests), the rest of WidgetScriptSaveTests after testASiblingOverTheLimitIsRefusedByNameBeforeAnyRead,
+and ShowcaseFrontTests/testACoverIsItsWholePicture. That last one looked hung, but it was drawing its pages when the first run
+was stopped: its log lines go on to the last second. Neither run left a result bundle that can be read, so their logs are the
+only record, and the phone kept a report for one of the 5 endings.
+
+The test changes named below have not run anywhere, so they are not in the branch: they wait as a patch with T-10582.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 5: 2b. Unit suite, second run (T-10582, Idris, 12-21; brought up to date 12-29), scrolls sideways" style="--tw:790px" markdown="1">
+
+| Tests | What it is | Where it goes |
+| --- | --- | --- |
+| AIPreviewSandboxTests/testAPreviewIsToldThePhonesWeek | the app's: a preview starts its week on Monday when the phone's starts on Sunday | T-14657 |
+| BuilderDraftTests/testASaveLongerThanTheWaitKeepsTheCanvas, testClaudesDesignLandingWhileAnEditCompilesIsAskedAbout | the app's, by reading: Keep yours asks a second time and doesn't save; the cause is not proved | T-14662 |
+| GallerySwitchTests/testSearchIsReadyToType | Back with the keyboard up leaves the list over the Gallery's front; the app or the test, not known | T-14668 |
+| LocationCacheFollowUpTests/testTheDeepestKeptDataASaveAllowsStays (the app ended) | the app's: a kept file nested as deep as a save allows runs out of stack as it is written back. Seen again in a Mac program with the same code: on 512 KB of stack 100 levels hold and 150 don't, on 1 MB 250 hold and 300 don't; a save allows 400 | T-14670 |
+| BuilderSteerStoreTests/testUndoAllGivesTheOthersChangesAloneByChance, PythonInBuilderTests/testSettingsHasTheWayToAdvancedOnlyWhileTheGateIsOpen (the app ended) | not known: no report on the phone. Both ended the app again as the first tests of the second run, so it is nothing earlier tests left behind | T-14671 |
+| GalleryWellMarginTests/testEveryWellKeepsItsWordsOffTheEdges, testAWordNearTheEdgeOfAPictureDrawnToTheEdgeIsFound (the app ended) | the test's: it held every picture of the <span title="The App Store results a buyer sees for a search phrase. The top 10 is the first ten, dated the day we read them.">shelf</span> until its end. The phone's own report for the first: the app passed the 2,098 MB iOS gives it. The second has no report; the same cause is likely | T-10582, the patch |
+| GallerySwitchTests/testNothingIsUnderTheBars | the test's: it asked for 20 points under the Show button, and a phone with a Home button has 8 | T-10582, the patch |
+| PremadesTests/testTheBuiltAppHoldsTheTwelveAndTheirSharedModule | the test's: it didn't know the bytecode folder the app holds since T-12850 | T-10582, the patch |
+| ProjectColorsTests/testTwoChangeTheThirdDoesNotAndUndoGivesBackEveryByte, ProjectWidgetListTests/testADeletedProjectsWidgetIsNoScriptToChooseAndASavedShortcutGoesOn, testScriptsOfOneTitleAreToldApartByTheirProjects | the tests': /var in one path and /private/var in the other (cause D) | T-10582, the patch |
+| TestReportTests, all 41 | the test's: its own helper took /private off a folder that was there and not off a file not written yet, so its planted files went to the wrong place and every check after it missed them (cause D again). All 41 fail first at that one line, and 11 of them at later lines too | T-10582, the patch |
+| ShowcaseFrontTests/testOrder | the test's, by reading: it lets two frames overlap by half a point, and on this screen, which rounds to half points, the title passes that by 0.053 of a point | T-10582, the patch |
+
+</div>
+
+
+Three more failed once and passed on the second try, and are counted as passed:
+BuilderPreviewTests/testAWholeRunCallsEachDataFunctionLiveThenDrawsAndMeasuresItsTimeAndMemory (the memory measured grew by
+2.6 MB where the function held 6; it depends on what the tests before it gave back),
+ProjectLastRunsTests/testTheRowDrawsTheBadgeAtItsDrawingsCornerOnlyWithAnImport (the row's picture differed outside the
+badge's corner, 367 points against 286) and TreeBackgroundTests/testTheHaloOfTheCornerClockIsTheFade (four points round the
+clock a shade off, by 4 of 255).
+
+Of the suites in the 12-21 table below, BridgeTests, ConsoleModelsTests, OutsideProjectRunPathsTests, PremadeSnapshotTests,
+EditorToolingTests, GalleryGetRunTests, WidgetFolderAppNamesTests and WidgetIDTests had no failure, 3 of DrawRecordTests' 4
+skip with their reason and the other passed, and AIPreviewSandboxTests has only the one of the week. RunLogRecorderTests' 74 all passed.
+ExtensionRuntimeTests' look for the app's own binary passes on the phone with `fileExists`.
+
+**12-21, whole:**
 
 `python3 tools/xc_device.py ask T-10582 PyWidgetTests` on the company iPhone SE, branch personal/b3 at ae60cf311c, 8:57 AM to
 9:21 AM ET: **5,449 run, 5,375 passed, 24 failed, 49 skipped** (the first survey: 5,437 run, 518 failed, 11 skipped). The
@@ -255,7 +317,7 @@ the source asset catalog) skips on a phone with its reason. The 49 skips are tho
 The 24, by cause:
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 4: 2b. Unit suite, second run (T-10582, Idris, 12-21), scrolls sideways" style="--tw:1124px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 6: 2b. Unit suite, second run (T-10582, Idris, 12-21; brought up to date 12-29), scrolls sideways" style="--tw:1124px" markdown="1">
 
 | Cause | Tests | What it is | Where it goes |
 | --- | --- | --- | --- |
@@ -717,7 +779,9 @@ BuilderComponentsUITests failed on T-12003's fault on 12-22.
 - T-10581 (fix, P1): Let the AI preview write its project copy on phones (E). 12-22, and 12-23 in its own run: still
   failing, 8 unit tests.
 - T-10582 (tests, P2): Make the unit suite read true on a phone (B, C, D, H, and reading the 13). 12-22: 10 failures left, 8
-  of them T-10581's; the other two tests have passed on the phone since.
+  of them T-10581's; the other two tests have passed on the phone since. 12-29: 593 of 609 classes ran, in two runs; the
+  lines for what is not the tests' own are T-14657, T-14662, T-14668, T-14670 and T-14671. Left: seven changed test files to
+  run and what the two runs did not reach (section 2b).
 - **T-12477 (test, P2; filed 12-23): Let phone tests read the widgets' shared folder.** Its design is section 5. The
   Investors said yes on 12-23, 5:42 PM ET (an Investor #631). Tried on 12-25: Xcode doesn't join the group to the test
   runner's App ID, so it waits for that step in the account (section 5). Until then, no test that puts a widget's files

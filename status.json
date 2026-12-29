@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T17:36:13.272047+00:00",
+ "at": "2026-12-29T17:39:15.710562+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -44,22 +44,21 @@
    "task": "[ops] Deep clean of three drives",
    "model": "opus",
    "started": "2026-12-29T17:04:11.325Z",
-   "seconds": 1921,
+   "seconds": 2104,
    "finished": null,
    "effort": "high"
-  },
+  }
+ ],
+ "who": "Odalys",
+ "recent": [
   {
    "name": "ines",
    "task": "[plan] Mend the accounts plan T-14638",
    "model": "opus",
    "started": "2026-12-29T17:12:44.398Z",
-   "seconds": 1408,
-   "finished": null,
-   "effort": "high"
-  }
- ],
- "who": "Odalys, Ines",
- "recent": [
+   "seconds": null,
+   "finished": "2026-12-29T17:36:30.627000+00:00"
+  },
   {
    "name": "maren",
    "task": "[review] T-14638 accounts plan",
@@ -118,7 +117,7 @@
    "of": 3,
    "read_at": "2026-12-29T12:15:21.711363-05:00"
   },
-  "read_at": "2026-12-29T17:36:00+00:00",
+  "read_at": "2026-12-29T17:39:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -250,7 +249,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T12:36:00-05:00",
+  "at": "2026-12-29T12:39:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -272,15 +271,6 @@
    "task": "[ops] Deep clean of three drives",
    "model": "opus",
    "since": "2026-12-29T17:04:11.325Z",
-   "next": [],
-   "effort": "high"
-  },
-  {
-   "name": "Ines",
-   "state": "running",
-   "task": "[plan] Mend the accounts plan T-14638",
-   "model": "opus",
-   "since": "2026-12-29T17:12:44.398Z",
    "next": [],
    "effort": "high"
   },
@@ -309,6 +299,14 @@
    "next": []
   },
   {
+   "name": "Ines",
+   "state": "next",
+   "task": "Ines, P2, from T-0457 (old questions item 14): one...",
+   "model": null,
+   "since": null,
+   "next": []
+  },
+  {
    "name": "Maren",
    "state": "next",
    "task": "Maren, P3, beside the iOS slot, after T-7149's steps L1...",
@@ -327,16 +325,6 @@
     "e": "high",
     "at": "2026-12-29T17:04:11.325Z",
     "o": "i"
-   },
-   {
-    "w": "Ines",
-    "k": "plan",
-    "t": "Plan user accounts and the Investors' admin role",
-    "m": "opus",
-    "e": "high",
-    "at": "2026-12-29T17:12:44.398Z",
-    "o": "c",
-    "task": "T-14638"
    }
   ],
   "src": "plan",
@@ -475,7 +463,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T17:35:36Z",
+  "at": "2026-12-29T17:38:47Z",
   "s": {
    "T-11892": [
     "mergetest",
@@ -485,7 +473,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798563456800
+    1798563467344
    ],
    "T-14570": [
     "testing",
@@ -514,7 +502,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T17:35:36Z",
+  "at": "2026-12-29T17:38:47Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -532,7 +520,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5108
+    "parked": 5111
    },
    "cur": [],
    "ld": [
@@ -542,27 +530,27 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T17:35:03Z",
-    "ld": 6.07,
+    "at": "2026-12-29T17:38:49Z",
+    "ld": 5.05,
     "c": 8,
     "sb": 0,
     "dk": [
-     20.4,
+     20.6,
      228.3
     ],
     "ss": [
-     60.3,
+     63.2,
      953.7
     ],
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T17:32:50Z",
-    "ld": 16.44,
+    "at": "2026-12-29T17:36:30Z",
+    "ld": 8.82,
     "c": 12,
     "sb": 2,
     "dk": [
-     276.9,
+     276.7,
      926.4
     ],
     "sn": [
@@ -598,15 +586,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T17:36:13+00:00"
+   "at": "2026-12-29T17:39:15+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T17:35:36+00:00"
+   "at": "2026-12-29T17:39:15+00:00"
   }
  },
  "fw": {
-  "at": 1798565643,
+  "at": 1798565903,
   "s": [
    [
     "main",
@@ -673,15 +661,6 @@
    ],
    [
     "main",
-    "T-14206/Pernille",
-    "review",
-    1798508501,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
     "T-14492/Idris",
     "held",
     1798518634,
@@ -694,33 +673,6 @@
     "T-14499/Maren",
     "building",
     1798511812,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-12045/Idris",
-    "review",
-    1798514286,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-14492/Pernille",
-    "review",
-    1798518263,
-    [],
-    0,
-    0
-   ],
-   [
-    "main",
-    "T-13225/Idris",
-    "review",
-    1798519909,
     [],
     0,
     0
@@ -887,7 +839,7 @@
   ],
   "mh": [
    1,
-   1798564837,
+   1798565860,
    0
   ],
   "pr": 1,
@@ -1111,12 +1063,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   840,
+   844,
    1
   ]
  },
  "ck": {
-  "at": 1798565736,
+  "at": 1798565927,
   "n": 5,
   "j": [
    [
@@ -1133,12 +1085,12 @@
    ],
    [
     "T-14609",
-    0,
-    null,
-    1798565599
+    2,
+    2,
+    1798565790
    ]
   ],
-  "wn": 1
+  "wn": 0
  },
  "operators": [
   {
@@ -1222,13 +1174,13 @@
   "task_next"
  ],
  "agents_now": {
-  "main": 2,
+  "main": 1,
   "lanes": 6,
-  "total": 8,
-  "at": "12:36 PM",
+  "total": 7,
+  "at": "12:39 PM",
   "why": "",
-  "at_iso": "2026-12-29T17:36:00+00:00",
+  "at_iso": "2026-12-29T17:39:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>8</b> agents running now</p><p class=\"an-sub\">Main session 2, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:36 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 12:39 PM ET</p></section>"
  }
 }

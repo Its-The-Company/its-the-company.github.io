@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T14:56:52.891352+00:00",
+ "at": "2026-12-29T14:59:56.106352+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 22919,
+   "seconds": 23102,
    "finished": null,
    "effort": "high"
   }
@@ -123,7 +123,7 @@
    "of": 3,
    "read_at": "2026-12-29T08:31:12.950827-05:00"
   },
-  "read_at": "2026-12-29T14:56:00+00:00",
+  "read_at": "2026-12-29T14:59:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -243,7 +243,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T09:56:00-05:00",
+  "at": "2026-12-29T09:59:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -478,7 +478,7 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T14:56:52Z",
+  "at": "2026-12-29T14:59:38Z",
   "s": {
    "T-9934": [
     "mergetest",
@@ -488,12 +488,17 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798554772891
+    1798554818153
    ],
    "T-10582": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-8655": [
+    "testq",
+    "1st for a Simulator",
+    1798556378153
    ],
    "T-12839": [
     "merged",
@@ -518,6 +523,7 @@
    "T-9934": "Give Builder saved values richer actions",
    "T-14499": "Show tables and pictures in Chat",
    "T-10582": "Make the unit suite read true on a phone",
+   "T-8655": "Choose a widget's place in Edit Widget",
    "T-12839": "Phone check looks at its own widget only",
    "T-13638": "Switch on testing waiting app changes in groups",
    "T-13894": "Make every widget possible in the Builder"
@@ -526,6 +532,7 @@
    "T-9934": "Idris",
    "T-14499": "Odalys",
    "T-10582": "Idris",
+   "T-8655": "Idris",
    "T-12839": "Idris",
    "T-13638": "Pernille",
    "T-13894": "Idris",
@@ -544,7 +551,7 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T14:56:52Z",
+  "at": "2026-12-29T14:59:38Z",
   "mq": {
    "n": {
     "checking": 0,
@@ -562,7 +569,7 @@
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5047
+    "parked": 5050
    },
    "cur": [],
    "ld": [
@@ -572,12 +579,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T14:56:25Z",
-    "ld": 1.45,
+    "at": "2026-12-29T14:58:51Z",
+    "ld": 1.34,
     "c": 8,
     "sb": 0,
     "dk": [
-     12.1,
+     11.6,
      228.3
     ],
     "ss": [
@@ -587,15 +594,16 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T14:52:37Z",
-    "ld": 14.59,
+    "at": "2026-12-29T14:58:27Z",
+    "ld": 16.2,
     "c": 12,
-    "sb": 2,
+    "sb": 3,
     "dk": [
-     279.2,
+     278.9,
      926.4
     ],
     "sn": [
+     "itsthecompany-runner",
      "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
@@ -628,15 +636,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T14:56:52+00:00"
+   "at": "2026-12-29T14:59:56+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T14:56:52+00:00"
+   "at": "2026-12-29T14:59:56+00:00"
   }
  },
  "fw": {
-  "at": 1798556158,
+  "at": 1798556281,
   "s": [
    [
     "main",
@@ -871,8 +879,8 @@
    [
     "main",
     "T-14639/Maren",
-    "building",
-    1798553155,
+    "merging",
+    1798556185,
     [],
     0,
     0
@@ -968,7 +976,7 @@
   ],
   "mh": [
    1,
-   1798555881,
+   1798556185,
    0
   ],
   "pr": 1,
@@ -1147,12 +1155,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   682,
+   684,
    1
   ]
  },
  "ck": {
-  "at": 1798556212,
+  "at": 1798556378,
   "n": 5,
   "j": [
    [
@@ -1192,8 +1200,8 @@
    "sr": 1,
    "m": "opus",
    "e": "high",
-   "t": "Inbox \u2013 Evan's 9:56 AM Message on GitHub",
-   "at": "2026-12-29T09:56:57-05:00"
+   "t": "Work session \u2013 1 task",
+   "at": "2026-12-29T09:58:17-05:00"
   },
   {
    "w": "Operator",
@@ -1242,28 +1250,16 @@
   }
  ],
  "reply": {
-  "sent": "2026-12-29T14:47:34Z",
-  "seconds": 110.0
+  "sent": "2026-12-29T14:56:43Z",
+  "seconds": 93.0
  },
- "inbox": [
-  {
-   "id": "c8189564975",
-   "state": "received",
-   "position": 1,
-   "tasks": {
-    "open": 0,
-    "done": 0
-   },
-   "title": "Can the Build 26 checks be done on..."
-  }
- ],
+ "inbox": [],
  "trimmed": [
   "lane_next",
   "queue_text",
   "recent",
   "task_done",
   "fin_short",
-  "inbox_title",
   "task_title",
   "done_text",
   "task_open",
@@ -1275,10 +1271,10 @@
   "main": 1,
   "lanes": 6,
   "total": 7,
-  "at": "9:56 AM",
+  "at": "9:59 AM",
   "why": "",
-  "at_iso": "2026-12-29T14:56:00+00:00",
+  "at_iso": "2026-12-29T14:59:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:56 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>7</b> agents running now</p><p class=\"an-sub\">Main session 1, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 6 sessions \u00b7 as of 9:59 AM ET</p></section>"
  }
 }

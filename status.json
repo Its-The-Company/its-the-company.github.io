@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T09:42:30.640720+00:00",
+ "at": "2026-12-29T09:46:08.404844+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 28134,
+   "seconds": 28352,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[test] T-13214 one sitting of the owed looks",
    "model": "opus",
    "started": "2026-12-29T07:32:53.337Z",
-   "seconds": 7777,
+   "seconds": 7995,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[research] T-14545 round two, batch 2",
    "model": "opus",
    "started": "2026-12-29T07:38:36.782Z",
-   "seconds": 7433,
+   "seconds": 7651,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[release] T-12839 phone check, first Release build",
    "model": "opus",
    "started": "2026-12-29T08:34:53.306Z",
-   "seconds": 4057,
+   "seconds": 4275,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[build] T-14346 shorter Edit with AI instructions",
    "model": "opus",
    "started": "2026-12-29T09:11:42.602Z",
-   "seconds": 1848,
+   "seconds": 2065,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[tools] T-11916 four small runner mends",
    "model": "opus",
    "started": "2026-12-29T09:25:02.720Z",
-   "seconds": 1047,
+   "seconds": 1265,
    "finished": null,
    "effort": "high"
   }
@@ -122,7 +122,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 704,
+  "runnable_count": 703,
   "blocked_count": 21
  },
  "meter": {
@@ -168,7 +168,7 @@
    "of": 3,
    "read_at": "2026-12-29T04:21:14.569686-05:00"
   },
-  "read_at": "2026-12-29T09:43:00+00:00",
+  "read_at": "2026-12-29T09:46:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -264,7 +264,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T04:43:00-05:00",
+  "at": "2026-12-29T04:46:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -462,6 +462,11 @@
   ],
   "done": [
    {
+    "w": "Maren+operator",
+    "t": "The Investors now have the old and new wording for our public site side by side, and nothing...",
+    "at": "2026-12-29T04:44:00-05:00"
+   },
+   {
     "w": "Operator",
     "t": "When you open a widget made only of layers, your own phone writes its code from the design, and...",
     "at": "2026-12-29T04:36:00-05:00"
@@ -470,22 +475,21 @@
     "w": "Operator",
     "t": "Every test file that was red or not run in it has passed since...",
     "at": "2026-12-29T03:37:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "Every test file that was red or not run in it has passed since...",
-    "at": "2026-12-29T03:37:00-05:00"
    }
   ],
   "count": {
-   "next": 704,
+   "next": 703,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 31,
+   "n": 32,
    "rows": [
+    [
+     "T-13713",
+     "Take the AI-run text off our..."
+    ],
     [
      "T-14327",
      "Write a layers widget's code..."
@@ -505,10 +509,6 @@
     [
      "T-9996",
      "Run several steps in one tap..."
-    ],
-    [
-     "T-14553",
-     "Mark only tasks with app..."
     ]
    ]
   }
@@ -552,32 +552,32 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T09:42:30Z",
+  "at": "2026-12-29T09:46:08Z",
   "s": {
    "T-13638": [
     "mergeq",
     "1st to merge",
-    1798535910640
-   ],
-   "T-13713": [
-    "mergeq",
-    "2nd to merge",
-    1798537350640
+    1798535888404
    ],
    "T-11892": [
     "mergetest",
     "iPhone tests on the MacBook",
     null
    ],
-   "T-14499": [
-    "merging",
-    "Mac tests at the main gate",
-    1798532070640
-   ],
    "T-14570": [
     "testing",
     "Mac Mini \u00b7 test",
     null
+   ],
+   "T-12731": [
+    "testq",
+    "1st for a Simulator",
+    1798537388404
+   ],
+   "T-13563": [
+    "testq",
+    "2nd for a Simulator",
+    1798537508404
    ],
    "T-13894": [
     "merged",
@@ -588,19 +588,20 @@
   },
   "nm": {
    "T-13638": "Switch on testing waiting app changes in groups",
-   "T-13713": "Take the AI-run text off our public site",
    "T-11892": "Add the New formula sheet to the Builder",
-   "T-14499": "Show tables and pictures in Chat",
    "T-14570": "Send Build 26 to internal TestFlight",
+   "T-12731": "Make Dice really tumble on the Home Screen",
+   "T-13563": "Change size and moment with one tap",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
    "T-13638": "Pernille",
-   "T-13713": "Maren",
    "T-11892": "Idris",
-   "T-14499": "Odalys",
    "T-14570": "Idris",
+   "T-12731": "Idris",
+   "T-13563": "Idris",
    "T-13894": "Idris",
+   "T-13713": "Maren",
    "T-14327": "Pernille",
    "T-12115": "Odalys",
    "T-9960": "Idris",
@@ -611,16 +612,15 @@
    "T-13344": "Odalys",
    "T-13672": "Ines",
    "T-14484": "Maren",
-   "T-14036": "Idris",
-   "T-14460": "Idris"
+   "T-14036": "Idris"
   }
  },
  "ln": {
-  "at": "2026-12-29T09:42:30Z",
+  "at": "2026-12-29T09:46:08Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 2,
+    "inline": 1,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
@@ -629,12 +629,12 @@
    },
    "m": {
     "checking": null,
-    "inline": 12,
+    "inline": 28,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4732
+    "parked": 4736
    },
    "cur": [],
    "ld": [
@@ -644,8 +644,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T09:42:02Z",
-    "ld": 3.55,
+    "at": "2026-12-29T09:46:29Z",
+    "ld": 3.69,
     "c": 8,
     "sb": 1,
     "dk": [
@@ -653,7 +653,7 @@
      228.3
     ],
     "ss": [
-     39.7,
+     39.2,
      953.7
     ],
     "sn": [
@@ -661,16 +661,16 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T09:39:44Z",
-    "ld": 34.89,
+    "at": "2026-12-29T09:45:57Z",
+    "ld": 28.57,
     "c": 12,
     "sb": 2,
     "dk": [
-     271.0,
+     270.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner",
+     "itsthecompany-runner-2",
      "itsthecompany-runner-4"
     ]
    }
@@ -702,15 +702,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T09:42:30+00:00"
+   "at": "2026-12-29T09:46:08+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T09:42:30+00:00"
+   "at": "2026-12-29T09:46:08+00:00"
   }
  },
  "fw": {
-  "at": 1798537256,
+  "at": 1798537542,
   "s": [
    [
     "main",
@@ -870,7 +870,15 @@
     "T-13214/Maren",
     "building",
     1798529301,
-    [],
+    [
+     [
+      "T-13112",
+      1,
+      1798529301,
+      1,
+      0
+     ]
+    ],
     0,
     1
    ],
@@ -913,15 +921,6 @@
    [
     "a",
     "T-14561/Operator",
-    "building",
-    0,
-    [],
-    0,
-    0
-   ],
-   [
-    "a",
-    "T-13713/Maren",
     "building",
     0,
     [],
@@ -1096,17 +1095,22 @@
     "T-14327",
     1798536962,
     0
+   ],
+   [
+    "T-13713",
+    1798537470,
+    0
    ]
   ],
   "x": [
    "held",
    "T-12045/Pernille",
-   367,
+   372,
    1
   ]
  },
  "ck": {
-  "at": 1798537350,
+  "at": 1798537568,
   "n": 5,
   "j": [
    [
@@ -1116,19 +1120,19 @@
     1798536020
    ],
    [
-    "T-13214",
-    2,
-    0,
-    1798536942
-   ],
-   [
     "T-14477",
     2,
     1,
     1798537184
+   ],
+   [
+    "T-14329",
+    0,
+    null,
+    1798537567
    ]
   ],
-  "wn": 0
+  "wn": 1
  },
  "operators": [
   {
@@ -1208,10 +1212,10 @@
   "main": 6,
   "lanes": 5,
   "total": 11,
-  "at": "4:43 AM",
+  "at": "4:46 AM",
   "why": "",
-  "at_iso": "2026-12-29T09:43:00+00:00",
+  "at_iso": "2026-12-29T09:46:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:43 AM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>11</b> agents running now</p><p class=\"an-sub\">Main session 6, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 4:46 AM ET</p></section>"
  }
 }

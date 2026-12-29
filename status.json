@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T18:04:33.580064+00:00",
+ "at": "2026-12-29T18:07:41.202481+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -69,7 +69,7 @@
  "queue": {
   "runnable": [],
   "blocked": [],
-  "runnable_count": 730,
+  "runnable_count": 729,
   "blocked_count": 21
  },
  "meter": {
@@ -115,7 +115,7 @@
    "of": 3,
    "read_at": "2026-12-29T13:02:19.515250-05:00"
   },
-  "read_at": "2026-12-29T18:04:00+00:00",
+  "read_at": "2026-12-29T18:07:00+00:00",
   "running": [
    {
     "lane": "a",
@@ -235,7 +235,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-29T13:04:00-05:00",
+  "at": "2026-12-29T13:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -369,6 +369,11 @@
   "done": [
    {
     "w": "Odalys",
+    "t": "Four checks failed on the MacBook; one cause is proven and three are likely, and the tests now...",
+    "at": "2026-12-29T13:06:00-05:00"
+   },
+   {
+    "w": "Odalys",
     "t": "A nightly test failed because our stand-in for the system's process list was slow to answer...",
     "at": "2026-12-29T12:16:00-05:00"
    },
@@ -376,22 +381,21 @@
     "w": "Idris",
     "t": "What you type for a layer or a Control in the Builder is kept when its row closes, and the pages...",
     "at": "2026-12-29T10:47:00-05:00"
-   },
-   {
-    "w": "Pernille+odalys",
-    "t": "App changes that wait for a test place are now tested two at a time, and if the pair fails only...",
-    "at": "2026-12-29T10:37:00-05:00"
    }
   ],
   "count": {
-   "next": 730,
+   "next": 729,
    "wait": 0,
    "blocked": 21,
    "you": 13
   },
   "fin": {
-   "n": 1,
+   "n": 2,
    "rows": [
+    [
+     "T-14312",
+     "Fix a MacBook test job that..."
+    ],
     [
      "T-14561",
      "Fix a MacBook test job that..."
@@ -438,13 +442,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T18:04:33Z",
+  "at": "2026-12-29T18:07:21Z",
   "s": {
-   "T-14312": [
-    "mergeq",
-    "1st to merge",
-    1798567413580
-   ],
    "T-14477": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -453,7 +452,7 @@
    "T-14499": [
     "merging",
     "Mac tests at the main gate",
-    1798563453580
+    1798563441418
    ],
    "T-13894": [
     "merged",
@@ -463,39 +462,38 @@
    ]
   },
   "nm": {
-   "T-14312": "Fix a MacBook test job that failed",
    "T-14477": "Fill in a widget that someone sent you",
    "T-14499": "Show tables and pictures in Chat",
    "T-13894": "Make every widget possible in the Builder"
   },
   "wk": {
-   "T-14312": "Operator",
    "T-14477": "Idris",
    "T-14499": "Odalys",
    "T-13894": "Idris",
+   "T-14312": "Operator",
    "T-14561": "Operator"
   }
  },
  "ln": {
-  "at": "2026-12-29T18:04:33Z",
+  "at": "2026-12-29T18:07:21Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 8
+    "parked": 9
    },
    "m": {
     "checking": null,
-    "inline": 1,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 5137
+    "parked": 5043
    },
    "cur": [],
    "ld": [
@@ -505,12 +503,12 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T18:04:30Z",
-    "ld": 4.4,
+    "at": "2026-12-29T18:07:23Z",
+    "ld": 3.14,
     "c": 8,
     "sb": 0,
     "dk": [
-     26.7,
+     26.6,
      228.3
     ],
     "ss": [
@@ -520,17 +518,17 @@
     "sn": []
    },
    "macbook": {
-    "at": "2026-12-29T18:02:21Z",
-    "ld": 13.8,
+    "at": "2026-12-29T18:05:25Z",
+    "ld": 19.94,
     "c": 12,
     "sb": 2,
     "dk": [
-     279.8,
+     279.2,
      926.4
     ],
     "sn": [
-     "itsthecompany-runner-2",
-     "itsthecompany-runner-3"
+     "itsthecompany-runner",
+     "itsthecompany-runner-2"
     ]
    }
   }
@@ -561,15 +559,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T18:04:33+00:00"
+   "at": "2026-12-29T18:07:41+00:00"
   },
   "bl": {
    "n": 21,
-   "at": "2026-12-29T18:04:26+00:00"
+   "at": "2026-12-29T18:07:41+00:00"
   }
  },
  "fw": {
-  "at": 1798567417,
+  "at": 1798567538,
   "s": [
    [
     "main",
@@ -1029,12 +1027,12 @@
   "x": [
    "held",
    "T-12045/Pernille",
-   870,
+   872,
    1
   ]
  },
  "ck": {
-  "at": 1798567473,
+  "at": 1798567641,
   "n": 5,
   "j": [
    [
@@ -1048,6 +1046,12 @@
     2,
     0,
     1798567341
+   ],
+   [
+    "T-11892",
+    2,
+    2,
+    1798567525
    ]
   ],
   "wn": 0
@@ -1128,10 +1132,10 @@
   "main": 0,
   "lanes": 5,
   "total": 5,
-  "at": "1:04 PM",
+  "at": "1:07 PM",
   "why": "",
-  "at_iso": "2026-12-29T18:04:00+00:00",
+  "at_iso": "2026-12-29T18:07:00+00:00",
   "started": "11:54 AM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>5</b> agents running now</p><p class=\"an-sub\">Main session 0, started 11:54 AM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 5 sessions \u00b7 as of 1:07 PM ET</p></section>"
  }
 }

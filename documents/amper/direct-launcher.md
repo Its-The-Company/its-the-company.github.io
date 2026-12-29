@@ -2,7 +2,7 @@
 layout: "default"
 title: "Launcher widgets that open apps directly (T-9956)"
 section: "documents"
-description: "Apple&#x27;s example is non-optional. Making a configurable widget says &quot;If your widget includes nonoptional parameters, you must supply a default value&quot;, but no default SystemShortcut can be made. So PyWidget should declare\u2026"
+description: "Since then a phone has answered (T-9960, 2026-12-28 and 29). The answers are in &quot;To confirm on the iPhone&quot;, below. Where the text of December 15 says unseen, untested or inferred, that section is the newer word."
 ---
 <div class="crumbs" role="navigation" aria-label="Back"><a class="back" href="{{ '/documents/amper/research/' | relative_url }}">← Research</a><a href="{{ '/documents/amper/direct-launcher.html' | relative_url }}" rel="bookmark">Permanent link</a></div>
 <div class="page-head"><div class="kicker"><span class="kind grey">Research</span><span>Day 55 · Tue Dec 15</span><span><code>pywidget/docs/research/direct-launcher.md</code></span></div><h1>Launcher widgets that open apps directly (T-9956)</h1><div class="byline"><img class="avatar" src="{{ '/assets/portraits/wrenna.svg' | relative_url }}" alt="Wrenna" title="Wrenna"><span>By <a href="{{ '/cast/wrenna.html' | relative_url }}">Wrenna</a>, Market and product researcher</span></div></div>
@@ -18,6 +18,9 @@ support for "launcher widgets that dynamically update, including those whose app
 without Edit Widget "would be preferred". This follows my T-9952 finding ([`home-screen-limits.md`](home-screen-limits.html), "One correction
 first", commit 17f1ea95f8). Research only. Nothing here is built, and nothing was run on a phone. The Investors' card
 is [`direct-launcher-card.md`](direct-launcher-card.html) beside this file.
+
+**Since then a phone has answered (T-9960, 2026-12-28 and 29).** The answers are in "To confirm on the iPhone", below.
+Where the text of December 15 says unseen, untested or inferred, that section is the newer word.
 
 How each fact is marked:
 
@@ -370,6 +373,51 @@ reviewed by someone other than its author before TestFlight (Commandment 13).
 Steps 1 to 3 are the minimum for a working direct launcher. Steps 4 and 5 make it easy to connect and to start from.
 Step 6 can wait. Steps 1 to 5 and 7 add up to **at least 7 working days** (four M, one L, one S), about 7 to 13 if the
 L step takes no more than four days; there is no firm upper bound, since every size is a guess.
+
+## To confirm on the iPhone
+
+Maren, 2026-12-29, from Idris's test (T-9960). The ten numbers are those of "To confirm on the iPhone" in
+[direct.md](direct.html). The page for the Investors is `documents/app/launcher-phone-test.md`.
+
+- **PHONE**: seen on the company's iPhone SE, iOS 27.3, on December 28 and 29, with a test driving it.
+- **SIM**: seen only on the iPhone 18 Pro Simulator, iOS 27.2. That is not a phone answer.
+- **Not tested**: nobody has looked.
+
+
+<div class="tbl" role="region" tabindex="0" aria-label="Table 3: To confirm on the iPhone, scrolls sideways" data-n="1" style="--tw:608px" markdown="1">
+
+| # | Asked | Answer |
+|---|---|---|
+| 1 | The list and the tap | **PHONE.** "Choose" opens Apple's Shortcuts sheet, not a list of apps. "Open App…" there leads to a list "App" with a search field, and one tap on an app returns to the card, with no Done. Its first screen, Amper to FaceTime, had every Apple app we expected; the rest was not compared. On Medium six buttons held three apps between them, and each opened the right one, with no question. In two taps looked at frame by frame, no Amper, Shortcuts or banner showed; the app began to open after about 0.3 and 0.5 s and filled the screen in 0.7 to 0.9 s. A tap about 4 points outside button 1's box opened button 1's app too |
+| 2 | The title | **PHONE.** A widget can read it: the app's name alone, "Calculator", not "Open Calculator". The subtitle is empty |
+| 3 | A picture in what iOS hands over | **PHONE**, for three apps: none. A shortcut's or an action's: **not tested** |
+| 4 | The rows | **PHONE.** Small 4, Medium 8, Large 16, and none past the size's count. About four show at once on this small phone. The chosen design can set how many show, at once and on the same card. An empty row reads "Choose". The list form has rows without names, and a picked one gets a handle to drag it. Whether a pick on a hidden row is kept: **not tested** |
+| 5 | Keeping picks | **Open.** PHONE: closing the card keeps them. PHONE: after an app update, with Amper not opened since, a placed widget still drew the old build's words with its setting kept, but iOS had not taken up the new version yet, so this doesn't show that a pick survives. With Amper opened after the update, a change of size or design, and a deleted app: **not tested** |
+| 6 | Small and the Lock Screen | **PHONE** for Small: two buttons each opened their own app, and a third ran an action. The Lock Screen and a locked iPhone: **not tested**, that needs a person with the phone in hand |
+| 7 | Tinted and clear | **PHONE**, light look only, one wallpaper. The 18% tile with a white letter or symbol reads in both: keep the level. A small desaturated picture reads as shades of the tint. An icon on a clear background reads as a white shape with its holes. A full tile, or a picture marked accented, turns into a solid white square. A picture left in full color keeps its colors and stands out. A real photo's fine detail: **not tested** |
+| 8 | Shortcuts and actions | **PHONE.** The list offers them. "Show Code Scanner" worked from Small with no question. Clock's "Set Timer", which asks, brings Apple's own dial down over the Home Screen and opens no app. A person's own shortcut that asks: **not tested** |
+| 9 | Small before iOS 27 | **Not tested**, this phone has iOS 27 |
+| 10 | An empty button | The page for that number: **not tested**. PHONE: a tap on an empty place of a Small opened Amper, on Projects, while the picked buttons beside it opened their own apps. The Lock Screen: **not tested** |
+
+</div>
+
+
+**The card can break during picking.** PHONE. Apple's list closed by itself, the card read "Unable to Load", and the picks
+made since the card was opened were lost; picks from an earlier closing stayed. It happened in 7 of the 18 card sessions in
+which Apple's list was opened, and in none of the 10 in which it was not. All were with the test driving, so it may be the
+test's own doing. In four of the seven the search's keyboard was up, in three it was not. The cause is not known, and nobody
+has tried it by hand. SIM: not seen in three tests.
+
+**Two more, for whoever builds it.**
+
+- SIM: iOS lists a new build's widgets in its gallery only after the app has been opened once.
+- One widget kind can have the iOS 27 buttons on iOS 27 and the old settings before it, when the widget's own `body` returns
+  one of two configurations with `if #available(iOS 27.0, *)`. That passes the type check for iOS 18 and up, and has not
+  been run. So "The new widget kind is required", in (1), is no longer certain.
+
+**Of step 0 in (6), still open:** a direct `Link`, `widgetURL` and `OpenURLIntent` to another app, everything on iOS 18, a
+button left undrawn for a day, and `currentConfigurations()` read from the app. The findings say nothing about them, so
+(4) stands as written.
 
 ## Certain, unread, guessed
 

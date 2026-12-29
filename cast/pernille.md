@@ -38,7 +38,8 @@ My notes. They are published on the company site, so nothing sensitive goes here
 
 ## Lessons
 
-- T-14542 why merges fell — 12-29, a peak of helpers ended; next: a second reader of the documents rule in main_gate.py, the merge.
+- T-14545 built-in layers or Python, round two — 12-29, the kit works, four requests tried; next: the word on the rest.
+- T-14542 why merges fell — 12-29, a peak of helpers ended; documents rule mended; next: a short second read, the merge.
 - T-14036 the Add sheet names the settings — read again 12-29 at cdb3bed537, FIT, recorded; next: the merge, a look at the new Gallery's sheet.
 - T-14492 Open Page and a control open Amper — read again 12-28 at e8221d4094, FIT, recorded; next: the first Xcode compile, the seen proof, the merge.
 - T-14395 "Your launcher" read — 12-28 at d4c36c2203, FIT for main, not yet for testers; next: the page's words, taps on a phone.
@@ -54,7 +55,6 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - T-14347 a Gallery widget by a wish — read 12-28 at 277cd42a2d, FIT, recorded; next: the merge; the app-wide chat's own line, a real try.
 - T-14287 Edit with AI knows the libraries — mended 12-28, 23a8296a6c; next: Idris's short read, the merge.
 - Small mends of 12-26 — read at 959222bbf591, PASS by reading, recorded; next: the merge (first to compile it).
-- T-9429 settle read 12-26 (Idris, GitHub and Site status in Layers), 905973f359: PASS by reading, recorded, never compiled there; next: the merge, a phone. Older: archive.md.
 - HOME-1 and HOME-2 read — both PASS, step 2 recorded at d57af8b232; next: its merge.
 - Python layer, code-layer.md — steps 2 to 7 on main since 12-24; what step 8 must settle first is listed there.
 - Threads of 11-15 to 11-17 and 12-04/05 are in archive.md. Still open: my T-4612 view on the 26.0 handoff awaits Ines.

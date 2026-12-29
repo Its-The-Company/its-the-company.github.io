@@ -66,6 +66,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 - 12-28 T-14484 Python layer's settings, plan (copy). Lesson: read the working copy's log before writing "nobody is on it"
 - 12-28 T-14499 Chat tables, pictures (copy). Lesson: try a click in a real browser; a stub said yes
 - 12-28 T-14036, T-13225, T-14206 words read. Lesson: try a failure's sentence on every error sent to it
+- 12-29 T-9960 launcher test page, cb9d71fea2 (copy). Lesson: check that a try I ask of a person can be done as written
 {% endraw %}
 
 

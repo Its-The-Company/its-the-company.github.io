@@ -16,10 +16,10 @@ A task that owes only a look, a picture or one short run goes here, so that one 
 sitting takes every row of that machine, in this order, and strikes a row out in the commit that ticks or notes its
 task. A session that finishes everything except a look adds its row here before it ends.
 
-## Mac mini, iPhone 17e, sitting 1 (right after T-13565's iPad run)
+## MacBook, iPhone 18 Pro, sitting 1 (being taken since 2:35 AM 12-29 by Maren; it waited for a 17e on the full Mac mini)
 
 
-<div class="tbl" role="region" tabindex="0" aria-label="Table 1: Mac mini, iPhone 17e, sitting 1 (right after T-13565&#x27;s iPad run), scrolls sideways" style="--tw:404px" markdown="1">
+<div class="tbl" role="region" tabindex="0" aria-label="Table 1: MacBook, iPhone 18 Pro, sitting 1 (being taken since 2:35 AM 12-29 by Maren; it…, scrolls sideways" style="--tw:404px" markdown="1">
 
 | Task | What to look at |
 |---|---|

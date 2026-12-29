@@ -44,6 +44,7 @@ My notes. They are published on the company site, so nothing sensitive goes here
 ## Lessons
 (Older ones, T-9503 to T-12379: archive.md.)
 - Switches: run the suites with it ON too; who else reads it; never commit on a branch mid-merge
+- Held files: split waits by the holder's state first; a "still held" test can pass for another cause
 - T-13060 review 12-27: my own chance test was green with the old fault planted too: plant it before counting a 0. And write "the old code fails" only of the runs I made on it.
 - T-13344 12-26: run a new check over the real night's saved comments: a stub misses the stamps and updates real replies carry.
 - T-10011 review 12-26: before naming a stand-in ("a premade with no design: github"), look at main too, not only the branch: T-9429 gave GitHub its design there 18 s after the mend I had asked for. Read a mend against the merge, not the head alone.

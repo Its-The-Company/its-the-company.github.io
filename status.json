@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "at": "2026-12-29T03:03:35.087696+00:00",
+ "at": "2026-12-29T03:07:10.567976+00:00",
  "session": {
   "active": true,
   "kind": "coord",
@@ -34,7 +34,7 @@
    "task": "[test] T-9960 launcher taps on iPhone",
    "model": "opus",
    "started": "2026-12-28T22:19:55.553Z",
-   "seconds": 17019,
+   "seconds": 17235,
    "finished": null,
    "effort": "high"
   },
@@ -43,7 +43,7 @@
    "task": "[build] T-13225 study widgets batch two",
    "model": "opus",
    "started": "2026-12-28T22:20:10.942Z",
-   "seconds": 17004,
+   "seconds": 17219,
    "finished": null,
    "effort": "high"
   },
@@ -52,7 +52,7 @@
    "task": "[build] T-14036 settings after adding widget",
    "model": "opus",
    "started": "2026-12-28T22:20:18.389Z",
-   "seconds": 16996,
+   "seconds": 17212,
    "finished": null,
    "effort": "high"
   },
@@ -61,7 +61,7 @@
    "task": "[build] T-12045 rename keeps functions in app",
    "model": "opus",
    "started": "2026-12-29T01:15:14.229Z",
-   "seconds": 6500,
+   "seconds": 6716,
    "finished": null,
    "effort": "high"
   },
@@ -70,7 +70,7 @@
    "task": "[design] T-14474 icon looks on real icons",
    "model": "opus",
    "started": "2026-12-29T01:23:10.015Z",
-   "seconds": 6025,
+   "seconds": 6240,
    "finished": null,
    "effort": "high"
   },
@@ -79,7 +79,7 @@
    "task": "[build] T-14206 mend samples shown as readings",
    "model": "opus",
    "started": "2026-12-29T01:53:35.951Z",
-   "seconds": 4199,
+   "seconds": 4414,
    "finished": null,
    "effort": "high"
   },
@@ -88,7 +88,7 @@
    "task": "[build] T-14492 Open Page works in every build",
    "model": "opus",
    "started": "2026-12-29T02:22:31.190Z",
-   "seconds": 2463,
+   "seconds": 2679,
    "finished": null,
    "effort": "high"
   },
@@ -97,7 +97,7 @@
    "task": "[site] T-14499 tables and pictures in Chat",
    "model": "opus",
    "started": "2026-12-29T02:45:59.922Z",
-   "seconds": 1055,
+   "seconds": 1270,
    "finished": null,
    "effort": "high"
   },
@@ -106,7 +106,7 @@
    "task": "[ops] T-14498 every picture in reports",
    "model": "opus",
    "started": "2026-12-29T02:46:03.810Z",
-   "seconds": 1051,
+   "seconds": 1266,
    "finished": null,
    "effort": "high"
   }
@@ -195,7 +195,7 @@
    "of": 3,
    "read_at": "2026-12-28T21:24:00.480448-05:00"
   },
-  "read_at": "2026-12-29T03:04:00+00:00",
+  "read_at": "2026-12-29T03:07:00+00:00",
   "running": [
    {
     "lane": "a3",
@@ -279,7 +279,7 @@
  "lock_in": {
   "on": false,
   "pool": 12,
-  "at": "2026-12-28T22:04:00-05:00",
+  "at": "2026-12-28T22:07:00-05:00",
   "mode": null,
   "modes": {
    "main": "full",
@@ -499,6 +499,11 @@
   "done": [
    {
     "w": "Idris",
+    "t": "Moving or restoring your projects keeps their settings, a project from a newer Amper asks you to...",
+    "at": "2026-12-28T22:04:00-05:00"
+   },
+   {
+    "w": "Idris",
     "t": "From Projects you can now pick your own colors, choose several of your Builder widgets, see each...",
     "at": "2026-12-28T21:13:00-05:00"
    },
@@ -506,11 +511,6 @@
     "w": "Wrenna",
     "t": "Other icon apps share packs for well-known apps, but none whose terms we read claims permission...",
     "at": "2026-12-28T21:05:00-05:00"
-   },
-   {
-    "w": "Operator",
-    "t": "A test run of the website's task graph failed only because the MacBook lacks the browser it...",
-    "at": "2026-12-28T21:04:00-05:00"
    }
   ],
   "count": {
@@ -520,8 +520,12 @@
    "you": 12
   },
   "fin": {
-   "n": 11,
+   "n": 12,
    "rows": [
+    [
+     "T-13519",
+     "Keep a project's settings..."
+    ],
     [
      "T-12948",
      "Put your colors on several..."
@@ -541,10 +545,6 @@
     [
      "T-13341",
      "Show the Task graph's true..."
-    ],
-    [
-     "T-14438",
-     "Learn if code alone can..."
     ]
    ]
   }
@@ -588,13 +588,8 @@
   ]
  ],
  "stg": {
-  "at": "2026-12-29T03:03:35Z",
+  "at": "2026-12-29T03:07:10Z",
   "s": {
-   "T-12794": [
-    "mergeq",
-    "1st to merge",
-    1798511735087
-   ],
    "T-13519": [
     "mergetest",
     "iPhone tests on the MacBook",
@@ -603,7 +598,7 @@
    "T-14484": [
     "merging",
     "Mac tests at the main gate",
-    1798512455087
+    1798512430567
    ],
    "T-9960": [
     "testing",
@@ -624,7 +619,6 @@
    ]
   },
   "nm": {
-   "T-12794": "Build new ready-made data and richer Lists",
    "T-13519": "Keep a project's settings through import and restore",
    "T-14484": "Draw a Python layer's own settings",
    "T-9960": "Run the launcher phone test on the test iPhone",
@@ -632,7 +626,6 @@
    "T-13225": "Give the study's information widgets real data"
   },
   "wk": {
-   "T-12794": "Idris",
    "T-13519": "Idris",
    "T-14484": "Maren",
    "T-9960": "Idris",
@@ -652,25 +645,25 @@
   }
  },
  "ln": {
-  "at": "2026-12-29T03:03:35Z",
+  "at": "2026-12-29T03:07:10Z",
   "mq": {
    "n": {
     "checking": 0,
-    "inline": 1,
+    "inline": 0,
     "conflicted": 0,
     "failed": 0,
     "held": 0,
     "retry": 0,
-    "parked": 7
+    "parked": 8
    },
    "m": {
     "checking": null,
-    "inline": 28,
+    "inline": null,
     "conflicted": null,
     "failed": null,
     "held": null,
     "retry": null,
-    "parked": 4139
+    "parked": 4239
    },
    "cur": [],
    "ld": [
@@ -680,8 +673,8 @@
   },
   "mx": {
    "mini": {
-    "at": "2026-12-29T03:03:02Z",
-    "ld": 6.34,
+    "at": "2026-12-29T03:07:20Z",
+    "ld": 9.29,
     "c": 8,
     "sb": 2,
     "dk": [
@@ -698,18 +691,17 @@
     ]
    },
    "macbook": {
-    "at": "2026-12-29T03:02:14Z",
-    "ld": 39.06,
+    "at": "2026-12-29T03:03:43Z",
+    "ld": 39.32,
     "c": 12,
-    "sb": 3,
+    "sb": 2,
     "dk": [
-     271.9,
+     272.1,
      926.4
     ],
     "sn": [
      "itsthecompany-runner-2",
-     "itsthecompany-runner-3",
-     "itsthecompany-runner-5"
+     "itsthecompany-runner-4"
     ]
    }
   }
@@ -722,7 +714,7 @@
    "parked": 2,
    "open": true,
    "mq": false,
-   "counted": "2026-12-29T02:53:22+00:00",
+   "counted": "2026-12-29T03:03:43+00:00",
    "by": {
     "app": {
      "n": 2,
@@ -740,15 +732,15 @@
      "open": true
     }
    },
-   "at": "2026-12-29T03:03:35+00:00"
+   "at": "2026-12-29T03:07:10+00:00"
   },
   "bl": {
    "n": 20,
-   "at": "2026-12-29T03:03:35+00:00"
+   "at": "2026-12-29T03:07:10+00:00"
   }
  },
  "fw": {
-  "at": 1798513357,
+  "at": 1798513612,
   "s": [
    [
     "main",
@@ -951,17 +943,7 @@
    1,
    1798378686
   ],
-  "q": [
-   [
-    "T-4186",
-    [
-     "T-7274",
-     "T-12790"
-    ],
-    0,
-    ""
-   ]
-  ],
+  "q": [],
   "t": [
    "",
    0,
@@ -1333,12 +1315,22 @@
     "T-12948",
     1798510366,
     0
+   ],
+   [
+    "T-13519",
+    1798513404,
+    0
+   ],
+   [
+    "T-12794",
+    1798513502,
+    0
    ]
   ],
   "x": null
  },
  "ck": {
-  "at": 1798513415,
+  "at": 1798513630,
   "n": 5,
   "j": [
    [
@@ -1355,9 +1347,9 @@
    ],
    [
     "T-12045",
-    0,
-    null,
-    1798512559
+    2,
+    4,
+    1798513423
    ],
    [
     "T-14206",
@@ -1366,7 +1358,7 @@
     1798513262
    ]
   ],
-  "wn": 2
+  "wn": 1
  },
  "operators": [
   {
@@ -1437,10 +1429,10 @@
   "main": 9,
   "lanes": 4,
   "total": 13,
-  "at": "10:04 PM",
+  "at": "10:07 PM",
   "why": "",
-  "at_iso": "2026-12-29T03:04:00+00:00",
+  "at_iso": "2026-12-29T03:07:00+00:00",
   "started": "5:13 PM",
-  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:04 PM ET</p></section>"
+  "html": "<section class=\"agents-now\" id=\"agents-now\" aria-label=\"Agents running now\"><p class=\"an-n\"><b>13</b> agents running now</p><p class=\"an-sub\">Main session 9, started 5:13 PM \u00b7 <span title=\"An Investor's own Claude account, working through board tasks in sessions of its own.\">personal lanes</span> 4 sessions \u00b7 as of 10:07 PM ET</p></section>"
  }
 }
